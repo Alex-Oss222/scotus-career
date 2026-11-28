@@ -84,7 +84,7 @@ Identify only materially plausible:
 * judgment consequences;
 * remedial or remand consequences, including the relief the parties would receive on each path.
 
-**Plausible Holding Scope:** For each materially plausible merits path, identify the legal rule it could establish, the breadth the question presented and the record reasonably support, and its consequences for analogous cases. Include a broader or narrower formulation only when the law genuinely supports it. Do not recommend a formulation or predict the Court's choice.
+**Plausible Holding Scope:** For each materially plausible merits path, identify the legal rule it could establish, the level of generality the governing law, question presented and record reasonably support, and its consequences for analogous cases. Distinguish materially different legal formulations from different factual applications. Compare supported narrower, intermediate or broader formulations when the choice matters; do not require each degree of breadth. Identify legally reachable connected questions material to the proposed rule's operation, including unsettled scope, adjudicative requirements, remedies or its relationship to existing doctrine. Distinguish requirements already supplied by governing law from open legal questions and explain the consequences of resolving or leaving those questions open. Presume no new test or procedural mechanism. Do not recommend a formulation or predict the Court's choice.
 
 State any record, source, posture, or legal uncertainty that could change the analysis.
 
