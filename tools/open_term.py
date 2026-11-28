@@ -7,9 +7,15 @@ from pathlib import Path
 
 ROW = re.compile(r"^\|\s*(OT_\d{4}CHUNK\d+)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
 # Chronological case-index form: | No. | chunk | caption | docket(s) | date | event type | category | [area of law] |
-INDEX_ROW = re.compile(r"^\|\s*\d+\s*\|\s*(\d+)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|(?:[^|]*\|)?\s*$")
+# The chunk cell is a bare number (OT1993-OT1998) or a full OT_yyyyCHUNKn label (OT2003 forward); a label naming
+# another term's year is refused.
+INDEX_ROW = re.compile(r"^\|\s*\d+\s*\|\s*(?:OT_(\d{4})CHUNK)?(\d+)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|(?:[^|]*\|)?\s*$")
 # Stable-ID case-index form (OT1995+): | Seq | OTyyyy-nnn | [Chunk n](...) | caption | citation | docket(s) | date | category | event type | area of law |
 STABLE_ID_ROW = re.compile(r"^\|\s*\d+\s*\|\s*OT\d{4}-\d+\s*\|\s*\[Chunk\s+(\d+)\]\([^)]*\)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
+# Any inventory-table row (numbered first cell or chunk label), readable date or not; used to reject a partial
+# parse. The closed OT1999-OT2002 case lists use one-off layouts (date-basis text or columns, a position-status
+# column, no chunk column); they are refused rather than guessed, and those terms are not reopened.
+CANDIDATE = re.compile(r"^\|\s*(?:\d+[A-Za-z]?\.?|OT_\d{4}CHUNK\d+)\s*\|")
 
 def parse_row(line: str, year: str):
     m = ROW.match(line)
@@ -18,7 +24,9 @@ def parse_row(line: str, year: str):
         return (date, chunk, case, citation, matter_type, date_status)
     m = INDEX_ROW.match(line)
     if m:
-        n, case, dockets, date, event_type, category = m.groups()
+        label_year, n, case, dockets, date, event_type, category = m.groups()
+        if label_year and label_year != year:
+            return None
         return (date, f"OT_{year}CHUNK{n}", case, dockets, category, event_type)
     m = STABLE_ID_ROW.match(line)
     if m:
@@ -27,9 +35,11 @@ def parse_row(line: str, year: str):
     return None
 
 def read_inventory(path: Path, year: str):
-    rows = [row for line in path.read_text(encoding="utf-8").splitlines() if (row := parse_row(line, year))]
-    if not rows:
-        raise SystemExit(f"no inventory rows parsed from {path}")
+    lines = path.read_text(encoding="utf-8").splitlines()
+    rows = [row for line in lines if (row := parse_row(line, year))]
+    unparsed = [line for line in lines if CANDIDATE.match(line) and not parse_row(line, year)]
+    if not rows or unparsed:
+        raise SystemExit(f"{path}: parsed {len(rows)} inventory rows; unparsed: {unparsed[:3]}")
     # Stable sort by date only: the case list's own order controls same-day ties.
     return sorted(rows, key=lambda r: r[0])
 

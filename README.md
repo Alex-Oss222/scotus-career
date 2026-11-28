@@ -48,13 +48,14 @@ This section is a pointer to current sources, not a restatement of the law. If i
 - **October Term 1991 is closed.** All 14 chunks are run and rendered (`terms/OT1991/output/`); the [Term-Close Dossier](terms/OT1991/close/TERM_CLOSE_DOSSIER.md) records the coordinated replacement of `state/`'s three trackers.
 - ***Planned Parenthood of Southeastern Pennsylvania v. Casey*** was the term's special-consideration matter. Its controlling law is stated in the canonical Record and public render. Internal approval and correction provenance remains internal and is not part of the Court-facing account.
 - **October Term 1992 is closed.** All 11 chunks are run and rendered (`terms/OT1992/output/`), the final audit reports no unresolved discrepancy, and the audited tracker set has been published to `state/`. See `terms/OT1992/close/AUDIT.md` and `terms/OT1992/close/TERM_CLOSE_DOSSIER.md`.
-- **October Term 1993 is open** (September 26, 2026). `state/` holds the OT1993 opening setting; `terms/OT1993/briefs/` holds the eight chunk briefs, and `terms/OT1993/workspace/` holds the validated manifest (95 inventory events and seven carried matters), ledger, continuity note, and neutral projection. Chunk 1 is the next Run. Demos is terminal in OT1992, and Martin No. 92-5618 is closed for continuity and is not carried into OT1993. Coleman remains confined to OT1991.
+- **October Terms 1993 through 2004 are closed.** Each term's chunks are run and rendered (`terms/OT<year>/output/`), and its Term-Close Dossier (`terms/OT<year>/close/TERM_CLOSE_DOSSIER.md`) records the published trackers.
+- **October Term 2005 is not yet open.** `state/` holds the OT2005 opening setting; `terms/OT2005/` holds the case list (106 inventory events) and the eight chunk briefs.
 - Corrections to Holmes, Suter, Montana, Alaska, and the two Harris applications (OT1991 chunks 6–8) predate the in-place correction convention and remain as separate files, named in their chunks' Render Inputs.
 
 ## Running it
 
 - **Codex cloud** (chatgpt.com/codex): connect this GitHub repository, environment image `universal`, no setup script (add `pip install pypdf` only if PDF reads fail). Internet **Limited**, allowlist `archive.org`, `us.archive.org`, `supremecourt.gov`, `loc.gov`, `govinfo.gov`, `law.cornell.edu`, `oyez.org`. Model GPT‑6 Astra, or GPT‑5.6 Sol at high effort.
-- **Codex CLI, local**: `codex.exe exec -C <repo> --approve-for-me -c 'sandbox_workspace_write.network_access=true' "<task sentence>"`. Used for every Run and Render in this term; faster iteration, same rules from `AGENTS.md`.
+- **Codex CLI, local**: `codex.exe exec -C <repo> --approve-for-me -c 'sandbox_workspace_write.network_access=true' "<task sentence>"`. Used for Runs and Renders; faster iteration, same rules from `AGENTS.md`.
 - **Direct operator edit**: for a correction that changes only Stone's own vote and authorship, the record, Render Input block, and render entry may be edited directly, at the user's express direction, in place of a further Codex run. Every such edit still follows the Engine's rules — no other Justice's position moves without a textual basis in that Justice's own recorded commitments.
 
 

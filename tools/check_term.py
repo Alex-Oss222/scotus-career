@@ -36,8 +36,31 @@ FORBIDDEN_PUBLIC = [
 ]
 CASE_ROW = re.compile(r"^\|\s*OT_\d{4}CHUNK\d+\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|", re.M)
 # Chronological case-index form: | No. | chunk | caption | docket(s) | date | ...
-INDEX_CASE_ROW = re.compile(r"^\|\s*\d+\s*\|\s*\d+\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|", re.M)
+# The chunk cell is a bare number or a full OT_yyyyCHUNKn label; captions and dockets stay within their own cells.
+# Annotated date cells (closed OT1999 and OT2000) are read here, though open_term.py refuses them at Open.
+INDEX_CASE_ROW = re.compile(r"^\|\s*\d+\s*\|\s*(?:OT_\d{4}CHUNK)?\d+\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*(\d{4}-\d{2}-\d{2})[^|]*\|", re.M)
 STABLE_ID_CASE_ROW = re.compile(r"^\|\s*\d+\s*\|\s*OT\d{4}-\d+\s*\|\s*\[Chunk\s+\d+\]\([^)]*\)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|", re.M)
+# Any inventory-table row (numbered first cell or chunk label), readable date or not; used to detect an
+# unrecognized or partial case-list parse.
+CANDIDATE = re.compile(r"^\|\s*(?:\d+[A-Za-z]?\.?|OT_\d{4}CHUNK\d+)\s*\|")
+
+LABEL_YEAR = re.compile(r"^\|\s*(?:\d+\s*\|\s*)?OT_(\d{4})CHUNK\d+\s*\|")
+
+def inventory_parse(text: str, year: str | None = None):
+    """Split the case list's inventory-looking rows into recognized captions and unrecognized lines.
+    A chunk label naming a year other than the term's is unrecognized, as it is at Open."""
+    parsed, unparsed = [], []
+    for line in text.splitlines():
+        if not CANDIDATE.match(line):
+            continue
+        lm = LABEL_YEAR.match(line)
+        m = None if (year and lm and lm.group(1) != year) else next(
+            (m for rx in (CASE_ROW, INDEX_CASE_ROW, STABLE_ID_CASE_ROW) if (m := rx.match(line))), None)
+        if m:
+            parsed.append(m.group(1).strip())
+        else:
+            unparsed.append(line)
+    return parsed, unparsed
 
 def chunks(path: Path):
     return {int(m.group(2)): p for p in path.glob("OT_*CHUNK*.md") if (m := CHUNK.match(p.name))}
@@ -175,6 +198,20 @@ def main():
             if p.returncode:
                 errors.append(f"chunk {n}: brief does not split: " + (p.stderr.strip() or p.stdout.strip()).splitlines()[-1])
 
+    # The case list must be read in full before inventory coverage means anything. An open term (no
+    # close/AUDIT.md) fails; a closed term whose case list uses a layout these patterns do not read warns.
+    case_path = term / "case-list.md"
+    closed = (term / "close" / "AUDIT.md").exists()
+    parsed: list[str] = []
+    if modern and case_path.exists():
+        parsed, unparsed = inventory_parse(case_path.read_text(encoding="utf-8"), args.term.removeprefix("OT"))
+        if not parsed or unparsed:
+            msg = (f"case-list.md: {len(parsed)} inventory rows recognized, {len(unparsed)} not; inventory coverage unverified"
+                   + (f"; first unrecognized: {unparsed[0][:100]}" if unparsed else ""))
+            (warnings if closed else errors).append(msg)
+    elif modern and (term / "workspace" / "manifest.md").exists():
+        (warnings if closed else errors).append("case-list.md missing; inventory coverage unverified")
+
     # Four-file workspace and manifest coverage after Open.
     ws = term / "workspace"
     manifest = ws / "manifest.md"
@@ -183,8 +220,7 @@ def main():
         for name in required:
             if not (ws / name).exists():
                 errors.append(f"workspace missing {name}")
-        case_list = (term / "case-list.md").read_text(encoding="utf-8")
-        listed = {m.group(1).strip() for rx in (CASE_ROW, INDEX_CASE_ROW, STABLE_ID_CASE_ROW) for m in rx.finditer(case_list)}
+        listed = set(parsed)
         mtext = manifest.read_text(encoding="utf-8")
         # The "+" sim-grant marker and " / " or "; " companion separators are case-list conventions.
         flat = lambda s: re.sub(r"\s+", " ", s.replace("+", " ").replace(" / ", "; ")).strip(" ;")
