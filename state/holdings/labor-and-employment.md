@@ -324,6 +324,8 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 - Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101: trust law applied to identify surcharge against fiduciaries and the remedy against a knowing participant.
 - Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: its rejection of extracontractual and punitive recovery under §409 preserved; no punitive or general compensatory remedy is recognized here.
 
+**Later-authority backlinks:** McLeod v. Oregon Lithoprint, Inc., Ninth Circuit No. 92-36928, June 26, 1997, applies the fiduciary-surcharge holding to individual relief under §502(a)(3) for actual financial loss caused by a breach of an enforceable fiduciary obligation, without an identifiable-property requirement; see Labor and Employment — ERISA fiduciary duties.
+
 ##### Restoration requires an actionable claim and its equitable predicates; the antecedent action question is reserved
 
 **Holding:** Trust-law monetary restoration under §502(a)(3) requires an authorized statutory action and an actionable violation; a historically recognized equitable basis for relief against the particular defendant; the knowledge or fiduciary responsibility that basis requires; actual loss or another recognized equitable measure; and causation and the traditional equitable limits. Negligent professional advice is not knowing participation. Section 502(a)(3) does not create a cause of action for every trust wrong. Because Hewitt expressly disclaimed the argument, the Court reserves whether §502(a)(3) supplies an action against a nonfiduciary who knowingly participates in a fiduciary’s breach; the reservation respects the parties’ presentation and is not a jurisdictional ruling.
@@ -338,6 +340,8 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 
 - Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: respect for ERISA’s enforcement structure applied; no cause of action is inferred for every trust wrong.
 - Franklin v. Gwinnett County Public Schools, February 26, 1992: the distinction between an existing action’s available relief and the creation of an action preserved.
+
+**Later-authority backlinks:** Harris Trust and Savings Bank v. Salomon Smith Barney Inc., No. 99-579, June 12, 2000, answers the reserved nonfiduciary-defendant question at the categorical level: a proper equitable defendant need not personally owe the violated duty, but relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis against that defendant, and restoration against a knowing participant in an actionable breach remains one such basis; see Labor and Employment — Equitable ERISA relief against nonfiduciary recipients.
 
 ##### The knowing-participation penalty provision confirms the remedy without creating a private action
 
@@ -1273,6 +1277,8 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** Russell's plan-centered §409 construction is preserved while its distinct §502(a)(3) question is answered. Mertens's trust-law equitable categories apply, including its holding that §502(a)(3) permits surcharge against fiduciaries where its requirements are satisfied, so qualifying surcharge is a possible remedy for proved fiduciary deception; its reserved antecedent action issue is not treated as an earlier action bar. Peacock's statutory-or-plan-violation requirement is met by the proved §404 breach; its later new-debtor jurisdictional holding does not govern this original action. Firestone supplies guidance within enacted limits.
 
+**Later-authority backlinks:** McLeod v. Oregon Lithoprint, Inc., Ninth Circuit No. 92-36928, June 26, 1997, decides, for surcharge measured by lost insurance protection, the monetary-classification question left undecided here, and measures another remedy's adequacy against the actual violation; see Labor and Employment — ERISA fiduciary duties.
+
 ##### The ten retirees' independent assignment-breach ground was not adequately challenged
 
 **Holding:** The categorical plan-only objection does not defeat the ten retirees' individual equitable recovery, and their distinct lower-court assignment-breach determination remains undisturbed because the petition did not sufficiently present a challenge to it. Affirmance decides no new substantive assignment rule, precise monetary classification or categorical unavailability of §502(a)(1)(B) to those retirees.
@@ -1284,6 +1290,66 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Operative remedy or transition:** Affirm the clarified decree for this group on the same existing-plan and adjustment terms stated above, without entering a new amount or reviving terminated-employee, punitive, lifetime-contract, settled-disability or pension claims.
 
 **Treatment of earlier authority:** Curtiss-Wright does not transform an amendment reservation into proof of an authorized assignment or permanent vesting; Mertens's monetary-category limits remain without a new classification decision.
+
+#### McLeod v. Oregon Lithoprint, Inc.
+
+**Docket or dockets:** Ninth Circuit No. 92-36928; no separate Supreme Court docket supplied. 102 F.3d 376 identifies the judgment below.
+**Decided:** June 26, 1997.
+
+##### Section 502(a)(3) permits individual equitable surcharge for actual financial loss caused by a fiduciary's breach
+
+**Holding:** An ERISA participant or beneficiary may seek appropriate individual equitable surcharge under §502(a)(3) against a defendant acting in a fiduciary capacity for actual financial loss caused by a breach of an enforceable fiduciary obligation. Such relief is not rendered unavailable merely because the loss is measured by money that the participant would have received had the fiduciary performed its duty, or because the defendant does not possess identifiable property belonging to the claimant.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Parts I and II, joined in full by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer: six Justices. O'Connor concurs in the judgment only; Scalia and Thomas dissent from the reversal.
+
+**Limits and questions not reached:** The money measure identifies the loss; it does not convert restoration into a claim for benefits. The identifiable-property requirement belongs to remedies that operate on property, such as a constructive trust or an equitable lien. The nonfiduciary-action question Mertens reserved is not presented.
+
+**Treatment of earlier authority:**
+
+- Mertens v. Hewitt Associates, 508 U.S. 248: applied; its holding that surcharge against fiduciaries is appropriate equitable relief where its requirements are met controls the classification of individual restoration for actual financial loss caused by a breach.
+- Varity Corp. v. Howe, 516 U.S. 489: applied to confirm individual equitable relief under §502(a)(3); the monetary-classification question it left outside its questions presented is decided here for surcharge measured by lost insurance protection.
+- Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: preserved within §409, whose relief runs to the plan and excludes extracontractual and punitive recovery; it does not place individual injuries from a fiduciary's breach beyond §502(a)(3).
+- Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101, and Clews v. Jamieson, 182 U.S. 461: applied for the trust-law content of the enacted terms, including equity's monetary decree restoring loss caused by a breach of trust.
+
+##### Surcharge requires its equitable predicates and does not reach ordinary tort compensation
+
+**Holding:** A claimant seeking surcharge must establish fiduciary responsibility for the conduct at issue, an actionable breach of an enforceable fiduciary obligation, causation and an equitable basis for the requested restoration. Ordinary tort compensation does not become equitable relief merely because the defendant is an ERISA fiduciary. Three monetary capacities remain distinct: enforcement of money owed under the plan's terms, which §502(a)(1)(B) governs; restoration of loss caused by a fiduciary's breach, which may be equitable surcharge; and compensation for ordinary tort injury without an equitable basis, which §502(a)(3) does not authorize. The amount requested does not determine which capacity a claim occupies.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Parts II and III, joined by the same six Justices.
+
+**Limits and questions not reached:** Fiduciary status attaches to the particular function challenged, not to plan administration or employment generally. The obligation must arise from the statute, the plan's terms or §404, and proof of causation requires showing what would have happened had the fiduciary performed. The measure restores the claimant's actual economic position and may not leave her better off than performance would have. Punitive awards and damages for pain or emotional injury remain outside the remedy. ERISA imposes no universal duty to notify every employee of every coverage option; whether a communication was required depends on the statute, the plan's terms and the fiduciary's actual responsibility.
+
+**Treatment of earlier authority:**
+
+- Mertens v. Hewitt Associates: its exclusion of punitive and general tort compensation applied.
+- Varity Corp. v. Howe and John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 510 U.S. 86: applied to require fiduciary capacity in the particular function.
+- Peacock v. Thomas, 516 U.S. 349: applied to require an actual ERISA or plan violation.
+
+##### McLeod's lost-coverage claim cannot be categorically excluded; her emotional-distress demand fails
+
+**Holding:** The Ninth Circuit erred in categorically excluding surcharge measured by the insurance protection McLeod alleges she lost through the fiduciaries' failure to notify her of her eligibility to apply for cancer coverage. She cannot obtain benefits under a policy that never covered her by relabeling a contract claim, but she may seek restoration for an alleged fiduciary breach that deprived her of the opportunity to obtain coverage. Her demand for emotional-distress damages seeks compensation equity did not provide, and summary judgment on that demand was proper.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Part III, joined by the same six Justices. All nine Justices support affirmance of the emotional-distress component; O'Connor supports the reversal in the judgment only, and Scalia and Thomas would affirm in full.
+
+**Material application:** The respondents rely on an employee handbook delivered on April 24, 1990 and on the administrator's notification practice, and McLeod disputes that either satisfied any obligation. The District Court found that the cancer policy was not part of the plan under which she held disability coverage, while the Ninth Circuit sustained her participant status. No finding establishes fiduciary capacity for the omitted communication, breach, causation or loss.
+
+**Limits and questions not reached:** McLeod's participant status, the settled claims against the insurer and its agent, and the separate statutory-penalty claim are not before the Court.
+
+**Operative remedy or transition:** Summary judgment on the $100,000 emotional-distress demand is affirmed; the categorical exclusion of surcharge is reversed, 7–2, and the case remanded. The District Court determines whether the respondents acted in a fiduciary capacity with respect to the omitted communication; whether the statute or the plan's terms required it; whether timely performance would have enabled McLeod to obtain coverage and whether she would have obtained it; and whether her loss resulted from the breach. Any restoration accounts for her actual economic position, including policy limits, premiums and offsetting recoveries for the same loss. No breach or other violation is found, no amount is awarded and no insurance coverage is created.
+
+**Treatment of earlier authority:** Mertens's surcharge holding is applied to set aside the categorical exclusion, and its exclusion of general tort compensation is applied to the emotional-distress demand. Varity's individual-action holding is applied.
+
+##### Another remedy displaces surcharge only when it adequately redresses the actual violation
+
+**Holding:** Appropriate equitable relief does not include duplicative recovery where another ERISA provision supplies adequate relief for the same injury, but adequacy is assessed against the actual violation and injury. The theoretical existence of a benefits remedy under §502(a)(1)(B) is not dispositive, and the unavailability of contractual benefits does not necessarily establish the unavailability of equitable restoration for a fiduciary breach that caused the loss of those benefits.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Part IV, joined by the same six Justices.
+
+**Material application:** McLeod does not contend that any policy covered her; a benefits suit cannot restore the opportunity she alleges a fiduciary's breach destroyed, and §409 and §502(a)(2) provide relief to the plan, not for an individual loss the plan did not suffer. Measured against the actual violation alleged, no other provision supplies adequate relief.
+
+**Limits and questions not reached:** A participant who claims that the plan promised a benefit and that the administrator wrongly withheld it has an adequate remedy under §502(a)(1)(B), and duplicative surcharge for the same loss does not lie.
+
+**Treatment of earlier authority:** Varity Corp. v. Howe's adequacy principle is applied, with adequacy measured against the actual violation. Massachusetts Mutual Life Insurance Co. v. Russell remains confined to the plan-directed remedy of §409.
 
 ### Age discrimination
 
@@ -2671,23 +2737,30 @@ For the advisory-letter and regulatory-text holdings in Christensen, May 1, 2000
 **Docket or dockets:** No. 99-579.
 **Decided:** June 12, 2000.
 
-##### Equitable redress may reach a knowing nonfiduciary recipient
+##### I. Section 502(a)(3) does not confine equitable defendants to persons who owe the violated duty
 
-**Holding:** Section 502(a)(3)'s authorized plaintiffs may obtain appropriate traditional equitable relief from a nonfiduciary party in interest to redress a prohibited, nonexempt section 406(a) transfer; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, equitable exposure requires actual or constructive notice of the circumstances making the transfer unlawful, while a purchaser for value without notice retains traditional protection; which party bears the burden on that protected status remains open.
+**Holding:** Section 502(a)(3) identifies the persons authorized to bring an action and the purposes and character of the authorized relief. It does not impose a categorical requirement that every proper equitable defendant must personally owe the substantive statutory duty whose violation is to be redressed. Relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis for imposing the requested remedy upon that defendant.
 
-**Proposition-level authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover the complete holding and bounded remand.
+**Proposition-level authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover both holdings and the bounded remand.
 
-**Material application:** Those limits prevent the rule from becoming general investment-loss insurance. Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies; they differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
+**Limits and questions not reached:** Violation and remedy are distinct inquiries: equity may operate on transferred property and its proceeds, on a recipient's gains or on a person bearing established equitable responsibility. The plaintiff must establish an actual violation, a recognized equitable category and the predicates connecting that remedy to the defendant. The rule creates no general federal cause of action against advisers, brokers or other contracting parties, no strict recipient liability and no general damages remedy; ordinary compensation remains outside the provision, and Varity's distinct individual channel keeps its conditions.
 
-**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, actual recoverable property/proceeds and the form or amount of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made.
+##### II. In the prohibited-transfer setting, relief may reach a nonfiduciary recipient with notice
 
-**Limits and questions not reached:** Identifying the fiduciary's prohibited transfer as the violation redressed does not, without more, turn this consistently pleaded section 502(a)(3) equitable claim into a new claim.
+**Holding:** In the prohibited-transfer setting before the Court, appropriate equitable relief under section 502(a)(3) may extend to a nonfiduciary party in interest that received plan property through a prohibited, nonexempt section 406(a) transfer, if the recipient had the notice traditional equitable principles require, subject to the protection afforded a purchaser for value without notice; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, that notice is actual or constructive notice of the circumstances making the transfer unlawful; which party bears the burden on protected-purchaser status remains open. The claim concerns a prohibited transfer and does not require a finding of knowing participation in a separate fiduciary breach.
 
-**Operative remedy or transition:** The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
+**Proposition-level authority:** The same Opinion of the Court; nine direct joins.
+
+**Material application:** Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies that equity imposed on a transferee who took with notice of the wrong; they differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. The alleged violation is NISA's causing the plan to buy the motel interests from Salomon; relief against Salomon as recipient would rest on its receipt of plan property with the required notice, not on a duty Salomon itself owed or on its participation in a separate breach. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
+
+**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, the property, proceeds or gains actually subject to relief and the form, amount and appropriateness of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made. Explaining that the existing claim redresses the fiduciary's prohibited transfer rather than a direct section 406 duty of the counterparty does not alone turn this consistently pleaded section 502(a)(3) equitable claim into a new claim.
+
+**Operative remedy or transition:** The Seventh Circuit's categorical ruling is reversed. The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense, property, proceeds or gains, and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
 
 **Treatment of earlier authority:**
 
-- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories while answering, for a knowing party-in-interest recipient, the distinct nonfiduciary-defendant question it reserved; its loss restoration against a knowing participant is distinguished from the gain-based relief sought here, and ordinary compensation remains unavailable.
+- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories and answers, at the categorical level, the antecedent nonfiduciary-defendant question it reserved: a proper equitable defendant need not personally owe the violated duty, but relief against a nonfiduciary requires an actual violation and a historically recognized equitable basis against that defendant. Its loss restoration against a knowing participant in an actionable breach remains one such basis and is distinguished from the gain-based relief sought here; ordinary compensation remains unavailable.
+- **McLeod v. Oregon Lithoprint, Inc.:** Its individual surcharge against a defendant acting in a fiduciary capacity is preserved as a remedy resting on established fiduciary responsibility; this case presents gain-based relief against a nonfiduciary recipient rather than surcharge.
 - **Varity Corp. v. Howe:** Preserves the distinct individual-equity channel and its existing conditions; the Court neither classifies every monetary item as equity nor makes a new alternative-remedy adequacy finding.
 - **Peacock v. Thomas:** Applies the requirement of an actual ERISA or plan violation; equitable recipient redress rests on the alleged prohibited transfer, not a freestanding trust-law wrong.
 - **Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A.:** Preserves its source-specific restriction to section 506(c)'s designated claimant. Section 502(a)(3)'s identification of plaintiffs does not enact a categorical fiduciary-defendant restriction.

@@ -1160,6 +1160,65 @@ Former §2254(d) protects a qualifying factual determination made by a competent
 
 - **Bailey v. United States and Bousley v. United States:** Their distinction between substantive statutory meaning, a constitutional claim and ultimate relief informs reconsideration without deciding Hohn’s claim.
 
+### Initial collateral review and cause for defaulted trial-ineffectiveness claims
+
+#### Mackall v. Angelone
+
+**Docket or dockets:** No. 97-7747; judgment below, 131 F.3d 442 (4th Cir. 1997) (en banc).
+
+**Decided:** 1998-06-26.
+
+##### Whether the absence or deficiency of initial collateral representation can supply cause for the default of a trial-ineffectiveness claim
+
+**Holding:** Where state law requires a claim of ineffective assistance of trial counsel to be presented initially in collateral proceedings, or the structure of the State's review system makes those proceedings the first meaningful opportunity to adjudicate the claim, the absence of counsel or materially deficient representation in that initial proceeding may establish equitable cause for the procedural default of a substantial trial-ineffectiveness claim. The exception requires a causal connection between the absence or deficiency of initial collateral representation and the failure to present the underlying claim; it does not establish a constitutional right to collateral counsel, create an independent ground for habeas relief based on collateral representation, or excuse the separate statutory and equitable requirements governing federal habeas relief.
+
+**Proposition-level authority:** Souter's Opinion of the Court is joined in full by Stone-Zsela, Stevens, Ginsburg and Breyer. These five of nine participating Justices directly support this and each holding below, with their limits and the remand. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Limits and questions not reached:** The exception concerns procedural availability, not the substantive right, and rests on equitable habeas doctrine rather than a constitutional right to collateral counsel. Coleman's attribution rule continues to govern ordinary collateral review, including collateral appeals, successive proceedings and claims that received a meaningful initial collateral adjudication.
+
+**Treatment of earlier authority:**
+
+- **Coleman v. Thompson, 501 U.S. 722 (1991):** Narrowed, not overruled. Its rule attributing collateral counsel's error to the prisoner continues to govern ordinary collateral review, including collateral appeals; it does not govern the initial proceeding that is the first meaningful opportunity to present a substantial trial-ineffectiveness claim, the question Coleman reserved.
+- **Wainwright v. Sykes and Murray v. Carrier:** Applied. Cause and actual prejudice remain the framework, and ordinary attorney error is still not cause; the exception is a defined equitable application of cause doctrine, not a new constitutional category.
+- **Pennsylvania v. Finley and Murray v. Giarratano:** Preserved. There is no constitutional right to counsel, or to effective counsel, in state collateral proceedings, including capital cases.
+- **Gideon v. Wainwright, Strickland v. Washington and Kimmelman v. Morrison:** Gideon and Strickland define the trial right whose adjudication the exception protects, and Strickland measures the deficiency of appointed initial collateral representation; Kimmelman supports the recognition that collateral review is often the only practical forum for trial-ineffectiveness claims.
+- **Lambrix v. Singletary and Trest v. Cain:** Applied; default is nonjurisdictional and its exceptions are equitable.
+- **Coleman v. Thompson (stay denial, May 20, 1992):** Undisturbed; its interim application of the stay standard and of Coleman's rule to a collateral-appeal default remains intact.
+
+##### What a prisoner must show to invoke the initial-review exception, and its limits
+
+**Holding:** A prisoner invoking the initial-review exception must show that (1) initial collateral review was the first meaningful opportunity to present the trial-ineffectiveness claim; (2) the underlying claim has substantial legal and factual support; and (3) the absence of counsel in that proceeding or, where counsel was appointed, counsel's omission falling materially below an objective standard of professional reasonableness caused the default. The remaining default requirements, including actual prejudice where required, still apply, and an excused default permits adjudication only: relief on the underlying claim remains governed by Strickland and the applicable habeas law.
+
+**Proposition-level authority:** The same five-Justice Opinion of the Court.
+
+**Material application:** The first-meaningful-opportunity inquiry looks to state law and practice: a rule requiring collateral presentation qualifies, as does a review structure that makes direct-review presentation impractical, as when the claim depends on facts outside the trial record. Substantiality screens out plainly meritless claims. Strategic choices, and negligence that did not cause the default, do not qualify; where no counsel acted, the absence of counsel, not some unrelated choice, must explain the omission.
+
+**Limits and questions not reached:** The exception does not extend automatically to ordinary collateral appeals, successive applications, negligent representation unrelated to the default, claims that could meaningfully have been presented on direct review with adequate counsel, or independent claims seeking relief for collateral counsel's performance. It does not excuse limitation periods or authorize successive federal applications, and an excused default does not itself require an evidentiary hearing. Where they govern, §2254(i) and, in qualifying capital cases, §2261(e) forbid treating collateral counsel's ineffectiveness as a ground for relief; the exception supplies only cause and displaces neither §2254(e)(2) nor §2244's limits where those provisions apply. Whether similar reasoning reaches other categories of assistance claims, including claims concerning appellate counsel, is reserved.
+
+**Treatment of earlier authority:**
+
+- **Keeney v. Tamayo-Reyes (May 4, 1992):** Preserved in its former-law domain; excusing a default does not itself require an evidentiary hearing.
+- **Sawyer v. Whitley and Schlup v. Delo:** Preserved as distinct innocence gateways.
+- **McCleskey v. Zant:** Preserved. Abuse-of-writ and successive-application limits are unaffected.
+- **McFarland v. Scott:** Distinguished; it construes a federal statutory right to counsel and does not address state collateral representation.
+
+##### What the partial vacatur requires for Mackall's trial-ineffectiveness claims
+
+**Holding:** The Fourth Circuit's judgment is vacated insofar as it holds categorically that the absence or deficiency of Mackall's initial state collateral representation cannot establish cause for the default of his trial-ineffectiveness claims under Va. Code §8.01-654(B)(2). Independently defaulted appellate-assistance claims, which the exception does not cover, remain subject to Coleman's attribution rule and the ordinary cause-and-prejudice and miscarriage-of-justice routes.
+
+**Proposition-level authority:** The same five-Justice Opinion of the Court.
+
+**Material application:** The Fourth Circuit's holding that §8.01-654(B)(2) is an adequate and independent ground is not disturbed. Mackall's first state petition, filed in a proceeding in which an attorney represented him and neither signed nor verified by Mackall, raised no ineffective-assistance claim. Whether Virginia law or practice for his 1988 direct appeal made initial collateral review the first meaningful opportunity, what representation he actually had, including whether the attorney was appointed, whether its omission was materially deficient and caused the default, and whether the identification, cross-examination and objection claims are substantial and prejudicial are questions for the courts below; the Court finds none of these facts.
+
+**Limits and questions not reached:** The rulings that the federal mitigating-evidence claims were unexhausted and defaulted, and the merits rejection of the death-penalty voir dire claim, are not disturbed. The Fourth Circuit's ruling, citing Lindh, that the AEDPA amendments to §2254 do not govern this January 2, 1992 application is left undisturbed; the Court does not decide whether Lindh's noncapital holding reaches a pre-enactment capital application or whether Virginia qualifies under chapter 154. Any evidentiary hearing depends on the hearing law applicable to this application.
+
+**Operative remedy or transition:** Vacated in part and remanded, 5–4. The courts below must determine (1) whether the first state collateral proceeding was the first meaningful opportunity to present the trial-ineffectiveness claims; (2) whether the absence or materially deficient performance of initial collateral representation caused their default; (3) whether the claims are substantial and the prejudice requirements are met; and (4) whether relief is warranted under Strickland and the applicable habeas law. The stay of execution granted February 6, 1998 is maintained as necessary for these proceedings. No release, automatic hearing, finding of ineffective trial representation or writ is ordered.
+
+**Treatment of earlier authority:**
+
+- **Gray v. Netherland:** Applied for claim-specific default analysis and for the rule that §107(c) does not itself establish a State's chapter 154 qualification.
+- **Lindh v. Murphy:** Not extended. Its holding concerns a pre-enactment noncapital application; the Fourth Circuit's ruling citing it for this application is left undisturbed and is not decided here.
+
 ### Commuted capital punishment, former habeas law and bounded relief
 
 #### Lucas v. Johnson
@@ -1509,21 +1568,31 @@ For the merits question concerning the prosecutor's presence-based comment in Po
 
 ##### A constitutional assistance claim retains its own procedural requirements when offered as cause
 
-**Holding:** An ineffective-assistance claim offered as cause for another default is not exempt from an otherwise applicable independent, adequate and properly applied state procedural bar merely because state remedies have been exhausted. If that cause claim is itself defaulted, the prisoner must establish cause and actual prejudice excusing that default, or satisfy an applicable recognized miscarriage-of-justice gateway, before the claim may do that work.
+**Holding:** An ineffective-assistance claim offered as cause for another procedural default remains subject to any independent and adequate state procedural bar properly applicable to that claim; exhaustion alone neither excuses that default nor establishes constitutional ineffectiveness. A defaulted assistance claim may supply cause only when its own default has been lawfully excused—by cause and actual prejudice, including the initial-review exception of Mackall v. Angelone within its defined scope, or by an applicable recognized miscarriage-of-justice gateway—and constitutionally ineffective representation has been established.
 
 **Proposition-level authority:** Justice Souter's opinion has seven votes: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg. Stevens and Breyer support the remand without joining this rule.
 
-**Limits and questions not reached:** The State must establish the independent, adequate and properly applied bar. Federal cause requires an external impediment or qualifying constitutional ineffectiveness, not ordinary negligence or a presumed collateral-counsel right; actual prejudice means actual and substantial constitutional disadvantage. The offense-innocence gateway requires reliable new evidence considered with the whole probative record showing that more likely than not no reasonable properly instructed juror would find guilt beyond a reasonable doubt. That gateway establishes neither the constitutional claim nor entitlement to a writ.
+**Limits and questions not reached:** The State must establish the independent, adequate and properly applied bar. Federal cause requires an objective impediment external to the defense, a qualifying constitutional assistance violation or, within Mackall's defined scope, the absence or material deficiency of initial collateral representation; ordinary negligence and an assumed constitutional right to collateral counsel do not suffice. Actual prejudice means actual and substantial constitutional disadvantage. The offense-innocence gateway requires reliable new evidence considered with the whole probative record showing that more likely than not no reasonable properly instructed juror would find guilt beyond a reasonable doubt. That gateway establishes neither the constitutional claim nor entitlement to a writ.
 
-**Material application:** The District Court found Ohio Rule 26(B)'s good-cause practice inadequate, and the court of appeals did not decide that preserved ground. Exhaustion conceded by the State establishes neither adequacy nor merits. A successful inadequacy challenge removes this bar without federal cause for it; state good cause is a different inquiry.
+##### Mackall's initial-review exception remains available within its scope, and the preserved adequacy challenge must be decided
+
+**Holding:** The equitable initial-review exception recognized in Mackall v. Angelone remains available within its defined scope: a substantial trial-ineffectiveness claim that satisfies it may have its own default excused and, if constitutional ineffectiveness is then established, may constitute cause for another default under Carrier. Carpenter's cause claim concerns appellate assistance, and the record does not establish that it falls within Mackall's trial-assistance category. The preserved challenge to the adequacy of Ohio's Rule 26(B) practice must be decided: if the rule is inadequate, no cause is needed to overcome that bar; if it is valid, Carpenter must satisfy a recognized excuse or gateway before the appellate-assistance claim can supply cause.
+
+**Proposition-level authority:** The same seven-Justice opinion of the Court.
+
+**Material application:** The District Court found Ohio Rule 26(B)'s good-cause practice inadequate, and the court of appeals did not decide that preserved ground. Exhaustion conceded by the State establishes neither adequacy nor merits. The rule's own good-cause exception is distinct from federal cause excusing a valid default.
+
+**Limits and questions not reached:** The Court decides neither appellate ineffectiveness nor underlying sufficiency, consent to evidentiary use of the prosecutor's recital, an actual default excuse or innocence.
 
 **Operative remedy or transition:** The exhaustion-only rationale and dependent conditional culpability-hearing relief are reversed for the remaining adequacy, applicable default and excuse, merits and statutory inquiries. No final denial or automatic reinstatement of the District Court's different appellate remedy is ordered. Default remains nonjurisdictional, with no mandatory universal default-first sequence.
 
 **Treatment of earlier authority:**
 
-- Carrier is applied to constitutionally ineffective assistance as an independent cause claim; its state-presentation requirement is not read as immunity from default after exhaustion.
+- Carrier is applied to constitutionally ineffective assistance as an independent cause claim and clarified: an assistance claim whose own default has been lawfully excused, and whose constitutional ineffectiveness is established, may constitute cause for another default. Its state-presentation requirement is not read as immunity from default after exhaustion.
 
-- Coleman retains independent and adequate state grounds and their recognized exceptions; the decision applies them to a constitutional claim offered as cause.
+- Coleman retains independent and adequate state grounds and their recognized exceptions; the decision applies them to a constitutional claim offered as cause. Its attribution rule continues to govern outside the initial-review setting Mackall defines.
+
+- Mackall v. Angelone remains available within its defined scope; its reservation of other categories of assistance claims leaves Carpenter's appellate-assistance claim outside the exception on this record.
 
 - Gray preserves distinct claims and their actual procedural predicates rather than merging related allegations.
 
@@ -2677,7 +2746,7 @@ For the same decision's rejection of automatic structural classification, see Cr
 
 **Treatment of earlier authority:** Goncalves and Kolster supply the distinction between legal-authority review and discretionary reweighing. Calcano-Martinez and St. Cyr require effective adjudication and relief within a properly invoked legal-review channel. Zadvydas applies that protection to present or resumed detention. Ventura preserves initial agency determinations.
 
-For Demore v. Kim, No. 01-1491, October 14, 2003, on pre-order coverage, the substantial-category-question entitlement and the operative custody remand, see Immigration - Demore v. Kim.
+For Demore v. Kim, No. 01-1491, October 14, 2003, on pre-order coverage, the substantial-category-question entitlement, the constitutional duration safeguard, the Government's burdens at a required custody hearing and the operative custody remand, see Immigration - Demore v. Kim.
 
 #### Banks v. Dretke, 540 U.S. 668
 
@@ -3137,7 +3206,7 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 
 **Treatment of earlier authority:** - **Mathews v. Eldridge, 424 U.S. 319:** Applied to the liberty, error and military interests supporting the common process minimum.
 - **INS v. St. Cyr:** Its effective legal-authority review principle remains applicable with actual channel predicates.
-- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its divided risk-burden rationale supplies no military-status proof rule.
+- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its immigration-custody burdens supply no military-status proof rule.
 
 
 

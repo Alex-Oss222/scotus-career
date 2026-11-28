@@ -1,6 +1,138 @@
 # OT_1996CHUNK13 Render Input
 
-**October Term:** 1996. **Completed events:** 11. **Chronological range:** 1997-06-26 through 1997-09-15.
+**October Term:** 1996. **Completed events:** 12. **Chronological range:** 1997-06-26 through 1997-09-15.
+
+<!-- source-record: McLeod_v_Oregon_Lithoprint_merits_1997-06-26.md -->
+## Event
+
+McLeod v. Oregon Lithoprint, Inc. October Term 1996, chunk 13. Merits decision, June 26, 1997. On writ of certiorari to the United States Court of Appeals for the Ninth Circuit, 102 F.3d 376 (1996), which again affirmed summary judgment for Oregon Lithoprint, Inc., doing business as News-Register Publishing Co., and the News-Register Employees' Insurance Plan after this Court vacated the Ninth Circuit's earlier judgment, 46 F.3d 956 (1995), and remanded for further consideration in light of Varity Corp. v. Howe.
+
+Pamela J. McLeod, an employee of the News-Register in McMinnville, Oregon, alleges that the plan's fiduciaries failed to tell her that, effective May 1, 1990, she had become eligible to apply for cancer insurance coverage, and that she learned of the opportunity only in July 1990. Her physician told her on July 19, 1990 that she had cancer; she applied on July 24, and the insurer granted the application but later rescinded it on discovering her previous cancer diagnosis. She seeks surcharge of the respondents as plan fiduciaries measured by the benefits the policy would have paid, together with $100,000 in compensatory damages for emotional distress. On remand from this Court the Ninth Circuit held that Varity permits her to sue individually under §502(a)(3), but treated her demand as, in essence, a negligence claim for make-whole money damages that §502(a)(3) does not authorize whatever the defendant's fiduciary status. The question is whether §502(a)(3) permits monetary restoration from a fiduciary for the insurance protection a participant alleges she lost through the fiduciary's breach, and whether emotional-distress damages are available.
+
+## Participation
+
+All nine Justices participated: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+## Public Action
+
+The Court affirms the judgment insofar as it sustains summary judgment on the emotional-distress demand, reverses it insofar as it categorically excludes fiduciary surcharge measured by lost insurance protection, and remands.
+
+## Judgment & Remedy
+
+**Affirmed in part, reversed in part and remanded, 7–2.**
+
+| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
+|---|---|---|---|---|
+| Emotional-distress damages under §502(a)(3) | Summary judgment affirmed; all nine Justices support affirmance of this component | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | — | Summary judgment on the $100,000 emotional-distress demand stands |
+| Categorical exclusion of fiduciary surcharge measured by lost insurance protection | Reversed and remanded, 7–2 | Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg, Breyer | Scalia, Thomas | The District Court determines fiduciary capacity for the omitted communication, the governing obligation, breach, causation and any restoration measured by McLeod's actual economic position |
+
+Scalia and Thomas would affirm the judgment in full. On remand the District Court determines whether the respondents acted in a fiduciary capacity with respect to the omitted communication; whether the statute or the plan's terms required that communication; whether timely performance would have enabled McLeod to obtain coverage and whether she would have obtained it; and whether her loss resulted from the breach. Any restoration accounts for her actual economic position, including policy limits, premiums she would have paid and offsetting recoveries for the same loss. The Court finds no breach or other violation, awards no amount and creates no insurance coverage for McLeod.
+
+## Opinion Topology
+
+SOUTER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, KENNEDY, GINSBURG, and BREYER, JJ., joined. O'CONNOR, J., filed an opinion concurring in the judgment. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined.
+
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court, Parts I–IV | Souter | Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer in full | Affirms as to emotional distress; reverses and remands as to surcharge | Part I: statutory architecture; Part II: equitable surcharge and its predicates; Part III: application and remand; Part IV: alternative remedies and adequacy |
+| Concurrence in the judgment | O'Connor | No other Justice | Supports both components of the judgment | Would rest on Mertens's existing classification of surcharge and remand solely for its predicates; joins no Part of the Court's opinion |
+| Dissent | Scalia | Thomas | Would affirm the judgment in full | Opposes the reversal; §502(a)(3) does not authorize the personal compensatory recovery sought |
+
+## Holdings
+
+All four holdings are delivered by Justice Souter in the Opinion of the Court, joined in full by Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Ginsburg and Breyer. Each has six direct joins at its stated level of generality. Justice O'Connor concurs only in the judgment. No aggregation of separate opinions supplies controlling authority.
+
+### I. Section 502(a)(3) permits individual equitable surcharge for actual financial loss caused by a fiduciary's breach
+
+**Holding and operative rule:** An ERISA participant or beneficiary may seek appropriate individual equitable surcharge under §502(a)(3) against a defendant acting in a fiduciary capacity for actual financial loss caused by a breach of an enforceable fiduciary obligation. Such relief is not rendered unavailable merely because the loss is measured by money that the participant would have received had the fiduciary performed its duty, or because the defendant does not possess identifiable property belonging to the claimant.
+
+**Authority:** Parts I and II of the Opinion of the Court; the six-Justice coalition stated above joins this rule in full.
+
+**Controlling explanation:** ERISA assigns different work to different provisions. Section 404 imposes duties of loyalty and prudence on fiduciaries. Section 409 makes a breaching fiduciary personally liable to restore losses to the plan, and §502(a)(2) enforces that plan-directed remedy. Section 502(a)(1)(B) lets a participant recover benefits due under the plan's terms. Section 502(a)(3) separately authorizes appropriate equitable relief to redress violations of the statute or the plan. Russell confined §409's mechanism to relief for the plan; it did not hold that every individual injury from a fiduciary's breach lies beyond equitable redress, and Varity rejected that inference by recognizing individual equitable relief under §502(a)(3).
+
+Mertens identifies that relief through the law of trusts. Courts of equity charged a trustee who committed a breach of trust with the loss the breach caused, as the Restatement (Second) of Trusts §205 records and Clews illustrates. That decree, called surcharge, was the ordinary equitable remedy for a fiduciary's wrong. Its equitable character came from the trust relationship and the breach, not from the form of payment, which is why Mertens holds that a remedy is not legal damages merely because it requires money and that surcharge against fiduciaries is appropriate equitable relief where its requirements are met. Surcharge never depended on the trustee's possession of particular property belonging to the beneficiary; that requirement belongs to remedies, such as a constructive trust or an equitable lien, that operate on property. Measuring the loss by what the beneficiary would have received does not convert restoration into a claim for benefits: the measure identifies the loss, while the fiduciary relationship and the breach supply the basis for relief.
+
+The Court rejects two opposite errors. A purely formal distinction between money and other relief would erase a remedy Mertens recognized. A free-standing balancing of equities would replace the categories Congress incorporated. The decisive question is what appropriate equitable relief means within ERISA's fiduciary structure.
+
+**Precedent treatment:** Mertens v. Hewitt Associates is applied: its classification of surcharge against fiduciaries as equitable relief controls. Varity Corp. v. Howe is applied to confirm individual relief under §502(a)(3). Massachusetts Mutual Life Insurance Co. v. Russell remains confined to §409's plan-directed remedy. Firestone Tire & Rubber Co. v. Bruch and Clews v. Jamieson are applied for the trust-law content of the enacted terms.
+
+### II. Surcharge requires its equitable predicates and does not reach ordinary tort compensation
+
+**Holding and operative rule:** A claimant seeking surcharge must establish fiduciary responsibility for the conduct at issue, an actionable breach of an enforceable fiduciary obligation, causation and an equitable basis for the requested restoration. Ordinary tort compensation does not become equitable relief merely because the defendant is an ERISA fiduciary. Three monetary capacities remain distinct: enforcement of money owed under the plan's terms, which §502(a)(1)(B) governs; restoration of loss caused by a fiduciary's breach, which may be equitable surcharge; and compensation for ordinary tort injury without an equitable basis, which §502(a)(3) does not authorize. The amount requested does not determine which capacity a claim occupies.
+
+**Authority:** Parts II and III of the Opinion of the Court; the same six Justices join this rule in full.
+
+**Controlling explanation:** The basis that makes surcharge equitable also defines its limits. Surcharge restores the actual economic loss a fiduciary's breach caused within the trust relationship. It does not supply punitive awards, damages for pain or emotional injury, or compensation for every consequence of careless conduct, and Mertens excludes general tort compensation from §502(a)(3). A defendant's fiduciary status does not change that classification: a fiduciary sued for an injury equity never redressed stands where any other defendant would.
+
+Each predicate therefore does work. Varity and John Hancock tie fiduciary status to the particular function performed, so the claimant must show that the defendant acted as a fiduciary in the conduct challenged, not merely that it administers a plan or employs participants. The obligation must be enforceable, arising from the statute, the plan's terms or the duties §404 imposes, and Peacock requires an actual violation. The breach must have caused the loss, which requires proof of what would have happened had the fiduciary performed. The measure must restore the claimant's actual economic position, not leave her better off than performance would have.
+
+ERISA imposes no universal duty to notify every employee of every coverage option. Whether a particular communication was required depends on the statute, the plan's terms and the fiduciary's actual responsibility, and a claimant who cannot show that the defendant owed and breached such an obligation in a fiduciary capacity obtains no surcharge however serious the loss.
+
+**Precedent treatment:** Mertens's exclusion of punitive and general tort compensation is applied. Varity Corp. v. Howe and John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank are applied to require fiduciary capacity in the particular function. Peacock v. Thomas is applied to require an actual violation.
+
+### III. McLeod's lost-coverage claim cannot be categorically excluded; her emotional-distress demand fails
+
+**Holding and operative rule:** The Ninth Circuit erred in categorically excluding surcharge measured by the insurance protection McLeod alleges she lost through the fiduciaries' failure to notify her of her eligibility. She cannot obtain benefits under a policy that never covered her by relabeling a contract claim, but she may seek restoration for an alleged fiduciary breach that deprived her of the opportunity to obtain coverage. On remand the District Court must determine whether the respondents acted in a fiduciary capacity with respect to the omitted communication; whether the statute or the plan's terms required it; whether timely performance would have enabled her to obtain coverage and whether she would have obtained it; and whether her loss resulted from the breach. Any restoration must account for her actual economic position, including policy limits, premiums and offsets. Her demand for emotional-distress damages seeks compensation equity did not provide, and summary judgment on that demand was proper.
+
+**Authority:** Part III of the Opinion of the Court; the same six Justices join this application in full.
+
+**Controlling explanation:** McLeod alleges that the fiduciaries failed to tell her that, effective May 1, 1990, she had become eligible to apply for cancer coverage; that she learned of the opportunity only in July 1990, after her July 19 diagnosis; and that the insurer, having granted her July 24 application, rescinded it on discovering her previous diagnosis. The Ninth Circuit accepted that Varity permits her to sue individually but treated her request as, in essence, a negligence claim for make-whole money damages that §502(a)(3) does not authorize whatever the defendant's fiduciary status. That categorical ruling cannot stand. Her claim is that a fiduciary failed to perform a duty and thereby caused her to lose insurance protection. If its predicates are established, restoring that loss is surcharge, and measuring it by benefits she would have received describes the loss rather than enforcing a contract that never covered her.
+
+The predicates are genuinely disputed. The respondents point to an employee handbook delivered on April 24, 1990, and to the administrator's practice of notifying participants; McLeod disputes that either satisfied any obligation. The District Court found that the cancer policy was not part of the plan under which she held disability coverage, while the Ninth Circuit sustained her status as a participant. Whether the respondents acted as fiduciaries in communicating eligibility, and what the statute or plan required of them, are for remand. So are causation and loss: whether timely notice would have led her to apply before her diagnosis, whether coverage would then have issued and remained in force, and what she would have received net of premiums, policy limits and offsetting recoveries.
+
+The emotional-distress demand stands differently. Compensation for that injury is the ordinary relief of tort law, not restoration of an economic loss within the trust relationship, and summary judgment on it was correct.
+
+**Precedent treatment:** Mertens's surcharge holding is applied to set aside the categorical exclusion, and its exclusion of general tort compensation is applied to the emotional-distress demand. Varity's individual-action holding is applied.
+
+### IV. Another remedy displaces surcharge only when it adequately redresses the actual violation
+
+**Holding and operative rule:** Appropriate equitable relief does not include duplicative recovery where another ERISA provision supplies adequate relief for the same injury, but adequacy is assessed against the actual violation and injury. The theoretical existence of a benefits remedy under §502(a)(1)(B) is not dispositive, and the unavailability of contractual benefits does not necessarily establish the unavailability of equitable restoration for a fiduciary breach that caused the loss of those benefits.
+
+**Authority:** Part IV of the Opinion of the Court; the same six Justices join this rule in full.
+
+**Controlling explanation:** Varity recognizes that where Congress elsewhere provides adequate relief for a beneficiary's injury, further equitable relief normally will not be appropriate. That principle prevents double recovery and keeps §502(a)(3) from displacing the specific remedies. It does not permit a court to deny restoration by pointing to a remedy that cannot redress the injury actually alleged. A participant who claims that the plan promised a benefit and that the administrator wrongly withheld it has an adequate remedy in a suit for benefits under §502(a)(1)(B), and a duplicative surcharge for the same loss does not lie. McLeod's claim is different: she does not contend that any policy covered her, and a benefits suit could not restore an opportunity she alleges a fiduciary's breach destroyed. Section 409 and §502(a)(2) provide relief to the plan, not to a participant whose individual loss the plan did not suffer. Measured against the actual violation alleged, no other provision supplies adequate relief.
+
+The dissent reads §409's plan-centered remedy as Congress's specific and exclusive answer to fiduciary breach and warns that individual surcharge will circumvent ERISA's remedial distinctions. Varity rejected the first reading, and the second concern is met by the predicates and limits stated in Parts II and IV: surcharge restores only actual financial loss caused by a breach of an enforceable fiduciary obligation, excludes ordinary tort compensation, and yields to an adequate statutory remedy for the same injury.
+
+**Precedent treatment:** Varity Corp. v. Howe's adequacy principle is applied, with adequacy measured against the actual violation. Massachusetts Mutual Life Insurance Co. v. Russell remains confined to the plan-directed remedy of §409.
+
+## Precedent Treatment
+
+| Authority | Treatment and present force |
+|---|---|
+| Mertens v. Hewitt Associates, 508 U.S. 248 | Applied. Its holding that surcharge against fiduciaries is appropriate equitable relief where its requirements are met controls the classification of individual restoration for actual financial loss caused by a breach. Its exclusion of punitive and general tort compensation is applied to the emotional-distress demand. The antecedent nonfiduciary-action question it reserved is not presented. |
+| Varity Corp. v. Howe, 516 U.S. 489 | Applied. Individual equitable redress under §502(a)(3) and function-specific fiduciary status govern. Its adequacy principle applies with adequacy measured against the actual violation. The classification question Varity left outside its questions presented is decided here for surcharge measured by lost insurance protection. |
+| Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134 | Preserved within §409: relief under that section runs to the plan and excludes extracontractual and punitive recovery. It does not place individual injuries from a fiduciary's breach beyond §502(a)(3). |
+| Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101 | Applied: trust law informs the enacted terms without replacing them. |
+| Clews v. Jamieson, 182 U.S. 461 | Applied: equity restores losses caused by a breach of trust through a monetary decree. |
+| John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 510 U.S. 86 | Applied: fiduciary status attaches to the particular function performed. |
+| Peacock v. Thomas, 516 U.S. 349 | Applied: equitable relief requires an actual ERISA or plan violation. |
+
+## Law After Decision
+
+Effective June 26, 1997, an ERISA participant or beneficiary may seek appropriate individual equitable surcharge under §502(a)(3) against a defendant acting in a fiduciary capacity for actual financial loss caused by a breach of an enforceable fiduciary obligation. The remedy is not defeated because the loss is measured by money the participant would have received had the fiduciary performed, or because the defendant holds no identifiable property belonging to the claimant. The claimant must prove fiduciary responsibility for the conduct, an actionable breach, causation and an equitable basis for the restoration; ordinary tort compensation, including emotional-distress damages, remains outside §502(a)(3) whoever the defendant is.
+
+Benefits enforcement under §502(a)(1)(B), surcharge for loss caused by a fiduciary's breach and tort compensation remain distinct capacities, and the amount requested does not decide which one a claim occupies. A wrongful denial of a promised benefit is redressed through §502(a)(1)(B) without duplicative surcharge. Adequacy of another remedy is measured against the actual violation: the unavailability of contractual benefits does not necessarily establish the unavailability of equitable restoration for a fiduciary breach that caused the loss of those benefits. ERISA imposes no universal duty to notify every employee of every coverage option; the governing obligation must be shown in each case. Mertens, Varity and Russell retain their holdings.
+
+## Separate Writings
+
+### Justice O'Connor, concurring in the judgment
+
+O'Connor agrees that summary judgment was proper on the emotional-distress demand and that the categorical exclusion of surcharge must be reversed. In her view Mertens already decides the classification question: it holds that §502(a)(3) permits surcharge against fiduciaries where its requirements are satisfied, and Varity, whose individual-relief holding governs although she joined the dissent there, permits a participant to seek that relief individually. Nothing more is needed to decide this case. She would remand solely to determine whether McLeod can establish surcharge's predicates: fiduciary responsibility for the communication, breach, causation and loss. She writes to stress that the decision creates no presumption that benefit communications create fiduciary obligations and no presumption that every loss traceable to unavailable coverage is recoverable. An employer's ordinary communications about coverage remain subject to the function-specific inquiry, and the claimant must prove what timely notice would actually have produced.
+
+### Justice Scalia, dissenting, joined by Justice Thomas
+
+Scalia, joined by Thomas, would affirm the judgment in full. In the dissent's view the Court authorizes personal compensatory liability under statutory language limited to equitable relief. McLeod seeks from her employer the money she would have received under an insurance policy she never had, a make-whole demand for the consequences of an alleged omission, and calling it surcharge does not change its character. Congress addressed fiduciary breach specifically in §409, which makes a breaching fiduciary liable to restore losses to the plan and is enforced through §502(a)(2). Reading §502(a)(3) to supply individual monetary recovery for a fiduciary's breach, the dissent argues, circumvents that plan-centered design and the distinctions Congress drew among benefits enforcement, plan restoration and equitable relief; Mertens's recognition of surcharge does not, in its view, authorize this personal compensatory recovery. The dissent agrees that emotional-distress damages are unavailable.
+
+## Procedure After Action
+
+The Supreme Court merits proceedings are complete. Summary judgment on the emotional-distress demand stands. The case returns through the Ninth Circuit to the District Court for proceedings on the surcharge claim: the court determines whether the respondents acted in a fiduciary capacity with respect to the omitted communication, whether the statute or the plan's terms required it, whether timely performance would have enabled McLeod to obtain coverage and whether she would have obtained it, whether her loss resulted from the breach, and, if those predicates are established, the restoration measured by her actual economic position, including policy limits, premiums and offsets. The Court finds no breach or other violation, awards no amount and creates no insurance coverage for McLeod.
+
+## Source Notes
+
+McLeod v. Oregon Lithoprint, Inc., 102 F.3d 376 (9th Cir. 1996), Ninth Circuit No. 92-36928; McLeod v. Oregon Lithoprint, Inc., 46 F.3d 956 (9th Cir. 1995), for the record account of eligibility, notice, diagnosis, application and rescission, the relief prayed for, the respondents' handbook and notification-practice contentions and the District Court's rulings. ERISA §§3(21)(A), 404(a)(1), 409, 502(a)(1)(B), 502(a)(2) and 502(a)(3), 29 U.S.C. §§1002(21)(A), 1104(a)(1), 1109 and 1132(a); Restatement (Second) of Trusts §205 (1959). The facts concerning notice, eligibility, diagnosis, application and rescission are record materials on summary judgment, not findings; the record establishes no finding of fiduciary capacity, breach, causation or loss.
+
+---
 
 <!-- source-record: Raines_v_Byrd_merits_1997-06-26.md -->
 ## Event

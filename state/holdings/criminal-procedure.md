@@ -161,9 +161,9 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - *Bourjaily v. United States*, 483 U.S. 171 — firmly rooted exceptions retain their established reliability significance.
 - *Coy v. Iowa*, 487 U.S. 1012, and *Maryland v. Craig*, 497 U.S. 836 — distinguished as trial-witness presentation cases; their safeguards remain intact.
 
-**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, limits exception-based admission for a formal, recorded custodial police interrogation eliciting an account of past criminal events for evidentiary use against the accused. When offered for its truth, that accusation requires constitutionally adequate confrontation at trial or both unavailability and an earlier opportunity for cross-examination; a hearsay exception cannot replace the required opportunity. Existing forfeiture by wrongdoing remains an independent ground for losing the claim. White's accepted spontaneous-declaration and medical-treatment applications remain effective on their stated foundations, and existing law continues outside Crawford's defined class.
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, limits this holding for testimonial statements. A statement is testimonial when, objectively considered in the circumstances of its creation, its principal evidentiary character is that of a substitute for testimony about facts to be proved in a criminal case. When such a statement is offered for its truth, the declarant must appear for constitutionally adequate cross-examination at trial, or the prosecution must establish both unavailability and a prior adequate opportunity for cross-examination, subject only to historically recognized exceptions such as forfeiture by wrongdoing; a hearsay exception cannot replace that opportunity. White's accepted spontaneous-declaration and medical-treatment results keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, and existing exception-sensitive constitutional law continues at its established scope for statements outside the testimonial category.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: confrontation required for the defined formal recorded custodial accusation; White's accepted exception applications retained.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: no hearsay exception admits a testimonial statement for its truth without confrontation; White's accepted exception results retained to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review.
 
 ##### Whether confrontation is categorically limited to formal affidavits or equivalent trial substitutes
 
@@ -179,7 +179,7 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - *California v. Green*, 399 U.S. 149, and *Dutton v. Evans*, 400 U.S. 74 — preserved; the Court's treatment of out-of-court statements is not displaced by a formal-affidavit-only definition.
 - *Inadi* and *Roberts* — applied as exception-sensitive confrontation decisions, not replaced with a new categorical testimonial rule.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004, decides the previously open treatment of formal recorded custodial police accusations at its defined scope. White's rejection of an exclusively formal boundary for the whole Confrontation Clause remains effective.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004, defines testimonial statements by their principal evidentiary character, treating formal features as indicators rather than requirements, and leaves the Clause's full relationship to statements outside that category for a case that presents it. White's rejection of an exclusively formal boundary for the whole Confrontation Clause remains effective.
 
 #### Gray v. Maryland
 
@@ -2543,9 +2543,13 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Proposition-level authority:** O'Connor's Part V, joined by all seven other Associate Justices; eight rationale joins. Scalia and Thomas retain their White reservation concerning possible reconsideration of formalized testimonial materials. Stone-Zsela joins the admission judgment only.
 
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, bars admission of a testimonial statement for its truth through a hearsay exception or a reliability finding without the required confrontation. This admission of search-and-nonentry certificates keeps its force to the extent it does not depend on admitting unconfronted testimonial evidence through reliability review; Crawford does not reexamine the application.
+
 **Limits and questions not reached:** The concession concerns the rooted exception and authentication, not registry infallibility, the constitutional issue or every offense element. Authentication alone is not constitutional reliability. The reported 'application by Hale' wording establishes neither a search of all relevant routes nor a search confined to personally filed applications; no defect is inferred. Competent rebuttal remains available, and no sufficiency or harmless-error determination is made. Scalia and Thomas adopt no new categorical testimonial test.
 
 **Treatment of earlier authority:** Roberts and Wright distinguish rooted exceptions from residual reliability inquiries; Inadi rejects a universal production requirement; White requires attention to the exception and function without itself deciding these certificates. Coy and Craig's witness-presentation safeguards remain. The certificates' limited search-and-nonentry function does not reconstruct possession, classify arms or decide an element for the jury.
+
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: certificate admission retained to the extent it does not depend on admitting unconfronted testimonial evidence through reliability review; the application is not reexamined.
 
 ##### The reported Senate offer does not establish ordinary admission error
 
@@ -3983,9 +3987,9 @@ Almendarez-Torres supplies the statutory aggravated-element and charging analogu
 
 **Proposition-level authority:** Breyer's opinion's reliability holding and application, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Those five supply controlling reasoning at this scope. Scalia and Thomas independently agree that admission violated confrontation on different grounds; neither supplies a reliability-framework join.
 
-**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, displaces reliability-based permission to admit the defined class of formal recorded custodial police accusations. For an account of past criminal events elicited for evidentiary use against the accused and offered for its truth, the prosecution must provide constitutionally adequate confrontation at trial or establish unavailability and a prior opportunity for cross-examination; intrinsic trustworthiness alone cannot authorize admission. Forfeiture by wrongdoing remains an independent equitable ground. Lilly's established admission error and its intrinsic-guarantee requirements remain effective where the received confrontation framework still applies.
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, displaces reliability review as a means of admitting testimonial statements, those whose principal evidentiary character, objectively considered in the circumstances of their creation, is that of a substitute for testimony about facts to be proved in a criminal case. When such a statement is offered for its truth, the declarant must appear for constitutionally adequate cross-examination at trial, or the prosecution must establish both unavailability and a prior adequate opportunity for cross-examination, subject only to historically recognized exceptions such as forfeiture by wrongdoing; particularized guarantees of trustworthiness cannot authorize admission. Testimonial accomplice accusations are governed by that rule rather than by this reliability method. Lilly keeps its result, and its intrinsic-guarantee requirements keep their force for statements outside the testimonial category.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: replaces reliability as an admission method for the defined formal investigative accusation while preserving Lilly's exclusion result and the received framework outside that class.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: testimonial accomplice accusations governed by confrontation rather than reliability review; Lilly's result and its intrinsic-guarantee rule retained for statements outside the testimonial category.
 
 ##### Harmlessness and relief
 
@@ -5479,19 +5483,27 @@ For the other questions in this decision, see Constitutional Structure — wheth
 **Docket or dockets:** No. 02-9410.
 **Decided:** 2004-03-08.
 
-##### Whether formal recorded investigative accusations require confrontation instead of reliability review — Crawford v. Washington, 2004-03-08
+##### What makes a statement testimonial under the Confrontation Clause — Crawford v. Washington, 2004-03-08
 
-**Holding:** A formal recorded custodial police examination obtaining a witness's account of completed criminal events for evidentiary use against the accused is testimonial. For substantive truth use, the prosecution must produce the witness for constitutionally adequate confrontation or prove both unavailability and an earlier opportunity for cross-examination; a hearsay exception, reliability determination or correspondence with other evidence is no substitute.
+**Holding:** A statement is testimonial when, objectively considered in the circumstances of its creation, its principal evidentiary character is that of a substitute for testimony concerning facts to be established in criminal adjudication. Prior testimony, affidavits and investigative witness statements deliberately obtained to establish completed criminal events for evidentiary use fall within the category. Recording, custody, an oath and formal questioning are relevant indicators of testimonial character but are not indispensable constitutional requirements.
 
-**Proposition-level authority:** Scalia's opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas, Ginsburg and Breyer: eight direct joins. O'Connor concurs in the judgment under the existing reliability approach and does not join the replacement rule.
+**Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer: seven direct joins for this and the following question. Thomas concurs in the judgment and would confine the category to solemn, formal testimonial materials of a historically recognizable kind; O'Connor concurs in the judgment under the received reliability rules and would not overrule Roberts. Neither joins any of the Court's propositions.
 
-**Material application:** Sylvia's structured recorded interrogations sought an investigative account of the completed assault, and Crawford had no cross-examination opportunity. Claimed self-inculpation, interlocking accounts and marital privilege supply neither that procedure nor forfeiture. The recording is inadmissible for its truth against him.
+**Limits and questions not reached:** Testimonial classification is a constitutional question distinct from hearsay admissibility. The test does not turn on whether a reasonable person could foresee some later evidentiary use of a statement. No exhaustive classification of statements outside the covered core is adopted.
 
-**Limits and questions not reached:** Existing forfeiture by wrongdoing remains an independent ground for loss of confrontation protection. Genuine nontruth use is distinct, and earlier statements may be tested when the declarant appears for adequate cross-examination. Outside the defined testimonial class, existing exception-sensitive law remains operative; no exhaustive testimonial taxonomy is adopted.
+##### Whether testimonial statements offered for their truth require confrontation instead of reliability review — Crawford v. Washington, 2004-03-08
 
-**Operative remedy or transition:** The new rule governs this case and ordinary direct review. The unanimous reversal requires relief from the assault conviction, with lawful retrial available. The State's failure to challenge the intermediate nonharmlessness ruling forecloses reopening harmlessness on remand.
+**Holding:** When the prosecution offers a testimonial statement for its truth against the accused, the declarant must appear for constitutionally adequate cross-examination, or the prosecution must establish both the declarant's unavailability and a prior adequate opportunity for cross-examination. The requirement is subject only to exceptions historically recognized when the Clause was adopted, such as forfeiture by wrongdoing; a hearsay exception, a judicial finding of reliability or agreement with other evidence cannot replace the required opportunity.
 
-**Treatment of earlier authority:** Ohio v. Roberts is overruled only to the extent it permits this defined testimonial class through hearsay categories or reliability without confrontation. Mattox supplies unavailability and prior examination for absent testimony. White v. Illinois is qualified at that scope while its accepted spontaneous/medical applications and rejection of an exclusively formal boundary for the whole Clause survive. Lilly v. Virginia and Idaho v. Wright retain exclusion and intrinsic-guarantee rules where their framework remains applicable, but cannot authorize this class. Hale's bounded independent-public-record search/nonentry application survives. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
+**Proposition-level authority:** The same seven-Justice opinion of the Court. Thomas agrees that a reliability finding cannot substitute for confrontation of the formal recorded examination here but joins none of the Court's propositions; O'Connor finds the admission unconstitutional under the received reliability rules.
+
+**Material application:** Sylvia Crawford's warned, structured, tape-recorded custodial accounts of the completed stabbing are testimonial under the Court's test and under any formulation confined to formal examinations. Crawford never had an opportunity to cross-examine her. The statement's asserted self-inculpatory character, its claimed agreement with his own account and the marital privilege that kept her from testifying supply neither confrontation nor forfeiture, so the recording is inadmissible for its truth against him.
+
+**Limits and questions not reached:** Forfeiture by wrongdoing remains an independent equitable ground for loss of the confrontation claim. Genuine nontruth use is distinct, and a declarant who appears for constitutionally adequate cross-examination may be questioned about an earlier statement. Hearsay rules continue to apply independently of the constitutional classification. Outside the testimonial category, existing exception-sensitive constitutional law continues at its established scope; the Clause's full relationship to such statements is left for a case that presents it.
+
+**Operative remedy or transition:** The rule applies on this direct review and under ordinary direct-review principles. The unanimous reversal requires relief from the assault conviction, with lawful retrial available. The State may not obtain admission of the recording through a renewed reliability determination, and its failure to challenge the intermediate nonharmlessness ruling forecloses reopening harmlessness on remand.
+
+**Treatment of earlier authority:** Ohio v. Roberts is overruled insofar as it permits testimonial statements to be admitted for their truth through a hearsay category or a reliability finding without the required confrontation. Mattox supplies unavailability plus a prior opportunity for cross-examination for absent testimony; Pointer and California v. Green continue to apply. White v. Illinois is limited: its accepted spontaneous-declaration and medical-treatment results, and its rejection of an exclusively formal boundary for the whole Clause, keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, but no hearsay category can authorize admission of a testimonial statement. United States v. Hale keeps its admission of search-and-nonentry certificates to the same extent, without reexamination. Lilly v. Virginia keeps its result, and Lilly and Idaho v. Wright keep their intrinsic-guarantee rules for statements outside the testimonial category; testimonial accomplice accusations are governed by the confrontation rule. Inadi keeps its force for nontestimonial statements, and Bourjaily is undisturbed. Reynolds supplies the forfeiture-by-wrongdoing principle. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
 
 #### Iowa v. Tovar, 541 U.S. 77
 
@@ -5564,6 +5576,17 @@ For Sabri, No. 03-44, decided May 17, 2004, the Spending and Necessary and Prope
 **Proposition-level authority:** Part II of O’Connor’s opinion, supported by all eight Associate Justices; Stone-Zsela agrees on the inquiry but would vacate rather than reverse.
 
 **Operative remedy or transition:** The award of plea relief is set aside by reversal, 8–1, and the case remanded for the settled rule’s application. All nine join the substantive prejudice standard; Stone-Zsela favors vacatur instead of reversal.
+
+
+
+### Discovery concerning discriminatory investigative selection
+
+#### Barlow v. United States (judgment below: 310 F.3d 1007)
+
+**Docket or dockets:** No Supreme Court docket supplied; Seventh Circuit No. 01-1273.
+**Decided:** 2004-06-28.
+
+For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273, the showing that opens source-authorized discovery concerning discriminatory investigative selection, the treatment of reasonably unavailable comparators, the measure of investigative comparisons and the application to Barlow's showing are in Criminal Procedure: Search, Seizure and Interrogation, Discovery concerning discriminatory investigative selection.
 
 
 

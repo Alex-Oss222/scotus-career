@@ -6905,28 +6905,44 @@ For Benjamin, decided May 20, 2004, no separate Supreme Court docket supplied, t
 
 ##### A claim duplicating the federal benefits cause is completely preempted
 
-**Holding:** A state-law claim is completely preempted by ERISA when the claimant could, at some point, have pursued the disputed plan benefit under §502(a)(1)(B) and no legal duty independent of the plan entitlement supports the challenged conduct. The removing defendant must establish federal jurisdiction and both predicates; a later bodily injury or different damages demand does not change the source of the duty, while an independently operating treatment duty remains distinct.
+**Holding:** A state-law claim duplicating enforcement of an ERISA plan entitlement is completely preempted when the claimant could have invoked §502(a)(1)(B) to enforce the disputed entitlement and the challenged conduct is unsupported by an independently operating legal duty. The removing defendant must establish federal jurisdiction and both predicates; a later bodily injury or different damages demand does not change the source of the duty, while an independently operating treatment duty remains distinct.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, both applications and mandate.
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, the distinction between preemption and federal remedial scope, both applications and mandate.
 
 **Limits and questions not reached:** Ordinary defensive preemption alone does not permit removal. The actual function and source of obligation control: medical information does not convert coverage administration into physician treatment, and insurance involvement does not convert independent treatment negligence into administration. Saved substantive coverage conditions retain section 502’s enforcement limits.
 
 **Treatment of earlier authority:** - Metropolitan Life Insurance Co. v. Taylor: applied as the specific ERISA complete-preemption and removal rule.
 - Beneficial National Bank v. Anderson: applied to distinguish replacement by an exclusive federal cause from ordinary defensive preemption.
-- Pegram v. Herdrich: applied to distinguish treatment from administration of plan coverage; medical information alone does not make administration treatment.
+- Pegram v. Herdrich: applied to distinguish treatment from administration of plan coverage; medical information alone does not make administration treatment, and a discretionary decision applying plan-coverage terms can be fiduciary administration.
 - Rush Prudential HMO, Inc. v. Moran: applied to preserve §502 enforcement despite a saved substantive coverage condition.
 - Kentucky Association of Health Plans, Inc. v. Miller: preserved in its separate insurance-saving inquiry and federal-enforcement boundary.
 - Eichorn v. AT&T Corp.: applied to require an authorized remedial channel and the actual predicates of genuine equitable relief.
 
-##### Both pleaded coverage-denial claims satisfy that rule
+##### Complete preemption fixes the governing enforcement law, not the scope of federal remedies
 
-**Holding:** Davila's challenge to the administrator's drug-coverage denial and Calad's challenge to the administrator's further-hospitalization coverage denial each could have pursued the asserted plan entitlement under §502(a)(1)(B), and neither identified claim rests on an independently operating treatment duty. Both claims are therefore completely preempted, removal was proper in each case, and the contrary Fifth Circuit judgments must be reversed.
+**Holding:** Complete preemption determines the source of the governing enforcement law. It does not independently establish the scope or adequacy of every federal remedy available for the conduct. A properly presented claim under §502(a)(3) remains available where the claimant establishes an actionable fiduciary violation and the actual predicates of appropriate equitable relief, consistent with Mertens, Varity, McLeod and Harris Trust. Neither the existence of federal jurisdiction nor the displacement of state-law remedies establishes entitlement to consequential damages or equitable surcharge.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, both applications and mandate.
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join this holding.
+
+**Limits and questions not reached:** Sections 502(a)(1)(B) and 502(a)(3) perform distinct functions, and not every violation in benefit administration is adequately remedied by paying the benefit withheld. A claim alleging only that the administrator failed to provide what the plan promised remains governed by §502(a)(1)(B), without duplicative surcharge for the same loss. Surcharge depends on fiduciary responsibility for the challenged function, an actionable breach, causation and an appropriate measure of actual loss; it is not a route to every tort injury, and ordinary compensation does not become equitable because a fiduciary caused the harm. The Court rejects both a preemption exception driven by the severity of the injury and a reading that treats benefits enforcement as the whole remedial scheme; gaps that remain after the enacted remedies are applied are for Congress.
+
+**Treatment of earlier authority:** - Mertens v. Hewitt Associates, 508 U.S. 248: applied; its trust-law categories, including surcharge against fiduciaries, define §502(a)(3) relief, and its exclusion of punitive and general tort compensation remains.
+- Varity Corp. v. Howe, 516 U.S. 489: applied; individual equitable redress under §502(a)(3) remains available, subject to its adequacy principle.
+- McLeod v. Oregon Lithoprint, Inc., June 26, 1997: applied; a fiduciary's breach may cause loss beyond an enforceable entitlement, and surcharge depends on fiduciary responsibility, breach, causation and an appropriate measure of actual loss.
+- Harris Trust and Savings Bank v. Salomon Smith Barney Inc., 530 U.S. 238: applied; the defendant against whom equitable relief operates need not have owed the violated duty when an actual violation and a recognized equitable basis exist.
+- Great-West Life & Annuity Insurance Co. v. Knudson, 534 U.S. 204: preserved; its property requirements govern restitution and do not eliminate surcharge against a fiduciary.
+
+##### Both pleaded coverage-denial claims satisfy the complete-preemption rule
+
+**Holding:** Davila's challenge to the administrator's drug-coverage denial and Calad's challenge to the administrator's further-hospitalization coverage denial each could have pursued the asserted plan entitlement under §502(a)(1)(B), and neither identified claim rests on an independently operating treatment duty. Both claims are therefore completely preempted, removal was proper in each case, and the contrary Fifth Circuit judgments must be reversed. Because neither patient asserted an ERISA claim after removal, the judgments resolve jurisdiction and preemption, and the district court dismissals entered after each patient declined to amend govern on remand.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, the distinction between preemption and federal remedial scope, both applications and mandate.
 
 **Material application:** Davila challenges drug-coverage denial and Calad further-hospitalization coverage denial. Their alleged ensuing physical injuries and Texas ordinary-care labels do not establish a duty independent of the asserted plan entitlement. The lack of equivalent consequential compensation cannot create a competing enforcement cause.
 
-**Operative remedy or transition:** Reverse and remand in both dockets, unanimously, respecting the district dismissals after each patient declined to amend to assert an ERISA cause. Any preserved procedural matter remains governed by ordinary rules.
+**Limits and questions not reached:** Neither patient pursued a claim under §502(a)(1)(B) or §502(a)(3) in this posture. Whether either administrator acted as a fiduciary in denying coverage, and what relief a properly presented federal claim could obtain, are not before the Court.
+
+**Operative remedy or transition:** Reverse and remand in both dockets, unanimously, respecting the district dismissals after each patient declined to amend to assert an ERISA cause. Reversal revives no dismissed claim and creates no entitlement to amend; the judgments award no benefits, make no finding that either administrator acted as a fiduciary and award no consequential compensation. Any preserved procedural matter remains governed by ordinary rules.
 
 ### Evidence assistance for foreign adjudication
 

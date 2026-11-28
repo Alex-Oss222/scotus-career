@@ -1,6 +1,6 @@
 # OT_2003CHUNK8 Render Input
 
-**October Term:** 2003. **Completed events:** 16. **Chronological range:** 2004-06-21 through 2004-06-30.
+**October Term:** 2003. **Completed events:** 17. **Chronological range:** 2004-06-21 through 2004-06-30.
 
 <!-- source-record: intel-corp-v-advanced-micro-devices_merits_2004-06-21.md -->
 ## Event
@@ -575,6 +575,121 @@ The court of appeals must issue an issue-specific certificate and decide the pre
 
 ---
 
+<!-- source-record: barlow_v_united_states_merits_2004-06-28.md -->
+## Event
+
+Barlow v. United States. Decided June 28, 2004. On writ of certiorari to the Seventh Circuit, 310 F.3d 1007, No. 01-1273 (November 18, 2002), which affirmed the denial of selective-enforcement discovery and Barlow's convictions. The question is what showing a defendant must make to obtain discovery in support of a claim that federal agents selected him for investigation because of race.
+
+On October 29, 1999, Terrence Barlow, who is African American, bought two one-way Amtrak tickets at Chicago's Union Station to Topeka, Kansas, on the Southwest Chief, for himself and a companion. Two plainclothes agents of the Drug Enforcement Administration's Transportation Task Force, who said they saw the men glancing over their shoulders and whispering, approached, identified themselves, questioned both men and obtained consent to search their bags. They found about 485 grams of cocaine base in Barlow's bag and loaded handguns in both men's luggage. The companion was not federally charged. Barlow was indicted for possession with intent to distribute cocaine base, 21 U.S.C. §841(a)(1), and carrying a firearm during a drug-trafficking crime, 18 U.S.C. §924(c).
+
+Before trial, Barlow sought to bar the prosecution on grounds of selective enforcement and moved for discovery of the names and races of all persons stopped by Task Force agents from 1995 to 2000, with the date, time, length, reason, location, outcome and agents involved for each stop, or records from which that information could be obtained. He relied on a study by a defense statistician, Dr. John Lamberth. During ten days from February 28 to March 10, 2000, observers counted 726 travelers entering the Southwest Chief departure gate, 119 of them (16.4 percent) African American. The only travelers observed being approached by law enforcement were an African American couple whom an Amtrak porter pointed out to an Amtrak police officer on February 29, 2000, and whom officers then escorted from the waiting area. The study added Barlow and his companion, whose encounter occurred months before the observation period, to the approached group and calculated that the probability that all four approached travelers would be African American was less than 8 in 10,000.
+
+The District Court denied discovery without a hearing, calling the inclusion of Barlow and his companion statistically indefensible. A jury convicted Barlow on both counts, and he was sentenced to consecutive terms of 151 months and 60 months. The Seventh Circuit affirmed. It required evidence that the agents observed white travelers engaging in the same behavior as Barlow but did not approach them, found the study unreliable and the Amtrak encounter irrelevant to the DEA agents' conduct, and found no evidence of discriminatory purpose: the agents made no racial remarks, and no DEA policy encouraging racial selection was shown. Its separate rejection of a claim concerning knowledge of the drug type is not before the Court.
+
+## Participation
+
+All nine Justices participated at submission and decision: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+## Public Action
+
+The judgment of the Court of Appeals is affirmed.
+
+## Judgment & Remedy
+
+**Affirmed, 9–0.**
+
+**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer.
+
+Five Justices join the opinion of the Court; O'Connor, Scalia, Kennedy and Thomas support the judgment only. Barlow's convictions and sentence stand against this challenge. The Court orders no discovery, hearing, suppression, dismissal or new trial.
+
+## Opinion Topology
+
+BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, SOUTER and GINSBURG, JJ., joined. O'CONNOR, J., filed an opinion concurring in the judgment. THOMAS, J., filed an opinion concurring in the judgment, in which SCALIA and KENNEDY, JJ., joined.
+
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court | Breyer | Stone-Zsela, Stevens, Souter, Ginsburg | Affirms | Entire opinion, Parts I–IV |
+| Concurrence in the judgment | O'Connor | None | Supports the judgment only | Joins no Part |
+| Concurrence in the judgment | Thomas | Scalia, Kennedy | Support the judgment only | Join no Part |
+
+## Holdings
+
+**Authority:** Breyer's opinion for the Court, joined in full by Stone-Zsela, Stevens, Souter and Ginsburg, supplies five direct votes for each holding below. O'Connor, Scalia, Kennedy and Thomas concur only in the judgment.
+
+### I. A specific, reliable showing tied to the relevant decisionmaker opens limited discovery into investigative selection
+
+**Holding and operative rule.** A defendant seeking source-authorized discovery concerning constitutionally discriminatory investigative enforcement, that is, discovery authorized by a governing procedural source such as Rule 16, must present specific and reliable evidence raising a substantial question concerning discriminatory selection by the relevant governmental decisionmaker, and must identify the connection between the alleged discrimination, the investigative practice and the requested material. Relevant statistics, reliable firsthand observations, discriminatory instructions, statements by responsible officers or other specific evidence connected to the challenged decision may supply the showing; no particular combination is required. The showing is less than proof of a violation, which still requires discriminatory effect and purpose. Any disclosure rests on the governing source of procedural authority, in a federal prosecution at the time of Barlow's motion Rule 16(a)(1)(C) as it then stood, and remains subject to that source's materiality requirement and other limits.
+
+**Controlling explanation.** The Constitution prohibits deliberate racial discrimination in administering lawful authority, including investigative powers. Yick Wo forbids discriminatory administration of a neutral law; Oyler and Wayte preserve enforcement discretion but not selection on an unjustifiable basis such as race. City of Florence holds that probable cause does not defeat a claim of purposeful discriminatory selection by police, and Brown requires the Government to justify deliberate racial selection for investigation once it is shown. Where the claim is that facially neutral investigative authority was in fact administered by race, Wayte's discriminatory effect and purpose remain necessary for a violation.
+
+The elements of a violation differ from the showing that opens limited inquiry. Requiring completed proof before access to evidence the Government holds would leave the prohibition unenforceable; Crawford-El rejects a categorical demand for proof before the discovery necessary to obtain it, and Armstrong separates its threshold from the merits. Allowing discovery on a bare allegation would expose legitimate investigation to inquiry without reason to believe the limit was breached. Wade's substantial threshold and Kimberlin's requirement of specific, nonconclusory support therefore apply. The connection requirement distinguishes a grounded inference from a fishing expedition: evidence about one officer or agency does not support inquiry into another's decisions, and a request must reach material bearing on the practice actually challenged. McCleskey likewise requires that a statistical pattern connect to the decision challenged.
+
+The threshold is a condition on discovery, not its source. Disclosure remains subject to the governing source of procedural authority and its limits; Rule 16, as Armstrong construes it, reaches only existing, material and unprotected records in the Government's possession, custody or control and compels no creation of statistics, and its protective-order provision regulates rather than creates a disclosure duty.
+
+### II. Identification of non-investigated comparators is not indispensable where comparative information is reasonably unavailable
+
+**Holding and operative rule.** Where material comparative information is reasonably unavailable to the defendant, identification of particular similarly situated persons who were not investigated is not an indispensable prerequisite to limited discovery concerning investigative selection. The defendant must show that unavailability and offer other specific evidence connecting the asserted disparity to the challenged selection. The Court disapproves the proposition that complete identification of similarly situated non-investigated persons is invariably necessary before limited investigative-discrimination discovery can be considered.
+
+**Controlling explanation.** Armstrong recognizes that full comparative evidence may be unavailable before discovery: its threshold excuses complete comparator evidence when the defendant shows that it is reasonably unavailable and offers other specific evidence connecting the disparity to the selection. That concern is sharper for investigative selection. Persons whom officers observe but do not approach leave no record a defendant can consult; whatever information would identify them lies with the agency, if it exists at all. Whren likewise recognizes that adjudicating a constitutional challenge to enforcement may require evaluating access to material existing evidence the Government holds. A rule demanding that the defendant name the persons passed over would make the threshold unattainable in the cases where selection is hardest to see.
+
+Comparison remains the ordinary route to an inference of discriminatory effect, and Klinger ties similarity to the challenged treatment without requiring identity. The Court does not dispense with comparison; it rejects an invariable demand for identified comparators. A defendant who relies on unavailability must show it and must still connect the asserted disparity to the challenged decision. The Seventh Circuit required evidence that the agents observed white travelers engaging in the same behavior as Barlow but did not approach them. To the extent its reasoning treats such identification as invariably required, it is disapproved. Its judgment rests independently on the failure of Barlow's showing, addressed in Holding IV.
+
+### III. The threshold must be applied to the investigative decision actually challenged
+
+**Holding and operative rule.** The inquiry must account for the distinctive functions of investigators and prosecutors. Comparisons must be tied to the challenged investigative decision, and the institutional considerations governing review of prosecutorial charging do not automatically govern police investigative selection. A prosecution-eligibility denominator, or the composition of a transit population, may be unsuitable to measure the selection an investigator makes.
+
+**Controlling explanation.** Prosecutorial charging and investigative selection are different decisions. A prosecutor decides whom to charge from cases already referred, on considerations Armstrong identifies: federal eligibility, drug quantities, the strength of the evidence, criminal history, weapons and enforcement priorities. Wayte and Wade recognize the costs of exposing those judgments to inquiry, and Bass applied Armstrong to the distinct local charging and national authorization stages. An investigator decides whom to observe, approach and question, often quickly and in public places, from among people who have not been referred to anyone and whose encounters may leave no trace.
+
+The relevant comparison differs accordingly. Charging comparisons ask about relevantly similar eligible defendants; investigative comparisons ask about persons who presented the same observable circumstances to the same decisionmaker. A denominator built from prosecution eligibility measures the wrong decision, and the racial composition of the travelers passing through a station does not show who displayed the conduct on which agents act. Considerations that counsel caution before examining charging judgments therefore do not transfer automatically; the inquiry asks what bears on the investigative decision itself. The holding does not make police selection easier or harder to challenge across the board. It requires that each threshold be applied to the decision actually challenged.
+
+### IV. Barlow's showing does not meet the threshold, and discovery was properly denied
+
+**Holding and operative rule.** Barlow's evidence does not raise a substantial question of discriminatory selection by the Task Force agents whose decision he challenges, so discovery was properly denied, and the judgment is affirmed. No discovery, hearing, suppression, dismissal or new trial follows.
+
+**Controlling explanation.** Barlow's evidence does not connect to the challenged decisionmaker. The only travelers the study observed being approached were a couple whom an Amtrak porter pointed out to an Amtrak police officer; that encounter involved a different police organization, and the study does not show why the couple was approached. The study therefore cannot attribute any selection to the Task Force agents. Adding Barlow's own October 1999 encounter to observations made months later does not create a reliable comparison: the study did not observe the day of his encounter and cannot say who else was approached then, and counting the challenged encounter as evidence of the pattern it is offered to prove assumes what must be shown. The count of 726 travelers entering one departure gate, 119 of them African American, describes a transit population, not the persons who presented the observable circumstances on which agents act. Barlow offered no discriminatory instruction, no statement by a responsible officer and no firsthand account of the agents' practices.
+
+Even without an inflexible comparator requirement, the showing is insufficient: whatever the availability of comparative information, nothing Barlow presented connected the asserted disparity to the agents' decisions. Because no qualifying showing supports any discovery, the Court does not assess the breadth of his request, which sought the names and races of every person stopped by Task Force agents over six years, with particulars of each stop. Nor does it decide what remedy a proved discriminatory investigation would warrant.
+
+## Precedent Treatment
+
+- **Yick Wo v. Hopkins, 118 U.S. 356:** Applied; discriminatory administration of lawful authority is forbidden, including in the exercise of investigative powers.
+- **Oyler v. Boles, 368 U.S. 448:** Applied; enforcement discretion is preserved, but selection on an unjustifiable basis such as race is not.
+- **Wayte v. United States, 470 U.S. 598:** Applied; discriminatory effect and purpose remain necessary for a violation on indirect proof, and the showing that opens discovery is distinct from those elements.
+- **McCleskey v. Kemp, 481 U.S. 279:** Applied; a statistical pattern must connect to the decision challenged, here the investigative selection.
+- **Wade v. United States, May 18, 1992:** Its substantial threshold before discovery is retained in the investigative setting.
+- **Kimberlin v. Quinlan, June 12, 1995:** Circumstantial and statistical proof remain available with specific support and lawful discovery limits.
+- **Klinger v. Department of Corrections, December 4, 1995:** Comparison remains tied to the challenged treatment without requiring identity.
+- **United States v. Armstrong, May 13, 1996:** Its Rule 16 construction and staged framework continue to govern discovery concerning charging decisions; its recognition that full comparator evidence may be unavailable before discovery is extended to investigative selection, while its charging-specific considerations are not automatically transferred.
+- **Whren v. United States, June 10, 1996:** Its recognition that access to material existing evidence must be evaluated informs this threshold; its focused-discovery rule continues to govern Fourth Amendment challenges to the instrumental use of seizure authority, and the equal-protection discovery question it left undecided is resolved here for investigative selection.
+- **Crawford-El v. Britton, June 16, 1997:** Its rejection of a categorical demand for proof before necessary discovery informs the threshold; civil claims remain governed by ordinary civil discovery and the tailored procedures it preserves.
+- **City of Florence v. Chipman, June 1, 1998:** Its holding that probable cause does not defeat a purposeful-selection claim, and its requirement of purpose, effect and relevant comparison, are applied; its refusal to import Armstrong's prosecutor-discovery threshold into a civil police-enforcement merits claim is consistent with a police-specific standard.
+- **Brown v. City of Oneonta, November 13, 2001:** Deliberate racial selection for investigation remains a classification the Government must justify under the common substantial-justification standard; this decision addresses the discovery by which a defendant may seek to establish whether such selection occurred.
+- **United States v. Bass, June 28, 2002:** Continues to govern discovery concerning charging and death-authorization decisions; its insistence on stage-specific comparison is applied to the investigative decision.
+
+No precedent is overruled.
+
+## Law After Decision
+
+Effective June 28, 2004, a defendant seeking source-authorized discovery concerning discriminatory investigative enforcement must present specific and reliable evidence raising a substantial question of discriminatory selection by the relevant governmental decisionmaker and must identify the connection between the alleged discrimination, the investigative practice and the requested material. Relevant statistics, reliable firsthand observations, discriminatory instructions, statements by responsible officers or other specific connected evidence may supply the showing; no combination is prescribed. Where material comparative information is reasonably unavailable, identification of particular similarly situated persons who were not investigated is not indispensable, and complete identification of such persons is not invariably required before limited discovery can be considered; the defendant must show the unavailability and connect the disparity to the challenged selection. Comparisons must be tied to the challenged investigative decision, and charging-review considerations do not automatically govern police selection. Disclosure remains subject to its governing procedural source and that source's limits. Discriminatory effect and purpose remain necessary for a violation on indirect proof, and Brown governs the justification of deliberate racial selection once shown.
+
+The discovery frameworks now operate side by side. Armstrong and Bass govern discovery concerning charging and authorization decisions under the criminal rules. Whren governs focused discovery for a Fourth Amendment challenge to the instrumental use of seizure authority. This decision governs source-authorized discovery concerning investigative selection. Civil claims proceed under ordinary civil discovery and Crawford-El. No universal discovery test applies, but none requires complete proof of a violation as a condition for obtaining lawfully discoverable evidence reasonably necessary to establish it. The remedies for each kind of violation need not be identical. The remedy for a proved discriminatory investigation, including exclusion of evidence or dismissal, remains reserved.
+
+## Separate Writings
+
+**O'Connor, concurring in the judgment.** She agrees that discovery was properly denied because Barlow's statistics are plainly deficient. The only encounter the study observed involved an Amtrak police officer, not the Task Force agents whose decision Barlow challenges; his own encounter was added to observations made months later; and the study says nothing about how travelers of any race who presented the same circumstances were treated. A showing that attributes no selection to the challenged decisionmaker fails under any formulation of the threshold, and the case can be decided on that ground. She would not resolve the full relationship between investigative and prosecutorial selection, or decide when comparative information may be excused as unavailable in the investigative setting, in a case that does not require it. Purposeful racial selection in investigation remains reviewable, and she finds neither discrimination nor neutral enforcement.
+
+**Thomas, joined by Scalia and Kennedy, concurring in the judgment.** They agree that discovery was properly denied and would affirm, but they would reject the more permissive discovery framework the Court adopts. In their view, the threshold for discovery into why agents approached a defendant should be the same one O'Connor's opinion in Armstrong stated for charging discovery: credible evidence tending to show discriminatory effect and purpose, including a reliable basis to infer that relevantly similar persons of another race could have been investigated but were not. Grounded statistics, circumstantial comparison or a specifically justified alternative to unavailable names may supply that basis, but the comparison itself may not be excused. Investigators' decisions to approach travelers rest on observation and judgment exercised quickly in public places, and a standard that admits a looser range of evidence at the threshold and distinguishes investigative from charging selection in order to relax it invites intrusive inquiry into legitimate operations on speculative allegations. Purposeful racial selection remains forbidden, and lawful discretion is not immune from equal-protection review. Barlow's study, which records no encounter by the agents he challenges, fails under any standard.
+
+## Procedure After Action
+
+The judgment of the Seventh Circuit is affirmed. Barlow's convictions and sentence stand against this challenge, and no discovery, hearing, suppression, dismissal or new trial is ordered. Supreme Court review is complete, subject to ordinary mandate procedures; no further Court event is prescribed.
+
+## Source Notes
+
+United States v. Barlow, 310 F.3d 1007 (7th Cir. 2002); 21 U.S.C. §841(a)(1); 18 U.S.C. §924(c); Federal Rule of Criminal Procedure 16(a)(1)(C), (a)(2), (a)(3) and (d)(1), in the text governing the motion, with the materiality provision now restyled as Rule 16(a)(1)(E); United States v. Armstrong, 517 U.S. 456; Whren v. United States, 517 U.S. 806; Wayte v. United States, 470 U.S. 598. The study's counts describe travelers entering one departure gate during ten days in 2000; they are not findings about the persons the Task Force agents observed or approached. The record contains no finding about the observable conduct of white travelers or the reasons for the February 29, 2000 encounter.
+
+---
+
 <!-- source-record: hamdi_v_rumsfeld_merits_2004-06-28.md -->
 ## Event
 
@@ -648,7 +763,7 @@ O'CONNOR, J., delivered the opinion of the Court in Parts I–III and an opinion
 - **Mathews v. Eldridge, 424 U.S. 319:** Applied to the liberty, error and military interests supporting the common process minimum.
 - **INS v. St. Cyr:** Its effective legal-authority review principle remains applicable with actual channel predicates.
 - **Zadvydas v. Davis:** Its purpose-bound method informs the duration limit; its immigration-specific six-month framework and security reservation retain their original scope.
-- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its divided risk-burden rationale supplies no military-status proof rule.
+- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its immigration-custody burdens supply no military-status proof rule.
 
 ## Law After Decision
 

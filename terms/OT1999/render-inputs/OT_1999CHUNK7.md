@@ -884,7 +884,7 @@ All nine Justices participate: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, 
 
 ## Public Action
 
-The Court rejects categorical nonfiduciary immunity under section 502(a)(3), reverses and remands.
+The Court holds that section 502(a)(3) imposes no categorical requirement that an equitable defendant personally owe the violated duty, reverses the categorical exclusion of the nonfiduciary defendant and remands.
 
 ## Judgment & Remedy
 
@@ -892,35 +892,44 @@ The Court rejects categorical nonfiduciary immunity under section 502(a)(3), rev
 
 **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
-The Seventh Circuit's categorical ruling is reversed. The existing equitable claim returns for ordinary consideration of preserved party-in-interest status, prohibited and nonexempt transaction, PTE75-1, actual or constructive notice, purchaser protection and its burden allocation, recoverable property or proceeds, and the precise equitable remedy. The judgment finds no violation, awards no purchase price or profits, and directs no special hearing.
+The Seventh Circuit's categorical ruling is reversed. The existing equitable claim returns for ordinary consideration of preserved party-in-interest status, prohibited and nonexempt transaction, PTE75-1, actual or constructive notice, purchaser protection and its burden allocation, the property, proceeds or gains subject to relief, and the appropriateness of the precise equitable remedy. The judgment finds no violation, awards no purchase price or profits, and directs no special hearing.
 
 ## Opinion Topology
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court | Thomas | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer | Unanimous reversal and remand | Entire defendant-eligibility holding, traditional-equity and actual-violation limits, preserved claim and bounded remedy |
+| Opinion of the Court | Thomas | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer | Unanimous reversal and remand | Entire opinion: the general equitable-defendant rule, its actual-violation and equitable-basis requirements, the prohibited-transfer application, preserved claim and bounded remedy |
 
 ## Holdings
 
-### Equitable redress may reach a knowing nonfiduciary recipient
+### I. Section 502(a)(3) does not confine equitable defendants to persons who owe the violated duty
 
-**Holding and operative rule:** Section 502(a)(3)'s authorized plaintiffs may obtain appropriate traditional equitable relief from a nonfiduciary party in interest to redress a prohibited, nonexempt section 406(a) transfer; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, equitable exposure requires actual or constructive notice of the circumstances making the transfer unlawful, while a purchaser for value without notice retains traditional protection; which party bears the burden on that protected status remains open.
+**Holding and operative rule:** Section 502(a)(3) identifies the persons authorized to bring an action and the purposes and character of the authorized relief. It does not impose a categorical requirement that every proper equitable defendant must personally owe the substantive statutory duty whose violation is to be redressed. Relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis for imposing the requested remedy upon that defendant.
 
-**Authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover the complete holding and bounded remand.
+**Authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover both holdings and the bounded remand.
 
-**Controlling explanation:** The Court holds that the person subject to a fiduciary duty and the person from whom equity may recover transferred property are distinct questions. Section 406(a) directs the fiduciary not to cause the specified prohibited transactions, subject to section 408 and applicable exemptions. Section 502(a)(3) identifies who may sue and permits appropriate equitable relief to redress ERISA or plan violations; it contains no categorical fiduciary-only defendant restriction. Traditional equitable redress of the fiduciary's prohibited transfer may therefore reach a knowing recipient without turning that recipient into a fiduciary.
+**Controlling explanation:** The Court holds that the person who violated a duty and the person against whom equity may operate are distinct questions. In section 502(a)(3) Congress identified who may sue, a participant, beneficiary or fiduciary, and defined the relief by its purpose, redressing violations of ERISA or the plan, and by its character, appropriate equitable relief. It did not make the defendant's personal fiduciary status an element of the action. Section 406(a) directs the fiduciary not to cause the specified prohibited transactions, subject to section 408 and applicable exemptions, so the violation alleged here is the fiduciary's; the remedy for that violation may nevertheless run against others whom equity traditionally reached.
 
-The opposing interpretation treats Congress's careful duty scheme as permitting suit only against the person bearing the direct duty. It overlooks the enacted remedial authorization. Mertens identifies relief by traditional equitable categories and expressly reserved this antecedent nonfiduciary-action question. Peacock requires an actual statutory or plan violation, not that every equitable defendant have committed the fiduciary's own breach. Varity preserves the distinct equitable channel without eliminating its conditions.
+Equity operated on transferred property and its proceeds, on a recipient's gains and on persons bearing established equitable responsibility. Mertens identifies relief by those trust-law categories, recognizes restoration against a knowing participant in an actionable breach and expressly reserved whether section 502(a)(3) supplies an action against a nonfiduciary; McLeod applies surcharge against a defendant acting in a fiduciary capacity. Each of those remedies rests on a recognized basis for imposing relief on the particular defendant, not on a requirement that the defendant have owed the violated duty.
 
-Those limits prevent the rule from becoming general investment-loss insurance. Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies; they differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
+The opposing interpretation treats Congress's careful duty scheme as permitting suit only against the person bearing the direct duty. It adds a limitation the enacted remedial authorization does not contain. The limits the text does contain keep the rule from becoming a general federal cause of action against advisers, brokers or other contracting parties: the plaintiff must establish an actual violation, as Peacock requires; a recognized equitable category; and the predicates connecting that remedy to the defendant. Ordinary compensation remains outside the provision, and Varity's distinct individual channel keeps its conditions.
+
+### II. In the prohibited-transfer setting, relief may reach a nonfiduciary recipient with notice
+
+**Holding and operative rule:** In the prohibited-transfer setting before the Court, appropriate equitable relief under section 502(a)(3) may extend to a nonfiduciary party in interest that received plan property through a prohibited, nonexempt section 406(a) transfer, if the recipient had the notice traditional equitable principles require, subject to the protection afforded a purchaser for value without notice; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, that notice is actual or constructive notice of the circumstances making the transfer unlawful; which party bears the burden on protected-purchaser status remains open. The claim concerns a prohibited transfer and does not require a finding of knowing participation in a separate fiduciary breach.
+
+**Authority:** The same Opinion of the Court; nine direct joins.
+
+**Controlling explanation:** Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies that equity imposed on a transferee who took with notice of the wrong. They differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. The alleged violation is NISA's causing the plan to buy the motel interests from Salomon; relief against Salomon as recipient would rest on its receipt of plan property with the required notice, not on a duty Salomon itself owed or on its participation in a separate breach. Traditional equitable redress of the fiduciary's prohibited transfer may therefore reach a recipient with notice without turning that recipient into a fiduciary, while a purchaser for value without notice keeps the protection equity always gave it. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
 
 The existing claim has always sought section 502(a)(3) equity. Explaining that it redresses the fiduciary's prohibited transfer rather than a direct section 406 duty of the counterparty does not alone create a new claim. The case therefore returns for ordinary resolution of the preserved predicates, not an automatic recovery.
 
-**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, actual recoverable property/proceeds and the form or amount of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made.
+**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, the property, proceeds or gains actually subject to relief and the form, amount and appropriateness of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made.
 
 ## Precedent Treatment
 
-- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories while answering, for a knowing party-in-interest recipient, the distinct nonfiduciary-defendant question it reserved; its loss restoration against a knowing participant is distinguished from the gain-based relief sought here, and ordinary compensation remains unavailable.
+- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories and answers, at the categorical level, the antecedent nonfiduciary-defendant question it reserved: a proper equitable defendant need not personally owe the violated duty, but relief against a nonfiduciary requires an actual violation and a historically recognized equitable basis against that defendant. Its loss restoration against a knowing participant in an actionable breach remains one such basis and is distinguished from the gain-based relief sought here; ordinary compensation remains unavailable.
+- **McLeod v. Oregon Lithoprint, Inc.:** Its individual surcharge against a defendant acting in a fiduciary capacity is preserved as a remedy resting on established fiduciary responsibility; this case presents gain-based relief against a nonfiduciary recipient rather than surcharge.
 - **Varity Corp. v. Howe:** Preserves the distinct individual-equity channel and its existing conditions; the Court neither classifies every monetary item as equity nor makes a new alternative-remedy adequacy finding.
 - **Peacock v. Thomas:** Applies the requirement of an actual ERISA or plan violation; equitable recipient redress rests on the alleged prohibited transfer, not a freestanding trust-law wrong.
 - **Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A.:** Preserves its source-specific restriction to section 506(c)'s designated claimant. Section 502(a)(3)'s identification of plaintiffs does not enact a categorical fiduciary-defendant restriction.
@@ -928,7 +937,7 @@ The existing claim has always sought section 502(a)(3) equity. Explaining that i
 
 ## Law After Decision
 
-Effective June 12, 2000, nonfiduciary status alone does not defeat appropriate traditional equitable redress of a prohibited, nonexempt ERISA transfer. The rule resolves the categorical defendant issue while preserving actual statutory violation, this purchaser's notice requirements, purchaser protection, recoverable-property conditions and the legal/equitable remedy boundary. It creates neither strict recipient liability nor a general damages remedy.
+Effective June 12, 2000, section 502(a)(3) imposes no categorical requirement that an equitable defendant personally owe the duty whose violation is redressed. Relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis for imposing the requested remedy on that defendant; equity may operate on transferred property and its proceeds, a recipient's gains or a person bearing established equitable responsibility. In the prohibited-transfer setting, appropriate relief may reach a nonfiduciary recipient with the notice traditional equity requires, while a purchaser for value without notice retains protection. The rule preserves this purchaser's notice requirements, recoverable-property conditions and the legal/equitable remedy boundary. It creates no general federal cause of action against advisers or contracting parties, no strict recipient liability and no general damages remedy.
 
 ## Separate Writings
 
@@ -936,7 +945,7 @@ No separate writing accompanies the decision.
 
 ## Procedure After Action
 
-The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
+The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense, property, proceeds or gains, and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
 
 ## Source Notes
 

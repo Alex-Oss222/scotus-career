@@ -12045,28 +12045,44 @@ For Benjamin, decided May 20, 2004, no separate Supreme Court docket supplied, t
 
 ##### A claim duplicating the federal benefits cause is completely preempted
 
-**Holding:** A state-law claim is completely preempted by ERISA when the claimant could, at some point, have pursued the disputed plan benefit under §502(a)(1)(B) and no legal duty independent of the plan entitlement supports the challenged conduct. The removing defendant must establish federal jurisdiction and both predicates; a later bodily injury or different damages demand does not change the source of the duty, while an independently operating treatment duty remains distinct.
+**Holding:** A state-law claim duplicating enforcement of an ERISA plan entitlement is completely preempted when the claimant could have invoked §502(a)(1)(B) to enforce the disputed entitlement and the challenged conduct is unsupported by an independently operating legal duty. The removing defendant must establish federal jurisdiction and both predicates; a later bodily injury or different damages demand does not change the source of the duty, while an independently operating treatment duty remains distinct.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, both applications and mandate.
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, the distinction between preemption and federal remedial scope, both applications and mandate.
 
 **Limits and questions not reached:** Ordinary defensive preemption alone does not permit removal. The actual function and source of obligation control: medical information does not convert coverage administration into physician treatment, and insurance involvement does not convert independent treatment negligence into administration. Saved substantive coverage conditions retain section 502’s enforcement limits.
 
 **Treatment of earlier authority:** - Metropolitan Life Insurance Co. v. Taylor: applied as the specific ERISA complete-preemption and removal rule.
 - Beneficial National Bank v. Anderson: applied to distinguish replacement by an exclusive federal cause from ordinary defensive preemption.
-- Pegram v. Herdrich: applied to distinguish treatment from administration of plan coverage; medical information alone does not make administration treatment.
+- Pegram v. Herdrich: applied to distinguish treatment from administration of plan coverage; medical information alone does not make administration treatment, and a discretionary decision applying plan-coverage terms can be fiduciary administration.
 - Rush Prudential HMO, Inc. v. Moran: applied to preserve §502 enforcement despite a saved substantive coverage condition.
 - Kentucky Association of Health Plans, Inc. v. Miller: preserved in its separate insurance-saving inquiry and federal-enforcement boundary.
 - Eichorn v. AT&T Corp.: applied to require an authorized remedial channel and the actual predicates of genuine equitable relief.
 
-##### Both pleaded coverage-denial claims satisfy that rule
+##### Complete preemption fixes the governing enforcement law, not the scope of federal remedies
 
-**Holding:** Davila's challenge to the administrator's drug-coverage denial and Calad's challenge to the administrator's further-hospitalization coverage denial each could have pursued the asserted plan entitlement under §502(a)(1)(B), and neither identified claim rests on an independently operating treatment duty. Both claims are therefore completely preempted, removal was proper in each case, and the contrary Fifth Circuit judgments must be reversed.
+**Holding:** Complete preemption determines the source of the governing enforcement law. It does not independently establish the scope or adequacy of every federal remedy available for the conduct. A properly presented claim under §502(a)(3) remains available where the claimant establishes an actionable fiduciary violation and the actual predicates of appropriate equitable relief, consistent with Mertens, Varity, McLeod and Harris Trust. Neither the existence of federal jurisdiction nor the displacement of state-law remedies establishes entitlement to consequential damages or equitable surcharge.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, both applications and mandate.
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join this holding.
+
+**Limits and questions not reached:** Sections 502(a)(1)(B) and 502(a)(3) perform distinct functions, and not every violation in benefit administration is adequately remedied by paying the benefit withheld. A claim alleging only that the administrator failed to provide what the plan promised remains governed by §502(a)(1)(B), without duplicative surcharge for the same loss. Surcharge depends on fiduciary responsibility for the challenged function, an actionable breach, causation and an appropriate measure of actual loss; it is not a route to every tort injury, and ordinary compensation does not become equitable because a fiduciary caused the harm. The Court rejects both a preemption exception driven by the severity of the injury and a reading that treats benefits enforcement as the whole remedial scheme; gaps that remain after the enacted remedies are applied are for Congress.
+
+**Treatment of earlier authority:** - Mertens v. Hewitt Associates, 508 U.S. 248: applied; its trust-law categories, including surcharge against fiduciaries, define §502(a)(3) relief, and its exclusion of punitive and general tort compensation remains.
+- Varity Corp. v. Howe, 516 U.S. 489: applied; individual equitable redress under §502(a)(3) remains available, subject to its adequacy principle.
+- McLeod v. Oregon Lithoprint, Inc., June 26, 1997: applied; a fiduciary's breach may cause loss beyond an enforceable entitlement, and surcharge depends on fiduciary responsibility, breach, causation and an appropriate measure of actual loss.
+- Harris Trust and Savings Bank v. Salomon Smith Barney Inc., 530 U.S. 238: applied; the defendant against whom equitable relief operates need not have owed the violated duty when an actual violation and a recognized equitable basis exist.
+- Great-West Life & Annuity Insurance Co. v. Knudson, 534 U.S. 204: preserved; its property requirements govern restitution and do not eliminate surcharge against a fiduciary.
+
+##### Both pleaded coverage-denial claims satisfy the complete-preemption rule
+
+**Holding:** Davila's challenge to the administrator's drug-coverage denial and Calad's challenge to the administrator's further-hospitalization coverage denial each could have pursued the asserted plan entitlement under §502(a)(1)(B), and neither identified claim rests on an independently operating treatment duty. Both claims are therefore completely preempted, removal was proper in each case, and the contrary Fifth Circuit judgments must be reversed. Because neither patient asserted an ERISA claim after removal, the judgments resolve jurisdiction and preemption, and the district court dismissals entered after each patient declined to amend govern on remand.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous; all nine Justices join the common test, the distinction between preemption and federal remedial scope, both applications and mandate.
 
 **Material application:** Davila challenges drug-coverage denial and Calad further-hospitalization coverage denial. Their alleged ensuing physical injuries and Texas ordinary-care labels do not establish a duty independent of the asserted plan entitlement. The lack of equivalent consequential compensation cannot create a competing enforcement cause.
 
-**Operative remedy or transition:** Reverse and remand in both dockets, unanimously, respecting the district dismissals after each patient declined to amend to assert an ERISA cause. Any preserved procedural matter remains governed by ordinary rules.
+**Limits and questions not reached:** Neither patient pursued a claim under §502(a)(1)(B) or §502(a)(3) in this posture. Whether either administrator acted as a fiduciary in denying coverage, and what relief a properly presented federal claim could obtain, are not before the Court.
+
+**Operative remedy or transition:** Reverse and remand in both dockets, unanimously, respecting the district dismissals after each patient declined to amend to assert an ERISA cause. Reversal revives no dismissed claim and creates no entitlement to amend; the judgments award no benefits, make no finding that either administrator acted as a fiduciary and award no consequential compensation. Any preserved procedural matter remains governed by ordinary rules.
 
 ### Evidence assistance for foreign adjudication
 
@@ -13660,6 +13676,65 @@ Former §2254(d) protects a qualifying factual determination made by a competent
 
 - **Bailey v. United States and Bousley v. United States:** Their distinction between substantive statutory meaning, a constitutional claim and ultimate relief informs reconsideration without deciding Hohn’s claim.
 
+### Initial collateral review and cause for defaulted trial-ineffectiveness claims
+
+#### Mackall v. Angelone
+
+**Docket or dockets:** No. 97-7747; judgment below, 131 F.3d 442 (4th Cir. 1997) (en banc).
+
+**Decided:** 1998-06-26.
+
+##### Whether the absence or deficiency of initial collateral representation can supply cause for the default of a trial-ineffectiveness claim
+
+**Holding:** Where state law requires a claim of ineffective assistance of trial counsel to be presented initially in collateral proceedings, or the structure of the State's review system makes those proceedings the first meaningful opportunity to adjudicate the claim, the absence of counsel or materially deficient representation in that initial proceeding may establish equitable cause for the procedural default of a substantial trial-ineffectiveness claim. The exception requires a causal connection between the absence or deficiency of initial collateral representation and the failure to present the underlying claim; it does not establish a constitutional right to collateral counsel, create an independent ground for habeas relief based on collateral representation, or excuse the separate statutory and equitable requirements governing federal habeas relief.
+
+**Proposition-level authority:** Souter's Opinion of the Court is joined in full by Stone-Zsela, Stevens, Ginsburg and Breyer. These five of nine participating Justices directly support this and each holding below, with their limits and the remand. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Limits and questions not reached:** The exception concerns procedural availability, not the substantive right, and rests on equitable habeas doctrine rather than a constitutional right to collateral counsel. Coleman's attribution rule continues to govern ordinary collateral review, including collateral appeals, successive proceedings and claims that received a meaningful initial collateral adjudication.
+
+**Treatment of earlier authority:**
+
+- **Coleman v. Thompson, 501 U.S. 722 (1991):** Narrowed, not overruled. Its rule attributing collateral counsel's error to the prisoner continues to govern ordinary collateral review, including collateral appeals; it does not govern the initial proceeding that is the first meaningful opportunity to present a substantial trial-ineffectiveness claim, the question Coleman reserved.
+- **Wainwright v. Sykes and Murray v. Carrier:** Applied. Cause and actual prejudice remain the framework, and ordinary attorney error is still not cause; the exception is a defined equitable application of cause doctrine, not a new constitutional category.
+- **Pennsylvania v. Finley and Murray v. Giarratano:** Preserved. There is no constitutional right to counsel, or to effective counsel, in state collateral proceedings, including capital cases.
+- **Gideon v. Wainwright, Strickland v. Washington and Kimmelman v. Morrison:** Gideon and Strickland define the trial right whose adjudication the exception protects, and Strickland measures the deficiency of appointed initial collateral representation; Kimmelman supports the recognition that collateral review is often the only practical forum for trial-ineffectiveness claims.
+- **Lambrix v. Singletary and Trest v. Cain:** Applied; default is nonjurisdictional and its exceptions are equitable.
+- **Coleman v. Thompson (stay denial, May 20, 1992):** Undisturbed; its interim application of the stay standard and of Coleman's rule to a collateral-appeal default remains intact.
+
+##### What a prisoner must show to invoke the initial-review exception, and its limits
+
+**Holding:** A prisoner invoking the initial-review exception must show that (1) initial collateral review was the first meaningful opportunity to present the trial-ineffectiveness claim; (2) the underlying claim has substantial legal and factual support; and (3) the absence of counsel in that proceeding or, where counsel was appointed, counsel's omission falling materially below an objective standard of professional reasonableness caused the default. The remaining default requirements, including actual prejudice where required, still apply, and an excused default permits adjudication only: relief on the underlying claim remains governed by Strickland and the applicable habeas law.
+
+**Proposition-level authority:** The same five-Justice Opinion of the Court.
+
+**Material application:** The first-meaningful-opportunity inquiry looks to state law and practice: a rule requiring collateral presentation qualifies, as does a review structure that makes direct-review presentation impractical, as when the claim depends on facts outside the trial record. Substantiality screens out plainly meritless claims. Strategic choices, and negligence that did not cause the default, do not qualify; where no counsel acted, the absence of counsel, not some unrelated choice, must explain the omission.
+
+**Limits and questions not reached:** The exception does not extend automatically to ordinary collateral appeals, successive applications, negligent representation unrelated to the default, claims that could meaningfully have been presented on direct review with adequate counsel, or independent claims seeking relief for collateral counsel's performance. It does not excuse limitation periods or authorize successive federal applications, and an excused default does not itself require an evidentiary hearing. Where they govern, §2254(i) and, in qualifying capital cases, §2261(e) forbid treating collateral counsel's ineffectiveness as a ground for relief; the exception supplies only cause and displaces neither §2254(e)(2) nor §2244's limits where those provisions apply. Whether similar reasoning reaches other categories of assistance claims, including claims concerning appellate counsel, is reserved.
+
+**Treatment of earlier authority:**
+
+- **Keeney v. Tamayo-Reyes (May 4, 1992):** Preserved in its former-law domain; excusing a default does not itself require an evidentiary hearing.
+- **Sawyer v. Whitley and Schlup v. Delo:** Preserved as distinct innocence gateways.
+- **McCleskey v. Zant:** Preserved. Abuse-of-writ and successive-application limits are unaffected.
+- **McFarland v. Scott:** Distinguished; it construes a federal statutory right to counsel and does not address state collateral representation.
+
+##### What the partial vacatur requires for Mackall's trial-ineffectiveness claims
+
+**Holding:** The Fourth Circuit's judgment is vacated insofar as it holds categorically that the absence or deficiency of Mackall's initial state collateral representation cannot establish cause for the default of his trial-ineffectiveness claims under Va. Code §8.01-654(B)(2). Independently defaulted appellate-assistance claims, which the exception does not cover, remain subject to Coleman's attribution rule and the ordinary cause-and-prejudice and miscarriage-of-justice routes.
+
+**Proposition-level authority:** The same five-Justice Opinion of the Court.
+
+**Material application:** The Fourth Circuit's holding that §8.01-654(B)(2) is an adequate and independent ground is not disturbed. Mackall's first state petition, filed in a proceeding in which an attorney represented him and neither signed nor verified by Mackall, raised no ineffective-assistance claim. Whether Virginia law or practice for his 1988 direct appeal made initial collateral review the first meaningful opportunity, what representation he actually had, including whether the attorney was appointed, whether its omission was materially deficient and caused the default, and whether the identification, cross-examination and objection claims are substantial and prejudicial are questions for the courts below; the Court finds none of these facts.
+
+**Limits and questions not reached:** The rulings that the federal mitigating-evidence claims were unexhausted and defaulted, and the merits rejection of the death-penalty voir dire claim, are not disturbed. The Fourth Circuit's ruling, citing Lindh, that the AEDPA amendments to §2254 do not govern this January 2, 1992 application is left undisturbed; the Court does not decide whether Lindh's noncapital holding reaches a pre-enactment capital application or whether Virginia qualifies under chapter 154. Any evidentiary hearing depends on the hearing law applicable to this application.
+
+**Operative remedy or transition:** Vacated in part and remanded, 5–4. The courts below must determine (1) whether the first state collateral proceeding was the first meaningful opportunity to present the trial-ineffectiveness claims; (2) whether the absence or materially deficient performance of initial collateral representation caused their default; (3) whether the claims are substantial and the prejudice requirements are met; and (4) whether relief is warranted under Strickland and the applicable habeas law. The stay of execution granted February 6, 1998 is maintained as necessary for these proceedings. No release, automatic hearing, finding of ineffective trial representation or writ is ordered.
+
+**Treatment of earlier authority:**
+
+- **Gray v. Netherland:** Applied for claim-specific default analysis and for the rule that §107(c) does not itself establish a State's chapter 154 qualification.
+- **Lindh v. Murphy:** Not extended. Its holding concerns a pre-enactment noncapital application; the Fourth Circuit's ruling citing it for this application is left undisturbed and is not decided here.
+
 ### Commuted capital punishment, former habeas law and bounded relief
 
 #### Lucas v. Johnson
@@ -14009,21 +14084,31 @@ For the merits question concerning the prosecutor's presence-based comment in Po
 
 ##### A constitutional assistance claim retains its own procedural requirements when offered as cause
 
-**Holding:** An ineffective-assistance claim offered as cause for another default is not exempt from an otherwise applicable independent, adequate and properly applied state procedural bar merely because state remedies have been exhausted. If that cause claim is itself defaulted, the prisoner must establish cause and actual prejudice excusing that default, or satisfy an applicable recognized miscarriage-of-justice gateway, before the claim may do that work.
+**Holding:** An ineffective-assistance claim offered as cause for another procedural default remains subject to any independent and adequate state procedural bar properly applicable to that claim; exhaustion alone neither excuses that default nor establishes constitutional ineffectiveness. A defaulted assistance claim may supply cause only when its own default has been lawfully excused—by cause and actual prejudice, including the initial-review exception of Mackall v. Angelone within its defined scope, or by an applicable recognized miscarriage-of-justice gateway—and constitutionally ineffective representation has been established.
 
 **Proposition-level authority:** Justice Souter's opinion has seven votes: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg. Stevens and Breyer support the remand without joining this rule.
 
-**Limits and questions not reached:** The State must establish the independent, adequate and properly applied bar. Federal cause requires an external impediment or qualifying constitutional ineffectiveness, not ordinary negligence or a presumed collateral-counsel right; actual prejudice means actual and substantial constitutional disadvantage. The offense-innocence gateway requires reliable new evidence considered with the whole probative record showing that more likely than not no reasonable properly instructed juror would find guilt beyond a reasonable doubt. That gateway establishes neither the constitutional claim nor entitlement to a writ.
+**Limits and questions not reached:** The State must establish the independent, adequate and properly applied bar. Federal cause requires an objective impediment external to the defense, a qualifying constitutional assistance violation or, within Mackall's defined scope, the absence or material deficiency of initial collateral representation; ordinary negligence and an assumed constitutional right to collateral counsel do not suffice. Actual prejudice means actual and substantial constitutional disadvantage. The offense-innocence gateway requires reliable new evidence considered with the whole probative record showing that more likely than not no reasonable properly instructed juror would find guilt beyond a reasonable doubt. That gateway establishes neither the constitutional claim nor entitlement to a writ.
 
-**Material application:** The District Court found Ohio Rule 26(B)'s good-cause practice inadequate, and the court of appeals did not decide that preserved ground. Exhaustion conceded by the State establishes neither adequacy nor merits. A successful inadequacy challenge removes this bar without federal cause for it; state good cause is a different inquiry.
+##### Mackall's initial-review exception remains available within its scope, and the preserved adequacy challenge must be decided
+
+**Holding:** The equitable initial-review exception recognized in Mackall v. Angelone remains available within its defined scope: a substantial trial-ineffectiveness claim that satisfies it may have its own default excused and, if constitutional ineffectiveness is then established, may constitute cause for another default under Carrier. Carpenter's cause claim concerns appellate assistance, and the record does not establish that it falls within Mackall's trial-assistance category. The preserved challenge to the adequacy of Ohio's Rule 26(B) practice must be decided: if the rule is inadequate, no cause is needed to overcome that bar; if it is valid, Carpenter must satisfy a recognized excuse or gateway before the appellate-assistance claim can supply cause.
+
+**Proposition-level authority:** The same seven-Justice opinion of the Court.
+
+**Material application:** The District Court found Ohio Rule 26(B)'s good-cause practice inadequate, and the court of appeals did not decide that preserved ground. Exhaustion conceded by the State establishes neither adequacy nor merits. The rule's own good-cause exception is distinct from federal cause excusing a valid default.
+
+**Limits and questions not reached:** The Court decides neither appellate ineffectiveness nor underlying sufficiency, consent to evidentiary use of the prosecutor's recital, an actual default excuse or innocence.
 
 **Operative remedy or transition:** The exhaustion-only rationale and dependent conditional culpability-hearing relief are reversed for the remaining adequacy, applicable default and excuse, merits and statutory inquiries. No final denial or automatic reinstatement of the District Court's different appellate remedy is ordered. Default remains nonjurisdictional, with no mandatory universal default-first sequence.
 
 **Treatment of earlier authority:**
 
-- Carrier is applied to constitutionally ineffective assistance as an independent cause claim; its state-presentation requirement is not read as immunity from default after exhaustion.
+- Carrier is applied to constitutionally ineffective assistance as an independent cause claim and clarified: an assistance claim whose own default has been lawfully excused, and whose constitutional ineffectiveness is established, may constitute cause for another default. Its state-presentation requirement is not read as immunity from default after exhaustion.
 
-- Coleman retains independent and adequate state grounds and their recognized exceptions; the decision applies them to a constitutional claim offered as cause.
+- Coleman retains independent and adequate state grounds and their recognized exceptions; the decision applies them to a constitutional claim offered as cause. Its attribution rule continues to govern outside the initial-review setting Mackall defines.
+
+- Mackall v. Angelone remains available within its defined scope; its reservation of other categories of assistance claims leaves Carpenter's appellate-assistance claim outside the exception on this record.
 
 - Gray preserves distinct claims and their actual procedural predicates rather than merging related allegations.
 
@@ -15177,7 +15262,7 @@ For the same decision's rejection of automatic structural classification, see Cr
 
 **Treatment of earlier authority:** Goncalves and Kolster supply the distinction between legal-authority review and discretionary reweighing. Calcano-Martinez and St. Cyr require effective adjudication and relief within a properly invoked legal-review channel. Zadvydas applies that protection to present or resumed detention. Ventura preserves initial agency determinations.
 
-For Demore v. Kim, No. 01-1491, October 14, 2003, on pre-order coverage, the substantial-category-question entitlement and the operative custody remand, see Immigration - Demore v. Kim.
+For Demore v. Kim, No. 01-1491, October 14, 2003, on pre-order coverage, the substantial-category-question entitlement, the constitutional duration safeguard, the Government's burdens at a required custody hearing and the operative custody remand, see Immigration - Demore v. Kim.
 
 #### Banks v. Dretke, 540 U.S. 668
 
@@ -15637,7 +15722,7 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 
 **Treatment of earlier authority:** - **Mathews v. Eldridge, 424 U.S. 319:** Applied to the liberty, error and military interests supporting the common process minimum.
 - **INS v. St. Cyr:** Its effective legal-authority review principle remains applicable with actual channel predicates.
-- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its divided risk-burden rationale supplies no military-status proof rule.
+- **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its immigration-custody burdens supply no military-status proof rule.
 
 
 
@@ -26623,9 +26708,9 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - *Bourjaily v. United States*, 483 U.S. 171 — firmly rooted exceptions retain their established reliability significance.
 - *Coy v. Iowa*, 487 U.S. 1012, and *Maryland v. Craig*, 497 U.S. 836 — distinguished as trial-witness presentation cases; their safeguards remain intact.
 
-**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, limits exception-based admission for a formal, recorded custodial police interrogation eliciting an account of past criminal events for evidentiary use against the accused. When offered for its truth, that accusation requires constitutionally adequate confrontation at trial or both unavailability and an earlier opportunity for cross-examination; a hearsay exception cannot replace the required opportunity. Existing forfeiture by wrongdoing remains an independent ground for losing the claim. White's accepted spontaneous-declaration and medical-treatment applications remain effective on their stated foundations, and existing law continues outside Crawford's defined class.
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, limits this holding for testimonial statements. A statement is testimonial when, objectively considered in the circumstances of its creation, its principal evidentiary character is that of a substitute for testimony about facts to be proved in a criminal case. When such a statement is offered for its truth, the declarant must appear for constitutionally adequate cross-examination at trial, or the prosecution must establish both unavailability and a prior adequate opportunity for cross-examination, subject only to historically recognized exceptions such as forfeiture by wrongdoing; a hearsay exception cannot replace that opportunity. White's accepted spontaneous-declaration and medical-treatment results keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, and existing exception-sensitive constitutional law continues at its established scope for statements outside the testimonial category.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: confrontation required for the defined formal recorded custodial accusation; White's accepted exception applications retained.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: no hearsay exception admits a testimonial statement for its truth without confrontation; White's accepted exception results retained to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review.
 
 ##### Whether confrontation is categorically limited to formal affidavits or equivalent trial substitutes
 
@@ -26641,7 +26726,7 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - *California v. Green*, 399 U.S. 149, and *Dutton v. Evans*, 400 U.S. 74 — preserved; the Court's treatment of out-of-court statements is not displaced by a formal-affidavit-only definition.
 - *Inadi* and *Roberts* — applied as exception-sensitive confrontation decisions, not replaced with a new categorical testimonial rule.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004, decides the previously open treatment of formal recorded custodial police accusations at its defined scope. White's rejection of an exclusively formal boundary for the whole Confrontation Clause remains effective.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004, defines testimonial statements by their principal evidentiary character, treating formal features as indicators rather than requirements, and leaves the Clause's full relationship to statements outside that category for a case that presents it. White's rejection of an exclusively formal boundary for the whole Confrontation Clause remains effective.
 
 #### Gray v. Maryland
 
@@ -29005,9 +29090,13 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Proposition-level authority:** O'Connor's Part V, joined by all seven other Associate Justices; eight rationale joins. Scalia and Thomas retain their White reservation concerning possible reconsideration of formalized testimonial materials. Stone-Zsela joins the admission judgment only.
 
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, bars admission of a testimonial statement for its truth through a hearsay exception or a reliability finding without the required confrontation. This admission of search-and-nonentry certificates keeps its force to the extent it does not depend on admitting unconfronted testimonial evidence through reliability review; Crawford does not reexamine the application.
+
 **Limits and questions not reached:** The concession concerns the rooted exception and authentication, not registry infallibility, the constitutional issue or every offense element. Authentication alone is not constitutional reliability. The reported 'application by Hale' wording establishes neither a search of all relevant routes nor a search confined to personally filed applications; no defect is inferred. Competent rebuttal remains available, and no sufficiency or harmless-error determination is made. Scalia and Thomas adopt no new categorical testimonial test.
 
 **Treatment of earlier authority:** Roberts and Wright distinguish rooted exceptions from residual reliability inquiries; Inadi rejects a universal production requirement; White requires attention to the exception and function without itself deciding these certificates. Coy and Craig's witness-presentation safeguards remain. The certificates' limited search-and-nonentry function does not reconstruct possession, classify arms or decide an element for the jury.
+
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: certificate admission retained to the extent it does not depend on admitting unconfronted testimonial evidence through reliability review; the application is not reexamined.
 
 ##### The reported Senate offer does not establish ordinary admission error
 
@@ -30445,9 +30534,9 @@ Almendarez-Torres supplies the statutory aggravated-element and charging analogu
 
 **Proposition-level authority:** Breyer's opinion's reliability holding and application, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Those five supply controlling reasoning at this scope. Scalia and Thomas independently agree that admission violated confrontation on different grounds; neither supplies a reliability-framework join.
 
-**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, displaces reliability-based permission to admit the defined class of formal recorded custodial police accusations. For an account of past criminal events elicited for evidentiary use against the accused and offered for its truth, the prosecution must provide constitutionally adequate confrontation at trial or establish unavailability and a prior opportunity for cross-examination; intrinsic trustworthiness alone cannot authorize admission. Forfeiture by wrongdoing remains an independent equitable ground. Lilly's established admission error and its intrinsic-guarantee requirements remain effective where the received confrontation framework still applies.
+**Current-force modification:** Crawford v. Washington, No. 02-9410, March 8, 2004, displaces reliability review as a means of admitting testimonial statements, those whose principal evidentiary character, objectively considered in the circumstances of their creation, is that of a substitute for testimony about facts to be proved in a criminal case. When such a statement is offered for its truth, the declarant must appear for constitutionally adequate cross-examination at trial, or the prosecution must establish both unavailability and a prior adequate opportunity for cross-examination, subject only to historically recognized exceptions such as forfeiture by wrongdoing; particularized guarantees of trustworthiness cannot authorize admission. Testimonial accomplice accusations are governed by that rule rather than by this reliability method. Lilly keeps its result, and its intrinsic-guarantee requirements keep their force for statements outside the testimonial category.
 
-**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: replaces reliability as an admission method for the defined formal investigative accusation while preserving Lilly's exclusion result and the received framework outside that class.
+**Later-authority backlinks:** Crawford v. Washington, No. 02-9410, March 8, 2004: testimonial accomplice accusations governed by confrontation rather than reliability review; Lilly's result and its intrinsic-guarantee rule retained for statements outside the testimonial category.
 
 ##### Harmlessness and relief
 
@@ -31941,19 +32030,27 @@ For the other questions in this decision, see Constitutional Structure — wheth
 **Docket or dockets:** No. 02-9410.
 **Decided:** 2004-03-08.
 
-##### Whether formal recorded investigative accusations require confrontation instead of reliability review — Crawford v. Washington, 2004-03-08
+##### What makes a statement testimonial under the Confrontation Clause — Crawford v. Washington, 2004-03-08
 
-**Holding:** A formal recorded custodial police examination obtaining a witness's account of completed criminal events for evidentiary use against the accused is testimonial. For substantive truth use, the prosecution must produce the witness for constitutionally adequate confrontation or prove both unavailability and an earlier opportunity for cross-examination; a hearsay exception, reliability determination or correspondence with other evidence is no substitute.
+**Holding:** A statement is testimonial when, objectively considered in the circumstances of its creation, its principal evidentiary character is that of a substitute for testimony concerning facts to be established in criminal adjudication. Prior testimony, affidavits and investigative witness statements deliberately obtained to establish completed criminal events for evidentiary use fall within the category. Recording, custody, an oath and formal questioning are relevant indicators of testimonial character but are not indispensable constitutional requirements.
 
-**Proposition-level authority:** Scalia's opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas, Ginsburg and Breyer: eight direct joins. O'Connor concurs in the judgment under the existing reliability approach and does not join the replacement rule.
+**Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer: seven direct joins for this and the following question. Thomas concurs in the judgment and would confine the category to solemn, formal testimonial materials of a historically recognizable kind; O'Connor concurs in the judgment under the received reliability rules and would not overrule Roberts. Neither joins any of the Court's propositions.
 
-**Material application:** Sylvia's structured recorded interrogations sought an investigative account of the completed assault, and Crawford had no cross-examination opportunity. Claimed self-inculpation, interlocking accounts and marital privilege supply neither that procedure nor forfeiture. The recording is inadmissible for its truth against him.
+**Limits and questions not reached:** Testimonial classification is a constitutional question distinct from hearsay admissibility. The test does not turn on whether a reasonable person could foresee some later evidentiary use of a statement. No exhaustive classification of statements outside the covered core is adopted.
 
-**Limits and questions not reached:** Existing forfeiture by wrongdoing remains an independent ground for loss of confrontation protection. Genuine nontruth use is distinct, and earlier statements may be tested when the declarant appears for adequate cross-examination. Outside the defined testimonial class, existing exception-sensitive law remains operative; no exhaustive testimonial taxonomy is adopted.
+##### Whether testimonial statements offered for their truth require confrontation instead of reliability review — Crawford v. Washington, 2004-03-08
 
-**Operative remedy or transition:** The new rule governs this case and ordinary direct review. The unanimous reversal requires relief from the assault conviction, with lawful retrial available. The State's failure to challenge the intermediate nonharmlessness ruling forecloses reopening harmlessness on remand.
+**Holding:** When the prosecution offers a testimonial statement for its truth against the accused, the declarant must appear for constitutionally adequate cross-examination, or the prosecution must establish both the declarant's unavailability and a prior adequate opportunity for cross-examination. The requirement is subject only to exceptions historically recognized when the Clause was adopted, such as forfeiture by wrongdoing; a hearsay exception, a judicial finding of reliability or agreement with other evidence cannot replace the required opportunity.
 
-**Treatment of earlier authority:** Ohio v. Roberts is overruled only to the extent it permits this defined testimonial class through hearsay categories or reliability without confrontation. Mattox supplies unavailability and prior examination for absent testimony. White v. Illinois is qualified at that scope while its accepted spontaneous/medical applications and rejection of an exclusively formal boundary for the whole Clause survive. Lilly v. Virginia and Idaho v. Wright retain exclusion and intrinsic-guarantee rules where their framework remains applicable, but cannot authorize this class. Hale's bounded independent-public-record search/nonentry application survives. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
+**Proposition-level authority:** The same seven-Justice opinion of the Court. Thomas agrees that a reliability finding cannot substitute for confrontation of the formal recorded examination here but joins none of the Court's propositions; O'Connor finds the admission unconstitutional under the received reliability rules.
+
+**Material application:** Sylvia Crawford's warned, structured, tape-recorded custodial accounts of the completed stabbing are testimonial under the Court's test and under any formulation confined to formal examinations. Crawford never had an opportunity to cross-examine her. The statement's asserted self-inculpatory character, its claimed agreement with his own account and the marital privilege that kept her from testifying supply neither confrontation nor forfeiture, so the recording is inadmissible for its truth against him.
+
+**Limits and questions not reached:** Forfeiture by wrongdoing remains an independent equitable ground for loss of the confrontation claim. Genuine nontruth use is distinct, and a declarant who appears for constitutionally adequate cross-examination may be questioned about an earlier statement. Hearsay rules continue to apply independently of the constitutional classification. Outside the testimonial category, existing exception-sensitive constitutional law continues at its established scope; the Clause's full relationship to such statements is left for a case that presents it.
+
+**Operative remedy or transition:** The rule applies on this direct review and under ordinary direct-review principles. The unanimous reversal requires relief from the assault conviction, with lawful retrial available. The State may not obtain admission of the recording through a renewed reliability determination, and its failure to challenge the intermediate nonharmlessness ruling forecloses reopening harmlessness on remand.
+
+**Treatment of earlier authority:** Ohio v. Roberts is overruled insofar as it permits testimonial statements to be admitted for their truth through a hearsay category or a reliability finding without the required confrontation. Mattox supplies unavailability plus a prior opportunity for cross-examination for absent testimony; Pointer and California v. Green continue to apply. White v. Illinois is limited: its accepted spontaneous-declaration and medical-treatment results, and its rejection of an exclusively formal boundary for the whole Clause, keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, but no hearsay category can authorize admission of a testimonial statement. United States v. Hale keeps its admission of search-and-nonentry certificates to the same extent, without reexamination. Lilly v. Virginia keeps its result, and Lilly and Idaho v. Wright keep their intrinsic-guarantee rules for statements outside the testimonial category; testimonial accomplice accusations are governed by the confrontation rule. Inadi keeps its force for nontestimonial statements, and Bourjaily is undisturbed. Reynolds supplies the forfeiture-by-wrongdoing principle. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
 
 #### Iowa v. Tovar, 541 U.S. 77
 
@@ -32026,6 +32123,17 @@ For Sabri, No. 03-44, decided May 17, 2004, the Spending and Necessary and Prope
 **Proposition-level authority:** Part II of O’Connor’s opinion, supported by all eight Associate Justices; Stone-Zsela agrees on the inquiry but would vacate rather than reverse.
 
 **Operative remedy or transition:** The award of plea relief is set aside by reversal, 8–1, and the case remanded for the settled rule’s application. All nine join the substantive prejudice standard; Stone-Zsela favors vacatur instead of reversal.
+
+
+
+### Discovery concerning discriminatory investigative selection
+
+#### Barlow v. United States (judgment below: 310 F.3d 1007)
+
+**Docket or dockets:** No Supreme Court docket supplied; Seventh Circuit No. 01-1273.
+**Decided:** 2004-06-28.
+
+For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273, the showing that opens source-authorized discovery concerning discriminatory investigative selection, the treatment of reasonably unavailable comparators, the measure of investigative comparisons and the application to Barlow's showing are in Criminal Procedure: Search, Seizure and Interrogation, Discovery concerning discriminatory investigative selection.
 
 
 
@@ -32910,29 +33018,43 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 
 ##### Presumptive reasonableness of a probable-cause stop and objective rebuttal of instrumental use
 
-**Holding:** An initial traffic stop supported by probable cause to believe that an observed traffic violation occurred is presumptively reasonable under the Fourth Amendment; the officer need not show the absence of an additional investigative motive, and an unrelated investigative aim alone does not make the stop unreasonable. The presumption is rebutted only by specific, articulable, objective evidence supporting a reasonable inference that traffic authority was used as an instrument for an unrelated investigation lacking its own sufficient grounds, judged on material deviation from established enforcement practices, the nature and seriousness of the violation, departure from the officer's ordinary assignment or authority, comparable enforcement patterns, contemporaneous conduct and statements, and deliberate selection on an impermissible criterion. No factor is conclusive; motive alone, ordinary enforcement discretion or an internal policy violation alone is insufficient; and the threshold showing precedes any further inquiry without unrestricted discovery. Once it is made, the Government must prove by a preponderance either independent lawful investigative grounds or that an objectively reasonable traffic-enforcement decision would have produced materially the same stop without the unsupported objective. That inquiry is not controlled by departmental custom; courts independently examine whether the traffic purpose is genuine and sufficient, and a department cannot constitutionalize arbitrary enforcement. Limits on scope, duration and search apply under either branch.
+**Holding:** An initial traffic stop supported by probable cause to believe that an observed traffic violation occurred is presumptively reasonable under the Fourth Amendment; the officer need not show the absence of an additional investigative motive, and an unrelated investigative aim alone does not make the stop unreasonable. The presumption is rebutted only by specific, articulable, objective evidence supporting a reasonable inference that traffic authority was used as an instrument for an unrelated investigation lacking its own sufficient grounds, judged on material deviation from established enforcement practices, the nature and seriousness of the violation, departure from the officer's ordinary assignment or authority, comparable enforcement patterns, contemporaneous conduct and statements, and deliberate selection on an impermissible criterion. No factor is conclusive; motive alone, ordinary enforcement discretion or an internal policy violation alone is insufficient; and the threshold showing must be made before the Government bears any burden of justification and creates no entitlement to unrestricted discovery. Once it is made, the Government must prove by a preponderance either independent lawful investigative grounds or that an objectively reasonable traffic-enforcement decision would have produced materially the same stop without the unsupported objective. That inquiry is not controlled by departmental custom; courts independently examine whether the traffic purpose is genuine and sufficient, and a department cannot constitutionalize arbitrary enforcement. Limits on scope, duration and search apply under either branch.
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stone-Zsela, Stevens, O'Connor and Breyer; five Justices. Thomas, joined by Scalia, Kennedy and Souter, dissents.
 
-**Material application:** The accepted observations of waiting unusually long at a stop sign, failing to signal, and unreasonable speed supply traffic probable cause under 18 D.C.M.R. §§2213.4, 2204.3 and 2200.3, so the stop by plainclothes officers investigating drugs is presumptively reasonable. General Order 303.1's limits on plainclothes traffic enforcement, which require a violation so grave as to pose an immediate threat to others' safety, and the surrounding circumstances raise a substantial issue under the rebuttal standard; the driving may supply a genuine safety justification. The lower courts decide whether the threshold is met and, if so, whether the Government establishes either justification.
+**Material application:** The accepted observations of waiting unusually long at a stop sign, failing to signal, and unreasonable speed supply traffic probable cause under 18 D.C.M.R. §§2213.4, 2204.3 and 2200.3, so the stop by plainclothes officers investigating drugs is presumptively reasonable. General Order 303.1's limits on plainclothes traffic enforcement, which require a violation so grave as to pose an immediate threat to others' safety, and the surrounding circumstances raise a substantial issue under the rebuttal standard; the driving may supply a genuine safety justification. The lower courts decide whether the threshold is met, resolve any properly submitted request for focused discovery under the focused-discovery holding below, and, if the threshold is met, decide whether the Government establishes either justification.
 
 **Limits and questions not reached:** Petitioners' broader objective “would-have” test is not adopted; departmental practice is evidence, not the constitutional measure, and a departure from it is not proof of instrumental use. Inventory and administrative-inspection authority retain their genuine-purpose and standardized or other source-specific constraints; motive is not irrelevant to every constitutional question. General Order 303.1 compliance, its immediate-safety-threat exception and its extreme-circumstances oral-warning exception are not adjudicated. Neither speed nor missing execution details establish an exception or constitutional execution finding. The later search is not independently presented.
 
 **Treatment of earlier authority:** *Scott* applies objective assessment of justified action; probable cause supplies a presumption without making motive alone a ground of invalidity. *Robinson*, *Gustafson*, and *Villamonte-Marquez* retain their distinct lawful-arrest, search, and customs-inspection predicates without creating new power. *Prouse* distinguishes suspicionless discretionary stops, and its concern with unconstrained discretion informs the rebuttal; *Martinez-Fuerte* and *Brignoni-Ponce* do not require a further balance for this ordinary probable-cause stop. *Bertine* and *Wells* preserve inventory constraints, and their prohibition of investigatory ruses is applied to the instrumental use of traffic authority; *Burger* preserves purpose-limited administrative inspection. *Abel* and *Bannister*'s regular-procedure and no-pretext observations neither establish the would-have rule nor bar the rebuttal. *Wilson* preserves reasonable-execution review with its supported danger, futility, escape, and evidence-destruction qualifications, leaving suspicion quantum and automatic suppression open. *Garner*, *Welsh*, and *Winston* retain their distinct deadly-force, home-entry, and bodily-intrusion limits.
 
+##### Focused discovery of existing governmental records in aid of the Fourth Amendment challenge
+
+**Holding:** When a defendant properly challenges a seizure under the Fourth Amendment and identifies specific facts supporting a substantial question concerning the instrumental exercise of enforcement authority, the trial court may authorize focused discovery of existing, material and otherwise discoverable governmental records necessary to adjudicate that challenge. The threshold for such discovery is distinct from the showing necessary to rebut the presumption or to establish a constitutional violation, and neither traffic probable cause nor the defendant's inability to obtain information exclusively controlled by the Government categorically forecloses the inquiry. In a federal prosecution, a request identifying particular records is evaluated under Rule 16(a)(1)(C)'s materiality requirement and the Rule's limits; relevant material within the Government's possession, custody or control may include an operative departmental directive, an existing assignment order or existing records bearing directly on an asserted enforcement practice.
+
+**Proposition-level authority:** The same five-Justice Court opinion.
+
+**Material application:** Existing records of the kind described, such as existing assignment records for the officers involved, may bear on instrumental use in this plainclothes stop; whether a particular request meets Rule 16's materiality requirement and limits is for the District Court.
+
+**Limits and questions not reached:** The rule derives from Rule 16(a)(1)(C) as *Armstrong* construes it, not from a general constitutional right to discovery, and a defendant may not demand unrestricted access on unsupported suspicion. The Rule does not authorize compelled creation of nonexistent statistical reports, unrestricted inspection of protected investigative documents, including the internal reports and memoranda subdivision (a)(2) excludes, disclosure of grand-jury material outside subdivision (a)(3)'s exceptions, or disclosure of privileged material; subdivision (d)(1) permits the court to deny, restrict or defer disclosure on a sufficient showing. No discovery ruling is under review, and no entitlement to particular documents is established.
+
+**Treatment of earlier authority:** *Armstrong* is extended: its reading of Rule 16(a)(1)(C) to reach a properly presented constitutional defense capable of defeating the prosecution, and its recognition that constitutional adjudication can be impaired when the relevant evidence lies exclusively with the Government, supply a corresponding procedural principle for a properly supported Fourth Amendment suppression challenge. *Kimberlin*'s requirement of specific, nonconclusory support and lawful discovery limits informs the limits on focused discovery.
+
 ##### Review of the threshold and justification, and separation of discriminatory selection
 
-**Holding:** *Ornelas* governs review of the threshold and justification determinations: historical facts, credibility, and genuinely factual subsidiary findings or inferences receive clear-error review, with genuine due weight to grounded contextual inferences; the legal standard and ultimate constitutional sufficiency receive independent judgment. The Fourth Amendment rule requires no proof of racial discrimination; purposeful racial selection remains independently forbidden by equal protection, and disparities alone do not prove intent.
+**Holding:** *Ornelas* governs review of the threshold and justification determinations: historical facts, credibility, and genuinely factual subsidiary findings or inferences receive clear-error review, with genuine due weight to grounded contextual inferences; the legal standard and ultimate constitutional sufficiency receive independent judgment. The Fourth Amendment rule requires no proof of racial discrimination; purposeful racial selection remains independently forbidden by equal protection, and disparities alone do not prove intent. A separate discriminatory-enforcement claim remains governed by its own requirements; *Armstrong*'s staged discovery inquiry is not transplanted into police-seizure challenges, and discovery in aid of the Fourth Amendment challenge follows the focused-discovery holding.
 
 **Proposition-level authority:** The same five-Justice Court opinion.
 
 **Material application:** Due weight means substantive consideration of supported trial and local-officer context, not a numerical weight, officer-credibility presumption, or intermediate standard insulating constitutional conclusions. Independent judgment supplies neither another violation nor supposed antecedent drug probable cause, and officer experience does not establish the safety exception.
 
-**Limits and questions not reached:** Traffic probable cause does not establish nondiscrimination. No discrimination finding, police-stop discovery entitlement, immunity rule, suppression consequence, or damages remedy is decided, and assumed adequacy of another remedy is not a ground for judgment.
+**Limits and questions not reached:** Traffic probable cause does not establish nondiscrimination. No discrimination finding, immunity rule, suppression consequence, or damages remedy for discriminatory selection is decided; the conditions for discovery supporting an equal-protection claim of discriminatory police selection are not decided; and assumed adequacy of another remedy is not a ground for judgment.
 
-**Operative remedy or transition:** Vacate the rejection of suppression on the initial-stop ground and remand, 5–4. If the Government establishes a lawful initial seizure, the remaining convictions stand against this challenge; otherwise the exclusionary-rule consequences are for the lower courts. The completed vacatur of lesser-included §841 convictions and §860 resentencing, including nonreimposition of Whren's fine, remain undisturbed. Later sentencing appeals are not resolved. No acquittal, suppression, new trial, release, sentencing proceeding, or determination of every admissibility ground follows.
+**Operative remedy or transition:** Vacate the rejection of suppression on the initial-stop ground and remand with instructions, 5–4: the District Court determines whether the existing evidence satisfies the threshold, considers any properly submitted request for focused discovery of existing, material and otherwise discoverable records under Rule 16(a)(1)(C) and its limits, and, if the threshold is satisfied, applies the Government's burden of justification. No unconstitutional seizure, discrimination or entitlement to particular documents is established. If the Government establishes a lawful initial seizure, the remaining convictions stand against this challenge; otherwise the exclusionary-rule consequences are for the lower courts. The completed vacatur of lesser-included §841 convictions and §860 resentencing, including nonreimposition of Whren's fine, remain undisturbed. Later sentencing appeals are not resolved. No acquittal, suppression, new trial, release, sentencing proceeding, or determination of every admissibility ground follows.
 
-**Treatment of earlier authority:** *Ornelas*'s review allocation is applied unchanged. *Kimberlin* permits circumstantial proof of a legally material improper aim, with specific support and lawful discovery limits, and informs the rebuttal threshold without making motive alone an element. *Armstrong*'s Rule 16 reading and staged charging-selection inquiry keep their federal prosecutorial-discovery scope, and its unresolved discrimination remedy does not become a police-stop rule.
+**Treatment of earlier authority:** *Ornelas*'s review allocation is applied unchanged. *Kimberlin* permits circumstantial proof of a legally material improper aim, with specific support and lawful discovery limits, and informs the rebuttal threshold without making motive alone an element. *Armstrong*'s staged charging-selection inquiry keeps its federal prosecutorial-discovery scope, and its unresolved discrimination remedy does not become a police-stop rule.
+
+**Later-authority backlinks:** Barlow v. United States, judgment below 310 F.3d 1007, decided June 28, 2004, resolves for investigative selection the reserved conditions for discovery supporting an equal-protection claim of discriminatory police selection; Whren's focused-discovery rule continues to govern Fourth Amendment challenges to the instrumental use of seizure authority.
 
 #### Ohio v. Robinette
 
@@ -35216,6 +35338,59 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 **Treatment of earlier authority:** - **Miranda v. Arizona; Dickerson v. United States, 530 U.S. 428:** Their constitutional case-in-chief warning-and-waiver core is preserved; Dickerson's open physical-fruits question is resolved at the voluntary, nontestimonial scope here.
 - **Michigan v. Tucker, 417 U.S. 433; Oregon v. Elstad, 470 U.S. 298:** Their differentiated consequences support this physical-remedy distinction without replacing the original statement's warning requirement.
 - **Chavez v. Martinez, 538 U.S. 760:** Its no-use damages judgment had no controlling Fifth Amendment rationale and does not decide admissibility; its separate interrogation-abuse inquiry survives at its actual scope.
+
+### Discovery concerning discriminatory investigative selection
+
+#### Barlow v. United States, 310 F.3d 1007 (judgment below)
+
+**Docket or dockets:** Seventh Circuit No. 01-1273; no Supreme Court docket supplied.
+**Decided:** June 28, 2004.
+
+##### What showing opens source-authorized discovery concerning discriminatory investigative selection
+
+**Holding:** A defendant seeking discovery concerning constitutionally discriminatory investigative enforcement under a governing procedural source, such as Rule 16, must present specific and reliable evidence raising a substantial question of discriminatory selection by the relevant governmental decisionmaker and must identify the connection between the alleged discrimination, the investigative practice and the requested material. Relevant statistics, reliable firsthand observations, discriminatory instructions, statements by responsible officers or other specific evidence connected to the challenged decision may supply the showing; no particular combination is required. The showing is less than proof of a violation, which still requires discriminatory effect and purpose. The threshold is a condition on discovery, not its source: any disclosure rests on the governing procedural source and remains subject to its materiality requirement and other limits.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), joined in full by Stone-Zsela, Stevens, Souter and Ginsburg; five Justices. O'Connor concurs in the judgment, and Thomas, joined by Scalia and Kennedy, concurs in the judgment; none of the four joins any Part.
+
+**Material application:** In a federal prosecution at the time of Barlow's motion, the governing source was Rule 16(a)(1)(C) as it then stood; its materiality provision was restyled as Rule 16(a)(1)(E) effective December 1, 2002.
+
+**Limits and questions not reached:** As Armstrong construes it, the Rule reaches only existing, material and unprotected records in the Government's possession, custody or control and compels no creation of statistics; its protective-order provision regulates rather than creates a disclosure duty. Evidence about one officer or agency does not support inquiry into another's decisions, and a request must reach material bearing on the practice actually challenged. Civil claims proceed under ordinary civil discovery and Crawford-El. The remedy for a proved discriminatory investigation, including exclusion of evidence or dismissal, is reserved.
+
+**Treatment of earlier authority:** Yick Wo, Oyler and Wayte are applied: discriminatory administration of lawful authority, including investigative powers, is forbidden; enforcement discretion is preserved, but not selection on an unjustifiable basis such as race; and discriminatory effect and purpose remain necessary for a violation on indirect proof, distinct from the showing that opens discovery. McCleskey requires that a statistical pattern connect to the investigative selection challenged. Wade's substantial threshold before discovery is retained in the investigative setting, and Kimberlin preserves circumstantial and statistical proof with specific support and lawful discovery limits. Crawford-El's rejection of a categorical demand for proof before necessary discovery informs the threshold. Whren's focused-discovery rule continues to govern Fourth Amendment challenges to the instrumental use of seizure authority, and the equal-protection discovery question it left undecided is resolved here for investigative selection. City of Florence v. Chipman / Stemler v. City of Florence is applied for its holding that probable cause does not defeat a purposeful-selection claim and its requirement of purpose, effect and relevant comparison; its refusal to import Armstrong's prosecutor-discovery threshold into a civil police-enforcement merits claim is consistent with a police-specific standard. Brown v. City of Oneonta's rule that deliberate racial selection for investigation is a classification the Government must justify under the common substantial-justification standard is unchanged; this decision addresses the discovery by which a defendant may seek to establish whether such selection occurred.
+
+##### Whether identified non-investigated comparators are indispensable
+
+**Holding:** Where material comparative information is reasonably unavailable to the defendant, identification of particular similarly situated persons who were not investigated is not an indispensable prerequisite to limited discovery concerning investigative selection. The defendant must show that unavailability and offer other specific evidence connecting the asserted disparity to the challenged selection. Complete identification of similarly situated non-investigated persons is not invariably necessary before such discovery can be considered.
+
+**Proposition-level authority:** The same five-Justice opinion.
+
+**Material application:** The Seventh Circuit's reasoning is disapproved to the extent it treats evidence that the agents observed white travelers engaging in the same behavior but did not approach them as invariably required; its judgment rests independently on the failure of Barlow's showing.
+
+**Limits and questions not reached:** Comparison remains the ordinary route to an inference of discriminatory effect; only an invariable demand for identified comparators is rejected.
+
+**Treatment of earlier authority:** Armstrong's recognition that full comparator evidence may be unavailable before discovery is extended to investigative selection. Klinger ties comparison to the challenged treatment without requiring identity. Whren's recognition that access to material existing evidence the Government holds must be evaluated informs this rule.
+
+##### Whether charging-review considerations govern the investigative threshold
+
+**Holding:** The inquiry must account for the distinctive functions of investigators and prosecutors. Comparisons must be tied to the challenged investigative decision, and the institutional considerations governing review of prosecutorial charging do not automatically govern police investigative selection. A prosecution-eligibility denominator, or the composition of a transit population, may be unsuitable to measure the selection an investigator makes.
+
+**Proposition-level authority:** The same five-Justice opinion.
+
+**Limits and questions not reached:** Investigative comparisons concern persons who presented the same observable circumstances to the same decisionmaker. The holding does not make police selection easier or harder to challenge across the board; each threshold applies to the decision actually challenged, and no universal discovery test is adopted.
+
+**Treatment of earlier authority:** Armstrong's Rule 16 construction and staged framework continue to govern discovery concerning charging decisions, and its charging-specific considerations are not automatically transferred to investigative selection. United States v. Bass continues to govern discovery concerning charging and death-authorization decisions, and its insistence on stage-specific comparison is applied to the investigative decision. No precedent is overruled.
+
+##### Whether Barlow's showing met the threshold
+
+**Holding:** Barlow's evidence does not raise a substantial question of discriminatory selection by the Task Force agents whose decision he challenges, so discovery was properly denied.
+
+**Proposition-level authority:** The same five-Justice opinion; all nine Justices agree that discovery was properly denied and support the affirmance.
+
+**Material application:** The only travelers the study observed being approached were a couple whom an Amtrak porter pointed out to an Amtrak police officer; that encounter involved a different police organization, so the study attributes no selection to the agents of the Drug Enforcement Administration's Transportation Task Force. Adding Barlow's own October 1999 encounter to observations made months later does not create a reliable comparison and assumes what must be shown. The count of 726 travelers entering one departure gate, 119 of them African American, describes a transit population, not the persons who presented the observable circumstances on which agents act. Barlow offered no discriminatory instruction, statement by a responsible officer or firsthand account of the agents' practices, and the showing fails even without an inflexible comparator requirement.
+
+**Limits and questions not reached:** Because no qualifying showing supports any discovery, the breadth of the request, which sought the names and races of every person stopped by Task Force agents over six years with particulars of each stop, is not assessed.
+
+**Operative remedy or transition:** Affirmed, 9–0. Barlow's convictions and sentence stand against this challenge; no discovery, hearing, suppression, dismissal or new trial is ordered.
 
 
 
@@ -46995,6 +47170,15 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 **Operative remedy or transition:** Summary judgment for officials on the identified equal-protection claim is affirmed unanimously.
 
 **Treatment of earlier authority:** Lukumi requires examination of actual governmental religious treatment; the asserted differential benefit is absent.
+
+### Equal protection and discovery concerning investigative selection
+
+#### Barlow v. United States, 310 F.3d 1007 (judgment below)
+
+**Docket or dockets:** Seventh Circuit No. 01-1273; no Supreme Court docket supplied.
+**Decided:** June 28, 2004.
+
+For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273, the showing that opens source-authorized discovery concerning discriminatory investigative selection, the treatment of reasonably unavailable comparators, the measure of investigative comparisons and the application to Barlow's showing are in Criminal Procedure: Search, Seizure and Interrogation, Discovery concerning discriminatory investigative selection.
 
 
 
@@ -60921,7 +61105,7 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 **Treatment of earlier authority:** The purpose-bound construction rejects both permanent-impossibility and agreement-only proxies. Calcano-Martinez and St. Cyr retain an effective independent review channel; their removal-merits and discretionary limits remain intact.
 
 
-### Whether mandatory detention can apply before a final removal order
+### Mandatory pre-order detention: coverage, category disputes, duration and burdens
 
 #### Demore v. Kim - pre-order coverage and individual custody review
 
@@ -60943,19 +61127,51 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Holding:** A lawful permanent resident challenging mandatory membership under section 1226(c) is entitled to an individualized flight-risk and danger assessment when the contention raises a question of law or fact that is not insubstantial and is not interposed solely for purposes of delay. The inquiry must address every independently sufficient asserted mandatory ground; a challenge to one ground cannot displace another established ground capable of sustaining mandatory custody.
 
-**Proposition-level authority:** Breyer's Part II-B, directly joined by Stone-Zsela, Stevens, Souter and Ginsburg; five Justices.
+**Proposition-level authority:** Breyer's Part II-B, directly joined by Stone-Zsela, Stevens, Souter and Ginsburg; five Justices. The proof governing the assessment this threshold opens is stated in Part IV, below.
 
-**Limits and questions not reached:** A request for time to obtain evidence, litigation time or mixed motives does not by itself make a challenge solely dilatory. A request for discretionary relief after accepting covered removability differs from contesting category membership. The witness-protection exception remains separate. The Court leaves a broader constitutional hearing entitlement and constitutional continued-detention rule undecided and does not import Zadvydas's post-order six-month mechanism.
+**Limits and questions not reached:** A request for time to obtain evidence, litigation time or mixed motives does not by itself make a challenge solely dilatory. A request for discretionary relief after accepting covered removability differs from contesting category membership. The witness-protection exception remains separate. This statutory entitlement operates independently of the constitutional duration safeguard: a resident who satisfies it need not also show unreasonable prolongation, and it does not import Zadvydas's post-order six-month mechanism.
 
 **Treatment of earlier authority:** Zadvydas supplies purpose-sensitive construction in light of liberty concerns; its post-order burden and duration mechanism remains confined to that setting. National Center requires genuine category inquiry. Matter of Joseph cannot make its substantially-unlikely-to-prevail threshold the exclusive route to risk review when the lower substantial-question condition is met; its classification-review function survives. Corona-Sanchez requires examination of the original theft theory without resolving the added grounds.
 
-##### What authority supports the risk allocation and the complete custody remand
+##### Whether categorical custody under section 1226(c) is valid during a reasonably brief initial period
 
-**Authority of the judgment:** Vacated and remanded, 5-4, with Stone-Zsela, Stevens, Souter, Ginsburg and Breyer supporting the complete remedy. Breyer's Parts III and IV have only Stevens, Souter and Ginsburg's additional joins; Stone-Zsela concurs in the judgment without joining the detainee proof allocation. The opposing governmental and detainee allocations are not logical subsets, so no controlling general burden rule arises under Marks.
+**Holding:** Section 1226(c) permits categorical detention of covered persons during a reasonably brief period necessary to initiate and conduct removal proceedings. The statute is not facially unconstitutional, and the Fifth Amendment does not require an individualized custody hearing immediately upon every lawful arrest under it.
 
-**Operative remedy or transition:** Kim's $5,000 bond release continues through the substantial-question determination and any ensuing lawful bond decision. Each independently sufficient mandatory ground must receive proper agency consideration. If the threshold is met, Kim must establish by clear and convincing evidence that he is unlikely to flee or endanger others; the decisionmaker must genuinely consider the individual evidence and have effective authority to release on lawful bond conditions. This instruction binds this remand through the judgment, while the rationale remains a four-Justice view. Failure of the threshold on an independently sufficient mandatory ground leaves categorical custody applicable, subject to an independently established constitutional defect; actual exclusion from the category returns custody to section 1226(a).
+**Proposition-level authority:** Part III of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins. Breyer concurs in the judgment without joining Parts III and IV; O'Connor, Scalia and Thomas dissent.
 
-**Limits and questions not reached:** The broader constitutional hearing and continued-detention positions lack majority support at the necessary level of generality. A distinct duration claim requires findings about the course and justification of Kim's confinement. The section 3143(b) release-pending-appeal analogy in Part III is neither a direct application of that criminal statute nor a universal immigration burden.
+**Treatment of earlier authority:** Reno v. Flores sustains the reasonably brief initial categorical period; its facial approval of temporary custody with release avenues does not authorize prolonged categorical custody without individualized consideration. Carlson v. Landon recognizes detention as an incident of removal proceedings without settling prolonged categorical custody. Salerno confirms that regulatory detention confined to its purpose is not punishment.
+
+##### When prolonged mandatory custody requires an individualized custody determination
+
+**Holding:** The Fifth Amendment prohibits continued mandatory detention of a lawful permanent resident when the duration and circumstances of confinement have materially exceeded the justification for dispensing with individualized custody assessment. A lawful permanent resident held continuously under section 1226(c) for six months is entitled, upon request, to a prompt individualized custody determination; a detainee may establish entitlement to that determination earlier by demonstrating circumstances in which categorical confinement has already become unreasonably prolonged.
+
+**Proposition-level authority:** Part III of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins.
+
+**Limits and questions not reached:** The six-month point is a constitutional procedural checkpoint, not a construction of section 1226(c), Zadvydas's post-removal-period presumption or a deadline for completing removal proceedings; on request it requires a prompt hearing without further showing, not release. Relevant circumstances for earlier unreasonable prolongation include the Government's diligence, the actual course of the proceedings, foreseeable developments that will extend them and materially obstructive conduct by the detainee. Good-faith use of available defenses and review is not misconduct; prolongation the detainee deliberately causes does not by itself require release but bears on why detention has lasted and whether continued custody is justified.
+
+**Treatment of earlier authority:** Jackson v. Indiana's requirement that the duration of confinement bear a reasonable relation to its purpose is extended to prolonged pre-order mandatory immigration custody. Foucha supplies the rule that a ground sufficient to begin confinement does not authorize continuing it once the justification has changed. Gilbert, Krimstock and Fairley are extended to prolonged immigration custody: an initial justification does not alone justify continuation. Zadvydas's recognition that prolonged immigration detention warrants scrutiny informs the checkpoint; its post-order removal-purpose limit, six-month presumption, burdens and supervised-release remedy remain confined to section 1231(a)(6).
+
+##### What the Government must prove at a required individualized custody hearing
+
+**Holding:** At an individualized custody hearing required under this decision, including one opened by a substantial category dispute under Part II-B, the Government must establish a current justification for continued detention: danger by clear and convincing evidence, or a substantial risk of flight by a preponderance of the evidence. The adjudicator must consider whether reasonably available conditions of release adequately address the established risk and must have authority to order release on conditions; an individualized risk determination does not authorize confinement beyond a period reasonably related to the lawful removal proceeding or under circumstances in which detention has lost its permissible regulatory justification.
+
+**Proposition-level authority:** Part IV of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter and Ginsburg; five direct joins, reaching every hearing the decision requires.
+
+**Limits and questions not reached:** The hearing addresses current circumstances; prior convictions are relevant but not conclusive. A hearing that merely confirms the statutory category or ratifies the initial custody decision does not satisfy the Constitution. A detention order entered after such a hearing is not an unlimited entitlement to detain; changed circumstances or further prolongation remain reviewable. These burdens govern hearings this decision requires for section 1226(c) custody; other detention regimes retain their own standards, and post-order custody is governed by section 1231 and Zadvydas on their own terms. The release-pending-appeal allocation of 18 U.S.C. section 3143(b) does not govern this civil confinement.
+
+**Treatment of earlier authority:** Addington's allocation of the risk of error supports clear-and-convincing proof of danger without making its commitment standard general for every civil confinement. Salerno's governmental clear-and-convincing proof of dangerousness informs the danger standard; its pretrial regime is not otherwise transferred. Krimstock requires government to support a continuing deprivation before a neutral decisionmaker able to order release, and Cooper v. Oklahoma shows that a misallocated burden can place the consequences of uncertainty on the person facing a grave deprivation. Foucha's civil-commitment burden remains confined to that channel. Connecticut Department of Public Safety v. Doe is distinguished because a substantial category dispute or the duration safeguard makes current risk material.
+
+##### What the vacatur and custody remand require
+
+**Holding:** The Ninth Circuit's conditional judgment requiring reasonably prompt individualized consideration for Kim as a covered lawful permanent resident is vacated, because Part III rejects a hearing for every covered resident upon arrest, and the case is remanded for application of Parts II-B, III and IV, with Kim's existing release on $5,000 bond preserved pending prompt proceedings under them.
+
+**Proposition-level authority:** Part V of Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer; six direct joins. O'Connor, Scalia and Thomas dissent and would reverse the constitutional hearing requirement.
+
+**Material application:** Kim disputes the original theft ground, on which Corona-Sanchez bears, and the added burglary and two-crimes grounds. His mandatory custody began February 2, 1999 and continued for more than six months, including a continuance he requested, before his release on bond. Classification, the circumstances of that custody and his present risk require determinations the record does not supply.
+
+**Operative remedy or transition:** Vacated and remanded, 6–3. The agency must determine each independently sufficient statutory basis asserted for mandatory detention, including the original theft theory and the added burglary and two-crimes grounds; apply the Part II-B protection to each asserted ground; determine the duration and circumstances of Kim's mandatory custody relevant to Part III; conduct a prompt individualized custody hearing if either entitlement is established; and at that hearing require the Government to prove a current justification under Part IV and consider reasonably available release conditions. If the justification fails, the adjudicator orders appropriate release on lawful conditions; if Kim is not within section 1226(c), custody proceeds under ordinary authority, including section 1226(a). Kim's release on $5,000 bond remains in effect pending prompt proceedings under these standards. No removal ground is finally adjudicated, no particular bond amount is fixed, and release grants no cancellation of removal or permanent exemption from custody.
+
+**Treatment of earlier authority:** Ventura preserves initial agency determination of unresolved classification, duration and factual matters while the courts supply and enforce the legal standards.
 
 For Demore v. Kim, No. 01-1491, October 14, 2003, on independent legal-authority habeas jurisdiction, see Federal Courts: Habeas and Collateral Review - Demore v. Kim.
 
@@ -62285,6 +62501,8 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 - Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101: trust law applied to identify surcharge against fiduciaries and the remedy against a knowing participant.
 - Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: its rejection of extracontractual and punitive recovery under §409 preserved; no punitive or general compensatory remedy is recognized here.
 
+**Later-authority backlinks:** McLeod v. Oregon Lithoprint, Inc., Ninth Circuit No. 92-36928, June 26, 1997, applies the fiduciary-surcharge holding to individual relief under §502(a)(3) for actual financial loss caused by a breach of an enforceable fiduciary obligation, without an identifiable-property requirement; see Labor and Employment — ERISA fiduciary duties.
+
 ##### Restoration requires an actionable claim and its equitable predicates; the antecedent action question is reserved
 
 **Holding:** Trust-law monetary restoration under §502(a)(3) requires an authorized statutory action and an actionable violation; a historically recognized equitable basis for relief against the particular defendant; the knowledge or fiduciary responsibility that basis requires; actual loss or another recognized equitable measure; and causation and the traditional equitable limits. Negligent professional advice is not knowing participation. Section 502(a)(3) does not create a cause of action for every trust wrong. Because Hewitt expressly disclaimed the argument, the Court reserves whether §502(a)(3) supplies an action against a nonfiduciary who knowingly participates in a fiduciary’s breach; the reservation respects the parties’ presentation and is not a jurisdictional ruling.
@@ -62299,6 +62517,8 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 
 - Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: respect for ERISA’s enforcement structure applied; no cause of action is inferred for every trust wrong.
 - Franklin v. Gwinnett County Public Schools, February 26, 1992: the distinction between an existing action’s available relief and the creation of an action preserved.
+
+**Later-authority backlinks:** Harris Trust and Savings Bank v. Salomon Smith Barney Inc., No. 99-579, June 12, 2000, answers the reserved nonfiduciary-defendant question at the categorical level: a proper equitable defendant need not personally owe the violated duty, but relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis against that defendant, and restoration against a knowing participant in an actionable breach remains one such basis; see Labor and Employment — Equitable ERISA relief against nonfiduciary recipients.
 
 ##### The knowing-participation penalty provision confirms the remedy without creating a private action
 
@@ -63234,6 +63454,8 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** Russell's plan-centered §409 construction is preserved while its distinct §502(a)(3) question is answered. Mertens's trust-law equitable categories apply, including its holding that §502(a)(3) permits surcharge against fiduciaries where its requirements are satisfied, so qualifying surcharge is a possible remedy for proved fiduciary deception; its reserved antecedent action issue is not treated as an earlier action bar. Peacock's statutory-or-plan-violation requirement is met by the proved §404 breach; its later new-debtor jurisdictional holding does not govern this original action. Firestone supplies guidance within enacted limits.
 
+**Later-authority backlinks:** McLeod v. Oregon Lithoprint, Inc., Ninth Circuit No. 92-36928, June 26, 1997, decides, for surcharge measured by lost insurance protection, the monetary-classification question left undecided here, and measures another remedy's adequacy against the actual violation; see Labor and Employment — ERISA fiduciary duties.
+
 ##### The ten retirees' independent assignment-breach ground was not adequately challenged
 
 **Holding:** The categorical plan-only objection does not defeat the ten retirees' individual equitable recovery, and their distinct lower-court assignment-breach determination remains undisturbed because the petition did not sufficiently present a challenge to it. Affirmance decides no new substantive assignment rule, precise monetary classification or categorical unavailability of §502(a)(1)(B) to those retirees.
@@ -63245,6 +63467,66 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Operative remedy or transition:** Affirm the clarified decree for this group on the same existing-plan and adjustment terms stated above, without entering a new amount or reviving terminated-employee, punitive, lifetime-contract, settled-disability or pension claims.
 
 **Treatment of earlier authority:** Curtiss-Wright does not transform an amendment reservation into proof of an authorized assignment or permanent vesting; Mertens's monetary-category limits remain without a new classification decision.
+
+#### McLeod v. Oregon Lithoprint, Inc.
+
+**Docket or dockets:** Ninth Circuit No. 92-36928; no separate Supreme Court docket supplied. 102 F.3d 376 identifies the judgment below.
+**Decided:** June 26, 1997.
+
+##### Section 502(a)(3) permits individual equitable surcharge for actual financial loss caused by a fiduciary's breach
+
+**Holding:** An ERISA participant or beneficiary may seek appropriate individual equitable surcharge under §502(a)(3) against a defendant acting in a fiduciary capacity for actual financial loss caused by a breach of an enforceable fiduciary obligation. Such relief is not rendered unavailable merely because the loss is measured by money that the participant would have received had the fiduciary performed its duty, or because the defendant does not possess identifiable property belonging to the claimant.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Parts I and II, joined in full by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer: six Justices. O'Connor concurs in the judgment only; Scalia and Thomas dissent from the reversal.
+
+**Limits and questions not reached:** The money measure identifies the loss; it does not convert restoration into a claim for benefits. The identifiable-property requirement belongs to remedies that operate on property, such as a constructive trust or an equitable lien. The nonfiduciary-action question Mertens reserved is not presented.
+
+**Treatment of earlier authority:**
+
+- Mertens v. Hewitt Associates, 508 U.S. 248: applied; its holding that surcharge against fiduciaries is appropriate equitable relief where its requirements are met controls the classification of individual restoration for actual financial loss caused by a breach.
+- Varity Corp. v. Howe, 516 U.S. 489: applied to confirm individual equitable relief under §502(a)(3); the monetary-classification question it left outside its questions presented is decided here for surcharge measured by lost insurance protection.
+- Massachusetts Mutual Life Insurance Co. v. Russell, 473 U.S. 134: preserved within §409, whose relief runs to the plan and excludes extracontractual and punitive recovery; it does not place individual injuries from a fiduciary's breach beyond §502(a)(3).
+- Firestone Tire & Rubber Co. v. Bruch, 489 U.S. 101, and Clews v. Jamieson, 182 U.S. 461: applied for the trust-law content of the enacted terms, including equity's monetary decree restoring loss caused by a breach of trust.
+
+##### Surcharge requires its equitable predicates and does not reach ordinary tort compensation
+
+**Holding:** A claimant seeking surcharge must establish fiduciary responsibility for the conduct at issue, an actionable breach of an enforceable fiduciary obligation, causation and an equitable basis for the requested restoration. Ordinary tort compensation does not become equitable relief merely because the defendant is an ERISA fiduciary. Three monetary capacities remain distinct: enforcement of money owed under the plan's terms, which §502(a)(1)(B) governs; restoration of loss caused by a fiduciary's breach, which may be equitable surcharge; and compensation for ordinary tort injury without an equitable basis, which §502(a)(3) does not authorize. The amount requested does not determine which capacity a claim occupies.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Parts II and III, joined by the same six Justices.
+
+**Limits and questions not reached:** Fiduciary status attaches to the particular function challenged, not to plan administration or employment generally. The obligation must arise from the statute, the plan's terms or §404, and proof of causation requires showing what would have happened had the fiduciary performed. The measure restores the claimant's actual economic position and may not leave her better off than performance would have. Punitive awards and damages for pain or emotional injury remain outside the remedy. ERISA imposes no universal duty to notify every employee of every coverage option; whether a communication was required depends on the statute, the plan's terms and the fiduciary's actual responsibility.
+
+**Treatment of earlier authority:**
+
+- Mertens v. Hewitt Associates: its exclusion of punitive and general tort compensation applied.
+- Varity Corp. v. Howe and John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 510 U.S. 86: applied to require fiduciary capacity in the particular function.
+- Peacock v. Thomas, 516 U.S. 349: applied to require an actual ERISA or plan violation.
+
+##### McLeod's lost-coverage claim cannot be categorically excluded; her emotional-distress demand fails
+
+**Holding:** The Ninth Circuit erred in categorically excluding surcharge measured by the insurance protection McLeod alleges she lost through the fiduciaries' failure to notify her of her eligibility to apply for cancer coverage. She cannot obtain benefits under a policy that never covered her by relabeling a contract claim, but she may seek restoration for an alleged fiduciary breach that deprived her of the opportunity to obtain coverage. Her demand for emotional-distress damages seeks compensation equity did not provide, and summary judgment on that demand was proper.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Part III, joined by the same six Justices. All nine Justices support affirmance of the emotional-distress component; O'Connor supports the reversal in the judgment only, and Scalia and Thomas would affirm in full.
+
+**Material application:** The respondents rely on an employee handbook delivered on April 24, 1990 and on the administrator's notification practice, and McLeod disputes that either satisfied any obligation. The District Court found that the cancer policy was not part of the plan under which she held disability coverage, while the Ninth Circuit sustained her participant status. No finding establishes fiduciary capacity for the omitted communication, breach, causation or loss.
+
+**Limits and questions not reached:** McLeod's participant status, the settled claims against the insurer and its agent, and the separate statutory-penalty claim are not before the Court.
+
+**Operative remedy or transition:** Summary judgment on the $100,000 emotional-distress demand is affirmed; the categorical exclusion of surcharge is reversed, 7–2, and the case remanded. The District Court determines whether the respondents acted in a fiduciary capacity with respect to the omitted communication; whether the statute or the plan's terms required it; whether timely performance would have enabled McLeod to obtain coverage and whether she would have obtained it; and whether her loss resulted from the breach. Any restoration accounts for her actual economic position, including policy limits, premiums and offsetting recoveries for the same loss. No breach or other violation is found, no amount is awarded and no insurance coverage is created.
+
+**Treatment of earlier authority:** Mertens's surcharge holding is applied to set aside the categorical exclusion, and its exclusion of general tort compensation is applied to the emotional-distress demand. Varity's individual-action holding is applied.
+
+##### Another remedy displaces surcharge only when it adequately redresses the actual violation
+
+**Holding:** Appropriate equitable relief does not include duplicative recovery where another ERISA provision supplies adequate relief for the same injury, but adequacy is assessed against the actual violation and injury. The theoretical existence of a benefits remedy under §502(a)(1)(B) is not dispositive, and the unavailability of contractual benefits does not necessarily establish the unavailability of equitable restoration for a fiduciary breach that caused the loss of those benefits.
+
+**Proposition-level authority:** Souter's Opinion of the Court, Part IV, joined by the same six Justices.
+
+**Material application:** McLeod does not contend that any policy covered her; a benefits suit cannot restore the opportunity she alleges a fiduciary's breach destroyed, and §409 and §502(a)(2) provide relief to the plan, not for an individual loss the plan did not suffer. Measured against the actual violation alleged, no other provision supplies adequate relief.
+
+**Limits and questions not reached:** A participant who claims that the plan promised a benefit and that the administrator wrongly withheld it has an adequate remedy under §502(a)(1)(B), and duplicative surcharge for the same loss does not lie.
+
+**Treatment of earlier authority:** Varity Corp. v. Howe's adequacy principle is applied, with adequacy measured against the actual violation. Massachusetts Mutual Life Insurance Co. v. Russell remains confined to the plan-directed remedy of §409.
 
 ### Age discrimination
 
@@ -64632,23 +64914,30 @@ For the advisory-letter and regulatory-text holdings in Christensen, May 1, 2000
 **Docket or dockets:** No. 99-579.
 **Decided:** June 12, 2000.
 
-##### Equitable redress may reach a knowing nonfiduciary recipient
+##### I. Section 502(a)(3) does not confine equitable defendants to persons who owe the violated duty
 
-**Holding:** Section 502(a)(3)'s authorized plaintiffs may obtain appropriate traditional equitable relief from a nonfiduciary party in interest to redress a prohibited, nonexempt section 406(a) transfer; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, equitable exposure requires actual or constructive notice of the circumstances making the transfer unlawful, while a purchaser for value without notice retains traditional protection; which party bears the burden on that protected status remains open.
+**Holding:** Section 502(a)(3) identifies the persons authorized to bring an action and the purposes and character of the authorized relief. It does not impose a categorical requirement that every proper equitable defendant must personally owe the substantive statutory duty whose violation is to be redressed. Relief against a nonfiduciary requires an actual ERISA or plan violation and a historically recognized equitable basis for imposing the requested remedy upon that defendant.
 
-**Proposition-level authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover the complete holding and bounded remand.
+**Proposition-level authority:** Thomas's Opinion of the Court, joined by all eight other Justices; nine direct joins cover both holdings and the bounded remand.
 
-**Material application:** Those limits prevent the rule from becoming general investment-loss insurance. Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies; they differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
+**Limits and questions not reached:** Violation and remedy are distinct inquiries: equity may operate on transferred property and its proceeds, on a recipient's gains or on a person bearing established equitable responsibility. The plaintiff must establish an actual violation, a recognized equitable category and the predicates connecting that remedy to the defendant. The rule creates no general federal cause of action against advisers, brokers or other contracting parties, no strict recipient liability and no general damages remedy; ordinary compensation remains outside the provision, and Varity's distinct individual channel keeps its conditions.
 
-**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, actual recoverable property/proceeds and the form or amount of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made.
+##### II. In the prohibited-transfer setting, relief may reach a nonfiduciary recipient with notice
 
-**Limits and questions not reached:** Identifying the fiduciary's prohibited transfer as the violation redressed does not, without more, turn this consistently pleaded section 502(a)(3) equitable claim into a new claim.
+**Holding:** In the prohibited-transfer setting before the Court, appropriate equitable relief under section 502(a)(3) may extend to a nonfiduciary party in interest that received plan property through a prohibited, nonexempt section 406(a) transfer, if the recipient had the notice traditional equitable principles require, subject to the protection afforded a purchaser for value without notice; section 406(a)'s direct duty remains the fiduciary's. For the assumed purchaser-for-value transferee here, that notice is actual or constructive notice of the circumstances making the transfer unlawful; which party bears the burden on protected-purchaser status remains open. The claim concerns a prohibited transfer and does not require a finding of knowing participation in a separate fiduciary breach.
 
-**Operative remedy or transition:** The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
+**Proposition-level authority:** The same Opinion of the Court; nine direct joins.
+
+**Material application:** Restitution of tainted property or proceeds and disgorgement of resulting profits are gain-based remedies that equity imposed on a transferee who took with notice of the wrong; they differ from ordinary compensation and from the loss restoration Mertens recognized against a knowing participant in an actionable breach, which this case does not present. The alleged violation is NISA's causing the plan to buy the motel interests from Salomon; relief against Salomon as recipient would rest on its receipt of plan property with the required notice, not on a duty Salomon itself owed or on its participation in a separate breach. Rescission and comparable equitable relief likewise require their actual predicates; calling price recovery restitution does not settle its classification. Notice concerns this assumed purchaser for value. The Court decides neither that every gratuitous recipient must have notice nor which party bears the purchaser-defense burden.
+
+**Limits and questions not reached:** Party-in-interest status, transaction prohibition, PTE75-1 or another exemption, notice, purchaser protection and burden, the property, proceeds or gains actually subject to relief and the form, amount and appropriateness of equity remain open. No general damages action, universal monitoring duty, comprehensive future tracing formula, automatic fiduciary status or finding of initial worthlessness is adopted. No new finding about adequate alternative relief is made. Explaining that the existing claim redresses the fiduciary's prohibited transfer rather than a direct section 406 duty of the counterparty does not alone turn this consistently pleaded section 502(a)(3) equitable claim into a new claim.
+
+**Operative remedy or transition:** The Seventh Circuit's categorical ruling is reversed. The claim returns to the lower courts for ordinary consideration of the preserved transaction, exemption, notice, purchaser-defense, property, proceeds or gains, and equitable-relief questions. No specific amount, automatic purchase-price recovery, new fiduciary classification or special evidentiary hearing is ordered.
 
 **Treatment of earlier authority:**
 
-- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories while answering, for a knowing party-in-interest recipient, the distinct nonfiduciary-defendant question it reserved; its loss restoration against a knowing participant is distinguished from the gain-based relief sought here, and ordinary compensation remains unavailable.
+- **Mertens v. Hewitt Associates:** Applies its trust-law identification of equitable categories and answers, at the categorical level, the antecedent nonfiduciary-defendant question it reserved: a proper equitable defendant need not personally owe the violated duty, but relief against a nonfiduciary requires an actual violation and a historically recognized equitable basis against that defendant. Its loss restoration against a knowing participant in an actionable breach remains one such basis and is distinguished from the gain-based relief sought here; ordinary compensation remains unavailable.
+- **McLeod v. Oregon Lithoprint, Inc.:** Its individual surcharge against a defendant acting in a fiduciary capacity is preserved as a remedy resting on established fiduciary responsibility; this case presents gain-based relief against a nonfiduciary recipient rather than surcharge.
 - **Varity Corp. v. Howe:** Preserves the distinct individual-equity channel and its existing conditions; the Court neither classifies every monetary item as equity nor makes a new alternative-remedy adequacy finding.
 - **Peacock v. Thomas:** Applies the requirement of an actual ERISA or plan violation; equitable recipient redress rests on the alleged prohibited transfer, not a freestanding trust-law wrong.
 - **Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A.:** Preserves its source-specific restriction to section 506(c)'s designated claimant. Section 502(a)(3)'s identification of plaintiffs does not enact a categorical fiduciary-defendant restriction.

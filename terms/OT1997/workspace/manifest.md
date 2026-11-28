@@ -154,6 +154,7 @@ Independent June 15 and June 22 peers share their respective pre-group law. Alph
 | 1998-06-26 | OT_1997CHUNK12 | Monge v. California | 97-6146 | MERITS | Merits decision | Completed: monge_v_california_merits_1998-06-26.md |  |
 | 1998-06-26 | OT_1997CHUNK12 | Burlington Industries, Inc. v. Ellerth | 97-569 | MERITS | Merits decision | Completed: burlington_industries_inc_v_ellerth_merits_1998-06-26.md |  |
 | 1998-06-26 | OT_1997CHUNK12 | Bauchman v. West High School + | 95-4084; 96-4101 | MERITS | Merits decision | Completed: bauchman_v_west_high_school_merits_1998-06-26.md |  |
+| 1998-06-26 | OT_1997CHUNK12 | Mackall v. Angelone | 97-7747 | MERITS | Merits decision | Completed: mackall_v_angelone_merits_1998-06-26.md |  |
 | 1998-07-20 | OT_1997CHUNK12 | Camilo-Robles v. Hoyos + | 97-2260; 97-2261; 97-2262; 97-2264 | MERITS | Merits decision | Completed: camilo_robles_v_hoyos_merits_1998-07-20.md |  |
 | 1998-08-03 | OT_1997CHUNK12 | Berryman v. Rieger + | 96-2337 | MERITS | Merits decision | Completed: berryman_v_rieger_jurisdiction_and_sanctions_1998-08-03.md |  |
 | 1998-08-17 | OT_1997CHUNK12 | Brewster v. Board of Education + | 97-55203 | MERITS | Merits decision | Completed: brewster_v_board_of_education_merits_1998-08-17.md |  |

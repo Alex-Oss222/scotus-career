@@ -8251,6 +8251,15 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 
 **Treatment of earlier authority:** Lukumi requires examination of actual governmental religious treatment; the asserted differential benefit is absent.
 
+### Equal protection and discovery concerning investigative selection
+
+#### Barlow v. United States, 310 F.3d 1007 (judgment below)
+
+**Docket or dockets:** Seventh Circuit No. 01-1273; no Supreme Court docket supplied.
+**Decided:** June 28, 2004.
+
+For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273, the showing that opens source-authorized discovery concerning discriminatory investigative selection, the treatment of reasonably unavailable comparators, the measure of investigative comparisons and the application to Barlow's showing are in Criminal Procedure: Search, Seizure and Interrogation, Discovery concerning discriminatory investigative selection.
+
 
 
 ### Stored email backup protection and deliberately procured provider disclosure

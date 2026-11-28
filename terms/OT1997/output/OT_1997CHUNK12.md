@@ -12,6 +12,7 @@
 | 1998-06-25 | United States v. Balsys | Merits decision | Reversed; remanded for lawful subpoena-enforcement proceedings |
 | 1998-06-26 | Bauchman v. West High School | Plenary merits decision | Affirmed in part and vacated in part; amendment and state-claim direction remanded |
 | 1998-06-26 | Burlington Industries, Inc. v. Ellerth | Merits decision | Affirmed; ordinary proceedings on the appealed Title VII claim |
+| 1998-06-26 | Mackall v. Angelone | Merits decision | Vacated in part and remanded; initial-review cause determinations below; stay maintained |
 | 1998-06-26 | Monge v. California | Merits decision | Affirmed; renewed proof permitted only as otherwise lawful |
 | 1998-07-20 | Camilo-Robles v. Hoyos | Plenary merits decision | Bounded affirmance of four denials for five appellants; ordinary proceedings |
 | 1998-08-03 | Berryman v. Rieger | Jurisdictional and appellate-sanctions decision | Dismissal affirmed; enhanced award vacated; discretionary reconsideration |
@@ -840,6 +841,109 @@ The published factual and procedural account in [524 U.S. 742, 747–753](https:
 The case returns through the Seventh Circuit for ordinary proceedings on the appealed Title VII claim. Ellerth must establish the required predicates under the governing rules; Burlington may present genuinely preserved independent grounds. No factual issue, defense, damages, fee award, jury entitlement or constructive-discharge claim is resolved by the mandate. Supreme Court review of this event is complete; further proceedings below remain.
 
 **End of entry: Burlington Industries, Inc. v. Ellerth, Merits decision, June 26, 1998.**
+
+---
+
+### Mackall v. Angelone, No. 97-7747
+
+Merits decision, June 26, 1998
+
+#### Chronology and Posture
+
+On writ of certiorari to the en banc Fourth Circuit, 131 F.3d 442 (1997). On February 6, 1998, the Court granted Mackall's application for a stay of execution, presented to the Chief Justice and referred by him to the Court, and granted his petition for a writ of certiorari. Decided June 26, 1998. All nine Justices participate in the grant and the decision. The question is whether the absence or deficiency of representation in a State's first collateral proceeding can be cause for the procedural default of trial-ineffectiveness claims when that proceeding was the first meaningful opportunity to present them.
+
+Mackall was convicted in Virginia of capital murder in the commission of a December 1986 armed robbery of a service station and sentenced to death. His first state habeas petition, filed in March 1989 in a proceeding in which an attorney represented him, raised no ineffective-assistance claim. After filing a federal habeas application on January 2, 1992, he presented claims of ineffective trial and appellate assistance in a second state petition. Virginia held them barred under Va. Code §8.01-654(B)(2) because their factual basis was known when the first petition was filed. The trial-counsel claims concern failures to challenge identifications, to cross-examine an identifying witness and a jailhouse informant, to bring out a witness's statement that the perpetrator wore a mask, and to object to certain testimony, closing argument and expert cross-examination.
+
+The en banc Fourth Circuit held the state bar adequate and independent, accepted that Virginia did not permit these claims on direct appeal, and held that first collateral counsel's ineffectiveness could not be cause because there is no constitutional right to collateral counsel. It also held the federal mitigating-evidence claims defaulted and rejected the death-penalty voir dire claim on the merits. Two judges dissented.
+
+#### Judgment
+
+**Vacated in part and remanded, 5–4.**
+
+**Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+**Opposing:** O'Connor, Scalia, Kennedy and Thomas.
+
+The Fourth Circuit's judgment is vacated insofar as it holds categorically that the absence or deficiency of Mackall's initial state collateral representation cannot establish cause for the default of his trial-ineffectiveness claims, and the case is remanded. The courts below must determine whether the first state collateral proceeding was the first meaningful opportunity to present those claims; whether initial collateral representation caused their default through its absence or materially deficient performance; whether the claims are substantial and the prejudice requirements are met; and whether relief is warranted under Strickland and the applicable habeas law. The appellate-assistance claims remain subject to ordinary default doctrine, and the remaining rulings below are undisturbed. The stay of execution granted February 6, 1998 is maintained as necessary for the proceedings on remand. No release, automatic hearing, finding of ineffective trial representation or writ is ordered.
+
+#### Opinion Topology
+
+SOUTER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, GINSBURG, and BREYER, JJ., joined. O'CONNOR, J., filed a dissenting opinion, in which SCALIA, KENNEDY, and THOMAS, JJ., joined.
+
+Stone-Zsela, Stevens, Ginsburg and Breyer join the entire opinion: the initial-review exception, its requirements and limits, its application, and the partial vacatur and remand. Scalia, Kennedy and Thomas join the entire dissent, which would affirm on Coleman's attribution principle.
+
+#### Controlling Propositions and Authority
+
+##### Initial collateral review that is the first meaningful opportunity may supply equitable cause
+
+**Holding and operative rule:** Where state law requires a claim of ineffective assistance of trial counsel to be presented initially in collateral proceedings, or the structure of the State's review system makes those proceedings the first meaningful opportunity to adjudicate the claim, the absence of counsel or materially deficient representation in that initial proceeding may establish equitable cause for the procedural default of a substantial trial-ineffectiveness claim. The exception requires a causal connection between the absence or deficiency of initial collateral representation and the failure to present the underlying claim. It does not establish a constitutional right to collateral counsel, create an independent ground for habeas relief based on collateral representation, or excuse the separate statutory and equitable requirements governing federal habeas relief.
+
+**Authority:** Souter's Opinion of the Court, joined in full by Stone-Zsela, Stevens, Ginsburg and Breyer. These five of the nine participating Justices adopt this rule and each holding below, with its explanation, application and limits. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Controlling explanation:** The Sixth Amendment protects against conviction without adequate representation; Gideon secures counsel at trial, and Strickland makes effective assistance the measure of that right. Procedural default serves federalism, comity and finality: it respects state procedure, preserves the State's opportunity to correct error, prevents the strategic withholding of claims and protects judgments. Under Wainwright v. Sykes and Murray v. Carrier, a federal court will not reach a claim the State refused to hear on an adequate and independent procedural ground unless the prisoner shows cause and actual prejudice or a miscarriage of justice. Default is not jurisdictional, as Lambrix and Trest confirm, and its exceptions are equitable judgments rather than an exhaustive closed set. Carrier distinguishes ordinary attorney error, which the prisoner bears, from external impediments and constitutionally ineffective representation. Coleman v. Thompson applied that distinction to a default in a state collateral appeal, after the state trial court had heard the claims, and reserved whether a different rule governs where collateral review is the first place a prisoner can present a challenge.
+
+This case presents that question. A State may reasonably prefer collateral adjudication of trial-ineffectiveness claims, which often depend on evidence outside the trial record; Kimmelman v. Morrison recognized that collateral review is frequently the only practical means of enforcing the right to effective trial counsel. But when the first collateral proceeding is the only meaningful opportunity, attributing the absence of counsel, or collateral counsel's failure, to the prisoner can prevent any court from ever determining whether the trial satisfied the Sixth Amendment. In that defined setting, federal habeas courts may recognize a limited equitable exception. It concerns procedural availability, not the substantive right, and rests on habeas doctrine rather than a constitutional right to collateral counsel, so Finley and Giarratano remain intact.
+
+The dissent's attribution principle continues to govern ordinary collateral review, including collateral appeals. It does not explain why a rule meant to respect the State's chosen forum should, in the only forum the State designated, foreclose every adjudication of the trial right.
+
+##### The exception's requirements and limits
+
+**Holding and operative rule:** A prisoner invoking the initial-review exception must show that (1) initial collateral review was the first meaningful opportunity to present the trial-ineffectiveness claim; (2) the underlying claim has substantial legal and factual support; and (3) the absence of counsel in that proceeding or, where counsel was appointed, counsel's omission falling materially below an objective standard of professional reasonableness caused the default. The remaining default requirements, including actual prejudice where required, still apply, and an excused default permits adjudication only: relief on the underlying claim remains governed by Strickland and the applicable habeas law. The exception does not extend automatically to ordinary collateral appeals, successive applications, negligent representation unrelated to the default, claims that could meaningfully have been presented on direct review with adequate counsel, or independent claims seeking relief for collateral counsel's performance. It does not excuse limitation periods or authorize successive federal applications, and other categories of assistance claims are reserved.
+
+**Authority:** The same five-Justice Opinion of the Court.
+
+**Controlling explanation:** Each requirement keeps the exception tied to its reason. The first-meaningful-opportunity inquiry looks to state law and practice: a rule requiring collateral presentation qualifies, as does a review structure that makes direct-review presentation impractical, as when the claim depends on facts outside the trial record. A claim that could meaningfully have been raised on direct review with adequate counsel does not. The substantiality requirement screens out plainly meritless claims, whose omission threatens no loss of an adjudication worth having. Where counsel was appointed, Strickland's objective standard of professional reasonableness measures the omission; strategic choices, and negligence that did not cause the default, do not qualify. Where no counsel acted, the prisoner must show that the absence of counsel, not some unrelated choice, explains the omission.
+
+Excusing a default opens the way to adjudication; it does not decide the claim. Carrier's actual-prejudice requirement, the distinct innocence gateways of Sawyer and Schlup, and Strickland's merits standards remain. Keeney preserves Townsend's hearing framework in its former-law domain, so an excused default does not itself require an evidentiary hearing. Where they govern, §2254(i) and, in qualifying capital cases, §2261(e) forbid treating collateral counsel's ineffectiveness as a ground for relief; the exception is consistent with both because it supplies only cause and no ground for relief. It displaces neither §2254(e)(2) nor §2244's limits where those provisions apply.
+
+The limits follow from the same reasoning. Once a claim has received a meaningful initial collateral adjudication, later negligence in a collateral appeal or successive proceeding does not threaten the loss of all review, and Coleman's attribution rule governs. A broader constitutional right to effective initial collateral counsel would confront Finley and is not adopted. Whether similar reasoning reaches other assistance claims, including claims concerning appellate counsel, is left for a case that presents it.
+
+##### Mackall's trial-ineffectiveness claims return for application of the exception
+
+**Holding and operative rule:** The Fourth Circuit's judgment is vacated insofar as it holds categorically that the absence or deficiency of Mackall's initial state collateral representation cannot establish cause for the default of his trial-ineffectiveness claims under Va. Code §8.01-654(B)(2). On remand the courts below must determine (1) whether the first state collateral proceeding was the first meaningful opportunity to present those claims; (2) whether the absence or materially deficient performance of initial collateral representation caused their default; (3) whether the claims are substantial and the prejudice requirements are met; and (4) whether relief is warranted under Strickland and the applicable habeas law. Independently defaulted appellate-assistance claims, which the exception does not cover, remain subject to ordinary default doctrine, and the stay of execution is maintained as necessary for these proceedings.
+
+**Authority:** The same five-Justice Opinion of the Court.
+
+**Controlling explanation:** The Fourth Circuit's holding that §8.01-654(B)(2) is an adequate and independent ground is not disturbed. Its further holding that Finley, Giarratano and Coleman foreclose any cause based on initial collateral representation cannot stand. Mackall's first state petition, filed in a proceeding in which an attorney represented him and neither signed nor verified by Mackall, raised no ineffective-assistance claim. Whether, for his 1988 direct appeal, Virginia law or practice made initial collateral review the first meaningful opportunity; what representation he actually had, including whether the attorney was appointed; whether its omission was materially deficient and caused the default; and whether the identification, cross-examination and objection claims are substantial and prejudicial are questions for the courts below. The Court finds none of these facts.
+
+The appellate-assistance claims are differently situated. The exception reaches trial ineffectiveness only, so those claims remain subject to Coleman's attribution rule and the ordinary cause-and-prejudice and miscarriage-of-justice routes. The rulings that the federal mitigating-evidence claims were unexhausted and defaulted, and the merits rejection of the death-penalty voir dire claim, are not disturbed.
+
+The Fourth Circuit held, citing Lindh, that the AEDPA amendments to §2254 do not govern this January 2, 1992 application; that ruling is not disturbed, and the Court does not decide whether Lindh's noncapital holding reaches a pre-enactment capital application. Whether chapter 154 applies depends on Virginia's qualification; the Fourth Circuit left that question undecided, Gray holds that §107(c)'s pending-case clause does not itself establish qualification, and the Court does not decide it. Any evidentiary hearing depends on the hearing law applicable to this application. The Court orders no release, automatic hearing, finding of ineffective trial representation or writ.
+
+#### Precedent Treatment
+
+- **Coleman v. Thompson, 501 U.S. 722 (1991):** Narrowed, not overruled. Its rule attributing collateral counsel's error to the prisoner continues to govern ordinary collateral review, including collateral appeals. It does not govern the initial proceeding that is the first meaningful opportunity to present a substantial trial-ineffectiveness claim, the question Coleman reserved.
+- **Wainwright v. Sykes; Murray v. Carrier:** Applied. Cause and actual prejudice remain the framework, and ordinary attorney error is still not cause; the initial-review exception is a defined equitable application of cause doctrine, not a new constitutional category.
+- **Pennsylvania v. Finley; Murray v. Giarratano:** Preserved. There is no constitutional right to counsel, or to effective counsel, in state collateral proceedings, including capital cases.
+- **Gideon v. Wainwright; Strickland v. Washington:** Applied. They define the trial right whose adjudication the exception protects; Strickland's standards govern the underlying claim and measure the deficiency of appointed initial collateral representation.
+- **Kimmelman v. Morrison:** Relied on for the recognition that collateral review is often the only practical forum for trial-ineffectiveness claims.
+- **McCleskey v. Zant:** Preserved. Abuse-of-writ and successive-application limits are unaffected.
+- **Keeney v. Tamayo-Reyes (May 4, 1992):** Preserved in its former-law domain; excusing a default does not itself require an evidentiary hearing.
+- **Coleman v. Thompson (stay denial, May 20, 1992):** Undisturbed; its interim application of the stay standard and of Coleman's rule to a collateral-appeal default remains intact.
+- **Sawyer v. Whitley; Schlup v. Delo:** Preserved as distinct innocence gateways.
+- **McFarland v. Scott:** Distinguished. It construes a federal statutory right to counsel and does not address state collateral representation.
+- **Gray v. Netherland:** Applied for claim-specific default analysis and for the rule that §107(c) does not itself establish a State's chapter 154 qualification.
+- **Lambrix v. Singletary; Trest v. Cain:** Applied. Default is nonjurisdictional, and its exceptions are equitable.
+- **Lindh v. Murphy:** Not extended. Its holding concerns a pre-enactment noncapital application; the Fourth Circuit's ruling, citing Lindh, that the AEDPA amendments to §2254 do not govern this January 2, 1992 application is left undisturbed and is not decided here.
+
+#### Law After Decision
+
+A federal habeas court may excuse the default of a substantial trial-ineffectiveness claim when state law or the structure of the State's review system made initial collateral review the first meaningful opportunity to present it, and the absence of counsel or, where counsel was appointed, materially deficient representation in that proceeding caused the omission. The rule governs every such default; it supplies cause only and leaves actual prejudice, the merits and the governing habeas requirements in place. Coleman's attribution rule continues to govern collateral appeals, successive proceedings and claims that received a meaningful initial collateral adjudication. No constitutional right to collateral counsel exists, and collateral counsel's performance is not itself a ground for relief. Whether the exception reaches other categories of assistance claims remains open.
+
+#### Separate Positions Relevant to the Decision
+
+**O'Connor, joined by Scalia, Kennedy and Thomas, dissenting.** The dissent would affirm. Coleman rests on agency: absent a constitutional right to counsel, the prisoner bears the risk of his attorney's error, and only error amounting to a constitutional violation, or an objective impediment external to the defense, is charged to the State. Because Finley and Giarratano recognize no constitutional right to collateral counsel, the dissent sees no basis for treating initial collateral representation differently from collateral appellate representation. On its view the distinction between initial and later proceedings has no grounding in cause doctrine, which asks to whom an error is attributable, not at what stage it occurred.
+
+The dissent further objects that the Court substitutes a judicial assessment of fairness for the established allocation of responsibility between prisoner and State. It stresses the value of predictable state procedural rules and the difficulty federal courts will face in deciding whether direct review offered a meaningful opportunity in a particular State and case. It would leave the Fourth Circuit's judgment intact, including its treatment of both the trial- and appellate-assistance claims, and it would decide no merits question.
+
+#### Source Notes
+
+The procedural history, the trial-counsel allegations, Virginia's treatment of ineffective-assistance claims on direct appeal, the ruling that the AEDPA amendments to §2254 do not govern the appeal and the en banc division appear in Mackall v. Angelone, 131 F.3d 442 (4th Cir. 1997) (en banc), which vacated the panel decision reported at 109 F.3d 957. The conviction was affirmed in Mackall v. Commonwealth, 236 Va. 240, 372 S.E.2d 759 (1988), cert. denied, 492 U.S. 925 (1989). Va. Code §8.01-654(B)(2) supplies the successive-petition bar; Slayton v. Parrigan, 215 Va. 27, 205 S.E.2d 680 (1974), and Hawks v. Cox, 211 Va. 91, 175 S.E.2d 271 (1970), supply the bars applied to the first state petition. The Antiterrorism and Effective Death Penalty Act of 1996, Pub. L. 104-132, §§104 and 107, supplies §§2254(e)(2), 2254(i) and 2261(e). The record does not establish whether the attorney who represented Mackall in the first state proceeding was appointed or retained.
+
+#### Mandate, Remedy, and Stage
+
+The case returns to the Fourth Circuit for further proceedings consistent with the opinion, including any proceedings it directs in the District Court, on the four determinations stated for the trial-ineffectiveness claims. The appellate-assistance claims remain subject to ordinary default doctrine, and the Fourth Circuit's adequacy, mitigating-evidence and death-penalty voir dire rulings are undisturbed. The stay of execution granted February 6, 1998 remains in effect as necessary for these proceedings. No release, automatic hearing, finding of ineffective trial representation or writ is ordered.
+
+**End of entry: Mackall v. Angelone, Merits decision, June 26, 1998.**
 
 ---
 
