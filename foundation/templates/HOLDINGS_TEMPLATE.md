@@ -65,7 +65,7 @@ Create or amend an entry's judicial holding content only when a Supreme Court ev
 5. controlling treatment that changes the present force of an earlier Supreme Court proposition; or
 6. a fractured judgment, genuine *Marks* rule, or independently majority-supported proposition whose authority must be preserved for later use.
 
-An Admitted Source Record may amend the `Current force` and later-authority backlink of an existing holding when controlling noncase law changes that holding's present operation. It cannot create or rewrite a judicial Holding. Preserve the holding's force for former text, earlier conduct, or a transition when controlling law requires it, and preserve uncertainty when controlling law leaves the transition unresolved.
+An Admitted Source Record may add or amend the `Current-force modification` field and later-authority backlink of an existing holding when controlling noncase law changes that holding's present operation. It cannot create or rewrite a judicial Holding. Preserve the holding's force for former text, earlier conduct, or a transition when controlling law requires it, and preserve uncertainty when controlling law leaves the transition unresolved.
 
 Public action alone is insufficient. Never infer a rationale from a summary disposition beyond what its form necessarily decided, and never invent a holding to complete an entry.
 
@@ -183,10 +183,10 @@ Use this structure when no controlling rationale exists:
 
 **Authority of the judgment:** [Material judgment; coalition if publicly established; statement that no controlling rationale exists under Marks.]
 
-[If an independently majority-supported proposition exists, repeat this complete three-field group for each such proposition:]
+[If an independently majority-supported proposition exists, repeat this group for each such proposition; include the modification field only when needed:]
 **Independently majority-supported proposition:** [Exact proposition.]
 **Proposition-level authority:** [Source writings and every Justice supporting that exact proposition.]
-**Current force:** [Canonical present-force statement for that proposition only.]
+[**Current-force modification:** [Include only if later controlling authority materially changes that proposition's present operation. If absent, the proposition remains controlling as stated.]]
 
 [**Limits and questions not reached:** [What the judgment and any actual majority proposition establish, without attributing plurality reasoning to the Court.]]
 ```
@@ -209,7 +209,7 @@ For Holdings specifically:
 - consume every validated Admitted Source Record that affects an existing holding's present operation;
 - admit only events satisfying Section 4;
 - insert each new question-level proposition under its broad doctrinal area;
-- update an older `Current force` field only when later controlling case or noncase authority materially changes it, and add the compact backlink;
+- add or amend an older entry's `Current-force modification` field only when later controlling case or noncase authority materially changes its present operation, and add the compact backlink;
 - reconcile cross-area references and prevent duplicate holdings; and
 - publish the complete current Register, preserving unaffected valid entries.
 
