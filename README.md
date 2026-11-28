@@ -65,13 +65,14 @@ From OT1993 forward, scripts may check and generate bookkeeping, but they do not
 
 ## Deterministic support tools
 
-- `tools/open_term.py` seeds the four-file OT1993-forward workspace from the term inventory.
+- `tools/case_list.py` reads a term's case list for the other tools, recognizing inventory tables by their column names, and reports any table, row or column it cannot read.
+- `tools/open_term.py` seeds the four-file OT1993-forward workspace from the term inventory and stops before writing if any of it cannot be read.
 - `tools/split_chunk.py` regenerates the neutral, Stone, and comparator runtime split and refuses multiple live section revisions.
 - `tools/build_entering_law.py` copies operator-selected Holdings volumes and tracker sections into a derived reading slice.
-- `tools/rebuild_ledger.py` regenerates the Term Working Ledger index from canonical Records and Git commitment history.
+- `tools/rebuild_ledger.py` regenerates the Term Working Ledger index from canonical Records and Git commitment history, or with `--no-history` in effective-date and case-name order.
 - `tools/rebuild_manifest.py` regenerates inventory status from the case list and canonical Records, with explicit stopped/carry-forward inputs.
 - `tools/build_render_input.py` copies validated Record Public Projection sections into the renderer handoff.
-- `tools/check_term.py` performs deterministic integrity checks only.
+- `tools/check_term.py` performs deterministic integrity checks only and prints what it examined.
 - `tools/holdings_volumes.py` keeps doctrinal Holdings volumes and the continuous compatibility view synchronized.
 - `tools/build_close_indexes.py` generates the term index, separate-writings index, departures page, and consequences page from explicit Record text.
 

@@ -1,6 +1,6 @@
 # OT[year] case index
 
-[Whatever form a case list arrives in, it is turned into this form and saved as `terms/OT[year]/case-list.md`. This is the OT1994 case index (`terms/OT1994/case-list.md`) with an Area of law column added.]
+[The recommended layout for `terms/OT[year]/case-list.md`: the OT1994 case index (`terms/OT1994/case-list.md`) with an Area of law column added. A supplied case list is saved as supplied; `tools/case_list.py` reads this layout and the later ones by column name, with the Chunk cell as a number or an OT_[year]CHUNK[n] label.]
 
 Bracketed text is instruction or placeholder text and does not appear in a completed case index.
 

@@ -2,27 +2,20 @@
 """Rebuild the inventory portion of a term manifest from case-list and Records.
 
 An existing manifest is refreshed in place: only the Status cell of an
-inventory row changes, and inventory rows missing from the table are added.
-Everything else in the file, including extra columns and hand-corrected cells,
-is preserved. A Stopped, Carry forward, or hand-set Reconciled status persists
-until a Record completes the matter or a new flag replaces it.
+inventory row changes, and inventory rows missing from the table are inserted
+at their effective date without moving the existing rows. Everything else in
+the file, including row order, extra columns and hand-corrected cells, is
+preserved. A Stopped, Carry forward, or hand-set Reconciled status persists
+until a Record completes the matter or a new flag replaces it. Records that
+complete no manifest row are listed, so a date or caption mismatch is not silent.
 """
 from __future__ import annotations
 import argparse
 import re
 from pathlib import Path
 
-ROW = re.compile(r"^\|\s*(OT_\d{4}CHUNK\d+)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
-# Chronological case-index form: | No. | chunk | caption | docket(s) | date | event type | category | [area of law] |
-# The chunk cell is a bare number (OT1993-OT1998) or a full OT_yyyyCHUNKn label (OT2003 forward); a label naming
-# another term's year is refused.
-INDEX_ROW = re.compile(r"^\|\s*\d+\s*\|\s*(?:OT_(\d{4})CHUNK)?(\d+)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|(?:[^|]*\|)?\s*$")
-# Stable-ID case-index form (OT1995+): | Seq | OTyyyy-nnn | [Chunk n](...) | caption | citation | docket(s) | date | category | event type | area of law |
-STABLE_ID_ROW = re.compile(r"^\|\s*\d+\s*\|\s*OT\d{4}-\d+\s*\|\s*\[Chunk\s+(\d+)\]\([^)]*\)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*(.*?)\s*\|\s*$")
-# Any inventory-table row (numbered first cell or chunk label), readable date or not; used to reject a partial
-# parse. The closed OT1999-OT2002 case lists use one-off layouts (date-basis text or columns, a position-status
-# column, no chunk column); they are refused rather than guessed, and those terms are not reopened.
-CANDIDATE = re.compile(r"^\|\s*(?:\d+[A-Za-z]?\.?|OT_\d{4}CHUNK\d+)\s*\|")
+import case_list
+
 CASE = re.compile(r"^\*\*Case and dockets:\*\*\s*(.+)$", re.M)
 EVENT = re.compile(r"^\*\*Event and date:\*\*\s*(.+)$", re.M)
 DATE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
@@ -32,31 +25,12 @@ HEADER = "| Event date | Chunk | Case or matter | Citation or docket | Matter ty
 TABLE_PREFIX = "| Event date | Chunk | Case or matter | Citation or docket |"
 KEPT = ("Stopped:", "Carry forward:", "Reconciled:", "Open")
 
-def parse_row(line: str, year: str):
-    m = ROW.match(line)
-    if m:
-        chunk, case, citation, date, date_status, matter_type = m.groups()
-        return (date, chunk, case, citation, matter_type, date_status)
-    m = INDEX_ROW.match(line)
-    if m:
-        label_year, n, case, dockets, date, event_type, category = m.groups()
-        if label_year and label_year != year:
-            return None
-        return (date, f"OT_{year}CHUNK{n}", case, dockets, category, event_type)
-    m = STABLE_ID_ROW.match(line)
-    if m:
-        n, case, citation, dockets, date, category, event_type, _area = m.groups()
-        return (date, f"OT_{year}CHUNK{n}", case, f"{citation}; {dockets}", category, event_type)
-    return None
-
 def inventory(path: Path, year: str):
-    lines = path.read_text(encoding="utf-8").splitlines()
-    rows = [row for line in lines if (row := parse_row(line, year))]
-    unparsed = [line for line in lines if CANDIDATE.match(line) and not parse_row(line, year)]
-    if not rows or unparsed:
-        raise SystemExit(f"{path}: parsed {len(rows)} inventory rows; unparsed: {unparsed[:3]}")
-    # Stable sort by date only: the case list's own order controls same-day ties.
-    return sorted(rows, key=lambda r: r[0])
+    """Manifest seed rows from the case list and whether they need a Date basis column; any problem stops."""
+    rows, problems = case_list.read_file(path, year)
+    if problems:
+        raise SystemExit(f"{path}: {len(rows)} inventory rows read; {len(problems)} problem(s): " + "; ".join(problems[:3]))
+    return case_list.manifest_rows(rows, year)
 
 def dockets(text: str):
     return {re.sub(r"[\s,.]+", "", m.group(1)).casefold().replace("original", "orig") for m in DOCKET.finditer(text)}
@@ -106,43 +80,67 @@ def status(row, done, stopped, carried, previous: str = ""):
 def cells(line: str):
     return [c.strip() for c in line.strip().strip("|").split("|")]
 
+# Manifest column names and the seed field each carries when refresh adds a missing row; any other column is left
+# blank for the operator. Seed fields: date, chunk, case, citation, matter type, date status or event type, date note.
+SEED_FIELD = {
+    "event date": 0, "chunk": 1, "case or matter": 2, "citation or docket": 3,
+    "matter type": 4, "category": 4, "procedural category": 4,
+    "date status or event type": 5, "event type": 5, "review stage": 5,
+    "date basis": 6,
+}
+
 def refresh(text: str, rows, done, stopped, carried):
-    """Return (new text, rows changed) for an existing manifest, preserving its line endings."""
+    """Return (new text, statuses updated, rows added) for an existing manifest, preserving its line endings."""
     nl = "\r\n" if "\r\n" in text else "\n"
     lines = text.split(nl)
     h = next((i for i, line in enumerate(lines) if line.startswith(TABLE_PREFIX) and "Status" in cells(line)), None)
     if h is None:
         raise SystemExit("existing manifest has no inventory table to refresh")
-    width = len(cells(lines[h]))
-    col = cells(lines[h]).index("Status")
+    header = cells(lines[h])
+    width = len(header)
+    col = header.index("Status")
+    fields = [SEED_FIELD.get(re.sub(r"\s+", " ", name).strip().casefold()) for name in header]
     end = h + 2
     while end < len(lines) and lines[end].startswith("|"):
         end += 1
     existing = [[line, cells(line), False] for line in lines[h + 2:end]]
-    out, changed = [], 0
-    for row in rows:
-        date, chunk, case, citation, matter_type, date_status = row
+    added, updated = [], 0
+    for index, row in enumerate(rows):
+        date, chunk, case, citation, matter_type, date_status, date_note = row
         match = next((e for e in existing if not e[2] and len(e[1]) == width
                       and same_matter(date, case, citation, e[1][0], caption(e[1][2]), dockets(e[1][3]))), None)
         if match:
             match[2] = True
+            match.append(index)
             new = status(row, done, stopped, carried, match[1][col])
-            if new == match[1][col]:
-                out.append(match[0])
-                continue
-            values = match[1][:col] + [new] + match[1][col + 1:]
-        else:
-            if col != 6:
-                raise SystemExit(f"cannot add missing row {case!r}: the manifest's Status column is not the seventh")
-            values = [date, chunk, case, citation, matter_type, date_status, status(row, done, stopped, carried)]
-            values += [""] * (width - len(values))
-        out.append("| " + " | ".join(values) + " |")
-        changed += 1
+            if new != match[1][col]:
+                match[0] = "| " + " | ".join(match[1][:col] + [new] + match[1][col + 1:]) + " |"
+                updated += 1
+            continue
+        # Place every value by its column name, so a manifest whose middle columns were renamed still lines up.
+        values = [row[f] if f is not None else "" for f in fields]
+        values[col] = status(row, done, stopped, carried)
+        if not all(f in fields for f in (0, 1, 2, 3)):
+            raise SystemExit(f"cannot add missing row {case!r}: the manifest table lacks a date, chunk, case or citation column")
+        if date_note and 6 not in fields and not (5 in fields and date_status == date_note):
+            raise SystemExit(f"cannot add missing row {case!r}: its date note {date_note!r} has no Date basis column "
+                             "in the manifest; add the column or the row by hand")
+        added.append(((date, index), "| " + " | ".join(values) + " |"))
     orphans = [e[0] for e in existing if not e[2]]
     if orphans:
         raise SystemExit("manifest rows match no case-list entry; reconcile before rebuilding:\n" + "\n".join(orphans))
-    lines[h + 2:end] = out
-    return nl.join(lines), changed
+    # Existing rows keep their order. Each missing row goes after the last row that comes before it by effective
+    # date and, on the same date, by case-list order, so the table stays in effective-date and case-list order.
+    table = [((e[1][0], e[3]), e[0]) for e in existing]
+    for key, line in added:
+        at = max((k + 1 for k, (other, _) in enumerate(table) if other <= key), default=0)
+        table.insert(at, (key, line))
+    lines[h + 2:end] = [line for _, line in table]
+    return nl.join(lines), updated, len(added)
+
+def unmatched(text: str, done):
+    """Records whose file name the manifest never mentions: they completed no row."""
+    return [name for *_, name in done if name not in text]
 
 def parse_kv(values):
     result = {}
@@ -162,7 +160,7 @@ def main():
     args = ap.parse_args()
     root = args.root.resolve()
     term = root / "terms" / args.term
-    rows = inventory(term / "case-list.md", args.term.removeprefix("OT"))
+    rows, basis = inventory(term / "case-list.md", args.term.removeprefix("OT"))
     done = completed(term / "records")
     stopped, carried = parse_kv(args.stopped), parse_kv(args.carried)
     unknown = (set(stopped) | set(carried)) - {caption(row[2]) for row in rows}
@@ -171,22 +169,26 @@ def main():
 
     target = term / "workspace" / "manifest.md"
     if target.exists():
-        text, changed = refresh(target.read_bytes().decode("utf-8"), rows, done, stopped, carried)
+        text, updated, added = refresh(target.read_bytes().decode("utf-8"), rows, done, stopped, carried)
         target.write_bytes(text.encode("utf-8"))
-        print(f"{target}: {len(rows)} inventory events; {changed} row(s) updated")
+        print(f"{target}: {len(rows)} inventory events; {updated} status(es) updated; {added} missing row(s) added")
+        for name in unmatched(text, done):
+            print(f"  note: Record {name} completes no manifest row; check its date and caption against the case list")
         return
     lines = [
         f"# {args.term} Full-Term Event Manifest", "",
         "Generated from case-list.md and canonical Records. Standing State carryovers or later authorized additions not present in case-list must be appended below the inventory table and preserved on regeneration.",
         "",
-        HEADER,
-        "|---|---|---|---|---|---|---|",
+        HEADER + (" Date basis |" if basis else ""),
+        "|---|---|---|---|---|---|---|" + ("---|" if basis else ""),
     ]
     for row in rows:
-        lines.append("| " + " | ".join(list(row) + [status(row, done, stopped, carried)]) + " |")
+        lines.append("| " + " | ".join(list(row[:6]) + [status(row, done, stopped, carried)] + ([row[6]] if basis else [])) + " |")
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{target}: {len(rows)} inventory events")
+    for name in unmatched("\n".join(lines), done):
+        print(f"  note: Record {name} completes no manifest row; check its date and caption against the case list")
 
 if __name__ == "__main__":
     main()
