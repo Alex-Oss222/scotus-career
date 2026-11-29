@@ -335,7 +335,7 @@ For each controlling proposition or independently sufficient alternative holding
 - case and citation or docket, decision date, and exact question answered;
 - exact legal proposition and authority basis;
 - source opinion and proposition-level joiners;
-- concise controlling rationale, including any answer Section 8 requires to a separate writing's ground;
+- complete controlling rationale, including any answer Section 8 requires to a separate writing's ground;
 - case application and remedy when part of the holding;
 - only adopted limits, exceptions and safe harbors, and any question left undecided under the complete-resolution rule in Section 8, with its ground; and
 - effect on the judgment below.
