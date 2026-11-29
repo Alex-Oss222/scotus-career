@@ -7,6 +7,7 @@
 | June 29, 1995 | Capitol Square Review and Advisory Board v. Pinette, No. 94-780 | Merits decision | Sixth Circuit affirmed; December 1993 permit remains expired; no remand. |
 | June 29, 1995, after Pinette | Chabad-Lubavitch of Georgia v. Miller, No. 93-1047 | Merits decision | En banc reversal of State summary judgment on Count II affirmed; further proceedings on lawful relief. |
 | June 29, 1995 | Johnson v. Miller, Nos. 94-631, 94-797 and 94-929 | Merits decision | Judgment for Georgia and denial of injunctive relief affirmed; no remand. |
+| June 29, 1995 | United States v. Loveladies Harbor, Inc., Federal Circuit No. 91-5050 | Merits decision | Federal Circuit en banc judgment sustaining Claims Court jurisdiction under §1500 affirmed; no taking or compensation established. |
 
 ## Decisions and Dispositions
 
@@ -402,5 +403,111 @@ The available materials document the designation of the three-judge panel, actua
 The mandate affirms the judgment for Georgia and denial of injunctive relief, without remand. The pleaded constitutional merits challenge is complete. No independently preserved claim, redraw proceeding or remedy supervision remains in this case; unrelated statutory challenges and claims against federal officials are not adjudicated by this mandate.
 
 **End of entry: Johnson v. Miller, merits decision, June 29, 1995.**
+
+---
+
+### United States v. Loveladies Harbor, Inc., Federal Circuit No. 91-5050
+
+Merits decision, June 29, 1995
+
+#### Chronology and Posture
+
+Decided June 29, 1995. On writ of certiorari to the United States Court of Appeals for the Federal Circuit, which held en banc that 28 U.S.C. §1500 did not deprive the Claims Court of jurisdiction over the respondents’ compensation action, 27 F.3d 1545 (Fed. Cir. 1994) (en banc), Federal Circuit No. 91-5050 (decided May 24, 1994). The petitioner is the United States; the respondents are Loveladies Harbor, Inc. and Loveladies Harbor, Unit D, Inc.
+
+After a 1981 settlement with New Jersey allowed Loveladies to fill and develop a 12.5-acre parcel on Long Beach Island, 11.5 acres of it wetlands, the Army Corps of Engineers denied the required §404 fill permit on May 5, 1982. In 1982 Loveladies sued in the District of New Jersey under the Administrative Procedure Act to set aside the denial and to have the regulations declared unconstitutional and ultra vires; its first count alleged a taking and a supporting prayer sought a declaration that the denial was a taking, but the complaint sought no money, and the Government answered that the court lacked jurisdiction over the taking allegations. On April 14, 1983, while that suit was pending, Loveladies sued for just compensation in the Claims Court, since 1992 the Court of Federal Claims. The district court ruled for the Government and, by consent, dismissed the takings count without prejudice to its pursuit in the Claims Court; the Third Circuit affirmed. The Claims Court found a taking and awarded $2,658,000 plus interest. On appeal the Government moved to dismiss under §1500; the en banc Federal Circuit held that the two suits sought different relief and denied the motion, and a panel separately affirmed on the merits.
+
+The question is whether §1500 deprived the Claims Court of jurisdiction because the district court suit challenging the same permit denial was pending when the compensation action was filed.
+
+All nine Justices participate: Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. No recusal or vacancy affects the decision.
+
+#### Judgment
+
+The Court affirms the Federal Circuit’s en banc judgment that 28 U.S.C. §1500 did not deprive the Claims Court of jurisdiction over Loveladies’ compensation action, and issues the opinions identified below.
+
+**Affirmed, 5–4.**
+
+**Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Opposing:** O’Connor, Scalia, Kennedy and Thomas, who would reverse and direct dismissal for want of jurisdiction.
+
+The Federal Circuit’s en banc judgment denying the Government’s motion to vacate the Claims Court judgment and dismiss under §1500 is affirmed. Review is confined to that jurisdictional question. The panel’s separate merits decision, 28 F.3d 1171 (Fed. Cir. 1994), is outside it; the Court neither reviews nor adopts its taking or valuation determinations and establishes no taking, liability or compensation amount.
+
+#### Opinion Topology
+
+SOUTER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, GINSBURG, and BREYER, JJ., joined. SCALIA, J., filed a dissenting opinion, in which O’CONNOR, KENNEDY, and THOMAS, JJ., joined.
+
+The opinion of the Court has three Parts, each joined by all five Justices in the majority: Part I, claim identity; Part II, practical legal effect and its limits; Part III, application and judgment. Souter’s opinion controls each holding below with five direct votes; no Marks aggregation is used. The dissent, which would reverse and direct dismissal for want of jurisdiction, is a four-Justice noncontrolling position.
+
+#### Controlling Propositions and Authority
+
+##### 1. Section 1500 requires substantially the same operative facts and materially overlapping relief
+
+**Controlling proposition:** Section 1500 bars a Claims Court claim when, at filing, the plaintiff has pending in another court a suit against the United States or a covered federal actor that arises from substantially the same operative facts and seeks materially overlapping relief. Factual overlap alone does not make the claims the same: the bar does not reach a claim whose facts overlap with another pending action that seeks genuinely different relief. Keene’s filing-time rule and its holding that different legal theories cannot separate suits seeking overlapping relief on the same facts are reaffirmed at their stated scope.
+
+**Authority:** Souter, Part I, joined by Stone-Zsela, Stevens, Ginsburg and Breyer: five votes for this statutory holding. O’Connor, Scalia, Kennedy and Thomas dissent.
+
+**Controlling explanation:** The Court holds that a claim is identified by what is demanded as well as by the events on which the demand rests. Section 1500 withdraws jurisdiction over any claim “for or in respect to which” the plaintiff has a suit pending elsewhere. The phrase reaches restatements and partial forms of the same demand; it does not make every suit about the same governmental conduct the same claim. Keene compared the suits before it on both dimensions, held that differing theories could not separate suits seeking overlapping money on the same facts, and expressly reserved suits seeking wholly different relief. Matson and the statute’s 1868 origins show Congress addressing claimants who pursued the Government in the Court of Claims and its agents in other courts for the same recovery. British American Tobacco applied the operative-facts comparison where both suits sought the same money, while Casman and Boston Five recognized that relief the Claims Court could not give, sought elsewhere, did not duplicate a demand for money. Treating factual overlap as conclusive would carry the bar past the duplication Congress addressed. The Court construes the statutory term; it recognizes no equitable or hardship exception, which Keene forecloses.
+
+**Precedent treatment:**
+
+- Keene Corp. v. United States: reaffirmed at its stated scope; filing-time jurisdiction, the operative-facts comparison and the rejection of theory-based distinctions control, and the wholly-different-relief question it reserved is answered.
+- Mollan v. Torrance, 9 Wheat. 537, and Corona Coal Co. v. United States, 263 U.S. 537: filing-time pendency applied.
+- Matson Navigation Co. v. United States, 284 U.S. 352: historical anti-duplication principles applied.
+- British American Tobacco Co. v. United States, 89 Ct. Cl. 438: operative-facts comparison applied where relief overlaps.
+- Casman v. United States, 135 Ct. Cl. 647, and Boston Five Cents Savings Bank v. United States, 864 F.2d 137: their distinction for genuinely different relief approved within the stated standard; neither creates an exception to the statute.
+- UNR Industries, Inc. v. United States, 962 F.2d 1013 (en banc): its broader disapproval of Casman and Boston Five, which Keene did not adopt, is rejected; the judgment affirmed in Keene is undisturbed.
+
+##### 2. Overlap turns on the practical legal effect of the remedies, not their labels
+
+**Controlling proposition:** Whether two suits seek materially overlapping relief depends on the practical legal effect of the remedies requested, not on the label, legal theory or form of the prayer. Restating substantially the same recovery under another theory or label cannot avoid the bar. Prospective invalidation of agency action is not, by that fact alone, the same relief as constitutionally required compensation for a taking. Ordinary rules of preclusion and the rules against inconsistent and duplicative recovery continue to govern parallel proceedings. The Court does not decide whether §1500 applies when the Claims Court action is filed before the other suit.
+
+**Authority:** Souter, Part II, joined by Stone-Zsela, Stevens, Ginsburg and Breyer: five votes for this holding and its limits. O’Connor, Scalia, Kennedy and Thomas dissent.
+
+**Controlling explanation:** The Court holds that the comparison of relief asks what each judgment would actually do. Bowen v. Massachusetts classified relief by substance: a judgment is not money damages merely because compliance requires payment. Nordic Village separated a monetary remedy against the United States from nonmonetary determinations in measuring federal consent. Congress has divided remedies against the Government. The Tucker Act authorizes the Claims Court to render money judgments, and United States v. King holds that it lacks general declaratory and equitable power; the district courts review and set aside agency action under the Administrative Procedure Act for relief other than money damages. A decree invalidating a permit denial restores the owner’s legal ability to use the land. Compensation pays for a deprivation the Government’s action, left standing, has effected; First English describes the Takings Clause as securing compensation for otherwise proper interference, and Monsanto treats the Tucker Act remedy as the answer to a duly authorized taking. Those remedies do not duplicate each other. A tort damages demand and a compensation demand for the same loss do, as Keene held. Pennsylvania Railroad’s coordination of parallel proceedings, ordinary preclusion and the bar on double recovery meet the remaining risks.
+
+**Precedent treatment:**
+
+- Bowen v. Massachusetts, 487 U.S. 879: applied; relief is classified by its substance, not its name.
+- United States v. King, 395 U.S. 1: applied; the Claims Court lacks general declaratory and equitable power.
+- United States v. Nordic Village: consistent; a monetary remedy is distinguished from nonmonetary determinations.
+- First English Evangelical Lutheran Church v. County of Los Angeles, 482 U.S. 304, and Ruckelshaus v. Monsanto Co., 467 U.S. 986: applied as to the distinct office of compensation for a duly authorized taking; no takings standard is applied.
+- Pennsylvania R. Co. v. United States, 363 U.S. 202: applied; parallel validity and money proceedings are coordinated rather than merged.
+- Tecon Engineers, Inc. v. United States, 170 Ct. Cl. 389, 343 F.2d 943: reversed filing order reserved, not overruled.
+- Brown v. United States, 175 Ct. Cl. 343, 358 F.2d 1002, and Hossein v. United States, 218 Ct. Cl. 727: remain disapproved insofar as inconsistent with filing-time jurisdiction.
+
+##### 3. Loveladies’ permit challenge and compensation action sought genuinely different relief
+
+**Controlling proposition:** Section 1500 did not deprive the Claims Court of jurisdiction over Loveladies’ compensation action. When that action was filed on April 14, 1983, Loveladies’ pending district court suit arose from the same permit denial but sought to set aside the denial and to invalidate the regulations on which it rested, relief the Claims Court could not grant; the Claims Court action sought just compensation for the denial left standing. The district court complaint’s takings count sought no money and could yield no compensation award. The Court affirms the jurisdictional judgment without establishing any taking, liability or compensation amount.
+
+**Authority:** Souter, Part III, joined by Stone-Zsela, Stevens, Ginsburg and Breyer: five votes for this application and judgment. O’Connor, Scalia, Kennedy and Thomas would reverse and direct dismissal.
+
+**Controlling explanation:** The Court holds that Loveladies’ two suits did not seek materially overlapping relief. Both arose from the Corps’ May 5, 1982 permit denial; their operative facts substantially overlap. Measured at the April 14, 1983 filing, as Keene requires, the district court suit sought to set aside the denial and to have the regulations declared unconstitutional and ultra vires, relief that would have restored Loveladies’ ability to develop. The Claims Court action sought compensation on the premise that the denial stood. The Government relies on the district court complaint’s first count and its supporting prayer for a declaration that the denial constituted a taking. That count sought no money; the Tucker Act committed compensation claims of this size to the Claims Court; the Government answered that the district court lacked jurisdiction over it; and that court dismissed the count without prejudice to its pursuit in the Claims Court. Those events confirm, rather than create, the count’s practical effect: it named the theory of the compensation claim without seeking any part of its recovery. A shared theory is not shared relief. Whether a declaration that itself fixes compensation liability, sought in a court able to grant it, would overlap is not decided.
+
+**Precedent treatment:**
+
+- Loveladies Harbor, Inc. v. United States, 27 F.3d 1545 (en banc): jurisdictional judgment affirmed; its requirement of the same relief is read as materially overlapping relief judged by practical legal effect, and the Government’s answer confirms the takings count’s effect without conferring jurisdiction.
+- Johns-Manville Corp. v. United States, 855 F.2d 1556: applied; §1500 forces an election where both forums could grant the same relief.
+- United States v. Riverside Bayview Homes, Inc., 474 U.S. 121: applied as to the availability of a Tucker Act compensation claim for a §404 permit denial; no taking is found.
+- Keene Corp. v. United States: filing-time comparison applied to the 1983 filing.
+
+#### Precedent Treatment and Current-Law Effect
+
+Keene Corp. v. United States, decided May 24, 1993, is reaffirmed at its stated scope: filing-time jurisdiction, the operative-facts comparison and the rejection of theory-based distinctions control, and the wholly-different-relief question it reserved is answered. Mollan and Corona Coal supply filing-time pendency; Matson’s anti-duplication principles and British American Tobacco’s operative-facts comparison are applied. Casman and Boston Five’s distinction for genuinely different relief is approved within the stated standard, and UNR Industries’ broader disapproval of them is rejected. Bowen, King, First English, Monsanto, Riverside Bayview and Pennsylvania Railroad supply the remedial premises; Nordic Village is consistent. Tecon’s reversed filing order remains reserved, and Brown and Hossein remain disapproved insofar as inconsistent with filing-time jurisdiction.
+
+Effective June 29, 1995, §1500 withdraws Claims Court jurisdiction over a claim when, at filing, the plaintiff has pending elsewhere a suit against the United States or a covered federal actor that arises from substantially the same operative facts and seeks materially overlapping relief. Overlap is judged by the practical legal effect of the remedies, not by labels or legal theory, and restating the same recovery in another form does not avoid the bar. A pending action that seeks only genuinely different relief, such as review and invalidation of agency action that the Claims Court cannot grant, with no materially overlapping recovery, does not bar a compensation claim on overlapping facts; before this decision Keene had left that question open. Keene’s filing-time rule, its rejection of theory-based distinctions and its disapproval of Brown and Hossein are unchanged. Ordinary preclusion, coordination of parallel proceedings and the rules against inconsistent or duplicative recovery remain. The Court does not decide whether §1500 applies when the Claims Court action is filed first, recognizes no equitable or hardship exception and creates no tolling rule.
+
+#### Separate Positions Relevant to the Decision
+
+**Scalia, joined by O’Connor, Kennedy and Thomas, dissenting.** Section 1500 withdraws jurisdiction over any claim “for or in respect to which” a suit is pending, words chosen to reach related demands rather than identical ones. Keene held that claims are compared by their operative facts and that differing theories, or the inability to join them in one forum, do not avoid the bar; the dissent would answer the question Keene reserved by making the shared governmental conduct, not the remedy, the measure of identity, and it would leave to Congress any adjustment of the hardship that follows. The statute’s history concerns duplicative litigation arising from the same seizures, whatever form the second suit took. A practical-legal-effect test, in the dissent’s view, turns a jurisdictional rule into a case-by-case judgment and invites the claim-splitting Keene rejected. Even on the Court’s test the suits overlapped: the district court complaint expressly prayed for a declaration that the permit denial was a taking, the same adjudication the Claims Court complaint requested before its demand for damages. Declaratory relief is relief even when cumulative, and §1500 asks whether a suit is pending, not whether the other court could grant it; neither the Government’s answer nor a later consent dismissal could confer jurisdiction the statute withheld. Conditions on the United States’ consent to suit are strictly observed, as Soriano holds and as Nordic Village’s demand for unequivocal consent confirms. Loveladies was not left without a remedy: the six-year limitations period of 28 U.S.C. §2501 left time to sue for compensation after the permit challenge ended. The dissent would reverse and direct dismissal of the Claims Court action for want of jurisdiction. It expresses no view on whether a taking occurred or on its value and does not question Keene’s reservation of the reversed filing order.
+
+#### Source Notes
+
+Loveladies Harbor, Inc. v. United States, 27 F.3d 1545 (Fed. Cir. 1994) (en banc), Federal Circuit No. 91-5050, supplies the filing sequence, the complaints’ counts and prayers, the Government’s answer, the consent dismissal, the stay, the Government’s §1500 motion and the en banc reasoning and disposition. Loveladies Harbor, Inc. v. United States, 28 F.3d 1171 (Fed. Cir. 1994), supplies the land, permit and valuation history and the panel’s merits affirmance, which is not reviewed. The district court action is Civ. No. 82-1948 (D.N.J.), affirmed, 751 F.2d 376 (3d Cir. 1984) (table); the Claims Court judgment is No. 243-83L, 21 Cl. Ct. 153 (1990). 28 U.S.C. §§1254(1), 1346(a)(2), 1491, 1500 and 2501; 5 U.S.C. §§702 and 706; Clean Water Act §404, 33 U.S.C. §1344. The en banc opinions date the district court decision April 3 and March 12, 1984; the record does not date the district court complaint within 1982 or the consent dismissal. No taking, value or compensation amount is found by this Court.
+
+#### Mandate, Remedy, and Stage
+
+The Federal Circuit’s en banc jurisdictional judgment stands, and the Claims Court’s jurisdiction over Loveladies’ compensation action is sustained. The Court reviews no taking, liability, valuation or interest determination; the effect of the panel’s separate merits decision is governed by ordinary process, not by this judgment. Any compensation questions that remain properly open proceed in the ordinary course. No dismissal, transfer, tolling rule or new filing opportunity is ordered. Supreme Court review is complete, subject to ordinary mandate procedures; no further Court event is prescribed.
+
+**End of entry: United States v. Loveladies Harbor, Inc., merits decision, June 29, 1995.**
 
 ---

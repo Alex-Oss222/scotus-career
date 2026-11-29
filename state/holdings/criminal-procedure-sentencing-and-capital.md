@@ -378,7 +378,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 **Treatment of earlier authority:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 
@@ -448,7 +448,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Limits and questions not reached:** Commission treatment is determined from Guidelines, policy statements and official commentary. Forbidden factors cannot support departure; encouraged factors may when not already accounted for; discouraged factors or encouraged factors already accounted for require exceptional degree or a supported distinguishing feature. When a guideline and adjustments account for a factor, §5K2.0 requires degree substantially exceeding the ordinary. Unmentioned factors require attention to the relevant guideline's structure and theory and the Guidelines as a whole, with unguided departures highly infrequent. Rarity alone does not justify departure. Just punishment, deterrence, public protection, training, medical care and correctional treatment remain relevant without additional categorical bans beyond the Commission's scheme. Legal or calculation errors receive no deference.
 
-**Treatment of earlier authority:** Stinson preserves authoritative interpretive commentary unless unconstitutional, contrary to statute, inconsistent with the Guideline or plainly erroneous; commentary cannot amend contrary text. Cooter & Gell and Pierce support task-sensitive deference with legal correction; Ornelas does not prescribe independent review of every sentencing application. Rivera informs the categories without imposing a mandatory sequence or displacing Williams.
+**Treatment of earlier authority:** Stinson gives interpretive commentary controlling effect only when it implements a choice the Guideline lawfully leaves open and violates neither the Constitution nor a federal statute; commentary cannot amend contrary text, expand the Guideline or displace a binding judicial construction that left no such choice open. Cooter & Gell and Pierce support task-sensitive deference with legal correction; Ornelas does not prescribe independent review of every sentencing application. Rivera informs the categories without imposing a mandatory sequence or displacing Williams.
 
 ##### Did victim misconduct support the separate five-level departure?
 
@@ -597,7 +597,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Limits and questions not reached:** The sentencing court determines extent once authority exists; the prosecutor does not dictate it. Authorized sentences must comply with §994 guidelines and policies, while §994(n) cannot replace Congress's motion condition. The condition is not declared jurisdictional. Wade's review for unconstitutional purpose, including race or religion, or refusal unrelated to a legitimate governmental end remains; assistance alone establishes neither. Discovery or hearing requires a substantial threshold showing of improper motive, not useful assistance plus general accusation. No refusal claim or particular corrective remedy is decided.
 
-**Treatment of earlier authority:** Wade's motion and refusal-review rules are preserved while the previously reserved request relationship is decided. Stinson's constitutional, statutory and textual limits on commentary and Neal's distinction between statute and delegated Guidelines measures prevent Commission displacement of the statutory condition.
+**Treatment of earlier authority:** Wade's motion and refusal-review rules are preserved while the previously reserved request relationship is decided. Stinson's delegated-choice, constitutional, statutory and textual limits on commentary and Neal's distinction between statute and delegated Guidelines measures prevent Commission displacement of the statutory condition.
 
 ##### Does this Guidelines-only motion satisfy the statutory authorization requirement?
 
@@ -813,31 +813,31 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 **Docket or dockets:** No. 91-8685.
 **Decided:** May 3, 1993.
 
-##### Consistent interpretive commentary is authoritative
+##### Interpretive commentary takes effect only within a choice the guideline lawfully leaves open
 
-**Holding:** Guidelines commentary interpreting or explaining a guideline is authoritative unless it violates the Constitution or a federal statute, or is inconsistent with, or a plainly erroneous reading of, that guideline. Commentary cannot amend contrary guideline text; a prior judicial interpretation does not alone defeat a later, permissible Commission interpretation.
+**Holding:** Courts construe the governing guideline independently and examine for themselves the Commission’s distinct statutory position under 28 U.S.C. §994, including congressional review of guideline amendments, and the applicable guideline version. Interpretive Guidelines commentary that explains and implements a choice the governing guideline lawfully leaves open, within the Commission’s delegated authority, is given effect. Commentary cannot expand the guideline beyond its boundaries, amend contrary guideline text, or displace a binding judicial construction that left no such choice open. Commentary that goes beyond a genuine choice may still persuade according to its thoroughness, consistency and reasoning.
 
-**Proposition-level authority:** Kennedy’s Opinion of the Court; White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
-
-**Treatment of earlier authority:**
-
-- Mistretta v. United States, 488 U.S. 361: applies the delegated institutional framework.
-- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410: extends consistency-limited interpretive authority to Guidelines commentary.
-- Williams v. United States, March 9, 1992: preserves prohibitory-policy authority and extends analysis to interpretive commentary without altering §3742(f) review.
-
-##### The possession exclusion is a permissible interpretation, with temporal application reserved
-
-**Holding:** Amendment 433’s exclusion of unlawful firearm possession by a felon is a permissible interpretation of the crime-of-violence guideline and controls defendants to whom it applies. The appellate judgment sustaining a categorical possession rule is vacated; the governing-version and temporal objection remains for remand, together with properly presented independent sentencing grounds and the consequences of any guideline error.
-
-**Proposition-level authority:** Kennedy’s Opinion of the Court; White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
-
-**Limits and questions not reached:** Interpretation cannot amend contrary guideline text. Governing-version and temporal applicability remain open; other convictions are not automatically independent sentencing predicates.
-
-**Operative remedy or transition:** Vacate and remand for temporal applicability, lawful independent sentencing grounds and consequences of any guideline error. No specified replacement sentence or reopening of final cases.
+**Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Scalia, Souter (5 Justices). Direct majority agreement at this level of generality; no Marks inference. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment and would give consistent interpretive commentary broader authoritative weight; that position is noncontrolling.
 
 **Treatment of earlier authority:**
 
-- Seminole Rock, 325 U.S. 410: applies the consistency test to Amendment 433.
+- Mistretta v. United States, 488 U.S. 361: applies the delegated institutional framework, including the §994 rulemaking and congressional-review structure on which it relied.
+- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410: distinguishes; its rule for an agency’s reading of its own regulation is not transferred to Guidelines commentary without accounting for the Commission’s distinct statutory position.
+- Skidmore v. Swift & Co., 323 U.S. 134: applies persuasive weight to commentary that goes beyond a genuine delegated choice.
+- Williams v. United States, March 9, 1992: preserves prohibitory-policy authority and §3742(f) review; its statutory policy-statement rule does not make all interpretive commentary controlling.
+
+##### The categorical possession rule is rejected; the governing version, the exclusion’s effect and independent grounds are for remand
+
+**Holding:** Construed independently, the crime-of-violence guideline does not make unlawful firearm possession by a felon categorically a crime of violence: the absence of a force element does not alone decide the question, the serious-potential-risk clause is read with its listed offenses, and possession alone does not establish comparable risk merely because a prohibited possessor might later misuse the firearm. The appellate judgment sustaining a categorical possession rule is vacated; the governing guideline version, the lawful interpretive effect of Amendment 433’s possession exclusion under the commentary rule, the Government’s temporal objection and properly presented independent sentencing grounds remain for remand, together with the consequences of any guideline error.
+
+**Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Scalia, Souter (5 Justices). Direct majority agreement at this level of generality; no Marks inference. All nine Justices join the vacatur and remand.
+
+**Limits and questions not reached:** Interpretation cannot amend contrary guideline text. Because the categorical construction below is erroneous, it is not a binding construction that forecloses the Commission’s exclusion. The Court does not decide what effect Amendment 433 has on this sentence: which guideline version governs, whether the exclusion implements a choice that version lawfully leaves open and what persuasive weight it otherwise carries are for the Eleventh Circuit in the first instance. Temporal applicability remains open; other convictions are not automatically independent sentencing predicates. Williams’ treatment of prohibitory departure policy and §3742(f) review is unaltered.
+
+**Operative remedy or transition:** Vacate and remand for the governing version, the exclusion’s effect, temporal applicability, lawful independent sentencing grounds and consequences of any guideline error. No specified replacement sentence or reopening of final cases.
+
+**Treatment of earlier authority:**
+
 - Williams, March 9, 1992: preserves statutory error and remand analysis; no automatic replacement sentence.
 
 ### Firearm sentencing for multiple convictions
@@ -1031,7 +1031,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 - Scott v. Illinois, 440 U.S. 367 (1979): preserves the actual-imprisonment boundary for the original appointed-counsel requirement; the fine-only conviction is treated as valid.
 - Baldasar v. Illinois, 446 U.S. 222 (1980): its particular judgment and fractured reasoning remain; only four Justices vote for general overruling, and the Court permits the present Guidelines application without deciding a conclusive mandatory-enhancement scheme.
 - Marks v. United States, 430 U.S. 188 (1977): does not convert Blackmun's original-invalidity rationale in Baldasar into five votes for the valid-but-unavailable rationale, or make four present overruling votes five.
-- Stinson v. United States, May 3, 1993: preserves commentary's authority subject to constitutional, statutory and Guideline limits; commentary does not itself answer the constitutional objection.
+- Stinson v. United States, May 3, 1993: gives commentary effect only within a choice the guideline lawfully leaves open and subject to constitutional and statutory limits; commentary does not itself answer the constitutional objection.
 - Custis v. United States, May 23, 1994: distinguishes the ACCA collateral-attack channel from this challenge to a Scott-valid conviction's subsequent use; the counsel-deprivation exception is unchanged.
 - Parke v. Raley, December 1, 1992, and Godinez v. Moran, June 24, 1993: preserve their distinct proof/regularity and actual-waiver rules; neither establishes waiver or nonindigency here.
 
@@ -1585,7 +1585,7 @@ For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to
 
 **Operative remedy or transition:** Preserve vacatur of Hurtado's 37-month sentence unanimously; vacate the mandatory §2J1.5 direction, 5–4. Resentence on supported grounds without a preselected guideline, fixed term or appellate invention of reasons; the contempt conviction is unchallenged.
 
-**Treatment of earlier authority:** Stinson makes explanatory commentary authoritative unless unconstitutional, contrary to statute, inconsistent with the guideline or plainly erroneous; it cannot amend contrary text. Koon/Powell preserves task-sensitive review, correction of legal or unsupported-ground errors, and deference to supported sentencing judgments.
+**Treatment of earlier authority:** Stinson makes explanatory commentary that implements a choice the guideline lawfully leaves open authoritative unless unconstitutional or contrary to statute; it cannot expand or amend the guideline or displace a binding judicial construction that left no such choice open, and beyond such a choice it may only persuade. Koon/Powell preserves task-sensitive review, correction of legal or unsupported-ground errors, and deference to supported sentencing judgments.
 
 ### Capital mitigation instructions
 
@@ -2166,7 +2166,7 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Operative remedy or transition:** The Seventh Circuit is affirmed; the supported determination and 188-month sentence stand without resentencing or regrouping.
 
-**Treatment of earlier authority:** Koon and Powell supply the separation of legal error from supported sentencing application; Stinson supplies the authority of consistent commentary. Ornelas and Fields/Crawley retain independent review for their constitutional search thresholds and do not govern all mixed questions. First Options supports allocating review according to the task. Apprendi's reservations and Almendarez-Torres's confined judgment remain unchanged.
+**Treatment of earlier authority:** Koon and Powell supply the separation of legal error from supported sentencing application; Stinson supplies the effect of commentary that implements a choice the guideline lawfully leaves open. Ornelas and Fields/Crawley retain independent review for their constitutional search thresholds and do not govern all mixed questions. First Options supports allocating review according to the task. Apprendi's reservations and Almendarez-Torres's confined judgment remain unchanged.
 
 ### Capital mitigation mechanisms and habeas effect review
 

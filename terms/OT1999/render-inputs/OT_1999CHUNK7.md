@@ -368,7 +368,7 @@ The direction to vacate the surcharge and dismiss Hartford's independent section
 
 The contrary argument invokes historical surcharge practice, benefit to the lender and the risk that a trustee in an insolvent estate may lack an incentive to collect. Section 506(c) itself creates the collateral charge, so the issue is not whether all priority exceptions are forbidden. It is who may enforce this one independently. Sections 503 and 1109 do different work: estate-expense treatment and Chapter 11 participation do not give Hartford an independent collateral action in converted Chapter 7. Historical practice and policy cannot override that enacted allocation. No actual trustee refusal or misconduct is found.
 
-Patterson and Taylor enforce coherent statutory text and procedure; Noland and CF&I preserve actual Code equity while rejecting replacement of enacted choices with general fairness. PBGC distinguishes underlying rights from allowance and distribution. Mertens similarly requires attention to the remedy Congress authorized; it does not decide this statute by analogy alone. Dewsnup's confined lien-meaning uncertainty supplies no reason to disregard the named claimant here.
+Patterson and Taylor enforce coherent statutory text and procedure; Noland and CF&I preserve actual Code equity while rejecting replacement of enacted choices with general fairness. PBGC distinguishes underlying rights from allowance and distribution. Mertens similarly requires attention to the remedy Congress authorized; it does not decide this statute by analogy alone. Dewsnup's construction of section 506's lien-avoidance provisions supplies no reason to disregard the named claimant here.
 
 The Court reserves authorized derivative pursuit, assignment, actual trustee recovery, its allocation or recovery before payment of the expense, debtor-in-possession action and genuinely separate remedies on their own predicates. Hartford's Rule 7071/Rule 71 financing-order theory was first raised en banc and rejected as an unpleaded matter outside that limited review; the reservation does not revive it. Ultimate collateral benefit and administrative allowance remain unadjudicated.
 
@@ -378,7 +378,7 @@ The Court reserves authorized derivative pursuit, assignment, actual trustee rec
 - **United States v. Noland** and **United States v. Reorganized CF&I Fabricators:** Applied to preserve authorized bankruptcy equity while rejecting a substitute allocation unsupported by the Code; no universal misconduct rule is added.
 - **PBGC v. CF&I Fabricators:** Its distinction between underlying entitlement, allowance and distribution supports treating section 503 and section 506(c) as separate questions.
 - **Mertens v. Hewitt Associates:** Applied for attention to the statutorily authorized remedy; its ERISA remedy holding does not itself answer the different bankruptcy text.
-- **Dewsnup v. Timm:** Distinguished as a confined contextual construction of lien language; it creates no general authority to replace a named claimant with another.
+- **Dewsnup v. Timm:** Distinguished as a construction of section 506's lien-avoidance provisions; it creates no general authority to replace a named claimant with another.
 
 ## Law After Decision
 

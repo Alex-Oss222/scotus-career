@@ -7,7 +7,7 @@
 | January 15, 1992 | INS v. Doherty, No. 90-925 | Merits decision | Asylum reversed; withholding affirmed by equal division; implementation in the Second Circuit. |
 | January 15, 1992 | White v. Illinois, No. 90-6113 | Merits decision | State judgment affirmed; Supreme Court review of the granted claim ends. |
 | January 15, 1992 | Rufo v. Inmates of Suffolk County Jail; Rapone v. Inmates of Suffolk County Jail, Nos. 90-954 and 90-1004 | Merits decision | Both judgments vacated; cases return to the district court; decree remains binding. |
-| January 15, 1992 | Dewsnup v. Timm, No. 90-741 | Merits decision | Dismissal of the debtor's lien-reduction action stands; Supreme Court review ends. |
+| January 15, 1992 | Dewsnup v. Timm, No. 90-741 | Merits decision | Tenth Circuit judgment vacated; case remanded for the bankruptcy court to determine §506(a)'s application and apply §506(d). |
 | January 22, 1992 | Wyoming v. Oklahoma, No. 112, Original | Merits decision and injunction | Act invalidated and enforcement enjoined; original jurisdiction remains open for implementation. |
 | January 22, 1992 | INS v. Elias-Zacarias, No. 90-1342 | Merits decision | Ninth Circuit judgment reversed; Board's denial remains effective without further review of the connection to political opinion. |
 | January 27, 1992 | Presley v. Etowah County Commission; Mack v. Russell County Commission, Nos. 90-711 and 90-712 | Merits decision | Both noncoverage judgments affirmed; Road Supervision ruling and other district-court claims continue. |
@@ -222,49 +222,49 @@ Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter participat
 
 #### Judgment
 
-The Tenth Circuit judgment is affirmed.
+The Tenth Circuit judgment is vacated, and the case is remanded.
 
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| Section 506(d) claim to reduce the lien to the property's value | Affirmed, 5-3 | White, Blackmun, Stevens, O'Connor, Kennedy | Stone, Scalia, Souter would reverse and remand | The lien is not reduced; dismissal stands |
+| Section 506(d) claim to reduce the lien to the property's value | Vacated and remanded, 5-3 | Stone, White, Blackmun, Scalia, Souter | Stevens, O'Connor, Kennedy would affirm | The dismissal with prejudice does not stand; the bankruptcy court determines whether §506(a) applies to the property and then applies §506(d) and its exceptions |
 
 #### Opinion Topology
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court | Blackmun | White, Stevens, O'Connor, Kennedy | Affirms dismissal of the §506(d) claim | Full opinion |
-| Dissent | Stone | Scalia, Souter | Would reverse and remand | Full opinion |
+| Opinion of the Court | Scalia | Stone, White, Blackmun, Souter | Vacates and remands on the §506(d) claim | Full opinion |
+| Dissent | O'Connor | Stevens, Kennedy | Would affirm dismissal of the §506(d) claim | Full opinion |
 
 #### Controlling Propositions and Authority
 
-##### Allowed real-property liens in the presented Chapter 7 setting
+##### Section 506(a) secured status governs lien avoidance under §506(d)
 
-**Controlling proposition:** In the Chapter 7 setting presented, §506(d) does not reduce a lien on real property to its current judicially determined value when the claim is allowed under §502 and secured by that lien. Section 506(a)'s valuation for treatment of a claim does not, on these facts, compel avoidance of the lien's excess under §506(d); other statutory settings and express exceptions remain outside the decision.
+**Controlling proposition:** Section 506(d) voids a lien to the extent that it secures a claim against the debtor that is not an allowed secured claim, and "allowed secured claim" in subsection (d) carries the meaning subsection (a) gives it. Where §506(a) properly applies to an allowed claim secured by a lien on property in which the estate has an interest, the claim is secured to the extent of the value of the creditor's interest and unsecured for the remainder; that secured status governs §506(d), so the lien is void to the extent it secures the unsecured remainder, subject to the exceptions in §506(d)(1) and (2) and other applicable Code restrictions. Courts decide three questions: whether the claim is allowed; to what extent it is secured under the applicable statutory valuation provision; and whether the Code authorizes avoidance of the lien to the remaining extent. The creditor's acquisition of a valid lien before bankruptcy does not answer the third question. Whether §506(a) applies to the property at the legally relevant time (including the effect of any abandonment), the availability and timing of valuation, and reorganization-specific restrictions remain outside the decision, which confers no unrestricted entitlement to modify mortgage rights.
 
-**Authority:** Blackmun's opinion, joined by White, Stevens, O'Connor and Kennedy; five of eight participating Justices control the statutory construction and affirmance.
+**Authority:** Scalia's opinion, joined by Stone, White, Blackmun and Souter; five of eight participating Justices control the statutory construction, the reservation of the antecedent estate-interest questions, and the vacatur and remand.
 
-**Controlling explanation:** The Court holds that this allowed lien survives the requested Chapter 7 strip-down. Section 506's interaction is sufficiently uncertain in this setting that the established distinction between personal liability and the lien informs its construction. Long preserves a lien despite discharge, and Johnson confirms that extinguishing personal liability does not itself extinguish the creditor's claim against the property. Section 506(a) assigns secured and unsecured amounts for the claim's treatment; the Court does not read that valuation as automatically avoiding the corresponding lien under subsection (d). The debtor's adjacent-text reading has force, but it would alter the ordinary survival of an allowed lien and transfer later appreciation without a sufficiently clear instruction in this setting. Ron Pair's attention to enacted text remains governing; the disagreement concerns what these provisions mean together here. The Court confines its answer to the presented real-property lien and decides neither hypothetical applications of §506 nor reorganization-specific restrictions.
+**Controlling explanation:** The Court holds that §506 uses "allowed secured claim" with a single meaning. Subsection (a) determines when and to what extent an allowed claim secured by a lien is a secured claim; subsection (d) attaches a consequence to that status. Giving the same phrase a different meaning in adjacent subsections of one section would require a strong contextual reason, and none appears: reading subsection (d) to protect every allowed claim that happens to be secured by a lien would leave the valuation subsection (a) prescribes without effect on the lien it measures. The express exceptions in (d)(1) and (d)(2) identify when a lien survives despite the claim's status; an unwritten exception for the unsecured portion of an allowed claim cannot be added. Ron Pair requires operative Code text to be applied where its meaning is plain and the result is not demonstrably at odds with congressional design, and Wolas declined to supply a limitation the enacted text omits. Timbers confirms that §506(a) measures a secured claim by the value of the collateral, and §722 uses "allowed secured claim" in the same sense when it fixes the price of redeeming personal property. Long and Johnson remain sound: a personal discharge does not by itself extinguish a lien, and the creditor's surviving right against the property is a claim. Those decisions address what discharge leaves; they do not decide whether an express avoidance provision reaches part of a lien. The concern that avoidance shifts later appreciation to the debtor is a policy judgment the enacted valuation and avoidance provisions have already made. The bankruptcy court dismissed on an assumed abandonment, and the Tenth Circuit affirmed on the premise that the property was no longer an estate interest for §506(a), without any court determining whether, when, or with what effect the property left the estate, or when §506(a)'s estate-interest condition is measured for §506(d). The Court does not resolve those antecedent questions on this record or itself reduce the lien; the bankruptcy court decides them on remand and then applies §506(d) and its exceptions.
 
 **Precedent treatment:**
 
-- *Long v. Bullard*, 117 U.S. 617 — the ordinary survival of liens through personal discharge remains an interpretive premise, not immunity from every express avoidance provision.
-- *Johnson v. Home State Bank*, 501 U.S. 78 — applied for the distinction between extinguished personal liability and a surviving claim against property.
-- *Farrey v. Sanderfoot*, 500 U.S. 291 — lien survival informs the Code's operation subject to its actual avoidance provisions.
-- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — preserved; the Court finds contextual uncertainty here rather than displacing the priority of clear statutory text.
-- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — §506(a)'s valuation function remains operative; it does not decide this §506(d) question.
-- *Union Bank v. Wolas*, December 11, 1991 — its §547(c)(2) rule remains intact; no lien-avoidance rule is drawn from its treatment of debt maturity.
+- *Long v. Bullard*, 117 U.S. 617 — retained and distinguished: liens ordinarily survive a personal discharge, but that interpretive premise yields to an express statutory avoidance provision such as §506(d).
+- *Johnson v. Home State Bank*, 501 U.S. 78 — retained for the distinction between extinguished personal liability and a surviving claim against property; it does not fix the extent to which §506(d) voids a lien.
+- *Farrey v. Sanderfoot*, 500 U.S. 291 — consistent: lien survival operates subject to the Code's actual avoidance provisions.
+- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — applied: the enacted Code text governs, and the single meaning of "allowed secured claim" within §506 is not demonstrably at odds with congressional design.
+- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — applied: §506(a) measures the secured claim by collateral value, and that measure governs §506(d).
+- *Union Bank v. Wolas*, December 11, 1991 — applied for its refusal to add a limitation the enacted text omits; its §547(c)(2) rule remains intact.
 
 #### Current-Law Effect
 
-Allowed, lien-backed real-property debt in the presented Chapter 7 posture is not stripped down through §506(d) merely because §506(a) values the collateral below the allowed debt. Section 506(a) continues to perform its valuation function. Other subsections, statutory exceptions and reorganization questions are reserved. No constitutional taking or future-valuation question is adjudicated.
+Section 506(d) voids a lien to the extent it secures a claim that is not an allowed secured claim as §506(a) determines that status. Where §506(a) properly applies to an allowed claim secured by property in which the estate has an interest, the lien survives to the extent of the secured claim and is void as to the unsecured remainder, subject to §506(d)(1) and (2) and other applicable Code restrictions. Lien survival through personal discharge continues to operate where no express avoidance provision applies. The application of §506(a) to property no longer in the estate, the time at which its estate-interest condition and valuation are measured, and the consequences of abandonment are reserved, as are other subsections and reorganization-specific restrictions. The decision confers no unrestricted entitlement to modify mortgage rights. No constitutional taking or future-valuation question is adjudicated, and no earlier decision is overruled.
 
 #### Separate Positions Relevant to the Decision
 
-Stone, joined by Scalia and Souter, would read the adjacent provisions consistently: allowance establishes the claim, while §506(a) supplies the amount secured for §506(d). They would preserve the established $39,000 secured portion and avoid only the unsupported excess, subject to preserved exceptions and estate-administration issues on remand. They distinguish Long and Johnson because survival through personal discharge does not defeat an affirmative statutory avoidance provision. Reliance interests cannot supply an unwritten exception to the enacted valuation language.
+O'Connor, joined by Stevens and Kennedy, would affirm. In her view §506's interaction is sufficiently uncertain in this setting that the established distinction between personal liability and the lien informs its construction: Long preserves a lien despite discharge, and Johnson confirms that extinguishing personal liability does not itself extinguish the creditor's claim against the property. She would read §506(a) as assigning secured and unsecured amounts for the claim's treatment and §506(d) as not reducing, in this Chapter 7 setting, a real-property lien that secures a claim allowed under §502, so that the allowed lien survives the requested strip-down. She acknowledges that the debtor's adjacent-text reading has force, but would not read it to alter the ordinary survival of an allowed lien or transfer later appreciation to the debtor without a sufficiently clear instruction. Ron Pair's attention to enacted text remains governing for her; the disagreement concerns what these provisions mean together. She would confine that answer to the presented real-property lien, reserve reorganization-specific restrictions, and leave the dismissal in place without adopting the Tenth Circuit's abandonment rationale.
 
 #### Mandate, Remedy, and Stage
 
-The allowed lien is not reduced under §506(d) to the judicially determined property value. The affirmance leaves the dismissal with prejudice in place and ends Supreme Court review. The Court does not adopt the Tenth Circuit's abandonment rationale or make a new finding about administration of the estate. No valuation rehearing, new abandonment finding, or retained jurisdiction is ordered.
+The Tenth Circuit judgment affirming dismissal of the debtor's strip-down action is vacated, and the case is remanded; the dismissal with prejudice does not stand. On remand the bankruptcy court determines whether §506(a) applies to the property at the legally relevant time, including the consequences of any abandonment, and then applies §506(d) and its exceptions. The Court neither adopts nor rejects the Tenth Circuit's abandonment rationale, does not itself reduce the lien to the $39,000 value, and makes no abandonment finding or finding about administration of the estate. Supreme Court review ends without retained jurisdiction.
 
 **End of entry: Dewsnup v. Timm, merits decision, January 15, 1992.**
 

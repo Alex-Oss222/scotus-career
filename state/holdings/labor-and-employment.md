@@ -1568,7 +1568,7 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Docket or dockets:** No. 95-897.
 **Decided:** February 19, 1997.
 
-For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Federal Courts — State immunity and local public bodies (The Board's local relationship does not make it an arm of Missouri); Administrative Law — Interpretation of agency regulations (The Secretary's fair and considered regulatory interpretation controls within its legal bounds).
+For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Federal Courts — State immunity and local public bodies (The Board's local relationship does not make it an arm of Missouri); Administrative Law — Interpretation of agency regulations (An agency's interpretation of its own regulation controls only on independently established conditions).
 
 ##### The salary-basis rule validly implements the public-employee exemption
 
@@ -2594,7 +2594,7 @@ The compliance, notices and limited Headquarters direction remain enforceable. N
 - *ICC v. Boston & Maine Corp.* supplies the discernible-agency-ground requirement. The Authority's contractual explanation is acknowledged rather than replaced with counsel's reasoning.
 - *Good Samaritan Hospital v. Shalala* preserves permissible considered changes of interpretation. Change alone does not disqualify the Authority's construction or compel this remand.
 - *AT&T Corp. v. Iowa Utilities Board* supplies the distinction between implementation authority, particular statutory restrictions and rules requiring agency reconsideration under the correct allocation. Its telecommunications rules are not transferred to federal labor relations.
-- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory deference; an administrative label cannot settle statutory power.
+- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory construction; an administrative label cannot settle statutory power.
 - *Lebron v. National Railroad Passenger Corp.* permits consideration of a fairly included legal argument within a presented claim. The general-duty question here is expressly presented and supplies an actual agency premise; no new question or relief is added.
 
 **Limits and questions not reached:** Federal labor law now rejects a judicial categorical prohibition on all union-initiated midterm bargaining and all advance contractual clauses requiring it. The Authority retains responsibility for a reasoned choice within Congress's actual limits. The Court establishes neither a universal duty to entertain every midterm proposal nor final mandatory negotiability of this particular clause.

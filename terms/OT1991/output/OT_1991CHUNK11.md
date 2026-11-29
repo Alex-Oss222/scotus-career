@@ -743,17 +743,17 @@ The Court affirms the Fourth Circuit judgment excluding Shumate's qualifying pen
 
 - Guidry v. Sheet Metal Workers National Pension Fund, 493 U.S. 365 (1990): applied for enforceability and the refusal to create an equitable exception; its statutory exceptions and reserved plan-fiduciary issue remain intact.
 - Union Bank v. Wolas, December 11, 1991: applied for giving effect to an enacted bankruptcy provision despite a proposed policy limitation; its ordinary-course preference holding remains unchanged.
-- Dewsnup v. Timm, January 15, 1992: distinguished as a context-specific construction preserving an allowed real-property lien, not a restriction of §541(c)(2) to state law; no holding is overruled.
+- Dewsnup v. Timm, January 15, 1992: distinguished as a construction of §506's lien-avoidance provisions, not a restriction of §541(c)(2) to state law; no holding is overruled.
 
 #### Limits and Current-Law Effect
 
-Section 541(c)(2)'s inclusion of federal law resolves a question left open by the prior framework and this Term's decisions. An established beneficial trust interest with this ERISA-enforceable restriction is excluded. The holding does not change exemption deadlines, ERISA employee classification, preference defenses, or Dewsnup's protection of an allowed real-property lien. Policy observations confirm the textual rule and do not create an independently sufficient alternative holding.
+Section 541(c)(2)'s inclusion of federal law resolves a question left open by the prior framework and this Term's decisions. An established beneficial trust interest with this ERISA-enforceable restriction is excluded. The holding does not change exemption deadlines, ERISA employee classification, preference defenses, or Dewsnup's §506 lien-avoidance construction. Policy observations confirm the textual rule and do not create an independently sufficient alternative holding.
 
 The Court does not determine other plans, nontrust interests, statutory exceptions, distributed benefits, the alternative exemption under §522(b)(2)(A), or whether §522(d)(10)(E) covers presently payable benefits or undistributed corpus. Statutory avoidance remedies are neither adjudicated nor displaced.
 
 #### Separate Positions Relevant to the Decision
 
-Scalia joins the entire Court opinion and emphasizes consistent usage within the Bankruptcy Code. His criticism of the interpretive approach in Dewsnup, which preserved an allowed real-property lien, does not qualify the present holding or overrule that decision.
+Scalia joins the entire Court opinion and emphasizes consistent usage within the Bankruptcy Code. His observation that Dewsnup read §506(a) and §506(d) consistently does not qualify the present holding or enlarge that decision.
 
 Stone concurs in the judgment on the enacted phrase's inclusion of federal law and the established trust and enforceability requirements. In his view, §522 independently protects interests not already excluded, and Guidry's enforcement of pension antialienation prevents equitable disapproval of the beneficiary from overriding the enacted protection. He reserves plans outside ERISA, nontrust interests, statutory exceptions, and distributed benefits; his separate writing supplies no general pension immunity or constitutional pension entitlement.
 

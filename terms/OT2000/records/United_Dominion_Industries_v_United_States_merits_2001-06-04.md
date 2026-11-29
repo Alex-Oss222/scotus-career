@@ -100,7 +100,7 @@ Haggar enforces actual delegated choices; Christensen does not permit interpreta
 - United States v. Haggar Apparel Co.: preserves enforceable delegated rules and their statutory boundaries; power to promulgate a different rule does not supply a limitation absent from this one.
 - Christensen v. Harris County: preserves the difference between interpretation and amendment of operative regulatory terms, without adopting a general bar to administrative interpretation.
 - Gitlitz v. Commissioner: preserves its express income classification and sequencing holdings and rejects a policy override of those terms; it does not decide this separate taxpayer-account question by analogy alone.
-- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its deference holding remains effective within its own predicates.
+- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its independent construction, which treats Treasury's established interpretation as persuasive, remains effective within its own predicates.
 
 No controlling tax holding is overruled. The competing general tax canons in the separate writings are not adopted as a majority rule.
 
@@ -244,7 +244,7 @@ Haggar enforces actual delegated choices; Christensen does not permit interpreta
 - United States v. Haggar Apparel Co.: preserves enforceable delegated rules and their statutory boundaries; power to promulgate a different rule does not supply a limitation absent from this one.
 - Christensen v. Harris County: preserves the difference between interpretation and amendment of operative regulatory terms, without adopting a general bar to administrative interpretation.
 - Gitlitz v. Commissioner: preserves its express income classification and sequencing holdings and rejects a policy override of those terms; it does not decide this separate taxpayer-account question by analogy alone.
-- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its deference holding remains effective within its own predicates.
+- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its independent construction, which treats Treasury's established interpretation as persuasive, remains effective within its own predicates.
 
 No controlling tax holding is overruled. The competing general tax canons in the separate writings are not adopted as a majority rule.
 

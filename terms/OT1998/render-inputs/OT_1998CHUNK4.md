@@ -1006,10 +1006,12 @@ All nine support denial of the Board, federal-question, independent-APA and mand
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court | Kennedy | Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer in full; Stone-Zsela only as stated | Supports the whole affirmance | The eight Associates join Parts I–V; Stone-Zsela joins I-A's statutory ground and V's disposition and reservations, but not I-B's regulatory-deference rationale or the grounds in II–IV |
-| Judgment-only agreement on alternative routes | Stone-Zsela; no separate writing | — | Agrees in affirmance on the federal-question, APA and mandamus components | Judgment on Parts II–IV only |
+| Opinion of the Court, Parts I and III–VI | Kennedy | Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer in full; Stone-Zsela only as stated | Supports the whole affirmance | The eight Associates join Parts I and III–VI; Stone-Zsela joins Part I's statutory ground and Part VI's disposition and reservations, but not the grounds in Parts III–V |
+| Opinion of the Court, Part II | Stone-Zsela | Scalia, Souter, Ginsburg and Breyer | Supports Part I's conclusion by independent construction of the reopening regulations | Part II's regulatory construction |
+| Concurrence in the judgment as to Part II | Kennedy | Stevens, O'Connor and Thomas | Agrees that the regulation opens no Board route over the refusal, on narrower grounds | Judgment only on Part II's point; each joins Parts I and III–VI of the Court's opinion |
+| Judgment-only agreement on alternative routes | Stone-Zsela; no separate writing | — | Agrees in affirmance on the federal-question, APA and mandamus components | Judgment on Parts III–V only |
 
-No separate opinion is filed.
+Kennedy's concurrence in the judgment as to Part II is the only separate opinion.
 
 ## Holdings
 
@@ -1017,27 +1019,33 @@ No separate opinion is filed.
 
 **Holding and operative rule:** A fiscal intermediary's discretionary refusal to reopen a final reimbursement determination is not a new final determination as to the amount of total program reimbursement under 42 U.S.C. §1395oo(a)(1)(A)(i). Judicial review of the Board's final jurisdictional ruling under §1395oo(f)(1) permits deciding that question; it does not give the Board jurisdiction over the refusal or authorize direct judicial calculation of reimbursement.
 
-**Authority:** Part I-A of Kennedy's opinion is joined by all eight other Justices. Part I-B's additional regulatory construction and deference ground is joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; Stone-Zsela does not join that ground. Each stated rationale commands a majority at that scope.
+**Authority:** Part I of Kennedy's opinion is joined by all eight other Justices; its statutory holding commands nine votes and independently sustains the Board's dismissal.
 
-**Controlling explanation — I-A, statutory ground:** The Court holds that the refusal leaves the earlier amount determination in place. Congress supplied a 180-day appeal period; the regulation supplies a distinct, ordinarily three-year opportunity to request reopening. Treating every refusal as a new amount determination would allow a provider to renew the statutory appeal simply by requesting reconsideration. The provider's contrary argument—that refusal finally leaves payment unchanged—confuses the effect of preserving an earlier decision with a new decision about its amount. The Board's authority under §1395oo(d) over matters in a cost report operates once the hearing conditions are met; it does not remove them. The credibility of the asserted cost error supplies no missing jurisdiction.
+**Controlling explanation:** The Court holds that the refusal leaves the earlier amount determination in place. Congress supplied a 180-day appeal period; the regulation supplies a distinct, ordinarily three-year opportunity to request reopening. Treating every refusal as a new amount determination would allow a provider to renew the statutory appeal simply by requesting reconsideration. The provider's contrary argument—that refusal finally leaves payment unchanged—confuses the effect of preserving an earlier decision with a new decision about its amount. The Board's authority under §1395oo(d) over matters in a cost report operates once the hearing conditions are met; it does not remove them. The credibility of the asserted cost error supplies no missing jurisdiction.
 
-**Controlling explanation — I-B, regulatory support:** Section 405.1885(c) gives reopening jurisdiction exclusively to the body that last decided the matter; §405.1889 separately recognizes review when actual reopening produces a revision in the reimbursement amount. The Secretary's considered reading respects that distinction. *Auer* requires a fair and considered regulatory interpretation consistent with the text, and *Thomas Jefferson University* applies that bounded deference to Medicare regulations. The manual explains this arrangement rather than creating jurisdiction or independently amending law, consistently with *Guernsey*. The interpretation leaves the regulation's mandatory reopening commands intact. An agency's jurisdictional label is not conclusive, and deference does not replace the statutory analysis.
+### II. The regulation separately allocates reopening authority and review of an actual revision
 
-### II. The claim cannot proceed directly under federal-question jurisdiction
+**Holding and operative rule:** Construed independently under *Auer*, 42 C.F.R. §405.1885(c) places reopening jurisdiction exclusively in the body that last decided the matter, and §405.1889 makes an actual revision after reopening a separately reviewable determination. A refusal to reopen is not such a revision and opens no regulatory route to the Board. The regulation confirms, without enlarging or contracting, the statutory boundary stated in Holding I.
+
+**Authority:** Stone-Zsela delivers Part II for himself, Scalia, Souter, Ginsburg and Breyer; it commands five votes. Kennedy, Stevens, O'Connor and Thomas concur in the judgment on this point on the narrower grounds stated in Kennedy's concurrence and do not join Part II's reasoning.
+
+**Controlling explanation:** The Court holds that the regulation, independently construed, separates the two events. Under *Auer*, a court determines a regulation's meaning with the ordinary tools of construction. The administering agency's reading controls only if genuine uncertainty remains after that inquiry, the choice lies within lawfully delegated authority, and the responsible agency has validly exercised it through an authoritative position consistent with the regulation, its governing statute and any binding judicial construction, reflecting fair, considered and adequately explained judgment that imposes no unfair surprise; otherwise the agency's view receives the weight its reasoning earns under *Skidmore v. Swift & Co.* Here text and structure answer the question. Section 405.1885(c) gives reopening jurisdiction exclusively to the body that last decided the matter; §405.1889 provides review when an actual reopening produces a revision in the reimbursement amount. A refusal makes no revision and so triggers no review under §405.1889, and paragraph (c) gives the Board no reopening authority over the intermediary's determinations. The Secretary's reading agrees with that construction and persuades for that reason; it does not control merely because it is permissible, and the result does not depend on deference. The manual explains this arrangement rather than creating jurisdiction or independently amending law, consistently with *Guernsey*. The construction leaves the regulation's mandatory reopening commands in paragraphs (b) and (d) intact. An agency's jurisdictional label is not conclusive, and the regulation confirms rather than replaces the statutory analysis in Part I.
+
+### III. The claim cannot proceed directly under federal-question jurisdiction
 
 **Holding and operative rule:** Incorporated §405(h) bars the asserted 28 U.S.C. §1331 route because this request seeks reopening for additional Medicare reimbursement and derives its standing and substantive basis from the Medicare scheme. Describing the requested order as procedural does not remove that claim from the statute.
 
-**Authority:** Kennedy's Part II, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings III and IV.
+**Authority:** Kennedy's Part III, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings IV and V.
 
 **Controlling explanation:** The Court holds that the requested reopening is a means of obtaining payment under Medicare. *Heckler v. Ringer* supplies the arising-under inquiry and does not allow a claimant to escape statutory channeling by requesting a preliminary procedural step. *Michigan Academy* recognizes a presumption of review in its different Part B setting; it does not promise a new district-court route whenever the claimant has not used an original statutory appeal. This scheme offered an original Board appeal followed by judicial review. The missed deadline matters to that arrangement, but it is not treated as nonexhaustion of the separate, later refusal claim. No distinct colorable constitutional claim is presented, and no independently authorized constitutional channel is foreclosed.
 
-### III. The APA supplies no independent jurisdiction
+### IV. The APA supplies no independent jurisdiction
 
 **Holding and operative rule:** The Administrative Procedure Act does not independently confer subject-matter jurisdiction over this refusal to reopen. Its review standards do not supply jurisdiction missing from the asserted statutory routes.
 
 **Controlling explanation:** The Court holds that *Califano v. Sanders*, which rejects the APA as an independent jurisdictional grant, governs. The provider expressly asks the Court to reconsider that rule based on Medicare's corrective-adjustment command. That command regulates lawful reimbursement; it does not amend the APA's jurisdictional character or create an exception when §1331 is barred. Section 1395oo(f)'s use of APA standards in an authorized action likewise does not establish that every proposed action is authorized. The Court neither decides the reimbursement claim nor adopts a separate factual conclusion about the salary evidence. No distinct colorable constitutional claim is presented; the treatment of such a claim is not decided away.
 
-### IV. No clear duty to reopen these determinations supports mandamus
+### V. No clear duty to reopen these determinations supports mandamus
 
 **Holding and operative rule:** Assuming without deciding that incorporated §405(h) does not universally preclude mandamus under 28 U.S.C. §1361, mandamus fails because no clear nondiscretionary duty to reopen these final determinations is established. The denial rests on the absence of that duty, not on failure to exhaust the available avenues concerning the refusal.
 
@@ -1047,11 +1055,11 @@ Section 405.1885(a) permits reopening on a timely motion and ordinarily requires
 
 Paragraph (e) applies paragraphs (a) and (b) to periods ending on or after December 31, 1971, and the three-year limit to earlier periods reopened after May 27, 1972; it changes nothing for 1989. Section 405.1887 requires written notice of reopening, an explanation when revision follows, and a reasonable opportunity for additional evidence or argument in the reopening. Section 405.1889 separately permits review of an actual post-reopening revision in reimbursement. Those provisions do not require granting every request. The manual's new-material-evidence, clear-error and inconsistency considerations cannot override the distinct regulatory commands. The compensation claim's possible accuracy therefore does not establish a clear present reopening duty.
 
-### V. The affirmance decides the presented routes and preserves their limits
+### VI. The affirmance decides the presented routes and preserves their limits
 
 **Holding and operative rule:** The Sixth Circuit's judgment is affirmed without a reimbursement award, reopening order, Board merits hearing or further remand. Timely initial appeals, actual reopening followed by a new determination, genuinely presented regulatory procedural violations and independently authorized constitutional channels retain their own requirements and are not decided here.
 
-**Authority:** All nine Justices join Part V's stated disposition and reservations. The conclusions about the independent routes remain controlled by the distinct coalitions stated above.
+**Authority:** All nine Justices join Part VI's stated disposition and reservations. The conclusions about the regulatory construction and the independent routes remain controlled by the distinct coalitions stated above.
 
 **Controlling explanation:** The Court holds only that the routes presented do not authorize relief on this record. An established mandatory reopening trigger, actual amount revision or independently supported constitutional claim would present its own question under the lawful channel governing it; none receives automatic review or relief. The possible absence of the intermediary as a party supplies no independent dismissal ground. Nor do four constituent reports establish an unraised amount-in-controversy or grouping defect. The decision does not determine the proper compensation amount, compel payment of a claimed cost, or declare all reopening-related actions unreviewable.
 
@@ -1060,18 +1068,21 @@ Paragraph (e) applies paragraphs (a) and (b) to periods ending on or after Decem
 - *Califano v. Sanders* is followed: the APA supplies no independent subject-matter jurisdiction. Its treatment of genuine constitutional claims is not displaced.
 - *Heckler v. Ringer* supplies the Medicare arising-under analysis and mandamus's clear-duty requirement. Its reservation about universal §405(h) preclusion of mandamus remains open.
 - *Bowen v. Michigan Academy of Family Physicians* is distinguished: its review presumption does not create a new route around the original provider-appeal scheme.
-- *Auer v. Robbins* and *Thomas Jefferson University v. Shalala* support the eight-Justice regulatory rationale within their text-consistency and considered-interpretation limits; neither makes agency labels conclusive.
+- *Auer v. Robbins* is applied in the five-Justice regulatory construction: the regulation is construed independently, and because it leaves no genuine interpretive choice on the allocation of reopening authority and revision review, the Secretary's reading persuades by its fit with the text rather than controlling as a permissible reading. It makes no agency label conclusive.
+- *Thomas Jefferson University v. Shalala* is consistent: a Medicare reimbursement regulation is applied according to its text and structure, and the agency's actual explanation must be supported.
 - *Shalala v. Guernsey Memorial Hospital* preserves the distinction between a lawful manual explanation and an amendment of binding law.
 - *Good Samaritan Hospital v. Shalala* is applied to keep corrective adjustments within authorized reimbursement methods; it supplies no general duty to reopen final cost reports.
 - *Regions Hospital v. Shalala* is distinguished and preserved: correcting a historical input for future payments does not reopen a closed annual payment or impose a reciprocal reopening duty here.
 
 ## Law After Decision
 
-A bare discretionary reopening refusal does not renew the original Board appeal. The courts may review the Board's jurisdictional ruling without acquiring authority to review the underlying refusal or calculate reimbursement through that channel. These asserted federal-question, independent-APA and mandamus routes fail separately. Actual revisions after reopening, mandatory HCFA-notification and fraud-or-similar-fault triggers, properly presented procedural violations and independently authorized constitutional claims retain their distinct terms and channels; the decision promises no automatic remedy for them. The original reimbursement remains undisturbed without a decision approving its substantive amount.
+A bare discretionary reopening refusal does not renew the original Board appeal. The courts may review the Board's jurisdictional ruling without acquiring authority to review the underlying refusal or calculate reimbursement through that channel. Independently construed, the reopening regulations leave reopening with the body that last decided the matter and make only an actual post-reopening revision separately reviewable; that construction confirms the statutory boundary without resting it on deference to the Secretary's reading. These asserted federal-question, independent-APA and mandamus routes fail separately. Actual revisions after reopening, mandatory HCFA-notification and fraud-or-similar-fault triggers, properly presented procedural violations and independently authorized constitutional claims retain their distinct terms and channels; the decision promises no automatic remedy for them. The original reimbursement remains undisturbed without a decision approving its substantive amount.
 
 ## Separate Writings
 
-No separate opinion is filed. The partial join and judgment-only agreement are stated in Opinion Topology.
+Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment as to Part II. They join Parts I and III–VI of the Court's opinion. In their view Part I's statutory holding is sufficient by itself to sustain the Board's dismissal: a refusal to reopen is not a new amount determination, and the regulation does not alter that statutory threshold. They agree that §405.1885(c) and §405.1889 are consistent with that holding, separately addressing reopening authority and an actual revision, and that the Secretary's considered reading of her regulation is a permissible one consistent with its text. Adhering to the less restrictive approach of Kennedy's Auer concurrence in the judgment, they would not decide the regulation's meaning through the independent-construction framework Part II applies, and they would not decide whether any genuine interpretive choice remains. They agree that no manual has legislative force, that paragraphs (b) and (d) keep their mandatory commands, and that an agency's characterization of jurisdiction cannot settle statutory power. The concurrence is noncontrolling.
+
+Stone-Zsela's judgment-only agreement on Parts III–V is stated in Opinion Topology; he files no separate writing.
 
 ## Procedure After Action
 

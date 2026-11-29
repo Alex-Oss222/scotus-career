@@ -987,13 +987,13 @@ Thomas delivered the opinion of the Court, joined by Stone-Zsela, O'Connor, Scal
 
 The recipient list and the description of compensable services perform different tasks. The amended list identifies the persons entitled to an award; the retained reference to an attorney in the services clause describes work performed by an eligible professional. Treating that reference as an independent entitlement would reinsert the category removed from the list. The missing conjunction and imperfect parallelism leave a workable authorization because an employed attorney may be a professional person.
 
-Hartford Underwriters requires the statutory claimant entitlement before recovery, and Patterson v. Shumate enforces the Code's operative language. Dewsnup's confined contextual reading of lien language does not require adding a recipient to this provision. Lamie's drafting-error contention identifies real textual awkwardness, but the proposed restoration would change the functioning recipient rule rather than resolve language that cannot operate as enacted. Trustee employment provides a Chapter 7 compensation route, and section 330(a)(4)(B) separately addresses individual Chapter 12 and Chapter 13 debtors. The usefulness of services cannot supply an omitted estate-payment entitlement. Lamie's continued service after conversion did not itself supply the section 327 employment that this route requires.
+Hartford Underwriters requires the statutory claimant entitlement before recovery, and Patterson v. Shumate enforces the Code's operative language. Dewsnup's single-meaning reading of section 506, which declines to add an exception the enacted text omits, likewise does not require adding a recipient to this provision. Lamie's drafting-error contention identifies real textual awkwardness, but the proposed restoration would change the functioning recipient rule rather than resolve language that cannot operate as enacted. Trustee employment provides a Chapter 7 compensation route, and section 330(a)(4)(B) separately addresses individual Chapter 12 and Chapter 13 debtors. The usefulness of services cannot supply an omitted estate-payment entitlement. Lamie's continued service after conversion did not itself supply the section 327 employment that this route requires.
 
 ## Precedent Treatment
 
 - **Hartford Underwriters Insurance Co. v. Union Planters Bank:** Applied to require an enacted claimant entitlement before a bankruptcy recovery; service value cannot substitute for eligibility.
 - **Patterson v. Shumate:** Applied for enforcement of the operative Bankruptcy Code provision.
-- **Dewsnup v. Timm:** Distinguished as a confined contextual construction of lien language; it does not require restoring this omitted recipient category.
+- **Dewsnup v. Timm:** Consistent; its single-meaning construction of section 506 declines to add an exception the enacted text omits and does not require restoring this omitted recipient category.
 
 ## Law After Decision
 

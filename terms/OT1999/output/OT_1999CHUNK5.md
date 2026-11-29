@@ -1120,14 +1120,14 @@ For employee requests, customary schedules, peak demands, emergency staffing, su
 
 **Authority:** Part III has six votes: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Thomas.
 
-**Controlling explanation:** Auer concerns a responsible agency's fair and considered interpretation unless plainly erroneous or inconsistent with its regulation. It does not impose a universal rulemaking-format prerequisite on interpretation, but requires actual textual fit. Section 553.23 permits additional consistent terms; section 553.25 protects requests and practical availability. Neither makes employee requests exclusive or requires an agreement covering every scheduling choice. The letter's interpretation therefore adds a condition rather than resolves pertinent ambiguity. The separate inquiry into statutory authority does not replace this own-regulation analysis. No conclusion here forecloses whatever authority the Secretary may possess to adopt a valid new regulation limiting compelled use.
+**Controlling explanation:** Auer gives a responsible agency's interpretation of its own regulation controlling weight only where the regulation leaves a genuine interpretive choice within delegated authority and the agency has validly exercised it; otherwise the interpretation receives Skidmore weight. It does not impose a universal rulemaking-format prerequisite on interpretation, but requires actual textual fit. Section 553.23 permits additional consistent terms; section 553.25 protects requests and practical availability. Neither makes employee requests exclusive or requires an agreement covering every scheduling choice. The letter's interpretation therefore adds a condition rather than resolves pertinent ambiguity. The separate inquiry into statutory authority does not replace this own-regulation analysis. No conclusion here forecloses whatever authority the Secretary may possess to adopt a valid new regulation limiting compelled use.
 
 #### Precedent Treatment
 
 - Moreau retains its distinct earlier-hire practice and later-hire legally capable representative rules; it supplies no finding about this class's actual scheduling terms or general bargaining right.
 - Chevron is distinguished at the threshold of this letter's advisory authority; the Court does not treat every agency statement as binding.
 - Skidmore remains an independent basis for persuasive consideration, including where controlling statutory weight is unavailable.
-- Auer retains fair, responsible interpretation within regulatory text; it permits no amendment of the unambiguous permission at issue.
+- Auer confines controlling weight to a genuine delegated choice validly exercised within regulatory text; it permits no amendment of the unambiguous permission at issue.
 - NationsBank and Smiley retain their actual delegated and authoritative administrative constructions; their holdings do not automatically give this advisory response the same legal force.
 - Boston & Maine preserves an agency's actual discernible ground and forbids judicial invention of its reasoning or authority.
 - FDA and U.S. West retain distinct inquiries into statutory authority, permissible interpretation and independent legal constraints; neither eliminates this statute's implementing grant or makes it unlimited.

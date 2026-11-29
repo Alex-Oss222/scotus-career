@@ -101,13 +101,13 @@ The objection that conditional executive advocacy proves no legal error is subst
 
 The North Carolina amendment is effective background law, but no claimant-specific qualifying action or other statutory predicate establishes it as an independent reason for vacatur. The order rests on the qualified agency development, preserves lawfully available threshold requirements and defenses, and reopens no independently closed issue.
 
-**Precedent treatment:** Henry supplies the reconsideration/merits distinction; Alvarado supplies remand practice without surrendering judicial responsibility. Thomas Jefferson University's own-regulation deference and MCI's statutory boundaries remain distinct and do not predetermine this remand.
+**Precedent treatment:** Henry supplies the reconsideration/merits distinction; Alvarado supplies remand practice without surrendering judicial responsibility. Thomas Jefferson University's independent construction of a regulation, with the agency's view persuasive rather than controlling, and MCI's statutory boundaries remain distinct and do not predetermine this remand.
 
 ## Precedent Treatment
 
 - **Henry v. City of Rock Hill, 376 U.S. 776:** Applied to distinguish reconsideration from a present merits decision.
 - **Alvarado v. United States, 497 U.S. 543:** Applied as remand practice while preserving independent judicial assessment of a Government representation.
-- **Thomas Jefferson University v. Shalala, 512 U.S. 504:** Its qualified own-regulation deference rule remains; it supplies no automatic statutory or constitutional deference here.
+- **Thomas Jefferson University v. Shalala, 512 U.S. 504:** Its independent construction of the regulation, giving the Secretary's view persuasive rather than controlling weight, remains; it supplies no automatic statutory or constitutional deference here.
 - **MCI Telecommunications Corp. v. AT&T, 512 U.S. 218:** Preserves independently enforced statutory limits; no agency position becomes lawful merely by being asserted.
 - **McCarthy v. Madigan, 503 U.S. 140, and Darby v. Cisneros, 509 U.S. 137:** Their distinct statutory, non-APA, and APA exhaustion rules remain undisturbed; this procedural disposition creates no exception.
 

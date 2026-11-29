@@ -975,14 +975,14 @@ The Third Circuit’s conditions-inquiry judgment is reversed and the matter rem
 **Precedent treatment:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 
 ## Precedent Treatment
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 

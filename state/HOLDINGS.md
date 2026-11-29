@@ -2884,7 +2884,7 @@ For the other questions in Hiley v. Barrett, decided 1998-10-09, Eleventh Circui
 - **J.E.B.:** its distinction between genuine explanation and pretext informs review without changing the racial claim into a cause challenge or importing its separate sex-classification test.
 - **Strickland:** applied to the independently necessary prejudice inquiry, assuming deficient lateness without deciding it.
 - **Koon:** applied for correction of legal error, supported factual findings and bounded discretion over permissible grounds and extent. Its mixed-factor remedy remains available where invalid reliance is established; no such harmlessness ruling is made here.
-- **Stinson:** preserves the authoritative force of consistent interpretive commentary, including the criminal-history guidance, without allowing commentary to amend contrary text.
+- **Stinson:** preserves the force of interpretive commentary that implements a choice the guideline lawfully leaves open, including the criminal-history guidance, without allowing commentary to expand or amend the guideline.
 - **Williams:** the whole-record same-sentence and independently reasonable-extent requirements preserved in Koon remain unchanged; an appellate court may not invent substitute sentencing reasons.
 - **Witte** and **Watts:** preserve ordinary relevant-conduct consideration with proof, opportunity and conviction-based limits. No broader acquitted-conduct holding, new conviction or universal sentencing-element classification is adopted.
 - **Peoples Rights Organization:** its separation of definition, actual fault and substantive arms validity remains; its municipal constructions and recklessness default do not amend these federal offenses or Guidelines.
@@ -4837,7 +4837,7 @@ For Cheney v. United States District Court for the District of Columbia, 542 U.S
 **Docket or dockets:** No. 03-6696.
 **Decided:** June 28, 2004.
 
-For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Courts: Habeas and Collateral Review for [What process is required to contest prolonged military custody on a disputed citizen battlefield classification](#what-process-is-required-to-contest-prolonged-military-custody-on-a-disputed-citizen-battlefield-classification).
+For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Courts: Habeas and Collateral Review for [What process is required to contest prolonged military custody on a disputed citizen battlefield classification](#what-process-is-required-to-contest-prolonged-military-custody-on-a-disputed-citizen-battlefield-classification); [Who must prove the factual basis for continued military custody of a citizen, and by what standard](#who-must-prove-the-factual-basis-for-continued-military-custody-of-a-citizen-and-by-what-standard).
 
 ##### Whether the AUMF supplies section 4001(a) authority for detention of the defined battlefield category
 
@@ -4860,7 +4860,7 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Cou
 
 **Limits and questions not reached:** The record establishes no cessation date. The relevant current hostilities-related basis must be examined in lawful-custody review; Zadvydas's immigration-specific six-month framework and security reservation retain their original scope.
 
-**Operative remedy or transition:** The custody inquiry on remand must address the present lawful justification as well as the disputed classification. If that inquiry establishes unlawful custody, effective relief must follow.
+**Operative remedy or transition:** The custody inquiry on remand must address the present lawful justification as well as the disputed classification. Under Stone-Zsela's Part V for five Justices, the Government must prove the qualifying facts, including those supporting the continuing combat-related justification, by clear and convincing evidence; if it does not establish lawful continued custody, effective relief must follow.
 
 **Treatment of earlier authority:** - **Zadvydas v. Davis:** Its purpose-bound method informs the duration limit; its immigration-specific six-month framework and security reservation retain their original scope.
 
@@ -10281,40 +10281,41 @@ The Global mandatory certification and settlement approval must be vacated, with
 
 **Holding:** A fiscal intermediary's discretionary refusal to reopen a final reimbursement determination is not a new final determination as to the amount of total program reimbursement under 42 U.S.C. §1395oo(a)(1)(A)(i). Judicial review of the Board's final jurisdictional ruling under §1395oo(f)(1) permits deciding that question; it does not give the Board jurisdiction over the refusal or authorize direct judicial calculation of reimbursement.
 
-**Proposition-level authority:** Part I-A of Kennedy's opinion is joined by all eight other Justices. Part I-B's additional regulatory construction and deference ground is joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; Stone-Zsela does not join that ground. Each stated rationale commands a majority at that scope.
+**Proposition-level authority:** Part I of Kennedy's opinion is joined by all eight other Justices; its statutory holding commands nine votes and independently sustains the Board's dismissal.
 
-##### Reopening jurisdiction and review of an actual revised reimbursement determination
+##### II. The regulation separately allocates reopening authority and review of an actual revision
 
-**Holding:** Section 405.1885(c) gives reopening jurisdiction exclusively to the body that last decided the matter; §405.1889 separately recognizes review when actual reopening produces a revision in the reimbursement amount. The Secretary's fair, considered reading consistent with those provisions receives regulatory deference, while the regulation's mandatory reopening commands remain intact and an agency's jurisdictional label is not conclusive.
+**Holding:** Construed independently under *Auer v. Robbins*, 42 C.F.R. §405.1885(c) places reopening jurisdiction exclusively in the body that last decided the matter, and §405.1889 makes an actual revision after reopening a separately reviewable determination. A refusal to reopen is not such a revision and opens no regulatory route to the Board. Because text and structure leave no genuine interpretive choice on that allocation, the Secretary's reading persuades by its fit with the text rather than controlling as a permissible reading; the result does not depend on deference. The regulation's mandatory reopening commands remain intact, an agency's jurisdictional label is not conclusive, and the regulation confirms, without enlarging or contracting, the statutory boundary stated in Holding I.
 
-**Proposition-level authority:** Kennedy's Part I-B, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; eight Justices. Stone-Zsela does not join this additional regulatory ground.
+**Proposition-level authority:** Stone-Zsela's Part II of the Opinion of the Court, joined by Scalia, Souter, Ginsburg and Breyer; five Justices. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment on this point: Part I's statutory holding suffices, and the Secretary's considered reading is a permissible one consistent with the regulation's text. Adhering to the less restrictive approach of Kennedy's Auer concurrence in the judgment, those four would not decide whether any genuine interpretive choice remains. That concurrence is noncontrolling.
 
-##### II. The claim cannot proceed directly under federal-question jurisdiction
+##### III. The claim cannot proceed directly under federal-question jurisdiction
 
 **Holding:** Incorporated §405(h) bars the asserted 28 U.S.C. §1331 route because this request seeks reopening for additional Medicare reimbursement and derives its standing and substantive basis from the Medicare scheme. Describing the requested order as procedural does not remove that claim from the statute.
 
-**Proposition-level authority:** Kennedy's Part II, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings III and IV.
+**Proposition-level authority:** Kennedy's Part III, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings IV and V.
 
-##### III. The APA supplies no independent jurisdiction
+##### IV. The APA supplies no independent jurisdiction
 
 **Holding:** The Administrative Procedure Act does not independently confer subject-matter jurisdiction over this refusal to reopen. Its review standards do not supply jurisdiction missing from the asserted statutory routes.
 
-##### IV. No clear duty to reopen these determinations supports mandamus
+##### V. No clear duty to reopen these determinations supports mandamus
 
 **Holding:** Assuming without deciding that incorporated §405(h) does not universally preclude mandamus under 28 U.S.C. §1361, mandamus fails because no clear nondiscretionary duty to reopen these final determinations is established. The denial rests on the absence of that duty, not on failure to exhaust the available avenues concerning the refusal.
 
-##### V. The affirmance decides the presented routes and preserves their limits
+##### VI. The affirmance decides the presented routes and preserves their limits
 
 **Holding:** The Sixth Circuit's judgment is affirmed without a reimbursement award, reopening order, Board merits hearing or further remand. Timely initial appeals, actual reopening followed by a new determination, genuinely presented regulatory procedural violations and independently authorized constitutional channels retain their own requirements and are not decided here.
 
-**Proposition-level authority:** All nine Justices join Part V's stated disposition and reservations. The conclusions about the independent routes remain controlled by the distinct coalitions stated above.
+**Proposition-level authority:** All nine Justices join Part VI's stated disposition and reservations. The conclusions about the regulatory construction and the independent routes remain controlled by the distinct coalitions stated above.
 
 **Treatment of earlier authority:**
 
 - *Califano v. Sanders* is followed: the APA supplies no independent subject-matter jurisdiction. Its treatment of genuine constitutional claims is not displaced.
 - *Heckler v. Ringer* supplies the Medicare arising-under analysis and mandamus's clear-duty requirement. Its reservation about universal §405(h) preclusion of mandamus remains open.
 - *Bowen v. Michigan Academy of Family Physicians* is distinguished: its review presumption does not create a new route around the original provider-appeal scheme.
-- *Auer v. Robbins* and *Thomas Jefferson University v. Shalala* support the eight-Justice regulatory rationale within their text-consistency and considered-interpretation limits; neither makes agency labels conclusive.
+- *Auer v. Robbins* is applied in the five-Justice regulatory construction: the regulation is construed independently, and because it leaves no genuine interpretive choice on the allocation of reopening authority and revision review, the Secretary's reading persuades by its fit with the text rather than controlling as a permissible reading. It makes no agency label conclusive.
+- *Thomas Jefferson University v. Shalala* is consistent: a Medicare reimbursement regulation is applied according to its text and structure, and the agency's actual explanation must be supported.
 - *Shalala v. Guernsey Memorial Hospital* preserves the distinction between a lawful manual explanation and an amendment of binding law.
 - *Good Samaritan Hospital v. Shalala* is applied to keep corrective adjustments within authorized reimbursement methods; it supplies no general duty to reopen final cost reports.
 - *Regions Hospital v. Shalala* is distinguished and preserved: correcting a historical input for future payments does not reopen a closed annual payment or impose a reciprocal reopening duty here.
@@ -12400,9 +12401,9 @@ For the agreement-dependent bar, its relationship to Reynolds and the dismissal 
 
 ##### An unsupported Rule 56(f) request does not require postponement of judgment
 
-**Holding:** The City's Rule 56(f) request was properly denied because, after adequate opportunity, it identified neither particular information to obtain, its expected material effect nor why earlier efforts had failed to secure it. The independent nonrevival ground rests on established territorial history and supplies no omitted-evidence premise for reopening discovery.
+**Holding:** The City's Rule 56(f) request was properly denied because, after adequate opportunity, it identified neither particular information to obtain, its expected material effect nor why earlier efforts had failed to secure it. The legal questions the Court resolves and the federal-law objections left for remand supply no missing-evidence premise for reopening this ruling.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela concurs in the disposition without adding a ground.
+**Proposition-level authority:** Stone-Zsela's Part II of the Opinion of the Court, joined by all eight Associate Justices; nine votes.
 
 **Operative remedy or transition:** Affirm denial of the requested discovery.
 
@@ -15830,13 +15831,31 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 
 **Material application:** The executive declaration records disputed allegations and cannot conclusively establish Hamdi's qualifying status. Supported security accommodations remain permissible only while preserving a meaningful factual contest.
 
-**Limits and questions not reached:** No majority adopts a complete burden of persuasion or Part IV's presumption and military-procedure permissions. O'Connor, Kennedy and Breyer alone permit a rebuttable evidentiary allocation and adequate initial military proceeding; Souter and Ginsburg expressly withhold assent, while Stone-Zsela requires heightened government proof. These opposing allocations are not logical subsets producing a rule under Marks. The six-Justice minimum remains enforceable without adopting any additional proposal.
+**Limits and questions not reached:** No majority adopts Part IV's permission for an adequate, properly authorized initial military status proceeding: O'Connor, Kennedy and Breyer alone permit it, with effective judicial review remaining, and Souter and Ginsburg expressly withhold assent. The controlling burden and standard of proof are stated in the following proposition; Kennedy alone would permit a credible-evidence presumption rebuttable by more persuasive evidence. The six-Justice minimum remains enforceable independently of Part IV's plurality permission.
 
-**Operative remedy or transition:** The remand requires counsel, adequate notice of the asserted factual basis, a meaningful opportunity to respond before a neutral decisionmaker, and effective judicial review and relief if the custody is unlawful. The district court must proceed promptly to test the claimed authority and disputed status. The existing declaration cannot conclusively resolve that contest.
+**Operative remedy or transition:** The remand requires counsel, adequate notice of the asserted factual basis, a meaningful opportunity to respond before a neutral decisionmaker, and effective judicial review and relief if the custody is unlawful. The district court must proceed expeditiously to determine the claimed authority and test the disputed status under the burden of proof stated in the following proposition. The existing declaration cannot conclusively resolve that contest.
 
 **Treatment of earlier authority:** - **Mathews v. Eldridge, 424 U.S. 319:** Applied to the liberty, error and military interests supporting the common process minimum.
 - **INS v. St. Cyr:** Its effective legal-authority review principle remains applicable with actual channel predicates.
 - **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its immigration-custody burdens supply no military-status proof rule.
+
+##### Who must prove the factual basis for continued military custody of a citizen, and by what standard
+
+**Holding:** When the Government continues prolonged domestic military detention of a citizen under the AUMF authorization for the defined battlefield category, it must establish the factual predicates for that detention, including the facts supporting the continuing combat-related justification, by clear and convincing evidence and bears the ultimate burden of persuasion throughout. The court independently determines whether statutory authority exists, and the Executive's invocation of national security earns no evidentiary deference on that legal question. Reliable hearsay where ordinary presentation is genuinely impracticable and lawful protective arrangements that preserve meaningful adversarial testing are permitted, and the Government must show the reliability of material evidence supporting the disputed classification; no executive declaration is conclusive, and no irrebuttable status presumption or presumption shifting the ultimate burden to the detainee is permitted.
+
+**Proposition-level authority:** Part V of the opinion of the Court, delivered by Stone-Zsela; Stone-Zsela, O'Connor, Souter, Ginsburg and Breyer directly adopt this proposition. Souter and Ginsburg join expressly on condition that it states the proof required if the detention is sustained, while maintaining their rejection of the statutory authorization. Kennedy concurs in the remand but would permit a credible-evidence presumption rebuttable by more persuasive evidence; Stevens, Scalia and Thomas do not join.
+
+**Material application:** The Government holds most of the evidence, Hamdi disputes the factual basis, battlefield conditions make ordinary presentation difficult and an erroneous classification may mean years of confinement. Letting credible Government evidence shift the ultimate burden would require the citizen to disprove facts held by his captors, while proof beyond a reasonable doubt would erase the distinction between preventive battlefield detention and criminal punishment; clear and convincing proof places the risk of error on the party that controls the evidence and seeks the confinement.
+
+**Limits and questions not reached:** These domestic judicial procedures are not required at the moment of battlefield capture; the heightened requirements attach to continued prolonged custody. Permitted evidentiary accommodations may change the form of proof but not the burden, and effective habeas review of any initial military proceeding applies that burden. The rule is confined to prolonged domestic military custody of a citizen under this authorization and does not extend by label to other detention systems.
+
+**Operative remedy or transition:** On remand the district court must fix an expeditious hearing schedule and a reasonable period to organize the hearing, determine the applicable statutory authority, require adequate disclosure of the asserted basis, permit a meaningful counseled response, apply this burden and determine whether the current combat-related justification remains lawful. If the Government does not establish lawful continued custody, the court must grant effective habeas relief, ending military custody within a period it fixes unless an independently lawful basis is established; that relief neither orders nor forecloses prosecution and supplies no alternative detention authority or particular military classification.
+
+**Treatment of earlier authority:** - **Mathews v. Eldridge, 424 U.S. 319:** Applied to the liberty, error and military interests supporting the Government's clear-and-convincing burden.
+- **Addington v. Texas, 441 U.S. 418:** Its heightened proof for serious noncriminal confinement supplies an analogy; its civil-commitment rule is unchanged and supplies no military-specific rule.
+- **Santosky v. Kramer, 455 U.S. 745:** Illustrates why ordinary civil proof can be insufficient when the consequences of factual error are grave; used by analogy only.
+- **INS v. St. Cyr:** Supports the habeas court's independent determination of statutory authority.
+- **Zadvydas v. Davis:** Its immigration calendar does not fix the period for ending unlawful military custody.
 
 
 
@@ -20491,6 +20510,69 @@ For arrest-force notice and the retained immunity framework and the case-wide ma
 - Chevron Oil Co. v. Huson, 404 U.S. 97: prospective-only request rejected at its new-rule premise; general availability not decided.
 - Corona Coal Co. v. United States, 263 U.S. 537, and British American Tobacco Co. v. United States, 89 Ct.Cl. 438: existing governing principles applied.
 
+**Later-authority backlinks:** United States v. Loveladies Harbor, Inc., June 29, 1995, resolves the wholly-different-relief question left open here: §1500 requires substantially the same operative facts and materially overlapping relief, judged by the practical legal effect of the remedies, and does not bar a claim whose facts overlap with another pending suit that seeks genuinely different relief. It approves Casman and Boston Five's distinction for genuinely different relief within that standard and rejects the Federal Circuit's broader disapproval of them. Keene's filing-time rule, operative-facts comparison, rejection of theory-based distinctions and judgment remain unchanged; the reversed filing order, future-action tolling and general pure prospectivity remain unresolved.
+
+#### United States v. Loveladies Harbor, Inc.
+
+**Docket or dockets:** Federal Circuit No. 91-5050; no separate Supreme Court docket established; judgment below, 27 F.3d 1545 (Fed. Cir. 1994) (en banc).
+**Decided:** June 29, 1995.
+
+##### Section 1500 requires substantially the same operative facts and materially overlapping relief
+
+**Holding:** Section 1500 bars a Claims Court claim when, at filing, the plaintiff has pending in another court a suit against the United States or a covered federal actor that arises from substantially the same operative facts and seeks materially overlapping relief. Factual overlap alone does not make the claims the same: the bar does not reach a claim whose facts overlap with another pending action that seeks genuinely different relief. Keene’s filing-time rule and its holding that different legal theories cannot separate suits seeking overlapping relief on the same facts are reaffirmed at their stated scope.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part I; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this exact proposition; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Limits and questions not reached:** The Court construes the statutory term; it recognizes no equitable or hardship exception, which Keene forecloses.
+
+**Treatment of earlier authority:**
+
+- Keene Corp. v. United States, May 24, 1993: reaffirmed at its stated scope; filing-time jurisdiction, the operative-facts comparison and the rejection of theory-based distinctions control, and the wholly-different-relief question it reserved is answered.
+- Mollan v. Torrance, 9 Wheat. 537, and Corona Coal Co. v. United States, 263 U.S. 537: filing-time pendency applied.
+- Matson Navigation Co. v. United States, 284 U.S. 352: historical anti-duplication principles applied.
+- British American Tobacco Co. v. United States, 89 Ct.Cl. 438: operative-facts comparison applied where relief overlaps.
+- Casman v. United States, 135 Ct.Cl. 647, and Boston Five Cents Savings Bank v. United States, 864 F.2d 137: distinction for genuinely different relief approved within the stated standard; neither creates an exception to the statute.
+- UNR Industries, Inc. v. United States, 962 F.2d 1013 (en banc): its broader disapproval of Casman and Boston Five, which Keene did not adopt, is rejected; the judgment affirmed in Keene is undisturbed.
+
+##### Overlap turns on the practical legal effect of the remedies, not their labels
+
+**Holding:** Whether two suits seek materially overlapping relief depends on the practical legal effect of the remedies requested, not on the label, legal theory or form of the prayer. Restating substantially the same recovery under another theory or label cannot avoid the bar. Prospective invalidation of agency action is not, by that fact alone, the same relief as constitutionally required compensation for a taking. Ordinary rules of preclusion and the rules against inconsistent and duplicative recovery continue to govern parallel proceedings.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part II; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this exact proposition and its limits; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Material application:** Congress has divided remedies against the Government: the Tucker Act authorizes Claims Court money judgments, the Claims Court lacks general declaratory and equitable power, and the district courts review and set aside agency action under the Administrative Procedure Act for relief other than money damages. A decree invalidating a permit denial restores the owner’s legal ability to use the land; compensation pays for a deprivation that the Government’s action, left standing, has effected. A tort damages demand and a compensation demand for the same loss do overlap, as in Keene.
+
+**Limits and questions not reached:** The Court does not decide whether §1500 applies when the Claims Court action is filed before the other suit. It recognizes no equitable or hardship exception and creates no tolling rule.
+
+**Treatment of earlier authority:**
+
+- Bowen v. Massachusetts, 487 U.S. 879: applied; relief is classified by its substance, not its name.
+- United States v. King, 395 U.S. 1: applied; the Claims Court lacks general declaratory and equitable power.
+- United States v. Nordic Village, February 25, 1992: consistent; a monetary remedy is distinguished from nonmonetary determinations.
+- First English Evangelical Lutheran Church v. County of Los Angeles, 482 U.S. 304, and Ruckelshaus v. Monsanto Co., 467 U.S. 986: applied as to the distinct office of compensation for a duly authorized taking; no takings standard is applied.
+- Pennsylvania R. Co. v. United States, 363 U.S. 202: applied; parallel validity and money proceedings are coordinated rather than merged.
+- Tecon Engineers, Inc. v. United States, 170 Ct.Cl. 389, 343 F.2d 943: reversed filing order reserved, not overruled.
+- Brown v. United States, 175 Ct.Cl. 343, 358 F.2d 1002, and Hossein v. United States, 218 Ct.Cl. 727: remain disapproved insofar as inconsistent with filing-time jurisdiction.
+
+##### Loveladies’ permit challenge and compensation action sought genuinely different relief
+
+**Holding:** Section 1500 did not deprive the Claims Court of jurisdiction over Loveladies’ compensation action. When that action was filed on April 14, 1983, Loveladies’ pending district court suit arose from the same permit denial but sought to set aside the denial and to invalidate the regulations on which it rested, relief the Claims Court could not grant; the Claims Court action sought just compensation for the denial left standing. The district court complaint’s takings count sought no money and could yield no compensation award.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part III; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this application and judgment; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas would reverse and direct dismissal for want of jurisdiction.
+
+**Material application:** Both suits arose from the Corps’ May 5, 1982 denial of the §404 fill permit, so their operative facts substantially overlap. The district court complaint’s first count and supporting prayer sought a declaration that the denial was a taking but no money; the Government answered that the district court lacked jurisdiction over the taking allegations, and that court dismissed the count by consent without prejudice to its pursuit in the Claims Court. Those events confirm, rather than create, the count’s practical effect: it named the theory of the compensation claim without seeking any part of its recovery. A shared theory is not shared relief.
+
+**Limits and questions not reached:** Whether a declaration that itself fixes compensation liability, sought in a court able to grant it, would overlap is not decided. Review is confined to the jurisdictional question; the panel’s separate merits decision, 28 F.3d 1171, is neither reviewed nor adopted, and no taking, liability, valuation or compensation amount is established.
+
+**Operative remedy or transition:** The Federal Circuit’s en banc judgment denying the Government’s motion to vacate the Claims Court judgment and dismiss under §1500 is affirmed, 5–4. Any compensation questions that remain properly open proceed in the ordinary course. No dismissal, transfer, tolling rule or new filing opportunity is ordered.
+
+**Treatment of earlier authority:**
+
+- Loveladies Harbor, Inc. v. United States, 27 F.3d 1545 (en banc): jurisdictional judgment affirmed; its requirement of the same relief is read as materially overlapping relief judged by practical legal effect, and the Government’s answer confirms the takings count’s effect without conferring jurisdiction.
+- Johns-Manville Corp. v. United States, 855 F.2d 1556: applied; §1500 forces an election where both forums could grant the same relief.
+- United States v. Riverside Bayview Homes, Inc., 474 U.S. 121: applied as to the availability of a Tucker Act compensation claim for a §404 permit denial; no taking is found.
+- Keene Corp. v. United States: filing-time comparison applied to the 1983 filing.
+
 ### Social Security remands and EAJA fees
 
 #### Shalala v. Schaefer, 509 U.S. 292 (1993)
@@ -21324,7 +21406,7 @@ Plyler supplies the independent statutory route, judicial preservation inquiry a
 **Docket or dockets:** No. 95-897.
 **Decided:** February 19, 1997.
 
-For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Administrative Law — Interpretation of agency regulations (The Secretary's fair and considered regulatory interpretation controls within its legal bounds); Labor and Employment — Public-employee salary-basis exemptions (The salary-basis rule validly implements the public-employee exemption; Practical exposure requires an actual practice or an effective particular policy; Correction eligibility requires actual reimbursement and future compliance).
+For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Administrative Law — Interpretation of agency regulations (An agency's interpretation of its own regulation controls only on independently established conditions); Labor and Employment — Public-employee salary-basis exemptions (The salary-basis rule validly implements the public-employee exemption; Practical exposure requires an actual practice or an effective particular policy; Correction eligibility requires actual reimbursement and future compliance).
 
 ##### The Board's local relationship does not make it an arm of Missouri
 
@@ -25926,17 +26008,17 @@ For the compliance model in Kansas, December 7, 2004, No. 105, Original, see Con
 
 ##### Whether the plaintiff-favorable vehicle-escape account defeats personal qualified immunity
 
-**Holding:** Brosseau has individual qualified immunity because law existing before February 21, 1999 did not make the illegality of this prospective-risk response sufficiently apparent on the plaintiff-favorable account: determined resistance followed by imminent vehicle escape in a confined setting near occupied cars, with no already moving Jeep, obstructed escape route, identified person in its path or supported immediate weapon threat. The inquiry requires contextual legal notice, permits an obvious application of an established rule without a factual replica, and does not confer a categorical vehicle or flight exception.
+**Holding:** Brosseau lacks individual qualified immunity on the plaintiff-favorable account because law existing before February 21, 1999 made the illegality of deadly force on that account sufficiently apparent. Tennessee v. Garner and Graham v. Connor gave sufficiently particularized notice that deadly force required an objectively reasonable serious-threat justification beyond resistance and impending flight; on the accepted account the Jeep had not yet moved, its escape path was clear, no identified person stood in its path and no objectively supported immediate weapon threat existed. A vehicle can present the requisite threat, but there is no categorical vehicle exception and no moving-vehicle requirement; when the record permits a finding that the officer lacked an objectively reasonable basis to anticipate the requisite serious harm, immunity is not available solely because no earlier reported decision involved an identical vehicle configuration.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, joined by O’Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; seven direct votes.
+**Proposition-level authority:** Souter’s opinion of the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five direct votes. Stone-Zsela joins in full; his concurrence, which would replace the personal defense with actual reasonable reliance on directly authorizing law, is noncontrolling. Kennedy, joined by O’Connor, Scalia and Thomas, dissents and would restore immunity.
 
-**Material application:** The officer’s forecast of danger is not a finding of imminent collision. The Court accepts the stationary Jeep, clear escape path and absence of an identified immediate threat, yet finds the preconduct legal boundary insufficiently clear given resistance, imminent departure and nearby occupied cars. Later driving and a later guilty plea cannot enlarge the officer’s pre-shot knowledge.
+**Material application:** The officer’s forecast of danger is not a finding of imminent collision. On the accepted stationary Jeep, clear escape path and absence of an identified immediate threat, determined resistance, impending departure and nearby occupied cars supply no objectively reasonable basis to anticipate the requisite serious harm, and Garner’s rule applies with obvious clarity. Smith v. Freland, Cole v. Bone and Estate of Starks reflect differing facts under one threat standard; none approved deadly force against a driver whose vehicle had not moved and had threatened no identified person. Later driving and a later guilty plea cannot enlarge the officer’s pre-shot knowledge.
 
-**Limits and questions not reached:** The limited grant concerns immunity, leaving ultimate force legality outside review. An obvious application of established law may give notice without a factual twin; vehicle escape creates no categorical permission.
+**Limits and questions not reached:** The limited grant concerns immunity, leaving ultimate force legality for further proceedings; no damages award, ultimate excessive-force finding or municipal liability determination follows, and reasonable factual mistakes remain within Graham’s merits inquiry. An obvious application of established law may give notice without a factual twin; vehicle escape creates no categorical permission.
 
-**Operative remedy or transition:** Reversal and remand require personal qualified immunity on the accepted assumptions and end this individual federal damages claim. Separate municipal and state-law branches remain unaffected.
+**Operative remedy or transition:** Affirmance and remand deny personal qualified immunity on the accepted assumptions and return Haugen’s individual federal damages claim for adjudication of the Fourth Amendment merits, 5–4. Separate municipal and state-law branches remain at their existing scope.
 
-**Treatment of earlier authority:** Harlow v. Fitzgerald and Anderson v. Creighton supply contextual legal clarity. Tennessee v. Garner retains the serious-threat condition for deadly force; Graham v. Connor retains the complete contextual force inquiry. Saucier v. Katz, June 18, 2001, established no mandatory merits-first sequence; Hope v. Pelzer, June 27, 2002, rejects a factual-replica demand. Those later decisions explain the defense but do not supply notice for the February 21, 1999 conduct. Johnson v. Jones preserves the distinction between a legal immunity issue on assumed facts and appellate resolution of factual sufficiency.
+**Treatment of earlier authority:** Harlow v. Fitzgerald and Anderson v. Creighton supply the objective defense and particularized legal clarity without demanding an identical prior case; a disputed forecast of danger does not make the governing law unclear. Tennessee v. Garner’s serious-threat condition gave sufficiently particular notice on the accepted account; Graham v. Connor retains the complete contextual force inquiry. United States v. Lanier, March 31, 1997, supplies the preconduct rule that an obvious application of established law gives fair warning without a fundamentally similar prior case. Saucier v. Katz, June 18, 2001, established no mandatory merits-first sequence; Hope v. Pelzer, June 27, 2002, rejects a factual-replica demand. Those later decisions explain the defense but do not supply notice for the February 21, 1999 conduct. Johnson v. Jones preserves the distinction between a legal immunity issue on assumed facts and appellate resolution of factual sufficiency.
 
 ### Prospective relief for county firearm restrictions
 
@@ -26124,25 +26206,25 @@ For the liability and continuing-controversy questions in this case, March 22, 2
 
 ##### Failure of irreparable-injury proof independently defeats the acquisition restraint
 
-**Holding:** The City's request to restrain further tribal acquisitions fails for lack of proved irreparable harm, independently of the property-tax merits. The supported preliminary findings of municipal surpluses and no identified service failure contradict the alleged imminent financial collapse; reversal on the tax issue does not supply the missing injury showing.
+**Holding:** The City's request to restrain further tribal acquisitions fails for lack of proved irreparable harm, independently of the property-tax merits. The supported preliminary findings of municipal surpluses and no identified service failure contradict the alleged imminent financial collapse; no view of the tax merits supplies the missing injury showing.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela agrees with the denial without joining its reasoning.
+**Proposition-level authority:** Stone-Zsela's Part II, joined by all eight Associate Justices; unanimous.
 
 **Limits and questions not reached:** These findings concern the requested preliminary restraint, not a conclusive forecast of every future acquisition's effects.
 
 **Operative remedy or transition:** Affirm denial of the preliminary acquisition injunction.
 
-##### Rejection of property-tax immunity does not remove independent immunity judgments
+##### The property-tax disposition does not remove independent immunity judgments
 
-**Holding:** The property-tax ruling does not disturb the separate suit-immunity grounds supporting the Lead counterclaim judgment, Eviction judgment and Members dismissals, including the distinct official-capacity sales-tax damages dismissal. Tax liability and authorization of a particular collection or damages suit are separate questions; removal of the tax-immunity rationale supplies neither waiver nor congressional abrogation of immunity from suit.
+**Holding:** The disposition of the property-tax claim does not disturb the separate suit-immunity grounds supporting the Lead counterclaim judgment, Eviction judgment and Members dismissals, including the distinct official-capacity sales-tax damages dismissal. Tax liability and authorization of a particular collection or damages suit are separate questions; the property-tax ruling and remand supply neither waiver nor congressional abrogation of immunity from suit, and the independent judgments continue to govern the City's requested enforcement and damages relief unless altered on a properly presented basis.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela agrees in preservation of the independent judgments without adding their grounds.
+**Proposition-level authority:** Stone-Zsela's Part II, joined by all eight Associate Justices, states the scope of the mandate; unanimous.
 
 **Limits and questions not reached:** The underlying immunity questions and separate sales-tax damages claim lie outside the presented property-tax question. The Members necessary-party alternative was not reached by the Second Circuit. The distinct Madison County remand remains outside this decision.
 
-**Operative remedy or transition:** Preserve the independently supported judgments at their actual scope while removing the rejected property-tax rationale. No eviction or tax-sale approval follows.
+**Operative remedy or transition:** Preserve the independently supported judgments at their actual scope; they continue to bar the relief they rejected while the Lead property-tax claim returns for resolution of the City's properly preserved federal-law objections. No eviction order or tax-sale validation follows.
 
-For Sherrill's sovereign nonrevival and amendment-defense holdings, No. 03-855, March 29, 2005, see Federal Indian Law — Reacquired parcels and dormant sovereign tax protection; for Rule 56(f), see Federal Courts — Particularized discovery requests before judgment.
+For Sherrill's tax-immunity, remedial-equity and amendment-defense holdings, No. 03-855, March 29, 2005, see Federal Indian Law — Reacquired parcels and dormant sovereign tax protection; for Rule 56(f), see Federal Courts — Particularized discovery requests before judgment.
 
 ### Enforcement and compensation for Title IX retaliation
 
@@ -36015,7 +36097,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 **Treatment of earlier authority:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 
@@ -36085,7 +36167,7 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Limits and questions not reached:** Commission treatment is determined from Guidelines, policy statements and official commentary. Forbidden factors cannot support departure; encouraged factors may when not already accounted for; discouraged factors or encouraged factors already accounted for require exceptional degree or a supported distinguishing feature. When a guideline and adjustments account for a factor, §5K2.0 requires degree substantially exceeding the ordinary. Unmentioned factors require attention to the relevant guideline's structure and theory and the Guidelines as a whole, with unguided departures highly infrequent. Rarity alone does not justify departure. Just punishment, deterrence, public protection, training, medical care and correctional treatment remain relevant without additional categorical bans beyond the Commission's scheme. Legal or calculation errors receive no deference.
 
-**Treatment of earlier authority:** Stinson preserves authoritative interpretive commentary unless unconstitutional, contrary to statute, inconsistent with the Guideline or plainly erroneous; commentary cannot amend contrary text. Cooter & Gell and Pierce support task-sensitive deference with legal correction; Ornelas does not prescribe independent review of every sentencing application. Rivera informs the categories without imposing a mandatory sequence or displacing Williams.
+**Treatment of earlier authority:** Stinson gives interpretive commentary controlling effect only when it implements a choice the Guideline lawfully leaves open and violates neither the Constitution nor a federal statute; commentary cannot amend contrary text, expand the Guideline or displace a binding judicial construction that left no such choice open. Cooter & Gell and Pierce support task-sensitive deference with legal correction; Ornelas does not prescribe independent review of every sentencing application. Rivera informs the categories without imposing a mandatory sequence or displacing Williams.
 
 ##### Did victim misconduct support the separate five-level departure?
 
@@ -36234,7 +36316,7 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Limits and questions not reached:** The sentencing court determines extent once authority exists; the prosecutor does not dictate it. Authorized sentences must comply with §994 guidelines and policies, while §994(n) cannot replace Congress's motion condition. The condition is not declared jurisdictional. Wade's review for unconstitutional purpose, including race or religion, or refusal unrelated to a legitimate governmental end remains; assistance alone establishes neither. Discovery or hearing requires a substantial threshold showing of improper motive, not useful assistance plus general accusation. No refusal claim or particular corrective remedy is decided.
 
-**Treatment of earlier authority:** Wade's motion and refusal-review rules are preserved while the previously reserved request relationship is decided. Stinson's constitutional, statutory and textual limits on commentary and Neal's distinction between statute and delegated Guidelines measures prevent Commission displacement of the statutory condition.
+**Treatment of earlier authority:** Wade's motion and refusal-review rules are preserved while the previously reserved request relationship is decided. Stinson's delegated-choice, constitutional, statutory and textual limits on commentary and Neal's distinction between statute and delegated Guidelines measures prevent Commission displacement of the statutory condition.
 
 ##### Does this Guidelines-only motion satisfy the statutory authorization requirement?
 
@@ -36450,31 +36532,31 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 **Docket or dockets:** No. 91-8685.
 **Decided:** May 3, 1993.
 
-##### Consistent interpretive commentary is authoritative
+##### Interpretive commentary takes effect only within a choice the guideline lawfully leaves open
 
-**Holding:** Guidelines commentary interpreting or explaining a guideline is authoritative unless it violates the Constitution or a federal statute, or is inconsistent with, or a plainly erroneous reading of, that guideline. Commentary cannot amend contrary guideline text; a prior judicial interpretation does not alone defeat a later, permissible Commission interpretation.
+**Holding:** Courts construe the governing guideline independently and examine for themselves the Commission’s distinct statutory position under 28 U.S.C. §994, including congressional review of guideline amendments, and the applicable guideline version. Interpretive Guidelines commentary that explains and implements a choice the governing guideline lawfully leaves open, within the Commission’s delegated authority, is given effect. Commentary cannot expand the guideline beyond its boundaries, amend contrary guideline text, or displace a binding judicial construction that left no such choice open. Commentary that goes beyond a genuine choice may still persuade according to its thoroughness, consistency and reasoning.
 
-**Proposition-level authority:** Kennedy’s Opinion of the Court; White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
-
-**Treatment of earlier authority:**
-
-- Mistretta v. United States, 488 U.S. 361: applies the delegated institutional framework.
-- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410: extends consistency-limited interpretive authority to Guidelines commentary.
-- Williams v. United States, March 9, 1992: preserves prohibitory-policy authority and extends analysis to interpretive commentary without altering §3742(f) review.
-
-##### The possession exclusion is a permissible interpretation, with temporal application reserved
-
-**Holding:** Amendment 433’s exclusion of unlawful firearm possession by a felon is a permissible interpretation of the crime-of-violence guideline and controls defendants to whom it applies. The appellate judgment sustaining a categorical possession rule is vacated; the governing-version and temporal objection remains for remand, together with properly presented independent sentencing grounds and the consequences of any guideline error.
-
-**Proposition-level authority:** Kennedy’s Opinion of the Court; White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
-
-**Limits and questions not reached:** Interpretation cannot amend contrary guideline text. Governing-version and temporal applicability remain open; other convictions are not automatically independent sentencing predicates.
-
-**Operative remedy or transition:** Vacate and remand for temporal applicability, lawful independent sentencing grounds and consequences of any guideline error. No specified replacement sentence or reopening of final cases.
+**Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Scalia, Souter (5 Justices). Direct majority agreement at this level of generality; no Marks inference. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment and would give consistent interpretive commentary broader authoritative weight; that position is noncontrolling.
 
 **Treatment of earlier authority:**
 
-- Seminole Rock, 325 U.S. 410: applies the consistency test to Amendment 433.
+- Mistretta v. United States, 488 U.S. 361: applies the delegated institutional framework, including the §994 rulemaking and congressional-review structure on which it relied.
+- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410: distinguishes; its rule for an agency’s reading of its own regulation is not transferred to Guidelines commentary without accounting for the Commission’s distinct statutory position.
+- Skidmore v. Swift & Co., 323 U.S. 134: applies persuasive weight to commentary that goes beyond a genuine delegated choice.
+- Williams v. United States, March 9, 1992: preserves prohibitory-policy authority and §3742(f) review; its statutory policy-statement rule does not make all interpretive commentary controlling.
+
+##### The categorical possession rule is rejected; the governing version, the exclusion’s effect and independent grounds are for remand
+
+**Holding:** Construed independently, the crime-of-violence guideline does not make unlawful firearm possession by a felon categorically a crime of violence: the absence of a force element does not alone decide the question, the serious-potential-risk clause is read with its listed offenses, and possession alone does not establish comparable risk merely because a prohibited possessor might later misuse the firearm. The appellate judgment sustaining a categorical possession rule is vacated; the governing guideline version, the lawful interpretive effect of Amendment 433’s possession exclusion under the commentary rule, the Government’s temporal objection and properly presented independent sentencing grounds remain for remand, together with the consequences of any guideline error.
+
+**Proposition-level authority:** Scalia’s Opinion of the Court; Stone-Zsela, White, Blackmun, Scalia, Souter (5 Justices). Direct majority agreement at this level of generality; no Marks inference. All nine Justices join the vacatur and remand.
+
+**Limits and questions not reached:** Interpretation cannot amend contrary guideline text. Because the categorical construction below is erroneous, it is not a binding construction that forecloses the Commission’s exclusion. The Court does not decide what effect Amendment 433 has on this sentence: which guideline version governs, whether the exclusion implements a choice that version lawfully leaves open and what persuasive weight it otherwise carries are for the Eleventh Circuit in the first instance. Temporal applicability remains open; other convictions are not automatically independent sentencing predicates. Williams’ treatment of prohibitory departure policy and §3742(f) review is unaltered.
+
+**Operative remedy or transition:** Vacate and remand for the governing version, the exclusion’s effect, temporal applicability, lawful independent sentencing grounds and consequences of any guideline error. No specified replacement sentence or reopening of final cases.
+
+**Treatment of earlier authority:**
+
 - Williams, March 9, 1992: preserves statutory error and remand analysis; no automatic replacement sentence.
 
 ### Firearm sentencing for multiple convictions
@@ -36668,7 +36750,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 - Scott v. Illinois, 440 U.S. 367 (1979): preserves the actual-imprisonment boundary for the original appointed-counsel requirement; the fine-only conviction is treated as valid.
 - Baldasar v. Illinois, 446 U.S. 222 (1980): its particular judgment and fractured reasoning remain; only four Justices vote for general overruling, and the Court permits the present Guidelines application without deciding a conclusive mandatory-enhancement scheme.
 - Marks v. United States, 430 U.S. 188 (1977): does not convert Blackmun's original-invalidity rationale in Baldasar into five votes for the valid-but-unavailable rationale, or make four present overruling votes five.
-- Stinson v. United States, May 3, 1993: preserves commentary's authority subject to constitutional, statutory and Guideline limits; commentary does not itself answer the constitutional objection.
+- Stinson v. United States, May 3, 1993: gives commentary effect only within a choice the guideline lawfully leaves open and subject to constitutional and statutory limits; commentary does not itself answer the constitutional objection.
 - Custis v. United States, May 23, 1994: distinguishes the ACCA collateral-attack channel from this challenge to a Scott-valid conviction's subsequent use; the counsel-deprivation exception is unchanged.
 - Parke v. Raley, December 1, 1992, and Godinez v. Moran, June 24, 1993: preserve their distinct proof/regularity and actual-waiver rules; neither establishes waiver or nonindigency here.
 
@@ -37222,7 +37304,7 @@ For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to
 
 **Operative remedy or transition:** Preserve vacatur of Hurtado's 37-month sentence unanimously; vacate the mandatory §2J1.5 direction, 5–4. Resentence on supported grounds without a preselected guideline, fixed term or appellate invention of reasons; the contempt conviction is unchallenged.
 
-**Treatment of earlier authority:** Stinson makes explanatory commentary authoritative unless unconstitutional, contrary to statute, inconsistent with the guideline or plainly erroneous; it cannot amend contrary text. Koon/Powell preserves task-sensitive review, correction of legal or unsupported-ground errors, and deference to supported sentencing judgments.
+**Treatment of earlier authority:** Stinson makes explanatory commentary that implements a choice the guideline lawfully leaves open authoritative unless unconstitutional or contrary to statute; it cannot expand or amend the guideline or displace a binding judicial construction that left no such choice open, and beyond such a choice it may only persuade. Koon/Powell preserves task-sensitive review, correction of legal or unsupported-ground errors, and deference to supported sentencing judgments.
 
 ### Capital mitigation instructions
 
@@ -37803,7 +37885,7 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Operative remedy or transition:** The Seventh Circuit is affirmed; the supported determination and 188-month sentence stand without resentencing or regrouping.
 
-**Treatment of earlier authority:** Koon and Powell supply the separation of legal error from supported sentencing application; Stinson supplies the authority of consistent commentary. Ornelas and Fields/Crawley retain independent review for their constitutional search thresholds and do not govern all mixed questions. First Options supports allocating review according to the task. Apprendi's reservations and Almendarez-Torres's confined judgment remain unchanged.
+**Treatment of earlier authority:** Koon and Powell supply the separation of legal error from supported sentencing application; Stinson supplies the effect of commentary that implements a choice the guideline lawfully leaves open. Ornelas and Fields/Crawley retain independent review for their constitutional search thresholds and do not govern all mixed questions. First Options supports allocating review according to the task. Apprendi's reservations and Almendarez-Torres's confined judgment remain unchanged.
 
 ### Capital mitigation mechanisms and habeas effect review
 
@@ -44063,7 +44145,7 @@ The existing Title IX trial judgment and the independent individual-immunity aff
 
 - **Irving Independent School District v. Tatro, 468 U.S. 883:** Applied and retained for the physician/nonphysician distinction and necessary school-health services; its cost discussion creates no separate affordability ceiling.
 - **Florence County School District Four v. Carter:** Preserved for actual IDEA obligations and lawful equitable reimbursement; it supplies no automatic new monetary award.
-- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text; litigation format alone is neither disqualifying nor sufficient.
+- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text, which supports the reading the Court independently adopts; litigation format alone is neither disqualifying nor sufficient.
 - **Pennhurst State School and Hospital v. Halderman, 451 U.S. 1; New York v. United States:** Applied to require clear notice of the actual funding condition, satisfied by the specified service obligation here.
 - **Suter; Franklin; Blessing; Gebser:** Preserved at their separate rights, enforcement and remedy scopes; none substitutes a different statutory scheme's prerequisites for IDEA's service duty.
 - **Board of Education v. Rowley, 458 U.S. 176:** Its due-weight treatment of administrative findings remains. The Court does not select a new burden test or disregard the ALJ's alternative finding under one.
@@ -46133,11 +46215,11 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 ##### Substantial limitation of performing manual tasks under the original ADA
 
-**Holding:** Under original 42 U.S.C. §12102(2)(A), an impairment substantially limits performing manual tasks when it prevents or severely restricts the individual from performing tasks central to most people's daily lives, with permanent or long-term impact. This is an individualized standard requiring considerable functional limitation, not complete incapacity or loss of virtually every manual ability; diagnosis alone is insufficient, and no numerical duration threshold applies.
+**Holding:** Under original 42 U.S.C. §12102(2)(A), an impairment substantially limits performing manual tasks when, considering its actual functional effects, it materially restricts the individual's ability to perform that identified major life activity compared with ordinary performance of the activity. Severity, duration, frequency, recurrence and cumulative functional effects are relevant considerations; permanence and long-term impact are not indispensable prerequisites, and no numerical duration threshold applies. This is an individualized standard: diagnosis alone does not establish disability, minor or ordinary short-lived limitations are insufficient, and the claimant bears the burden of establishing the coverage predicates.
 
-**Proposition-level authority:** Ginsburg's manual-task-standard and application portions, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer; eight Justices. Stone-Zsela does not join those portions.
+**Proposition-level authority:** Stone-Zsela's coverage-standard and application portions of the Opinion of the Court, joined by Stevens, Souter, Ginsburg and Breyer; five Justices. O'Connor, joined by Scalia, Kennedy and Thomas, concurs in part and in the judgment but would require prevention or severe restriction of tasks central to most people's daily lives with permanent or long-term impact; that formulation is noncontrolling.
 
-**Limits and questions not reached:** Permanent or long-term impact need not mean an incurable diagnosis. The rule does not make every major life activity a daily activity or disturb Bragdon's reproduction holding. Contemporaneous guidance informs the analysis without a decision about general binding agency authority.
+**Limits and questions not reached:** The standard is stated for the manual-task activity; different major life activities retain their distinct evidentiary requirements, and major life activities are not confined to those performed daily. Inability to perform a particular job does not independently establish substantial limitation of manual tasks generally. Coverage does not itself establish qualification, discriminatory action, entitlement to reasonable accommodation or employer liability. Contemporaneous guidance informs the analysis, its duration and impact factors operating as considerations rather than elements, without a decision about general binding agency authority. Bragdon's reproduction holding is undisturbed.
 
 **Operative remedy or transition:** Williams's favorable partial summary judgment is set aside unanimously. The lower courts must apply the controlling manual-task and mitigation rules and ordinary summary-judgment principles. Toyota's own summary judgment is not reinstated because that request was outside the accepted question.
 
@@ -46145,7 +46227,7 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 **Holding:** Inability to perform a class of occupational tasks does not by itself establish substantial limitation in the separate major life activity of performing manual tasks. Workplace evidence remains relevant to the extent it proves limitation of the general manual functions at issue; ordinary household and self-care evidence must likewise be assessed without categorical conclusions.
 
-**Proposition-level authority:** Ginsburg's opinion on this severable proposition, joined by all eight other Justices.
+**Proposition-level authority:** Stone-Zsela's Opinion of the Court on this severable proposition, joined by all eight other Justices.
 
 **Limits and questions not reached:** Sutton and Murphy's class-of-jobs inquiry governs working, not manual tasks. Workplace evidence is neither categorically excluded nor dispositive; retained household or self-care ability likewise supplies no automatic defense.
 
@@ -46153,12 +46235,12 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 **Holding:** The manual-task inquiry assesses the individual's underlying substantial limitation without treating beneficial correction or medication as eliminating it. Individual proof remains required, and coverage remains distinct from qualification, accommodation and safety; the claimant need not stop treatment.
 
-**Proposition-level authority:** Ginsburg's opinion on this severable proposition, joined by all eight other Justices.
+**Proposition-level authority:** Stone-Zsela's Opinion of the Court on this severable proposition, joined by all eight other Justices.
 
 **Treatment of earlier authority:**
 
 - Sutton v. United Air Lines, Inc., No. 97-1943, and Murphy v. United Parcel Service, Inc., No. 97-1992: the underlying-impairment rule is applied unchanged; beneficial mitigation does not defeat coverage, and the working-specific class inquiry does not define manual tasks.
-- Bragdon v. Abbott, 524 U.S. 624: individualized substantiality and the distinction from complete inability remain; its reproduction and direct-threat holdings are intact.
+- Bragdon v. Abbott, 524 U.S. 624: individualized substantiality, the distinction from complete inability and the recognition that major activities are not confined to daily ones are applied; its reproduction and direct-threat holdings are intact.
 - Albertson's, Inc. v. Kirkingburg, No. 98-591: its distinct safety-qualification rule remains; it supplies no manual-task or mitigation methodology.
 
 ### Public-housing conditions and intimate relationships
@@ -58444,11 +58526,11 @@ Section 718.3(c) expresses the policy of giving claimants the benefit of all rea
 
 **Decided:** 1994-06-24.
 
-##### The redistribution provision reasonably limits newly shifted educational costs
+##### The redistribution provision limits newly shifted educational costs
 
-**Holding:** Under the governing rule giving an administering agency's interpretation of its own regulation controlling weight unless plainly erroneous or inconsistent with that regulation, the Secretary reasonably construes 42 C.F.R. §413.85(c) to bar increased reimbursement resulting from transferring previously medical-college-borne educational costs to the hospital's patient-care account, even when the underlying clinical education is generally eligible. That construction sustains the challenged denial for the reporting year ending June 30, 1985; it does not establish a universal historic-dollar ceiling, make every newly measured expense ineligible, or decide the separate community-support ground.
+**Holding:** Read according to its text, its structure and the authorized reimbursement system it implements, 42 C.F.R. §413.85(c)'s prohibition on increased reimbursement from redistribution of educational costs applies to the established transfer of previously medical-college-borne educational costs to the hospital's patient-care account, even when the underlying clinical education is generally eligible. The Secretary's explanation is persuasive, and the Administrator's actual rationale must be and is supported; but the Court does not give the Secretary's reading controlling weight merely because it is permissible. That construction sustains the challenged denial for the reporting year ending June 30, 1985; it does not establish a universal historic-dollar ceiling, make every newly measured expense ineligible, or decide the separate community-support ground.
 
-**Proposition-level authority:** Justice Kennedy's Opinion of the Court, Part I, joined by Chief Justice Stone-Zsela and Justices Blackmun, Scalia and Souter. Five participating Justices directly adopt this regulatory construction, its application and its limits.
+**Proposition-level authority:** Justice Kennedy's Opinion of the Court, Part I, joined by Chief Justice Stone-Zsela and Justices Blackmun, Scalia and Souter. Five participating Justices directly adopt this regulatory construction, the weight it gives the Secretary's explanation, its application and its limits.
 
 **Material application:** Section 413.85(a)(1) provides that allowable cost may include the net cost of approved educational activities under paragraph (g), apportioned for Medicare utilization under §413.50. Permission to include those costs is not an unconditional payment command. Paragraph (g) deducts tuition revenue and includes trainee stipends, teacher compensation and other direct and indirect educational-activity costs under Medicare cost-finding principles. The recodified paragraph (a)(2) directs payment for approved residency programs in medicine, osteopathy, dentistry and podiatry to §413.86 for cost reporting periods beginning on or after July 1, 1985. That later-period exception does not itself disallow the reporting year ending June 30, 1985, and the Court fixes no later-period payment or base-year amount.
 
@@ -58456,12 +58538,14 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 
 **Treatment of earlier authority:**
 
-- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945): applies controlling weight to a permissible agency interpretation of its own regulation; the plainly-erroneous-or-inconsistent limit remains operative.
-- Udall v. Tallman, 380 U.S. 1 (1965): applies the same own-regulation standard; an alternative reasonable reading does not by itself displace the Secretary's permissible construction.
-- Gardebring v. Jenkins, 485 U.S. 415 (1988): preserves the limit where an alternative reading is compelled by the regulation's plain language or other indications of the Secretary's intent at promulgation; no such compulsion is established here.
-- Martin v. Occupational Safety and Health Review Commission, 499 U.S. 144 (1991): applies its account of reasonable own-regulation interpretation and administrative expertise; its allocation of interpretive authority under the Occupational Safety and Health Act remains specific to that statutory structure.
+- Skidmore v. Swift & Co., 323 U.S. 134 (1944): applies its rule that an administrative explanation carries weight according to the thoroughness evident in its consideration, the validity of its reasoning and its consistency; the Secretary's explanation persuades on those terms, while the construction rests on the regulation itself.
+- Bowles v. Seminole Rock & Sand Co., 325 U.S. 410 (1945): distinguishes; the Court construes §413.85(c) from its text, structure and reimbursement system and does not rest on the controlling-weight formulation, whose general scope is not decided. Its rule that a plainly erroneous or inconsistent reading receives no effect remains operative.
+- Udall v. Tallman, 380 U.S. 1 (1965): distinguishes it in the same respect; the choice between competing readings of §413.85(c) is made on the regulation's text, structure and reimbursement system, and an alternative reading does not by itself defeat the construction they establish.
+- Gardebring v. Jenkins, 485 U.S. 415 (1988): applies its attention to the regulation's plain language and other indications of the Secretary's intent at promulgation; here they support the redistribution construction rather than compel an alternative reading.
+- Martin v. Occupational Safety and Health Review Commission, 499 U.S. 144 (1991): preserves its recognition of administrative expertise, which informs the persuasive weight of the Secretary's explanation without making it controlling; its allocation of interpretive authority under the Occupational Safety and Health Act remains specific to that statutory structure.
+- Stinson v. United States, May 3, 1993: distinguishes its Sentencing Commission setting; its Court opinion's treatment of commentary as implementing only a choice the governing guideline lawfully leaves open is consistent with deciding this question from the regulation's text, structure and reimbursement system.
 - Good Samaritan Hospital v. Shalala, June 7, 1993: preserves reimbursement within lawful cost methods and limitations, including authorized exceptions and independent challenges to unlawful methods; actual expenditure alone does not establish entitlement here.
-- MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the requirement to respect operative statutory limits; its mandatory-tariff holding does not invalidate this textually supported regulatory restriction or replace the own-regulation standard.
+- MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the requirement to respect operative statutory limits; its mandatory-tariff holding does not invalidate this textually supported regulatory restriction.
 - Director, Office of Workers' Compensation Programs v. Greenwich Collieries, June 20, 1994: preserves the distinction between delegated authority and its actual exercise; its treatment of a general reasonable-doubt policy does not render every statement of regulatory intent nonoperative or create a Medicare proof burden.
 - Ohio State University v. Secretary, Department of Health and Human Services, 996 F.2d 122 (6th Cir. 1993): rejects its contrary construction insofar as it excludes this transfer of otherwise eligible clinical-education costs from the redistribution provision; its separate community-support analysis is not resolved.
 
@@ -58473,7 +58557,7 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 
 **Material application:** Letter 78-7 requires that faculty-service costs would be allowable if incurred directly, be allocated consistently among recipient components, comply with related-organization and comparable-price limits, and satisfy the applicable patient-care relation, documentation, reasonable-allocation and reasonable-amount requirements. Its identified additional nonfaculty costs are limited to direct and space costs. It does not permit duplicative additions where the hospital maintains its own corresponding library, administrative structure, office or clerical support. Those conditions survive; the Court does not read silence about redistribution as an unconditional promise of all overhead. The record does not explain the failure to claim reimbursement before 1974, and the Court does not turn that silence into a finding of community support or an estoppel rule.
 
-**Limits and questions not reached:** The Court affirms on redistribution alone. It neither endorses nor rejects the separate construction treating all non-Medicare funding as community support; decides no merits of the Administrator's additional university general-and-administrative-cost ruling under §§413.9, 413.85 and Letter 78-7; and orders no reimbursement, penalty, recoupment, reopening of the settled faculty-compensation amounts, or relief on the unadjudicated alternative enforcement claim. The original $2,861,247 disputed difference is not adjudicated as an amount remaining after settlement. Materially different retrospective applications, later §413.86 calculations and entitlement under §413.17(d) remain unresolved. No independently sufficient alternative holding is adopted, and no fractured-rationale synthesis is needed.
+**Limits and questions not reached:** The Court affirms on redistribution alone. It neither endorses nor rejects the separate construction treating all non-Medicare funding as community support; decides no merits of the Administrator's additional university general-and-administrative-cost ruling under §§413.9, 413.85 and Letter 78-7; and orders no reimbursement, penalty, recoupment, reopening of the settled faculty-compensation amounts, or relief on the unadjudicated alternative enforcement claim. The original $2,861,247 disputed difference is not adjudicated as an amount remaining after settlement. Materially different retrospective applications, later §413.86 calculations and entitlement under §413.17(d) remain unresolved. The Court does not decide the general scope of the controlling weight Seminole Rock and Tallman give an administering agency's reading of its own regulation. No independently sufficient alternative holding is adopted, and no fractured-rationale synthesis is needed.
 
 **Treatment of earlier authority:**
 
@@ -58484,6 +58568,8 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 - Bowen v. Georgetown University Hospital, 488 U.S. 204 (1988): preserves the rejection of unsupported litigation rationalizations; this decision rests on the Administrator's stated rationale and decides no new retroactive-rulemaking question.
 
 **Operative remedy or transition:** The challenged reimbursement denial is affirmed, 5–4, on redistribution alone. No additional reimbursement or remand is ordered. The separate community-support construction and general-and-administrative-cost ruling are neither independently sustained nor rejected; settled faculty amounts and the unadjudicated alternative enforcement claim remain untouched.
+
+**Later-authority backlinks:** Auer v. Robbins, No. 95-897, February 19, 1997, Part III, resolves the question reserved here of when an administering agency's reading of its own regulation controls: only when independent judicial examination establishes genuine uncertainty after ordinary construction, a choice within actually delegated authority, the agency's authoritative position, consistency with the regulation, statute and binding judicial constructions, and fair and considered judgment without unfair surprise; otherwise the reading receives Skidmore weight. This entry's redistribution construction and judgment are unaffected.
 
 ### Tariff-filing modification authority
 
@@ -58890,15 +58976,15 @@ Institutional default requires official custodial appointment. Danger of default
 
 For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Federal Courts — State immunity and local public bodies (The Board's local relationship does not make it an arm of Missouri); Labor and Employment — Public-employee salary-basis exemptions (The salary-basis rule validly implements the public-employee exemption; Practical exposure requires an actual practice or an effective particular policy; Correction eligibility requires actual reimbursement and future compliance).
 
-##### The Secretary's fair and considered regulatory interpretation controls within its legal bounds
+##### An agency's interpretation of its own regulation controls only on independently established conditions
 
-**Holding:** The responsible Secretary's fair and considered interpretation of the salary regulation controls unless plainly erroneous or inconsistent with the regulation. Presentation in an amicus brief does not alone disqualify that interpretation, but supplies no automatic authority to an agency lawyer, power to amend operative text or deference to new factual assertions about this employer.
+**Holding:** An administering agency's interpretation of its own regulation controls only when independent judicial examination establishes five conditions: genuine uncertainty remains after the ordinary tools of construction; the interpretive choice falls within authority Congress actually delegated to that agency; the interpretation is the responsible agency's authoritative position rather than a litigating position or post hoc rationalization; it is consistent with the regulation, the governing statute and any binding judicial construction; and it reflects fair, considered and adequately explained judgment imposing no unfair surprise. Otherwise the interpretation receives Skidmore weight according to its thoroughness, reasoning, consistency and power to persuade. Because ordinary construction of the salary rule resolves the interpretive questions presented here, the Secretary's reading receives persuasive, not controlling, weight; its presentation in an amicus brief neither makes it controlling nor alone disqualifies it.
 
-**Proposition-level authority:** Part III of Kennedy's opinion, joined by all seven other Associate Justices; eight rationale votes. Stone-Zsela does not join this interpretive rule.
+**Proposition-level authority:** Part III of the Opinion of the Court, delivered by Stone-Zsela and joined by Scalia, Souter, Ginsburg and Breyer; five rationale votes. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment on this question under a less restrictive controlling-weight approach.
 
-**Limits and questions not reached:** Courts still examine textual fit, lawful authority and the actual agency ground; agency legal interpretation does not establish unproved employer facts. Narrow construction of exemptions does not prevent a permissible construction of regulatory ambiguity.
+**Limits and questions not reached:** Substantive expertise may support an interpretation where the question genuinely implicates it but cannot itself supply authority. No interpretation may amend a regulation, override a binding judicial construction that left no delegated choice open, or establish disputed adjudicative facts; agency legal interpretation does not establish unproved employer facts. Because no genuine uncertainty remains, the Court does not decide whether the remaining conditions are met. Narrow construction of exemptions is one ordinary tool of construction and does not turn an abstract disciplinary possibility into practical exposure. Lawful delegated policy choices, binding regulations and statute-specific allocations of interpretive authority remain, and no completed judgment is reopened.
 
-**Treatment of earlier authority:** Thomas Jefferson University and Seminole Rock retain controlling weight for permissible own-regulation interpretations. Stinson distinguishes interpretation from amendment; Martin identifies responsible interpretive authority; Bowen excludes unsupported litigation rationalizations. None is overruled or given an employer-factfinding effect.
+**Treatment of earlier authority:** Seminole Rock's general controlling-weight formulation is narrowed to interpretations satisfying the five conditions, and Tallman is narrowed to the same extent; Skidmore supplies the weight an interpretation receives when they are absent. Martin is applied: interpretive authority follows the actual statutory allocation of administrative functions, and its statute-specific allocation is retained. Stinson's treatment of commentary as implementing only a choice the governing text lawfully leaves open is applied without transfer of its Sentencing Commission setting. Thomas Jefferson University's independent construction and its holding that a reading does not control merely because it is permissible are carried forward, with Part III supplying the conditions it left open; its judgment and construction are unaffected. Bowen excludes unsupported litigation rationalizations from the agency's authoritative position.
 
 ### Review of completed biological consultation
 
@@ -59381,7 +59467,7 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 
 **Proposition-level authority:** Part III has six votes: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Thomas.
 
-**Limits and questions not reached:** Auer requires a responsible agency's fair and considered reading that is not plainly erroneous or inconsistent with its regulation. This decision imposes no universal rulemaking-format prerequisite and does not decide the Secretary's authority to adopt a valid future rule restricting compulsory use.
+**Limits and questions not reached:** Auer gives a responsible agency's interpretation of its own regulation controlling weight only where the regulation leaves a genuine interpretive choice within delegated authority and the agency has validly exercised it; otherwise the interpretation receives Skidmore weight, and an unambiguous permission leaves no such choice. This decision imposes no universal rulemaking-format prerequisite and does not decide the Secretary's authority to adopt a valid future rule restricting compulsory use.
 
 **Operative remedy or transition:** These grounds sustain the defense judgment on the categorical FLSA claim without ordering an agreement hearing, agency amendment or new award.
 
@@ -59389,7 +59475,7 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 
 - Chevron is distinguished at the threshold of this letter's supported advisory authority; the Court does not treat every agency statement as binding.
 - Skidmore remains an independent basis for persuasive consideration, including where controlling statutory weight is unavailable.
-- Auer retains fair, responsible interpretation within regulatory text; it permits no amendment of the unambiguous permission at issue.
+- Auer confines controlling weight to a genuine delegated choice validly exercised within regulatory text; it permits no amendment of the unambiguous permission at issue.
 - NationsBank and Smiley retain their actual delegated and authoritative administrative constructions; their holdings do not automatically give this advisory response the same legal force.
 - Boston & Maine preserves an agency's actual discernible ground and forbids judicial invention of its reasoning or authority.
 - FDA and U.S. West retain distinct inquiries into statutory authority, permissible interpretation and independent legal constraints; neither eliminates this statute's implementing grant or makes it unlimited.
@@ -59537,7 +59623,7 @@ For this decision of February 27, 2001, Nos. 99-1257 and 99-1426, Environmental 
 
 #### United States v. Cleveland Indians Baseball Co., 532 U.S. 200
 
-For the application of Auer to Treasury's established interpretation of the separate employer-tax rate and annual-base regulations, see Federal Taxation, United States v. Cleveland Indians Baseball Co., No. 00-203, decided April 17, 2001. The seven-Justice ground rests on the lawful regulatory construction, not independent statutory compulsion or categorical binding force for revenue rulings.
+For the independent construction of the separate employer-tax rate and annual-base provisions and regulations, with Treasury's established interpretation given persuasive rather than controlling weight under Auer, see Federal Taxation, United States v. Cleveland Indians Baseball Co., No. 00-203, decided April 17, 2001. The seven-Justice ground rests on that combined statutory and regulatory construction, not on the statutory wage-payment language standing alone or categorical binding force for revenue rulings.
 
 ### Reviewability of binding agency guidance
 
@@ -62301,32 +62387,40 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 
 ### Reacquired parcels and dormant sovereign tax protection
 
-#### City of Sherrill v. Oneida Indian Nation of New York, 544 U.S. 197 — sovereign nonrevival
+#### City of Sherrill v. Oneida Indian Nation of New York, 544 U.S. 197 — delay, repurchase and federal tax protection
 
 **Docket or dockets:** No. 03-855; the reviewed Lead, Eviction and Members cases.
 **Decided:** March 29, 2005.
 
-##### Ordinary repurchase after extraordinary territorial dormancy does not restore the asserted tax immunity
+##### Historical delay, local governance and repurchase do not defeat a federally protected tribal tax immunity
 
-**Holding:** Where the Nation and its members left the parcels roughly two centuries earlier and continuous state and local governance and taxation formed the settled territorial arrangement, market repurchase of separate parcels does not revive the asserted sovereign protection from current property taxes. This independent nonrevival limit defeats the same tax-immunity claim whether raised affirmatively or as a defense to enforcement.
+**Holding:** Historical delay, longstanding state and local governance and market repurchase of discrete parcels do not independently extinguish or defeat a federally protected tribal immunity from local property taxation. Whether that protection exists for a parcel is determined by the governing treaty, statutory and federal Indian-law principles; only a legally sufficient federal act changes it. The rule applies whether the Nation asserts the protection in an affirmative suit or as a defense to the City's enforcement.
 
-**Proposition-level authority:** Part I of Kennedy's opinion, joined by O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; seven direct votes.
+**Proposition-level authority:** Part I of Stone-Zsela's opinion of the Court, joined by Stevens, Souter, Ginsburg and Breyer; five direct votes. Kennedy, joined by O'Connor, Scalia and Thomas, dissents from Part I: in their view ordinary market reacquisition of discrete parcels after roughly two centuries of continuous state and local governance and taxation does not revive sovereign immunity from current property taxes.
 
-**Material application:** The bar rests on extraordinary delay, territorial acquiescence and restoration of dormant sovereign status, rather than imminent municipal financial collapse or dispossession of the willing sellers. The parcels' repurchase in 1997–1998 therefore does not itself restore the claimed exclusion from taxation.
+**Material application:** The Nation bought the identified parcels in 1997 and 1998 within the reservation acknowledged in 1794. The City's reliance on generations of governance, services and taxation is real, but no federal act withdrawing the protection created it, and reliance cannot supply one. A protection that no treaty, statute or completed disposal has removed does not become unenforceable because time passed, local governments governed and taxed, and the Nation bought the land back on the open market.
 
-**Limits and questions not reached:** No qualifying completed federal disposal is established, and fee alienability alone does not authorize taxation. The holding adds an independent limitation on dormant sovereign assertion, while assuming the Nation's reservation and historical-title predicates; alternative diminishment, federal-reservation and recognition-termination theories remain undecided. Former section 465 provides an orderly federal trust process but is not a prerequisite to every retained tribal right.
+**Limits and questions not reached:** The Court does not decide that the reservation, its federal status or the Nation's succession is established. The City's alternative federal-law objections, including its Treaty of Buffalo Creek, federal-relationship and recognition theories, remain for remand to the extent properly preserved. Governmental impact and ordinary fee alienability do not substitute for a federal authorization or completed disposal.
 
-**Operative remedy or transition:** Reverse the Lead declaration, injunction and summary judgment recognizing property-tax immunity and set aside the corresponding rejection of the nonrevival defense as futile. The rule supplies that defense without requiring another pleading, but supplies no eviction order, validated tax sale, waiver or congressional abrogation of suit immunity.
+**Operative remedy or transition:** Vacate, 5–4, the Court of Appeals' judgment sustaining the Lead declaration, injunction and summary judgment recognizing property-tax immunity, and remand for resolution of the City's properly preserved, independently sufficient federal-law objections. If the necessary reservation, status and statutory predicates remain established and no other lawful basis for taxation exists, the challenged taxes cannot be enforced against the protected parcels. The decision supplies no eviction order, validated tax sale, refund, land transfer or immunity from all local regulation; it supplies neither a waiver nor congressional abrogation of suit immunity.
 
-**Treatment of earlier authority:** Yakima and Cass retain their actual statutory-disposal and parcel-chain requirements; the present equity ground is additional, not an invented disposal statute. Oneida II's land claim and damages judgment remain intact, and its reserved equitable limits allow examination of this different present sovereign claim. Felix and Ohio v. Kentucky supply delay and territorial-acquiescence analogies without mechanically importing state-boundary rules. Hagen, Yankton and Mille Lacs retain federal-alteration requirements. Venetie's dependent-community inquiry does not erase the reservation category. Coeur d'Alene's officer-suit route does not establish the underlying right or guarantee equitable relief.
+**Treatment of earlier authority:** Montana v. Blackfeet Tribe's requirement of unmistakably clear congressional authorization for taxing protected tribal interests is applied; delay, governmental reliance and equity cannot satisfy it. Yakima and Cass retain their actual federal-disposal, incidence and parcel-chain requirements; Cass's rule that ordinary repurchase does not reverse a completed congressional disposal does not become a general nonrevival rule for land no completed disposal reached. Oneida II's federal common-law claim and damages judgment remain intact, its limits on borrowed state limitations periods retain their force, and its reservation of equitable considerations concerns the scope of relief. Coeur d'Alene distinguishes adjudication of a present federal tribal property right, which the importance of asserted sovereign authority cannot itself decide, from the remedial limits on any decree. Felix and Ohio v. Kentucky are distinguished: neither extinguishes a present federal protection on land the tribe already owns, and acquiescence between States does not transfer to federally protected tribal rights. Hagen, Yankton and Mille Lacs require a legally sufficient federal basis before reservation or treaty rights change. Venetie's dependent-community inquiry does not erase the reservation category.
 
-##### The five rejected amendment defenses remain distinct from sovereign nonrevival
+##### Equity governs the scope of discretionary affirmative relief, not the existence of taxing authority
 
-**Holding:** The City's other proposed defenses do not defeat this current-assessment challenge on their stated theories: no applicable federal limitations period was identified, and a state period cannot extinguish the asserted federal protection; buying the seller's fee interest supplies neither an inconsistent representation nor surrender of the separate sovereign protection; the shared-wrongdoing defense identifies no unlawful current purchase or recovery from the Nation's own unlawful bargain; and market conduct or local practice supplies no legally sufficient federal ratification authorizing taxation or surrendering protection.
+**Holding:** Where an established federal tax protection survives, courts may apply otherwise lawful equitable principles, including delay, prejudice and the interests of third parties, to the selection and scope of discretionary affirmative relief such as a declaration or injunction. Those principles cannot create municipal taxing authority that federal law withholds, and they cannot defeat the protection when it is asserted defensively against enforcement. Former 25 U.S.C. §465's trust process remains available but is not a precondition for enforcing an existing protection.
 
-**Proposition-level authority:** Kennedy's Part II is joined by all eight Associates. Stone-Zsela agrees in denial of the five defenses without joining their grounds; the judgment is unanimous, while the stated grounds have eight votes.
+**Proposition-level authority:** Part I of Stone-Zsela's opinion of the Court, joined by Stevens, Souter, Ginsburg and Breyer; five direct votes. The four dissenters from Part I would treat extraordinary delay and territorial acquiescence as bearing on the present assertion of sovereign status itself, not merely on the form of relief, and would treat former §465 as the orderly federal route for restoring protection.
 
-**Operative remedy or transition:** Denial of amendment for limitations, purchase-based waiver, estoppel, shared wrongdoing and ratification is affirmed. The independent territorial-nonrevival ground does not turn ordinary purchase into waiver or make all equitable defenses interchangeable.
+**Limits and questions not reached:** The Court of Appeals' treatment of every delay-based consideration as categorically unavailable is broader than the law. Any affirmative relief on remand must identify the covered parcels, tax periods and enforcement measures and stay within lawful equitable bounds. The rule reaches the federally protected tax immunity asserted here; materially different tribal rights and remedies receive their own analysis.
+
+##### The actual amendment defenses must retain their distinct grounds
+
+**Holding:** Leave to add the laches/nonrevival defense was properly denied: delay cannot defeat the federal protection, and equitable considerations bearing on the scope of affirmative relief belong to the court's own discretion in framing that relief, not to a pleaded affirmative defense. The City's other proposed defenses do not defeat this current-assessment challenge on their stated theories: no applicable federal limitations period was identified, and a state period cannot extinguish the asserted federal protection; buying the seller's fee interest supplies neither an inconsistent representation nor surrender of the separate sovereign protection; the shared-wrongdoing defense identifies no unlawful current purchase or recovery from the Nation's own unlawful bargain; and market conduct or local practice supplies no legally sufficient federal ratification authorizing taxation or surrendering protection.
+
+**Proposition-level authority:** Part I of Stone-Zsela's opinion, joined by Stevens, Souter, Ginsburg and Breyer, controls the laches ruling; O'Connor, Scalia, Kennedy and Thomas would set aside the futility ruling insofar as it excludes the nonrevival ground. Stone-Zsela's Part II, joined by all eight Associate Justices, controls the denial of the other five defenses; that judgment and its grounds are unanimous.
+
+**Operative remedy or transition:** Denial of leave to add the laches/nonrevival defense is affirmed, 5–4. Denial of amendment for limitations, purchase-based waiver, estoppel, shared wrongdoing and ratification is affirmed, 9–0. Each theory fails on its stated basis; ordinary purchase is not waiver, the equitable defenses are not interchangeable, and no rule is adopted that these defenses can never apply to a tribe.
 
 **Treatment of earlier authority:** Oneida II preserves the limitation on extinguishing federal protection through a state limitations period.
 
@@ -63896,7 +63990,7 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Docket or dockets:** No. 95-897.
 **Decided:** February 19, 1997.
 
-For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Federal Courts — State immunity and local public bodies (The Board's local relationship does not make it an arm of Missouri); Administrative Law — Interpretation of agency regulations (The Secretary's fair and considered regulatory interpretation controls within its legal bounds).
+For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Federal Courts — State immunity and local public bodies (The Board's local relationship does not make it an arm of Missouri); Administrative Law — Interpretation of agency regulations (An agency's interpretation of its own regulation controls only on independently established conditions).
 
 ##### The salary-basis rule validly implements the public-employee exemption
 
@@ -64922,7 +65016,7 @@ The compliance, notices and limited Headquarters direction remain enforceable. N
 - *ICC v. Boston & Maine Corp.* supplies the discernible-agency-ground requirement. The Authority's contractual explanation is acknowledged rather than replaced with counsel's reasoning.
 - *Good Samaritan Hospital v. Shalala* preserves permissible considered changes of interpretation. Change alone does not disqualify the Authority's construction or compel this remand.
 - *AT&T Corp. v. Iowa Utilities Board* supplies the distinction between implementation authority, particular statutory restrictions and rules requiring agency reconsideration under the correct allocation. Its telecommunications rules are not transferred to federal labor relations.
-- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory deference; an administrative label cannot settle statutory power.
+- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory construction; an administrative label cannot settle statutory power.
 - *Lebron v. National Railroad Passenger Corp.* permits consideration of a fairly included legal argument within a presented claim. The general-duty question here is expressly presented and supplies an actual agency premise; no new question or relief is added.
 
 **Limits and questions not reached:** Federal labor law now rejects a judicial categorical prohibition on all union-initiated midterm bargaining and all advance contractual clauses requiring it. The Authority retains responsibility for a reasoned choice within Congress's actual limits. The Court establishes neither a universal duty to entertain every midterm proposal nor final mandatory negotiability of this particular clause.
@@ -67027,7 +67121,7 @@ Spector, No. 03-1388, decided June 6, 2005, states its domestic Title III covera
 
 - Guidry v. Sheet Metal Workers National Pension Fund, 493 U.S. 365 (1990): applied for enforceability and the refusal to create an equitable exception; its statutory exceptions and reserved plan-fiduciary issue remain intact.
 - Union Bank v. Wolas, simulated December 11, 1991: applied for giving effect to an enacted bankruptcy provision despite a proposed policy limitation; its ordinary-course preference holding remains unchanged.
-- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a context-specific construction preserving an allowed real-property lien, not a restriction of §541(c)(2) to state law; no holding is overruled.
+- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a construction of §506's lien-avoidance provisions, not a restriction of §541(c)(2) to state law; no holding is overruled.
 
 **Later-authority backlinks:** Rousey v. Jacoway, No. 03-1407, April 4, 2005, resolves §522(d)(10)(E)’s separate exemption coverage for the qualifying rollover IRAs and their future-payment rights, subject to the support ceiling and conjunctive insider exception stated there. Patterson’s §541(c)(2) exclusion remains unchanged.
 
@@ -67063,26 +67157,26 @@ Spector, No. 03-1388, decided June 6, 2005, states its domestic Title III covera
 **Docket or dockets:** No. 90-741.
 **Decided:** January 15, 1992.
 
-##### Whether §506(d) reduces an allowed real-property lien to collateral value in the presented Chapter 7 case
+##### Whether §506(a) secured status governs avoidance of a real-property lien under §506(d) in the presented Chapter 7 case
 
-**Holding:** In the Chapter 7 setting presented, §506(d) does not reduce a lien on real property to its current judicially determined value when the claim is allowed under §502 and secured by that lien. Section 506(a)'s valuation for treatment of a claim does not, on these facts, compel avoidance of the lien's excess under §506(d); other statutory settings and express exceptions remain outside the decision.
+**Holding:** Section 506(d) voids a lien to the extent that it secures a claim against the debtor that is not an allowed secured claim, and "allowed secured claim" in subsection (d) carries the meaning subsection (a) gives it. Where §506(a) properly applies to an allowed claim secured by a lien on property in which the estate has an interest, the claim is secured to the extent of the value of the creditor's interest and unsecured for the remainder; that secured status governs §506(d), so the lien is void to the extent it secures the unsecured remainder, subject to the exceptions in §506(d)(1) and (2) and other applicable Code restrictions. Allowance, the extent of secured status under the applicable valuation provision and the Code's authorization of avoidance remain distinct questions; the creditor's acquisition of a valid lien before bankruptcy does not answer the last.
 
-**Proposition-level authority:** Blackmun's opinion, joined by White, Stevens, O'Connor and Kennedy; five of eight participating Justices control the statutory construction and affirmance.
+**Proposition-level authority:** Scalia's opinion, joined by Stone, White, Blackmun and Souter; five of eight participating Justices control the statutory construction, the reservation of the antecedent estate-interest questions, and the vacatur and remand. O'Connor, joined by Stevens and Kennedy, dissents; Thomas took no part.
 
-**Material application:** The debtor sought to reduce the lien securing an allowed debt of approximately $120,000 to the established property value of $39,000. Section 506(a) continues to value secured and unsecured amounts for claim treatment; that valuation does not automatically avoid the excess lien here.
+**Material application:** The debtor sought to reduce the lien securing an allowed debt of approximately $120,000 to the established property value of $39,000. The bankruptcy court dismissed on an assumed abandonment, and the Tenth Circuit affirmed on the premise that the property was no longer an estate interest for §506(a), without any court determining whether, when, or with what effect the property left the estate, or when §506(a)'s estate-interest condition is measured for §506(d). The dismissal cannot rest on that undetermined premise.
 
-**Limits and questions not reached:** The Court does not adopt the Tenth Circuit's abandonment or estate-interest rationale, determine estate administration, or decide other subsections, express statutory exceptions, reorganization-specific restrictions, constitutional taking questions, or future-valuation questions.
+**Limits and questions not reached:** Whether §506(a) applies to the property at the legally relevant time, including the effect of any abandonment, and the availability and timing of valuation are reserved for the bankruptcy court; other subsections and reorganization-specific restrictions are also reserved. The Court neither adopts nor rejects the Tenth Circuit's abandonment rationale and makes no finding about administration of the estate. Lien survival through personal discharge continues to operate where no express avoidance provision applies. The decision confers no unrestricted entitlement to modify mortgage rights and adjudicates no constitutional taking or future-valuation question.
 
-**Operative remedy or transition:** The Tenth Circuit judgment is affirmed and the dismissal with prejudice remains in place; the allowed lien is not reduced under §506(d) to the property's judicially determined value.
+**Operative remedy or transition:** The Tenth Circuit judgment is vacated and the case remanded, 5–3; the dismissal with prejudice does not stand. On remand the bankruptcy court determines whether §506(a) applies to the property at the legally relevant time, including the consequences of any abandonment, and then applies §506(d) and its exceptions. This Court does not itself reduce the lien to the property's $39,000 value.
 
 **Treatment of earlier authority:**
 
-- *Long v. Bullard*, 117 U.S. 617 — the ordinary survival of liens through personal discharge remains an interpretive premise, not immunity from every express avoidance provision.
-- *Johnson v. Home State Bank*, 501 U.S. 78 — applied for the distinction between extinguished personal liability and a surviving claim against property.
-- *Farrey v. Sanderfoot*, 500 U.S. 291 — lien survival informs the Code's operation subject to its actual avoidance provisions.
-- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — preserved; the Court finds contextual uncertainty here rather than displacing the priority of clear statutory text.
-- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — §506(a)'s valuation function remains operative; it does not decide this §506(d) question.
-- *Union Bank v. Wolas*, simulated December 11, 1991 — its §547(c)(2) rule remains intact; no lien-avoidance rule is drawn from its treatment of debt maturity.
+- *Long v. Bullard*, 117 U.S. 617 — retained and distinguished: liens ordinarily survive a personal discharge, but that interpretive premise yields to an express statutory avoidance provision such as §506(d).
+- *Johnson v. Home State Bank*, 501 U.S. 78 — retained for the distinction between extinguished personal liability and a surviving claim against property; it does not fix the extent to which §506(d) voids a lien.
+- *Farrey v. Sanderfoot*, 500 U.S. 291 — consistent: lien survival operates subject to the Code's actual avoidance provisions.
+- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — applied: the enacted Code text governs, and the single meaning of "allowed secured claim" within §506 is not demonstrably at odds with congressional design.
+- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — applied: §506(a) measures the secured claim by collateral value, and that measure governs §506(d).
+- *Union Bank v. Wolas*, simulated December 11, 1991 — applied for its refusal to add a limitation the enacted text omits; its §547(c)(2) rule remains intact.
 
 ### Ordinary-course preference exception
 
@@ -67246,7 +67340,7 @@ Spector, No. 03-1388, decided June 6, 2005, states its domestic Title III covera
 
 - Butner v. United States, 440 U.S. 48 (1979): applies its distinction between state-defined property interests and countervailing federal bankruptcy consequences.
 - Owen v. Owen, 500 U.S. 305 (1991): applies the independent operation of an enacted federal avoidance power.
-- Dewsnup v. Timm, January 15, 1992: distinguishes its limited §506(d) Chapter 7 lien-survival rule; express avoidance powers remain separate.
+- Dewsnup v. Timm, January 15, 1992: distinguishes its Chapter 7 rule giving §506(a) secured status effect under §506(d); other express avoidance powers remain separate.
 - Nobelman v. American Savings Bank, June 1, 1993: distinguishes the §1322(b)(2) principal-residence protection; its rights and qualified cure rules remain intact.
 
 ##### Value is compared under realistically comparable forced-sale conditions
@@ -67700,7 +67794,7 @@ Barnhill retains its federal honor-date rule for ordinary-check transfers under 
 **Treatment of earlier authority:**
 
 - Johnson v. Home State Bank: applies the distinction between extinguished personal liability and a surviving claim against property.
-- Dewsnup v. Timm (January 15, 1992): preserves its limited Chapter 7 real-property lien holding; it supplies no additional §521 election or immunity from express Code provisions.
+- Dewsnup v. Timm (January 15, 1992): preserves its holding that §506(a) secured status governs §506(d), subject to that section's exceptions; it supplies no additional §521 election or immunity from express Code provisions.
 - Nobelman v. American Savings Bank (June 1, 1993): distinguishes the express Chapter 13 principal-residence rights protection from this Chapter 7 automobile setting.
 - United States v. Ron Pair Enterprises: applies attention to the actual provision and its qualifications rather than an added consequence.
 - Butner v. United States: preserves state-defined property and contract rights subject to the consequences Congress enacted; no unknown contract term is adjudicated.
@@ -67769,7 +67863,7 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 - **United States v. Noland** and **United States v. Reorganized CF&I Fabricators:** Applied to preserve authorized bankruptcy equity while rejecting a substitute allocation unsupported by the Code; no universal misconduct rule is added.
 - **PBGC v. CF&I Fabricators:** Its distinction between underlying entitlement, allowance and distribution supports treating section 503 and section 506(c) as separate questions.
 - **Mertens v. Hewitt Associates:** Applied for attention to the statutorily authorized remedy; its ERISA remedy holding does not itself answer the different bankruptcy text.
-- **Dewsnup v. Timm:** Distinguished as a confined contextual construction of lien language; it creates no general authority to replace a named claimant with another.
+- **Dewsnup v. Timm:** Distinguished as a construction of section 506's lien-avoidance provisions; it creates no general authority to replace a named claimant with another.
 
 ### State tax claims and the burden of persuasion
 
@@ -68053,7 +68147,7 @@ For the ancillary stay appeal’s mootness, see Federal Courts: Justiciability, 
 
 **Operative remedy or transition:** Denial of postconversion compensation from the Chapter 7 estate under this application is affirmed.
 
-**Treatment of earlier authority:** Hartford Underwriters requires the enacted claimant entitlement before recovery; Patterson enforces operative Code language. Dewsnup’s limited contextual lien construction does not require insertion of an omitted recipient.
+**Treatment of earlier authority:** Hartford Underwriters requires the enacted claimant entitlement before recovery; Patterson enforces operative Code language. Dewsnup’s single-meaning construction of section 506, which declines to add an exception the enacted text omits, does not require insertion of an omitted recipient.
 
 #### Tennessee Student Assistance Corporation v. Hood, 541 U.S. 440 (2004) — Bankruptcy, OT2003
 
@@ -68843,7 +68937,7 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Limits and questions not reached:** No valuation-date-only theory, complete calculation method, numerical threshold, percentage safe harbor or mandatory factor list is adopted. Principal-funded expenses retain their separate reduction treatment, and §642(g) and distinct qualification rules remain unresolved. The charitable deduction receives the same disposition because the parties treat this issue alike, not because §§2055 and 2056 or their regulations are identical.
 
-**Treatment of earlier authority:** Thomas Jefferson University and Auer require weight for a fair, considered and permissible own-regulation interpretation, but not removal of an operative qualification. Smiley preserves delegated interpretive authority within statutory limits without supplying a tax formula. Revenue Ruling 93-48 informs the deferred-interest comparison without deciding every administration expense or wholly withdrawing Revenue Ruling 73-98.
+**Treatment of earlier authority:** Auer gives an own-regulation interpretation controlling weight only within a genuine choice the regulation leaves open; otherwise, as in Thomas Jefferson University, the agency’s view may persuade, and neither decision permits removal of an operative qualification. Smiley preserves delegated interpretive authority within statutory limits without supplying a tax formula. Revenue Ruling 93-48 informs the deferred-interest comparison without deciding every administration expense or wholly withdrawing Revenue Ruling 73-98.
 
 ##### Whether the Commissioner’s burden and preserved categorical theory permit reversal
 
@@ -69340,13 +69434,13 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 ##### Payment-year employer taxation of salary backpay under Treasury's regulations
 
-**Holding:** Treasury's established, fair and considered interpretation of the separate rate and annual-base regulations puts these taxable salary awards in the employer's payment-year FICA and FUTA calculations. That interpretation is consistent with the regulations and statutes and controls under Auer; the Court does not hold that wage status alone determines timing or that statutory text independently and unambiguously compels the result.
+**Holding:** Construed independently according to their distinct wage-payment, rate and annual-base requirements, the applicable FICA and FUTA provisions and Treasury's valid implementing regulations put these taxable salary awards in the employer's payment-year FICA and FUTA calculations. Treasury's longstanding interpretation is persuasive evidence of that coherent operation but does not receive controlling weight, and none is needed; an earlier period to which wages relate does not by itself establish an earlier actual or constructive payment. The Court does not hold that wage status alone determines timing or that the statutory wage-payment language, standing alone, compels the result apart from the regulations.
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer: seven Justices. Stone-Zsela and Scalia concur in the judgment on distinct grounds, neither joining this rationale. The same seven directly adopt the component applications below.
 
-**Limits and questions not reached:** Actual or constructive payment matters; an earlier due date is not itself constructive payment. No earlier payment or nonqualified deferred-compensation plan is established; the latter's separate statutes use the later of service performance and lapse of substantial forfeiture risk. The ruling concerns stipulated non-interest salary awards, not minor-cash deemed payments, other unpresented categories or employee benefit accounts. It does not decide the independent binding force of revenue rulings generally.
+**Limits and questions not reached:** Actual or constructive payment matters; an earlier due date is not itself constructive payment. No earlier payment or nonqualified deferred-compensation plan is established; the latter's separate statutes use the later of service performance and lapse of substantial forfeiture risk. The ruling concerns stipulated non-interest salary awards, not minor-cash deemed payments, other unpresented categories or employee benefit accounts. Had independent construction left a material interpretive choice unresolved, Treasury's interpretation could control only on the showing Auer requires, including a choice within delegated authority that Treasury validly exercised; whether that showing could be made is not decided. It does not decide the independent binding force of revenue rulings generally.
 
-**Treatment of earlier authority:** Auer governs the lawful considered interpretation of the agency's own regulations, and Thomas Jefferson University requires the agency's actual ground. Christensen preserves the distinction from advisory statutory views and forbids amendment of clear regulatory text by interpretation. Nierotko's wage classification and earlier-period benefit allocation survive in their benefit setting and do not control later employer-tax timing. Gitlitz's express classification and sequencing commands remain intact; stipulated wage status does not settle this different attribution question.
+**Treatment of earlier authority:** Auer is applied: an agency's interpretation of its own regulation controls only when independent examination leaves a genuine interpretive choice within delegated authority that the agency validly exercised; none remains here, so Treasury's interpretation receives persuasive rather than controlling weight. Thomas Jefferson University is followed in construing the governing regulations independently while weighing the agency's actual established explanation, and Skidmore supplies the persuasive weight of Treasury's longstanding, consistent and prelitigation interpretation. Christensen preserves the distinction from advisory statutory views and forbids amendment of clear regulatory text by interpretation. Nierotko's wage classification and earlier-period benefit allocation survive in their benefit setting and do not control later employer-tax timing. Gitlitz's express classification and sequencing commands remain intact; stipulated wage status does not settle this different attribution question.
 
 ##### Separate 1994 rates and annual wage bases
 
@@ -69384,7 +69478,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 - United States v. Haggar Apparel Co.: preserves enforceable delegated rules and their statutory boundaries; power to promulgate a different rule does not supply a limitation absent from this one.
 - Christensen v. Harris County: preserves the difference between interpretation and amendment of operative regulatory terms, without adopting a general bar to administrative interpretation.
 - Gitlitz v. Commissioner: preserves its express income classification and sequencing holdings and rejects a policy override of those terms; it does not decide this separate taxpayer-account question by analogy alone.
-- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its deference holding remains effective within its own predicates.
+- United States v. Cleveland Indians Baseball Co.: distinguishes the established permissible wage-allocation interpretation there from the proposed initial member ceiling here; its independent construction, which treats Treasury's established interpretation as persuasive, remains effective within its own predicates.
 
 ### Insurance-policy borrowing and substantive deduction requirements
 
@@ -70530,7 +70624,7 @@ For Commerce Clause limits and the holding sustaining the private-land experimen
 
 **Limits and questions not reached:** The ruling does not forbid every interpretive change or require notice and comment for every technical explanation. The alternative attack on the 1992 regulation and the outer limit of congressional delegation are not reached.
 
-**Treatment of earlier authority:** Auer v. Robbins and Thomas Jefferson University v. Shalala preserve weight for fair, considered agency interpretations within regulatory text. Christensen v. Harris County forbids using interpretation to amend that text; its distinct advisory-letter holding creates no categorical guidance exclusion. Whitman preserves connected legal commands without deciding this regulatory dispute through nondelegation. Solid Waste Agency of Northern Cook County v. United States Army Corps of Engineers supplies no general prohibition of informal administration.
+**Treatment of earlier authority:** Auer v. Robbins and Thomas Jefferson University v. Shalala preserve weight for fair, considered agency interpretations within regulatory text; such an interpretation controls only on Auer's independently established conditions and otherwise receives persuasive weight. Christensen v. Harris County forbids using interpretation to amend that text; its distinct advisory-letter holding creates no categorical guidance exclusion. Whitman preserves connected legal commands without deciding this regulatory dispute through nondelegation. Solid Waste Agency of Northern Cook County v. United States Army Corps of Engineers supplies no general prohibition of informal administration.
 
 ##### Whether the invalid monitoring directive can be severed from the remaining guidance
 
@@ -70681,23 +70775,23 @@ For United States v. Deaton, decided December 11, 2003, review of 332 F.3d 698, 
 
 ##### Whether the Clean Water Act and tributary regulations cover these connected wetlands — United States v. Deaton, 2003-12-11
 
-**Holding:** The Clean Water Act and the Corps’ tributary and adjacent-wetland regulations cover these wetlands adjoining the demonstrated feeder system into navigable waters. The statutory program delegates authority exercised through binding regulations; the permissible inclusion of this connected system and the responsible Corps construction of tributaries as its feeder branches receive their respective controlling weight within statutory and regulatory limits.
+**Holding:** The Clean Water Act and the Corps’ tributary and adjacent-wetland regulations cover these wetlands adjoining the demonstrated feeder system into navigable waters. The statutory program delegates authority exercised through binding regulations; the inclusion of this connected system is a permissible exercise of that authority, and tributaries in section 328.3(a)(5) includes the feeder branches reaching navigable water through intermediate streams. Coverage rests on the statute, the valid regulations and the established route and adjacency.
 
-**Proposition-level authority:** Kennedy's Part I: all nine Justices join the coverage conclusion; Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer join the delegated-choice and own-regulation reasoning. Stone-Zsela joins the conclusion only.
+**Proposition-level authority:** Kennedy's Part I: all nine Justices join the coverage conclusion; Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer join the delegated-choice and regulatory-construction reasoning. Stone-Zsela joins the conclusion only; his ground for the regulation's meaning is stated in Part V.
 
-**Material application:** Sections 1311, 1344 and 1362, including section 1344's assignment to the Secretary of the Army through the Chief of Engineers, supply the authority exercised through binding permit regulations. Section 328.3(a)(1), (5) and (7) permits coverage of the established feeder network and conceded adjacent wetlands; paragraph (7) covers wetlands adjacent to the specified waters except waters that are themselves wetlands. The responsible Corps construction includes branches reaching navigable waters through intermediate streams; the former headwaters cutoff did not define such branches out of the word tributaries.
+**Material application:** Sections 1311, 1344 and 1362, including section 1344's assignment to the Secretary of the Army through the Chief of Engineers, supply the authority exercised through binding permit regulations. Section 328.3(a)(1), (5) and (7) permits coverage of the established feeder network and conceded adjacent wetlands; paragraph (7) covers wetlands adjacent to the specified waters except waters that are themselves wetlands. In ordinary usage tributaries includes branches reaching navigable waters through intermediate streams, and the responsible Corps construction accords with that reading; the former headwaters cutoff did not define such branches out of the word tributaries.
 
-**Limits and questions not reached:** Statutory delegation must precede deference; ambiguity or expertise alone does not create it. The separate own-regulation inquiry concerns a fair, considered and text-consistent construction. Neither inquiry proves actual hydrology, permits amendment through interpretation or relieves the Government of ordinary civil proof. The earlier determination that sidecasting was a discharge is settled.
+**Limits and questions not reached:** Statutory delegation must precede deference; ambiguity or expertise alone does not create it. The separate question of the regulation’s meaning is resolved by independent construction; the Corps’ reading may persuade but does not control. Neither inquiry proves actual hydrology, permits amendment through interpretation or relieves the Government of ordinary civil proof. The earlier determination that sidecasting was a discharge is settled.
 
 **Operative remedy or transition:** Affirm the statutory coverage determination for the demonstrated connected system; the existing restoration order remains effective within its separately sustained scope.
 
-**Treatment of earlier authority:** United States v. Riverside Bayview Homes preserves adjacent-wetland coverage. Solid Waste Agency of Northern Cook County v. United States Army Corps of Engineers retains its bird-use-only isolated-pond limit and supplies no direct-feeder restriction here. United States v. Haggar Apparel Co., United States v. Mead Corp. and Barnhart v. Thomas require actual delegated authority and its exercise before statutory deference; Barnhart's different agency assignment is not transferred to the Corps. Auer v. Robbins separately governs the responsible regulatory construction while leaving factual proof independent.
+**Treatment of earlier authority:** United States v. Riverside Bayview Homes preserves adjacent-wetland coverage. Solid Waste Agency of Northern Cook County v. United States Army Corps of Engineers retains its bird-use-only isolated-pond limit and supplies no direct-feeder restriction here. United States v. Haggar Apparel Co., United States v. Mead Corp. and Barnhart v. Thomas require actual delegated authority and its exercise before statutory deference; Barnhart's different agency assignment is not transferred to the Corps. Under Auer v. Robbins, as applied in Part V, independent construction settles the regulation’s meaning without controlling weight for the Corps’ reading, and factual proof remains independent.
 
 ##### Whether wetland hydrology requires surface saturation despite the Manual's root-zone indicator
 
 **Holding:** Section 328.3(b) requires inundation or saturation by surface or groundwater at a frequency and duration sufficient to support, and under normal circumstances actually supporting, a prevalence of vegetation typically adapted to saturated soils. Within that complete definition, the Manual’s express visual indicator of saturation in a major part of the root zone, usually within twelve inches, defeats the asserted requirement of saturation to the surface; the Corps’ determination is sustained on this preserved interpretation issue.
 
-**Proposition-level authority:** Kennedy's Part III, adopted by all eight Associate Justices. Stone-Zsela concurs in affirmance of this component without joining its ground.
+**Proposition-level authority:** Kennedy's Part III, adopted by all eight Associate Justices. Stone-Zsela concurs in affirmance of this component on the ground stated in Part V.
 
 **Material application:** The Manual combines vegetation, hydric soil and hydrology criteria, giving recorded water information priority over field indicators. Its express root-zone indicator answers the owners' surface-saturation argument based on twenty-two wells; vegetation and hydric soil were undisputed, and no contrary root-zone measurement requiring resolution was established by this challenge.
 
@@ -70705,7 +70799,21 @@ For United States v. Deaton, decided December 11, 2003, review of 332 F.3d 698, 
 
 **Operative remedy or transition:** Affirm the delineation determination on the preserved interpretation issue.
 
-**Treatment of earlier authority:** Auer v. Robbins permits the responsible and text-consistent interpretation; it does not allow the Manual to amend the governing regulation or substitute interpretation for proof.
+**Treatment of earlier authority:** Under Auer v. Robbins, as applied in Part V, the regulation’s text settles this meaning without controlling weight for the Corps’ reading; the Manual cannot amend the governing regulation or substitute interpretation for proof.
+
+##### Whether the Corps’ interpretation controls the meaning of its regulations
+
+**Holding:** Coverage follows from the statutory authorization, the valid operative regulations and the established facts. The Court determines the regulations’ meaning by independent construction; the Corps’ interpretation may persuade according to the strength of its reasoning, but it cannot substitute for that construction or for proof of the physical conditions on which coverage and delineation depend. Because the ordinary interpretive tools settle the meaning of tributaries and of the wetland definition, no genuine interpretive choice remains for controlling weight. Section 328.3(b)’s express recognition of saturation by ground water supports rejecting a universal surface-saturation requirement, and the Manual can neither enlarge nor narrow that definition.
+
+**Proposition-level authority:** Stone-Zsela's Part V, joined by Scalia, Souter, Ginsburg and Breyer; five votes. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment as to this Part, reaching the same readings by deferring to the responsible agency's fair and considered reading under Bowles v. Seminole Rock & Sand Co. and Udall v. Tallman; that approach is noncontrolling.
+
+**Material application:** The meaning of tributaries follows from the provision’s text, ordinary usage and the regulation’s earlier primary, secondary and tertiary usage; the Corps’ consistent construction is persuasive evidence of that meaning, not its source. A rule demanding saturation to the surface in every case would read the ground-water alternative out of section 328.3(b); the root-zone indicator, saturation usually within twelve inches, applies that text without relieving the frequency, duration, normal-circumstances and vegetation conditions.
+
+**Limits and questions not reached:** Neither construction establishes facts. Coverage depends on the agreed drainage route, the conceded adjacency and the supported receiving-water mechanism; delineation depends on the undisputed vegetation and soil criteria and the hydrology evidence actually presented. The Government retains its ordinary civil burdens, and genuinely contrary higher-ranked data keep their proper weight. Part I separately addresses statutory delegation.
+
+**Operative remedy or transition:** The coverage and delineation affirmances rest on this independent construction and the established facts; no separate relief follows.
+
+**Treatment of earlier authority:** Auer v. Robbins is applied: an agency’s interpretation of its own regulation controls only when independent judicial examination establishes that genuine uncertainty remains after the ordinary interpretive tools, that the choice lies within lawfully delegated authority, that the interpretation is the responsible agency’s authoritative position, that it is consistent with the regulation, the statute and binding judicial constructions, and that it reflects fair, considered and adequately explained judgment without unfair surprise. Independent construction settles these meanings, so the Corps’ interpretation receives no controlling weight. Skidmore v. Swift & Co. supplies the persuasive weight available to an interpretation that does not control.
 
 #### Alaska Department of Environmental Conservation v. EPA, 540 U.S. 461
 
@@ -72885,7 +72993,7 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 
 **Proposition-level authority:** Part II-A of Stevens's Opinion of the Court is unanimous on cost silence and genuine statutory-access barriers. Part II-B's required focused proceedings are directly joined by Stevens, Stone-Zsela, Souter, Ginsburg, and Breyer; five Justices.
 
-**Material application:** Neither the contract nor the record identified likely fees or Randolph's share. Her assertion of inability to pay and silence in the contract establish no actual obstacle, but the missing information does not establish access. She must substantiate a real barrier in the ordered proceedings. A legally binding allocation or undertaking can remove it; a nonbinding appellate assurance cannot amend the agreement.
+**Material application:** Neither the contract nor the record identified likely fees or Randolph's share. Her assertion of inability to pay and silence in the contract establish no actual obstacle, but the missing information does not establish access. She must substantiate a real barrier in the ordered proceedings under the evidentiary sequence stated below. A legally binding allocation or undertaking can remove it; a nonbinding appellate assurance cannot amend the agreement.
 
 **Operative remedy or transition:** The cost ruling is vacated for focused development, 5-4. If an obstacle is unproved or lawfully removed, this cost objection does not prevent arbitration. If it is established, enforcement must be withheld to the necessary extent, subject to a lawful binding solution. Properly presented independent grounds, including the unresolved class-action alternative, remain for adjudication. The judgment orders neither unconditional arbitration nor lender payment, consumer recovery, or class relief.
 
@@ -72893,11 +73001,17 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 
 **Treatment of earlier authority:** Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth and Gilmer v. Interstate/Johnson Lane Corp. preserve substantive federal rights in the chosen forum without establishing affordability here. Allied-Bruce Terminix Cos. v. Dobson preserves actual enforceability defenses after coverage. First Options of Chicago, Inc. v. Kaplan preserves the relevant antecedent judicial inquiry within consent and delegation limits, without deciding consent or coverage in this case.
 
-##### Whether a complete general initial-proof allocation controls beyond the remand
+##### The claimant keeps the burden; targeted disclosure precedes rejection for want of proof
 
-**Authority of the judgment:** Five Justices require this focused opportunity, and all nine require a substantiated actual obstacle. No controlling general initial-proof rule governs the trigger, consequence of nonproduction, and unavailable information beyond those propositions; no logical-subset combination supplies one.
+**Holding:** A party resisting arbitration because of prohibitive mandatory costs retains the ultimate burden of establishing a genuine barrier to effective vindication of federal statutory rights. The initial showing identifies likely mandatory charges, the claimant's relevant financial circumstances, and the information reasonably available to support the objection. Once the claimant identifies a concrete, plausible cost obstacle and material information controlled by the party seeking arbitration, appropriately limited disclosure under ordinary procedural rules must be available before the court finally rejects the objection for insufficient proof. The court then decides whether mandatory costs are genuinely likely to prevent effective pursuit of the statutory claims, with the claimant bearing the burden of persuasion. Unjustified nonproduction carries the ordinary evidentiary consequences; contractual silence alone creates no adverse inference. A binding cost cap, enforceable undertaking, or lawful contractual allocation can remove the obstacle; an informal or nonbinding assurance does not by itself do so.
 
-**Limits and questions not reached:** Stone-Zsela's separate likelihood rule includes ordinary-procedure disclosure of material information held by the proponent and the present development opportunity. O'Connor, Scalia, Kennedy, and Thomas do not accept those qualifications and would reject this showing without mandatory development. Stevens, Souter, and Ginsburg reject deriving financial-access allocation from categorical statutory-arbitrability burdens but provide no complete replacement; Breyer reserves that broader critique. Similar burden terminology therefore supplies neither five identical operative agreements nor a comprehensive burden-shifting rule.
+**Proposition-level authority:** Part II-B of Stevens's Opinion of the Court, joined by Stone-Zsela, Souter, Ginsburg, and Breyer; five Justices. O'Connor, Scalia, Kennedy, and Thomas dissent from this component.
+
+**Material application:** Randolph must make the concrete initial showing from the information reasonably available to her. The likely forum, governing fee schedules, the proponent's selection and allocation practice, and any binding cap are commonly known to the party demanding arbitration rather than to the consumer resisting it; once she identifies a concrete, plausible obstacle, targeted disclosure of such material information must be available on remand before the objection is rejected for want of proof.
+
+**Limits and questions not reached:** The proponent's obligation is intermediate and confined to production of material information reasonably within its control; disclosure is targeted, limited by materiality, and conducted under ordinary procedural rules. The sequence creates no presumption of invalidity, shift of the ultimate burden of persuasion, exact-bill prerequisite, general financing duty, or entitlement to costless dispute resolution. Stone-Zsela's description of particular forms of competent initial evidence is his alone. The critique by Ginsburg, Stevens, and Souter of deriving financial-access allocation from the burden applicable to categorical congressional exclusion of statutory claims is noncontrolling; Breyer joins the sequence but not that critique. O'Connor, Scalia, Kennedy, and Thomas share likelihood terminology but reject the mandatory disclosure step and would reject this showing without required development; that shared label supplies no join, and no Marks synthesis is used.
+
+**Treatment of earlier authority:** Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth and Gilmer v. Interstate/Johnson Lane Corp. ground the sequence: their premise of effective statutory vindication in the arbitral forum cannot be tested through a proof requirement that presupposes access to information only the opposing party holds.
 
 For the unanimous finality holding, see this case, No. 99-1235, December 11, 2000, under Federal Courts, Appellate finality of arbitration dispositions.
 

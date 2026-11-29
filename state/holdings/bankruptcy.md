@@ -29,7 +29,7 @@
 
 - Guidry v. Sheet Metal Workers National Pension Fund, 493 U.S. 365 (1990): applied for enforceability and the refusal to create an equitable exception; its statutory exceptions and reserved plan-fiduciary issue remain intact.
 - Union Bank v. Wolas, simulated December 11, 1991: applied for giving effect to an enacted bankruptcy provision despite a proposed policy limitation; its ordinary-course preference holding remains unchanged.
-- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a context-specific construction preserving an allowed real-property lien, not a restriction of §541(c)(2) to state law; no holding is overruled.
+- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a construction of §506's lien-avoidance provisions, not a restriction of §541(c)(2) to state law; no holding is overruled.
 
 **Later-authority backlinks:** Rousey v. Jacoway, No. 03-1407, April 4, 2005, resolves §522(d)(10)(E)’s separate exemption coverage for the qualifying rollover IRAs and their future-payment rights, subject to the support ceiling and conjunctive insider exception stated there. Patterson’s §541(c)(2) exclusion remains unchanged.
 
@@ -65,26 +65,26 @@
 **Docket or dockets:** No. 90-741.
 **Decided:** January 15, 1992.
 
-##### Whether §506(d) reduces an allowed real-property lien to collateral value in the presented Chapter 7 case
+##### Whether §506(a) secured status governs avoidance of a real-property lien under §506(d) in the presented Chapter 7 case
 
-**Holding:** In the Chapter 7 setting presented, §506(d) does not reduce a lien on real property to its current judicially determined value when the claim is allowed under §502 and secured by that lien. Section 506(a)'s valuation for treatment of a claim does not, on these facts, compel avoidance of the lien's excess under §506(d); other statutory settings and express exceptions remain outside the decision.
+**Holding:** Section 506(d) voids a lien to the extent that it secures a claim against the debtor that is not an allowed secured claim, and "allowed secured claim" in subsection (d) carries the meaning subsection (a) gives it. Where §506(a) properly applies to an allowed claim secured by a lien on property in which the estate has an interest, the claim is secured to the extent of the value of the creditor's interest and unsecured for the remainder; that secured status governs §506(d), so the lien is void to the extent it secures the unsecured remainder, subject to the exceptions in §506(d)(1) and (2) and other applicable Code restrictions. Allowance, the extent of secured status under the applicable valuation provision and the Code's authorization of avoidance remain distinct questions; the creditor's acquisition of a valid lien before bankruptcy does not answer the last.
 
-**Proposition-level authority:** Blackmun's opinion, joined by White, Stevens, O'Connor and Kennedy; five of eight participating Justices control the statutory construction and affirmance.
+**Proposition-level authority:** Scalia's opinion, joined by Stone, White, Blackmun and Souter; five of eight participating Justices control the statutory construction, the reservation of the antecedent estate-interest questions, and the vacatur and remand. O'Connor, joined by Stevens and Kennedy, dissents; Thomas took no part.
 
-**Material application:** The debtor sought to reduce the lien securing an allowed debt of approximately $120,000 to the established property value of $39,000. Section 506(a) continues to value secured and unsecured amounts for claim treatment; that valuation does not automatically avoid the excess lien here.
+**Material application:** The debtor sought to reduce the lien securing an allowed debt of approximately $120,000 to the established property value of $39,000. The bankruptcy court dismissed on an assumed abandonment, and the Tenth Circuit affirmed on the premise that the property was no longer an estate interest for §506(a), without any court determining whether, when, or with what effect the property left the estate, or when §506(a)'s estate-interest condition is measured for §506(d). The dismissal cannot rest on that undetermined premise.
 
-**Limits and questions not reached:** The Court does not adopt the Tenth Circuit's abandonment or estate-interest rationale, determine estate administration, or decide other subsections, express statutory exceptions, reorganization-specific restrictions, constitutional taking questions, or future-valuation questions.
+**Limits and questions not reached:** Whether §506(a) applies to the property at the legally relevant time, including the effect of any abandonment, and the availability and timing of valuation are reserved for the bankruptcy court; other subsections and reorganization-specific restrictions are also reserved. The Court neither adopts nor rejects the Tenth Circuit's abandonment rationale and makes no finding about administration of the estate. Lien survival through personal discharge continues to operate where no express avoidance provision applies. The decision confers no unrestricted entitlement to modify mortgage rights and adjudicates no constitutional taking or future-valuation question.
 
-**Operative remedy or transition:** The Tenth Circuit judgment is affirmed and the dismissal with prejudice remains in place; the allowed lien is not reduced under §506(d) to the property's judicially determined value.
+**Operative remedy or transition:** The Tenth Circuit judgment is vacated and the case remanded, 5–3; the dismissal with prejudice does not stand. On remand the bankruptcy court determines whether §506(a) applies to the property at the legally relevant time, including the consequences of any abandonment, and then applies §506(d) and its exceptions. This Court does not itself reduce the lien to the property's $39,000 value.
 
 **Treatment of earlier authority:**
 
-- *Long v. Bullard*, 117 U.S. 617 — the ordinary survival of liens through personal discharge remains an interpretive premise, not immunity from every express avoidance provision.
-- *Johnson v. Home State Bank*, 501 U.S. 78 — applied for the distinction between extinguished personal liability and a surviving claim against property.
-- *Farrey v. Sanderfoot*, 500 U.S. 291 — lien survival informs the Code's operation subject to its actual avoidance provisions.
-- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — preserved; the Court finds contextual uncertainty here rather than displacing the priority of clear statutory text.
-- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — §506(a)'s valuation function remains operative; it does not decide this §506(d) question.
-- *Union Bank v. Wolas*, simulated December 11, 1991 — its §547(c)(2) rule remains intact; no lien-avoidance rule is drawn from its treatment of debt maturity.
+- *Long v. Bullard*, 117 U.S. 617 — retained and distinguished: liens ordinarily survive a personal discharge, but that interpretive premise yields to an express statutory avoidance provision such as §506(d).
+- *Johnson v. Home State Bank*, 501 U.S. 78 — retained for the distinction between extinguished personal liability and a surviving claim against property; it does not fix the extent to which §506(d) voids a lien.
+- *Farrey v. Sanderfoot*, 500 U.S. 291 — consistent: lien survival operates subject to the Code's actual avoidance provisions.
+- *United States v. Ron Pair Enterprises, Inc.*, 489 U.S. 235 — applied: the enacted Code text governs, and the single meaning of "allowed secured claim" within §506 is not demonstrably at odds with congressional design.
+- *United Savings Association v. Timbers of Inwood Forest Associates*, 484 U.S. 365 — applied: §506(a) measures the secured claim by collateral value, and that measure governs §506(d).
+- *Union Bank v. Wolas*, simulated December 11, 1991 — applied for its refusal to add a limitation the enacted text omits; its §547(c)(2) rule remains intact.
 
 ### Ordinary-course preference exception
 
@@ -248,7 +248,7 @@
 
 - Butner v. United States, 440 U.S. 48 (1979): applies its distinction between state-defined property interests and countervailing federal bankruptcy consequences.
 - Owen v. Owen, 500 U.S. 305 (1991): applies the independent operation of an enacted federal avoidance power.
-- Dewsnup v. Timm, January 15, 1992: distinguishes its limited §506(d) Chapter 7 lien-survival rule; express avoidance powers remain separate.
+- Dewsnup v. Timm, January 15, 1992: distinguishes its Chapter 7 rule giving §506(a) secured status effect under §506(d); other express avoidance powers remain separate.
 - Nobelman v. American Savings Bank, June 1, 1993: distinguishes the §1322(b)(2) principal-residence protection; its rights and qualified cure rules remain intact.
 
 ##### Value is compared under realistically comparable forced-sale conditions
@@ -702,7 +702,7 @@ Barnhill retains its federal honor-date rule for ordinary-check transfers under 
 **Treatment of earlier authority:**
 
 - Johnson v. Home State Bank: applies the distinction between extinguished personal liability and a surviving claim against property.
-- Dewsnup v. Timm (January 15, 1992): preserves its limited Chapter 7 real-property lien holding; it supplies no additional §521 election or immunity from express Code provisions.
+- Dewsnup v. Timm (January 15, 1992): preserves its holding that §506(a) secured status governs §506(d), subject to that section's exceptions; it supplies no additional §521 election or immunity from express Code provisions.
 - Nobelman v. American Savings Bank (June 1, 1993): distinguishes the express Chapter 13 principal-residence rights protection from this Chapter 7 automobile setting.
 - United States v. Ron Pair Enterprises: applies attention to the actual provision and its qualifications rather than an added consequence.
 - Butner v. United States: preserves state-defined property and contract rights subject to the consequences Congress enacted; no unknown contract term is adjudicated.
@@ -771,7 +771,7 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 - **United States v. Noland** and **United States v. Reorganized CF&I Fabricators:** Applied to preserve authorized bankruptcy equity while rejecting a substitute allocation unsupported by the Code; no universal misconduct rule is added.
 - **PBGC v. CF&I Fabricators:** Its distinction between underlying entitlement, allowance and distribution supports treating section 503 and section 506(c) as separate questions.
 - **Mertens v. Hewitt Associates:** Applied for attention to the statutorily authorized remedy; its ERISA remedy holding does not itself answer the different bankruptcy text.
-- **Dewsnup v. Timm:** Distinguished as a confined contextual construction of lien language; it creates no general authority to replace a named claimant with another.
+- **Dewsnup v. Timm:** Distinguished as a construction of section 506's lien-avoidance provisions; it creates no general authority to replace a named claimant with another.
 
 ### State tax claims and the burden of persuasion
 
@@ -1055,7 +1055,7 @@ For the ancillary stay appeal’s mootness, see Federal Courts: Justiciability, 
 
 **Operative remedy or transition:** Denial of postconversion compensation from the Chapter 7 estate under this application is affirmed.
 
-**Treatment of earlier authority:** Hartford Underwriters requires the enacted claimant entitlement before recovery; Patterson enforces operative Code language. Dewsnup’s limited contextual lien construction does not require insertion of an omitted recipient.
+**Treatment of earlier authority:** Hartford Underwriters requires the enacted claimant entitlement before recovery; Patterson enforces operative Code language. Dewsnup’s single-meaning construction of section 506, which declines to add an exception the enacted text omits, does not require insertion of an omitted recipient.
 
 #### Tennessee Student Assistance Corporation v. Hood, 541 U.S. 440 (2004) — Bankruptcy, OT2003
 

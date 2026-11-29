@@ -87,7 +87,7 @@ The refund and government counterclaim follow the stipulated consequences of the
 
 ## Precedent treatment
 
-- United States v. Cleveland Indians Baseball Co., April 17, 2001: preserves separate tax timing, annual wage bases and benefits questions; its lawful-regulation holding is not blanket deference to every estimate.
+- United States v. Cleveland Indians Baseball Co., April 17, 2001: preserves separate tax timing, annual wage bases and benefits questions; its payment-year holding rests on independent construction of the tax provisions and valid regulations, not on deference to any estimate.
 - United Dominion Industries, Inc. v. United States, June 4, 2001: the actual enacted and regulatory computation governs; aggregation there does not authorize a different tax base here.
 - United States v. Brockamp, 519 U.S. 347 (1997): refund filing and amount limits retain their distinct force; no estimation rule is drawn from them.
 - United States v. Craft, April 17, 2002: the substantive taxable interest and federal implementation remain distinct; the decision does not itself decide this FICA method.
@@ -188,7 +188,7 @@ The historical dissent also discussed employer recordkeeping protections, collec
 
 ## Current-law treatment and remedy
 
-Cleveland Indians preserves distinct wage status, tax timing, annual-base and benefits questions. Its actual seven-Justice rationale concerns a lawful, established interpretation of the payment-year regulations, not a universal command to defer to every assessment method. Scalia's separate judgment ground remains separate. United Dominion authorizes the group computation supplied by that consolidated-return scheme and rejects an additional unprovided member ceiling; it does not make aggregation universally permissible. Brockamp preserves the distinct operation of refund periods and amount limits without deciding estimation. Craft distinguishes the actual substantive property interest from its federal consequence; neither its majority nor its dissent decides the different FICA method question. Winn-Dixie and Compaq likewise supply no replacement tax base or automatic answer.
+Cleveland Indians preserves distinct wage status, tax timing, annual-base and benefits questions. Its actual seven-Justice rationale is an independent construction of the payment-year regulations, with Treasury's established interpretation as persuasive evidence, not a universal command to defer to every assessment method. Scalia's separate judgment ground remains separate. United Dominion authorizes the group computation supplied by that consolidated-return scheme and rejects an additional unprovided member ceiling; it does not make aggregation universally permissible. Brockamp preserves the distinct operation of refund periods and amount limits without deciding estimation. Craft distinguishes the actual substantive property interest from its federal consequence; neither its majority nor its dissent decides the different FICA method question. Winn-Dixie and Compaq likewise supply no replacement tax base or automatic answer.
 
 The five reverse the refund judgment's categorical statutory premise. Lawful implementation must follow the actual stipulation governing the refund and counterclaim, without reopening conceded accuracy or directing an unpresented recalculation. The three affirm because the method lacks the necessary employee-based determination. No employee liability, benefit credit, exact tax balance, penalty, or interest award is independently adjudicated. No finding of improper motive is made; a general possibility of abuse does not establish that this assessment was unlawful.
 
@@ -270,7 +270,7 @@ The refund and government counterclaim follow the stipulated consequences of the
 
 ## Precedent Treatment
 
-- United States v. Cleveland Indians Baseball Co., April 17, 2001: preserves separate tax timing, annual wage bases and benefits questions; its lawful-regulation holding is not blanket deference to every estimate.
+- United States v. Cleveland Indians Baseball Co., April 17, 2001: preserves separate tax timing, annual wage bases and benefits questions; its payment-year holding rests on independent construction of the tax provisions and valid regulations, not on deference to any estimate.
 - United Dominion Industries, Inc. v. United States, June 4, 2001: the actual enacted and regulatory computation governs; aggregation there does not authorize a different tax base here.
 - United States v. Brockamp, 519 U.S. 347 (1997): refund filing and amount limits retain their distinct force; no estimation rule is drawn from them.
 - United States v. Craft, April 17, 2002: the substantive taxable interest and federal implementation remain distinct; the decision does not itself decide this FICA method.

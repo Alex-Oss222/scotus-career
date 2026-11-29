@@ -5128,40 +5128,41 @@ The Global mandatory certification and settlement approval must be vacated, with
 
 **Holding:** A fiscal intermediary's discretionary refusal to reopen a final reimbursement determination is not a new final determination as to the amount of total program reimbursement under 42 U.S.C. §1395oo(a)(1)(A)(i). Judicial review of the Board's final jurisdictional ruling under §1395oo(f)(1) permits deciding that question; it does not give the Board jurisdiction over the refusal or authorize direct judicial calculation of reimbursement.
 
-**Proposition-level authority:** Part I-A of Kennedy's opinion is joined by all eight other Justices. Part I-B's additional regulatory construction and deference ground is joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; Stone-Zsela does not join that ground. Each stated rationale commands a majority at that scope.
+**Proposition-level authority:** Part I of Kennedy's opinion is joined by all eight other Justices; its statutory holding commands nine votes and independently sustains the Board's dismissal.
 
-##### Reopening jurisdiction and review of an actual revised reimbursement determination
+##### II. The regulation separately allocates reopening authority and review of an actual revision
 
-**Holding:** Section 405.1885(c) gives reopening jurisdiction exclusively to the body that last decided the matter; §405.1889 separately recognizes review when actual reopening produces a revision in the reimbursement amount. The Secretary's fair, considered reading consistent with those provisions receives regulatory deference, while the regulation's mandatory reopening commands remain intact and an agency's jurisdictional label is not conclusive.
+**Holding:** Construed independently under *Auer v. Robbins*, 42 C.F.R. §405.1885(c) places reopening jurisdiction exclusively in the body that last decided the matter, and §405.1889 makes an actual revision after reopening a separately reviewable determination. A refusal to reopen is not such a revision and opens no regulatory route to the Board. Because text and structure leave no genuine interpretive choice on that allocation, the Secretary's reading persuades by its fit with the text rather than controlling as a permissible reading; the result does not depend on deference. The regulation's mandatory reopening commands remain intact, an agency's jurisdictional label is not conclusive, and the regulation confirms, without enlarging or contracting, the statutory boundary stated in Holding I.
 
-**Proposition-level authority:** Kennedy's Part I-B, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; eight Justices. Stone-Zsela does not join this additional regulatory ground.
+**Proposition-level authority:** Stone-Zsela's Part II of the Opinion of the Court, joined by Scalia, Souter, Ginsburg and Breyer; five Justices. Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment on this point: Part I's statutory holding suffices, and the Secretary's considered reading is a permissible one consistent with the regulation's text. Adhering to the less restrictive approach of Kennedy's Auer concurrence in the judgment, those four would not decide whether any genuine interpretive choice remains. That concurrence is noncontrolling.
 
-##### II. The claim cannot proceed directly under federal-question jurisdiction
+##### III. The claim cannot proceed directly under federal-question jurisdiction
 
 **Holding:** Incorporated §405(h) bars the asserted 28 U.S.C. §1331 route because this request seeks reopening for additional Medicare reimbursement and derives its standing and substantive basis from the Medicare scheme. Describing the requested order as procedural does not remove that claim from the statute.
 
-**Proposition-level authority:** Kennedy's Part II, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings III and IV.
+**Proposition-level authority:** Kennedy's Part III, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings IV and V.
 
-##### III. The APA supplies no independent jurisdiction
+##### IV. The APA supplies no independent jurisdiction
 
 **Holding:** The Administrative Procedure Act does not independently confer subject-matter jurisdiction over this refusal to reopen. Its review standards do not supply jurisdiction missing from the asserted statutory routes.
 
-##### IV. No clear duty to reopen these determinations supports mandamus
+##### V. No clear duty to reopen these determinations supports mandamus
 
 **Holding:** Assuming without deciding that incorporated §405(h) does not universally preclude mandamus under 28 U.S.C. §1361, mandamus fails because no clear nondiscretionary duty to reopen these final determinations is established. The denial rests on the absence of that duty, not on failure to exhaust the available avenues concerning the refusal.
 
-##### V. The affirmance decides the presented routes and preserves their limits
+##### VI. The affirmance decides the presented routes and preserves their limits
 
 **Holding:** The Sixth Circuit's judgment is affirmed without a reimbursement award, reopening order, Board merits hearing or further remand. Timely initial appeals, actual reopening followed by a new determination, genuinely presented regulatory procedural violations and independently authorized constitutional channels retain their own requirements and are not decided here.
 
-**Proposition-level authority:** All nine Justices join Part V's stated disposition and reservations. The conclusions about the independent routes remain controlled by the distinct coalitions stated above.
+**Proposition-level authority:** All nine Justices join Part VI's stated disposition and reservations. The conclusions about the regulatory construction and the independent routes remain controlled by the distinct coalitions stated above.
 
 **Treatment of earlier authority:**
 
 - *Califano v. Sanders* is followed: the APA supplies no independent subject-matter jurisdiction. Its treatment of genuine constitutional claims is not displaced.
 - *Heckler v. Ringer* supplies the Medicare arising-under analysis and mandamus's clear-duty requirement. Its reservation about universal §405(h) preclusion of mandamus remains open.
 - *Bowen v. Michigan Academy of Family Physicians* is distinguished: its review presumption does not create a new route around the original provider-appeal scheme.
-- *Auer v. Robbins* and *Thomas Jefferson University v. Shalala* support the eight-Justice regulatory rationale within their text-consistency and considered-interpretation limits; neither makes agency labels conclusive.
+- *Auer v. Robbins* is applied in the five-Justice regulatory construction: the regulation is construed independently, and because it leaves no genuine interpretive choice on the allocation of reopening authority and revision review, the Secretary's reading persuades by its fit with the text rather than controlling as a permissible reading. It makes no agency label conclusive.
+- *Thomas Jefferson University v. Shalala* is consistent: a Medicare reimbursement regulation is applied according to its text and structure, and the agency's actual explanation must be supported.
 - *Shalala v. Guernsey Memorial Hospital* preserves the distinction between a lawful manual explanation and an amendment of binding law.
 - *Good Samaritan Hospital v. Shalala* is applied to keep corrective adjustments within authorized reimbursement methods; it supplies no general duty to reopen final cost reports.
 - *Regions Hospital v. Shalala* is distinguished and preserved: correcting a historical input for future payments does not reopen a closed annual payment or impose a reciprocal reopening duty here.
@@ -7247,9 +7248,9 @@ For the agreement-dependent bar, its relationship to Reynolds and the dismissal 
 
 ##### An unsupported Rule 56(f) request does not require postponement of judgment
 
-**Holding:** The City's Rule 56(f) request was properly denied because, after adequate opportunity, it identified neither particular information to obtain, its expected material effect nor why earlier efforts had failed to secure it. The independent nonrevival ground rests on established territorial history and supplies no omitted-evidence premise for reopening discovery.
+**Holding:** The City's Rule 56(f) request was properly denied because, after adequate opportunity, it identified neither particular information to obtain, its expected material effect nor why earlier efforts had failed to secure it. The legal questions the Court resolves and the federal-law objections left for remand supply no missing-evidence premise for reopening this ruling.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela concurs in the disposition without adding a ground.
+**Proposition-level authority:** Stone-Zsela's Part II of the Opinion of the Court, joined by all eight Associate Justices; nine votes.
 
 **Operative remedy or transition:** Affirm denial of the requested discovery.
 

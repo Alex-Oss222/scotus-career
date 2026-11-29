@@ -64,7 +64,7 @@ Adams was employed as a retail sales counselor under the employment application 
 - **Gilmer v. Interstate/Johnson Lane Corp.:** Distinguished because the agreement there arose from securities registration. Arbitration of statutory employment claims through such an agreement does not settle the separate employment-contract exclusion.
 - **First Options of Chicago, Inc. v. Kaplan:** Preserved for antecedent assent, actual delegation and review in its proper setting. It does not enlarge the FAA's statutory coverage, and no new delegation or award-review rule is adopted.
 - **Doctor's Associates, Inc. v. Casarotto:** Preserved for genuinely general contract defenses and the rule against arbitration-specific disabilities in covered agreements. Those enforcement rules do not replace section 1's antecedent exclusion.
-- **Green Tree Financial Corp.-Alabama v. Randolph:** Its finality, statutory-access and record-specific cost-development holdings remain effective. They supply neither a section 1 answer nor a requirement that this excluded employee first prove prohibitive arbitral costs.
+- **Green Tree Financial Corp.-Alabama v. Randolph:** Its finality, statutory-access and cost-development holdings remain effective. They supply neither a section 1 answer nor a requirement that this excluded employee first prove prohibitive arbitral costs.
 - **Eastern Associated Coal Corp. v. United Mine Workers of America:** Its section 301 labor-award and public-policy analysis remains in its distinct statutory setting; it supplies no contrary construction of FAA section 1.
 
 ## Law after decision
@@ -165,7 +165,7 @@ Adams was employed as a retail sales counselor under the employment application 
 - **Gilmer v. Interstate/Johnson Lane Corp.:** Distinguished because the agreement there arose from securities registration. Arbitration of statutory employment claims through such an agreement does not settle the separate employment-contract exclusion.
 - **First Options of Chicago, Inc. v. Kaplan:** Preserved for antecedent assent, actual delegation and review in its proper setting. It does not enlarge the FAA's statutory coverage, and no new delegation or award-review rule is adopted.
 - **Doctor's Associates, Inc. v. Casarotto:** Preserved for genuinely general contract defenses and the rule against arbitration-specific disabilities in covered agreements. Those enforcement rules do not replace section 1's antecedent exclusion.
-- **Green Tree Financial Corp.-Alabama v. Randolph:** Its finality, statutory-access and record-specific cost-development holdings remain effective. They supply neither a section 1 answer nor a requirement that this excluded employee first prove prohibitive arbitral costs.
+- **Green Tree Financial Corp.-Alabama v. Randolph:** Its finality, statutory-access and cost-development holdings remain effective. They supply neither a section 1 answer nor a requirement that this excluded employee first prove prohibitive arbitral costs.
 - **Eastern Associated Coal Corp. v. United Mine Workers of America:** Its section 301 labor-award and public-policy analysis remains in its distinct statutory setting; it supplies no contrary construction of FAA section 1.
 
 ## Law After Decision

@@ -772,6 +772,69 @@ For arrest-force notice and the retained immunity framework and the case-wide ma
 - Chevron Oil Co. v. Huson, 404 U.S. 97: prospective-only request rejected at its new-rule premise; general availability not decided.
 - Corona Coal Co. v. United States, 263 U.S. 537, and British American Tobacco Co. v. United States, 89 Ct.Cl. 438: existing governing principles applied.
 
+**Later-authority backlinks:** United States v. Loveladies Harbor, Inc., June 29, 1995, resolves the wholly-different-relief question left open here: §1500 requires substantially the same operative facts and materially overlapping relief, judged by the practical legal effect of the remedies, and does not bar a claim whose facts overlap with another pending suit that seeks genuinely different relief. It approves Casman and Boston Five's distinction for genuinely different relief within that standard and rejects the Federal Circuit's broader disapproval of them. Keene's filing-time rule, operative-facts comparison, rejection of theory-based distinctions and judgment remain unchanged; the reversed filing order, future-action tolling and general pure prospectivity remain unresolved.
+
+#### United States v. Loveladies Harbor, Inc.
+
+**Docket or dockets:** Federal Circuit No. 91-5050; no separate Supreme Court docket established; judgment below, 27 F.3d 1545 (Fed. Cir. 1994) (en banc).
+**Decided:** June 29, 1995.
+
+##### Section 1500 requires substantially the same operative facts and materially overlapping relief
+
+**Holding:** Section 1500 bars a Claims Court claim when, at filing, the plaintiff has pending in another court a suit against the United States or a covered federal actor that arises from substantially the same operative facts and seeks materially overlapping relief. Factual overlap alone does not make the claims the same: the bar does not reach a claim whose facts overlap with another pending action that seeks genuinely different relief. Keene’s filing-time rule and its holding that different legal theories cannot separate suits seeking overlapping relief on the same facts are reaffirmed at their stated scope.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part I; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this exact proposition; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Limits and questions not reached:** The Court construes the statutory term; it recognizes no equitable or hardship exception, which Keene forecloses.
+
+**Treatment of earlier authority:**
+
+- Keene Corp. v. United States, May 24, 1993: reaffirmed at its stated scope; filing-time jurisdiction, the operative-facts comparison and the rejection of theory-based distinctions control, and the wholly-different-relief question it reserved is answered.
+- Mollan v. Torrance, 9 Wheat. 537, and Corona Coal Co. v. United States, 263 U.S. 537: filing-time pendency applied.
+- Matson Navigation Co. v. United States, 284 U.S. 352: historical anti-duplication principles applied.
+- British American Tobacco Co. v. United States, 89 Ct.Cl. 438: operative-facts comparison applied where relief overlaps.
+- Casman v. United States, 135 Ct.Cl. 647, and Boston Five Cents Savings Bank v. United States, 864 F.2d 137: distinction for genuinely different relief approved within the stated standard; neither creates an exception to the statute.
+- UNR Industries, Inc. v. United States, 962 F.2d 1013 (en banc): its broader disapproval of Casman and Boston Five, which Keene did not adopt, is rejected; the judgment affirmed in Keene is undisturbed.
+
+##### Overlap turns on the practical legal effect of the remedies, not their labels
+
+**Holding:** Whether two suits seek materially overlapping relief depends on the practical legal effect of the remedies requested, not on the label, legal theory or form of the prayer. Restating substantially the same recovery under another theory or label cannot avoid the bar. Prospective invalidation of agency action is not, by that fact alone, the same relief as constitutionally required compensation for a taking. Ordinary rules of preclusion and the rules against inconsistent and duplicative recovery continue to govern parallel proceedings.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part II; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this exact proposition and its limits; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas dissent.
+
+**Material application:** Congress has divided remedies against the Government: the Tucker Act authorizes Claims Court money judgments, the Claims Court lacks general declaratory and equitable power, and the district courts review and set aside agency action under the Administrative Procedure Act for relief other than money damages. A decree invalidating a permit denial restores the owner’s legal ability to use the land; compensation pays for a deprivation that the Government’s action, left standing, has effected. A tort damages demand and a compensation demand for the same loss do overlap, as in Keene.
+
+**Limits and questions not reached:** The Court does not decide whether §1500 applies when the Claims Court action is filed before the other suit. It recognizes no equitable or hardship exception and creates no tolling rule.
+
+**Treatment of earlier authority:**
+
+- Bowen v. Massachusetts, 487 U.S. 879: applied; relief is classified by its substance, not its name.
+- United States v. King, 395 U.S. 1: applied; the Claims Court lacks general declaratory and equitable power.
+- United States v. Nordic Village, February 25, 1992: consistent; a monetary remedy is distinguished from nonmonetary determinations.
+- First English Evangelical Lutheran Church v. County of Los Angeles, 482 U.S. 304, and Ruckelshaus v. Monsanto Co., 467 U.S. 986: applied as to the distinct office of compensation for a duly authorized taking; no takings standard is applied.
+- Pennsylvania R. Co. v. United States, 363 U.S. 202: applied; parallel validity and money proceedings are coordinated rather than merged.
+- Tecon Engineers, Inc. v. United States, 170 Ct.Cl. 389, 343 F.2d 943: reversed filing order reserved, not overruled.
+- Brown v. United States, 175 Ct.Cl. 343, 358 F.2d 1002, and Hossein v. United States, 218 Ct.Cl. 727: remain disapproved insofar as inconsistent with filing-time jurisdiction.
+
+##### Loveladies’ permit challenge and compensation action sought genuinely different relief
+
+**Holding:** Section 1500 did not deprive the Claims Court of jurisdiction over Loveladies’ compensation action. When that action was filed on April 14, 1983, Loveladies’ pending district court suit arose from the same permit denial but sought to set aside the denial and to invalidate the regulations on which it rested, relief the Claims Court could not grant; the Claims Court action sought just compensation for the denial left standing. The district court complaint’s takings count sought no money and could yield no compensation award.
+
+**Proposition-level authority:** Souter’s Opinion of the Court, Part III; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this application and judgment; no Marks synthesis. O'Connor, Scalia, Kennedy and Thomas would reverse and direct dismissal for want of jurisdiction.
+
+**Material application:** Both suits arose from the Corps’ May 5, 1982 denial of the §404 fill permit, so their operative facts substantially overlap. The district court complaint’s first count and supporting prayer sought a declaration that the denial was a taking but no money; the Government answered that the district court lacked jurisdiction over the taking allegations, and that court dismissed the count by consent without prejudice to its pursuit in the Claims Court. Those events confirm, rather than create, the count’s practical effect: it named the theory of the compensation claim without seeking any part of its recovery. A shared theory is not shared relief.
+
+**Limits and questions not reached:** Whether a declaration that itself fixes compensation liability, sought in a court able to grant it, would overlap is not decided. Review is confined to the jurisdictional question; the panel’s separate merits decision, 28 F.3d 1171, is neither reviewed nor adopted, and no taking, liability, valuation or compensation amount is established.
+
+**Operative remedy or transition:** The Federal Circuit’s en banc judgment denying the Government’s motion to vacate the Claims Court judgment and dismiss under §1500 is affirmed, 5–4. Any compensation questions that remain properly open proceed in the ordinary course. No dismissal, transfer, tolling rule or new filing opportunity is ordered.
+
+**Treatment of earlier authority:**
+
+- Loveladies Harbor, Inc. v. United States, 27 F.3d 1545 (en banc): jurisdictional judgment affirmed; its requirement of the same relief is read as materially overlapping relief judged by practical legal effect, and the Government’s answer confirms the takings count’s effect without conferring jurisdiction.
+- Johns-Manville Corp. v. United States, 855 F.2d 1556: applied; §1500 forces an election where both forums could grant the same relief.
+- United States v. Riverside Bayview Homes, Inc., 474 U.S. 121: applied as to the availability of a Tucker Act compensation claim for a §404 permit denial; no taking is found.
+- Keene Corp. v. United States: filing-time comparison applied to the 1983 filing.
+
 ### Social Security remands and EAJA fees
 
 #### Shalala v. Schaefer, 509 U.S. 292 (1993)
@@ -1605,7 +1668,7 @@ Plyler supplies the independent statutory route, judicial preservation inquiry a
 **Docket or dockets:** No. 95-897.
 **Decided:** February 19, 1997.
 
-For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Administrative Law — Interpretation of agency regulations (The Secretary's fair and considered regulatory interpretation controls within its legal bounds); Labor and Employment — Public-employee salary-basis exemptions (The salary-basis rule validly implements the public-employee exemption; Practical exposure requires an actual practice or an effective particular policy; Correction eligibility requires actual reimbursement and future compliance).
+For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1997, see Administrative Law — Interpretation of agency regulations (An agency's interpretation of its own regulation controls only on independently established conditions); Labor and Employment — Public-employee salary-basis exemptions (The salary-basis rule validly implements the public-employee exemption; Practical exposure requires an actual practice or an effective particular policy; Correction eligibility requires actual reimbursement and future compliance).
 
 ##### The Board's local relationship does not make it an arm of Missouri
 
@@ -6207,17 +6270,17 @@ For the compliance model in Kansas, December 7, 2004, No. 105, Original, see Con
 
 ##### Whether the plaintiff-favorable vehicle-escape account defeats personal qualified immunity
 
-**Holding:** Brosseau has individual qualified immunity because law existing before February 21, 1999 did not make the illegality of this prospective-risk response sufficiently apparent on the plaintiff-favorable account: determined resistance followed by imminent vehicle escape in a confined setting near occupied cars, with no already moving Jeep, obstructed escape route, identified person in its path or supported immediate weapon threat. The inquiry requires contextual legal notice, permits an obvious application of an established rule without a factual replica, and does not confer a categorical vehicle or flight exception.
+**Holding:** Brosseau lacks individual qualified immunity on the plaintiff-favorable account because law existing before February 21, 1999 made the illegality of deadly force on that account sufficiently apparent. Tennessee v. Garner and Graham v. Connor gave sufficiently particularized notice that deadly force required an objectively reasonable serious-threat justification beyond resistance and impending flight; on the accepted account the Jeep had not yet moved, its escape path was clear, no identified person stood in its path and no objectively supported immediate weapon threat existed. A vehicle can present the requisite threat, but there is no categorical vehicle exception and no moving-vehicle requirement; when the record permits a finding that the officer lacked an objectively reasonable basis to anticipate the requisite serious harm, immunity is not available solely because no earlier reported decision involved an identical vehicle configuration.
 
-**Proposition-level authority:** Kennedy’s opinion of the Court, joined by O’Connor, Scalia, Souter, Thomas, Ginsburg and Breyer; seven direct votes.
+**Proposition-level authority:** Souter’s opinion of the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five direct votes. Stone-Zsela joins in full; his concurrence, which would replace the personal defense with actual reasonable reliance on directly authorizing law, is noncontrolling. Kennedy, joined by O’Connor, Scalia and Thomas, dissents and would restore immunity.
 
-**Material application:** The officer’s forecast of danger is not a finding of imminent collision. The Court accepts the stationary Jeep, clear escape path and absence of an identified immediate threat, yet finds the preconduct legal boundary insufficiently clear given resistance, imminent departure and nearby occupied cars. Later driving and a later guilty plea cannot enlarge the officer’s pre-shot knowledge.
+**Material application:** The officer’s forecast of danger is not a finding of imminent collision. On the accepted stationary Jeep, clear escape path and absence of an identified immediate threat, determined resistance, impending departure and nearby occupied cars supply no objectively reasonable basis to anticipate the requisite serious harm, and Garner’s rule applies with obvious clarity. Smith v. Freland, Cole v. Bone and Estate of Starks reflect differing facts under one threat standard; none approved deadly force against a driver whose vehicle had not moved and had threatened no identified person. Later driving and a later guilty plea cannot enlarge the officer’s pre-shot knowledge.
 
-**Limits and questions not reached:** The limited grant concerns immunity, leaving ultimate force legality outside review. An obvious application of established law may give notice without a factual twin; vehicle escape creates no categorical permission.
+**Limits and questions not reached:** The limited grant concerns immunity, leaving ultimate force legality for further proceedings; no damages award, ultimate excessive-force finding or municipal liability determination follows, and reasonable factual mistakes remain within Graham’s merits inquiry. An obvious application of established law may give notice without a factual twin; vehicle escape creates no categorical permission.
 
-**Operative remedy or transition:** Reversal and remand require personal qualified immunity on the accepted assumptions and end this individual federal damages claim. Separate municipal and state-law branches remain unaffected.
+**Operative remedy or transition:** Affirmance and remand deny personal qualified immunity on the accepted assumptions and return Haugen’s individual federal damages claim for adjudication of the Fourth Amendment merits, 5–4. Separate municipal and state-law branches remain at their existing scope.
 
-**Treatment of earlier authority:** Harlow v. Fitzgerald and Anderson v. Creighton supply contextual legal clarity. Tennessee v. Garner retains the serious-threat condition for deadly force; Graham v. Connor retains the complete contextual force inquiry. Saucier v. Katz, June 18, 2001, established no mandatory merits-first sequence; Hope v. Pelzer, June 27, 2002, rejects a factual-replica demand. Those later decisions explain the defense but do not supply notice for the February 21, 1999 conduct. Johnson v. Jones preserves the distinction between a legal immunity issue on assumed facts and appellate resolution of factual sufficiency.
+**Treatment of earlier authority:** Harlow v. Fitzgerald and Anderson v. Creighton supply the objective defense and particularized legal clarity without demanding an identical prior case; a disputed forecast of danger does not make the governing law unclear. Tennessee v. Garner’s serious-threat condition gave sufficiently particular notice on the accepted account; Graham v. Connor retains the complete contextual force inquiry. United States v. Lanier, March 31, 1997, supplies the preconduct rule that an obvious application of established law gives fair warning without a fundamentally similar prior case. Saucier v. Katz, June 18, 2001, established no mandatory merits-first sequence; Hope v. Pelzer, June 27, 2002, rejects a factual-replica demand. Those later decisions explain the defense but do not supply notice for the February 21, 1999 conduct. Johnson v. Jones preserves the distinction between a legal immunity issue on assumed facts and appellate resolution of factual sufficiency.
 
 ### Prospective relief for county firearm restrictions
 
@@ -6405,25 +6468,25 @@ For the liability and continuing-controversy questions in this case, March 22, 2
 
 ##### Failure of irreparable-injury proof independently defeats the acquisition restraint
 
-**Holding:** The City's request to restrain further tribal acquisitions fails for lack of proved irreparable harm, independently of the property-tax merits. The supported preliminary findings of municipal surpluses and no identified service failure contradict the alleged imminent financial collapse; reversal on the tax issue does not supply the missing injury showing.
+**Holding:** The City's request to restrain further tribal acquisitions fails for lack of proved irreparable harm, independently of the property-tax merits. The supported preliminary findings of municipal surpluses and no identified service failure contradict the alleged imminent financial collapse; no view of the tax merits supplies the missing injury showing.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela agrees with the denial without joining its reasoning.
+**Proposition-level authority:** Stone-Zsela's Part II, joined by all eight Associate Justices; unanimous.
 
 **Limits and questions not reached:** These findings concern the requested preliminary restraint, not a conclusive forecast of every future acquisition's effects.
 
 **Operative remedy or transition:** Affirm denial of the preliminary acquisition injunction.
 
-##### Rejection of property-tax immunity does not remove independent immunity judgments
+##### The property-tax disposition does not remove independent immunity judgments
 
-**Holding:** The property-tax ruling does not disturb the separate suit-immunity grounds supporting the Lead counterclaim judgment, Eviction judgment and Members dismissals, including the distinct official-capacity sales-tax damages dismissal. Tax liability and authorization of a particular collection or damages suit are separate questions; removal of the tax-immunity rationale supplies neither waiver nor congressional abrogation of immunity from suit.
+**Holding:** The disposition of the property-tax claim does not disturb the separate suit-immunity grounds supporting the Lead counterclaim judgment, Eviction judgment and Members dismissals, including the distinct official-capacity sales-tax damages dismissal. Tax liability and authorization of a particular collection or damages suit are separate questions; the property-tax ruling and remand supply neither waiver nor congressional abrogation of immunity from suit, and the independent judgments continue to govern the City's requested enforcement and damages relief unless altered on a properly presented basis.
 
-**Proposition-level authority:** Part II of Kennedy's opinion, joined by all eight Associates; Stone-Zsela agrees in preservation of the independent judgments without adding their grounds.
+**Proposition-level authority:** Stone-Zsela's Part II, joined by all eight Associate Justices, states the scope of the mandate; unanimous.
 
 **Limits and questions not reached:** The underlying immunity questions and separate sales-tax damages claim lie outside the presented property-tax question. The Members necessary-party alternative was not reached by the Second Circuit. The distinct Madison County remand remains outside this decision.
 
-**Operative remedy or transition:** Preserve the independently supported judgments at their actual scope while removing the rejected property-tax rationale. No eviction or tax-sale approval follows.
+**Operative remedy or transition:** Preserve the independently supported judgments at their actual scope; they continue to bar the relief they rejected while the Lead property-tax claim returns for resolution of the City's properly preserved federal-law objections. No eviction order or tax-sale validation follows.
 
-For Sherrill's sovereign nonrevival and amendment-defense holdings, No. 03-855, March 29, 2005, see Federal Indian Law — Reacquired parcels and dormant sovereign tax protection; for Rule 56(f), see Federal Courts — Particularized discovery requests before judgment.
+For Sherrill's tax-immunity, remedial-equity and amendment-defense holdings, No. 03-855, March 29, 2005, see Federal Indian Law — Reacquired parcels and dormant sovereign tax protection; for Rule 56(f), see Federal Courts — Particularized discovery requests before judgment.
 
 ### Enforcement and compensation for Title IX retaliation
 

@@ -456,7 +456,7 @@ Stone-Zsela agrees with rejecting the Spending Clause funding-notice objection w
 
 Supportive services need not themselves teach a lesson. Garret can attend and benefit from his educational program if the necessary routine and emergency assistance is available; none of the disputed tasks requires a physician. Constant availability is not constant administration of each procedure, but coverage does not depend on understating the actual work or cost.
 
-Tatro's account of why Congress could exclude costly physician care does not enact an additional local affordability, complexity, continuity or existing-staff test for covered nursing. The Anderson letter reports conflicting judicial decisions and reserves individual determination to the IEP team; it does not adopt every court's multifactor exclusion. Auer requires the responsible agency's fair, considered interpretation consistent with the text, not deference based on an amicus signature alone. The actual agency treatment retains individual necessity and the outside-school-hours qualification.
+Tatro's account of why Congress could exclude costly physician care does not enact an additional local affordability, complexity, continuity or existing-staff test for covered nursing. The Anderson letter reports conflicting judicial decisions and reserves individual determination to the IEP team; it does not adopt every court's multifactor exclusion. Auer confines controlling weight to a genuine delegated choice validly exercised; the responsible agency's fair, considered interpretation consistent with the text may otherwise persuade, but an amicus signature alone supplies no deference. The actual agency treatment retains individual necessity and the outside-school-hours qualification.
 
 The rule governs Garret's IEP while its qualifying conditions remain satisfied. It does not require experimental treatment, services unrelated to educational access or physician care outside diagnosis/evaluation. Nor does it select a provider, override licensing rules or fix additional reimbursement. The independent Iowa-law ground is unnecessary to this federal holding.
 
@@ -474,7 +474,7 @@ Suter, Franklin, Blessing and Gebser address distinct rights, enforcement or rem
 
 - **Irving Independent School District v. Tatro, 468 U.S. 883:** Applied and retained for the physician/nonphysician distinction and necessary school-health services; its cost discussion creates no separate affordability ceiling.
 - **Florence County School District Four v. Carter:** Preserved for actual IDEA obligations and lawful equitable reimbursement; it supplies no automatic new monetary award.
-- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text; litigation format alone is neither disqualifying nor sufficient.
+- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text, which supports the reading the Court independently adopts; litigation format alone is neither disqualifying nor sufficient.
 - **Pennhurst State School and Hospital v. Halderman, 451 U.S. 1; New York v. United States:** Applied to require clear notice of the actual funding condition, satisfied by the specified service obligation here.
 - **Suter; Franklin; Blessing; Gebser:** Preserved at their separate rights, enforcement and remedy scopes; none substitutes a different statutory scheme's prerequisites for IDEA's service duty.
 - **Board of Education v. Rowley, 458 U.S. 176:** Its due-weight treatment of administrative findings remains. The Court does not select a new burden test or disregard the ALJ's alternative finding under one.
@@ -641,7 +641,7 @@ The Authority may adopt the same negotiability result if it explains a permissib
 - *ICC v. Boston & Maine Corp.* supplies the discernible-agency-ground requirement. The Authority's contractual explanation is acknowledged rather than replaced with counsel's reasoning.
 - *Good Samaritan Hospital v. Shalala* preserves permissible considered changes of interpretation. Change alone does not disqualify the Authority's construction or compel this remand.
 - *AT&T Corp. v. Iowa Utilities Board* supplies the distinction between implementation authority, particular statutory restrictions and rules requiring agency reconsideration under the correct allocation. Its telecommunications rules are not transferred to federal labor relations.
-- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory deference; an administrative label cannot settle statutory power.
+- *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory construction; an administrative label cannot settle statutory power.
 - *Lebron v. National Railroad Passenger Corp.* permits consideration of a fairly included legal argument within a presented claim. The general-duty question here is expressly presented and supplies an actual agency premise; no new question or relief is added.
 
 #### Law After Decision

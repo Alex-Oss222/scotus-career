@@ -103,6 +103,7 @@ Generated from case-list.md and canonical Records. Standing State carryovers or 
 | 1995-06-29 | OT_1994CHUNK9 | Miller v. Johnson / Abrams v. Johnson / United States v. Johnson | 94-631; 94-797; 94-929 | MERITS | Merits decision | Completed: Miller_and_consolidated_merits_1995-06-29.md |
 | 1995-06-29 | OT_1994CHUNK9 | Capitol Square Review and Advisory Board v. Pinette | 94-780 | MERITS | Merits decision | Completed: Pinette_merits_1995-06-29.md |
 | 1995-06-29 | OT_1994CHUNK9 | Chabad-Lubavitch of Georgia v. Miller + | 93-1047 | MERITS | Merits decision | Completed: Chabad_Lubavitch_v_Miller_merits_1995-06-29.md |
+| 1995-06-29 | OT_1994CHUNK9 | United States v. Loveladies Harbor, Inc. | Review of 27 F.3d 1545 (Fed. Cir. 1994) (en banc) | MERITS | Merits decision | Completed: United_States_v_Loveladies_Harbor_merits_1995-06-29.md |
 
 ## Validated Standing State carryovers
 

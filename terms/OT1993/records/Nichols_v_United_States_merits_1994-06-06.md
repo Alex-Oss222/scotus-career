@@ -42,7 +42,7 @@ The source context read the complete official Nichols, Scott, Baldasar and Lewis
 - Scott v. Illinois, 440 U.S. 367 (1979): preserves the actual-imprisonment boundary for the original appointed-counsel requirement; the fine-only conviction is treated as valid.
 - Baldasar v. Illinois, 446 U.S. 222 (1980): its particular judgment and fractured reasoning remain; only four Justices vote for general overruling, and the Court permits the present Guidelines application without deciding a conclusive mandatory-enhancement scheme.
 - Marks v. United States, 430 U.S. 188 (1977): does not convert Blackmun's original-invalidity rationale in Baldasar into five votes for the valid-but-unavailable rationale, or make four present overruling votes five.
-- Stinson v. United States, May 3, 1993: preserves commentary's authority subject to constitutional, statutory and Guideline limits; commentary does not itself answer the constitutional objection.
+- Stinson v. United States, May 3, 1993: gives commentary effect only within a choice the guideline lawfully leaves open and subject to constitutional and statutory limits; commentary does not itself answer the constitutional objection.
 - Custis v. United States, May 23, 1994: distinguishes the ACCA collateral-attack channel from this challenge to a Scott-valid conviction's subsequent use; the counsel-deprivation exception is unchanged.
 - Parke v. Raley, December 1, 1992, and Godinez v. Moran, June 24, 1993: preserve their distinct proof/regularity and actual-waiver rules; neither establishes waiver or nonindigency here.
 
@@ -68,7 +68,7 @@ The [independent Nichols freeze](../freeze/OT_1993CHUNK5_COMMITMENTS_NICHOLS.md)
 | Stevens | Reverse/remand under later-use reliability, supported by his Scott dissent and both Baldasar concurrence joins. His Parke join concerns proof, not abandonment of liberty safeguards. Joins Blackmun's common dissent. |
 | O'Connor | Affirm under broad Scott-valid-use rule, general Baldasar overruling and rejection of future-warning claim. Actual Parke/Custis preserve the relevant distinctions. Authors plurality with four joins only. |
 | Scalia | Affirm broad rule; actual Parke/Custis/Stinson allow constitutional scrutiny before commentary application. Joins plurality, not a universal constitutional departure condition. |
-| Kennedy | Affirm broad rule; Stinson authorship preserves constitutional review and Godinez does not resolve an unnecessary waiver alternative. Joins plurality. |
+| Kennedy | Affirm broad rule; Stinson concurrence in the judgment preserves constitutional review and Godinez does not resolve an unnecessary waiver alternative. Joins plurality. |
 | Souter | Affirm only this Guidelines framework, requiring a genuine reliability/relevance opportunity and retaining discretionary-departure limits. Refuses general overruling and reserves conclusive mandatory enhancement. Separate concurrence; no whole-plurality join. |
 | Thomas | Affirm broad rule/overruling/warning rationale, consistent with his actual Godinez distinction. Joins plurality without a finding of valid waiver here. |
 | Ginsburg | Reverse/remand under later-use reliability; her historical explanation reconciles the Custis forum holding with this use objection. Joins common dissent and writes separately; no invented personal Scott/Baldasar join. |
@@ -131,7 +131,7 @@ The Sixth Circuit is affirmed, 5–4. The sentence remains undisturbed; no compl
 - Scott v. Illinois, 440 U.S. 367 (1979): preserves the actual-imprisonment boundary for the original appointed-counsel requirement; the fine-only conviction is treated as valid.
 - Baldasar v. Illinois, 446 U.S. 222 (1980): its particular judgment and fractured reasoning remain; only four Justices vote for general overruling, and the Court permits the present Guidelines application without deciding a conclusive mandatory-enhancement scheme.
 - Marks v. United States, 430 U.S. 188 (1977): does not convert Blackmun's original-invalidity rationale in Baldasar into five votes for the valid-but-unavailable rationale, or make four present overruling votes five.
-- Stinson v. United States, May 3, 1993: preserves commentary's authority subject to constitutional, statutory and Guideline limits; commentary does not itself answer the constitutional objection.
+- Stinson v. United States, May 3, 1993: gives commentary effect only within a choice the guideline lawfully leaves open and subject to constitutional and statutory limits; commentary does not itself answer the constitutional objection.
 - Custis v. United States, May 23, 1994: distinguishes the ACCA collateral-attack channel from this challenge to a Scott-valid conviction's subsequent use; the counsel-deprivation exception is unchanged.
 - Parke v. Raley, December 1, 1992, and Godinez v. Moran, June 24, 1993: preserve their distinct proof/regularity and actual-waiver rules; neither establishes waiver or nonindigency here.
 

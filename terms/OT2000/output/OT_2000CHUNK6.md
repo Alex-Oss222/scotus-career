@@ -190,7 +190,7 @@ The supported integration finding defeats partial vacatur here. Existing emissio
 
 - Bennett v. Spear: applied through its separate completion and legal-consequence requirements; practical influence alone remains insufficient.
 - Whitman v. American Trucking Associations, Inc.: applied to finality of a settled Clean Air Act framework and to preserving connected legal commands; its nondelegation holding does not decide this regulatory dispute.
-- Auer v. Robbins and Thomas Jefferson University v. Shalala: preserved for fair and considered own-regulation interpretations within permissible text; neither authorizes amendment.
+- Auer v. Robbins and Thomas Jefferson University v. Shalala: preserved; a fair and considered own-regulation interpretation controls only on Auer's independently established conditions and otherwise receives persuasive weight; neither authorizes amendment.
 - Christensen v. Harris County: its regulatory-text holding supplies the limit on interpretive enlargement. Its distinct treatment of a nonbinding advisory letter is not converted into a categorical rule about all guidance.
 - Solid Waste Agency of Northern Cook County v. United States Army Corps of Engineers: its authority inquiry is consistent with this result; it supplies no general rule invalidating informal administration.
 

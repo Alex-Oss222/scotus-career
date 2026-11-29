@@ -2884,7 +2884,7 @@ For the other questions in Hiley v. Barrett, decided 1998-10-09, Eleventh Circui
 - **J.E.B.:** its distinction between genuine explanation and pretext informs review without changing the racial claim into a cause challenge or importing its separate sex-classification test.
 - **Strickland:** applied to the independently necessary prejudice inquiry, assuming deficient lateness without deciding it.
 - **Koon:** applied for correction of legal error, supported factual findings and bounded discretion over permissible grounds and extent. Its mixed-factor remedy remains available where invalid reliance is established; no such harmlessness ruling is made here.
-- **Stinson:** preserves the authoritative force of consistent interpretive commentary, including the criminal-history guidance, without allowing commentary to amend contrary text.
+- **Stinson:** preserves the force of interpretive commentary that implements a choice the guideline lawfully leaves open, including the criminal-history guidance, without allowing commentary to expand or amend the guideline.
 - **Williams:** the whole-record same-sentence and independently reasonable-extent requirements preserved in Koon remain unchanged; an appellate court may not invent substitute sentencing reasons.
 - **Witte** and **Watts:** preserve ordinary relevant-conduct consideration with proof, opportunity and conviction-based limits. No broader acquitted-conduct holding, new conviction or universal sentencing-element classification is adopted.
 - **Peoples Rights Organization:** its separation of definition, actual fault and substantive arms validity remains; its municipal constructions and recklessness default do not amend these federal offenses or Guidelines.
@@ -4837,7 +4837,7 @@ For Cheney v. United States District Court for the District of Columbia, 542 U.S
 **Docket or dockets:** No. 03-6696.
 **Decided:** June 28, 2004.
 
-For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Courts: Habeas and Collateral Review for [What process is required to contest prolonged military custody on a disputed citizen battlefield classification](../HOLDINGS.md#what-process-is-required-to-contest-prolonged-military-custody-on-a-disputed-citizen-battlefield-classification).
+For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Courts: Habeas and Collateral Review for [What process is required to contest prolonged military custody on a disputed citizen battlefield classification](../HOLDINGS.md#what-process-is-required-to-contest-prolonged-military-custody-on-a-disputed-citizen-battlefield-classification); [Who must prove the factual basis for continued military custody of a citizen, and by what standard](../HOLDINGS.md#who-must-prove-the-factual-basis-for-continued-military-custody-of-a-citizen-and-by-what-standard).
 
 ##### Whether the AUMF supplies section 4001(a) authority for detention of the defined battlefield category
 
@@ -4860,7 +4860,7 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Cou
 
 **Limits and questions not reached:** The record establishes no cessation date. The relevant current hostilities-related basis must be examined in lawful-custody review; Zadvydas's immigration-specific six-month framework and security reservation retain their original scope.
 
-**Operative remedy or transition:** The custody inquiry on remand must address the present lawful justification as well as the disputed classification. If that inquiry establishes unlawful custody, effective relief must follow.
+**Operative remedy or transition:** The custody inquiry on remand must address the present lawful justification as well as the disputed classification. Under Stone-Zsela's Part V for five Justices, the Government must prove the qualifying facts, including those supporting the continuing combat-related justification, by clear and convincing evidence; if it does not establish lawful continued custody, effective relief must follow.
 
 **Treatment of earlier authority:** - **Zadvydas v. Davis:** Its purpose-bound method informs the duration limit; its immigration-specific six-month framework and security reservation retain their original scope.
 

@@ -24,7 +24,7 @@ Lawful channel: 28 U.S.C. §1254(1), certiorari to the identified federal court 
 
 Opening trackers: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md, state/STANDING_STATE.md. Identical header values: Last completed October Term: 1991; Processed through: July 17, 1992, after Benten v. Kessler.; Edition: September 15, 2026. The live Standing State includes the OT1991 Coleman correction. The opening law plus the effective additions indexed in workspace.md supplies current law; no tracker is changed.
 
-Butner makes state law the starting point for the mortgage holder’s rights; Ron Pair requires the separate statutory provisions to do their own work. Entered Dewsnup (January 15, 1992) denies Chapter 7 strip-down under §506(d) on its own scope while preserving §506(a) valuation and reserving other settings. That ruling does not answer this Chapter 13 anti-modification question. Same-day Beach and chunk7 opinions are excluded.
+Butner makes state law the starting point for the mortgage holder’s rights; Ron Pair requires the separate statutory provisions to do their own work. Entered Dewsnup (January 15, 1992) gives §506(a)’s secured status effect under §506(d) in Chapter 7, subject to §506(d)’s exceptions, and reserves reorganization-specific restrictions. That ruling does not answer this Chapter 13 anti-modification question. Same-day Beach and chunk7 opinions are excluded.
 
 Standards and Tests: “Chapter 7 strip-down of allowed real-property liens under §506(d),” present operation effective January 15, 1992. Its Chapter 7 holding is distinguished; §506(a) remains available to value the collateral. A separate Chapter 13 protected-rights rule is added.
 
@@ -94,9 +94,9 @@ Single-conversation mode; true blindness was unavailable. The neutral split was 
 | White | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. His support for entered Dewsnup does not enlarge its Chapter 7 scope; the rights/valuation distinction independently governs here. |
 | Blackmun | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. His support for entered Dewsnup does not enlarge its Chapter 7 scope; the rights/valuation distinction independently governs here. |
 | Stevens | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained; Stevens joins the text and adds the noncontrolling home-lending explanation. |
-| O'Connor | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. His support for entered Dewsnup does not enlarge its Chapter 7 scope; the rights/valuation distinction independently governs here. |
+| O'Connor | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. Her Dewsnup dissent does not bear on this Chapter 13 question; the rights/valuation distinction independently governs here. |
 | Scalia | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. The express §1322(b)(2) exception answers the proposed deficiency modification independently of competing approaches to §506(d). |
-| Kennedy | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. His support for entered Dewsnup does not enlarge its Chapter 7 scope; the rights/valuation distinction independently governs here. |
+| Kennedy | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. His Dewsnup dissent does not bear on this Chapter 13 question; the rights/valuation distinction independently governs here. |
 | Souter | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. The express §1322(b)(2) exception answers the proposed deficiency modification independently of competing approaches to §506(d). |
 | Thomas | Affirm under Butner, Ron Pair and the express Chapter 13 exception; preserve §506(a). | Retained. The express §1322(b)(2) exception answers the proposed deficiency modification independently of competing approaches to §506(d). |
 

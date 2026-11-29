@@ -171,7 +171,7 @@ No original sentence is automatically reinstated, no exact replacement sentence 
 
 ## Precedent Treatment
 
-- Stinson v. United States: applies the statutory-consistency limit on authoritative guideline commentary; lawful interpretation remains authoritative within that limit.
+- Stinson v. United States: applies the statutory limit on guideline commentary; commentary implementing a choice the guideline lawfully leaves open retains its force within that limit.
 - Neal v. United States: preserves distinct lawful statutory and guideline calculations; the LSD holding does not itself decide this career-offender benchmark.
 - MCI Telecommunications Corp. v. AT&T: preserves contextual examination of the actual delegation and operative duty; no universal prohibition on consequential agency adjustments is adopted.
 - Chevron U.S.A. Inc. v. NRDC: the Court resolves the statutory text without deciding the Commission's general entitlement to deference; no broader replacement of Chevron follows.

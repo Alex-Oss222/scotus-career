@@ -39,7 +39,7 @@ The authoritative approved supplement is reproduced without alteration below for
 - **Character Scope:** This approval applies only to Stone's character disposition, reasoning, remedy, and reserved questions. It is not a Court holding, coalition, vote result, or completed simulated adjudication.
 - **Current-Through Baseline:** The completed OT1993 [Holdings](../../../state/HOLDINGS.md), [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md), and [Standing State](../../../state/STANDING_STATE.md), incorporating all 95 matters through June 30, 1994; no OT1994 Decision Record is presently effective in the repository.
 - **Revalidation Condition:** Revalidate only for changes in actual entering law, record, posture, or scope. This approval fixes Stone's character position; it does not create Court law or predetermine the Court's judgment.
-- **Character Continuity Check:** The old "refresh points" for Thomas Jefferson University and MCI were stale: both cases are now completed simulated law. MCI limits statutory authority; Thomas Jefferson University applies qualified controlling weight to an agency’s own-regulation interpretation. Neither dictates the official-detention answer under §3585(b). Wilson remains the controlling sentence-credit allocation case.
+- **Character Continuity Check:** The old "refresh points" for Thomas Jefferson University and MCI were stale: both cases are now completed simulated law. MCI limits statutory authority; Thomas Jefferson University gives an agency’s own-regulation interpretation persuasive weight and denies it controlling weight merely because it is permissible. Neither dictates the official-detention answer under §3585(b). Wilson remains the controlling sentence-credit allocation case.
 
 #### B. FIXED CORE
 
@@ -66,7 +66,7 @@ These are approved Stone character inputs. They do not state or predetermine the
 ### Issue 1: Official detention and the release label
 
 - **Threshold and Merits Reach:** Stone reaches statutory credit and the scope of remand. He does not revive the equal-protection claim expressly omitted on appeal.
-- **Current Governing Rule:** Section 3585(b) requires qualifying official detention without double credit. Simulated *Wilson* assigns the initial computation to BOP and preserves review. Simulated *Thomas Jefferson University* gives an agency’s own-regulation interpretation controlling weight unless plainly erroneous or inconsistent with the regulation; it does not make BOP’s program-statement construction of §3585(b) conclusive. *MCI* confines agency action to enacted statutory authority.
+- **Current Governing Rule:** Section 3585(b) requires qualifying official detention without double credit. Simulated *Wilson* assigns the initial computation to BOP and preserves review. Simulated *Thomas Jefferson University* construes an agency’s regulation independently and gives the agency’s permissible reading persuasive, not controlling, weight; it does not make BOP’s program-statement construction of §3585(b) conclusive. *MCI* confines agency action to enacted statutory authority.
 - **Stone’s Legal Position:** Adopt the narrower actual-institutional-confinement construction supported by the statute and distinguish conditional liberty from incarceration. Reject the Government’s categorical status-only rule without creating a free-floating hardship test.
 - **Stone’s Proposed Holding:** Compulsory confinement in an institution under a court order can constitute official detention under § 3585(b) when it is equivalent to incarceration; a conditional-release label does not itself bar credit. Affirm the remand for findings on Koray’s actual conditions and the uncredited qualifying period.
 - **Essential Reasoning:** The credit provision concerns time officially taken from a defendant before service of the sentence. Its text does not say only custody committed to the Attorney General, while *Wilson* addresses who initially calculates credit rather than what "official detention" means. The later simulated agency cases require fidelity to the statute, not automatic acceptance of an administrative label. A narrow distinction between compulsory institutional incarceration and ordinary conditional liberty gives the term legal content without crediting every restrictive release.
@@ -112,7 +112,7 @@ Final compatibility is tested against the frozen reconciled barriers, not invent
 **Precedent treatment:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 
@@ -242,14 +242,14 @@ The Third Circuit’s conditions-inquiry judgment is reversed and the matter rem
 **Precedent treatment:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 
 ## Precedent Treatment
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
-- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes qualified controlling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
+- Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
 

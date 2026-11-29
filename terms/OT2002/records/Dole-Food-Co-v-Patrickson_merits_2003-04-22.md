@@ -52,16 +52,17 @@ The following complete selected standards are copied mechanically from the appro
 
 **Governing question:** What instructions govern filing-time bar for overlapping Claims Court litigation?
 
-**Current rule:** Section 1500 bars a Claims Court action when, at filing, a suit for or in respect to the same claim is pending elsewhere against the United States or a covered federal actor. Later dismissal of the other action does not cure the original defect. Claims arising from substantially the same operative facts and seeking overlapping relief are not separated merely by different legal theories or the inability to plead them in one forum. The Court leaves open the reverse filing order and suits seeking wholly different relief; no general tolling rule follows.
+**Current rule:** Section 1500 bars a Claims Court action when, at filing, a suit for or in respect to the same claim is pending elsewhere against the United States or a covered federal actor. Later dismissal of the other action does not cure the original defect. Claims arising from substantially the same operative facts and seeking overlapping relief are not separated merely by different legal theories or the inability to plead them in one forum. Factual overlap alone does not bar a claim when the other pending suit seeks genuinely different relief, judged by the practical legal effect of the remedies requested. The Court leaves open the reverse filing order; no general tolling rule follows.
 
 **Authority by component:**
 
 - Section 1500 jurisdiction is measured when the action is filed: Keene Corp. v. United States — Section 1500 jurisdiction is measured when the action is filed, 1993-05-24. Souter’s Opinion of the Court; Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority support for this exact proposition; no Marks synthesis.
 - Overlapping facts and relief cannot be separated merely by changing legal theories: Keene Corp. v. United States — Overlapping facts and relief cannot be separated merely by changing legal theories, 1993-05-24. Souter’s Opinion of the Court; Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority support for this exact proposition; no Marks synthesis.
+- Genuinely different relief, judged by the practical legal effect of the remedies, does not make overlapping facts the same claim: United States v. Loveladies Harbor, Inc. — 1. Section 1500 requires substantially the same operative facts and materially overlapping relief; 2. Overlap turns on the practical legal effect of the remedies, not their labels, 1995-06-29. Souter’s Opinion of the Court; Stone-Zsela, Stevens, Souter, Ginsburg, Breyer (5 Justices). Direct majority support for this exact proposition; no Marks synthesis.
 
-**Present operation effective:** 1993-05-24; Keene Corp. v. United States, for the components identified above.
+**Present operation effective:** 1993-05-24; Keene Corp. v. United States, for the components identified above; 1995-06-29; United States v. Loveladies Harbor, Inc., for the different-relief limit.
 
-**Holdings navigation:** Keene Corp. v. United States, 508 U.S. 200 (1993).
+**Holdings navigation:** Keene Corp. v. United States, 508 U.S. 200 (1993); United States v. Loveladies Harbor, Inc. (1995-06-29).
 
 ## Stone compatibility, final joins, and fallback
 

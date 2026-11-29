@@ -811,13 +811,13 @@ The Court affirms the Fourth Circuit's judgment, 943 F.2d 362. Shumate's qualify
 
 - Guidry v. Sheet Metal Workers National Pension Fund, 493 U.S. 365 (1990): applied for enforceability and the refusal to create an equitable exception; its statutory exceptions and reserved plan-fiduciary issue remain intact.
 - Union Bank v. Wolas, simulated December 11, 1991: applied for giving effect to an enacted bankruptcy provision despite a proposed policy limitation; its ordinary-course preference holding remains unchanged.
-- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a context-specific construction preserving an allowed real-property lien, not a restriction of §541(c)(2) to state law; no holding is overruled.
+- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a construction of §506's lien-avoidance provisions, not a restriction of §541(c)(2) to state law; no holding is overruled.
 
 ## 7. Precedent Treatment
 
 - Guidry v. Sheet Metal Workers National Pension Fund, 493 U.S. 365 (1990): applied for enforceability and the refusal to create an equitable exception; its statutory exceptions and reserved plan-fiduciary issue remain intact.
 - Union Bank v. Wolas, simulated December 11, 1991: applied for giving effect to an enacted bankruptcy provision despite a proposed policy limitation; its ordinary-course preference holding remains unchanged.
-- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a context-specific construction preserving an allowed real-property lien, not a restriction of §541(c)(2) to state law; no holding is overruled.
+- Dewsnup v. Timm, simulated January 15, 1992: distinguished as a construction of §506's lien-avoidance provisions, not a restriction of §541(c)(2) to state law; no holding is overruled.
 
 ## 8. Law After Decision
 
@@ -825,7 +825,7 @@ Before this decision, the supplied inherited framework and current-term decision
 
 ## 9. Separate Writings
 
-Scalia joins the entire Court opinion and emphasizes consistent usage within the Bankruptcy Code. His criticism of the interpretive approach used in Dewsnup does not qualify the present holding or overrule that decision. Stone concurs in the judgment on the enacted federal-law-inclusive phrase and the established trust and enforceability predicates. Section 522 independently protects interests not already excluded, and Guidry prevents equitable disapproval of the beneficiary from overriding the enacted antialienation protection. His separate writing reserves plans outside ERISA, nontrust interests, statutory exceptions and distributed benefits; it supplies no general pension immunity or constitutional pension entitlement.
+Scalia joins the entire Court opinion and emphasizes consistent usage within the Bankruptcy Code. His observation that Dewsnup read §506(a) and §506(d) consistently does not qualify the present holding or enlarge that decision. Stone concurs in the judgment on the enacted federal-law-inclusive phrase and the established trust and enforceability predicates. Section 522 independently protects interests not already excluded, and Guidry prevents equitable disapproval of the beneficiary from overriding the enacted antialienation protection. His separate writing reserves plans outside ERISA, nontrust interests, statutory exceptions and distributed benefits; it supplies no general pension immunity or constitutional pension entitlement.
 
 ## 10. Procedure After Action
 

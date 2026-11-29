@@ -5012,7 +5012,7 @@ The existing Title IX trial judgment and the independent individual-immunity aff
 
 - **Irving Independent School District v. Tatro, 468 U.S. 883:** Applied and retained for the physician/nonphysician distinction and necessary school-health services; its cost discussion creates no separate affordability ceiling.
 - **Florence County School District Four v. Carter:** Preserved for actual IDEA obligations and lawful equitable reimbursement; it supplies no automatic new monetary award.
-- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text; litigation format alone is neither disqualifying nor sufficient.
+- **Auer v. Robbins:** Applied to the actual fair, considered regulatory interpretation within the statutory text, which supports the reading the Court independently adopts; litigation format alone is neither disqualifying nor sufficient.
 - **Pennhurst State School and Hospital v. Halderman, 451 U.S. 1; New York v. United States:** Applied to require clear notice of the actual funding condition, satisfied by the specified service obligation here.
 - **Suter; Franklin; Blessing; Gebser:** Preserved at their separate rights, enforcement and remedy scopes; none substitutes a different statutory scheme's prerequisites for IDEA's service duty.
 - **Board of Education v. Rowley, 458 U.S. 176:** Its due-weight treatment of administrative findings remains. The Court does not select a new burden test or disregard the ALJ's alternative finding under one.
@@ -7082,11 +7082,11 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 ##### Substantial limitation of performing manual tasks under the original ADA
 
-**Holding:** Under original 42 U.S.C. §12102(2)(A), an impairment substantially limits performing manual tasks when it prevents or severely restricts the individual from performing tasks central to most people's daily lives, with permanent or long-term impact. This is an individualized standard requiring considerable functional limitation, not complete incapacity or loss of virtually every manual ability; diagnosis alone is insufficient, and no numerical duration threshold applies.
+**Holding:** Under original 42 U.S.C. §12102(2)(A), an impairment substantially limits performing manual tasks when, considering its actual functional effects, it materially restricts the individual's ability to perform that identified major life activity compared with ordinary performance of the activity. Severity, duration, frequency, recurrence and cumulative functional effects are relevant considerations; permanence and long-term impact are not indispensable prerequisites, and no numerical duration threshold applies. This is an individualized standard: diagnosis alone does not establish disability, minor or ordinary short-lived limitations are insufficient, and the claimant bears the burden of establishing the coverage predicates.
 
-**Proposition-level authority:** Ginsburg's manual-task-standard and application portions, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer; eight Justices. Stone-Zsela does not join those portions.
+**Proposition-level authority:** Stone-Zsela's coverage-standard and application portions of the Opinion of the Court, joined by Stevens, Souter, Ginsburg and Breyer; five Justices. O'Connor, joined by Scalia, Kennedy and Thomas, concurs in part and in the judgment but would require prevention or severe restriction of tasks central to most people's daily lives with permanent or long-term impact; that formulation is noncontrolling.
 
-**Limits and questions not reached:** Permanent or long-term impact need not mean an incurable diagnosis. The rule does not make every major life activity a daily activity or disturb Bragdon's reproduction holding. Contemporaneous guidance informs the analysis without a decision about general binding agency authority.
+**Limits and questions not reached:** The standard is stated for the manual-task activity; different major life activities retain their distinct evidentiary requirements, and major life activities are not confined to those performed daily. Inability to perform a particular job does not independently establish substantial limitation of manual tasks generally. Coverage does not itself establish qualification, discriminatory action, entitlement to reasonable accommodation or employer liability. Contemporaneous guidance informs the analysis, its duration and impact factors operating as considerations rather than elements, without a decision about general binding agency authority. Bragdon's reproduction holding is undisturbed.
 
 **Operative remedy or transition:** Williams's favorable partial summary judgment is set aside unanimously. The lower courts must apply the controlling manual-task and mitigation rules and ordinary summary-judgment principles. Toyota's own summary judgment is not reinstated because that request was outside the accepted question.
 
@@ -7094,7 +7094,7 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 **Holding:** Inability to perform a class of occupational tasks does not by itself establish substantial limitation in the separate major life activity of performing manual tasks. Workplace evidence remains relevant to the extent it proves limitation of the general manual functions at issue; ordinary household and self-care evidence must likewise be assessed without categorical conclusions.
 
-**Proposition-level authority:** Ginsburg's opinion on this severable proposition, joined by all eight other Justices.
+**Proposition-level authority:** Stone-Zsela's Opinion of the Court on this severable proposition, joined by all eight other Justices.
 
 **Limits and questions not reached:** Sutton and Murphy's class-of-jobs inquiry governs working, not manual tasks. Workplace evidence is neither categorically excluded nor dispositive; retained household or self-care ability likewise supplies no automatic defense.
 
@@ -7102,12 +7102,12 @@ For *S.S. ex rel. Jervis v. McMullen*, March 26, 2002, reviewed judgment 225 F.3
 
 **Holding:** The manual-task inquiry assesses the individual's underlying substantial limitation without treating beneficial correction or medication as eliminating it. Individual proof remains required, and coverage remains distinct from qualification, accommodation and safety; the claimant need not stop treatment.
 
-**Proposition-level authority:** Ginsburg's opinion on this severable proposition, joined by all eight other Justices.
+**Proposition-level authority:** Stone-Zsela's Opinion of the Court on this severable proposition, joined by all eight other Justices.
 
 **Treatment of earlier authority:**
 
 - Sutton v. United Air Lines, Inc., No. 97-1943, and Murphy v. United Parcel Service, Inc., No. 97-1992: the underlying-impairment rule is applied unchanged; beneficial mitigation does not defeat coverage, and the working-specific class inquiry does not define manual tasks.
-- Bragdon v. Abbott, 524 U.S. 624: individualized substantiality and the distinction from complete inability remain; its reproduction and direct-threat holdings are intact.
+- Bragdon v. Abbott, 524 U.S. 624: individualized substantiality, the distinction from complete inability and the recognition that major activities are not confined to daily ones are applied; its reproduction and direct-threat holdings are intact.
 - Albertson's, Inc. v. Kirkingburg, No. 98-591: its distinct safety-qualification rule remains; it supplies no manual-task or mitigation methodology.
 
 ### Public-housing conditions and intimate relationships

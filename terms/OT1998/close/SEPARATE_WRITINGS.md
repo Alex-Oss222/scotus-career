@@ -232,7 +232,9 @@ No separate opinion is filed.
 
 ## 1999-02-23 — Your Home Visiting Nurse Services, Inc. v. Shalala; No. 97-1489.
 
-No separate opinion is filed. The partial join and judgment-only agreement are stated in Opinion Topology.
+Kennedy, joined by Stevens, O'Connor and Thomas, concurs in the judgment as to Part II. They join Parts I and III–VI of the Court's opinion. In their view Part I's statutory holding is sufficient by itself to sustain the Board's dismissal: a refusal to reopen is not a new amount determination, and the regulation does not alter that statutory threshold. They agree that §405.1885(c) and §405.1889 are consistent with that holding, separately addressing reopening authority and an actual revision, and that the Secretary's considered reading of her regulation is a permissible one consistent with its text. Adhering to the less restrictive approach of Kennedy's Auer concurrence in the judgment, they would not decide the regulation's meaning through the independent-construction framework Part II applies, and they would not decide whether any genuine interpretive choice remains. They agree that no manual has legislative force, that paragraphs (b) and (d) keep their mandatory commands, and that an agency's characterization of jurisdiction cannot settle statutory power. The concurrence is noncontrolling.
+
+Stone-Zsela's judgment-only agreement on Parts III–V is stated in Opinion Topology; he files no separate writing.
 
 ## 1999-02-24 — Reno v. American-Arab Anti-Discrimination Committee; No. 97-1252; Ninth Circuit judgment, 119 F.3d 1367.
 

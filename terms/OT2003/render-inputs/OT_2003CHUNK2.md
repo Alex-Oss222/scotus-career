@@ -1679,29 +1679,31 @@ The district court’s order requiring refilling of the ditch and restoration of
 
 ## Opinion Topology
 
-KENNEDY, J., delivered the opinion of the Court, in which STEVENS, O'CONNOR, SCALIA, SOUTER, THOMAS, GINSBURG, and BREYER, JJ., joined. STONE-ZSELA, C. J., joined the statutory coverage conclusion in Part I, all of Part II and the operative restoration mandate in Part IV, and concurred in the judgment on Part III without adding a ground.
+KENNEDY, J., delivered the opinion of the Court with respect to Parts I, II, III and IV, in which STEVENS, O'CONNOR, SCALIA, SOUTER, THOMAS, GINSBURG, and BREYER, JJ., joined. STONE-ZSELA, C. J., joined the statutory coverage conclusion in Part I, all of Part II and the operative restoration mandate in Part IV, and concurred in the judgment on Part III for the reasons stated in Part V. STONE-ZSELA, C. J., delivered the opinion of the Court with respect to Part V, in which SCALIA, SOUTER, GINSBURG, and BREYER, JJ., joined. KENNEDY, J., filed an opinion concurring in the judgment as to Part V, in which STEVENS, O'CONNOR, and THOMAS, JJ., joined.
 
-| Lead-opinion component | Justices joining the stated rationale | Relationship |
+| Opinion component | Justices joining the stated rationale | Relationship |
 |---|---|---|
 | I, conclusion that the demonstrated tributary-connected wetlands are covered | All nine | Common statutory coverage proposition |
-| I, delegated statutory choice and own-regulation interpretation | Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Eight complete rationale joins |
+| I, delegated statutory choice and construction of tributaries | Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Eight complete rationale joins |
 | II, channel protection | All nine | Complete controlling rationale |
-| III, wetland delineation | Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Eight rationale joins; Stone-Zsela concurs in this component’s judgment without adding a ground |
+| III, wetland delineation | Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Eight rationale joins; Stone-Zsela concurs in this component’s judgment on the ground stated in Part V |
 | IV, restoration | Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Eight complete rationale joins; Stone-Zsela joins the operative restoration mandate |
+| V, independent construction and proof | Stone-Zsela, Scalia, Souter, Ginsburg, Breyer | Five-Justice controlling methodological holding; Kennedy, Stevens, O’Connor and Thomas concur in the judgment |
+| Concurrence in the judgment as to Part V | Kennedy, Stevens, O’Connor, Thomas | Kennedy delivers, and Stevens, O’Connor and Thomas join, Parts I–IV; the concurrence reaches Part V’s results on the less restrictive own-regulation approach; noncontrolling |
 
 ## Holdings
 
 ### I. The Act and valid regulations reach this connected system
 
-**Controlling proposition:** The Clean Water Act and the Corps’ tributary and adjacent-wetland regulations cover these wetlands adjoining the demonstrated feeder system into navigable waters. The statutory program delegates authority exercised through binding regulations; the permissible inclusion of this connected system and the responsible Corps construction of tributaries as its feeder branches receive their respective controlling weight within statutory and regulatory limits.
+**Controlling proposition:** The Clean Water Act and the Corps’ tributary and adjacent-wetland regulations cover these wetlands adjoining the demonstrated feeder system into navigable waters. The statutory program delegates authority exercised through binding regulations; the inclusion of this connected system is a permissible exercise of that authority, and tributaries in section 328.3(a)(5) includes the feeder branches reaching navigable water through intermediate streams. Coverage rests on the statute, the valid regulations and the established route and adjacency.
 
-**Authority:** Part I’s coverage conclusion has nine joins. Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer supply eight direct joins to the complete delegated-choice and regulatory-interpretation rationale; Stone-Zsela’s join is confined to the coverage conclusion.
+**Authority:** Part I’s coverage conclusion has nine joins. Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer supply eight direct joins to the complete delegated-choice and regulatory-construction rationale; Stone-Zsela’s join is confined to the coverage conclusion, and his ground for the regulation’s meaning is stated in Part V.
 
 **Controlling explanation:** Sections 1311, 1344 and 1362 establish the discharge prohibition, dredged-or-fill permit program and definition extending beyond navigability in fact. Section 1344 assigns the program to the Secretary of the Army acting through the Chief of Engineers, with structured permit, guideline, general-permit and state-administration provisions. Haggar and Mead require that actual assignment and its exercise before deference; Barnhart applies the same sequence in a different statutory program. Ambiguity or expertise alone does not confer authority.
 
 The Corps reasonably includes this connected tributary system and its conceded adjacent wetlands under section 328.3(a)(1), (5) and (7). The latter provision covers wetlands adjacent to the identified waters other than waters themselves wetlands. Riverside Bayview preserves adjacent-wetland coverage. SWANCC’s bird-use-only isolated-pond limit does not impose the owners’ proposed direct-feeder boundary on this supported connection.
 
-The distinct question about the regulation’s meaning receives Auer’s fair-and-considered-interpretation rule. Tributaries reasonably includes feeder branches reaching navigable water through intermediate streams; the responsible Corps construction is consistent with that text. Earlier primary, secondary and tertiary usage confirms the meaning. A former headwaters coverage cutoff did not establish that more remote branches were linguistically never tributaries. The direct-feeder alternative is plausible but not compelled. Neither form of deference proves hydrological facts, permits interpretive amendment or displaces the Government’s ordinary civil burdens. The actual route and conceded adjacency supply the application here, rather than environmental importance alone.
+The distinct question about the regulation’s meaning is answered by its text, structure and usage. In ordinary usage tributaries are the streams feeding a river system, including feeder branches reaching navigable water through intermediate streams, and subsection (a)(5) does not confine the word to the final link. Earlier primary, secondary and tertiary usage confirms the meaning. A former headwaters coverage cutoff did not establish that more remote branches were linguistically never tributaries. The direct-feeder alternative is possible when the word is read alone, but that usage and history do not support it. The responsible Corps construction accords with this reading. Neither the delegated statutory choice nor any agency reading of the regulation proves hydrological facts, permits interpretive amendment or displaces the Government’s ordinary civil burdens. The actual route and conceded adjacency supply the application here, rather than environmental importance alone.
 
 ### II. Protection of the receiving navigable channel supports this application
 
@@ -1719,11 +1721,11 @@ The owners’ strongest objection is that remote drainage can turn channel prote
 
 **Controlling proposition:** Section 328.3(b) requires inundation or saturation by surface or groundwater at a frequency and duration sufficient to support, and under normal circumstances actually supporting, a prevalence of vegetation typically adapted to saturated soils. Within that complete definition, the Manual’s express visual indicator of saturation in a major part of the root zone, usually within twelve inches, defeats the asserted requirement of saturation to the surface; the Corps’ determination is sustained on this preserved interpretation issue.
 
-**Authority:** Part III, joined by all eight Associate Justices. Stone-Zsela concurs in affirmance of this component without adding a ground.
+**Authority:** Part III, joined by all eight Associate Justices. Stone-Zsela concurs in affirmance of this component on the ground stated in Part V.
 
 **Controlling explanation:** The 1987 Manual applies vegetation, hydric-soil and hydrology criteria, with recorded water data ranked above field indicators. Its specific root-zone indicator explains how saturation can have the overriding effect on vegetation relevant to wetland hydrology. The owners’ twenty-two-well monitoring argument relied on inadequate saturation to the surface. Reading the general surface description with the express indicator answers their contention that the Corps contradicted the Manual. Vegetation and hydric soil are undisputed, and the described challenge establishes no contrary root-zone measurement requiring this Court to resolve a factual conflict.
 
-Auer permits the responsible, text-consistent regulatory explanation; it does not allow a scientific manual to amend the regulation or make one observation conclusive. Frequency, duration, normal circumstances and the actual vegetation criterion remain essential. Genuinely contrary higher-ranked data must retain their proper weight. The claim that the Manual itself is inconsistent with the regulation was not presented. Affirmance thus resolves the asserted misuse of its language while preserving the complete regulatory conditions.
+The Manual explains how the Corps applies the regulation; it cannot amend the regulation or make one observation conclusive. Frequency, duration, normal circumstances and the actual vegetation criterion remain essential. Genuinely contrary higher-ranked data must retain their proper weight. The claim that the Manual itself is inconsistent with the regulation was not presented. Affirmance thus resolves the asserted misuse of its language while preserving the complete regulatory conditions.
 
 ### IV. Refilling reasonably restores the established violation’s effects
 
@@ -1735,6 +1737,18 @@ Auer permits the responsible, text-consistent regulatory explanation; it does no
 
 Cumberland Farms supplies persuasive considerations of environmental benefit, feasibility and equitable relation rather than a compulsory checklist. The Act’s restoration objective supports the properly bounded choice; it does not establish a separate prohibition on excavation or authority over unrelated land use. The existing order remains tied to this discharge and its effects, and ordinary enforcement must address any supported feasibility or compliance issue on its evidence.
 
+### V. Coverage and delineation rest on independent construction and established facts
+
+**Controlling proposition:** Coverage follows from the statutory authorization, the valid operative regulations and the established facts. The Court determines the regulation’s meaning by independent construction; the Corps’ interpretation may persuade according to the strength of its reasoning, but it cannot substitute for that construction or for proof of the physical conditions on which coverage and delineation depend. Because the ordinary interpretive tools settle the meaning of tributaries and of the wetland definition, no genuine interpretive choice remains for controlling weight. Section 328.3(b)’s express recognition of saturation by ground water supports rejecting a universal surface-saturation requirement, and the Manual can neither enlarge nor narrow that definition.
+
+**Authority:** Part V, delivered by Stone-Zsela and joined by Scalia, Souter, Ginsburg and Breyer; five votes. Kennedy, Stevens, O’Connor and Thomas concur in the judgment as to this Part.
+
+**Controlling explanation:** Under Auer, an agency’s interpretation of its own regulation controls only when independent judicial examination establishes that genuine uncertainty remains after the ordinary interpretive tools, that the choice lies within lawfully delegated authority, that the interpretation is the responsible agency’s authoritative position, that it is consistent with the regulation, the statute and binding judicial constructions, and that it reflects fair, considered and adequately explained judgment without unfair surprise. Expertise may support such an interpretation but cannot supply authority. Otherwise the interpretation receives the persuasive weight its reasoning earns under Skidmore. Part I separately addresses the statutory delegation question.
+
+The regulatory questions here stop at the first step. The meaning of tributaries follows from the provision’s text, ordinary usage and the regulation’s earlier primary, secondary and tertiary usage; the Corps’ consistent construction is persuasive evidence of that meaning, not its source. The wetland definition likewise answers the owners’ delineation premise. Section 328.3(b) covers areas inundated or saturated by surface or ground water at the required frequency and duration. A rule demanding saturation to the surface in every case would read the ground-water alternative out of the definition. The Manual’s root-zone indicator, saturation usually within twelve inches, applies that text; the Manual’s general surface description cannot narrow the definition, and the indicator cannot relieve the frequency, duration, normal-circumstances and vegetation conditions.
+
+Neither construction establishes facts. Coverage depends on the agreed drainage route, the conceded adjacency and the supported receiving-water mechanism; delineation depends on the undisputed vegetation and soil criteria and the hydrology evidence actually presented. The Government retains its ordinary civil burdens, and genuinely contrary higher-ranked data keep their proper weight. The Corps’ interpretation is therefore neither the ground of decision nor a substitute for proof.
+
 ## Precedent Treatment
 
 - United States v. Riverside Bayview Homes: applied to adjacent-wetland coverage within the enacted water program.
@@ -1742,7 +1756,8 @@ Cumberland Farms supplies persuasive considerations of environmental benefit, fe
 - United States v. Haggar Apparel Co.: applied to actual delegated authority and independent enforcement of statutory limits before controlling deference.
 - United States v. Mead Corp.: applied to actual delegation and its exercise through a mechanism carrying the force of law before controlling deference.
 - Barnhart v. Thomas: applied to that delegation-first sequence without transferring its Social Security statutory assignment to the Corps.
-- Auer v. Robbins: applied separately to the responsible, fair and text-consistent regulatory construction, preserving the distinction between interpretation and factual proof.
+- Auer v. Robbins: applied; independent construction settles the regulation’s meaning, so the Corps’ interpretation receives no controlling weight, and no agency reading substitutes for that construction or for factual proof.
+- Skidmore v. Swift & Co.: applied to the persuasive weight available to an agency interpretation that does not control.
 - United States v. Lopez: applied to the direct channel-protection ground and the need for a supported connection before aggregation.
 - United States v. Rio Grande Dam & Irrigation Co.: applied to protection of navigable water against upstream interference.
 - United States v. Appalachian Electric Power Co.: applied to protection of navigable waters through relevant nonnavigable reaches.
@@ -1753,11 +1768,13 @@ Cumberland Farms supplies persuasive considerations of environmental benefit, fe
 
 ## Law After Decision
 
-The demonstrated tributary system and its adjacent wetlands fall within the valid water program, and supported protection of the navigable receiving channel sustains this discharge application. Statutory delegation, regulatory interpretation, factual hydrology and constitutional authority remain distinct inquiries. The complete wetland definition continues to govern use of the root-zone indicator. Restoration requires its own equitable and practical justification, supplied here by the actual findings supporting refilling.
+The demonstrated tributary system and its adjacent wetlands fall within the valid water program, and supported protection of the navigable receiving channel sustains this discharge application. Statutory delegation, regulatory interpretation, factual hydrology and constitutional authority remain distinct inquiries. Coverage and delineation rest on the statutory authorization, the valid regulations as independently construed and the established facts; the Corps’ interpretation may persuade but does not control where ordinary tools settle the meaning, and it never substitutes for proof. The complete wetland definition, including saturation by ground water, continues to govern use of the root-zone indicator; the Manual can neither enlarge nor narrow it. Restoration requires its own equitable and practical justification, supplied here by the actual findings supporting refilling.
 
 ## Separate Writings
 
+Justice Kennedy, joined by Justices Stevens, O'Connor and Thomas, concurs in the judgment as to Part V. They agree that tributaries in section 328.3(a)(5) includes feeder branches reaching navigable water through intermediate streams, that section 328.3(b) admits qualifying saturation by ground water, and that no agency reading can establish the drainage route, adjacency or hydrology on which coverage and delineation depend.
 
+They would reach those readings on the traditional approach described in their concurrence in the judgment in Auer. Under Bowles v. Seminole Rock & Sand Co. and Udall v. Tallman, the responsible agency's fair and considered reading of a regulation it drafted and administers, not a post hoc litigating position, warrants deference unless it is plainly erroneous or inconsistent with the regulation. The Corps' consistent use of tributaries for the feeder system and the Manual's root-zone indicator meet that description, so they would sustain both readings without asking whether ordinary tools leave a genuine choice or whether the choice lies within delegated authority. They acknowledge the Court's Auer rule as governing precedent but adhere to the view stated in their Auer concurrence in the judgment. On either approach an interpretation may not amend the regulation, displace contrary text or substitute for proof, and their approach changes no part of the disposition.
 
 ## Procedure After Action
 
