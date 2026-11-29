@@ -483,7 +483,7 @@ Fabe protects policyholder performance and necessary administration against a fe
 - United States Department of Treasury v. Fabe: its function-specific protection of policyholder performance and necessary administration against nonspecific federal legislation remains intact; it does not convert the federal exception into an express-preemption requirement.
 - John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank: applied for giving insurance-specific federal directions effect within a broader enactment while retaining compatible state regulation; its separate ERISA asset and fiduciary rules are unchanged.
 - NationsBank of North Carolina, N.A. v. Variable Annuity Life Insurance Co.: its conditioned brokerage and classification holding remains effective; genuine-insurance geography, distinct state classifications and preemption remain reserved by that decision. No new deference rule follows here.
-- Gade v. National Solid Wastes Management Association: its rejection of automatic overlap preemption is preserved; its physical-compliance-only plurality theory is not treated as the Court's rule.
+- Gade v. National Solid Wastes Management Association: its rejection of automatic overlap preemption is preserved; its recognition of displacement where a state rule defeats an identifiable, legally operative federal arrangement is consistent with protecting the actually conferred §92 power.
 - Freightliner Corp. v. Myrick: applied to require an operative federal basis for conflict; §92 supplies affirmative authority rather than the regulatory silence insufficient there.
 - New York State Conference of Blue Cross & Blue Shield Plans v. Travelers Insurance Co.: its statute-specific approach remains intact; neither ordinary economic influence nor a universal definition of relation decides this different enactment.
 
@@ -769,7 +769,7 @@ A valid conspiracy verdict may thus support appropriate lesser-offense relief af
 - **Garrett v. United States, 471 U.S. 773:** Preserves its substantive-predicate rule and distinguishes the shared conspiracy agreement; its successive-prosecution questions are not resolved here.
 - **United States v. Shabani, 513 U.S. 10:** Applies its knowing-agreement requirement and absence of an overt-act element under §846.
 - **United States v. Harris and United States v. Bishop and Stokes:** Preserve their source-specific express-authorization holdings. Their §924(c) direction does not authorize this statutory pairing.
-- **United States v. Felix, 503 U.S. 378, and United States v. Dixon, 509 U.S. 688:** Preserve the agreement/substantive-offense distinction and the retained Grady rule within successive-prosecution law. This single-prosecution disposition changes neither.
+- **United States v. Felix, 503 U.S. 378, and United States v. Dixon, 509 U.S. 688:** Preserve the agreement/substantive-offense distinction and the elements-based offense-identity rule within successive-prosecution law. This single-prosecution disposition changes neither.
 - **Witte v. United States, 515 U.S. 389:** Distinguishes authorized relevant-conduct sentencing from entry of an additional conviction; leaves its separate conditional sentence-coordination rule unchanged.
 - **Tinder v. United States, 345 U.S. 565:** Uses its bounded §2106 corrective authority without treating its sentence correction as a prior decision reinstating a vacated conspiracy conviction.
 

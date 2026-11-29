@@ -528,13 +528,13 @@ Kennedy opposes immediate summary merits disposition and would receive plenary b
 
 **Controlling explanation:** An acquittal establishes failure to prove the charged offense beyond a reasonable doubt. It does not determine that every underlying fact was false. Dowling supplies that different-burden distinction; the general verdicts here establish no special factual finding of nonoccurrence. Section 3661 permits consideration of sentencing information, while the applicable Guidelines provide the firearm and relevant-quantity inquiries. Receipt of information and its legal use remain subject to distinct constitutional limits.
 
-On double jeopardy, these ordinary findings calibrate lawful punishment for the offenses of conviction without reopening guilt or entering an independent judgment for the acquitted charges. Witte supports that bounded distinction and reserved this acquitted-conduct application, which the Court now resolves. Retained Grady and Dixon do not make this sentencing inquiry a new prosecution; they remain operative for actual successive prosecutions. The Court does not hold that an unchanged statutory ceiling alone answers every punishment objection.
+On double jeopardy, these ordinary findings calibrate lawful punishment for the offenses of conviction without reopening guilt or entering an independent judgment for the acquitted charges. Witte supports that bounded distinction and reserved this acquitted-conduct application, which the Court now resolves. Dixon's successive-prosecution rule does not make this sentencing inquiry a new prosecution; it remains operative for actual successive prosecutions. The Court does not hold that an unchanged statutory ceiling alone answers every punishment objection.
 
 On due process and jury allocation, McMillan permits ordinary judicial sentencing findings under a preponderance burden within lawful authority. The binding Guidelines consequences are real, but compulsion alone does not establish that these considerations are offense elements. Gaudin requires jury determination beyond reasonable doubt of every element; neither it nor Roy classifies the present sentencing facts as elements. No demonstrated element evasion is sanctioned.
 
 Watts's possession finding is not identical to the full firearm-use offense, and Putra's second transaction is not the convicted sale. Their general acquittals nevertheless do not support the categorical prohibitions entered below. An extraordinary sentence-magnification question, a special factual acquittal and broader sentencing arrangements are not decided. Missing numerical sentencing details supply no finding that every possible increase is modest.
 
-**Precedent treatment:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy, Grady and Dixon retain their distinct scopes.
+**Precedent treatment:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy and Dixon retain their distinct scopes.
 
 ### II. Each categorical reversal requires its own lawful sentencing proceedings
 
@@ -551,7 +551,7 @@ Watts's possession finding is not identical to the full firearm-use offense, and
 - Dowling v. United States: applies the distinction between reasonable-doubt acquittal and proof under a lower burden for a different lawful purpose; no special factual verdict is inferred.
 - McMillan v. Pennsylvania: applies ordinary judicial sentencing factfinding without making every mandatory consequence an offense element; independent constitutional limits survive.
 - Witte v. United States: extends its bounded conviction-based sentencing characterization to the acquitted conduct presented here. Its express reservation had left this question open. Neither its full sentencing-jury reservations nor its conditional §5G1.3 coordination requirements are silently displaced.
-- Grady v. Corbin and United States v. Dixon: retain the protection applicable to actual successive prosecutions. The present sentencing inquiry does not create a new prosecution.
+- United States v. Dixon: retains the protection applicable to actual successive prosecutions. The present sentencing inquiry does not create a new prosecution.
 - United States v. Gaudin: preserves jury determination beyond reasonable doubt of actual offense elements; the decision does not establish a universal sentencing-element classification.
 - California v. Roy: preserves its omitted personal-intent-element and qualified harmlessness rules; it supplies no antecedent classification of these sentencing facts.
 - Koon v. United States: preserves correction of sentencing legal error and independent review of lawful calculation and application; no original term is reinstated merely because the categorical bar falls.

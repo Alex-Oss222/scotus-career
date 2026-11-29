@@ -909,7 +909,7 @@ Section 4.01-3 excludes vessels subject to 33 CFR 173.51 from subpart 4.05; pres
 #### Precedent Treatment
 
 - **Ray v. Atlantic Richfield Co.:** Applied to the national vessel-standard/local-waterway distinction; the Court preserves local measures outside the assigned field subject to a separate federal inquiry.
-- **Gade v. National Solid Wastes Management Association:** Applied at its limited controlling rejection of automatic overlap preemption. Actual statutory occupation remains possible; neither physical impossibility alone nor every Justice's separate positive theory becomes the governing test.
+- **Gade v. National Solid Wastes Management Association:** Applied: its controlling construction rejects automatic overlap preemption while recognizing displacement by an enacted exclusive arrangement or by a state rule that defeats an identifiable, legally operative federal arrangement; physical impossibility alone is not the governing test.
 - **Freightliner Corp. v. Myrick:** Applied to the actual regulated aspect and need for operative law or an affirmative federal decision; absence of regulation and agency preference do not establish displacement.
 - **Hines v. Davidowitz:** Its conflict principles remain available where actually supported; simultaneous state and federal requirements alone establish no exact conflict here.
 - **Florida Lime & Avocado Growers, Inc. v. Paul:** Its conflict principles remain available where actually supported; the Court neither infers impossibility from overlap nor makes physical impossibility the exclusive preemption test.

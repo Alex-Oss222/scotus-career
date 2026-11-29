@@ -533,7 +533,6 @@ Marks permits a narrower judgment-supporting ground without whole-opinion joins;
 - **Cannon v. University of Chicago:** The established private action remains intact; no new regulatory cause of action is recognized.
 - **Marks v. United States:** Applied to the particular sufficient attribution ground, without treating every reason or remedy proposed by a judgment supporter as controlling.
 - **Cipollone v. Liggett Group:** Its component-specific logical-subset inquiry supports the limited attribution holding despite the absence of whole-opinion joins; separate proof, defenses and damages questions remain distinct.
-- **Gade v. National Solid Wastes Management Association:** Its distinction between a directly shared negative proposition and unadopted complete affirmative frameworks supports keeping the exclusivity holding separate from the limited Marks analysis.
 - **Meritor Savings Bank v. Vinson, Andrade and Faragher:** Their employment-attribution principles are not transferred wholesale to Title IX. Faragher's unresolved effective-protection/nonuse defense is not resolved here.
 - **Pennhurst State School and Hospital v. Halderman:** Its funding-notice principle remains; neither it nor Title IX's administrative enforcement sequence becomes a literal exhaustion requirement for this private action.
 

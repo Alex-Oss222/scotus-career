@@ -288,7 +288,7 @@ Underclassification can endanger potential victims, and that concern is not disc
 - Sandin's substantive-constraint principle informs the protected state interest without transplanting a prison threshold into all civil settings. Paul v. Davis's reputation-alone boundary remains intact.
 - Mathews supplies the context-specific process comparison. Addington and Santosky support attention to serious and irreversible error without creating a universal civil proof quantum.
 - Sahhar preserves the distinct statutory initial-commitment and discharge burdens; neither is mechanically imported.
-- Blockburger and retained Grady offense-identity questions are not reached. No precedent is overruled.
+- Blockburger and Dixon offense-identity questions are not reached. No precedent is overruled.
 
 ## Law After Decision
 

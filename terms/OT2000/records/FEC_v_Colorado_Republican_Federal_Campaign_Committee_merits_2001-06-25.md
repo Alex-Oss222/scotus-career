@@ -130,7 +130,7 @@ The actual prior Colorado result remains intact at its six-Justice Part I scope;
 
 ## Assignment and final compatibility audit
 
-The form and governing propositions were settled first in tmp/chunk8_colorado_form.md: one signed lead opinion resolving the facial contribution question and its conforming remedy, with a single contrary writing. No division or combination was chosen to alter eligibility or balance. A fresh recount from actual term opinion tables, including the newly durable Calcano record, is preserved in freeze/OT_2000CHUNK8_ASSIGNMENT_colorado.json and the corresponding ASSIGNMENT_SOURCES_colorado.md extraction. The last counted event is Calcano-Martinez v. INS, June 25, 2001, O'Connor's signed lead. The count includes 92 leads, including Saucier's signed opinion announcing the judgment.
+The form and governing propositions were settled first in tmp/chunk8_colorado_form.md: one signed lead opinion resolving the facial contribution question and its conforming remedy, with a single contrary writing. No division or combination was chosen to alter eligibility or balance. A fresh recount from actual term opinion tables, including the newly durable Calcano record, is preserved in freeze/OT_2000CHUNK8_ASSIGNMENT_colorado.json and the corresponding ASSIGNMENT_SOURCES_colorado.md extraction. The last counted event is Calcano-Martinez v. INS, June 25, 2001, O'Connor's signed lead. The count includes 92 leads, including Saucier's signed opinion for the Court.
 
 | Justice | Count before assignment | Eligible for entire lead | Balance pool |
 |---|---:|---|---|

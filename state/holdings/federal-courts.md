@@ -3391,6 +3391,8 @@ For Boggs v. Boggs, June 2, 1997, No. 96-79, on survivor protection, distributed
 
 **Treatment of earlier authority:** Williamson County and MacDonald require a definitive agency account of permitted use; Lucas separates reviewability from complete deprivation and compensation. Penn Central's merits framework and treatment of transfer rights are not altered by the noncontrolling concurrence.
 
+**Later-authority backlinks:** Forseth v. Village of Sussex, Seventh Circuit No. 98-3751, June 28, 2001, resolves the reserved independent state-compensation question: no prior state compensation litigation is required before an otherwise authorized federal compensation claim. Suitum's definitive-decision rule is applied and remains controlling.
+
 ### General personal jurisdiction
 
 #### Metropolitan Life Insurance Co. v. Robertson-Ceco Corp.
@@ -3522,6 +3524,10 @@ For Boggs v. Boggs, June 2, 1997, No. 96-79, on survivor protection, distributed
 **Holding:** A definitive municipal decision fixing the permitted use of the parcel satisfies the final-decision requirement; later valuation does not make that decision provisional. This claim may proceed on the established absence of an adequate state compensation route for the challenged period, without eliminating any compensation prerequisite in other cases.
 
 **Proposition-level authority:** Stevens's Parts I–III, unanimous.
+
+**Current-force modification:** Forseth v. Village of Sussex, June 28, 2001, overrules Williamson County insofar as it requires prior unsuccessful state-compensation litigation. The absence of an adequate state compensation route, on which this claim proceeded, is no longer a prerequisite to federal adjudication; the finality holding, the municipal §1983 compensation channel and the final judgment remain controlling.
+
+**Later-authority backlinks:** Forseth, Seventh Circuit No. 98-3751, June 28, 2001, Part II, removes the state-litigation requirement while retaining the definitive-decision requirement and ordinary §1738 preclusion.
 
 **Limits and questions not reached:** Finality and futility do not themselves establish a taking; the adequate-state-compensation prerequisite is not generally abolished.
 
@@ -5821,6 +5827,79 @@ For tribal tort authority and the final no-authority exhaustion disposition in N
 
 **Later-authority backlinks:** Johanns v. Livestock Marketing Association, Nos. 03-1164 and 03-1165, May 23, 2005, decides the operational attribution question on its own developed beef-program record. United Foods’s review-discretion ruling and private-subsidy holding remain unchanged; see First Amendment.
 
+### Federal takings claims without prior state compensation litigation
+
+#### Forseth v. Village of Sussex
+
+**Docket or dockets:** Seventh Circuit No. 98-3751; judgment below, 199 F.3d 363. No Supreme Court docket supplied.
+**Decided:** June 28, 2001.
+
+##### Whether a federal compensation claim for a definitive taking must await state inverse-condemnation litigation
+
+**Holding:** When a state or local governmental action has definitively taken private property without providing just compensation, the owner may pursue an otherwise authorized federal constitutional compensation claim without first litigating an inverse-condemnation action in state court. The availability of state judicial compensation procedures does not make an otherwise ripe federal constitutional claim premature.
+
+**Proposition-level authority:** Part I of Stone-Zsela's Opinion of the Court, joined in full by O'Connor, Scalia, Kennedy and Thomas; five direct votes. Stevens, joined by Souter, Ginsburg and Breyer, dissents and joins no Part; he would treat adequate state compensation procedures as a condition of a complete federal claim.
+
+**Material application:** The constitutional entitlement to just compensation arises from the taking itself; state litigation is one means of vindicating it, not the event that creates it. The Takings Clause guarantees compensation, not a procedure, so the postdeprivation-remedy reasoning of procedural due process does not determine when a compensation claim exists. Requiring the owner first to litigate compensation to judgment in state court is a state judicial exhaustion requirement confined to one constitutional right; Congress has enacted no condition for property owners comparable to amended §1997e(a).
+
+**Limits and questions not reached:** The rule concerns otherwise authorized claims and creates no new cause of action or forum. Statutes of limitation, preclusion, ordinary defenses and the standards governing equitable relief continue to apply.
+
+**Treatment of earlier authority:**
+
+- First English Evangelical Lutheran Church v. County of Los Angeles, 482 U.S. 304 (1987): applied; the compensation entitlement arises from the taking and extends to its actual duration.
+- Monroe v. Pape, 365 U.S. 167 (1961), and Patsy v. Board of Regents, 457 U.S. 496 (1982): applied; the §1983 remedy is supplementary to state remedies, which need not first be sought and refused, and no judicially created exhaustion requirement conditions a §1983 action on the competence of state institutions. Monell's displacement of Monroe's municipal holding is unaffected.
+- Cherokee Nation v. Southern Kansas Railway Co., Regional Rail Reorganization Act Cases and Ruckelshaus v. Monsanto Co.: preserved as to when the government may take before paying and the availability of equitable relief where a reasonable, certain and adequate compensation provision exists; they do not condition federal adjudication on prior state litigation. Monsanto's recognition of the statutory compensation channel for claims against the United States is unaffected.
+- Parratt v. Taylor and Hudson v. Palmer: distinguished; their postdeprivation-remedy analysis governs procedural due process.
+- Booth v. Churner, May 29, 2001, and Randell v. Johnson, April 25, 2001, Part II: consistent; exhaustion before a §1983 action is a matter of congressional command, and a rule coordinating §1983 with state procedures may not recreate the general exhaustion requirement Patsy rejects.
+
+##### Whether Williamson County's state-litigation requirement survives, and what remains of its framework
+
+**Holding:** Williamson County Regional Planning Commission v. Hamilton Bank, 473 U.S. 172 (1985), is overruled insofar as it requires prior unsuccessful state-compensation litigation. Its distinct requirement of a sufficiently definitive governmental decision remains controlling and does not require resort to procedures for review of an adverse decision. A state judgment that has been rendered retains its ordinary preclusive effect under 28 U.S.C. §1738; no takings-specific exception is created.
+
+**Proposition-level authority:** Part II of the same five-Justice Opinion of the Court.
+
+**Material application:** Without a definitive determination of the uses permitted on particular property, a court may lack the facts needed to decide whether a compensable regulatory burden exists. Compulsory state litigation instead requires adjudication in one forum before another; because Dodd binds a complying owner to issues necessarily decided in state court, a requirement described as a condition of federal review can operate as a permanent restriction on it. The requirement is procedural in operation, defines no property right and governs no primary conduct on which owners or governments have arranged their affairs.
+
+**Limits and questions not reached:** The definitive-decision requirement continues to govern claims that depend on how regulation applies to particular property. Governments' interests in finality, orderly land-use administration and predictable compensation obligations remain protected through that requirement, statutes of limitation, preclusion, ordinary defenses and the standards governing equitable relief. Substantive takings standards, the Nollan and Dolan exaction standards and Monell attribution are unchanged.
+
+**Treatment of earlier authority:**
+
+- Williamson County Regional Planning Commission v. Hamilton Bank, 473 U.S. 172 (1985): overruled insofar as it requires prior unsuccessful state-compensation litigation before a federal compensation claim; its requirement of a definitive governmental decision, and its distinction between that requirement and exhaustion of review procedures, remain controlling.
+- MacDonald, Sommer & Frates v. Yolo County, 477 U.S. 340 (1986): applied; a definitive account of permitted development remains necessary where the claim depends on it.
+- Suitum v. Tahoe Regional Planning Agency, May 27, 1997: its definitive-decision rule is applied; the independently applicable state-compensation condition it left open is resolved, and no prior state compensation litigation is required.
+- Lucas v. South Carolina Coastal Council, June 29, 1992: applied; review of a completed deprivation and the ordinary finality requirement remain distinct, and its substantive rules are unchanged.
+- Yee v. City of Escondido, April 1, 1992: its distinction between a facial theory and a claim requiring a property-specific determination is preserved.
+- Del Monte Dunes at Monterey, Ltd. v. City of Monterey, June 16, 1997: its finality holding, municipal §1983 compensation channel, jury holdings and judgment remain; the established absence of an adequate state compensation route on which that claim proceeded is no longer a prerequisite to federal adjudication.
+- Dodd v. Hood River County, November 19, 1998: Part I's holding that a reserved federal cause does not escape the preclusive effect of an issue actually and necessarily litigated in state proceedings is reaffirmed; its independent total-deprivation and contextual determinations and its judgment are undisturbed.
+- Allen v. McCurry, Kremer v. Chemical Construction Corp. and Migra v. Warren City School District Board of Education: applied; state judgments keep their rendering-state preclusive effect in §1983 actions.
+
+##### Whether the Forseths' takings claims may be dismissed for want of state compensation litigation
+
+**Holding:** The dismissal of the Forseths' conditioned-conveyance and storm-water takings claims cannot rest on their failure to pursue Wisconsin inverse-condemnation proceedings or the other state remedies the Seventh Circuit identified. On remand the lower courts evaluate definitive governmental action separately where necessary and adjudicate the takings and exaction claims under their governing standards, together with municipal attribution, individual defenses, causation and appropriate relief.
+
+**Proposition-level authority:** Part III of the same five-Justice Opinion of the Court.
+
+**Material application:** The Seventh Circuit held both claims unripe because the Forseths had not pursued statutory or common-law certiorari, a zoning appeal or inverse condemnation under Wis. Stat. §32.10. Inverse condemnation is the state compensation litigation Part II removes as a prerequisite; certiorari and zoning appeals are procedures for review of an adverse decision, which finality does not demand and which Monroe and Patsy do not permit a court to require as exhaustion. Taken as true at the judgment-on-the-pleadings stage, the complaint alleges that approval of the amended final plat was expressly conditioned on conveying a buffer strip to the village board president, which the Forseths conveyed in February 1995 for $6,000 against an asserted $51,000 value, and recurring physical invasion of the property by storm water.
+
+**Limits and questions not reached:** The Seventh Circuit did not decide the final-decision requirement; any remaining question of definitive governmental action is governed by the retained requirement as applied to what each claim challenges. Whether the alleged invasions constitute a taking, a tort or neither remains a merits question. The Court does not find that the president acted improperly, establish the value of the transferred land, determine that the Village caused the flooding or establish municipal liability.
+
+**Operative remedy or transition:** Reverse in relevant part and remand, 5–4. The judgment is vacated insofar as it affirms dismissal of the federal takings and substantive-due-process claims on the ground that the Forseths did not first pursue state compensation procedures or the other state remedies on which the Seventh Circuit relied; the equal-protection restoration is undisturbed. Supplemental jurisdiction under 28 U.S.C. §1367 is exercised according to its own conditions, and any judgment in the parallel Wisconsin action receives its ordinary §1738 effect. No compensation amount, injunction, development permit, return of land or individual damages liability is ordered.
+
+**Treatment of earlier authority:**
+
+- Nollan v. California Coastal Commission, 483 U.S. 825 (1987), and Dolan v. City of Tigard, June 24, 1994: the demanded-conveyance nexus and rough-proportionality burden remains available for the conveyance claim on remand where it applies; no application is decided.
+- Monell v. Department of Social Services, 436 U.S. 658 (1978): applies on remand to municipal attribution.
+
+##### Whether the substantive-due-process and equal-protection claims depend on the state-litigation requirement
+
+**Holding:** The substantive-due-process dismissal cannot rest on the state-litigation requirement. On remand the claim must satisfy its own constitutional elements: eliminating compulsory compensation litigation does not transform every wrongful land-use decision into a substantive-due-process violation, and the specific constitutional protections governing takings and exactions remain applicable where they address the challenged governmental action. A genuine independent equal-protection claim remains separately adjudicable; the Seventh Circuit's restoration of the Forseths' equal-protection claim is undisturbed.
+
+**Proposition-level authority:** Part IV of the same five-Justice Opinion of the Court.
+
+**Limits and questions not reached:** Whether any remaining due-process theory reaches conduct the takings and exaction protections do not address, and whether it satisfies its own elements, are for the District Court. The equal-protection claim never depended on the state-litigation requirement, and its restoration is not before the Court.
+
+**Treatment of earlier authority:** Graham v. Connor, 490 U.S. 386 (1989), and United States v. Lanier, March 31, 1997: applied; a specific constitutional provision covering the challenged conduct supplies the governing standard without disposing of every due-process claim.
+
 ### Pleading employment-discrimination claims
 
 #### Swierkiewicz v. Sorema N.A., 534 U.S. 506
@@ -7323,24 +7402,24 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Treatment of earlier authority:** Exxon Mobil v. Saudi Basic Industries requires the commencement sequence, judgment-caused injury and appellate relief, keeping the jurisdictional bar distinct from ordinary preclusion.
 
-### Issue preclusion after required state takings litigation
+### Issue preclusion after prior state takings litigation
 
 #### San Remo Hotel, L.P. v. City and County of San Francisco, 545 U.S. 323
 
 **Docket or dockets:** No. 04-340.
 **Decided:** June 20, 2005.
 
-##### Required state litigation does not create a takings exception to §1738
+##### Prior state compensation litigation, voluntary or under the former requirement, does not create a takings exception to §1738
 
-**Holding:** A takings claimant’s compliance with a state-compensation prerequisite and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. The federal court must identify each binding common issue, with the required identity and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
+**Holding:** A takings claimant’s pursuit of state compensation proceedings, whether undertaken voluntarily or under the state-litigation requirement that Forseth v. Village of Sussex removed, and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. Forseth removes compulsory prior state litigation for new and properly open federal compensation claims; it does not displace the preclusive effect of a valid and final state adjudication already rendered. The federal court must identify each binding common issue, with the required identity, necessity of determination and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
-**Limits and questions not reached:** The particular California preclusion determinations and wholesale reconsideration of Williamson County’s state-compensation prerequisite are outside the grant. State litigation alone does not preclude every later federal issue.
+**Limits and questions not reached:** The particular California preclusion determinations are outside the grant. State litigation alone does not preclude every later federal issue.
 
 **Operative remedy or transition:** Affirmance leaves the federal dismissal and the ungranted California-law preclusion determinations undisturbed.
 
-**Treatment of earlier authority:** Dodd v. Hood River County is reaffirmed on reservation of causes versus binding common issues. England protects return following abstention at its proper scope, not relitigation of broader issues submitted to the state court. Allen and Kremer require recognition absent statutory displacement. Exxon Mobil preserves jurisdiction/preclusion distinctions; Lingle supplies no exemption from recognizing judgments; Williamson County is not reconsidered.
+**Treatment of earlier authority:** Dodd v. Hood River County is reaffirmed on reservation of causes versus binding common issues. Forseth v. Village of Sussex is applied at its scope, as a rule of access to the federal forum before adjudication; it does not reopen a valid and final state judgment rendered in litigation pursued under the former requirement. England protects return following abstention at its proper scope, not relitigation of broader issues submitted to the state court. Allen and Kremer require recognition absent statutory displacement. Exxon Mobil preserves jurisdiction/preclusion distinctions; Lingle supplies no exemption from recognizing judgments. Williamson County’s state-compensation-litigation requirement, overruled in Forseth, supplied the owners’ route into state court, not an exception to §1738; its requirement of a definitive governmental decision is unaffected.
 
 ### Supplemental jurisdiction over smaller related diversity claims
 

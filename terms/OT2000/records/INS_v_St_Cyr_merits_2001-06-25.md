@@ -149,7 +149,7 @@ Calcano controls jurisdiction and adds no temporal holding; Goncalves's pending-
 
 ## Assignment and final compatibility
 
-The opinion form and three governing parts were fixed before counting in tmp/chunk8_st_cyr_form.md. A fresh count from actual current-term opinion tables, including Calcano and Colorado, is retained in freeze/OT_2000CHUNK8_ASSIGNMENT_st_cyr.json and freeze/OT_2000CHUNK8_ASSIGNMENT_SOURCES_st_cyr.md. There are 93 prior counted leads; the last event is FEC v. Colorado Republican Federal Campaign Committee, June 25, 2001, Breyer's opinion. Saucier's signed opinion announcing the judgment is included.
+The opinion form and three governing parts were fixed before counting in tmp/chunk8_st_cyr_form.md. A fresh count from actual current-term opinion tables, including Calcano and Colorado, is retained in freeze/OT_2000CHUNK8_ASSIGNMENT_st_cyr.json and freeze/OT_2000CHUNK8_ASSIGNMENT_SOURCES_st_cyr.md. There are 93 prior counted leads; the last event is FEC v. Colorado Republican Federal Campaign Committee, June 25, 2001, Breyer's opinion. Saucier's signed opinion for the Court is included.
 
 | Justice | Count before assignment | Eligible for whole lead | Balance pool |
 |---|---:|---|---|

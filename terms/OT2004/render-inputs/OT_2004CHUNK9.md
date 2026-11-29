@@ -1184,7 +1184,7 @@ No. 04-5462; 28 U.S.C. §2254(d)(1), (e)(1); 42 Pa. Cons. Stat. §9711(c)(1)(iii
 
 San Remo Hotel, L.P. v. City and County of San Francisco, No. 04-340. Merits decision June 20, 2005; argued March 28, 2005. On writ of certiorari to the United States Court of Appeals for the Ninth Circuit. The granted question is whether the full-faith-and-credit statute, 28 U.S.C. §1738, admits a categorical exception for takings claimants who pursued state compensation procedures before returning to federal court.
 
-The hotel owners challenged a $567,000 conversion fee. The federal court abstained as to their facial challenge while the state mandamus proceedings could resolve the predicate state-law issue; their as-applied claims were dismissed as unripe. The owners reserved federal causes but presented broader state takings issues, which the California courts decided. On return to federal court, the lower courts gave those determinations preclusive effect and rejected a categorical takings exception. The particular application of California preclusion law is outside the grant.
+The hotel owners challenged a $567,000 conversion fee. The federal court abstained as to their facial challenge while the state mandamus proceedings could resolve the predicate state-law issue; their as-applied claims were dismissed as unripe because the owners had not first sought compensation in state court, as Williamson County then required. The owners reserved federal causes but presented broader state takings issues, which the California courts decided. On return to federal court, the lower courts gave those determinations preclusive effect and rejected a categorical takings exception. The particular application of California preclusion law is outside the grant.
 
 ## Participation
 
@@ -1204,50 +1204,50 @@ The federal dismissal remains effective on the issues within the affirmed judgme
 
 ## Opinion Topology
 
-STEVENS, J., delivered the opinion of the Court, in which Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer joined. O’CONNOR, J., filed a concurring opinion, in which KENNEDY and THOMAS, JJ., joined.
+STEVENS, J., delivered the opinion of the Court, in which Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer joined.
 
 | Writing | Author | Joins and scope |
 |---|---|---|
-| Opinion of the Court | Stevens | Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer; complete statutory and issue-preclusion holding |
-| Concurrence | O’Connor | Kennedy, Thomas; favors reconsidering the distinct state-litigation prerequisite in a proper case |
+| Opinion of the Court | Stevens | Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer; complete holding on §1738, issue preclusion and the scope of Forseth |
 
 ## Holdings
 
-### Required state litigation does not create a takings exception to §1738
+### Prior state compensation litigation, voluntary or under the former requirement, does not create a takings exception to §1738
 
-**Operative rule.** A takings claimant’s compliance with a state-compensation prerequisite and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. The federal court must identify each binding common issue, with the required identity and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
+**Operative rule.** A takings claimant’s pursuit of state compensation proceedings, whether undertaken voluntarily or under the state-litigation requirement that Forseth v. Village of Sussex removed, and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. Forseth removes compulsory prior state litigation for new and properly open federal compensation claims; it does not displace the preclusive effect of a valid and final state adjudication already rendered. The federal court must identify each binding common issue, with the required identity, necessity of determination and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
 
 **Authority.** All nine Justices join the complete Court opinion.
 
 **Controlling explanation.** Section 1738 requires recognition of a state judgment with the same force it receives in the courts of that State. Dodd v. Hood River County distinguishes reservation of a federal cause from the binding effect of issues necessarily adjudicated in state court. That distinction applies to qualifying legal determinations as well as facts and governs the owners’ claimed compulsory-route exception.
 
+Forseth v. Village of Sussex concerns access to the federal forum before binding adjudication: once a governmental decision is sufficiently definitive, a property owner may pursue an otherwise authorized federal compensation claim without first litigating in state court. Section 1738 concerns the legal effect of an adjudication that has occurred. The two questions remain distinct. Forseth relied on Dodd’s issue-specific preclusion to show that the compulsory route was no innocuous preliminary step, and it retained ordinary preclusion rather than creating a takings exception to the statute. The owners pursued their state compensation claims under the requirement as it stood before Forseth, and the state litigation proceeded to final judgment. A litigant does not obtain a new constitutional entitlement to relitigate a necessarily decided issue merely because a procedural requirement that led to the state proceeding has since been displaced.
+
 England v. Louisiana State Board of Medical Examiners protects return to federal court after abstention permits a state court to resolve an antecedent state-law issue. It does not allow a litigant to broaden the state proceedings to secure a decision on the same substantive issues and then require their fresh adjudication under a reserved federal label. The owners pursued broader state takings claims beyond the antecedent mandamus issue; the lower courts treated the resolved issues as coextensive with those needed for their federal claims. Review of that particular California-law determination was not granted.
 
-The owners’ strongest objection is that required state compensation litigation, followed by preclusion, may prevent a federal district-court merits determination. Allen v. McCurry rejects an unrestricted entitlement to relitigate state-decided issues merely to obtain a federal forum. Kremer v. Chemical Construction requires a statutory basis for displacing §1738; the proposed takings category supplies none. The obligation to recognize an existing judgment remains distinct from the justification for requiring the preceding state litigation.
+The owners’ strongest objection is that the state-litigation requirement sent them to state court and that preclusion now denies them the federal district-court merits determination Forseth makes available to later claimants. Allen v. McCurry rejects an unrestricted entitlement to relitigate state-decided issues merely to obtain a federal forum. Kremer v. Chemical Construction requires a statutory basis for displacing §1738; the proposed takings category supplies none, and the displacement of a judicially created access requirement does not supply one. The obligation to recognize an existing judgment remains distinct from the justification for requiring the preceding state litigation.
 
-Exxon Mobil keeps ordinary preclusion distinct from jurisdiction over an independent federal claim. Lingle’s rejection of regulatory efficacy as an independent takings test supplies no exception to recognition of the state judgment. Wholesale reconsideration of Williamson County’s state-compensation prerequisite lies outside the granted question.
+Exxon Mobil keeps ordinary preclusion distinct from jurisdiction over an independent federal claim. Lingle’s rejection of regulatory efficacy as an independent takings test supplies no exception to recognition of the state judgment.
 
-**Precedent treatment.** Dodd is reaffirmed and applied; England retains its abstention-reservation protection at its proper scope; Allen and Kremer supply the recognition rule and the requirement of statutory displacement.
+**Precedent treatment.** Dodd is reaffirmed and applied; Forseth is applied as a rule of access to the federal forum that leaves a completed state adjudication its ordinary effect; England retains its abstention-reservation protection at its proper scope; Allen and Kremer supply the recognition rule and the requirement of statutory displacement.
 
 ## Precedent Treatment
 
 - **Dodd v. Hood River County:** Reaffirmed and applied to the asserted compulsory-state-litigation exception; reserving a cause does not erase binding common issues.
+- **Forseth v. Village of Sussex:** Applied at its scope. It removed compulsory prior state litigation for federal compensation claims and retained ordinary preclusion; it does not reopen a valid and final state judgment rendered in litigation pursued under the former requirement.
 - **England v. Louisiana State Board of Medical Examiners:** Applied at its abstention scope. A reservation protects the appropriate return for a distinct federal issue, not a second decision of issues submitted to and decided by the state court.
 - **Allen v. McCurry:** Applied to reject an unrestricted federal-forum entitlement to relitigate previously determined issues.
 - **Kremer v. Chemical Construction Corp.:** Applied to require statutory grounds for an exception to §1738.
 - **Exxon Mobil Corp. v. Saudi Basic Industries Corp.:** Preserved at its distinction between jurisdiction and state-law preclusion.
 - **Lingle v. Chevron U.S.A. Inc.:** Its rejection of regulatory efficacy as an independent takings test is respected; it does not displace recognition of the state judgment.
-- **Williamson County Regional Planning Commission v. Hamilton Bank:** Its state-compensation prerequisite supplies the asserted route into state court, not an exception to §1738; reconsideration of that prerequisite is outside the grant.
+- **Williamson County Regional Planning Commission v. Hamilton Bank:** Its state-compensation-litigation requirement, overruled in Forseth, supplied the owners’ route into state court, not an exception to §1738 for the judgment that litigation produced. Its requirement of a definitive governmental decision is unaffected.
 
 ## Law After Decision
 
-The issue-specific rule in Dodd governs even when the claimant pursued state compensation procedures to satisfy a prerequisite to federal litigation. Federal courts give the state judgment its lawful preclusive effect issue by issue, preserving the distinction between a reserved cause and a binding determination. State litigation alone does not establish that every later federal issue is barred.
+The issue-specific rule in Dodd governs regardless of whether the claimant pursued state compensation procedures voluntarily or to satisfy the state-litigation requirement before Forseth removed it. Under Forseth, a claimant with a new and properly open federal compensation claim may proceed in federal court after a definitive governmental decision without first litigating in state court; a valid and final state judgment already rendered keeps its preclusive effect under §1738. Federal courts give the state judgment its lawful preclusive effect issue by issue, preserving the distinction between a reserved cause and a binding determination. State litigation alone does not establish that every later federal issue is barred.
 
 ## Separate Writings
 
-**O’Connor, joined by Kennedy and Thomas, concurring.** The concurrence joins the full statutory holding and agrees that the existing state judgment must receive the recognition §1738 commands. It would reconsider Williamson County’s separate state-litigation prerequisite in an appropriate case. That requirement differs from obtaining a final administrative decision identifying how a regulation applies to the property. Once the government has made that decision, the concurrence questions the constitutional or prudential basis for requiring state compensation litigation before a federal takings action.
 
-State courts’ competence to adjudicate federal rights does not explain why takings claims must uniquely begin there. Fair Assessment’s treatment of state taxation rests on a historically grounded comity principle and does not by itself establish a parallel land-use rule. Mandatory state litigation combined with ordinary preclusion can prevent a later federal district-court merits decision. That practical effect calls for examination of the prerequisite, not suspension of §1738. Neither party seeks its reconsideration here, the grant does not include it, and reconsideration would not benefit these petitioners.
 
 ## Procedure After Action
 

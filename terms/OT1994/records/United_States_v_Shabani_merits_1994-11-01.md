@@ -15,7 +15,7 @@ The United States seeks reversal of the added statutory element. Existing certio
 
 All nine participants were seated at argument and decision: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. No recusal or nonparticipation is established. Nine participants satisfy the six-Justice quorum; five votes suffice for judgment and a controlling proposition. The August 3, 1994 allotment remains unchanged.
 
-Entering sources are the synchronized September 28, 2026 opening trackers, processed through June 30, 1994; the frozen opening projection and continuity; and the relevant reading in `entering-law/OT_1994CHUNK1_A.md`. Section 846’s common-law conspiracy term, §371’s express overt-act clause, Nash and Singer control the statutory comparison. Current Felix’s seven-Justice agreement rationale and Stevens’s narrower conspiracy judgment position do not decide this element. Current Dixon retains Grady; no historical overruling parenthetical is adopted. The Standards entry “Knowing unlawfulness in willful currency structuring,” present operation effective Ratzlaf, January 11, 1994, preserves residual lenity after ordinary construction without supplying an overt act here. Staples and Posters remain offense-specific and need no new application to reach this result. No jurisdictional, preservation or vehicle defect appears for the granted question.
+Entering sources are the synchronized September 28, 2026 opening trackers, processed through June 30, 1994; the frozen opening projection and continuity; and the relevant reading in `entering-law/OT_1994CHUNK1_A.md`. Section 846’s common-law conspiracy term, §371’s express overt-act clause, Nash and Singer control the statutory comparison. Current Felix’s seven-Justice agreement rationale and Stevens’s narrower conspiracy judgment position do not decide this element. Current Dixon's overruling of Grady likewise does not decide this element. The Standards entry “Knowing unlawfulness in willful currency structuring,” present operation effective Ratzlaf, January 11, 1994, preserves residual lenity after ordinary construction without supplying an overt act here. Staples and Posters remain offense-specific and need no new application to reach this result. No jurisdictional, preservation or vehicle defect appears for the granted question.
 
 ## Stone position and revalidation
 
@@ -55,7 +55,7 @@ Justice O'Connor writes for the Court; the other eight Justices join in full. Th
 - *United States v. Felix*, 503 U.S. 378 (1992), remains a double-jeopardy decision distinguishing agreement from substantive conduct; it did not decide §846’s overt-act element. Its narrower separate position likewise supplies no contrary statutory element.
 - *Ratzlaf v. United States*, 510 U.S. 135 (1994), preserves lenity for genuine ambiguity remaining after ordinary construction; that condition is absent here. Its distinct willfulness rule is unchanged.
 
-Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon, Grady or Ratzlaf beyond the distinctions stated above.
+Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon or Ratzlaf beyond the distinctions stated above.
 
 ## Continuity
 
@@ -84,7 +84,7 @@ The historical controlling construction matches the independent ground: §846 re
 
 **Remedy comparison:** The Reports' formal closing word is reversal. The frozen remand explanation identifies the continuing appellate work already expressly reserved in 993 F.2d 1419. It does not reinstate every aspect of the conviction, order acquittal or grant a new trial. Treat reversal with further proceedings on those existing unresolved matters as the operative bounded disposition, not a new substantive remedy or historical departure. The overt-act objection to indictment and instruction fails under the same construction; no unrelated indictment claim is resolved.
 
-**Current-law reconciliation:** Historical Shabani refers to historical Dixon as overruling Grady and cites post-divergence cases in its lenity discussion. Current Dixon instead retains Grady. Do not reproduce the historical overruling parenthetical or treat it as entering law. That difference does not alter the §846 question: current Felix likewise does not establish an overt-act element, and Nash/Singer plus §371 resolve the present construction independently. Current Ratzlaf's residual-lenity holding is compatible because these eight commitments find no ambiguity after ordinary construction. No non-Stone result, controlling proposition, participation or operative remedy departs materially from the comparator.
+**Current-law reconciliation:** Historical Shabani refers to historical Dixon as overruling Grady and cites post-divergence cases in its lenity discussion. Current Dixon also overrules Grady's same-conduct test, and that overruling does not alter the §846 question: current Felix likewise does not establish an overt-act element, and Nash/Singer plus §371 resolve the present construction independently. Current Ratzlaf's residual-lenity holding is compatible because these eight commitments find no ambiguity after ordinary construction. No non-Stone result, controlling proposition, participation or operative remedy departs materially from the comparator.
 
 ## Assembly compatibility and assignment audit
 
@@ -102,7 +102,7 @@ The Chief is in the unanimous tentative judgment coalition and assigns the opini
 | Ginsburg | Full join; ordinary construction precedes lenity, and knowing participation remains required. |
 | Breyer | Full join; the intentional-agreement qualification in his O'Campo panel join is preserved without its sentencing rules. |
 
-No commitment changes in assembly. No circulation narrative, supposed intermediate draft, new objection resolution or further reconciliation is asserted. The competing overt-act path fails on the statutory/common-law distinction already tested in the independent model; an agreement is not merely an unexpressed thought. All nine support judgment and controlling rationale. No material non-Stone historical departure occurs. The majority does not cite historical Dixon’s displaced treatment of Grady. The bounded appellate remand follows issues expressly reserved below, not a newly invented remedy.
+No commitment changes in assembly. No circulation narrative, supposed intermediate draft, new objection resolution or further reconciliation is asserted. The competing overt-act path fails on the statutory/common-law distinction already tested in the independent model; an agreement is not merely an unexpressed thought. All nine support judgment and controlling rationale. No material non-Stone historical departure occurs. The majority does not rely on Dixon’s treatment of Grady. The bounded appellate remand follows issues expressly reserved below, not a newly invented remedy.
 
 ## Sources, cutoff and validation status
 
@@ -170,7 +170,7 @@ Justice O'Connor delivered the Opinion of the Court, joined in full by Chief Jus
 
 ## Law After Decision
 
-Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon, Grady or Ratzlaf beyond the distinctions stated above.
+Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon or Ratzlaf beyond the distinctions stated above.
 
 ## Separate Writings
 

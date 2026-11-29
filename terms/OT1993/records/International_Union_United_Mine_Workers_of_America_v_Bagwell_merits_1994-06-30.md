@@ -7,7 +7,7 @@
 
 Review is by certiorari to the Virginia Supreme Court's consolidated November 6, 1992 judgment, 244 Va. 463, 423 S.E.2d 349: final judgment for Bagwell after reversal of the intermediate court in Record 910634, and affirmance of the circuit court in Record 920299. Argument was November 29, 1993; decision is June 30, 1994. The outstanding public assessments preserve a live controversy after the private settlement. All nine seated Justices participate at argument and decision; quorum is six and five votes decide. No recusal is established. Research cutoff: immediately before the 1994-06-30 event.
 
-The exact governing register is Successive prosecutions, evidentiary overlap and criminal contempt, effective through Dixon, June 28, 1993, with Felix's surviving components. The selected `../entering-law/OT_1993CHUNK8.md`, actual Dixon public entry in `../entering-law/OT_1993CHUNK8_PRIOR_PUBLIC_B_LATE.md`, and `../entering-law/OT_1993CHUNK8_BEFORE_JUNE30_PUBLIC.md` establish the baseline. Dixon protects completed nonsummary punitive contempt and retains Grady; historical Dixon's overruling does not enter. Blackmun did not join Dixon's first proposition and Ginsburg did not sit in that case. Kurth Ranch's unusual tax classification expressly preserves separate contempt analysis; Honda's procedural protection is not a jury substitute or dollar ceiling; Weiss's military setting supplies no civilian deference. The completed June 27 refresh confirms that Turner, Kiryas Joel and Williamson alter no contempt predicate. No same-day Madsen law enters.
+The exact governing register is Successive prosecutions, evidentiary overlap and criminal contempt, effective through Dixon, June 28, 1993, with Felix's surviving components. The selected `../entering-law/OT_1993CHUNK8.md`, actual Dixon public entry in `../entering-law/OT_1993CHUNK8_PRIOR_PUBLIC_B_LATE.md`, and `../entering-law/OT_1993CHUNK8_BEFORE_JUNE30_PUBLIC.md` establish the baseline. Dixon protects completed nonsummary punitive contempt and overrules Grady's same-conduct test. Blackmun did not join Dixon's first proposition and Ginsburg did not sit in that case. Kurth Ranch's unusual tax classification expressly preserves separate contempt analysis; Honda's procedural protection is not a jury substitute or dollar ceiling; Weiss's military setting supplies no civilian deference. The completed June 27 refresh confirms that Turner, Kiryas Joel and Williamson alter no contempt predicate. No same-day Madsen law enters.
 
 ## Stone — approved fixed core and compatibility
 
@@ -27,7 +27,7 @@ Stone belongs to the unanimous reversal coalition and assigns to Kennedy under E
 | O'Connor | Join | Join | Join | Her Hicks private-support compliance conditions are absent. No prohibition on all prospective schedules or complex-decree civil enforcement. |
 | Scalia | Join | Join | Join | No open-ended fairness balance or comprehensive complexity test. Joins this bounded account and writes separately on historical form; final opinion leaves the comprehensive boundary unresolved. |
 | Kennedy | Author | Author | Author | Enforcement necessity does not replace a required safeguard; underlying injunction validity remains outside review. |
-| Souter | Join | Join | Join | Retained Grady operates only on a later properly presented prosecution; no clause allocation is invented. |
+| Souter | Join | Join | Join | Dixon's offense-identity rule operates only on a later properly presented prosecution; no clause allocation is invented. |
 | Thomas | Join | Join | Join | The judicial fixed punishment is distinct from a legislative civil scheme; no Halper substitute or automatic Scalia-concurrence join. |
 | Ginsburg | Join | Refuse | Join | Traditional relief-based classification suffices; she does not adopt the additional boundary account. Omitting Part II would permit a complete common join but is unnecessary because its separate scope is explicit. |
 
@@ -44,7 +44,7 @@ Inputs are `../freeze/OT_1993CHUNK8_COMMITMENTS_BAGWELL.md`, `../freeze/OT_1993C
 | O'Connor | Hicks dissent distinguishes private support with compliance conditions from fixed punishment; actual Dixon/Honda joins | Historical full agreement confirmed. Kurth Ranch's accounting alternative supplies no compensation theory nobody asserted here. |
 | Scalia | Hicks dissent join; actual Dixon, Kurth Ranch, Weiss and Honda positions preserve category-specific safeguards and historical limits | Historical common joins and additional account are compatible only at the bounded scope; separate historical-method concurrence retained without comprehensive test. |
 | Kennedy | Actual Dixon/Kurth Ranch joins, Weiss opinion and Honda join support substantive classification and independent safeguards | Historical full agreement confirmed. Hicks governs but no fictional personal Hicks join is attributed. |
-| Souter | Actual Dixon, Kurth Ranch, Weiss and Honda positions separate sanction operation, safeguards and later offense identity | Historical full agreement confirmed without importing historical Dixon's treatment of Grady or predicting a later prosecution. |
+| Souter | Actual Dixon, Kurth Ranch, Weiss and Honda positions separate sanction operation, safeguards and later offense identity | Historical full agreement confirmed without relying on Dixon's treatment of Grady or predicting a later prosecution. |
 | Thomas | Actual Dixon nonsummary-contempt join, Kurth Ranch dissent join, Weiss historical ground and Honda join | Historical Court-opinion join confirmed; no historical or present join in Scalia's separate writing. No legislative-civil-scheme or Halper rule replaces contempt precedent. |
 | Ginsburg | Actual Kurth Ranch/Weiss positions and distinct civil-process Honda dissent preserve the mandatory jury after serious criminal classification | Historical common rule and application, but not additional procedural account, confirmed. Traditional classification and settlement explanation retained without payee-only rule. |
 
@@ -111,7 +111,7 @@ No new current-case research occurred in assembly. The full injunction, fine all
 **Precedent treatment:**
 
 - Bloom v. Illinois, 391 U.S. 194 (1968): applied; serious criminal contempt requires a jury, while the petty-offense qualification remains distinct from the civil/criminal classification.
-- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its retention of Grady remain intact; no future prosecution or defense is decided.
+- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its elements-based offense-identity rule remain intact; no future prosecution or defense is decided.
 
 **Remedial boundaries:** No jury waiver or harmlessness finding is made. The vacated initial $642,000 fines, including the former $424,000 suspension, and the vacated approximately $12 million Company assessments remain outside the surviving judgment. No substitute compensation, new fine amount, conviction, prosecution, specific mandate date, substantive-excessiveness ruling or wholesale invalidation of the dissolved injunction is ordered. Petty criminal contempt may lack a jury requirement but remains criminal and retains its applicable safeguards.
 
@@ -196,13 +196,13 @@ Direct majorities support every holding. Thomas joins no separate Scalia writing
 **Precedent treatment:**
 
 - Bloom v. Illinois, 391 U.S. 194 (1968): applied; serious criminal contempt requires a jury, while the petty-offense qualification remains distinct from the civil/criminal classification.
-- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its retention of Grady remain intact; no future prosecution or defense is decided.
+- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its elements-based offense-identity rule remain intact; no future prosecution or defense is decided.
 
 **Remedial boundaries:** No jury waiver or harmlessness finding is made. The vacated initial $642,000 fines, including the former $424,000 suspension, and the vacated approximately $12 million Company assessments remain outside the surviving judgment. No substitute compensation, new fine amount, conviction, prosecution, specific mandate date, substantive-excessiveness ruling or wholesale invalidation of the dissolved injunction is ordered. Petty criminal contempt may lack a jury requirement but remains criminal and retains its applicable safeguards.
 
 ## Precedent Treatment
 
-Gompers, Mine Workers, Shillitani and Hicks supply the retained relief-based distinctions, and Bloom requires the independent jury safeguard. The precise treatments appear with each holding. Dixon's existing criminal-contempt and successive-prosecution rules, including retained Grady, remain unchanged; no future offense or defense is decided. Kurth Ranch's separate tax classification and Honda's civil punitive-review rule do not replace contempt precedent. No precedent is overruled.
+Gompers, Mine Workers, Shillitani and Hicks supply the retained relief-based distinctions, and Bloom requires the independent jury safeguard. The precise treatments appear with each holding. Dixon's existing criminal-contempt and successive-prosecution rules remain unchanged; no future offense or defense is decided. Kurth Ranch's separate tax classification and Honda's civil punitive-review rule do not replace contempt precedent. No precedent is overruled.
 
 ## Law After Decision
 

@@ -57,7 +57,7 @@ Justice O'Connor delivered the Opinion of the Court, joined in full by Chief Jus
 
 ## Law After Decision
 
-Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon, Grady or Ratzlaf beyond the distinctions stated above.
+Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon or Ratzlaf beyond the distinctions stated above.
 
 ## Separate Writings
 

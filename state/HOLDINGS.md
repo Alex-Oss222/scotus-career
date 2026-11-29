@@ -259,15 +259,15 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 ##### Whether occupational overlap and absence of an approved state plan automatically preempt supplementary state standards under OSH Act §18
 
-**Holding:** Section 18 does not automatically preempt a supplementary state occupational-safety standard merely because a federal standard covers the same issue and the State lacks an approved plan. The categorical overlap rule is reversed; provisions must instead be examined for an actual basis of displacement, without treating either dual public purpose or occupational overlap as conclusive.
+**Holding:** Section 18 permits a State that has no approved plan to impose independently enforceable occupational-safety requirements that supplement federal minimum standards; the approved-plan procedure of §18(b) governs a State’s assumption of responsibility for developing and enforcing standards in place of the federal program, not every additional state requirement on an issue a federal standard addresses. The Seventh Circuit’s rule displacing Illinois’s requirements solely because a federal standard covers the same issue and Illinois lacks an approved plan is reversed; a requirement’s dual occupational and public-safety purpose neither establishes nor defeats displacement, which turns on the requirement’s legal operation.
 
-**Proposition-level authority:** Souter’s plurality, joined by Blackmun, Stevens and Thomas, and Stone-Zsela’s concurrence in the judgment independently and expressly support this limited negative proposition and its remand consequence: five of nine Justices. No complete opinion commands five joins.
+**Proposition-level authority:** Stone-Zsela’s Opinion of the Court, joined in full by Blackmun, Stevens, Souter and Thomas, controls with five of nine Justices. O’Connor, joined by White and Scalia, and Kennedy dissent.
 
-**Material application:** Section 18(a) preserves authority where no federal standard exists. Section 18(b), including its enacted heading, and the approval and withdrawal provisions can govern a State assuming the federal regulatory role without establishing a universal prohibition on compatible supplementation. Federal minimum training and additional state training do not become incompatible solely through overlap.
+**Material application:** Section 18(a) preserves state authority over issues no federal standard addresses. Section 18(b), under its enacted heading, supplies the procedure by which a State assumes responsibility for developing and enforcing standards on a federally addressed issue, and the approval and withdrawal provisions operate on that replacement arrangement. A State that requires additional training does not thereby replace OSHA’s standards, prevent federal enforcement or claim to administer the federal program. Congress did not forbid supplementary regulation with the clarity Rice demands; overlap alone proves no exclusivity, and a public-safety purpose neither condemns nor shields a requirement.
 
-**Limits and questions not reached:** No complete opinion commands a majority. Souter, Blackmun, Stevens and Thomas alone would permit concurrent standards whenever simultaneous compliance is physically possible; Stone alone preserves a separate account of demonstrated conflict, a clear ceiling or exclusivity. Neither positive account is adopted as a new Court-wide test, and no broader rule is extracted under Marks. The shared negative proposition does not endorse every compatible license, find any challenged provision valid, eliminate existing conflict principles, or decide the remaining Commerce Clause and severability questions.
+**Limits and questions not reached:** The holding does not endorse every compatible state license, find that any challenged provision has survived actual review, eliminate existing conflict principles, or decide the remaining Commerce Clause and severability questions. A supplementary requirement still yields when it meets one of the displacement conditions stated in the next holding.
 
-**Operative remedy or transition:** The Seventh Circuit judgment is reversed only insofar as it establishes automatic occupational-overlap/no-plan displacement and remanded for provision-specific review. Its 4,000-hour ruling cannot rest solely on that rationale. The unappealed invalidation of training within Illinois and independently supported rulings remain undisturbed. The Court authorizes neither wholesale enforcement nor blanket invalidation.
+**Operative remedy or transition:** The Seventh Circuit judgment is reversed only insofar as it establishes automatic occupational-overlap/no-plan displacement and remanded for provision-specific examination of the challenged provisions, including the training requirements, under the Court’s §18 construction and displacement conditions. Its 4,000-hour ruling cannot rest solely on that rationale. The unappealed invalidation of training within Illinois and independently supported rulings remain undisturbed. The Court authorizes neither wholesale enforcement nor blanket invalidation.
 
 **Material judgment:** Reversed in part and remanded, 5–4: Stone, Blackmun, Stevens, Souter and Thomas support reversal; White, O'Connor, Scalia and Kennedy oppose it.
 
@@ -275,9 +275,22 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 - Rice v. Santa Fe Elevator Corp., 331 U.S. 218 — applied at majority level for requiring a clear basis before displacement of traditional police regulation.
 - English v. General Electric Co., 496 U.S. 72 — applied for identifying the actual statutory basis and scope of preemption; no universal prohibition of dual regulation follows.
-- Florida Lime & Avocado Growers, Inc. v. Paul, 373 U.S. 132 — preserved; impossibility is an established conflict ground, but four Justices’ proposed exclusive use of that ground is not adopted by five.
-- Hines v. Davidowitz, 312 U.S. 52 — not overruled; no majority treats an assumed anti-duplication objective as sufficient to decide this statute. Stone preserves demonstrated interference with a clearly enacted operation.
 - Morales v. Trans World Airlines, Inc. (June 1, 1992) — distinguished; its express airline wording does not decide §18.
+
+##### Which conditions displace a supplementary state occupational-safety requirement under §18
+
+**Holding:** A supplementary state occupational-safety requirement is displaced when (1) Congress expressly establishes exclusive federal authority over the particular requirement; (2) compliance with both the federal and the state requirement is impossible; or (3) the state requirement defeats an identifiable and legally operative federal regulatory arrangement that Congress or an authorized federal regulator has established. The existence of a federal standard, additional compliance obligations or a general federal preference for regulatory uniformity does not independently establish any of those conditions; the challenged Illinois provisions, including the training requirements, are remanded for provision-specific examination under them.
+
+**Proposition-level authority:** Stone-Zsela’s Opinion of the Court, joined in full by Blackmun, Stevens, Souter and Thomas, controls with five of nine Justices. O’Connor, joined by White and Scalia, and Kennedy dissent.
+
+**Material application:** The governing line runs between federal minimum requirements and legally established exclusive arrangements, and conflict is not confined to impossibility. A federal minimum of forty hours of training ordinarily confers no federal right to employ workers who lack additional training. But where Congress or an authorized agency establishes an exclusive licensing system, or deliberately protects an alternative method of compliance, a State cannot extinguish that arrangement by calling its rule supplementary. An assumed federal objective of avoiding duplication does not supply the federal arrangement, and whether a requirement meets a condition depends on its legal operation, not its label or stated purpose.
+
+**Limits and questions not reached:** The conditions construe §18; they neither establish a single test for all federal preemption nor permit courts to balance federal against state regulatory benefits. No provision-by-provision determination has been made, and the 4,000-hour ruling cannot rest on the rejected overlap rationale. Actual statutory ceilings, exclusivity, savings and proved incompatibility must be respected on their own terms.
+
+**Treatment of earlier authority:**
+
+- Florida Lime & Avocado Growers, Inc. v. Paul, 373 U.S. 132 — applied; impossibility of dual compliance is one ground of displacement, not the only one.
+- Hines v. Davidowitz, 312 U.S. 52 — applied in bounded form; a state requirement that defeats an identifiable and legally operative federal arrangement yields, but an assumed anti-duplication or uniformity objective does not establish that conflict.
 
 #### Cipollone v. Liggett Group, Inc., 505 U.S. 504 (1992)
 
@@ -300,7 +313,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Material judgment:** The warning-duty barrier is reversed 7–2 by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Souter, with Scalia and Thomas opposing. The voluntary-statement barrier is reversed 9–0; that unanimity does not enlarge the narrower proposition-level agreement.
 
-**Treatment of earlier authority:** Rice v. Santa Fe Elevator Corp., 331 U.S. 218, supplies the presumption preserving traditional state authority absent clear displacement. English v. General Electric Co., 496 U.S. 72, requires attention to the actual statutory operation and rejects displacement from additional tort consequences alone. San Diego Building Trades Council v. Garmon, 359 U.S. 236, establishes that damages can regulate but does not determine this cigarette provision's scope. Gade v. National Solid Wastes Management Association, June 18, 1992, supplies only its shared rule against automatic preemption from regulatory overlap; its broader separate theories are not adopted.
+**Treatment of earlier authority:** Rice v. Santa Fe Elevator Corp., 331 U.S. 218, supplies the presumption preserving traditional state authority absent clear displacement. English v. General Electric Co., 496 U.S. 72, requires attention to the actual statutory operation and rejects displacement from additional tort consequences alone. San Diego Building Trades Council v. Garmon, 359 U.S. 236, establishes that damages can regulate but does not determine this cigarette provision's scope. Gade v. National Solid Wastes Management Association, June 18, 1992, supplies its rejection of automatic preemption from regulatory overlap; its §18-specific displacement grounds are not extended to these express clauses.
 
 ##### Whether the successor Act preempts advertising warning and warning-neutralization duties
 
@@ -1640,7 +1653,7 @@ For the other questions in this decision, see First Amendment — Adult-business
 **Treatment of earlier authority:**
 
 - Cipollone v. Liggett Group, Inc., June 24, 1992: rejects the lower court's universal inference that any express provision exhausts every possible actual-conflict inquiry; its enacted-clause holdings remain intact.
-- Gade v. National Solid Wastes Management Association, June 18, 1992: preserves the shared rule against automatic displacement from overlap; no physical-impossibility-only theory or broader separate theory is made Court law.
+- Gade v. National Solid Wastes Management Association, June 18, 1992: draws on its distinction between supplementary state obligations and actual federal displacement; overlap alone does not displace, and impossibility is not the only conflict ground.
 - Paccar, Inc. v. National Highway Traffic Safety Administration, 573 F.2d 632: distinguishes inadequate support for a mandatory standard from an affirmative policy protecting noninstallation against state duties.
 
 **Limits and questions not reached:** Section 1397(k)'s compliance saving clause is not held to immunize every common-law action from an actual conflict. The Court does not decide whether tort duties are standards under §1392(d), every effect of the saving clause when a standard exists, or a federal field-wide ceiling. It does not find all air-brake regulation absent, invent an agency policy from an unproduced revision, or decide defect, accident causation, consortium entitlement, wrongful-death recovery, or damages.
@@ -1684,7 +1697,7 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 - **Freightliner Corp. v. Myrick:** Applies its independent actual-conflict inquiry and distinguishes its regulatory absence from this affirmative, operative transition. Its rejection of compliance immunity and unsupported federal purposes remains intact.
 - **Cipollone v. Liggett Group, Inc.:** Applies clause- and duty-specific construction. Its distinct cigarette provisions supply neither a universal tort exemption nor a rule excluding every independent conflict inquiry.
-- **Gade v. National Solid Wastes Management Association:** Preserves the rejection of automatic displacement from regulatory overlap. No separate physical-impossibility formulation becomes the Court's exclusive rule.
+- **Gade v. National Solid Wastes Management Association:** Preserves the rejection of automatic displacement from regulatory overlap; its recognition that a state rule defeating an identifiable, legally operative federal arrangement is displaced supports Part III without treating every federal minimum standard as a ceiling.
 - **Medtronic, Inc. v. Lohr:** Applies the need to compare actual substantive duties and keep interpretive weight within statutory authority. Damages duties can be requirements without every such duty being preempted.
 - **Norfolk Southern Railway Co. v. Shanklin:** Preserves its specific device-selection holding and its distinction from a universal minimum-standard ceiling; this case rests on its own regulatory method.
 - **United States v. Locke / Intertanko v. Locke:** Preserves its subject-specific federal allocation and full enacted saving language. Its national vessel field does not establish a motor-vehicle field immunity.
@@ -3119,7 +3132,7 @@ Section 4.01-3 excludes vessels subject to 33 CFR 173.51 from subpart 4.05; pres
 **Treatment of earlier authority:**
 
 - **Ray v. Atlantic Richfield Co.:** Applied to the national vessel-standard/local-waterway distinction; the Court preserves local measures outside the assigned field subject to a separate federal inquiry.
-- **Gade v. National Solid Wastes Management Association:** Applied at its limited controlling rejection of automatic overlap preemption. Actual statutory occupation remains possible; neither physical impossibility alone nor every Justice's separate positive theory becomes the governing test.
+- **Gade v. National Solid Wastes Management Association:** Applied: its controlling construction rejects automatic overlap preemption while recognizing displacement by an enacted exclusive arrangement or by a state rule that defeats an identifiable, legally operative federal arrangement; physical impossibility alone is not the governing test.
 - **Freightliner Corp. v. Myrick:** Applied to the actual regulated aspect and need for operative law or an affirmative federal decision; absence of regulation and agency preference do not establish displacement.
 - **Hines v. Davidowitz:** Its conflict principles remain available where actually supported; simultaneous state and federal requirements alone establish no exact conflict here.
 - **Florida Lime & Avocado Growers, Inc. v. Paul:** Its conflict principles remain available where actually supported; the Court neither infers impossibility from overlap nor makes physical impossibility the exclusive preemption test.
@@ -8531,6 +8544,8 @@ For Boggs v. Boggs, June 2, 1997, No. 96-79, on survivor protection, distributed
 
 **Treatment of earlier authority:** Williamson County and MacDonald require a definitive agency account of permitted use; Lucas separates reviewability from complete deprivation and compensation. Penn Central's merits framework and treatment of transfer rights are not altered by the noncontrolling concurrence.
 
+**Later-authority backlinks:** Forseth v. Village of Sussex, Seventh Circuit No. 98-3751, June 28, 2001, resolves the reserved independent state-compensation question: no prior state compensation litigation is required before an otherwise authorized federal compensation claim. Suitum's definitive-decision rule is applied and remains controlling.
+
 ### General personal jurisdiction
 
 #### Metropolitan Life Insurance Co. v. Robertson-Ceco Corp.
@@ -8662,6 +8677,10 @@ For Boggs v. Boggs, June 2, 1997, No. 96-79, on survivor protection, distributed
 **Holding:** A definitive municipal decision fixing the permitted use of the parcel satisfies the final-decision requirement; later valuation does not make that decision provisional. This claim may proceed on the established absence of an adequate state compensation route for the challenged period, without eliminating any compensation prerequisite in other cases.
 
 **Proposition-level authority:** Stevens's Parts I–III, unanimous.
+
+**Current-force modification:** Forseth v. Village of Sussex, June 28, 2001, overrules Williamson County insofar as it requires prior unsuccessful state-compensation litigation. The absence of an adequate state compensation route, on which this claim proceeded, is no longer a prerequisite to federal adjudication; the finality holding, the municipal §1983 compensation channel and the final judgment remain controlling.
+
+**Later-authority backlinks:** Forseth, Seventh Circuit No. 98-3751, June 28, 2001, Part II, removes the state-litigation requirement while retaining the definitive-decision requirement and ordinary §1738 preclusion.
 
 **Limits and questions not reached:** Finality and futility do not themselves establish a taking; the adequate-state-compensation prerequisite is not generally abolished.
 
@@ -10961,6 +10980,79 @@ For tribal tort authority and the final no-authority exhaustion disposition in N
 
 **Later-authority backlinks:** Johanns v. Livestock Marketing Association, Nos. 03-1164 and 03-1165, May 23, 2005, decides the operational attribution question on its own developed beef-program record. United Foods’s review-discretion ruling and private-subsidy holding remain unchanged; see First Amendment.
 
+### Federal takings claims without prior state compensation litigation
+
+#### Forseth v. Village of Sussex
+
+**Docket or dockets:** Seventh Circuit No. 98-3751; judgment below, 199 F.3d 363. No Supreme Court docket supplied.
+**Decided:** June 28, 2001.
+
+##### Whether a federal compensation claim for a definitive taking must await state inverse-condemnation litigation
+
+**Holding:** When a state or local governmental action has definitively taken private property without providing just compensation, the owner may pursue an otherwise authorized federal constitutional compensation claim without first litigating an inverse-condemnation action in state court. The availability of state judicial compensation procedures does not make an otherwise ripe federal constitutional claim premature.
+
+**Proposition-level authority:** Part I of Stone-Zsela's Opinion of the Court, joined in full by O'Connor, Scalia, Kennedy and Thomas; five direct votes. Stevens, joined by Souter, Ginsburg and Breyer, dissents and joins no Part; he would treat adequate state compensation procedures as a condition of a complete federal claim.
+
+**Material application:** The constitutional entitlement to just compensation arises from the taking itself; state litigation is one means of vindicating it, not the event that creates it. The Takings Clause guarantees compensation, not a procedure, so the postdeprivation-remedy reasoning of procedural due process does not determine when a compensation claim exists. Requiring the owner first to litigate compensation to judgment in state court is a state judicial exhaustion requirement confined to one constitutional right; Congress has enacted no condition for property owners comparable to amended §1997e(a).
+
+**Limits and questions not reached:** The rule concerns otherwise authorized claims and creates no new cause of action or forum. Statutes of limitation, preclusion, ordinary defenses and the standards governing equitable relief continue to apply.
+
+**Treatment of earlier authority:**
+
+- First English Evangelical Lutheran Church v. County of Los Angeles, 482 U.S. 304 (1987): applied; the compensation entitlement arises from the taking and extends to its actual duration.
+- Monroe v. Pape, 365 U.S. 167 (1961), and Patsy v. Board of Regents, 457 U.S. 496 (1982): applied; the §1983 remedy is supplementary to state remedies, which need not first be sought and refused, and no judicially created exhaustion requirement conditions a §1983 action on the competence of state institutions. Monell's displacement of Monroe's municipal holding is unaffected.
+- Cherokee Nation v. Southern Kansas Railway Co., Regional Rail Reorganization Act Cases and Ruckelshaus v. Monsanto Co.: preserved as to when the government may take before paying and the availability of equitable relief where a reasonable, certain and adequate compensation provision exists; they do not condition federal adjudication on prior state litigation. Monsanto's recognition of the statutory compensation channel for claims against the United States is unaffected.
+- Parratt v. Taylor and Hudson v. Palmer: distinguished; their postdeprivation-remedy analysis governs procedural due process.
+- Booth v. Churner, May 29, 2001, and Randell v. Johnson, April 25, 2001, Part II: consistent; exhaustion before a §1983 action is a matter of congressional command, and a rule coordinating §1983 with state procedures may not recreate the general exhaustion requirement Patsy rejects.
+
+##### Whether Williamson County's state-litigation requirement survives, and what remains of its framework
+
+**Holding:** Williamson County Regional Planning Commission v. Hamilton Bank, 473 U.S. 172 (1985), is overruled insofar as it requires prior unsuccessful state-compensation litigation. Its distinct requirement of a sufficiently definitive governmental decision remains controlling and does not require resort to procedures for review of an adverse decision. A state judgment that has been rendered retains its ordinary preclusive effect under 28 U.S.C. §1738; no takings-specific exception is created.
+
+**Proposition-level authority:** Part II of the same five-Justice Opinion of the Court.
+
+**Material application:** Without a definitive determination of the uses permitted on particular property, a court may lack the facts needed to decide whether a compensable regulatory burden exists. Compulsory state litigation instead requires adjudication in one forum before another; because Dodd binds a complying owner to issues necessarily decided in state court, a requirement described as a condition of federal review can operate as a permanent restriction on it. The requirement is procedural in operation, defines no property right and governs no primary conduct on which owners or governments have arranged their affairs.
+
+**Limits and questions not reached:** The definitive-decision requirement continues to govern claims that depend on how regulation applies to particular property. Governments' interests in finality, orderly land-use administration and predictable compensation obligations remain protected through that requirement, statutes of limitation, preclusion, ordinary defenses and the standards governing equitable relief. Substantive takings standards, the Nollan and Dolan exaction standards and Monell attribution are unchanged.
+
+**Treatment of earlier authority:**
+
+- Williamson County Regional Planning Commission v. Hamilton Bank, 473 U.S. 172 (1985): overruled insofar as it requires prior unsuccessful state-compensation litigation before a federal compensation claim; its requirement of a definitive governmental decision, and its distinction between that requirement and exhaustion of review procedures, remain controlling.
+- MacDonald, Sommer & Frates v. Yolo County, 477 U.S. 340 (1986): applied; a definitive account of permitted development remains necessary where the claim depends on it.
+- Suitum v. Tahoe Regional Planning Agency, May 27, 1997: its definitive-decision rule is applied; the independently applicable state-compensation condition it left open is resolved, and no prior state compensation litigation is required.
+- Lucas v. South Carolina Coastal Council, June 29, 1992: applied; review of a completed deprivation and the ordinary finality requirement remain distinct, and its substantive rules are unchanged.
+- Yee v. City of Escondido, April 1, 1992: its distinction between a facial theory and a claim requiring a property-specific determination is preserved.
+- Del Monte Dunes at Monterey, Ltd. v. City of Monterey, June 16, 1997: its finality holding, municipal §1983 compensation channel, jury holdings and judgment remain; the established absence of an adequate state compensation route on which that claim proceeded is no longer a prerequisite to federal adjudication.
+- Dodd v. Hood River County, November 19, 1998: Part I's holding that a reserved federal cause does not escape the preclusive effect of an issue actually and necessarily litigated in state proceedings is reaffirmed; its independent total-deprivation and contextual determinations and its judgment are undisturbed.
+- Allen v. McCurry, Kremer v. Chemical Construction Corp. and Migra v. Warren City School District Board of Education: applied; state judgments keep their rendering-state preclusive effect in §1983 actions.
+
+##### Whether the Forseths' takings claims may be dismissed for want of state compensation litigation
+
+**Holding:** The dismissal of the Forseths' conditioned-conveyance and storm-water takings claims cannot rest on their failure to pursue Wisconsin inverse-condemnation proceedings or the other state remedies the Seventh Circuit identified. On remand the lower courts evaluate definitive governmental action separately where necessary and adjudicate the takings and exaction claims under their governing standards, together with municipal attribution, individual defenses, causation and appropriate relief.
+
+**Proposition-level authority:** Part III of the same five-Justice Opinion of the Court.
+
+**Material application:** The Seventh Circuit held both claims unripe because the Forseths had not pursued statutory or common-law certiorari, a zoning appeal or inverse condemnation under Wis. Stat. §32.10. Inverse condemnation is the state compensation litigation Part II removes as a prerequisite; certiorari and zoning appeals are procedures for review of an adverse decision, which finality does not demand and which Monroe and Patsy do not permit a court to require as exhaustion. Taken as true at the judgment-on-the-pleadings stage, the complaint alleges that approval of the amended final plat was expressly conditioned on conveying a buffer strip to the village board president, which the Forseths conveyed in February 1995 for $6,000 against an asserted $51,000 value, and recurring physical invasion of the property by storm water.
+
+**Limits and questions not reached:** The Seventh Circuit did not decide the final-decision requirement; any remaining question of definitive governmental action is governed by the retained requirement as applied to what each claim challenges. Whether the alleged invasions constitute a taking, a tort or neither remains a merits question. The Court does not find that the president acted improperly, establish the value of the transferred land, determine that the Village caused the flooding or establish municipal liability.
+
+**Operative remedy or transition:** Reverse in relevant part and remand, 5–4. The judgment is vacated insofar as it affirms dismissal of the federal takings and substantive-due-process claims on the ground that the Forseths did not first pursue state compensation procedures or the other state remedies on which the Seventh Circuit relied; the equal-protection restoration is undisturbed. Supplemental jurisdiction under 28 U.S.C. §1367 is exercised according to its own conditions, and any judgment in the parallel Wisconsin action receives its ordinary §1738 effect. No compensation amount, injunction, development permit, return of land or individual damages liability is ordered.
+
+**Treatment of earlier authority:**
+
+- Nollan v. California Coastal Commission, 483 U.S. 825 (1987), and Dolan v. City of Tigard, June 24, 1994: the demanded-conveyance nexus and rough-proportionality burden remains available for the conveyance claim on remand where it applies; no application is decided.
+- Monell v. Department of Social Services, 436 U.S. 658 (1978): applies on remand to municipal attribution.
+
+##### Whether the substantive-due-process and equal-protection claims depend on the state-litigation requirement
+
+**Holding:** The substantive-due-process dismissal cannot rest on the state-litigation requirement. On remand the claim must satisfy its own constitutional elements: eliminating compulsory compensation litigation does not transform every wrongful land-use decision into a substantive-due-process violation, and the specific constitutional protections governing takings and exactions remain applicable where they address the challenged governmental action. A genuine independent equal-protection claim remains separately adjudicable; the Seventh Circuit's restoration of the Forseths' equal-protection claim is undisturbed.
+
+**Proposition-level authority:** Part IV of the same five-Justice Opinion of the Court.
+
+**Limits and questions not reached:** Whether any remaining due-process theory reaches conduct the takings and exaction protections do not address, and whether it satisfies its own elements, are for the District Court. The equal-protection claim never depended on the state-litigation requirement, and its restoration is not before the Court.
+
+**Treatment of earlier authority:** Graham v. Connor, 490 U.S. 386 (1989), and United States v. Lanier, March 31, 1997: applied; a specific constitutional provision covering the challenged conduct supplies the governing standard without disposing of every due-process claim.
+
 ### Pleading employment-discrimination claims
 
 #### Swierkiewicz v. Sorema N.A., 534 U.S. 506
@@ -12463,24 +12555,24 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Treatment of earlier authority:** Exxon Mobil v. Saudi Basic Industries requires the commencement sequence, judgment-caused injury and appellate relief, keeping the jurisdictional bar distinct from ordinary preclusion.
 
-### Issue preclusion after required state takings litigation
+### Issue preclusion after prior state takings litigation
 
 #### San Remo Hotel, L.P. v. City and County of San Francisco, 545 U.S. 323
 
 **Docket or dockets:** No. 04-340.
 **Decided:** June 20, 2005.
 
-##### Required state litigation does not create a takings exception to §1738
+##### Prior state compensation litigation, voluntary or under the former requirement, does not create a takings exception to §1738
 
-**Holding:** A takings claimant’s compliance with a state-compensation prerequisite and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. The federal court must identify each binding common issue, with the required identity and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
+**Holding:** A takings claimant’s pursuit of state compensation proceedings, whether undertaken voluntarily or under the state-litigation requirement that Forseth v. Village of Sussex removed, and reservation of federal causes do not exempt issues actually and necessarily decided by the state court from the rendering State’s lawful preclusion rules under §1738. Forseth removes compulsory prior state litigation for new and properly open federal compensation claims; it does not displace the preclusive effect of a valid and final state adjudication already rendered. The federal court must identify each binding common issue, with the required identity, necessity of determination and full and fair opportunity to litigate; genuinely distinct issues not necessarily adjudicated remain outside that issue-preclusion bar.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
-**Limits and questions not reached:** The particular California preclusion determinations and wholesale reconsideration of Williamson County’s state-compensation prerequisite are outside the grant. State litigation alone does not preclude every later federal issue.
+**Limits and questions not reached:** The particular California preclusion determinations are outside the grant. State litigation alone does not preclude every later federal issue.
 
 **Operative remedy or transition:** Affirmance leaves the federal dismissal and the ungranted California-law preclusion determinations undisturbed.
 
-**Treatment of earlier authority:** Dodd v. Hood River County is reaffirmed on reservation of causes versus binding common issues. England protects return following abstention at its proper scope, not relitigation of broader issues submitted to the state court. Allen and Kremer require recognition absent statutory displacement. Exxon Mobil preserves jurisdiction/preclusion distinctions; Lingle supplies no exemption from recognizing judgments; Williamson County is not reconsidered.
+**Treatment of earlier authority:** Dodd v. Hood River County is reaffirmed on reservation of causes versus binding common issues. Forseth v. Village of Sussex is applied at its scope, as a rule of access to the federal forum before adjudication; it does not reopen a valid and final state judgment rendered in litigation pursued under the former requirement. England protects return following abstention at its proper scope, not relitigation of broader issues submitted to the state court. Allen and Kremer require recognition absent statutory displacement. Exxon Mobil preserves jurisdiction/preclusion distinctions; Lingle supplies no exemption from recognizing judgments. Williamson County’s state-compensation-litigation requirement, overruled in Forseth, supplied the owners’ route into state court, not an exception to §1738; its requirement of a definitive governmental decision is unaffected.
 
 ### Supplemental jurisdiction over smaller related diversity claims
 
@@ -14299,11 +14391,11 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 
 ##### Whether a later federal enhancement reopens expired counseled state convictions after available original review
 
-**Holding:** Section 2255 does not reopen an expired counseled state conviction for ineffective-assistance or involuntary-plea claims solely because it enhances a current federal sentence when meaningful original review was available and no external obstacle is identified. Unexcused loss of a usable opportunity does not make review unavailable; this restriction decides access, not the old conviction's constitutional validity.
+**Holding:** Section 2255 does not reopen an expired state conviction that was subject to meaningful original review merely because it enhances a current federal sentence and the prisoner failed to pursue that review or was unsuccessful in obtaining relief. Daniels's ineffective-assistance and involuntary-plea claims against expired counseled convictions fall within that limitation: meaningful original review was available and no external obstacle is identified. Unexcused loss of a usable opportunity does not make review unavailable; the limitation does not resolve a materially different case of demonstrated faultless unavailability, and it decides access, not the old conviction's constitutional validity.
 
 **Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy and Thomas; five direct joins.
 
-**Limits and questions not reached:** No controlling rule resolves faultless unavailability or frustration of meaningful original review. Stone-Zsela's affirmative exception, Scalia's additional statutory-forum objection, three dissenters' broader current-sentence route and Breyer's sentencing-stage proposal do not yield a common five-Justice exception through Marks. Predicate classification, counting, statutory exclusions and a current sentencing-fact jury claim are not decided. A later independently invalidated predicate requires its own authorized vehicle, prerequisites and demonstrated enhancement effect, with no guaranteed reopening.
+**Limits and questions not reached:** No controlling rule resolves faultless unavailability or frustration of meaningful original review under section 2255, and the available-review limitation establishes no categorical prohibition for that case. Stone-Zsela's affirmative exception, with his account of how the same-day Coss section 2254 rule should inform a future section 2255 case, Scalia's additional statutory-forum objection, three dissenters' broader current-sentence route and Breyer's sentencing-stage proposal do not yield a common five-Justice exception through Marks. Predicate classification, counting, statutory exclusions and a current sentencing-fact jury claim are not decided. A later independently invalidated predicate requires its own authorized vehicle, prerequisites and demonstrated enhancement effect, with no guaranteed reopening.
 
 **Operative remedy or transition:** Affirm denial of the motion, leaving the 176-month sentence effective against these claims; no predicate invalidation, new hearing, resentencing or reduction is ordered.
 
@@ -14326,15 +14418,37 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 **Docket or dockets:** No. 99-1884.
 **Decided:** April 25, 2001.
 
-##### What the fractured judgment establishes for this section 2254 current-sentence challenge
+##### When faultless loss of meaningful original review permits section 2254 review of current custody
 
-**Authority of the judgment:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer vacate the Third Circuit judgment and support the precise conditional remand; O'Connor, Scalia, Kennedy and Thomas oppose that mandate. Breyer's lead explanation has only Stevens, Souter and Ginsburg's joins; Stone-Zsela concurs in the judgment alone. No rationale controls under Marks: the affirmative no-fault route and the three-Justice broader current-sentence route supply only four possible access votes, while Breyer declines to decide the proposed exception. Neither a general indirect-review bar nor an additional exception or exclusive faultlessness requirement is established.
+**Holding:** A prisoner in custody under a current state sentence may challenge that sentence under section 2254 on the ground that it was adversely affected by a constitutionally defective prior conviction whose sentence has expired when (1) meaningful review of the predicate constitutional claim was unavailable or materially frustrated through circumstances not reasonably attributable to the prisoner; (2) the petitioner pursued reasonably available corrective procedures with reasonable diligence; (3) the predicate constitutional claim satisfies the applicable habeas adjudication requirements; and (4) the unconstitutional predicate materially affected the current sentence under the applicable constitutional and remedial standards. The exception concerns the legality of current custody and does not authorize independent vacation of a conviction under which the petitioner is no longer in custody. Convictions obtained through unconstitutional complete denial of required counsel remain within their established separate category.
 
-**Operative remedy or transition:** The Court of Appeals must decide whether any pursued objection that the old convictions did not increase the sentence chosen within the range is reviewable or waived and, if reviewable, apply proper appellate review. Only an identified requirement of former section 2254(b) shown actually unresolved is to be examined, using the relevant materials. The former provision requires exhaustion, no available state corrective process, or circumstances rendering that process ineffective to protect the prisoner's rights. Existing deficient-performance, trial-prejudice and consideration determinations retain their lawful scope unless lawfully displaced.
+**Proposition-level authority:** Stone-Zsela's Opinion of the Court, joined in full by Stevens, Souter, Ginsburg and Breyer; five direct joins to the four conditions, the responsibility and diligence inquiry they carry, the explanation and the application. Souter's concurrence, joined by Stevens and Ginsburg, prefers broader current-sentence review and does not qualify those joins. O'Connor, Scalia, Kennedy and Thomas dissent.
 
-**Limits and questions not reached:** The judgment replaces the lower court's retry-or-resentence direction; it orders no automatic relief, unconditional responsibility inquiry, evidentiary hearing, fixed sentence reduction or independent vacation of an expired judgment. No present finding decides waiver, fault for the unadjudicated state petition, adverse sentencing effect or a contrary merits fact. Removal of prior-record points does not itself settle influence on the within-range sentence, and consideration does not conclusively prove an increase. The September 1994 filing retains the former habeas framework. Newly discovered actual innocence is outside the claim.
+**Limits and questions not reached:** The rule is neither an unrestricted right to relitigate expired convictions nor an absolute bar. Where meaningful original review was available, the expired conviction's finality continues to weigh heavily against renewed adjudication. Responsibility for the failed review is determined on the actual filings, notices, testimony and explanation for the delay, without demanding a statistical demonstration of excessive delay or attributing the lapse on unsupported assumptions; a nominally pending petition need not require indefinite waiting, but unexplained inaction alone establishes neither diligence nor blame. Whether section 2255 affords a corresponding route for a federal prisoner who faultlessly lost meaningful original review lies outside the question presented; same-day Daniels decides the available-review setting. A newly discovered actual-innocence claim is outside the claim presented.
 
-**Treatment of earlier authority:** No majority enlarges Custis's sentencing rule into a section 2254 bar or resolves its meaningful-review reservation. Maleng and Garlotte retain their distinct custody rules; Strickland's performance and trial-prejudice inquiries and the existing determinations are preserved. Tucker and Glover do not supply a factual effect finding; Parke does not supply constitutional validity. Lindh preserves the filing-date distinction, and Fiore does not transfer later-filed habeas conditions to this petition. Marks supplies no rationale by adding a refusal to decide to an affirmative exception. No precedent is overruled.
+**Treatment of earlier authority:** Maleng's distinction between a challenge to current custody and a freestanding attack on an independently expired sentence remains; Coss challenges current custody, and the expired judgment is not independently vacated. Garlotte's continuous unexpired consecutive-sentence rule remains distinct and supplies no direct custody over these independently completed sentences. Custis's ACCA sentencing-channel restriction and complete-denial-of-counsel exception remain at their existing scope; its reserved absence-of-meaningful-review category receives a controlling answer for section 2254 review of current state custody under the four conditions. Mackall's initial-review equitable-cause exception remains at its scope; its recognition that a formal opportunity can be inadequate when it prevents meaningful initial consideration of a substantial constitutional claim supports the distinction drawn here, and neither decision creates a constitutional right to collateral counsel. Daniels distinguishes unused available review from faultless unavailability. No precedent is overruled.
+
+##### Burdens and the measure of sentencing effect
+
+**Holding:** The petitioner bears the ordinary burden of establishing the circumstances that permit consideration of the expired predicate, and a documented, properly presented constitutional claim that remained undecided despite reasonable pursuit may establish the necessary lack of meaningful original review. The State may identify available corrective procedures that the petitioner unreasonably failed to use, or establish that the current sentence was unaffected by the challenged conviction. A mere reference to an earlier conviction at sentencing does not conclusively establish material adverse effect, and exclusion of that conviction from the formal sentencing-range calculation does not conclusively establish that it played no material part in the sentence selected; the sentencing determination is examined as a whole.
+
+**Proposition-level authority:** The same five-Justice Opinion of the Court.
+
+**Treatment of earlier authority:** Parke's regularity and lawful proof rules operate within this allocation; they establish neither that a pending challenge received a decision nor that every old conviction is constitutionally valid. Tucker and Glover require actual causal prejudice from an unconstitutional sentencing input and inform the fourth condition; Glover excludes an added minimum-duration or offense-level threshold without establishing that these convictions increased this sentence.
+
+##### Coss's petition returns for the four determinations
+
+**Holding:** The Third Circuit judgment is vacated, including its retry-or-resentence direction, because that direction was entered without determining whether Coss's original review was unavailable through circumstances not attributable to him or whether he pursued available procedures diligently.
+
+**Proposition-level authority:** The same five Justices join the application and the mandate in the Opinion of the Court; O'Connor, Scalia, Kennedy and Thomas would reverse and remand on the grounds stated in their dissents.
+
+**Material application:** Coss's June 1987 state petition received appointed counsel and an answer but apparently no ruling for almost fourteen years. That history supplies a substantial basis for investigating whether the original opportunity for review was genuinely unavailable, but it does not conclusively establish that Coss bears no responsibility for the delay or that the pending state process was necessarily ineffective under the applicable statutory provisions. The challenged misdemeanors were removed from the prior-record score, but the lower courts found consideration in selecting the sentence; whether any within-range objection may be heard is decided under ordinary appellate rules as part of the fourth determination.
+
+**Operative remedy or transition:** Vacated and remanded, 5–4. The case is remanded for determination of (1) whether meaningful original review of the ineffective-assistance claim against the 1986 convictions was unavailable or materially frustrated through circumstances not reasonably attributable to Coss, and whether he pursued reasonably available corrective procedures with reasonable diligence; (2) whether the applicable former section 2254(b) exhaustion requirements were satisfied or excused; (3) whether the established or properly reconsidered constitutional findings support relief; and (4) whether the defective convictions materially affected the sentence under which Coss remains confined. The former provision requires exhaustion, no available state corrective process, or circumstances rendering that process ineffective to protect the prisoner's rights. The existing deficient-performance, trial-prejudice and consideration determinations keep their lawful scope unless lawfully displaced. If all four determinations support relief, the federal court may issue a conditional writ requiring constitutionally lawful resentencing or release from custody sustained solely by the invalid sentencing judgment. The expired 1986 convictions are not independently vacated, the current sentence is not reduced by this judgment, and no return to this Court is directed.
+
+**Limits and questions not reached:** The September 1994 filing retains the former habeas framework; the later express-waiver provision and post-enactment merits-deference formula are not imported. No present finding decides responsibility for the unadjudicated state petition, Coss's diligence, the status of any former section 2254(b) requirement or the effect on the sentence selected.
+
+**Treatment of earlier authority:** Strickland's distinct deficient-performance and trial-prejudice inquiries remain, and the existing lower determinations are not discarded by the remand. Lindh's filing-date distinction preserves the former framework, and Fiore's separation of constitutional merits from actually outstanding habeas conditions remains useful at that scope without transferring its later-filed petition's statutory rules to this case.
 
 ### Capital habeas certificates and issue-specific appellate return
 
@@ -26789,6 +26903,8 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Proposition-level authority:** Part II of White's opinion of the Court, joined by Stone, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this rationale. Stevens and Blackmun concur only in the conspiracy judgment on a narrower ground.
 
+**Current-force modification:** United States v. Dixon, June 28, 1993, overrules Grady v. Corbin insofar as it establishes an independent same-conduct prohibition beyond the offense-identity inquiry; offense identity for successive prosecutions rests on the elements comparison. Felix’s conspiracy and evidentiary-overlap holdings survive; they do not depend on Grady’s added test.
+
 **Limits and questions not reached:** Grady remains in force; no same-transaction requirement or new evidentiary exemption is adopted. A materially different single-incident successive prosecution remains for its own case.
 
 **Operative remedy or transition:** The judgment reversing substantive counts 2–6 and conspiracy count 1 is reversed, restoring the prosecution’s judgments against the double-jeopardy objection, subject to preserved unresolved appellate issues. The separate disposition of travel counts 9–10 is undisturbed; no automatic new trial or evidentiary ruling is ordered.
@@ -27815,7 +27931,7 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 ##### Previously prosecuted necessary offenses cannot be tried again
 
-**Holding:** When a criminal-contempt adjudication necessarily prosecutes the substantive offense forbidden by the order, the Government cannot prosecute that same substantive offense again. Dixon’s drug offense and Foster I’s November assault were necessarily prosecuted in the respective contempts and are barred; this shared proposition does not supply a common analysis of Foster II–V.
+**Holding:** In comparing a completed criminal-contempt adjudication with a later prosecution, the compared elements include a particular substantive offense that the order incorporated and the contempt adjudication necessarily established. When a criminal-contempt adjudication necessarily prosecutes the substantive offense forbidden by the order, the Government cannot prosecute that same substantive offense again, and a later trial cannot produce a conviction for it as a lesser included offense of another charge. Dixon’s drug offense and Foster I’s November assault were necessarily prosecuted in the respective contempts and are barred; on Foster V, no conviction may rest on the May 21, 1988 simple assault already prosecuted in the contempt; this shared proposition does not otherwise supply a common analysis of Foster II–V.
 
 **Proposition-level authority:** White’s Opinion of the Court, this proposition; Stone-Zsela, White, Stevens, Scalia, Kennedy, Souter (6 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
@@ -27823,31 +27939,40 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 - Brown v. Ohio, 432 U.S. 161: successive greater/included-offense protection applied.
 - Harris v. Oklahoma, 433 U.S. 682: necessary substantive offense cannot be erased by an abstract description of the first charge.
-- Blockburger v. United States, 284 U.S. 299: elements inquiry retained; disagreement over its broader application separately recorded.
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied, counting the substantive offense the order incorporated and the contempt necessarily established.
 
-##### Grady remains governing successive-prosecution law
+##### Offense identity rests on the elements comparison; Grady’s added conduct test is overruled
 
-**Holding:** Grady is not overruled: beyond Blockburger’s elements protection, a later prosecution is barred when establishing an essential element requires proof of conduct constituting an offense for which the defendant has already been prosecuted. Mere reuse of evidence or a common episode does not suffice, and Felix’s independently punishable conspiracy holding remains; no five-Justice rationale determines Grady’s application to Foster II–V in this fractured decision.
+**Holding:** For successive prosecutions by the same sovereign, a later prosecution is barred when the offenses are the same under a comparison of their legally necessary elements or one is necessarily included in the other, subject to independently recognized constitutional exceptions. The use of conduct already prosecuted to establish a legally distinct offense does not, by itself, violate the Double Jeopardy Clause. Grady v. Corbin, 495 U.S. 508 (1990), is overruled insofar as it establishes an independent same-conduct prohibition beyond that offense-identity inquiry. Ashe v. Swenson remains controlling for issues necessarily resolved in the defendant’s favor by a prior acquittal, and Felix’s holdings on independently punishable conspiracy and mere evidentiary overlap remain. Concluded judgments that relied on Grady are not reopened.
 
-**Proposition-level authority:** Souter’s Opinion of the Court, this proposition; Stone-Zsela, White, Blackmun, Stevens, Souter (5 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
+**Proposition-level authority:** Scalia’s Opinion of the Court, this proposition; Stone-Zsela, O’Connor, Scalia, Kennedy, Thomas (5 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
-**Limits and questions not reached:** Grady survives; evidentiary overlap and a common episode do not alone establish a bar. Summary contempt, coercive civil sanctions and separate sovereigns are not decided. Foster II–V have no controlling rationale, as stated separately below.
-
-**Operative remedy or transition:** Affirm the bar for Dixon’s drug charge and Foster I (6–3), leaving the contempt judgments intact. Reverse the bar for Foster II–V and remand (5–4); threat charges remain subject to a properly established Ashe bar from actual acquittals and other defenses. Foster V may proceed without authorizing a barred simple-assault conviction.
+**Limits and questions not reached:** The Clause imposes no compulsory joinder of every charge arising from one episode; a broader joinder requirement is left to legislation, procedural rules or state constitutional law. Whether jeopardy attached, whether an earlier proceeding was genuinely criminal or punitive, whether an acquittal necessarily determined a material issue, and whether cumulative punishments within one proceeding were legislatively authorized remain independent inquiries. Summary contempt, coercive civil sanctions and separate sovereigns are not decided.
 
 **Treatment of earlier authority:**
 
-- Grady v. Corbin, 495 U.S. 508: expressly retained; no overruling by this decision.
-- United States v. Felix, March 25, 1992: conspiracy and evidentiary-overlap distinctions preserved, not recast as an overruling.
-- Illinois v. Vitale, 447 U.S. 410: successive-prosecution concern beyond formal elements supports retention.
-- Brown v. Ohio, 432 U.S. 161: finality and greater/included-offense protection retained.
-- Ashe v. Swenson, 397 U.S. 436: independent issue-preclusion rule preserved for the remanded threat charges.
+- Grady v. Corbin, 495 U.S. 508: overruled insofar as it establishes an independent same-conduct prohibition beyond the offense-identity inquiry; concluded judgments that relied on it are not reopened.
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied as the offense-identity test for successive prosecutions.
+- Brown v. Ohio, 432 U.S. 161, and Harris v. Oklahoma, 433 U.S. 682: finality and greater/necessarily-included-offense protection retained.
+- Illinois v. Vitale, 447 U.S. 410: included-offense holding applied; its discussion of proof of a prior offense supplies no independent same-conduct rule.
+- United States v. Felix, March 25, 1992: conspiracy and evidentiary-overlap holdings survive; they do not depend on Grady’s added test.
+- Ashe v. Swenson, 397 U.S. 436: issue preclusion after acquittal remains controlling.
 
-##### Whether Foster II–V may proceed under a common double-jeopardy rationale
+##### Foster II–V may proceed, subject to Ashe and preserved defenses
 
-**Authority of the judgment:** Blackmun, O’Connor, Scalia, Kennedy and Thomas reverse the bars to Foster II–V and remand, 5–4. No controlling rationale exists under Marks: the four-Justice elements-only rationale would overrule Grady, while Blackmun retains Grady but treats judicial-order enforcement differently. Those incompatible grounds are not logical subsets. The judgment permits these counts without creating a general contempt exception or displacing the separately majority-supported retention of Grady.
+**Holding:** Foster II, III and IV (the three threat counts) and V (assault with intent to kill) are not barred as the same offenses already prosecuted in the contempt. The threat offense’s specified elements and V’s intent to kill are absent from the contempt charges, and each contempt required a known order and its violation. The prosecution of those counts may proceed on remand, subject to any properly established Ashe issue-preclusion defense arising from the three contempt acquittals and to other preserved defenses. Ashe bars the Government from relitigating any issue of ultimate fact that the acquittals necessarily resolved in Foster’s favor; the trial court determines that question in the first instance.
 
-**Limits and questions not reached:** Foster II–IV remain subject to any actual-acquittal issue preclusion established under Ashe and other preserved defenses. Foster V’s distinct assault-with-intent-to-kill charge may proceed; the judgment does not authorize a barred simple-assault conviction or disturb the contempt dispositions.
+**Proposition-level authority:** Scalia’s Opinion of the Court, this proposition; Stone-Zsela, O’Connor, Scalia, Kennedy, Thomas (5 Justices). Blackmun concurs in the judgment on these counts on his separate contempt ground, making the judgment 6–3; his vote is not a join in this rationale. Direct majority support at the stated level of generality; no Marks aggregation.
+
+**Limits and questions not reached:** Foster II–IV remain subject to any actual-acquittal issue preclusion established under Ashe and other preserved defenses. Foster V’s distinct assault-with-intent-to-kill charge may proceed; the judgment does not authorize a barred simple-assault conviction or disturb the contempt dispositions. Blackmun’s judicial-order ground is not adopted: the judicial function a contempt sanction serves does not itself determine whether the constitutional identity of an offense has changed.
+
+**Operative remedy or transition:** Affirm the bar for Dixon’s drug charge and Foster I (6–3), leaving the contempt judgments intact. Reverse the bar for Foster II–V and remand (6–3); threat charges remain subject to a properly established Ashe bar from actual acquittals and other defenses. Foster V may proceed without authorizing a barred simple-assault conviction.
+
+**Treatment of earlier authority:**
+
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied to the threat and assault-with-intent-to-kill counts.
+- Ashe v. Swenson, 397 U.S. 436: issue-preclusion defense preserved for the remanded threat charges.
+- Young v. United States ex rel. Vuitton, 481 U.S. 787: judicial-order enforcement function recognized; it does not determine offense identity.
 
 ### Excessive fines and federal civil forfeiture
 
@@ -28102,7 +28227,7 @@ The contrary separate-clause reasoning of Geyler and Edwards is rejected on sove
 
 - Stroud v. United States and United States v. DiFrancesco: applied to distinguish initial sentencing from successive prosecution.
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital determinations; distinguished from this advisory recommendation and initial sentencing.
-- United States v. Dixon and Grady v. Corbin: successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
+- United States v. Dixon: its elements-based successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
 - Sochor v. Florida: its distinction between an unparticularized recommendation and an actual aggravator finding remains intact.
 
 ##### The verdict did not necessarily determine intent for Schiro
@@ -28154,7 +28279,7 @@ The contrary separate-clause reasoning of Geyler and Edwards is rejected on sove
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital adjudications; their extension to this noncapital status proceeding was not dictated at finality, and their ultimate reach is not decided.
 - United States v. DiFrancesco: applied as prefinality support for distinguishing sentencing determinations from offense acquittals.
 - Griffith v. Kentucky: used for the finality convention; direct review was exhausted and the certiorari period expired on January 2, with January 1 a legal holiday.
-- United States v. Dixon: its retention of Grady remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
+- United States v. Dixon: its elements-based offense-identity rule remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
 
 ##### Neither Teague exception permits this writ
 
@@ -28355,7 +28480,7 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 **Treatment of earlier authority:**
 
 - Bloom v. Illinois, 391 U.S. 194 (1968): applied; serious criminal contempt requires a jury, while the petty-offense qualification remains distinct from the civil/criminal classification.
-- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its retention of Grady remain intact; no future prosecution or defense is decided.
+- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its elements-based offense-identity rule remain intact; no future prosecution or defense is decided.
 
 **Operative remedy or transition:** The judgment sustaining the surviving approximately $52 million public fines is reversed and remanded unanimously. Collection cannot rest on these civil nonjury adjudications. Any further criminal proceeding needs its own lawful basis and all applicable defenses; no prosecution is directed or future double-jeopardy question decided. Vacated initial and private fines are not revived.
 
@@ -28385,7 +28510,7 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 - Helvering v. Mitchell, 303 U.S. 391: preserves genuine remedial tax additions and distinguishes this subsequent punitive exaction.
 - United States v. Ward, 448 U.S. 242: civil labeling does not answer whether the particular second exaction constitutes punishment under the retained Halper rule; the general civil/criminal framework is not overruled.
 - United States v. Felix, March 25, 1992: preserves the distinction between conspiracy and its substantive objects; no offense identity is inferred from evidentiary overlap.
-- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings and Grady; those rules do not themselves decide the unpreserved plea-specific issue.
+- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings; those rules do not themselves decide the unpreserved plea-specific issue.
 - Austin v. United States, June 28, 1993: preserves its Excessive Fines coverage rules without importing a partly-punitive fines test as this Double Jeopardy rule.
 - Alexander v. United States, June 28, 1993: preserves its separate Excessive Fines and expressive-burden inquiries; neither supplies the governing test here.
 
@@ -28506,8 +28631,8 @@ For the other questions in this decision, see Constitutional Structure — Comme
 - Missouri v. Hunter, 459 U.S. 359 (1983): applies its governing same-trial rule to the clear cumulative authorization without reconsidering its constitutional foundation.
 - Blockburger v. United States, 284 U.S. 299 (1932): applies its construction role rather than treating possible overlap as an absolute bar to this expressly authorized same-trial punishment.
 - Whalen v. United States, 445 U.S. 684 (1980): preserves the presumption against cumulative punishment absent contrary legislative intent and distinguishes the clear direction here.
-- United States v. Dixon, June 28, 1993: preserves its successive-prosecution holdings, including the continued operation of Grady.
-- Grady v. Corbin, 495 U.S. 508 (1990): remains governing law for its essential-conduct successive-prosecution setting; this single prosecution does not invoke or displace that rule.
+- United States v. Dixon, June 28, 1993: preserves its successive-prosecution holdings, including its elements-based offense-identity rule.
+- Grady v. Corbin, 495 U.S. 508 (1990): its essential-conduct test was overruled by Dixon; this single prosecution does not invoke that successive-prosecution question.
 
 **Limits and questions not reached:** The Court decides no independent instruction, indictment, preservation, harmlessness, sufficiency, or intradistrict-venue question. It determines neither knowledge of the vehicle's interstate history nor an independent permanent-deprivation requirement by a majority. No later carjacking intent amendment, later firearm tier, new short-barrel classification, serious-injury or death enhancement, or different charging pair is adjudicated.
 
@@ -29016,7 +29141,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Limits and questions not reached:** Stevens's reservation about Hunter's constitutional foundation does not withhold his join to its application. No reconsideration of Hunter or universal element-overlap conclusion occurs.
 
-**Treatment of earlier authority:** Hunter and Harris are applied to clear authorization in one prosecution; Blockburger retains its construction role; Whalen retains its presumption absent contrary intent; Dixon and Grady remain governing in their successive-prosecution settings.
+**Treatment of earlier authority:** Hunter and Harris are applied to clear authorization in one prosecution; Blockburger retains its construction role; Whalen retains its presumption absent contrary intent; Dixon remains governing in its successive-prosecution setting.
 
 ##### The station identifications satisfy the reliability inquiry
 
@@ -29137,7 +29262,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Proposition-level authority:** Stevens's Part II, joined by all eight Associates. Stone-Zsela also joins Ball's second-conviction and concurrency propositions and the invalidity of these two judgments on his narrower charged-and-tried basis.
 
-**Treatment of earlier authority:** Hunter supplies the single-prosecution authorization inquiry; Blockburger and Whalen supply the elements comparison and presumption against cumulation. Jeffers's no-cumulative-punishment conclusion applies, while retention of its unreviewed earlier judgment establishes no contrary dual-conviction rule. Ball makes the second conviction consequential despite concurrency. Garrett and Felix preserve the distinct substantive-predicate and agreement/substantive-offense rules. Harris and Bishop/Stokes concern a different pairing expressly authorized by §924(c). Witte's authorized relevant-conduct sentencing is distinct from another conviction, and Dixon's retained Grady rule is unchanged. No independent constitutional punishment rule beyond congressional authorization is adopted.
+**Treatment of earlier authority:** Hunter supplies the single-prosecution authorization inquiry; Blockburger and Whalen supply the elements comparison and presumption against cumulation. Jeffers's no-cumulative-punishment conclusion applies, while retention of its unreviewed earlier judgment establishes no contrary dual-conviction rule. Ball makes the second conviction consequential despite concurrency. Garrett and Felix preserve the distinct substantive-predicate and agreement/substantive-offense rules. Harris and Bishop/Stokes concern a different pairing expressly authorized by §924(c). Witte's authorized relevant-conduct sentencing is distinct from another conviction, and Dixon's elements-based offense-identity rule is unchanged. No independent constitutional punishment rule beyond congressional authorization is adopted.
 
 ##### The automatic assessment may be considered as a preserved dual-judgment consequence
 
@@ -29182,7 +29307,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Material application:** Qualified incorporation of customs procedures and the civil statutory mechanisms establish civil intent. Removing facilitating property, discouraging unlawful use and recovering illicit proceeds supply nonpunitive functions beyond reimbursing enforcement costs. Loss, deterrence, a crime connection and an owner defense alone do not satisfy clearest proof.
 
-**Limits and questions not reached:** The Court decides neither each asset’s nexus, provenance or ownership nor excessiveness, attachment of personal jeopardy, offense identity under Blockburger and retained Grady, coordination of proceedings or settlement waiver. Distinct statutory defenses remain: §§881(a)(6)/(7) protect an owner’s interest upon proof that the relevant act or omission occurred without knowledge or consent; §981(a)(2) protects an owner or lienholder upon proof of lack of knowledge. Section 981(a)(1)(A)’s §5313(a) exception bars seizure/forfeiture for that reporting violation by a federally supervised domestic financial institution, an SEC-regulated institution, or their partner, director or employee. Customs procedures apply only insofar as applicable and consistent with the forfeiture statute.
+**Limits and questions not reached:** The Court decides neither each asset’s nexus, provenance or ownership nor excessiveness, attachment of personal jeopardy, offense identity under Blockburger and Dixon, coordination of proceedings or settlement waiver. Distinct statutory defenses remain: §§881(a)(6)/(7) protect an owner’s interest upon proof that the relevant act or omission occurred without knowledge or consent; §981(a)(2) protects an owner or lienholder upon proof of lack of knowledge. Section 981(a)(1)(A)’s §5313(a) exception bars seizure/forfeiture for that reporting violation by a federally supervised domestic financial institution, an SEC-regulated institution, or their partner, director or employee. Customs procedures apply only insofar as applicable and consistent with the forfeiture statute.
 
 **Operative remedy or transition:** Ursery reversed and remanded, 7–2 (Stone-Zsela and Stevens would affirm); Currency reversed and remanded, 8–1 (Stone-Zsela favors vacatur and a narrower remand). All nine reject Currency’s blanket bar, but no unanimous rationale or mandate follows. Properly remaining criminal, probable-cause, excessive-fines and property-authority objections remain; no automatic transfer or new sentence.
 
@@ -29207,7 +29332,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 - **Department of Revenue of Montana v. Kurth Ranch, June 6, 1994:** Preserves the combined-operation punishment holding for the extraordinary arrest-linked assessment on confiscated contraband; no universal compensation ceiling follows.
 - **Austin v. United States, June 28, 1993:** Preserves Excessive Fines coverage and separate excessiveness review. Its partly punitive coverage rule does not automatically answer the Double Jeopardy question.
 - **Witte v. United States, June 14, 1995:** Preserves the distinction between consideration of conduct and an independent punishment, and its separate coordination limits; coordination cannot cure an otherwise established successive-prosecution bar.
-- **Blockburger v. United States, 284 U.S. 299; Grady v. Corbin, 495 U.S. 508; United States v. Felix, March 25, 1992; and United States v. Dixon, June 28, 1993:** Preserve necessary-offense and essential-conduct rules and the distinct-agreement limitation. The Court does not reach their application here and does not replace retained Grady with an elements-only rule.
+- **Blockburger v. United States, 284 U.S. 299; United States v. Felix, March 25, 1992; and United States v. Dixon, June 28, 1993:** Preserve the elements and necessary-offense rules and the distinct-agreement limitation. The Court does not reach their application here.
 - **United States v. James Daniel Good Real Property, December 13, 1993:** Preserves notice and meaningful opportunity before civil seizure of real property; exigency requires showing that less restrictive measures would not prevent sale, destruction or continued unlawful use, with appropriate subsequent process.
 - **Bennis v. Michigan, March 4, 1996:** Preserves its stated innocent-owner protection; no qualifying innocent-owner finding is established here.
 - **Libretti v. United States, November 7, 1995:** Preserves statutory authority and third-party limits despite agreement; it supplies no settlement waiver in these cases.
@@ -29610,7 +29735,7 @@ The admission must establish a conviction qualifying under §922(g)(1) and §921
 
 **Operative remedy or transition:** Affirm the Kansas judgment invalidating this commitment in both dockets, 5–4. Hendricks may not remain confined under this application for pre-enactment conduct. No new factfinding remand, release date, stay, hearing schedule, clinical protocol or alternative custody authorization is imposed.
 
-**Treatment of earlier authority:** Sahhar’s rejection of a hypothetical sentence ceiling presupposes independently lawful civil custody and does not classify this Kansas confinement or import federal procedures. Foucha, Addington and Heller are unchanged; non-dispositive discussion creates no new due-process rule. Morales remains confined to its parole-opportunity subject, Lynce supplies exhaustion only, and Blockburger and retained Grady are not applied.
+**Treatment of earlier authority:** Sahhar’s rejection of a hypothetical sentence ceiling presupposes independently lawful civil custody and does not classify this Kansas confinement or import federal procedures. Foucha, Addington and Heller are unchanged; non-dispositive discussion creates no new due-process rule. Morales remains confined to its parole-opportunity subject, Lynce supplies exhaustion only, and Blockburger and Dixon’s offense-identity rule are not applied.
 
 ### Direct contempt and habeas review
 
@@ -29800,7 +29925,7 @@ For the commerce and state-order holdings in Parker, Third Circuit No. 95-2018, 
 
 **Treatment of earlier authority:**
 
-Halper remains binding in its exceptional personal-civil-penalty field and is applied to the supported monetary obligations and costs. Ursery's rebuttable civil classification and preservation of that field remain intact. Hendricks supplies cumulative actual-operation analysis without transferring its confinement outcome. Ward and Mendoza-Martinez retain their intent/effect and punitive-indicator roles. Kurth Ranch's extraordinary-tax holding is distinguished, not narrowed. Dixon, Grady, Blockburger and Felix retain their offense-identity rules; none is applied to determine the identity of these charges. Austin's distinct Excessive Fines protection remains available in an appropriate case. No precedent is overruled.
+Halper remains binding in its exceptional personal-civil-penalty field and is applied to the supported monetary obligations and costs. Ursery's rebuttable civil classification and preservation of that field remain intact. Hendricks supplies cumulative actual-operation analysis without transferring its confinement outcome. Ward and Mendoza-Martinez retain their intent/effect and punitive-indicator roles. Kurth Ranch's extraordinary-tax holding is distinguished, not narrowed. Dixon, Blockburger and Felix retain their offense-identity rules; none is applied to determine the identity of these charges. Austin's distinct Excessive Fines protection remains available in an appropriate case. No precedent is overruled.
 
 ### Assimilative crimes and federal sentencing
 
@@ -29924,7 +30049,7 @@ Halper remains binding in its exceptional personal-civil-penalty field and is ap
 - Hendricks retains its as-applied punitive-confinement holding and actual-operation method; its outcome is distinguished, not replaced with an approval of that custody.
 - Hudson preserves aggregate examination and Halper in its separate personal-monetary field. Halper is not extended into a notification accounting test.
 - Kurth Ranch retains its extraordinary-tax punishment holding; its arrest-linked operation differs from the tailored warnings here.
-- Blockburger and retained Grady offense-identity questions are not reached. No precedent is overruled.
+- Blockburger and Dixon offense-identity questions are not reached. No precedent is overruled.
 
 For this case’s other questions, see Civil Rights (The State must justify both tier and notification plan before ordinary notification; Risk classification requires clear and convincing proof; the plan injunction is retained on a narrower authority basis); Federal Courts (The advance-notice emergency question remains unripe).
 
@@ -30219,7 +30344,7 @@ For Bryan v. United States, decided June 15, 1998, No. 96-8422, on the distinct 
 
 **Limits and questions not reached:** Renewed proof is permission, not an obligation. Neither personal weapon use nor personal infliction of great bodily injury is found; the prosecutor's assertion is not proof. The seven-year unenhanced maximum is not a fixed aggregate sentence, and the selected term, separate prison-term enhancement and stayed/concurrent counts remain distinct. Independent defenses and sentencing constraints survive.
 
-**Treatment of earlier authority:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's retained Grady rule remains unchanged and does not independently establish the attachment disputed here.
+**Treatment of earlier authority:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's elements-based offense-identity rule remains unchanged and does not independently establish the attachment disputed here.
 
 **Operative remedy or transition:** The case returns through the California Supreme Court for further proceedings consistent with the affirmed rejection of the federal double-jeopardy bar. A renewed serious-prior proof proceeding is permitted only as otherwise lawful; it is not commanded. The unsupported first serious-prior finding and doubled term are not reinstated by this decision, and no substitute sentence or release order is entered.
 
@@ -36498,7 +36623,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Proposition-level authority:** The same six Justices join O'Connor's separate constitutional ground and its express remedial reservation; the three dissenters would allow the present attacks under their statutory construction.
 
-**Current-force modification:** Daniels v. United States, April 25, 2001, resolves part of the expired-custody reservation for section 2255: expired counseled state predicates are not reopened for involuntary-plea or ineffective-assistance claims merely because they enhance federal punishment when meaningful original review was available and no external impediment is identified. Complete unconstitutional deprivation of required counsel remains challengeable subject to applicable procedure and adverse enhancement effect. Faultless loss of meaningful review has no controlling resolution; Custis's sentencing rule and its conditional authorized route following independent invalidation remain intact.
+**Current-force modification:** Daniels v. United States, April 25, 2001, resolves part of the expired-custody reservation for section 2255: an expired state conviction that was subject to meaningful original review is not reopened merely because it enhances federal punishment and the prisoner failed to pursue that review or was unsuccessful in obtaining relief, including expired counseled predicates challenged for involuntary pleas or ineffective assistance where no external impediment is identified. Complete unconstitutional deprivation of required counsel remains challengeable subject to applicable procedure and adverse enhancement effect. Lackawanna County District Attorney v. Coss, April 25, 2001, gives the reserved no-meaningful-review category a controlling answer for section 2254 review of current state custody: a state prisoner may challenge a current sentence adversely affected by a constitutionally defective expired predicate when meaningful original review was unavailable or materially frustrated through circumstances not reasonably attributable to the prisoner, the prisoner pursued reasonably available corrective procedures with reasonable diligence, the predicate claim satisfies the applicable habeas adjudication requirements and the predicate materially affected the current sentence. Relief runs against current custody, not the expired conviction. Under section 2255, faultless loss of meaningful review has no controlling resolution; Custis's sentencing rule and its conditional authorized route following independent invalidation remain intact.
 
 **Treatment of earlier authority:**
 
@@ -36510,7 +36635,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Operative remedy or transition:** The Fourth Circuit is affirmed, 6–3, leaving the 235-month sentence intact against these attacks. Original-conviction review and a possible authorized application after successful invalidation remain available under their own rules. No stay, automatic reopening or fixed sentence reduction is ordered.
 
-**Later-authority backlinks:** Daniels v. United States, No. 99-9136, April 25, 2001: available-original-review section 2255 restriction and complete-counsel exception, with faultless-review question unresolved.
+**Later-authority backlinks:** Daniels v. United States, No. 99-9136, April 25, 2001: available-original-review section 2255 restriction and complete-counsel exception, with the section 2255 faultless-review question unresolved. Lackawanna County District Attorney v. Coss, No. 99-1884, April 25, 2001: controlling four-condition rule for section 2254 review of current state custody after faultless loss of meaningful original review.
 
 ### Uncounseled misdemeanors at sentencing
 
@@ -36774,7 +36899,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 **Treatment of earlier authority:**
 
 - Harris — distinguished from successive prosecution; its one-prosecution authorization rule remains unchanged.
-- Felix, Dixon and Grady — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
+- Felix and Dixon — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
 
 **Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
 
@@ -36789,7 +36914,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 ##### Relevant conduct is not a prior cocaine prosecution or punishment here
 
-**Holding:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment under the retained Grady rule; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
+**Holding:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
 
 **Proposition-level authority:** O'Connor's Opinion of the Court, constitutional-characterization discussion, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six support this rationale. Scalia and Thomas affirm only in the judgment on the narrower distinct-prosecution ground.
 
@@ -36800,7 +36925,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 - Williams v. Oklahoma, 358 U.S. 576 — applied to consideration of other conduct when fixing lawful offense-of-conviction punishment.
 - McMillan v. Pennsylvania, 477 U.S. 79 — applied within statutory authority; independent due-process and jury limits remain.
 - United States v. Felix — applied by analogy for the difference between use of conduct and prior prosecution; no same-evidence bar is created.
-- United States v. Dixon and Grady v. Corbin — expressly preserved; retained essential-conduct protection has no prior-cocaine-prosecution predicate here.
+- United States v. Dixon — applied; its elements-based offense-identity protection has no prior-cocaine-prosecution predicate here.
 - Department of Revenue of Montana v. Kurth Ranch — distinguished as a distinct punitive exaction under its combined-operation analysis, not overruled.
 - United States v. R.L.C. — preserved: statutory sentencing authority is not replaced by the Guidelines range.
 - United States v. Harris — confined to authorized cumulative punishment in one prosecution; it does not cure a valid successive-prosecution bar.
@@ -36823,7 +36948,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 **Limits and questions not reached:** No special factual acquittal, extraordinary magnification ruling, complete sentencing-element classification, or universal below-statutory-maximum safe harbor is adopted. The Commission's authority to change its policy remains undecided.
 
-**Treatment of earlier authority:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy, Grady and Dixon retain their distinct scopes.
+**Treatment of earlier authority:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy and Dixon retain their distinct scopes.
 
 **Later-authority backlinks:** United States v. Angle, June 20, 2002, resolves the binding-range element question: present-offense facts raising a binding ceiling or floor require element protections. Ordinary consideration of acquitted conduct remains confined to independently authorized punishment; the acquittal and successive-prosecution protections are unchanged.
 
@@ -43774,7 +43899,6 @@ For the other questions decided in this same case, docket and date, see Federal 
 - **Kinman v. Omaha Public School District:** Limited insofar as actual notice to a corrective official was the exclusive recipient-attribution threshold. Its actual-notice, deliberate and unreasonable disregard and causal-injury route remains available, together with the other Title IX elements. Its rejection of automatic teacher-status attribution and a technical policy breach as sufficient by themselves remains. No earlier sole-Justice awareness inference becomes Court law merely through this decision.
 - **Franklin v. Gwinnett County Public Schools:** Preserved as allowing appropriate compensation for proved intentional Title IX discrimination, subject to recipient responsibility, causation and loss. The present attribution holding does not establish a damages award or unintended-effects liability.
 - **Cannon v. University of Chicago:** The established private action remains intact; no new regulatory cause of action is recognized.
-- **Gade v. National Solid Wastes Management Association:** Its distinction between a directly shared negative proposition and unadopted complete affirmative frameworks supports keeping the exclusivity holding separate from the limited Marks analysis.
 
 ##### Authority materially enabling discrimination, combined with the recipient's causal fault, supplies a narrower attribution route
 
@@ -44137,6 +44261,8 @@ The existing relief remains confined to the three challenged ranks and classific
 - Soldal v. Cook County and United States v. James Daniel Good Real Property preserve genuinely independent protections despite possible constitutional overlap. City of West Covina v. Perkins, decided January 13, 1999, preserves that distinction in the criminal-warrant setting without deciding occupational liberty.
 - County of Sacramento v. Lewis, decided May 26, 1998, remains confined to its supported emergency-pursuit setting; its culpability rule does not decide this planned investigation.
 - Haddle v. Garrison, decided December 14, 1998, remains a statutory witness-conspiracy injury decision, not a constitutional entitlement to uninterrupted employment or professional practice.
+
+**Later-authority backlinks:** Saucier v. Katz, No. 99-1977, June 18, 2001, Part II: resolves the reserved sequencing question; no universal mandatory merits-first sequence governs qualified-immunity adjudication, and courts exercise reasoned discretion over the order of the constitutional and immunity inquiries.
 
 ### A school's own culpable response can support damages for controlled peer harassment
 
@@ -45720,36 +45846,55 @@ For Sterling's exclusion of Hoban's factual-sufficiency contention from interloc
 
 
 
-### Fractured excessive-force immunity remand
+### Excessive-force merits, conduct-date legal notice and immunity sequencing
 
 #### Saucier v. Katz
 
 **Docket or dockets:** No. 99-1977; judgment below, 194 F.3d 962.
 **Decided:** June 18, 2001.
 
-##### The binding remand instruction and its limited authority
+##### Constitutional force and conduct-date legal notice are distinct inquiries
 
-**Authority of the judgment:** Souter announces a 5–4 vacatur and remand. Stone-Zsela, Stevens, Ginsburg and Breyer join the exact instruction to apply existing objective qualified immunity separately from the force merits on proper interlocutory assumptions, leaving both grant and denial of immunity available. No other Justice joins Souter's full reasoning. His distinct objective-defense rationale, Stone-Zsela's authoritative-reliance replacement and the three-Justice concurrence's force-specific objection are not logical subsets. No controlling Marks rationale establishes a new general immunity rule or mandatory merits-first sequence. O'Connor, Scalia, Kennedy and Thomas would direct immunity.
+**Holding:** The Fourth Amendment excessive-force inquiry asks whether the particular use of force was objectively unreasonable in the circumstances confronting the officer. The qualified-immunity inquiry separately asks whether the law governing at the time of the conduct gave sufficiently clear notice that the particular conduct was unconstitutional. An officer's reasonable factual mistake bears on the constitutional merits; reasonable uncertainty about the governing legal boundary bears on immunity, even where a violation is otherwise established. The two inquiries may not be merged by describing both merely as whether the officer behaved reasonably, and the Court of Appeals erred in treating the immunity question as answered by the disputed force merits.
 
-**Limits and questions not reached:** Harlow, Anderson and Graham retain their existing operation. Agreement between Souter and dissenters creates no new controlling sequence rule. The preserved legal inquiry uses September 24, 1994 law and plaintiff-favorable interlocutory assumptions, including disputed participation; the Parker-only account is not an appellate finding. There is no ultimate force, violation, participation, immunity, causation or injury determination. First Amendment, false-arrest, supervisory and prospective-relief branches are not reopened; the federal-officer damages channel is assumed without a new cause of action or institutional remedy.
+**Proposition-level authority:** Part I of Souter's opinion for the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas; six direct joins. Stevens, Ginsburg and Breyer do not join Part I.
 
-**Operative remedy or transition:** The Ninth Circuit must perform the specified existing-law inquiry. Separable legal issues may be decided on the proper assumptions; genuinely material factual disputes remain for the appropriate forum. The mandate requires no actual-authoritative-reliance proof, additional reliance submissions, automatic trial, hearing, liability finding or damages award.
+**Limits and questions not reached:** Reasonable factual misjudgments are accounted for once, in the Graham merits; the personal defense asks only whether the legal boundary of the particular application was sufficiently clear and gives no second protection for the same factual uncertainty. The immunity inquiry does not demand an earlier decision on identical facts: a sufficiently clear legal principle can give notice through its obvious application to the conduct at issue, while a general prohibition of excessive force does not by itself settle every particular application. The inquiry is objective; it asks what governing law communicated, not whether the officer consulted or relied on a particular authoritative source. The rule does not decide how either inquiry comes out on the proper assumed facts.
+
+##### Courts exercise reasoned discretion over the order of the two inquiries
+
+**Holding:** No universal mandatory sequence governs qualified-immunity adjudication. Courts retain discretion to determine the order of the constitutional and immunity inquiries; in exercising it, they should consider whether the constitutional question is adequately presented, whether resolving it would materially clarify recurring governmental conduct and whether the record permits a reliable decision. A court may grant immunity without deciding the constitutional merits where that question is inadequately presented, factually dependent, unnecessary under the circumstances or otherwise unsuitable for authoritative resolution. Where a properly presented recurring question is susceptible to reliable legal resolution, its precedential importance can justify deciding it even when personal damages are unavailable.
+
+**Proposition-level authority:** Part II of Souter's opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five direct joins. O'Connor, Scalia, Kennedy and Thomas dissent from Part II; they would make merits-first the ordinary sequence.
+
+**Limits and questions not reached:** The rule establishes adjudicative discretion, not a new jurisdictional prerequisite or an automatic appellate reversal standard. The considerations create no numerical balancing formula and no additional element of personal liability. The Court of Appeals applies the standard on remand in the first instance.
+
+##### The judgment is vacated for properly framed determination on remand
+
+**Holding:** The Court of Appeals must determine, under the proper interlocutory standards, whether the asserted facts establish unconstitutional force or whether Saucier is entitled to personal immunity, applying the distinct inquiries in an order chosen under Part II. It must identify the relevant conduct and the legal authorities available on September 24, 1994. Disputed participation and other genuinely material factual disputes may not be resolved against the nonmoving party on this interlocutory legal appeal. The judgment leaves both a grant and a denial of immunity available; it decides neither outcome.
+
+**Proposition-level authority:** Part III of Souter's opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five Justices vacate and remand. O'Connor, Scalia, Kennedy and Thomas would reverse and direct immunity.
+
+**Limits and questions not reached:** Harlow, Anderson and Graham retain their existing operation, as explained in Part I. The Court adopts no authoritative-reliance replacement and no force-specific bar on the separate defense. Stone-Zsela joins the opinion in full; his concurrence preserves his authoritative-reliance view of the personal defense as his own position for a future case, is not law adopted by the Court and imposes no reliance burden on this remand. The preserved legal inquiry uses September 24, 1994 law and plaintiff-favorable interlocutory assumptions, including disputed participation; the Parker-only account is not an appellate finding, and which conduct is at issue remains for determination on remand. There is no ultimate force, violation, participation, immunity, causation or injury determination. First Amendment, false-arrest, supervisory and prospective-relief branches are not reopened; the federal-officer damages channel is assumed without a new cause of action or institutional remedy.
+
+**Operative remedy or transition:** Vacate and remand, 5–4. The Ninth Circuit must make the determination framed by Parts I and II. Separable legal issues may be decided on the proper assumptions; genuinely material factual disputes remain for the appropriate forum. The mandate requires no actual-authoritative-reliance proof, additional reliance submissions, automatic trial, hearing, liability finding or damages award.
 
 **Treatment of earlier authority:**
 
-- **Graham v. Connor:** Its complete, objective, on-scene force inquiry remains the merits rule, including the circumstances and reasonable factual perceptions confronting the officer. No physical-injury prerequisite, least-dangerous-tactic command or categorical security exception is added.
-- **Harlow v. Fitzgerald:** Its existing objective personal-immunity defense remains in force; a separate proposal to replace it is not the Court's law.
-- **Anderson v. Creighton:** Its particularized legal-notice inquiry remains available under the remand; neither an identical-case requirement nor proof of actual authoritative reliance replaces it.
+- **Graham v. Connor:** Its complete, objective, on-scene force inquiry remains the merits rule, including the circumstances and reasonable factual perceptions confronting the officer. Those factual allowances are applied once, in the merits; they do not themselves answer the separate legal-notice question. No physical-injury prerequisite, least-dangerous-tactic command or categorical security exception is added.
+- **Harlow v. Fitzgerald:** Its existing objective personal-immunity defense remains in force as a legal-notice inquiry distinct from the constitutional merits; a separate proposal to replace it is not the Court's law.
+- **Anderson v. Creighton:** Its particularized legal-notice inquiry governs the immunity question; unlawfulness may be apparent through the obvious application of a sufficiently clear principle, and neither an identical-case requirement nor proof of actual authoritative reliance replaces it.
 - **Hunter v. Bryant:** Its judicial legal inquiry under proper summary-judgment assumptions governs the return; the court may not choose a more favorable competing factual account for the officer.
 - **Elder v. Holloway:** Its consideration of all relevant preconduct law and ordinary preservation limits remain; later decisions cannot supply September 24, 1994 notice.
 - **Johnson v. Jones:** Its exclusion of evidentiary-sufficiency disputes from immediate immunity review remains applicable to disputed participation.
 - **Behrens v. Pelletier:** Its distinction between a separable assumed-fact legal defense and a factual-sufficiency appeal remains; the present judgment creates no additional appellate jurisdiction.
 - **Sterling v. Borough of Minersville:** Its unanimous participation-review rule applies to the supported two-officer account. Its different confidentiality and April 1997 notice holdings do not answer this force claim or supply earlier notice.
 - **Plakas v. Drinski:** Its contextual force analysis remains; its supported immediate armed attack and absence of a contrary material account do not establish the facts here. Its later decision supplies no September 1994 notice.
-- **Wilson v. Layne:** Its distinction between constitutional violation and conduct-date personal immunity remains, without requiring a factual twin; its 1999 decision supplies no 1994 notice.
-- **Denius v. Dunlap:** Its retention of the existing objective defense remains; its distinct disclosure claims do not settle this force application, and its 2001 decision supplies no 1994 notice.
-- **Conn v. Gabbert:** Its reservation of mandatory immunity sequencing is not displaced by a controlling sequence holding here.
-- **Marks v. United States:** No common narrower rationale is identified among the materially different judgment-supporting writings; it supplies no basis to combine them into a new rule.
+- **United States v. Lanier:** Its legal-clarity threshold and recognition of obvious applications without a factual twin inform the notice inquiry; its 1997 decision supplies no 1994 notice.
+- **Wilson v. Layne:** Its distinction between constitutional violation and conduct-date personal immunity is applied, without requiring a factual twin; its order of analysis is one a court may choose, not a required sequence. Its 1999 decision supplies no 1994 notice.
+- **Denius v. Dunlap:** Its retention of the objective defense without an actual-reliance element is applied; its distinct disclosure claims do not settle this force application, and its 2001 decision supplies no 1994 notice.
+- **Wasson v. Sonoma County Junior College:** Its affirmance of personal immunity while reserving an unsettled constitutional question is consistent with the sequencing discretion stated in Part II.
+- **Conn v. Gabbert:** The sequencing question it reserved is resolved: no universal mandatory sequence governs, and courts exercise reasoned discretion over the order of the two inquiries.
 
 ### Sex-based citizenship-transmission recognition deadlines
 

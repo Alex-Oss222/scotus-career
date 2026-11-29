@@ -242,6 +242,8 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Proposition-level authority:** Part II of White's opinion of the Court, joined by Stone, O'Connor, Scalia, Kennedy, Souter and Thomas; seven Justices adopt this rationale. Stevens and Blackmun concur only in the conspiracy judgment on a narrower ground.
 
+**Current-force modification:** United States v. Dixon, June 28, 1993, overrules Grady v. Corbin insofar as it establishes an independent same-conduct prohibition beyond the offense-identity inquiry; offense identity for successive prosecutions rests on the elements comparison. Felix’s conspiracy and evidentiary-overlap holdings survive; they do not depend on Grady’s added test.
+
 **Limits and questions not reached:** Grady remains in force; no same-transaction requirement or new evidentiary exemption is adopted. A materially different single-incident successive prosecution remains for its own case.
 
 **Operative remedy or transition:** The judgment reversing substantive counts 2–6 and conspiracy count 1 is reversed, restoring the prosecution’s judgments against the double-jeopardy objection, subject to preserved unresolved appellate issues. The separate disposition of travel counts 9–10 is undisturbed; no automatic new trial or evidentiary ruling is ordered.
@@ -1268,7 +1270,7 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 ##### Previously prosecuted necessary offenses cannot be tried again
 
-**Holding:** When a criminal-contempt adjudication necessarily prosecutes the substantive offense forbidden by the order, the Government cannot prosecute that same substantive offense again. Dixon’s drug offense and Foster I’s November assault were necessarily prosecuted in the respective contempts and are barred; this shared proposition does not supply a common analysis of Foster II–V.
+**Holding:** In comparing a completed criminal-contempt adjudication with a later prosecution, the compared elements include a particular substantive offense that the order incorporated and the contempt adjudication necessarily established. When a criminal-contempt adjudication necessarily prosecutes the substantive offense forbidden by the order, the Government cannot prosecute that same substantive offense again, and a later trial cannot produce a conviction for it as a lesser included offense of another charge. Dixon’s drug offense and Foster I’s November assault were necessarily prosecuted in the respective contempts and are barred; on Foster V, no conviction may rest on the May 21, 1988 simple assault already prosecuted in the contempt; this shared proposition does not otherwise supply a common analysis of Foster II–V.
 
 **Proposition-level authority:** White’s Opinion of the Court, this proposition; Stone-Zsela, White, Stevens, Scalia, Kennedy, Souter (6 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
@@ -1276,31 +1278,40 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 - Brown v. Ohio, 432 U.S. 161: successive greater/included-offense protection applied.
 - Harris v. Oklahoma, 433 U.S. 682: necessary substantive offense cannot be erased by an abstract description of the first charge.
-- Blockburger v. United States, 284 U.S. 299: elements inquiry retained; disagreement over its broader application separately recorded.
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied, counting the substantive offense the order incorporated and the contempt necessarily established.
 
-##### Grady remains governing successive-prosecution law
+##### Offense identity rests on the elements comparison; Grady’s added conduct test is overruled
 
-**Holding:** Grady is not overruled: beyond Blockburger’s elements protection, a later prosecution is barred when establishing an essential element requires proof of conduct constituting an offense for which the defendant has already been prosecuted. Mere reuse of evidence or a common episode does not suffice, and Felix’s independently punishable conspiracy holding remains; no five-Justice rationale determines Grady’s application to Foster II–V in this fractured decision.
+**Holding:** For successive prosecutions by the same sovereign, a later prosecution is barred when the offenses are the same under a comparison of their legally necessary elements or one is necessarily included in the other, subject to independently recognized constitutional exceptions. The use of conduct already prosecuted to establish a legally distinct offense does not, by itself, violate the Double Jeopardy Clause. Grady v. Corbin, 495 U.S. 508 (1990), is overruled insofar as it establishes an independent same-conduct prohibition beyond that offense-identity inquiry. Ashe v. Swenson remains controlling for issues necessarily resolved in the defendant’s favor by a prior acquittal, and Felix’s holdings on independently punishable conspiracy and mere evidentiary overlap remain. Concluded judgments that relied on Grady are not reopened.
 
-**Proposition-level authority:** Souter’s Opinion of the Court, this proposition; Stone-Zsela, White, Blackmun, Stevens, Souter (5 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
+**Proposition-level authority:** Scalia’s Opinion of the Court, this proposition; Stone-Zsela, O’Connor, Scalia, Kennedy, Thomas (5 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
-**Limits and questions not reached:** Grady survives; evidentiary overlap and a common episode do not alone establish a bar. Summary contempt, coercive civil sanctions and separate sovereigns are not decided. Foster II–V have no controlling rationale, as stated separately below.
-
-**Operative remedy or transition:** Affirm the bar for Dixon’s drug charge and Foster I (6–3), leaving the contempt judgments intact. Reverse the bar for Foster II–V and remand (5–4); threat charges remain subject to a properly established Ashe bar from actual acquittals and other defenses. Foster V may proceed without authorizing a barred simple-assault conviction.
+**Limits and questions not reached:** The Clause imposes no compulsory joinder of every charge arising from one episode; a broader joinder requirement is left to legislation, procedural rules or state constitutional law. Whether jeopardy attached, whether an earlier proceeding was genuinely criminal or punitive, whether an acquittal necessarily determined a material issue, and whether cumulative punishments within one proceeding were legislatively authorized remain independent inquiries. Summary contempt, coercive civil sanctions and separate sovereigns are not decided.
 
 **Treatment of earlier authority:**
 
-- Grady v. Corbin, 495 U.S. 508: expressly retained; no overruling by this decision.
-- United States v. Felix, March 25, 1992: conspiracy and evidentiary-overlap distinctions preserved, not recast as an overruling.
-- Illinois v. Vitale, 447 U.S. 410: successive-prosecution concern beyond formal elements supports retention.
-- Brown v. Ohio, 432 U.S. 161: finality and greater/included-offense protection retained.
-- Ashe v. Swenson, 397 U.S. 436: independent issue-preclusion rule preserved for the remanded threat charges.
+- Grady v. Corbin, 495 U.S. 508: overruled insofar as it establishes an independent same-conduct prohibition beyond the offense-identity inquiry; concluded judgments that relied on it are not reopened.
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied as the offense-identity test for successive prosecutions.
+- Brown v. Ohio, 432 U.S. 161, and Harris v. Oklahoma, 433 U.S. 682: finality and greater/necessarily-included-offense protection retained.
+- Illinois v. Vitale, 447 U.S. 410: included-offense holding applied; its discussion of proof of a prior offense supplies no independent same-conduct rule.
+- United States v. Felix, March 25, 1992: conspiracy and evidentiary-overlap holdings survive; they do not depend on Grady’s added test.
+- Ashe v. Swenson, 397 U.S. 436: issue preclusion after acquittal remains controlling.
 
-##### Whether Foster II–V may proceed under a common double-jeopardy rationale
+##### Foster II–V may proceed, subject to Ashe and preserved defenses
 
-**Authority of the judgment:** Blackmun, O’Connor, Scalia, Kennedy and Thomas reverse the bars to Foster II–V and remand, 5–4. No controlling rationale exists under Marks: the four-Justice elements-only rationale would overrule Grady, while Blackmun retains Grady but treats judicial-order enforcement differently. Those incompatible grounds are not logical subsets. The judgment permits these counts without creating a general contempt exception or displacing the separately majority-supported retention of Grady.
+**Holding:** Foster II, III and IV (the three threat counts) and V (assault with intent to kill) are not barred as the same offenses already prosecuted in the contempt. The threat offense’s specified elements and V’s intent to kill are absent from the contempt charges, and each contempt required a known order and its violation. The prosecution of those counts may proceed on remand, subject to any properly established Ashe issue-preclusion defense arising from the three contempt acquittals and to other preserved defenses. Ashe bars the Government from relitigating any issue of ultimate fact that the acquittals necessarily resolved in Foster’s favor; the trial court determines that question in the first instance.
 
-**Limits and questions not reached:** Foster II–IV remain subject to any actual-acquittal issue preclusion established under Ashe and other preserved defenses. Foster V’s distinct assault-with-intent-to-kill charge may proceed; the judgment does not authorize a barred simple-assault conviction or disturb the contempt dispositions.
+**Proposition-level authority:** Scalia’s Opinion of the Court, this proposition; Stone-Zsela, O’Connor, Scalia, Kennedy, Thomas (5 Justices). Blackmun concurs in the judgment on these counts on his separate contempt ground, making the judgment 6–3; his vote is not a join in this rationale. Direct majority support at the stated level of generality; no Marks aggregation.
+
+**Limits and questions not reached:** Foster II–IV remain subject to any actual-acquittal issue preclusion established under Ashe and other preserved defenses. Foster V’s distinct assault-with-intent-to-kill charge may proceed; the judgment does not authorize a barred simple-assault conviction or disturb the contempt dispositions. Blackmun’s judicial-order ground is not adopted: the judicial function a contempt sanction serves does not itself determine whether the constitutional identity of an offense has changed.
+
+**Operative remedy or transition:** Affirm the bar for Dixon’s drug charge and Foster I (6–3), leaving the contempt judgments intact. Reverse the bar for Foster II–V and remand (6–3); threat charges remain subject to a properly established Ashe bar from actual acquittals and other defenses. Foster V may proceed without authorizing a barred simple-assault conviction.
+
+**Treatment of earlier authority:**
+
+- Blockburger v. United States, 284 U.S. 299: elements comparison applied to the threat and assault-with-intent-to-kill counts.
+- Ashe v. Swenson, 397 U.S. 436: issue-preclusion defense preserved for the remanded threat charges.
+- Young v. United States ex rel. Vuitton, 481 U.S. 787: judicial-order enforcement function recognized; it does not determine offense identity.
 
 ### Excessive fines and federal civil forfeiture
 
@@ -1555,7 +1566,7 @@ The contrary separate-clause reasoning of Geyler and Edwards is rejected on sove
 
 - Stroud v. United States and United States v. DiFrancesco: applied to distinguish initial sentencing from successive prosecution.
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital determinations; distinguished from this advisory recommendation and initial sentencing.
-- United States v. Dixon and Grady v. Corbin: successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
+- United States v. Dixon: its elements-based successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
 - Sochor v. Florida: its distinction between an unparticularized recommendation and an actual aggravator finding remains intact.
 
 ##### The verdict did not necessarily determine intent for Schiro
@@ -1607,7 +1618,7 @@ The contrary separate-clause reasoning of Geyler and Edwards is rejected on sove
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital adjudications; their extension to this noncapital status proceeding was not dictated at finality, and their ultimate reach is not decided.
 - United States v. DiFrancesco: applied as prefinality support for distinguishing sentencing determinations from offense acquittals.
 - Griffith v. Kentucky: used for the finality convention; direct review was exhausted and the certiorari period expired on January 2, with January 1 a legal holiday.
-- United States v. Dixon: its retention of Grady remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
+- United States v. Dixon: its elements-based offense-identity rule remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
 
 ##### Neither Teague exception permits this writ
 
@@ -1808,7 +1819,7 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 **Treatment of earlier authority:**
 
 - Bloom v. Illinois, 391 U.S. 194 (1968): applied; serious criminal contempt requires a jury, while the petty-offense qualification remains distinct from the civil/criminal classification.
-- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its retention of Grady remain intact; no future prosecution or defense is decided.
+- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its elements-based offense-identity rule remain intact; no future prosecution or defense is decided.
 
 **Operative remedy or transition:** The judgment sustaining the surviving approximately $52 million public fines is reversed and remanded unanimously. Collection cannot rest on these civil nonjury adjudications. Any further criminal proceeding needs its own lawful basis and all applicable defenses; no prosecution is directed or future double-jeopardy question decided. Vacated initial and private fines are not revived.
 
@@ -1838,7 +1849,7 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 - Helvering v. Mitchell, 303 U.S. 391: preserves genuine remedial tax additions and distinguishes this subsequent punitive exaction.
 - United States v. Ward, 448 U.S. 242: civil labeling does not answer whether the particular second exaction constitutes punishment under the retained Halper rule; the general civil/criminal framework is not overruled.
 - United States v. Felix, March 25, 1992: preserves the distinction between conspiracy and its substantive objects; no offense identity is inferred from evidentiary overlap.
-- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings and Grady; those rules do not themselves decide the unpreserved plea-specific issue.
+- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings; those rules do not themselves decide the unpreserved plea-specific issue.
 - Austin v. United States, June 28, 1993: preserves its Excessive Fines coverage rules without importing a partly-punitive fines test as this Double Jeopardy rule.
 - Alexander v. United States, June 28, 1993: preserves its separate Excessive Fines and expressive-burden inquiries; neither supplies the governing test here.
 
@@ -1959,8 +1970,8 @@ For the other questions in this decision, see Constitutional Structure — Comme
 - Missouri v. Hunter, 459 U.S. 359 (1983): applies its governing same-trial rule to the clear cumulative authorization without reconsidering its constitutional foundation.
 - Blockburger v. United States, 284 U.S. 299 (1932): applies its construction role rather than treating possible overlap as an absolute bar to this expressly authorized same-trial punishment.
 - Whalen v. United States, 445 U.S. 684 (1980): preserves the presumption against cumulative punishment absent contrary legislative intent and distinguishes the clear direction here.
-- United States v. Dixon, June 28, 1993: preserves its successive-prosecution holdings, including the continued operation of Grady.
-- Grady v. Corbin, 495 U.S. 508 (1990): remains governing law for its essential-conduct successive-prosecution setting; this single prosecution does not invoke or displace that rule.
+- United States v. Dixon, June 28, 1993: preserves its successive-prosecution holdings, including its elements-based offense-identity rule.
+- Grady v. Corbin, 495 U.S. 508 (1990): its essential-conduct test was overruled by Dixon; this single prosecution does not invoke that successive-prosecution question.
 
 **Limits and questions not reached:** The Court decides no independent instruction, indictment, preservation, harmlessness, sufficiency, or intradistrict-venue question. It determines neither knowledge of the vehicle's interstate history nor an independent permanent-deprivation requirement by a majority. No later carjacking intent amendment, later firearm tier, new short-barrel classification, serious-injury or death enhancement, or different charging pair is adjudicated.
 
@@ -2469,7 +2480,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Limits and questions not reached:** Stevens's reservation about Hunter's constitutional foundation does not withhold his join to its application. No reconsideration of Hunter or universal element-overlap conclusion occurs.
 
-**Treatment of earlier authority:** Hunter and Harris are applied to clear authorization in one prosecution; Blockburger retains its construction role; Whalen retains its presumption absent contrary intent; Dixon and Grady remain governing in their successive-prosecution settings.
+**Treatment of earlier authority:** Hunter and Harris are applied to clear authorization in one prosecution; Blockburger retains its construction role; Whalen retains its presumption absent contrary intent; Dixon remains governing in its successive-prosecution setting.
 
 ##### The station identifications satisfy the reliability inquiry
 
@@ -2590,7 +2601,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Proposition-level authority:** Stevens's Part II, joined by all eight Associates. Stone-Zsela also joins Ball's second-conviction and concurrency propositions and the invalidity of these two judgments on his narrower charged-and-tried basis.
 
-**Treatment of earlier authority:** Hunter supplies the single-prosecution authorization inquiry; Blockburger and Whalen supply the elements comparison and presumption against cumulation. Jeffers's no-cumulative-punishment conclusion applies, while retention of its unreviewed earlier judgment establishes no contrary dual-conviction rule. Ball makes the second conviction consequential despite concurrency. Garrett and Felix preserve the distinct substantive-predicate and agreement/substantive-offense rules. Harris and Bishop/Stokes concern a different pairing expressly authorized by §924(c). Witte's authorized relevant-conduct sentencing is distinct from another conviction, and Dixon's retained Grady rule is unchanged. No independent constitutional punishment rule beyond congressional authorization is adopted.
+**Treatment of earlier authority:** Hunter supplies the single-prosecution authorization inquiry; Blockburger and Whalen supply the elements comparison and presumption against cumulation. Jeffers's no-cumulative-punishment conclusion applies, while retention of its unreviewed earlier judgment establishes no contrary dual-conviction rule. Ball makes the second conviction consequential despite concurrency. Garrett and Felix preserve the distinct substantive-predicate and agreement/substantive-offense rules. Harris and Bishop/Stokes concern a different pairing expressly authorized by §924(c). Witte's authorized relevant-conduct sentencing is distinct from another conviction, and Dixon's elements-based offense-identity rule is unchanged. No independent constitutional punishment rule beyond congressional authorization is adopted.
 
 ##### The automatic assessment may be considered as a preserved dual-judgment consequence
 
@@ -2635,7 +2646,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Material application:** Qualified incorporation of customs procedures and the civil statutory mechanisms establish civil intent. Removing facilitating property, discouraging unlawful use and recovering illicit proceeds supply nonpunitive functions beyond reimbursing enforcement costs. Loss, deterrence, a crime connection and an owner defense alone do not satisfy clearest proof.
 
-**Limits and questions not reached:** The Court decides neither each asset’s nexus, provenance or ownership nor excessiveness, attachment of personal jeopardy, offense identity under Blockburger and retained Grady, coordination of proceedings or settlement waiver. Distinct statutory defenses remain: §§881(a)(6)/(7) protect an owner’s interest upon proof that the relevant act or omission occurred without knowledge or consent; §981(a)(2) protects an owner or lienholder upon proof of lack of knowledge. Section 981(a)(1)(A)’s §5313(a) exception bars seizure/forfeiture for that reporting violation by a federally supervised domestic financial institution, an SEC-regulated institution, or their partner, director or employee. Customs procedures apply only insofar as applicable and consistent with the forfeiture statute.
+**Limits and questions not reached:** The Court decides neither each asset’s nexus, provenance or ownership nor excessiveness, attachment of personal jeopardy, offense identity under Blockburger and Dixon, coordination of proceedings or settlement waiver. Distinct statutory defenses remain: §§881(a)(6)/(7) protect an owner’s interest upon proof that the relevant act or omission occurred without knowledge or consent; §981(a)(2) protects an owner or lienholder upon proof of lack of knowledge. Section 981(a)(1)(A)’s §5313(a) exception bars seizure/forfeiture for that reporting violation by a federally supervised domestic financial institution, an SEC-regulated institution, or their partner, director or employee. Customs procedures apply only insofar as applicable and consistent with the forfeiture statute.
 
 **Operative remedy or transition:** Ursery reversed and remanded, 7–2 (Stone-Zsela and Stevens would affirm); Currency reversed and remanded, 8–1 (Stone-Zsela favors vacatur and a narrower remand). All nine reject Currency’s blanket bar, but no unanimous rationale or mandate follows. Properly remaining criminal, probable-cause, excessive-fines and property-authority objections remain; no automatic transfer or new sentence.
 
@@ -2660,7 +2671,7 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 - **Department of Revenue of Montana v. Kurth Ranch, June 6, 1994:** Preserves the combined-operation punishment holding for the extraordinary arrest-linked assessment on confiscated contraband; no universal compensation ceiling follows.
 - **Austin v. United States, June 28, 1993:** Preserves Excessive Fines coverage and separate excessiveness review. Its partly punitive coverage rule does not automatically answer the Double Jeopardy question.
 - **Witte v. United States, June 14, 1995:** Preserves the distinction between consideration of conduct and an independent punishment, and its separate coordination limits; coordination cannot cure an otherwise established successive-prosecution bar.
-- **Blockburger v. United States, 284 U.S. 299; Grady v. Corbin, 495 U.S. 508; United States v. Felix, March 25, 1992; and United States v. Dixon, June 28, 1993:** Preserve necessary-offense and essential-conduct rules and the distinct-agreement limitation. The Court does not reach their application here and does not replace retained Grady with an elements-only rule.
+- **Blockburger v. United States, 284 U.S. 299; United States v. Felix, March 25, 1992; and United States v. Dixon, June 28, 1993:** Preserve the elements and necessary-offense rules and the distinct-agreement limitation. The Court does not reach their application here.
 - **United States v. James Daniel Good Real Property, December 13, 1993:** Preserves notice and meaningful opportunity before civil seizure of real property; exigency requires showing that less restrictive measures would not prevent sale, destruction or continued unlawful use, with appropriate subsequent process.
 - **Bennis v. Michigan, March 4, 1996:** Preserves its stated innocent-owner protection; no qualifying innocent-owner finding is established here.
 - **Libretti v. United States, November 7, 1995:** Preserves statutory authority and third-party limits despite agreement; it supplies no settlement waiver in these cases.
@@ -3063,7 +3074,7 @@ The admission must establish a conviction qualifying under §922(g)(1) and §921
 
 **Operative remedy or transition:** Affirm the Kansas judgment invalidating this commitment in both dockets, 5–4. Hendricks may not remain confined under this application for pre-enactment conduct. No new factfinding remand, release date, stay, hearing schedule, clinical protocol or alternative custody authorization is imposed.
 
-**Treatment of earlier authority:** Sahhar’s rejection of a hypothetical sentence ceiling presupposes independently lawful civil custody and does not classify this Kansas confinement or import federal procedures. Foucha, Addington and Heller are unchanged; non-dispositive discussion creates no new due-process rule. Morales remains confined to its parole-opportunity subject, Lynce supplies exhaustion only, and Blockburger and retained Grady are not applied.
+**Treatment of earlier authority:** Sahhar’s rejection of a hypothetical sentence ceiling presupposes independently lawful civil custody and does not classify this Kansas confinement or import federal procedures. Foucha, Addington and Heller are unchanged; non-dispositive discussion creates no new due-process rule. Morales remains confined to its parole-opportunity subject, Lynce supplies exhaustion only, and Blockburger and Dixon’s offense-identity rule are not applied.
 
 ### Direct contempt and habeas review
 
@@ -3253,7 +3264,7 @@ For the commerce and state-order holdings in Parker, Third Circuit No. 95-2018, 
 
 **Treatment of earlier authority:**
 
-Halper remains binding in its exceptional personal-civil-penalty field and is applied to the supported monetary obligations and costs. Ursery's rebuttable civil classification and preservation of that field remain intact. Hendricks supplies cumulative actual-operation analysis without transferring its confinement outcome. Ward and Mendoza-Martinez retain their intent/effect and punitive-indicator roles. Kurth Ranch's extraordinary-tax holding is distinguished, not narrowed. Dixon, Grady, Blockburger and Felix retain their offense-identity rules; none is applied to determine the identity of these charges. Austin's distinct Excessive Fines protection remains available in an appropriate case. No precedent is overruled.
+Halper remains binding in its exceptional personal-civil-penalty field and is applied to the supported monetary obligations and costs. Ursery's rebuttable civil classification and preservation of that field remain intact. Hendricks supplies cumulative actual-operation analysis without transferring its confinement outcome. Ward and Mendoza-Martinez retain their intent/effect and punitive-indicator roles. Kurth Ranch's extraordinary-tax holding is distinguished, not narrowed. Dixon, Blockburger and Felix retain their offense-identity rules; none is applied to determine the identity of these charges. Austin's distinct Excessive Fines protection remains available in an appropriate case. No precedent is overruled.
 
 ### Assimilative crimes and federal sentencing
 
@@ -3377,7 +3388,7 @@ Halper remains binding in its exceptional personal-civil-penalty field and is ap
 - Hendricks retains its as-applied punitive-confinement holding and actual-operation method; its outcome is distinguished, not replaced with an approval of that custody.
 - Hudson preserves aggregate examination and Halper in its separate personal-monetary field. Halper is not extended into a notification accounting test.
 - Kurth Ranch retains its extraordinary-tax punishment holding; its arrest-linked operation differs from the tailored warnings here.
-- Blockburger and retained Grady offense-identity questions are not reached. No precedent is overruled.
+- Blockburger and Dixon offense-identity questions are not reached. No precedent is overruled.
 
 For this case’s other questions, see Civil Rights (The State must justify both tier and notification plan before ordinary notification; Risk classification requires clear and convincing proof; the plan injunction is retained on a narrower authority basis); Federal Courts (The advance-notice emergency question remains unripe).
 
@@ -3672,7 +3683,7 @@ For Bryan v. United States, decided June 15, 1998, No. 96-8422, on the distinct 
 
 **Limits and questions not reached:** Renewed proof is permission, not an obligation. Neither personal weapon use nor personal infliction of great bodily injury is found; the prosecutor's assertion is not proof. The seven-year unenhanced maximum is not a fixed aggregate sentence, and the selected term, separate prison-term enhancement and stayed/concurrent counts remain distinct. Independent defenses and sentencing constraints survive.
 
-**Treatment of earlier authority:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's retained Grady rule remains unchanged and does not independently establish the attachment disputed here.
+**Treatment of earlier authority:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's elements-based offense-identity rule remains unchanged and does not independently establish the attachment disputed here.
 
 **Operative remedy or transition:** The case returns through the California Supreme Court for further proceedings consistent with the affirmed rejection of the federal double-jeopardy bar. A renewed serious-prior proof proceeding is permitted only as otherwise lawful; it is not commanded. The unsupported first serious-prior finding and doubled term are not reinstated by this decision, and no substitute sentence or release order is entered.
 

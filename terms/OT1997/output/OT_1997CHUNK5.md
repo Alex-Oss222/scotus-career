@@ -656,7 +656,7 @@ Underclassification can endanger potential victims, and that concern is not disc
 - Sandin's substantive-constraint principle informs the protected state interest without transplanting a prison threshold into all civil settings. Paul v. Davis's reputation-alone boundary remains intact.
 - Mathews supplies the context-specific process comparison. Addington and Santosky support attention to serious and irreversible error without creating a universal civil standard of proof.
 - Sahhar preserves the distinct statutory initial-commitment and discharge burdens; neither is mechanically imported.
-- Blockburger and retained Grady offense-identity questions are not reached. No precedent is overruled.
+- Blockburger and Dixon offense-identity questions are not reached. No precedent is overruled.
 
 **Current law:** Civil classification remains rebuttable by clearest proof of punitive combined operation. A genuine substantive state privacy constraint supports ordinary advance review and State persuasion for both tier and plan. Clear and convincing proof for the factual basis and risk classification is a five-Justice rule. The plan requirement remains part of the affirmed injunction, with no five-Justice plan-specific rationale. The emergency question and separate E.B. jurisdictional judgment remain outside the merits resolution.
 

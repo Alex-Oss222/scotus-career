@@ -992,7 +992,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Proposition-level authority:** The same six Justices join O'Connor's separate constitutional ground and its express remedial reservation; the three dissenters would allow the present attacks under their statutory construction.
 
-**Current-force modification:** Daniels v. United States, April 25, 2001, resolves part of the expired-custody reservation for section 2255: expired counseled state predicates are not reopened for involuntary-plea or ineffective-assistance claims merely because they enhance federal punishment when meaningful original review was available and no external impediment is identified. Complete unconstitutional deprivation of required counsel remains challengeable subject to applicable procedure and adverse enhancement effect. Faultless loss of meaningful review has no controlling resolution; Custis's sentencing rule and its conditional authorized route following independent invalidation remain intact.
+**Current-force modification:** Daniels v. United States, April 25, 2001, resolves part of the expired-custody reservation for section 2255: an expired state conviction that was subject to meaningful original review is not reopened merely because it enhances federal punishment and the prisoner failed to pursue that review or was unsuccessful in obtaining relief, including expired counseled predicates challenged for involuntary pleas or ineffective assistance where no external impediment is identified. Complete unconstitutional deprivation of required counsel remains challengeable subject to applicable procedure and adverse enhancement effect. Lackawanna County District Attorney v. Coss, April 25, 2001, gives the reserved no-meaningful-review category a controlling answer for section 2254 review of current state custody: a state prisoner may challenge a current sentence adversely affected by a constitutionally defective expired predicate when meaningful original review was unavailable or materially frustrated through circumstances not reasonably attributable to the prisoner, the prisoner pursued reasonably available corrective procedures with reasonable diligence, the predicate claim satisfies the applicable habeas adjudication requirements and the predicate materially affected the current sentence. Relief runs against current custody, not the expired conviction. Under section 2255, faultless loss of meaningful review has no controlling resolution; Custis's sentencing rule and its conditional authorized route following independent invalidation remain intact.
 
 **Treatment of earlier authority:**
 
@@ -1004,7 +1004,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Operative remedy or transition:** The Fourth Circuit is affirmed, 6–3, leaving the 235-month sentence intact against these attacks. Original-conviction review and a possible authorized application after successful invalidation remain available under their own rules. No stay, automatic reopening or fixed sentence reduction is ordered.
 
-**Later-authority backlinks:** Daniels v. United States, No. 99-9136, April 25, 2001: available-original-review section 2255 restriction and complete-counsel exception, with faultless-review question unresolved.
+**Later-authority backlinks:** Daniels v. United States, No. 99-9136, April 25, 2001: available-original-review section 2255 restriction and complete-counsel exception, with the section 2255 faultless-review question unresolved. Lackawanna County District Attorney v. Coss, No. 99-1884, April 25, 2001: controlling four-condition rule for section 2254 review of current state custody after faultless loss of meaningful original review.
 
 ### Uncounseled misdemeanors at sentencing
 
@@ -1268,7 +1268,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 **Treatment of earlier authority:**
 
 - Harris — distinguished from successive prosecution; its one-prosecution authorization rule remains unchanged.
-- Felix, Dixon and Grady — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
+- Felix and Dixon — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
 
 **Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
 
@@ -1283,7 +1283,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 ##### Relevant conduct is not a prior cocaine prosecution or punishment here
 
-**Holding:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment under the retained Grady rule; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
+**Holding:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
 
 **Proposition-level authority:** O'Connor's Opinion of the Court, constitutional-characterization discussion, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six support this rationale. Scalia and Thomas affirm only in the judgment on the narrower distinct-prosecution ground.
 
@@ -1294,7 +1294,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 - Williams v. Oklahoma, 358 U.S. 576 — applied to consideration of other conduct when fixing lawful offense-of-conviction punishment.
 - McMillan v. Pennsylvania, 477 U.S. 79 — applied within statutory authority; independent due-process and jury limits remain.
 - United States v. Felix — applied by analogy for the difference between use of conduct and prior prosecution; no same-evidence bar is created.
-- United States v. Dixon and Grady v. Corbin — expressly preserved; retained essential-conduct protection has no prior-cocaine-prosecution predicate here.
+- United States v. Dixon — applied; its elements-based offense-identity protection has no prior-cocaine-prosecution predicate here.
 - Department of Revenue of Montana v. Kurth Ranch — distinguished as a distinct punitive exaction under its combined-operation analysis, not overruled.
 - United States v. R.L.C. — preserved: statutory sentencing authority is not replaced by the Guidelines range.
 - United States v. Harris — confined to authorized cumulative punishment in one prosecution; it does not cure a valid successive-prosecution bar.
@@ -1317,7 +1317,7 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 **Limits and questions not reached:** No special factual acquittal, extraordinary magnification ruling, complete sentencing-element classification, or universal below-statutory-maximum safe harbor is adopted. The Commission's authority to change its policy remains undecided.
 
-**Treatment of earlier authority:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy, Grady and Dixon retain their distinct scopes.
+**Treatment of earlier authority:** Dowling and McMillan are applied to the ordinary proof and allocation questions; Witte is extended at its reserved acquitted-conduct boundary only as stated. Gaudin, Roy and Dixon retain their distinct scopes.
 
 **Later-authority backlinks:** United States v. Angle, June 20, 2002, resolves the binding-range element question: present-offense facts raising a binding ceiling or floor require element protections. Ordinary consideration of acquitted conduct remains confined to independently authorized punishment; the acquittal and successive-prosecution protections are unchanged.
 

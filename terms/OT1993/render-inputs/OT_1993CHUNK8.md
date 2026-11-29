@@ -1459,13 +1459,13 @@ Direct majorities support every holding. Thomas joins no separate Scalia writing
 **Precedent treatment:**
 
 - Bloom v. Illinois, 391 U.S. 194 (1968): applied; serious criminal contempt requires a jury, while the petty-offense qualification remains distinct from the civil/criminal classification.
-- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its retention of Grady remain intact; no future prosecution or defense is decided.
+- United States v. Dixon, June 28, 1993: its rule for completed nonsummary criminal contempt and its elements-based offense-identity rule remain intact; no future prosecution or defense is decided.
 
 **Remedial boundaries:** No jury waiver or harmlessness finding is made. The vacated initial $642,000 fines, including the former $424,000 suspension, and the vacated approximately $12 million Company assessments remain outside the surviving judgment. No substitute compensation, new fine amount, conviction, prosecution, specific mandate date, substantive-excessiveness ruling or wholesale invalidation of the dissolved injunction is ordered. Petty criminal contempt may lack a jury requirement but remains criminal and retains its applicable safeguards.
 
 ## Precedent Treatment
 
-Gompers, Mine Workers, Shillitani and Hicks supply the retained relief-based distinctions, and Bloom requires the independent jury safeguard. The precise treatments appear with each holding. Dixon's existing criminal-contempt and successive-prosecution rules, including retained Grady, remain unchanged; no future offense or defense is decided. Kurth Ranch's separate tax classification and Honda's civil punitive-review rule do not replace contempt precedent. No precedent is overruled.
+Gompers, Mine Workers, Shillitani and Hicks supply the retained relief-based distinctions, and Bloom requires the independent jury safeguard. The precise treatments appear with each holding. Dixon's existing criminal-contempt and successive-prosecution rules remain unchanged; no future offense or defense is decided. Kurth Ranch's separate tax classification and Honda's civil punitive-review rule do not replace contempt precedent. No precedent is overruled.
 
 ## Law After Decision
 

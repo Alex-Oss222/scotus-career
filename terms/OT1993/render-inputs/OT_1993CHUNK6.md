@@ -156,7 +156,7 @@ Montana's newly asserted person-by-person same-offense contention is not decided
 - Helvering v. Mitchell, 303 U.S. 391: preserves genuine remedial tax additions and distinguishes this subsequent punitive exaction.
 - United States v. Ward, 448 U.S. 242: civil labeling does not answer whether the particular second exaction constitutes punishment under the retained Halper rule; the general civil/criminal framework is not overruled.
 - United States v. Felix, March 25, 1992: preserves the distinction between conspiracy and its substantive objects; no offense identity is inferred from evidentiary overlap.
-- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings and Grady; those rules do not themselves decide the unpreserved plea-specific issue.
+- United States v. Dixon, June 28, 1993: retains its successive-prosecution holdings; those rules do not themselves decide the unpreserved plea-specific issue.
 - Austin v. United States, June 28, 1993: preserves its Excessive Fines coverage rules without importing a partly-punitive fines test as this Double Jeopardy rule.
 - Alexander v. United States, June 28, 1993: preserves its separate Excessive Fines and expressive-burden inquiries; neither supplies the governing test here.
 
@@ -164,7 +164,7 @@ Montana's newly asserted person-by-person same-offense contention is not decided
 
 ## Precedent Treatment
 
-The treatments accompanying the holding govern. Halper remains law and supports examining this exaction; the Court does not adopt the proposal to abandon its independent multiple-punishments protection. Sanchez and Helvering continue to govern ordinary revenue and remedial measures. No precedent is overruled, and the retained Grady rule does not decide the unpreserved plea issue.
+The treatments accompanying the holding govern. Halper remains law and supports examining this exaction; the Court does not adopt the proposal to abandon its independent multiple-punishments protection. Sanchez and Helvering continue to govern ordinary revenue and remedial measures. No precedent is overruled, and Dixon's offense-identity rule does not decide the unpreserved plea issue.
 
 ## Law After Decision
 

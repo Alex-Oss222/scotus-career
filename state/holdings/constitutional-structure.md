@@ -259,15 +259,15 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 ##### Whether occupational overlap and absence of an approved state plan automatically preempt supplementary state standards under OSH Act §18
 
-**Holding:** Section 18 does not automatically preempt a supplementary state occupational-safety standard merely because a federal standard covers the same issue and the State lacks an approved plan. The categorical overlap rule is reversed; provisions must instead be examined for an actual basis of displacement, without treating either dual public purpose or occupational overlap as conclusive.
+**Holding:** Section 18 permits a State that has no approved plan to impose independently enforceable occupational-safety requirements that supplement federal minimum standards; the approved-plan procedure of §18(b) governs a State’s assumption of responsibility for developing and enforcing standards in place of the federal program, not every additional state requirement on an issue a federal standard addresses. The Seventh Circuit’s rule displacing Illinois’s requirements solely because a federal standard covers the same issue and Illinois lacks an approved plan is reversed; a requirement’s dual occupational and public-safety purpose neither establishes nor defeats displacement, which turns on the requirement’s legal operation.
 
-**Proposition-level authority:** Souter’s plurality, joined by Blackmun, Stevens and Thomas, and Stone-Zsela’s concurrence in the judgment independently and expressly support this limited negative proposition and its remand consequence: five of nine Justices. No complete opinion commands five joins.
+**Proposition-level authority:** Stone-Zsela’s Opinion of the Court, joined in full by Blackmun, Stevens, Souter and Thomas, controls with five of nine Justices. O’Connor, joined by White and Scalia, and Kennedy dissent.
 
-**Material application:** Section 18(a) preserves authority where no federal standard exists. Section 18(b), including its enacted heading, and the approval and withdrawal provisions can govern a State assuming the federal regulatory role without establishing a universal prohibition on compatible supplementation. Federal minimum training and additional state training do not become incompatible solely through overlap.
+**Material application:** Section 18(a) preserves state authority over issues no federal standard addresses. Section 18(b), under its enacted heading, supplies the procedure by which a State assumes responsibility for developing and enforcing standards on a federally addressed issue, and the approval and withdrawal provisions operate on that replacement arrangement. A State that requires additional training does not thereby replace OSHA’s standards, prevent federal enforcement or claim to administer the federal program. Congress did not forbid supplementary regulation with the clarity Rice demands; overlap alone proves no exclusivity, and a public-safety purpose neither condemns nor shields a requirement.
 
-**Limits and questions not reached:** No complete opinion commands a majority. Souter, Blackmun, Stevens and Thomas alone would permit concurrent standards whenever simultaneous compliance is physically possible; Stone alone preserves a separate account of demonstrated conflict, a clear ceiling or exclusivity. Neither positive account is adopted as a new Court-wide test, and no broader rule is extracted under Marks. The shared negative proposition does not endorse every compatible license, find any challenged provision valid, eliminate existing conflict principles, or decide the remaining Commerce Clause and severability questions.
+**Limits and questions not reached:** The holding does not endorse every compatible state license, find that any challenged provision has survived actual review, eliminate existing conflict principles, or decide the remaining Commerce Clause and severability questions. A supplementary requirement still yields when it meets one of the displacement conditions stated in the next holding.
 
-**Operative remedy or transition:** The Seventh Circuit judgment is reversed only insofar as it establishes automatic occupational-overlap/no-plan displacement and remanded for provision-specific review. Its 4,000-hour ruling cannot rest solely on that rationale. The unappealed invalidation of training within Illinois and independently supported rulings remain undisturbed. The Court authorizes neither wholesale enforcement nor blanket invalidation.
+**Operative remedy or transition:** The Seventh Circuit judgment is reversed only insofar as it establishes automatic occupational-overlap/no-plan displacement and remanded for provision-specific examination of the challenged provisions, including the training requirements, under the Court’s §18 construction and displacement conditions. Its 4,000-hour ruling cannot rest solely on that rationale. The unappealed invalidation of training within Illinois and independently supported rulings remain undisturbed. The Court authorizes neither wholesale enforcement nor blanket invalidation.
 
 **Material judgment:** Reversed in part and remanded, 5–4: Stone, Blackmun, Stevens, Souter and Thomas support reversal; White, O'Connor, Scalia and Kennedy oppose it.
 
@@ -275,9 +275,22 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 - Rice v. Santa Fe Elevator Corp., 331 U.S. 218 — applied at majority level for requiring a clear basis before displacement of traditional police regulation.
 - English v. General Electric Co., 496 U.S. 72 — applied for identifying the actual statutory basis and scope of preemption; no universal prohibition of dual regulation follows.
-- Florida Lime & Avocado Growers, Inc. v. Paul, 373 U.S. 132 — preserved; impossibility is an established conflict ground, but four Justices’ proposed exclusive use of that ground is not adopted by five.
-- Hines v. Davidowitz, 312 U.S. 52 — not overruled; no majority treats an assumed anti-duplication objective as sufficient to decide this statute. Stone preserves demonstrated interference with a clearly enacted operation.
 - Morales v. Trans World Airlines, Inc. (June 1, 1992) — distinguished; its express airline wording does not decide §18.
+
+##### Which conditions displace a supplementary state occupational-safety requirement under §18
+
+**Holding:** A supplementary state occupational-safety requirement is displaced when (1) Congress expressly establishes exclusive federal authority over the particular requirement; (2) compliance with both the federal and the state requirement is impossible; or (3) the state requirement defeats an identifiable and legally operative federal regulatory arrangement that Congress or an authorized federal regulator has established. The existence of a federal standard, additional compliance obligations or a general federal preference for regulatory uniformity does not independently establish any of those conditions; the challenged Illinois provisions, including the training requirements, are remanded for provision-specific examination under them.
+
+**Proposition-level authority:** Stone-Zsela’s Opinion of the Court, joined in full by Blackmun, Stevens, Souter and Thomas, controls with five of nine Justices. O’Connor, joined by White and Scalia, and Kennedy dissent.
+
+**Material application:** The governing line runs between federal minimum requirements and legally established exclusive arrangements, and conflict is not confined to impossibility. A federal minimum of forty hours of training ordinarily confers no federal right to employ workers who lack additional training. But where Congress or an authorized agency establishes an exclusive licensing system, or deliberately protects an alternative method of compliance, a State cannot extinguish that arrangement by calling its rule supplementary. An assumed federal objective of avoiding duplication does not supply the federal arrangement, and whether a requirement meets a condition depends on its legal operation, not its label or stated purpose.
+
+**Limits and questions not reached:** The conditions construe §18; they neither establish a single test for all federal preemption nor permit courts to balance federal against state regulatory benefits. No provision-by-provision determination has been made, and the 4,000-hour ruling cannot rest on the rejected overlap rationale. Actual statutory ceilings, exclusivity, savings and proved incompatibility must be respected on their own terms.
+
+**Treatment of earlier authority:**
+
+- Florida Lime & Avocado Growers, Inc. v. Paul, 373 U.S. 132 — applied; impossibility of dual compliance is one ground of displacement, not the only one.
+- Hines v. Davidowitz, 312 U.S. 52 — applied in bounded form; a state requirement that defeats an identifiable and legally operative federal arrangement yields, but an assumed anti-duplication or uniformity objective does not establish that conflict.
 
 #### Cipollone v. Liggett Group, Inc., 505 U.S. 504 (1992)
 
@@ -300,7 +313,7 @@ For the threatened-enforcement and injunction-scope holdings in *Morales v. Tran
 
 **Material judgment:** The warning-duty barrier is reversed 7–2 by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Souter, with Scalia and Thomas opposing. The voluntary-statement barrier is reversed 9–0; that unanimity does not enlarge the narrower proposition-level agreement.
 
-**Treatment of earlier authority:** Rice v. Santa Fe Elevator Corp., 331 U.S. 218, supplies the presumption preserving traditional state authority absent clear displacement. English v. General Electric Co., 496 U.S. 72, requires attention to the actual statutory operation and rejects displacement from additional tort consequences alone. San Diego Building Trades Council v. Garmon, 359 U.S. 236, establishes that damages can regulate but does not determine this cigarette provision's scope. Gade v. National Solid Wastes Management Association, June 18, 1992, supplies only its shared rule against automatic preemption from regulatory overlap; its broader separate theories are not adopted.
+**Treatment of earlier authority:** Rice v. Santa Fe Elevator Corp., 331 U.S. 218, supplies the presumption preserving traditional state authority absent clear displacement. English v. General Electric Co., 496 U.S. 72, requires attention to the actual statutory operation and rejects displacement from additional tort consequences alone. San Diego Building Trades Council v. Garmon, 359 U.S. 236, establishes that damages can regulate but does not determine this cigarette provision's scope. Gade v. National Solid Wastes Management Association, June 18, 1992, supplies its rejection of automatic preemption from regulatory overlap; its §18-specific displacement grounds are not extended to these express clauses.
 
 ##### Whether the successor Act preempts advertising warning and warning-neutralization duties
 
@@ -1640,7 +1653,7 @@ For the other questions in this decision, see First Amendment — Adult-business
 **Treatment of earlier authority:**
 
 - Cipollone v. Liggett Group, Inc., June 24, 1992: rejects the lower court's universal inference that any express provision exhausts every possible actual-conflict inquiry; its enacted-clause holdings remain intact.
-- Gade v. National Solid Wastes Management Association, June 18, 1992: preserves the shared rule against automatic displacement from overlap; no physical-impossibility-only theory or broader separate theory is made Court law.
+- Gade v. National Solid Wastes Management Association, June 18, 1992: draws on its distinction between supplementary state obligations and actual federal displacement; overlap alone does not displace, and impossibility is not the only conflict ground.
 - Paccar, Inc. v. National Highway Traffic Safety Administration, 573 F.2d 632: distinguishes inadequate support for a mandatory standard from an affirmative policy protecting noninstallation against state duties.
 
 **Limits and questions not reached:** Section 1397(k)'s compliance saving clause is not held to immunize every common-law action from an actual conflict. The Court does not decide whether tort duties are standards under §1392(d), every effect of the saving clause when a standard exists, or a federal field-wide ceiling. It does not find all air-brake regulation absent, invent an agency policy from an unproduced revision, or decide defect, accident causation, consortium entitlement, wrongful-death recovery, or damages.
@@ -1684,7 +1697,7 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 - **Freightliner Corp. v. Myrick:** Applies its independent actual-conflict inquiry and distinguishes its regulatory absence from this affirmative, operative transition. Its rejection of compliance immunity and unsupported federal purposes remains intact.
 - **Cipollone v. Liggett Group, Inc.:** Applies clause- and duty-specific construction. Its distinct cigarette provisions supply neither a universal tort exemption nor a rule excluding every independent conflict inquiry.
-- **Gade v. National Solid Wastes Management Association:** Preserves the rejection of automatic displacement from regulatory overlap. No separate physical-impossibility formulation becomes the Court's exclusive rule.
+- **Gade v. National Solid Wastes Management Association:** Preserves the rejection of automatic displacement from regulatory overlap; its recognition that a state rule defeating an identifiable, legally operative federal arrangement is displaced supports Part III without treating every federal minimum standard as a ceiling.
 - **Medtronic, Inc. v. Lohr:** Applies the need to compare actual substantive duties and keep interpretive weight within statutory authority. Damages duties can be requirements without every such duty being preempted.
 - **Norfolk Southern Railway Co. v. Shanklin:** Preserves its specific device-selection holding and its distinction from a universal minimum-standard ceiling; this case rests on its own regulatory method.
 - **United States v. Locke / Intertanko v. Locke:** Preserves its subject-specific federal allocation and full enacted saving language. Its national vessel field does not establish a motor-vehicle field immunity.
@@ -3119,7 +3132,7 @@ Section 4.01-3 excludes vessels subject to 33 CFR 173.51 from subpart 4.05; pres
 **Treatment of earlier authority:**
 
 - **Ray v. Atlantic Richfield Co.:** Applied to the national vessel-standard/local-waterway distinction; the Court preserves local measures outside the assigned field subject to a separate federal inquiry.
-- **Gade v. National Solid Wastes Management Association:** Applied at its limited controlling rejection of automatic overlap preemption. Actual statutory occupation remains possible; neither physical impossibility alone nor every Justice's separate positive theory becomes the governing test.
+- **Gade v. National Solid Wastes Management Association:** Applied: its controlling construction rejects automatic overlap preemption while recognizing displacement by an enacted exclusive arrangement or by a state rule that defeats an identifiable, legally operative federal arrangement; physical impossibility alone is not the governing test.
 - **Freightliner Corp. v. Myrick:** Applied to the actual regulated aspect and need for operative law or an affirmative federal decision; absence of regulation and agency preference do not establish displacement.
 - **Hines v. Davidowitz:** Its conflict principles remain available where actually supported; simultaneous state and federal requirements alone establish no exact conflict here.
 - **Florida Lime & Avocado Growers, Inc. v. Paul:** Its conflict principles remain available where actually supported; the Court neither infers impossibility from overlap nor makes physical impossibility the exclusive preemption test.

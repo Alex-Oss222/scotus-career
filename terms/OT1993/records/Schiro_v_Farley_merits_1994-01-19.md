@@ -7,11 +7,11 @@
 
 October Term 1993, merits review of Seventh Circuit 963 F.2d 962 under 28 U.S.C. §1254(1) in a pre-AEDPA §2254 proceeding. Argument November 1, 1993; decision January 19, 1994, on the supplied calendar. Nine seated participants at both milestones; quorum six, judgment majority five. No recusal is established. Event order is the January 19 uncoordinated group; Thunder Basin and Weiss are excluded from entering law. Opening state is OT1992 completed through July 26, 1993, edition September 17, 2026, plus earlier effective OT1993 Records.
 
-The law-entering reading slice is `../entering-law/OT_1993CHUNK2.md`, read with `OT_1993CHUNK2_ENTERING_NEUTRAL_PROJECTION.md`. Standards: Successive prosecutions, evidentiary overlap and criminal contempt, operation effective Dixon June 28, 1993 (Felix evidence/conspiracy components March 25, 1992), retains Grady. Factually unsupported lawful grounds in general verdicts and capital recommendations, operation effective Sochor June 8, 1992 (Griffin conspiracy component December 3, 1991), does not transform silence into a finding. Collins v. Youngblood makes Teague nonjurisdictional. Ashe's necessary-determination burden, Green's acquittal protection and Bullington/Rumsey's capital protection enter independently. No broader method is inferred from an advisory verdict.
+The law-entering reading slice is `../entering-law/OT_1993CHUNK2.md`, read with `OT_1993CHUNK2_ENTERING_NEUTRAL_PROJECTION.md`. Standards: Successive prosecutions, evidentiary overlap and criminal contempt, operation effective Dixon June 28, 1993 (Felix evidence/conspiracy components March 25, 1992), overrules Grady's same-conduct test. Factually unsupported lawful grounds in general verdicts and capital recommendations, operation effective Sochor June 8, 1992 (Griffin conspiracy component December 3, 1991), does not transform silence into a finding. Collins v. Youngblood makes Teague nonjurisdictional. Ashe's necessary-determination burden, Green's acquittal protection and Bullington/Rumsey's capital protection enter independently. No broader method is inferred from an advisory verdict.
 
 ## Stone control and revalidation
 
-The user expressly approves Section II as written in the September 27, 2026 task. `runtime/OT_1993CHUNK2_STONE_A1.md` is a mechanical copy. Stone affirms denial of these claims, declines late Teague and joins the bounded majority reasoning. His record condition is met: ten alternative forms, one not-guilty form, no express each-count instruction, and the competing descriptions make a one-murder-verdict understanding rationally available. This is not a finding that jurors actually chose that understanding or that intent was proved. Instruction 8's disputed reach is preserved. No new fact displaces the approved condition; no fallback is used. His independent jury-authority concern remains expressly outside the question decided and is not converted into new law or a contemporary citation to future cases. His complete join adopts no blanket sentencing exemption and no historical overruling of Grady.
+The user expressly approves Section II as written in the September 27, 2026 task. `runtime/OT_1993CHUNK2_STONE_A1.md` is a mechanical copy. Stone affirms denial of these claims, declines late Teague and joins the bounded majority reasoning. His record condition is met: ten alternative forms, one not-guilty form, no express each-count instruction, and the competing descriptions make a one-murder-verdict understanding rationally available. This is not a finding that jurors actually chose that understanding or that intent was proved. Instruction 8's disputed reach is preserved. No new fact displaces the approved condition; no fallback is used. His independent jury-authority concern remains expressly outside the question decided and is not converted into new law or a contemporary citation to future cases. His complete join adopts no blanket sentencing exemption.
 
 ## Judgment, assignment and final compatibility
 
@@ -37,12 +37,12 @@ Seven affirm on both merits components; Blackmun and Stevens seek relief from de
 
 **Authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Ginsburg, seven Justices.
 
-**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's retention of Grady continues to protect against a later prosecution where its conditions are met; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
+**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's offense-identity rule continues to protect against a later prosecution for the same offense; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
 
 **Precedent treatment:**
 - Stroud v. United States and United States v. DiFrancesco: applied to distinguish initial sentencing from successive prosecution.
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital determinations; distinguished from this advisory recommendation and initial sentencing.
-- United States v. Dixon and Grady v. Corbin: successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
+- United States v. Dixon: its elements-based successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
 - Sochor v. Florida: its distinction between an unparticularized recommendation and an actual aggravator finding remains intact.
 
 ### The verdict did not necessarily determine intent for Schiro
@@ -74,13 +74,13 @@ Frozen initial source: [A1 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A1.m
 | Blackmun | Death-only relief; Green/Ashe acquittal inference and his Bullington capital protection; conviction survives | Dissent; joins Stevens; separately explains Bullington; no majority merits join |
 | Stevens | Death-only relief; practical acquittal inference under Green/Ashe and his Dowling dissent position | Authors dissent; no majority merits join |
 | O'Connor | Affirm; Rumsey and Dowling require actual acquittal-like/necessary determination; none established here | Authors and joins all majority propositions |
-| Scalia | Affirm; initial sentencing and record-specific necessary-determination failure; Grady preserved | Full majority join; broader interphase question reserved |
-| Kennedy | Affirm; actual prior jeopardy and necessary fact, not evidentiary reuse | Full majority join; no Grady overruling |
+| Scalia | Affirm; initial sentencing and record-specific necessary-determination failure | Full majority join; broader interphase question reserved |
+| Kennedy | Affirm; actual prior jeopardy and necessary fact, not evidentiary reuse | Full majority join |
 | Souter | Affirm; his Dixon/Sochor positions distinguish later prosecution and actual findings from general recommendation | Full majority join; true acquittal protection preserved |
 | Thomas | Affirm; initial sentencing and lack of necessary determination under Ashe, consistent with Sochor/Felix | Full majority join; no general capital exemption |
 | Ginsburg | Affirm narrowly; Ashe/Green and the alternative forms do not compel a favorable fact finding | Full majority join; interphase preclusion assumed, not categorically rejected |
 
-All eight decline tardy Teague for the reasons in the frozen threshold comparison. The official comparator is affirmance 7–2 with the same non-Stone judgment alignment. A changed entering premise exists because Dixon retained Grady, but its later-prosecution trigger is absent; neither dissent needs a broader Grady ground. Thus no non-Stone historical departure is adopted. Alternative paths, strongest objections, authorities and remedial limits remain in the frozen annex; this table records the resulting supported conclusions.
+All eight decline tardy Teague for the reasons in the frozen threshold comparison. The official comparator is affirmance 7–2 with the same non-Stone judgment alignment. Dixon's later-prosecution trigger is absent, and neither dissent needs a broader successive-prosecution ground. Thus no non-Stone historical departure is adopted. Alternative paths, strongest objections, authorities and remedial limits remain in the frozen annex; this table records the resulting supported conclusions.
 
 ## Sources, cutoff and validation status
 
@@ -128,12 +128,12 @@ Opinion of the Court by O'Connor, joined in full by Stone-Zsela, Scalia, Kennedy
 
 **Authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Ginsburg, seven Justices.
 
-**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's retention of Grady continues to protect against a later prosecution where its conditions are met; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
+**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's offense-identity rule continues to protect against a later prosecution for the same offense; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
 
 **Precedent treatment:**
 - Stroud v. United States and United States v. DiFrancesco: applied to distinguish initial sentencing from successive prosecution.
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital determinations; distinguished from this advisory recommendation and initial sentencing.
-- United States v. Dixon and Grady v. Corbin: successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
+- United States v. Dixon: its elements-based successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
 - Sochor v. Florida: its distinction between an unparticularized recommendation and an actual aggravator finding remains intact.
 
 ### The verdict did not necessarily determine intent for Schiro
@@ -152,7 +152,7 @@ Opinion of the Court by O'Connor, joined in full by Stone-Zsela, Scalia, Kennedy
 
 ## Precedent Treatment
 
-The proposition-level treatments above govern. No decision is overruled. Dixon retains Grady; Bullington and Rumsey continue to protect acquittal-like capital determinations, and Ashe and Green continue to protect facts necessarily resolved by an actual or implied acquittal.
+The proposition-level treatments above govern. No decision is overruled. Dixon's offense-identity rule is unaffected; Bullington and Rumsey continue to protect acquittal-like capital determinations, and Ashe and Green continue to protect facts necessarily resolved by an actual or implied acquittal.
 
 ## Law After Decision
 

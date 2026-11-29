@@ -4854,7 +4854,6 @@ For the other questions decided in this same case, docket and date, see Federal 
 - **Kinman v. Omaha Public School District:** Limited insofar as actual notice to a corrective official was the exclusive recipient-attribution threshold. Its actual-notice, deliberate and unreasonable disregard and causal-injury route remains available, together with the other Title IX elements. Its rejection of automatic teacher-status attribution and a technical policy breach as sufficient by themselves remains. No earlier sole-Justice awareness inference becomes Court law merely through this decision.
 - **Franklin v. Gwinnett County Public Schools:** Preserved as allowing appropriate compensation for proved intentional Title IX discrimination, subject to recipient responsibility, causation and loss. The present attribution holding does not establish a damages award or unintended-effects liability.
 - **Cannon v. University of Chicago:** The established private action remains intact; no new regulatory cause of action is recognized.
-- **Gade v. National Solid Wastes Management Association:** Its distinction between a directly shared negative proposition and unadopted complete affirmative frameworks supports keeping the exclusivity holding separate from the limited Marks analysis.
 
 ##### Authority materially enabling discrimination, combined with the recipient's causal fault, supplies a narrower attribution route
 
@@ -5217,6 +5216,8 @@ The existing relief remains confined to the three challenged ranks and classific
 - Soldal v. Cook County and United States v. James Daniel Good Real Property preserve genuinely independent protections despite possible constitutional overlap. City of West Covina v. Perkins, decided January 13, 1999, preserves that distinction in the criminal-warrant setting without deciding occupational liberty.
 - County of Sacramento v. Lewis, decided May 26, 1998, remains confined to its supported emergency-pursuit setting; its culpability rule does not decide this planned investigation.
 - Haddle v. Garrison, decided December 14, 1998, remains a statutory witness-conspiracy injury decision, not a constitutional entitlement to uninterrupted employment or professional practice.
+
+**Later-authority backlinks:** Saucier v. Katz, No. 99-1977, June 18, 2001, Part II: resolves the reserved sequencing question; no universal mandatory merits-first sequence governs qualified-immunity adjudication, and courts exercise reasoned discretion over the order of the constitutional and immunity inquiries.
 
 ### A school's own culpable response can support damages for controlled peer harassment
 
@@ -6800,36 +6801,55 @@ For Sterling's exclusion of Hoban's factual-sufficiency contention from interloc
 
 
 
-### Fractured excessive-force immunity remand
+### Excessive-force merits, conduct-date legal notice and immunity sequencing
 
 #### Saucier v. Katz
 
 **Docket or dockets:** No. 99-1977; judgment below, 194 F.3d 962.
 **Decided:** June 18, 2001.
 
-##### The binding remand instruction and its limited authority
+##### Constitutional force and conduct-date legal notice are distinct inquiries
 
-**Authority of the judgment:** Souter announces a 5–4 vacatur and remand. Stone-Zsela, Stevens, Ginsburg and Breyer join the exact instruction to apply existing objective qualified immunity separately from the force merits on proper interlocutory assumptions, leaving both grant and denial of immunity available. No other Justice joins Souter's full reasoning. His distinct objective-defense rationale, Stone-Zsela's authoritative-reliance replacement and the three-Justice concurrence's force-specific objection are not logical subsets. No controlling Marks rationale establishes a new general immunity rule or mandatory merits-first sequence. O'Connor, Scalia, Kennedy and Thomas would direct immunity.
+**Holding:** The Fourth Amendment excessive-force inquiry asks whether the particular use of force was objectively unreasonable in the circumstances confronting the officer. The qualified-immunity inquiry separately asks whether the law governing at the time of the conduct gave sufficiently clear notice that the particular conduct was unconstitutional. An officer's reasonable factual mistake bears on the constitutional merits; reasonable uncertainty about the governing legal boundary bears on immunity, even where a violation is otherwise established. The two inquiries may not be merged by describing both merely as whether the officer behaved reasonably, and the Court of Appeals erred in treating the immunity question as answered by the disputed force merits.
 
-**Limits and questions not reached:** Harlow, Anderson and Graham retain their existing operation. Agreement between Souter and dissenters creates no new controlling sequence rule. The preserved legal inquiry uses September 24, 1994 law and plaintiff-favorable interlocutory assumptions, including disputed participation; the Parker-only account is not an appellate finding. There is no ultimate force, violation, participation, immunity, causation or injury determination. First Amendment, false-arrest, supervisory and prospective-relief branches are not reopened; the federal-officer damages channel is assumed without a new cause of action or institutional remedy.
+**Proposition-level authority:** Part I of Souter's opinion for the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas; six direct joins. Stevens, Ginsburg and Breyer do not join Part I.
 
-**Operative remedy or transition:** The Ninth Circuit must perform the specified existing-law inquiry. Separable legal issues may be decided on the proper assumptions; genuinely material factual disputes remain for the appropriate forum. The mandate requires no actual-authoritative-reliance proof, additional reliance submissions, automatic trial, hearing, liability finding or damages award.
+**Limits and questions not reached:** Reasonable factual misjudgments are accounted for once, in the Graham merits; the personal defense asks only whether the legal boundary of the particular application was sufficiently clear and gives no second protection for the same factual uncertainty. The immunity inquiry does not demand an earlier decision on identical facts: a sufficiently clear legal principle can give notice through its obvious application to the conduct at issue, while a general prohibition of excessive force does not by itself settle every particular application. The inquiry is objective; it asks what governing law communicated, not whether the officer consulted or relied on a particular authoritative source. The rule does not decide how either inquiry comes out on the proper assumed facts.
+
+##### Courts exercise reasoned discretion over the order of the two inquiries
+
+**Holding:** No universal mandatory sequence governs qualified-immunity adjudication. Courts retain discretion to determine the order of the constitutional and immunity inquiries; in exercising it, they should consider whether the constitutional question is adequately presented, whether resolving it would materially clarify recurring governmental conduct and whether the record permits a reliable decision. A court may grant immunity without deciding the constitutional merits where that question is inadequately presented, factually dependent, unnecessary under the circumstances or otherwise unsuitable for authoritative resolution. Where a properly presented recurring question is susceptible to reliable legal resolution, its precedential importance can justify deciding it even when personal damages are unavailable.
+
+**Proposition-level authority:** Part II of Souter's opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five direct joins. O'Connor, Scalia, Kennedy and Thomas dissent from Part II; they would make merits-first the ordinary sequence.
+
+**Limits and questions not reached:** The rule establishes adjudicative discretion, not a new jurisdictional prerequisite or an automatic appellate reversal standard. The considerations create no numerical balancing formula and no additional element of personal liability. The Court of Appeals applies the standard on remand in the first instance.
+
+##### The judgment is vacated for properly framed determination on remand
+
+**Holding:** The Court of Appeals must determine, under the proper interlocutory standards, whether the asserted facts establish unconstitutional force or whether Saucier is entitled to personal immunity, applying the distinct inquiries in an order chosen under Part II. It must identify the relevant conduct and the legal authorities available on September 24, 1994. Disputed participation and other genuinely material factual disputes may not be resolved against the nonmoving party on this interlocutory legal appeal. The judgment leaves both a grant and a denial of immunity available; it decides neither outcome.
+
+**Proposition-level authority:** Part III of Souter's opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer; five Justices vacate and remand. O'Connor, Scalia, Kennedy and Thomas would reverse and direct immunity.
+
+**Limits and questions not reached:** Harlow, Anderson and Graham retain their existing operation, as explained in Part I. The Court adopts no authoritative-reliance replacement and no force-specific bar on the separate defense. Stone-Zsela joins the opinion in full; his concurrence preserves his authoritative-reliance view of the personal defense as his own position for a future case, is not law adopted by the Court and imposes no reliance burden on this remand. The preserved legal inquiry uses September 24, 1994 law and plaintiff-favorable interlocutory assumptions, including disputed participation; the Parker-only account is not an appellate finding, and which conduct is at issue remains for determination on remand. There is no ultimate force, violation, participation, immunity, causation or injury determination. First Amendment, false-arrest, supervisory and prospective-relief branches are not reopened; the federal-officer damages channel is assumed without a new cause of action or institutional remedy.
+
+**Operative remedy or transition:** Vacate and remand, 5–4. The Ninth Circuit must make the determination framed by Parts I and II. Separable legal issues may be decided on the proper assumptions; genuinely material factual disputes remain for the appropriate forum. The mandate requires no actual-authoritative-reliance proof, additional reliance submissions, automatic trial, hearing, liability finding or damages award.
 
 **Treatment of earlier authority:**
 
-- **Graham v. Connor:** Its complete, objective, on-scene force inquiry remains the merits rule, including the circumstances and reasonable factual perceptions confronting the officer. No physical-injury prerequisite, least-dangerous-tactic command or categorical security exception is added.
-- **Harlow v. Fitzgerald:** Its existing objective personal-immunity defense remains in force; a separate proposal to replace it is not the Court's law.
-- **Anderson v. Creighton:** Its particularized legal-notice inquiry remains available under the remand; neither an identical-case requirement nor proof of actual authoritative reliance replaces it.
+- **Graham v. Connor:** Its complete, objective, on-scene force inquiry remains the merits rule, including the circumstances and reasonable factual perceptions confronting the officer. Those factual allowances are applied once, in the merits; they do not themselves answer the separate legal-notice question. No physical-injury prerequisite, least-dangerous-tactic command or categorical security exception is added.
+- **Harlow v. Fitzgerald:** Its existing objective personal-immunity defense remains in force as a legal-notice inquiry distinct from the constitutional merits; a separate proposal to replace it is not the Court's law.
+- **Anderson v. Creighton:** Its particularized legal-notice inquiry governs the immunity question; unlawfulness may be apparent through the obvious application of a sufficiently clear principle, and neither an identical-case requirement nor proof of actual authoritative reliance replaces it.
 - **Hunter v. Bryant:** Its judicial legal inquiry under proper summary-judgment assumptions governs the return; the court may not choose a more favorable competing factual account for the officer.
 - **Elder v. Holloway:** Its consideration of all relevant preconduct law and ordinary preservation limits remain; later decisions cannot supply September 24, 1994 notice.
 - **Johnson v. Jones:** Its exclusion of evidentiary-sufficiency disputes from immediate immunity review remains applicable to disputed participation.
 - **Behrens v. Pelletier:** Its distinction between a separable assumed-fact legal defense and a factual-sufficiency appeal remains; the present judgment creates no additional appellate jurisdiction.
 - **Sterling v. Borough of Minersville:** Its unanimous participation-review rule applies to the supported two-officer account. Its different confidentiality and April 1997 notice holdings do not answer this force claim or supply earlier notice.
 - **Plakas v. Drinski:** Its contextual force analysis remains; its supported immediate armed attack and absence of a contrary material account do not establish the facts here. Its later decision supplies no September 1994 notice.
-- **Wilson v. Layne:** Its distinction between constitutional violation and conduct-date personal immunity remains, without requiring a factual twin; its 1999 decision supplies no 1994 notice.
-- **Denius v. Dunlap:** Its retention of the existing objective defense remains; its distinct disclosure claims do not settle this force application, and its 2001 decision supplies no 1994 notice.
-- **Conn v. Gabbert:** Its reservation of mandatory immunity sequencing is not displaced by a controlling sequence holding here.
-- **Marks v. United States:** No common narrower rationale is identified among the materially different judgment-supporting writings; it supplies no basis to combine them into a new rule.
+- **United States v. Lanier:** Its legal-clarity threshold and recognition of obvious applications without a factual twin inform the notice inquiry; its 1997 decision supplies no 1994 notice.
+- **Wilson v. Layne:** Its distinction between constitutional violation and conduct-date personal immunity is applied, without requiring a factual twin; its order of analysis is one a court may choose, not a required sequence. Its 1999 decision supplies no 1994 notice.
+- **Denius v. Dunlap:** Its retention of the objective defense without an actual-reliance element is applied; its distinct disclosure claims do not settle this force application, and its 2001 decision supplies no 1994 notice.
+- **Wasson v. Sonoma County Junior College:** Its affirmance of personal immunity while reserving an unsettled constitutional question is consistent with the sequencing discretion stated in Part II.
+- **Conn v. Gabbert:** The sequencing question it reserved is resolved: no universal mandatory sequence governs, and courts exercise reasoned discretion over the order of the two inquiries.
 
 ### Sex-based citizenship-transmission recognition deadlines
 

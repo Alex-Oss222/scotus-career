@@ -64,7 +64,6 @@ Marks permits a narrower judgment-supporting ground without whole-opinion joins;
 - **Cannon v. University of Chicago:** The established private action remains intact; no new regulatory cause of action is recognized.
 - **Marks v. United States:** Applied to the particular sufficient attribution ground, without treating every reason or remedy proposed by a judgment supporter as controlling.
 - **Cipollone v. Liggett Group:** Its component-specific logical-subset inquiry supports the limited attribution holding despite the absence of whole-opinion joins; separate proof, defenses and damages questions remain distinct.
-- **Gade v. National Solid Wastes Management Association:** Its distinction between a directly shared negative proposition and unadopted complete affirmative frameworks supports keeping the exclusivity holding separate from the limited Marks analysis.
 - **Meritor Savings Bank v. Vinson, Andrade and Faragher:** Their employment-attribution principles are not transferred wholesale to Title IX. Faragher's unresolved effective-protection/nonuse defense is not resolved here.
 - **Pennhurst State School and Hospital v. Halderman:** Its funding-notice principle remains; neither it nor Title IX's administrative enforcement sequence becomes a literal exhaustion requirement for this private action.
 
@@ -238,7 +237,7 @@ Part II receives only Stone's formal join. The four broader-attribution Justices
 
 ### Component-specific Marks analysis
 
-The governing primary Marks inquiry concerns the narrowest judgment-supporting grounds, and existing Cipollone expressly permits a component-specific logical subset without whole-opinion joins. Gade independently permits a shared negative rule without a complete affirmative test. These distinct authorities require examining the actual predicates rather than labeling every unjoined lead noncontrolling or turning every same-result concurrence into a full join.
+The governing primary Marks inquiry concerns the narrowest judgment-supporting grounds, and existing Cipollone expressly permits a component-specific logical subset without whole-opinion joins. These distinct authorities require examining the actual predicates rather than labeling every unjoined lead noncontrolling or turning every same-result concurrence into a full join.
 
 **Direct shared component:** Actual corrective-official notice is not exclusive. Five expressly agree, and this limited change rests on direct support rather than Marks. No positive rule is inferred merely from that negation.
 
@@ -340,7 +339,6 @@ Marks permits a narrower judgment-supporting ground without whole-opinion joins;
 - **Cannon v. University of Chicago:** The established private action remains intact; no new regulatory cause of action is recognized.
 - **Marks v. United States:** Applied to the particular sufficient attribution ground, without treating every reason or remedy proposed by a judgment supporter as controlling.
 - **Cipollone v. Liggett Group:** Its component-specific logical-subset inquiry supports the limited attribution holding despite the absence of whole-opinion joins; separate proof, defenses and damages questions remain distinct.
-- **Gade v. National Solid Wastes Management Association:** Its distinction between a directly shared negative proposition and unadopted complete affirmative frameworks supports keeping the exclusivity holding separate from the limited Marks analysis.
 - **Meritor Savings Bank v. Vinson, Andrade and Faragher:** Their employment-attribution principles are not transferred wholesale to Title IX. Faragher's unresolved effective-protection/nonuse defense is not resolved here.
 - **Pennhurst State School and Hospital v. Halderman:** Its funding-notice principle remains; neither it nor Title IX's administrative enforcement sequence becomes a literal exhaustion requirement for this private action.
 

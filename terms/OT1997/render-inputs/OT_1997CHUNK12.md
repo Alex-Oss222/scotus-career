@@ -1072,7 +1072,7 @@ Burks, as applied in Hinds, bars a second prosecution opportunity to supply miss
 
 The State may attempt renewed proof only under governing state law. The Court neither requires it to do so nor predicts success, and it does not decide whether another independent defense or sentencing constraint limits that course. Count one's seven-year unenhanced maximum is not a fixed lawful aggregate sentence; the selected term, doubled term, independent year, stayed count and concurrent count retain their distinct treatment. Those matters remain for lawful proceedings below.
 
-**Precedent treatment:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's retained Grady rule remains unchanged and does not independently establish the attachment disputed here.
+**Precedent treatment:** Burks and Hinds retain their mandatory finality consequence once acquittal protection attaches; no exception to those holdings is adopted. Dixon's elements-based offense-identity rule remains unchanged and does not independently establish the attachment disputed here.
 
 ## Precedent Treatment
 
@@ -1083,7 +1083,7 @@ The State may attempt renewed proof only under governing state law. The Court ne
 - **Witte v. United States; United States v. Watts / United States v. Putra:** Retain their bounds concerning ordinary sentencing within conviction-based authority and their independent constitutional reservations. They do not independently decide this increased-maximum classification or permit retrial after an offense acquittal.
 - **McMillan v. Pennsylvania:** Its unchanged-maximum setting does not resolve this different ceiling increase; its limited holding is undisturbed.
 - **Burks v. United States; United States v. Hinds:** Preserve acquittal and the bar on renewed proof after actual insufficiency in a protected offense adjudication. The result here depends on classification and nonattachment, not a new exception to that consequence.
-- **United States v. Dixon; Grady v. Corbin:** Retain their same-offense rules; those rules do not themselves classify the disputed enhancement proceeding as a prosecution to which jeopardy attaches.
+- **United States v. Dixon:** Its elements-based same-offense rule remains unchanged and does not itself classify the disputed enhancement proceeding as a prosecution to which jeopardy attaches.
 
 No precedent is overruled.
 

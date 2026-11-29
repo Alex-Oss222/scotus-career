@@ -7,7 +7,7 @@
 
 Certiorari reviews 979 F.2d 109, which reversed denial of federal habeas relief and directed a conditional writ. All nine seated Justices participate at December 6, 1993 argument and February 23, 1994 decision; quorum six and judgment majority five. No recusal is established. The opening trackers through July 26, 1993 and current-term decisions effective before February 23 supply law. The five chunk2 cases on February23 and American Dredging in chunk3 are uncoordinated; no peer opinion enters this matter.
 
-Actual Graham requires real dictated-by-precedent analysis; Gilmore demonstrates that a new noncapital extension can remain barred after that rule. Dixon retains Grady, which does not determine the relevant jeopardy predicate. Actual Schiro was read from its completed public handoff before final neutral modeling: its late-defense facts differ, and it creates no automatic rule for either fair inclusion or noncapital sentencing. Actual Izumi preserves question discipline. Completed ABF, Albright and NOW public authority supplies no material change to this finality or presentation inquiry. Final ACF/Northwest dependency coordination is recorded in the chunk validation before workspace application.
+Actual Graham requires real dictated-by-precedent analysis; Gilmore demonstrates that a new noncapital extension can remain barred after that rule. Dixon's offense-identity rule does not determine the relevant jeopardy predicate. Actual Schiro was read from its completed public handoff before final neutral modeling: its late-defense facts differ, and it creates no automatic rule for either fair inclusion or noncapital sentencing. Actual Izumi preserves question discipline. Completed ABF, Albright and NOW public authority supplies no material change to this finality or presentation inquiry. Final ACF/Northwest dependency coordination is recorded in the chunk validation before workspace application.
 
 The first sentencing imposed persistent-offender status despite failure to prove prior convictions. Appellate insufficiency led to another proceeding, where the State supplied the proof. Under the pertinent Missouri provisions, persistent status required prior felony convictions committed at different times, with pleaded essential facts, proof beyond reasonable doubt, findings and adversarial rights. For these class-A robberies, status changed the sentencer and the jury's ordinary constraint, not the authorized ten-to-thirty-year-or-life range. Each proceeding yielded three consecutive fifteen-year terms. The first judge did not expressly acquit status; the asserted finality interest derives from appellate evidentiary insufficiency. Finality occurred January 2, 1986, after exhaustion of direct review and the certiorari period, with January1 a holiday.
 
@@ -51,7 +51,7 @@ Stone is in the eight-Justice judgment coalition and assigns O'Connor to state t
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital adjudications; their extension to this noncapital status proceeding was not dictated at finality, and their ultimate reach is not decided.
 - United States v. DiFrancesco: applied as prefinality support for distinguishing sentencing determinations from offense acquittals.
 - Griffith v. Kentucky: used for the finality convention; direct review was exhausted and the certiorari period expired on January 2, with January 1 a legal holiday.
-- United States v. Dixon: its retention of Grady remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
+- United States v. Dixon: its elements-based offense-identity rule remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
 
 ### Neither Teague exception permits this writ
 
@@ -87,7 +87,7 @@ The [original B freeze](../freeze/OT_1993CHUNK2_COMMITMENTS_B.md), [clean target
 | Scalia | Actual Yee/Izumi, Gilmore concurrence, Graham dissent join and Schiro join distinguish subsidiary argument, collateral scope and sentencing function | Full join; no need to overrule Bullington or decide a general noncapital merits rule |
 | Kennedy | Yee/Izumi joins, Gilmore concurrence join, Graham dissent join and Schiro join support reach and genuine new-extension analysis | Full join; unchanged range corroborates rather than independently decides novelty |
 | Souter | His actual Graham opinion rejects mechanical novelty; Gilmore and Schiro preserve genuinely new extensions and presentation-sensitive defenses | Full join; binary status and trial protections compared substantively, not dismissed by a label |
-| Thomas | Actual Yee/Izumi, Gilmore concurrence join, Graham dissent join and Schiro join support a confined same-rule habeas inquiry | Full join; Grady retention does not determine the sentencing-jeopardy predicate or erase either exception |
+| Thomas | Actual Yee/Izumi, Gilmore concurrence join, Graham dissent join and Schiro join support a confined same-rule habeas inquiry | Full join; Dixon's offense-identity rule does not determine the sentencing-jeopardy predicate or erase either exception |
 | Ginsburg | Actual Izumi and Schiro joins require fair inclusion beyond notice; prefinality Bullington/Rumsey/DiFrancesco bind without invented personal participation | Full join; current cases guide method but do not enter the 1986 landscape |
 
 The strongest contrary paths were treating the retroactivity inquiry as an omitted independent question and treating a formally tried status determination's appellate insufficiency as an acquittal equivalent. Both are evaluated, not suppressed. The majority reaches the particular same-rule remedial limit through fair inclusion and finds the constitutional extension open at the 1986 cutoff after a functional comparison. Stevens rejects both conclusions as stated. The majority does not decide the prospective merits of his second argument.
@@ -164,7 +164,7 @@ Blackmun joins the Court's entire threshold opinion without deciding against the
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital adjudications; their extension to this noncapital status proceeding was not dictated at finality, and their ultimate reach is not decided.
 - United States v. DiFrancesco: applied as prefinality support for distinguishing sentencing determinations from offense acquittals.
 - Griffith v. Kentucky: used for the finality convention; direct review was exhausted and the certiorari period expired on January 2, with January 1 a legal holiday.
-- United States v. Dixon: its retention of Grady remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
+- United States v. Dixon: its elements-based offense-identity rule remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
 
 ### Neither Teague exception permits this writ
 
@@ -182,7 +182,7 @@ Blackmun joins the Court's entire threshold opinion without deciding against the
 
 ## Precedent Treatment
 
-The treatments in the three holding blocks govern. No capital-acquittal precedent is overruled. The presentation rule is applied through fair inclusion, not an exception based on notice alone. Graham's dictated-application principle and Gilmore's new-rule analysis remain coordinated; Dixon's retained Grady rule is not displaced. Both recognized Teague exceptions remain available in appropriate cases.
+The treatments in the three holding blocks govern. No capital-acquittal precedent is overruled. The presentation rule is applied through fair inclusion, not an exception based on notice alone. Graham's dictated-application principle and Gilmore's new-rule analysis remain coordinated; Dixon's offense-identity rule is not displaced. Both recognized Teague exceptions remain available in appropriate cases.
 
 ## Law After Decision
 

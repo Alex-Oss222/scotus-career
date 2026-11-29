@@ -45,7 +45,7 @@ The Court holds that Congress made the unlawful agreement the completed conspira
 
 No universal rule for every conspiracy statute is announced. The Court does not decide credibility, evidentiary sufficiency, the remaining appellate objections or the ultimate validity of the conviction. Current double-jeopardy law is unchanged.
 
-Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon, Grady or Ratzlaf beyond the distinctions stated above.
+Effective November 1, 1994, §846 conspiracy requires the unlawful agreement and knowing participation, but no further overt act in allegation or proof. This adds an offense-specific statutory construction. It does not alter the knowledge requirements of other crimes, create a universal rule about omitted statutory language, or change Felix, Dixon or Ratzlaf beyond the distinctions stated above.
 
 **Source notes.** The chronology and lower procedural account are supported by [United States v. Shabani, 993 F.2d 1419](https://static.case.law/f2d/993/cases/1419-01.json), and [513 U.S. 10](https://tile.loc.gov/storage-services/service/ll/usrep/usrep513/usrep513010/usrep513010.pdf). The available lower opinion expressly reserves sufficiency and other appellate claims; the Court makes no factual ruling on those claims.
 

@@ -752,7 +752,7 @@ The Fifth Circuit judgment permitting the cocaine prosecution is affirmed, 8–1
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
-| Opinion of the Court: constitutional characterization | O'Connor | Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer | Allow prosecution | No prior cocaine punishment/prosecution; retained Grady and bounded sentencing authority |
+| Opinion of the Court: constitutional characterization | O'Connor | Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer | Allow prosecution | No prior cocaine punishment/prosecution; bounded sentencing authority |
 | Opinion of the Court: conditional coordination | O'Connor | Stone-Zsela, Stevens, Souter, Ginsburg, Breyer | Governs future lawful sentencing conditions, not guilt | Conditional coordination only; Stevens retains prosecution-bar dissent |
 | Concurrence in the judgment | Scalia | Thomas | Allow prosecution | Distinct-prosecution ground only, not Court's multiple-punishment characterization |
 | Dissent | Stevens | No joins | Restore barred cocaine dismissal | Actual punitive effect; joins conditional coordination discussion but regards it as no cure for prosecution bar |
@@ -761,18 +761,18 @@ The Fifth Circuit judgment permitting the cocaine prosecution is affirmed, 8–1
 
 ##### Relevant conduct is not a prior cocaine prosecution or punishment here
 
-**Controlling proposition:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment under the retained Grady rule; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
+**Controlling proposition:** Consideration of relevant uncharged conduct in selecting a sentence within the authorized statutory range for the offense of conviction does not itself constitute prosecution or independent punishment for the uncharged offense. Witte's marijuana-attempt sentence therefore does not bar the distinct cocaine indictment; this holding does not approve a separate disguised penalty, punishment beyond statutory authority or disregard of independent sentencing safeguards.
 
 **Authority:** O'Connor's Opinion of the Court, constitutional-characterization discussion, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six support this rationale. Scalia and Thomas affirm only in the judgment on the narrower distinct-prosecution ground.
 
-**Controlling explanation:** The Court holds that the first judgment punished the marijuana attempt, although the cocaine facts materially increased its Guidelines calculation. Williams v. Oklahoma permits consideration of other criminal conduct when fixing punishment for the offense before the sentencing court; McMillan distinguishes lawful sentencing considerations from a separate offense, subject to independent safeguards. The statutory range was five to forty years, the calculated Guidelines range 292 to 365 months, and the actual substantial-assistance sentence 144 months. Those distinct quantities show why the sentencing label alone is not the answer: real aggravation occurred, but it calibrated one legally authorized marijuana punishment rather than imposed a separate cocaine penalty. Felix supplies the distinction between evidentiary use and prior prosecution, applied here by analogy rather than equating all sentencing with trial evidence. Dixon retained Grady's essential-conduct protection; the cocaine offenses were not previously prosecuted, and their conduct did not constitute the later marijuana attempt. Kurth Ranch involved a distinct punitive exaction and remains intact. The Court decides no guilt or future sentence.
+**Controlling explanation:** The Court holds that the first judgment punished the marijuana attempt, although the cocaine facts materially increased its Guidelines calculation. Williams v. Oklahoma permits consideration of other criminal conduct when fixing punishment for the offense before the sentencing court; McMillan distinguishes lawful sentencing considerations from a separate offense, subject to independent safeguards. The statutory range was five to forty years, the calculated Guidelines range 292 to 365 months, and the actual substantial-assistance sentence 144 months. Those distinct quantities show why the sentencing label alone is not the answer: real aggravation occurred, but it calibrated one legally authorized marijuana punishment rather than imposed a separate cocaine penalty. Felix supplies the distinction between evidentiary use and prior prosecution, applied here by analogy rather than equating all sentencing with trial evidence. Dixon measures offense identity by the legally necessary elements of the offenses; the cocaine offenses were not previously prosecuted, and the marijuana attempt neither contains nor necessarily incorporates them. Kurth Ranch involved a distinct punitive exaction and remains intact. The Court decides no guilt or future sentence.
 
 **Precedent treatment:**
 
 - Williams v. Oklahoma, 358 U.S. 576 — applied to consideration of other conduct when fixing lawful offense-of-conviction punishment.
 - McMillan v. Pennsylvania, 477 U.S. 79 — applied within statutory authority; independent due-process and jury limits remain.
 - United States v. Felix — applied by analogy for the difference between use of conduct and prior prosecution; no same-evidence bar is created.
-- United States v. Dixon and Grady v. Corbin — expressly preserved; retained essential-conduct protection has no prior-cocaine-prosecution predicate here.
+- United States v. Dixon — applied; its elements-based offense-identity protection has no prior-cocaine-prosecution predicate here.
 - Department of Revenue of Montana v. Kurth Ranch — distinguished as a distinct punitive exaction under its combined-operation analysis, not overruled.
 - United States v. R.L.C. — preserved: statutory sentencing authority is not replaced by the Guidelines range.
 - United States v. Harris — confined to authorized cumulative punishment in one prosecution; it does not cure a valid successive-prosecution bar.
@@ -788,17 +788,17 @@ The Fifth Circuit judgment permitting the cocaine prosecution is affirmed, 8–1
 **Precedent treatment:**
 
 - Harris — distinguished from successive prosecution; its one-prosecution authorization rule remains unchanged.
-- Felix, Dixon and Grady — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
+- Felix and Dixon — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
 
 #### Precedent Treatment and Current-Law Effect
 
-Grady remains governing, as Dixon held. Felix's evidence-use and distinct-offense rules remain; they are not enlarged into a complete sentencing constitutional framework. Kurth Ranch remains a narrow distinct-exaction holding. Harris remains limited to cumulative authorization in one prosecution. No alternative rule that Congress may authorize a new prosecution after valid prior punishment is adopted.
+Dixon's elements-based offense-identity rule remains governing. Felix's evidence-use and distinct-offense rules remain; they are not enlarged into a complete sentencing constitutional framework. Kurth Ranch remains a narrow distinct-exaction holding. Harris remains limited to cumulative authorization in one prosecution. No alternative rule that Congress may authorize a new prosecution after valid prior punishment is adopted.
 
 The indictment may proceed because the marijuana-attempt sentence was not a prior cocaine prosecution or separate punishment. The actual July 10, 1992 judgment was 144 months after a substantial-assistance departure, within the five-to-forty-year statutory range; 292–365 months was the Guidelines range. Cocaine conduct really affected that calculation. No 292-month later sentence, thirty months actually served, 262-month remaining term or 144-month total cap is found. No acquitted-conduct rule, statutory-maximum increase rule, complete sentencing-jury test or same-transaction bar is adopted. The rejected plea-agreement contention is outside review and undisturbed; it does not independently answer a valid constitutional bar. Cocaine quantity uncertainty is not resolved because the prosecution-bar holding does not require it.
 
 #### Separate Positions Relevant to the Decision
 
-Scalia, joined by Thomas, concurs in the judgment because the distinct cocaine offenses were not earlier prosecuted. They refuse the Court's separate multiple-punishment explanation and retain their elements-only objections to Grady; those objections do not overrule the governing rule. Stevens dissents from permitting the prosecution. He treats the Guidelines incorporation of an independently criminal cocaine episode as actual punitive treatment, invoking Dixon's substantive protection and Kurth Ranch's substance-sensitive inquiry. A broad statutory ceiling and the downward departure do not establish that the cocaine increment disappeared. He would restore dismissal of the already-punished cocaine components without reopening the marijuana judgment or inventing an exact incremental term. He joins conditional coordination but regards it as unable to cure an otherwise valid prosecution bar.
+Scalia, joined by Thomas, concurs in the judgment because the distinct cocaine offenses were not earlier prosecuted. They refuse the Court's separate multiple-punishment explanation. Stevens dissents from permitting the prosecution. He treats the Guidelines incorporation of an independently criminal cocaine episode as actual punitive treatment, invoking Dixon's substantive protection and Kurth Ranch's substance-sensitive inquiry. A broad statutory ceiling and the downward departure do not establish that the cocaine increment disappeared. He would restore dismissal of the already-punished cocaine components without reopening the marijuana judgment or inventing an exact incremental term. He joins conditional coordination but regards it as unable to cure an otherwise valid prosecution bar.
 
 #### Source Notes
 

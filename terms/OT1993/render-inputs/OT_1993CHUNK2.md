@@ -128,12 +128,12 @@ Opinion of the Court by O'Connor, joined in full by Stone-Zsela, Scalia, Kennedy
 
 **Authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Ginsburg, seven Justices.
 
-**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's retention of Grady continues to protect against a later prosecution where its conditions are met; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
+**Controlling explanation:** The Court distinguishes a second prosecution from the first determination of punishment. Stroud and DiFrancesco establish that the ordinary sentencing process is not another trial for the offense merely because it considers facts used to determine punishment. Bullington and Rumsey protect an acquittal-like determination that the prosecution has failed to establish entitlement to death; they do not make every step within an initial prosecution a separate jeopardy. Here the jury's sentencing recommendation was advisory. The judge was required to consider it but was not bound by it, and the recommendation disclosed no finding that the intentional-killing aggravator had failed. The Court does not infer such a finding from the recommendation alone. Dixon's offense-identity rule continues to protect against a later prosecution for the same offense; that trigger is not supplied by this initial sentencing. The separate question whether the guilt verdict necessarily rejected intent remains subject to its own analysis.
 
 **Precedent treatment:**
 - Stroud v. United States and United States v. DiFrancesco: applied to distinguish initial sentencing from successive prosecution.
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital determinations; distinguished from this advisory recommendation and initial sentencing.
-- United States v. Dixon and Grady v. Corbin: successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
+- United States v. Dixon: its elements-based successive-prosecution protection remains in force; this case does not supply its later-prosecution predicate.
 - Sochor v. Florida: its distinction between an unparticularized recommendation and an actual aggravator finding remains intact.
 
 ### The verdict did not necessarily determine intent for Schiro
@@ -152,7 +152,7 @@ Opinion of the Court by O'Connor, joined in full by Stone-Zsela, Scalia, Kennedy
 
 ## Precedent Treatment
 
-The proposition-level treatments above govern. No decision is overruled. Dixon retains Grady; Bullington and Rumsey continue to protect acquittal-like capital determinations, and Ashe and Green continue to protect facts necessarily resolved by an actual or implied acquittal.
+The proposition-level treatments above govern. No decision is overruled. Dixon's offense-identity rule is unaffected; Bullington and Rumsey continue to protect acquittal-like capital determinations, and Ashe and Green continue to protect facts necessarily resolved by an actual or implied acquittal.
 
 ## Law After Decision
 
@@ -1040,7 +1040,7 @@ Blackmun joins the Court's entire threshold opinion without deciding against the
 - Bullington v. Missouri and Arizona v. Rumsey: preserved for acquittal-like capital adjudications; their extension to this noncapital status proceeding was not dictated at finality, and their ultimate reach is not decided.
 - United States v. DiFrancesco: applied as prefinality support for distinguishing sentencing determinations from offense acquittals.
 - Griffith v. Kentucky: used for the finality convention; direct review was exhausted and the certiorari period expired on January 2, with January 1 a legal holiday.
-- United States v. Dixon: its retention of Grady remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
+- United States v. Dixon: its elements-based offense-identity rule remains in force but does not answer whether this sentencing-status proceeding has the necessary jeopardy character.
 
 ### Neither Teague exception permits this writ
 
@@ -1058,7 +1058,7 @@ Blackmun joins the Court's entire threshold opinion without deciding against the
 
 ## Precedent Treatment
 
-The treatments in the three holding blocks govern. No capital-acquittal precedent is overruled. The presentation rule is applied through fair inclusion, not an exception based on notice alone. Graham's dictated-application principle and Gilmore's new-rule analysis remain coordinated; Dixon's retained Grady rule is not displaced. Both recognized Teague exceptions remain available in appropriate cases.
+The treatments in the three holding blocks govern. No capital-acquittal precedent is overruled. The presentation rule is applied through fair inclusion, not an exception based on notice alone. Graham's dictated-application principle and Gilmore's new-rule analysis remain coordinated; Dixon's offense-identity rule is not displaced. Both recognized Teague exceptions remain available in appropriate cases.
 
 ## Law After Decision
 

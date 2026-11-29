@@ -100,7 +100,7 @@ Initial commitments remain immutable in [April commitments, Johnson section](../
 
 | Justice | Frozen and final conclusion | Date-eligible personal basis and historical comparison |
 |---|---|---|
-| Stevens | Vacatur fact; discovery only; reverse/remand. | Daniels dissent and Coss concurrence joins preserve the enacted current-sentence remedy; Clay preserves the chosen trigger. Historical dissent confirms; no changed vote. |
+| Stevens | Vacatur fact; discovery only; reverse/remand. | Daniels dissent and Coss joins preserve the enacted current-sentence remedy; Clay preserves the chosen trigger. Historical dissent confirms; no changed vote. |
 | O’Connor | Vacatur fact; procurement and discovery; affirm with all three qualifications. | Her Custis and Daniels channel/lost-opportunity rules and Clay support reasonable pursuit once federal judgment supplies the stake. Historical majority confirms; no changed vote. |
 | Scalia | Vacatur fact; discovery only; reverse/remand. | His Daniels concern addressed an outstanding conviction in the wrong forum; actual state vacatur removes that premise. Clay and the historical dissent support enacted discovery. No changed vote. |
 | Kennedy | Vacatur fact; discovery only; reverse/remand. | Custis/Daniels and Coss joins preserve the state channel and causal requirements; Clay supports the actual event. Historical dissent confirms textual, federalism and defense-resource grounds. No changed vote. |
