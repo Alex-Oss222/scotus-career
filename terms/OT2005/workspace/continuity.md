@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-Fifty-one of the 106 scheduled Court events are complete through April 17, 2006. Fifty-five remain open. Salinas v. United States and Seegars v. Gonzales are next on April 24. Each release date has one pre-date baseline for its independent matters.
+Sixty-three of the 106 scheduled events are complete through May 1, 2006. Forty-three remain open. The next calendar group is May 15. Independent decisions on each date share the law in force before that date.
 
 The November 23, 2026 editions of [Holdings](../../../state/holdings/INDEX.md), [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) and [Standing State](../../../state/STANDING_STATE.md) carry the law and institutional setting through June 27, 2005. The divergence date is October 7, 1991. The following decisions supplement that baseline on their respective dates. The [manifest](manifest.md) carries the full calendar, the three undated original actions and the two effective institutional changes.
 
@@ -63,6 +63,18 @@ The November 23, 2026 editions of [Holdings](../../../state/holdings/INDEX.md), 
 | 2006-03-27 | Comfort v. Lynn School Committee, First Circuit No. 03-2415, 418 F.3d 1. | Affirmed, 5–4. The judgment denying relief from Lynn's voluntary transfer system stands. Six Justices join the educational-objective holding. Five join the holding sustaining the actual restriction. | [Record](../records/comfort-v-lynn-school-committee_merits_2006-03-27.md) |
 | 2006-04-17 | Gonzales v. Thomas, No. 05-552, 547 U.S. 183. | Certiorari granted, Ninth Circuit judgment vacated insofar as it bound the agency on this family's group status and the reason for targeting its members, and case remanded, 9–0. | [Record](../records/gonzales-v-thomas_merits_2006-04-17.md) |
 | 2006-04-17 | Warner-Lambert Co. v. United States, Federal Circuit No. 04-1489, 407 F.3d 1207. | Affirmed, 8–1. These sugar-free Certs Powerful Mints enter duty-free under HTSUS 3306.90.00. All nine agree on the scope and order of the two statutory headings. Justice Scalia would restore the counterclaim judgment under 2106.90.99. | [Record](../records/warner-lambert-co-v-united-states_merits_2006-04-17.md) |
+| 2006-04-24 | Salinas v. United States, No. 05-8400. | Vacated as to the affected affirmance of the prison sentence and remanded to the Fifth Circuit, 9–0. Both convictions and the independently modified supervised-release condition stand. | [Record](../records/salinas-v-united-states_merits_2006-04-24.md) |
+| 2006-04-24 | Seegars v. Gonzales, No. 05-365, D.C. Circuit Nos. 04-5016 and 04-5081. | Both injury rulings reversed and remanded, 8–0. Justice Roberts took no part. | [Record](../records/seegars-v-gonzales_merits_2006-04-24.md) |
+| 2006-04-25 | American Jewish Congress v. Corporation for National and Community Service, D.C. Circuit, 399 F.3d 351. | Affirmed as to the participant awards and sponsor payments, 8–0 on each. Justice Roberts took no part. | [Record](../records/american-jewish-congress-v-corporation-for-national-and-community-service_merits_2006-04-25.md) |
+| 2006-04-25 | Day v. McDonough, No. 04-1324. | Affirmed, 5–4. Stevens, Kennedy, Souter, Ginsburg and Roberts sustain dismissal. Scalia, Thomas and Breyer would reverse and remand. Stone-Zsela would vacate and remand. | [Record](../records/day-v-mcdonough_merits_2006-04-25.md) |
+| 2006-04-25 | Northern Insurance Co. of New York v. Chatham County, No. 04-1618. | Reversed and remanded, 9–0. The County’s immunity judgment is set aside and the insurer’s maritime claim returns for adjudication. | [Record](../records/northern-insurance-co-of-new-york-v-chatham-county_merits_2006-04-25.md) |
+| 2006-04-26 | Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468. | Affirmed, 9–0. All nine sustain inclusion under §2036(a)(1) and the resulting deficiency. Six join the objective nontax-purpose requirement for the asserted family sale. | [Record](../records/estate-of-strangi-v-commissioner_merits_2006-04-26.md) |
+| 2006-04-26 | Hartman v. Moore, No. 04-1495. | The D.C. Circuit’s judgment rejecting a categorical probable-cause defense is affirmed, 5–3. The case returns for further proceedings. | [Record](../records/hartman-v-moore_merits_2006-04-26.md) |
+| 2006-04-26 | Jones v. Flowers, No. 04-1477. | Arkansas Supreme Court reversed, 6–2, and case remanded for effective relief from a tax sale conducted after both direct notices came back unclaimed. | [Record](../records/jones-v-flowers_merits_2006-04-26.md) |
+| 2006-05-01 | Arkansas Department of Health and Human Services v. Ahlborn, No. 04-1506. | Affirmed, 9–0. Arkansas may recover $35,581.47 from the settlement and must release its lien on the excess. | [Record](../records/arkansas-department-of-health-and-human-services-v-ahlborn_merits_2006-05-01.md) |
+| 2006-05-01 | Holmes v. South Carolina, No. 04-1327. | Vacated and remanded, 9–0. The state court must reconsider the defense proffer under valid evidentiary rules and order a new trial if an established constitutional exclusion cannot be shown harmless beyond a reasonable doubt. | [Record](../records/holmes-v-south-carolina_merits_2006-05-01.md) |
+| 2006-05-01 | In re Metromedia Fiber Network, Inc., Second Circuit No. 04-2112-BK, 416 F.3d 136. | Unanimous partial vacatur of the release-related affirmance and remand for correction of the continuing compulsory bars. The warrant-subordination judgment stands. | [Record](../records/in-re-metromedia-fiber-network-inc_merits_2006-05-01.md) |
+| 2006-05-01 | Marshall v. Marshall, No. 04-1544. | Unanimous reversal of the Ninth Circuit’s jurisdictional dismissal. The personal tort counterclaim returns for consideration of the remaining preserved issues. | [Record](../records/marshall-v-marshall_merits_2006-05-01.md) |
 
 ## Current Law
 
@@ -980,6 +992,138 @@ Customers bought Powerful Mints for the breath care advertised, and the trial fi
 
 Courts classifying a preparation for oral hygiene must apply heading 3306 to its actual characteristics and use. A product may qualify through nonmedicinal cleansing and malodor control. The established purpose and functions of these Powerful Mints bring them within that heading. Different formulations take their classification from their own characteristics. *Mead* continues to govern the legal force and persuasive assessment of transaction-specific Customs rulings.
 
+### Salinas v. United States, No. 05-8400. · 2006-04-24
+
+Courts applying the 2003 career-offender definition must exclude possession-only convictions from the qualifying drug predicates. When that exclusion removes the reason given for rejecting a sentencing objection or counsel claim, the reviewing court must address each affected ground under its own rules. Two other independently sufficient, lawfully established predicates or a record-specific failure to establish the necessary prejudice may sustain the prison sentence.
+
+- Stinson v. United States governs independent construction of the actual guideline and the force of commentary within choices the text leaves open.
+- United States v. LaBonte requires the Commission to respect the governing statute and supports applying the predicate definition according to its terms.
+- Buford v. United States retains deferential appellate review of a record-based functional-consolidation determination.
+- United States v. Booker preserves the binding Guidelines within constitutional limits, with the enacted mechanisms for review and remand.
+- United States v. Gatewood governs indispensable disputed recidivist facts and displaces any categorical prior-conviction exemption attributed to Almendarez-Torres v. United States.
+- Shepard v. United States preserves the distinction between classification of facts a conviction establishes and a new finding about prior conduct.
+- Williams v. United States supplies the causal inquiry for a preserved Guidelines error under §3742.
+- United States v. Olano supplies each condition for correcting forfeited error under Rule 52(b).
+- Strickland v. Washington supplies the independent performance and prejudice inquiries for a claim against sentencing counsel.
+- Glover v. United States rejects a minimum increment of additional imprisonment for a showing of counsel prejudice.
+- Massaro v. United States permits collateral consideration when counsel’s performance needs a fuller record.
+
+### Seegars v. Gonzales, No. 05-365, D.C. Circuit Nos. 04-5016 and 04-5081. · 2006-04-24
+
+Article III permits a pre-enforcement plaintiff to establish personal injury through immediate plans deterred by a credible threat of enforcement or through present compliance with an applicable legal duty. The pleaded registration and storage restrictions satisfy that element here. The remaining requirements for jurisdiction and relief attach to each claim against each official.
+
+- Babbitt v. United Farm Workers supplies the credible-threat rule for concrete, arguably protected intended conduct.
+- Lujan v. Defenders of Wildlife requires a personal and sufficiently immediate injury, causation and redressability.
+- Pic-A-State Pennsylvania v. Reno recognizes actual compliance with a criminal restraint as injury and permits relief that removes a material obstacle.
+- Peoples Rights Organization illustrates the sufficiency of a personal warning in the circumstances there.
+- Maine Right to Life governs whether an available administrative procedure is compulsory.
+- Reno v. Catholic Social Services retains its statutory limits on review of individual determinations.
+- Lee v. Harcleroad applies to a burden already imposed by law.
+- Okpalobi v. Foster supplies the defendant-specific causation and effective-relief inquiry.
+- Navegar cannot support a categorical personalized-threat requirement inconsistent with Article III.
+- Love v. Pepersack recognizes the individual arms interest invoked here.
+- United States v. Wright supplies the governing substantive framework if a proper claim reaches adjudication of the restrictions.
+
+### American Jewish Congress v. Corporation for National and Community Service, D.C. Circuit, 399 F.3d 351. · 2006-04-25
+
+An AmeriCorps participant may earn an education benefit for qualifying secular teaching at a religious school. The same institution may receive a direct contribution to its actual, separated costs of administering the program. Each payment takes its constitutional character from the function it finances and the safeguards that distinguish that function in practice. Proved public financing of religious activity remains subject to correction at its demonstrated scope.
+
+- Flast v. Cohen supplies the links between Congress’s spending decision, the actual appropriation challenged and the constitutional limitation asserted.
+- Meek v. Pittenger recognizes the taxpayer status of an association’s members as a basis for representative standing.
+- Bowen v. Kendrick permits review of how an agency makes disbursements under a congressional spending program.
+- Agostini v. Felton directs courts to examine the religious or secular function government actually finances.
+- Mitchell v. Helms requires correction of proved religious use to the extent the evidence establishes it.
+- Zelman v. Simmons-Harris rejects private routing as sufficient justification for public purchase of integrated religious instruction.
+- Eulitt v. Maine Department of Education distinguishes ordinary tuition buying integrated religious education from genuine personal benefits and separately accountable secular services.
+- Freedom From Religion Foundation v. McCallum requires examination of the actual public expenditure and the service it buys even when individuals select the provider.
+- Committee for Public Education and Religious Liberty v. Regan recognizes payment for secular administrative services demonstrated to have been performed.
+- Columbia Union College v. Oliver permits equal access to support for accountable secular functions at religious institutions.
+
+### Day v. McDonough, No. 04-1324. · 2006-04-25
+
+In a first §2254 proceeding, clear inadvertence in a State’s premerits concession can permit judicial consideration of §2244(d) without formal amendment. The judge must honor intentional surrender, give a fair opportunity to contest the defense and its effects, examine significant prejudice from delay and weigh the interests of justice. These conditions govern whether the court may act once the relevant dates emerge after the answer.
+
+- Kontrick v. Ryan distinguishes a nonjurisdictional time rule, subject to loss through litigation, from a limit on the court’s power to hear the case.
+- Eberhart v. United States applies that distinction to a timeliness objection lost after adjudication on the merits.
+- Granberry v. Greer supplies a habeas-specific analogy for discretionary attention to an overlooked threshold defense before merits review.
+- Trest v. Cain rejected an appellate duty to raise procedural default and reserved appellate discretion. Today’s holding addresses district-court discretion to raise §2244(d).
+
+### Northern Insurance Co. of New York v. Chatham County, No. 04-1618. · 2006-04-25
+
+A separate local entity may face a federal maritime claim for damages against the entity itself even when the challenged operation serves a public navigational purpose. A dispute about whether the entity actually acts as an arm of the State remains governed by the established institutional inquiry. Once an entity concedes that it is separate, delegation of public work supplies no second route to sovereign immunity.
+
+- Mt. Healthy City School District Board of Education v. Doyle distinguishes an arm of the State from a separate local subdivision.
+- Lake Country Estates v. Tahoe Regional Planning Agency confirms that public powers do not by themselves establish the entity’s identity with the State.
+- Hess v. Port Authority Trans-Hudson Corporation supplies the institutional and financial inquiry when arm status is disputed.
+- Regents of the University of California v. Doe distinguishes the State’s legal responsibility for judgment from a third party’s reimbursement obligation.
+- Jinks v. Richland County preserves the State–county distinction when a county invokes the legal protections of a State.
+- Workman v. New York City governs municipal amenability to a federal maritime claim arising from a governmental function.
+- Ex parte New York preserves the distinct inquiry where the real defendant in admiralty is a State.
+- Broward County v. Wickman is rejected to the extent it recognizes residual municipal immunity merely from delegated state powers.
+
+### Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468. · 2006-04-26
+
+A family partnership’s valid ownership of property and issuance of proportionate interests do not settle inclusion under §2036(a)(1). A transfer-time agreement, proved by subsequent conduct as well as the transaction itself, can preserve lifetime enjoyment. In a non-arm’s-length family contribution of the kind at issue, a bona fide sale requires a genuine exchange serving an objectively substantial nontax function as well as adequate and full consideration. The ordinary burden applicable to the particular tax proceeding and the independent inquiry into actual retention remain essential.
+
+- United States v. Byrum distinguishes possible benefits constrained by independent legal duties from substantial present economic enjoyment retained by the transferor.
+- United States v. Irvine preserves the distinction between state-law property rights and the federal consequences of a transfer.
+
+### Hartman v. Moore, No. 04-1495. · 2006-04-26
+
+In an action against an investigator who allegedly procured retaliatory charges, courts must test how the charging decision was actually made. Probable cause bears on both the prosecutor’s independence and the proof that the same prosecution would have followed. A claimant who proves actual retaliatory procurement can prevail despite objectively sufficient charging grounds, subject to the actual same-decision defense, personal immunity and the other requirements for individual damages.
+
+- Mt. Healthy City School District Board of Education v. Doyle supplies the motivating-factor and actual same-decision burdens, now applied to prosecution procured by a different official.
+- Crawford-El v. Britton supplies the ordinary standard of proof for retaliatory motive and preserves ordinary judicial control over discovery.
+- Zahrey v. Coffey supplies the distinction between injury actually caused by antecedent investigative wrongdoing and injury attributable to a genuinely independent later decision.
+- Harlow v. Fitzgerald and Anderson v. Creighton supply the individual officer’s objective, conduct-date immunity inquiry. Saucier v. Katz preserves that defense as a question distinct from the existence of a constitutional wrong.
+
+### Jones v. Flowers, No. 04-1477. · 2006-04-26
+
+Officials responsible for extinguishing a person’s property interest must respond to a known failure of direct notice while another reasonable effort can still give the owner a meaningful chance to act. They may select a practical method suited to the information they have, including changing how notice is delivered at the same property. A later assertion of nonreceipt alone does not establish that the failure was known before the deprivation.
+
+- Mullane v. Central Hanover Bank & Trust Co. supplies the test of means reasonably calculated to inform in the circumstances known to the sender, including information acquired before the deprivation.
+- Mennonite Board of Missions v. Adams supplies the requirement of practical direct notice where a tax sale threatens an identifiable person’s property interest. General publication did not cure the failed direct notice here.
+- Dusenbery v. United States retains its rule that actual receipt need not be proved where a demonstrated delivery route reasonably serves the owner. The Court applies its express distinction for known failure while a practical alternative remains.
+
+### Arkansas Department of Health and Human Services v. Ahlborn, No. 04-1506. · 2006-05-01
+
+Under the provisions governing this recovery, a State’s right to reimbursement from an injury settlement is limited by the scope of the assigned right to payment for medical care. A recipient retains the part compensating independent nonmedical loss. A contested attribution requires a fair opportunity for the State to protect its actual medical interest. The binding stipulation here resolves attribution without selecting a procedure for disputed settlements.
+
+West Virginia v. U.S. Department of Health and Human Services concerns a distinct statutory duty to seek recovery from certain estates after death. It supplies no authorization for a lien on a living recipient’s nonmedical compensation.
+
+### Holmes v. South Carolina, No. 04-1327. · 2006-05-01
+
+At a guilt trial, a judge must assess an offer of third-party-guilt evidence under rules fitted to that evidence and the trial interests they serve. The prosecution’s strong competing account cannot substitute for that assessment. A preserved constitutional exclusion on direct review requires consideration of the missing evidence’s possible effect on the verdict actually reached.
+
+- Chambers v. Mississippi protects material, reliably supported exculpatory evidence against arbitrary exclusion.
+- Crane v. Kentucky protects a defendant’s opportunity to challenge the provenance and credibility of the State’s proof.
+- United States v. Scheffer permits evidentiary restrictions supported by a legitimate, proportionate justification specific to the excluded evidence.
+- State v. Gregory retains a permissible role in excluding speculative accusations through examination of a proffer’s own connection to the crime.
+- State v. Gay cannot sustain exclusion based on the apparent strength of the prosecution case.
+- Chapman v. California requires the State to prove beyond a reasonable doubt that a preserved constitutional exclusion did not contribute to the verdict.
+
+### In re Metromedia Fiber Network, Inc., Second Circuit No. 04-2112-BK, 416 F.3d 136. · 2006-05-01
+
+An ongoing nondebtor release remains subject to correction on a live appeal after implementation. Courts may protect proven reliance when choosing an effective remedy and may decline a particular disruptive form of relief if a narrower one cures the violation. The Code’s limits continue to govern any compulsory disposition of an independent claim. A creditor remains free to settle its own claim.
+
+- In re Dow Corning Corp. controls the absence of compulsory nondebtor release power under the general equity and plan provisions. The rule applies to this already implemented plan.
+- Celotex v. Edwards retains its rule respecting independently authorized interim injunctions and orderly review.
+- In re Trans World Airlines retains its treatment of a sale grounded in §363(f) and its distinction between a stay and adjudication of the merits appeal.
+- Church of Scientology of California v. United States supplies the rule that an available partial remedy preserves a live controversy.
+- Calderon v. Moore likewise requires an inquiry into practical relief before the dispute can be dismissed as constitutionally moot.
+
+### Marshall v. Marshall, No. 04-1544. · 2006-05-01
+
+The federal bankruptcy setting does not convert a personal damages claim into probate of a will or administration of an estate. Courts apply Golden to the actual relief. The identity of the federal official who may enter a final adjudication, the effect Texas gives a prior judgment and the existence and elements of a state-law tort are distinct questions with their own governing law.
+
+- Golden v. Golden is reaffirmed and applied to an expected-gift claim brought as a bankruptcy counterclaim. Its distinction turns on the actual judicial act and remedy.
+- Markham v. Allen preserves federal adjudication of rights where the federal court keeps clear of probate, estate administration and property under state control.
+- Waterman v. Canal-Louisiana Bank & Trust Co. distinguishes determining personal rights from directing distribution of an estate.
+- Princess Lida v. Thompson protects the first tribunal’s custody when a second suit would require control of the same property.
+- Ankenbrandt v. Richards illustrates why jurisdiction over an independent damages action survives a confined exception for particular state-court decrees.
+- Exxon Mobil Corp. v. Saudi Basic Industries Corp. distinguishes an original federal claim from a federal appeal seeking correction of a state judgment.
+- Lance v. Dennis preserves that jurisdictional distinction and the independent work of preclusion. Its treatment of nonparties does not determine the effect of the Texas proceeding between these parties.
+
 ## Material Published Noncontrolling Positions
 
 The following positions have the force of the identified separate writings.
@@ -1156,6 +1300,26 @@ Justice Scalia joins Part I and dissents from the judgment. Clear statutory term
 
 He would reach the same result by independently construing the headings. Saliva cleanses the mouth, the ingredients absorb and neutralize odor-producing compounds, and customers seek those benefits. Yet the product is eaten and sold as a mint with other candy. The heading 2106 notes specifically describe edible scented tablets and sweets made with substitute sweeteners. In his view those commercial characteristics distinguish the mints from a rinse or an oral perfume sold as a preparation for care of the mouth. He would therefore find these imports outside 3306 and restore the counterclaim judgment and reliquidation under 2106.90.99 at 6.4%, without requiring antimicrobial action.
 
+### Day v. McDonough, No. 04-1324. · 2006-04-25
+
+Justice Scalia, joined by Justices Thomas and Breyer and on the party-assertion ground by Chief Justice Stone-Zsela, would require the State to plead the time bar or obtain leave to amend after answering. Rule 4 concerns the petition and attached materials at initial screening. Here the missing date first appeared in exhibits to Florida’s answer. Civil Rules 8(c) and 15 govern the later stage. A judge may draw counsel’s attention to a mistake and invite a motion. The affirmative defense then belongs to the litigant that must decide whether to invoke it. Granberry concerns a State’s opportunity to address a federal claim in its own courts. That interest and the express statute governing waiver of exhaustion supply no authority for a judge to plead limitations for a silent State. Day objected when the magistrate raised the issue. Neither the exhibits nor Florida’s later appellate position amounted to amendment or litigation of the issue by consent. Fair notice to Day could cure surprise but could not supply Florida’s missing assertion. Scalia, Thomas and Breyer would reverse and remand for the district court to consider any motion to amend, including delay, prejudice, bad faith and futility. Otherwise Day’s petition would proceed under the remaining habeas rules.
+
+Chief Justice Stone-Zsela would vacate the dismissal. He joins the dissent’s conclusion that the court can identify a possible mistake but cannot restore the defense on its own. On his proposed remand, any permitted amendment would require Florida to establish the time bar and Day to establish any claimed tolling under its governing conditions. Pliler v. Ford protects against a proved court-caused loss of a timely federal opportunity. Pace v. DiGuglielmo requires diligence for the broader equitable protection it assumed. The court would give Day an opportunity to respond and explain its calculation before another time-bar dismissal. Absent a lawfully restored defense it would proceed to the remaining issues.
+
+### Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468. · 2006-04-26
+
+Justice Scalia, joined by Justices Thomas and Roberts, concurs in Parts I, II and III-A and in the judgment. Congress separately required genuineness and adequate consideration. That makes practical changes in control, use and exposure important evidence of a real sale and gives “bona fide” independent force without adding a mandatory nontax-purpose condition. The absence of a credible explanation for this closely held family transfer is powerful evidence when the transferor continues to occupy the house and have expenses paid as before. The alternative liquidity, state-law title and proportionate accounts do not require reversal of the trial findings. Under the concurrence’s reading, a genuine exchange supported by the actual transfer of economic benefits need not fail solely because no separate substantial nontax purpose can be shown. The findings here reach that actual economic relationship. They sustain inclusion and make another trial unnecessary.
+
+### Hartman v. Moore, No. 04-1495. · 2006-04-26
+
+**Ginsburg, joined by Stevens, Souter and Breyer, concurring.** On the assumed facts, an inspector who deliberately induced an October 1988 prosecution to punish protected advocacy, when the prosecutor otherwise would not have brought it, had adequate warning. Mt. Healthy had identified the prohibition on actual reprisal. Haynesworth v. Miller, decided in the governing circuit in 1987, addressed malicious inducement of charges for protected activity and asked whether prosecution would otherwise have occurred. Harlow and Anderson ask whether a reasonable official had sufficiently particular notice. An official who truthfully makes an ordinary referral later acted upon independently stands differently from an inspector who purposely brings about a charging decision the prosecutor otherwise would have declined. An act preceding Haynesworth must be assessed under law already available at that earlier time. The concurrence would reject the personal defense on its stated hypothesis while leaving the disputed conduct to the district court.
+
+**Kennedy, joined by Scalia and Thomas, dissenting.** The dissent would require Moore to plead and prove lack of probable cause in addition to retaliatory procurement. The common law of malicious prosecution supplies an objective condition suited to the gap between the investigators’ motives and an immune prosecutor’s discretionary choice. Regularity of prosecutorial decisions would afford little protection if courts could probe why an official selected each legally supportable charge. This rule would exclude even some claims supported by credible evidence of pressure. It changes the substantive conditions of this particular claim while preserving Crawford-El’s ordinary quantum of proof. On an independent ground, the dissent would recognize personal immunity if the charges were supported by probable cause. Haynesworth gave warning against deliberate retaliatory inducement, but neither it nor Mt. Healthy sufficiently settled by 1988 the personal responsibility of an investigator where the prosecutor had objectively adequate grounds to charge. That defense would not protect deliberate procurement of baseless charges simply because a prosecutor signed them. The dissent would remand to determine probable cause and the consequences for each inspector.
+
+### Jones v. Flowers, No. 04-1477. · 2006-04-26
+
+**Scalia, joined by Thomas, dissenting.** Arkansas twice directed certified mail to the only address Jones had given the tax authorities, supplemented it with publication and required the taxpayer to report a change of address. The returned envelopes showed that the items were not collected. They did not tell the Commissioner that the address was wrong, that the postal procedure was defective, or where Jones could be reached more reliably. The dissent reads Mullane and Dusenbery to permit reliance on a reasonable tender in those circumstances even when no signature is obtained. An owner’s absence or failure to collect mail is consistent with the address and method both being sound. There is no finding that Jones refused either letter. Sending ordinary mail or posting might have improved the chance of contact, but the dissent would not convert that possibility into a constitutional duty. Knowledge of a better address or a demonstrated defect in the chosen means could change the analysis. Scalia and Thomas would leave the state judgments in place.
+
 ## Current Procedure and Institution
 
 All nine seats are occupied at the opening. Alex-Lamar Stone-Zsela is Chief Justice. The Associates, in descending seniority, are Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Standing State records no opening vacancy or oath-date condition. [Standing State §1](../../../state/STANDING_STATE.md#1-current-court)
@@ -1180,7 +1344,7 @@ The complete circuit reallotment took effect February 1, 2006. [August 3 allotme
 | Eleventh Circuit | Clarence Thomas | Clarence Thomas |
 | Federal Circuit | Alex-Lamar Stone-Zsela | Alex-Lamar Stone-Zsela |
 
-Participation is determined at argument or submission and again at decision, with six constituting a quorum. A Justice who leaves before judgment casts no vote. Roberts cannot participate in a case argued before his January 31 oath unless the Court hears reargument. A matter submitted before a Justice joined may be resubmitted after the Justice takes office. Justice Thomas took no part in Wachovia. The other fourteen chunk 2 proceedings included the Chief and all eight opening Associates. Roberts was outside the Court for the first two chunks. In chunk 3 he sat on the three February 21 paper dispositions after redistribution and on the March 6 written submission in Schering-Plough. The ten cases argued before his oath were decided by the other eight sitting Justices. In chunk 4 the three pre-accession arguments had eight decision participants. The five matters submitted on papers after accession had nine. Each decision states its participating lineup. [Engine §6](../../../foundation/ENGINE.md#6-procedure-participation-and-reachability)
+Participation is determined at argument or submission and again at decision, with six constituting a quorum. A Justice who leaves before judgment casts no vote. Roberts cannot participate in a case argued before his January 31 oath unless the Court hears reargument. A matter submitted before a Justice joined may be resubmitted after the Justice takes office. Justice Thomas took no part in Wachovia. The other fourteen chunk 2 proceedings included the Chief and all eight opening Associates. Roberts was outside the Court for the first two chunks. In chunk 3 he sat on the three February 21 paper dispositions after redistribution and on the March 6 written submission in Schering-Plough. The ten cases argued before his oath were decided by the other eight sitting Justices. In chunk 4 the three pre-accession arguments had eight decision participants. The five matters submitted on papers after accession had nine. Each decision states its participating lineup. In chunk 5, Jones and Hartman were argued before Roberts took office. In the two District of Columbia appeals, prior judicial participation is addressed in the individual decisions. [Engine §6](../../../foundation/ENGINE.md#6-procedure-participation-and-reachability)
 
 Since October 7, 1991, the Circuit Justice refers a listed application for interim relief to the full Court for disposition by the participating majority. The order issues in the Court's name, identifies the presenting Justice and recites the referral. Since October 2, 1995, the Circuit Justice or qualified substitute may take necessary temporary action pending the Court's decision. Each participating Justice signs a statement on each Court action deciding relief. The Circuit Justice or acting substitute signs an explanation at final disposition, including when dissenting. The Chief Justice certifies the published action for issuance, or the most senior available, nonrecused Associate Justice does so if the Chief is unavailable or recused. Necessary emergency relief may precede the writings or certification. A reasoned merits or threshold opinion resolving an application supplies the attributed explanations without a separate certification. An application outside the inventory follows ordinary Circuit Justice practice. [Standing State §3](../../../state/STANDING_STATE.md#3-standing-practices)
 
@@ -1384,10 +1548,58 @@ The case returns through the Ninth Circuit to the Board. In addition to the two 
 
 The classification is final. In the ordinary trade proceedings Customs must reliquidate the protested entries, recalculating their duties under 3306.90.00 at the applicable duty-free rate and refunding any excess the actual entry accounts establish.
 
+### Salinas v. United States, No. 05-8400. · 2006-04-24
+
+The Fifth Circuit must review the remaining predicates on the permissible record and determine the effect of any error under the governing review rules. If further sentencing relief is due, the lawful binding range governs. Any new enhancement proceeding requires independent charging and procedural authority. The mandate itself directs renewed appellate consideration.
+
+### Seegars v. Gonzales, No. 05-365, D.C. Circuit Nos. 04-5016 and 04-5081. · 2006-04-24
+
+The D.C. Circuit must address the remaining jurisdictional issues or return them to the district court. The lower courts may consider a properly sought correction of parties and must dismiss without prejudice a claim for which attribution or effective relief is absent. On a claim within their jurisdiction, they may consider validity under existing Second Amendment law and any appropriate remedy. The district court had ruled against Hailes on the constitutional merits before the appellate court directed jurisdictional dismissal. The disposition of that ruling returns to the ordinary appellate process after jurisdiction is resolved.
+
+### American Jewish Congress v. Corporation for National and Community Service, D.C. Circuit, 399 F.3d 351. · 2006-04-25
+
+Both challenged arrangements may continue under their applicable restrictions. The August 5 injunction expressly excluded the Catholic Network of Volunteer Service’s distinct training and technical-assistance grant. The judgment disposes of the request for categorical prospective relief.
+
+### Day v. McDonough, No. 04-1324. · 2006-04-25
+
+The Eleventh Circuit’s judgment affirming the premerits dismissal remains in force.
+
+### Northern Insurance Co. of New York v. Chatham County, No. 04-1618. · 2006-04-25
+
+The case returns through the Eleventh Circuit for ordinary adjudication of Northern’s maritime claim against Chatham County and any independently available defenses.
+
+### Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468. · 2006-04-26
+
+The Tax Court’s existing deficiency judgment remains enforceable under its settled computation.
+
+### Hartman v. Moore, No. 04-1495. · 2006-04-26
+
+The district court must assess the supported procurement evidence for each inspector, the evidence of independent charging and any properly preserved individual defense under law in force when the inspector acted. The individual immunity determination lies outside the granted question. A proved actual same-decision defense ends the affected claim. Any claim on which Moore establishes individual liability may proceed to proof of damages under the existing action.
+
+### Jones v. Flowers, No. 04-1477. · 2006-04-26
+
+The Arkansas court must restore an effective opportunity for Jones to redeem and determine the proper treatment of title, possession, lawful taxes, penalties, interest and costs, and the purchaser’s remedies, including any refund required by state law. Any renewed sale requires constitutionally adequate notice before the property interest is extinguished. The independent state procedural ruling on the post-sale-notice challenge remains in place.
+
+### Arkansas Department of Health and Human Services v. Ahlborn, No. 04-1506. · 2006-05-01
+
+The responsible officials must release the lien above $35,581.47 so the protected proceeds held in trust can be distributed. Any adjustment of amounts already withheld remains subject to the relief available against the parties before the lower court.
+
+### Holmes v. South Carolina, No. 04-1327. · 2006-05-01
+
+The case returns to the South Carolina Supreme Court for review of the defense evidence and, if required under the harmless-error rule stated above, a new trial. South Carolina may not execute Holmes during corrective review.
+
+### In re Metromedia Fiber Network, Inc., Second Circuit No. 04-2112-BK, 416 F.3d 136. · 2006-05-01
+
+The case returns through the Second Circuit to the confirmation court. Before entering a conforming order, that court must stop enforcement of the unauthorized release and determine its actual coverage and the changes needed to remove it. Completed transactions and unrelated plan terms remain effective insofar as they can coexist with that relief.
+
+### Marshall v. Marshall, No. 04-1544. · 2006-05-01
+
+The Ninth Circuit must resolve the outstanding grounds before entering a replacement judgment. It must distinguish subject-matter jurisdiction under 28 U.S.C. §1334, any applicable statutory abstention provision in §1334(c), and the allocation of final adjudicative authority under §157 and Article III. In addressing the preserved authority objections, it must examine the actual order referring the matter to the bankruptcy court, determine the counterclaim’s core status and whether the bankruptcy judge could enter final judgment or only submit proposed findings and conclusions, and decide what effect the district judge’s de novo review and entry of a personal judgment have on those objections. The parties’ participation and the counterclaim label alone do not settle constitutional authority. Under §1738, the federal court must identify the actual Texas judgment, give it the preclusive effect Texas law provides, and determine the claims or issues and parties it binds. Issue preclusion requires identifying what was actually and necessarily decided and the opportunity for litigation. Remaining preserved liability and damages questions follow in their proper order. Administration of the Texas estate remains with the state court.
+
 ## Blockers and Revalidation Needs
 
-All eight chunk 4 matters are complete. The three undated original actions retain the stages set out above. For Brigham City examine emergency aid separately from the Randolph consent rule. For Kircher apply Dabit to the substantive class-action defense separately from the limits on appellate review of remand orders.
+All twelve chunk 5 matters are complete. The three undated original actions retain the stages set out above. For Brigham City examine emergency aid separately from the Randolph consent rule. For Kircher apply Dabit to the substantive class-action defense separately from the limits on appellate review of remand orders. For Cuno distinguish the member-taxpayer challenge to identified federal appropriations in American Jewish Congress from the standing theory for state tax incentives. For Sereboff distinguish Ahlborn’s Medicaid assignment and anti-lien provisions from the equitable remedy claimed under ERISA. Hartman concerns inducement of a prosecution; Bennett involves alleged nonprosecution harassment. Metromedia’s treatment of independent claims and ongoing compulsory releases does not itself decide the separate consolidation question in Owens Corning.
 
 ## Source and Research Cutoff
 
-April 17, 2006, through Gonzales v. Thomas and Warner-Lambert Co. v. United States. Each Record identifies the authority and record supporting its decision.
+May 1, 2006, through Ahlborn, Holmes, Metromedia and Marshall. Each Record identifies the authority and record supporting its decision.

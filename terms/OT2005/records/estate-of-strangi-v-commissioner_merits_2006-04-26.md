@@ -1,0 +1,106 @@
+**Case and dockets:** Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468.
+**Event and date:** Merits on written submission, 2006-04-26, October Term 2005.
+**Result:** Affirmed, 9–0. All nine sustain inclusion under §2036(a)(1) and the resulting deficiency. Six join the objective nontax-purpose requirement for the asserted family sale.
+**Version / lineage:** Original decision of April 26, 2006.
+
+### Decision, entering law and scope
+
+On certiorari under 28 U.S.C. §1254(1) to the Fifth Circuit. After trial and an earlier remand, the Tax Court sustained the deficiency under §2036. The Fifth Circuit affirmed July 15, 2005, in an opinion revised August 8. On the assigned April 26, 2006 written merits submission the estate seeks reversal of inclusion and the Commissioner seeks affirmance. Both statutory questions were preserved: proof of retained enjoyment and application of the sale exception. The estate is governed by the law at Strangi’s death in October 1994. All nine sitting Justices participated at submission and decision. Six constitute a quorum and five a judgment majority.
+
+The April 26 entering-law materials include the governing version of §2036, Treasury Regulation §20.2036-1(a) and source-specific rules governing state-created rights, federal tax consequences, economic substance and review of trial findings. The Commissioner introduced the new statutory matter in his amended answer, bringing Rule 142(a) into operation. His affirmative concession of full and adequate consideration is controlling on that issue. The April 25 Day decision concerns a different kind of concession, and neither American Jewish Congress nor Northern Insurance changes authority on these tax questions.
+
+### Chief Justice and final compatibility
+
+The November 24, 2026 approved position affirms the deficiency, requires both exception elements and an objectively substantial business or other nontax function in the present exchange, and recognizes retention through an understanding at transfer. It places the preponderance burden for the new matter on the Commissioner, with independent legal review and clear-error review of fact. The remand history, actual concession, outside securities and trial findings permit the approved position. The Chief joins Parts I, II, III-A and III-B and the judgment. His premise of insufficient independence is evaluated on the whole financial and personal-use record, including the additional marketable securities. Only nonmaterial formulation was exercised. No fallback or separate writing.
+
+### Controlling holdings
+
+Justice Kennedy’s opinion controls. All nine participating Justices join Parts I, II and III-A. Chief Justice Stone-Zsela and Justices Stevens, Souter, Ginsburg and Breyer join Justice Kennedy in Part III-B.
+
+**I. The Commissioner must prove his new ground for inclusion.** When the Commissioner first asserts a §2036 inclusion theory as new matter in an amended answer, Tax Court Rule 142(a) places the burden on him to prove that theory by a preponderance of the evidence. He conceded adequate and full consideration. The estate’s reliance on the sale exception does not transfer his burden on the new matter. A reviewing court independently determines the governing statutory rule and legal characterization. It examines subsidiary facts, including the existence of an understanding at transfer, for clear error. A different plausible inference does not by itself justify overturning a supported finding.
+
+**II. An understanding at transfer can reserve actual enjoyment even when the instrument gives no express right to use the property.** Section 2036(a)(1) reaches possession, enjoyment or a right to income retained for life, for a period unascertainable without reference to death, or for a period that in fact continued until death. Under Treasury Regulation §20.2036-1(a), an express or implied arrangement at transfer may establish retention. United States v. Byrum distinguishes a substantial present economic benefit from a possible future advantage constrained by others’ legal rights. Kinship and an expectation of family generosity alone do not show that the transferor reserved the benefit.
+
+Acting through his attorney-in-fact, Strangi transferred over 98 percent of his wealth in August 1994. He continued to live in the transferred house without paying rent during his life, and partnership funds met personal needs. He had $762 immediately liquid and more than $187,000 in securities available for sale. Those securities gave him another means of payment, but the trial court could give greater weight to his continued use of the home and the parties’ actual handling of expenses. Rent accrued on the books and distributions were accounted for proportionately. Those entries did not establish that he paid for the use of the home or surrendered access during his life. Payments of estate obligations after death could corroborate the earlier arrangement. Taken together the evidence supports the finding that substantial personal enjoyment continued until he died in October 1994.
+
+**III-A. Full consideration settles only one condition of the sale exception.** Section 2036(a) excepts a bona fide sale for adequate and full consideration in money or money’s worth. The Commissioner accepts that the proportionate partnership interests supplied full value. The separate question is whether the transaction was a genuine sale. United States v. Irvine recognizes the difference between the property rights state law creates and the federal tax consequences Congress attaches to the transaction. The partnership could validly hold title and record each partner’s share while the parties preserved the decedent’s personal access to its property. The supported findings about how the parties used the assets establish that the exchange on this record fails the bona fide sale requirement.
+
+**III-B. An objectively substantial nontax purpose is necessary in this non-arm’s-length family contribution.** Where a transferor contributes property to a closely held family partnership without arm’s-length bargaining and the parties maintain his personal enjoyment of the assets, an objectively substantial business or other nontax function must distinguish the asserted sale from a change in the form of ownership. The function may be practical or personal. It need not produce profit or outweigh a concurrent tax purpose. A credible objective alone also cannot make an unreal exchange genuine.
+
+The estate argues that Congress required only a genuine sale for full consideration. But in this setting treating the issue as settled by execution of valid instruments and issuance of proportionate interests would give the word “bona fide” no independent work. A transfer of risk or control can show a real exchange. Where the same family arranges both sides, however, altered legal rights can coexist with the same personal use. In that setting a substantial independent function must explain what the exchange accomplished beyond converting title into family interests. That gives effect to the good-faith condition while allowing proof of a practical family purpose. The inquiry examines what the parties actually did and what objective function that conduct could serve. Tax planning, age and family relationship do not themselves defeat the exception. The Tax Court considered protection from a possible housekeeper’s tort claim, discouraging a possible will contest, changing the corporate executor, pooling investments and centralizing active management. On the evidence it could reject each as a substantial function of this transaction. Those findings, together with the retained personal use, sustain inclusion. Section 2036(a)(2)’s separate right to designate who enjoys the property need not be decided because paragraph (1) fully sustains the deficiency.
+
+### Assignment and audit
+
+Form first: one signed plenary opinion. The new-matter burden, retained-enjoyment determination, two conditions for a sale, and disputed scope of the purpose inquiry require distinct treatment in one judgment. The tentative judgment coalition is all nine. Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer accept the whole opinion, including Part III-B. Scalia, Thomas and Roberts accept Parts I, II and III-A but reject a legally necessary nontax purpose. There is a six-member majority for the complete opinion. An evidentiary-only decision would drop a resolved question within the grant, while a separate lead assignment is unnecessary.
+
+Fresh counts from preceding current-term signed leads: Stone-Zsela 4, Stevens 5, O’Connor 3, Scalia 5, Kennedy 5, Souter 5, Thomas 4, Ginsburg 5, Breyer 5, Roberts 3. Last counted: Northern Insurance Co. of New York v. Chatham County, April 25. The Chief assigns. Six eligible: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer. The minimum is four and all six are in the pool. Kennedy writes. His Winn-Dixie opinion explains when formally completed transactions can lack a particular economic function, while his Gitlitz work insists on the consequences Congress attached to the enacted terms. Together those fit the exact disagreement over the statutory word “bona fide.” The Chief also identifies the operative purpose and retained use, but no revision or special accommodation requires his authorship.
+
+Stevens accepts genuine economic exposure as in Compaq and finds no assumption of individual ownership from entity ownership alone. Kennedy requires an objective purpose here without a general motive test. Souter applies the existing regulation to the parties’ conduct and distinguishes the actual federally taxable rights from the form of state title. Ginsburg requires the Commissioner’s burden and proof of the practical arrangement. Breyer accepts a practical or personal substantial purpose without requiring profitability or ranking subjective motives. Scalia distinguishes statutory eligibility from valuation and declines to append a separate purpose element to the text. Thomas requires real retained enjoyment under §2036 notwithstanding the change in title and finds the alleged purposes evidentiary. Roberts applies the enacted category and draws the same line between probative evidence and an indispensable statutory condition. All eight preserve their reconciled positions. The partial join and separate writing preserve all three objections without limiting the six votes for Part III-B.
+
+The historical comparator is the Fifth Circuit’s judgment, which likewise sustained inclusion and separately examined bona fides and consideration. No historical Supreme Court merits opinion or individual vote exists. No departure by an identified Justice or post-freeze change. Published noncontrolling position: Scalia, with Thomas and Roberts, agrees in the affirmed deficiency and the remainder of the opinion but treats the absence of substantial nontax purpose as evidence of the absence of a genuine exchange, not as a necessary statutory condition.
+
+### Sources, continuity and verification
+
+Research and legal cutoff immediately before April 26, 2006, with 1994 substantive law applied. The Tax Court’s findings in T.C. Memo. 2003-145 and the Fifth Circuit’s published decision, 417 F.3d 468, supply the burden, concession, property, accessible securities, occupancy, payments, five proffered explanations and judgment. The April 26 written submission is the scheduling premise. The benefit was inferred at trial, not stipulated; estate payments after death corroborate that inference and do not constitute lifetime enjoyment standing alone. The entered deficiency stands without a new valuation, remand or separate holding on §2036(a)(2). Counts, joins, burden and treatment of the two statutory questions agree with the final commitments. Effective April 26; no change to the roster, related cases or open docket.
+
+## Public Projection
+
+## Event
+
+Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992. Submitted on the written record and decided April 26, 2006. On writ of certiorari to the Fifth Circuit. Following trial and an earlier remand, the Tax Court included the value of property transferred to a family partnership in Strangi’s gross estate, and the court of appeals affirmed. The questions are whether a substantial nontax purpose is required for this closely held family transfer to qualify as a bona fide sale, and whether the evidence supports a transfer-time understanding that Strangi would retain enjoyment of the assets.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts participated at submission and decision.
+
+## Public Action
+
+The Court affirms inclusion under 26 U.S.C. §2036(a)(1) and the resulting deficiency.
+
+## Judgment & Remedy
+
+Affirmed, 9–0. Supporting: Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. The judgment including the adjudicated transferred property in Strangi’s gross estate stands.
+
+## Opinion Topology
+
+| Writing | Author | Joined by | Relationship to judgment and scope |
+|---|---|---|---|
+| Opinion of the Court | Kennedy | Stone-Zsela, Stevens, Souter, Ginsburg and Breyer in full. Scalia, Thomas and Roberts join Parts I, II and III-A. | Affirmance. All nine join the burden, review, retained-enjoyment and two-condition holdings. Six join Part III-B’s nontax-purpose requirement. |
+| Concurrence in part and in the judgment | Scalia | Thomas and Roberts | Affirmance. Treats the transfer’s purposes as evidence of genuineness and withholds assent to Part III-B. |
+
+## Holdings
+
+Justice Kennedy’s opinion controls. All nine participating Justices join Parts I, II and III-A. Chief Justice Stone-Zsela and Justices Stevens, Souter, Ginsburg and Breyer join Justice Kennedy in Part III-B.
+
+**I. The Commissioner must prove his new ground for inclusion.** When the Commissioner first asserts a §2036 inclusion theory as new matter in an amended answer, Tax Court Rule 142(a) places the burden on him to prove that theory by a preponderance of the evidence. He conceded adequate and full consideration. The estate’s reliance on the sale exception does not transfer his burden on the new matter. A reviewing court independently determines the governing statutory rule and legal characterization. It examines subsidiary facts, including the existence of an understanding at transfer, for clear error. A different plausible inference does not by itself justify overturning a supported finding.
+
+**II. An understanding at transfer can reserve actual enjoyment even when the instrument gives no express right to use the property.** Section 2036(a)(1) reaches possession, enjoyment or a right to income retained for life, for a period unascertainable without reference to death, or for a period that in fact continued until death. Under Treasury Regulation §20.2036-1(a), an express or implied arrangement at transfer may establish retention. United States v. Byrum distinguishes a substantial present economic benefit from a possible future advantage constrained by others’ legal rights. Kinship and an expectation of family generosity alone do not show that the transferor reserved the benefit.
+
+Acting through his attorney-in-fact, Strangi transferred over 98 percent of his wealth in August 1994. He continued to live in the transferred house without paying rent during his life, and partnership funds met personal needs. He had $762 immediately liquid and more than $187,000 in securities available for sale. Those securities gave him another means of payment, but the trial court could give greater weight to his continued use of the home and the parties’ actual handling of expenses. Rent accrued on the books and distributions were accounted for proportionately. Those entries did not establish that he paid for the use of the home or surrendered access during his life. Payments of estate obligations after death could corroborate the earlier arrangement. Taken together the evidence supports the finding that substantial personal enjoyment continued until he died in October 1994.
+
+**III-A. Full consideration settles only one condition of the sale exception.** Section 2036(a) excepts a bona fide sale for adequate and full consideration in money or money’s worth. The Commissioner accepts that the proportionate partnership interests supplied full value. The separate question is whether the transaction was a genuine sale. United States v. Irvine recognizes the difference between the property rights state law creates and the federal tax consequences Congress attaches to the transaction. The partnership could validly hold title and record each partner’s share while the parties preserved the decedent’s personal access to its property. The supported findings about how the parties used the assets establish that the exchange on this record fails the bona fide sale requirement.
+
+**III-B. An objectively substantial nontax purpose is necessary in this non-arm’s-length family contribution.** Where a transferor contributes property to a closely held family partnership without arm’s-length bargaining and the parties maintain his personal enjoyment of the assets, an objectively substantial business or other nontax function must distinguish the asserted sale from a change in the form of ownership. The function may be practical or personal. It need not produce profit or outweigh a concurrent tax purpose. A credible objective alone also cannot make an unreal exchange genuine.
+
+The estate argues that Congress required only a genuine sale for full consideration. But in this setting treating the issue as settled by execution of valid instruments and issuance of proportionate interests would give the word “bona fide” no independent work. A transfer of risk or control can show a real exchange. Where the same family arranges both sides, however, altered legal rights can coexist with the same personal use. In that setting a substantial independent function must explain what the exchange accomplished beyond converting title into family interests. That gives effect to the good-faith condition while allowing proof of a practical family purpose. The inquiry examines what the parties actually did and what objective function that conduct could serve. Tax planning, age and family relationship do not themselves defeat the exception. The Tax Court considered protection from a possible housekeeper’s tort claim, discouraging a possible will contest, changing the corporate executor, pooling investments and centralizing active management. On the evidence it could reject each as a substantial function of this transaction. Those findings, together with the retained personal use, sustain inclusion. Section 2036(a)(2)’s separate right to designate who enjoys the property need not be decided because paragraph (1) fully sustains the deficiency.
+
+## Precedent Treatment
+
+- United States v. Byrum distinguishes possible benefits constrained by independent legal duties from substantial present economic enjoyment retained by the transferor.
+- United States v. Irvine preserves the distinction between state-law property rights and the federal consequences of a transfer.
+
+## Law After Decision
+
+A family partnership’s valid ownership of property and issuance of proportionate interests do not settle inclusion under §2036(a)(1). A transfer-time agreement, proved by subsequent conduct as well as the transaction itself, can preserve lifetime enjoyment. In a non-arm’s-length family contribution of the kind at issue, a bona fide sale requires a genuine exchange serving an objectively substantial nontax function as well as adequate and full consideration. The ordinary burden applicable to the particular tax proceeding and the independent inquiry into actual retention remain essential.
+
+## Separate Writings
+
+Justice Scalia, joined by Justices Thomas and Roberts, concurs in Parts I, II and III-A and in the judgment. Congress separately required genuineness and adequate consideration. That makes practical changes in control, use and exposure important evidence of a real sale and gives “bona fide” independent force without adding a mandatory nontax-purpose condition. The absence of a credible explanation for this closely held family transfer is powerful evidence when the transferor continues to occupy the house and have expenses paid as before. The alternative liquidity, state-law title and proportionate accounts do not require reversal of the trial findings. Under the concurrence’s reading, a genuine exchange supported by the actual transfer of economic benefits need not fail solely because no separate substantial nontax purpose can be shown. The findings here reach that actual economic relationship. They sustain inclusion and make another trial unnecessary.
+
+## Procedure After Action
+
+The Tax Court’s existing deficiency judgment remains enforceable under its settled computation.
+
+## Source Notes
+
+Estate of Strangi v. Commissioner, 417 F.3d 468 (5th Cir. 2005). Estate of Strangi v. Commissioner, T.C. Memo. 2003-145. 26 U.S.C. §2036(a) and Treas. Reg. §20.2036-1(a) as applicable at the October 1994 death. Tax Court Rule 142(a).
