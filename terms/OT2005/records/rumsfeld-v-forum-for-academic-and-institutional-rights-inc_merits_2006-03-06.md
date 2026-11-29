@@ -1,0 +1,149 @@
+**Case and dockets:** Rumsfeld v. Forum for Academic and Institutional Rights, Inc., No. 04-1152.
+**Event and date:** Merits decision after argument, 2006-03-06.
+**Result:** Third Circuit reversed and case remanded for proceedings consistent with denial of preliminary relief, 8–0. Seven Justices also adopt the expressive-conduct holding and alternative ground.
+**Version / lineage:** Original decision.
+
+## Event, reach and entering law
+
+Rumsfeld v. Forum for Academic and Institutional Rights, Inc. (FAIR), No. 04-1152, on certiorari to the Third Circuit. Argued December 6, 2005. Decided March 6, 2006. In 2003, law schools, faculties and others challenged the Solomon Amendment, which conditions specified university funds on access for military recruiting. Member schools sought to limit access because military personnel policy conflicted with their opposition to discrimination against gay people. The district court denied a preliminary injunction. The Third Circuit reversed and directed preliminary relief. The questions concern the access Congress required in its 2004 amendment and whether that condition violates freedom of speech or expressive association. The separate provisions on ROTC in §983(a) and student directory information in §983(b)(2) are outside the challenge.
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer participated. Justice O’Connor heard argument and retired on January 31, 2006, before decision. Justice Roberts joined the Court that day, after argument, and did not participate.
+
+The Government seeks reversal and enforcement of equal recruiting access; FAIR seeks protection for its member institutions’ exclusion of military recruiters under their nondiscrimination policies.
+
+The scheduled argument and merits decision dates follow the historical calendar. Prospective relief and a threatened funding injury supply a live Article III controversy. This is interlocutory review of the Third Circuit’s direction to grant a preliminary injunction. Prior law distinguishes expressive products (Hurley), the actual message and membership role at issue (Dale), independent advocacy (Velazquez) and practical coercion (Kansas). Shahar’s intermediate scrutiny governs an actual orientation classification or proxy, including where applicable in military cases, without reopening the specific statement-inference and genuine-rebuttal dispositions in Thomasson and Richenberg. No earlier OT2005 event changes those standards. No completed funding decision is assumed.
+
+## Chief Justice Stone-Zsela
+
+The Chief supports hearing the live access challenge and reversing because an independent employer speaks for itself, routine notices and hosting impose no endorsement, and an institution remains free to criticize and teach. Stone-Zsela accepts the practical comparison with civilian access, §983’s operative scope, Dale’s role-and-material-impairment test, and the limited conditions holding under Velazquez and Kansas. He joins Parts I, II and IV and the disposition. His supplement neither decides the constitutional status of an independently asserted expressive boycott nor supplies an alternative holding that a restriction of protected expressive conduct would satisfy O’Brien. He therefore withholds Part III. That is a rationale, not a separate judgment component to which his standing fallback applies. Its seven votes are independently sufficient. His approved scope is fully expressed by the joined parts. No separate follows. The entering law, record, relief, and personnel-policy and coercion limits match the supplement; only nonmaterial wording discretion was used.
+
+## Judgment, opinion and assignments
+
+One signed opinion addresses the single interrelated access, First Amendment and preliminary-relief controversy. Parts I, II and IV carry eight direct votes. The seven Associates agree both that relocating interviews is not inherently expressive and that O’Brien independently sustains the restriction if expressive, while the Chief withholds both Part III propositions. This requires a partial join but neither a second lead writer nor a separate opinion. Each proposition clears the five-vote threshold independently. The nine Justices at argument were Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Eight remained eligible to decide following O’Connor’s retirement and Roberts’s oath. There was no reargument or resubmission. Eight exceed the statutory quorum of six, and five votes command a majority. Decision follows plenary review on certiorari.
+
+Counts before assignment: Stone-Zsela 3, Stevens 4, O’Connor 3, Scalia 4, Kennedy 3, Souter 5, Thomas 3, Ginsburg 3, Breyer 4, Roberts 0. Last counted lead: Illinois Tool Works Inc. v. Independent Ink, Inc. Eligible: Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer. Balance pool: Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer. Chief Justice Stone-Zsela assigns the signed opinion to Ginsburg. The seven Associates support all four parts and the same preliminary disposition. The Chief supports the judgment but cannot carry Part III. Fit governs; the opinion need not be divided among authors. Ginsburg applied the common role-and-impairment test in Dale, distinguished lawful program limits from censorship of independent advocacy in writing Velazquez, and examined the evidentiary fit of an incidental speech burden in Turner. Those grounds equip her to address the funding claim on its own terms and connect the practical recruiting interest to the alternative conduct holding without treating the size of the grant as dispositive. The final formulation retains all seven full joins and the partial join by the Chief.
+
+## Controlling holdings
+
+Ginsburg’s Parts I, II and IV carry the votes of all eight participating Justices. Part III carries the votes of Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+**I. Who may sue and what access is required.** FAIR may seek prospective relief for its members. At least one member school must change its recruiting practice or risk covered funds. That injury is traceable to enforcement and an injunction would redress it. The claim concerns the members’ common interest in their recruiting policies and can be resolved without individual participation. One plaintiff with standing suffices.
+
+The 2004 amendment applies to funds made available for fiscal year 2005 and later. Under 10 U.S.C. §983(b)(1), covered contracts and grants become unavailable to an institution, including its subelements, upon a determination by the Secretary of Defense that the institution or any subelement has a policy or practice that prohibits or effectively prevents the Secretary of a military department or the Secretary of Homeland Security from gaining recruiting access to campus, or to students aged seventeen or older on campus, at least equal in quality and scope to that provided to any other employer. The measure is the best actual opportunity the school offers an employer. Both parties accept that reading. The contrary proposal from friends of the Court would allow a formally uniform nondiscrimination policy to bar effective military access. The terms Congress enacted require comparable facilities, scheduling and communications in practice.
+
+Section 983(d) covers Defense funds, the specified Labor–Health and Human Services–Education and related-agency appropriations, and funds for Homeland Security, the National Nuclear Security Administration, Transportation and the Central Intelligence Agency. Funds solely for student financial assistance, related administrative expenses or costs of attendance remain available for those purposes. Under §983(c), the restriction ceases or does not apply if the Secretary of Defense determines that the institution and all its subelements have ended the policy or practice, or that the institution has a longstanding policy of pacifism based on historical religious affiliation. Neither determination is established here.
+
+**II. Access, speech and association.** A school that provides a recruiting service may be required to give a visiting military recruiter equal access where the recruiter speaks for the military and the school remains free to express its own views. Providing a room, scheduling an interview, distributing a notice or sending an ordinary recruiting email on the same terms as for other employers conveys the opportunity to students. It does not require the school to endorse the employer or adopt prescribed wording. The military is identifiable as the speaker, and the school may criticize the policy, disclaim agreement, teach its own views and organize counterprotests.
+
+*Barnette* and *Wooley* protected people against compelled affirmations or display of a government message. *Hurley*, *Tornillo* and *Pacific Gas* protected the composition of an organizer’s or editor’s own speech. A recruiting service does not present an expressive program assembled by the school from the messages of the employers using it. As in *PruneYard*, listeners can distinguish the visitor’s speech from that of the host. Providing ordinary facilities and incidental logistical help also differs from an assessment financing another speaker’s advocacy.
+
+*Boy Scouts of America v. Dale* requires evidence of the organization’s actual message, a role for the included person in communicating that message, and material impairment of the organization’s expression. Accepting the schools’ expressed opposition to discrimination, an outside recruiter enters as a visitor for another employer. The recruiter joins neither the faculty nor the student body and has no role as the school’s instructor, exemplar or spokesperson. The schools and their members remain free to advocate together. Membership choices, editorial decisions and control over teaching retain their own protections.
+
+**III. Expressive conduct and the alternative justification.** Moving military interviews off campus does not by itself communicate a school’s reason for doing so. The school remains free to explain its objections. Even assuming the exclusion qualifies as expressive conduct, the equivalent-access requirement independently satisfies *United States v. O’Brien*. Congress has power to raise and support armies and provide and maintain a navy. Effective military recruiting is a substantial interest unrelated to suppressing opposition to military policy. Access inferior to that offered other employers would impair recruitment. Equivalent access imposes no greater incidental restriction than is essential to achieving the recruiting interest. As *United States v. Albertini* explains, the Constitution does not require the least restrictive conceivable alternative under this standard. Advertising, financial incentives and off-site interviews do not give recruiters that opportunity on campus. This justification concerns the incidental burden of regulating access; it does not reach a requirement to make an ideological affirmation.
+
+**IV. Conditioning federal funds.** Congress may condition the specified funds on providing the same access it could constitutionally require directly. The schools’ disagreement with the military’s policy does not make this condition a surrender of their right to speak or associate. *Legal Services Corp. v. Velazquez* bars a restriction that distorts independent advocacy within the funded activity. Schools here remain free to express their views both within the recruiting service and in their instruction. *Kansas v. United States* requires a separate inquiry where the practical operation of a threatened loss leaves no genuine choice. No independent coercion claim is developed here, and no challenge to a personnel classification or a particular discharge is presented.
+
+## Continuity
+
+For an institution receiving covered funds, the comparison is with the most favorable recruiting access it actually provides other employers. The First Amendment permits that requirement when the recruiter speaks independently and the institution retains control of its teaching, criticism and advocacy. A demand that the school itself affirm an ideology or change the content of its curriculum would require a distinct constitutional justification.
+
+The case returns for proceedings consistent with denial of the requested preliminary injunction. The Government may administer the access condition under the statute. Actual withholding of covered funds turns on the Secretary’s statutory determination.
+
+No separate opinion was filed.
+
+## Sources and status
+
+The Third Circuit decision at 390 F.3d 219 and the procedural recitations at 547 U.S. 47, 52 n.2, 54 n.3, 55–70, support the remedy below, member-school interests, amici’s alternative construction and the comparison employers. The statutory text and transition are in Pub. L. 106-65, §549(a); Pub. L. 107-296, §1704(b); and Pub. L. 108-375, §552. The dated decisions and prior public writings supply Dale’s actual disposition, the conditions doctrine, and the separate equality and military holdings. No completed funding withdrawal, statutory exemption ruling or independently litigated coercion claim is presumed.
+
+Research cutoff and effective date: 2006-03-06. The issue-specific opening authorities and dated public-law projection are preserved in the chunk’s entering-law materials. The vote, opinion scope and mandate are effective on that date. The chunk validation records the interface checks.
+
+## Audit annex
+
+The historical participating Associates joined all grounds for reversal. The case is decided on the same First Amendment issues, but the controlling Dale decision permitted enforcement of the access law in the adult-leader case. Its actual majority holding supplies the test. The seven Associates retain their direct joins in the expressive-conduct holding and alternative. Their judgments do not enlarge the grounds supported by the Chief’s supplement.
+
+| Associate | Reconciled disposition, opinion join and separate position |
+|---|---|
+| Stevens | Reverse and remand. His Dale majority and Part IV joins would accept proof of an institutional position yet still require a role and material impairment. His American Library Association and Thomasson dissents concerned an actual loss of lawful material or a penalty on the speaker’s own declaration. Here criticism is fully available. Joins standing, access, speech, association, the O’Brien alternative, conditional funding and remedy. No separate writing. |
+| Scalia | Reverse and remand and join each of those grounds. His Dale dissent protected an adult leader chosen to exemplify a group’s teachings. The recruiter is a visitor hired by another employer and the school makes no compelled declaration. Even a direct requirement is valid on this record. His substantive disagreement in Dale and his broader latitude for defining subsidies in Velazquez do not require a separate writing. |
+| Kennedy | Reverse and remand and join each ground. His Dale dissent depended on state selection of an instructional exemplar. His American Library Association concurrence and Turner opinion examined practical access and governmental fit. The recruiter’s message is identifiable, no institutional teaching changes and geographically inferior access would frustrate recruitment. Neither a disclaimer requirement nor a new equality judgment follows. No separate writing. |
+| Souter | Reverse and remand and join each ground. He wrote Hurley’s protection of the private parade and the controlling Dale inquiry. Crediting the school’s expression leaves the recruiter without an institutional expressive role. His Finley dissent and Johanns separate writing on private advocacy and accountable authorship support preserving the ability to criticize the identified speaker. No need to repeat Dale Part IV. No separate writing. |
+| Thomas | Reverse and remand and join each ground at the stated scope. His Dale dissent involved chosen expressive leadership. His Johanns concurrence distinguished objectively forced attribution to an individual. The school supplies an ordinary service under which the employer is identified. He supports direct regulation and the funding mechanism on this claim without embracing an unlimited spending defense. No separate writing. |
+| Ginsburg | Reverse and remand and join each ground. She wrote Velazquez, joined Dale’s common and additional grounds and disputed the demonstrated fit of a particular speech burden in Turner. The equal-access requirement serves recruiting without censoring a professional, selecting a school speaker, or directing an academic view. No separate writing. |
+| Breyer | Reverse and remand and join each ground. His Dale joins and Turner and American Library Association concurrences examined the practical role, actual burden, available alternatives and government interest. The outside recruiter uses services other employers already receive, and the school remains free to criticize. No separate writing and no broader ruling on coercion. |
+
+**Historical departure:** All seven preserve the historical result and the core equal-access, speech, association and funding conclusions. The Dale comparison must use the controlling message-role-impairment decision that permitted enforcement. Souter wrote it and Stevens, Ginsburg and Breyer joined it. Scalia, Kennedy and Thomas dissented there because inclusion of the adult leader materially affected the organization’s teaching, a premise absent for an outside recruiter. A separate showing of coercion remains available under the Kansas decision all seven joined. Nothing in the historical vote supports deciding that unpresented claim or the constitutionality of a military personnel classification here.
+
+## Public Projection
+
+## Event
+
+Rumsfeld v. Forum for Academic and Institutional Rights, Inc. (FAIR), No. 04-1152, on certiorari to the Third Circuit. Argued December 6, 2005. Decided March 6, 2006. In 2003, law schools, faculties and others challenged the Solomon Amendment, which conditions specified university funds on access for military recruiting. Member schools sought to limit access because military personnel policy conflicted with their opposition to discrimination against gay people. The district court denied a preliminary injunction. The Third Circuit reversed and directed preliminary relief. The questions concern the access Congress required in its 2004 amendment and whether that condition violates freedom of speech or expressive association. The separate provisions on ROTC in §983(a) and student directory information in §983(b)(2) are outside the challenge.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer participated. Justice O’Connor heard argument and retired on January 31, 2006, before decision. Justice Roberts joined the Court that day, after argument, and did not participate.
+
+## Public Action
+
+The Court reverses the Third Circuit and remands the case.
+
+## Judgment & Remedy
+
+Reversed and remanded, 8–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. FAIR has not shown a likelihood of success on its First Amendment challenge to the equal-access condition. The Third Circuit’s direction to grant a preliminary injunction is set aside.
+
+## Opinion Topology
+
+Ginsburg delivered the opinion of the Court. Stevens, Scalia, Kennedy, Souter, Thomas and Breyer joined it in full. Chief Justice Stone-Zsela joined Parts I, II and IV and the judgment. Part III, on the schools’ exclusion as expressive conduct and the alternative justification for regulating it, has seven votes.
+
+## Holdings
+
+Ginsburg’s Parts I, II and IV carry the votes of all eight participating Justices. Part III carries the votes of Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+**I. Who may sue and what access is required.** FAIR may seek prospective relief for its members. At least one member school must change its recruiting practice or risk covered funds. That injury is traceable to enforcement and an injunction would redress it. The claim concerns the members’ common interest in their recruiting policies and can be resolved without individual participation. One plaintiff with standing suffices.
+
+The 2004 amendment applies to funds made available for fiscal year 2005 and later. Under 10 U.S.C. §983(b)(1), covered contracts and grants become unavailable to an institution, including its subelements, upon a determination by the Secretary of Defense that the institution or any subelement has a policy or practice that prohibits or effectively prevents the Secretary of a military department or the Secretary of Homeland Security from gaining recruiting access to campus, or to students aged seventeen or older on campus, at least equal in quality and scope to that provided to any other employer. The measure is the best actual opportunity the school offers an employer. Both parties accept that reading. The contrary proposal from friends of the Court would allow a formally uniform nondiscrimination policy to bar effective military access. The terms Congress enacted require comparable facilities, scheduling and communications in practice.
+
+Section 983(d) covers Defense funds, the specified Labor–Health and Human Services–Education and related-agency appropriations, and funds for Homeland Security, the National Nuclear Security Administration, Transportation and the Central Intelligence Agency. Funds solely for student financial assistance, related administrative expenses or costs of attendance remain available for those purposes. Under §983(c), the restriction ceases or does not apply if the Secretary of Defense determines that the institution and all its subelements have ended the policy or practice, or that the institution has a longstanding policy of pacifism based on historical religious affiliation. Neither determination is established here.
+
+**II. Access, speech and association.** A school that provides a recruiting service may be required to give a visiting military recruiter equal access where the recruiter speaks for the military and the school remains free to express its own views. Providing a room, scheduling an interview, distributing a notice or sending an ordinary recruiting email on the same terms as for other employers conveys the opportunity to students. It does not require the school to endorse the employer or adopt prescribed wording. The military is identifiable as the speaker, and the school may criticize the policy, disclaim agreement, teach its own views and organize counterprotests.
+
+*Barnette* and *Wooley* protected people against compelled affirmations or display of a government message. *Hurley*, *Tornillo* and *Pacific Gas* protected the composition of an organizer’s or editor’s own speech. A recruiting service does not present an expressive program assembled by the school from the messages of the employers using it. As in *PruneYard*, listeners can distinguish the visitor’s speech from that of the host. Providing ordinary facilities and incidental logistical help also differs from an assessment financing another speaker’s advocacy.
+
+*Boy Scouts of America v. Dale* requires evidence of the organization’s actual message, a role for the included person in communicating that message, and material impairment of the organization’s expression. Accepting the schools’ expressed opposition to discrimination, an outside recruiter enters as a visitor for another employer. The recruiter joins neither the faculty nor the student body and has no role as the school’s instructor, exemplar or spokesperson. The schools and their members remain free to advocate together. Membership choices, editorial decisions and control over teaching retain their own protections.
+
+**III. Expressive conduct and the alternative justification.** Moving military interviews off campus does not by itself communicate a school’s reason for doing so. The school remains free to explain its objections. Even assuming the exclusion qualifies as expressive conduct, the equivalent-access requirement independently satisfies *United States v. O’Brien*. Congress has power to raise and support armies and provide and maintain a navy. Effective military recruiting is a substantial interest unrelated to suppressing opposition to military policy. Access inferior to that offered other employers would impair recruitment. Equivalent access imposes no greater incidental restriction than is essential to achieving the recruiting interest. As *United States v. Albertini* explains, the Constitution does not require the least restrictive conceivable alternative under this standard. Advertising, financial incentives and off-site interviews do not give recruiters that opportunity on campus. This justification concerns the incidental burden of regulating access; it does not reach a requirement to make an ideological affirmation.
+
+**IV. Conditioning federal funds.** Congress may condition the specified funds on providing the same access it could constitutionally require directly. The schools’ disagreement with the military’s policy does not make this condition a surrender of their right to speak or associate. *Legal Services Corp. v. Velazquez* bars a restriction that distorts independent advocacy within the funded activity. Schools here remain free to express their views both within the recruiting service and in their instruction. *Kansas v. United States* requires a separate inquiry where the practical operation of a threatened loss leaves no genuine choice. No independent coercion claim is developed here, and no challenge to a personnel classification or a particular discharge is presented.
+
+## Precedent Treatment
+
+- *West Virginia State Board of Education v. Barnette*. The First Amendment protects the right to refuse to salute the flag and profess a prescribed belief. An ordinary recruiting notice asks the school to affirm no belief.
+- *Wooley v. Maynard*. Government may not force an individual to display its ideological message. Providing a service to an identifiable outside speaker does not require such a display.
+- *Hurley v. Irish-American Gay, Lesbian and Bisexual Group of Boston*. A private parade organizer controls the composition of its own expressive product. A school’s recruiting service gives visitors access without incorporating their positions into a school message.
+- *Miami Herald Publishing Co. v. Tornillo*. The right to decide what to print protects editorial content; ordinary recruiting schedules do not perform that editorial function.
+- *Pacific Gas & Electric Co. v. Public Utilities Commission*. Compelled carriage that changes a speaker’s own presentation raises a distinct expressive injury. The school may speak freely in response to the recruiter.
+- *PruneYard Shopping Center v. Robins*. Access can be required where the visitors’ views remain their own and the host may disavow them. The same attribution distinction applies here.
+- *Boy Scouts of America v. Dale*. Its controlling message, role and material-impairment inquiry permitted enforcement on the showing made there and governs here. A sincere institutional policy alone cannot establish that an outside interviewer speaks for the school.
+- *United States v. O’Brien*. Its four conditions govern the incidental restriction even if the schools’ exclusion carries an expressive message.
+- *United States v. Albertini*. An alternative means of pursuing the governmental objective does not itself defeat a properly tailored regulation under *O’Brien*.
+- *Legal Services Corp. v. Velazquez*. The restriction on arguments within independent legal representation impermissibly distorted the funded activity. Access here leaves institutional advocacy intact.
+- *Kansas v. United States*. The formal option to decline a grant does not settle a developed claim of actual compulsion. Its inquiry into genuine choice survives.
+- *Shahar v. Bowers*. Intermediate scrutiny governs actual sexual-orientation classifications and deliberate proxies. That rule remains distinct from review of recruiting access.
+- *Thomasson v. Perry*. The judgment on the military’s use of a statement as a genuinely rebuttable inference of conduct stands subject to *Shahar* where an orientation classification or deliberate proxy is involved.
+- *Richenberg v. Cohen*. Its disposition turned on genuine consideration of rebuttal in the individual discharge. It remains subject to the same classification rule.
+
+## Law After Decision
+
+For an institution receiving covered funds, the comparison is with the most favorable recruiting access it actually provides other employers. The First Amendment permits that requirement when the recruiter speaks independently and the institution retains control of its teaching, criticism and advocacy. A demand that the school itself affirm an ideology or change the content of its curriculum would require a distinct constitutional justification.
+
+## Separate Writings
+
+No separate opinion was filed.
+
+## Procedure After Action
+
+The case returns for proceedings consistent with denial of the requested preliminary injunction. The Government may administer the access condition under the statute. Actual withholding of covered funds turns on the Secretary’s statutory determination.
+
+## Source Notes
+
+No. 04-1152. Third Circuit, 390 F.3d 219. U.S. Const., Art. I, §8, and Amdt. 1. 10 U.S.C. §983(b)(1), (c), (d). Pub. L. 106-65, §549(a), 113 Stat. 609–611; Pub. L. 107-296, §1704(b), 116 Stat. 2314; Pub. L. 108-375, §552(a)–(f), 118 Stat. 1911–1912.

@@ -2,9 +2,9 @@
 
 ## Entering law and chronology
 
-Twenty-nine of the 106 scheduled events are complete through January 23, 2006. Seventy-seven scheduled events remain open. O’Connor’s retirement and Roberts’s oath on January 31, followed by the February 1 circuit reallotment, precede the February 21 merits calendar. The December 7 cases shared one entering-law baseline across chunks, as did the uncoordinated cases on each January release date.
+Forty-three of the 106 scheduled Court events are complete through March 6, 2006. Sixty-three scheduled events remain open. The January 31 succession and February 1 circuit allotments took effect before this chunk. Decisions issued together on each release date share the law effective before that date.
 
-The November 23, 2026 editions of [Holdings](../../../state/holdings/INDEX.md), [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) and [Standing State](../../../state/STANDING_STATE.md) carry the law and institutional setting through June 27, 2005. The divergence date is October 7, 1991. The following decisions supplement that baseline on their respective dates. The [manifest](manifest.md) carries the full calendar, the three undated original actions and the two scheduled institutional changes.
+The November 23, 2026 editions of [Holdings](../../../state/holdings/INDEX.md), [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) and [Standing State](../../../state/STANDING_STATE.md) carry the law and institutional setting through June 27, 2005. The divergence date is October 7, 1991. The following decisions supplement that baseline on their respective dates. The [manifest](manifest.md) carries the full calendar, the three undated original actions and the two effective institutional changes.
 
 ## Effective public law by date
 
@@ -124,6 +124,62 @@ The regional practice allowing an appellate new trial for evidentiary insufficie
 
 A speaker that establishes a live application of §203 may invoke McConnell's protections for its own issue advocacy or functional nonprofit characteristics. The court must distinguish coverage under the primary definition, constitutional authority to restrict a particular communication and financing, and the scope of effective relief. The speaker's own evidence must support recurrence when the challenged window has expired.
 
+### Ash v. Tyson Foods, Inc., No. 05-379. · 2006-02-21
+
+A court reviewing a discrimination verdict must consider contextual language and comparative qualifications for the light they shed on the motive for the challenged decision. The categorical modifier requirement and the Eleventh Circuit’s extraordinary-disparity formula can no longer govern that inquiry.
+
+### Buckeye Check Cashing, Inc. v. Cardegna, No. 04-1264. · 2006-02-21
+
+The initial decisionmaker turns on what the challenge attacks. A generally applicable invalidity defense to the acknowledged transaction follows the dispute into arbitration. Calling the transaction void does not shift that defense to a state court.
+
+### Gonzales v. O Centro Espírita Beneficente União do Vegetal, No. 04-1084. · 2006-02-21
+
+A federal RFRA claimant receives the benefit of an evidentiary tie on the Government’s justification when likely success is assessed. Classifying the substance or identifying an applicable treaty supplies relevant evidence. Federal officials must still show why this claimant’s regulated use threatens the interest they seek to protect.
+
+### Lance v. Dennis, No. 05-555. · 2006-02-21
+
+A federal court considering a nonparty’s challenge must distinguish a claim of appellate jurisdiction from the asserted binding effect of a state judgment. A judgment can furnish a defense without depriving the district court of original jurisdiction.
+
+### Ministry of Defense and Support for Armed Forces of the Islamic Republic of Iran v. Elahi, No. 04-1095. · 2006-02-21
+
+A creditor relying on §1610 must establish the owner’s statutory category and the commercial connection required for that category. A disputed classification cannot be supplied by attributing one litigant’s words to another.
+
+### Arbaugh v. Y & H Corp., No. 04-944 · 2006-02-22
+
+Courts must look for a clear congressional indication before treating a statutory coverage threshold as jurisdictional. Title VII plaintiffs bear the burden of establishing covered-employer status when timely disputed. For a timely workforce dispute, *Walters* directs courts to count the actual employment relationships on the qualifying working days. Once a defendant has litigated through trial and judgment, Rule 12(h)(3) cannot give it another opportunity to contest that element.
+
+### Dolan v. United States Postal Service, No. 04-848 · 2006-02-22
+
+Courts applying §2680(b) must identify whether failed conveyance caused the complained-of injury. That inquiry covers consequential losses and bodily harm from damaged or misdelivered mail as well as the value of an item lost in transit. The claimant’s status as sender or recipient, the point in delivery at which the injury occurred, and physical contact with mail do not decide the issue. An ordinary tort claim arising from an independent delivery hazard proceeds through the other statutory and local-law requirements.
+
+### Domino’s Pizza, Inc. v. McDonald, No. 04-593 · 2006-02-22
+
+For existing and prospective contracts alike, a court must identify the contractual right the plaintiff possessed or would have obtained and how intentional racial discrimination impaired it. A shareholder, officer or agent who claims only derivative consequences from interference with a corporate contract cannot recover under §1981 on that basis. Whether the plaintiff suffered a personal loss and whether that plaintiff held rights in the affected relationship are separate inquiries.
+
+### Oregon v. Guzek, No. 04-928 · 2006-02-22
+
+A State may give a new capital sentencing jury access to the trial alibi record and restrict additional or repeated live alibi testimony when the defense uses it solely to dispute the final determination of guilt in the circumstances described here. Evidence about a convicted defendant’s actual role or responsibility may independently bear on punishment. The use for which evidence is offered matters when a state court applies this ruling, including when it assesses a proffer to contradict the prosecution’s account of the defendant’s role.
+
+### Scheidler v. National Organization for Women, Inc., Nos. 04-1244 and 04-1352 (consolidated with Operation Rescue v. National Organization for Women, Inc.). · 2006-02-28
+
+A separate verdict question cannot reopen a predicate already adjudicated under a binding mandate. This judgment governs the parties and class bound by the RICO decree. Claims under the Freedom of Access to Clinic Entrances Act or state law, and any rights under the separate American Coalition of Life Activists threat judgment, depend on their own elements, proceedings and judgments.
+
+### Texaco Inc. v. Dagher, Nos. 04-805 and 04-814, consolidated with Shell Oil Co. v. Dagher. · 2006-02-28
+
+A joint venture may set the price of its own jointly produced and marketed goods without committing per se horizontal price fixing. A plaintiff relying on abbreviated proof must identify an evident injury to competition. Even if examined as an ancillary decision, setting a price for the venture’s products is integral to selling them. A restraint on a parent’s independent business, or a challenge to formation of the venture, presents a different competitive question.
+
+### Illinois Tool Works Inc. v. Independent Ink, Inc., No. 04-1329. · 2006-03-01
+
+Courts must assess proof of economic power over the tying market, whether the challenged condition accompanies a patent license or sale or involves exclusive purchases of supplies. A patent may matter to that factual inquiry. It gives the claimant no evidentiary head start and gives the patent holder no categorical immunity from an independently proved tie. Metering or differentiated prices may support an ordinary inference on market evidence. Neither creates a presumption by itself or in combination with a patent.
+
+### Rumsfeld v. Forum for Academic and Institutional Rights, Inc., No. 04-1152. · 2006-03-06
+
+For an institution receiving covered funds, the comparison is with the most favorable recruiting access it actually provides other employers. The First Amendment permits that requirement when the recruiter speaks independently and the institution retains control of its teaching, criticism and advocacy. A demand that the school itself affirm an ideology or change the content of its curriculum would require a distinct constitutional justification.
+
+### Schering-Plough Corp. v. Federal Trade Commission, 402 F.3d 1056 (11th Cir. 2005), No. 04-10688 below. · 2006-03-06
+
+Courts must assess whether value bought a real loss of competition, using the evidence of what the patent, litigation, licenses and negotiated entry date would otherwise have allowed. If the Commission finds such a restraint, its proof must survive whole-record review for each agreement, and its remedy must fit the violation established against each respondent.
+
 ## Material published separate positions
 
 ### Nader v. Connor, 388 F.3d 137 (5th Cir. 2004), district docket A-04-CA-264-LY. · 2005-11-14
@@ -234,6 +290,38 @@ Thomas dissents, joined by Scalia and Kennedy. A uniform rule may regulate a Sta
 
 Thomas concurs in part and in the judgment, joined by Scalia and Kennedy. Their Maine Right to Life, Bartlett and McConnell reasoning allows context to explain an electoral direction conveyed by an advertisement. It cannot create that direction where the communication reasonably asks constituents to influence pending legislation. Wedding, Loan and Waiting each urge listeners to contact two sitting senators who could act on filibusters. All three communicate a genuine legislative request. WRTL's separate criticism of Feingold and its affiliated PAC's electoral choices do not turn that request into an appeal to defeat him. The three Justices would hold each script protected against the treasury-financing prohibition and remand for any prospective protection supported for those messages or materially equivalent applications. That resolution would make decision of the separate nonprofit and individual-account theories unnecessary for these scripts.
 
+### Buckeye Check Cashing, Inc. v. Cardegna, No. 04-1264. · 2006-02-21
+
+Thomas would affirm. In his view Congress framed the Federal Arbitration Act for federal proceedings and gave state courts no command to enforce the federal arbitration regime. He adheres to his dissents in *Allied-Bruce*, *Casarotto* and *Bazzle*. Florida may therefore have its own courts apply its rule against enforcing an arbitration provision in a contract unenforceable under Florida law. His objection concerns the forum in which federal law operates and does not depend on the ultimate validity of the loan charges.
+
+### Lance v. Dennis, No. 05-555. · 2006-02-21
+
+**Ginsburg, joined by Souter, concurring.** Stevens gives a persuasive account of the legislature’s intervention and Colorado’s treatment of judgments in public-interest litigation. The parties should be able to address Colorado law fully before a court rules that the citizens are bound. Ginsburg and Souter therefore join the Court’s disposition and rationale in full.
+
+**Stevens, dissenting.** *Rooker* correctly distinguished original from appellate jurisdiction, and *Exxon Mobil* curtailed the overreading of *Feldman*. Stevens would nevertheless affirm. Under §1738 and Colorado’s issue-preclusion rule in *Michaelson*, the same Elections Clause issue was actually resolved by a final judgment after a full and fair opportunity to litigate. The attorney general represented the public in *Salazar*, and the General Assembly intervened to defend the legislative map. *McNichols* and *Atchison* recognize privity in public-interest litigation of this kind. Stevens considers those conditions satisfied here. He would also sustain dismissal of the Petition Clause claim. *Smith v. Arkansas State Highway Employees* and *Minnesota State Board for Community Colleges v. Knight* protect the opportunity to petition government without requiring it to give the requested response or make the petition effective.
+
+### Dolan v. United States Postal Service, No. 04-848 · 2006-02-22
+
+**Thomas, dissenting.** Thomas would affirm. In ordinary usage at the time of enactment, transmission encompassed handling and forwarding mail through its placement at the patron’s destination. A claim arising from negligent performance of that final act therefore fits the exception. As his dissent in *Gustafson v. Alloyd Co.* explains, a court needs a textual reason to narrow a word merely because its neighbors have a smaller reach. The different terms here can each retain their ordinary force. *Kosak* preserved liability for negligent driving, a different activity from handling and delivering mail. In Thomas’s view, the statute draws that distinction by conduct. It supplies no reason to distinguish between a patron cut by broken contents and one injured by tripping over an intact package. The availability of registration or insurance offers limited guidance because it typically protects the sender and may omit losses of sentimental value; discretionary settlements can reach other injuries. Independently, even if the two readings are equally plausible, *Lane v. Peña*, *United States v. White Mountain Apache Tribe* and his position in *United States v. Williams* require a genuine ambiguity in the scope of consent, including its exceptions, to be resolved for the United States. Both grounds would bar Barbara Dolan’s claim irrespective of fault under local law. No other Justice joined.
+
+### Domino’s Pizza, Inc. v. McDonald, No. 04-593 · 2006-02-22
+
+**Stone-Zsela, concurring in part and concurring in the judgment.** The Chief joins the personal-right requirement and the dismissal. *United States v. Bestfoods* distinguishes consequences attributable merely to corporate ownership from liability resting on a direct, independent legal basis. The same distinction applies here to rights. In the Chief’s view, when governing law gives an intended beneficiary an enforceable right under a contract, that right belongs to the beneficiary even though someone else signed. A racially impaired right of that kind, or a personal proposed bargain blocked by discrimination, remains within §1981 upon proof of its requirements. McDonald pleads neither. The Chief therefore declines to reserve the beneficiary question to the extent governing law already recognizes such an enforceable individual entitlement. No other Justice joined.
+
+### Oregon v. Guzek, No. 04-928 · 2006-02-22
+
+**Scalia, joined by Thomas, concurring in the judgment.** Once guilt has been adjudicated, the Eighth Amendment gives the defendant no right to offer evidence or argument at sentencing solely to create residual doubt about whether he committed the offense. Sentencing determines punishment, and guilt has already been litigated. Those two facts suffice. Scalia objects to making the availability of trial evidence part of the constitutional analysis. That approach implies an entitlement to some minimum presentation of innocence evidence and invites litigation about how much is enough. History offers little support for such a right. The opinions in *Franklin*, the practice of conducting penalty-only retrials, and lower courts’ consistent rejection of a general residual-doubt right support a categorical distinction. *Green* concerned critical evidence of independent sentencing significance. A proffer concerning the defendant’s culpability for the crime, or actual impeachment of specific sentencing testimony, is different from an alibi offered solely to disprove guilt. These Justices would vacate and remand and would leave the concrete impeachment question to Oregon.
+
+**Stone-Zsela, concurring in Part II and dissenting from the merits disposition.** The Chief agrees that this Court may review the Oregon court’s federal ruling. He would affirm that ruling on the ground that a new sentencing jury deciding between life and death may need reliable evidence of nonparticipation even though the conviction remains final. *Green* involved unusually trustworthy evidence, but its reason extends to a relevant witness whose live testimony can be tested by cross-examination. *Tennard* protects the independent mitigating use of supported evidence, and *Buchanan* asks whether the sentencer has an effective means of considering it. Neither case had decided this alibi question. *Franklin* rejected particular sentencing instructions and leaves room for the narrower right he would recognize. The collateral-review doctrines of *Schlup* and *Herrera* supply no threshold for admitting evidence to decide punishment.
+
+The defense must identify the testimony and its material use in deciding whether death is appropriate. The trial court may enforce ordinary rules of relevance and reliability and may restrict genuinely cumulative proof. In the Chief’s view, the earlier jury’s rejection of the alibi and the availability of a transcript cannot alone answer what live testimony adds for jurors who have never heard the witness. Oregon should rule on the actual proffer and specific objections, permit the mother’s relevant live testimony, cross-examination and proportionate rebuttal, and instruct the jury that the conviction stands while the testimony may bear on the penalty. An alibi that also answers adverse sentencing proof must be considered for that use. The sentencer determines its weight. No other Justice joined.
+
+### Schering-Plough Corp. v. Federal Trade Commission, 402 F.3d 1056 (11th Cir. 2005), No. 04-10688 below. · 2006-03-06
+
+**Breyer, joined by Stevens and Ginsburg, concurring.** They join the common judgment and governing standards but would uphold both FTC violation findings now. *California Dental* directs attention to how postponing entry can benefit both the incumbent and a paid challenger at customers’ expense. Under *Universal Camera* and *Allentown Mack*, a supported inference remains the Commission’s to draw. For Upsher, the timing and unconditional size of the payment, and evidence that its amount did not follow Schering’s estimate of the licensed products’ value, permit the inference that Schering paid for delay as well as real assets. The judge’s contrary assessment and the genuine niacin-license evidence do not compel rejection of that inference. For ESI, payment of $10 million when the generic obtained approval linked the extra transfer to the moment ESI became a more immediate competitive threat. The Commission could distinguish that transfer from licenses and costs despite the mediator’s involvement. These Justices would have the Eleventh Circuit consider only the remaining objections to relief.
+
+**Scalia, joined by Thomas, concurring in part and dissenting in part.** They join the rejection of categorical immunity and the rules of proof and appellate review. They would nevertheless affirm because the panel’s evidentiary grounds independently support its judgment. *NYNEX Corp. v. Discon, Inc.* requires an identified mechanism of injury to competition. *Allentown Mack* requires evidence supporting the particular inference the Commission drew. The documented commercial interest in Upsher’s niacin product, forecasts comparable to an earlier appraisal and later disappointing performance leave too little evidence that the payment bought an earlier competitive opportunity. For ESI, the court-supervised negotiations, contested infringement and regulatory risks support alternative explanations for the contingent transfer. The record does not adequately connect that payment to an obtainable earlier entry or a realistically forgone opportunity to compete. Neither Justice requires a patent judgment or proof of an exact but-for date. Both would leave the order set aside.
+
 ## Current procedure
 
 **Dye v. Hofbauer, No. 04-8384.** (2005-10-11). The Sixth Circuit must consider the misconduct claim and any other federal claims properly presented, including any remaining defenses. It may return issues requiring further proceedings to the district court.
@@ -324,13 +412,73 @@ The Federal Circuit must remove the sufficiency-based retrial order and give eff
 
 The district court must proceed as expeditiously as possible under §403(a)(4). Before granting relief it must resolve any genuine remaining issue of a live prospective application. It must determine the constitutional application to each communication and address the preserved financing alternatives where material. A renewed interim request is governed by ordinary equitable standards applied to the timing of the election and the evidence of threatened injury. Any injunction must bind the proper enforcement officials and identify the protected messages or supported recurring applications.
 
+### Ash v. Tyson Foods, Inc., No. 05-379. · 2006-02-21
+
+The Eleventh Circuit must determine whether either error affected each ruling. For Ash it had sustained judgment as a matter of law for Tyson. The alternative new-trial order remains to be considered if that judgment cannot stand. For Hithon it had found sufficient evidence for a jury but sustained the alternative new-trial order on the evidence supporting punitive damages and the amount of compensation. The court must consider the reach of those independent grounds before determining what relief follows.
+
+### Buckeye Check Cashing, Inc. v. Cardegna, No. 04-1264. · 2006-02-21
+
+On remand Florida must identify any actually preserved separate defense to the arbitration agreement. If none defeats that agreement, the court must compel the agreed arbitration of the whole-transaction usury claim and the relief it supports.
+
+### Gonzales v. O Centro Espírita Beneficente União do Vegetal, No. 04-1084. · 2006-02-21
+
+Federal permits are required for importation. Persons in positions of church authority must maintain custody of the tea, and the church must warn particularly susceptible members of the risks. The Government may seek expedited suspension or revocation on evidence of actual adverse health effects or a particularly dangerous DMT concentration in a shipment. The district court may enforce the conditions, consider materially different evidence and make the particularized findings needed to modify the injunction or enter final relief.
+
+### Lance v. Dennis, No. 05-555. · 2006-02-21
+
+The district court must consider Article III standing and any properly presented preclusion defense, including Colorado law and the representation required by due process, before adjudicating a surviving Elections Clause claim. The Colorado Supreme Court’s judgment continues to govern the map.
+
+### Ministry of Defense and Support for Armed Forces of the Islamic Republic of Iran v. Elahi, No. 04-1095. · 2006-02-21
+
+The Ninth Circuit must give the parties a fair opportunity to address whether the Ministry is integral to the foreign state or a qualifying agency or instrumentality. It must then decide the conditions for execution against the identified asset and any properly preserved alternative. Vacatur removes the appellate basis for enforcing the lien and leaves collection to that determination.
+
+### Arbaugh v. Y & H Corp., No. 04-944 · 2006-02-22
+
+The case returns through the Fifth Circuit for removal of the jurisdictional vacatur and restoration of the federal and supplemental adjudication. The district court may address any independently preserved outstanding matter before enforcement of the judgment.
+
+### Dolan v. United States Postal Service, No. 04-848 · 2006-02-22
+
+The case returns through the Third Circuit for adjudication of Barbara Dolan’s claim against the United States. Under *Olson* the district court must identify a private-person duty in like circumstances under the law of the place and determine whether Dolan establishes negligence, causation and recoverable damages, subject to applicable defenses and remaining statutory requirements. The dismissal of her husband’s unexhausted claim stands.
+
+### Domino’s Pizza, Inc. v. McDonald, No. 04-593 · 2006-02-22
+
+The case returns with the dismissal of McDonald’s individual statutory claim restored on the pleadings. Any independently available and properly requested pleading procedure remains governed by its ordinary requirements.
+
+### Oregon v. Guzek, No. 04-928 · 2006-02-22
+
+The case returns to the Oregon Supreme Court for proceedings consistent with the federal ruling and for the previously ordered fourth sentencing hearing. Oregon may determine what its own statute independently permits. If the prosecution uses the former testimony and the defense presses its impeachment contention, the state courts may consider that distinct proffer in its actual setting.
+
+### Scheidler v. National Organization for Women, Inc., Nos. 04-1244 and 04-1352 (consolidated with Operation Rescue v. National Organization for Women, Inc.). · 2006-02-28
+
+On remand, the lower courts must give effect to judgment for defendants in both dockets, remove the treble-damages liability and dissolve the nationwide injunction. The four findings may not be retried as a basis for that relief.
+
+### Texaco Inc. v. Dagher, Nos. 04-805 and 04-814, consolidated with Shell Oil Co. v. Dagher. · 2006-02-28
+
+Both cases return for implementation of summary judgment for the companies. The dealers’ two challenges to Equilon’s common pricing are concluded.
+
+### Illinois Tool Works Inc. v. Independent Ink, Inc., No. 04-1329. · 2006-03-01
+
+On remand, allow reasonable development of evidence concerning the relevant tying market and power, and other issues material to the remaining §1 claim. Both sides may submit and contest evidence. The district court must apply ordinary summary-judgment and trial rules to separate products shown by consumer demand, conditioning, sufficient tying-market power, a substantial amount of tied commerce, and the competitive injury and causation required for the relief sought. If the plaintiff’s proof fails on a required element, the claim fails; disputed material facts supported by sufficient proof proceed under the ordinary rules.
+
+### Rumsfeld v. Forum for Academic and Institutional Rights, Inc., No. 04-1152. · 2006-03-06
+
+The case returns for proceedings consistent with denial of the requested preliminary injunction. The Government may administer the access condition under the statute. Actual withholding of covered funds turns on the Secretary’s statutory determination.
+
+### Schering-Plough Corp. v. Federal Trade Commission, 402 F.3d 1056 (11th Cir. 2005), No. 04-10688 below. · 2006-03-06
+
+The Eleventh Circuit must review each finding and then any remaining challenge to relief. The FTC’s ten-year order covers patent settlements in which a generic applicant receives value and agrees to suspend work on or sale of the challenged product. Paragraph II permits a settlement if the respondent holds the new-drug approval or filed the generic application, the holder gives the applicant at most a license for entry before patent expiry and the lesser of $2 million or the holder’s expected remaining litigation costs, and the respondent gives the FTC advance notice. Paragraph III also covers agreements to withhold another product eligible for generic approval when there is neither a written infringement allegation concerning that product nor a good-faith opinion of counsel that disclosure to the holder would draw one.
+
+Paragraph IV addresses pending litigation in which the parties do not agree to dismissal, the holder gives value to the generic applicant and the applicant agrees to suspend sales of its product or another with the same active ingredient. A party may ask the court for relief on its own. For a joint stipulation seeking a preliminary injunction under Rule 65, the respondent must furnish the court with the proposed agreement and the FTC’s complaint and order in this matter, notify the FTC at least 30 days before submitting the stipulation, and allow the FTC to seek participation without opposition. The court must issue an order to which the agreement conforms, or the FTC must determine at the respondent’s request that the stipulation raises no §5 issue.
+
+Under paragraph V the respondent must write to the FTC Secretary at least 30 days before consummating an agreement covered by paragraph II or IV. For a paragraph II settlement, a timely request for additional information extends the wait until 30 days after complete production. For paragraph IV the respondent may execute the agreement when the initial period expires. The respondent may request early termination of the initial waiting period from the Director of the Bureau of Competition. The court of appeals may enforce terms supported by a sustained violation, modify or set aside unsupported terms, or return issues requiring findings, reasons or narrower relief to the Commission. AHP’s separate consent order stands.
+
 ## Court and participation
 
 All nine seats are occupied at the opening. Alex-Lamar Stone-Zsela is Chief Justice. The Associates, in descending seniority, are Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Standing State records no opening vacancy or oath-date condition. [Standing State §1](../../../state/STANDING_STATE.md#1-current-court)
 
-O'Connor remains in office through her departure on January 31, 2006. John G. Roberts Jr. takes the judicial oath later that day in her associate seat. Stone-Zsela remains Chief Justice. Associate seniority after the oath is Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. This is the accession at the historical Alito timing. Alito does not join this Court. The transition falls between the last chunk 2 event on January 23 and the first chunk 3 event on February 21. [Composition register, transition record](../../../foundation/COURT_COMPOSITION.md#transition-record)
+O’Connor retired on January 31, 2006. John G. Roberts Jr. took the judicial oath later that day in her associate seat. Stone-Zsela remains Chief Justice. Associate seniority after the oath is Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. This is the accession at the historical Alito timing. Alito does not join this Court. The transition falls between the last chunk 2 event on January 23 and the first chunk 3 event on February 21. [Composition register, transition record](../../../foundation/COURT_COMPOSITION.md#transition-record)
 
-The complete circuit reallotment takes effect February 1, 2006. [August 3 allotment order](../../../foundation/COURT_COMPOSITION.md#order-effective-august-3-1994). [February 1 allotment order](../../../foundation/COURT_COMPOSITION.md#order-effective-february-1-2006).
+The complete circuit reallotment took effect February 1, 2006. [August 3 allotment order](../../../foundation/COURT_COMPOSITION.md#order-effective-august-3-1994). [February 1 allotment order](../../../foundation/COURT_COMPOSITION.md#order-effective-february-1-2006).
 
 | Circuit | Through January 31, 2006 | From February 1, 2006 |
 |---|---|---|
@@ -348,7 +496,7 @@ The complete circuit reallotment takes effect February 1, 2006. [August 3 allotm
 | Eleventh Circuit | Clarence Thomas | Clarence Thomas |
 | Federal Circuit | Alex-Lamar Stone-Zsela | Alex-Lamar Stone-Zsela |
 
-Participation is determined at argument or submission and again at decision, with six constituting a quorum. A Justice who leaves before judgment casts no vote. Roberts cannot participate in a case argued before his January 31 oath unless the Court hears reargument. A matter submitted before a Justice joined may be resubmitted after the Justice takes office. Justice Thomas took no part in Wachovia. The other fourteen chunk 2 proceedings included the Chief and all eight opening Associates. Roberts was outside the Court throughout this calendar. Each completed decision states the actual participating lineup. [Engine §6](../../../foundation/ENGINE.md#6-procedure-participation-and-reachability)
+Participation is determined at argument or submission and again at decision, with six constituting a quorum. A Justice who leaves before judgment casts no vote. Roberts cannot participate in a case argued before his January 31 oath unless the Court hears reargument. A matter submitted before a Justice joined may be resubmitted after the Justice takes office. Justice Thomas took no part in Wachovia. The other fourteen chunk 2 proceedings included the Chief and all eight opening Associates. Roberts was outside the Court for the first two chunks. In chunk 3 he sat on the three February 21 paper dispositions after redistribution and on the March 6 written submission in Schering-Plough. The ten cases argued before his oath were decided by the other eight sitting Justices. Each completed decision states the actual participating lineup. [Engine §6](../../../foundation/ENGINE.md#6-procedure-participation-and-reachability)
 
 Since October 7, 1991, the Circuit Justice refers a listed application for interim relief to the full Court for disposition by the participating majority. The order issues in the Court's name, identifies the presenting Justice and recites the referral. Since October 2, 1995, the Circuit Justice or qualified substitute may take necessary temporary action pending the Court's decision. Each participating Justice signs a statement on each Court action deciding relief. The Circuit Justice or acting substitute signs an explanation at final disposition, including when dissenting. The Chief Justice certifies the published action for issuance, or the most senior available, nonrecused Associate Justice does so if the Chief is unavailable or recused. Necessary emergency relief may precede the writings or certification. A reasoned merits or threshold opinion resolving an application supplies the attributed explanations without a separate certification. An application outside the inventory follows ordinary Circuit Justice practice. [Standing State §3](../../../state/STANDING_STATE.md#3-standing-practices)
 
@@ -368,7 +516,6 @@ At each subsequent event, only an effective prior ruling on the relevant questio
 
 | Chunk | Matters to check at the event |
 |---|---|
-| 3 | For *O Centro*, check any earlier administrative drug-control rule in *Gonzales v. Oregon* against the distinct statute. For *Ash*, check *Unitherm* for the scope of preserved posttrial review. For *Dolan*, check *Olson* on the private-person analogue. For *Arbaugh*, check *Eberhart* on claim-processing rules and forfeiture while distinguishing statutory coverage. For *Schering-Plough*, check *Illinois Tool Works* on patent-related proof and distinguish the joint venture in *Dagher*. |
 | 4–5 | For *Sarhank*, check *Buckeye Check Cashing* on separability and *Arbaugh* on jurisdiction. For *Day*, check *Evans* on the pendency premise separately from who may raise timeliness. *American Jewish Congress* identifies *Eulitt* (June 20, 2005) as prior-term law. |
 | 6 | For *Brigham City*, distinguish the consent issue in *Randolph* from emergency aid. For *Garcetti*, check *Hosty* on attribution and immunity against the existing public-employment authorities. *Anza* and *Mohawk* share June 5 and a proximate-cause issue. Use the common pre-date baseline absent an established sequence. |
 | 7 | In *Hudson*, the entry violation is conceded. *Randolph* and *Brigham City* concern whether entry was lawful. For *Kircher*, check *Dabit* on the preclusion defense separately from appellate jurisdiction over a remand. For *Empire HealthChoice*, distinguish *Sereboff* on ERISA reimbursement from jurisdiction under the federal employee health benefits statute. For *Rapanos*, distinguish *S. D. Warren* on certification from *Deaton* on tributaries. For *Bennett*, test the scope of *Hartman* on causation and *Garcetti* on employment. For *Fernandez-Vargas*, distinguish other immigration proceedings from the temporal question. |
