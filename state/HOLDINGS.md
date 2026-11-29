@@ -12289,7 +12289,7 @@ For compact measurement and compensation in Kansas, December 7, 2004, No. 105, O
 
 **Proposition-level authority:** Breyer’s opinion of the Court, unanimous; all nine Justices join every holding and corresponding disposition.
 
-**Limits and questions not reached:** The deferred matters concern calibration and future compliance. The accepted 1997?1999 period ruling does not dispose of distinct calibration, acreage, credit or monitoring objections; a developed dispute remains returnable when it can affect compliance or relief.
+**Limits and questions not reached:** The deferred matters concern calibration and future compliance. The accepted 1997–1999 period ruling does not dispose of distinct calibration, acreage, credit or monitoring objections; a developed dispute remains returnable when it can affect compliance or relief.
 
 **Operative remedy or transition:** The fifteen identified questions may await decision-material information through the existing reference. The conforming decree must preserve either State’s ability to return a concrete dispute to the Special Master and the Supreme Court’s ultimate independent review and correction of demonstrated noncompliance.
 
