@@ -4,21 +4,21 @@
 
 | Effective date | Case or matter | Event | Posture after event |
 |---|---|---|---|
-| December 7, 2005 | United States v. Ickes | Merits decision | Conviction and denial of suppression affirmed. |
-| January 10, 2006 | Evans v. Chavis | Merits decision | Tolling judgment reversed. The Ninth Circuit must recalculate the filing period. |
-| January 10, 2006 | United States v. Georgia and Goodman v. Georgia | Consolidated merits decision | Categorical immunity ruling reversed in part and vacated in part. Both cases return under one mandate. |
-| January 10, 2006 | Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc. | Merits decision | Remanded for judgment for Volvo on the federal claim. The state franchise judgment stands. |
-| January 11, 2006 | Brown v. Sanders | Merits decision | Convictions stand. A conditional writ bars execution pending review of the sentence and any necessary correction. |
-| January 17, 2006 | Entergy Services, Inc. v. Federal Energy Regulatory Commission | Merits decision | Denial of Entergy’s petition affirmed. Refunds proceed under the Commission’s orders. |
-| January 17, 2006 | Gonzales v. Oregon | Merits decision | Judgment setting aside the Attorney General’s directive affirmed. |
-| January 17, 2006 | Wachovia Bank, N.A. v. Schmidt | Merits decision | Remanded for the outstanding arbitration appeal once the remaining requirements for jurisdiction are confirmed. |
-| January 18, 2006 | Ayotte v. Planned Parenthood of Northern New England | Merits decision | Emergency protection sustained. The injunction remains in effect while the lower courts determine the scope of final relief. |
-| January 18, 2006 | Rice v. Collins | Merits decision | Habeas ruling reversed and remanded for denial of the claim concerning Juror 16. |
-| January 18, 2006 | Will v. Hallock | Merits decision | Remanded to dismiss the immediate appeal. The suit against the agents returns to the District Court. |
-| January 23, 2006 | Alaska v. United States | Final decree | Decree entered and Special Master discharged. The Court retains jurisdiction to give effect to the decree. |
-| January 23, 2006 | Central Virginia Community College v. Katz | Merits decision | Denial of state immunity affirmed. The bankruptcy proceedings resume. |
-| January 23, 2006 | Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc. | Merits decision | New-trial judgment reversed. The verdict regains effect on the sufficiency challenge. |
-| January 23, 2006 | Wisconsin Right to Life, Inc. v. Federal Election Commission | Merits decision | Dismissal vacated. The three-judge District Court must resolve any disputed facts about a continuing controversy before deciding the live claims. |
+| December 7, 2005 | *United States v. Ickes* | Merits decision | The conviction stands. |
+| January 10, 2006 | *Evans v. Chavis* | Merits decision | Remanded for the federal limitations calculation. |
+| January 10, 2006 | *United States v. Georgia* and *Goodman v. Georgia* | Merits decision | Both cases remanded under one mandate for claim-by-claim adjudication. |
+| January 10, 2006 | *Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc.* | Merits decision | Remanded for judgment for Volvo on the federal claim. The state franchise judgment stands. |
+| January 11, 2006 | *Brown v. Sanders* | Merits decision | Conditional writ bars execution pending review of the sentence and any necessary state correction. |
+| January 17, 2006 | *Entergy Services, Inc. v. Federal Energy Regulatory Commission* | Merits decision | Refunds of the covered wholesale mischarges proceed under the Commission’s orders. |
+| January 17, 2006 | *Gonzales v. Oregon* | Merits decision | The Ninth Circuit’s relief against enforcement of the directive stands. |
+| January 17, 2006 | *Wachovia Bank, N.A. v. Schmidt* | Merits decision | Remanded for the outstanding arbitration appeal once the remaining jurisdictional requirements are confirmed. |
+| January 18, 2006 | *Ayotte v. Planned Parenthood of Northern New England* | Merits decision | Remanded to determine the scope of relief. The existing injunction remains in effect. |
+| January 18, 2006 | *Rice v. Collins* | Merits decision | Remanded for denial of the claim concerning Juror 16. |
+| January 18, 2006 | *Will v. Hallock* | Merits decision | Remanded for dismissal of the interlocutory appeal. |
+| January 23, 2006 | *Alaska v. United States* | Final decree | Final decree entered. The Court retains jurisdiction to give it effect. |
+| January 23, 2006 | *Central Virginia Community College v. Katz* | Merits decision | Preference proceedings resume in the Bankruptcy Court. |
+| January 23, 2006 | *Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.* | Merits decision | The Federal Circuit must implement the reversal. The verdict regains effect on this challenge. |
+| January 23, 2006 | *Wisconsin Right to Life, Inc. v. Federal Election Commission* | Merits decision | Remanded to the three-judge District Court for prompt proceedings on the as-applied challenge. |
 
 ## Decisions and Dispositions
 
@@ -26,35 +26,60 @@
 
 Merits decision, December 7, 2005
 
-The Fourth Circuit upheld John Ickes’s conviction and the denial of his motion to suppress files found on a computer and disks he carried into the United States. On submission of the merits, the Court considered whether the customs statute reaches the contents of those files and whether the Constitution permitted officers to examine them at the border.
+#### Chronology and Posture
+
+On submission. The Fourth Circuit upheld John Ickes’s conviction and the denial of his motion to suppress files found on a computer and disks carried into the United States. On review of that final judgment the Court considers the customs statute’s coverage and the constitutional grounds for examining the files at the border.
+
+All nine Justices participated at submission and decision.
 
 #### Judgment
 
-**Affirmed, 9–0.**
+**The Fourth Circuit’s judgment upholding the conviction and denying suppression is affirmed, 9–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer. All nine participated at submission and decision.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
-O’CONNOR, J., delivered the opinion of a unanimous Court. STONE-ZSELA, C. J., filed a concurring opinion, in which STEVENS and GINSBURG, JJ., joined. SCALIA, J., filed a concurring opinion, in which KENNEDY and THOMAS, JJ., joined. All nine joined both holdings in full.
+#### Opinions
 
-#### The customs statute
+O’CONNOR, J., delivered the opinion of a unanimous Court. STONE-ZSELA, C. J., filed a concurring opinion, in which STEVENS and GINSBURG, JJ., joined. SCALIA, J., filed a concurring opinion, in which KENNEDY and THOMAS, JJ., joined.
 
-Under 19 U.S.C. § 1581(a), a customs officer inspecting a vehicle entering the United States may examine a computer or disk carried in it to identify prohibited material stored there. The statute reaches an article and its contents whatever form the traveler uses to carry them. Here the object of the inspection was the pictures themselves. Examining the outside of a disk could not reveal them. *United States v. Ramsey*, 431 U.S. 606, applied the border exception to a supported inspection of incoming mail. A file’s capacity to carry protected expression likewise does not exempt it from a lawful inspection for imported contraband.
+#### Holdings
 
-#### The Fourth Amendment
+##### The customs statute reaches the contents of media brought across the border
 
-The border exception permits a warrantless examination when the Government establishes an actual crossing, particularized grounds to suspect the locally carried media contain prohibited imports, and an inspection reasonably directed and confined to finding those imports. Before opening the files, officers examining Ickes’s van as it entered from Canada found physical photographs and other evidence pointing to prohibited images. They searched the computer and some seventy-five disks for that same material. Neither what they found in the files nor Ickes’s later statement could justify the earlier step. The amount of private information a device can hold bears on how officers conduct an inspection. This one remained within the scope of the evidence the officers already had.
+Under 19 U.S.C. §1581(a), an officer inspecting an entering vehicle may examine a computer or disk carried in it to identify prohibited material stored there. The statute covers articles and their contents regardless of the format used to carry them. The object of the search here was the pictures themselves. Inspecting the outside of a disk could not identify them. The fact that a file contains expression creates no categorical First Amendment exemption from a lawful inspection for contraband. *United States v. Ramsey* recognizes the border-search power when the imported article can carry expression.
 
-*United States v. Flores-Montano*, 541 U.S. 149, permits reversible physical inspection of a vehicle compartment and preserves review of the reasonableness of the search’s execution. *United States v. Montoya de Hernandez*, 473 U.S. 531, distinguishes ordinary inspection from detention sufficiently intrusive to require individualized grounds. *Kyllo v. United States*, 533 U.S. 27, requires a warrant or an applicable exception for the acquisition of protected information. The actual entry and supported scope of this inspection supplied the exception here. Evidence obtained on that showing is admissible over the statutory and categorical constitutional objections Ickes raises. No majority settled the minimum showing for an examination of stored contents in the absence of individualized suspicion.
+##### The search was reasonable on the facts known before officers opened the files
 
-#### Separate opinions
+When the Government establishes actual entry, particularized grounds to suspect that locally carried media contain prohibited imports and a search reasonably directed and confined to identifying those imports, the border exception permits that inspection without a warrant.
 
-Chief Justice Stone-Zsela would require particularized reasonable suspicion before officers examine stored digital contents. A device can disclose extensive private records and lawful expression. As *Montoya de Hernandez* illustrates, the degree of intrusion can change what the Government must show at the border. The officers had reason to suspect these media and sought the contraband that gave rise to their suspicion. That suspicion alone would not justify a materially more intrusive method or a search unrelated to the suspected offense.
+The officers inspected a van entering from Canada and found physical photographs and other evidence pointing to prohibited images before they examined the computer and some seventy-five disks for the same material. The resulting discovery and Ickes’s later statement cannot justify the earlier step. The quantity of information a device can hold matters to how a search is conducted. Here the inspection remained tied to the material the officers had reason to seek. *Flores-Montano* permits ordinary examination of vehicle compartments but preserves independent review of how a search is executed. *Kyllo* requires legal justification for the actual acquisition of protected information. On this record the border exception supplies it. There is no majority on whether an inspection of stored contents at actual entry always requires individualized suspicion.
 
-Justice Scalia would permit ordinary inspection of locally carried files for imported contraband without individualized suspicion. Crossing the border supplies authority to inspect what the traveler brings in, including contents whose prohibited character appears only when opened. The inspection must still be reasonably conducted. A materially different intrusion would require examination on its own facts.
+#### Precedent Treatment
 
-The Fourth Circuit’s judgment denying suppression stands, and Ickes’s conviction remains in effect. U.S. Const., amends. I and IV. 393 F.3d 501, 502–07 (4th Cir. 2005).
+- *United States v. Ramsey*, 431 U.S. 606, supplies the actual-border exception and rejects a categorical objection based on the expressive medium. It involved a supported inspection of incoming mail.
+- *United States v. Flores-Montano*, 541 U.S. 149, continues to govern reversible physical inspection of a vehicle at the border. The Court applies its requirement of reasonable execution to the different examination here.
+- *United States v. Montoya de Hernandez*, 473 U.S. 531, distinguishes routine inspection from an intrusion that requires individualized grounds. Its detention rule informs the inquiry into the degree of intrusion.
+- *Kyllo v. United States*, 533 U.S. 27, requires a warrant or an applicable exception for the informational search it protects. The justification here comes from actual entry and the supported scope of the border inspection.
 
-**End of entry: United States v. Ickes, merits decision, December 7, 2005.**
+#### Law After Decision
+
+Customs officers may examine the locally stored contents of media brought across the border under §1581(a). On a showing of the actual crossing, antecedent particularized suspicion and reasonable execution directed at the suspected imported material, the evidence is admissible over the statutory and categorical constitutional objections raised here. The minimum showing on a suspicionless examination remains unsettled because neither competing position commands five votes.
+
+#### Separate Opinions
+
+Chief Justice Stone-Zsela, joined by Stevens and Ginsburg, would require particularized reasonable suspicion before examining stored digital contents. A device can expose extensive private records and lawful expression. As *Montoya de Hernandez* illustrates, the degree of intrusion can change the showing the Government must make at the border. The officers had grounds to suspect these media and searched for the same contraband. The required suspicion would not alone justify a materially more intrusive method or a search unrelated to the suspected offense.
+
+Scalia, joined by Kennedy and Thomas, would allow ordinary inspection of locally carried files for imported contraband without individualized suspicion. They understand the border crossing to supply authority to inspect what the traveler brings in, including contents whose prohibited character can be detected only by opening them. They would still require reasonable execution and would assess a materially different intrusion on its own facts.
+
+#### Source Notes
+
+19 U.S.C. §1581(a). U.S. Const., Amends. I and IV. *United States v. Ickes*, 393 F.3d 501, 502–07 (4th Cir. 2005).
+
+#### Mandate, Remedy, and Stage
+
+The Fourth Circuit’s judgment stands. The conviction remains in effect.
+
+**End of entry: United States v. Ickes, Merits decision, December 7, 2005.**
 
 ---
 
@@ -62,38 +87,58 @@ The Fourth Circuit’s judgment denying suppression stands, and Ickes’s convic
 
 Merits decision, January 10, 2006
 
-Argued November 9, 2005. California sought review after the Ninth Circuit treated the interval between Chavis’s state collateral filings as time during which his application remained pending. The questions were what a federal court may infer about timeliness from an unexplained California denial and whether Chavis’s interval qualified. All nine Justices participated at argument and decision.
+#### Chronology and Posture
+
+Argued November 9, 2005. California sought review after the Ninth Circuit treated the interval between Chavis’s collateral filings as time during which his state application remained pending. The question is what a federal court may infer from California’s unexplained denial and whether the interval qualifies on this record.
+
+The California Court of Appeal ruled September 29, 1994. The petition to the California Supreme Court was filed November 5, 1997 and denied April 29, 1998. The federal petition was filed August 30, 2000.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Reversed and remanded, 9–0.**
+**The Ninth Circuit’s statutory-tolling judgment is reversed and the case remanded for the resulting limitations disposition, 9–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+#### Opinions
 
 GINSBURG, J., delivered the opinion of the Court. STEVENS, J., filed an opinion concurring in the judgment.
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
-|---|---|---|---|---|
-| Opinion of the Court | Ginsburg | Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Thomas, and Breyer | Reversal and remand | Rule and application in full |
-| Concurrence in the judgment | Stevens | Wrote alone | Reversal and remand | Separate grounds for finding the delay untimely |
+| Writing | Author | Joined by | Relationship to the judgment and scope of agreement |
+|---|---|---|---|
+| Opinion of the Court | Ginsburg | Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Thomas and Breyer | The eight join the holding and its application and vote to reverse and remand. |
+| Concurrence in the judgment | Stevens | Writing alone | Agrees on reversal and remand. |
 
-#### Time between filings
+#### Holdings
 
-Time between levels of ordinary California review is excluded from the federal limitations period under 28 U.S.C. § 2244(d)(2) only if the prisoner sought further review within the time state law allows. A clear state determination of timeliness governs. When the California Supreme Court gives no explanation, the federal court must apply California’s reasonable-time rule to the length of the delay and the evidence explaining it. A state court may reach the merits despite untimeliness, and silence resolves neither question. The fixed periods used elsewhere, frequently thirty to sixty days, offer guidance without setting a federal deadline.
+**Time between California filings counts as pending only when the prisoner sought further review within the time state law allows.** A clear state determination of timeliness governs. When the California Supreme Court denies a petition without explaining its decision, the federal court must decide from California law, the delay and its supported explanation whether the prisoner sought higher review within a reasonable time. *Carey v. Saffold* makes timely continuation the condition of interval tolling. A merits ruling can coexist with untimeliness, and silence alone does not resolve the point. The short fixed filing periods used elsewhere, frequently thirty to sixty days, can inform that judgment but do not establish a federal cutoff.
 
-The California Court of Appeal denied relief on September 29, 1994. Chavis petitioned the California Supreme Court on November 5, 1997, and that court denied relief on April 29, 1998. Given his other state proceedings and the federal limitations period’s April 24, 1996 effective date, Chavis needed to exclude all but two days of the interval between the 1994 denial and the 1997 filing. His job changed in March 1996. From February to August 1997 he had about six months of substantially unrestricted library access. Even crediting his work and lockdown explanations for the other periods, that six-month delay is unexplained and alone exceeds the time he had left. His later petition did not timely continue ordinary review, so the intervening period does not qualify for exclusion.
+Chavis needed to exclude all but two days of the interval between the September 29, 1994 denial and his November 5, 1997 petition, taking account of his other state proceedings and the federal clock’s April 24, 1996 effective date. His job changed in March 1996. From February to August 1997 he had about six months of substantially unrestricted library access. Even crediting his work and lockdown explanations for other periods, they do not explain that delay. The later petition did not timely continue ordinary review. Section 2244(d)(2) therefore does not exclude the interval between those applications. The six months alone exceed the remaining federal margin. California’s flexible rule permits attention to real impediments without presuming what the state court meant or turning the facts of this case into a deadline.
 
-#### Precedent and resulting law
+#### Precedent Treatment
 
-*Carey v. Saffold*, 536 U.S. 214, makes timely continuation a condition of treating the interval as pending and requires application of state law when the state order leaves timeliness unresolved. *Artuz v. Bennett*, 531 U.S. 4, distinguishes conditions for filing from conditions for relief, so a merits disposition does not establish timely filing. *Pace v. DiGuglielmo*, 544 U.S. 408, gives effect to state filing conditions and treats equitable protection as a separate inquiry. Work assignments and restrictions on access count for the delays they explain. Any independently preserved equitable ground depends on diligence and on whether the asserted barrier prevented filing.
+- *Carey v. Saffold*, 536 U.S. 214, covers timely intervals between levels of ordinary state review. The federal court applies California’s reasonable-time rule when the state order does not settle timeliness.
+- *Pace v. DiGuglielmo*, 544 U.S. 408, gives effect to state filing conditions and treats equitable protection as a separate inquiry into diligence and the barrier that prevented filing.
+- *Artuz v. Bennett*, 531 U.S. 4, distinguishes requirements for filing from conditions for obtaining relief. A disposition on a claim’s merits does not establish that it met a filing condition.
 
-#### Separate opinion and mandate
+#### Law After Decision
 
-Justice Stevens would start with what the California court decided. An explicit timeliness decision controls, and an express merits-only ruling would ordinarily indicate timely filing. For an unexplained order, he would draw on California’s 180-day practice in capital cases and presume delays shorter than six months timely and delays longer than six months untimely. The delay of more than three years here sufficed. He also understood citations in a later California order to indicate independently that Chavis’s second round of collateral review was untimely, though the State did not press that ground below.
+Federal courts must determine whether the later state filing timely continued ordinary review before excluding the intervening period from the federal limitations calculation. Work assignments and restrictions on access matter for the periods of delay they explain. An independently preserved equitable ground turns on its own facts, including diligence and causation.
 
-On remand, the Ninth Circuit must calculate the federal period without excluding the interval from the September 1994 denial to the November 1997 petition and must charge time only after the federal period took effect. Unless an independently preserved ground makes Chavis’s August 30, 2000 federal petition timely, it must be dismissed. 28 U.S.C. § 2244(d)(1)–(2). 382 F.3d 921 (9th Cir. 2004). 546 U.S. 189, 191–202.
+#### Separate Opinions
 
-**End of entry: Evans v. Chavis, merits decision, January 10, 2006.**
+Stevens would begin with what the California court itself decided. An explicit ruling on timeliness controls, and an express merits-only ruling would ordinarily indicate timely filing. For a silent order he would presume shorter delays of less than six months timely and delays longer than six months untimely, drawing guidance from California’s 180-day practice in capital cases. The more than three years here suffice under his rule. He also reads the citations in a later California order as independently indicating untimeliness in the second round of collateral review, although the State did not press that ground below.
+
+#### Source Notes
+
+28 U.S.C. §2244(d)(1)–(2). 382 F.3d 921 (9th Cir. 2004). 546 U.S. 189, 191–202.
+
+#### Mandate, Remedy, and Stage
+
+The Ninth Circuit must calculate the federal period without tolling the interval from the September 1994 denial to the November 1997 filing and with time charged only after the federal limitations period took effect. Unless an independently preserved ground makes the August 2000 petition timely, the petition must be dismissed.
+
+**End of entry: Evans v. Chavis, Merits decision, January 10, 2006.**
 
 ---
 
@@ -101,40 +146,65 @@ On remand, the Ninth Circuit must calculate the federal period without excluding
 
 Merits decision, January 10, 2006
 
-On writs of certiorari to the Eleventh Circuit, consolidated. Argued November 9, 2005. Goodman, a state prisoner with paraplegia, alleged that he was denied accessible sanitation, assistance with transfers, and access to prison services. The United States intervened on appeal to defend Title II of the Americans with Disabilities Act. Both petitioners challenged the ruling that Georgia was immune from Goodman’s statutory damages claims, including claims based on conduct that also violates the Eighth Amendment. All nine Justices participated at argument and decision.
+#### Chronology and Posture
+
+Consolidated cases. Argued November 9, 2005. On certiorari to the Eleventh Circuit. Goodman, a state prisoner with paraplegia, alleged that he was denied accessible sanitation, assistance and access to prison services. The United States intervened on appeal to defend Title II of the Americans with Disabilities Act. Both petitioners challenge the ruling that Georgia is immune from Goodman’s statutory damages claims, including claims concerning conduct that also violates the Eighth Amendment.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-| Judgment component in both dockets | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
+| Judgment component in Nos. 04-1203 and 04-1236 | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| Title II conduct that also violates the Fourteenth Amendment | Reversed, 9–0 | Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer | — | Georgia must answer these claims. |
-| Remaining applications of Title II | Categorical immunity ruling vacated, 9–0 | The same nine Justices | — | Remanded for decision claim by claim under a single mandate covering both dockets. |
+| Title II damages claims for conduct that also violates the Fourteenth Amendment | Reversed insofar as the Eleventh Circuit barred those claims, 9–0 | Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | The lower court must adjudicate the overlapping claims. |
+| Remaining applications of Title II | Categorical immunity ruling vacated, 9–0 | The same nine Justices | — | Remanded for consideration of each remaining claim. |
 
-SOUTER, J., delivered the opinion of a unanimous Court. STEVENS, J., filed a concurring opinion, in which GINSBURG, J., joined. All nine joined both holdings in full.
+A single mandate covers both petitions. The Eleventh Circuit’s ruling permitting amendment of the constitutional claims against individual officers stands.
 
-#### Conduct that violates both Title II and the Constitution
+#### Opinions
 
-Congress validly authorized private damages actions against a State for conduct that violates both Title II and the Fourteenth Amendment. That includes conduct violating the Eighth Amendment’s prohibition of cruel and unusual punishment as applied to the States. Congress expressly subjected States to suit in 42 U.S.C. § 12202, and § 5 of the Fourteenth Amendment empowers Congress to enforce the rights that Amendment guarantees. Even if some accommodations go beyond what the Constitution requires, Georgia’s objection on that ground cannot defeat a claim that the same conduct violated both laws.
+SOUTER, J., delivered the opinion of a unanimous Court. STEVENS, J., filed a concurring opinion, in which GINSBURG, J., joined.
 
-*Pennsylvania Department of Corrections v. Yeskey*, 524 U.S. 206, establishes that Title II covers state prisons and their services. The Court today resolves the distinct question of immunity for overlapping violations. *Farmer v. Brennan*, 511 U.S. 825, permits a finding of deliberate indifference when an official actually knows of a substantial risk of serious harm and unreasonably disregards it. An obvious danger can support an inference of actual knowledge. Goodman must establish on his claims and evidence which denials of sanitation, transfer assistance, or services violated each law.
+#### Holdings
 
-#### The inquiry for each claim
+##### The State must answer for conduct that violates both Title II and the Constitution
 
-A court must first identify the acts that violate Title II and then determine which also violate the Constitution. The claimant must meet the qualification and disability-discrimination requirements of §§ 12131–12132. A public entity must make reasonable modifications necessary to avoid disability discrimination unless it shows that the change would fundamentally alter the service, program, or activity.
+The unanimous Court holds that Congress validly authorized private Title II damages actions against a State insofar as the conduct that violates Title II also actually violates the Fourteenth Amendment, including the Eighth Amendment’s prohibition of cruel and unusual punishment as applied to the States. Section 12202 expressly subjects States to suit. Section 5 of the Fourteenth Amendment empowers Congress to enforce the rights the Amendment guarantees. Georgia’s objection that an accommodation may go beyond what the Constitution requires does not answer a claim based on the same conduct violating both laws.
 
-For conduct violating Title II alone, the court must determine whether the particular preventive obligation is congruent and proportional to the constitutional injury it addresses. *City of Boerne v. Flores*, 521 U.S. 507, requires that fit. *Tennessee v. Lane*, 541 U.S. 509, sustained accommodations fitted to the right of access to judicial proceedings. Its method applies to prison accommodations once the conduct and constitutional interest are identified. A claimant can benefit from such a valid preventive duty without proving an individual constitutional violation.
+Under *Pennsylvania Department of Corrections v. Yeskey*, state prisons and their services fall within Title II. Goodman alleged that despite his disability he was denied basic sanitation, assistance with transfers and access to services. Under *Farmer v. Brennan*, an official’s actual knowledge and unreasonable disregard of a substantial risk of serious harm can establish deliberate indifference. An obvious danger permits an inference of knowledge. Whether these alleged acts violated the statute and the Constitution must be decided on Goodman’s claims and evidence.
 
-When an independent Article I basis is properly presented, the court must determine whether Congress could regulate the activity and whether the expressly authorized remedy is an appropriate means of enforcing that duty. *Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank*, 527 U.S. 627, permits an action against a State on that showing. *Board of Trustees of the University of Alabama v. Garrett*, 531 U.S. 356, applied the Article I rule to state employment and confined its adverse § 5 ruling to Title I’s employment scope. Its employment determination does not resolve the validity of a particular prison duty.
+##### Courts must identify the duty and the power to enforce it for each claim
 
-A prisoner may therefore pursue a damages claim against a State for an overlapping violation. For a statutory-only violation, the court must identify the precise duty and the constitutional power to enforce it. Compensation in either setting depends on statutory liability and the conditions for relief under § 12133.
+The same nine Justices hold that a court must first identify conduct violating Title II, then determine which of those acts also violate the Constitution. A claimant must meet the qualification and disability-discrimination requirements of §§12131–12132, including reasonable modifications necessary to avoid disability discrimination unless the public entity shows that the change would fundamentally alter the service, program or activity.
 
-#### Separate opinion and mandate
+When conduct violates the statute alone, the court must determine whether the particular preventive obligation is congruent and proportional to the constitutional injury it addresses. *City of Boerne v. Flores* supplies that test. *Tennessee v. Lane* shows why a fitted preventive duty can reach a claimant who cannot prove an individual constitutional tort. If an independent Article I basis is properly presented, the court must also determine whether Congress could regulate that activity and whether the expressly authorized remedy is an appropriate means of enforcing the duty. *Garrett*’s conclusion about state employment does not establish either predicate for every prison service. The amended claims must identify the remaining duties before the court can determine the validity of their enforcement. Any damages depend on statutory liability and the conditions for the relief sought under §12133.
 
-Justice Stevens, joined by Justice Ginsburg, explained that confinement may leave a person with a disability dependent on the State to exercise rights of access to courts, religious exercise, and due process. The lower court should examine which rights the conditions implicate and the evidence of disability exclusion before Congress. That evidence may show how a particular accommodation prevents constitutional injury even without proof of a completed constitutional violation.
+#### Precedent Treatment
 
-The lower court must allow Goodman to clarify the acts or omissions underlying his claims and decide each under the applicable statutory, constitutional, and remedial requirements. The Eleventh Circuit’s ruling allowing him to amend his constitutional claims against the individual officers stands. Goodman remains the claimant for individual relief. The United States remains the intervenor defending federal law. U.S. Const., amend. VIII and amend. XIV, §§ 1, 5. 42 U.S.C. §§ 12131–12133, 12202. 28 C.F.R. § 35.130(b)(7) (2005). *Goodman v. Ray*, 120 Fed. Appx. 785 (11th Cir. 2004). 546 U.S. 151, 153–58.
+- *Pennsylvania Department of Corrections v. Yeskey*, 524 U.S. 206, establishes that prisons and their services are covered public entities and activities. Today’s direct-enforcement holding resolves the distinct immunity question for overlapping violations.
+- *Farmer v. Brennan*, 511 U.S. 825, supplies the actual-knowledge and unreasonable-disregard standard for the alleged prison-conditions violation, including proof by inference from obvious danger.
+- *City of Boerne v. Flores*, 521 U.S. 507, requires preventive duties to fit the constitutional injuries they address. It governs the inquiry into the scope of a residual duty.
+- *Tennessee v. Lane*, 541 U.S. 509, sustains fitted preventive accommodations for access to judicial proceedings. Its method applies to a claimed prison accommodation once the conduct and constitutional interest are identified.
+- *Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank*, 527 U.S. 627, permits an expressly authorized action against a State where the underlying Article I duty is valid and the remedy is an appropriate means of enforcement. That avenue remains available on a properly supported residual claim.
+- *Board of Trustees of the University of Alabama v. Garrett*, 531 U.S. 356, applied that Article I rule in state employment and confined its adverse §5 ruling to Title I’s employment scope. Its employment-specific determination leaves the power to enforce the particular prison duty for adjudication here.
 
-**End of entry: United States v. Georgia and Goodman v. Georgia, merits decision, January 10, 2006.**
+#### Law After Decision
+
+A prisoner may pursue a damages claim against a State for conduct that violates both Title II and a Fourteenth Amendment guarantee. A statutory-only claim requires consideration of the relevant preventive or other constitutional power, separately from statutory coverage, liability and the prerequisites for compensation.
+
+#### Separate Opinions
+
+Justice Stevens, joined by Justice Ginsburg, concurs. Confinement can leave a person with a disability dependent on the State to exercise constitutional rights, including access to courts, religious exercise and due process where implicated. The court on remand should consider the rights the particular prison conditions affect and the evidence of disability exclusion before Congress. That evidence may show why a particular reasonable accommodation prevents constitutional injury even where the claimant cannot establish a completed constitutional violation.
+
+#### Source Notes
+
+U.S. Const., Amend. VIII and Amend. XIV, §§1, 5. 42 U.S.C. §§12131–12133, 12202. 28 C.F.R. §35.130(b)(7) (2005). *Goodman v. Ray*, 120 Fed. Appx. 785 (11th Cir. 2004). The consolidated proceedings and Goodman’s allegations are reported at 546 U.S. 151, 153–58.
+
+#### Mandate, Remedy, and Stage
+
+The lower court is to permit Goodman to clarify the acts or omissions underlying his claims and adjudicate each under the applicable statutory, constitutional and remedial requirements. The United States remains the intervening party defending federal law, and Goodman remains the claimant for individual relief.
+
+**End of entry: United States v. Georgia and Goodman v. Georgia, Merits decision, January 10, 2006.**
 
 ---
 
@@ -142,36 +212,61 @@ The lower court must allow Goodman to clarify the acts or omissions underlying h
 
 Merits decision, January 10, 2006
 
-On writ of certiorari to the Eighth Circuit. Argued October 31, 2005. The Eighth Circuit sustained Reeder’s jury award under the Robinson-Patman Act. Dealers bid on specially configured trucks and bought them from Volvo after customers selected their bids. The question was whether differences in the concessions Volvo offered proved price discrimination between competing purchasers and injury to competition among them. All nine Justices participated at argument and decision.
+#### Chronology and Posture
+
+Argued October 31, 2005. On certiorari to the Eighth Circuit, which affirmed Reeder’s jury award under the Robinson-Patman Act. Dealers bid on specially configured trucks and bought from Volvo after a customer accepted a bid. The question is whether the different concessions Volvo offered on those bids supplied sufficient proof that it discriminated in price between competing purchasers and injured competition among them.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Reversed on the federal claim and remanded for judgment for Volvo on that claim, 7–2.**
+**The Eighth Circuit’s judgment on the Robinson-Patman claim is reversed and the case remanded for judgment for Volvo on that claim, 7–2.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices O’Connor, Scalia, Kennedy, Souter, Ginsburg, and Breyer.  
-**Opposing:** Justices Stevens and Thomas, who would affirm the jury’s federal verdict.
+**Supporting:** Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer.
 
-KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and O’CONNOR, SCALIA, SOUTER, GINSBURG, and BREYER, JJ., joined in full. STEVENS, J., filed a dissenting opinion, in which THOMAS, J., joined.
+**Opposing:** Stevens and Thomas, who would affirm the jury’s federal verdict.
 
-#### Competition between purchasers
+The state franchise judgment stands.
 
-A dealer invoking § 2(a) must connect different prices charged by the same seller in covered interstate sales of commodities of like grade and quality to actual competition between the favored and disfavored purchasers. The difference must create a reasonable possibility of the competitive injury the statute specifies. To recover damages, the dealer must also prove actual loss caused by the violation. A substantial, sustained price disparity among competing purchasers may establish competitive disadvantage across a market without identifying a particular lost sale. Even assuming § 2(a) reaches these competitive bids, Reeder’s proof fails.
+#### Opinions
 
-A dealer ordinarily bought a truck only after the customer chose its bid. A comparison of Reeder’s unsuccessful bid with another dealer’s purchase thus showed one offer and one purchase. Comparisons of selected completed sales to different customers showed purchases on both sides, but failed to show a pattern that disadvantaged Reeder in competing for the business. The two head-to-head contests did not close the gap. In one, Volvo matched the concessions before both dealers lost the order. In the other, it offered equal concessions while the competition was open and increased the winner’s concession only after selection. The jury could credit evidence that Volvo wanted fewer dealers and that Reeder’s profits suffered. Common territory and competition for invitations could make a sustained disparity consequential, but even viewed favorably to Reeder, these selected transactions did not establish one.
+KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and O’CONNOR, SCALIA, SOUTER, GINSBURG and BREYER, JJ., joined. STEVENS, J., filed a dissenting opinion, in which THOMAS, J., joined.
 
-#### Precedent and resulting law
+#### Holdings
 
-*FTC v. Morton Salt Co.*, 334 U.S. 37, permits an inference of injury from substantial, sustained price differences between competing purchasers. Reeder’s comparisons failed to establish that predicate. *Falls City Industries, Inc. v. Vanco Beverage, Inc.*, 460 U.S. 428, ties that inference to actual competition between purchasers and a substantial disparity. *FTC v. Sun Oil Co.*, 371 U.S. 505, locates the relevant competitive relationship at the purchaser level. *Brooke Group Ltd. v. Brown & Williamson Tobacco Corp.*, 509 U.S. 209, requires proof of competitive injury for predation. Its below-cost pricing and recoupment requirements belong to that claim. The purchaser-injury requirements of § 2(a) govern here. *Spectrum Sports, Inc. v. McQuillan*, 506 U.S. 447, distinguishes exclusionary intent from the competitive element of attempted monopolization. Volvo’s dealer-reduction plan likewise could establish motive but could not supply a missing element.
+**Different prices must affect competition between the seller’s customers.** The seven Justices joining the opinion of the Court hold that a dealer alleging discrimination under §2(a) must connect different prices charged by the same seller on covered interstate sales of commodities of like grade and quality to actual competition between the favored and disfavored purchasers. There must be a reasonable possibility of the competitive injury the statute specifies. For private damages the dealer must also prove actual injury caused by the violation. A substantial and sustained difference in prices to competing purchasers may support an inference of competitive injury under *FTC v. Morton Salt Co.* That proof can establish disadvantage across a market without identifying one particular lost sale. Even assuming §2(a) reaches these competitive bids, the dealer must establish competition between the purchasers and the required injury.
 
-In a special-order case alleging injury to competition among a seller’s customers, courts must identify completed sales, competition between the purchasers, and evidence that the discriminatory terms threatened that competition. Comparable transactions across bids can establish a pattern. Common territory and selected price differences unconnected to the purchasers’ rivalry cannot. Damages depend on loss caused by the violation.
+Here a dealer ordinarily bought a truck only after a retail customer selected its bid. Comparing Reeder’s unsuccessful bids with other dealers’ purchases compares one purchase with an offer. Comparing selected completed sales to different customers supplies two purchases but no evidence that the concessions systematically disadvantaged Reeder in competition for the business.
 
-#### Dissent and mandate
+The two contests in which dealers faced each other do not bridge that gap. Volvo matched the concessions before both dealers lost one order. On the other it gave equal concessions while the business was open and increased the winning dealer’s concession after selection.
 
-Justice Stevens, joined by Justice Thomas, would sustain the federal verdict. Dealers compete for invitations before a buyer chooses among them. A jury could find that lower discounts on comparable completed orders reduced Reeder’s margins and impaired its ability to compete for future business. The prices, the shared market, the evidence of loss, and Volvo’s dealer-reduction plan together supported the *Morton Salt* inference. Neither the timing of purchase nor the two common-customer episodes required the jury to disregard this evidence of continuing competition.
+The jury could credit the evidence that Volvo wanted fewer dealers and that Reeder’s profit suffered. Common territory and competition for invitations could make a sustained disparity consequential, as the dissent maintains. Even taking the evidence favorably to Reeder, its selected comparisons do not show such a disparity among purchasers competing for those sales. The evidence cannot sustain the federal award.
 
-The state franchise judgment stands. On remand the lower court must enter judgment for Volvo on the federal claim, remove the federal damages and trebling attributable to the antitrust verdict, and account separately for the recovery sustained by the state judgment. 15 U.S.C. §§ 13(a), 15(a). *Reeder-Simco GMC, Inc. v. Volvo GM Heavy Truck Corp.*, 374 F.3d 701 (8th Cir. 2004). 546 U.S. 164, 169–76.
+#### Precedent Treatment
 
-**End of entry: Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc., merits decision, January 10, 2006.**
+- *FTC v. Morton Salt Co.*, 334 U.S. 37, permits an inference of competitive injury from substantial, sustained price differences between competing purchasers. The selected transactions do not establish that predicate.
+- *Falls City Industries, Inc. v. Vanco Beverage, Inc.*, 460 U.S. 428, links price differences to actual competition between purchasers. It supports an inference of injury when such competition and a substantial disparity are shown.
+- *FTC v. Sun Oil Co.*, 371 U.S. 505, identifies the competitive relationship at the purchaser level, which Reeder had to establish here.
+- *Brooke Group Ltd. v. Brown & Williamson Tobacco Corp.*, 509 U.S. 209, requires proof of competitive injury on a predation claim. Its below-cost pricing and recoupment requirements belong to that claim. Section 2(a)’s purchaser-injury requirements govern here.
+- *Spectrum Sports, Inc. v. McQuillan*, 506 U.S. 447, distinguishes exclusionary intent from the independent competitive element of attempted monopolization. Volvo’s dealer-reduction plan likewise supports an inference of motive but cannot supply a missing statutory element.
+
+#### Law After Decision
+
+In a secondary-line case involving special orders, courts must identify the completed sales, the competition between the purchasers and the evidence that discriminatory terms threatened that competition. Comparable transactions across bids can establish a pattern. Common territory and selected differences unconnected to the purchasers’ rivalry do not establish one. A damages judgment requires proof of loss caused by the statutory violation.
+
+#### Separate Opinions
+
+Justice Stevens, joined by Justice Thomas, would affirm. Dealers competed for invitations before a customer chose a seller. A jury could find that lower discounts on comparable completed orders impaired Reeder’s margin and its ability to compete for future orders. The prices, shared market, loss evidence and Volvo’s plan to reduce its dealer network together supported the inference *Morton Salt* permits. Neither the timing of purchases nor the two common-customer episodes compelled the jury to disregard that evidence of continuing competition.
+
+#### Source Notes
+
+15 U.S.C. §§13(a), 15(a). *Reeder-Simco GMC, Inc. v. Volvo GM Heavy Truck Corp.*, 374 F.3d 701 (8th Cir. 2004). The bid and concession evidence is reported at 546 U.S. 164, 169–76.
+
+#### Mandate, Remedy, and Stage
+
+The lower court must remove the federal damages and trebling attributable to the antitrust verdict and account separately for recovery sustained by the state franchise judgment.
+
+**End of entry: Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc., Merits decision, January 10, 2006.**
 
 ---
 
@@ -179,56 +274,72 @@ The state franchise judgment stands. On remand the lower court must enter judgme
 
 Merits decision, January 11, 2006
 
-Argued October 11, 2005. On certiorari to the Ninth Circuit. The California Supreme Court set aside two of the four special circumstances Sanders’s jury found and affirmed his death sentence. The Ninth Circuit granted federal habeas relief from the sentence. The questions are whether the jury could weigh the two invalid findings in selecting the penalty because it could lawfully consider the underlying facts, and whether the state court’s review cured any error.
+#### Chronology and Posture
+
+Argued October 11, 2005. On certiorari to the Ninth Circuit, which granted relief from Sanders’s death sentence on federal habeas review. The California Supreme Court set aside two of the four special circumstances found by the jury and affirmed the sentence. The question is what effect the two invalid findings had on the jury’s choice of penalty when the underlying facts were also circumstances of the crime, and whether the state court’s review supplied any necessary correction.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
+| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| Death eligibility and convictions | Robbery-murder and witness-killing findings sustained, 9–0 | Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer | — | Convictions stand. Sanders remains eligible for a death sentence. |
-| Penalty selection | Affirmed, 5–4 | Chief Justice Stone-Zsela and Justices Stevens, Souter, Ginsburg, and Breyer | Justices O’Connor, Scalia, Kennedy, and Thomas | The State may not execute the uncorrected sentence. |
-| Remedial mandate | Vacated and remanded, 5–4 | Chief Justice Stone-Zsela and Justices Stevens, Souter, Ginsburg, and Breyer | Justices O’Connor, Scalia, Kennedy, and Thomas | A conditional writ bars execution pending review of the actual sentence and any necessary state correction. The dissenters would reverse the grant of sentence relief. |
+| Death eligibility and convictions | Robbery-murder and witness-killing findings remain valid, 9–0 | Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | The convictions stand. |
+| Penalty selection | Affirmed insofar as the Ninth Circuit held that the jury received an unconstitutional direction to weigh the invalid findings, 5–4 | Stone-Zsela, Stevens, Souter, Ginsburg and Breyer | O’Connor, Scalia, Kennedy and Thomas | The uncorrected sentence cannot be executed. |
+| Remedial mandate | Prior remedial direction vacated, 5–4 | Stone-Zsela, Stevens, Souter, Ginsburg and Breyer | O’Connor, Scalia, Kennedy and Thomas, who would reverse the grant of sentence relief | Remanded under a conditional writ barring execution pending review of the actual sentence and any necessary state correction. |
 
-STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, SOUTER, GINSBURG, and BREYER, JJ., joined. SCALIA, J., filed a dissenting opinion, in which O’CONNOR, KENNEDY, and THOMAS, JJ., joined.
+#### Opinions
 
-#### The jury’s choice of penalty
+STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, SOUTER, GINSBURG and BREYER, JJ., joined. SCALIA, J., filed a dissenting opinion, in which O’CONNOR, KENNEDY and THOMAS, JJ., joined.
 
-A valid special circumstance permits a jury to consider death. When the instructions direct the jury to give an invalid finding weight of its own in choosing the penalty, the jury’s authority to weigh the underlying facts under a valid factor does not cure the error.
+#### Holdings
 
-California set aside the burglary-murder finding because the jury could rely on an intent to assault that merged into the homicide. It set aside the heinousness finding because the standard was vague. The robbery-murder and witness-killing findings preserved Sanders’s eligibility. At the penalty phase, the jurors were told to consider both the facts of the crime and the special circumstances they had found, and to select death if aggravation outweighed mitigation. They could weigh the brutality of the crime, and the charge assigned no fixed value to each finding. But the separate instruction to consider the findings gave the State’s endorsement to two invalid judgments in the very balance that determined the penalty.
+##### A lawful use of the facts does not erase an instruction giving invalid findings aggravating force
 
-#### Correction of the sentence
+The five Justices joining the opinion of the Court hold that when the findings and penalty instructions direct jurors to give an invalid special circumstance a role in selecting death, permission to give the same underlying facts aggravating weight under a valid factor does not itself remove the constitutional error. A surviving valid eligibility finding permits consideration of a death sentence. Selecting death requires a constitutionally guided judgment about the penalty.
 
-On this properly reached, preserved claim, California must prove beyond a reasonable doubt that the invalid aggravation did not contribute to the jury’s choice. Otherwise, to retain a death sentence, it must obtain a constitutionally valid new penalty determination from an authorized state tribunal. The federal court may decide prejudice. It has no authority to choose California’s penalty.
+California invalidated the burglary-murder finding because the jury could rely on assault intent that merged into the homicide, and the heinousness finding because its standard was vague. The robbery-murder and witness-killing findings preserved eligibility.
 
-The reviewing court must examine the charge, the findings, the prosecutor’s argument, permissible aggravation and mitigation, and the state court’s treatment of the error. Overlap between valid and invalid factors can support a finding of harmlessness. California considered the overlap between robbery and burglary, the prosecutor’s emphasis on the brutality underlying the heinousness finding, and his reference to all four findings. That assessment neither made a fresh penalty determination nor established beyond a reasonable doubt that the invalid findings did not contribute.
+At the penalty phase the jury was told to consider both the facts of the crime and the special circumstances it had found true, and to choose death if aggravation outweighed mitigation. The dissent correctly observes that the jurors could give the brutality and other crime facts aggravating weight and were told no fixed value for each finding. The separate direction to consider the findings nevertheless gave those invalid judgments the State’s endorsement in the very balance that determined the sentence. That direction distinguishes this case from *Zant v. Stephens*, where the invalid eligibility finding did not furnish an independent direction to weigh it at selection.
 
-The Ninth Circuit expressed grave doubt about the jury’s reliance on the improper factors, found prejudice, and ordered a new penalty trial or a lesser sentence. It must now assess the added aggravating significance this charge gave the two invalid findings. If it reaches a different conclusion, it must account for its earlier grave doubt on the same record. A change in the burden alone cannot displace that prior finding of prejudice.
+##### Any cure must address the sentence actually imposed
 
-#### Precedent and resulting law
+The same five Justices hold that, on this properly reached pre-AEDPA habeas claim, the death sentence may stand if the State proves beyond a reasonable doubt that the invalid aggravation did not contribute to the jury’s choice. Otherwise the State must obtain an authorized, constitutionally valid new penalty determination if it wishes to retain a death sentence. *Stringer*, *Sochor* and *Richmond* require actual correction of invalid weighing. *Brecht* applies the State’s *Chapman* burden on this federal review. The reviewing court must examine the charge, findings, prosecution argument, permissible aggravation and mitigation, and California’s treatment of the error. Overlap can help show harmlessness. The question is whether the error contributed to this jury’s choice.
 
-- *Zant v. Stephens*, 462 U.S. 862, distinguishes eligibility from selection. The invalid finding there carried no independent direction to weigh it at selection.
-- *Stringer v. Black*, 503 U.S. 222, requires correction when an invalid aggravator enters the weighing, even if other findings preserve eligibility. The penalty instructions brought both invalid findings within that rule.
-- *Sochor v. Florida*, 504 U.S. 527, requires a substantive cure for invalid weighing. No particular words are required of the state reviewing court.
-- *Richmond v. Lewis*, 506 U.S. 40, requires actual constitutional correction and permits a conditional writ giving the State a reasonable period to accomplish it.
-- *Clemons v. Mississippi*, 494 U.S. 738, permits constitutional harmless-error review or genuine reweighing by a tribunal authorized under state law to select the penalty.
-- *Chapman v. California*, 386 U.S. 18, places on the State the burden to prove beyond a reasonable doubt that the error did not contribute to the outcome.
-- *Brecht v. Abrahamson*, 507 U.S. 619, applies that burden on federal habeas review of properly reached, preserved constitutional trial error, including its effect on a sentence.
-- Under *Lindh v. Murphy*, 521 U.S. 320, Sanders’s filing before April 24, 1996, makes the substantive review predating the Antiterrorism and Effective Death Penalty Act applicable.
+California examined the overlap between robbery and burglary, the prosecutor’s emphasis on the brutality underlying the heinousness finding, and his reference to all four findings. That was a prejudice assessment. It neither supplied a fresh penalty determination nor established to the required certainty that the invalid findings had no effect. *Sochor* requires substance, not prescribed words.
 
-In reviewing a preserved habeas claim of this kind, courts must determine what the instructions authorized the jury to weigh in addition to the facts it could properly consider. If an invalid finding entered the balance and the State cannot show harmlessness on the penalty record, any new discretionary sentencing decision belongs to an authorized state tribunal.
+The Ninth Circuit already expressed grave doubt about the jury’s reliance on the improper factors, found prejudice and ordered a new penalty trial or a lesser sentence. It must reconsider the effect of the added aggravating significance the invalid findings carried under this particular charge. California must establish beyond a reasonable doubt that this error did not contribute. If the Ninth Circuit reaches a different conclusion, it must address its earlier grave doubt on this record. A change in the burden alone would not displace the earlier adverse prejudice determination. *Clemons* permits an authorized state court to undertake a genuine new weighing without the invalid findings. The federal court may decide prejudice but may not choose California’s penalty.
 
-#### Dissent
+#### Precedent Treatment
 
-Justice Scalia would restore the denial of sentence relief. In his view, a sentencing factor is improper if it lets the jury give aggravating weight to something no valid factor authorized it to weigh. Mere admissibility of the evidence would be insufficient. Here the valid crime-circumstances factor allowed the jury to treat the acts and their brutality as reasons to choose death. The instructions assigned the two invalid labels neither a numerical increment nor independent sentencing force. The dissent read *Zant* to answer the objection that those labels lent the findings special prominence. Its protections would still govern a factor that introduced otherwise unavailable evidence, burdened protected conduct, supplied an impermissible or wholly irrelevant ground of aggravation, or turned mitigation into aggravation. Finding no constitutional selection error, the dissenters would require neither harmless-error review nor a new sentencing decision.
+- *Zant v. Stephens*, 462 U.S. 862, distinguishes eligibility from selection. The express direction to weigh the findings at selection distinguishes this case.
+- *Stringer v. Black*, 503 U.S. 222, requires correction of an invalid aggravator used in weighing even when other circumstances preserve eligibility. The direction to use the two invalid findings triggers that rule here.
+- *Sochor v. Florida*, 504 U.S. 527, requires a substantive cure for actual invalid weighing. It directs attention to what the state reviewing court established, without requiring a particular verbal formula.
+- *Richmond v. Lewis*, 506 U.S. 40, requires an actual constitutional correction and permits a conditional writ allowing the State a reasonable period for that work.
+- *Clemons v. Mississippi*, 494 U.S. 738, permits genuine reweighing by a tribunal that state law authorizes to select the penalty, or constitutional harmless-error review.
+- *Chapman v. California*, 386 U.S. 18, places on the State the burden of proving beyond a reasonable doubt that the error did not contribute to the outcome.
+- *Brecht v. Abrahamson*, 507 U.S. 619, applies that burden to properly reached, preserved constitutional trial error on federal habeas review, including its effect on the sentence.
+- *Lindh v. Murphy*, 521 U.S. 320, makes the filing of Sanders’s petition before April 24, 1996, decisive for application of pre-AEDPA substantive review.
 
-**Authorities and record.** U.S. Const., Amends. VIII, XIV. Cal. Penal Code §§ 190.2, 190.3(a). CALJIC Nos. 8.84.1 and 8.84.2. *People v. Sanders*, 51 Cal. 3d 471, 517–24 (1990). *Sanders v. Woodford*, 373 F.3d 1054 (9th Cir. 2004). The findings and sentencing procedure are reported at 546 U.S. 212, 215–17.
+#### Law After Decision
 
-#### Mandate, remedy, and stage
+Courts must distinguish a valid reason to consider the facts in aggravation from a direction giving a legally invalid finding an additional role in selecting death. If the latter entered the balance, a court reviewing this kind of preserved habeas claim must test harmlessness on the actual record at the State’s burden. After a failed showing, any new discretionary sentencing determination belongs to an authorized state tribunal.
 
-The Ninth Circuit must decide harmlessness from the penalty record within 90 days after this Court’s mandate issues. The bar on execution remains in effect until that decision. Expiration of the 90 days supplies no finding of prejudice. If California proves harmlessness beyond a reasonable doubt, the conditional writ dissolves on this claim. Otherwise, California has 180 days from that determination to complete a lawful reweighing, if state law authorizes one, or a new sentencing proceeding. If it completes neither cure in time, it must vacate the death sentence and impose a lawful lesser sentence.
+#### Separate Opinions
 
-**End of entry: Brown v. Sanders, merits decision, January 11, 2006.**
+Justice Scalia, joined by Justices O’Connor, Kennedy and Thomas, would reverse the Ninth Circuit and restore the denial of sentence relief. A factor is improper at selection if it allows the sentencer to give aggravating weight to something no valid factor authorized it to weigh. Permission merely to hear the evidence would not suffice. Here the valid crime-circumstances factor allowed the jury to treat the acts and brutality themselves as reasons for death. The charge assigned no numerical increment or independent sentencing force to the two invalid labels.
+
+On that reading *Zant* answers the objection that naming the findings gave them special prominence. Its protections still apply where an invalid factor introduces otherwise unavailable evidence, burdens protected conduct, identifies an impermissible or wholly irrelevant ground of aggravation, or turns mitigation into aggravation. Finding no constitutional selection error on this charge, the four see no occasion for a harmlessness inquiry or new sentencing.
+
+#### Source Notes
+
+U.S. Const., Amends. VIII, XIV. Cal. Penal Code §§190.2, 190.3(a). CALJIC Nos. 8.84.1 and 8.84.2. *People v. Sanders*, 51 Cal. 3d 471, 517–24 (1990); *Sanders v. Woodford*, 373 F.3d 1054 (9th Cir. 2004). The findings and sentencing procedure are reported at 546 U.S. 212, 215–17.
+
+#### Mandate, Remedy, and Stage
+
+The conditional writ bars execution pending compliance. Within 90 days after this Court’s mandate issues, the Ninth Circuit must decide from the penalty record whether California has established harmlessness beyond a reasonable doubt. The bar remains effective until actual decision. Expiration of the federal review period supplies no finding of prejudice. If the State establishes harmlessness, the writ dissolves on this claim. If it does not, California has 180 days from that determination to complete a lawful reweighing if state law authorizes it, or a new sentencing proceeding. If California fails to complete either cure in time, it must vacate the death sentence and impose a lawful lesser sentence.
+
+**End of entry: Brown v. Sanders, Merits decision, January 11, 2006.**
 
 ---
 
@@ -236,41 +347,59 @@ The Ninth Circuit must decide harmlessness from the penalty record within 90 day
 
 Merits decision, January 17, 2006
 
-On review of the D.C. Circuit’s judgment in *Entergy Services, Inc. v. FERC*, No. 03-1271, 400 F.3d 5, 6–9 (2005). That court received the case on briefs on February 22, 2005, and entered judgment denying Entergy’s petition on March 8, 2005. The case was submitted for decision here. The separate submission date is unreported. Entergy challenges federal orders requiring refunds for the energy supplied to cover a generating shortfall. The questions are whether the refunds reach a sale reserved to state regulation and whether the Commission adequately distinguished its policy of making changes in rate design prospective.
+#### Chronology and Posture
+
+On review of the D.C. Circuit’s judgment in No. 03-1271, 400 F.3d 5. The D.C. Circuit received the case on briefs on February 22, 2005 and entered judgment on March 8, 2005. The case was submitted to this Court for decision. The separate submission date is unreported. Entergy challenged federal orders requiring refunds for generator-imbalance service. The questions are whether the refunds reach a sale reserved to state regulation and whether the Commission adequately distinguished its policy of making rate-design changes prospective.
+
+All nine Justices participated at submission and decision.
 
 #### Judgment
 
-**Affirmed, 9–0**, on the Commission’s authority over the charges and its explanation for the refunds.
+**The judgment denying Entergy’s petition for review is affirmed, 9–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
-BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, O’CONNOR, SCALIA, KENNEDY, SOUTER, THOMAS, and GINSBURG, JJ., joined.
+The judgment sustains the Commission’s authority over the charges and the adequacy of its explanation. The Commission’s orders provide the refunds for the covered wholesale mischarges.
 
-#### The service covered by the charge
+#### Opinions
 
-When the governing federal arrangement requires a generation shortfall to be supplied as wholesale imbalance energy, the Commission may order a refund, within the Federal Power Act’s remedial limits, for charging the wrong customer at a state-approved retail rate. Sections 201(b), 205, and 206 require the Commission to identify the wholesale service, the federal obligation that governs it, and the charge that violated that obligation. 16 U.S.C. §§ 824(b), 824d, 824e.
+BREYER, J., delivered the opinion of a unanimous Court.
 
-The qualifying facility supplied both its industrial host and a wholesale schedule. Entergy credited output to the wholesale schedule first and billed the host at retail when generation fell short. The Commission found discrimination and required an option allowing the facility to meet the host’s load first and receive the deficient energy under the wholesale schedule. The discrimination finding is unchallenged. The Commission identified the earlier bills charging the host at retail for a deficiency properly chargeable as wholesale imbalance service. State approval sets the rate for a genuine retail sale. Putting this charge on a retail bill could not change the service to which the federal obligation applied.
+#### Holdings
 
-#### The Commission’s explanation
+##### The charge follows the wholesale service
 
-The Commission may correct earlier bills under an existing obligation if it identifies, with record support, charges to the wrong customer at the wrong rate. Its ordinary policy of making a new rate design prospective continues to govern changes to lawful designs. Entergy observes that allocating the shortfall differently changes who ultimately pays. That consequence can follow either a correction or a new design. The Commission explained what federal service gave rise to the earlier charges and why its decisions changing a lawful rate design addressed a different question.
+When the governing federal arrangement requires a generation shortfall to be supplied as wholesale imbalance energy, the Commission may order a refund within the Federal Power Act’s remedial limits for charging the wrong customer at a state-approved retail rate. Sections 201(b), 205 and 206 require identification of the actual wholesale service, the applicable federal obligation and the charge that violated it.
 
-#### Precedent and resulting law
+The qualifying facility supplied both its industrial host and a wholesale schedule. Entergy credited output to the wholesale schedule first. When output fell short, the host received a retail bill. The Commission found discrimination and required an option under which the facility could meet host load first and receive deficient energy under the wholesale schedule. The discrimination finding stands unchallenged.
 
-- *New York v. FERC*, 535 U.S. 1, ties federal authority to the actual statutory service and requires the Commission to explain how the remedy addresses the discrimination it found.
-- *Entergy Louisiana, Inc. v. Louisiana Public Service Commission*, 539 U.S. 39, permits correction where the operative federal charging obligation and the retail bills conflict.
-- *Nantahala Power & Light Co. v. Thornburg*, 476 U.S. 953, requires retail treatment to respect a binding federal wholesale charge.
-- *Motor Vehicle Manufacturers Association v. State Farm Mutual Automobile Insurance Co.*, 463 U.S. 29, requires the agency itself to answer the material objection. The Commission’s explanation of the earlier charges did so.
-- *National Cable & Telecommunications Association v. Brand X Internet Services*, 545 U.S. 967, requires courts to determine statutory boundaries independently and review the agency’s reasons for a choice within the authority delegated.
+The Commission identified the prior bills on which the host was charged at retail for a deficiency properly chargeable as wholesale imbalance service. State approval establishes the rate for a real retail sale. It cannot turn this wholesale deficiency into one, any more than retail accounting can displace a binding federal allocation under *Entergy Louisiana*.
 
-Courts must compare the obligation in force when the bill accrued with the correction the Commission ordered. The Commission may correct excess charges for an established federal service even on retail bills. States retain authority over genuine retail sales.
+##### The Commission explained the refunds
 
-#### Mandate, remedy, and stage
+A policy ordinarily applying a new rate design prospectively permits correction of past bills when the Commission identifies charges to the wrong customer at the wrong rate under the governing arrangement and the record supports that distinction. Entergy objects that changing the allocation of a shortfall changes who ultimately pays. That consequence alone cannot tell whether an order establishes a new lawful method or corrects an earlier charge. In the orders under review the Commission identified the federal service to which the earlier charges belonged and explained why its cases changing a lawful rate design governed a different situation. The agency gave the explanation that *State Farm* requires.
 
-The refunds proceed under the Commission’s orders and the applicable statutory limits. The existing tariff and accounting process govern the covered transactions, payees, periods, and amounts. Implementation disputes follow the applicable administrative review procedures.
+#### Precedent Treatment
 
-**End of entry: Entergy Services, Inc. v. Federal Energy Regulatory Commission, merits decision, January 17, 2006.**
+- *New York v. FERC*, 535 U.S. 1, applied. The actual statutory service determines the Commission’s authority, and the Commission must explain how its chosen remedy addresses the discrimination it found.
+- *Entergy Louisiana, Inc. v. Louisiana Public Service Commission*, 539 U.S. 39, applied. An operative federal charging obligation and the retail bills that conflict with it supply the predicate for correction.
+- *Nantahala Power & Light Co. v. Thornburg*, 476 U.S. 953, applied. Retail treatment must respect a binding federal wholesale charge.
+- *Motor Vehicle Manufacturers Association v. State Farm Mutual Automobile Insurance Co.*, 463 U.S. 29, applied. The agency’s own explanation must answer the material objection to its action.
+- *National Cable & Telecommunications Association v. Brand X Internet Services*, 545 U.S. 967, applied. Courts independently determine statutory boundaries and review the reasons for a choice made within delegated authority.
+
+#### Law After Decision
+
+The Commission may correct an excess charge for an established federal service even when the utility put the charge on a retail bill. Courts must compare the obligation in effect when the bill accrued with the correction the agency ordered. The Commission’s policy of prospective rate design continues to govern changes to lawful designs. States retain authority over genuine retail sales.
+
+#### Source Notes
+
+*Entergy Services, Inc. v. FERC*, 400 F.3d 5, 6–9 (D.C. Cir. 2005). Federal Power Act §§201(b), 205, 206, 16 U.S.C. §§824(b), 824d, 824e.
+
+#### Mandate, Remedy, and Stage
+
+Refunds proceed under the Commission’s orders and applicable statutory limits. The existing tariff and accounting process governs covered transactions, payees, periods and amounts. Disputes over implementation follow the applicable administrative review procedures.
+
+**End of entry: Entergy Services, Inc. v. Federal Energy Regulatory Commission, Merits decision, January 17, 2006.**
 
 ---
 
@@ -278,60 +407,82 @@ The refunds proceed under the Commission’s orders and the applicable statutory
 
 Merits decision, January 17, 2006
 
-Argued October 5, 2005. On certiorari to the Ninth Circuit. Oregon allows a competent, terminally ill adult to obtain a lethal prescription under statutory safeguards. In November 2001 the Attorney General declared that prescribing federally controlled drugs for that purpose lacks a legitimate medical purpose. The questions are whether federal prescription or registration law authorizes that categorical determination and what legal weight the directive receives.
+#### Chronology and Posture
+
+Certiorari to the Ninth Circuit, 368 F.3d 1118. Argued October 5, 2005. Oregon permits a competent, terminally ill adult to obtain a lethal prescription under statutory safeguards. The Attorney General’s November 2001 directive declared that prescribing federally controlled drugs for that purpose lacks a legitimate medical purpose. The question is whether federal prescription or registration law authorizes that determination and what weight the directive receives.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Affirmed, 7–2.**
+**The judgment setting aside the Attorney General’s directive is affirmed, 7–2.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Kennedy, Souter, Ginsburg, and Breyer.  
-**Opposing:** Justices Scalia and Thomas.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Kennedy, Souter, Ginsburg and Breyer.
 
-KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, O’CONNOR, SOUTER, GINSBURG, and BREYER, JJ., joined in full. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined in part. THOMAS, J., also filed a separate dissenting opinion.
+**Opposing:** Scalia and Thomas.
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
-|---|---|---|---|---|
-| Dissent | Scalia | Thomas in part | Would sustain the directive | Thomas joins the independent reading of prescription law, the ground for deference to the interpretation of the regulation, and the reading of the public-interest registration factor. Scalia alone gives the directive controlling weight as a statutory interpretation. |
-| Separate dissent | Thomas | No other Justice | Would sustain the directive | Independent construction of the prescribing and registration provisions |
+Federal officials may not impose prescription or registration sanctions solely on the categorical ground announced in the directive.
 
-#### Authority over prescribing
+#### Opinions
 
-The Controlled Substances Act does not authorize the Attorney General, by this directive, to declare every prescription for an assisted death permitted by Oregon law medically illegitimate. States are subject to valid federal drug laws. An officer’s authority to displace a particular state practice depends on the choice Congress entrusted to that officer.
+KENNEDY, J., delivered the opinion of the Court. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined in part. THOMAS, J., also filed a separate dissenting opinion.
 
-Congress regulated distribution and diversion, including prescriptions that only purport to serve a medical purpose. It assigned the Attorney General defined registration and dispensing duties. In scheduling drugs it provided for scientific and medical evaluations by the Secretary of Health and Human Services. Section 903 preserves compatible state law. Public health and safety bear on individual registration decisions under §§ 823(f) and 824(a). The fact that the Attorney General regards an entire practice as adverse to the public interest does not give him authority to settle its medical legitimacy. Nor do the general rulemaking and prescription provisions of §§ 821 and 829. The distinction between intending death and relieving suffering could explain a legislature’s decision to prohibit these prescriptions. It does not identify such a prohibition in this Act or a delegation of that decision to the Attorney General.
+| Writing | Author | Joined by | Relationship to the judgment and scope of agreement |
+|---|---|---|---|
+| Opinion of the Court | Kennedy | Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer | The seven join both holdings and affirm the judgment setting aside the directive. |
+| Dissent | Scalia | Thomas, in part | Both dissent. Thomas joins the independent prescription-law construction, the regulatory-deference ground and the reading of the public-interest registration factor. Scalia alone gives the directive controlling weight as a statutory interpretation. |
+| Separate dissent | Thomas | Writing alone | Dissents on his separately stated grounds. |
 
-#### Weight of the directive
+#### Holdings
 
-An interpretive directive has controlling statutory force only if Congress delegated the particular choice and the agency exercised it by an authorized means carrying the force of law. A regulation that restates the statutory limitation cannot supply that delegation. A court considers the directive’s reasons for their persuasive force.
+##### Authority to control prescribing
 
-The prescription regulation, 21 C.F.R. § 1306.04(a), requires a legitimate medical purpose and a practitioner acting in the usual course of professional practice. In this respect it carries forward the statutory condition. It leaves no separate choice about the Oregon practice for the Attorney General to resolve by interpreting his rule. The directive’s appeal to national uniformity gives no adequate account of Congress’s allocation of medical and enforcement responsibilities.
+The Controlled Substances Act does not authorize the Attorney General, by this directive, to declare every prescription issued for an assisted death permitted by Oregon law medically illegitimate. A State remains subject to valid federal drug laws. Whether a federal official may displace a particular state practice depends on the authority Congress gave that official.
 
-#### Precedent and resulting law
+Congress regulated the distribution of controlled substances, including their diversion through prescriptions that only purport to serve a medical purpose. It assigned specific registration and dispensing duties to the Attorney General. For scheduling decisions it provided for scientific and medical evaluations by the Secretary of Health and Human Services. It also preserved compatible state law in §903.
 
-- *United States v. Mead Corp.*, 533 U.S. 218, requires a delegation reaching the interpretation at issue. Authority to make rules or decide some matters does not make every interpretation controlling.
-- *National Cable & Telecommunications Association v. Brand X Internet Services*, 545 U.S. 967, requires the court independently to identify the precise choice delegated and decide whether the agency acted within it.
-- *Auer v. Robbins*, 519 U.S. 452, permits an authoritative, fair, adequately explained interpretation consistent with governing law to resolve genuine uncertainty within a delegated regulatory choice. This rule leaves no such choice about Oregon’s practice.
-- *Christensen v. Harris County*, 529 U.S. 576, bars an interpretive statement from creating a substantive obligation beyond the statute or regulation.
-- *Skidmore v. Swift & Co.*, 323 U.S. 134, gives an interpretation persuasive weight according to its reasoning, consistency, and the agency’s relevant expertise.
-- *Gonzales v. Raich*, 545 U.S. 1, recognizes Congress’s power to include local conduct in federal drug regulation. It does not allocate a medical judgment to an officer.
-- *Washington v. Glucksberg*, 521 U.S. 702, rejected a claimed constitutional right against a state prohibition. It supplies no federal prohibition here.
-- *Vacco v. Quill*, 521 U.S. 793, permits a State to distinguish intentional assistance in suicide from treatment intended to relieve pain. It gives the Attorney General no national medical standard to impose.
+The public-health-and-safety factor is relevant to an individual registration decision under §§823(f) and 824(a). Calling an entire state-authorized practice a public-interest concern does not establish that Congress entrusted its medical legitimacy to the Attorney General. Nor do the general rulemaking and prescription provisions in §§821 and 829 confer that power. The Government’s reliance on the difference between relieving suffering and intending death explains why a legislature might prohibit such prescriptions. It cannot identify a prohibition Congress enacted or a choice Congress assigned this officer.
 
-Federal authorities must identify an independent lawful ground under the Act before taking action against a practitioner prescribing under Oregon’s law. Federal requirements for scheduling, diversion, registration, and prescribing, and Oregon’s safeguards, continue to govern the persons and transactions they cover.
+##### Weight of the directive
 
-#### Dissents
+An interpretive directive obtains controlling statutory force only if Congress delegated the particular choice and the agency exercised it through an authorized means carrying the force of law. A regulation restating the relevant statutory limitation cannot furnish the missing delegation. Courts consider the directive’s reasons for the weight they earn.
 
-Justice Scalia reads the prescription regulation to supply a substantive federal test of medical purpose. He and Justice Thomas distinguish furnishing a scheduled drug to cause death from treating pain with knowledge that death may come sooner. They conclude that federal law reaches the former use even where Oregon permits it. If the regulation leaves genuine uncertainty, they would sustain the prospective interpretation under *Auer* because the Attorney General administers the prescribing rule, gave a considered explanation supported by legal analysis, read the rule consistently with its terms, and gave fair notice before individual enforcement. Both would allow intentional provision of lethal drugs to count against a practitioner on public-health-and-safety grounds. An actual registration proceeding would still require consideration of the statutory factors. Scalia would give the directive’s statutory interpretation controlling force as an exercise of registration authority.
+Under *Mead* and *Brand X*, courts independently identify the delegation and its limits. The directive is no exercise of delegated lawmaking power over this medical judgment.
 
-Justice Thomas writes separately that the physicians obtain scheduled drugs in the controlled market. He reads *Raich* to permit enforcement of the enacted federal scheme despite contrary state medical judgments and concludes that the prescribing and registration provisions already reach this use. He accepts the proposed registration factor on his own reading of the statute. The power to make a binding registration decision or issue a regulation does not give this directive the same force.
+Section 1306.04(a) requires a prescription issued for a legitimate medical purpose by a practitioner acting in the usual course of professional practice. On this question the regulation carries forward the Act’s condition. It leaves no separate delegated choice that the Attorney General can resolve by interpreting his own rule under *Auer*. The directive’s claim to national uniformity is unpersuasive under *Skidmore* because it gives no adequate account of Congress’s division of medical and enforcement responsibilities. Federal scheduling, diversion, registration and prescribing requirements remain enforceable on their own terms.
 
-**Authorities and record.** *Gonzales v. Oregon*, 546 U.S. 243. *Oregon v. Ashcroft*, 368 F.3d 1118 (9th Cir. 2004). 21 U.S.C. §§ 811, 821–824, 829, 903. 21 C.F.R. § 1306.04(a). 66 Fed. Reg. 56607 (Nov. 9, 2001). Oregon Death With Dignity Act, Or. Rev. Stat. §§ 127.800–127.897.
+#### Precedent Treatment
 
-#### Mandate, remedy, and stage
+- *United States v. Mead Corp.*, 533 U.S. 218, applied. A grant to make rules or adjudicate some matters does not make every agency interpretation controlling.
+- *National Cable & Telecommunications Association v. Brand X Internet Services*, 545 U.S. 967, applied. A court independently determines whether the statute leaves the precise choice to the agency and whether it acted within that assignment.
+- *Auer v. Robbins*, 519 U.S. 452, applied. An authoritative interpretation may resolve a genuine uncertainty within a delegated regulatory choice when it fits the governing law and reflects fair and adequately explained judgment. This regulation leaves no such choice about the Oregon practice.
+- *Christensen v. Harris County*, 529 U.S. 576, applied. An interpretive statement cannot create a substantive obligation beyond the enactment or the regulation.
+- *Skidmore v. Swift & Co.*, 323 U.S. 134, applied. The directive’s reasoning, consistency and relevant expertise determine its persuasive force.
+- *Gonzales v. Raich*, 545 U.S. 1, distinguished. Congress’s power to include local conduct in a federal drug-control scheme does not identify which medical judgments the statute assigns to an officer.
+- *Washington v. Glucksberg*, 521 U.S. 702, distinguished. Its rejection of a claimed constitutional right against a state prohibition does not supply this federal prohibition.
+- *Vacco v. Quill*, 521 U.S. 793, distinguished. A State may distinguish intentional assistance in suicide from treatment aimed at relieving pain. The decision does not assign a national medical standard to the Attorney General.
 
-The Ninth Circuit’s judgment setting aside the directive stands. Federal officials may not impose prescription or registration sanctions solely on the categorical ground it announced.
+#### Law After Decision
 
-**End of entry: Gonzales v. Oregon, merits decision, January 17, 2006.**
+Federal authorities must identify an independent, lawful ground under the Controlled Substances Act before taking action against a practitioner prescribing under Oregon’s law. Conditions for handling controlled substances and Oregon’s safeguards continue to govern the persons and transactions they cover.
+
+#### Separate Opinions
+
+**Justice Scalia, dissenting, joined in part by Justice Thomas.** The prescription regulation supplies a substantive federal test of medical purpose. Both Justices distinguish furnishing a drug to cause death from treating pain while foreseeing that death may come sooner. On their own reading, federal law reaches the former use of a scheduled drug even when Oregon permits it. If the regulation leaves genuine uncertainty, they would also sustain the Attorney General’s prospective interpretation under *Auer*. They find authority in his administration of the prescribing rule, a considered explanation in the directive and its supporting legal analysis, consistency with the governing words, and fair notice before individual enforcement.
+
+Both read the public-interest registration provisions to allow the Attorney General to count intentionally furnishing lethal drugs as an adverse public-health-and-safety factor. An actual proceeding would still require consideration of the statutory factors. Justice Scalia would give the officer’s statutory interpretation controlling weight as an exercise of registration authority.
+
+**Justice Thomas, dissenting separately.** *Raich* recognizes federal regulation of drugs within the enacted scheme despite contrary state medical judgments. These physicians procure scheduled drugs in the controlled market. In Justice Thomas’s view the Act’s prescribing and registration provisions already govern this use. He accepts the proposed registration factor on independent construction. Authority to issue a binding registration decision or regulation does not give an interpretive directive the same force.
+
+#### Source Notes
+
+*Gonzales v. Oregon*, 546 U.S. 243; *Oregon v. Ashcroft*, 368 F.3d 1118 (9th Cir. 2004). 21 U.S.C. §§811, 821–824, 829, 903; 21 C.F.R. §1306.04(a); 66 Fed. Reg. 56607 (Nov. 9, 2001); Oregon Death With Dignity Act, Or. Rev. Stat. §§127.800–127.897. The proceeding concerns the categorical directive.
+
+#### Mandate, Remedy, and Stage
+
+The Ninth Circuit’s relief against enforcement of the directive stands.
+
+**End of entry: Gonzales v. Oregon, Merits decision, January 17, 2006.**
 
 ---
 
@@ -339,41 +490,54 @@ The Ninth Circuit’s judgment setting aside the directive stands. Federal offic
 
 Merits decision, January 17, 2006
 
-Argued November 28, 2005. On certiorari to the Fourth Circuit, 388 F.3d 414 (2004). Wachovia filed a separate federal petition to compel arbitration of its dispute with South Carolina citizens. The District Court denied the petition on the merits. The Fourth Circuit vacated that ruling and directed dismissal because Wachovia had branches in South Carolina. The question is where a national bank is a citizen for purposes of diversity jurisdiction under 28 U.S.C. § 1348.
+#### Chronology and Posture
+
+Certiorari to the Fourth Circuit, 388 F.3d 414. Argued November 28, 2005. Wachovia separately petitioned in federal court to compel arbitration of a dispute with South Carolina citizens. The district court denied the petition on the merits. The Fourth Circuit vacated the ruling and directed dismissal because Wachovia operated branches in South Carolina. The question is where a national bank is a citizen for diversity jurisdiction under 28 U.S.C. §1348.
+
+Eight Justices participated at argument and decision.
 
 #### Judgment
 
-**Reversed and remanded, 8–0.**
+**The Fourth Circuit’s judgment is reversed and the case remanded, 8–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Ginsburg, and Breyer.  
-**Not participating:** Justice Thomas.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer.
 
-SCALIA, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, O’CONNOR, KENNEDY, SOUTER, GINSBURG, and BREYER, JJ., joined.
+**Not participating:** Thomas.
 
-#### A national bank’s citizenship
+#### Opinions
 
-A national bank is a citizen of the State containing the main office named in its articles of association. Keeping a branch in another State does not by itself make the bank a citizen there under § 1348. When Wachovia filed its petition, its designated main office and its principal place of business were both in North Carolina. Its South Carolina branches supplied no ground for dismissal. The Court therefore has no occasion to decide whether a principal place of business in a different State would confer additional citizenship.
+SCALIA, J., delivered the opinion of the Court, in which all other participating Justices joined.
 
-Section 1348 assigns national banks citizenship in the States where they are respectively located. Location takes its meaning from the purpose of the provision. Congress withdrew the special access to federal court once enjoyed by federally chartered banks and gave national and state banks comparable access based on citizenship. An ordinary corporation does not acquire citizenship wherever it maintains an office. Counting every branch would largely deny widely operating national banks the diversity access Congress retained. The main office named in the articles gives the bank an ascertainable home.
+#### Holdings
 
-#### Precedent and resulting law
+**A national bank is a citizen of the State containing the main office designated in its articles of association. Maintaining a branch in another State does not by itself give the bank citizenship there under §1348.** Where the main office and principal place of business coincide, the Court has no occasion to determine whether a principal place of business in a different State would confer additional citizenship.
 
-- *Leather Manufacturers’ Bank v. Cooper*, 120 U.S. 778, places national banks on a jurisdictional footing comparable to state banks.
-- *Petri v. Commercial National Bank*, 142 U.S. 644, recognizes that national banks retain access on ordinary diversity grounds although federal incorporation alone does not establish jurisdiction.
-- *Citizens & Southern National Bank v. Bougas*, 434 U.S. 35, treated a branch as a location for venue, which concerns where suit can conveniently be heard. That holding does not determine the bank’s citizenship.
-- *Grupo Dataflux v. Atlas Global Group, L.P.*, 541 U.S. 567, measures the citizenship of the continuing parties when the action commenced.
-- *Lincoln Property Co. v. Roche*, 546 U.S. 81, directs attention to the actual litigants. It arose on removal, whereas Wachovia filed an original federal petition.
-- *Caterpillar Inc. v. Lewis*, 519 U.S. 61, concerned a removal defect cured before trial. It does not govern original jurisdiction here.
+Section 1348 assigns national banks citizenship in the States in which they are respectively located. The word *located* takes its meaning from the provision in which it appears. Earlier jurisdictional laws gave federally chartered banks special access to federal courts. Congress withdrew that preference and made national and state banks comparably situated with respect to access based on citizenship. An ordinary corporation does not become a citizen of every State where it maintains an office. Counting every branch for a national bank would largely deny widely operating banks the diversity access Congress retained. A bank’s articles identify its main office, an ascertainable home for the entity. *Bougas* treated a branch as a location under a venue statute concerned with where suit could conveniently be heard. That purpose does not determine the citizenship of the bank itself.
 
-A court must identify the bank’s designated main office at the relevant filing time. A branch address alone cannot defeat diversity. A petition to compel arbitration under § 4 of the Federal Arbitration Act still requires an independent ground for federal jurisdiction. A petitioner relying on diversity must satisfy the amount-in-controversy requirement. 28 U.S.C. §§ 1332, 1348. 9 U.S.C. § 4.
+At the filing of its federal petition, Wachovia’s designated main office and principal place of business were both in North Carolina. The adverse parties were citizens of South Carolina. The South Carolina branches therefore supplied no ground for dismissal.
 
-**Citation.** *Wachovia Bank, N.A. v. Schmidt*, 546 U.S. 303.
+#### Precedent Treatment
 
-#### Mandate, remedy, and stage
+- *Leather Manufacturers’ Bank v. Cooper*, 120 U.S. 778, applied. Congress placed national banks on a jurisdictional footing comparable to state banks.
+- *Petri v. Commercial National Bank*, 142 U.S. 644, applied. Federal incorporation alone does not create federal jurisdiction, and national banks retain access on ordinary diversity grounds.
+- *Citizens & Southern National Bank v. Bougas*, 434 U.S. 35, distinguished. Its treatment of branch location serves the purposes of the bank-venue provision there construed.
+- *Grupo Dataflux v. Atlas Global Group, L.P.*, 541 U.S. 567, applied. Citizenship of the continuing parties is assessed at commencement.
+- *Lincoln Property Co. v. Roche*, 546 U.S. 81, applied to the identity of the actual litigants. Its removal setting differs from an original federal petition.
+- *Caterpillar Inc. v. Lewis*, 519 U.S. 61, distinguished. Its treatment of a removal defect cured before trial does not determine original jurisdiction over this petition.
 
-The case returns to the Fourth Circuit. Once the remaining jurisdictional requirements are confirmed, that court must consider the outstanding appeal from the denial of the petition to compel arbitration.
+#### Law After Decision
 
-**End of entry: Wachovia Bank, N.A. v. Schmidt, merits decision, January 17, 2006.**
+Courts determining a national bank’s citizenship must identify the main office stated in its articles at the relevant filing time. A branch address alone cannot defeat diversity. A petition under §4 of the Federal Arbitration Act still requires an independent ground of federal jurisdiction, including the amount in controversy when the petitioner relies on diversity.
+
+#### Source Notes
+
+*Wachovia Bank, N.A. v. Schmidt*, 546 U.S. 303; 388 F.3d 414 (4th Cir. 2004). 28 U.S.C. §§1332, 1348; 9 U.S.C. §4.
+
+#### Mandate, Remedy, and Stage
+
+The case returns to the Fourth Circuit. Once the remaining jurisdictional requirements are confirmed, the Fourth Circuit must consider the outstanding appeal from the district court’s denial of the petition to compel arbitration.
+
+**End of entry: Wachovia Bank, N.A. v. Schmidt, Merits decision, January 17, 2006.**
 
 ---
 
@@ -381,60 +545,86 @@ The case returns to the Fourth Circuit. Once the remaining jurisdictional requir
 
 Merits decision, January 18, 2006
 
-Argued November 30, 2005. On writ of certiorari to the First Circuit, 390 F.3d 53. New Hampshire’s Parental Notification Prior to Abortion Act was enjoined before it took effect. The First Circuit sustained an injunction against the entire Act. The questions are what protection a patient must have when waiting threatens her life or health, and whether New Hampshire law allows ordinary notification to continue under an order that fully protects patients and providers in an emergency.
+#### Chronology and Posture
+
+Certiorari to the First Circuit, 390 F.3d 53. Argued November 30, 2005. New Hampshire’s Parental Notification Prior to Abortion Act was enjoined before it took effect. The First Circuit sustained the injunction against the entire Act. The questions are what protection must be available when waiting threatens a patient’s life or health and whether lawful applications can be preserved under state law without exposing patients or providers to the established danger.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| Enforcement in the established medical emergencies | Protection sustained, 9–0 | Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | The State may not enforce requirements that would dangerously delay necessary care. |
-| Final scope of the injunction | Whole-Act scope determination vacated and remanded, 9–0 | The same nine Justices | — | Existing relief continues pending a lawful, equally effective order. If the bypass survives, the lower courts must decide the confidentiality challenge. |
+| Enforcement in the established medical emergencies | Protection sustained, 9–0 | Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | The existing restraint continues. |
+| Final scope and proceedings on remand | Determination of whole-Act scope vacated and remanded, 9–0 | The same nine Justices | — | Existing protection continues pending lawful, equally effective relief. Any surviving bypass-confidentiality challenge must be decided. |
 
-#### Opinion of the Court
+#### Opinions
 
-GINSBURG, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and STEVENS, O’CONNOR, SOUTER and BREYER, JJ., joined in full, and KENNEDY, SCALIA and THOMAS, JJ., joined in part.
+GINSBURG, J., delivered the opinion of the Court. STONE-ZSELA, C. J., and STEVENS, O’CONNOR, SOUTER and BREYER, JJ., joined in full. SCALIA, KENNEDY and THOMAS, JJ., joined in part.
 
-| Scope of joinder in Justice Ginsburg’s opinion | Justices | Grounds joined |
+| Part of the Court’s opinion | Scope of the part | Justices joining, including the author |
 |---|---|---|
-| Entire opinion | Ginsburg, Stone-Zsela, Stevens, O’Connor, Souter and Breyer | All grounds for both components of the judgment, including Part II-B on the full *Casey* framework. |
-| Parts I, II-A, III and IV | Kennedy | The emergency applications, the constitutional protection for timely necessary care, the remedy and both parts of the bypass ruling. |
-| Parts I, III and IV-A | Scalia and Thomas | The emergency applications, the remedy and the direction to decide any surviving confidentiality claim. |
+| I | Statutory requirements and established emergency applications | All nine Justices |
+| II-A | Constitutional ground protecting necessary care | The six who join in full, and Kennedy |
+| II-B | Continued operation of the complete *Casey* framework | The six who join in full |
+| III | Severability, sanctions and interim relief | All nine Justices |
+| IV-A | Decision required on a surviving confidentiality claim | All nine Justices |
+| IV-B | Governing confidentiality protections | The six who join in full, and Kennedy |
 
-#### The Act and the medical emergency
+#### Holdings
 
-**Part I.** New Hampshire may not enforce notice, waiting, bypass or certification requirements when compliance would delay an abortion medically necessary to avert a significant risk of death or serious injury to health. The State accepts the danger in those circumstances.
+##### I. The emergency the Act leaves unprotected
 
-Section 132:25 ordinarily requires a 48-hour wait after written notice to one parent of an unemancipated minor or to the applicable guardian or conservator of a person under guardianship or conservatorship for incompetency. The physician or the physician’s agent may deliver notice in person at the recipient’s usual abode or by restricted certified mail with return receipt requested. Mailed notice counts as delivered at noon on the next regular delivery day.
+All nine Justices agree that New Hampshire cannot enforce its notice, waiting, bypass or certification requirements when compliance would delay an abortion medically necessary to avert a significant risk of death or serious injury to health. The State accepts the danger in those applications. Section 132:25 ordinarily requires 48 hours after written notice is delivered to one parent of an unemancipated minor or the applicable guardian or conservator of a person under guardianship or conservatorship for incompetency. The physician or agent may deliver notice in person at the recipient’s usual abode or by restricted certified mail, return receipt requested. Mail is deemed delivered at noon on the next regular delivery day.
 
-Under § 132:26(I), the attending provider may certify in the medical record that an abortion is necessary to prevent death and there is insufficient time for notice. A separate provision allows the recipient to certify in writing that notice has already been given. Neither route assures timely care for serious harm short of death. Under § 132:26(II), a court may authorize an abortion if the applicant is mature and capable of informed consent or, if she is immature or does not claim maturity, if abortion is in her best interests. Proceedings are free, confidential, accessible at all times and given priority. The applicant must be advised of her right to appointed counsel and given counsel on request. The court must give written findings and a decision, with a record of the evidence. The seven-calendar-day deadlines run from filing at trial and docketing on confidential appeal. Care may be necessary sooner.
+Under §132:26(I) the attending provider may certify in the medical record that an abortion is necessary to prevent death and time is insufficient for notice. A different provision permits the recipient to certify in writing that notice has already been given. Neither assures timely care to prevent serious harm short of death.
 
-Section 132:27 protects documented prudent reliance on the patient’s representations and unsuccessful attempts at notice despite reasonable diligence. Those protections address different risks. The lower courts found that general competing-harms defenses raised after treatment likewise fail to assure timely care.
+Section 132:26(II) permits judicial authorization upon a finding of maturity and capacity for informed consent, or, for an immature applicant or one not claiming maturity, that abortion is in her best interests. Proceedings are free and confidential, accessible at all times, and entitled to priority. The applicant must be advised of her right to appointed counsel and provided counsel on request. A written decision with findings and a record of evidence is required. Even the seven-calendar-day decision deadlines, measured from filing at trial and docketing on confidential appeal, cannot assure care within a medical emergency.
 
-#### Timely necessary care and the governing standard
+Section 132:27’s protection for documented prudent reliance on the patient’s representations or for unsuccessful notice despite reasonable diligence addresses different risks. The lower courts found that general competing-harms defenses, asserted after treatment, likewise fail to assure care in time.
 
-**Part II-A.** When an immediate abortion is necessary in appropriate medical judgment to avert a significant threat to life or serious harm to health, a parental-involvement law may not delay treatment. The providers established recurring emergencies in which waiting for notice or court authorization would endanger the patient. The protection recognized in *Planned Parenthood of Southeastern Pennsylvania v. Casey*, 505 U.S. 833, applies before catastrophic deterioration or imminent death. *Stenberg v. Carhart*, 530 U.S. 914, requires clinical support for proceeding. A provider’s preference alone is insufficient. The ordinary benefits of parental involvement cannot justify withholding medically necessary care during the time available.
+##### II-A. Timely necessary care
 
-**Part II-B.** Denial of timely necessary care independently violates the baseline protected by *Casey*. The State’s estimate that emergencies are uncommon does not overcome the providers’ proof. The rest of the previability standard remains in force. In a surviving application, a proved substantial obstacle independently invalidates the requirement. Any remaining severe interference requires a compelling permissible interest and narrow tailoring. For remaining meaningful interference, the State must substantiate its permissible justification and show how the additional duty fits that justification. If a concrete, practicable and substantially less burdensome alternative has been shown to serve the objective adequately, the State must answer it. The emergency applications are resolved at the baseline.
+The seven Justices joining Part II-A hold that a parental-involvement law may not delay treatment when, in appropriate medical judgment, an immediate abortion is necessary to avert a significant threat to life or serious harm to health. The providers established recurring circumstances in which waiting for notice or court authorization would endanger the patient. Under *Casey*, protection attaches before catastrophic deterioration or imminent death. *Stenberg* requires clinical support for the need to proceed. A provider’s preference by itself is insufficient. The benefits of ordinary parental involvement cannot justify preventing necessary care in the time available.
 
-#### Scope of relief
+##### II-B. Governing framework
 
-**Part III.** A narrower injunction is permissible only if New Hampshire law permits the remainder of the Act to stand and a definite, enforceable order fully protects the patients and providers exposed to the common danger. The State bears the burden of showing that its proposed relief fully cures the injury. Section 132:28 favors severance of independently effective applications as well as provisions. It informs the inquiry into whether the legislature would have retained ordinary notification without the unconstitutional applications. It supplies no health exception. Under *Alaska Airlines, Inc. v. Brock*, 480 U.S. 678, the remainder must be independently effective and consistent with the legislature’s choice. Under *Virginia v. American Booksellers Association, Inc.*, 484 U.S. 383, the lower courts may obtain authoritative clarification of state law if needed. They may restrain enforcement under *Stenberg* but cannot write new statutory terms.
+The six Justices joining Part II-B apply the full *Casey* standard. Denial of timely necessary care independently violates its protected baseline. The State’s estimate that medical emergencies are uncommon cannot defeat the proved claim. In any surviving application, a proved substantial obstacle independently invalidates the requirement. Remaining severe interference requires a compelling permissible interest and narrow tailoring. For remaining meaningful interference the State must substantiate its permissible justification and the fit of the additional duty, including answering a concrete, practicable and substantially less burdensome alternative shown to serve the objective adequately. The emergency applications are resolved at the baseline.
 
-*Tucson Woman’s Clinic v. Eden*, decided May 31, 2005, requires effective relief for the group exposed to a common policy, including protection from dependent sanctions and during the transition to final relief. Its ruling on Arizona law does not settle New Hampshire legislative intent. Under Federal Rule of Civil Procedure 65(d), a replacement order must identify the persons bound, the patients and providers protected, and the circumstances in which officials cannot insist on notice, delay, prior judicial permission or a death-only certification. It must prevent those same unmet demands from supporting a misdemeanor prosecution under § 132:27 or civil liability to a person wrongfully denied notice. A present prosecutor’s assurance leaves that exposure in place. Independently lawful duties and sanctions may survive to the extent state law permits. If partial relief cannot lawfully give full protection, broader relief must remain. Either effective emergency relief or whole-Act relief covers the risk underlying the objections to the death exception’s precision and operation in good faith. Those objections require no independent ruling.
+##### III. Effective relief and severability
 
-#### Confidentiality of the judicial bypass
+All nine Justices hold that lawful applications may survive only if New Hampshire law permits the remainder and a definite, enforceable injunction fully protects the providers and patients exposed to the common danger. New Hampshire must establish that any narrower remedy it proposes fully cures the injury. Section 132:28 favors severance of independently effective applications as well as provisions. The lower courts must determine from authoritative state law whether the legislature would have retained ordinary notification without the unconstitutional applications. A severability clause informs that inquiry without enacting a health exception. A court may restrain enforcement without writing new statutory text.
 
-**Part IV-A.** If the bypass survives, the lower courts must decide the preserved challenge to its confidentiality. **Part IV-B.** Under *Planned Parenthood of Southern Arizona v. Lawall*, they must determine who may see identifying information, the governmental purpose served, the limits on use and further disclosure, and the enforceable safeguards. Judges, court staff and supervised professionals may need to handle the information confidentially. Authorized access by outsiders requires a sufficient connection among the information, the recipient and the function. The actual permissions and practical protections remain to be adjudicated.
+The existing injunction shall remain effective while the lower courts promptly resolve that question, obtaining authoritative state-law clarification if necessary. An adequate replacement must identify the persons bound under Rule 65(d), the patients and providers protected, and the circumstances in which officials cannot enforce notice, delay, prior judicial permission or a death-only certification. It must prevent the same unmet demands from supporting a §132:27 misdemeanor or civil liability to a person wrongfully denied notice. A present prosecutor’s assurance leaves providers exposed to those legal consequences.
 
-The decision protects all patients and providers within the court’s remedial authority who face the proved barrier to timely care. Ordinary applications may survive only to the extent state law permits and an enforceable order makes that care legally available in practice.
+Independently lawful obligations and sanctions may survive to the extent state law allows. If partial relief cannot lawfully achieve full protection, broader relief must remain. Either effective emergency relief or whole-Act relief covers the risk underlying the separate objections to the precision and good-faith operation of the death exception. Those objections require no independent resolution.
 
-**Authorities.** 2003 N.H. Laws ch. 173, codified at N.H. Rev. Stat. Ann. §§ 132:24–132:28. See also id. §§ 627:1, 627:3. Fed. R. Civ. P. 65(d). *Planned Parenthood of Northern New England v. Heed*, 390 F.3d 53, 55–62 (1st Cir. 2004). *Ayotte v. Planned Parenthood of Northern New England*, 546 U.S. 320.
+##### IV. The surviving bypass claim
 
-#### Mandate, remedy, and stage
+In Part IV-A all nine Justices direct the lower courts to decide the preserved confidentiality challenge if the judicial bypass survives. The seven Justices joining Part IV-B apply *Lawall*. A court must identify who may see identifying information, for what governmental purpose, with what limits on use and further disclosure, and with what enforceable safeguards. Necessary confidential handling by judges, court staff and supervised professionals may serve the proceeding. Authorized outside access requires a sufficient connection between the information, the recipient and the function. The separate claim remains open because the actual permissions and practical protections have not been adjudicated.
 
-The lower courts must determine the scope of relief promptly under New Hampshire law. The present injunction remains in force until a lawful order provides equally effective protection.
+#### Precedent Treatment
 
-**End of entry: Ayotte v. Planned Parenthood of Northern New England, merits decision, January 18, 2006.**
+- *Planned Parenthood of Southeastern Pennsylvania v. Casey*, 505 U.S. 833, applied. Timely necessary care is independently protected, and application of that safeguard leaves the rest of the governing previability standard in force.
+- *Stenberg v. Carhart*, 530 U.S. 914, applied. Clinical necessity must receive effective protection when care is needed. A court can restrain unlawful applications without adding a legislative exception.
+- *Tucson Woman’s Clinic v. Eden*, judgment of May 31, 2005, applied. Relief for a proved common-policy injury must protect the affected group, address dependent sanctions, observe state severability law and maintain effective interim protection. The Arizona-law determination there does not settle New Hampshire legislative intent.
+- *Planned Parenthood of Southern Arizona v. Lawall*, applied. Actual rules governing access, use and disclosure determine whether a surviving bypass affords reasonable confidentiality.
+- *Alaska Airlines, Inc. v. Brock*, 480 U.S. 678, applied to the severability inquiry. The remainder must operate independently and be consistent with the legislature’s choice.
+- *Virginia v. American Booksellers Association, Inc.*, 484 U.S. 383, applied to the limits of judicial construction. Authoritative state-law clarification may resolve uncertainty. Federal courts may not supply a different enactment.
+
+#### Law After Decision
+
+A medical emergency can require immediate care before a death-prevention certification, notice or judicial authorization can be obtained. The constitutional protection reaches all patients and providers exposed to the proved emergency barrier within the court’s remedial authority. The State may retain lawful applications only through a severable remainder and an order that makes timely care legally available in practice.
+
+#### Source Notes
+
+2003 N.H. Laws ch. 173, codified at N.H. Rev. Stat. Ann. §§132:24–132:28; id. §§627:1, 627:3; Fed. R. Civ. P. 65(d). *Planned Parenthood of Northern New England v. Heed*, 390 F.3d 53, 55–62 (1st Cir. 2004); *Ayotte v. Planned Parenthood of Northern New England*, 546 U.S. 320.
+
+#### Mandate, Remedy, and Stage
+
+The case returns to the lower courts for a prompt determination under New Hampshire law. The current injunction remains operative until a lawful order gives equally effective protection.
+
+**End of entry: Ayotte v. Planned Parenthood of Northern New England, Merits decision, January 18, 2006.**
 
 ---
 
@@ -442,41 +632,59 @@ The lower courts must determine the scope of relief promptly under New Hampshire
 
 Merits decision, January 18, 2006
 
-Argued December 5, 2005. On writ of certiorari to the Ninth Circuit. At Collins’s California drug trial, the prosecutor used a peremptory challenge to remove Juror 16, a young Black woman. The state courts rejected Collins’s claim of intentional racial exclusion. The Ninth Circuit reversed the District Court’s denial of habeas relief. The question is whether the state finding about the prosecutor’s purpose was unreasonable on the trial record.
+#### Chronology and Posture
+
+Argued December 5, 2005. On certiorari to the United States Court of Appeals for the Ninth Circuit. At Collins’s California drug trial, the prosecutor removed Juror 16, a young Black woman, by peremptory challenge. The state courts rejected Collins’s claim of purposeful racial exclusion. The Ninth Circuit reversed the district court’s denial of habeas relief. The question is whether the state finding about the prosecutor’s purpose was unreasonable on the trial record.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Reversed and remanded, 9–0.**
+**The Ninth Circuit’s grant of habeas relief is reversed and the case remanded for denial of the racial-discrimination claim concerning Juror 16, 9–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
-THOMAS, J., delivered the opinion of a unanimous Court. BREYER, J., filed a concurring opinion, in which SOUTER, J., joined. Both joined the Court’s opinion in full.
+#### Opinions
 
-#### Purpose of the strike
+THOMAS, J., delivered the opinion of a unanimous Court. BREYER, J., filed a concurring opinion, in which SOUTER, J., joined.
 
-A single deliberately discriminatory strike violates *Batson v. Kentucky*, 476 U.S. 79. To establish it, the objector may use juror comparisons and contradictions in the prosecutor’s account without showing a pattern of strikes or identifying an identical juror. When a state court credits the prosecutor’s explanation, a federal habeas court must test the reasons actually given against the whole state record. A competing reasonable inference about purpose does not by itself make the state finding unreasonable under 28 U.S.C. § 2254(d)(2).
+#### Holdings
 
-At the final step under *Batson*, Collins bore the burden of persuading the trial judge that race motivated the strike. The judge expressly rejected sex as a lawful reason. The prosecutor’s reference to sex still bore on credibility, as did a mistake about another prospective juror’s age. The judge missed Juror 16’s alleged eye-rolling. That established nothing either way about the gesture, and the judge could still assess the prosecutor’s account. The prosecutor also relied at trial on youth and limited community ties and had struck Juror 6, a young white man with similarly limited ties. Considered together, the evidence permits doubt about the prosecutor’s account, but the state court could reasonably credit it.
+**The state court could reasonably credit the prosecutor’s race-neutral explanation.** When a state court credits a prosecutor’s explanation for a strike, a federal habeas court must examine the reasons actually given against the whole state record. Under 28 U.S.C. §2254(d)(2), a competing reasonable inference about purpose cannot by itself warrant relief. One deliberately discriminatory strike suffices under *Batson*. A petitioner can prove it with comparisons and contradictions without showing a pattern of strikes or finding an identical juror.
 
-The Ninth Circuit’s conclusion that the state court unreasonably applied *Batson* depended on its mistaken assessment of that factual finding. Collins loses even under § 2254(d)(2) alone. The Court leaves open whether § 2254(e)(1) also requires clear and convincing evidence to rebut the presumption that the state finding is correct. Collins did not preserve an independent claim of sex discrimination.
+At the final step of *Batson*, Collins bore the burden of persuading the judge that race motivated the strike. The judge expressly rejected sex as a lawful reason. The reference to sex still bore on credibility, as did the prosecutor’s mistake about another prospective juror’s age. The judge had missed the alleged eye-rolling by Juror 16. He could nevertheless assess the prosecutor’s account. His failure to see the gesture neither confirmed nor contradicted it.
 
-#### Precedent and resulting law
+Youth and limited community ties were reasons given at trial, and the prosecutor had also struck Juror 6, a young white man with similarly limited ties. Taken together, the weaknesses in the account permit doubt but do not make the state court’s finding objectively unreasonable. Unlike *Miller-El v. Dretke*, the comparisons and contradictions here do not discredit the contemporaneous explanations to that degree.
 
-*Hernandez v. New York*, 500 U.S. 352, recognizes the trial judge’s role in assessing credibility. *Miller-El v. Dretke*, 545 U.S. 231, requires testing the prosecutor’s actual explanations against the evidence. The comparisons and contradictions there discredited the explanations to a degree the evidence here does not. *Miller-El v. Cockrell*, 537 U.S. 322, distinguishes the showing needed to obtain an appeal from the showing needed for the writ. *Williams v. Taylor*, 529 U.S. 362, requires objective unreasonableness for relief on an unreasonable-application theory. *Bradshaw v. Richey*, 546 U.S. 74, directs courts to assess factual reasonableness on the state record. *J.E.B. v. Alabama ex rel. T.B.*, 511 U.S. 127, forbids a strike based on sex. A reference to sex can also be evidence bearing on racial purpose.
+The Ninth Circuit’s further conclusion that the state court unreasonably applied *Batson* depended on its erroneous assessment of the factual finding. Collins loses even assuming §2254(d)(2) alone governs that finding. The Court therefore need not decide whether §2254(e)(1), which presumes state factual findings correct unless rebutted by clear and convincing evidence, also applies here. An independent claim of selection on the basis of sex was not preserved.
 
-Federal habeas review thus reaches demeanor, juror comparisons and inconsistencies together, even when the trial judge missed the disputed gesture. Relief under § 2254(d)(2) depends on whether the state finding was unreasonable on that record.
+#### Precedent Treatment
 
-#### Concurrence
+- *Batson v. Kentucky*, 476 U.S. 79, supplies the ultimate inquiry into purposeful racial exclusion and places the burden of persuasion on the objector.
+- *Hernandez v. New York*, 500 U.S. 352, recognizes the trial judge’s role in evaluating credibility. An account based on demeanor remains open to testing against the entire record.
+- *Miller-El v. Dretke*, 545 U.S. 231, requires comparison of the prosecutor’s actual explanations with the available evidence. The stronger contradictions in that case supported relief there.
+- *Miller-El v. Cockrell*, 537 U.S. 322, distinguishes the showing necessary to obtain an appeal from the showing required to obtain the writ.
+- *Williams v. Taylor*, 529 U.S. 362, requires objective unreasonableness for relief on an unreasonable-application theory.
+- *Bradshaw v. Richey*, 546 U.S. 74, requires assessment of factual reasonableness on the state-court record.
+- *J.E.B. v. Alabama ex rel. T.B.*, 511 U.S. 127, forbids a strike based on sex. The prosecutor’s reference to sex remains part of the evidence relevant to the racial-purpose claim.
 
-Justice Breyer, joined by Justice Souter, urges reconsideration of peremptory challenges. A lawyer who acts on instinct may have difficulty explaining the choice or recognizing that race played a part. Even a judge who observed jury selection may have difficulty determining motive, and a federal habeas court owes the state finding additional deference. Both Justices join the Court’s application of the governing law here.
+#### Law After Decision
 
-**Authorities.** *Collins v. Rice*, 365 F.3d 667 (9th Cir. 2004). 28 U.S.C. § 2254(d)(1), (d)(2), (e)(1). The jury-selection colloquy and the federal habeas proceedings are recounted in [*Rice v. Collins*, 546 U.S. 333, 335–42](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-333.pdf).
+Federal habeas review of a racial strike includes demeanor evidence, juror comparisons and inconsistencies considered together. The trial judge’s acceptance of an explanation is reviewable even when the judge missed the alleged gesture. Relief under §2254(d)(2) requires a finding that the state determination was unreasonable on that record.
 
-#### Mandate, remedy, and stage
+#### Separate Opinions
 
-The case returns to the Ninth Circuit for denial of the racial-discrimination claim concerning Juror 16. Collins’s conviction stands against this challenge.
+Justice Breyer, joined by Justice Souter, concurs. Lawyers often exercise peremptory challenges on instinct. They may have difficulty explaining a choice or recognizing the part that race played in it. Even the trial judge, who sees the selection firsthand, may find that question difficult. The federal habeas court reviews the finding with an additional measure of deference. These difficulties lead the two Justices to urge reconsideration of the peremptory-challenge system. They join the Court’s application of the governing law to Collins’s claim.
 
-**End of entry: Rice v. Collins, merits decision, January 18, 2006.**
+#### Source Notes
+
+California jury-selection colloquy and federal habeas proceedings, *Rice v. Collins*, 546 U.S. 333, 335–42. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-333.pdf). *Collins v. Rice*, 365 F.3d 667 (9th Cir. 2004). 28 U.S.C. §2254(d)(1), (d)(2), (e)(1).
+
+#### Mandate, Remedy, and Stage
+
+The case returns to the Ninth Circuit. Collins’s conviction stands against this challenge.
+
+**End of entry: Rice v. Collins, Merits decision, January 18, 2006.**
 
 ---
 
@@ -484,33 +692,52 @@ The case returns to the Ninth Circuit for denial of the racial-discrimination cl
 
 Merits decision, January 18, 2006
 
-Argued November 28, 2005. The Hallocks alleged that customs agents damaged seized computer equipment and destroyed data. Their separate action against the United States ended under the Federal Tort Claims Act’s exception for detention of goods. In the suit against the agents, the District Court rejected the defense that the first judgment barred the second suit. The Second Circuit accepted an immediate appeal and affirmed. The question is whether it had authority to hear that appeal.
+#### Chronology and Posture
+
+Argued November 28, 2005. The Hallocks allege that customs agents damaged seized computer equipment and destroyed data. A separate suit against the United States ended under the Federal Tort Claims Act’s exception for detention of goods. In the suit against the agents, the District Court rejected their defense that the first judgment barred the second action. The Second Circuit took an immediate appeal and affirmed. The Court reviews the authority to take that appeal.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Vacated and remanded for dismissal of the appeal, 9–0.**
+**The Second Circuit’s judgment is vacated and the case remanded with instructions to dismiss the interlocutory appeal, 9–0.**
 
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+#### Opinions
 
 STEVENS, J., delivered the opinion of a unanimous Court.
 
-#### Immediate review of the judgment-bar defense
+#### Holdings
 
-An order denying the Federal Tort Claims Act’s judgment-bar defense is not immediately appealable as a collateral order. Section 1291 ordinarily postpones appeal until final judgment. Under *Cohen v. Beneficial Industrial Loan Corp.*, 337 U.S. 541, an earlier order must conclusively resolve an important question separate from the merits that would effectively escape review after judgment. Courts assess the category of orders and the public interest in immediate review. A statutory claim to avoid trial alone is insufficient.
+**An order denying the Federal Tort Claims Act’s judgment-bar defense is not immediately appealable as a collateral order.** Section 1291 ordinarily postpones appellate review until final judgment. The narrow *Cohen* exception requires a conclusive resolution of an important question separate from the merits that would effectively escape review if the case went to judgment. Courts consider the category of orders and the public interest an immediate appeal would protect. A litigant’s claim that a statute entitles it to avoid trial does not by itself satisfy that requirement.
 
-The agents argued that § 2676 entitled them to avoid defending a second action on the same subject after judgment in the suit against the United States. Even accepting that interpretation and assuming the ruling was conclusive and separate from the merits, a later appeal can enforce the protection against a second liability. Trial costs cannot be recovered, but that is true whenever a defense based on a prior judgment fails. This defense turns on the plaintiffs’ earlier choice of litigation. It protects neither the independent performance of official duties nor a State’s sovereign interest in avoiding judicial process. The strength of the defense in a particular case cannot confer appellate jurisdiction. Because the Second Circuit lacked jurisdiction, the Court leaves open whether the detention-of-goods dismissal counts as a judgment in an action under § 1346(b).
+The agents argue that §2676 shields them from having to defend a second action over the same subject after a judgment in an action against the United States. Even accepting their reading of the defense and treating its denial as conclusive and separate, an appeal after judgment can still vindicate its protection against a second liability. The cost of undergoing trial cannot be recovered, but that is true whenever a court rejects a defense founded on an earlier judgment. The asserted bar turns on the plaintiff’s prior litigation choice. It does not protect a public official’s independent performance of official duties in the manner of qualified immunity, or a State’s sovereign interest in avoiding the judicial process itself. The asserted loss therefore does not warrant an immediate appeal. Because the Second Circuit lacked that jurisdiction, whether the detention-of-goods dismissal counts as a judgment in an action under §1346(b) remains open.
 
-#### Precedent and resulting law
+#### Precedent Treatment
 
-*Digital Equipment Corp. v. Desktop Direct, Inc.*, 511 U.S. 863, requires a sufficiently important public interest in avoiding trial itself. That requirement applies even to a statutory defense based on an earlier judgment. *Swint v. Chambers County Commission*, 514 U.S. 35, prevents a defense from obtaining immediate review by association with a different, appealable issue. *Johnson v. Jones*, 515 U.S. 304, preserves limits on immediate review even when qualified immunity is asserted. *Mitchell v. Forsyth*, 472 U.S. 511, permits immediate review within its defined protection of official duties from the burdens of litigation. *Puerto Rico Aqueduct & Sewer Authority v. Metcalf & Eddy*, 506 U.S. 139, protects a State’s interest in avoiding suit. Each retains its own immediate-review rule. A party asserting the Federal Tort Claims Act’s judgment bar must ordinarily wait until final judgment to appeal.
+- *Cohen v. Beneficial Industrial Loan Corp.*, 337 U.S. 541, establishes the cumulative requirements for the narrow class of orders treated as final before judgment.
+- *Digital Equipment Corp. v. Desktop Direct, Inc.*, 511 U.S. 863, requires a sufficiently important public interest in avoiding trial itself. The Court applies that requirement to a statutory defense based on a prior judgment.
+- *Swint v. Chambers County Commission*, 514 U.S. 35, prevents one defense from acquiring immediate appellate review through its association with a different, appealable issue.
+- *Johnson v. Jones*, 515 U.S. 304, preserves the limits on immediate review even when a party asserts qualified immunity.
+- *Mitchell v. Forsyth*, 472 U.S. 511, protects the exercise of official duties against the burdens of litigation in its defined qualified-immunity setting.
+- *Puerto Rico Aqueduct & Sewer Authority v. Metcalf & Eddy*, 506 U.S. 139, concerns the sovereign interest in avoiding suit.
 
-**Authorities.** 28 U.S.C. §§ 1291, 1346(b), 2676, 2680(c). *Hallock v. Bonner*, 387 F.3d 147 (2d Cir. 2004). *Will v. Hallock*, 546 U.S. 345.
+*Mitchell* and *Puerto Rico Aqueduct* each retain their distinct immediate-review rule.
 
-#### Mandate, remedy, and stage
+#### Law After Decision
 
-The Second Circuit must dismiss the appeal. The suit against the agents returns to its posture in the District Court. The earlier judgment dismissing the action against the United States remains in effect.
+A party whose FTCA judgment-bar defense is rejected must ordinarily await final judgment to appeal that ruling. The strength of the defense in the particular case cannot establish the interlocutory court’s jurisdiction.
 
-**End of entry: Will v. Hallock, merits decision, January 18, 2006.**
+#### Source Notes
+
+546 U.S. 345. 28 U.S.C. §§1291, 1346(b), 2676, 2680(c). *Hallock v. Bonner*, 387 F.3d 147 (2d Cir. 2004).
+
+#### Mandate, Remedy, and Stage
+
+The Second Circuit must dismiss the appeal. The action against the agents returns to its district-court posture. The earlier judgment dismissing the suit against the United States remains in effect.
+
+**End of entry: Will v. Hallock, Merits decision, January 18, 2006.**
 
 ---
 
@@ -518,48 +745,65 @@ The Second Circuit must dismiss the appeal. The suit against the agents returns 
 
 Final decree, January 23, 2006
 
-On the original bill of complaint. On June 6, 2005, the Court decided title and directed the parties to prepare a conforming decree before the Special Master. Alaska and the United States jointly submitted their proposal in December. The Master recommended its entry. Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer participated on the written submission and at entry of the decree.
+#### Chronology and Posture
+
+On the original bill of complaint. The Court decided title on June 6, 2005, and directed the parties to prepare a conforming decree before the Special Master. The parties jointly submitted their proposal in December. The Master recommended its entry.
+
+Chief Justice Stone-Zsela and Justices Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer participated on the parties’ written submission and at entry of the decree.
 
 #### Public Action
 
-The Court grants the joint motion and enters the unsigned, four-part decree in the name of the Court.
+The Court grants the parties’ joint motion and enters an unsigned, four-part final decree in the name of the Court.
 
-| Count | Disposition | Extent of relief |
-|---|---|---|
-| I and II — Alexander Archipelago | Title decreed to the United States as between the parties | The award covers the disputed pockets and enclaves more than three geographical miles from every point on the coastline of the mainland or of any individual island. |
-| III — Tongass National Forest | Qualified federal disclaimer confirmed, Alaska’s summary-judgment motion dismissed as moot, and count dismissed for lack of jurisdiction | Confirmation reaches only the interests the United States relinquished. Ownership of the expressly excepted interests remains undetermined by the dismissal. |
-| IV — Glacier Bay | Title decreed to the United States as between the parties | The award covers marine submerged lands within the exterior boundaries of Glacier Bay National Monument at statehood, including lands periodically covered by the tides up to mean high tide. |
+| Count | Disposition |
+|---|---|
+| I and II | Federal title is decreed for the disputed pockets and enclaves of the Alexander Archipelago. |
+| III | The Court confirms the qualified Tongass disclaimer, dismisses Alaska’s summary-judgment motion as moot and dismisses the count for lack of jurisdiction. |
+| IV | Federal title is decreed for the submerged lands in Glacier Bay. |
 
-#### Boundaries of the title awards
+#### Terms of the Decree
 
-A decree implementing a title judgment in the Court’s original jurisdiction binds the parties within the geographic limits already adjudicated. The joint submission follows the Master’s established descriptions. For Counts I and II, tidal lands extend up to mean high tide. The coastline follows ordinary low water along the open sea and the seaward boundary of inland waters. The Alexander Archipelago does not qualify as historic inland waters. North Bay, South Bay, Sitka Sound and Cordova Bay do not qualify as juridical bays.
+##### Title under the June judgment
 
-#### Interests covered by the Tongass disclaimer
+A decree implementing an original title judgment binds the parties within the geographic limits already adjudicated. The parties’ joint submission follows the Master’s established descriptions. As between Alaska and the United States, the United States holds the following lands.
 
-When the United States relinquishes a disputed property interest and the Court confirms the disclaimer under 28 U.S.C. § 2409a(e), the relinquished claim ceases to present a title controversy. Count III covers federal real-property interests in marine submerged lands within the exterior boundaries of the Tongass National Forest at statehood. Submerged lands are lands beneath navigable waters as defined in 43 U.S.C. § 1301(a). Agency jurisdiction has the meaning given in 28 U.S.C. § 2409a(m).
+The lands at issue in Counts I and II lie more than three geographical miles from every point of the mainland coastline or of any individual island’s coastline in the Alexander Archipelago. Tidal lands extend up to mean high tide. The coastline follows ordinary low water along the open sea and the seaward boundary of inland waters. The Archipelago does not qualify as historic inland waters, and North Bay, South Bay, Sitka Sound and Cordova Bay do not qualify as juridical bays.
 
-The United States excepts four categories from its disclaimer.
+Count IV uses Glacier Bay National Monument’s exterior boundaries when Alaska entered the Union. Federal title extends to the marine submerged lands within those boundaries, including lands periodically covered by the tides up to mean high tide.
 
-- Lands within § 5 of the Submerged Lands Act, subject to the qualification below.
-- Lands beyond three geographical miles seaward of the coastline.
-- Lands under the jurisdiction of a federal agency other than Agriculture when the complaint was filed.
-- Lands held for military, naval, Air Force or Coast Guard purposes at statehood.
+##### Qualified disclaimer on Count III
 
-Section 5(a) covers lands expressly retained or ceded at statehood. Within that category, lands under Agriculture’s jurisdiction are excepted only if, at statehood, Congress, the President or the Secretary of the Interior had withdrawn them by statute, proclamation, executive order or public land order, or if they were subject to one of the specified withdrawal applications under former 43 C.F.R. part 295. The proclamations establishing or expanding the forest on August 20, 1902, September 10, 1907, February 16, 1909 and June 10, 1925 do not qualify. The qualifying pending applications bear Bureau of Land Management serial numbers AKA 022828, AKA 026916, AKA 029820, AKA 031178, AKA 032449, AKA 033871, AKA 034383, AKJ 010461, AKJ 010598, AKJ 010761, AKJ 011157, AKJ 011168, AKJ 011203, AKJ 011210, AKJ 011212, AKJ 011213 and AKJ 011291.
+When the United States relinquishes the property interest in dispute and the Court confirms the disclaimer under 28 U.S.C. §2409a(e), the relinquished claim ceases to present a title controversy. The confirmation extends only to the interests actually disclaimed. Unlike the awards on the contested title counts, the dismissal does not determine ownership of the interests the United States expressly excepted.
 
-#### Precedent and effect of the decree
+Count III concerns federal real-property interests in marine submerged lands within the exterior boundaries of the Tongass National Forest at statehood. The disclaimer excepts lands within §5 of the Submerged Lands Act as qualified below, lands beyond three geographical miles seaward of the coastline, lands under a federal agency other than Agriculture when the complaint was filed, and lands held for military, naval, Air Force or Coast Guard purposes at statehood. Submerged lands are lands beneath navigable waters as defined in 43 U.S.C. §1301(a). Agency jurisdiction has the meaning prescribed in 28 U.S.C. §2409a(m).
 
-- *Alaska v. United States*, 545 U.S. 75, settled title in the Archipelago and Glacier Bay and directed the use of the established descriptions and the qualified Tongass disclaimer. Those directions govern each count.
-- *United States v. Alaska*, 521 U.S. 1, and *Idaho v. United States*, 533 U.S. 262, distinguish inclusion of submerged lands in a reservation from federal intent to retain them through statehood. The decree gives effect to the June decision on those questions.
-- *United States v. Louisiana* (Texas Boundary Case), 525 U.S. 1, concerned coordinates fixed by an earlier decree. The adjudicated legal and geographic descriptions govern the boundaries here.
+Within §5(a)’s category of lands expressly retained or ceded at statehood, lands under Agriculture’s jurisdiction are excepted only if, at statehood, Congress, the President or the Secretary of the Interior had withdrawn them by statute, proclamation, executive order or public land order, or they were subject to one of the specified withdrawal applications under former 43 C.F.R. part 295. The proclamations of August 20, 1902, September 10, 1907, February 16, 1909 and June 10, 1925 establishing or expanding the forest do not qualify.
 
-The decree gives the June judgment operative effect between the two sovereigns within the geographic and temporal limits of the awards and the disclaimer. See 546 U.S. 413. U.S. Const., Art. III, § 2. Alaska Statehood Act. Submerged Lands Act §§ 2, 5, 43 U.S.C. §§ 1301, 1313. Quiet Title Act, 28 U.S.C. § 2409a(e), (m). Joint motion for entry of decree, No. 128, Original, December 2005.
+The Bureau of Land Management serial numbers of the covered pending applications are AKA 022828, AKA 026916, AKA 029820, AKA 031178, AKA 032449, AKA 033871, AKA 034383, AKJ 010461, AKJ 010598, AKJ 010761, AKJ 011157, AKJ 011168, AKJ 011203, AKJ 011210, AKJ 011212, AKJ 011213, AKJ 011291.
 
-#### Mandate, remedy, and stage
+##### Finality and enforcement
 
-The Court receives and files the Master’s report and discharges Special Master Gregory E. Maggs. The Court retains jurisdiction for further proceedings, orders and writs necessary or advisable to give effect to and supplement the decree and the parties’ rights. Further proceedings require such an implementation or enforcement need. In all other respects the decree is final.
+The Court retains jurisdiction for further proceedings, orders and writs necessary or advisable to effectuate and supplement the decree and the parties’ rights. In all other respects the decree is final.
 
-**End of entry: Alaska v. United States, final decree, January 23, 2006.**
+#### Precedent Treatment
+
+- *Alaska v. United States*, 545 U.S. 75, settled the Archipelago and Glacier Bay title claims and directed the parties to submit a decree using the established descriptions and the United States’ qualified Tongass disclaimer. Those directions govern each count.
+- *United States v. Alaska*, 521 U.S. 1, and *Idaho v. United States*, 533 U.S. 262, distinguish inclusion of submerged lands in a reservation from the United States’ intent to retain them through statehood. The decree implements the June determination on those questions.
+- *United States v. Louisiana* (Texas Boundary Case), 525 U.S. 1, concerns a boundary fixed by coordinates in an earlier decree. Here the controlling instruments use the adjudicated legal and geographic descriptions.
+
+#### Law After Decision
+
+The January decree gives the June judgment operative effect between the two sovereigns. The federal title awards, limited relinquishment and continuing power to implement the decree each have the geographic and temporal limits stated above.
+
+#### Source Notes
+
+546 U.S. 413. U.S. Const., Art. III, §2. Alaska Statehood Act. Submerged Lands Act §§2, 5, 43 U.S.C. §§1301, 1313. Quiet Title Act, 28 U.S.C. §2409a(e), (m). 545 U.S. 75. Joint motion for entry of decree, No. 128, Original, December 2005.
+
+#### Mandate, Remedy, and Stage
+
+The Master’s report is received and filed. Gregory E. Maggs is discharged. Further proceedings in this original action require an implementation or enforcement need within the retained jurisdiction.
+
+**End of entry: Alaska v. United States, Final decree, January 23, 2006.**
 
 ---
 
@@ -567,60 +811,80 @@ The Court receives and files the Master’s report and discharges Special Master
 
 Merits decision, January 23, 2006
 
-Argued October 31, 2005. On writ of certiorari to the Sixth Circuit. Before entering bankruptcy, Wallace’s Bookstores transferred property to Virginia public institutions. The supervisor liquidating the estate alleged that the transfers were preferences, meaning that the creditors received more than the bankruptcy distribution rules allowed. He sued to set aside the transfers and recover the property or its value. The Bankruptcy Court denied the institutions’ motions to dismiss on grounds of state sovereign immunity. The District Court and the Court of Appeals affirmed. The question is whether the institutions, treated here as arms of Virginia, may invoke immunity from these proceedings.
+#### Chronology and Posture
+
+Argued October 31, 2005. On certiorari to the Sixth Circuit. Wallace’s Bookstores transferred property to Virginia public institutions before entering bankruptcy. The supervisor charged with liquidating the estate alleged that the transfers gave those creditors more than the bankruptcy distribution rules allowed. He sued to set aside the transfers and recover the property or its value. The Bankruptcy Court denied the institutions’ immunity motions, and the District Court and the Court of Appeals affirmed. The question is whether the institutions, treated here as arms of Virginia, may demand dismissal of these preference proceedings on grounds of state sovereign immunity.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Affirmed, 6–3.**
+**The Sixth Circuit’s judgment sustaining the denial of immunity is affirmed, 6–3.**
 
-**Supporting:** Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer.  
-**Opposing:** Scalia, Kennedy and Thomas would reverse and direct dismissal.
+**Supporting:** Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer.
 
-SOUTER, J., delivered the opinion of the Court. STEVENS, GINSBURG and BREYER, JJ., joined in full. STONE-ZSELA, C. J., and O’CONNOR, J., joined in part. THOMAS, J., filed a dissenting opinion, in which SCALIA and KENNEDY, JJ., joined.
+**Opposing:** Scalia, Kennedy and Thomas, who would reverse and direct dismissal of the preference recovery proceedings.
 
-| Writing | Author | Joined by | Relationship to judgment | Scope joined |
-|---|---|---|---|---|
-| Opinion of the Court, Parts I and IV | Souter | Stone-Zsela, Stevens, O’Connor, Ginsburg and Breyer | Six Justices support affirmance | Statutory scope, relief and disposition |
-| Part II | Souter | Stone-Zsela, Stevens, Ginsburg and Breyer | Independent ground for affirmance, five Justices | Congress may authorize proceedings to enforce the bankruptcy distribution rules. |
-| Part III | Souter | Stevens, O’Connor, Ginsburg and Breyer | Independent ground for affirmance, five Justices | The States surrendered immunity for proceedings necessary to exercise bankruptcy jurisdiction over the estate. |
-| Dissent | Thomas | Scalia and Kennedy | Would dismiss the recovery proceedings | Neither ground authorizes this personal remedy against a State. |
+The proceedings to avoid and recover the alleged preferences may continue.
 
-#### Statutory authorization and relief
+#### Opinions
 
-A state instrumentality is a governmental unit under 11 U.S.C. § 101(27). Section 106(a) expressly subjects those units to §§ 547 and 550. Under § 547 the estate may set aside a transfer that meets the statutory preference conditions. Under § 550 it may then recover the property, or its value if the court so orders, from a liable transferee, subject to that section’s defenses and limitations.
+SOUTER, J., delivered the opinion of the Court. STEVENS, GINSBURG and BREYER, JJ., joined throughout. STONE-ZSELA, C. J., and O’CONNOR, J., joined in part. THOMAS, J., filed a dissenting opinion, in which SCALIA and KENNEDY, JJ., joined.
 
-Section 106(a) creates no independent claim. It permits appropriate monetary relief, excludes punitive damages, subjects fees and costs to the provisions and limits of 28 U.S.C. § 2412(d)(2)(A), and requires enforcement consistent with appropriate nonbankruptcy law. The institutions’ ordinary transactions with Wallace’s supply no consent to suit.
+| Parts of the Court’s opinion | Justices joining, including the author | Relationship to the judgment |
+|---|---|---|
+| I and IV | Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer | Six join the statutory scope and disposition permitting the preference proceedings to continue. |
+| II | Stone-Zsela, Stevens, Souter, Ginsburg and Breyer | Five join congressional enforcement as an independently sufficient ground. |
+| III | Stevens, O’Connor, Souter, Ginsburg and Breyer | Five join the States’ surrender of immunity as an independently sufficient ground. |
 
-#### Congressional enforcement of the distribution rules
+#### Holdings
 
-Under the Bankruptcy and Necessary and Proper Clauses, Congress may unmistakably authorize a private proceeding against a State when the obligation falls within the bankruptcy power and the remedy appropriately enforces it. Congress may prescribe how an estate is distributed among creditors. Setting aside a preference would leave that distribution incomplete if a state creditor could keep what it received solely because restoration requires a payment by the State. Recovery of the transferred property or its court-ordered value restores the estate’s ability to distribute that property among creditors. Congress expressly authorized that remedy. Its effect on the state treasury does not defeat it.
+##### I. Congress expressly authorized the proceedings and defined the available relief
 
-#### The States’ surrender of immunity in bankruptcy
+A state instrumentality falls within the definition of a governmental unit in 11 U.S.C. §101(27). Section 106(a) expressly subjects those units to §§547 and 550. Section 547 permits the estate to avoid a transfer that meets the statutory preference conditions. Once a transfer is avoided, §550 permits recovery for the estate of the property transferred or, if the court orders, its value, from a transferee liable under that section and subject to its defenses and limitations.
 
-In ratifying the Bankruptcy Clause, the States accepted federal authority to issue discharges effective across state lines and to collect and distribute estate property equitably. Historically, bankruptcy courts directed orders to persons holding property needed for the estate. A state creditor cannot defeat the court’s power to administer the estate by holding a preference when proceedings begin. The court may direct the state transferee to restore a proved preference, including its value when § 550 permits. Serving the transferee personally or requiring it to make a payment does not sever that connection to administration of the estate. The surrender extends to proceedings necessary to exercise bankruptcy jurisdiction. Calling a proceeding a bankruptcy action does not establish necessity.
+Section 106(a) creates no claim of its own. It authorizes appropriate monetary relief, excludes punitive damages, subjects fees and costs to the provisions and limitations of 28 U.S.C. §2412(d)(2)(A), and requires enforcement consistent with appropriate nonbankruptcy law. Under *College Savings Bank*, the institutions’ ordinary transactions with Wallace’s do not establish consent.
 
-#### Precedent and resulting law
+##### II. Congress may authorize this recovery to enforce the federal bankruptcy distribution rules
 
-- *Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank*, 527 U.S. 627, requires unmistakable congressional authorization, a valid federal obligation and an appropriate means of enforcement. Part II applies those requirements to preference recovery.
-- *Board of Trustees of the University of Alabama v. Garrett*, 531 U.S. 356, distinguishes power to impose an obligation from power to authorize a proceeding to enforce it. Part II finds both here.
-- *Tennessee Student Assistance Corporation v. Hood*, 541 U.S. 440, sustained discharge adjudication on estate-jurisdiction and express-enforcement grounds. Today’s decision answers the question *Hood* left open about affirmative recovery.
-- *College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board*, 527 U.S. 666, precludes inferring consent to federal suit from a State’s continued participation in ordinary commerce.
-- *United States v. Nordic Village, Inc.*, 503 U.S. 30, construed earlier statutory language governing monetary recovery against the United States. The later statute specifies the actions covered and expressly permits a money judgment.
-- *Seminole Tribe of Florida v. Florida*, 517 U.S. 44, resolved prospective officer relief under the Indian Gaming Regulatory Act. The division there over direct suit against a State leaves the later Article I rule of *Florida Prepaid* in force.
+Under the Bankruptcy and Necessary and Proper Clauses, Congress may unmistakably authorize a private proceeding against a State when the obligation is within the bankruptcy power and the remedy appropriately implements that obligation. *Florida Prepaid* and *Garrett* establish that test for Article I enforcement. *Hood* applied it to discharge and left affirmative recovery open.
 
-An estate may proceed against a state transferee under §§ 547 and 550 on either constitutional ground. Whichever ground applies, the estate must establish the statutory basis for avoiding the transfer and obtaining the particular recovery it seeks.
+Congress has authority to prescribe the distribution of a bankrupt debtor’s estate among creditors. An order setting aside a preference would leave that distribution incomplete if a state creditor could retain the transferred property solely because restoring it requires payment by a State. Recovery of the property or its court-ordered value puts the estate in a position to distribute what the creditor was not entitled to retain. Congress expressly chose that remedy. Its effect on the state treasury does not defeat this means of enforcing the obligation.
 
-#### Dissent
+##### III. The States also surrendered immunity for proceedings necessary to carry out a bankruptcy court’s authority over the estate
 
-Justice Thomas accepts that Congress clearly authorized these suits. In his view, joined by Justices Scalia and Kennedy, federal authority to prescribe uniform bankruptcy law does not establish a private party’s right to compel a State to pay. Recognition of a discharge across state lines and control of property already before the bankruptcy court do not establish state consent to surrender property outside the estate or pay its equivalent from the treasury. Early bankruptcy practice demonstrates federal legislative authority but offers insufficient evidence of consent to that personal remedy. The dissenters would decline to extend the Article I enforcement precedents to the recovery question left open in *Hood*. Justice Kennedy accepted the discharge in *Hood* because it determined the debtor’s status. Justices Scalia and Thomas disagreed with that discharge judgment as well.
+In ratifying the Bankruptcy Clause, the States accepted federal authority to issue effective discharges across state lines and to collect and distribute estate property equitably. The history of bankruptcy proceedings includes orders directed to persons holding property needed for the estate.
 
-U.S. Const., Art. I, § 8, cls. 4, 18. 11 U.S.C. §§ 101(27), 106(a)–(b), 547, 550. Bankruptcy Reform Act of 1994, § 113, 108 Stat. 4106, 4117–18. *In re Wallace’s Bookstores, Inc.*, 106 F. App’x 341 (6th Cir. 2004). Bankruptcy proceedings and historical materials, 546 U.S. 356, 359–63, 369–79. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-356.pdf).
+Authority over the estate would be incomplete if a state creditor could remove a preference from that process merely by holding the property when proceedings began. A court may therefore direct a state transferee to restore a proved preference, including its value where §550 allows that remedy. The use of personal process or the need for a payment order does not detach that proceeding from administration of the estate. This surrender turns on the proceeding’s necessity to the exercise of bankruptcy jurisdiction. A bankruptcy label by itself does not establish it.
 
-#### Mandate, remedy, and stage
+#### Precedent Treatment
 
-The denial of immunity stands. The bankruptcy proceedings resume. The institutions may contest whether each transfer was preferential, their liability as transferees, any statutory defense and the property or value recoverable.
+- *Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank*, 527 U.S. 627, supplies the clarity, valid-obligation and appropriate-means requirements for Article I enforcement. Part II applies them to preference recovery.
+- *Board of Trustees of the University of Alabama v. Garrett*, 531 U.S. 356, distinguishes authority to impose the underlying obligation from authority to authorize a proceeding enforcing it. Part II applies both requirements.
+- *Tennessee Student Assistance Corporation v. Hood*, 541 U.S. 440, sustained discharge adjudication on estate-jurisdiction and express-enforcement grounds. The present decision resolves the affirmative preference-recovery question that *Hood* reserved.
+- *College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board*, 527 U.S. 666, precludes inferring a State’s consent to federal suit from its continued ordinary commerce.
+- *United States v. Nordic Village, Inc.*, 503 U.S. 30, construed earlier language governing monetary recovery against the United States. The later statute identifies the covered actions and expressly permits a money judgment.
+- *Seminole Tribe of Florida v. Florida*, 517 U.S. 44, resolved prospective officer relief under the Indian Gaming Regulatory Act. Its divided treatment of direct state amenability leaves the later Article I rule of *Florida Prepaid* in force.
 
-**End of entry: Central Virginia Community College v. Katz, merits decision, January 23, 2006.**
+#### Law After Decision
+
+A bankruptcy estate may proceed against a state transferee under §§547 and 550. Express congressional enforcement and the States’ limited surrender in bankruptcy are each binding grounds for that result. Under either, the estate must prove the statutory basis for avoiding the transfer and for obtaining the particular recovery it seeks.
+
+#### Separate Opinions
+
+Justice Thomas, joined by Justices Scalia and Kennedy, dissents. Congress clearly sought to authorize the suits. The dissent distinguishes federal authority to make uniform bankruptcy law from a federal court’s authority at a private party’s request to compel payment from a State. Interstate recognition of a debtor’s discharge and control of property already before the court do not, in the dissenters’ view, establish consent to a proceeding for property outside the estate or an equivalent payment from the treasury. Early bankruptcy practices show federal legislative authority but furnish insufficient evidence of consent to this personal remedy.
+
+The dissenters would decline to extend the Article I enforcement precedents to the recovery question expressly left open in *Hood*. Justice Kennedy’s acceptance of the discharge determination in *Hood* rests on its effect on the debtor’s status. Justices Scalia and Thomas also disagreed with the discharge judgment there. All three would dismiss the recovery proceedings here.
+
+#### Source Notes
+
+U.S. Constitution, Art. I, §8, cls. 4, 18. 11 U.S.C. §§101(27), 106(a)–(b), 547, 550; Bankruptcy Reform Act of 1994, §113, 108 Stat. 4106, 4117–18. *In re Wallace’s Bookstores, Inc.*, 106 F. App’x 341 (6th Cir. 2004). Bankruptcy proceedings and historical materials, 546 U.S. 356, 359–63, 369–79. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-356.pdf).
+
+#### Mandate, Remedy, and Stage
+
+The bankruptcy proceedings resume. The institutions may contest whether each challenged transfer was preferential, their liability as transferees, any statutory defense, and the property or value recoverable.
+
+**End of entry: Central Virginia Community College v. Katz, Merits decision, January 23, 2006.**
 
 ---
 
@@ -628,48 +892,62 @@ The denial of immunity stands. The bankruptcy proceedings resume. The institutio
 
 Merits decision, January 23, 2006
 
-Argued November 2, 2005. On writ of certiorari to the Federal Circuit. A jury found for Unitherm on its antitrust claim arising from the procurement and enforcement of a patent. ConAgra challenged the sufficiency of the evidence before the verdict. Afterward, it neither renewed its request for judgment nor moved for a new trial on antitrust liability. The Federal Circuit nevertheless found the evidence insufficient and ordered a new trial. The question is whether the motion before the verdict preserved a basis for that order.
+#### Chronology and Posture
+
+Argued November 2, 2005. On certiorari to the Federal Circuit. A jury found for Unitherm on its antitrust claim arising from the procurement and enforcement of a patent. Before the verdict, ConAgra challenged the sufficiency of Unitherm’s evidence. After the verdict, it neither renewed its request for judgment nor moved for a new trial on antitrust liability. The Court of Appeals nevertheless found the liability evidence insufficient and ordered a new trial. The question is whether the preverdict motion preserved a basis for that order.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Reversed, 7–2.**
+**The Federal Circuit’s judgment setting aside Unitherm’s antitrust verdict for insufficient evidence and ordering a new trial is reversed, 7–2.**
 
-**Supporting:** Stone-Zsela, O’Connor, Scalia, Souter, Thomas, Ginsburg and Breyer.  
-**Opposing:** Stevens and Kennedy dissent from reversal on this ground.
+**Supporting:** Stone-Zsela, O’Connor, Scalia, Souter, Thomas, Ginsburg and Breyer.
+
+**Opposing:** Stevens and Kennedy, who dissent from reversal on this ground.
+
+#### Opinions
 
 SCALIA, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and O’CONNOR, SOUTER, THOMAS, GINSBURG and BREYER, JJ., joined. STEVENS, J., filed a dissenting opinion, in which KENNEDY, J., joined.
 
-#### Sufficiency of the evidence after a jury verdict
+#### Holdings
 
-A party that challenges the evidence under Federal Rule of Civil Procedure 50(a) before the verdict must make a timely and appropriate request in the trial court after the verdict to obtain ordinary appellate relief on that ground. A party that neither renews its motion for judgment under Rule 50(b) nor challenges the liability evidence in a motion for a new trial under Rule 59 can obtain neither judgment nor a new trial on appeal for insufficient evidence. A motion for a new trial seeks that remedy in its own right and need not ask for judgment. What counts is the relief the filing actually sought and the ground it presented.
+**A preverdict motion alone does not preserve a right to appellate relief from the verdict for insufficient evidence.** A party that challenged the evidence under Rule 50(a) must make an appropriate timely postverdict request to secure ordinary appellate relief on that ground. Without a renewed motion for judgment under Rule 50(b) or a motion for a new trial under Rule 59 challenging the liability evidence, the party cannot obtain either appellate judgment or a new trial on that challenge. A motion for a new trial seeks its own remedy and need not ask for judgment. Courts look to what the filing actually sought and the ground it presented.
 
-The trial judge may let the jury decide a case despite an earlier challenge to the evidence. The verdict may make a ruling unnecessary or show why the judge should sustain the verdict, enter judgment or grant a new trial. A motion after the verdict gives the judge who heard the evidence the first opportunity to choose. ConAgra’s earlier motion gave notice of its objection, but the judge never received a request to set the verdict aside. Denying the earlier motion did not decide whether to grant a new trial. Asking for that remedy on appeal would bypass the same decision.
+The trial judge may submit a case to the jury despite a preverdict challenge. The verdict may make a ruling unnecessary or reveal reasons to let the verdict stand, enter judgment or grant a new trial. The postverdict request gives the judge who heard the evidence the first opportunity to make that choice. *Cone*, *Globe Liquor* and *Johnson* protect that opportunity. Prior notice that ConAgra questioned the evidence did not present the judge with a request to set aside the verdict. Nor did denial of the preverdict motion itself request or refuse a new trial. Changing the relief sought on appeal would bypass the same missing decision.
 
-The Federal Circuit had jurisdiction over the final judgment. Section 2106 of Title 28 permits an appellate court to fashion relief within the governing procedures. It cannot supply the missing motion. ConAgra identified ordinary insufficiency and no concrete extraordinary injustice. The Court leaves open the scope of review in an extraordinary case.
+Congress gave the Court of Appeals jurisdiction over the final judgment. Section 2106 gives an appellate court authority to fashion an appropriate disposition within the governing procedures.
 
-#### Precedent and resulting law
+Neither that provision nor *Weisgram*, which concerned a preserved motion, supplies the omitted postverdict request. ConAgra identifies ordinary insufficiency and no concrete extraordinary injustice. The limits of review in such an extraordinary case therefore remain outside the decision.
 
-- *Cone v. West Virginia Pulp & Paper Co.*, 330 U.S. 212, protects the trial judge’s first opportunity after verdict to choose judgment, retrial or retention of the verdict.
-- *Globe Liquor Co. v. San Roman*, 332 U.S. 571, requires a motion after the verdict even when the party sought a directed verdict at trial.
-- *Johnson v. New York, New Haven & Hartford Railroad Co.*, 344 U.S. 48, enforces the renewal requirement for judgment after a jury verdict.
-- *Neely v. Martin K. Eby Construction Co.*, 386 U.S. 317, permits appellate disposition on a preserved motion with provision for considering new-trial grounds.
-- *Weisgram v. Marley Co.*, 528 U.S. 440, permits appellate judgment on a preserved challenge after consideration of fair opportunity and any basis for retrial. It supplies no substitute for preservation here.
-- *McCardle v. Haddad* requires actual presentation of the particular Rule 50 ground and accepts a filing that adequately presents it in substance.
-- *Kontrick v. Ryan*, 540 U.S. 443, distinguishes a procedural requirement from a statutory limit on jurisdiction. *Eberhart v. United States*, 546 U.S. 12, applies that distinction to a forfeited timeliness defense after decision on a criminal new-trial motion.
+#### Precedent Treatment
 
-In civil appeals, the remedy and grounds actually presented after the verdict govern ordinary sufficiency review. A request for a second jury trial under § 2106 does not cure the omission. An independently preserved claim of trial error retains its own rules of review.
+- *Cone v. West Virginia Pulp & Paper Co.*, 330 U.S. 212, protects the trial judge’s first opportunity after verdict to select judgment, retrial or retention of the verdict.
+- *Globe Liquor Co. v. San Roman*, 332 U.S. 571, applies the postverdict-motion requirement even when the moving party already sought a directed verdict during trial.
+- *Johnson v. New York, New Haven & Hartford Railroad Co.*, 344 U.S. 48, enforces the postverdict renewal requirement for judgment after a jury verdict.
+- *Neely v. Martin K. Eby Construction Co.*, 386 U.S. 317, authorizes appellate disposition on a preserved motion with provision for consideration of new-trial grounds.
+- *Weisgram v. Marley Co.*, 528 U.S. 440, permits an appellate court to direct judgment on a properly preserved challenge after considering fair opportunity and any basis for retrial.
+- *McCardle v. Haddad* requires actual presentation of the particular Rule 50 ground and permits functionally adequate presentation. The possible scope of review for extraordinary injustice remains open in the absence of such facts.
+- *Kontrick v. Ryan*, 540 U.S. 443, distinguishes a procedural requirement from a statutory limit on adjudicatory jurisdiction.
+- *Eberhart v. United States*, 546 U.S. 12, applies that distinction to a forfeited timeliness defense after a criminal new-trial motion had been decided.
 
-#### Dissent
+#### Law After Decision
 
-Justices Stevens and Kennedy accept the ordinary renewal requirement and the trial judge’s superior opportunity to evaluate a completed verdict. They read § 2106 to leave a reviewing court power to prevent exceptional injustice despite a litigant’s forfeiture. Relief without a proper motion may be unfair or an abuse of discretion. Here, however, ConAgra’s preverdict motion had presented the legal sufficiency question, and a new trial would leave the facts to another jury. The dissenters would reject reversal on the ground that the Federal Circuit lacked power to issue its order. They find no entitlement to judgment for ConAgra.
+An appellate court deciding a civil appeal must respect the remedy and grounds actually presented after the jury returned its verdict. A party cannot use §2106 and a request for a second jury trial to obtain routine sufficiency relief it failed to seek from the trial court. An independently preserved claim of trial error retains its own rules of review.
 
-*Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.*, 375 F.3d 1341 (Fed. Cir. 2004). Motion history and scope of review, 546 U.S. 394, 397–406. Fed. R. Civ. P. 50(a), 50(b), 59 (2005). 28 U.S.C. §§ 1291, 2106. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-394.pdf).
+#### Separate Opinions
 
-#### Mandate, remedy, and stage
+Justice Stevens, joined by Justice Kennedy, dissents. Both accept the ordinary requirement to renew a sufficiency objection and the trial judge’s superior opportunity to evaluate a completed verdict. In their view, forfeiture by a litigant does not eliminate a reviewing court’s power under §2106 to order relief that is just in the circumstances. Granting judgment or retrial without a proper motion may be unfair or an abuse of discretion. But a court may need to intervene to prevent exceptional injustice. ConAgra’s preverdict motion had presented the legal sufficiency question, and a new trial would leave the facts to another jury. The dissenters would reject reversal of this order on the premise that the appellate court lacked power to issue it. They find no entitlement to judgment for ConAgra.
 
-The Federal Circuit must implement the reversal of its judgment setting aside the antitrust verdict and ordering a new trial. Unitherm’s verdict regains effect on this challenge, subject to any independently preserved issue that remains lawfully open.
+#### Source Notes
 
-**End of entry: Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc., merits decision, January 23, 2006.**
+*Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.*, 375 F.3d 1341 (Fed. Cir. 2004). Motion history and scope of review, 546 U.S. 394, 397–406. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-394.pdf). Fed. R. Civ. P. 50(a), 50(b), 59 (2005). 28 U.S.C. §§1291, 2106.
+
+#### Mandate, Remedy, and Stage
+
+The Federal Circuit must implement the reversal. The verdict regains its procedural effect on this challenge, subject to any independently preserved issue that remains lawfully open.
+
+**End of entry: Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc., Merits decision, January 23, 2006.**
 
 ---
 
@@ -677,47 +955,66 @@ The Federal Circuit must implement the reversal of its judgment setting aside th
 
 Merits decision, January 23, 2006
 
-Argued January 17, 2006. On direct appeal from a three-judge District Court for the District of Columbia. During the 2004 election period, Wisconsin Right to Life sought to use its corporate treasury to pay for two radio advertisements and one television advertisement. The ads asked listeners and viewers to contact Wisconsin Senators Kohl and Feingold about filibusters of judicial nominees. Senator Feingold was seeking reelection. The organization accepted statutory coverage and the reporting and disclaimer requirements. It challenged the restriction on financing these communications. The District Court read *McConnell v. Federal Election Commission* to foreclose the challenge and dismissed it. The questions are whether a live dispute remains and whether *McConnell* forecloses review of the actual advertisements.
+#### Chronology and Posture
+
+Argued January 17, 2006. On direct appeal from a three-judge District Court for the District of Columbia. Wisconsin Right to Life sought to use its corporate treasury to pay for two radio advertisements and one television advertisement during the 2004 election period. The ads asked the public to contact Wisconsin Senators Kohl and Feingold about filibusters of judicial nominees while Senator Feingold was seeking reelection. The organization accepted statutory coverage and the reporting and disclaimer requirements. It contested the financing restriction as applied to its communications. The District Court dismissed the case because it read *McConnell v. Federal Election Commission* to foreclose such a challenge. The Court considers whether there remains a live dispute and whether the facial decision forecloses this application.
+
+All nine Justices participated at argument and decision.
 
 #### Judgment
 
-**Dismissal vacated and case remanded, 9–0.**
+**The dismissal is vacated and the case remanded to the three-judge District Court, 9–0.**
 
 **Supporting:** Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
-The Court delivered a per curiam opinion. All nine Justices joined throughout.
+The prospective challenge survives dismissal. The organization may seek adjudication of the financing restriction as applied to the specified advertisements and materially similar future communications.
 
-#### A dispute that can recur after the election period ends
+#### Opinions
 
-A challenge to a restriction too short for full judicial review survives its expiration when there is a reasonable expectation that the same complainant will face it again. The statute’s 30-day pre-primary and 60-day pre-general-election periods are too short for full review. Wisconsin Right to Life tried to buy time for identified ads. Its verified complaint describes recurring issues, legislative timing outside its control, the limited resources of its separate fund and its intention to run materially similar messages in future Wisconsin election periods when legislative business calls for naming a candidate. The Commission contests the specificity of these plans. Under *Nader v. Connor*, the prior effort and verified allegations support recurrence at dismissal without a finished script or fixed broadcast date.
+The Court issued a per curiam opinion. All nine Justices joined throughout.
 
-#### Independent messages and their financing
+#### Holdings
 
-A speaker whose communication meets the statutory definition may still establish First Amendment protection for its particular independent message. The Government must justify the connection between the communication, the election and the financing it seeks to restrict. A court must consider the whole message, its context, the action it asks of its audience and its financing. A reasonable nonelectoral reading matters. Timing, naming a candidate and possible incidental influence on voting do not alone justify prohibiting treasury financing. Actual electoral advocacy requires no set phrase and may be channeled through a lawful, voluntarily supported separate fund. Corporate form and a merely nominal alternative fund do not themselves justify the restriction.
+##### The end of the 2004 election period did not extinguish this prospective claim
 
-The request to contact senators about judicial filibusters supports a reasonable reading of these ads as lobbying. The Commission may present evidence that they amount to electoral advocacy in context. The District Court’s tentative observation on that point did not decide the facts. The court must make findings before resolving the challenge.
+A challenge survives the end of a restriction too brief for full judicial review when there is a reasonable expectation that the same complainant will again face it. The statute’s 30-day pre-primary and 60-day pre-general-election periods expire too quickly for full review.
 
-#### The organization’s independent claim to nonprofit protection
+Wisconsin Right to Life tried to buy time for identified advertisements. Its verified complaint explains that it intends to run materially similar messages in future Wisconsin election periods when legislative business calls for naming a candidate. It identifies recurring issues, timing beyond its control, and the limited resources of its separate fund. The Commission disputes the specificity of the future plans. Under *Nader v. Connor*, this evidence at dismissal supports recurrence for this organization without a finished new script or a fixed broadcast date.
 
-An organization invoking the separate constitutional protection for nonprofit independent spending must show that voluntary political support finances its advocacy, that it has no economic claimants with a financial stake and that it lacks materially accumulated commercial wealth or material corporate or union financing or control. Tax status and ideological purpose alone do not establish eligibility. Incidental commercial activity or an imperfect formal policy against corporate donations alone does not defeat it. Wisconsin Right to Life acknowledges that it falls outside the formal regulatory exemption. The District Court must determine how the organization actually operates.
+##### The financing restriction remains open to a challenge based on the actual advertisements
 
-#### Precedent and resulting law
+*McConnell* sustained the electioneering-communications scheme subject to enforceable protections for independent issue advocacy. The Government must justify the electoral and financing connection when it seeks to regulate a corporation’s independent communication. Under *Bartlett*, the court must examine the whole message, its context, what it asks its audience to do, and how it is financed.
 
-- *Nader v. Connor* supplies the short-duration and same-complainant requirements for an expired election period.
-- *McConnell v. Federal Election Commission*, 540 U.S. 93, sustained the primary electioneering-communications definition and treasury-financing restriction subject to enforceable protections for independent issue advocacy and qualifying nonprofits. The definition remains operative. *McConnell* left challenges to particular applications open.
-- *North Carolina Right to Life, Inc. v. Bartlett* supplies the inquiry into the whole message, its context, what it asks of its audience and how it is financed. Incidental electoral influence alone does not bring issue advocacy within the spending restriction.
-- *Federal Election Commission v. Massachusetts Citizens for Life, Inc.*, 479 U.S. 238, protects a qualifying voluntary political association’s independent spending. *Day v. Holahan* applies the protection according to actual funding and operation even outside a formal safe harbor.
-- *Austin v. Michigan Chamber of Commerce*, 494 U.S. 652, addressed treasury financing of electoral advocacy. Its rationale requires attention to what is said and how it is funded.
-- *Federal Election Commission v. Beaumont*, 539 U.S. 146, governs direct candidate contributions and does not classify an independent advertisement.
+A reasonable nonelectoral reading matters. Election timing, naming a candidate and possible incidental influence on voting cannot alone establish that treasury financing may be prohibited. Actual electoral advocacy requires no set phrase. Genuine electoral advocacy may be channeled through a lawful voluntarily supported separate fund under *McConnell*. Corporate form and the existence of a merely nominal alternative fund do not by themselves justify the restriction.
 
-The two grounds for protection place different burdens on different parties. The Government must justify restricting financing of the independent communication. The speaker must prove its own characteristics when claiming nonprofit protection.
+The express request to contact senators about judicial filibusters supports a reasonable lobbying interpretation. The Commission may offer evidence that the messages in context amount to electoral advocacy. The District Court’s tentative observation on that possibility was not an alternative decision on the facts. The actual application requires findings under the governing standard.
 
-District Court proceedings, No. 04-1260 (D.D.C.). *Wisconsin Right to Life, Inc. v. Federal Election Commission*, 546 U.S. 410, 411–12. Bipartisan Campaign Reform Act of 2002, §§ 201, 203, 204, 403. 2 U.S.C. §§ 434(f)(3), 441b (2000 ed., Supp. III). [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-410.pdf). [Verified amended complaint, ¶¶13–16, 23, 25–30, 35–37 (advertisements, future broadcast plans and separate fund)](https://www.fec.gov/resources/legal-resources/litigation/bcra/wrtl_complaint_amended.pdf).
+##### A nonprofit’s constitutional protection depends on how it operates
 
-#### Mandate, remedy, and stage
+Under *Massachusetts Citizens for Life*, *Day* and *McConnell*, the organization must show that voluntary political support finances its advocacy, that it has no economic claimants with a financial stake and that it lacks materially accumulated commercial wealth or material corporate or union financing or control. Tax status and ideological purpose alone cannot establish the protection. Incidental commercial activity or an imperfect formal policy against corporate donations alone cannot defeat it. Wisconsin Right to Life acknowledges it falls outside the formal regulatory exemption. The District Court must determine its actual characteristics before deciding this independent constitutional ground.
 
-The organization may seek adjudication of the restriction as applied to the specified ads and materially similar future communications. The District Court must proceed promptly and resolve any genuine factual dispute about a continuing controversy before entering judgment on the merits. It must then apply the message and financing standards to the live claims. Ordinary equitable principles govern any renewed request for interim relief on the election-sensitive record. Any injunction must identify the communications or recurring application supported by the evidence and the enforcement officials it binds.
+#### Precedent Treatment
 
-**End of entry: Wisconsin Right to Life, Inc. v. Federal Election Commission, merits decision, January 23, 2006.**
+- *Nader v. Connor* applies the short-duration and same-complainant requirements to an expired election period. The organization’s own verified plans and prior effort supply the basis for recurrence here.
+- *McConnell v. Federal Election Commission*, 540 U.S. 93, sustained the primary definition and the treasury-financing restriction subject to independent-speech and functional nonprofit protections. It left the treatment of particular advertisements for as-applied adjudication. The primary definition remains operative.
+- *North Carolina Right to Life, Inc. v. Bartlett* supplies the inquiry into the whole message, context, requested audience action and financing. Incidental electoral influence does not by itself place issue advocacy within the reach of the spending restriction.
+- *Federal Election Commission v. Massachusetts Citizens for Life, Inc.*, 479 U.S. 238, protects a qualifying voluntary political association’s independent spending.
+- *Day v. Holahan* applies that protection to the organization’s actual funding and operation even when it falls outside a formal safe harbor.
+- *Austin v. Michigan Chamber of Commerce*, 494 U.S. 652, addressed treasury financing of electoral advocacy. Its rationale requires attention to the character of the communication and its funding here.
+- *Federal Election Commission v. Beaumont*, 539 U.S. 146, governs direct candidate contributions. Its holding does not classify an independent advertisement.
+
+#### Law After Decision
+
+A speaker that comes within the statutory electioneering definition may establish that the First Amendment protects the particular independent message or that the speaker qualifies for constitutional nonprofit protection. The two inquiries address different facts and burdens. The Government must justify the restriction on the communication, and an organization invoking the separate nonprofit protection must establish its qualifying characteristics.
+
+#### Source Notes
+
+*Wisconsin Right to Life, Inc. v. Federal Election Commission*, No. 04-1260 (D.D.C.); 546 U.S. 410, 411–12. [United States Reports](https://www.govinfo.gov/content/pkg/USREPORTS-546/pdf/USREPORTS-546-410.pdf). The advertisements, asserted future broadcast plans and separate fund are described in the organization’s [verified amended complaint, ¶¶13–16, 23, 25–30, 35–37](https://www.fec.gov/resources/legal-resources/litigation/bcra/wrtl_complaint_amended.pdf). Bipartisan Campaign Reform Act of 2002, §§201, 203, 204, 403; 2 U.S.C. §§434(f)(3), 441b (2000 ed., Supp. III).
+
+#### Mandate, Remedy, and Stage
+
+The District Court must proceed promptly. It must resolve any genuinely disputed facts bearing on a continuing controversy before a judgment on the merits, then apply the message and financing standards to the live claims. Any renewed request for interim relief is governed by ordinary equitable principles on the election-sensitive record. Any injunction must identify the communications or recurring application the evidence supports and the enforcement officials it binds.
+
+**End of entry: Wisconsin Right to Life, Inc. v. Federal Election Commission, Merits decision, January 23, 2006.**
 
 ---
