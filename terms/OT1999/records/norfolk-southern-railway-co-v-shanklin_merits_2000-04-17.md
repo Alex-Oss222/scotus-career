@@ -1,7 +1,7 @@
 **Case and dockets:** Norfolk Southern Railway Co. v. Shanklin; No. 99-312.
 **Event and date:** Merits decision; 2000-04-17; October Term 1999.
 **Result:** Sixth Circuit warning-device judgment reversed, 7–2; judgment for the railroad on the independent inadequate-device claim; remanded for the effect on the unallocated verdict and remaining claims.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -110,13 +110,13 @@ The gate conditions, distinct diagnostic-team permission, FHWA approval under (b
 
 The six support reversal of the warning-device ruling and remand to determine the effect on the actual verdict. The $430,765.30 award cannot automatically stand after withdrawing one of four submitted theories, and the entire suit cannot automatically end. Delayed braking, horn warning and vegetation remain at their existing procedural footing and defenses; speed and ditch-light dismissals are not reopened. No fixed damages award, mandatory new trial, gates order, agency study or new cause of action follows. Stevens and Ginsburg would affirm within the granted scope, without making new negligence findings.
 
-**Readiness:** Reconciled for assembly at this scope. Historical full writings and footnotes were verified in the comparator checkpoint; no source limitation prevents these conclusions. The neutral packet records control-origin sanitized source extraction; this context has not received an exposure-recovery receipt beyond the packet's provenance and does not certify the upstream control context as blind. The model reports no excluded exposure. Authorized historical material has not been passed back to it. No Git command executed.
+**Readiness:** Reconciled for assembly at this scope. Historical full writings and footnotes were verified in the comparator checkpoint; no source limitation prevents these conclusions. The neutral packet records control-origin sanitized source extraction; this context has not received an exposure-recovery receipt beyond the packet's provenance and does not certify the upstream control context as blind. The model reports no excluded exposure. Authorized historical material has not been passed back to it.
 
 ## Validation and sources
 
 The frozen neutral packet, model and reconciliation remain unchanged. Their source map supports the lower proceedings, four-theory verdict, statutory/regulatory qualifications, dangerous-conditions evidence and pavement-marking argument. The original respondent passages received targeted review; no complete petition, merits-brief or appendix reading is falsely claimed here. The bounded rule and remand require no assertion that the unrecovered broader record lacks a fact. The comparison stage verified all historical writings and footnotes and identified Breyer's compatible concurrence; historical authorship is not imported. All eight reconciled judgment/proposition alignments remain supported, with no material departure.
 
-Assembly checks the approved core against the actual four-theory posture, the seven/two judgment, all complete joins, retained regulatory conditions, claim-specific relief and eleven-block projection. Explanation length and internal/public holding identity are checked before canonical writing. Assignment was recounted from actual prior opinion tables after Gillespie was written, including all earlier same-Run Records; prior reported tallies supply no count. No Git command or verification is claimed. The assembly's initial overbroad Stone-file extraction is disclosed in the Gillespie Record; it supplied no additional ground here and reached no upstream context.
+Assembly checks the approved core against the actual four-theory posture, the seven/two judgment, all complete joins, retained regulatory conditions, claim-specific relief and eleven-block projection. Explanation length and internal/public holding identity are checked before canonical writing. Assignment was recounted from actual prior opinion tables after Gillespie was written, including all earlier same-Run Records; prior reported tallies supply no count. The assembly's initial overbroad Stone-file extraction is disclosed in the Gillespie Record; it supplied no additional ground here and reached no upstream context.
 
 ## Public Projection
 

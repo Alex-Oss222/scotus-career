@@ -1,7 +1,7 @@
 **Case and dockets:** Hilton v. City of Wheeling; judgment below 209 F.3d 1005; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision, 2003-05-19; October Term 2002.
 **Result:** Petition Clause judgment affirmed; equal-protection judgment vacated and remanded, 9–0.
-**Version / lineage:** Original adjudication from the frozen chunk 10 group A handoff; supersedes no completed adjudication. Serial assignment is recorded below; repository-history commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources and entering law
 

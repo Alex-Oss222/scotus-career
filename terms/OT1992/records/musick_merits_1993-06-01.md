@@ -2,7 +2,7 @@
 
 Natural event key: Musick, Peeler & Garrett v. Employers Insurance of Wausau, No.92-34, merits disposition, 1993-06-01, October Term1992.
 
-Lineage: initial event, version1.0; no superseded record. Written September16,2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Reach and limits: the question, holdings and remedy state all issues reached and
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII, v1.1. The present express Run instruction directs adjudication using that version and supplies approval under Engine§4. Approved v1.1 affirms contribution as a bounded incident of the received Rule10b-5 action using Lampf and the closest express securities analogies. Underlying shared liability, causal responsibility and permissible allocation must be proved. Professional involvement or settlement alone does not suffice; no automatic aiding-and-abetting holding or later legislation enters. No fallback is used.
+Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII. The present express Run instruction directs adjudication and supplies approval under Engine§4. The approved core affirms contribution as a bounded incident of the received Rule10b-5 action using Lampf and the closest express securities analogies. Underlying shared liability, causal responsibility and permissible allocation must be proved. Professional involvement or settlement alone does not suffice; no automatic aiding-and-abetting holding or later legislation enters. No fallback is used.
 
 Earlier actual simulated law was checked at this event’s cutoff. No displaced premise requires renewed approval: the supplement expressly conditions its application on actual current law and preserves the operative scope stated here. Choice of compatible expression, assignment and separate-writing form does not enlarge the fixed core. Exact final joins and the final vote appear below.
 

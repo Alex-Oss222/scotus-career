@@ -1,7 +1,7 @@
 **Case and dockets:** Izumi Seimitsu Kogyo Kabushiki Kaisha v. U.S. Philips Corp., No. 92-1123.
 **Event and date:** Dismissal as improvidently granted, 1993-11-30; October Term 1993, chunk 1.
 **Result:** Writ dismissed as improvidently granted, 7–2; intervention and vacatur orders undisturbed.
-**Version / lineage:** Initial record; supersedes no adjudication. Operator Git commitment pending; no Git command run or commit claimed.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -113,7 +113,7 @@ The complete fifteen-page official report and complete Federal Circuit opinion w
 
 Historical reports establish public background and comparator evidence; this record's judgment, assignments, and joins are Engine adjudication. No quotation is invented or presented as verbatim decisional language. Source limits do not require a new finding or a broader legal decision for this bounded disposition.
 
-Performed assembly review: fixed-core comparison, frozen-commitment compatibility, question scope, roster at argument and decision, lawful review channel, five-vote majority, named vote and join arithmetic, statutory qualifications, remedy, and current-law limits. The generation check verifies nine unique participants, disjoint named disposition coalitions exhausting participation, the announced tally, 120–200 words in every controlling explanation, exact eleven-block Public Projection order, and identity of internal/public Holdings text. Evidence is recorded in [assembly vote audit](../freeze/OT_1993CHUNK1_ASSEMBLY_A_VOTES.json). No claim is made here that whole-term checks, workspace propagation, or Git preservation have occurred; those remain operator work. This file is durable assembly output awaiting those coordinated checks and operator commitment.
+Performed assembly review: fixed-core comparison, frozen-commitment compatibility, question scope, roster at argument and decision, lawful review channel, five-vote majority, named vote and join arithmetic, statutory qualifications, remedy, and current-law limits. The generation check verifies nine unique participants, disjoint named disposition coalitions exhausting participation, the announced tally, 120–200 words in every controlling explanation, exact eleven-block Public Projection order, and identity of internal/public Holdings text. Evidence is recorded in [assembly vote audit](../freeze/OT_1993CHUNK1_ASSEMBLY_A_VOTES.json). No claim is made here that whole-term checks or workspace propagation have occurred; those remain operator work. This file is durable assembly output awaiting those coordinated checks.
 
 ## Public Projection
 

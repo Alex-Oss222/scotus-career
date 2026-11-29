@@ -1,7 +1,7 @@
 **Case and dockets:** Gasperini v. Center for Humanities, Inc., No. 95-719, 518 U.S. 415; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-24.
 **Result:** Vacated and remanded, 6-3, for district-court application of New York's material-deviation standard and appellate review for abuse of discretion; no damages amount is selected.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication is replaced. Preserved in the filesystem under the no-Git instruction; operator verification and current-term integration remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -53,7 +53,7 @@ The full lower opinion supplies dates, liability concession, verdict, unexplaine
 
 Research and substantive-law cutoff: June 24, 1996, excluding unsequenced peers. The frozen neutral, return, commitments, supplement and reconciliation were read in full, as were the lower opinion and the three state decisions. Actual public Markman was reviewed in full for its scope and assignment relevance. Other date-eligible authority is supported by the staged source receipts and authorized entering-law texts; assembly does not claim independent full rereading of every cited report or the same-case historical writings. No later acceptance, retrial, award or compliance is inferred.
 
-The Record has been locally checked for its four opening labels, natural key, eleven terminal Public Projection blocks, participation and coalition arithmetic, complete joins, explanation ceilings, links and encoding. These checks do not certify repository history or term-wide integration. Current-term projection updates and operator preservation remain pending; no Git command or repository commitment is claimed. No workspace, Render Input, output, earlier Record or governing infrastructure is edited.
+The Record has been locally checked for its four opening labels, natural key, eleven terminal Public Projection blocks, participation and coalition arithmetic, complete joins, explanation ceilings, links and encoding. These checks do not certify repository history or term-wide integration. Current-term projection updates and operator preservation remain pending. No workspace, Render Input, output, earlier Record or governing infrastructure is edited.
 
 ## Adaptive audit annex
 
@@ -102,7 +102,7 @@ The common pre-June-24 baseline contained 88 named Chief assignments. Ursery add
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

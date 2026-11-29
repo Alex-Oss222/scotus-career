@@ -1,7 +1,7 @@
 **Case and dockets:** Virginia v. Black; No. 01-1107; 538 U.S. 343
 **Event and date:** Merits decision; 2003-04-07. October Term 2002, chunk 7.
 **Result:** Black conviction vacatur and indictment dismissal affirmed; Elliott and O'Mara judgments vacated and remanded.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

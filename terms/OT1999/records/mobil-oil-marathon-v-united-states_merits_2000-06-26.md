@@ -61,7 +61,7 @@ Final compatibility: O'Connor and Souter accept actual assumed risk without a un
 
 Research cutoff: June 26, 2000. Exact operative source text was mechanically copied from saved filings and official statutes; no later regulatory or lease event is inferred. The source map and conditional gaps remain in the neutral validation. The complete revised lower majority/dissent and official government brief support the factual and defense account; the full historical reporter/all writings were read only in reconciliation. Historical source evidence and simulated law are distinguished from final Engine inferences on votes, assignment and joins.
 
-The Public Projection preserves Stevens's noncontrolling whole-transaction materiality and limited damages position, without adopting it. The remaining amount/restoration proceedings are bounded; no institution, roster or allotment change occurs. The Record enters current-term projections upon writing and validation, without a repository commit claim. No Git command or hash-existence verification was performed. Run checks separately verify arithmetic, source limits, assignment eligibility, explanation ceilings and Public Projection identity.
+The Public Projection preserves Stevens's noncontrolling whole-transaction materiality and limited damages position, without adopting it. The remaining amount/restoration proceedings are bounded; no institution, roster or allotment change occurs. The Record enters current-term projections upon writing and validation. Run checks separately verify arithmetic, source limits, assignment eligibility, explanation ceilings and Public Projection identity.
 
 ## Adaptive audit annex
 

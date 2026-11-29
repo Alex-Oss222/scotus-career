@@ -45,7 +45,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Strongest eligible pool alternative and comparison:** The Chief, at ten like Scalia, is the strongest alternative: his approved agency-versus-court review distinction and whole-record remand would carry the same bounded opinion. Scalia offers a particularly direct integration of the source-specific savings inquiry and actual-standard analysis while preserving that objective. Breyer at 10 can likewise explain meaningful review without judicial factfinding; none of the eligible Justices is excluded for expertise or prior authorship.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_ZURKO_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_ZURKO_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** June 1 Richardson, June 3 Goncalves and Bruneau, and June 7 Amoco and OSullivan have been checked in their public copies. Goncalves preserves ordinary delegated legal interpretation and does not determine PTO fact-review standards; Amoco expressly supplies no general Interior-deference rule. No changed section 559 premise or Stone condition follows. Tice and Morales enter the assignment count only and supply no substantive APA dependency.
 
@@ -149,7 +149,7 @@ Authority: [frozen reconciled commitments](../freeze/OT_1998CHUNK9_ZURKO_RECONCI
 
 **Source check:** CONTROL_HISTORICAL_VERIFICATION certifies full lead opinion, appendix and dissent. The complete dissent was reread here and source control separately verified Scalia/Ginsburg's exact joins and passages against the official report. [Lead opinion](https://www.law.cornell.edu/supct/html/98-377.ZO.html); [dissent](https://www.law.cornell.edu/supct/html/98-377.ZD.html); [official report, 527 U.S. 150](https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527150/usrep527150.pdf). No new neutral fact is introduced.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

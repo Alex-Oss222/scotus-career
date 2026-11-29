@@ -1,7 +1,7 @@
 **Case and dockets:** Telecommunications Act of 1996, Public Law 104-104, sections 504–506 and the related Act section 561 review provision; no Court docket.
 **Event and date:** Admitted statutory source, enactment 1996-02-08; section 505's amendment takes effect 30 days later, 1996-03-09.
 **Result:** The cable-channel blocking and access-program refusal provisions, with their distinct triggers and related facial-review procedure, enter the noncase source record. No implementation fact, constitutional judgment or new Court proceeding is established.
-**Version / lineage:** Initial supplemental source admission during chunk 10, validated by an independent neutral source and chronology review under Engine section 2. The earlier omission of these enacted provisions is corrected by this source insertion; existing section 302 and section 551 admissions and all completed adjudications remain unchanged. Validation covers the 78-event inventory through June 26 and the three supplied June 28 decisions, 81 completed Court events in all. No Git verification or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Exact source and scope
 

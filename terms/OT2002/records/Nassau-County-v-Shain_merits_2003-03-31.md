@@ -1,7 +1,7 @@
 **Case and dockets:** Nassau County v. Shain; judgment below, Shain v. Ellison, 273 F.3d 56.
 **Event and date:** Merits decision; 2003-03-31; October Term 2002, chunk 7.
 **Result:** Affirm the reviewed liability and qualified-immunity rulings, 6–3 on liability; six votes deny personal immunity and three do not reach that application.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and source map
 

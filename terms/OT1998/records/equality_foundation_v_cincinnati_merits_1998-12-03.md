@@ -1,7 +1,7 @@
 **Case and dockets:** Equality Foundation of Greater Cincinnati, Inc. v. City of Cincinnati; Sixth Circuit Nos. 94-3855 and 94-3973 (merits), No. 94-4280 (fees); 128 F.3d 289.
 **Event and date:** Merits decision, 1998-12-03; October Term 1998, chunk 2.
 **Result:** Merits judgment reversed, dependent fee vacatur set aside, and remanded for conforming injunctive relief and remaining fee proceedings, 7–2 on each component.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and participation
 
@@ -81,7 +81,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual preceding Records through Carter were checked. Wright's forum-assent rule, Dodd's narrow issue preclusion and federal takings holdings, Paradise's concrete pre-enforcement injury requirements, Rembert's subjective fraud inquiry and Carter's personal domestic privacy holding add no new equal-protection standard or contrary municipal-remedy rule. Shahar, Romer and Coalition remain the pertinent effective authorities at their distinct scopes. Carter's fractured observation application supplies no general rule about private association or public political access. No subsequent case is used as law. The approved Stone merits, injunction and fee positions and every frozen Associate join remain unchanged.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

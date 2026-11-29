@@ -1,7 +1,7 @@
 **Case and dockets:** Shafer v. South Carolina, No. 00-5250; 532 U.S. 36.
 **Event and date:** Merits decision; 2001-03-20; October Term 2000, chunk 3; argued January 9, 2001.
 **Result:** Reversed and remanded, 7–2; the staged-scheme bar is rejected and informational inadequacy is decided conditionally; future dangerousness and, if necessary, Chapman harmlessness remain for state adjudication.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and participation
 

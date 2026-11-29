@@ -1,7 +1,7 @@
 **Case and dockets:** Michigan v. Environmental Protection Agency; review of 213 F.3d 663
 **Event and date:** Merits decision, 2002-04-23; October Term 2001, chunk 4.
 **Result:** Three reviewed categorical challenges rejected; cost component 7–2, independent state-choice component 9–0, constitutional sufficiency supported by seven with two not reaching.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Sheets v. Salt Lake County; Tenth Circuit Nos. 93-4128 and 93-4134; 45 F.3d 1383 identifies the lower judgment, not a Supreme Court citation.
 **Event and date:** Merits decision, 1996-04-29; October Term 1995; no separate Supreme Court docket or argument date is supplied.
 **Result:** Affirmed within the reviewed constitutional-confidentiality question, 7–2; the $650,000 compensatory judgment and distinct $77,896.93 fee judgment remain undisturbed.
-**Version / lineage:** Initial Canonical Decision Record for this assigned event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

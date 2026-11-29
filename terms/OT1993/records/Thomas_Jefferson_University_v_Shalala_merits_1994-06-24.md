@@ -1,7 +1,7 @@
 **Case and dockets:** Thomas Jefferson University v. Shalala, No. 93-120; 512 U.S. 504; OT1993 chunk 7, matter 84.
 **Event and date:** Merits decision, 1994-06-24; argued 1994-04-18.
 **Result:** Affirm, 5–4, on redistribution alone; Stone-Zsela, Blackmun, Scalia, Kennedy and Souter support; Stevens, O'Connor, Thomas and Ginsburg dissent for reversal and bounded remand.
-**Version / lineage:** Initial adjudication assembled September 28, 2026 from the unchanged neutral freeze and final reconciliation identified below, after reading only matter 84 of the approved Stone runtime. No earlier completed adjudication is replaced. No Git command or Git-calling tool was used, and no Git commit or repository-history verification is claimed. File preservation and parent integration are distinct from Git commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and jurisdiction
 
@@ -150,7 +150,7 @@ Primary retrieval date: September 27, 2026; assembly completed September 28, 202
 
 Honest remaining limits: complete then-operative §413.17(d) text, all merits briefs, entire petition advocacy, full PRRB text and unquoted exhibits were not independently verified for new reliance. No essential proposition uses them. The 1984 grant/donation-offset amendment's official history is not relied on; the supplied paragraph (g) text is sufficient for the dissent's net-cost argument. No invented concession, new finding, payment calculation or retroactivity holding fills those gaps. The lower court's own eligibility/factual conclusions remain rulings under review.
 
-Durable file: `records/Thomas_Jefferson_University_v_Shalala_merits_1994-06-24.md`. This is ready for the parent's review and current-term integration, not a claim that workspace projections, generated Render Input, term-wide validation or Git preservation have already been completed. Assembly structural, word-length, coalition and hash results are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_C_3_VALIDATION.md`; the named votes are supplied in `OT_1993CHUNK7_ASSEMBLY_C_3_VOTES.json`. No substantive assembly blocker remains. Parent integration and the separately authorized Render task remain distinct.
+Durable file: `records/Thomas_Jefferson_University_v_Shalala_merits_1994-06-24.md`. This is ready for the parent's review and current-term integration, not a claim that workspace projections, generated Render Input or term-wide validation have already been completed. Assembly structural, word-length, coalition and hash results are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_C_3_VALIDATION.md`; the named votes are supplied in `OT_1993CHUNK7_ASSEMBLY_C_3_VOTES.json`. No substantive assembly blocker remains. Parent integration and the separately authorized Render task remain distinct.
 
 ## Public Projection
 

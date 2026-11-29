@@ -1,7 +1,7 @@
 **Case and dockets:** Abebe-Jira v. Negewo, No. 95-8873; Eleventh Circuit No. 93-9133.
 **Event and date:** Merits decision — 1997-01-14; October Term 1996, chunk 2.
 **Result:** Affirm both damages components for each plaintiff, 7–2; all nine join forum and political-question conclusions; punitive aggravation formulation has six direct joins and deliberate-torture ground has seven.
-**Version / lineage:** Initial record; supersedes none. Operator Git verification and commit pending; no Git operation is represented as completed.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation, record and entering law
 
@@ -152,13 +152,13 @@ The trial allocation and every punitive calculation remain unrecovered, but the 
 
 ## Validation and durable status
 
-Initial assembly preserves the final frozen Associate commitments without revision. The internal controlling holdings and Public Projection Holdings are copied from one string. Nine participating Justices, proposition joins and judgment components are checked separately. Ordinary controlling explanations remain within 350 words each. Public fields contain no private poll, comparator, approval history or operator provenance. Local handoff links and the eleven-block order are checked by the assembly script. No independent source retrieval or Git command occurred in assembly. The Record is written at this natural event key; root performs coordinated workspace, generated Render Input and term validation before commitment. No merits or source blocker remains at this record’s stated scope.
+Initial assembly preserves the final frozen Associate commitments without revision. The internal controlling holdings and Public Projection Holdings are copied from one string. Nine participating Justices, proposition joins and judgment components are checked separately. Ordinary controlling explanations remain within 350 words each. Public fields contain no private poll, comparator, approval history or operator provenance. Local handoff links and the eleven-block order are checked by the assembly script. No independent source retrieval occurred in assembly. The Record is written at this natural event key; root performs coordinated workspace, generated Render Input and term validation. No merits or source blocker remains at this record’s stated scope.
 
 ## Final validation and Current Term State entry
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

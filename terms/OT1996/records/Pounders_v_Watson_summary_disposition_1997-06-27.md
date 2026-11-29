@@ -1,7 +1,7 @@
 **Case and dockets:** Pounders v. Watson; No. 96-1383.
 **Event and date:** Reasoned summary disposition, 1997-06-27; October Term 1996, chunk 13.
 **Result:** Certiorari granted; summary-process ruling reversed and remanded for unresolved notice/willfulness claims, 6–3 on present summary disposition.
-**Version / lineage:** Initial record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -108,7 +108,7 @@ Both separate grounds remain noncontrolling. Stone's proposed narrower necessity
 
 Projection precision review confined public nonretroactivity limits to their legal significance and made Stone's already approved conditional fallback consequence explicit. No present vote, Court holding, remedy or join changed.
 
-The complete neutral and reconciled case sections establish each final non-Stone ground, operative limit and unresolved issue. Final compatibility introduces no material non-Stone shift and invents no draft dialogue. Assembly checked Stone support, dated law, review channel, participation, separate judgment/proposition arithmetic, opinion form, remedy, remaining claims, and source qualifications. The construction script checks exact eleven-block order and copies the controlling holdings unchanged into Public Projection. Frozen case-specific independent and reconciled sections are mechanically copied below. A later deterministic receipt records further completed checks. Repository commit existence and term-wide integration remain control tasks; no Git operation is claimed. Durable file: `terms/OT1996/records/Pounders_v_Watson_summary_disposition_1997-06-27.md`; effective date June 27, 1997. Its write-order receipt is appended immediately after file creation.
+The complete neutral and reconciled case sections establish each final non-Stone ground, operative limit and unresolved issue. Final compatibility introduces no material non-Stone shift and invents no draft dialogue. Assembly checked Stone support, dated law, review channel, participation, separate judgment/proposition arithmetic, opinion form, remedy, remaining claims, and source qualifications. The construction script checks exact eleven-block order and copies the controlling holdings unchanged into Public Projection. Frozen case-specific independent and reconciled sections are mechanically copied below. A later deterministic receipt records further completed checks. Term-wide integration remains a control task. Durable file: `terms/OT1996/records/Pounders_v_Watson_summary_disposition_1997-06-27.md`; effective date June 27, 1997. Its write-order receipt is appended immediately after file creation.
 
 ## Adaptive audit annex — frozen independent case
 

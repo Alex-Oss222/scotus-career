@@ -1,7 +1,7 @@
 **Case and dockets:** Household Credit Services, Inc. v. Pfennig; No. 02-857; 541 U.S. 232.
 **Event and date:** Merits decision; 2004-04-21; October Term 2003.
 **Result:** Reversed and remanded, 9–0; Regulation Z’s over-limit-fee classification sustained and the misclassification theory rejected.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication of this event is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and judicial channel
 

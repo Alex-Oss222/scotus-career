@@ -1,7 +1,7 @@
 **Case and dockets:** Children's Healthcare Is a Legal Duty, Inc. v. Min De Parle; Eighth Circuit No. 98-3521; judgment below, 212 F.3d 1084.
 **Event and date:** Merits decision; 2001-04-23; October Term 2000, chunk 4.
 **Result:** Facial accommodation upheld, 5–4; categorical delegation challenge rejected, 9–0; operational summary judgment vacated and remanded, 6–3, with five direct joins to that rationale and Stone-Zsela joining that disposition only.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

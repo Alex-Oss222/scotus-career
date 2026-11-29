@@ -15,7 +15,7 @@
 
 ## Stone
 
-- Section II version 1 is approved. Stone votes to reverse and joins O'Connor's Court opinion applying content-based financial-burden scrutiny.
+- Section II is approved. Stone votes to reverse and joins O'Connor's Court opinion applying content-based financial-burden scrutiny.
 - Fixed limits: invalidate the speech-dependent escrow and remand for appropriate prospective relief; do not award money to Hill, discharge victim claims, protect stolen property, or immunize publishing income from neutral judgments and collection rules.
 - Compatible full join; no substantive discretion used.
 

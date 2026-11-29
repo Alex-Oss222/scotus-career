@@ -1,7 +1,7 @@
 **Case and dockets:** Reno v. Bossier Parish School Board; Price v. Bossier Parish School Board; Nos. 95-1455 and 95-1508.
 **Event and date:** Merits decision — 1997-05-12; October Term 1996, chunk 8.
 **Result:** Both appeals: preclearance judgment vacated and remanded, 9–0; distinct proposition coalitions as recorded.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -23,7 +23,7 @@ Fresh actual-topology recount receipt: `freeze/OT_1996CHUNK8_84_ASSEMBLY_RECOUNT
 
 ## Sources, historical reconciliation and validation status
 
-Research cutoff: May 12, 1997. Source-to-fact map: the approved neutral packet and 907 F. Supp. 434 establish the plan, alternatives, stipulation and district judgment; the frozen reconciliation's fully read Cornell opinions and official-report cross-check establish only historical comparator evidence. Public-source links appear below. No later external event is admitted. File durability occurs October 13, 2026; root integration into the coordinated workspace and the term checker remain separately pending, not certified here. No Git command, commit or private top-level Stone-directory access occurred.
+Research cutoff: May 12, 1997. Source-to-fact map: the approved neutral packet and 907 F. Supp. 434 establish the plan, alternatives, stipulation and district judgment; the frozen reconciliation's fully read Cornell opinions and official-report cross-check establish only historical comparator evidence. Public-source links appear below. No later external event is admitted. File durability occurs October 13, 2026; root integration into the coordinated workspace and the term checker remain separately pending, not certified here. No private top-level Stone-directory access occurred.
 
 **Historical departure:** The five-Justice holding resolves the nonretrogressive unconstitutional-purposeful-dilution question left unresolved by the historical Court. Stevens, Souter, Ginsburg and Breyer retain their historically supported broader-purpose grounds; the changed Court premise is Stone's approved fifth vote and enacted-text ground, not a changed Associate commitment. The six-Associate nonincorporation and eight-Associate vacatur commitments remain historically supported.
 

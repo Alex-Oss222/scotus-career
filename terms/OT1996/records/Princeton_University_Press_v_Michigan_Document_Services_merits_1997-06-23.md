@@ -1,7 +1,7 @@
 **Case and dockets:** Princeton University Press v. Michigan Document Services; Sixth Circuit No. 94-1778; 99 F.3d 1381 (en banc); no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 135.
 **Result:** Affirm infringement and rejection of willfulness; preserve damages vacatur and remand for ordinary statutory damages and a specific injunction respecting fair use, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 

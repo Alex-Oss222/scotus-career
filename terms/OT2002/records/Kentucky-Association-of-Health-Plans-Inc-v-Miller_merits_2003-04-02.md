@@ -1,7 +1,7 @@
 **Case and dockets:** Kentucky Association of Health Plans, Inc. v. Miller; No. 00-1471; 538 U.S. 329.
 **Event and date:** Merits decision; 2003-04-02; October Term 2002, chunk 7.
 **Result:** Affirm, 9–0; eight Associates adopt the new two-condition rule, and Stone-Zsela joins the general deemer and enforcement boundaries only.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and source map
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Gutierrez v. Ada; No. 99-51
 **Event and date:** Plenary merits decision, 2000-01-19; October Term 1999, chunk 2.
 **Result:** Ninth Circuit runoff judgment reversed and remanded, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -93,7 +93,7 @@ The all-ballot path's broader-mandate argument is addressed by the paragraph's o
 
 Authorized inputs are the frozen first-January-19 neutral subset, fresh Gutierrez validation, exact statutory handoff, combined focused law, January 12 public-law handoff, original and supplemental frozen Gutierrez commitments/reconciliation, the certification neutral addition and fresh receipt, approved scoped Stone supplement and actual prior assignment extracts. Reconciliation used the scoped research handoff reporting a full primary read of official 528 U.S. 250–258; it did not claim to reread that complete opinion. This assembly uses its supported reconciliation and objective source account. Enacted text controls the interpretation; votes, final joins and assignment are current supported determinations.
 
-Manual checks completed: statutory wording and paragraph structure; lawful route, dates and question; all nine participation, 9–0 judgment and full joins; source-limited remedy; operative Stone core despite clerical heading; unchanged non-Stone grounds; actual prior count, pool and fit/self-assignment comparison. Computational prewrite checks verify four opening labels, eleven public blocks, internal/public holding identity, explanation ceiling, link resolution and public/private separation. The final assembly JSON records performed checks. Parent owns workspace integration and final term validation; durable file handoff makes no Git or finished integration claim.
+Manual checks completed: statutory wording and paragraph structure; lawful route, dates and question; all nine participation, 9–0 judgment and full joins; source-limited remedy; operative Stone core despite clerical heading; unchanged non-Stone grounds; actual prior count, pool and fit/self-assignment comparison. Computational prewrite checks verify four opening labels, eleven public blocks, internal/public holding identity, explanation ceiling, link resolution and public/private separation. The final assembly JSON records performed checks. Parent owns workspace integration and final term validation; durable file handoff makes no finished integration claim.
 
 ## Public Projection
 

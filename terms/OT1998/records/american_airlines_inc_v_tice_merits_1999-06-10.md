@@ -49,7 +49,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Strongest eligible pool alternative and comparison:** Thomas, also at 10, can carry both the statutory-text and constitutional-relationship grounds. Ginsburg supplies a particularly direct integration of the opt-in requirement with the record-sensitive representation problem; both remain fully capable. Stevens, OConnor and Souter are also eligible but have 11. The Chief has 9 but is ineligible for the independent statutory portion, so his lower total does not put him in the whole-lead pool.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_TICE_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_TICE_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** Richardson effective June 1, Goncalves and Bruneau effective June 3, and Amoco and OSullivan effective June 7 were read through their public copies. None changes the nonparty relationship requirement or this granted scope. Same-date B cases are not presumed to precede this event. No changed Stone premise or frozen Associate commitment is identified.
 
@@ -157,7 +157,7 @@ The controlling incoming premise differs from an unbounded federal virtual-repre
 
 **Source check:** Frozen B Neutral and Preflight; frozen B Commitments; TICE_COMPARATOR; B_READING complete Richards entry and current South Central Bell preclusion holding. Lower-record facts are those already frozen by preflight; no new historical fact or Court action is introduced.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

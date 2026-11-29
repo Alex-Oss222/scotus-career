@@ -1,7 +1,7 @@
 **Case and dockets:** Clay v. United States; No. 01-1500.
 **Event and date:** Merits decision, 2003-03-04; October Term 2002.
 **Result:** Reverse the limitations dismissal and remand Clay’s timely initial §2255 motion for further proceedings, 9–0.
-**Version / lineage:** Original decision from frozen chunk 5 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

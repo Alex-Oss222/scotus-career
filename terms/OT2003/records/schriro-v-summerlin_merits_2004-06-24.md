@@ -1,7 +1,7 @@
 **Case and dockets:** Schriro v. Summerlin; No. 03-526; 542 U.S. 348.
 **Event and date:** Merits decision; 2004-06-24; October Term 2003, chunk 8, matter 108.
 **Result:** Vacated and remanded, 5–4; Ring is new and procedural but available under the confined watershed exception; actual error and relief remain for adjudication.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

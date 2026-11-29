@@ -1,7 +1,7 @@
 **Case and dockets:** Clark County School District v. Breeden, No. 00-866; 532 U.S. 268.
 **Event and date:** Certiorari grant and summary merits disposition; 2001-04-23; October Term 2000, chunk 4.
 **Result:** Certiorari granted; judgment summarily reversed. Internal petition vote 9–0 and separate merits vote 9–0; neither numerical poll nor individual lineup is published.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

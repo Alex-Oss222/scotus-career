@@ -2,7 +2,7 @@
 
 Natural event key: United States Department of Justice v. Landano, No.91-2054, merits disposition, 1993-05-24, October Term1992.
 
-Lineage: initial event, version1.0; no superseded record. Written September16,2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Reach and limits: the question, holdings and remedy state all issues reached and
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII, v1.1. The present express Run instruction directs adjudication using that version and supplies approval under Engine§4. Approved v1.1 vacates and remands. Express assurance or a supported source-specific or categorical inference may establish confidentiality; a universal FBI presumption may not. The requester may contest the inference through nonprotected material; protected submissions or in-camera review may be used where appropriate. The identity and source-information clauses and statutory segregation remain distinct. No fallback is used.
+Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII. The present express Run instruction directs adjudication and supplies approval under Engine§4. The approved core vacates and remands. Express assurance or a supported source-specific or categorical inference may establish confidentiality; a universal FBI presumption may not. The requester may contest the inference through nonprotected material; protected submissions or in-camera review may be used where appropriate. The identity and source-information clauses and statutory segregation remain distinct. No fallback is used.
 
 Earlier actual simulated law was checked at this event’s cutoff. No displaced premise requires renewed approval: the supplement expressly conditions its application on actual current law and preserves the operative scope stated here. Choice of compatible expression, assignment and separate-writing form does not enlarge the fixed core. Exact final joins and the final vote appear below.
 

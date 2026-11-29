@@ -1,7 +1,7 @@
 **Case and dockets:** Daniels v. United States, No. 99-9136; historical record citation, 532 U.S. 374.
 **Event and date:** Merits decision; 2001-04-25; OT2000 chunk 5.
 **Result:** Affirm denial of the section 2255 motion, 5–4; the limitation reaches prisoners who had meaningful original review and does not decide a demonstrated faultless-unavailability case.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and effective law
 

@@ -20,11 +20,11 @@ Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas parti
 
 ## Stone — approved control and revalidation
 
-The user expressly approved every Section II version 1 position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
+The user expressly approved every Section II position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
 
 Stone votes to reverse enforcement and set aside the access order on these facts. He authors the Court's approved Babcock application: practical inaccessibility is antecedent to balancing, low success is not unavailable communication, and agency expertise remains pertinent to actual obstacles. He preserves employee solicitation, discriminatory-exclusion rules and lawful public advocacy and adopts no demand to exhaust every imaginable contact method or new general deference doctrine.
 
-**Source:** `../briefs/OT_1991CHUNK4.md`, Section II, version 1 for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
+**Source:** `../briefs/OT_1991CHUNK4.md`, Section II for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
 
 ## Public action, judgment, and opinions
 

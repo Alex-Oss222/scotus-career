@@ -1,7 +1,7 @@
 **Case and dockets:** Nippon Steel Corp. v. United States; review of 337 F.3d 1373
 **Event and date:** Merits decision; 2004-05-10; October Term 2003, chunk 6, inventory case 77.
 **Result:** Adverse-inference component affirmed, 9–0.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

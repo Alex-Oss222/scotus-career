@@ -1,7 +1,7 @@
 **Case and dockets:** Jerome B. Grubart, Inc. v. Great Lakes Dredge & Dock Co., No. 93-762; City of Chicago v. Great Lakes Dredge & Dock Co., No. 93-1094
 **Event and date:** Merits decision — 1995-02-22.
 **Result:** Affirmed in both dockets, 7–0. Five join the complete Sisson/Extension Act framework; Thomas and Scalia concur in the judgment on their vessel/locality route. Liability and limitation remain open.
-**Version / lineage:** Initial durable file handoff; no superseded adjudication. Operator repository verification and commit pending. User-authorized nonadjudicative correction, 2026-09-30 (F07, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, route and questions
 

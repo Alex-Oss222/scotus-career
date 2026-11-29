@@ -1,7 +1,7 @@
 **Case and dockets:** Save Palisade FruitLands v. Todd; Tenth Circuit No. 00-1423
 **Event and date:** Merits; 2003-06-02; October Term 2002.
 **Result:** Affirm summary judgment for county officials, 9–0.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

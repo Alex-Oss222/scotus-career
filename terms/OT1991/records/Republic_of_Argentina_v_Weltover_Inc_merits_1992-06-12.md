@@ -20,7 +20,7 @@ Section 1603(d) expressly chooses nature over purpose. Section 1605(a)(2)'s thir
 
 ## Stone approval, controlled core and final position
 
-The user expressly approves version 1 of Section II in OT_1991CHUNK11.md as written and instructs adjudication using it. That instruction supersedes the embedded proposed/unapproved drafting label. The canonical and runtime sections match. Revalidation against the entering June 8 state changes no approved premise.
+The user expressly approves Section II in OT_1991CHUNK11.md as written and instructs adjudication using it. That instruction supersedes the embedded proposed/unapproved drafting label. The canonical and runtime sections match. Revalidation against the entering June 8 state changes no approved premise.
 
 Stone affirms denial of FSIA dismissal and returns the contract action for ordinary merits proceedings, awarding neither damages nor execution. His core is the enacted nature/purpose distinction, the commercial character of these instruments, direct nonpayment at validly selected New York performance, no added substantiality test, and the purposeful-contact answer to the constitutional interpretive objection on assumed personhood only. He reserves personhood, ultimate breach defenses and asset immunity; ordinary regulation or expropriation does not become commercial merely by affecting money.
 
@@ -108,7 +108,7 @@ Validation status: passed substantive and structural review; final effective-dat
 
 ## Validation and durable application
 
-The operator has validated the event identity, lawful review channel, question scope, both participation milestones, quorum and majority arithmetic, approved Stone version 1 core and express discretion boundary, exact writing joins, all controlling and noncontrolling propositions, operative remedy, precedent treatment, source cutoff and reading limits, and current-law compatibility. The eleven-block projection carries these Holdings unchanged; each controlling explanation meets the required depth. The adaptive annex preserves provisional commitments, comparator reconciliation and any exposure recovery. No workflow blocker remains.
+The operator has validated the event identity, lawful review channel, question scope, both participation milestones, quorum and majority arithmetic, approved Stone core and express discretion boundary, exact writing joins, all controlling and noncontrolling propositions, operative remedy, precedent treatment, source cutoff and reading limits, and current-law compatibility. The eleven-block projection carries these Holdings unchanged; each controlling explanation meets the required depth. The adaptive annex preserves provisional commitments, comparator reconciliation and any exposure recovery. No workflow blocker remains.
 
 Durable record: `terms/OT1991/records/Republic_of_Argentina_v_Weltover_Inc_merits_1992-06-12.md`. Written September 15, 2026; effective 1992-06-12. This record is committed to Current Term State before any June 15 adjudication is committed. The four June 12 decisions share the entering baseline through June 8 and do not supply law to one another. The completed-chunk workspace indexes this record and its public projection.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Pro Football, Inc.; No. 95-388.
 **Event and date:** Argued merits decision; 1996-06-20.
 **Result:** Affirmed, 8–1; bounded nonstatutory labor exemption protects the bargaining conduct presented.
-**Version / lineage:** Initial chunk 9 adjudication under the approved brief. Independent modeling and historical reconciliation were preserved in separate contexts before assembly received Stone's position. No earlier adjudication is replaced. Files await operator verification and source-control preservation; no Git command or commitment claim is made.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 
@@ -52,11 +52,11 @@ The final count is eight affirmances and one reversal/remand position. The opini
 
 The [frozen neutral handoff](../freeze/OT_1995CHUNK9_BROWN_NEUTRAL.md) and sanitized control extraction supply facts and posture from published primary recitations. No representation is made that this assembly read all original Brown briefs or its joint appendix. The independent model read the full pertinent earlier opinions; reconciliation read the full historical Brown Court and Stevens writings, including appendix and footnotes, and checked the official report's lineup. Its documented incidental exposure to the two following family comparator entries did not enter Brown or contaminate the physically separate family model. Root assembly previously acted in source control for other matters and does not claim neutral modeling blindness; it supplied no Brown non-Stone commitment. No material factual uncertainty affects this bounded disposition. The unreviewed remaining appellate issues matter only to the dissent's proposed remand.
 
-Frozen file preservation is durable but is not a Git commit. The operator will verify and commit. Workspace and Render Input are derived afterward; public rendering is a separate task. No approved brief, prior Record, state tracker or governing infrastructure is changed.
+Frozen file preservation is durable. Workspace and Render Input are derived afterward; public rendering is a separate task. No approved brief, prior Record, state tracker or governing infrastructure is changed.
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

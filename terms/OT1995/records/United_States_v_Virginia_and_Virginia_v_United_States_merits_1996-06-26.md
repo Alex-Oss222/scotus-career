@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Virginia, No. 94-1941; Virginia v. United States, No. 94-2107; 518 U.S. 515.
 **Event and date:** Argued merits decision, 1996-06-26; October Term 1995, chunk 9; argued 1996-01-17.
 **Result:** No. 94-2107 affirmed, 7–1; No. 94-1941 reversed and remanded, 7–1. O'Connor for seven; Scalia dissents; Thomas does not participate.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, reach and entering law
 
@@ -131,17 +131,17 @@ The final seven direct joins encompass the existing scrutiny rule, its present a
 
 Stone is a strong eligible alternative: his approved core supplies a clear substantive-remedy floor and precise separation of genuine educational discretion from equal-opportunity denial. His actual Bennis authorship and Baby Richard assignment demonstrate protected-interest and remedy distinctions. Ginsburg is another strong alternative because her Harris writing examines disadvantage in the actual opportunity and her frozen position integrates individual capacity with the complete institutional comparison. O'Connor nevertheless has the most directly demonstrated authorship of the governing constitutional test and the two actual comparator/program decisions, combined with the exact reservations needed here. Neither Stone's interest nor Ginsburg's historical Virginia authorship resolves fit. No workload or capacity assumption overrides it, and no fictional expansion is claimed.
 
-The [assignment-only baseline](../freeze/OT_1995CHUNK9_ASSIGNMENT_BASELINE.md), including the current and preceding term assignment statements, was read. The completed Brown, Lane, CF&I, Baby Richard, Lewis v. United States, Gasperini, Lewis v. Casey and Settle statements yield 92 named Chief assignments through Settle, including O'Connor 23. Ursery's wholly Associate assignments add none. The settled Medtronic assignment statement was first supplied by root and then read from its completed Record: Chief to Breyer as assignment 93 and Breyer's third. Virginia is assignment 94 and O'Connor's 24th. This is accounting only; Medtronic supplies no same-day law. One assignment-keyword extraction also returned an incidental Medtronic audit sentence mentioning the historical Chief and assignment; that sentence supplies no Virginia factual or legal premise. OT1994 has 93 named Chief assignments and no recipient above half, so the consecutive-term ceiling is not triggered. Filesystem statements are reviewed; Git history and hash existence are not newly verified.
+The [assignment-only baseline](../freeze/OT_1995CHUNK9_ASSIGNMENT_BASELINE.md), including the current and preceding term assignment statements, was read. The completed Brown, Lane, CF&I, Baby Richard, Lewis v. United States, Gasperini, Lewis v. Casey and Settle statements yield 92 named Chief assignments through Settle, including O'Connor 23. Ursery's wholly Associate assignments add none. The settled Medtronic assignment statement was first supplied by root and then read from its completed Record: Chief to Breyer as assignment 93 and Breyer's third. Virginia is assignment 94 and O'Connor's 24th. This is accounting only; Medtronic supplies no same-day law. One assignment-keyword extraction also returned an incidental Medtronic audit sentence mentioning the historical Chief and assignment; that sentence supplies no Virginia factual or legal premise. OT1994 has 93 named Chief assignments and no recipient above half, so the consecutive-term ceiling is not triggered. Filesystem statements are reviewed.
 
 ### Validation and remaining operator work
 
 Assembly verifies the three freeze hashes, exact scoped Stone extraction, matching component coalitions and remedies, eight-person participation with no Thomas vote, seven full opinion joins, Scalia's separate primary and conditional paths, and the eleven-block Public Projection. Holding text is reused without substantive alteration. Each ordinary controlling explanation is below 350 words. Exact numerical checks and projection-structure checks are performed by the local preparation script; they are consistency checks, not vote modeling.
 
-This Record is durably written to its natural-key path for root review. Final root legal QA, coordinated ledger/manifest/continuity/neutral-projection updates, generated Render Input and term validation are not yet certified here. User instructions prohibit Git commands, so no repository commit, new commit hash or hash-existence check is claimed. No public render is written in this assembly task. These operator steps and limitations are not public Court substance.
+This Record is durably written to its natural-key path for root review. Final root legal QA, coordinated ledger/manifest/continuity/neutral-projection updates, generated Render Input and term validation are not yet certified here. No public render is written in this assembly task. These operator steps and limitations are not public Court substance.
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

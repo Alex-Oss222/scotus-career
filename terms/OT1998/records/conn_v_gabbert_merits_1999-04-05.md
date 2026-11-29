@@ -1,7 +1,7 @@
 **Case and dockets:** Conn v. Gabbert, No. 97-1802; judgment below, 131 F.3d 793.
 **Event and date:** merits decision, 1999-04-05; October Term 1998.
 **Result:** reverse the reviewed occupational-liberty ruling and remand, 9–0; the separately pleaded Fourth Amendment claim retains its existing procedural position.
-**Version / lineage:** Original adjudication; supersedes no completed event. The frozen handoffs identified below supply the preparation lineage; no repository commit is represented as verified.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and reach
 

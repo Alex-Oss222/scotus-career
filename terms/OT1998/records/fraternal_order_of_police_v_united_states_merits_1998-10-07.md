@@ -66,7 +66,7 @@ No historical Supreme Court merits comparator exists. No historical Supreme Cour
 
 Research cutoff: October 7, 1998, with effective current-term law through October 5. The complete original ten-page opinion and official 1997 Code text support the record; full original pleadings were not claimed recovered. The source-to-fact map and exact statutory qualifications are in the frozen neutral supplement. The available conceivable explanation is not misattributed to a filed government argument or legislative finding.
 
-Final compatibility, all three nine-member judgment rows, one author plus eight joiners, qualified statutory scope, exact remand, present-operation chronology and the section 8 recount were checked before preservation. Public Projection headings and internal/public holding identity are mechanical copies from the same approved assembly strings. The physical Record is durable on this Run; repository verification and Git commitment are reserved to the operator. Chunk-wide deterministic validation follows integration; no substantive blocker is left open here.
+Final compatibility, all three nine-member judgment rows, one author plus eight joiners, qualified statutory scope, exact remand, present-operation chronology and the section 8 recount were checked before preservation. Public Projection headings and internal/public holding identity are mechanical copies from the same approved assembly strings. The physical Record is durable on this Run. Chunk-wide deterministic validation follows integration; no substantive blocker is left open here.
 
 ## Public Projection
 

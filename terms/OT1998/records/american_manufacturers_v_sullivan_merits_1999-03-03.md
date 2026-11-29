@@ -1,7 +1,7 @@
 **Case and dockets:** American Manufacturers Mutual Insurance Co. v. Sullivan; No. 97-2000; OT1998.
 **Event and date:** Merits decision; 1999-03-03.
 **Result:** Reverse the private-carrier attribution ruling, 7-2 on reaching that ground; unanimously set aside the categorical advance-payment/severance requirement on divided grounds; remand with unchallenged procedures and distinct preserved claims intact.
-**Version / lineage:** Original decision; the supplied brief's No. 97-1620 is clerically corrected to No. 97-2000 for this same case.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -49,7 +49,7 @@ Material noncontrolling positions appear in full in the separate-writing summari
 
 Research cutoff: March 3, 1999. [Sullivan neutral](../freeze/OT_1998CHUNK5_SULLIVAN_NEUTRAL.md), [commitments](../freeze/OT_1998CHUNK5_SULLIVAN_COMMITMENTS.md) and [reconciliation](../freeze/OT_1998CHUNK5_SULLIVAN_RECONCILED.md) preserve sources, source status and exact component changes. The petition/JA, full principal brief readings and complete lower opinion support the parties, procedures and disputed allegations. All historical writings and all thirteen majority footnotes were verified; an initially truncated source was supplemented before reconciliation. The docket correction changes no controlled substantive component. The approved brief remains untouched.
 
-Assembly checked the seven/eight/nine coalitions, each nonjoin, the scope of every remedial action, Stone's express reservations, actual defendant distinctions and assignment pool. Final mechanical checks are in the chunk validation receipt. This Record is durably written; Git verification and commitment remain with the operator.
+Assembly checked the seven/eight/nine coalitions, each nonjoin, the scope of every remedial action, Stone's express reservations, actual defendant distinctions and assignment pool. Final mechanical checks are in the chunk validation receipt. This Record is durably written.
 
 ## Adaptive audit annex
 

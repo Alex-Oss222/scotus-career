@@ -24,7 +24,7 @@ Threshold and reach: Only the exhaustion ground preventing adjudication is decid
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The effective prior decisions leave the approved statute-first, purpose-sensitive analysis intact. Stone joins the absence-of-mandate determination and the specific balance of unavailable compensation, deadlines and limited adjudicative benefit. His join does not excuse an express statutory condition or extend Bivens. No new damages, merits element or unpresented defense is resolved.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The effective prior decisions leave the approved statute-first, purpose-sensitive analysis intact. Stone joins the absence-of-mandate determination and the specific balance of unavailable compensation, deadlines and limited adjudicative benefit. His join does not excuse an express statutory condition or extend Bivens. No new damages, merits element or unpresented defense is resolved.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -134,7 +134,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before March 4, 1992.
 * **Conditions:** Revalidate actual effective simulated exhaustion or Bivens rulings; later statutory changes are excluded.

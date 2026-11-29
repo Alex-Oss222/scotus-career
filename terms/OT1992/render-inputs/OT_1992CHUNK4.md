@@ -3,7 +3,7 @@
 ## Chunk metadata
 
 - October Term: 1992.
-- Events rendered: 12 completed Court events listed below (11 from the original Run plus Demos v. Storrie, completed by correction at commit `e147769` and record-completeness-corrected at commit `3cc14e4` to version 1.1). This file supplies inputs; no public render is written by this Run.
+- Events rendered: 12 completed Court events listed below (11 from the original Run plus Demos v. Storrie, completed by correction). This file supplies inputs; no public render is written by this Run.
 - Chronological range: March 3–24, 1993. Same-day uncoordinated events share entering law and have no implied internal priority. March 24 also includes the uncompleted McDermott event in chunk 5.
 
 | Effective date | Completed event | Action |
@@ -19,7 +19,7 @@
 | 1993-03-23 | Saudi Arabia v. Nelson | Intentional claims dismissed under asserted FSIA exception 8–1, six-Justice nature/basis rationale; warning dismissal 5–4 without a majority warning rationale. |
 | 1993-03-24 | Cincinnati v. Discovery Network | Seven-to-two affirmance: content-selected commercial newsrack ban lacks reasonable fit and is not content neutral; incremental and lawful neutral regulation preserved. |
 | 1993-03-24 | Pioneer Investment Services Co. v. Brunswick Associates Limited Partnership | Five-to-four affirmance allowing these late Chapter 11 claims; carelessness may be neglect, equitable excusability considers all circumstances, attorney conduct fully attributed, express deadline exceptions retained. |
-| 1993-03-08 | Demos v. Storrie | IFP granted, 9–0; certiorari denied in the ordinary course; prospective filing restriction declined, 9–0. Completed by correction, implementing Stone's approved v1.2 supplement. |
+| 1993-03-08 | Demos v. Storrie | IFP granted, 9–0; certiorari denied in the ordinary course; prospective filing restriction declined, 9–0. Completed by correction, implementing Stone's approved supplement. |
 
 ### Stopped matters
 

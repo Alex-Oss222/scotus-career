@@ -1,7 +1,7 @@
 **Case and dockets:** Florida v. J. L.; No. 98-1993.
 **Event and date:** Merits decision; 2000-03-28; October Term 1999.
 **Result:** Florida Supreme Court affirmed, 9-0; suppression remains in place without an additional dismissal order.
-**Version / lineage:** Original decision; durable filesystem preservation pending operator repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -121,7 +121,7 @@ The suppression judgment remains effective; further lawful state proceedings fol
 
 The [Archive record](https://archive.org/details/micro_IA40385014_0284), in the saved lower-record extract, supports both appellate judgments, the trial suppression order and reproduced testimony. The officer's gun observation occurred after the frisk began; about six minutes ran from dispatch to arrival, not necessarily from the original call. The separate official White and Adams v. Williams texts support the older authorities. The reconciled freeze documents the full historical J.L. review separately. No full-reading claim is made for every downloaded merits brief or a separately labeled joint appendix. No source absence proves a missing Court filing or litigant default. No reconstruction premise is used.
 
-The Record is durably preserved in the current term during the November 1, 2026 Run. Repository verification and commitment remain with the operator under the no-Git instruction. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task. No Git-dependent check is represented as passed.
+The Record is durably preserved in the current term during the November 1, 2026 Run. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task.
 
 ## Adaptive audit annex
 

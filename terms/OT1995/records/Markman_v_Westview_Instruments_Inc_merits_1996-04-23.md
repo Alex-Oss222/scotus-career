@@ -1,7 +1,7 @@
 **Case and dockets:** Markman v. Westview Instruments, Inc.; No. 95-26; Federal Circuit No. 92-1049, 52 F.3d 967; E.D. Pa. No. 91-0940. Historical reporter locator: 517 U.S. 370.
 **Event and date:** Argued merits decision, 1996-04-23; October Term 1995; argued 1996-01-08.
 **Result:** Affirm noninfringement JMOL concerning claims 1 and 10, 9–0. Souter's Court opinion has nine joins in Parts I and III and eight in Part II; Stone-Zsela concurs in part and in the judgment.
-**Version / lineage:** Initial Canonical Decision Record for this event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Inputs, chronology and jurisdiction
 

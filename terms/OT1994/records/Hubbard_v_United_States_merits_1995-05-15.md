@@ -1,7 +1,7 @@
 **Case and dockets:** Hubbard v. United States, No. 94-172; Sixth Circuit No. 91-1775.
 **Event and date:** Merits decision, 1995-05-15; October Term 1994, chunk 5.
 **Result:** Reverse the affirmance of Counts V–VII and remand for their vacatur, 7–2. Six Justices exclude the court under §§6 and 1001 and expressly overrule Bramblett’s incompatible all-branch construction; Stone-Zsela supplies a narrower reversal ground. No extended stare decisis rationale or independent lenity holding commands a majority. The other seven counts remain undisturbed by this review.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 
@@ -284,7 +284,7 @@ The [official §6 text and reference note](https://www.govinfo.gov/content/pkg/U
 
 [United States v. Bramblett, 348 U.S. 503](https://www.law.cornell.edu/supremecourt/text/348/503), supplies the original House-office dispute, the all-branch construction, and the distinct grounds it declined to decide. [United States v. Rodgers, 466 U.S. 475](https://www.law.cornell.edu/supremecourt/text/466/475), supplies the authorized-function rule and footnote 4's reservation. [Crandon v. United States, 494 U.S. 152](https://www.law.cornell.edu/supremecourt/text/494/152), supplies the distinct statutory and separate-writing comparisons; its executive-practice discussion does not itself resolve the treatment of an existing judicial precedent.
 
-The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Assembly checks cover exact Stone preservation, paired frozen hashes, all eight reconciled rows, exact part-specific joins, count-vote arithmetic, private/public holding identity, and explanation length. Root review is complete; durable chunk validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. The operator retains Git-object and repository-commit verification. Public rendering is a separate task.
+The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Assembly checks cover exact Stone preservation, paired frozen hashes, all eight reconciled rows, exact part-specific joins, count-vote arithmetic, private/public holding identity, and explanation length. Root review is complete; durable chunk validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. Public rendering is a separate task.
 
 ## Public Projection
 

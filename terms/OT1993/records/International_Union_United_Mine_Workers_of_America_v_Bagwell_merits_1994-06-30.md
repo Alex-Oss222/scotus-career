@@ -1,7 +1,7 @@
 **Case and dockets:** International Union, United Mine Workers of America v. Bagwell, No. 92-1625.
 **Event and date:** Merits decision, 1994-06-30; October Term 1993.
 **Result:** Reversed and remanded, 9–0, as to the surviving public fines; additional procedural account joined by eight.
-**Version / lineage:** Initial Run record; supersedes no prior adjudication. Durable file preservation only; operator Git verification and commitment remain pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -64,7 +64,7 @@ Both are published June 30, 1994 in this case. Scalia's unjoined historical-meth
 
 The Bagwell-only portions of `../freeze/OT_1993CHUNK8_NEUTRAL_B.md` and `../freeze/OT_1993CHUNK8_SOURCE_NEUTRAL_B_LATE.md` supply the neutral source map; the reconciliation independently read the full official report and preserves the source distinctions. Initial $642,000 fines and their $424,000 suspension concern a vacated earlier order. Seven later hearings concern more than 400 later violations; the lower court's more-than-500 reference has a different counting period. The approximate $64 million, $12 million and $52 million figures are not reconstructed into a new exact total. The private assessments' vacatur is agreed by the parties despite incomplete express-vacatur documentation. A mention of public expenses does not establish measured compensation; public beneficiaries were not claimant parties or intervenors when assessed. No jury waiver is established.
 
-No new current-case research occurred in assembly. The full injunction, fine allocations, full grant wording and complete briefs remain unavailable; no clause-specific remedy or expanded preservation ruling relies on them. The source limitations do not block this bounded adjudication. Legal checks completed: participation, threshold, component/proposition arithmetic, assignment, per-part joins, Stone compatibility, unchanged reconciled associates, precedents, preserved civil remedies and all ground/remedy links. The companion assembly validation preserves mechanical results and hashes. File preservation is complete; operator Git verification/commit, root workspace integration, generated Render Input and final term validation remain pending. No public render is written.
+No new current-case research occurred in assembly. The full injunction, fine allocations, full grant wording and complete briefs remain unavailable; no clause-specific remedy or expanded preservation ruling relies on them. The source limitations do not block this bounded adjudication. Legal checks completed: participation, threshold, component/proposition arithmetic, assignment, per-part joins, Stone compatibility, unchanged reconciled associates, precedents, preserved civil remedies and all ground/remedy links. The companion assembly validation preserves mechanical results and hashes. File preservation is complete; root workspace integration, generated Render Input and final term validation remain pending. No public render is written.
 
 ## Controlling holdings
 

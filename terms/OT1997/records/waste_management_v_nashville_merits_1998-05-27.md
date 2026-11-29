@@ -1,7 +1,7 @@
 **Case and dockets:** Waste Management, Inc. of Tennessee v. Metropolitan Government of Nashville and Davidson County; Sixth Circuit Nos. 95-5863 and 95-5900, 130 F.3d 731; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-05-27; October Term 1997, chunk 9; no separate Supreme Court argument date established.
 **Result:** Vacate and remand both the compulsory-routing and outside-system-fee Commerce Clause determinations, 5–4 on each, for application of the Court's public-facility rule; the takings and ripeness rulings outside the grant remain undisturbed.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

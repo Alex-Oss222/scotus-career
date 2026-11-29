@@ -1,7 +1,7 @@
 **Case and dockets:** Lipscomb v. Federal Labor Relations Authority; 333 F.3d 611 (5th Cir. 2003); no separate Supreme Court docket supplied
 **Event and date:** Merits decision; 2004-05-13
 **Result:** Affirmed, 9–0; the civilian-technician representation proceeding may continue.
-**Version / lineage:** Original adjudication; first durable Canonical Decision Record for this event. No repository-history operation or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

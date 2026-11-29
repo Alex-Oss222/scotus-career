@@ -1,7 +1,7 @@
 **Case and dockets:** Kelley v. Board of Trustees of the University of Illinois; No. 94-783 (simulation-assigned).
 **Event and date:** Merits decision; 1995-05-22; OT1994, chunk 6.
 **Result:** AFFIRMED, 9-0 on each distinct statutory and constitutional claim.
-**Version / lineage:** Initial adjudication; supersedes no completed Record. Scalia Nebraska provisional exclusion was repaired in reconciliation, not by adjudication correction. Ninth-audit F01 clerical correction: spacing/citation typography. Adjudication unchanged; operator verification and commitment remain deferred. Tenth-audit F01 clerical correction (2026-09-30): residual spacing/citation typography only; prior text replaced in place. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03): audited citation symbols and missing spaces corrected; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -142,11 +142,11 @@ Historical reconciliation: There is no historical Supreme Court judgment or line
 
 The [Seventh Circuit judicial opinion](https://openjurist.org/35/f3d/265/kelley-v-board-of-trustees-w-e), also in [full judicial transcription](https://app.midpage.ai/document/william-m-kelley-joseph-s-677868), and 832 F. Supp. 237 supply posture. Paragraph 10 supports BOTH OCR's prior denied-opportunity determination and no-violation conclusion on promised correction. Paragraphs 11-14 and footnote 4 support program review, postcut male participation and bounded sex consideration. The $600000 deficit preceded unexpected bowl income; no final income calculation is reconstructed. Women were 44 percent of students and 23.4 percent of athletes. Law: 20 U.S.C. 1681(a)-(b), 34 C.F.R. 106.41 and 1979 interpretation, 44 Fed. Reg. 71413, 71418. Other benefit compliance remains unadjudicated.
 
-Cutoff predecision 1995-05-22; modern retrieval is provenance only. Wilson/First Options Archive availability verified, not complete independent PDF reading; no transcript facts inferred. Nebraska source supports leave, not hydrologic merits. Assembly checks cover votes, scope and identical kernel/public holdings; operator term checks and Git commitment remain. This natural-key file becomes authoritative once validated and committed. No render or workspace was written here.
+Cutoff predecision 1995-05-22; modern retrieval is provenance only. Wilson/First Options Archive availability verified, not complete independent PDF reading; no transcript facts inferred. Nebraska source supports leave, not hydrologic merits. Assembly checks cover votes, scope and identical kernel/public holdings; operator term checks remain. This natural-key file becomes authoritative once validated. No render or workspace was written here.
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

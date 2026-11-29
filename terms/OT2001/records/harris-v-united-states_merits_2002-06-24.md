@@ -1,7 +1,7 @@
 **Case and dockets:** Harris v. United States; No. 00-10666.
 **Event and date:** Merits decision; 2002-06-24; October Term 2001, chunk 8.
 **Result:** Judgment sustaining the firearm sentence reversed; seven-year sentence vacated; remanded, 6–3; conviction preserved.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and law entering the decision
 

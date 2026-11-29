@@ -1,7 +1,7 @@
 **Case and dockets:** Settle v. Dickson County School Board; Sixth Circuit No. 93-6207, 53 F.3d 152 (1995); October Term 1995.
 **Event and date:** Merits decision, 1996-06-25.
 **Result:** Vacated and remanded, 9-0; the reviewed free-speech summary judgment is set aside without a final liability, grade, immunity or damages determination.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication is replaced. Preserved in the filesystem under the no-Git instruction; operator verification and current-term integration remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -53,7 +53,7 @@ Research and substantive-law cutoff: June 25, 1996. The complete updated neutral
 
 The [comparator boundary review](../freeze/OT_1995CHUNK9_COMPARATOR_BOUNDARY_REVIEW.md) records that the first reconciliation context encountered a current Stone-position sentence in the original comparator, disclosed it, was stopped and wrote no reconciled handoff. A replacement context with no inherited conversation received only the frozen independent inputs, public law and a scoped clean comparator, without the exposed context's conclusions. Its replacement reconciliation alone controls this assembly. The original combined comparator was not read here. Prior control-source and authorized other-case assembly exposure are disclosed; no clean-model claim is made for this context.
 
-The Record is locally checked for its four labels, natural key, eleven Public Projection blocks, nine votes and complete joins, explanation ceilings, source links, encoding and exact causal burdens. Operator integration and term-wide verification remain pending. No Git command, repository commitment or workspace, Render Input or output update is claimed.
+The Record is locally checked for its four labels, natural key, eleven Public Projection blocks, nine votes and complete joins, explanation ceilings, source links, encoding and exact causal burdens. Operator integration and term-wide verification remain pending. No workspace, Render Input or output update is claimed.
 
 ## Adaptive audit annex
 
@@ -94,7 +94,7 @@ The assignment-only baseline and completed chunk 9 statements, including Casey's
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Intel Corp. v. Advanced Micro Devices, Inc.; No. 02-572; 542 U.S. 241.
 **Event and date:** Merits decision; 2004-06-21; October Term 2003, chunk 8, matter 104.
 **Result:** Affirmed, 7–1; statutory eligibility sustained and application returned for district-court discretion.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

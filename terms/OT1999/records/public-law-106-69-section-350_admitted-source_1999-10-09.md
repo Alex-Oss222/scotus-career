@@ -1,7 +1,7 @@
 **Case and dockets:** Public Law 106-69, section 350; DPPA disclosure, consent and transition provisions; no judicial docket.
 **Event and date:** Statutory enactment, 1999-10-09, with staged effectiveness; admitted during October Term 1999, chunk 2 preparation.
 **Result:** Statutory source and its express transitions admitted; no Court action, vote or adjudication.
-**Version / lineage:** Original source admission. Earlier-dated source insertion after the twelve chunk 1 Court events; no earlier adjudication or assignment is revised. Repository verification and commit remain for the operator.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and scope
 
@@ -87,7 +87,7 @@ The law-entering Condon packet must preserve the original regime and the enacted
 
 ## Validation and status
 
-Official enacted source, enactment date, section boundaries, exceptions and transition provisions checked against the saved Act and the official 1999 Code note. The exact source text was copied mechanically. Neutral preflight separately receives only the statutory source and sanitized chronology note. No historical Court action is admitted by this source. Research cutoff for operative law: January 12, 2000; no later amendment or later judicial disposition is used. Durable source file written during this Run; no Git operation or repository-commit claim. This record is excluded from opinion-assignment counts and the chunk's Court-event Render Input.
+Official enacted source, enactment date, section boundaries, exceptions and transition provisions checked against the saved Act and the official 1999 Code note. The exact source text was copied mechanically. Neutral preflight separately receives only the statutory source and sanitized chronology note. No historical Court action is admitted by this source. Research cutoff for operative law: January 12, 2000; no later amendment or later judicial disposition is used. Durable source file written during this Run. This record is excluded from opinion-assignment counts and the chunk's Court-event Render Input.
 
 ## Public Projection
 

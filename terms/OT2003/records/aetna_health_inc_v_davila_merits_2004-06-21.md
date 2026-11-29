@@ -1,7 +1,7 @@
 **Case and dockets:** Aetna Health Inc. v. Davila; No. 02-1845; consolidated with CIGNA HealthCare of Texas, Inc. v. Calad, No. 03-83; 542 U.S. 200.
 **Event and date:** Merits; 2004-06-21; October Term 2003.
 **Result:** Reversed and remanded separately in both dockets, 9–0; the coverage-denial claims are completely preempted, and complete preemption fixes the governing enforcement law without defining the scope of federal remedies.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

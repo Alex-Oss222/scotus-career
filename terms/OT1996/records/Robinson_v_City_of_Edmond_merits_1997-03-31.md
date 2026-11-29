@@ -1,7 +1,7 @@
 **Case and dockets:** Robinson v. City of Edmond; lower-court Nos. 94-6237 and 95-6008.
 **Event and date:** Merits decision; 1997-03-31; OT1996, chunk 6.
 **Result:** Affirm granted Establishment Clause merits judgment, 9–0; prospective relief below.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -40,7 +40,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 **Stage and lineage:** Complete replacement independent non-Stone modeling handoff after the clean recovered-record validation. The original `OT_1996CHUNK6_63_COMMITMENTS.md` is preserved. This refresh changes the factual precision and threshold formulation, not a completed adjudication.
 **Event / research cutoff:** March 31, 1997; argument December 2, 1996. Simulated granted merits review of 68 F.3d 1226; lower dockets 94-6237 and 95-6008. Historical petition identifier 95-879 is not a newly assigned simulation docket.
 **Inputs:** The original clean packet and paired entering-law slice; Neutral A supplement; complete clean lower opinion; actual Oncale and Ingebretsen public deltas; the exact prior public Lee, Pinette, Chabad and Rosenberger entries; Kennedy's and O'Connor's complete predivergence Allegheny writings; original independent commitments; full `OT_1996CHUNK6_63_RECORD_VALIDATION.md` and `OT_1996CHUNK6_63_RECORD_ADDENDUM.md`. The fresh validator read the two recovered filings completely. This modeling context read its complete neutral handoffs and does not claim independent full reading of those two newly recovered filings or their complete trial transcript.
-**Separation:** No current Robinson comparator, reconciliation, private Stone material, raw Record, or historical Supreme Court action in this matter was read. No version-control command was run. The separately reported unrelated Blessing search exposure supplies no input here; no further Blessing work is performed.
+**Separation:** No current Robinson comparator, reconciliation, private Stone material, raw Record, or historical Supreme Court action in this matter was read. The separately reported unrelated Blessing search exposure supplies no input here; no further Blessing work is performed.
 **Chronology:** Actual Ingebretsen, March 19, is incorporated at its exact standing and merits scope. Oncale supplies no material rule. No uncoordinated March 31 peer decision enters by processing order. Any additional actual earlier-effective material public delta requires separate assessment before final use.
 
 ##### Judgment, jurisdiction and party scope
@@ -119,13 +119,13 @@ R3 does not prohibit every historical religious reference, place name, depiction
 - Actual Lee, Pinette, Chabad and Rosenberger retain their distinct coalitions, scope and private-expression safeguards. Actual government adoption is established by this record, not by geographic proximity or a forum label. Kiryas Joel remains a bounded governmental-allocation and neutrality precedent; Brown supplies no school or seal holding.
 - Friedman, Foremaster, Harris/Kuhn and Murray remain lower-court comparisons with their own factual distinctions. No current Supreme Court merits or certiorari outcome in Robinson supplied a vote or rule.
 
-The original source basis and neutral addendum together support the completed merits assessment, subject to the expressly identified Feldman record-recitation premise. No reconstructed testimony, avoidance cost, new filing obligation, deadline or litigant default is adopted. All eight judgments and R2/R3 merits joins are unchanged; R1 is replaced with the narrower, source-specific R1-A and the separately stated attribution R1-B. The remedy is expressly confined to the shared prospective merits claim, with the other claims and fee-only party preserved at their actual procedural positions. No assignment, authorship or Stone position is modeled. Durability of this file is not a representation of an operator version-control commit.
+The original source basis and neutral addendum together support the completed merits assessment, subject to the expressly identified Feldman record-recitation premise. No reconstructed testimony, avoidance cost, new filing obligation, deadline or litigant default is adopted. All eight judgments and R2/R3 merits joins are unchanged; R1 is replaced with the narrower, source-specific R1-A and the separately stated attribution R1-B. The remedy is expressly confined to the shared prospective merits claim, with the other claims and fee-only party preserved at their actual procedural positions. No assignment, authorship or Stone position is modeled.
 
 ### Historical reconciliation
 
 #### Robinson v. City of Edmond — historical reconciliation
 
-Simulated granted merits review; event March 31, 1997; argued December 2, 1996. Lower dockets 94-6237 and 95-6008; historical petition No. 95-879 is not a newly assigned simulation docket. Physically durable handoff under Engine §§3B and 7; no Git command or commit is represented. The operative independent input is `OT_1996CHUNK6_63_COMMITMENTS_REFRESH.md`; the original remains intact. No current Stone position, combined brief, raw Decision Record, private exposure receipt or assembly material was read. Final compatibility and §8 assignment remain for assembly.
+Simulated granted merits review; event March 31, 1997; argued December 2, 1996. Lower dockets 94-6237 and 95-6008; historical petition No. 95-879 is not a newly assigned simulation docket. Physically durable handoff under Engine §§3B and 7. The operative independent input is `OT_1996CHUNK6_63_COMMITMENTS_REFRESH.md`; the original remains intact. No current Stone position, combined brief, raw Decision Record, private exposure receipt or assembly material was read. Final compatibility and §8 assignment remain for assembly.
 
 ##### Full historical and current-source review
 

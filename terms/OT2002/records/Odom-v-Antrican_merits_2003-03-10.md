@@ -1,7 +1,7 @@
 **Case and dockets:** Odom v. Antrican; Fourth Circuit No. 01-1693; 290 F.3d 178
 **Event and date:** Merits decision, 2003-03-10; October Term 2002, chunk 6.
 **Result:** Fourth Circuit judgment affirmed, 9–0; immunity rejected and limited appeal concluded.
-**Version / lineage:** Original decision; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

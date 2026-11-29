@@ -1,7 +1,7 @@
 **Case and dockets:** Groh v. Ramirez; No. 02-811.
 **Event and date:** MERITS; 2004-02-24; October Term 2003.
 **Result:** Claim reinstatement affirmed 6–3; unconstitutional-search holding supported 7–2.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

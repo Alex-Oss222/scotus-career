@@ -1,7 +1,7 @@
 **Case and dockets:** Saenz v. Heldenfels Brothers, Inc.; review of 183 F.3d 389; Fifth Circuit No. 98-40902; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 2000-05-09; October Term 1999.
 **Result:** Both federal summary judgments vacated and remanded, 5–4. Five Justices adopt the bounded affirmative-interference and county-remand holdings; all nine adopt the conduct-time immunity method. Four Justices additionally reject immunity terminating the entire qualifying favorable theory; that application does not command a majority.
-**Version / lineage:** Original adjudication; supersedes no completed decision. The source-revalidated modeling supplement and final frozen reconciliation supersede the original predecision personal-immunity alignment while preserving that handoff unchanged. No repository-history verification was performed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundaries
 
@@ -99,7 +99,7 @@ Both federal claims return for ordinary proceedings under the controlling rules.
 
 Published noncontrolling positions are retained in full substance below: Breyer, Stevens, Souter and Ginsburg reject immunity disposing of the qualifying supported favorable account; Stone preserves an independent determination and lawful grounds; O'Connor, Scalia, Kennedy and Thomas find particular nonprotection and, independently for Gonzalez, inadequate notice. These positions retain their exact source and factual limits for future continuity.
 
-The [assembly validation receipt](../freeze/OT_1999CHUNK6_SAENZ_ASSEMBLY_VALIDATION.md) records performed checks of the exact core, operative freeze identity, component arithmetic, joins, assignment, material exceptions, local links, public boundaries and explanation ceilings. Durable Record: `terms/OT1999/records/saenz-v-heldenfels-brothers-inc_merits_2000-05-09.md`. Effective date: May 9, 2000. Workspace integration and Render remain separate tasks. No Git operation or history verification is claimed.
+The [assembly validation receipt](../freeze/OT_1999CHUNK6_SAENZ_ASSEMBLY_VALIDATION.md) records performed checks of the exact core, operative freeze identity, component arithmetic, joins, assignment, material exceptions, local links, public boundaries and explanation ceilings. Durable Record: `terms/OT1999/records/saenz-v-heldenfels-brothers-inc_merits_2000-05-09.md`. Effective date: May 9, 2000. Workspace integration and Render remain separate tasks.
 
 ## Public Projection
 

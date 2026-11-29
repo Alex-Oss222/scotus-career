@@ -1,7 +1,7 @@
 **Case and dockets:** American Jobs Creation Act of 2004, Public Law 108-357, section 703; 118 Stat. 1546–1548.
 **Event and date:** Admitted Source Record; enactment and effective legal change, 2004-10-22.
 **Result:** Admit the enacted section 703 text and its express prospective effective rule as noncase law.
-**Version / lineage:** Original source admission; earlier effective date entered during chunk 2 with no change to a completed adjudication.
+**Version / lineage:** Original source admission.
 
 ## Authority, source and exact scope
 
@@ -108,7 +108,7 @@ occurring after such date.
 
 ## Source status and validation
 
-Official statutory text retrieved and section boundaries checked. Section 703 begins with its enacted heading and ends before section 704; subsection (c) supplies the dual temporal requirement. Research cutoff for legal effect: October 22, 2004; applicability reviewed for the January 24, 2005 Banks event. No later amendment is admitted. Durable source location: this file. Noncase law, not a judicial holding; final structural validation is recorded in the chunk 2 validation. Repository commit verification is reserved to the operator under the instruction forbidding git commands.
+Official statutory text retrieved and section boundaries checked. Section 703 begins with its enacted heading and ends before section 704; subsection (c) supplies the dual temporal requirement. Research cutoff for legal effect: October 22, 2004; applicability reviewed for the January 24, 2005 Banks event. No later amendment is admitted. Durable source location: this file. Noncase law, not a judicial holding; final structural validation is recorded in the chunk 2 validation.
 
 ## Public Projection
 

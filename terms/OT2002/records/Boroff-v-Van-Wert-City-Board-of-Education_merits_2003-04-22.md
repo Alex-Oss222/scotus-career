@@ -1,7 +1,7 @@
 **Case and dockets:** Boroff v. Van Wert City Board of Education; 220 F.3d 465; October Term 2002; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision after supplied plenary merits review, 2003-04-22.
 **Result:** Speech judgment set aside and remanded unanimously; eight Justices vacate in part, Stone-Zsela would reverse the speech component. Separate due-process disposition undisturbed.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and source-grounded chronology
 

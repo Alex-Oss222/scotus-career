@@ -1,7 +1,7 @@
 **Case and dockets:** Powell v. Ridge; review of 189 F.3d 387 (3d Cir. 1999); no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2000-04-03; October Term 1999.
 **Result:** Third Circuit affirmed in part and reversed in part, and remanded, 5-4 on each count: the directly implied prospective Title VI action in Count I proceeds; the regulation-created section 1983 right asserted in Count II fails.
-**Version / lineage:** Original decision; durable filesystem preservation pending operator repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -158,7 +158,7 @@ Count I proceeds under Part II's bounded prospective action, and Count II is dis
 
 No reconstruction premise supplies liability or a new claim. The established grant and submission calendar supplies procedural dates, not a historical Supreme Court merits event. The regression and comparative funding allegations are allegations only. No Court finding of discriminatory purpose, statistical causation, coverage, funding amount or entitlement results.
 
-The Record is durably preserved in the current term during the November 1, 2026 Run. Repository verification and commitment remain with the operator under the no-Git instruction. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task. No Git-dependent check is represented as passed.
+The Record is durably preserved in the current term during the November 1, 2026 Run. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task.
 
 ## Adaptive audit annex
 

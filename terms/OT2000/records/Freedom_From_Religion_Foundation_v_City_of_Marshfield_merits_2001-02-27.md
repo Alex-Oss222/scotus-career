@@ -1,7 +1,7 @@
 **Case and dockets:** Freedom From Religion Foundation, Inc. v. City of Marshfield; Seventh Circuit No. 99-1639, 203 F.3d 487; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-02-27; October Term 2000, chunk 3.
 **Result:** Affirmed, 6–3; corrective remand under the unified attribution-and-function inquiry, preserving the genuine conveyance and private expression.
-**Version / lineage:** Initial adjudication; supersedes no prior adjudication. Durable file preservation under the no-repository-command instruction.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 

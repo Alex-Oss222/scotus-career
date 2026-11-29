@@ -1,7 +1,7 @@
 **Case and dockets:** General Motors Corp. v. Tracy; No. 95-1232.
 **Event and date:** Merits decision; 1997-02-18; October Term 1996, chunk 3.
 **Result:** Ohio judgment affirmed, 7–2; purchaser standing unanimous; equal protection rejected by seven, with two reserving it.
-**Version / lineage:** Initial assembly; no earlier adjudication is replaced. Frozen preparation and reconciled handoffs are preserved; Git commitment is not asserted.
+**Version / lineage:** Original decision.
 
 ## Event, lawful route and supported record
 
@@ -103,7 +103,7 @@ The seven affirmance Justices share the bounded service-comparison ground before
 
 The unanimous standing holding is a predicate within this single affirmance judgment, not a separate judgment granting relief. It does not transfer assignment authority to the Chief. This adds no named Chief assignment. No expansion accommodation is needed, and no draft exchange is invented. Stone and Stevens join Part I only; each of the seven affirmance Justices joins Parts I–III. Their distinct equal-protection and compensatory limits are preserved; no Marks synthesis is necessary.
 
-Assignment accounting uses the [control baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md), the bounded actual OT1995 Labron/Kilgore and Winstar statements and all OT1996 statements in [the source extraction](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md), and the actual [January 14](../freeze/OT_1996CHUNK3_JAN14_ASSIGNMENT_STATEMENTS.md), [January 21](../freeze/OT_1996CHUNK3_JAN21_ASSIGNMENT_STATEMENTS.md) and [ProCD](../freeze/OT_1996CHUNK3_PROCD_ASSIGNMENT_STATEMENTS.md) statements. The preceding term has 101 named Chief assignments and a maximum recipient count of 27, so the consecutive-term restriction bars no author. Through ProCD there are 23: O'Connor seven, Souter six, Stevens three, Scalia two, Kennedy two, Ginsburg three, with Stone-Zsela, Thomas and Breyer at zero. Current statements count Old Chief and Walmer once each, exclude Associate assignments and add no named author for an unsigned action. This is source-based accounting, not a claim that Git commitment history was checked.
+Assignment accounting uses the [control baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md), the bounded actual OT1995 Labron/Kilgore and Winstar statements and all OT1996 statements in [the source extraction](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md), and the actual [January 14](../freeze/OT_1996CHUNK3_JAN14_ASSIGNMENT_STATEMENTS.md), [January 21](../freeze/OT_1996CHUNK3_JAN21_ASSIGNMENT_STATEMENTS.md) and [ProCD](../freeze/OT_1996CHUNK3_PROCD_ASSIGNMENT_STATEMENTS.md) statements. The preceding term has 101 named Chief assignments and a maximum recipient count of 27, so the consecutive-term restriction bars no author. Through ProCD there are 23: O'Connor seven, Souter six, Stevens three, Scalia two, Kennedy two, Ginsburg three, with Stone-Zsela, Thomas and Breyer at zero. Current statements count Old Chief and Walmer once each, exclude Associate assignments and add no named author for an unsigned action. This is source-based accounting.
 
 ## Frozen commitments and historical reconciliation
 
@@ -215,7 +215,7 @@ This assembly uses a fresh scoped assembly context after the later non-Stone com
 
 The first first-group assignment extraction also contained two excess Dillingham reconciliation paragraphs when opened; control subsequently corrected that extraction. They supply no substantive entering law or vote premise for these uncoordinated same-day matters. The actual assignment statement is unchanged.
 
-The Record's legal propositions, component arithmetic, final joins, fixed Stone position, holding/projection identity and explanation ceilings are checked in `../freeze/OT_1996CHUNK3_ASSEMBLY_FEB_B_VALIDATION.md`. Only checks actually completed there are certified. Filesystem preservation is the authorized durability mechanism for this work; no Git command was performed, no commit identifier is invented, and Git existence and commitment sequence remain unverified. Root integration must apply the Record to the coordinated term projections and generate the Render Input; this assembly does not create a public render.
+The Record's legal propositions, component arithmetic, final joins, fixed Stone position, holding/projection identity and explanation ceilings are checked in `../freeze/OT_1996CHUNK3_ASSEMBLY_FEB_B_VALIDATION.md`. Only checks actually completed there are certified. Filesystem preservation is the authorized durability mechanism for this work. Root integration must apply the Record to the coordinated term projections and generate the Render Input; this assembly does not create a public render.
 
 ## Public Projection
 

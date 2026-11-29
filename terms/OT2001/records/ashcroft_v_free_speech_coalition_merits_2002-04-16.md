@@ -1,7 +1,7 @@
 **Case and dockets:** Ashcroft v. Free Speech Coalition, No. 00-795
 **Event and date:** Merits decision, 2002-04-16; October Term 2001, chunk 4.
 **Result:** Affirmed; youthful-adult (B) 8–1, wholly virtual (B) 7–2, presentation (D) 8–1.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Benjamin v. Fraser; judgment below 343 F.3d 35
 **Event and date:** Merits decision; 2004-05-20.
 **Result:** Affirmed: constitutional-relief component 9–0; OCC component 6–3; existing partial vacatur and remand preserved.
-**Version / lineage:** Original Run adjudication completed by final scoped circulation and validation before chunk commitment. Bounded additional joins and presentation clarifications are integrated in place; the judgment, signed author and assignment counts are unchanged. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and source status
 

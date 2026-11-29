@@ -41,7 +41,7 @@ Research cutoff: January 14, 1999. The frozen C_NEUTRAL source map identifies th
 
 No historical Supreme Court merits alignment exists. Missing historical merits briefing for this authorized grant is not a source default. No complete prosecution-history review, new disclaimer, disputed technical fact or newly recovered filing is claimed. Final assembly preserves the accepted implementation and each dependent limitation. It does not turn familiar elements into an element-by-element novelty subtraction, presume absent limitations, or use later doctrine.
 
-Completed assembly checks: exact controlled remedy; standards/application distinction; six claim dependencies; all-eight full joins versus Stone's partial joins; actual-record remand alternative; separate §102/§103/§112 inquiries; explanation ceiling and public/private boundaries. Final assignment and preceding-event validation appear below. This Record is durably written for current-term use; final link and term-tool checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md. No Git operation or commit verification is claimed.
+Completed assembly checks: exact controlled remedy; standards/application distinction; six claim dependencies; all-eight full joins versus Stone's partial joins; actual-record remand alternative; separate §102/§103/§112 inquiries; explanation ceiling and public/private boundaries. Final assignment and preceding-event validation appear below. This Record is durably written for current-term use; final link and term-tool checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md.
 
 ## Adaptive audit annex
 

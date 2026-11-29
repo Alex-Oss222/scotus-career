@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Aguilar; No. 94-270
 **Event and date:** Merits decision, 1995-06-21; October Term 1994, chunk 8.
 **Result:** Ninth Circuit affirmed on §1503 reversal, 6–3; reversed on §2232(c) expiration bar, 8–1; remanded for preserved claims.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Durable file preservation pending operator Git verification and commitment; no Git command run or commit claimed. Close-audit correction 2026-09-30 (F08, F12): fallback-based historical-departure label and empty-heading cleanup; replaces the prior wording in place without a new adjudication. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03): audited citation symbols and missing spaces corrected; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering-law validation
 
@@ -84,13 +84,13 @@ The pending-judicial nexus limits §1503; §2232(c) retains actual application k
 
 Research cutoff: immediately before 1995-06-21, with historical Court opinion used only at reconciliation for the dated comparator. Source-to-fact support and precise actual full/targeted-reading limits are in the incorporated immutable handoffs; retrieval alone is not certified reading. No later external event is admitted. Both merits substantive bodies and positively identified indictment, interview and instruction passages were read; the full long appendix/petition were not certified complete. Actual surviving counts are 6 and 8, not §1001. The automatic-reinstatement comparator shorthand is corrected to the official retained-issues remand. Actual Gaudin public refresh and final reconciliation refresh receipt govern later-law validation.
 
-Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md). Operator Git-object verification and repository commitment remain pending and are not represented as completed.
+Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md).
 
 ## Adaptive audit annex
 
 # Historical reconciliation ? OT1994 chunk8, case92
 
-**READY for assembly subject to actual earlier-event law validation.** Immutable durable file freeze; no Git. Scoped reuse of the preflight coordinator after agent-thread-limit failure: no operative neutral commitment authored here, no Stone or combined brief received. Earlier framing exposure and later case94-only postfreeze communication are separately disclosed; neither supplies case92 premises. Inputs: sanitizedneutral92, enteringlaw, finalfrozen92 and onlycomparator92; official opinion now permitted. No assignment or assembly.
+**READY for assembly subject to actual earlier-event law validation.** Immutable durable file freeze. Scoped reuse of the preflight coordinator after agent-thread-limit failure: no operative neutral commitment authored here, no Stone or combined brief received. Earlier framing exposure and later case94-only postfreeze communication are separately disclosed; neither supplies case92 premises. Inputs: sanitizedneutral92, enteringlaw, finalfrozen92 and onlycomparator92; official opinion now permitted. No assignment or assembly.
 
 **Preserved input:** OT_1994CHUNK8_COMMITMENTS_B92_FINAL.md; SHA256 `4c6c9a2bb0e3bc3e2b85ef2f9e3544db00641b1734066c8ee7b667de2bee7ce6`.
 
@@ -98,7 +98,7 @@ Record and bounded projection are durably written; coordinated arithmetic, ident
 
 # OT1994 chunk8 neutral freeze B ? case92
 
-**READY for fresh historical reconciliation, subject only to actual earlier-event law refresh.** Immutable neutral handoff, no Git per user. Cutoff June 21, 1995; no same-day peer law, Stone, comparator, historical matter outcome/authorship/joins. Public IA 94-270 both merits substantive bodies read; petitioner complete; respondent table/title portion not certified complete after a bounded-output truncation, substantive body complete. JA actual indictment/bill of particulars pp. 105–111, interview pp. 72–89, relevant May 26 conversation, argument/instruction excerpts pp. 112–117 read. Full JA and petition retrieved but not fully read. No claimed missing-fact conclusion from unread portions. Authorities cited below are date-eligible and party-quoted, with current simulated writings controlling where they differ. No outcome exposure.
+**READY for fresh historical reconciliation, subject only to actual earlier-event law refresh.** Immutable neutral handoff. Cutoff June 21, 1995; no same-day peer law, Stone, comparator, historical matter outcome/authorship/joins. Public IA 94-270 both merits substantive bodies read; petitioner complete; respondent table/title portion not certified complete after a bounded-output truncation, substantive body complete. JA actual indictment/bill of particulars pp. 105–111, interview pp. 72–89, relevant May 26 conversation, argument/instruction excerpts pp. 112–117 read. Full JA and petition retrieved but not fully read. No claimed missing-fact conclusion from unread portions. Authorities cited below are date-eligible and party-quoted, with current simulated writings controlling where they differ. No outcome exposure.
 
 ## Components and source qualifications
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Venetian Casino Resort, L.L.C. v. Local Joint Executive Board of Las Vegas; 257 F.3d 937
 **Event and date:** Merits decision; 2002-04-01
 **Result:** Affirmed, 7–2.
-**Version / lineage:** Original adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 

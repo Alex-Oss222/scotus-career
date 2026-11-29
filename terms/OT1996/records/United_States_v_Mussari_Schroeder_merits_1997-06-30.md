@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Mussari; United States v. Schroeder; Ninth Circuit Nos. 95-10479 and 95-10513; district cases CR-95-00009-PGR and CR-95-00010-1-PGR; no separately supplied Supreme Court docket.
 **Event and date:** Plenary merits decision, 1997-06-30; October Term 1996, chunk 13.
 **Result:** Ninth Circuit affirmed in both prosecutions, 9–0; each indictment dismissal remains reversed and each trial remand proceeds within the post-enactment and proof limits.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -101,7 +101,7 @@ All nine publish full agreement in O'Connor's confined payment-obligation opinio
 
 ## Source and validation status
 
-Final compatibility preserves each frozen Associate component and the approved Stone core. There is no new join, changed vote, draft negotiation or invented objection. The frozen case sections and Justice-specific comparison are copied mechanically below, without retyping their long text. The holdings are copied unchanged into the bounded Public Projection; its eleven blocks are checked on creation. Assembly checked review route, chronology, participation, disposition and proposition coalitions, the actual source limits and remedies. The later validation receipt supplies deterministic results. Term-wide integration and repository commitment belong to the control context; no Git operation is claimed.
+Final compatibility preserves each frozen Associate component and the approved Stone core. There is no new join, changed vote, draft negotiation or invented objection. The frozen case sections and Justice-specific comparison are copied mechanically below, without retyping their long text. The holdings are copied unchanged into the bounded Public Projection; its eleven blocks are checked on creation. Assembly checked review route, chronology, participation, disposition and proposition coalitions, the actual source limits and remedies. The later validation receipt supplies deterministic results. Term-wide integration belongs to the control context.
 
 Durable Record: `terms/OT1996/records/United_States_v_Mussari_Schroeder_merits_1997-06-30.md`. Its write-order receipt is appended immediately after creation.
 

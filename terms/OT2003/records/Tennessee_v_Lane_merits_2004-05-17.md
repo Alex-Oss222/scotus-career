@@ -1,7 +1,7 @@
 **Case and dockets:** Tennessee v. Lane; No. 02-1667
 **Event and date:** Merits decision; 2004-05-17
 **Result:** Affirmed and remanded, 7–2; pleaded court-access claims proceed under Title II.
-**Version / lineage:** Original Run adjudication, finalized through separately reconciled assembly circulation before chunk validation. Original frozen handoffs and the prior validation remain preserved; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

@@ -10,7 +10,7 @@
 Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participated at argument and decision. Thomas did not participate because argument preceded his oath; no additional reason is stated. Quorum was present and five votes controlled. Section 1983, *Graham*, *Will*, *Scheuer*, *Monroe*, and *Ex parte Young* governed. *Mireles* created no precedent and concerned judicial, not executive-employment, immunity.
 
 ## Stone
-Approved version 1 was revalidated against *Mireles*'s no-precedent disposition. Stone voted to affirm and joined O'Connor's opinion in full. It preserves *Will*, personal defenses, and the limited personhood question. No new immunity rule or discretion-envelope modification was used.
+The approved position was revalidated against *Mireles*'s no-precedent disposition. Stone voted to affirm and joined O'Connor's opinion in full. It preserves *Will*, personal defenses, and the limited personhood question. No new immunity rule or discretion-envelope modification was used.
 
 ## Public action, judgment, and opinions
 Affirmed 8-0 (Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter). O'Connor delivered the opinion of the Court; all participating Justices joined. Thomas took no part.

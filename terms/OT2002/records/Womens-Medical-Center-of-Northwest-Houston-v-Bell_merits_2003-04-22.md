@@ -1,7 +1,7 @@
 **Case and dockets:** Women's Medical Center of Northwest Houston v. Bell; 248 F.3d 411 (5th Cir. 2001); No. 00-20037 below.
 **Event and date:** Merits decision; 2003-04-22; October Term 2002, chunk 8.
 **Result:** Fifth Circuit mixed preliminary-injunction judgment affirmed, 9–0 on each component; remanded.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and source-supported facts
 

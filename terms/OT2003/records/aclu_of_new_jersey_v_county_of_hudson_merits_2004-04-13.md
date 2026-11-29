@@ -235,7 +235,7 @@ Engine §15 manual Record-level checks completed: approved Stone-Zsela core, act
 
 The §8 negative-statement check was applied to Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action and their source sections. Retained negatives answer the actual delegation, APA or structural argument, define the adopted custody/access limit, deny requested disclosure relief, or state the surviving judgment. No hypothetical final-procedure reservation, unrequested-relief catalogue or adjoining claims list enters those blocks. Controlling Holdings are copied unchanged into the public handoff. The separate mechanical receipt records block order, identity, arithmetic and explanation lengths; global projections, generated chunk Render Input and term validation remain integration work and are not certified here.
 
-Durable Record location: `records/aclu_of_new_jersey_v_county_of_hudson_merits_2004-04-13.md`. Effective date: April 13, 2004. Written during the authorized OT2003 chunk 1 Run; integration records the Current Term State publication. No Git command is authorized in this Run, so Git preservation remains for the user; no commit hash or commit-existence check is claimed.
+Durable Record location: `records/aclu_of_new_jersey_v_county_of_hudson_merits_2004-04-13.md`. Effective date: April 13, 2004. Written during the authorized OT2003 chunk 1 Run; integration records the Current Term State publication.
 
 ## Public Projection
 

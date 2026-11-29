@@ -45,7 +45,7 @@ Scalia's ordinary-usage/lenity position and Thomas's absence-of-settled-traditio
 
 Research cutoff: March 2, 1999. [Frozen neutral](../freeze/OT_1998CHUNK5_HOLLOWAY_NEUTRAL.md), [commitments](../freeze/OT_1998CHUNK5_HOLLOWAY_COMMITMENTS.md) and [reconciliation](../freeze/OT_1998CHUNK5_HOLLOWAY_RECONCILED.md) preserve the full lower-opinion reading, charge and reply source spans. The petition's question supports the construction dispute. A separate probability instruction request is not established; this uncertainty is not converted into forfeiture or a finding that no request existed. The probability theory is addressed as statutory argument only.
 
-Complete historical majority and separate writings confirm the six-Associate affirmance and two distinct dissent grounds on unchanged premises. No historical authorship or Chief's vote is transferred. Assembly verified counts, actual purpose versus threat, all remedy and preservation limits, Stone's full compatibility and the balance pool. Final mechanical checks appear in the chunk validation receipt. This Record is durably written; Git verification and commitment remain with the operator.
+Complete historical majority and separate writings confirm the six-Associate affirmance and two distinct dissent grounds on unchanged premises. No historical authorship or Chief's vote is transferred. Assembly verified counts, actual purpose versus threat, all remedy and preservation limits, Stone's full compatibility and the balance pool. Final mechanical checks appear in the chunk validation receipt. This Record is durably written.
 
 ## Adaptive audit annex
 

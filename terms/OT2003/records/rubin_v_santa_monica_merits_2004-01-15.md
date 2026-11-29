@@ -1,7 +1,7 @@
 **Case and dockets:** Rubin v. City of Santa Monica; judgment below, 308 F.3d 1008.
 **Event and date:** Merits decision; 2004-01-15; October Term 2003, chunk 3.
 **Result:** Affirm dismissal on the granted municipal speech and equal-protection question, 9–0; the separate Secretary-of-State dismissal remains undisturbed outside that question.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

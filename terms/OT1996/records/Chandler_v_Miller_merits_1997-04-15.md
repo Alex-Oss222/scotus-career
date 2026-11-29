@@ -1,7 +1,7 @@
 **Case and dockets:** Chandler v. Miller, No. 96-126
 **Event and date:** Merits decision; 1997-04-15; OT1996, chunk 6.
 **Result:** Eleventh Circuit reversed and remanded, 9–0; challenged candidate-testing requirement violates the Fourth Amendment.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 
@@ -43,7 +43,7 @@ The Chief is in the unanimous judgment and assigns the single whole opinion. **E
 
 ## Continuity and validation
 
-The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Repository commitment and coordinated workspace validation remain with the operator; this written handoff does not claim an unperformed Git operation.
+The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Coordinated workspace validation remains with the operator.
 
 ## Adaptive audit annex
 
@@ -105,7 +105,7 @@ No separate writing is necessary to state a distinct operative position among th
 
 #### OT1996 chunk 6 — Chandler reconciled non-Stone commitments
 
-**Stage:** Fresh historical reconciliation; durable physical freeze without Git operations. Frozen neutral packet, commitments, neutral supplement B, Section III comparator, and complete Cornell syllabus, Court opinion and Rehnquist dissent were read (`../sources/chunk6-control/chandler_96-126.ZS.txt`, `.ZO.txt`, `.ZD.txt`). No Stone or assembly material was read. The independent commitment file is unchanged.
+**Stage:** Fresh historical reconciliation; durable physical freeze. Frozen neutral packet, commitments, neutral supplement B, Section III comparator, and complete Cornell syllabus, Court opinion and Rehnquist dissent were read (`../sources/chunk6-control/chandler_96-126.ZS.txt`, `.ZO.txt`, `.ZD.txt`). No Stone or assembly material was read. The independent commitment file is unchanged.
 
 **Event and cutoff:** Chandler v. Miller, No. 96-126; argued January 14 and scheduled decision April 15, 1997. All eight Associates participate. The earlier-effective public-law refresh through April 15 remains for control before final use.
 

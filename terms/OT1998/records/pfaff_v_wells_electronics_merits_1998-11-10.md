@@ -1,7 +1,7 @@
 **Case and dockets:** Pfaff v. Wells Electronics, Inc., No. 97-1130.
 **Event and date:** Plenary merits decision; 1998-11-10. Argued October 6, 1998.
 **Result:** Affirmed, 9-0; the Federal Circuit's invalidity judgment remains in force for the reviewed patent claims.
-**Version / lineage:** Initial Canonical Decision Record from the physically frozen neutral, commitments and reconciliation handoffs, the approved case-specific Stone position and the statutory completeness validation. No completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Adjudication, participation and chronological law
 
@@ -19,7 +19,7 @@ One signed plenary Opinion of the Court states a disputed statutory trigger, ide
 
 ## Assignment statement
 
-Chief Justice Stone-Zsela directly supports the entire rationale and is in the judgment coalition, so he assigns. The actual prior Record opinion tables, independently inspected and cross-checked by the no-Git counting helper, give the following counts:
+Chief Justice Stone-Zsela directly supports the entire rationale and is in the judgment coalition, so he assigns. The actual prior Record opinion tables, independently inspected and cross-checked by the counting helper, give the following counts:
 
 | Justice | Signed plenary leads before assignment | Eligible for entire lead | In balance pool |
 |---|---:|---|---|
@@ -65,7 +65,7 @@ Stone's approved section expressly supports both conditions, enabling drawings w
 
 The initial source receipt truthfully records unsuccessful retrieval of particular lower-opinion and statutory URLs. The approved neutral record recitation supplies the limited transaction and posture facts; no complete lower opinion, underlying filings or prosecution history is claimed recovered by this assembly. The later `freeze/PFAFF_STATUTORY_VALIDATION.md` verifies the governing official 1994 Code section, saved as `runtime/preflight-sources/35usc102-1994.pdf` with its complete two-page mechanically extracted text. That full text was read here, including the section and amendment notes. It confirms both territorial conditions: the on-sale event in the United States, measured more than one year before the patent application in the United States. The public rule retains both.
 
-Those explicit statutory conditions preserve the law governing every frozen position; they create no new geographic finding, disputed fact, invalidity ground or changed vote. No territorial dispute is supplied. No reconstructed filing, default, experimental-use dispute or record-production order is invented. No Git operation was performed.
+Those explicit statutory conditions preserve the law governing every frozen position; they create no new geographic finding, disputed fact, invalidity ground or changed vote. No territorial dispute is supplied. No reconstructed filing, default, experimental-use dispute or record-production order is invented.
 
 ## Controlling holdings
 

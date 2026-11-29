@@ -1,7 +1,7 @@
 **Case and dockets:** Iowa v. Tovar, No. 02-1541
 **Event and date:** MERITS; 2004-03-08; October Term 2003.
 **Result:** Reversed and remanded, 9–0; the mandatory-two-warning basis for excluding the prior conviction and entering the lesser judgment is rejected.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

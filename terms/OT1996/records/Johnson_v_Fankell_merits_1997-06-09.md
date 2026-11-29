@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. Fankell; No. 96-292.
 **Event and date:** Plenary merits decision; 1997-06-09; October Term 1996, chunk 10, inventory item 111.
 **Result:** Affirm, 9–0, Idaho's dismissal of the attempted interlocutory appeal; substantive qualified immunity remains for state-court adjudication and ordinary final review.
-**Version / lineage:** Original event record; supersedes no completed adjudication. Prepared from the frozen chunk-10 handoffs; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and reachability
 

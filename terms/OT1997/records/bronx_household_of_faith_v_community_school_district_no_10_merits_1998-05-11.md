@@ -66,7 +66,7 @@ Research cutoff: May 11, 1998. The complete lower opinion, Cabranes's separate o
 
 The public projection preserves every published separate position relevant to future modeling: Stevens, Souter and Ginsburg accept the instruction reversal but oppose worship access as a genuinely different use; Stone also rejects a separate instruction judgment on this request. All reject automatic establishment attribution. Forbes must receive this final public law before its May 18 modeling is finalized. No school policy amendment, future rental, monopoly, disclaimer, damages award or new Supreme Court event is inferred.
 
-Assembly checked the fixed core and conditional branch, eight frozen commitments, component vote and join arithmetic, proposition-level authority, full mandate, form-before-count assignment, current-law chronology and source limits. No Marks synthesis is needed: each controlling proposition has a direct majority. Each controlling explanation is below 350 words. The eleven public blocks appear once in order. This Record is durable for continuation; final coordinated projection and non-Git checks are recorded in the chunk validation receipt. Repository commit remains the operator's task.
+Assembly checked the fixed core and conditional branch, eight frozen commitments, component vote and join arithmetic, proposition-level authority, full mandate, form-before-count assignment, current-law chronology and source limits. No Marks synthesis is needed: each controlling proposition has a direct majority. Each controlling explanation is below 350 words. The eleven public blocks appear once in order. This Record is durable for continuation; final coordinated projection and checks are recorded in the chunk validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Denver Area Educational Telecommunications Consortium, Inc. v. FCC; Alliance for Community Media v. FCC, Nos. 95-124 and 95-227; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-28; argued 1996-02-21.
 **Result:** Affirm approval of 1992 §10(a), 6–3; reverse approval of §10(b)'s integral compulsory arrangement, 7–2; reverse approval of §10(c)'s authorization concerning protected nonobscene indecency, 6–3. Remand to implement those component dispositions and set aside the corresponding FCC rules within the unconstitutional scope. Separate 1996 §506 authority is not adjudicated or extinguished.
-**Version / lineage:** Original chunk 10 assembly from the frozen neutral packet, reconciled Associate commitments and separate source-dependency clearance, followed by the complete approved scoped Stone supplement. No earlier adjudication is replaced. Filesystem preservation; operator integration, verification and commitment pending. No Git operation or verified commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and authority boundary
 
@@ -58,7 +58,7 @@ The original sources were read at the scope recorded in the neutral validation: 
 
 The admitted 1996 provisions are used as enacted legal distinctions only. Independent §§506(a)/(b) remain outside this judgment, including their different public-access/leased-access scopes. Relief against the 1992 rules alone does not require unconditional carriage. No reconstruction premise, new factfinding duty, FCC hearing, general franchise investigation, damages award, replacement broadcasting hour or automatic interim order is adopted. No roster, circuit-allotment or standing-practice change occurs.
 
-Local assembly checks cover the nine participants; the 6–3, 7–2 and 6–3 component votes; the opinion's actual 4/7/3 explanatory joins; six-Justice severability; every separate writing; statutory triggers, exceptions and review routes; assignment scope/counts; explanation ceilings; and the eleven-block interface. Workspace integration and term-wide checks remain for control. Git verification is deferred. Durable path: `terms/OT1995/records/Denver_Area_and_Alliance_v_FCC_merits_1996-06-28.md`.
+Local assembly checks cover the nine participants; the 6–3, 7–2 and 6–3 component votes; the opinion's actual 4/7/3 explanatory joins; six-Justice severability; every separate writing; statutory triggers, exceptions and review routes; assignment scope/counts; explanation ceilings; and the eleven-block interface. Workspace integration and term-wide checks remain for control. Durable path: `terms/OT1995/records/Denver_Area_and_Alliance_v_FCC_merits_1996-06-28.md`.
 
 ## Public Projection
 

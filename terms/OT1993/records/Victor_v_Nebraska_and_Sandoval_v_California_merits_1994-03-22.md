@@ -1,7 +1,7 @@
 **Case and dockets:** Victor v. Nebraska, No. 92-8894; Sandoval v. California, No. 92-9049.
 **Event and date:** Merits decision; 1994-03-22; October Term 1993, chunk 3.
 **Result:** Both instruction judgments affirmed: Victor 6–3; Sandoval 9–0 on the question reviewed.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable file written; operator commitment and coordinated chunk validation remain pending. No Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -148,7 +148,7 @@ The shared review-standard and Sandoval portions have all nine joins. The Victor
 
 The operative handoffs are [original reconciliation B](../freeze/OT_1993CHUNK3_RECONCILED_B.md), the controlling [Oregon addendum](../freeze/OT_1993CHUNK3_RECONCILED_B_OREGON_ADDENDUM.md) for its Blackmun row and dependent counts, and [final Granderson/Powell reconciliation](../freeze/OT_1993CHUNK3_RECONCILED_B_REFRESH_FINAL.md) for those refreshed matters. Earlier frozen commitments remain preserved but supply no superseded final vote. [Original source validation](../freeze/OT_1993CHUNK3_NEUTRAL_VALIDATION_B.md), [refresh validation](../freeze/OT_1993CHUNK3_NEUTRAL_VALIDATION_B_REFRESH.md), [reconciliation validation](../freeze/OT_1993CHUNK3_RECONCILIATION_VALIDATION_B.md), and the final handoffs establish their actual read scope; the original Oregon departure assertion is superseded. Assembly consulted the authorized neutral, final reconciliation and Stone files after the non-Stone freezes. It neither claims neutral blindness for itself nor changes a frozen non-Stone commitment.
 
-Public-source support and remaining limits are in Source Notes below. No unreported finding, concession, payment, causal stipulation, draft exchange or additional remedy is created. Historical reports support date-eligible record facts and comparator analysis, not automatic in-world votes or holdings. Final joins and assignment are the assembly inferences specifically stated here. Deterministic arithmetic, holding identity, public-block structure and explanation counts are recorded in [assembly B validation](../freeze/OT_1993CHUNK3_ASSEMBLY_B_VALIDATION.md) and [vote data](../freeze/OT_1993CHUNK3_ASSEMBLY_B_VOTES.json). Term-wide chronology, manifest/ledger rebuild, generated Render Input identity and the operator's no-Git commitment validation remain for the coordinating operator; this Record claims no successful Git check or finalized chunk on its own.
+Public-source support and remaining limits are in Source Notes below. No unreported finding, concession, payment, causal stipulation, draft exchange or additional remedy is created. Historical reports support date-eligible record facts and comparator analysis, not automatic in-world votes or holdings. Final joins and assignment are the assembly inferences specifically stated here. Deterministic arithmetic, holding identity, public-block structure and explanation counts are recorded in [assembly B validation](../freeze/OT_1993CHUNK3_ASSEMBLY_B_VALIDATION.md) and [vote data](../freeze/OT_1993CHUNK3_ASSEMBLY_B_VOTES.json). Term-wide chronology, manifest/ledger rebuild and generated Render Input identity remain for the coordinating operator; this Record claims no finalized chunk on its own.
 
 ## Public Projection
 

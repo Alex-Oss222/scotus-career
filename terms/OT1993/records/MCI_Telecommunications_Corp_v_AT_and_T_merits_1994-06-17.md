@@ -1,7 +1,7 @@
 **Case and dockets:** MCI Telecommunications Corp. v. American Telephone & Telegraph Co., No. 93-356, consolidated with United States et al. v. American Telephone & Telegraph Co. et al., No. 93-521; 512 U.S. 218 (1994).
 **Event and date:** Merits decision, 1994-06-17; October Term 1993, chunk 7, inventory matter 74.
 **Result:** Affirm the D.C. Circuit's judgment setting aside the permissive-detariffing rule, 5–3; O'Connor did not participate. Five support the structural modification holding; four separately support an independent special-condition ground.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication. Operator commitment pending; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and reach
 

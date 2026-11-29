@@ -2,7 +2,7 @@
 
 **Natural event key:** Voinovich v. Quilter, No. 91-1618, merits, March 2, 1993, October Term 1992.
 
-**Lineage:** Initial chunk 3 adjudication; no superseded simulated entry; no git operation.
+**Lineage:** Initial chunk 3 adjudication; no superseded simulated entry.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ The neutral alternatives were genuinely separate: packing can dilute influence, 
 
 ## Stone approval, fixed core and joins
 
-The matching runtime Section II is the user-directed jurisprudence review revision v1.1, approved for use through the instruction to run this chunk. Stone's fixed core reverses the statutory and purpose rulings and remands the population issue under Brown and Mahan. He assumes influence-claim cognizability only to decide deficient proof, rejects per se prohibition and a universal remedial-necessity burden, and preserves the difference between state choices and federal judicial remedies. He rejects the specific purpose inference without insulating all political motives from scrutiny. He requires Ohio to prove the county policy's actual connection to departures and consistency of implementation; he does not declare Ohio's burden met. The complete holdings include those limits. No discretion to change his core is inferred, and no two-lane racial-classification framework or scrutiny tier is introduced. The effective Growe refresh changes no material input requiring a revised Stone choice. He joins all parts of the opinion. No standing fallback is used because his supplement reaches every live component.
+The matching runtime Section II is approved for use through the instruction to run this chunk. Stone's fixed core reverses the statutory and purpose rulings and remands the population issue under Brown and Mahan. He assumes influence-claim cognizability only to decide deficient proof, rejects per se prohibition and a universal remedial-necessity burden, and preserves the difference between state choices and federal judicial remedies. He rejects the specific purpose inference without insulating all political motives from scrutiny. He requires Ohio to prove the county policy's actual connection to departures and consistency of implementation; he does not declare Ohio's burden met. The complete holdings include those limits. No discretion to change his core is inferred, and no two-lane racial-classification framework or scrutiny tier is introduced. The effective Growe refresh changes no material input requiring a revised Stone choice. He joins all parts of the opinion. No standing fallback is used because his supplement reaches every live component.
 
 ## Public action and component judgment
 

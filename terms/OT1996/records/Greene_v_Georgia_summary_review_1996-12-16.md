@@ -1,7 +1,7 @@
 **Case and dockets:** Greene v. Georgia; No. 96-5369
 **Event and date:** 1996-12-16; October Term 1996, chunk 2.
 **Result:** Certiorari granted; Georgia judgment reversed and remanded by eight Associates; Stone would vacate and remand.
-**Version / lineage:** Initial Canonical Decision Record; supersedes none. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, record and lawful reach
 
@@ -140,13 +140,13 @@ The validated packet's objective extracts and corrections supply the material re
 
 The [official reported record](https://www.supremecourt.gov/opinions/boundvolumes/519bv.pdf), pages 145–146, supplies the lower citation, five objected-to exclusions and Georgia's stated reliance on Witt. [Witt](https://www.law.cornell.edu/supremecourt/text/469/412) supplies the qualification rule and distinct federal-habeas discussion. No individual juror qualification is established by the available record recitation.
 
-Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation and Git verification/commit remain pending; no commit is certified. Initial record; no completed adjudication is replaced. Durable location: records/Greene_v_Georgia_summary_review_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
+Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation remains pending. Initial record; no completed adjudication is replaced. Durable location: records/Greene_v_Georgia_summary_review_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
 
 ## Final validation and Current Term State entry
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

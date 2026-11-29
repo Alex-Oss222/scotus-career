@@ -1,7 +1,7 @@
 **Case and dockets:** Gillespie v. City of Indianapolis; No. 99-626.
 **Event and date:** Merits decision; 2000-04-17; October Term 1999.
 **Result:** Seventh Circuit judgment affirmed, 9–0, on the three granted constitutional questions.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -118,11 +118,11 @@ The neutral packet, official source-copied statutory excerpts and entering law i
 
 The eight support affirming dismissal on the existing governing grounds. They do not order termination, reinstatement, reassignment, damages, a restoration procedure, criminal liability or a new hearing. Redundant defendants remain dismissed. Neither the waived felon/misdemeanant comparison nor the abandoned employment theory is revived. There is no home-possession, classification, safeguard or individual-restoration adjudication. The accepted interstate movement is a civil litigation premise, not a new criminal finding.
 
-**Readiness:** Reconciled for assembly. Full-Court count, assignment and final public wording remain outside this stage. The frozen neutral and modeling receipts disclose no excluded matter-specific exposure; authorized comparator exposure in this context was not sent back to modeling. No Git command was executed.
+**Readiness:** Reconciled for assembly. Full-Court count, assignment and final public wording remain outside this stage. The frozen neutral and modeling receipts disclose no excluded matter-specific exposure; authorized comparator exposure in this context was not sent back to modeling.
 
 ## Validation and sources
 
-The frozen neutral, statutory excerpts, model and reconciliation remain unchanged. The primary lower opinion, all footnotes and official 1998 Code were fully reviewed at neutral preflight; no original lower brief is claimed as read. The supplied facts require no reconstruction beyond the authorized procedural calendar. Assembly compared the approved position with the concrete grant and current law, confirmed nine complete joins, separate constitutional grounds, the confined dismissal remedy and the eleven-block projection. Explanation lengths and exact internal/public holding identity are checked before canonical writing. Fresh assignment counts use actual earlier opinion tables, including Reform and Bond, not prior reported tallies. No Git operation or verification is claimed.
+The frozen neutral, statutory excerpts, model and reconciliation remain unchanged. The primary lower opinion, all footnotes and official 1998 Code were fully reviewed at neutral preflight; no original lower brief is claimed as read. The supplied facts require no reconstruction beyond the authorized procedural calendar. Assembly compared the approved position with the concrete grant and current law, confirmed nine complete joins, separate constitutional grounds, the confined dismissal remedy and the eleven-block projection. Explanation lengths and exact internal/public holding identity are checked before canonical writing. Fresh assignment counts use actual earlier opinion tables, including Reform and Bond, not prior reported tallies.
 
 The assembly extraction initially used an incorrect per-matter delimiter and displayed additional sections of the authorized runtime Stone file. Those sections played no role in this decision and were not transmitted to neutral, modeling or reconciliation contexts. This assembly-scope exposure does not alter the frozen upstream boundaries.
 

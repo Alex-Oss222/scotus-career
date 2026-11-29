@@ -2,7 +2,7 @@
 
 ## Chunk metadata
 
-- Task: Run October Term1991, chunk12. Canonical SectionII version1 is approved as written by the current user.
+- Task: Run October Term1991, chunk12. Canonical SectionII is approved as written by the current user.
 - Input: `briefs/OT_1991CHUNK12.md`; the matching runtime neutral, comparator and Stone sections are verified identical to all30 canonical sections.
 - Coverage: ten completed merits events, four on June18 and six on June19,1992, in inventory order. Every event below supplies the Engine’s eleven blocks.
 - Entering state: unchanged October7,1991 opening trackers, edition September14,2026; workspace and 97 effective records through June15. The four June18 records became durable before final June19 revalidation. Uncoordinated same-day siblings share their entering baseline.

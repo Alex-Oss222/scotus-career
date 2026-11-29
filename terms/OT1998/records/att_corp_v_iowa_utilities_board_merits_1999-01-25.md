@@ -236,7 +236,7 @@ The actual AT&T opening brief's Part I.D asks for reconsideration of the three r
 
 **Event and research cutoff:** AT&T Corp. v. Iowa Utilities Board and the eight consolidated dockets; January 25, 1999.
 
-**Effective handoff:** This file supplies the final A2-208 component reserved in [A_RECONCILED](../freeze/OT_1998CHUNK4_A_RECONCILED.md). It supersedes only that file's pending-component status and the provisional result in [ATT_208_COMMITMENTS](../freeze/OT_1998CHUNK4_ATT_208_COMMITMENTS.md). Both predecessor freezes remain unchanged. Every other AT&T commitment, scope limit, remedy and participation premise in A_RECONCILED remains effective. No Census disposition or law enters AT&T. No Stone position, private core, raw Record, ledger, full continuity or Git history was read. No author or assignment is selected.
+**Effective handoff:** This file supplies the final A2-208 component reserved in [A_RECONCILED](../freeze/OT_1998CHUNK4_A_RECONCILED.md). It supersedes only that file's pending-component status and the provisional result in [ATT_208_COMMITMENTS](../freeze/OT_1998CHUNK4_ATT_208_COMMITMENTS.md). Both predecessor freezes remain unchanged. Every other AT&T commitment, scope limit, remedy and participation premise in A_RECONCILED remains effective. No Census disposition or law enters AT&T. No Stone position, private core, raw Record, ledger or full continuity was read. No author or assignment is selected.
 
 **Final non-Stone result:** Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer would vacate the portion of the Eighth Circuit's judgment deciding the legality of the FCC's section 208 announcement and direct dismissal of that challenge without prejudice as unripe. The remand implements that disposition; it does not leave ripeness undecided for a new present-effect inquiry. All eight join the confined rule and application below. None reaches the asserted enforcement power's merits.
 
@@ -310,7 +310,7 @@ The first and second reviewed judgments therefore retain their mixed disposition
 
 #### Freeze validation
 
-All eight Associates have an express final result, sufficient ground and scope boundary for A2-208. The exact FCC qualifications, statutory review limits, merits nonreach and supersession scope are retained. The old A_RECONCILED and both provisional commitment freezes remain unchanged; a separate receipt, rather than an in-place rewrite, completes their pending component. The runtime counterpart is a byte-identical copy. No Git command was used. No author, final Court tally, Stone position or outside-component change is supplied.
+All eight Associates have an express final result, sufficient ground and scope boundary for A2-208. The exact FCC qualifications, statutory review limits, merits nonreach and supersession scope are retained. The old A_RECONCILED and both provisional commitment freezes remain unchanged; a separate receipt, rather than an in-place rewrite, completes their pending component. The runtime counterpart is a byte-identical copy. No author, final Court tally, Stone position or outside-component change is supplied.
 
 
 ## Current Run completeness validation

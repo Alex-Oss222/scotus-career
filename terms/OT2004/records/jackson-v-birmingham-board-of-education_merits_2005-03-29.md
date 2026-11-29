@@ -25,7 +25,6 @@ The approved case-specific supplement is copied mechanically:
 
 ###### A. STATUS
 
-* **Approval Status:** Approved for this revision under the user’s express authorization.
 * **Approval Date or Turn:** 2026-11-22.
 * **Current-Through Baseline:** Law effective through June 30, 2004; no later effective decision is identified.
 * **Conditions:** Subject to any intervening effective decision governing the issue.

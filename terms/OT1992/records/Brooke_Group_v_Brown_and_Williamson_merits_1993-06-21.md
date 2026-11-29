@@ -3,7 +3,7 @@
 **Public action:** Affirmed, 5–4; three dissenters would reverse and Stone would vacate and remand for further review.
 
 **Natural key:** October Term 1992; No.92-466; merits disposition; 1993-06-21.
-**Lineage:** Original chunk 9 event record; no superseded decision or correction commit. Written September 17, 2026 without a Git commit.
+**Lineage:** Original chunk 9 event record; no superseded decision or correction. Written September 17, 2026.
 **Mode:** Single-conversation fallback. True blindness was unavailable. Provisional commitments were frozen in tmp/ot1992-chunk9/provisional.md before the comparator; reconciliation was frozen before substantive Stone intake. Concrete Pipe’s historical syllabus appeared in a neutral-stage search; the exposure is disclosed, not described as cured by ignoring it. A preliminary Stone-file read exposed only caption/status/version, not substantive positions.
 
 ## Event, chronology and neutral record
@@ -28,15 +28,13 @@ Stone-Zsela, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thom
 
 ## Stone — controlling source and final compatibility
 
-The current user direction to Run this chunk approves use of the supplied v1.1 supplement under Engine §4. The case-specific core is reproduced below as input, not as a holding. Its event-date conditions were compared with the actual entering snapshot. No standing fallback is used: every material component is expressly addressed. No Master or character file was used as authority.
+The current user direction to Run this chunk approves use of the supplied supplement under Engine §4. The case-specific core is reproduced below as input, not as a holding. Its event-date conditions were compared with the actual entering snapshot. No standing fallback is used: every material component is expressly addressed. No Master or character file was used as authority.
 
 ### SECTION II — STONE POSITION SUPPLEMENT
 
 #### A. STATUS
 
 **Case:** Brooke Group v. Brown & Williamson; No. 92-466; event 1993-06-21.  
-**Version:** v1.1 — user-directed implementation of the completed jurisprudence review.  
-**Approval Status:** USER-DIRECTED REVIEWED REVISION. The user requested implementation of the completed review. This text states Stone's proposed simulated disposition and reasoning; it is not a rendered decision, an entered holding, or a claim of earlier case-specific approval.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-21 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Subject to the event-date, source-state, preserved-scope, and record conditions in Section I. Incorporate materially relevant actual simulated law effective before the event and revalidate material changes before adjudication. Any conditional reasoning below is a proposal within those limits; this revision enters no simulated holding.
 

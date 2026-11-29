@@ -1,7 +1,7 @@
 **Case and dockets:** Hess v. Port Authority Trans-Hudson Corp., including Walsh; No. 93-1197; 513 U.S. 30
 **Event and date:** Decision, 1994-11-14; October Term 1994, chunk 1.
 **Result:** Both employee dismissals reversed and remanded, 6–3; PATH lacks the claimed Eleventh Amendment immunity.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event, posture and chronology
 
@@ -140,7 +140,7 @@ The refreshed Walsh source supports the three dissenters’ final affirmance rat
 
 The full consent legislation, unproduced appellate preservation papers, later financial evidence and factual merits record are not certified complete. No new consent exception, tolling rule, forfeiture ruling or practical state-payment fact is inferred. Those limits do not block the actual entity-status ruling, bounded remand or the dissent’s source-supported conditional-consent application. The earlier preserved-event chronology was checked before preservation, as recorded in the validation status below.
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

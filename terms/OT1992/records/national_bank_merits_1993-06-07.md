@@ -2,7 +2,7 @@
 
 Natural event key: United States National Bank of Oregon v. Independent Insurance Agents of America, Inc., Nos. 92-484 and 92-507 (consolidated companion: Ludwig, Comptroller of the Currency), merits disposition, 1993-06-07, October Term 1992.
 
-Lineage: initial event, version 1.0; no superseded decision. Written September 16, 2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -30,7 +30,7 @@ Standards and Tests: “Interlocutory review of district-court bankruptcy appell
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II, v1.1. The present express Run instruction authorizes adjudication using that user-directed revision under Engine §4. Stone reverses and remands under the surviving insurance-agency provision. The necessary antecedent question may be addressed after briefing. Correcting the punctuation reading is justified by the unmistakable structure of the enactments, not preferred policy. The Comptroller’s geographic construction and precise permissible activity remain undecided. The companion presents the same reviewed statutory questions and is covered by this approved position.
+Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II. The present express Run instruction authorizes adjudication under Engine §4. Stone reverses and remands under the surviving insurance-agency provision. The necessary antecedent question may be addressed after briefing. Correcting the punctuation reading is justified by the unmistakable structure of the enactments, not preferred policy. The Comptroller’s geographic construction and precise permissible activity remain undecided. The companion presents the same reviewed statutory questions and is covered by this approved position.
 
 No standing fallback is used. Current law was revalidated against the effective snapshot; no displaced premise or missing Stone choice remains. The final votes and joins below preserve the supplement’s stated boundaries. No clerical alteration of Stone’s text was made.
 
@@ -126,4 +126,4 @@ No unsupported prior writing or historical authorship is used to fill a simulate
 
 ## Validation and durable commitment
 
-Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/national_bank_merits_1993-06-07.md. Effective commitment to Current Term State: 1993-06-07; file written September 16, 2026 without a Git commit. No unresolved validation blocker for this event.
+Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/national_bank_merits_1993-06-07.md. Effective commitment to Current Term State: 1993-06-07; file written September 16, 2026. No unresolved validation blocker for this event.

@@ -6,7 +6,7 @@ Mode: single-conversation mode; true blindness was unavailable. Provisional neut
 
 Opening trackers: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md and state/STANDING_STATE.md; Last completed October Term 1991; Processed through July 17, 1992, after Benten v. Kessler.; Edition September 15, 2026. The opening baseline was validated and the full manifest established before commitment. User's September 16, 2026 instruction to Run authorizes the supplied event-specific Stone version under Engine §4 despite its earlier preparation-status label. No master jurisprudence file is an input.
 
-Lineage: initial OT1992 record; no superseded adjudication. File publication only; no Git commit, checkout, branch or push. Research retrieved September 16, 2026; in-world cutoff is the event date stated below. No subsequent action is imported.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ No current Standards and Tests entry governs a new compelled-treatment holding o
 
 ## Stone and final compatibility
 
-Runtime STONE Imlay, **User-directed jurisprudence review revision, v1.1**, is approved by the present Run. Fixed core: dismiss on altered vehicle, acknowledge substantial Cox argument, do not declare categorical mootness; leave selected judgment intact without endorsing constitutional reasoning; do not disturb later sentence or decide parole; reserve compelled-admission merits. Revalidation supplies completed opening state but changes no core premise. Stone supports the per curiam disposition, not Stevens's separate advisory-opinion explanation. No fallback, clerical substantive correction or narrowing beyond the approved core. No separate Stone writing is necessary because disposition and exact join scope preserve his approved distinction.
+Runtime STONE Imlay is approved by the present Run. Fixed core: dismiss on altered vehicle, acknowledge substantial Cox argument, do not declare categorical mootness; leave selected judgment intact without endorsing constitutional reasoning; do not disturb later sentence or decide parole; reserve compelled-admission merits. Revalidation supplies completed opening state but changes no core premise. Stone supports the per curiam disposition, not Stevens's separate advisory-opinion explanation. No fallback, clerical substantive correction or narrowing beyond the approved core. No separate Stone writing is necessary because disposition and exact join scope preserve his approved distinction.
 
 Chief Stone-Zsela belongs to the dismissal majority and selects an unsigned procedural disposition. Assignment is not inferred from historical authorship. Stevens's individual concurrence and White's dissent perform the distinct legal functions in the audit; no other Justice joins either. Final compatibility requires no changed non-Stone commitment and no fictional circulation revision.
 

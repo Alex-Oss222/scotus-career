@@ -1,7 +1,7 @@
 **Case and dockets:** General Dynamics Land Systems, Inc. v. Cline; No. 02-1080.
 **Event and date:** MERITS; 2004-02-24; October Term 2003.
 **Result:** Directional ADEA coverage ruling reversed and remanded, 6–3.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

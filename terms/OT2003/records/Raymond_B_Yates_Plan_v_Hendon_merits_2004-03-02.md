@@ -1,7 +1,7 @@
 **Case and dockets:** Raymond B. Yates, M.D., P.C. Profit Sharing Plan v. Hendon, No. 02-458
 **Event and date:** MERITS; 2004-03-02; October Term 2003.
 **Result:** Vacated and remanded, 9–0; seven join the definitive statutory rationale, Scalia supports the operative coverage rule through agency deference, and Thomas would require an additional common-law classification inquiry.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

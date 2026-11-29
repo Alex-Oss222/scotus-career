@@ -1,7 +1,7 @@
 **Case and dockets:** Adler v. Duval County School Board; lower judgment 250 F.3d 1330.
 **Event and date:** October Term 2002; plenary merits-review threshold decision; 2003-05-27.
 **Result:** Facial merits adjudication vacated and remanded, 9–0.
-**Version / lineage:** Original event; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, sources and status
 

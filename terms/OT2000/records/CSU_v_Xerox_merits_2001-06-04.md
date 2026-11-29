@@ -1,7 +1,7 @@
 **Case and dockets:** In re Independent Service Organizations Antitrust Litigation: CSU, L.L.C. v. Xerox Corporation; Federal Circuit No. 99-1323; District of Kansas MDL-1021; judgment below, 203 F.3d 1322.
 **Event and date:** Merits decision; 2001-06-04; October Term 2000, chunk 7.
 **Result:** Affected patent- and copyright-based antitrust summary judgments vacated and remanded, 6–3 on each component.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event and Chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Ticor Title Insurance Co. v. Brown; No. 92-1988.
 **Event and date:** Dismissal as improvidently granted; 1994-04-04; October Term 1993, chunk 3.
 **Result:** Writ dismissed as improvidently granted, 7–2; Ninth Circuit judgment undisturbed; no substantive opt-out holding.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication. Assembled from OT_1993CHUNK3_RECONCILED_LT_FINAL, resolving the earlier pending-settlement refresh and Kennedy reconciliation; original freezes remain intact. No Git commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and entering law
 
@@ -106,7 +106,7 @@ Assembly read the complete official Ticor report, including the historical disse
 
 Local sources are freeze/chunk3-sources/Ticor-511117.txt and freeze/chunk3-neutral-c-sources/ticor_982_f2d_386.txt; external links and legally relevant limits are carried in public Source Notes. The operative freeze is OT_1993CHUNK3_RECONCILED_LT_FINAL.md and its validation; COMMITMENTS_LT_REFRESH and TICOR_NEUTRAL_REFRESH preserve the clean refresh. Original COMMITMENTS_C and RECONCILED_C remain unchanged stage history.
 
-This record is durable at records/Ticor_Title_Insurance_Co_v_Brown_DIG_1994-04-04.md. Local record checks and exact votes appear in freeze/OT_1993CHUNK3_ASSEMBLY_LT_VALIDATION.md and freeze/OT_1993CHUNK3_ASSEMBLY_LT_VOTES.json. Coordinated workspace publication, generated Render Input and check_term remain for the operator. No Git command, Git commit or publication to the coordinated Current Term State is claimed by this isolated assembly.
+This record is durable at records/Ticor_Title_Insurance_Co_v_Brown_DIG_1994-04-04.md. Local record checks and exact votes appear in freeze/OT_1993CHUNK3_ASSEMBLY_LT_VALIDATION.md and freeze/OT_1993CHUNK3_ASSEMBLY_LT_VOTES.json. Coordinated workspace publication, generated Render Input and check_term remain for the operator. No publication to the coordinated Current Term State is claimed by this isolated assembly.
 
 ## Public Projection
 

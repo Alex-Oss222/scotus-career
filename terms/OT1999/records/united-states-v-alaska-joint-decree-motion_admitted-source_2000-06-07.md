@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Alaska; No. 84, Original; joint motion for entry of decree.
 **Event and date:** Admitted nonjudicial filing source; 2000-06-07; October Term 1999.
 **Result:** The parties' joint motion, supporting memorandum and proposed implementing decree are verified as a pending request; no decree or other Court action is entered by this source admission.
-**Version / lineage:** Original admitted-source record. Late intake of the June 7 filing; no completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Source, authenticity and effective date
 
@@ -19,7 +19,7 @@ The proposal addresses formal counterclaim leave; a fixed coordinate offshore li
 
 This source is admitted after the current June 26 cursor because the filing was recovered during preparation for the already scheduled June 29 decree consideration. Dependency review found no possible material effect on a completed later decision: it changes only the filing stage of this distinct retained original action, supplies no generally applicable law, and does not alter any other matter's participation, record, review scope, judgment, remedy or entering-law premise. Arizona v. California remains a separate original action with its own settlement and Master directions. No earlier assignment or adjudication is reopened.
 
-The source admission is durably written before Alaska decree modeling. The manifest's Alaska item remains open. Its original-action stage and the filing's source status must be projected without importing the historical June 29 outcome. Operative-source research cutoff: June 29, 2000. Modern retrieval and validation: November 3, 2026. No Git command, history check or repository commitment is claimed; operator verification remains outstanding under the user's instruction.
+The source admission is durably written before Alaska decree modeling. The manifest's Alaska item remains open. Its original-action stage and the filing's source status must be projected without importing the historical June 29 outcome. Operative-source research cutoff: June 29, 2000. Modern retrieval and validation: November 3, 2026.
 
 ## Public Projection
 

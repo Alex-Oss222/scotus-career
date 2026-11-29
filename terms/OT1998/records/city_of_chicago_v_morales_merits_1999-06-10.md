@@ -45,7 +45,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Strongest eligible pool alternative and comparison:** Kennedy, at 10, is the strongest pool alternative: his frozen distinction between an opportunity to obey and a legal predicate for demanding departure would also carry the full opinion. The Chief can express that distinction with equal fidelity and the lower count while preserving his approved sole-ground boundary. Breyer, at 10, is likewise eligible and can preserve the actual administrative safeguards without mistaking them for the missing substantive condition.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_MORALES_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_MORALES_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** The June 1 Richardson, June 3 Goncalves and Bruneau, and June 7 Amoco and OSullivan public decisions were reviewed. None changes the applicable vagueness rule, authoritative Illinois construction or Stone core. Tice is counted for sequential authorship but supplies no controlling vagueness proposition; no same-day opinion is made a substantive premise without a supported dependency.
 
@@ -154,7 +154,7 @@ Authority: [frozen reconciled commitments](../freeze/OT_1998CHUNK9_MORALES_RECON
 
 **Source integrity:** The full-opinion receipts certify every historical writing and footnote. The saved Cornell Thomas text has two errors corrected by the official report: city-council hearing May 15, 1992, and failure to obey, not failure to disobey. Neither erroneous form supplies a fact or reasoning premise in the frozen B Neutral or B Commitments. The neutral packet does not depend on a hearing year, and its offense is disobedience; no neutral repair is required. Sources: [Morales lead opinion](https://www.law.cornell.edu/supct/html/97-1121.ZO.html), its separately served concurrences/dissents in the source receipt, and [official report, 527 U.S. 41](https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527041/usrep527041.pdf). Current PRO Holdings II-VIII/XI and public topology were checked in B_READING. No new historical fact enters the packet.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

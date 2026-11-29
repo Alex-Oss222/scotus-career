@@ -1,7 +1,7 @@
 **Case and dockets:** Young v. Harper; No. 95-1598.
 **Event and date:** Merits decision; 1997-03-18; OT1996, chunk 5.
 **Result:** Affirm the Tenth Circuit’s judgment, 9–0; eight Associates adopt review-timing rationale, all nine adopt protected-liberty and revocation-process holdings.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Written under the user-authorized no-Git workflow; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -38,7 +38,7 @@ The Court affirms the process determination and ordinary habeas remand path with
 
 ## Sources and validation
 
-The frozen Young neutral receipt, source validation, commitments and reconciled Appendix C preserve authenticated published recitations, rather than claiming recovery of the original Oklahoma procedures, acknowledgment, appellate rehearing docket or merits briefs. Exact rehearing filing dates were not recovered; express leave, treatment as timely, withheld mandate and the petition’s within-90-days sequence are the supported timing facts. The older operative rule is not rewritten using a modern express untimely-petition clause. Full primary Morrissey, Bowman and Jenkins review is recorded in the independent-model source receipt. No waiver, admission, exception, counsel decision or exhaustion failure is manufactured from unavailable files. No Git operation is claimed or performed.
+The frozen Young neutral receipt, source validation, commitments and reconciled Appendix C preserve authenticated published recitations, rather than claiming recovery of the original Oklahoma procedures, acknowledgment, appellate rehearing docket or merits briefs. Exact rehearing filing dates were not recovered; express leave, treatment as timely, withheld mandate and the petition’s within-90-days sequence are the supported timing facts. The older operative rule is not rewritten using a modern express untimely-petition clause. Full primary Morrissey, Bowman and Jenkins review is recorded in the independent-model source receipt. No waiver, admission, exception, counsel decision or exhaustion failure is manufactured from unavailable files.
 
 **Validation:** Nine participating judgment positions and each proposition-level join are identified in the bounded Public Projection below. Its Holdings are the controlling-holding section of this Record and are copied unchanged into Render Input by downstream tooling. No unresolved doctrinal source gap changes the chosen disposition. This Record does not publish a render or alter the term-opening trackers.
 

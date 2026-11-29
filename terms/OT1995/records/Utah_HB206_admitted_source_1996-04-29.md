@@ -1,7 +1,7 @@
 **Case and dockets:** Utah H.B. 206, Chapter 267, Laws of Utah 1996; source supplied in Leavitt v. Jane L., No. 95-1242.
 **Event and date:** Admitted Source Record — enacted noncase law effective 1996-04-29, as reported in the contemporaneous filed supplemental brief.
 **Result:** Admit the bounded enacted text and reported effective date; no Court action, merits judgment, repeal determination or injunction change.
-**Version / lineage:** Initial source admission during chunk 8; no prior adjudication superseded. Bounded insertion review preserves all completed events. Written October 7, 2026; operator Git verification and commit pending under the express no-Git instruction.
+**Version / lineage:** Original source admission.
 
 ## Authority, provenance and operative scope
 

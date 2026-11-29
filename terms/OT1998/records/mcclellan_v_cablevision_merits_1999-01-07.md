@@ -88,7 +88,7 @@ The [frozen independent commitments](../freeze/OT_1998CHUNK3_B_COMMITMENTS.md) a
 
 No separate published noncontrolling position is created. The claim remains below for the confined mandate and any properly available independent route. No institutional or other-case transition follows. The [preflight](../runtime/OT_1998CHUNK3_B_PREFLIGHT.md) documents complete lower-opinion review and actual source limits; exact grant text and content merits are not newly recovered or decided.
 
-Research cutoff: 1999-01-07; later developments are excluded. Assembly checks completed: participation and judgment arithmetic, proposition-level joins, Stone's fixed core and limits, effective-date order, opinion form and assignment, complete remedy, and the eleven-block public interface. No fictional draft exchange is asserted. The Record is durably written for current-term use; final chunk checks and source limitations are recorded in freeze/OT_1998CHUNK3_VALIDATION.md when completed. No git operation or commit-reference verification is claimed. Durable location: records/mcclellan_v_cablevision_merits_1999-01-07.md.
+Research cutoff: 1999-01-07; later developments are excluded. Assembly checks completed: participation and judgment arithmetic, proposition-level joins, Stone's fixed core and limits, effective-date order, opinion form and assignment, complete remedy, and the eleven-block public interface. No fictional draft exchange is asserted. The Record is durably written for current-term use; final chunk checks and source limitations are recorded in freeze/OT_1998CHUNK3_VALIDATION.md when completed. Durable location: records/mcclellan_v_cablevision_merits_1999-01-07.md.
 
 ## Public Projection
 

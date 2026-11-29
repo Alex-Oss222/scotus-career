@@ -1,7 +1,7 @@
 **Case and dockets:** Antiterrorism and Effective Death Penalty Act of 1996, Public Law 104-132, Title I, sections 101–108; no Court docket.
 **Event and date:** Admitted statutory source, enactment 1996-04-24, with the distinct transition and qualifying conditions stated below.
 **Result:** The enacted habeas amendments enter the source record. This admission decides no pending case, constitutional challenge, disputed transition question or jurisdictional construction.
-**Version / lineage:** Initial Admitted Source Record entered during chunk 6 after the completed April 23 Court group and before the April 29 Court events. No earlier Record is replaced or corrected.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and operative text
 

@@ -24,7 +24,7 @@ Threshold and reach: Both dockets concern the same federal permit. EPA’s autho
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. Lechmere and the February 25 holdings leave the approved statutory delegation and record-review premises intact. Stone joins the actual permit authority and review holdings, changing neither EPA’s proof burden nor numerical conditions. His join does not turn technical expertise into authority or label all small pollution permissible.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. Lechmere and the February 25 holdings leave the approved statutory delegation and record-review premises intact. Stone joins the actual permit authority and review holdings, changing neither EPA’s proof burden nor numerical conditions. His join does not turn technical expertise into authority or label all small pollution permissible.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -149,7 +149,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before February 26, 1992.
 * **Conditions:** Revalidate the actual effective Lechmere decision for any material agency-review proposition.

@@ -1,7 +1,7 @@
 **Case and dockets:** Bailey v. United States; Robinson v. United States, Nos. 94-7448 and 94-7492; 516 U.S. 137; October Term 1995.
 **Event and date:** Merits decision — 1995-12-06.
 **Result:** Reverse both use-based appellate affirmances, 9–0; remand for bounded carrying consideration without immediate trial-conviction vacatur, 8–1, Stone-Zsela dissenting on that remedial difference.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation, entering law and Stone
 

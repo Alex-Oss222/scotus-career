@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Jose; No. 95-2082.
 **Event and date:** Summary appellate disposition; 1996-12-02; October Term 1996, chunk 1.
 **Result:** Reverse ripeness dismissal and remand for the Government's appeal concerning both summonses, 9–0.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -90,13 +90,13 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 ## Sources and status
 
-**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, Git command, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
+**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
 
 **Source-to-fact support:** The district-court order and [Ninth Circuit opinion, 71 F.3d 1484](https://openjurist.org/71/f3d/1484), supply the two summonses, operative notice terms, civil-purpose representation and acknowledged appellate jurisdiction. [The reported procedural recitation](https://www.law.cornell.edu/supct/html/95-2082.ZPC.html) cross-checks that record. No attempted interdivision transfer or inevitable investigative injury is found.
 
 **Record limitations:** No transfer has occurred. That fact limits hypothetical-application claims but does not defeat review of the existing final legal obligation. The supplied summary appellate entry does not create an additional grant poll or new proceeding.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

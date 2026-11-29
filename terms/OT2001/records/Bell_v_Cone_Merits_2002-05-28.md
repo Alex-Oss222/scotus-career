@@ -1,7 +1,7 @@
 **Case and dockets:** Bell v. Cone; No. 01-400; 535 U.S. 685.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** Reversed and remanded, 8–1: the Cronic-based sentence grant and the confined ordinary tactical claim fail; independently pending sentencing matters remain.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Wasson v. Sonoma County Junior College; Ninth Circuit No. 98-15967; 203 F.3d 659; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2000-11-27; October Term 2000, chunk 1.
 **Result:** Affirm the individual-capacity damages dismissal on qualified immunity, 8–1; reserve the constitutional mistaken-speaker question. Stone-Zsela dissents.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and entering law
 

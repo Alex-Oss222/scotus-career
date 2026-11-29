@@ -20,11 +20,11 @@ Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter participated 
 
 ## Stone — approved control and revalidation
 
-The user expressly approved every Section II version 1 position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
+The user expressly approved every Section II position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
 
 Stone votes to reverse the asylum component, but to vacate the withholding disposition and remand for court-of-appeals review of the independent administrative exclusion grounds, with agency adjudication if those grounds cannot be sustained. He writes separately, joined by Stevens, Scalia and Souter, on his approved asylum/withholding distinction. He does not join the procedural denial opinions, endorse automatic reopening, or vote to affirm the Second Circuit's withholding rationale. The equal-division consequence is the Court's disposition, not a changed Stone vote.
 
-**Source:** `../briefs/OT_1991CHUNK4.md`, Section II, version 1 for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
+**Source:** `../briefs/OT_1991CHUNK4.md`, Section II for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
 
 ## Public action, judgment, and opinions
 

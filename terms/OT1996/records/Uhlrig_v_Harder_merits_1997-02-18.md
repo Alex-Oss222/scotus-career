@@ -1,7 +1,7 @@
 **Case and dockets:** Uhlrig v. Harder; Tenth Circuit No. 94-3190, 64 F.3d 567; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision — 1997-02-18; argued 1996-11-05; October Term 1996, chunk 4, matter 36.
 **Result:** Affirm the reviewed individual-capacity summary judgment, 9–0; eight Justices rest solely on qualified immunity, and Stone-Zsela concurs in the judgment on constitutional merits.
-**Version / lineage:** Original assembly Record; supersedes no completed adjudication. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and record
 
@@ -70,7 +70,7 @@ The validated packet uses the complete date-eligible petition and appended distr
 
 Law/record cutoff: immediately before February 18, 1997; notice independently remains fixed to each defendant's 1991 acts, no later than February 23, 1992. Frozen inputs are `../freeze/OT_1996CHUNK4_UHLRIG_NEUTRAL_VALIDATED.md`, `../freeze/OT_1996CHUNK4_COMMITMENTS_A_UHLRIG.md`, `../freeze/OT_1996CHUNK4_RECONCILED_A_UHLRIG.md`, the exact approved Uhlrig section in `../freeze/OT_1996CHUNK4_STONE_ASSEMBLY_A.md`, and the permitted assignment sources. No new fact or reconstruction premise was adopted.
 
-Assembly checked final-judgment channel, dates/roster/quorum, favorable knowledge and causation, distinct defendants, conduct-time notice, separate judgment and proposition votes, Stone compatibility, full-rationale eligibility and a fresh alphabetical count from the source tables and published Legi-Tech Record immediately before final assignment. No unresolved substantive blocker remained at assembly. Durable location: `records/Uhlrig_v_Harder_merits_1997-02-18.md`. At assembly, Git, workspace integration, generated-projection identity and term checks remained pending with the operator; final freeze validation records subsequent integration and Current-Term State commitment status.
+Assembly checked final-judgment channel, dates/roster/quorum, favorable knowledge and causation, distinct defendants, conduct-time notice, separate judgment and proposition votes, Stone compatibility, full-rationale eligibility and a fresh alphabetical count from the source tables and published Legi-Tech Record immediately before final assignment. No unresolved substantive blocker remained at assembly. Durable location: `records/Uhlrig_v_Harder_merits_1997-02-18.md`. At assembly, workspace integration, generated-projection identity and term checks remained pending with the operator; final freeze validation records subsequent integration and Current-Term State commitment status.
 
 ## Public Projection
 

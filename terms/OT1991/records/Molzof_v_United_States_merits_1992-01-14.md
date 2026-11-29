@@ -12,7 +12,7 @@
 - **Issues not reached:** Constitutional, as-applied, merits, damages, enforcement, or other collateral questions expressly reserved in the public action were not decided.
 
 ## Stone
-- The user approved Section II version 1 as written for this Run notwithstanding the source file's earlier proposed-status label. Stone votes to reverse and joins Thomas.
+- The user approved Section II as written for this Run notwithstanding the source file's earlier proposed-status label. Stone votes to reverse and joins Thomas.
 - No unapproved fallback was supplied or used. Stone's fixed boundaries were preserved; no clerical correction changed his substance.
 
 ## Public action, judgment, and opinions

@@ -1,7 +1,7 @@
 **Case and dockets:** Triestman v. United States; lower-court No. 96-2563, 124 F.3d 361; no Supreme Court docket number assigned.
 **Event and date:** Jurisdictional dismissal of attempted ordinary review, 1998-03-12; October Term 1997, chunk 5.
 **Result:** Dismiss for want of jurisdiction, 9–0; no savings-clause merits decision, remand, transfer or release. Stone-Zsela concurs separately.
-**Version / lineage:** Original decision. The earlier stopped-matter entry created no adjudication or assignment. Assembly uses the revised Stone supplement expressly approved October 23, 2026, from brief revision e406d0cf, and the unchanged final frozen non-Stone reconciliation.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -54,7 +54,7 @@ Before counts, freeze/OT_1997CHUNK5_RESUMPTION_FORM_FIRST.md fixes a per curiam 
 
 ### Validation and durable status
 
-Assembly confirms the revised approved operative dismissal, the final frozen eight-Associate threshold commitments, all nine joins in the per curiam ground, the separate noncontrolling status and full limits of Stone's concurrence, the precise order under review, and the absence of any invented independent filing, hearing, remand or release. The durable record is this file, effective March 12, 1998. The assembly receipt is freeze/OT_1997CHUNK5_RESUMPTION_ASSEMBLY_VALIDATION.md. Workspace and generated Render Input integration remain control's next step; no unperformed term-wide check is certified here. No Git command was used to verify the supplied revision identifier. No unresolved substantive assembly blocker remains.
+Assembly confirms the approved operative dismissal, the final frozen eight-Associate threshold commitments, all nine joins in the per curiam ground, the separate noncontrolling status and full limits of Stone's concurrence, the precise order under review, and the absence of any invented independent filing, hearing, remand or release. The durable record is this file, effective March 12, 1998. The assembly receipt is freeze/OT_1997CHUNK5_RESUMPTION_ASSEMBLY_VALIDATION.md. Workspace and generated Render Input integration remain control's next step; no unperformed term-wide check is certified here. No unresolved substantive assembly blocker remains.
 
 ## Public Projection
 

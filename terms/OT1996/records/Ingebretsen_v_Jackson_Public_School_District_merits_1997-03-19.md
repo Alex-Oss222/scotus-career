@@ -1,7 +1,7 @@
 **Case and dockets:** Ingebretsen v. Jackson Public School District; court-of-appeals No. 94-60631.
 **Event and date:** Merits decision; 1997-03-19; OT1996, chunk 6.
 **Result:** Standing affirmed 9–0; injunction affirmed in part, vacated in part and remanded 7–2; intervention as of right denial affirmed 8–1; permissive intervention denial affirmed 9–0.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -132,7 +132,7 @@ No Stone vote is included. Direct proposition joins are kept separate from judgm
 
 #### OT1996 chunk 6 — Ingebretsen reconciled non-Stone commitments
 
-**Stage and freeze:** Historical reconciliation in a fresh scoped context. The frozen neutral packet, neutral supplement A, independent commitments, Section III comparator, and complete official Fifth Circuit opinion were read. No private Stone supplement, simulated Stone certiorari commitment, or assembly material was read. This is the durable physical reconciliation freeze; no Git operation or repository-history commitment is claimed. The independent commitment file remains unchanged.
+**Stage and freeze:** Historical reconciliation in a fresh scoped context. The frozen neutral packet, neutral supplement A, independent commitments, Section III comparator, and complete official Fifth Circuit opinion were read. No private Stone supplement, simulated Stone certiorari commitment, or assembly material was read. This is the durable physical reconciliation freeze. The independent commitment file remains unchanged.
 
 **Matter and cutoff:** Ingebretsen v. Jackson Public School District, Fifth Circuit No. 94-60631; March 19, 1997 established merits event. All eight Associate Justices participate. The packet establishes the scheduled merits hearing; it does not authenticate a distinct historical argument or release date. Same-day Bennett supplies no entering law.
 

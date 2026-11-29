@@ -1,7 +1,7 @@
 **Case and dockets:** Louisiana v. Mississippi et al., No. 121, Original; 516 U.S. 122; October Term 1995.
 **Event and date:** Original decree — 1995-12-04.
 **Result:** Enter the authenticated boundary decree; deny the bounded private-title cancellation prayer; retain original jurisdiction. All nine agree internally; the decree announces no numerical vote.
-**Version / lineage:** Initial assembly of this distinct chunk 2 event from frozen reconciled commitments and the approved Stone supplement; supersedes no adjudication. File preservation only; repository verification and commitment remain for the operator under the user's no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation, entering law and Stone
 

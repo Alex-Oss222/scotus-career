@@ -1,7 +1,7 @@
 **Case and dockets:** Herring v. Keenan; Tenth Circuit No. 99-1263; judgment below, 218 F.3d 1171; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 2003-04-29; October Term 2002, chunk 9.
 **Result:** The appellate immunity judgment is vacated and the case remanded, 5–4.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, record and chronology
 

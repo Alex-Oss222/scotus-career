@@ -1,7 +1,7 @@
 **Case and dockets:** Karaha Bodas Co., LLC v. Perusahaan Pertambangan Minyak Dan Gas Bumi Negara
 **Event and date:** Merits decision; 2004-03-09; October Term 2003, chunk 5, inventory case 56.
 **Result:** Affirmed, 9-0; foreign restraint and dependent civil-contempt consequence remain vacated.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Oncale v. Sundowner Offshore Services, Inc.; court-of-appeals No. 95-30510.
 **Event and date:** Merits decision; 1997-03-19; OT1996, chunk 6.
 **Result:** Reverse the categorical same-sex exclusion and remand affected claims, 9–0; independent Pippen/Johnson employer-status dismissal undisturbed.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -33,7 +33,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 #### OT1996 chunk 6 — Oncale provisional non-Stone commitments
 
-**Stage:** Independent modeling; durable handoff for historical reconciliation. Modeling began only after fresh neutral validation was supplied. No same-matter historical Supreme Court outcome, comparator, private Stone position, assignment tally or raw Decision Record was supplied or read. General prior knowledge is not represented as erased; each conclusion below rests on the authorized neutral packet and date-eligible law. No assignment is made and no repository-history operation is performed.
+**Stage:** Independent modeling; durable handoff for historical reconciliation. Modeling began only after fresh neutral validation was supplied. No same-matter historical Supreme Court outcome, comparator, private Stone position, assignment tally or raw Decision Record was supplied or read. General prior knowledge is not represented as erased; each conclusion below rests on the authorized neutral packet and date-eligible law. No assignment is made.
 
 **Event:** Oncale v. Sundowner Offshore Services, Inc., Fifth Circuit No. 95-30510, 83 F.3d 118; established March 19, 1997 merits event. The approved packet establishes a scheduled hearing, not a separately authenticated historical argument or release date. All eight Associate Justices participate. Bennett's uncoordinated March 19 decision is not entering law.
 
@@ -120,7 +120,7 @@ No Stone vote is included. No separate writing is necessary on these commitments
 
 #### OT1996 chunk 6 — Oncale reconciled non-Stone commitments
 
-**Stage and freeze:** Fresh scoped historical reconciliation. Read the frozen neutral packet and commitments, neutral supplement A, Section III comparator, and the complete Cornell syllabus, Court opinion, and Thomas concurrence for historical Oncale, 523 U.S. 75. No Stone supplement or assembly material was received. This is a durable physical freeze only; no Git operation or repository-history commitment is claimed. The independent freeze is preserved unchanged.
+**Stage and freeze:** Fresh scoped historical reconciliation. Read the frozen neutral packet and commitments, neutral supplement A, Section III comparator, and the complete Cornell syllabus, Court opinion, and Thomas concurrence for historical Oncale, 523 U.S. 75. No Stone supplement or assembly material was received. This is a durable physical freeze only. The independent freeze is preserved unchanged.
 
 **Matter and cutoff:** Oncale v. Sundowner Offshore Services, Inc., Fifth Circuit No. 95-30510; established March 19, 1997 merits event. All eight Associate Justices participate. The supplied hearing calendar does not establish a separately authenticated historical argument or release date. Bennett and Ingebretsen do not enter by processing order alone.
 

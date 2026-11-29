@@ -1,7 +1,7 @@
 **Case and dockets:** Arizona v. California, No. 8, Original; 531 U.S. 1.
 **Event and date:** Supplemental decree; 2000-10-10; October Term 2000, chunk 1.
 **Result:** Enter clauses A–G implementing the Fort Mojave and Colorado River Reservation settlements, preserve the other decree provisions and reserved claims, and retain jurisdiction.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation, and entering law
 

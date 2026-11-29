@@ -1,7 +1,7 @@
 # Canonical Decision Record — United States v. A Parcel of Land Known as 92 Buena Vista Avenue
 
 **Natural event key:** United States v. A Parcel of Land Known as 92 Buena Vista Avenue, No. 91-781, merits, 1993-02-24.
-**October Term:** 1992. **Version:** initial adjudication, v1.0; no correction lineage or repository commit asserted.
+**October Term:** 1992. Initial adjudication; no correction lineage.
 **Effective date:** 1993-02-24. **Research cutoff:** 1993-02-24; retrieval through September 16, 2026. Later material is used only to retrieve date-eligible texts and historical comparison, never as later governing law.
 **Status:** Completed initial adjudication; root reviewed and preserved September 16, 2026, effective on the event date stated above. Durable record: terms/OT1992/records/United_States_v_92_Buena_Vista_Avenue_merits_1993-02-24.md; indexed in the replacement workspace.
 
@@ -21,7 +21,7 @@ Section 853's criminal-forfeiture scheme expressly protects certain bona fide pu
 
 ## Stone: approval, fixed core, revalidation and final position
 
-The user directs use of Section II revision v1.1. Stone's fixed core affirms the defense-eligibility ruling and remands, permits a genuine owner who received a gift to invoke §881(a)(6), reads the specific defense with relation back, and requires proof of the legally relevant absence of knowledge or consent. He excludes an eligibility-based title decree, automatic immunity, a temporal knowledge rule beyond what eligibility requires, and a general constitutional guarantee. There is no expressly supplied discretion envelope; no independent alternative ground or broader join is added. He joins Stevens's opinion only in its final form as set out in this record: statutory eligibility, defense before perfected title, actual proof required, and express reservation of timing and all unadjudicated defenses. The final opinion contains no binding concession that knowledge must be measured exclusively at acquisition. His approved rule supports every material proposition attributed to him. No fallback applies: the lower court's other certified questions are outside this grant, not silent components newly decided here. Refreshed law and posture preserve his approved premises.
+The user directs use of Section II. Stone's fixed core affirms the defense-eligibility ruling and remands, permits a genuine owner who received a gift to invoke §881(a)(6), reads the specific defense with relation back, and requires proof of the legally relevant absence of knowledge or consent. He excludes an eligibility-based title decree, automatic immunity, a temporal knowledge rule beyond what eligibility requires, and a general constitutional guarantee. There is no expressly supplied discretion envelope; no independent alternative ground or broader join is added. He joins Stevens's opinion only in its final form as set out in this record: statutory eligibility, defense before perfected title, actual proof required, and express reservation of timing and all unadjudicated defenses. The final opinion contains no binding concession that knowledge must be measured exclusively at acquisition. His approved rule supports every material proposition attributed to him. No fallback applies: the lower court's other certified questions are outside this grant, not silent components newly decided here. Refreshed law and posture preserve his approved premises.
 
 ## Public action, judgment and remedy
 

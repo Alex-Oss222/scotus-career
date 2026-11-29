@@ -49,7 +49,7 @@ Material published noncontrolling positions are fully stated in Separate Writing
 
 Research cutoff: February 25, 1999. The Archive petition and lower-opinion appendices, the saved Lombard dissent and Johnson/Gaubert writings, and the exact prior Aktepe public entry support the facts and individual authorities identified in [A neutral](../freeze/OT_1998CHUNK5_A_NEUTRAL.md). The independent [A commitments](../freeze/OT_1998CHUNK5_A_COMMITMENTS.md) and [A reconciliation](../freeze/OT_1998CHUNK5_A_RECONCILED.md) fix non-Stone positions. No historical Supreme Court merits comparator exists; the lower judgment is not a historical poll. No factual reconstruction, invented filing or research-related litigant default is adopted.
 
-Assembly checked each component, ground, proposition-level join, remedy, Stone boundary and assignment pool. This Record is durably written for current-term use. Final mechanical checks are reported in the chunk validation receipt; Git verification and commitment remain with the operator, and no Git operation is claimed.
+Assembly checked each component, ground, proposition-level join, remedy, Stone boundary and assignment pool. This Record is durably written for current-term use. Final mechanical checks are reported in the chunk validation receipt.
 
 ## Adaptive audit annex
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Dodd v. Hood River County, No. 98-54; Ninth Circuit No. 97-35124; 136 F.3d 1219.
 **Event and date:** Merits decision, 1998-11-19; October Term 1998, chunk 2.
 **Result:** The federal takings judgment is affirmed, 8–1. All nine join the narrow preclusion proposition; Stone-Zsela reserves the independent federal issues and would remand rather than affirm the judgment.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and participation
 
@@ -170,7 +170,7 @@ Final assembly review clarified that unanimous agreement with Part I is proposit
 
 The preceding current-term public law through Wright, November 16, was reviewed before assignment. Wright concerns contractual assent to an arbitral forum and supplies no exception to section 1738 or substitute federal takings rule. Earlier jurisdictional decisions do not bar review of this completed state process and actual federal judgment. The opening Lucas, Del Monte Dunes, Baker and Richards rules therefore retain the material operation identified above. No later decision is used. The newly confirmed independent appellate federal analysis does not erase Stone's express reservation: his narrow preclusion join and different remand position are preserved without fallback.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

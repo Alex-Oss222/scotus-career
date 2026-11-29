@@ -1,7 +1,7 @@
 **Case and dockets:** National Electrical Manufacturers Association v. Sorrell; 272 F.3d 104; Second Circuit No. 99-9450; October Term 2002.
 **Event and date:** Merits decision, 2003-03-17, after full merits submission.
 **Result:** Affirmed, 9–0; the preliminary injunction remains vacated and the case is remanded. Disclosure reasoning commands eight votes, territorial reasoning nine, and the affirmative Pike rationale seven.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

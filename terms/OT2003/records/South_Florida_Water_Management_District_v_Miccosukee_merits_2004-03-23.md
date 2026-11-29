@@ -1,7 +1,7 @@
 **Case and dockets:** South Florida Water Management District v. Miccosukee Tribe of Indians; No. 02-626
 **Event and date:** Merits decision; 2004-03-23; October Term 2003, chunk 5, inventory case 58.
 **Result:** Vacated and remanded, 9-0; eight join broader-theory remand permission.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

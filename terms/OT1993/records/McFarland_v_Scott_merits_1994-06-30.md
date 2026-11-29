@@ -1,7 +1,7 @@
 **Case and dockets:** McFarland v. Scott, No. 93-6497.
 **Event and date:** Merits decision, 1994-06-30; October Term 1993.
 **Result:** Reversed and remanded; statutory counsel 7–2, preparatory stay authority 6–3.
-**Version / lineage:** Initial Run record; supersedes no prior adjudication. Durable file preservation only; operator Git verification and commitment remain pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, authority and entering law
 
@@ -62,7 +62,7 @@ Thomas's dissent, joined by Scalia, June 30, 1994, would affirm both denials. Th
 
 The scoped neutral packet and sanitized source supplement supply the full lower grounds, chronology, separate filing and then-operative statutory text. The sources and their bounded limitations appear in Source Notes. The reconciliation read the full official report and lower opinion; this assembly relies on those frozen verified extractions and did not conduct new current-case research. The original source context's historical exposure was repaired through the documented fresh neutral stage before the present commitments; no claim of erasing general model knowledge is made.
 
-Legal review completed here: nine-member participation, separate component coalitions, assignment, all-part joins, unchanged reconciled commitments, approved Stone compatibility, statutory qualifications, disposition-to-remedy links and source limits. Mechanical checks and hashes are in `../freeze/OT_1993CHUNK8_ASSEMBLY_JUNE30_THREE_VALIDATION.md`. Durable natural-key file preservation precedes root integration. Workspace application, generated Render Input and final term check remain root tasks; no Git command, public render or term-close publication occurs here.
+Legal review completed here: nine-member participation, separate component coalitions, assignment, all-part joins, unchanged reconciled commitments, approved Stone compatibility, statutory qualifications, disposition-to-remedy links and source limits. Mechanical checks and hashes are in `../freeze/OT_1993CHUNK8_ASSEMBLY_JUNE30_THREE_VALIDATION.md`. Durable natural-key file preservation precedes root integration. Workspace application, generated Render Input and final term check remain root tasks; no public render or term-close publication occurs here.
 
 ## Controlling holdings
 

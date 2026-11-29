@@ -1,7 +1,7 @@
 **Case and dockets:** Universal City Studios, Inc. v. Corley; review of 273 F.3d 429
 **Event and date:** Merits decision, 2002-04-23; October Term 2001, chunk 4.
 **Result:** Affirmed, 9–0; lead Parts I–IV unanimous and independent preservation Part V supported by eight.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

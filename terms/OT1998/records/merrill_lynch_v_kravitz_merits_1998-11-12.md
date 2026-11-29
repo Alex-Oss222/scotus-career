@@ -21,7 +21,7 @@ One signed plenary Opinion of the Court and one concurrence by Chief Justice Sto
 
 ## Assignment statement
 
-Chief Justice Stone-Zsela is in the judgment coalition and directly supports the full common opinion, so he assigns. A fresh independent recount of the actual prior Record opinion tables, cross-checked by the no-Git helper, gives:
+Chief Justice Stone-Zsela is in the judgment coalition and directly supports the full common opinion, so he assigns. A fresh independent recount of the actual prior Record opinion tables, cross-checked by the helper, gives:
 
 | Justice | Signed plenary leads before assignment | Eligible for entire lead | In balance pool |
 |---|---:|---|---|
@@ -79,7 +79,7 @@ The complete published lower opinion, including its six footnotes, supports the 
 
 Central Bank's severe-recklessness rule concerns culpable affirmative assistance. First Jersey supplies knowing primary broker deception through implied transaction representations, with proved facts in an SEC enforcement action. Neither is rewritten as a generally controlling primary-recklessness rule. O'Hagan's distinct source-deception holding need not be extended here.
 
-The source account retains all three alleged execution alternatives and all relevant cost, timing, size and access qualifications. The Rule 56(f) request and particular-trade evidence do not establish injury for every transaction, an automatic class, a reliance presumption or an entitlement to a hearing or trial irrespective of ordinary procedure. No new record-production order, filing deadline, damages calculation or later regulatory standard is adopted. No Git operation was performed.
+The source account retains all three alleged execution alternatives and all relevant cost, timing, size and access qualifications. The Rule 56(f) request and particular-trade evidence do not establish injury for every transaction, an automatic class, a reliance presumption or an entitlement to a hearing or trial irrespective of ordinary procedure. No new record-production order, filing deadline, damages calculation or later regulatory standard is adopted.
 
 ## Controlling holdings
 

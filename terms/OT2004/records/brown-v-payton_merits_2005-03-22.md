@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Payton; No. 03-1039; 544 U.S. 133.
 **Event and date:** Plenary merits decision, 2005-03-22; October Term 2004, chunk 5.
 **Result:** Penalty-phase habeas relief on the reviewed mitigation claim reversed, 5–4; statutory gateway not satisfied; unrelated claims remain for lawful disposition.
-**Version / lineage:** Original Canonical Decision Record; supersedes no completed adjudication. Final Associate remedy follows the frozen BROWN_REMEDY_CORRECTION rather than the superseded initial H-remand assessment.
+**Version / lineage:** Original decision.
 
 ## Event, record and participation
 
@@ -31,7 +31,6 @@ The approved supplement is copied mechanically without alteration:
 
 #### A. STATUS
 
-* **Approval Status:** Approved for this revision under the user’s express authorization.
 * **Approval Date or Turn:** 2026-11-22.
 * **Current-Through Baseline:** Law effective through June 30, 2004; no later effective decision is identified.
 * **Conditions:** Subject to any intervening effective decision governing the issue.

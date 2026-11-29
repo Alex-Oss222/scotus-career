@@ -1,7 +1,7 @@
 **Case and dockets:** Dolan v. City of Tigard, No. 93-518; 512 U.S. 374.
 **Event and date:** Merits decision, 1994-06-24; October Term 1993, chunk 7, matter 80.
 **Result:** Reverse and remand both challenged dedications, 5–4; O'Connor's opinion for Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded. Assembly completed September 28, 2026; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -110,7 +110,7 @@ These are published positions of the named sitting Justices on June 24, 1994, no
 
 In-world research cutoff: immediately before June 24, 1994, with the same matter's historical report used solely for reconciliation and factual verification. Internal completion: September 28, 2026. Source retrievals retain September 27, 2026. The clean [source supplement](../freeze/OT_1993CHUNK7_SOURCE_NEUTRAL_C.md) and [neutral validation](../freeze/OT_1993CHUNK7_NEUTRAL_VALIDATION_C.md) supply the lower-court source map; the [source preflight receipt](../freeze/OT_1993CHUNK7_SOURCE_PREFLIGHT_C.md) records exposure honestly. C.1 independently reviewed the complete official Dolan report. The original neutral model reviewed Nollan, Pennell and Haslip fully; this assembly relies on those attributed source checks and claims no new full PDF read. The full briefs, every exhibit and independently authenticated grant wording remain unavailable; none supplies an unstated premise in the decision.
 
-Assembly checks and final SHA-256 are recorded in [C.1 assembly validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VALIDATION.md), with named arithmetic in [C.1 votes](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VOTES.json). The exact four opening labels, eleven public blocks, internal/public Holdings identity, controlling-explanation lengths, names, sums and local references were checked there. This initial Record is written durably at this natural-key path; integration into the term's projections and term-wide checks remains the operator's task. No Git operation, hash-existence check requiring Git, public render or term-close publication is represented as completed by this assembly.
+Assembly checks and final SHA-256 are recorded in [C.1 assembly validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VALIDATION.md), with named arithmetic in [C.1 votes](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VOTES.json). The exact four opening labels, eleven public blocks, internal/public Holdings identity, controlling-explanation lengths, names, sums and local references were checked there. This initial Record is written durably at this natural-key path; integration into the term's projections and term-wide checks remains the operator's task. No public render or term-close publication is represented as completed by this assembly.
 
 ## Public Projection
 

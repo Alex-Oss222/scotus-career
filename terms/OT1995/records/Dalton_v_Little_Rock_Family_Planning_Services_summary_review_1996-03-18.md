@@ -1,7 +1,7 @@
 **Case and dockets:** Dalton v. Little Rock Family Planning Services; No. 95-1025; October Term 1995.
 **Event and date:** Summary review on certiorari petition, 1996-03-18.
 **Result:** Certiorari granted only on the scope of relief and otherwise denied; separate unanimous partial summary vacatur and remand to correct the excessive injunction and declaration while preserving the unreviewed Medicaid funding protection.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no prior event. Independent commitments frozen at faa3436 and reconciliation at 0608c83 precede exposure to the approved Stone supplement.
+**Version / lineage:** Original decision.
 
 ## Event, sources and entering law
 

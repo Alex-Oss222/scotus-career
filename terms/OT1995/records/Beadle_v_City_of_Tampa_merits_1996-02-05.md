@@ -1,7 +1,7 @@
 **Case and dockets:** Beadle v. City of Tampa; Eleventh Circuit No. 93-3271; 42 F.3d 633; no separate Supreme Court docket assigned.
 **Event and date:** Expressly assigned merits decision; 1996-02-05; October Term 1995.
 **Result:** Title VII accommodation judgment vacated and remanded, 8–1; Stone-Zsela dissents.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

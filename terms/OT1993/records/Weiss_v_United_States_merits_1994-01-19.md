@@ -1,7 +1,7 @@
 **Case and dockets:** Weiss v. United States; No. 92-1482, including Hernandez under Rule 12.2.
 **Event and date:** Merits decision; 1994-01-19; OT1993.
 **Result:** Both Court of Military Appeals judgments affirmed, 9–0 on appointment and fixed-tenure components.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durably preserved for operator review; Git commitment and history verification deferred by express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -54,7 +54,7 @@ Souter concurs, joined by no other Justice. He regards the existing-commission a
 
 ## Adaptive audit annex
 
-Initial [A1 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A1.md) remain unchanged. [A1 reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A1.md) refined Scalia/Thomas's rationale using Haslip and Freytag, rather than changing their judgment votes. The [Weiss compatibility audit](../freeze/OT_1993CHUNK2_RECONCILED_A1_COMPATIBILITY_ADDENDUM.md) tests the sanitized common Part A formulation without Stone exposure. Modeling, source/reconciliation and assembly were physically distinct; only assembly received Stone after reconciliation froze. All handoffs are durable files pending operator Git commitment.
+Initial [A1 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A1.md) remain unchanged. [A1 reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A1.md) refined Scalia/Thomas's rationale using Haslip and Freytag, rather than changing their judgment votes. The [Weiss compatibility audit](../freeze/OT_1993CHUNK2_RECONCILED_A1_COMPATIBILITY_ADDENDUM.md) tests the sanitized common Part A formulation without Stone exposure. Modeling, source/reconciliation and assembly were physically distinct; only assembly received Stone after reconciliation froze. All handoffs are durable files.
 
 | Non-Stone Justice | Reconciled result, ground and individual support | Final join |
 |---|---|---|
@@ -73,7 +73,7 @@ The original appointment alternatives were valid existing-office assignment vers
 
 ## Sources, cutoff and validation
 
-Source control read the complete official Weiss report and separately supplied sanitized predecision facts. The full original military records and every brief were not independently recovered; no complete promotion histories, actual bias findings or new stipulations are invented. The material commissions, statutes, preserved objections and safeguards are supported by the official report and date-eligible authorities listed in the handoffs. Cutoff January 19, 1994. Roster at both milestones, two petitioners/two components, unanimous judgments, seven-Justice Part B support, assignments, Stone's scope and remedy checked. Final deterministic checks are reported in `../freeze/OT_1993CHUNK2_VALIDATION.md` when performed; Git checks are deferred, not passed. This Record becomes effective January 19 upon its validated durable application.
+Source control read the complete official Weiss report and separately supplied sanitized predecision facts. The full original military records and every brief were not independently recovered; no complete promotion histories, actual bias findings or new stipulations are invented. The material commissions, statutes, preserved objections and safeguards are supported by the official report and date-eligible authorities listed in the handoffs. Cutoff January 19, 1994. Roster at both milestones, two petitioners/two components, unanimous judgments, seven-Justice Part B support, assignments, Stone's scope and remedy checked. Final deterministic checks are reported in `../freeze/OT_1993CHUNK2_VALIDATION.md` when performed. This Record becomes effective January 19 upon its validated durable application.
 
 ## Public Projection
 

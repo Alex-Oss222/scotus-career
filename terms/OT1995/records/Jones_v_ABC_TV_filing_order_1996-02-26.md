@@ -1,7 +1,7 @@
 **Case and dockets:** Jones v. ABC-TV, No. 95-7186; 516 U.S. 363.
 **Event and date:** Reasoned filing-management order, 1996-02-26; October Term 1995.
 **Result:** Financial-leave motion and certiorari petition remain pending; present Rule 39.8 denial and proposed future noncriminal-certiorari fee-and-form condition declined.
-**Version / lineage:** Initial Canonical Decision Record; no earlier event Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -59,7 +59,7 @@ The historical March 18 payment date follows a different denial and is not impor
 
 The neutral source validation records a complete reading of the 4,471-line petition and appended lower orders, Archive metadata checksum matching, and official 1995 Rules/pre-PLRA §1915 verification. Its poor-hard-copy/interleaved OCR and unavailable affidavit/appendix-volume limits remain. The frozen reconciliation read the complete official Jones comparator and incorporated historical writings; they are comparison evidence, not current law. This assembly relies on those source receipts and the authorized prior-public Attwood account, without claiming a new full archival reading. Relevant files: `sources/chunk4_a/JONES_NEUTRAL_SOURCE_VALIDATION.md`, `JONES_95-7186_petition.txt`, `SCOTUS_Rules1995_515US1195_1254.txt`, and `USCODE1995_28_1915.txt`. Research cutoff is February 26, 1996; retrieval/preparation October 3, 2026.
 
-Completed assembly checks: eight participants, required five-vote majority, 8/7 proposition counts, no certiorari poll, source gap distinguished from party deficiency, Stone's pending implementation and exact separate rule, no historical payment remedy, same-day separation, assignment accounting and eleven Public Projection blocks. Final financial eligibility remains unresolved and must stay open in workspace continuity; that does not invalidate the bounded completed order. Root owns Git preservation, state application and chunk consistency checks. Those operations are not reported as already performed here.
+Completed assembly checks: eight participants, required five-vote majority, 8/7 proposition counts, no certiorari poll, source gap distinguished from party deficiency, Stone's pending implementation and exact separate rule, no historical payment remedy, same-day separation, assignment accounting and eleven Public Projection blocks. Final financial eligibility remains unresolved and must stay open in workspace continuity; that does not invalidate the bounded completed order. Root owns state application and chunk consistency checks. Those operations are not reported as already performed here.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Cotton; No. 01-687; 535 U.S. 625.
 **Event and date:** Merits decision; 2002-05-20.
 **Result:** Reverse sentence vacatur and remand, 9–0; deny correction on this forfeited claim under Rule 52(b)'s fourth condition.
-**Version / lineage:** Initial Canonical Decision Record; operator commit pending. The approved brief and original independent freeze are unchanged; this Record implements the completed reconciled handoff.
+**Version / lineage:** Original decision.
 
 ## Sources, posture and chronology
 

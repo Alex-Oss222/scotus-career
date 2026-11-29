@@ -37,7 +37,7 @@ Seniority is Stone, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Soute
 
 ## 4. Approved Stone fixed core and revalidation
 
-The user expressly directed adjudication using Section II version 1. That approval supersedes the input’s stale Proposed and unapproved label without editing it. Mechanical comparison confirms exact section identity with OT_1991CHUNK7.md; section SHA-256: 03fc0ab38e4fc7483945b997986a16f05aaefa8323e69ca83dc4428af336bb41.
+The user expressly directed adjudication using Section II. That approval supersedes the input’s stale Proposed and unapproved label without editing it. Mechanical comparison confirms exact section identity with OT_1991CHUNK7.md; section SHA-256: 03fc0ab38e4fc7483945b997986a16f05aaefa8323e69ca83dc4428af336bb41.
 
 The following is the approved input, preserved verbatim in substance and wording, including its original status label as provenance:
 
@@ -153,7 +153,7 @@ The operator cannot erase general historical knowledge and makes no blindness cl
 
 The official report’s later publication is a retrospective source container. Pre-divergence precedents and event-date materials supply the law; the historical same-case decision is comparator evidence only until propositions are independently adopted here. IA catalog searches located docket collections but did not establish review of their briefs. No uninspected brief, appendix, oral transcript or party concession is represented as independently verified. CAP files with wrong captions for Amtrak and Trevino were excluded in favor of the verified -02 files. Exact petition language remains a source limitation; the lawful scope is established in substance from the packet and reported proceedings.
 
-**Checks performed:** opening versions and cumulative workspace reconciled; argument/submission and decision rosters checked; six-member quorum and proposition majorities checked; component dispositions and named joins checked; current-law timing and same-day groups checked; Stone version and fixed core checked; competing paths and comparator differences audited; holdings copied unchanged into all eleven ordered Render Input blocks; source filenames and record cross-references checked. Protected files and all earlier append-only outputs are hash-checked before commitment. Machine consistency results are preserved in the chunk workspace and temporary validation report. Tools perform consistency checks, not legal adjudication. No unresolved issue prevents this completed event.
+**Checks performed:** opening versions and cumulative workspace reconciled; argument/submission and decision rosters checked; six-member quorum and proposition majorities checked; component dispositions and named joins checked; current-law timing and same-day groups checked; Stone fixed core checked; competing paths and comparator differences audited; holdings copied unchanged into all eleven ordered Render Input blocks; source filenames and record cross-references checked. Protected files and all earlier append-only outputs are hash-checked before commitment. Machine consistency results are preserved in the chunk workspace and temporary validation report. Tools perform consistency checks, not legal adjudication. No unresolved issue prevents this completed event.
 
 **Durable location:** terms/OT1991/records/Robertson_v_Seattle_Audubon_Society_merits_1992-03-25.md.
 **Render Input:** terms/OT1991/render-inputs/OT_1991CHUNK7.md.

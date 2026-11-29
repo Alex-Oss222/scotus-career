@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Election Commission v. Legi-Tech, Inc.; D.C. Circuit Nos. 94-5379 and 95-5085, 75 F.3d 704; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision — 1997-02-18; October Term 1996, chunk 4, matter 38.
 **Result:** Affirm the D.C. Circuit judgment reversing dismissal without prejudice; the enforcement action may continue, 9–0.
-**Version / lineage:** Original assembly Record; supersedes no completed adjudication. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and reach
 
@@ -67,7 +67,7 @@ Primary lower source: the complete published D.C. Circuit opinion and footnotes,
 
 Frozen inputs: `../freeze/OT_1996CHUNK4_LEGITECH_NEUTRAL_VALIDATED.md`, `../freeze/OT_1996CHUNK4_COMMITMENTS_A_LEGITECH.md`, `../freeze/OT_1996CHUNK4_RECONCILED_A_LEGITECH.md`, the exact approved Legi-Tech section of `../freeze/OT_1996CHUNK4_STONE_ASSEMBLY_A.md`, and the source opinion topology/assignment extract `../freeze/OT_1996CHUNK4_ASSIGNMENT_BASELINE.md`. They are internal sources, not public authority.
 
-Assembly checked actual appellate posture, fixed Stone remedy, Rule 15's procedural-predicate status, all nine judgment and proposition votes, full-author eligibility, date/alphabetical balance, statutory-exception preservation, reserved liability and the common same-day baseline. No material unresolved substantive blocker remained at assembly. Durable location: `records/FEC_v_Legi_Tech_merits_1997-02-18.md`. At assembly, Git existence/commitment, workspace integration, generated projection identity and term-wide checks remained for the operator; this context ran none of them. The final freeze validation records subsequent integration and Current-Term State commitment status.
+Assembly checked actual appellate posture, fixed Stone remedy, Rule 15's procedural-predicate status, all nine judgment and proposition votes, full-author eligibility, date/alphabetical balance, statutory-exception preservation, reserved liability and the common same-day baseline. No material unresolved substantive blocker remained at assembly. Durable location: `records/FEC_v_Legi_Tech_merits_1997-02-18.md`. At assembly, workspace integration, generated projection identity and term-wide checks remained for the operator; this context ran none of them. The final freeze validation records subsequent integration and Current-Term State commitment status.
 
 ## Public Projection
 

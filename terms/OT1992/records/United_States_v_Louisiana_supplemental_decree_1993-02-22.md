@@ -22,7 +22,7 @@ Approval implements the preserved adjudications and genuine joint submission. Th
 
 ## Stone's approved core and final assembly
 
-The Run authorizes the runtime v1.1 core: grant the agreed bounded implementation only after authenticating the precise annex; incorporate that annex, keep antecedent adjudications intact, impose each party's own costs, and retain implementation jurisdiction. Source authentication satisfies the condition without replacing Stone's choice. All expressed components are followed; standing fallback is unnecessary. Stone's approval is not transformed into a public separate writing. The eight associates retain their independently frozen approvals of this exact implementation; none changes a vote or adopts an additional doctrine after Stone enters.
+The Run authorizes the runtime core: grant the agreed bounded implementation only after authenticating the precise annex; incorporate that annex, keep antecedent adjudications intact, impose each party's own costs, and retain implementation jurisdiction. Source authentication satisfies the condition without replacing Stone's choice. All expressed components are followed; standing fallback is unnecessary. Stone's approval is not transformed into a public separate writing. The eight associates retain their independently frozen approvals of this exact implementation; none changes a vote or adopts an additional doctrine after Stone enters.
 
 ## Judgment, complete operative relief and topology
 

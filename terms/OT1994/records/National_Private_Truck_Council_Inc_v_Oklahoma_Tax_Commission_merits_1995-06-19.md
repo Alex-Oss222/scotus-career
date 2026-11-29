@@ -1,7 +1,7 @@
 **Case and dockets:** National Private Truck Council, Inc. v. Oklahoma Tax Commission; No. 94-688
 **Event and date:** Merits decision, 1995-06-19; October Term 1994, chunk 8.
 **Result:** Oklahoma Supreme Court affirmed on federal equitable relief and §1988 fees, 9–0; tax invalidity and state-law refunds remain undisturbed.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Durable file preservation pending operator Git verification and commitment; no Git command run or commit claimed. Close-audit correction 2026-09-30 (F12): empty-heading cleanup; replaces the prior wording in place without a new adjudication. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03): audited citation symbols and missing spaces corrected; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering-law validation
 
@@ -71,13 +71,13 @@ Federal tax equity under §1983 and derivative fees are unavailable on this actu
 
 Research cutoff: immediately before 1995-06-19, with historical Court opinion used only at reconciliation for the dated comparator. Source-to-fact support and precise actual full/targeted-reading limits are in the incorporated immutable handoffs; retrieval alone is not certified reading. No later external event is admitted. The lower judgment is 879 P.2d 137 (1994 OK 96), reinstated July 19, 1994. Predecision party files were retrieved but not all read; the positively supplied successful refunds and limited federal claims support the bounded decision. The full official comparator was read only in reconciliation.
 
-Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md). Operator Git-object verification and repository commitment remain pending and are not represented as completed.
+Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md).
 
 ## Adaptive audit annex
 
 # Historical reconciliation ? OT1994 chunk8, case91
 
-**READY; durable immutable reconciliation handoff.** No Git per user. Fresh context creation was unavailable (agent thread limit reached); the parent reused the prior neutral-preflight coordinator, which authored no operative provisional commitments and has never received Stone or the combined brief. This is a separately scoped reconciliation stage, distinct from the fresh model that generated this case's commitments. Prior source-framing exposure and clean restoration remain disclosed in PREFLIGHT.md. This context receives the frozen commitment, sanitized neutral packet, entering law and only the case's historical comparator. No assembly, authorship assignment or Stone inference is made.
+**READY; durable immutable reconciliation handoff.** Fresh context creation was unavailable (agent thread limit reached); the parent reused the prior neutral-preflight coordinator, which authored no operative provisional commitments and has never received Stone or the combined brief. This is a separately scoped reconciliation stage, distinct from the fresh model that generated this case's commitments. Prior source-framing exposure and clean restoration remain disclosed in PREFLIGHT.md. This context receives the frozen commitment, sanitized neutral packet, entering law and only the case's historical comparator. No assembly, authorship assignment or Stone inference is made.
 
 **Frozen input:** `OT_1994CHUNK8_COMMITMENTS_B91_FINAL.md`; SHA-256 `d78f8164202ff834e5b0998a01249bbf6ee6dc675da002b4033fef95da8d5f09`. The input is preserved unchanged.
 
@@ -85,7 +85,7 @@ Record and bounded projection are durably written; coordinated arithmetic, ident
 
 # OT1994 chunk8 neutral freeze B ? case91
 
-**READY for fresh historical reconciliation.** Immutable neutral handoff, no Git per user instruction. Eight associates only; no Stone, comparator, historical outcome or assembly information used. Event cutoff June 19,1995. Governing source basis: sanitized neutral packet case91, entering-law slice and sanitized current-neutral projection. Primary party files retrieved but not fully read by this model; the commitments use the packet's positively supplied lower-court disposition and actual refunds, not a claim that missing facts were searched for or absent. No outcome-source exposure. Parent must preserve the actual-refund qualification.
+**READY for fresh historical reconciliation.** Immutable neutral handoff. Eight associates only; no Stone, comparator, historical outcome or assembly information used. Event cutoff June 19,1995. Governing source basis: sanitized neutral packet case91, entering-law slice and sanitized current-neutral projection. Primary party files retrieved but not fully read by this model; the commitments use the packet's positively supplied lower-court disposition and actual refunds, not a claim that missing facts were searched for or absent. No outcome-source exposure. Parent must preserve the actual-refund qualification.
 
 ## 91. National Private Truck Council v. Oklahoma Tax Commission, No.94-688
 

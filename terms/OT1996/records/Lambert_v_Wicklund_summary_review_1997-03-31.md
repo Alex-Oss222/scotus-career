@@ -1,7 +1,7 @@
 **Case and dockets:** Lambert v. Wicklund; No. 96-858.
 **Event and date:** Summary review; 1997-03-31; OT1996, chunk 6.
 **Result:** Reverse the best-interests-wording ground, vacate that basis of the injunction and remand, 9–0.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -33,7 +33,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 #### Lambert v. Wicklund — independent non-Stone commitments
 
-Event: March 31, 1997; No. 96-858. Independent model-stage handoff under Engine §§3B and 7. This file is a durable written freeze pending the operator's repository commitment; no Git operation or final opinion assignment occurred here.
+Event: March 31, 1997; No. 96-858. Independent model-stage handoff under Engine §§3B and 7. This file is a durable written freeze; no final opinion assignment occurred here.
 
 ##### Scope and sources
 
@@ -84,7 +84,7 @@ The narrow textual question and bounded return are ready for historical reconcil
 
 #### OT1996 chunk 6 — Lambert reconciled non-Stone commitments
 
-**Stage:** Fresh scoped historical reconciliation. Frozen neutral packet, independent commitments, neutral supplement A, Section III comparator, and complete official opinion, statutory appendix, and Stevens concurrence with its footnote were read in `../sources/chunk6-control/lambert_official.txt`. No Stone or assembly material was read. This is a durable physical freeze, not a Git commitment; the independent freeze remains unchanged.
+**Stage:** Fresh scoped historical reconciliation. Frozen neutral packet, independent commitments, neutral supplement A, Section III comparator, and complete official opinion, statutory appendix, and Stevens concurrence with its footnote were read in `../sources/chunk6-control/lambert_official.txt`. No Stone or assembly material was read. This is a durable physical freeze; the independent freeze remains unchanged.
 
 **Event and cutoff:** Lambert v. Wicklund, No. 96-858, March 31, 1997, submitted without argument; all eight Associate Justices participate. The supplied procedural classification is summary appellate review. Opinion form and any counted-assignment eligibility remain for assembly under the Engine's form-first rule.
 

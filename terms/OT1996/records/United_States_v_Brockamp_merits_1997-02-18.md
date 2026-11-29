@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Brockamp and United States v. Scott; No. 95-1225, one petition embracing Ninth Circuit judgments reported at 67 F.3d 260 and 70 F.3d 120.
 **Event and date:** Merits decision — 1997-02-18; argued 1996-12-03; October Term 1996, chunk 4, matter 37.
 **Result:** Reverse both tolling-based appellate judgments and remand, 9–0; Brockamp's preserved deposit alternative remains open.
-**Version / lineage:** Original assembly Record; supersedes no completed adjudication. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation, distinct records and reach
 
@@ -70,7 +70,7 @@ The full-source receipt documents end-to-end reading of the January 31, 1996 pet
 
 Authorized inputs: `../freeze/OT_1996CHUNK4_BROCKAMP_NEUTRAL_VALIDATED.md`, `../freeze/OT_1996CHUNK4_BROCKAMP_FULL_SOURCE_RECEIPT.md`, fresh `../freeze/OT_1996CHUNK4_COMMITMENTS_BROCKAMP.md`, final `../freeze/OT_1996CHUNK4_RECONCILED_A_BROCKAMP.md`, the approved Brockamp section in `../freeze/OT_1996CHUNK4_STONE_ASSEMBLY_A.md` and exact assignment sources. Assembly relies on supported screened accounts and source receipts, without claiming personal reading of unrecovered papers or the historical opinion. Law/record cutoff: before February 18, 1997.
 
-Assembly checked completed assignment, a fresh count from source tables, component arithmetic, named fallback, separate filing/amount operations, record-specific incapacity status and distinct remedies. No unresolved substantive blocker remained at assembly. Durable location: `records/United_States_v_Brockamp_merits_1997-02-18.md`. At assembly, Git, workspace integration, generated projection identity and term checks remained the operator's work; final freeze validation records their eventual status.
+Assembly checked completed assignment, a fresh count from source tables, component arithmetic, named fallback, separate filing/amount operations, record-specific incapacity status and distinct remedies. No unresolved substantive blocker remained at assembly. Durable location: `records/United_States_v_Brockamp_merits_1997-02-18.md`. At assembly, workspace integration, generated projection identity and term checks remained the operator's work; final freeze validation records their eventual status.
 
 ## Public Projection
 

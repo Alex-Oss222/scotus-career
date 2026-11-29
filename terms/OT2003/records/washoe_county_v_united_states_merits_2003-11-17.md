@@ -1,7 +1,7 @@
 **Case and dockets:** Washoe County v. United States; judgment below, 319 F.3d 1320
 **Event and date:** Merits decision, 2003-11-17; October Term 2003, chunk 2.
 **Result:** Affirmed, 9–0; Thomas for the Court.
-**Version / lineage:** Original decision record; supersedes no completed adjudication. Initial presentation validation separates shared precedent-treatment bullets into individual decisions; treatment, grounds, joins, assignment and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

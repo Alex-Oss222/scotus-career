@@ -1,7 +1,7 @@
 **Case and dockets:** Ambassador Books & Video, Inc. v. City of Little Rock, No. 93-1886; October Term 1994.
 **Event and date:** Merits decision, 1995-03-20.
 **Result:** Affirmed: 7–2 on the First Amendment disposition, 9–0 on the bounded existing-business due-process and takings claims and the bill-of-attainder claim.
-**Version / lineage:** Completed Canonical Decision Record promoted from the initial draft; no earlier adjudication superseded. Chronology clearance and application to current term law are complete. Repository verification and commitment of this correction remain with the operator. User-authorized nonadjudicative correction, 2026-09-30 (F07, F08, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and questions
 

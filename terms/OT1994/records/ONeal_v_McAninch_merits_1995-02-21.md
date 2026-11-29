@@ -1,7 +1,7 @@
 **Case and dockets:** O'Neal v. McAninch, No. 93-7407.
 **Event and date:** Merits decision — 1995-02-21; October Term 1994, chunk 3, inventory matter 25.
 **Result:** Sixth Circuit judgment vacated and remanded, 7–2; Chapman instruction controls 5–4 for the preserved personal-intent instructional/argument claim under Brecht's general rule. Conditional writ only if an established violation is not harmless under Chapman.
-**Version / lineage:** First Canonical Decision Record; completes the earlier stopped intake, superseding no adjudication. Stone's expressly approved replacement Section II governs. Durable file handoff; operator repository verification and commitment pending, with no Git operation claimed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, channel and reach
 
@@ -33,7 +33,7 @@ The term-effective 28 U.S.C. §2254(a) requires custody in violation of federal 
 
 ## Stone: approved replacement and final scope
 
-The user's September 29, 2026 instruction expressly replaces the earlier Kotteakos premise and authorizes rewriting Section II. The brief now has one operative Section II, version 2.0; every other case and O'Neal's original Sections I and III are unchanged. The mechanical runtime split is regenerated. The clean validated neutral packet supersedes Section I's erroneous characterization of Brecht for modeling; the source text is not silently treated as authority.
+The user's September 29, 2026 instruction expressly replaces the earlier Kotteakos premise and authorizes rewriting Section II. The brief now has one operative Section II; every other case and O'Neal's original Sections I and III are unchanged. The mechanical runtime split is regenerated. The clean validated neutral packet supersedes Section I's erroneous characterization of Brecht for modeling; the source text is not silently treated as authority.
 
 Stone votes to vacate and remand. He applies Brecht's general Chapman rule for preserved constitutional trial errors properly before a habeas court to the instructional claim here. The State must establish beyond a reasonable doubt, on the whole existing record, that the error did not contribute to the verdict. Collateral posture alone supplies no reason to allocate constitutional harmlessness differently according to the type of trial error. Independent habeas gates protect finality; the violation and harmlessness remain separate.
 
@@ -144,7 +144,7 @@ Proof of the constitutional violation, preservation, exhaustion, other independe
 
 ## Adaptive audit: frozen commitments and historical reconciliation
 
-The [validated packet](../freeze/OT_1994CHUNK3_ONEAL_NEUTRAL_VALIDATED.md), [independent commitments](../freeze/OT_1994CHUNK3_ONEAL_COMMITMENTS.md) and [reconciled commitments](../freeze/OT_1994CHUNK3_ONEAL_RECONCILED.md) are separately preserved, with the Justice-specific source citations and adversarial paths supporting the summaries below. The first neutral preparer incidentally encountered the current matter's historical outcome and rationale; its candidate went to a fresh neutral validator and then a different independent model. Neither received the excluded material or its substance. The model disclosed reading public same-day Lebron/Milwaukee portions in the opening projection; it used neither as authority or individual-vote support. Reconciliation received the frozen packet, commitments and comparator but no current Stone supplement. Root assembly knew Stone's instruction and did not perform independent modeling. These are supplied-context boundaries, not claims that general knowledge was erased. Each final handoff was preserved before assembly; the user's express prohibition of Git replaces repository commitment with disclosed durable file preservation for this task.
+The [validated packet](../freeze/OT_1994CHUNK3_ONEAL_NEUTRAL_VALIDATED.md), [independent commitments](../freeze/OT_1994CHUNK3_ONEAL_COMMITMENTS.md) and [reconciled commitments](../freeze/OT_1994CHUNK3_ONEAL_RECONCILED.md) are separately preserved, with the Justice-specific source citations and adversarial paths supporting the summaries below. The first neutral preparer incidentally encountered the current matter's historical outcome and rationale; its candidate went to a fresh neutral validator and then a different independent model. Neither received the excluded material or its substance. The model disclosed reading public same-day Lebron/Milwaukee portions in the opening projection; it used neither as authority or individual-vote support. Reconciliation received the frozen packet, commitments and comparator but no current Stone supplement. Root assembly knew Stone's instruction and did not perform independent modeling. These are supplied-context boundaries, not claims that general knowledge was erased. Each final handoff was preserved before assembly.
 
 The original model is not rewritten. It proposed vacatur under Brecht's general Chapman rule for O'Connor, Souter, Ginsburg and Breyer, with Ginsburg and Breyer deciding only the present instructional claim. Stevens proposed Kotteakos vacatur. Scalia, Kennedy and Thomas proposed petitioner-prejudice affirmance. Reconciliation corrects Kennedy alone: his collateral-standard preference did not establish a different allocation of grave doubt, and history directly confirms that distinction under the same substantial-influence approach. No Stone material supplied that correction.
 
@@ -185,7 +185,7 @@ Frozen input SHA-256 values (file digests, not commit references):
 
 This is O'Neal's first Canonical Decision Record; no prior completed adjudication is superseded. It completes the earlier stopped intake after express Stone revalidation. The [chronology review](../freeze/OT_1994CHUNK3_ONEAL_CHRONOLOGY.md) establishes that the completion does not materially alter any completed later event. The [completion receipt](../freeze/OT_1994CHUNK3_ONEAL_VALIDATION.md) reports the actual arithmetic, projection, freshness, preservation, navigation and guarded term-check results. The current workspace applies this Record from February 21, 1995.
 
-Repository-history verification and commitment are expressly reserved to the operator. No Git command or repository commit is claimed. The source limits stated above remain limits on remand factfinding; they do not leave the Court's standard, judgment, joins or mandate unresolved. The public output is a separate Render artifact.
+The source limits stated above remain limits on remand factfinding; they do not leave the Court's standard, judgment, joins or mandate unresolved. The public output is a separate Render artifact.
 
 ## Public Projection
 

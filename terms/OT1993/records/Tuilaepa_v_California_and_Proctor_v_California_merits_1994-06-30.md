@@ -1,7 +1,7 @@
 **Case and dockets:** Tuilaepa v. California and Proctor v. California, Nos. 93-5131 and 93-5161.
 **Event and date:** Merits decision, 1994-06-30; October Term 1993.
 **Result:** Both judgments affirmed, 8–1; each presented factor challenge rejected on no-error grounds.
-**Version / lineage:** Initial Run record; supersedes no prior adjudication. Durable file preservation only; operator Git verification and commitment remain pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and exact reach
 
@@ -78,7 +78,7 @@ These writings issue June 30, 1994. Each additional separate theory remains nonc
 
 The scoped Tuilaepa/Proctor portion of `../freeze/OT_1993CHUNK8_NEUTRAL_C.md` and `../freeze/OT_1993CHUNK8_SOURCE_NEUTRAL_C_REMAINDER.md` supplies the statutory text and reported lower records. The reconciliation read the complete official report and all opinions for comparator purposes. This assembly relies on those frozen verified extractions and actual public-law sources, without new current-case research. Common neutral validation/refresh files also displayed adjacent Holder neutral material; no Holder record, private audit or June 30 result was read or used as authority for these decisions. That incidental common-file material changed no scoped premise.
 
-The original trial appendices and exhaustive merits briefing remain unavailable. No new exact omitted instruction, prosecutorial statement, concession, actual juror belief, bias finding or prejudice finding is introduced. The bounded facial/instructional conclusions need none of them. A new as-applied theory would require return to neutral verification. No source blocker prevents this adjudication. Participation, component separation, assigned authorship, every partial join, Stone compatibility, preserved actual law and ground/remedy links have been reviewed. Mechanical checks and hashes appear in the companion assembly validation. Durable file preservation is complete; operator Git verification/commit, root workspace integration, generated Render Input and final term validation remain pending. No public render is written.
+The original trial appendices and exhaustive merits briefing remain unavailable. No new exact omitted instruction, prosecutorial statement, concession, actual juror belief, bias finding or prejudice finding is introduced. The bounded facial/instructional conclusions need none of them. A new as-applied theory would require return to neutral verification. No source blocker prevents this adjudication. Participation, component separation, assigned authorship, every partial join, Stone compatibility, preserved actual law and ground/remedy links have been reviewed. Mechanical checks and hashes appear in the companion assembly validation. Durable file preservation is complete; root workspace integration, generated Render Input and final term validation remain pending. No public render is written.
 
 ## Controlling holdings
 

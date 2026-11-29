@@ -1,7 +1,7 @@
 **Case and dockets:** IIRIRA §633; Pub. L. No. 104-208, Division C, Title VI, 110 Stat. 3009-701.
 **Event and date:** Admitted noncase statutory source; 1996-09-30.
 **Result:** Admit the enacted immigrant-visa procedures and locations amendment; case-specific meaning and temporal reach remain for adjudication.
-**Version / lineage:** Initial OT1996 source admission; supersedes no adjudication. Durably written October 12, 2026; Git verification and commitment reserved to the operator under the express no-Git instruction.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and operative text
 

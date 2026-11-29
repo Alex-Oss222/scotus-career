@@ -1,7 +1,7 @@
 **Case and dockets:** People of Guam v. Guerrero; Ninth Circuit No. 00-71247; Guam Supreme Court CRA-99-025; Superior Court CF0001-91; judgment below, 290 F.3d 1210.
 **Event and date:** Merits decision; 2003-03-26; October Term 2002, chunk 7.
 **Result:** Affirmed in part, vacated in part and remanded, 9–0.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

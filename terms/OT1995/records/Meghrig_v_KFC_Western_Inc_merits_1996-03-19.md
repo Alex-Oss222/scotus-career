@@ -1,7 +1,7 @@
 **Case and dockets:** Meghrig v. KFC Western, Inc., No. 95-83, 516 U.S. 479.
 **Event and date:** Argued merits decision, October Term 1995, 1996-03-19; argued January 10, 1996.
 **Result:** Reversed and remanded for dismissal of the RCRA claim as pleaded, 9–0; two independently sufficient statutory grounds, with a narrower Chief Justice join in the remedial analysis.
-**Version / lineage:** Initial assembly from the validated neutral packet frozen at `201351b`, independent commitments at `268ff30`, and reconciled commitments at `b93c79f`; no prior Meghrig Decision Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Event, record and reachability
 

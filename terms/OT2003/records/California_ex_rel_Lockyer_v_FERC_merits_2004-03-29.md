@@ -1,7 +1,7 @@
 **Case and dockets:** California ex rel. Lockyer v. FERC; 329 F.3d 700; FERC proceedings EC01-49-002 and EC01-41-002
 **Event and date:** MERITS; 2004-03-29; October Term 2003.
 **Result:** Affirmed, 9–0; the challenged transaction approvals remain operative.
-**Version / lineage:** Initial decision. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

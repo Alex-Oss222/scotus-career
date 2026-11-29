@@ -1,7 +1,7 @@
 **Case and dockets:** Dretke v. Haley, No. 02-1824; 541 U.S. 386
 **Event and date:** Merits decision; 2004-05-03; October Term 2003, chunk 6, inventory case 73.
 **Result:** Gateway sustained 5–4; conditional writ vacated and remanded 5–4.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Air Line Pilots Association v. Miller, No. 97-428.
 **Event and date:** Plenary merits decision, 1998-05-26; argued 1998-03-23; October Term 1997, chunk 9.
 **Result:** Affirm the D.C. Circuit's rejection of compulsory arbitration exhaustion, 7–2; its bounded remand remains.
-**Version / lineage:** Original decision record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -46,7 +46,7 @@ The complete controlling holding, its authority, explanation, precedent treatmen
 
 Research cutoff: May 26, 1998. The neutral packet's full lower opinion at `research/lower/air_line_pilots_cap.txt` supplies nonconsent, the private procedure, the differing participant groups and the lower remand. The frozen entering-law copies supply McCarthy and arbitrability doctrine. The reconciled handoff records full official-opinion comparison, including the dissent and footnotes. Original arbitration papers, merits briefs and appendix were not independently recovered; no unquoted policy term, additional consent, final fee calculation, absent-party judgment or factual default is inferred. Historical facts and source corrections are distinguished from the present judicial judgment and assignment inference.
 
-Internal validation: all nine judgment positions and the seven full joins reconcile; the alternative two votes do not enter the holding. Stone's fixed core, actual review channel, remand limits, common same-day baseline, date eligibility, source limits and every material qualification have been checked. The fresh opinion-table recount yields 76 prior counted opinions. Each controlling explanation is below 350 words. The durable record is this file; no Git commitment is asserted. Application to the coordinated workspace and global deterministic chunk validation are the integrating operator's remaining tasks.
+Internal validation: all nine judgment positions and the seven full joins reconcile; the alternative two votes do not enter the holding. Stone's fixed core, actual review channel, remand limits, common same-day baseline, date eligibility, source limits and every material qualification have been checked. The fresh opinion-table recount yields 76 prior counted opinions. Each controlling explanation is below 350 words. The durable record is this file. Application to the coordinated workspace and global deterministic chunk validation are the integrating operator's remaining tasks.
 
 ## Public Projection
 

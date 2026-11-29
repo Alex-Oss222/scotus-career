@@ -1,7 +1,7 @@
 **Case and dockets:** Old Chief v. United States; No. 95-6556
 **Event and date:** Merits decision, 1997-01-07; October Term 1996, chunk 2, matter 19.
 **Result:** Reverse the Ninth Circuit judgment, 6–3 on Rule 403 error and reversal; five Justices direct a harmlessness remand, while Stone-Zsela would vacate the conviction and order a new trial.
-**Version / lineage:** Initial canonical record; supersedes none. Repository verification and commitment remain pending with the operator; no Git operation was performed in this assembly.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -108,7 +108,7 @@ The validated neutral B packet supplies the authorized sanitized official recita
 
 Internal authority and exposure receipts: [validated neutral B](../freeze/OT_1996CHUNK2_NEUTRAL_B_VALIDATED.md), [independent commitments B](../freeze/OT_1996CHUNK2_COMMITMENTS_B.md), [final reconciled commitments B](../freeze/OT_1996CHUNK2_RECONCILED_B.md), [assignment statements](../freeze/OT_1996CHUNK2_ASSIGNMENT_STATEMENTS.md), and [preceding-term assignment baseline](../freeze/OT_1996CHUNK1_ASSIGNMENT_BASELINE.md). The neutral receipt controls qualifications to its mechanically copied original packet. No original brief, transcript or record is claimed recovered merely because an authenticated opinion recites a fact. No new case research, new Associate vote modeling or invented circulation dialogue occurred in assembly.
 
-The durable location is `terms/OT1996/records/Old_Chief_v_United_States_merits_1997-01-07.md`. Structural, coalition-arithmetic, local-link, explanation-ceiling and internal/public holdings-identity checks are recorded in the assembly validation receipt. Workspace integration, generated Render Input, full-term checks and commitment are pending with the operator. There is no open substantive blocker for this bounded decision, and the record does not claim repository commitment or completed public rendering.
+The durable location is `terms/OT1996/records/Old_Chief_v_United_States_merits_1997-01-07.md`. Structural, coalition-arithmetic, local-link, explanation-ceiling and internal/public holdings-identity checks are recorded in the assembly validation receipt. Workspace integration, generated Render Input and full-term checks are pending with the operator. There is no open substantive blocker for this bounded decision, and the record does not claim completed public rendering.
 
 ## Adaptive audit annex
 
@@ -187,7 +187,7 @@ The complete governing status qualification is copied mechanically from the vali
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

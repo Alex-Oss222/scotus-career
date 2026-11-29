@@ -1,7 +1,7 @@
 **Case and dockets:** City of Chicago v. Environmental Defense Fund, No. 92-1639.
 **Event and date:** 1994-05-02; merits decision; October Term 1993, chunk 4.
 **Result:** Affirmed, 7–2; statutory facility exclusion does not exempt generated hazardous ash.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Middleton v. McNeil, No. 03-1028; 541 U.S. 433
 **Event and date:** Merits decision; 2004-05-03; October Term 2003, chunk 6, inventory case 76.
 **Result:** Reversed and remanded; denial on the instructional claim restored, 9–0.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

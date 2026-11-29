@@ -1,7 +1,7 @@
 **Case and dockets:** New York Times Co. v. Tasini, No. 00-201; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-03-28.
 **Result:** Affirmed, 7-2; seven-Justice contextual revision rule rejects the defense for all three products; individualized relief remains below.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** UNUM Life Insurance Co. of America v. Ward; No. 97-1868; judgment below, 135 F.3d 1276.
 **Event and date:** merits decision, 1999-04-20; October Term 1998.
 **Result:** Affirmed in part, reversed in part, and remanded, 9–0 on each component.
-**Version / lineage:** Original adjudication; supersedes no completed event. Frozen preparation handoffs below establish stage lineage. No Git command or repository commitment is claimed; verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, reach, record and entering law
 

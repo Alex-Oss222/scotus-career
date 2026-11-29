@@ -1,7 +1,7 @@
 **Case and dockets:** Daggett v. Commission on Governmental Ethics & Election Practices; consolidated First Circuit Nos. 99-2243, 99-2274, 00-1061, and 00-1066; 205 F.3d 445; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2000-12-11; October Term 2000, chunk 1.
 **Result:** Affirm rejection of the presented legislative-contribution, responsive-grant, and additional systemwide-coercion challenges, with distinct component coalitions and the State's justification burden preserved.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and entering law
 

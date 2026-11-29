@@ -1,7 +1,7 @@
 **Case and dockets:** Geissal v. Moore Medical Corp.; No. 97-689.
 **Event and date:** Plenary merits decision, 1998-06-08; argued April 29, 1998; OT1997.
 **Result:** Vacate and remand the reviewed Rule 54(b) judgment; eight Justices favor vacatur on Count I and Stone would reverse that component; Count II is vacated unanimously without an independent estoppel holding.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -62,7 +62,7 @@ The final topology reconciles: nine direct statutory-construction joins; eight C
 
 Authorized inputs are the [frozen neutral packet](../freeze/OT_1997CHUNK10_NEUTRAL.md), [source supplement](../freeze/OT_1997CHUNK10_NEUTRAL_SOURCE_SUPPLEMENT.md), [clean statute-only extract](../freeze/OT_1997CHUNK10_GEISSAL_STATUTE_ONLY.txt), [independent Geissal validation](../freeze/OT_1997CHUNK10_GEISSAL_NEUTRAL_VALIDATION.md), and [entering slice](../entering-law/OT_1997CHUNK10_LAW_BENEFITS_MARITIME.md). The [source audit](../freeze/OT_1997CHUNK10_SOURCE_AUDIT.md) supports complete opinion verification. Original plan documents, briefs and evidence are not claimed independently recovered. Counsel's unpaid-bill representation does not establish entitlement, full reimbursement or an amount.
 
-Assembly validation completed: approved Stone core and explicit remedy difference; genuine Count II fallback scope; all eight final commitments; component vote and join arithmetic; sequential actual-topology recount and component assigners; exact applicable qualification; no adjudication of Counts III–IV; eleven public blocks. Term-wide checking and workspace commitment remain separate integration tasks. No Git commitment is claimed. The durable Record is this file; current-term projection commitment occurs on integration.
+Assembly validation completed: approved Stone core and explicit remedy difference; genuine Count II fallback scope; all eight final commitments; component vote and join arithmetic; sequential actual-topology recount and component assigners; exact applicable qualification; no adjudication of Counts III–IV; eleven public blocks. Term-wide checking and workspace commitment remain separate integration tasks. The durable Record is this file; current-term projection commitment occurs on integration.
 
 ## Public Projection
 

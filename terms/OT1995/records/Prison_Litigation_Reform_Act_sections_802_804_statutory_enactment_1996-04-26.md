@@ -1,7 +1,7 @@
 **Case and dockets:** Prison Litigation Reform Act of 1995, Public Law 104-134, Title VIII, sections 802–804; no Court docket.
 **Event and date:** Admitted statutory source, enactment 1996-04-26, subject to the distinct text, scope and application provisions stated below.
 **Result:** The enacted prison-relief, prisoner-suit and filing provisions enter the source record. No existing injunction is terminated and no pending claim or filing is disposed of by this admission.
-**Version / lineage:** Initial Admitted Source Record entered during chunk 6 after the April 24 AEDPA source event and before the April 29 Court events. No earlier Record is replaced or corrected.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and operative text
 

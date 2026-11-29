@@ -1,7 +1,7 @@
 **Case and dockets:** Urofsky v. Gilmore; Fourth Circuit No. 98-1481, 216 F.3d 401; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-02-20; October Term 2000, chunk 2.
 **Result:** Affirm rejection of general entitlement and wholesale decree, 9–0; vacate academic disposition and remand by five votes, with three to affirm and Stone to reverse and direct confined relief.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Medical Board of California v. Hason; No. 02-479; 279 F.3d 1167 below
 **Event and date:** Voluntary dismissal and disposition of objections; 2003-04-07. October Term 2002, chunk 7.
 **Result:** Writ dismissed under Rule 46 without damages and costs; retention/amicus and each monetary request denied; Ninth Circuit judgment remains operative.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, source map and source status
 

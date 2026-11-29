@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Williams, No. 97-5370.
 **Event and date:** Filing-administration order, 1997-10-20; October Term 1997.
 **Result:** Present financial-leave motion granted; prospective noncriminal-certiorari fee-and-form condition declined. The certiorari petition remains pending.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed OT1997 Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -56,7 +56,7 @@ The strongest alternative is a Vey-type denial assuming indigence. It remains la
 
 The [clean neutral Brown packet](../freeze/OT_1997CHUNK1_NEUTRAL_REVALIDATED.md) supplies the objective posture, eight earlier denials, allegations, and inability-to-prepay premise; its [law map](../entering-law/OT_1997CHUNK1_REVALIDATED.md) identifies the exact controlling publications. The official historical source, 522 U.S. 1, is used for record provenance and comparator checking through the frozen reconciliation, not as the operative decision. The complete petition, affidavit and earlier petitions were not reproduced in the research set; this is no litigant nonproduction or failure. No reconstruction premise, new filing, or clock is adopted. Research cutoff: October 20, 1997.
 
-Assembly checked participation, both nine-vote component coalitions, complete proposition compatibility, exact Stone limits, procedural channel, current-law qualifications, chronology, and absence of a certiorari disposition. The Public Projection below contains the same adopted law and limited remedy, with no private tally or workflow content. Durable Record written to this natural-key file on October 21, 2026; file-based preservation replaces a Git commitment claim. Root integration and term-wide automated checks remain separate and are not represented here as completed.
+Assembly checked participation, both nine-vote component coalitions, complete proposition compatibility, exact Stone limits, procedural channel, current-law qualifications, chronology, and absence of a certiorari disposition. The Public Projection below contains the same adopted law and limited remedy, with no private tally or workflow content. Durable Record written to this natural-key file on October 21, 2026. Root integration and term-wide automated checks remain separate and are not represented here as completed.
 
 ## Public Projection
 

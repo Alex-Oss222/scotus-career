@@ -2,7 +2,7 @@
 
 ## Identity, provenance and mode
 
-October Term1992, chunk1. Event: 1992-12-01; No.91-719; merits-stage review after argument 1992-10-05. Initial record, version1.0; no superseded decision. No repository commit is created or claimed. Durable destination: terms/OT1992/records/parke-v-raley-merits-1992-12-01.md.
+October Term1992, chunk1. Event: 1992-12-01; No.91-719; merits-stage review after argument 1992-10-05. Initial record; no superseded decision. Durable destination: terms/OT1992/records/parke-v-raley-merits-1992-12-01.md.
 
 Single-conversation mode. True blindness was unavailable. The runtime NEUTRAL sections and primary lower-court material were examined first; provisional non-Stone positions were frozen in tmp/ot1992_middle_neutral.md before the COMPARATOR sections were opened. Targeted searches nevertheless exposed the historical Hadley disposition, a Parke outcome synopsis, and a postevent Church synopsis before that freeze; they supplied no in-world law. The Richmond neutral packet’s stray reference to Stone was excluded. Comparator reconciliation was separately frozen in tmp/ot1992_middle_reconciliation.md before STONE was opened. This record contains the durable substantive audit; the scratch handoffs are not legal authority. No fictional conference dialogue or historically unreported individual vote is asserted.
 
@@ -24,7 +24,7 @@ Chief Justice Stone-Zsela and Justices White, Blackmun, Stevens, O’Connor, Sca
 
 ## Stone’s authorized position and revalidation
 
-Authorized Section II v1.1 fixes reversal of the Sixth Circuit conditional writ, with no new hearing solely because transcripts are unavailable. Stone joins initial production, responsive state persuasion upon rebuttal, rejection of compulsory clear-and-convincing proof, and a separate determination of the 1981 plea on supported facts. He preserves the fact-of-conviction burden, counsel protections, independent ultimate federal analysis and the 1979 disposition. The actual opening Medina fracture does not conflict with this case-specific core; the proposed opinion adopts no exclusive Medina method. No fallback or replacement choice is used.
+Authorized Section II fixes reversal of the Sixth Circuit conditional writ, with no new hearing solely because transcripts are unavailable. Stone joins initial production, responsive state persuasion upon rebuttal, rejection of compulsory clear-and-convincing proof, and a separate determination of the 1981 plea on supported facts. He preserves the fact-of-conviction burden, counsel protections, independent ultimate federal analysis and the 1979 disposition. The actual opening Medina fracture does not conflict with this case-specific core; the proposed opinion adopts no exclusive Medina method. No fallback or replacement choice is used.
 
 ## Public action
 
@@ -131,4 +131,4 @@ Historical comparison: nine reversed, O’Connor for eight, Blackmun judgment co
 
 Identity, event dates, scope, participation and the lower judgment were checked against the primary sources identified above. Judgment and proposition counts reconcile with the opinion topology. Holding text is projected verbatim into the Render Input. Every adjudicated component is traced to its legal ground and remedy; reserved questions carry no implied disposition. No quotation is invented. Render form: full — separate burden-allocation, proof-quantum and habeas-application holdings warrant distinct authority and remedy presentation; the nine-Justice judgment also satisfies the margin requirement for compact form, but full form preserves the doctrinal limits.
 
-No unresolved operator blocker remains for this event. Validated and entered by file publication September 16, 2026, effective on the stated event date. The final workspace ledger and dependency check incorporate all earlier completed records and preserve the common entering baseline for uncoordinated same-day events. Initial record; no superseded adjudication. The user prohibited git commit/checkout/branch/push, and none is performed. Public output is not written by Run.
+No unresolved operator blocker remains for this event. Validated and entered by file publication September 16, 2026, effective on the stated event date. The final workspace ledger and dependency check incorporate all earlier completed records and preserve the common entering baseline for uncoordinated same-day events. Initial record; no superseded adjudication. Public output is not written by Run.

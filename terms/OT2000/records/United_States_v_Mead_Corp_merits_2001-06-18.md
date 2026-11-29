@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Mead Corp.; No. 99-1434; 533 U.S. 218.
 **Event and date:** Merits decision; 2001-06-18; October Term 2000, chunk 7.
 **Result:** Vacated and remanded, 7–2; independent tariff classification must consider the ruling letter's persuasive force without controlling deference.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Scope, record and research cutoff
 

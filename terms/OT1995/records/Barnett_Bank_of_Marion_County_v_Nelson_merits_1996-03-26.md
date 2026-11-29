@@ -1,7 +1,7 @@
 **Case and dockets:** Barnett Bank of Marion County, N.A. v. Nelson, No. 94-1837; 517 U.S. 25.
 **Event and date:** Argued merits decision, 1996-03-26; October Term 1995, chunk 5.
 **Result:** Reversed and remanded, 9–0. Florida's affiliation prohibition cannot defeat qualifying §92 activity; unresolved association-location and customer-geography cross-appeals remain for decision before corresponding relief.
-**Version / lineage:** Version 1; original Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

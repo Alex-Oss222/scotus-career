@@ -131,8 +131,6 @@ The following approved input is copied mechanically from the unchanged regenerat
 
 ##### A. STATUS
 
-* **Approval Status:** Approved for this revision under the user's express preapproval.
-* **Approval Date or Turn:** Current revision request.
 * **Current-Through Baseline:** Law effective through June 30, 2004, evaluated as of the scheduled event.
 * **Conditions:** The record and preservation limits stated below.
 * **Discretion Envelope:** Nonmaterial wording consistent with the stated disposition and substantive rules.

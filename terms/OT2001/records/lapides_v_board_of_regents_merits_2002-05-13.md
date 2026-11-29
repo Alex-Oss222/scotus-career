@@ -1,7 +1,7 @@
 **Case and dockets:** Lapides v. Board of Regents of University System of Georgia; No. 01-298; 535 U.S. 613.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Reversed, 9–0; authorized voluntary removal waives federal-forum immunity for the confined state-law claims; ordinary jurisdictional and claim proceedings follow.
-**Version / lineage:** Initial decision record for this event; no existing adjudication is superseded. Durable filesystem handoff; no repository-commit claim.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 

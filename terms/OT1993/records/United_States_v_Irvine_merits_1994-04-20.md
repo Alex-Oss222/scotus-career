@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Irvine, No. 92-1546; 511 U.S. 224.
 **Event and date:** Merits; April 20, 1994 (1994-04-20).
 **Result:** Eighth Circuit reversed, 8–0; Blackmun does not participate in the decision; 1979 refund judgment only.
-**Version / lineage:** Initial canonical adjudication for OT1993 chunk 4; no prior completed Record superseded.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and entering-law kernel
 

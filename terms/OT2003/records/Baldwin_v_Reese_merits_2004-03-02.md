@@ -1,7 +1,7 @@
 **Case and dockets:** Baldwin v. Reese, No. 02-964
 **Event and date:** MERITS; 2004-03-02; October Term 2003.
 **Result:** Reversed and remanded, 8–1; Stevens dissents. Mere discoverability of the federal theory in a separate lower opinion does not establish fair presentation.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

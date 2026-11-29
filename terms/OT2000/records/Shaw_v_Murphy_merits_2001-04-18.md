@@ -1,7 +1,7 @@
 **Case and dockets:** Shaw v. Murphy, No. 99-1613; 532 U.S. 223.
 **Event and date:** Merits decision; 2001-04-18; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 9–0; no enhanced constitutional standard arises from legal-advice content alone, and ordinary application and preserved as-applied claims remain.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

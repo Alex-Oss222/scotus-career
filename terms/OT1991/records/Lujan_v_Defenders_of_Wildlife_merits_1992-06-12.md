@@ -24,7 +24,7 @@ Opening sources: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md and state/STAND
 
 ## Stone approval, controlled core and final position
 
-Version 1 of Section II in OT_1991CHUNK11.md is expressly approved by the user's Run instruction notwithstanding its embedded proposed/unapproved drafting label. The same user approves adjudication using that text. Revalidated against the common June 8 baseline: no effective earlier decision changes his controlled premise. Master references in the supplement are not independent Engine authority and add no law.
+Section II in OT_1991CHUNK11.md is expressly approved by the user's Run instruction notwithstanding its embedded proposed/unapproved drafting label. The same user approves adjudication using that text. Revalidated against the common June 8 baseline: no effective earlier decision changes his controlled premise. Master references in the supplement are not independent Engine authority and add no law.
 
 Stone reverses and directs dismissal for lack of Article III standing; vacates merits declaration and rulemaking relief; reserves ESA geography, disputed redressability and the outer constitutional scope of congressionally created procedural rights. His ground is insufficient imminent personal use, preserving actual prior visits as meaningful interest and rejecting a purchased-ticket or particular-document prerequisite. The same evidentiary defect defeats the supplied generalized nexus and procedural theories. Actual use of an affected ecosystem differs materially, and multiple contributors alone would not defeat that case.
 
@@ -135,7 +135,7 @@ Validation status: passed substantive and structural review; final effective-dat
 
 ## Validation and durable application
 
-The operator has validated the event identity, lawful review channel, question scope, both participation milestones, quorum and majority arithmetic, approved Stone version 1 core and express discretion boundary, exact writing joins, all controlling and noncontrolling propositions, operative remedy, precedent treatment, source cutoff and reading limits, and current-law compatibility. The eleven-block projection carries these Holdings unchanged; each controlling explanation meets the required depth. The adaptive annex preserves provisional commitments, comparator reconciliation and any exposure recovery. No workflow blocker remains.
+The operator has validated the event identity, lawful review channel, question scope, both participation milestones, quorum and majority arithmetic, approved Stone core and express discretion boundary, exact writing joins, all controlling and noncontrolling propositions, operative remedy, precedent treatment, source cutoff and reading limits, and current-law compatibility. The eleven-block projection carries these Holdings unchanged; each controlling explanation meets the required depth. The adaptive annex preserves provisional commitments, comparator reconciliation and any exposure recovery. No workflow blocker remains.
 
 Durable record: `terms/OT1991/records/Lujan_v_Defenders_of_Wildlife_merits_1992-06-12.md`. Written September 15, 2026; effective 1992-06-12. This record is committed to Current Term State before any June 15 adjudication is committed. The four June 12 decisions share the entering baseline through June 8 and do not supply law to one another. The completed-chunk workspace indexes this record and its public projection.
 

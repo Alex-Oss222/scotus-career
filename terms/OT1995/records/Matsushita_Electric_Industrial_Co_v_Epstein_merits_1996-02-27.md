@@ -1,7 +1,7 @@
 **Case and dockets:** Matsushita Electric Industrial Co. v. Epstein; No. 94-1809; 516 U.S. 367.
 **Event and date:** Argued merits decision; February 27, 1996 (1996-02-27); October Term 1995.
 **Result:** Reversed and remanded, 7–2; ordinary Delaware recognition established, with unresolved constitutional and permissible collateral-review issues remaining. Stevens and Ginsburg would vacate and remand for the initial Delaware-law inquiry as well.
-**Version / lineage:** Initial canonical assembly from commitments frozen at 62203ea and reconciliation frozen at eec76dc; no earlier Decision Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -88,7 +88,7 @@ The strongest alternative to the seven-Justice disposition is the first-instance
 
 Research cutoff: February 27, 1996. The [validated neutral supplement](../freeze/OT_1995CHUNK4_B_NEUTRAL_VALIDATED.md) and [safe preflight receipt](../freeze/OT_1995CHUNK4_B_PREFLIGHT_SAFE.md) preserve the full screened petition, both merits briefs and reply review, plus direct material complaints, settlement documents, entire printed 1993 hearing, preclusion section, notice and Delaware approval/affirmance. They do not certify the full JA or every federal-merits/expert exhibit. No absence finding about that universe is made. The [commitments](../freeze/OT_1995CHUNK4_MATSUSHITA_COMMITMENTS.md) verify complete Marrese, Hansberry, Nottingham and Prezant, pertinent full Kremer writings and Shutts majority/notes. The [reconciliation](../freeze/OT_1995CHUNK4_MATSUSHITA_RECONCILED.md) verifies the complete historical report, full Marrese/Prezant and exact statutory/state-law/collateral-review distinctions. Assembly relies on those source-specific verifications and does not claim a fresh whole-primary-record read.
 
-Completed assembly checks: review scope and chronology; nine participants; 7–2 formal judgment, nine-Justice framework/minimum, seven-Justice Delaware effect, eight-Justice §27 and reservation portions; exact Souter/Stevens/Ginsburg differences; fixed Stone structural rule and partial joins; ordinary state-law error distinct from constitutional binding; opt-outs and conditional dismissal; assignment authority/count; four opening labels, eleven ordered public blocks and exact safe copy. Root owns Git commitment, state application and coordinated chunk validation, which are not claimed completed here.
+Completed assembly checks: review scope and chronology; nine participants; 7–2 formal judgment, nine-Justice framework/minimum, seven-Justice Delaware effect, eight-Justice §27 and reservation portions; exact Souter/Stevens/Ginsburg differences; fixed Stone structural rule and partial joins; ordinary state-law error distinct from constitutional binding; opt-outs and conditional dismissal; assignment authority/count; four opening labels, eleven ordered public blocks and exact safe copy. Root owns state application and coordinated chunk validation, which are not claimed completed here.
 
 ## Public Projection
 

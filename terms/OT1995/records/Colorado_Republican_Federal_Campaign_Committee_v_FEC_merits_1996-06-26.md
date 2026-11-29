@@ -1,7 +1,7 @@
 **Case and dockets:** Colorado Republican Federal Campaign Committee v. Federal Election Commission, No. 95-489; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-26; argued 1996-04-15.
 **Result:** Vacate the Tenth Circuit's adverse enforcement judgment and remand, 6–3. Six Justices protect the independent advertisement; neither the complete narrower framework nor the broader coordinated-party-expression rule commands a majority.
-**Version / lineage:** Original chunk 10 assembly from the frozen neutral, supplemental neutral validation and reconciled Associate commitments, followed by the approved scoped Stone supplement. No prior adjudication is replaced. Durable filesystem Record; operator integration, verification and commitment pending. No Git operation or commit validity is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -51,7 +51,7 @@ The Public Projection's Holdings block states the controlling rules, explanation
 
 Breyer is the strongest alternative: his independently frozen fit analysis also supports the narrow approach. O'Connor's own MCFL treatment supplies the more direct preexisting campaign-finance distinction for the shared independent-speech holding and its express contribution-channel qualifications. Souter is also qualified. Choosing O'Connor does not manufacture agreement on Parts II–III or use authorship to convert the broader three into narrow-framework supporters. Kennedy's own Austin dissent and frozen party-expression distinction fit the concurrence that Scalia and Thomas affirmatively support. Stevens's established institutional and anti-circumvention position, now constrained by his actual Day position, fits the common dissent. Historical Colorado authorship and joins supplied no assignment premise.
 
-The assignment-only baseline `../freeze/OT_1995CHUNK10_ASSIGNMENT_BASELINE.md` preserves and verifies the source statements for 101 OT1994 and 118 pre-chunk-10 OT1995 Records. It reports 93 named prior Chief assignments, maximum Souter 18, and 95 named current Chief assignments, maximum O'Connor 25. The identified unattributed institutional opinions remain unnamed. This wholly Associate assignment adds zero to the Chief's census; the dissent and concurrence add no Chief assignments. No Git order or hash existence has been certified.
+The assignment-only baseline `../freeze/OT_1995CHUNK10_ASSIGNMENT_BASELINE.md` preserves and verifies the source statements for 101 OT1994 and 118 pre-chunk-10 OT1995 Records. It reports 93 named prior Chief assignments, maximum Souter 18, and 95 named current Chief assignments, maximum O'Connor 25. The identified unattributed institutional opinions remain unnamed. This wholly Associate assignment adds zero to the Chief's census; the dissent and concurrence add no Chief assignments.
 
 | Justice | Frozen reconciled ground and barrier | Final compatibility and scope |
 |---|---|---|
@@ -93,7 +93,7 @@ The frozen neutral packet and its supplemental validation supply the accepted re
 
 Primary public anchors are the Tenth Circuit opinion, 59 F.3d 1015, the District Court opinion, 839 F. Supp. 1448, the IA No.95-489 record and the official 1994 §441a. The reconciliation's official U.S. Reports and Cornell materials establish only the historical positions used in the audit, not governing law in this decision. The frozen handoffs supply date-eligible Justice-specific source support. Assembly read the handoffs and applicable governing instructions; it does not claim independent complete rereading of every report or source PDF.
 
-No material fact, new procedural default, dollar-specific penalty, or newly supplied statutory exception is assumed. Final compatibility, nine-seat participation, the six/three judgment arithmetic, all partial joins, the absence of an unsupported majority framework, assignment seniority and the eleven-block interface were checked during assembly. Whole-term tooling, workspace integration and generated Render Input remain for control. The Record is durably written at this natural path, pending operator verification and commitment; no Git verification occurred. Rendering remains a separate task.
+No material fact, new procedural default, dollar-specific penalty, or newly supplied statutory exception is assumed. Final compatibility, nine-seat participation, the six/three judgment arithmetic, all partial joins, the absence of an unsupported majority framework, assignment seniority and the eleven-block interface were checked during assembly. Whole-term tooling, workspace integration and generated Render Input remain for control. The Record is durably written at this natural path. Rendering remains a separate task.
 
 ## Public Projection
 

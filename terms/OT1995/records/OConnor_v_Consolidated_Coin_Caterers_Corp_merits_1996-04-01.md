@@ -1,7 +1,7 @@
 **Case and dockets:** O'Connor v. Consolidated Coin Caterers Corp., No. 95-354; 517 U.S. 308; October Term 1995.
 **Event and date:** Argued merits decision, 1996-04-01; argued February 27, 1996.
 **Result:** Reversed and remanded, 9–0, as to the reviewed affirmance of ADEA merits summary judgment. The discovery and postjudgment rulings remain undisturbed.
-**Version / lineage:** Initial adjudication; supersedes no prior Record. Assembled from the reconciled commitments frozen at b122ff3 and the approved Stone supplement.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -66,7 +66,7 @@ The Public Projection's Holdings, Precedent Treatment and Law After Decision blo
 
 Source-to-fact support and limits remain in the neutral validation: complete lower opinion and appendix support procedural grounds; bounded safe merits/reply materials support competing record accounts and scope; the official §§623/631 supplement supports statutory text and notes. This assembly relies on that documented primary coverage and does not claim a fresh reading of every underlying evidentiary item. The full district evidentiary record, additional discovery/deposition materials and authorized postjudgment review remain unavailable. They bar expanded factfinding or relief, not the supported legal correction. The later benefit amendments are not retroactively imported.
 
-**Validation status:** Assembly checks pass: the reconciled, independent, neutral-validation, statutory-validation, April 1 freshness and March 27 baseline hashes match their supplied values; the repository parser accepts the natural-key event; the PUBLIC handoff is an exact extraction with eleven blocks in order; local links and public-source boundaries pass. The three controlling explanations contain 183, 217 and 204 words. Nine judgment participants, eight complete Associate joins, the exact Stone partial join, the sixteen-year age difference and Chief assignment 47/O'Connor 15 reconcile. Independent read-only review found no material legal or fidelity defect, confirmed the author-fit basis and found no missing material qualification from omission of unused background. Root retains Git commitment, workspace synchronization and full-term validation; those subsequent operations are not claimed here. No original brief, frozen input, prior Record, foundation or state file is changed.
+**Validation status:** Assembly checks pass: the reconciled, independent, neutral-validation, statutory-validation, April 1 freshness and March 27 baseline hashes match their supplied values; the repository parser accepts the natural-key event; the PUBLIC handoff is an exact extraction with eleven blocks in order; local links and public-source boundaries pass. The three controlling explanations contain 183, 217 and 204 words. Nine judgment participants, eight complete Associate joins, the exact Stone partial join, the sixteen-year age difference and Chief assignment 47/O'Connor 15 reconcile. Independent read-only review found no material legal or fidelity defect, confirmed the author-fit basis and found no missing material qualification from omission of unused background. Root retains workspace synchronization and full-term validation; those subsequent operations are not claimed here. No original brief, frozen input, prior Record, foundation or state file is changed.
 
 ## Public Projection
 

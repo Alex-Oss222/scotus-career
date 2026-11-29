@@ -164,7 +164,7 @@ Facts and competing paths: [final June23 neutral packet](../freeze/OT_1996CHUNK1
 
 The judgment below is Coeur d’Alene Tribe of Idaho v. Idaho, 42 F.3d 1244 (9th Cir. 1994). The complaint and lower opinion identify the 1873 Executive Order, Act of March 3, 1891 and alternative aboriginal-title theory. Their sufficiency to survive pleading dismissal establishes neither tribal ownership nor the navigability or prestatehood-disposition facts necessary to decide it. The separate United States suit concerns a smaller area and supplies no entered title judgment in this record.
 
-Status: assembly completed and Record written for the chunk integration checks. Final compatibility, the four required opening labels, eleven ordered public blocks, exact controlling/public Holdings identity, opinion/coalition arithmetic and explanation ceilings were checked on readback. Fresh assignment evidence is linked above. The public holdings are copied from the controlling-law block, not separately composed. No earlier Record or adjudication is replaced. Operator Git verification and commitment remain external to this Run; no Git verification or commit is claimed.
+Status: assembly completed and Record written for the chunk integration checks. Final compatibility, the four required opening labels, eleven ordered public blocks, exact controlling/public Holdings identity, opinion/coalition arithmetic and explanation ceilings were checked on readback. Fresh assignment evidence is linked above. The public holdings are copied from the controlling-law block, not separately composed. No earlier Record or adjudication is replaced.
 
 ### Assembly input integrity
 

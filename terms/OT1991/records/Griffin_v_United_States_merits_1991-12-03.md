@@ -11,7 +11,7 @@
 Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participated. Thomas did not participate because argument preceded his oath. Quorum present; five votes controlled. Section 371, *Winship*, *Jackson*, *Stromberg*, *Yates*, *Turner*, and date-eligible *Schad* supplied the law. *MCorp* created no relevant dependency.
 
 ## Stone
-Approved version 1 controls. Stone voted to affirm and joined Scalia's opinion in full. He did not reach a freestanding Sixth Amendment issue or change proof, element, unanimity, or harmless-error rules.
+Stone voted to affirm and joined Scalia's opinion in full. He did not reach a freestanding Sixth Amendment issue or change proof, element, unanimity, or harmless-error rules.
 
 ## Public action, judgment, and opinions
 Affirmed 8-0 in the judgment. Scalia delivered the opinion of the Court, joined by Stone, White, Stevens, O'Connor, Kennedy, and Souter. Blackmun concurred in the judgment in a separate opinion, accepting the disposition while declining portions of the historical/common-law rationale. Thomas took no part.

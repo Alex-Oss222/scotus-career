@@ -1,7 +1,7 @@
 **Case and dockets:** North Carolina Session Laws 1995, chapter 424, Senate Bill 836; amendments to G.S. 49-14(c) and (d); no Court docket.
 **Event and date:** Admitted statutory source; effectiveness 1995-10-01; ratified July 12, 1995.
 **Result:** The revised paternity-action provisions apply to actions commenced on or after October 1, 1995, but before October 1, 1998, without regard to the putative father's date of death; the act expires October 1, 1998. No Court action occurs.
-**Version / lineage:** Initial Admitted Source Record and explicit late chronology insertion during chunk 2 under Engine section 2. No completed adjudication is changed or superseded. Operator verification and commitment remain pending under the no-Git instruction.
+**Version / lineage:** Original source admission.
 
 ## Authority and operative text
 
@@ -35,7 +35,7 @@ Lawrence is the identified later matter for which the source may be relevant. It
 
 ## Research cutoff and validation
 
-Research cutoff: October 1, 1995 for this source's operative law; July 12, 1995 enactment and October 1 effectiveness are verified from the official complete instrument. Later amendments are excluded. The text is durably preserved here and in the official source. No Git command or commit-object verification was performed. A sanitized copy of the following projection is available to clean continuation contexts.
+Research cutoff: October 1, 1995 for this source's operative law; July 12, 1995 enactment and October 1 effectiveness are verified from the official complete instrument. Later amendments are excluded. The text is durably preserved here and in the official source. A sanitized copy of the following projection is available to clean continuation contexts.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Reich v. Collins, No. 93-908.
 **Event and date:** Merits decision, 1994-12-06; October Term 1994, chunk 1.
 **Result:** Denial of constitutionally adequate backward-looking relief reversed; remanded, 9–0.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed. Ninth-audit F01 clerical correction: spacing/citation typography. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -11,7 +11,7 @@ Opening authority is the synchronized September 28, 2026 edition of Holdings, St
 
 The seated roster at argument and decision is Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer, subject only to the case-specific exclusion stated below. Breyer took office August 3, 1994. The August 3 circuit allotment and standing referral practice remain unchanged. Six qualified Justices constitute a quorum; five votes suffice for a judgment of either the nine-participant or eight-participant Court here. Merits posture is established by the admitted inventory and frozen packets; no grant date, new grant, petition poll, or earlier post-divergence Supreme Court action is invented.
 
-No Git command was used. This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
+This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
 
 ## Participation and law entering the event
 
@@ -87,13 +87,13 @@ Stone is in the unanimous judgment coalition and assigns the opinion to O'Connor
 
 [Georgia's 1993 judgment](https://static.case.law/ga/263/html/0602-01.html) and [1992 opinion](https://static.case.law/ga/262/html/0625-01.html) establish the lower posture and reproduce the refund statute. [McKesson](https://static.case.law/us/496/html/0018-01.html) supplies the controlling remedial framework. No decision depends on unverified historical details of a particular protest, limitation, bond or stay provision. No refund amount is established. No decisional quotation is supplied.
 
-Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. No Git provenance check is claimed. Exact event research cutoff: 1994-12-06. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
+Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. Exact event research cutoff: 1994-12-06. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
 
 **Internal render classification:** compact — unanimous judgment, unchanged governing proposition and remedy, and no material non-Stone departure.
 
 
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

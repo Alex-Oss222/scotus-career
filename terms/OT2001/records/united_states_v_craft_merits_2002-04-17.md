@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Craft, No. 00-1831
 **Event and date:** Merits decision, 2002-04-17; October Term 2001, chunk 4.
 **Result:** Reversed and remanded, 6–3.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

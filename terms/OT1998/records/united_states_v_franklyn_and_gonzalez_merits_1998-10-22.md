@@ -68,7 +68,7 @@ No historical Supreme Court merits comparator exists. The Second Circuit affirma
 
 ## Validation and integration
 
-The [validation receipt](../freeze/FRANKLYN_ASSEMBLY_VALIDATION.md) records actual checks of labels, public blocks, counts and joins, exact effective-copy identity, all C1-C8 limits, explanation ceilings and frozen identities. Root handles workspace and chunk-handoff integration. No Git command, commit or commit-existence check is claimed. No source, controlled-choice or assembly blocker remains.
+The [validation receipt](../freeze/FRANKLYN_ASSEMBLY_VALIDATION.md) records actual checks of labels, public blocks, counts and joins, exact effective-copy identity, all C1-C8 limits, explanation ceilings and frozen identities. Root handles workspace and chunk-handoff integration. No source, controlled-choice or assembly blocker remains.
 
 ## Pre-validation completeness clarification
 

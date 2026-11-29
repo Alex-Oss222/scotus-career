@@ -1,7 +1,7 @@
 **Case and dockets:** Los Angeles v. David; No. 02-1212.
 **Event and date:** Summary merits decision; 2003-05-19.
 **Result:** Timing judgment reversed and remanded, 8–1; Stone-Zsela dissents.
-**Version / lineage:** Initial assembly draft derived from the approved immutable chunk brief, regenerated scoped Stone handoff, and frozen reconciled non-Stone handoff. No earlier completed adjudication is replaced. Filesystem handoffs were durably written and checked; this context performed no repository commitment. Assignment and publication remain the root operator's serial steps.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

@@ -1,7 +1,7 @@
 **Case and dockets:** First Options of Chicago, Inc. v. Kaplan; No. 94-560.
 **Event and date:** Merits decision; 1995-05-22; OT1994, chunk 6.
 **Result:** AFFIRMED, 9-0 on both arbitrability and appellate-review components.
-**Version / lineage:** Initial adjudication; supersedes no completed Record. Scalia Nebraska provisional exclusion was repaired in reconciliation, not by adjudication correction. Close-audit correction 2026-09-30 (F08): historical-departure label for Stone’s reserved rationale join; replaces the prior wording in place without a new adjudication. Ninth-audit F01 clerical correction: spacing/citation typography. Adjudication unchanged; operator verification and commitment remain deferred. Tenth-audit F01 clerical correction (2026-09-30): residual spacing/citation typography only; prior text replaced in place. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03): audited citation symbols and missing spaces corrected; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -127,11 +127,11 @@ Historical reconciliation: All eight match historical delegation and ordinary-re
 
 AT&T Technologies and Volt supply consent authorities; effective Allied-Bruce and Mastrobuono apply at stated scope. The [Archive item](https://archive.org/details/micro_IA40385013_0560) identifies petition, briefs and appendix. No absent broad-clause application or independent nonsignatory theory is established.
 
-Cutoff predecision 1995-05-22; modern retrieval is provenance only. Wilson/First Options Archive availability verified, not complete independent PDF reading; no transcript facts inferred. Nebraska source supports leave, not hydrologic merits. Assembly checks cover votes, scope and identical kernel/public holdings; operator term checks and Git commitment remain. This natural-key file becomes authoritative once validated and committed. No render or workspace was written here.
+Cutoff predecision 1995-05-22; modern retrieval is provenance only. Wilson/First Options Archive availability verified, not complete independent PDF reading; no transcript facts inferred. Nebraska source supports leave, not hydrologic merits. Assembly checks cover votes, scope and identical kernel/public holdings; operator term checks remain. This natural-key file becomes authoritative once validated. No render or workspace was written here.
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

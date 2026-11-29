@@ -1,7 +1,7 @@
 **Case and dockets:** Gustafson v. Alloyd Co., No. 93-404; October Term 1994.
 **Event and date:** Merits decision, 1995-02-28; argued 1994-11-02.
 **Result:** Reverse the Seventh Circuit and remand, 5-4; dismiss the section 12(2) claim based on this acquisition agreement, preserving independent claims for their proper treatment.
-**Version / lineage:** Completed, preserved and validated Canonical Decision Record; initial adjudication, no superseded adjudication. Chronology review complete; repository verification and commitment remain with the operator. Close-audit correction 2026-09-30 (seventh audit, F06): current completion and validation status replaces the prior draft/promotion wording in place without a new adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 

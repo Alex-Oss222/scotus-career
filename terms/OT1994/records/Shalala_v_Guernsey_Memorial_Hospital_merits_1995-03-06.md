@@ -1,7 +1,7 @@
 **Case and dockets:** Shalala v. Guernsey Memorial Hospital, No. 93-1251; October Term 1994.
 **Event and date:** Merits decision, 1995-03-06.
 **Result:** Reversed and remanded on advance-refunding cost timing, 5–4; the Secretary’s timing determination is sustained. The distinct interest-offset disposition remains untouched.
-**Version / lineage:** Completed Canonical Decision Record promoted from the initial draft; no earlier adjudication superseded. Chronology clearance and application to current term law are complete. Repository verification and commitment of this correction remain with the operator. User-authorized nonadjudicative correction, 2026-09-30 (F07, F08, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and questions
 

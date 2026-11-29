@@ -1,7 +1,7 @@
 **Case and dockets:** Wharf (Holdings) Ltd. v. United International Holdings, Inc.; No. 00-347.
 **Event and date:** Merits decision; 2001-05-21.
 **Result:** Affirmed on the reviewed securities issue, 9-0.
-**Version / lineage:** Initial decision; supersedes no prior completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and legal basis
 
@@ -63,7 +63,7 @@ Remand work: The mandate leaves the reviewed securities determination in place. 
 
 ## Audit annex: frozen commitments and reconciliation
 
-Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_wharf.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen. No git operation is claimed or performed; repository verification is left to the operator.
+Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_wharf.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen.
 
 ### Wharf — frozen historical reconciliation
 

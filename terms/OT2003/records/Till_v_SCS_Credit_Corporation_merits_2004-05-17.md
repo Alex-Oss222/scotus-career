@@ -1,7 +1,7 @@
 **Case and dockets:** Till v. SCS Credit Corp.; No. 02-1016
 **Event and date:** Merits decision; 2004-05-17
 **Result:** Reversed and remanded, 6–3; five Justices adopt prime plus supported risk, Thomas concurs in the judgment.
-**Version / lineage:** Original Run adjudication, finalized through separately reconciled assembly circulation before chunk validation. Original frozen handoffs and the prior validation remain preserved; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

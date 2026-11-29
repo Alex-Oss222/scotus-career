@@ -1,7 +1,7 @@
 **Case and dockets:** Akins v. FEC; D.C. Circuit No. 94-5088; 101 F.3d 731, amended January 3, 1997; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision, 1997-06-25; October Term 1996, chunk 12, matter 142.
 **Result:** Standing and legal review affirmed, 7–2; bounded statutory-construction judgment affirmed and remanded, 5–4, with distinct narrower positions.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 
@@ -106,7 +106,7 @@ Section 441b(b)(2) separately excludes communications on any subject by a corpor
 
 ## Validation and durable status
 
-First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control. Git was not invoked and Git-dependent provenance verification is deferred under the user's prohibition.
+First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control.
 
 ## Public Projection
 

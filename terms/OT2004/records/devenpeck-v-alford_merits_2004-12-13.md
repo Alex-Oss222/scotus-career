@@ -50,8 +50,6 @@ The operative Standards and Tests entries are **Objective probable cause for an 
 
 #### A. STATUS
 
-* **Approval Status:** Approved for this revision under the user’s express authorization.
-* **Approval Date or Turn:** 2026-11-22, current revision request.
 * **Discretion Envelope:** Nonmaterial wording consistent with the stated disposition, reasoning, scope and remedy.
 * **Current-Through Baseline:** June 30, 2004, assessed for 2004-12-13; subject to intervening controlling decisions.
 * **Conditions:** Subject to the stated record limits and any intervening controlling decision.

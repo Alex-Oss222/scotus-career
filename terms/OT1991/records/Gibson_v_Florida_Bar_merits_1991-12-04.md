@@ -16,7 +16,7 @@
 
 ## Stone
 
-- Section II version 1 is approved by direct user instruction. Stone votes to reverse the delayed-protection and issue-by-issue-objection components, affirm rejection of facial panel disqualification, and remand for prospective relief.
+- Section II is approved by direct user instruction. Stone votes to reverse the delayed-protection and issue-by-issue-objection components, affirm rejection of facial panel disqualification, and remand for prospective relief.
 - Fixed rules: known dissenters' reasonably disputed funds must be protected before use; a general objection suffices; advance reduction or adequate escrow remains available; Bar membership alone does not establish panel bias. Preserve the lower court's interest correction. No retroactive damages, universal opt-in system, categorical panel approval, or ruling on every lobbying activity.
 - Stone authors the Court's opinion. Only nonmaterial wording within the approved envelope was used.
 

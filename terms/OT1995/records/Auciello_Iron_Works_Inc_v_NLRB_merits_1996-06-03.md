@@ -1,7 +1,7 @@
 **Case and dockets:** Auciello Iron Works, Inc. v. NLRB, No. 95-668; 517 U.S. 781.
 **Event and date:** Argued merits decision, 1996-06-03; October Term 1995; argued April 22, 1996.
 **Result:** Affirmed, 9–0; the Board permissibly bars this postacceptance good-faith-doubt defense based on previously known evidence, and the existing enforcement order remains intact with its qualifications.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

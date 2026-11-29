@@ -1,7 +1,7 @@
 **Case and dockets:** Lebron v. National Railroad Passenger Corp., No. 93-1525.
 **Event and date:** Merits decision; 1995-02-21; October Term 1994, chunk 2.
 **Result:** The Second Circuit judgment is reversed and the case remanded, 8–1, for adjudication of the First Amendment claim treating Amtrak as governmental. The Court does not decide whether rejection of the advertisement violated the First Amendment or order its display.
-**Version / lineage:** Original adjudication; supersedes nothing. Durable file preservation; no Git command or Git-backed preservation claim. Operator repository commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event and law-entering kernel
 
@@ -113,7 +113,7 @@ No roster, allotment, standing-practice, or new external-event change is propose
 
 Research cutoff: immediately before February 21, 1995. The refreshed neutral validator checked the complete lower opinions; the historical reconciler used the official U.S. Reports comparator only for comparison, not earlier authority. Original party documents remain uncertified as described in the handoffs. This assembly did not independently retrieve their text or invent additional contents. The bounded deliberate-disavowal fact is sufficient for the chosen procedural paths without deciding a different-wording, reliance-prejudice, factual-stipulation, or additional-concession question.
 
-Final assembly status: final compatibility, approved-core revalidation, actual earlier-law comparison, eleven-block completeness, exact internal/public Holdings identity, controlling-explanation lengths, and named vote/join arithmetic are complete. The Record is durably file-preserved and effective from February 21, 1995. Final aggregate check_term, workspace publication, and generated Render Input identity checks remain with the parent operator; no Git verification or commitment is claimed. Durable Record path: terms/OT1994/records/Lebron_v_National_Railroad_Passenger_Corp_merits_1995-02-21.md.
+Final assembly status: final compatibility, approved-core revalidation, actual earlier-law comparison, eleven-block completeness, exact internal/public Holdings identity, controlling-explanation lengths, and named vote/join arithmetic are complete. The Record is durably file-preserved and effective from February 21, 1995. Final aggregate check_term, workspace publication, and generated Render Input identity checks remain with the parent operator. Durable Record path: terms/OT1994/records/Lebron_v_National_Railroad_Passenger_Corp_merits_1995-02-21.md.
 
 ## Adaptive audit annex
 
@@ -129,9 +129,9 @@ Two lawful reach paths and the structural/private-conduct merits paths are prese
 
 # Lebron — refreshed independent commitments, OT1994 chunk 2
 
-**Status:** Frozen refreshed independent modeling handoff, September 28, 2026; not a Decision Record, historical reconciliation, opinion assignment or current law. The refreshed neutral packet governs the procedural framing; the earlier packet and earlier commitments, which this context has not read, are not edited. Durable file preservation is performed here; the parent operator handles repository commitment.
+**Status:** Frozen refreshed independent modeling handoff, September 28, 2026; not a Decision Record, historical reconciliation, opinion assignment or current law. The refreshed neutral packet governs the procedural framing; the earlier packet and earlier commitments, which this context has not read, are not edited. Durable file preservation is performed here.
 
-**Mode and scope:** Fresh scoped independent-model context under Engine §3B. It received the governing foundation rules, the [Lebron neutral refresh](../freeze/OT_1994CHUNK2_LEBRON_NEUTRAL_REFRESH.md), the original validated C common controls and Lebron section, the permitted focused/current C public-law slices, the frozen opening neutral projection, and public supplements containing Tome, Young, Asgrow and Mezzanatto. It did not open combined briefs, private positions, current-case comparator, reconciliation, earlier commitments, raw Records, exposure/control logs or current-case Supreme Court sources. General model knowledge cannot be erased; the conclusions below rest on the supplied neutral record and eligible law. No Git command or delegated agent was used.
+**Mode and scope:** Fresh scoped independent-model context under Engine §3B. It received the governing foundation rules, the [Lebron neutral refresh](../freeze/OT_1994CHUNK2_LEBRON_NEUTRAL_REFRESH.md), the original validated C common controls and Lebron section, the permitted focused/current C public-law slices, the frozen opening neutral projection, and public supplements containing Tome, Young, Asgrow and Mezzanatto. It did not open combined briefs, private positions, current-case comparator, reconciliation, earlier commitments, raw Records, exposure/control logs or current-case Supreme Court sources. General model knowledge cannot be erased; the conclusions below rest on the supplied neutral record and eligible law. No delegated agent was used.
 
 **Event and participation:** No. 93-1525; supplied argument November 7, 1994 and scheduled merits event February 21, 1995. All eight associates are eligible. There is no modeled Chief Justice position and no final Court tally or author. External cutoff is immediately before February 21, 1995, excluding this matter's Supreme Court decision and later material. The actual additional public law reviewed comprises Tome, Young, Asgrow and Mezzanatto through January 18, 1995, rather than certification that every earlier event is already complete. Later effective-law review remains necessary before assembly. Uncoordinated February 21 matters supply no earlier authority by processing order.
 
@@ -240,7 +240,7 @@ The [public supplement before January 23](../entering-law/OT_1994CHUNK2_EFFECTIV
 
 **Remaining chronology limit:** The parent is completing other January 18 matters. Those actual public holdings, and every material admitted earlier-effective change through February 20, must be checked before assembly. A material new premise requires clean refresh and new commitments; otherwise the parent may record a nonmateriality check. This handoff does not certify a complete February 21 entering-law baseline.
 
-**Validation performed:** Eight distinct associate sections; reachability, actor and remedy commitments kept separate; both reach paths tested; reported express disavowal preserved without enlarging it; statutory categories and appointment details preserved; no automatic injunction; actual Mezzanatto analogy examined Justice by Justice; no private or historical current-case sources consulted. No Git commitment or historical reconciliation was performed by this context.
+**Validation performed:** Eight distinct associate sections; reachability, actor and remedy commitments kept separate; both reach paths tested; reported express disavowal preserved without enlarging it; statutory categories and appointment details preserved; no automatic injunction; actual Mezzanatto analogy examined Justice by Justice; no private or historical current-case sources consulted. No historical reconciliation was performed by this context.
 
 
 ### Frozen final reconciliation (substance unchanged; file links rebased for Record location)
@@ -249,7 +249,7 @@ The [public supplement before January 23](../entering-law/OT_1994CHUNK2_EFFECTIV
 
 **Achieved scope:** Seven non-Stone Justices support reaching the governmental-entity argument, the bounded structural-status ground, and reversal with remand. O'Connor supports a prudential refusal of the deliberately disavowed entity argument and affirmance on the preserved conduct-attribution theory. These are final reconciled non-Stone positions on the corrected packet and the actual earlier law reviewed here. No Stone position, opinion assignment, author, full-Court judgment tally or final published opinion form is supplied.
 
-**Preservation and boundary:** New immutable reconciliation handoff. The original C packet and commitments, partial C reconciliation, clean neutral refresh, and refreshed commitments remain unchanged. This context received no private Stone supplement, combined brief, raw Record, assembly material or control log. Prior public holdings and published positions are current-law inputs, not private Stone material. No Git command or script invoking Git was run; file preservation is achieved and operator repository commitment remains pending.
+**Preservation and boundary:** New immutable reconciliation handoff. The original C packet and commitments, partial C reconciliation, clean neutral refresh, and refreshed commitments remain unchanged. This context received no private Stone supplement, combined brief, raw Record, assembly material or control log. Prior public holdings and published positions are current-law inputs, not private Stone material. File preservation is achieved.
 
 ## Inputs, event and temporal limit
 
@@ -338,7 +338,7 @@ Eight final rows are present; seven support reachability, structural status and 
 
 All eight judgment positions match their historical counterparts after source correction. The changed supplied scope is reflected expressly in O'Connor's narrower procedural rationale and in the seven's scope reasoning; it is not concealed by calling the whole case unchanged. The original unsupported eight-reversal inference is preserved historically in its original file and is superseded for prospective assembly by this completed corrected reconciliation, without retroactively changing an adjudication.
 
-Still pending: actual later earlier-effective public-law comparison; Stone assembly, assignment and final opinion compatibility; complete Record validation; operator Git commitment and coordinated term checks. The title's final designation refers to the non-Stone reconciliation on the identified baseline, not completion of those separate tasks.
+Still pending: actual later earlier-effective public-law comparison; Stone assembly, assignment and final opinion compatibility; complete Record validation; coordinated term checks. The title's final designation refers to the non-Stone reconciliation on the identified baseline, not completion of those separate tasks.
 
 
 ## Public Projection

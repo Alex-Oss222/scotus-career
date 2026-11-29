@@ -1,7 +1,7 @@
 **Case and dockets:** Frew v. Hawkins; No. 02-628; 540 U.S. 431.
 **Event and date:** Merits decision; 2004-01-14; October Term 2003, chunk 3.
 **Result:** Reverse the categorical immunity ruling and remand for decree enforcement and the remaining compliance and remedial work, 9–0.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

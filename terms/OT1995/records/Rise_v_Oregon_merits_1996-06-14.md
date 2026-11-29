@@ -1,7 +1,7 @@
 **Case and dockets:** Rise v. Oregon; review of Ninth Circuit No. 93-35521, 59 F.3d 1556. No separate Supreme Court docket is supplied.
 **Event and date:** Merits decision, 1996-06-14; October Term 1995.
 **Result:** Fourth Amendment ruling reversed and remanded, 6–3; general-process ruling vacated and conditionally remanded, 5–4; ex post facto ruling and Milligan's judgment for Knox and Pearce affirmed, each 9–0.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 validated neutral, independent and reconciled Rise freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; repository verification and commit remain for the operator.
+**Version / lineage:** Original decision.
 
 ## Event, supported record and entering law
 
@@ -59,7 +59,7 @@ The narrow process decree does not invent a personal exception claim, denial of 
 
 The [validated packet](../freeze/OT_1995CHUNK8_RISE_NEUTRAL_VALIDATED.md), [authority receipt](../research/chunk8-model-b/AUTHORITY_SUPPORT.md) and [comparator verification](../freeze/OT_1995CHUNK8_BC_COMPARATOR_VERIFIED.md) document complete lower writings and notes, official Oregon text and own-Justice sources. The published recitation supports this assigned review; complete Supreme Court petition, briefing and appendix recovery is not claimed. The adopted reconstruction adds only the supplied event and channel, not facts. Modern editorial attribution is not relied on.
 
-Research cutoff is immediately before June 14, 1996, using effective earlier public law through June 13. Assembly checked nine-person participation, 6–3/5–4/9–0/9–0 arithmetic, component assignment authority, all joins, exact statutory qualifications, the live-claim condition and plaintiff/defendant remedy limits. No missing source stops these bounded determinations. Broader findings about actual exception denial, procedure adequacy, genetic misuse, segregation conditions or a new causal act are not made. This Record claims no Git-object check, repository commit, public Render or completed term-wide validation.
+Research cutoff is immediately before June 14, 1996, using effective earlier public law through June 13. Assembly checked nine-person participation, 6–3/5–4/9–0/9–0 arithmetic, component assignment authority, all joins, exact statutory qualifications, the live-claim condition and plaintiff/defendant remedy limits. No missing source stops these bounded determinations. Broader findings about actual exception denial, procedure adequacy, genetic misuse, segregation conditions or a new causal act are not made. This Record claims no public Render or completed term-wide validation.
 
 ## Public Projection
 

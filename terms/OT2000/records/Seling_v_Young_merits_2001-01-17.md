@@ -1,7 +1,7 @@
 **Case and dockets:** Seling v. Young, No. 99-1185.
 **Event and date:** Merits decision; 2001-01-17; argued October 31, 2000; October Term 2000, chunk 2.
 **Result:** Affirm the punishment-remand portion and return for proceedings under the governing actual-operation and remedy rules, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Friends of the Earth, Inc. v. Laidlaw Environmental Services (TOC), Inc.; No. 98-822
 **Event and date:** Plenary merits decision, 2000-01-12; October Term 1999, chunk 1.
 **Result:** Reversed and remanded, 7–2; district penalty judgment returned to ordinary unresolved appellate review.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -49,7 +49,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The final clean original-record validation and Laidlaw JA receipt govern the corrected counts, district-judgment dates, state decree, member/deposition source limits and closure timeline. Both merits briefs, petition, JA and the identified mootness submissions were read in clean source contexts; assembly does not claim personal review of unrecovered affidavits, depositions or the oral standing ruling. No source gap establishes default. The statutory diligent-prosecution defense and scientific/member-use distinctions remain separate. The separately frozen Laidlaw remedy clarification is copied mechanically into the annex and controls the old A3 terminology and A5 ambiguity; no original freeze is rewritten.
 
-Research cutoff: 2000-01-12. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 2000-01-12. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

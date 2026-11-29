@@ -1,7 +1,7 @@
 **Case and dockets:** In re Prudential Insurance Co. of America Sales Practice Litigation; review of 261 F.3d 355 (3d Cir. 2001). No Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** Reversed in part and remanded, 9–0, removing the categorical evidence restriction while preserving the settlement and lawful enforcement.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

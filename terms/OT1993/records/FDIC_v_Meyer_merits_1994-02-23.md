@@ -1,7 +1,7 @@
 **Case and dockets:** FDIC v. Meyer; No. 92-741.
 **Event and date:** Merits decision; 1994-02-23; OT1993.
 **Result:** Ninth Circuit agency damages judgment reversed, 9–0.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durable filesystem record for operator review; no Git operation or repository commitment is claimed, under the user's express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -140,7 +140,7 @@ Research cutoff: immediately before February 23, 1994. The [official report, 510
 
 Actual statutes are former 12 U.S.C. §1725(c)(4), the FSLIC receivership provision and 1989 succession, 28 U.S.C. §§1346(b), 2679(a), and the separately distinguished §2679(b)(1). No later Bivens restriction enters the holding. The actual Albright public handoff and reconciled check were examined for a concrete intervening-law effect; none changes these grounds.
 
-Validation: all nine participants support the single reversal, each of the four controlling propositions and both independent grounds; opinion joins and author reconcile. Every controlling explanation is separately supplied, all six FTCA category conditions and all three Burr restriction grounds are stated, and the identical holdings text is copied to the Public Projection. The record is a durable filesystem handoff; complete-chunk checks and coordinated workspace publication remain for the root operator. No Git or render action is claimed.
+Validation: all nine participants support the single reversal, each of the four controlling propositions and both independent grounds; opinion joins and author reconcile. Every controlling explanation is separately supplied, all six FTCA category conditions and all three Burr restriction grounds are stated, and the identical holdings text is copied to the Public Projection. The record is a durable filesystem handoff; complete-chunk checks and coordinated workspace publication remain for the root operator. No render action is claimed.
 
 ## Public Projection
 

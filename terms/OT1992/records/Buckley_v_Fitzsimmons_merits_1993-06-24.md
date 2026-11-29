@@ -2,7 +2,7 @@
 
 Natural event key: Buckley v. Fitzsimmons, No.91-7849, merits disposition, 1993-06-24, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Imbler protects advocacy intimately associated with the judicial phase, includin
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II v1.2: reverse both challenged absolute-immunity rulings; preserve genuine advocacy preparation, other defenses and proof of injury. No general falsification exception to otherwise protected testimony or advocacy, no revision of qualified immunity. Chronology informs function rather than establishing a universal cutoff. The stated remand is fully supported; no fallback used.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II: reverse both challenged absolute-immunity rulings; preserve genuine advocacy preparation, other defenses and proof of injury. No general falsification exception to otherwise protected testimony or advocacy, no revision of qualified immunity. Chronology informs function rather than establishing a universal cutoff. The stated remand is fully supported; no fallback used.
 
 ## Approved Stone supplement — verbatim input
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** Buckley v. Fitzsimmons; No. 91-7849; event 1993-06-24.  
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-24 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  
 

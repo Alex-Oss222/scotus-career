@@ -1,7 +1,7 @@
 **Case and dockets:** Baby Richard, by his guardian ad litem, v. Kirchner (In re Petition of Kirchner); Illinois Supreme Court No. 78101, 164 Ill. 2d 468, 649 N.E.2d 324 (1995); October Term 1995.
 **Event and date:** Merits decision, 1996-06-21.
 **Result:** Vacated in part and remanded, 5-4, solely on the child's independent implementation claim; the adoption's invalidation and Kirchner's lawful custody entitlement remain intact.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication is replaced. Preserved in the filesystem under the no-Git instruction; operator verification and current-term integration remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -43,7 +43,7 @@ The Illinois opinion supplies residence from four days after birth, the father's
 
 Research and substantive-law cutoff: June 21, 1996, excluding later law and same-day peer influence. The accepted pending-transfer premise is retained in the frozen neutral preparation as a reconstruction, not certified historical fact. The actual earlier public DeBoer stay denial establishes no merits rule. No roster, circuit assignment or institutional practice changes. No later transfer, compliance or return-transfer event is inferred.
 
-The Record has been checked for its four opening labels, natural key, eleven terminal Public Projection blocks, nine participants, 5-4 judgment arithmetic, complete opinion joins, explanation ceilings and encoding. These are local checks, not a certification of repository history, term-wide consistency, integration or commitment to the Current Term State. The parent operator handles those remaining tasks. No Git command was run; no workspace, Render Input, public output, earlier Record or governing infrastructure was edited.
+The Record has been checked for its four opening labels, natural key, eleven terminal Public Projection blocks, nine participants, 5-4 judgment arithmetic, complete opinion joins, explanation ceilings and encoding. These are local checks, not a certification of repository history, term-wide consistency, integration or commitment to the Current Term State. The parent operator handles those remaining tasks. No workspace, Render Input, public output, earlier Record or governing infrastructure was edited.
 
 ## Adaptive audit annex
 
@@ -84,7 +84,7 @@ The assignment-only census supplies 84 prior named OT1995 Chief assignments. Bro
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

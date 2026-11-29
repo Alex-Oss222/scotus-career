@@ -1,7 +1,7 @@
 **Case and dockets:** FDA v. Brown & Williamson Tobacco Corp.; No. 98-1152.
 **Event and date:** Merits decision; 2000-03-21; October Term 1999.
 **Result:** Fourth Circuit affirmed, 5-4; August 28, 1996 rule remains invalid for want of asserted FDCA authority over tobacco as customarily marketed.
-**Version / lineage:** Original decision; durable filesystem preservation pending operator repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -196,7 +196,7 @@ O'Connor, Scalia, Kennedy and Thomas join the complete lead, with the new missio
 
 Every Associate's judgment matches the historical alignment, but only the supported grounds are retained. Historical authorship is not imported. Removal of the later mission and a universal MCI magnitude reading does not remove the affirmers' sufficient older-law ground; the four dissenters' historical independent coverage/compliance ground remains without optional cessation. No material outcome departure is claimed. Research cutoff: March 21, 2000. Complete historical majority/dissent and corrected statutory materials were read upstream; assembly read the scoped operative sources and relies on documented coverage, without claiming original briefs or the full rulemaking. Derived earlier statutory copies are identified truthfully as mechanical reversals of exact amendments, not retrieved historical editions. Missing research establishes no litigant default.
 
-No Git command, hash-existence check, Render task or opening-tracker mutation occurred. Whole-term integration and adapted checks follow separately.
+No Render task or opening-tracker mutation occurred. Whole-term integration and adapted checks follow separately.
 
 ## Continuity
 

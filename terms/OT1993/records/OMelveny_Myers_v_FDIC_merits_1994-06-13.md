@@ -1,7 +1,7 @@
 **Case and dockets:** O’Melveny & Myers v. FDIC, No. 93-489; October Term 1993.
 **Event and date:** Merits decision, 1994-06-13; argued 1994-03-21.
 **Result:** Reversed and remanded, 9–0, for California-law consideration; liability and FIRREA temporal application remain undecided.
-**Version / lineage:** Initial assembly; supersedes no completed adjudication. Content preservation and local validation are recorded below; operator Git verification and repository commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, posture and review scope
 
@@ -23,7 +23,7 @@ Erie, Wallis, Boyle and Kimbell Foods supply the surviving source-of-law and sig
 
 ## Stone — approved core, revalidation and final scope
 
-Authority for Stone is the user-approved, mechanically copied [scoped Section II supplement](../runtime/OT_1993CHUNK6_STONE_B_NONROMANO.md), read only after the immutable reconciled handoff. No full combined brief, Romano Stone supplement, or other private case position was consulted. The revised-position status in the source is accompanied by the operator's express approval instruction for this Run. The limited discretion concerns compatible joins and nonmaterial expression, not changing a judgment, burden, exception or remedy. No new permission or inferred alternative position is used.
+Authority for Stone is the user-approved, mechanically copied [scoped Section II supplement](../runtime/OT_1993CHUNK6_STONE_B_NONROMANO.md), read only after the immutable reconciled handoff. No full combined brief, Romano Stone supplement, or other private case position was consulted. The source is accompanied by the operator's express approval instruction for this Run. The limited discretion concerns compatible joins and nonmaterial expression, not changing a judgment, burden, exception or remedy. No new permission or inferred alternative position is used.
 
 Stone expressly requires reversal and California-law remand, with imputation, estoppel, duty and other preserved questions unresolved. His federal-interest/conflict approach preserves genuine exceptional federal rules, acknowledges the innocent-creditor and insurance-fund argument, and rejects greater recovery as a sufficient limiting principle. He accepts the succession provision's conditional implication while using the independent pre-FIRREA ground to avoid retroactive application. The actual client-loss claim and separate receiver dates leave those premises intact. He joins Scalia's Parts I and II and the common remedy. He does not separately join Stevens's broader state-court-lawmaking explanation; his existing recognition that California's own doctrines may protect the receiver is preserved in the Court opinion without attributing an additional independent theory. No Stone separate writing, standing fallback, new alternative ground or substantive revision is used.
 
@@ -116,7 +116,7 @@ The [official report, 512 U.S. 79](https://tile.loc.gov/storage-services/service
 
 
 
-Local substantive checks cover Stone's exact core, every final join against the frozen commitments, proposition-level authority, remedy, participation and chronology. The [B local check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_CHECKS.md) reports deterministic results actually obtained and the [B vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_VOTES.json) checks named component partitions; neither replaces this Record's legal analysis. Operator review, coordinated workspace updates, generated Render Input identity, check_term.py and repository commitment remain pending. The Record is durably written at `terms/OT1993/records/OMelveny_Myers_v_FDIC_merits_1994-06-13.md` for fresh review; it is not represented as already committed to Current Term State. No Git command was run, no state tracker or workspace was changed, and no public render was produced.
+Local substantive checks cover Stone's exact core, every final join against the frozen commitments, proposition-level authority, remedy, participation and chronology. The [B local check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_CHECKS.md) reports deterministic results actually obtained and the [B vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_VOTES.json) checks named component partitions; neither replaces this Record's legal analysis. Operator review, coordinated workspace updates, generated Render Input identity and check_term.py remain pending. The Record is durably written at `terms/OT1993/records/OMelveny_Myers_v_FDIC_merits_1994-06-13.md` for fresh review; it is not represented as already committed to Current Term State. No state tracker or workspace was changed, and no public render was produced.
 
 ## Public Projection
 

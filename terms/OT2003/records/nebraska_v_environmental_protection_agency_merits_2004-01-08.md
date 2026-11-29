@@ -1,7 +1,7 @@
 **Case and dockets:** Nebraska v. Environmental Protection Agency; D.C. Circuit No. 01-1101; judgment below, 331 F.3d 995.
 **Event and date:** Merits decision; 2004-01-08; October Term 2003, chunk 3.
 **Result:** Affirm denial of the petition on the facial constitutional claims and preserve the rule-specific nonpresentation disposition, 9–0.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

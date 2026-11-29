@@ -1,7 +1,7 @@
 **Case and dockets:** Citizens Bank v. Alafabco, Inc., No. 02-1295
 **Event and date:** Certiorari grant; 2003-06-02; October Term 2002.
 **Result:** Grant the FAA commerce question; public tally and individual petition votes undisclosed.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

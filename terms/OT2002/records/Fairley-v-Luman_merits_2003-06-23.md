@@ -1,7 +1,7 @@
 **Case and dockets:** Fairley v. Luman; 281 F.3d 913.
 **Event and date:** Merits decision, 2003-06-23; October Term 2002, chunk 13, inventory 160.
 **Result:** Affirm the municipal judgment, $11,250 compensatory award and $92,211.83 fee award, 9–0.
-**Version / lineage:** Original decision for this event; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 

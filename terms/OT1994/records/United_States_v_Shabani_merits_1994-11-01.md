@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Shabani; No. 93-981; 513 U.S. 10
 **Event and date:** Decision, 1994-11-01; October Term 1994, chunk 1.
 **Result:** Ninth Circuit reversed and remanded, 9–0; §846 requires no additional overt act.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture and chronology
 
@@ -112,7 +112,7 @@ The full predecision lower opinion, [993 F.2d 1419](https://static.case.law/f2d/
 
 No complete trial transcript or full remaining appellate claims are supplied. Those limits forbid a terminal sufficiency or other unpresented merits decision, but do not prevent the statutory ruling and bounded remand. Historical facts, current law and inferred final authorship are identified separately above.
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

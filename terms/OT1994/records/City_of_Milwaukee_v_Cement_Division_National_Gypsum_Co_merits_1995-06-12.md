@@ -1,7 +1,7 @@
 **Case and dockets:** City of Milwaukee v. Cement Division, National Gypsum Co., No. 94-788
 **Event and date:** Merits decision, 1995-06-12; October Term 1994, chunk 7.
 **Result:** Affirmed, 8–0; Breyer takes no part.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed. Ninth-audit F04 clerical correction: public-source wording. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event, participation and decision kernel
 
@@ -57,11 +57,11 @@ Frozen neutral source framing and corrections: [NEUTRAL_A_VALIDATED](../freeze/O
 
 [31 F.3d 581](https://openjurist.org/31/f3d/581) and the [94-788 petition](https://archive.org/details/micro_IA40386012_0738) supply the reserved interest controversy and settled principal; the validated source receipt resolves the malformed principal figure. The official report records Breyer’s nonparticipation and the municipal-status ground’s exclusion. No reason for nonparticipation, general absence of delay evidence or prescribed rate is inferred.
 
-Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, Git/hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
+Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

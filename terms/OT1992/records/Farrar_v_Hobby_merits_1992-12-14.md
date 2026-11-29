@@ -4,7 +4,7 @@
 
 **Record location:** terms/OT1992/records/Farrar_v_Hobby_merits_1992-12-14.md
 
-**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication; no Git operation.
+**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication.
 
 ## Event and chronology
 
@@ -48,7 +48,7 @@ No other earlier chunk event is identified as changing this issue’s legal rule
 
 ## Stone approval, fixed core and final joins
 
-The current instruction to run this chunk authorizes the supplied user-directed jurisprudence review revision v1.1 under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
+The current instruction to run this chunk authorizes the supplied jurisprudence review under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
 
 Vacate the Fifth Circuit fee judgment and remand with the estate eligible. Preserve assessment of actual success, unrelated unsuccessful work, and an explained Hensley reduction; neither automatic reinstatement nor a positive minimum is directed. Stone joins White’s entire opinion. A reduced award or zero remains available. No categorical bar on appellate alternative-ground affirmance, invented public benefit or mandatory fee/damages ratio is adopted. No fallback use was necessary.
 
@@ -154,4 +154,4 @@ Path A: eligibility, then remand for actual reasonable-fee review, leaving zero 
 
 ## Validation and commitment status
 
-Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026; no Git commit.
+Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026.

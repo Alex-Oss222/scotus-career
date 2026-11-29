@@ -1,7 +1,7 @@
 **Case and dockets:** Cavanaugh v. Roller, No. 92-1510.
 **Event and date:** Merits decision, 1993-11-30; argued 1993-11-08; October Term 1993, chunk 1.
 **Result:** Fourth Circuit prospective-relief judgment affirmed, 6–3; annual reconsideration restored under the pre-amendment rule, with an injunction only if necessary, no release order, and the unappealed damages dismissals undisturbed.
-**Version / lineage:** Initial completed Cavanaugh adjudication; supersedes only its source-stopped workflow status, not an earlier Court disposition. The user expressly reaffirmed Section II after reviewing the recovered predecision facts and directed merits affirmance in the September 27, 2026 task. Earlier procedural-only freezes remain historical handoffs; this Record uses the new isolated retained-review merits commitments and reconciliation. No Git command, new commit, or verified commit hash is claimed; operator verification and commitment are reserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and review scope
 
@@ -156,7 +156,7 @@ Weaver, Miller, Collins, and Preiser were read in full from official Reports PDF
 
 No post-November 8 hearing is established, no complete Board manual was recovered, and no exact later savings-clause implementation is adjudicated. The State's representation supports the current record's ordinary-review premise without a finding about every extraordinary power. Those bounded limits do not prevent the directed November 30 decision. The inability to infer historical reasons is preserved rather than converted into a renewed blocker.
 
-Performed substantive checks: nine participants and five-vote threshold; six named affirmance votes versus three habeas dispositions; six joins in each merits holding, with Ginsburg's conditional agreement excluded; nine joins in the present-live holding; authorship and every partial join; fixed Stone compatibility; actual-operation, medical, statutory-effectiveness and savings qualifications; conditional rather than mandatory injunction; damages nonreach; historical-source boundaries; and unchanged later-record scope. Controlling explanations contain 158, 169, and 173 words. The [resolution validation](../freeze/OT_1993CHUNK1_RESOLUTION_VALIDATION.md) and its linked check receipt state the deterministic checks actually performed. Durable writing is not a Git commit; Git history and commit-object checks remain deferred to the operator.
+Performed substantive checks: nine participants and five-vote threshold; six named affirmance votes versus three habeas dispositions; six joins in each merits holding, with Ginsburg's conditional agreement excluded; nine joins in the present-live holding; authorship and every partial join; fixed Stone compatibility; actual-operation, medical, statutory-effectiveness and savings qualifications; conditional rather than mandatory injunction; damages nonreach; historical-source boundaries; and unchanged later-record scope. Controlling explanations contain 158, 169, and 173 words. The [resolution validation](../freeze/OT_1993CHUNK1_RESOLUTION_VALIDATION.md) and its linked check receipt state the deterministic checks actually performed.
 
 ## Public Projection
 

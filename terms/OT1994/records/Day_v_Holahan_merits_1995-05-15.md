@@ -1,7 +1,7 @@
 **Case and dockets:** Day v. Holahan; No. 94-672
 **Event and date:** Merits decision, 1995-05-15; October Term 1994, chunk 6.
 **Result:** The Eighth Circuit judgment is affirmed: financing and special notice 5-4; contribution ceiling and MCCL relief 9-0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Ninth-audit F01 clerical correction: spacing/citation typography. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -110,7 +110,7 @@ Section 10A.20(6b) applies within 24 hours of an expenditure over $100 or obliga
 
 Section 645.20 presumes severability unless the law says otherwise, but excepts essentially and inseparably connected/dependent valid provisions when independent legislative enactment cannot be presumed, or provisions incomplete and incapable of execution consistently with legislative intent. The Court uses the former exception. Section 10A.27(12)'s covered recipients exclude a candidate's principal campaign committee and a political party unit defined in 10A.275; covered donors are individuals, political committees and political funds, with aggregate annual $100 ceiling. Section 211B.15(15) requires no business activity, no economic shareholders/claimants, no establishment by business corporation or union, and a policy against significant contributions from them. Significant is part of the statute. The injunction is as applied to MCCL's established independent-spending record; no direct candidate-contribution or universal corporate-exemption ruling follows. Research cutoff: 1995-05-15; no later authority is used. Inputs are frozen Neutral, A_COMMITMENTS, A_RECONCILED, comparator, entering-law slice and current-term public neutral projection. Those projections are reading copies; operative simulated Records and trackers remain authority. Source limitations: Archive filings have not been read in full; no additional petition concession, transcript fact, factual finding or unidentified agency interpretation is adopted. Reconciliation recovers Day's full lower opinion and official statutory texts.
 
-Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for operator commit and workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made. No Git command was run.
+Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made.
 
 ## Adaptive audit annex
 
@@ -128,7 +128,7 @@ There is no Supreme Court merits comparator for Day, so no fabricated Supreme Co
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

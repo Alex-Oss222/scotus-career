@@ -1,7 +1,7 @@
 **Case and dockets:** Barnes v. American Tobacco Co., No. 98-1489; judgment below, 161 F.3d 127.
 **Event and date:** post-grant merits decision, 1999-04-07; October Term 1998.
 **Result:** affirm the reviewed Rule 23(b)(2) certification denial, 9–0; the separate named-plaintiff judgments remain undisturbed without a new merits adjudication.
-**Version / lineage:** Original adjudication; supersedes no completed event. The frozen handoffs identified below supply the preparation lineage; no repository commit is represented as verified.
+**Version / lineage:** Original decision.
 
 ## Event, reach and entering law
 

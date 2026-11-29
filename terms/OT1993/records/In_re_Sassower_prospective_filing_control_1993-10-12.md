@@ -1,7 +1,7 @@
 **Case and dockets:** In re Sassower, Nos. 92-8933, 92-8934, 92-9228, 93-5045, 93-5127, 93-5128, 93-5129, 93-5252, 93-5358, and 93-5596.
 **Event and date:** Prospective filing-control decision, 1993-10-12, after Day's same-day prospective decision; October Term 1993, chunk 1.
 **Result:** Decline each of two new prospective conditions, 9–0 on noncriminal certiorari and 9–0 on noncriminal extraordinary writs; all ten current fee motions permanently closed by express operator scope decision, without adjudication or further Court action.
-**Version / lineage:** Version 1.1 replaces the initial record's current-fee status only. By express operator decision on September 27, 2026, the ten current motions are permanently closed without further Court action because the petitions and affidavits needed to adjudicate them do not exist and are not expected to become available; this is a scope decision, not a Court finding. The prospective adjudication is unchanged. Git verification and commitment are deferred.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -83,7 +83,7 @@ Neither proposed new prospective condition is imposed. The current fee motions i
 
 ## Adaptive Audit Annex
 
-The frozen current-fee descriptions below document the source stop at the original assembly. They do not survive as open commitments after the express scope closure in Version 1.1. No private approved position is converted into a Court vote.
+The frozen current-fee descriptions below document the source stop at the original assembly. They do not survive as open commitments after the express scope closure. No private approved position is converted into a Court vote.
 
 ### Frozen handoffs, historical reconciliation, and compatibility
 
@@ -117,7 +117,7 @@ Research cutoff: October 12, 1993, including the expressly preceding Day prospec
 
 Former source blocker and permanent scope closure: The ten current fee motions are permanently closed without further Court action because the underlying current petitions and financial affidavits needed to adjudicate them do not exist and are not expected to become available. This is the operator's expressly authorized scope decision of September 27, 2026, not a Court finding or disposition. No Justice is assigned a current-fee vote, eligibility determination, finding of frivolousness or malice, or other finding. The published prospective filing-control decision, its votes, reasoning, and effect remain unchanged. No current-fee matter is carried forward. The missing source material remains a limit on what can truthfully be adjudicated, not an outstanding task or a public claim that the Court lacks its own papers.
 
-Performed checks cover the two distinct grounds; fixed Stone compatibility; all eight frozen commitments; the actual Day dependency; lawful referred channel; nine participants on each prospective component and preserved seven-person current No. 93-5252 participation; quorum and 9–0 component arithmetic; absence of any fee vote; controlling-explanation lengths; exact eleven-block projection order; internal/public Holdings identity; and local link resolution. The mechanical aid is [assembly D votes](../freeze/OT_1993CHUNK1_ASSEMBLY_D_VOTES.json), updated with two prospective components and no current-fee component. Whole-term checks, workspace propagation, effective-date reconciliation of other cases, and operator Git commitment remain outside this assembly and are not claimed complete.
+Performed checks cover the two distinct grounds; fixed Stone compatibility; all eight frozen commitments; the actual Day dependency; lawful referred channel; nine participants on each prospective component and preserved seven-person current No. 93-5252 participation; quorum and 9–0 component arithmetic; absence of any fee vote; controlling-explanation lengths; exact eleven-block projection order; internal/public Holdings identity; and local link resolution. The mechanical aid is [assembly D votes](../freeze/OT_1993CHUNK1_ASSEMBLY_D_VOTES.json), updated with two prospective components and no current-fee component. Whole-term checks, workspace propagation, and effective-date reconciliation of other cases remain outside this assembly and are not claimed complete.
 
 ## Public Projection
 

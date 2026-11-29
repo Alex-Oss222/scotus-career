@@ -1,7 +1,7 @@
 **Case and dockets:** Tyler Murray v. Montrose County School District RE-1J; Tenth Circuit Nos. 93-1466 and 93-1474; no Supreme Court docket assigned.
 **Event and date:** Threshold disposition after merits argument; 1996-12-02; October Term 1996, chunk 1.
 **Result:** Vacate merits affirmance and remand for limited vacatur and mootness dismissal, 8–1; cross-appeal dismissal undisturbed.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -106,13 +106,13 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 ## Sources and status
 
-**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, Git command, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
+**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
 
 **Source-to-fact support:** [The Tenth Circuit opinion, 51 F.3d 921](https://openjurist.org/51/f3d/921), including its separate evidence and mootness discussions, supplies the procedural record. No later threatened transfer, damages or reimbursement claim is established. The Court relies on the affirmative later IEP and relief actually presented, not an inference that unlocated records cannot exist.
 
 **Record limitations:** No live post-1993 transfer or residual monetary claim is supplied. The current merits entry and October 7 argument are adopted scheduling premises. The case is resolved on the actual later placement without inventing a subsequent settlement or abandonment.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

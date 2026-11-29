@@ -1,7 +1,7 @@
 **Case and dockets:** Tuggle v. Netherland; No. 95-6016; reported identifier 516 U.S. 10.
 **Event and date:** Limited certiorari grant and summary merits disposition; 1995-10-30.
 **Result:** Challenged Ake and sentence-review component vacated and remanded, 9–0; unanimous opinion by Stevens; applicability of harmless-error review reserved.
-**Version / lineage:** Initial completed adjudication of the matter stopped in the prior Run identified by the user as `331aade`; no earlier Tuggle Decision Record is superseded. The identifier is user-supplied and unverified. The approved October 2, 2026 revision and fresh frozen stages supply completion in the existing October 30 slot. No Git command, commit verification, or claim of Git commitment is made.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -112,7 +112,7 @@ The neutral freeze's §§1–3 and §8 supply the petition, opposition, appendix
 
 This assembly reviewed those frozen sources and relevant entering-law selections, not the complete historical filings anew or the entire entering-law volume. It performed no external research. The verified retained [petition-stage Archive item](https://archive.org/details/micro_IA40385013_0784) supports pleading and record facts only, not an imported post-divergence Court action. Research cutoff: October 30, 1995.
 
-**Validation status:** Final assembly is durably written in this Record and matching runtime Markdown/JSON, pending root-level term validation and operator Git verification/commitment. The local validation receipt checks the four opening labels, exact eleven-block order, unchanged kernel-to-projection holding, nine named judgment voters, participation/joins, explanation length, and runtime-copy identity. Root downstream regeneration and term checks are not claimed performed here. No Git command was used. No top-level stone path or combined brief was opened, searched, or listed. Preparatory extraction displayed surplus governing text and sibling assignment excerpts; no current Tuggle material was opened before the final release. This is a post-reconciliation assembly context, not a neutral-blind context.
+**Validation status:** Final assembly is durably written in this Record and matching runtime Markdown/JSON, pending root-level term validation. The local validation receipt checks the four opening labels, exact eleven-block order, unchanged kernel-to-projection holding, nine named judgment voters, participation/joins, explanation length, and runtime-copy identity. Root downstream regeneration and term checks are not claimed performed here. No top-level stone path or combined brief was opened, searched, or listed. Preparatory extraction displayed surplus governing text and sibling assignment excerpts; no current Tuggle material was opened before the final release. This is a post-reconciliation assembly context, not a neutral-blind context.
 
 ## Public Projection
 

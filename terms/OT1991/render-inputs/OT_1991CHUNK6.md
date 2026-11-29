@@ -6,7 +6,7 @@
 - **Chunk:** 6.
 - **Completed events:** Nine, in the ordered sequence below: Dawson; General Motors v. Romein; Williams; Stringer; Connecticut National Bank v. Germain; PFZ Properties; United States v. R.L.C.; Nationwide v. Darden; United States v. Wilson.
 - **Effective-date range:** March 9–24, 1992. The six March 9 events share a start-of-day baseline; the March 24 entries use the baseline after those six records, without intra-day precedence.
-- **Stopped matter / Simulation Workflow Blocker:** Holmes v. Securities Investor Protection Corp., No. 90-727 (March 24, 1992): the official record presents an independent claim under SIPA §78eee(d) for liquidation-administration advances. Section II version 1 supplies no Stone disposition or legal ground for that claim. Engine §4 requires that missing approved choice before the matter can be adjudicated. The question has been sent to the user; no decision, vote, holding or remedy for this event is committed.
+- **Stopped matter / Simulation Workflow Blocker:** Holmes v. Securities Investor Protection Corp., No. 90-727 (March 24, 1992): the official record presents an independent claim under SIPA §78eee(d) for liquidation-administration advances. Section II supplies no Stone disposition or legal ground for that claim. Engine §4 requires that missing approved choice before the matter can be adjudicated. The question has been sent to the user; no decision, vote, holding or remedy for this event is committed.
 - **Projection status:** Every completed entry below has its validated Canonical Decision Record. This is the eleven-block input for a separate Render task, not the public render. No private conference or certiorari poll is supplied.
 
 # Dawson v. Delaware

@@ -81,7 +81,7 @@ Research cutoff: June 28, 2000. The Colorado opinion supplies the statutory text
 
 No historic vote or author was automatically imported. The lead's statutory qualification, classification and fit explanations rest on the frozen revised packet and reconciled commitments, then the approved Stone position. The Public Projection preserves the three dissenters' actual common grounds and Kennedy's distinct facial-vagueness ground as noncontrolling. Prior Erie, Madsen and Schenck opinion differences remain intact, not averaged into one rule. No institutional, roster or allotment change occurs.
 
-This original Record is written during the current Run and enters current projections upon ordinary validation. Repository commitment remains for the operator; no Git command, commit-reference existence check or completed Render is claimed. The internal/Public holdings are copied from one text and checked for identity; exact source terms below are mechanically copied, and all ordinary explanations remain under 350 words. Root integration must still rebuild the ledger/manifest, update current projections, generate Render Input and run term validation.
+This original Record is written during the current Run and enters current projections upon ordinary validation. No completed Render is claimed. The internal/Public holdings are copied from one text and checked for identity; exact source terms below are mechanically copied, and all ordinary explanations remain under 350 words. Root integration must still rebuild the ledger/manifest, update current projections, generate Render Input and run term validation.
 
 ## Adaptive audit annex
 

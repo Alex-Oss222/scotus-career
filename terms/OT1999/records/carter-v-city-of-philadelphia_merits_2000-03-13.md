@@ -1,7 +1,7 @@
 **Case and dockets:** Carter v. City of Philadelphia; No. 98-1581 below; no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2000-03-13; October Term 1999.
 **Result:** Affirmed and remanded on the two granted municipal-policy questions, 9-0; eight Justices join the Court's rationale and Stone-Zsela concurs in the judgment.
-**Version / lineage:** Original decision; durable filesystem preservation pending the operator's repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -168,7 +168,7 @@ Every Associate retains affirmance and a complete join to the reconciled ground.
 | Local governmental and policy identity | Eight affirm | Affirm | 9-0 judgment; eight full lead joins |
 | Fault, causation and continued proceedings | Eight affirm | Affirm | 9-0 judgment; eight full lead joins |
 
-No historical Supreme Court merits comparator exists. The lower judgment is an anchor, not a nine-Justice poll, and no historical authorship or current-case departure is asserted. The complete lower opinion and Canton were read upstream; assembly relies on those documented readings and does not claim separate inspection of original filings. Research cutoff: March 13, 2000. Later legal developments supply no rule. Git commands and hash-existence verification are prohibited and have not been performed; global integration and the adapted term check follow separately.
+No historical Supreme Court merits comparator exists. The lower judgment is an anchor, not a nine-Justice poll, and no historical authorship or current-case departure is asserted. The complete lower opinion and Canton were read upstream; assembly relies on those documented readings and does not claim separate inspection of original filings. Research cutoff: March 13, 2000. Later legal developments supply no rule. Global integration and the adapted term check follow separately.
 
 ## Continuity
 

@@ -1,7 +1,7 @@
 **Case and dockets:** AT&T Universal Card Services v. Rembert, No. 98-352.
 **Event and date:** Post-grant merits decision, 1998-12-01; October Term 1998, chunk 2.
 **Result:** Sixth Circuit judgment affirmed, 9–0, on failure to prove contemporaneous fraudulent intent under the presented §523(a)(2)(A) theory.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and source corrections
 
@@ -111,7 +111,7 @@ The independent assembly completeness review made the retained Field warning con
 
 The effective law through Paradise, November 24, was checked. Wright's instrument-specific assent ruling, Dodd's limited preclusion and independent takings analysis, and Paradise's standing inquiry do not alter section 523 fraud elements or the review of the bankruptcy court's intent finding. The earlier Kravitz knowing-deception holding concerns a distinct securities undertaking and supplies no automatic bankruptcy intent inference or replacement for Field's separate requirements. Minnesota v. Carter shares this date but is an independent event and supplies no law by assembly order. The approved and frozen subjective-intent grounds, actual repayments and second mortgage, and nonreach of independent statutory categories remain intact.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

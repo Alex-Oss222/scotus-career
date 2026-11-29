@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Election Commission v. Beaumont; No. 02-403; 539 U.S. 146.
 **Event and date:** Merits decision, 2003-06-16; October Term 2002, chunk 13; argued 2003-03-25.
 **Result:** Reverse the Fourth Circuit on the as-applied direct treasury-contribution restriction, 6–3, and remand; the independent-expenditure judgment remains undisturbed.
-**Version / lineage:** Initial decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

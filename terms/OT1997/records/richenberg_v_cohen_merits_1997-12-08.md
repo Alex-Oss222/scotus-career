@@ -1,7 +1,7 @@
 **Case and dockets:** Richenberg v. Cohen; review of Richenberg v. Perry, Eighth Circuit No. 95-4181. No separate Supreme Court docket is supplied.
 **Event and date:** Plenary merits decision on full merits submission, 1997-12-08; October Term 1997. No argument date is established in the supplied record.
 **Result:** Affirmed, 5–4, on the granted constitutional application; the discharge remains in place.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

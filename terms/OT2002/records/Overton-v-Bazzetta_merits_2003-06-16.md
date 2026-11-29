@@ -1,7 +1,7 @@
 **Case and dockets:** Overton v. Bazzetta; No. 02-94; 539 U.S. 126.
 **Event and date:** Merits decision, 2003-06-16; October Term 2002, chunk 13; argued 2003-03-26.
 **Result:** Reverse the facial invalidation of the child-visitor, former-prisoner, and substance-abuse visitation restrictions and the facial Eighth Amendment judgment, 9–0, and remand.
-**Version / lineage:** Initial decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

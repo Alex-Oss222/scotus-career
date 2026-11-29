@@ -1,7 +1,7 @@
 **Case and dockets:** Telecommunications Act of 1996, Public Law 104-104, section 551; no Court docket.
 **Event and date:** Admitted statutory source, enactment 1996-02-08, with the delayed and conditional implementation dates stated below.
 **Result:** The enacted parental-choice, television-rating and blocking-technology provisions enter the source record. Their text supplies no finding that a nationwide rating or receiver-blocking system was operational in March 1996 and determines no pending Court case.
-**Version / lineage:** Initial supplemental Admitted Source Record during chunk 4. The existing section 302 Record remains unchanged. This recorded chronology insertion changes no completed adjudication.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and operative text
 

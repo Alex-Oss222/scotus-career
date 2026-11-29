@@ -1,7 +1,7 @@
 **Case and dockets:** Office of the Comptroller of the Currency, 12 C.F.R. §7.4001; Interpretive Rulings, Docket No. 96-03, RIN 1557-AB38.
 **Event and date:** Admitted noncase regulatory source, effectiveness 1996-04-01; published February 9, 1996.
 **Result:** The dated national-bank interest interpretation enters the source record with its complete four-paragraph text. This admission decides no fee claim, deference question, preemption dispute or application to antecedent conduct.
-**Version / lineage:** Initial Admitted Source Record during Chunk 7. Late insertion at the verified effective date under Engine §2, supported by the scoped completed-event review below. No completed Court Record or frozen earlier handoff is replaced or represented as having considered this newly admitted source.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and operative text
 

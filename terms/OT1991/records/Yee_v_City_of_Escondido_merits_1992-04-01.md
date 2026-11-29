@@ -37,7 +37,7 @@ Seniority is Stone, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Soute
 
 ## 4. Approved Stone fixed core and revalidation
 
-The user expressly directed adjudication using Section II version 1. That approval supersedes the input’s stale Proposed and unapproved label without editing it. Mechanical comparison confirms exact section identity with OT_1991CHUNK7.md; section SHA-256: 968cb26269e41180120337ffc3d5be9946e1ecd2c8683791d4e478b08615f9bd.
+The user expressly directed adjudication using Section II. That approval supersedes the input’s stale Proposed and unapproved label without editing it. Mechanical comparison confirms exact section identity with OT_1991CHUNK7.md; section SHA-256: 968cb26269e41180120337ffc3d5be9946e1ecd2c8683791d4e478b08615f9bd.
 
 The following is the approved input, preserved verbatim in substance and wording, including its original status label as provenance:
 

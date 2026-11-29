@@ -1,7 +1,7 @@
 **Case and dockets:** Hawaiian Airlines, Inc. v. Norris — No. 92-2058, including the related Finazzo judgment under Rule 12.2.
 **Event and date:** Merits decision — 1994-06-20.
 **Result:** Both reviewed Hawaii judgments affirmed, 9–0; the independent state claims survive RLA preemption.
-**Version / lineage:** Initial chunk-7 assembly from preserved scoped handoffs. No earlier adjudication is replaced; operator verification and repository commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -92,7 +92,7 @@ The historical result was unanimous affirmance. No Justice changes result, suffi
 
 The [source supplement](../freeze/OT_1993CHUNK7_SOURCE_NEUTRAL_B.md), [source preflight](../freeze/OT_1993CHUNK7_SOURCE_PREFLIGHT_B.md), and [Lingle correction](../freeze/OT_1993CHUNK7_NEUTRAL_B_LINGLE_CORRECTION.md) preserve the research audit. Source and reconciliation contexts read the complete official report; the full published officers judgment and federal §184 text were also read. This assembly uses those receipts and the substantive handoffs, not a claim of a new independent full source reread. The missing full airline order and contemporary Hawaii enactment limit expansion as stated in Public Source Notes. No material blocker prevents this bounded decision.
 
-The four opening labels, eleven public blocks, internal/public Holdings identity, explanation depth, and nine-person component and proposition sets are checked locally. Public rendering remains a separate task; no Git command or completed operator commitment is claimed.
+The four opening labels, eleven public blocks, internal/public Holdings identity, explanation depth, and nine-person component and proposition sets are checked locally. Public rendering remains a separate task.
 
 ## Public Projection
 

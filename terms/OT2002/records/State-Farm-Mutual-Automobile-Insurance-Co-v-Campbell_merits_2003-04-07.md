@@ -1,7 +1,7 @@
 **Case and dockets:** State Farm Mutual Automobile Insurance Co. v. Campbell; No. 01-1289; 538 U.S. 408; October Term 2002.
 **Event and date:** Merits decision, 2003-04-07; argued December 11, 2002.
 **Result:** Punitive judgment reversed and remanded by five Justices; Stone-Zsela would vacate and remand, producing six votes to set aside the award; Scalia, Thomas and Ginsburg would affirm. Liability and compensation preserved.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 

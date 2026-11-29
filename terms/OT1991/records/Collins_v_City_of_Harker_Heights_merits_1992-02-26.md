@@ -24,7 +24,7 @@ Threshold and reach: The properly presented constitutional alternative supports 
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. Hudson’s limited custodial-force rule does not displace the source-specific approved employer-duty ground. Stone joins Parts A and B below, agrees in the affirming judgment and separately states the approved absence of the necessary custodial or affirmative-deprivation predicate. He does not join Part C’s rational-resource-allocation rationale. The supplement’s expressly stated reservation about affirmative danger is preserved without importing a separate Master file or adopting a new Court doctrine.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. Hudson’s limited custodial-force rule does not displace the source-specific approved employer-duty ground. Stone joins Parts A and B below, agrees in the affirming judgment and separately states the approved absence of the necessary custodial or affirmative-deprivation predicate. He does not join Part C’s rational-resource-allocation rationale. The supplement’s expressly stated reservation about affirmative danger is preserved without importing a separate Master file or adopting a new Court doctrine.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -141,7 +141,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before February 26, 1992.
 * **Conditions:** Revalidate actual effective simulated custodial or municipal-liability holdings. The Master states a personal affirmative-danger commitment, not existing simulated precedent.

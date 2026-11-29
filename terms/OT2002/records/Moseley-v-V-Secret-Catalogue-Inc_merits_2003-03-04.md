@@ -1,7 +1,7 @@
 **Case and dockets:** Moseley v. V Secret Catalogue, Inc.; No. 01-1015; October Term 2002.
 **Event and date:** Merits decision, 2003-03-04; argued November 12, 2002.
 **Result:** Dilution summary judgment reversed and dependent injunction vacated, 9–0; remanded under the actual-dilution standard.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

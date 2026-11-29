@@ -19,7 +19,7 @@
 
 ## Stone
 
-- **Approved source:** Section II version 1, expressly approved by the user for this Run. Its status line is superseded by that direct approval.
+- **Approved source:** Section II, expressly approved by the user for this Run. Its status line is superseded by that direct approval.
 - **Fixed core:** Vacate and remand for harmless-error review. Reject evidence-alone and state-law grounds; hold that evidence of repeated nonaccidental injuries can establish intentional harm without identifying the abuser, but that this charge created a reasonable likelihood that jurors attributed unidentified injuries to McGuire and inferred the charged killing without independently finding the required facts. Apply established *Winship*, *Francis*, *Sandstrom*, *Boyde*, *Rose*, and *Chapman* rules; reserve a general propensity-evidence rule.
 - **Final position:** Stone votes to vacate and remand. He joins the evidence-admissibility proposition of the Court's opinion and joins O'Connor's separate opinion on the instruction and remedy.
 - **Discretion envelope:** Only nonmaterial wording and compatible joins were used; no substantive narrowing or additional ground was supplied.

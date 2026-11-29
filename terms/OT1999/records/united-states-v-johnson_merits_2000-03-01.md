@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Johnson; No. 98-1696
 **Event and date:** Merits decision; 2000-03-01; October Term 1999.
 **Result:** The Court reverses the Sixth Circuit judgment and remands for proceedings consistent with the actual-release rule.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 

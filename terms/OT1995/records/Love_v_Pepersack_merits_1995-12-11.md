@@ -1,7 +1,7 @@
 **Case and dockets:** Love v. Pepersack; OT1995-015; Fourth Circuit No. 94-1582, 47 F.3d 120. No separately established Supreme Court docket.
 **Event and date:** Merits decision, 1995-12-11; October Term 1995, chunk 2; expressly assigned merits review.
 **Result:** Affirmed in part, vacated in part, and remanded. Due process, including contractual liberty: affirmed 5–4 without a common sufficient application rationale. Arms: vacated and remanded 5–4; six directly support the severable personal-right, incorporation and acquisition propositions. Personal immunity not decided.
-**Version / lineage:** Initial completed adjudication of the existing stopped Love event; supersedes no adjudication and creates no new event. Operator-supplied prior-run provenance d65a59d is unverified here: no Git command was authorized or used. Frozen handoffs and this Record are preserved on the filesystem for the user's operator commit; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -278,7 +278,7 @@ The historical validation read full original-opinion transcriptions of Nunn, And
 
 Verified lower facts, current adjudication and modeling inferences remain distinct. No invented constitutional finding, fully briefed immunity proceeding or historical petition action enters the record. All ordinary controlling explanations are bounded at 350 words; this is not specially designated.
 
-**Assembly validation:** Roster, quorum, five-vote threshold, internal 1–8 reach result, due-process 5–4 affirmance, formal arms 5–4 vacatur, six direct arms-rule votes, exact joins and assignment bases were checked against the frozen commitments and approved supplement. No commitment changed. The Public Projection's Holdings is copied identically from the controlling section above. The [assembly validation receipt](../freeze/OT_1995CHUNK2_LOVE_RESUMED_ASSEMBLY_VALIDATION.md) records the passed deterministic block, identity, arithmetic, length and link checks. Term-wide checks, projection rebuilds, later-record dependency review and operator commit remain the root operator's work and are not claimed complete. Git provenance was not checked. Filesystem preservation is the assembly handoff, not a claim of workspace or repository publication.
+**Assembly validation:** Roster, quorum, five-vote threshold, internal 1–8 reach result, due-process 5–4 affirmance, formal arms 5–4 vacatur, six direct arms-rule votes, exact joins and assignment bases were checked against the frozen commitments and approved supplement. No commitment changed. The Public Projection's Holdings is copied identically from the controlling section above. The [assembly validation receipt](../freeze/OT_1995CHUNK2_LOVE_RESUMED_ASSEMBLY_VALIDATION.md) records the passed deterministic block, identity, arithmetic, length and link checks. Term-wide checks, projection rebuilds and later-record dependency review remain the root operator's work and are not claimed complete. Filesystem preservation is the assembly handoff, not a claim of workspace or repository publication.
 
 ## Public Projection
 

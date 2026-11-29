@@ -4,7 +4,7 @@
 
 **Result:** Arizona I exception overruled and Fort Yuma returned, 7–2; independent Docket 320 and section 22 bars rejected and both settlements approved, 9–0 by component; original action remains pending.
 
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Derived from the separately frozen revised neutral/model handoffs, final Arizona reconciliation and approved October 31, 2026 Stone supplement. No Git commitment is represented.
+**Version / lineage:** Original decision.
 
 
 ## Event, chronology and participation
@@ -254,7 +254,7 @@ Bradley, Carter, Pegram and Reeves have been reviewed in full at their published
 
 ## Assembly validation and source limits
 
-The form and count receipts are freeze/OT_1999CHUNK8_ARIZONA_FORM.md and ARIZONA_COUNTS.json. Final compatibility leaves seven direct Part I supporters, nine Part II and IV supporters, eight Part III supporters and nine disposition votes on the statutory component through the expressly limited fallback. One author can carry the entire lead. All material water ceilings, release limits, boundary distinctions and statutory triggers are stated; no unrecorded decree or deadline is adopted. Full historical opinion verification belongs to the frozen reconciliation; assembly does not claim a new full reading of every archival source. Sources unavailable at the identified scope are treated as research limits, never litigant default. Computational validation checks the fixed opening labels, eleven blocks, holdings identity and ordinary explanation ceilings. Workspace, generated Render Input and term checks follow separately. No Git command was run.
+The form and count receipts are freeze/OT_1999CHUNK8_ARIZONA_FORM.md and ARIZONA_COUNTS.json. Final compatibility leaves seven direct Part I supporters, nine Part II and IV supporters, eight Part III supporters and nine disposition votes on the statutory component through the expressly limited fallback. One author can carry the entire lead. All material water ceilings, release limits, boundary distinctions and statutory triggers are stated; no unrecorded decree or deadline is adopted. Full historical opinion verification belongs to the frozen reconciliation; assembly does not claim a new full reading of every archival source. Sources unavailable at the identified scope are treated as research limits, never litigant default. Computational validation checks the fixed opening labels, eleven blocks, holdings identity and ordinary explanation ceilings. Workspace, generated Render Input and term checks follow separately.
 
 
 ## Public Projection

@@ -1,7 +1,7 @@
 **Case and dockets:** Boeing Co. v. United States; Nos. 01-1209 and 01-1382.
 **Event and date:** Merits decision, 2003-03-04; October Term 2002.
 **Result:** Affirm both consolidated judgments, 7–2; the condition for changing Boeing Sales Corporation’s favorable judgment does not occur.
-**Version / lineage:** Original decision from frozen chunk 5 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

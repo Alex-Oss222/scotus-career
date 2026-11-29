@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Watts; United States v. Putra; No. 95-1906, one Rule 12.4 petition concerning two Ninth Circuit judgments
 **Event and date:** Summary review, 1997-01-06; October Term 1996, chunk 2, matter 18.
 **Result:** Grant the petition, summarily reverse each Ninth Circuit judgment and remand each case separately, 7–2 on immediate reversal and remand.
-**Version / lineage:** Initial canonical record; supersedes none. Repository verification and commitment remain pending with the operator; no Git operation was performed in this assembly.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -110,7 +110,7 @@ The validated neutral packet mechanically copies the sanitized official-report f
 
 Internal authority and exposure receipts: [validated neutral B](../freeze/OT_1996CHUNK2_NEUTRAL_B_VALIDATED.md), [independent commitments B](../freeze/OT_1996CHUNK2_COMMITMENTS_B.md), [final reconciled commitments B](../freeze/OT_1996CHUNK2_RECONCILED_B.md), [assignment statements](../freeze/OT_1996CHUNK2_ASSIGNMENT_STATEMENTS.md), and [preceding-term assignment baseline](../freeze/OT_1996CHUNK1_ASSIGNMENT_BASELINE.md). The neutral receipt controls qualifications to its mechanically copied original packet. No original brief, transcript or record is claimed recovered merely because an authenticated opinion recites a fact. No new case research, new Associate vote modeling or invented circulation dialogue occurred in assembly.
 
-The durable location is `terms/OT1996/records/Watts_and_Putra_summary_review_1997-01-06.md`. Structural, coalition-arithmetic, local-link, explanation-ceiling and internal/public holdings-identity checks are recorded in the assembly validation receipt. Workspace integration, generated Render Input, full-term checks and commitment are pending with the operator. There is no open substantive blocker for this bounded decision, and the record does not claim repository commitment or completed public rendering.
+The durable location is `terms/OT1996/records/Watts_and_Putra_summary_review_1997-01-06.md`. Structural, coalition-arithmetic, local-link, explanation-ceiling and internal/public holdings-identity checks are recorded in the assembly validation receipt. Workspace integration, generated Render Input, full-term checks and commitment are pending with the operator. There is no open substantive blocker for this bounded decision, and the record does not claim completed public rendering.
 
 ## Adaptive audit annex
 
@@ -179,7 +179,7 @@ The historical per curiam does not decide the extreme-magnification proof questi
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

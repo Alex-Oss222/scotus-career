@@ -1,6 +1,6 @@
 # Canonical Decision Record — Newark Morning Ledger Co. v. United States
 
-October Term 1992. Effective date: 1993-04-20. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-04-20. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1254(1) certiorari review of the identified federal 
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 reverses and remands on ascertainable value and reasonably measurable finite life, respects trial findings and the expressly conditional stipulation, prohibits double allocation and supplies no automatic goodwill deduction. The Court’s application rests on the existing findings satisfying those conditions, not a supposed concession that they were unnecessary or a requirement to retry the entire record. Stone joins that rule and bounded application. No changed INDOPCO premise; no standing fallback.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. The approved position reverses and remands on ascertainable value and reasonably measurable finite life, respects trial findings and the expressly conditional stipulation, prohibits double allocation and supplies no automatic goodwill deduction. The Court’s application rests on the existing findings satisfying those conditions, not a supposed concession that they were unnecessary or a requirement to retry the entire record. Stone joins that rule and bounded application. No changed INDOPCO premise; no standing fallback.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

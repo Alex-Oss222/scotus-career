@@ -1,7 +1,7 @@
 **Case and dockets:** Harvey v. Horan; Fourth Circuit No. 01-6703; 278 F.3d 370 and 285 F.3d 298; October Term 2002.
 **Event and date:** Merits-stage decision, 2003-02-25, after full merits submission.
 **Result:** Reviewed appellate merits judgment vacated, 9–0; remanded to determine the precise continuing federal request and redressable injury.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, record, and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Gable v. Patton / Patton v. Gable; Nos. 98-897 and 98-1072.
 **Event and date:** Threshold decision after post-grant merits consideration, 1999-03-04; OT1998, chunk 5.
 **Result:** Appellate judgment vacated within both granted components and remanded for determination of the continuing controversy, 5–4; no constitutional merits disposition.
-**Version / lineage:** Original decision completing the stopped March 4 matter. Frozen Associate commitments and final reconciliation from the chunk 5 Run identified by the user as commit 0bdb63c7 are reused unchanged; Stone's revised approval of October 27, 2026, identified as commit dba1f2f8, supplies the required revalidation. No completed adjudication or assignment is replaced. Git provenance verification and commitment are reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -92,7 +92,7 @@ For future continuity, the published noncontrolling position belongs to Stevens,
 
 Research cutoff: March 4, 1999. The [complete lower opinion and Cudahy dissent](../sources/chunk5_c/gable_sixth_exact.txt), copied from petition Appendix A, pages 1a–27a, establish the mixed lower judgment and reviewed statutory operation. The [Registry's actual body pages 21–24](../sources/chunk5_c/gable_registry_justiciability_body_exact.txt) and [February 5 reply](../sources/chunk5_c/gable_reply_justiciability_exact.txt) support the attributed threshold dispute. The [bounded statutory extract](../sources/chunk5_c/gable_statutory_petition_excerpt_exact.txt) retains its omissions and OCR limits. The [mechanically preserved grant scope](../runtime/OT_1998CHUNK5_GABLE_SCOPE_EXACT.md) supplies the two granted questions, without claiming a locally attached formal grant order.
 
-The frozen [reconciliation receipt](../freeze/OT_1998CHUNK5_GABLE_RECONCILIATION_READ_RECEIPT.json) documents the prior source reads and unaffected non-Stone handoff. This assembly reuses that validated source status; it does not claim new retrieval of unavailable original merits briefs or a joint appendix. Their absence establishes no procedural default. The limited threshold decision requires no reconstruction of any unquoted statutory exception. March 4 remains the authorized scheduling premise; no oral-argument date is supplied. No post-cutoff law or event is imported. User-supplied commit identifiers are lineage references, not a claim that git provenance was independently checked in this Run.
+The frozen [reconciliation receipt](../freeze/OT_1998CHUNK5_GABLE_RECONCILIATION_READ_RECEIPT.json) documents the prior source reads and unaffected non-Stone handoff. This assembly reuses that validated source status; it does not claim new retrieval of unavailable original merits briefs or a joint appendix. Their absence establishes no procedural default. The limited threshold decision requires no reconstruction of any unquoted statutory exception. March 4 remains the authorized scheduling premise; no oral-argument date is supplied. No post-cutoff law or event is imported.
 
 ## Audit annex: frozen Associate commitments and reconciliation
 
@@ -126,7 +126,7 @@ The final join test is exact for each controlling proposition: O'Connor, Scalia,
 
 ## Validation status
 
-The assembly checks verify nine participants, five votes and five full joins for each controlling component, four dissenters, two preserved dockets, one unchanged effective date, the exact limited vacatur/remand, and the absence of an activated merits holding. The copied frozen tables preserve eight Associates each. Stone's express revised branch resolves the stopped threshold blocker. The controlling-holdings section and Public Projection Holdings block are generated from the same text. The eleven public blocks follow the Contract order, and each controlling explanation stays within the ordinary 350-word ceiling. The signed Court opinion's author and counts are recorded above. No git command is run or commitment claimed. Term-wide projection, downstream-dependency and deterministic tool results are recorded separately by the resumed Run operator; this Record does not certify unperformed checks.
+The assembly checks verify nine participants, five votes and five full joins for each controlling component, four dissenters, two preserved dockets, one unchanged effective date, the exact limited vacatur/remand, and the absence of an activated merits holding. The copied frozen tables preserve eight Associates each. Stone's express revised branch resolves the stopped threshold blocker. The controlling-holdings section and Public Projection Holdings block are generated from the same text. The eleven public blocks follow the Contract order, and each controlling explanation stays within the ordinary 350-word ceiling. The signed Court opinion's author and counts are recorded above. Term-wide projection, downstream-dependency and deterministic tool results are recorded separately by the resumed Run operator; this Record does not certify unperformed checks.
 
 ## Public Projection
 

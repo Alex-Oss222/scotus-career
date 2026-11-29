@@ -1,7 +1,7 @@
 **Case and dockets:** Koon v. United States; Powell v. United States, Nos. 94-1664 and 94-8842, 518 U.S. 81.
 **Event and date:** Consolidated argued merits decision, 1996-06-13; October Term 1995.
 **Result:** Affirmed in part, reversed in part, and remanded in both dockets. All nine require further sentencing; the two disputed vulnerability and successive-prosecution grounds survive 5–4, employment is rejected 8–1, recidivism is rejected 9–0, and the separate five-level departure is sustained 9–0 with Stone joining that judgment only.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 validated neutral, independent and reconciled Koon freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; repository verification and commit remain for the operator.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -70,7 +70,7 @@ All nine reject low recidivism; eight reject employment; five sustain vulnerabil
 
 The [validated packet](../freeze/OT_1995CHUNK8_KOON_NEUTRAL_VALIDATED.md), [authority receipt](../research/chunk8-model-b/AUTHORITY_SUPPORT.md) and [verified comparator](../freeze/OT_1995CHUNK8_BC_COMPARATOR_VERIFIED.md) document the full relevant lower-court sentencing discussion, official 1992 text, each material policy qualification, and complete historical writings and footnotes. Reconciliation cured the provisional component departures before Stone entered. No new neutral reconstruction premise is needed.
 
-Research cutoff is immediately before June 13, 1996, on effective public law through June 11. Assembly checked the component-specific assignment authority, nine-person participation, all final joins, Stone's one fallback component, the separate five and combined three levels, and the actual Williams mandate. This Record claims no Git-object check, repository commit, public Render or completed term-wide validation.
+Research cutoff is immediately before June 13, 1996, on effective public law through June 11. Assembly checked the component-specific assignment authority, nine-person participation, all final joins, Stone's one fallback component, the separate five and combined three levels, and the actual Williams mandate. This Record claims no public Render or completed term-wide validation.
 
 ## Public Projection
 

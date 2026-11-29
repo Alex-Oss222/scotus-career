@@ -1,7 +1,7 @@
 **Case and dockets:** Anderson v. Edwards, No. 93-1883.
 **Event and date:** Merits decision, 1995-03-22; October Term 1994, chunk 4.
 **Result:** Reverse and remand, 9–0; all preserved classwide statutory and regulatory grounds are rejected, with individual application limits retained.
-**Version / lineage:** Initial canonical adjudication; supersedes nothing. Preserved for operator verification and commitment; no Git command was run.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and chronology
 

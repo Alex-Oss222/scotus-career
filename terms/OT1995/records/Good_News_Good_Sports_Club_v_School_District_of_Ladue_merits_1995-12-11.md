@@ -1,7 +1,7 @@
 **Case and dockets:** Good News/Good Sports Club v. School District of Ladue; 28 F.3d 1501; Eighth Circuit No. 93-2148; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision, OT1995, 1995-12-11.
 **Result:** Eighth Circuit judgment affirmed, 8–1; its reversal of the school-favoring district-court judgment and remedial remand remain operative.
-**Version / lineage:** Initial decision in this matter; supersedes no completed adjudication. Prepared October 2, 2026 from the approved Stone supplement and preserved neutral and reconciled handoffs. Operator validation and repository commitment remain pending; no Git verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, authority and entering law
 
@@ -80,7 +80,7 @@ The published noncontrolling positions retained for future continuity are exactl
 
 Research cutoff: December 11, 1995. The neutral preflight and historical reconciliation read the complete lower opinion, dissent and footnotes, with the source map preserved in `freeze/NEUTRAL_ADDENDUM_B.md` and `freeze/OT_1995CHUNK2_B_READY_RECONCILED.md`. This assembly relies on those verified source facts and the copied controlling-law slice; it does not claim to have read a petition, merits briefs or joint appendix. No factfinding beyond the reported opinion is required for the bounded affirmance. The approved supplement's October 2, 2026 status is operator provenance, not in-world law.
 
-This draft's canonical target is `records/Good_News_Good_Sports_Club_v_School_District_of_Ladue_merits_1995-12-11.md`. The operator must install and validate it before recording commitment to Current Term State. No Git command, hash verification or write outside `terms/OT1995/tmp/` occurred in this assembly. Mechanical four-label, eleven-block, holding-identity and explanation-length checks are recorded separately; final term checks remain with the operator.
+This draft's canonical target is `records/Good_News_Good_Sports_Club_v_School_District_of_Ladue_merits_1995-12-11.md`. The operator must install and validate it before recording commitment to Current Term State. No write outside `terms/OT1995/tmp/` occurred in this assembly. Mechanical four-label, eleven-block, holding-identity and explanation-length checks are recorded separately; final term checks remain with the operator.
 
 ## Adaptive audit annex — preserved commitments and final joins
 

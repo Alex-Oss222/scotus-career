@@ -103,7 +103,7 @@ The runtime direction to apply Chemical Waste Management before this case is rep
 
 ## Stone — approval, fixed core and join validation
 
-The user expressly approved Section II Version 1 for this Run, superseding its stale proposed/unapproved label without rewriting the source. Stone requires reversal and remand for appropriately tailored declaratory/prospective relief; applies the existing discrimination branch; rejects county-line and statewide-exclusion evasions; and preserves neutral regulations, public-facility questions and any genuinely applicable congressional authorization. Actual Wyoming and Quill do not displace that core or require renewed approval.
+The user expressly approved Section II for this Run, superseding its stale proposed/unapproved label without rewriting the source. Stone requires reversal and remand for appropriately tailored declaratory/prospective relief; applies the existing discrimination branch; rejects county-line and statewide-exclusion evasions; and preserves neutral regulations, public-facility questions and any genuinely applicable congressional authorization. Actual Wyoming and Quill do not displace that core or require renewed approval.
 
 | Court ground, limit or treatment | Fixed-core support |
 |---|---|
@@ -146,7 +146,7 @@ No non-Stone final historical departure remains. History's seven majority Justic
 
 | Source | Actual scope |
 |---|---|
-| Assigned runtime neutral and Stone Version 1 | Full assigned modules; Stone opened last. The stale Chemical dependency was corrected under Engine chronology. |
+| Assigned runtime neutral and Stone | Full assigned modules; Stone opened last. The stale Chemical dependency was corrected under Engine chronology. |
 | Opening trackers and entering-public.md | Headers/setting and relevant Wyoming/Quill public law and positions; no private prior record modeled. |
 | CAP 931 F.2d 413 | Complete lower opinion and footnotes, including dates, statutory default, request, remaining administrative steps, distinct due-process/taking reasoning and separate licensing matter. |
 | LOC 504 U.S. 353–373 | Entire 21-page historical report read after freeze, including the complete dissent. Dates, historical lineup, public-facility boundaries, no requested proof-remand, and the dissent's remand ground verified. |
@@ -167,6 +167,6 @@ Checks performed: relevant public entering law refreshed; same-day baseline pres
 
 ## Final validation and Current Term State commitment
 
-The root operator reviewed the completed record, approved version 1 core, controlling explanations, component votes, exact opinion joins, assignment authority, precedent treatment, remedy and stage. Source scope and exposure recovery remain as disclosed above. Fresh independent review found no unresolved substantive defect; wording corrections were made in scratch before preservation. Deterministic checks verify eleven ordered Render Input blocks, exact unchanged Holdings transfer, 120–200 words per controlling explanation, chronology, record references, and preservation of the 81 prior ledger entries and all 175 preexisting protected files. No affected matter remains stopped.
+The root operator reviewed the completed record, approved core, controlling explanations, component votes, exact opinion joins, assignment authority, precedent treatment, remedy and stage. Source scope and exposure recovery remain as disclosed above. Fresh independent review found no unresolved substantive defect; wording corrections were made in scratch before preservation. Deterministic checks verify eleven ordered Render Input blocks, exact unchanged Holdings transfer, 120–200 words per controlling explanation, chronology, record references, and preservation of the 81 prior ledger entries and all 175 preexisting protected files. No affected matter remains stopped.
 
 Durable record: `terms/OT1991/records/Fort_Gratiot_Sanitary_Landfill_Inc_v_Michigan_Department_of_Natural_Resources_merits_1992-06-01.md`. Date committed to Current Term State: June 1, 1992 (event-effective date), recorded September 15, 2026 by this Run. This append-only record is applied in the replacement workspace and projected into `render-inputs/OT_1991CHUNK10.md`. The source-completion and legal audit receipts, final assembly checks and publication verification are retained under `tmp/OT1991CHUNK10-run/`. No external follow-on event is admitted.

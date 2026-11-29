@@ -1,7 +1,7 @@
 **Case and dockets:** Carlisle v. United States; No. 94-9247; Sixth Circuit judgment reported at 48 F.3d 190. Historical reporter locator: 517 U.S. 416.
 **Event and date:** Argued merits decision, 1996-04-29; October Term 1995; argued 1996-01-16.
 **Result:** Affirm the Sixth Circuit's no-authority ruling, 7–2. The untimely acquittal remains unauthorized; the reinstated conviction and already-entered sentencing judgment are undisturbed on the reviewed issue.
-**Version / lineage:** Initial Canonical Decision Record for this event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Inputs, chronology and scope
 

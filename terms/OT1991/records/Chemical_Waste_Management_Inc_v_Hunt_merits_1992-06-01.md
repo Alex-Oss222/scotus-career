@@ -98,7 +98,7 @@ The lower opinion contains extensive findings about long-term landfill hazards, 
 
 ## Stone — approval, fixed core and join validation
 
-The user expressly approved Section II Version 1 for this Run task, superseding its stale proposed/unapproved line. No source words were edited. Stone requires reversal of the additional fee and appropriate state remedial relief consistent with McKesson where applicable; he preserves neutral fees, genuine risk distinctions, capacity rules and matters outside the challenge. Actual Wyoming and Quill do not displace his core or require renewed approval.
+The user expressly approved Section II for this Run task, superseding its stale proposed/unapproved line. No source words were edited. Stone requires reversal of the additional fee and appropriate state remedial relief consistent with McKesson where applicable; he preserves neutral fees, genuine risk distinctions, capacity rules and matters outside the challenge. Actual Wyoming and Quill do not displace his core or require renewed approval.
 
 Every material full-opinion join is supported at the same scope:
 
@@ -141,7 +141,7 @@ History supplies strong evidence on intact premises: White's Court opinion had a
 
 | Source | Actual scope |
 |---|---|
-| Assigned runtime neutral and Stone Version 1 | Full assigned modules; Stone opened last. Combined brief and unrelated withheld modules not opened. |
+| Assigned runtime neutral and Stone | Full assigned modules; Stone opened last. Combined brief and unrelated withheld modules not opened. |
 | Opening state and entering-public.md | Headers/setting and relevant Wyoming/Quill public law and positions; no raw prior private record modeled. |
 | CAP 584 So.2d 1367 | Full lower opinion, quoted trial findings, all rulings and Houston concurrence. Exact state statutory text, amounts and lower dates. |
 | LOC 504 U.S. 334–352 | Full 19-page historical report after neutral freeze, including dissent. Verification of limited grant, waived theories, comparator and remand; same-day historical cross-citations not entering law. |
@@ -162,6 +162,6 @@ Checks performed: current relevant law refreshed; same-day baseline preserved; d
 
 ## Final validation and Current Term State commitment
 
-The root operator reviewed the completed record, approved version 1 core, controlling explanations, component votes, exact opinion joins, assignment authority, precedent treatment, remedy and stage. Source scope and exposure recovery remain as disclosed above. Fresh independent review found no unresolved substantive defect; wording corrections were made in scratch before preservation. Deterministic checks verify eleven ordered Render Input blocks, exact unchanged Holdings transfer, 120–200 words per controlling explanation, chronology, record references, and preservation of the 81 prior ledger entries and all 175 preexisting protected files. No affected matter remains stopped.
+The root operator reviewed the completed record, approved core, controlling explanations, component votes, exact opinion joins, assignment authority, precedent treatment, remedy and stage. Source scope and exposure recovery remain as disclosed above. Fresh independent review found no unresolved substantive defect; wording corrections were made in scratch before preservation. Deterministic checks verify eleven ordered Render Input blocks, exact unchanged Holdings transfer, 120–200 words per controlling explanation, chronology, record references, and preservation of the 81 prior ledger entries and all 175 preexisting protected files. No affected matter remains stopped.
 
 Durable record: `terms/OT1991/records/Chemical_Waste_Management_Inc_v_Hunt_merits_1992-06-01.md`. Date committed to Current Term State: June 1, 1992 (event-effective date), recorded September 15, 2026 by this Run. This append-only record is applied in the replacement workspace and projected into `render-inputs/OT_1991CHUNK10.md`. The source-completion and legal audit receipts, final assembly checks and publication verification are retained under `tmp/OT1991CHUNK10-run/`. No external follow-on event is admitted.

@@ -1,7 +1,7 @@
 **Case and dockets:** Southern Christian Leadership Conference of Alabama v. Sessions; 56 F.3d 1281; source petition identifier No. 95-647; no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, OT1995, 1995-12-18.
 **Result:** Eleventh Circuit judgment vacated and remanded, 5–4; no present finding of Section 2 liability or electoral restructuring.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial decision in this matter; supersedes no completed adjudication. Prepared October 2, 2026 from the approved Stone supplement and preserved neutral and reconciled handoffs. Operator validation and repository commitment remain pending; no Git verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, authority and entering law
 
@@ -85,7 +85,7 @@ The following published noncontrolling positions are retained for future modelin
 
 Research cutoff: December 18, 1995. The preflight and reconciliation handoffs record full reading of the lower majority, concurrence, dissent, footnotes and reproduced stipulations, cross-checked against OpenJurist, and the ten official Houston Lawyers reporter pages. Their source map is preserved in `freeze/NEUTRAL_ADDENDUM_B.md`; the present assembly relies on those validated facts and the entering-law slice and claims no independent reading of petition, merits briefs or joint appendix. The lower judicial text suffices to identify the challenged units, legal premises and independent grounds. The decision deliberately makes no fresh disputed voting finding requiring the underlying record. The published remand neither resolves the lower dissent's factual disputes nor adds its proposed cumulative-voting alternative to the preserved demands.
 
-Canonical target: `records/Southern_Christian_Leadership_Conference_of_Alabama_v_Sessions_merits_1995-12-18.md`. This file remains a draft under `tmp/` until operator installation and validation. No Git command or hash verification was performed, and assembly wrote only within `terms/OT1995/tmp/`. The separate receipt checks the four opening labels, Public Projection blocks, holding identity and explanation lengths; term-level validation and commitment date remain for the operator.
+Canonical target: `records/Southern_Christian_Leadership_Conference_of_Alabama_v_Sessions_merits_1995-12-18.md`. This file remains a draft under `tmp/` until operator installation and validation. Assembly wrote only within `terms/OT1995/tmp/`. The separate receipt checks the four opening labels, Public Projection blocks, holding identity and explanation lengths; term-level validation remains for the operator.
 
 ## Adaptive audit annex — preserved commitments and final joins
 

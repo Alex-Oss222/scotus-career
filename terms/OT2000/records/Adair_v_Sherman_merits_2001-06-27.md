@@ -1,7 +1,7 @@
 **Case and dockets:** Adair v. Sherman; Seventh Circuit No. 99-1736, 230 F.3d 890; district-court No. 98 C 3946; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-27; no Supreme Court docket, argument or postgrant filing date is supplied.
 **Result:** Vacated and remanded, 9-0, at the issue-preclusion scope; distinct statutory effects, defenses and unresolved FDCPA merits preserved.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Valentine; Third Circuit No. 00-1425, judgment below reported at 232 F.3d 350; no separate Supreme Court docket supplied.
 **Event and date:** Merits submission and decision; 2001-05-14; OT2000 chunk 5.
 **Result:** Vacate and remand, 5–4; individualized suspicion, bare-presumption limit and actual submission on the existing record.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

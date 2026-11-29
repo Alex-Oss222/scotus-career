@@ -3,7 +3,7 @@
 ## Chunk metadata
 
 - October Term: 1991. Nine completed Court events, June 20–24, 1992, in effective-date and inventory order.
-- Input: briefs/OT_1991CHUNK13.md, Section II version 1, expressly approved as written. All 27 runtime sections match the canonical sections.
+- Input: briefs/OT_1991CHUNK13.md, Section II, expressly approved as written. All 27 runtime sections match the canonical sections.
 - Entering state: October 7 opening trackers, edition September 14, 2026, and 107 effective records through June 19. Each prior-date group became durable before final revalidation of the next group; same-day siblings share the earlier baseline.
 - End state: 116 ledger records, 115 Court events and one institutional source; cursor June 24 after Doggett. All 126 manifest items retained.
 - Mode: single conversation; true blindness was unavailable. Private audits and exposure disclosures belong to the records and are not public render material.

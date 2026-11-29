@@ -1,7 +1,7 @@
 **Case and dockets:** Pharmaceutical Research and Manufacturers of America v. Walsh; No. 01-188.
 **Event and date:** Merits decision; 2003-05-19; October Term 2002, chunk 10.
 **Result:** Affirmed: 6–3 on the Medicaid preliminary-injunction component and 9–0 on the presented Commerce grounds; the preliminary injunction remains dissolved.
-**Version / lineage:** Initial decision record assembled from the approved Walsh position and final frozen supplemental reconciliation; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

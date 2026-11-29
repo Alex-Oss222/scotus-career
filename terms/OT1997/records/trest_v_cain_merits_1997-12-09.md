@@ -1,7 +1,7 @@
 **Case and dockets:** Trest v. Cain, No. 96-7901; review of Trest v. Whitley, Fifth Circuit No. 94-40515.
 **Event and date:** Plenary merits decision, 1997-12-09; argued 1997-11-10; October Term 1997.
 **Result:** Vacated and remanded, 9–0; no mandatory duty to raise omitted state procedural default; no habeas relief awarded.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

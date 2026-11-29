@@ -1,7 +1,7 @@
 **Case and dockets:** Bryant v. Adventist Health System/West; review of Ninth Circuit No. 00-16399.
 **Event and date:** Merits decision; 2003-06-09.
 **Result:** All nine affirm each first-visit component, reverse the admission cutoff, vacate dependent state-claim dismissal and remand.
-**Version / lineage:** Initial assembly draft derived from the approved immutable chunk brief, regenerated scoped Stone handoff, and frozen reconciled non-Stone handoff. No earlier completed adjudication is replaced. Filesystem handoffs were durably written and checked; this context performed no repository commitment. Assignment and publication remain the root operator's serial steps.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

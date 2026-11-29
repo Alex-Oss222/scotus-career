@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Election Commission v. NRA Political Victory Fund, No. 93-1151.
 **Event and date:** Jurisdictional dismissal, 1994-12-06; October Term 1994, chunk 1.
 **Result:** Writ dismissed for want of jurisdiction, 6–2; Ginsburg did not participate.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -11,7 +11,7 @@ Opening authority is the synchronized September 28, 2026 edition of Holdings, St
 
 The seated roster at argument and decision is Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer, subject only to the case-specific exclusion stated below. Breyer took office August 3, 1994. The August 3 circuit allotment and standing referral practice remain unchanged. Six qualified Justices constitute a quorum; five votes suffice for a judgment of either the nine-participant or eight-participant Court here. Merits posture is established by the admitted inventory and frozen packets; no grant date, new grant, petition poll, or earlier post-divergence Supreme Court action is invented.
 
-No Git command was used. This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
+This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
 
 ## Participation and law entering the event
 
@@ -114,13 +114,13 @@ O'Connor is the senior participating Justice in the six-Justice dismissal coalit
 
 [D.C. Circuit, 6 F.3d 821](https://static.case.law/f3d/6/html/0821-01.html) supports the transaction, lower judgment and reported operating arrangement. Official historical [§437d](https://www.govinfo.gov/content/pkg/USCODE-1994-title2/html/USCODE-1994-title2-chap14-subchapI-sec437d.htm), [§518](https://uscode.house.gov/view.xhtml?req=granuleid:USC-1994-title28-section518&num=0&edition=1994), and [§2101](https://uscode.house.gov/view.xhtml?req=granuleid:USC-1994-title28-section2101&num=0&edition=1994) provide the controlling text. The petition and authorization dates are established; the ruling assumes the full authorization claimed without quoting an unrecovered letter. The October 25 amendment is disclosed without treating it as a new judgment. [Buckley](https://www.law.cornell.edu/supremecourt/text/424/1), [Bowsher](https://static.case.law/us/478/html/0714-01.html), and [Airports Authority](https://static.case.law/us/501/html/0252-01.html) support only the precedent descriptions in the separate merits dissent. No decisional quotation is supplied.
 
-Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. No Git provenance check is claimed. Exact event research cutoff: 1994-12-06. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
+Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. Exact event research cutoff: 1994-12-06. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
 
 **Internal render classification:** full — the judgment coalition differs and a separate constitutional merits position is published; all Court holdings remain threshold holdings.
 
 
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

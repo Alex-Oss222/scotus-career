@@ -1,7 +1,7 @@
 **Case and dockets:** Boca Investerings Partnership v. United States; judgment below, 314 F.3d 625
 **Event and date:** Merits decision, 2003-11-06; October Term 2003, chunk 2.
 **Result:** Vacated and remanded, 9–0; Kennedy for the Court.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

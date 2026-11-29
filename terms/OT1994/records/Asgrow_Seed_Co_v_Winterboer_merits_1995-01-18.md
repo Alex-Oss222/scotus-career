@@ -1,7 +1,7 @@
 **Case and dockets:** Asgrow Seed Co. v. Winterboer, No. 92-2038
 **Event and date:** Merits decision; 1995-01-18; October Term 1994, chunk 2.
 **Result:** The Federal Circuit judgment is reversed, 8–1. Seven Justices hold these reproductive sales outside the former saved-seed exemption; Chief Justice Stone-Zsela agrees with reversal on the narrower construction but separately favors remand for application and reaches a conditional notice rule. Further proceedings remain for unresolved notice and remedies.
-**Version / lineage:** Original adjudication; supersedes nothing. Durable file preservation; operator Git commit pending under the user's prohibition on Git commands.
+**Version / lineage:** Original decision.
 
 ## Event and law-entering kernel
 
@@ -98,7 +98,7 @@ No roster, allotment, or standing-practice change occurs. No unverified follow-o
 
 Research cutoff: immediately before 1995-01-18. The historical comparator is comparison evidence, never earlier in-world authority. Source work is reported through the validated neutral and reconciliation handoffs; this assembly did not independently reread every source or trial transcript. Material limitations remain expressly reserved below.
 
-Validation at preservation: approved-core comparison, final compatibility, named participation and component/holding arithmetic, assignment authority, event chronology, and eleven-block completeness checked. Holdings are mechanically duplicated unchanged below. The arithmetic JSON and assembly validation file record deterministic results. Final aggregate check_term and workspace/Render Input identity checks remain for the parent operator; no Git verification or commit is claimed. The Record is durably preserved at terms/OT1994/records/Asgrow_Seed_Co_v_Winterboer_merits_1995-01-18.md and effective in Current Term State from its event date, subject to that remaining aggregate validation.
+Validation at preservation: approved-core comparison, final compatibility, named participation and component/holding arithmetic, assignment authority, event chronology, and eleven-block completeness checked. Holdings are mechanically duplicated unchanged below. The arithmetic JSON and assembly validation file record deterministic results. Final aggregate check_term and workspace/Render Input identity checks remain for the parent operator. The Record is durably preserved at terms/OT1994/records/Asgrow_Seed_Co_v_Winterboer_merits_1995-01-18.md and effective in Current Term State from its event date, subject to that remaining aggregate validation.
 
 ## Adaptive audit annex
 

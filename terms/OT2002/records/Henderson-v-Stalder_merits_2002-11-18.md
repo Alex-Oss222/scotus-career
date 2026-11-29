@@ -1,7 +1,7 @@
 **Case and dockets:** Henderson v. Stalder; No. 02-523; Fifth Circuit No. 00-31171; 287 F.3d 374.
 **Event and date:** Merits decision; 2002-11-18; October Term 2002.
 **Result:** Affirmed in part, vacated in part and remanded, 9–0; preliminary injunction remains vacated.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and chronology
 

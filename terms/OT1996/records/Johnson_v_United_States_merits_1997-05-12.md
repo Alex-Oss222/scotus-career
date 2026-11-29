@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. United States; No. 96-203; OT1996, chunk 7, matter 82.
 **Event and date:** Argued merits decision, 1997-05-12; argued 1997-02-25.
 **Result:** Eleventh Circuit judgment affirmed, 9–0, under Rule 52(b)'s independent discretionary condition; eight-Justice intervening-law plainness holding, with Scalia withholding Parts II–III.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Final frozen reconciliation controls Scalia's partial joins over the preserved earlier model. No Git operation or commitment claim is made.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -94,7 +94,7 @@ No separate writing is filed. Scalia's exact withheld joins are stated in the Op
 
 Research cutoff May 12, 1997. Objective source facts and the lower assessment are validated in the neutral packet; the reconciliation verifies the primary syllabus/opinion, both notes and official reporter cross-check within its own stage. Assembly does not claim that the unpublished lower order, complete merits filings or trial transcript were independently recovered. The relevant source proposition is the account's relationship to the actual grand-jury subject, not a missing concession. Record limits establish no litigant waiver or default.
 
-Assembly checked the nine-member judgment, nine I/IV joins and eight II/III joins; the distinct Scalia assumption; Stone's full approved scope; one author eligible for all Parts; fresh actual-table counts; direct-review chronology; no new acquittal, sentence or trial instruction; and the eleven bounded public blocks. Root's final mechanical verification, generated handoff, coordinated projection work and any repository commitment remain integration tasks. No Git commitment date or unperformed check is claimed.
+Assembly checked the nine-member judgment, nine I/IV joins and eight II/III joins; the distinct Scalia assumption; Stone's full approved scope; one author eligible for all Parts; fresh actual-table counts; direct-review chronology; no new acquittal, sentence or trial instruction; and the eleven bounded public blocks. Root's final mechanical verification, generated handoff and coordinated projection work remain integration tasks. No unperformed check is claimed.
 
 ## Public Projection
 

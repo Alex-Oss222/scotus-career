@@ -1,7 +1,7 @@
 **Case and dockets:** Tome v. United States, No. 93-6892
 **Event and date:** Merits decision; 1995-01-10; October Term 1994, chunk 2.
 **Result:** The Tenth Circuit judgment is reversed and the case remanded, 6–3.
-**Version / lineage:** Original adjudication; supersedes nothing. Durable file preservation; operator Git commit pending under the user's prohibition on Git commands. Ninth-audit F04 clerical correction: public-source wording. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event and law-entering kernel
 
@@ -81,7 +81,7 @@ The validated neutral packet's complete predecision petition appendix supplies t
 
 Research cutoff: immediately before 1995-01-10. The historical comparator is comparison evidence, never earlier in-world authority. Source work is reported through the validated neutral and reconciliation handoffs; this assembly did not independently reread every source or trial transcript. Material limitations remain expressly reserved below.
 
-Validation at preservation: approved-core comparison, final compatibility, named participation and component/holding arithmetic, assignment authority, event chronology, and eleven-block completeness checked. Holdings are mechanically duplicated unchanged below. The arithmetic JSON and assembly validation file record deterministic results. Final aggregate check_term and workspace/Render Input identity checks remain for the parent operator; no Git verification or commit is claimed. The Record is durably preserved at terms/OT1994/records/Tome_v_United_States_merits_1995-01-10.md and effective in Current Term State from its event date, subject to that remaining aggregate validation.
+Validation at preservation: approved-core comparison, final compatibility, named participation and component/holding arithmetic, assignment authority, event chronology, and eleven-block completeness checked. Holdings are mechanically duplicated unchanged below. The arithmetic JSON and assembly validation file record deterministic results. Final aggregate check_term and workspace/Render Input identity checks remain for the parent operator. The Record is durably preserved at terms/OT1994/records/Tome_v_United_States_merits_1995-01-10.md and effective in Current Term State from its event date, subject to that remaining aggregate validation.
 
 ## Adaptive audit annex
 

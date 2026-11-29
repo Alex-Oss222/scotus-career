@@ -1,7 +1,7 @@
 **Case and dockets:** Cooper v. Oklahoma; No. 95-5207; Oklahoma Court of Criminal Appeals No. F-92-533, 889 P.2d 293. Historical reporter locator: 517 U.S. 348.
 **Event and date:** Argued merits decision, 1996-04-16; October Term 1995; argued 1996-01-17.
 **Result:** Reverse the ruling approving clear-and-convincing defendant persuasion, vacate the dependent appellate affirmance, and remand for the conditional competency proceedings specified below, 9–0. The trial judgment is not unconditionally vacated by this decision.
-**Version / lineage:** Initial Canonical Decision Record for this event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

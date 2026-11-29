@@ -1,7 +1,7 @@
 **Case and dockets:** C & L Enterprises, Inc. v. Citizen Band Potawatomi Indian Tribe of Oklahoma, No. 00-292; historical record citation, 532 U.S. 411.
 **Event and date:** Merits decision; 2001-04-30; OT2000 chunk 5.
 **Result:** Reverse and remand, 9–0; clear contractual waiver confined to the contemplated confirmation proceeding.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

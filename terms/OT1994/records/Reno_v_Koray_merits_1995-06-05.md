@@ -1,7 +1,7 @@
 **Case and dockets:** Reno v. Koray, No. 94-790. October Term 1994; inventory matter 72.
 **Event and date:** Merits decision, 1995-06-05.
 **Result:** Third Circuit reversed and remanded, 7–2.
-**Version / lineage:** Original completed-event assembly; supersedes no adjudication. Frozen neutral and reconciliation handoffs precede Stone assembly; operator validation and commitment follow. User-authorized nonadjudicative correction, 2026-09-30 (F03, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved. Ninth-audit F01 clerical correction: spacing/citation typography. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event, review and participation
 
@@ -155,7 +155,7 @@ Original neutral commitments below are preserved as an audit handoff, including 
 
 ## Freeze and reconciliation instructions
 
-This file fixes the above provisional choices for comparison; later stages may not rewrite it. No commit was made under the delegated no-Git instruction. Operator preservation is required before comparator exposure. Known source limitations are incomplete full-text examination of recovered Archive filings and weaker adjacent own-writing support particularly for recent Justices; these do not justify invented facts, concessions or direct precedents. No neutral packet identifies a blocker requiring closure of these bounded legal questions. A demand for a precise unverified conditions finding, container fact, grant quotation or exact state statute would be a blocker for that expanded question only. Historical reconciliation must specifically test Thomas's Garlotte distinction and the Koray contextual coalition against stronger date-eligible personal writings; do not make history a command or describe an unsupported new join as settled.
+This file fixes the above provisional choices for comparison; later stages may not rewrite it. Operator preservation is required before comparator exposure. Known source limitations are incomplete full-text examination of recovered Archive filings and weaker adjacent own-writing support particularly for recent Justices; these do not justify invented facts, concessions or direct precedents. No neutral packet identifies a blocker requiring closure of these bounded legal questions. A demand for a precise unverified conditions finding, container fact, grant quotation or exact state statute would be a blocker for that expanded question only. Historical reconciliation must specifically test Thomas's Garlotte distinction and the Koray contextual coalition against stronger date-eligible personal writings; do not make history a command or describe an unsupported new join as settled.
 
 The immutable reconciliation below fairly preserves every non-Stone conclusion, its comparator treatment and remaining limits. Assembly neither rewrites it nor imports its historical authorship.
 
@@ -188,11 +188,11 @@ The Record identifies no concrete changed legal, factual, procedural or prior-si
 
 ## Internal validation status
 
-Assembly ready for parent arithmetic, chronology, projection-identity and term checks. Four opening labels, natural case/event/date key, eleven public blocks, direct authority, independently recorded judgment/joins, unchanged kernel-to-public Holdings and retained source limitations are present. No Git operation or actual Git commitment is claimed. No substantive blocker remains within the bounded scope; operator commits after validation.
+Assembly ready for parent arithmetic, chronology, projection-identity and term checks. Four opening labels, natural case/event/date key, eleven public blocks, direct authority, independently recorded judgment/joins, unchanged kernel-to-public Holdings and retained source limitations are present. No substantive blocker remains within the bounded scope.
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

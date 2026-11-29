@@ -1,7 +1,7 @@
 **Case and dockets:** Ring v. Arizona; No. 01-488.
 **Event and date:** Merits decision; 2002-06-24; October Term 2001, chunk 8.
 **Result:** Death-sentence affirmance reversed and remanded: seven votes to reverse, Stone-Zsela to vacate the affirmance, O'Connor to affirm; conviction preserved; sentence relief remains conditional on the governing harmlessness inquiry.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and law entering the decision
 

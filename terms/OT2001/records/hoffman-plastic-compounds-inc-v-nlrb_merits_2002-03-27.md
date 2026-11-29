@@ -1,7 +1,7 @@
 **Case and dockets:** Hoffman Plastic Compounds, Inc. v. NLRB; No. 00-1595.
 **Event and date:** Merits decision; 2002-03-27.
 **Result:** Affirm enforcement of the Board's limited backpay order, 5–4. The stated $66,951 plus specified interest, less required withholding, covers through the last quarter of 1992; January 1 through June 14, 1993 remains separately within the order's calculation stage.
-**Version / lineage:** Original decision after the corrected primary-record preflight, statutory completion and final independent reconciliation. No earlier adjudication of this matter is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

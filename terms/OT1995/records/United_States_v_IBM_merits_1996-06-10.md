@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. International Business Machines Corp., No. 95-591, 517 U.S. 843.
 **Event and date:** Argued merits decision, 1996-06-10; October Term 1995.
 **Result:** Federal Circuit affirmed, 6–2; Stevens does not participate. The challenged export-insurance refund judgment stands within its preserved scope.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 neutral, independent and reconciled IBM freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs are used under the express no-Git instruction; repository verification and commit remain for the operator. Presentation-only normalization before final Run release is documented in the [form-repair receipt](../freeze/OT_1995CHUNK8_PUBLIC_FORM_REPAIRS.md); no adjudicative proposition changed.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and record
 
@@ -25,7 +25,7 @@ Stone joins the Court's complete opinion. Its sufficient ground is his approved 
 
 The tentative majority is Stone-Zsela, O'Connor, Scalia, Souter, Thomas and Breyer. Kennedy and Ginsburg reverse and remand on the distinct-service ground. The six share the actual sufficient precedent-and-text rationale, not merely a result; no formulation accommodation is needed to secure a necessary join.
 
-**Assignment:** Chief Justice Stone-Zsela assigns the opinion of the Court to Justice Thomas, Chief assignment **74**. Thomas has **8** assignments; the remaining counts are Stone 3, Stevens 6, O'Connor 20, Scalia 4, Kennedy 8, Souter 14, Ginsburg 10 and Breyer 1. The [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md) incorporates the preceding term's Record-based count of 93, maximum 18; the consecutive-term ceiling is inactive. No Git verification is represented.
+**Assignment:** Chief Justice Stone-Zsela assigns the opinion of the Court to Justice Thomas, Chief assignment **74**. Thomas has **8** assignments; the remaining counts are Stone 3, Stevens 6, O'Connor 20, Scalia 4, Kennedy 8, Souter 14, Ginsburg 10 and Breyer 1. The [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md) incorporates the preceding term's Record-based count of 93, maximum 18; the consecutive-term ceiling is inactive.
 
 Fit governs. The work is to distinguish the constitutional sources of tax limitations, retain a directly applicable precedent on its actual ground, and reserve a different service-classification inquiry without treating disavowal as jurisdictional. Thomas's actual Fulton opinion performs the relevant taxable-event comparison and separates a demonstrated doctrinal contradiction from a loose interclause analogy. His frozen commitment can express all six Justices' common ground. Stone is eligible and supplies a faithful as-applied account, but Thomas offers the concrete advantage of that demonstrated source-specific tax analysis. Scalia's textual contribution is compatible but does not improve the settled formulation; workload and historical IBM authorship do not determine the assignment.
 
@@ -55,7 +55,7 @@ The refund judgment stands without a new computation, exemption adjudication, fa
 
 The [validated neutral](../freeze/OT_1995CHUNK8_IBM_NEUTRAL_VALIDATED.md) preserves the Federal Circuit opinion, the recovered original petition and briefing passages, the stipulated premium facts and period Code text. The [complete comparator verification](../freeze/OT_1995CHUNK8_A_COMPARATOR_VERIFIED.md) and reconciliation preserve full historical writings and footnotes. Source-control exposure preceded fresh neutral validation and independent modeling; the repaired physical separation and its limits are disclosed there, not in the public decision.
 
-Research cutoff is immediately before June 10, 1996, on effective law through June 3. Assembly checked final Stone compatibility, eight-person participation, 6–2 judgment arithmetic, direct six-person proposition support, exact remedy and noncontrolling dissent scope. The eleven-block projection and local references are supplied for final deterministic validation. This Record claims no completed term-wide check, Git-object verification, repository commit or public Render.
+Research cutoff is immediately before June 10, 1996, on effective law through June 3. Assembly checked final Stone compatibility, eight-person participation, 6–2 judgment arithmetic, direct six-person proposition support, exact remedy and noncontrolling dissent scope. The eleven-block projection and local references are supplied for final deterministic validation. This Record claims no completed term-wide check or public Render.
 
 ## Public Projection
 

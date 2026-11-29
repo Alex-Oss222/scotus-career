@@ -1,7 +1,7 @@
 **Case and dockets:** Illinois v. Fisher; No. 03-374.
 **Event and date:** MERITS; 2004-02-23; October Term 2003.
 **Result:** Federal due-process judgment reversed and remanded, 9–0; eight-Justice per curiam rationale.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

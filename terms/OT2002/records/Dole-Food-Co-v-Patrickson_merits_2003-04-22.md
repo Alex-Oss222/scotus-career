@@ -1,7 +1,7 @@
 **Case and dockets:** Dole Food Co. v. Patrickson; consolidated Dead Sea Companies matter; Nos. 01-593 and 01-594
 **Event and date:** Merits decision; 2003-04-22; October Term 2002, chunk 8.
 **Result:** The writ in No. 01-593 is dismissed as improvidently granted; the Ninth Circuit judgment in No. 01-594 is affirmed.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, source map, and law entering
 

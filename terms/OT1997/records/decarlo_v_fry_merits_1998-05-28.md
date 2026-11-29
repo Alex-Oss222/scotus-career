@@ -1,7 +1,7 @@
 **Case and dockets:** DeCarlo v. Fry; Second Circuit Nos. 97-7702, 97-7704 and 97-7754, 141 F.3d 56; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-05-28; October Term 1997, chunk 9; no separate Supreme Court argument date established.
 **Result:** Affirm the reviewed appellate disposition, 9–0: Astle/Blank immunity stands; the district official-capacity judgment remains vacated; the distinct DuRose proceedings and existing amendment permission remain for lawful disposition.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -52,7 +52,7 @@ The Public Projection's Holdings is the complete controlling-holding section. It
 
 Research cutoff: May 28, 1998. The complete Second Circuit opinion at `research/lower/decarlo_v_fry_cap.txt`, independently compared with the Public.Resource.Org transcription, supplies the consultation chain, separate pleadings, Rule 50 error, damages and fee figures, lower disposition and source limits. The original trial evidence, amended pleadings and administrative file were not separately recovered. No knowledge, final-policymaker status, automatic recertification, bad faith or actual county liability is filled by inference. Later public decisions are not retrospective notice.
 
-Internal validation: all nine component dispositions reconcile; eight full Court joins plus Stone's exact partial/disposition-only positions are separately recorded. The source-specific district vacatur is distinguished from this Court's affirmance. The fallback is limited to the unaddressed amendment component. Actual-table recount yields 81 prior counted opinions, including Waste Management. The controlling explanations remain below 350 words, the eleven blocks retain every capacity and remedy qualification, and no personal defense reaches the county claim. This file is the durable Record without a Git-commit claim. Workspace updates, public-law refresh for later matters and global checks remain for integration.
+Internal validation: all nine component dispositions reconcile; eight full Court joins plus Stone's exact partial/disposition-only positions are separately recorded. The source-specific district vacatur is distinguished from this Court's affirmance. The fallback is limited to the unaddressed amendment component. Actual-table recount yields 81 prior counted opinions, including Waste Management. The controlling explanations remain below 350 words, the eleven blocks retain every capacity and remedy qualification, and no personal defense reaches the county claim. This file is the durable Record. Workspace updates, public-law refresh for later matters and global checks remain for integration.
 
 ## Public Projection
 

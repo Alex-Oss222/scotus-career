@@ -1,7 +1,7 @@
 **Case and dockets:** Key Tronic Corp. v. United States; No. 93-376.
 **Event and date:** Merits decision; 1994-06-06; October Term 1993, chunk 6.
 **Result:** Affirmed in part, reversed in part, and remanded; litigation fees 6–3, other categories 9–0.
-**Version / lineage:** Initial assembly; no completed adjudication is superseded. Preserves the staged neutral, commitment and reconciliation handoffs; repository commitment and coordinated term validation are not asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation and validation status
 
@@ -9,7 +9,7 @@ The event belongs to October Term 1993 and uses the start-of-day June 6, 1994 ba
 
 The assembly received the scoped validated neutral packet, source addendum, opening-law slice, current public authority, frozen provisional and reconciled commitments, and only the authorized A Stone supplement. The user expressly approved all Section II positions as written on September 27, 2026. General legal knowledge is not claimed to be erased. The frozen handoffs are preserved unchanged; the following final compatibility determinations concern compatible opinion structure, not a revised non-Stone commitment.
 
-This Record is staged and durably preserved in its natural-key file. Local structure, proposition and judgment arithmetic, explanation-depth, public/private boundary, and internal/public Holdings identity checks are reported in `freeze/OT_1993CHUNK6_ASSEMBLY_A_CHECKS.md`. Final non-Git term checks, regenerated Render Input identity and application to the coordinated workspace remain pending in the parent chunk receipt. No repository commit or completed term validation is claimed here.
+This Record is staged and durably preserved in its natural-key file. Local structure, proposition and judgment arithmetic, explanation-depth, public/private boundary, and internal/public Holdings identity checks are reported in `freeze/OT_1993CHUNK6_ASSEMBLY_A_CHECKS.md`. Final term checks, regenerated Render Input identity and application to the coordinated workspace remain pending in the parent chunk receipt. No completed term validation is claimed here.
 
 The complete public event, judgment components, final joins, mandate and stage are reproduced in the bounded Public Projection below and are substantive parts of this Record. Assignment is an assembly inference. The reported lower-court facts are historical facts; this Record establishes the Court's present law and action. No private dialogue or draft exchange is asserted.
 

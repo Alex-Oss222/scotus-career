@@ -1,6 +1,6 @@
 # Canonical Decision Record — CSX Transportation, Inc. v. Easterwood
 
-October Term 1992. Effective date: 1993-04-21. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-04-21. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1254(1) certiorari review of the identified federal 
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 affirms absence of warning preemption, but vacates categorical speed preemption for a bounded inquiry into the actual pleaded and preserved duty. The absence of a demonstrated distinct theory is the condition his approved remand expressly addresses, not a missing choice: if none exists, ordinary speed preemption remains. He neither assumes another claim nor decides the specific-individual-hazard issue. Stone joins common-law coverage, substantial-subsumption, the warning analysis and distinct local-hazard conditions, but not the Court’s final speed application. He writes separately to preserve his exact remand and conditional consequence. No standing fallback.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. Approved Section II affirms absence of warning preemption, but vacates categorical speed preemption for a bounded inquiry into the actual pleaded and preserved duty. The absence of a demonstrated distinct theory is the condition his approved remand expressly addresses, not a missing choice: if none exists, ordinary speed preemption remains. He neither assumes another claim nor decides the specific-individual-hazard issue. Stone joins common-law coverage, substantial-subsumption, the warning analysis and distinct local-hazard conditions, but not the Court’s final speed application. He writes separately to preserve his exact remand and conditional consequence. No standing fallback.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

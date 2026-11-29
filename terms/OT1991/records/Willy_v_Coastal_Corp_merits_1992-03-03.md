@@ -24,7 +24,7 @@ Threshold and reach: The absence of federal merits jurisdiction is settled and a
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The neutral refresh discloses no intervening rule affecting the approved collateral analysis. Stone affirms under the enacted Rules and the Cooter & Gell distinction, preserving $19,307 and the state-court merits disposition. He adopts no assumed jurisdiction or freestanding power to issue any collateral order.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The neutral refresh discloses no intervening rule affecting the approved collateral analysis. Stone affirms under the enacted Rules and the Cooter & Gell distinction, preserving $19,307 and the state-court merits disposition. He adopts no assumed jurisdiction or freestanding power to issue any collateral order.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -114,7 +114,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before March 3, 1992.
 * **Conditions:** Revalidate any actual effective simulated rule affecting collateral procedural authority.

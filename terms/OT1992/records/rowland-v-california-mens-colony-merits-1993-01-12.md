@@ -2,7 +2,7 @@
 
 October Term 1992; No. 91-1188; merits decision effective January 12, 1993. Historical reporter reference: 506 U.S. 194; it identifies source material, not an independently admitted historical holding.
 
-Lineage: initial adjudication; no superseded record or correction lineage.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -20,7 +20,7 @@ The Dictionary Act, 1 U.S.C. §1, includes associations and other entities withi
 
 ## Stone’s approved position and final participation
 
-The present Run instruction adopts runtime Section II v1.1. Stone affirms rejection of categorical association ineligibility and remands for the actual financial and representation determinations. The lower court’s unconditional grant instruction must therefore be vacated, rather than affirmed in full. His fixed core allows a properly authorized officer/agent affidavit, examination of resources actually available and sham concealment, and insists that neither a balance-sheet deficit nor automatic attribution of every member’s assets substitutes for an actual inquiry. No automatic IFP grant, mandatory counsel appointment or unauthorized lay advocacy follows. This is an eligibility-to-apply holding, not a universal corporate-insolvency test. He joins the Court’s narrow opinion; no fallback is used.
+The present Run instruction adopts runtime Section II. Stone affirms rejection of categorical association ineligibility and remands for the actual financial and representation determinations. The lower court’s unconditional grant instruction must therefore be vacated, rather than affirmed in full. His fixed core allows a properly authorized officer/agent affidavit, examination of resources actually available and sham concealment, and insists that neither a balance-sheet deficit nor automatic attribution of every member’s assets substitutes for an actual inquiry. No automatic IFP grant, mandatory counsel appointment or unauthorized lay advocacy follows. This is an eligibility-to-apply holding, not a universal corporate-insolvency test. He joins the Court’s narrow opinion; no fallback is used.
 
 ## Public action, judgment and opinions
 
@@ -95,7 +95,7 @@ Souter, joined by White, O’Connor and Scalia, dissents. He regards four featur
 
 Historical dates, statutory text and lower proceedings are source facts. Final judgment, authorship, joins and holdings are the simulated Court’s action; assignment and compatibility are simulation inferences. No later law, invented quotation, factual concession or private conference dialogue is supplied.
 
-Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
+Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
 
 Durable record: terms/OT1992/records/rowland-v-california-mens-colony-merits-1993-01-12.md.
 

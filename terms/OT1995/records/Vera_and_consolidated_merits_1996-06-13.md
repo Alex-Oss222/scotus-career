@@ -1,7 +1,7 @@
 **Case and dockets:** Bush v. Vera; Lawson v. Vera; United States v. Vera, Nos. 94-805, 94-806 and 94-988; October Term 1995.
 **Event and date:** Standing and merits decision in the consolidated direct appeals — 1996-06-13.
 **Result:** Standing recognized for the five residents and Chen's independent basis rejected, 9–0. The judgment invalidating Districts 18, 29 and 30 and its dependent relief are reversed in all three appeals, 5–4; remand to enter judgment for defendants on the sole design-only claims and dissolve the dependent injunction and compulsory-redraw relief.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, adopted record and scope
 
@@ -41,7 +41,7 @@ The standing result remains **9–0**, with the eight Associates joining Thomas'
 
 **Merits assignment:** After settling the five-Justice reversal coalition and its common Shaw/Miller ground, the Chief assigns the separate merits opinion to **Souter**. Souter's actual SCLC authorship performs the closest present work: applying the territorial-design distinction while preserving separate statutory proof and confining relief to the legal predicate actually adjudicated. Stone is a strong eligible alternative through Shaw/Miller authorship and his approved exact merits position; this case adds no necessary doctrinal accommodation requiring his authorship. Souter offers at least equal doctrinal fidelity and a particular fit for the existing decree's reversal and the boundary against a new-injury remand. Fit controls, without an invented circulation change or workload excuse.
 
-The [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md) reports no OT1994 recipient above half of the Chief's 93 named assignments. That consecutive-term ceiling excludes no author. The retained Thomas opinion counts once and the new Souter merits opinion once. No new verified Git sequence number is asserted here; the cumulative current-term census is updated separately.
+The [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md) reports no OT1994 recipient above half of the Chief's 93 named assignments. That consecutive-term ceiling excludes no author. The retained Thomas opinion counts once and the new Souter merits opinion once. The cumulative current-term census is updated separately.
 
 Thomas's threshold opinion is joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer. Souter's merits opinion is joined by Stone-Zsela, Stevens, Ginsburg and Breyer. Stone writes separately on standing and joins the merits opinion. Kennedy, joined by O'Connor, Scalia and Thomas, dissents from the merits and dependent-relief disposition while joining Thomas's threshold opinion. O'Connor adds a separate merits dissent preserving her affirmative §2-compliance position and practical latitude. Scalia, joined by Thomas, adds a separate merits dissent preserving their broader intentional-classification trigger and distinct statutory reservations. No other separate writing is needed to preserve the majority's legal-sufficiency assumption; historical factual or fit alternatives are not imported as new opinions.
 
@@ -80,7 +80,7 @@ No Associate changes the reconciled judgment, sufficient ground or join boundary
 
 Missing research originals establish no concession, waiver, default, compliance failure or new injury. No result here depends on a new exact-map measure, citizen-voting-age statistic, full alternate-plan legality or equal-performance finding. Such a proposal would require fresh neutral support. The majority's legal-sufficiency ground avoids those unsupported predicates; the dissent's bounded fit reasoning uses the specific published findings with its stated limits.
 
-Assembly checked all three appeals, six plaintiffs, the preserved 9–0 threshold result, eight threshold rationale joins, five merits joins, four merits opponents, precise dependent-relief consequences, unchanged event date, and the eleven Public Projection blocks. The [assembly receipt](../freeze/OT_1995CHUNK8_VERA_REVISION_ASSEMBLY.md) preserves the completed checks. Later-dependence review, all-reference repair, cumulative projections, generated Render Input and the deterministic term check remain root's task-level work. Repository verification and commitment remain for the operator; no Git operation or public render edit is claimed.
+Assembly checked all three appeals, six plaintiffs, the preserved 9–0 threshold result, eight threshold rationale joins, five merits joins, four merits opponents, precise dependent-relief consequences, unchanged event date, and the eleven Public Projection blocks. The [assembly receipt](../freeze/OT_1995CHUNK8_VERA_REVISION_ASSEMBLY.md) preserves the completed checks. Later-dependence review, all-reference repair, cumulative projections, generated Render Input and the deterministic term check remain root's task-level work. No public render edit is claimed.
 
 ## Public Projection
 

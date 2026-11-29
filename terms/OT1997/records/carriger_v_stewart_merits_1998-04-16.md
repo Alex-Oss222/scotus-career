@@ -1,7 +1,7 @@
 **Case and dockets:** Carriger v. Stewart; Ninth Circuit No. 95-99025, 132 F.3d 463. No separate Supreme Court docket is supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-04-16; October Term 1997, chunk 6. No Supreme Court argument date is established.
 **Result:** Present new-trial writ instruction set aside, 9–0; complete gateway/deference remand preserving the Brady route and bounded acquisition theory, 5–4; independently available unaddressed claims preserved, 9–0.
-**Version / lineage:** Original decision of the previously open matter. The resumed freezes and mandate audit supplied at 0d47d718 are reused unchanged; Stone's operative supplement is the user-approved 107984c3 position. No completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -115,7 +115,7 @@ The exact four-part compatibility preserves each recorded objection rather than 
 
 ## Validation and durable status
 
-The validation receipt is [OT_1997CHUNK6_CARRIGER_ASSEMBLY_VALIDATION.md](../freeze/OT_1997CHUNK6_CARRIGER_ASSEMBLY_VALIDATION.md). It records the completed compatibility, arithmetic, assignment, chronology, source-boundary, unchanged-freeze, projection-identity and term checks. This original event is preserved at this natural-key file and applied to the coordinated workspace on October 24, 2026; the historical effective date remains April 16, 1998. Operator repository verification and commit remain pending, as directed. No Git command is used. Validation does not claim a new full-file research sweep or a determination of any reserved factual predicate.
+The validation receipt is [OT_1997CHUNK6_CARRIGER_ASSEMBLY_VALIDATION.md](../freeze/OT_1997CHUNK6_CARRIGER_ASSEMBLY_VALIDATION.md). It records the completed compatibility, arithmetic, assignment, chronology, source-boundary, unchanged-freeze, projection-identity and term checks. This original event is preserved at this natural-key file and applied to the coordinated workspace on October 24, 2026; the historical effective date remains April 16, 1998. Validation does not claim a new full-file research sweep or a determination of any reserved factual predicate.
 
 ## Public Projection
 

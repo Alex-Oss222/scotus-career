@@ -1,7 +1,7 @@
 **Case and dockets:** Freedom From Religion Foundation, Inc. v. McCallum, review of Seventh Circuit No. 02-3102
 **Event and date:** MERITS; 2004-02-26; October Term 2003.
 **Result:** Reversed and remanded, 9–0, for payment-specific findings and effective prospective relief against established integrated devotional purchases.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

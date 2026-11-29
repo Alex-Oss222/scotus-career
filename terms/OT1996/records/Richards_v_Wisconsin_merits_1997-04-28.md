@@ -1,7 +1,7 @@
 **Case and dockets:** Richards v. Wisconsin; No. 96-5955.
 **Event and date:** Merits decision, 1997-04-28; October Term 1996.
 **Result:** Affirmed, 9–0, on particularized destruction risk; categorical felony-drug exception rejected.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel, entering law and Stone
 

@@ -1,6 +1,6 @@
 # Canonical Decision Record — Brecht v. Abrahamson
 
-October Term 1992. Effective date: 1993-04-21. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-04-21. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1254(1) certiorari review of the identified federal 
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 requires vacatur and appellate remand under Chapman, not automatic reinstatement of the writ. It treats the precise collateral question as open, recognizes legitimate finality, federalism and retrial costs, and chooses the State’s existing burden as the general rule for preserved constitutional trial error properly before the habeas court, including this Doyle error. The Court’s five-Justice general rule and rationale fit those terms; no broad declaration that every direct-review rule governs habeas or that precedent compelled the choice. Failure to prove harmlessness permits a conditional retrial-or-release remedy, not acquittal. No default or retroactivity bypass; no standing fallback.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. Approved Section II requires vacatur and appellate remand under Chapman, not automatic reinstatement of the writ. It treats the precise collateral question as open, recognizes legitimate finality, federalism and retrial costs, and chooses the State’s existing burden as the general rule for preserved constitutional trial error properly before the habeas court, including this Doyle error. The Court’s five-Justice general rule and rationale fit those terms; no broad declaration that every direct-review rule governs habeas or that precedent compelled the choice. Failure to prove harmlessness permits a conditional retrial-or-release remedy, not acquittal. No default or retroactivity bypass; no standing fallback.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

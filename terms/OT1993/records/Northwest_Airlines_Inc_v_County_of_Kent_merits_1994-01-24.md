@@ -1,7 +1,7 @@
 **Case and dockets:** Northwest Airlines, Inc. v. County of Kent; No. 92-97.
 **Event and date:** Merits decision; 1994-01-24; OT1993.
 **Result:** Sixth Circuit judgment affirmed, 7–1 overall; the appealed AHTA claim fails 8–0 on different grounds, and the constitutional challenge fails 7–1. The unappealed parking correction and crash, fire and rescue allocation remand remain intact.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

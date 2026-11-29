@@ -2,7 +2,7 @@
 
 ## Identity, provenance and mode
 
-October Term1992, chunk1. Event: 1992-12-01; No.91-7094; merits-stage review after argument 1992-10-13. Initial record, version1.0; no superseded decision. No repository commit is created or claimed. Durable destination: terms/OT1992/records/richmond-v-lewis-merits-1992-12-01.md.
+October Term1992, chunk1. Event: 1992-12-01; No.91-7094; merits-stage review after argument 1992-10-13. Initial record; no superseded decision. Durable destination: terms/OT1992/records/richmond-v-lewis-merits-1992-12-01.md.
 
 Single-conversation mode. True blindness was unavailable. The runtime NEUTRAL sections and primary lower-court material were examined first; provisional non-Stone positions were frozen in tmp/ot1992_middle_neutral.md before the COMPARATOR sections were opened. Targeted searches nevertheless exposed the historical Hadley disposition, a Parke outcome synopsis, and a postevent Church synopsis before that freeze; they supplied no in-world law. The Richmond neutral packet’s stray reference to Stone was excluded. Comparator reconciliation was separately frozen in tmp/ot1992_middle_reconciliation.md before STONE was opened. This record contains the durable substantive audit; the scratch handoffs are not legal authority. No fictional conference dialogue or historically unreported individual vote is asserted.
 
@@ -24,7 +24,7 @@ Chief Justice Stone-Zsela and Justices White, Blackmun, Stevens, O’Connor, Sca
 
 ## Stone’s authorized position and revalidation
 
-Authorized SectionII v1.1 fixes reversal of the denial of sentence relief and conditional remand, preserving the conviction and state remedial choices. Stone requires an operative lawful cure rather than combining missing curative reasoning across opinions. The fully verified Arizona opinions satisfy that core: at most two proper affirming votes on the parties’ premise; the other two do not reweigh. The Court need not label Holohan-Hays narrowing invalid and does not adopt a general ban on combining separately valid rationales. This is the narrower issue reach permitted by Stone’s instruction to identify an actual lawful cure, not substitution of a new disposition. No fallback is used.
+Authorized SectionII fixes reversal of the denial of sentence relief and conditional remand, preserving the conviction and state remedial choices. Stone requires an operative lawful cure rather than combining missing curative reasoning across opinions. The fully verified Arizona opinions satisfy that core: at most two proper affirming votes on the parties’ premise; the other two do not reweigh. The Court need not label Holohan-Hays narrowing invalid and does not adopt a general ban on combining separately valid rationales. This is the narrower issue reach permitted by Stone’s instruction to identify an actual lawful cure, not substitution of a new disposition. No fallback is used.
 
 ## Public action
 
@@ -117,4 +117,4 @@ Historical comparator:8–1 reversal, O’Connor opinion joined by all but Scali
 
 Identity, event dates, scope, participation and the lower judgment were checked against the primary sources identified above. Judgment and proposition counts reconcile with the opinion topology. Holding text is projected verbatim into the Render Input. Every adjudicated component is traced to its legal ground and remedy; reserved questions carry no implied disposition. No quotation is invented. Render form: full — the fractured state adjudication and distinct eligibility, weighing, cure and conditional-remedy questions are displayed explicitly; compact form is eligible on the8–1 unchanged public result, but full form avoids conflating the component grounds.
 
-No unresolved operator blocker remains for this event. Validated and entered by file publication September 16, 2026, effective on the stated event date. The final workspace ledger and dependency check incorporate all earlier completed records and preserve the common entering baseline for uncoordinated same-day events. Initial record; no superseded adjudication. The user prohibited git commit/checkout/branch/push, and none is performed. Public output is not written by Run.
+No unresolved operator blocker remains for this event. Validated and entered by file publication September 16, 2026, effective on the stated event date. The final workspace ledger and dependency check incorporate all earlier completed records and preserve the common entering baseline for uncoordinated same-day events. Initial record; no superseded adjudication. Public output is not written by Run.

@@ -26,7 +26,7 @@ The Energy Policy Act of 1992, § 1915(a), (d), enacted October 24, 1992, exclud
 
 ## Stone approval, fixed core and exact joins
 
-The matching user-directed revision v1.1 is approved for application by the authorized Run. Fixed core: reverse and remand, applying the mineral-property basis without separately depreciable improvements; any remaining calculation must use the proper accounts. Stone accepts the enacted categories, not a general anti-taxpayer presumption, and forbids retroactive use of the Energy Policy Act or fact-free reallocations. He joins the complete opinion within that scope. The remand implements the legal reversal on the undisputed record; it does not require a new evidentiary hearing, new refund figure, or reopened issue. No discretionary expansion of the core, standing fallback, clerical change, or separate opinion is used.
+The matching Section II position is approved for application by the authorized Run. Fixed core: reverse and remand, applying the mineral-property basis without separately depreciable improvements; any remaining calculation must use the proper accounts. Stone accepts the enacted categories, not a general anti-taxpayer presumption, and forbids retroactive use of the Energy Policy Act or fact-free reallocations. He joins the complete opinion within that scope. The remand implements the legal reversal on the undisputed record; it does not require a new evidentiary hearing, new refund figure, or reopened issue. No discretionary expansion of the core, standing fallback, clerical change, or separate opinion is used.
 
 ## Public action and judgment
 

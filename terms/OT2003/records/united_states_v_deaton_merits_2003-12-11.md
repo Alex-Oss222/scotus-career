@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Deaton; judgment below, 332 F.3d 698
 **Event and date:** Merits decision, 2003-12-11; October Term 2003, chunk 2.
 **Result:** Affirmed on statutory coverage, constitutional authority, delineation and restoration, 9–0; Kennedy delivers the complete lead, with the Chief’s differentiated joins.
-**Version / lineage:** Original decision; initial-validation completeness pass states the preserved Home Builders qualification in full and gives each materially used precedent its own treatment line. Judgment, grounds, joins, author and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and lawful channel
 

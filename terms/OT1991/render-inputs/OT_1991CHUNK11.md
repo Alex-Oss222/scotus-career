@@ -942,7 +942,7 @@ Supreme Court merits review is complete. On ordinary mandate, the state courts i
 
 # Coleman v. Thompson (petition disposition) — post-close correction
 
-**Insertion note:** This event is added by hand-applied correction on September 16, 2026, after October Term 1991's Close (Commit `2652c27`), once contemporaneous sources established that this petition actually reached its own terminal disposition on June 15, 1992 — the same date already covered by this chunk. No completed chunk 11 event's entering law, participation, or coalition is affected; a certiorari denial creates no controlling proposition. See the full Canonical Decision Record: `terms/OT1991/records/Coleman_v_Thompson_petition_disposition_1992-06-15.md`.
+**Insertion note:** This event is added by hand-applied correction on September 16, 2026, after October Term 1991's Close, once contemporaneous sources established that this petition actually reached its own terminal disposition on June 15, 1992 — the same date already covered by this chunk. No completed chunk 11 event's entering law, participation, or coalition is affected; a certiorari denial creates no controlling proposition. See the full Canonical Decision Record: `terms/OT1991/records/Coleman_v_Thompson_petition_disposition_1992-06-15.md`.
 
 ## 1. Event
 

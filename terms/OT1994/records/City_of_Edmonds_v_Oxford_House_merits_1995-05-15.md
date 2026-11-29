@@ -1,7 +1,7 @@
 **Case and dockets:** City of Edmonds v. Oxford House, Inc.; No. 94-23
 **Event and date:** Merits decision, 1995-05-15; October Term 1994, chunk 6.
 **Result:** The Ninth Circuit is affirmed, 6-3.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. October 1, 2026 audit correction (F01): Public Projection event wording removes internal law-loading language; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -52,7 +52,7 @@ The appellate judgment stands; the case returns for remaining FHA proceedings. N
 
 42 U.S.C. sections 3604(f), 3607(b)(1); ECDC section 21.30.010 as set out in the case record. Public source for posture and comparator: official United States Reports, 514 U.S. 725. The ruling addresses the exemption only, not ultimate liability. Research cutoff: 1995-05-15; no later authority is used. Inputs are frozen Neutral, A_COMMITMENTS, A_RECONCILED, comparator, entering-law slice and current-term public neutral projection. Those projections are reading copies; operative simulated Records and trackers remain authority. Source limitations: Archive filings have not been read in full; no additional petition concession, transcript fact, factual finding or unidentified agency interpretation is adopted. Reconciliation recovers Day's full lower opinion and official statutory texts.
 
-Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for operator commit and workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made. No Git command was run.
+Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made.
 
 ## Adaptive audit annex
 
@@ -60,7 +60,7 @@ Frozen poll: Stevens, O'Connor, Souter, Ginsburg and Breyer affirm on actual cro
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** First Unitarian Church of Salt Lake City v. Salt Lake City Corp.; Tenth Circuit No. 01-4111; 308 F.3d 1114.
 **Event and date:** Merits decision, 2003-04-07; October Term 2002, chunk 8, inventory item 94.
 **Result:** Affirm the directed easement-specific declaratory and injunctive judgment, 9–0; unanimous controlling retained-route rationale; Stone-Zsela concurs with an additional remedial presumption.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Chronology, posture and source map
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Texas v. Cobb, No. 99-1702; 532 U.S. 162.
 **Event and date:** Merits decision; 2001-04-02; October Term 2000, chunk 4.
 **Result:** Affirmed, 5–4; capital-murder conviction remains set aside and the case returns for a new trial without the challenged confession.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

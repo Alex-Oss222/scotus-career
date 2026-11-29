@@ -1,7 +1,7 @@
 **Case and dockets:** Rubin v. Coors Brewing Co., No. 93-1631.
 **Event and date:** Merits decision, 1995-04-19; October Term 1994, chunk 5.
 **Result:** Affirm the judgment sustaining the injunction against the challenged truthful numerical alcohol-content label ban, 9–0; eight join the Court’s commercial-speech grounds and Stevens concurs in the judgment.
-**Version / lineage:** Initial canonical adjudication; supersedes nothing. Preserved for operator verification and commitment. No Git command was run; repository verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 
@@ -181,7 +181,7 @@ Stevens's concurrence has material work: it explains why the label's commercial 
 
 ## Handoff validation and assembly instructions
 
-Deterministic checks completed: exactly eight named final rows in each assigned case; all local Markdown links resolve from both handoff locations; the frozen provisional SHA-256 remains unchanged; freeze/runtime bytes are identical after copying. Git preservation was not checked or performed.
+Deterministic checks completed: exactly eight named final rows in each assigned case; all local Markdown links resolve from both handoff locations; the frozen provisional SHA-256 remains unchanged; freeze/runtime bytes are identical after copying.
 
 The handoff contains eight named final associate rows for each of the three assigned matters, with the separate lower components and unadmitted claims addressed explicitly. Judgment support is kept separate from rationale, framework and remedial support. The common pre-April-19 baseline is preserved. The only revisions of provisional original-order votes are Stevens and Ginsburg in Stone. Kyles preserves all eight judgment positions while substituting the actual-law harmlessness explanation. Coors preserves every judgment vote but revises the proposed rationale and separate-writing relationships and adds the independently supported fit ground after review.
 
@@ -203,7 +203,7 @@ Research cutoff: immediately before 1995-04-19. Later law supplies no adjudicati
 
 [Tenth Circuit opinion, 2 F.3d 355](https://static.case.law/f3d/2/html/0355-01.html) supplies the litigation path and its advancement-only appellate ground. The [filed briefs and statutory/regulatory appendices](https://archive.org/details/micro_IA40385013_0507) supply the competing trial-record, fit and state-policy submissions. [27 U.S.C. §205](https://www.govinfo.gov/content/pkg/USCODE-1994-title27/pdf/USCODE-1994-title27.pdf) supplies the distinct labeling, advertising and interstate state-law provisions. The agency’s operating construction is distinguished from the statute’s text; no fifty-state survey, unverified state enactment, or unappealed advertising issue is independently adjudicated.
 
-The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. The operator retains Git-object and repository-commit verification. Public rendering is a separate task.
+The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. Public rendering is a separate task.
 
 ## Public Projection
 

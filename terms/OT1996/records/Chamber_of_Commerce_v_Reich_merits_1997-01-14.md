@@ -1,7 +1,7 @@
 **Case and dockets:** Chamber of Commerce v. Reich; D.C. Circuit No. 95-5242; 74 F.3d 1322; no Supreme Court docket number assigned.
 **Event and date:** Merits decision — 1997-01-14 — October Term 1996, chunk 3.
 **Result:** Affirmed and remanded, 9–0, for appropriate prospective relief against the implementing Secretary.
-**Version / lineage:** Initial adjudication from the approved chunk 3 brief and separately preserved January 14 modeling/reconciliation handoffs; supersedes no completed adjudication. Filesystem-saved; operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 
@@ -17,7 +17,7 @@ The fresh reconciliation preserved every Associate commitment. Assembly introduc
 
 Internal sources: [frozen neutral packet](../freeze/OT_1996CHUNK3_NEUTRAL.md), [fresh neutral A validation](../freeze/OT_1996CHUNK3_NEUTRAL_A_VALIDATED.md), [entering-law slice](../entering-law/OT_1996CHUNK3.md), [reconciled January 14 commitments](../freeze/OT_1996CHUNK3_RECONCILED_JAN14.md), [independent commitments](../freeze/OT_1996CHUNK3_COMMITMENTS_JAN14.md), [sanitized comparator](../freeze/OT_1996CHUNK3_COMPARATOR_SANITIZED.md), [boundary-recovery receipt](../freeze/OT_1996CHUNK3_RECONCILIATION_BOUNDARY.md), [private revalidation control](../freeze/OT_1996CHUNK3_CONTROL.md), and the assigned case's section of [runtime Stone supplement](../runtime/OT_1996CHUNK3_STONE.md).
 
-Research cutoff: January 14, 1997. Earlier neutral/model stages read the complete saved lower opinions; assembly relies on their validated recitations and component-specific source support, without claiming a newly recovered petition, merits brief, transcript or factual finding. The original comparator was not used. The initial infrastructure read displayed Engine sections beyond the assigned assembly sections; it supplied no excluded case material. No top-level private directory was read, searched or enumerated. No Git command was run. Filesystem preservation and separate-context handoff do not establish a Git commit.
+Research cutoff: January 14, 1997. Earlier neutral/model stages read the complete saved lower opinions; assembly relies on their validated recitations and component-specific source support, without claiming a newly recovered petition, merits brief, transcript or factual finding. The original comparator was not used. The initial infrastructure read displayed Engine sections beyond the assigned assembly sections; it supplied no excluded case material. No top-level private directory was read, searched or enumerated.
 
 
 ## Case-specific chronology, question and public action
@@ -139,7 +139,7 @@ All eight support the same sufficient C1–C4 ground at the stated level of gene
 
 Before assignment, all nine support review, statutory invalidity of this program and confined prospective relief. The common statutory ground is settled; no expansion accommodation is needed. The Chief assigns the Opinion of the Court to Kennedy. His Golden State dissent's precise distinction between equitable enforcement and a damages cause, together with his Franklin, Dalton and Boston Harbor positions, fits the opinion's central work: keeping jurisdiction, remedy, delegated procurement authority and Congress's labor allocation distinct. Stone is a credible alternative because his Franklin writing and approved supplement separate official action, authority and relief. Kennedy offers the concrete additional fit of his own equity/damages analysis, while preserving Congress's power to legislate. Souter's Dalton authorship also fits preclusion but does not supply a superior advantage on the combined labor and equitable-remedy problem. No historical authorship is imported and workload does not displace fit.
 
-The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md) and [actual bounded assignment statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md) were read. OT1995 has 101 named Chief assignments, with a maximum recipient count of 27; no recipient exceeded half. The start of chunk 3 has 17 named Chief assignments. The three January 14 additions are counted in record-preparation order for bookkeeping only: Reich to Kennedy, Castano to Ginsburg, Deuel to O'Connor. This opinion is **named Chief assignment 18, Kennedy's 2 in OT1996**, counting this coordinated opinion once. The preceding-term concentration condition bars no candidate. No separate writing adds an assignment. Git existence and commitment order are not certified.
+The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md) and [actual bounded assignment statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md) were read. OT1995 has 101 named Chief assignments, with a maximum recipient count of 27; no recipient exceeded half. The start of chunk 3 has 17 named Chief assignments. The three January 14 additions are counted in record-preparation order for bookkeeping only: Reich to Kennedy, Castano to Ginsburg, Deuel to O'Connor. This opinion is **named Chief assignment 18, Kennedy's 2 in OT1996**, counting this coordinated opinion once. The preceding-term concentration condition bars no candidate. No separate writing adds an assignment.
 
 | Component | Tentative judgment support | Final judgment support | Final opinion support | Change |
 |---|---|---|---|---|
@@ -158,7 +158,7 @@ The [D.C. Circuit opinion](https://static.case.law/f3d/74/cases/1322-01.json), a
 
 Local assembly review checked the nine participating names, the four issue-level votes, all judgment components, complete joins, assignment authority, approved Stone scope, reserved questions, remedy and present law. The internal controlling-holding text and Public Projection Holdings are generated from one unchanged text value and checked for identity. Each ordinary controlling explanation remains below 350 words. The eleven Public Projection headings are checked in exact contract order. No public workflow, private approval, comparator, lineage or assignment-accounting material is intentionally projected. See [assembly validation](../freeze/OT_1996CHUNK3_ASSEMBLY_JAN14_VALIDATION.md).
 
-Status: assembly-ready and filesystem-preserved, subject to the root's final chunk checks, refreshed workspace/manifest/ledger projections and generated Render Input. Full chunk deterministic checks, repository hash verification and Git commitment remain unperformed here; no completion of those checks or committed Current Term State date is claimed. No substantive blocker is identified for this confined decision.
+Status: assembly-ready and filesystem-preserved, subject to the root's final chunk checks, refreshed workspace/manifest/ledger projections and generated Render Input. Full chunk deterministic checks and repository hash verification remain unperformed here; no completion of those checks or committed Current Term State date is claimed. No substantive blocker is identified for this confined decision.
 
 ## Public Projection
 

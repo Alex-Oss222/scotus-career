@@ -1,7 +1,7 @@
 **Case and dockets:** Bunkley v. Florida; No. 02-8636.
 **Event and date:** October Term 2002; reasoned summary disposition; 2003-05-27.
 **Result:** State postconviction judgment vacated and remanded, 7–2.
-**Version / lineage:** Original event; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, sources and status
 

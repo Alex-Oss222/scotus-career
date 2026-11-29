@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Alvarez-Sanchez, No. 92-1812.
 **Event and date:** 1994-05-02; merits decision; October Term 1993, chunk 4.
 **Result:** Reversed and remanded, 9–0; all nine join the bounded opinion.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -135,7 +135,7 @@ The final decision may therefore publish a unanimous non-Stone opinion coalition
 
 ## Validation
 
-The sanitized proposal was read in full and compared to the previously read complete report, especially 511 U.S. 361–363, and to the final clean-neutral refresh and reconciliation. No new fact required neutral supplementation. Each of eight Justices was tested against each legal component; all eight full joins are supported at the revised level of generality. The altered opinion join is explicitly recorded as a legal-formulation departure. No Git command, Stone file, combined brief, raw Record, or private position was used. This is a durable frozen handoff; no compatibility blocker remains for the tested scope.
+The sanitized proposal was read in full and compared to the previously read complete report, especially 511 U.S. 361–363, and to the final clean-neutral refresh and reconciliation. No new fact required neutral supplementation. Each of eight Justices was tested against each legal component; all eight full joins are supported at the revised level of generality. The altered opinion join is explicitly recorded as a legal-formulation departure. No Stone file, combined brief, raw Record, or private position was used. This is a durable frozen handoff; no compatibility blocker remains for the tested scope.
 
 ### Final validation
 

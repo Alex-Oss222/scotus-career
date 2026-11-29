@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. McFarland; Fifth Circuit No. 00-10569; judgment below, 311 F.3d 376.
 **Event and date:** MERITS; 2004-02-19; October Term 2003.
 **Result:** Judgment affirmed against the commerce and wholly derivative firearm objections, 9–0.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

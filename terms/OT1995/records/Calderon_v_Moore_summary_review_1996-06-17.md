@@ -1,7 +1,7 @@
 **Case and dockets:** Calderon v. Moore, No. 95-1612, 518 U.S. 149; appellate Nos. 95-99009 and 95-99013.
 **Event and date:** Certiorari, summary mootness decision and separate financial-leave order, 1996-06-17; October Term 1995.
 **Result:** Certiorari granted on the mootness question; mootness judgment reversed and remanded, 9–0, with the amended dismissal of the actual appeals set aside. Moore's Rule 39/Rule 33.2 motion is granted independently.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 validated neutral, independent and reconciled Calderon freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; repository verification and commit remain for the operator.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -56,7 +56,7 @@ The Public Projection's Holdings, Precedent Treatment and Law After Decision con
 
 The [validated neutral packet](../freeze/OT_1995CHUNK8_CALDERON_NEUTRAL_VALIDATED.md), [C source receipt](../freeze/OT_1995CHUNK8_C_SOURCE_PREFLIGHT.md), financial-motion source and [complete comparator verification](../freeze/OT_1995CHUNK8_C_COMPARATOR_VERIFIED.md) preserve the actual petition, opposition, amended dismissal, Rule 39 text and full official opinion. The original source-recovery limits remain attributed; this assembly does not claim exhaustive fresh reading of every filing. No missing paper becomes a default or finding of sufficient compliance.
 
-Research cutoff is immediately before June 17, 1996, on the common effective baseline through June 14. Assembly checked separate petition/merits/filing arithmetic, exact dual-appeal scope, Stone compatibility, the equivalent decree formulations, independent filing exception, privacy of the certiorari poll and ordinary explanation ceilings. This Record claims no Git-object verification, repository commit, public Render or completed term-wide validation.
+Research cutoff is immediately before June 17, 1996, on the common effective baseline through June 14. Assembly checked separate petition/merits/filing arithmetic, exact dual-appeal scope, Stone compatibility, the equivalent decree formulations, independent filing exception, privacy of the certiorari poll and ordinary explanation ceilings. This Record claims no public Render or completed term-wide validation.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** New Jersey v. New York, No. 120, Original.
 **Event and date:** Original-jurisdiction merits decision on exceptions, 1998-05-26; argued 1998-01-12; October Term 1997, chunk 9.
 **Result:** Sustain New Jersey's sovereignty over later artificial fill and New York's entitlement to the original island, 6–3; resolve the six exceptions and recommit for a proposed conforming decree. No final geographic decree is entered.
-**Version / lineage:** Original decision record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -56,7 +56,7 @@ The Public Projection's six Holdings comprise the complete controlling-holding s
 
 Research cutoff: May 26, 1998. The final neutral source map identifies the complete official 1834 Compact, the full March 31 Report, May 30 Supplement, New York exceptions and clean full New Jersey exceptions digest. Those materials support the competing prescriptive evidence, shoreline arguments, pier dispute and proposed survey descriptions. The full trial transcript and each original exhibit were not separately recovered or measured; report and brief recitations are not relabeled as independent measurements. The reconciler records full official historical-opinion verification, including separate writings and footnotes. Historical evidence, current law and present assignment/compatibility inferences remain distinct. No reconstructed neutral evidence or litigant default is introduced.
 
-Internal validation: all nine Justices, all six actual exception actions and their direct-versus-conditional votes reconcile; Stone's three fallback components are expressly identified without extra grounds. The public topology preserves seven/six/five direct rationale coalitions and the three different full-disposition paths. The six controlling explanations are each under 350 words; the exact eleven blocks preserve the original-action stage and no-final-decree limitation. The assignment recount uses 79 preceding counted opinions and the current signed merits lead adds one. This file is the durable Record; no Git commitment is asserted. Workspace carry-forward for decree preparation and global deterministic chunk checks remain for integration.
+Internal validation: all nine Justices, all six actual exception actions and their direct-versus-conditional votes reconcile; Stone's three fallback components are expressly identified without extra grounds. The public topology preserves seven/six/five direct rationale coalitions and the three different full-disposition paths. The six controlling explanations are each under 350 words; the exact eleven blocks preserve the original-action stage and no-final-decree limitation. The assignment recount uses 79 preceding counted opinions and the current signed merits lead adds one. This file is the durable Record. Workspace carry-forward for decree preparation and global deterministic chunk checks remain for integration.
 
 ## Public Projection
 

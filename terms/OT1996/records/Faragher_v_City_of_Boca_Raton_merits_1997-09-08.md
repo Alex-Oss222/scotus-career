@@ -1,7 +1,7 @@
 **Case and dockets:** Faragher v. City of Boca Raton; Eleventh Circuit No. 94-4878; no separate Supreme Court docket supplied; OT1996, chunk 13.
 **Event and date:** Plenary merits decision, 1997-09-08; argued September 8, 1997.
 **Result:** Reverse the reviewed Title VII disposition and remand for reinstatement of the existing one-dollar judgment, 8–1. All nine join the actual-authority rule; Stone-Zsela supports a different, conditional remand.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 
@@ -184,7 +184,7 @@ Inputs are the Faragher portion of `OT_1996CHUNK13_C_NEUTRAL.md`, its Justice-sp
 
 Primary sources read: `../sources/chunk13_c/faragher_ca11_complete.txt`, the complete April 15 opinion as amended April 28, including Cox, Barkett with Hatchett and Kravitch, Tjoflat, Anderson and the retained footnotes; and `../sources/chunk13_c/meritor.txt`, the Court opinion and separate writings. These sources supply date-eligible judicial text, not later Supreme Court Faragher reasoning. The court-of-appeals text was already isolated and validated by neutral preparation. Its OCR omissions are not supplied by inference or quoted as recovered words.
 
-No current Stone supplement, historical comparator, reconciliation, raw Decision Record, later Supreme Court disposition, private position directory or Git material was read. No Harrison commitment is made. An initial preparation read inadvertently returned the whole governing Engine before later reads were restricted to the authorized sections; that governing file contained no matter-specific excluded source. General model knowledge cannot be erased; the independence claim concerns physically supplied materials and the support for the decisions recorded here.
+No current Stone supplement, historical comparator, reconciliation, raw Decision Record, later Supreme Court disposition or private position directory was read. No Harrison commitment is made. An initial preparation read inadvertently returned the whole governing Engine before later reads were restricted to the authorized sections; that governing file contained no matter-specific excluded source. General model knowledge cannot be erased; the independence claim concerns physically supplied materials and the support for the decisions recorded here.
 
 Participation at submission and decision: Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, together with the Chief Justice in the seated roster. No case-specific disqualification is established. The authorized §1254(1) grant reaches the four employer-liability questions. The existing one-dollar judgment dispute is concrete; no supported jurisdictional or preservation defect requires declining those questions.
 
@@ -344,7 +344,7 @@ Other inputs were the Faragher portion and applicable source map of [validated C
 
 Raw hashes verified during preparation: final refresh `8dab16d89178b8e366bca61681df343af1b0e76030f2a4ec4dee1c9e59239b61`; June 30 delta `1a60be747935765296a90edd000e5f830263a75ade2416116461237c872c3ee8`. The nine earlier events add no changed Title VII attribution rule, affirmative defense, present remedy or Faragher-specific published position. Their actual limits remain intact.
 
-No private Stone input, raw Record, current Harrison commitment, or Git operation was accessed. During preparation a heading/Faragher search inadvertently displayed the adjacent Harrison historical GVR paragraph in the authorized verification receipt. That exposure was reported to control; it has not been used to determine any Faragher position. The claim of separation is from present Stone material, not from historical material permitted to this stage. General model knowledge cannot be erased. No new objective fact or reconstructed source passage is introduced here.
+No private Stone input, raw Record, or current Harrison commitment was accessed. During preparation a heading/Faragher search inadvertently displayed the adjacent Harrison historical GVR paragraph in the authorized verification receipt. That exposure was reported to control; it has not been used to determine any Faragher position. The claim of separation is from present Stone material, not from historical material permitted to this stage. General model knowledge cannot be erased. No new objective fact or reconstructed source passage is introduced here.
 
 ## 2. Verified historical comparison
 

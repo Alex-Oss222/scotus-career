@@ -1,7 +1,7 @@
 **Case and dockets:** Scheidler v. National Organization for Women, Inc.; consolidated Nos. 01-1118 and 01-1119; October Term 2002.
 **Event and date:** Merits decision, 2003-02-26; argued December 4, 2002.
 **Result:** Reviewed civil RICO judgment reversed and associated treble damages and nationwide injunction vacated, 8–1.
-**Version / lineage:** Original decision; supersedes no adjudication. Uses the refreshed Scheidler neutral and reconciled handoffs. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and corrected record
 

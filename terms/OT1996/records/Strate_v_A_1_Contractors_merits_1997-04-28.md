@@ -1,7 +1,7 @@
 **Case and dockets:** Strate v. A-1 Contractors; No. 95-1872.
 **Event and date:** Merits decision, 1997-04-28; October Term 1996.
 **Result:** Affirmed unanimously as to the reviewed jurisdictional claim; conforming-relief reservation adopted 8–1.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

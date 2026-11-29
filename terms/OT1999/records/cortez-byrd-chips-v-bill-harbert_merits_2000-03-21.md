@@ -1,7 +1,7 @@
 **Case and dockets:** Cortez Byrd Chips, Inc. v. Bill Harbert Construction Co.; No. 98-1960; below No. 98-6404.
 **Event and date:** Merits decision; 2000-03-21; October Term 1999.
 **Result:** Eleventh Circuit reversed and remanded, 9-0; FAA sections 9-11 supply nonexclusive domestic postaward venue.
-**Version / lineage:** Original decision; durable filesystem preservation pending operator repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -135,7 +135,7 @@ Reconciliation changes provisional vacatur shorthand to reversal of the Eleventh
 
 The opinion expressly answers the geographic-subject reading of sections 10-11, preserves section 9's agreed-court clause, acknowledges that section 8 could be an exception, and treats ordinary case management rather than first filing as the remaining forum inquiry. No foreign-award holding, universal special-venue canon or invented legislative history enters. All nine are accounted for; there are no nonparticipants or hidden judgment-only votes.
 
-Research cutoff: March 21, 2000. The neutral and reconciliation receipts document complete lower-opinion, statutory-chapter and historical-opinion readings. Assembly read the scoped statute and governing law and relies on the documented source coverage rather than claiming to recover new original filings. No later doctrine supplies a rule. No Git command or hash-existence verification was performed; global integration remains separate.
+Research cutoff: March 21, 2000. The neutral and reconciliation receipts document complete lower-opinion, statutory-chapter and historical-opinion readings. Assembly read the scoped statute and governing law and relies on the documented source coverage rather than claiming to recover new original filings. No later doctrine supplies a rule. Global integration remains separate.
 
 ## Continuity
 

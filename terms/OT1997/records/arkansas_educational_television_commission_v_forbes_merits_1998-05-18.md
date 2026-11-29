@@ -64,7 +64,7 @@ Research cutoff: May 18, 1998. The objective record supplement and full historic
 
 Stevens's dissent, joined by Souter and Ginsburg, remains a published noncontrolling demand for sufficiently definite government candidate-selection standards. It accepts possible exclusion of some ballot-qualified candidates, the existing advance category and the no-bias verdict; it creates no present requirement. No future debate, policy, polling threshold, damages or institutional event is inferred.
 
-Assembly checked the core, frozen commitments, six-to-three judgment and complete joins, source and same-day boundaries, assignment pool and mandate. Each explanation is below 350 words and all eleven blocks are present. The Record is durable; final non-Git integration checks are separately recorded. Repository commit remains for the operator.
+Assembly checked the core, frozen commitments, six-to-three judgment and complete joins, source and same-day boundaries, assignment pool and mandate. Each explanation is below 350 words and all eleven blocks are present. The Record is durable; final integration checks are separately recorded.
 
 ## Public Projection
 

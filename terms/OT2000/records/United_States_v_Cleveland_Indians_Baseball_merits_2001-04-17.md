@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Cleveland Indians Baseball Co., No. 00-203; 532 U.S. 200.
 **Event and date:** Merits decision; 2001-04-17; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 9–0; 1994 employer-tax allocation governs, with seven Justices adopting the regulatory rationale and two distinct judgment concurrences.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

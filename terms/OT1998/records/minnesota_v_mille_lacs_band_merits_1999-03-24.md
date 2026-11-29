@@ -1,7 +1,7 @@
 **Case and dockets:** Minnesota v. Mille Lacs Band of Chippewa Indians; No. 97-1337.
 **Event and date:** Plenary merits decision; 1999-03-24; October Term 1998, chunk 6.
 **Result:** Affirmed, 6–3. The bounded 1850-order, 1855-treaty, statehood and remedy holdings each command six direct joins.
-**Version / lineage:** Original decision; supersedes no adjudication. Written in the authorized chunk 6 Run; no Git operation or commit-hash verification performed.
+**Version / lineage:** Original decision.
 
 ## Scope, chronology and participation
 
@@ -105,7 +105,7 @@ The table preserves the final reconciled Associate commitments; the assembly add
 
 The affirmance completes Supreme Court review of the presented extinction claims. It preserves recognition of treaty rights within the ceded territory and the existing framework, subject to applicable conservation standards. It adjudicates neither a numerical harvest allocation nor private access, unrelated crimes, a new title conveyance, retrospective compensation or unpresented rights of other Bands. The published separate positions above remain noncontrolling continuity evidence.
 
-Research cutoff: March 24, 1999. The neutral packet and its lower-court account supply the order relationship and negotiations used here; no unrecovered historical letter, motive or concession is imported. The 1837 and 1855 Treaties, Removal Act's consent structure and governing statehood law are addressed through their supported operative terms, without retyping lengthy source text. The complete Cornell 97-1337 syllabus and each writing, including footnotes, and the official 526 U.S. 172–226 text were read in reconciliation. Original petition, merits briefs and appendix are not represented as independently recovered. The signed lead and separate authors are assigned as stated above. Record-local arithmetic, Public Projection identity and explanation limits are documented in ../freeze/OT_1998CHUNK6_MILLE_LACS_ASSEMBLY_VALIDATION.json. Coordinated workspace, ledger, manifest, generated Render Input and term-wide check_term validation remain for the root operator; no such later check or Git commitment is asserted here. This original Record changes no earlier adjudication and introduces no external follow-on event.
+Research cutoff: March 24, 1999. The neutral packet and its lower-court account supply the order relationship and negotiations used here; no unrecovered historical letter, motive or concession is imported. The 1837 and 1855 Treaties, Removal Act's consent structure and governing statehood law are addressed through their supported operative terms, without retyping lengthy source text. The complete Cornell 97-1337 syllabus and each writing, including footnotes, and the official 526 U.S. 172–226 text were read in reconciliation. Original petition, merits briefs and appendix are not represented as independently recovered. The signed lead and separate authors are assigned as stated above. Record-local arithmetic, Public Projection identity and explanation limits are documented in ../freeze/OT_1998CHUNK6_MILLE_LACS_ASSEMBLY_VALIDATION.json. Coordinated workspace, ledger, manifest, generated Render Input and term-wide check_term validation remain for the root operator; no such later check is asserted here. This original Record changes no earlier adjudication and introduces no external follow-on event.
 
 ## Public Projection
 

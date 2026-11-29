@@ -1,7 +1,7 @@
 **Case and dockets:** Klinger v. Department of Corrections; Eighth Circuit No. 93-2928, 31 F.3d 727; Supreme Court docket not supplied; October Term 1995.
 **Event and date:** Merits decision — 1995-12-04.
 **Result:** Affirm reversal of existing equal-protection liability; vacate categorical dismissal and remand the preserved program claims, 9–0 on each component.
-**Version / lineage:** Initial assembly of this distinct chunk 2 event from frozen reconciled commitments and the approved Stone supplement; supersedes no adjudication. File preservation only; repository verification and commitment remain for the operator under the user's no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation, entering law and Stone
 

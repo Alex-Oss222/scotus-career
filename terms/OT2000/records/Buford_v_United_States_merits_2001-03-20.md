@@ -1,7 +1,7 @@
 **Case and dockets:** Buford v. United States, No. 99-9073; 532 U.S. 59.
 **Event and date:** Merits decision; 2001-03-20; October Term 2000, chunk 4.
 **Result:** Affirmed, 9–0; deferential review sustains the supported functional-consolidation determination and leaves the challenged sentence intact.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

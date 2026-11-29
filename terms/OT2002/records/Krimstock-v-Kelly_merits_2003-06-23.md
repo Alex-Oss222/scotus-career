@@ -1,7 +1,7 @@
 **Case and dockets:** Krimstock v. Kelly; 306 F.3d 40; lower docket 00-9488.
 **Event and date:** Merits decision, 2003-06-23; October Term 2002, chunk 13, inventory 163.
 **Result:** Affirm prompt neutral retention review and bounded implementation remand, 9–0; direct proposition coalitions differ for rationale and proof/remedial allocations.
-**Version / lineage:** Original decision for this event; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 

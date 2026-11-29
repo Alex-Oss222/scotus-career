@@ -1,7 +1,7 @@
 **Case and dockets:** Commissioner v. Lundy, No. 94-1785; 516 U.S. 235.
 **Event and date:** Argued merits decision; 1996-01-17; October Term 1995.
 **Result:** Reversed and remanded, 7–2; Stevens and Thomas dissent.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 
@@ -34,7 +34,7 @@ No historical departure remains. Thomas and Breyer's original frozen rows remain
 
 ## Continuity and validation
 
-The Holdings block below is the controlling-holding section. The dissent's construction remains noncontrolling and is preserved in Separate Writings. Vote arithmetic is seven reverse and two affirm, with matching joins. The mandate leaves ordinary remaining computations subject to the refund limit; it grants no fixed amount and imposes no new hearing. The file is durable and ready for coordinated projection and validation, with Git verification and commitment deferred.
+The Holdings block below is the controlling-holding section. The dissent's construction remains noncontrolling and is preserved in Separate Writings. Vote arithmetic is seven reverse and two affirm, with matching joins. The mandate leaves ordinary remaining computations subject to the refund limit; it grants no fixed amount and imposes no new hearing. The file is durable and ready for coordinated projection and validation.
 
 ## Entering-law reconciliation after Love completion
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Dooley v. Korean Air Lines Co.; No. 97-704.
 **Event and date:** Plenary merits decision, 1998-06-08; argued April 27, 1998; OT1997.
 **Result:** Affirm rejection of the general maritime survival claim for predeath pain and suffering, 9–0.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

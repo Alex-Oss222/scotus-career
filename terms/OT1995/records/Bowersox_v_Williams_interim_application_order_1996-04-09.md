@@ -1,7 +1,7 @@
 **Case and dockets:** Bowersox v. Williams, application No. A-828; 517 U.S. 345; October Term 1995.
 **Event and date:** Interim application-processing order, 1996-04-09.
 **Result:** Final disposition reserved for immediate record examination. The eight Associates adopt the bounded two-hour supplementation/four-hour return procedure without a new Supreme Court execution stay. Stone-Zsela supports reservation and record examination but retains his different record directions and proposed administrative execution protection. The application remains pending.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Posture, participation and entering law
 

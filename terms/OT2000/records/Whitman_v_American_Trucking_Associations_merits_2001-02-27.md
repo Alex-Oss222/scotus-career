@@ -1,7 +1,7 @@
 **Case and dockets:** Whitman v. American Trucking Associations, Inc. / American Trucking Associations, Inc. v. Whitman, Nos. 99-1257 and 99-1426; 531 U.S. 457.
 **Event and date:** Merits decision; 2001-02-27; October Term 2000, chunk 3.
 **Result:** Unanimous component judgments: affirm exclusion of costs; reverse the primary-standard delegation ruling; sustain review, reject EPA's implementation interpretation, and remand.
-**Version / lineage:** Initial adjudication; supersedes no prior adjudication. Durable file preservation under the no-repository-command instruction.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 

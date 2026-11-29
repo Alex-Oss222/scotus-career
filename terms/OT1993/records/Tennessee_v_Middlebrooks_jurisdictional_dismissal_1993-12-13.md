@@ -1,7 +1,7 @@
 **Case and dockets:** Tennessee v. Middlebrooks; No. 92-989.
 **Event and date:** Jurisdictional dismissal after argument — 1993-12-13; October Term 1993, chunk 1.
 **Result:** Writ of certiorari dismissed for want of jurisdiction, 9–0; the Tennessee Supreme Court's resentencing judgment remains undisturbed.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable file prepared for operator validation; Git commitment deferred under the user's no-Git instruction. No commit hash asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel: posture, participation, and entering law
 
@@ -55,7 +55,7 @@ The sole addition to current federal law is the stated §1257 application based 
 
 ## Adaptive audit annex: frozen commitments, reconciliation, and final joins
 
-The controlling non-Stone handoffs are [the fresh independent procedural commitments](../freeze/OT_1993CHUNK1_PROCEDURAL_INDEPENDENT_COMMITMENTS.md) and [the definitive procedural reconciliation](../freeze/OT_1993CHUNK1_RECONCILED_PROCEDURAL_SUPPLEMENT.md), read before final assembly. The [clean Middlebrooks neutral supplement](../freeze/OT_1993CHUNK1_MIDDLEBROOKS_NEUTRAL_SUPPLEMENT.md) supplies corrected source premises. Earlier draft commitments and reconciliation for this case are not controlling. The model handoff's SHA256 is 031A8A48ECC1787B3A80E446C26D32A33622AE69181EE19BB8CCD64045A1330B as preserved in the definitive reconciliation; that is a content identifier, not a Git hash. The assembly does not re-model any non-Stone Justice.
+The controlling non-Stone handoffs are [the fresh independent procedural commitments](../freeze/OT_1993CHUNK1_PROCEDURAL_INDEPENDENT_COMMITMENTS.md) and [the definitive procedural reconciliation](../freeze/OT_1993CHUNK1_RECONCILED_PROCEDURAL_SUPPLEMENT.md), read before final assembly. The [clean Middlebrooks neutral supplement](../freeze/OT_1993CHUNK1_MIDDLEBROOKS_NEUTRAL_SUPPLEMENT.md) supplies corrected source premises. Earlier draft commitments and reconciliation for this case are not controlling. The model handoff's SHA256 is 031A8A48ECC1787B3A80E446C26D32A33622AE69181EE19BB8CCD64045A1330B as preserved in the definitive reconciliation. The assembly does not re-model any non-Stone Justice.
 
 | Justice | Frozen commitment, ground, and personal authority | Reconciliation and final join test |
 |---|---|---|
@@ -78,7 +78,7 @@ The formal disposition and published controlling proposition materially differ f
 
 Research cutoff: December 13, 1993. Only date-eligible judicial law and predecision filings supply legal or factual premises. The full original state opinion, including separate writings, and the full published Howell majority, footnotes, and Reid concurrence were read from [Middlebrooks-below.txt](../freeze/sources-neutral/Middlebrooks-below.txt) and [howell_868sw2d238.txt](../sources/chunk1/howell_868sw2d238.txt). The [predecision filing extract](../freeze/MIDDLEBROOKS_NEUTRAL_PREDECISION_EXTRACT.md) establishes the filing and opposition dates with its stated limits; the clean independent source map supplies the date-eligible personal authorities used in the audit. The official historical report is used only through the reconciled comparator, not as adjudicative authority or a source of authorship.
 
-Full source links: [State v. Middlebrooks, 840 S.W.2d 317](https://static.case.law/sw2d/840/cases/0317-01.json); [State v. Howell, 868 S.W.2d 238](https://static.case.law/sw2d/868/cases/0238-01.json); [respondent's November 17 supplemental filing and appendix](https://archive.org/download/micro_IA40385013_0372/micro_IA40385013_0372%2012.%20Supplemental%20Brief.pdf). The unavailable State opposition is a source limit, not an invented concession or a blocker to using Howell's public judicial text for the supported threshold disposition. No broader merits treatment is certified. Public Projection preserves the controlling-holding block verbatim. Global record, chronology, linkage, and projection checks remain for the root operator; no Git command has been run here.
+Full source links: [State v. Middlebrooks, 840 S.W.2d 317](https://static.case.law/sw2d/840/cases/0317-01.json); [State v. Howell, 868 S.W.2d 238](https://static.case.law/sw2d/868/cases/0238-01.json); [respondent's November 17 supplemental filing and appendix](https://archive.org/download/micro_IA40385013_0372/micro_IA40385013_0372%2012.%20Supplemental%20Brief.pdf). The unavailable State opposition is a source limit, not an invented concession or a blocker to using Howell's public judicial text for the supported threshold disposition. No broader merits treatment is certified. Public Projection preserves the controlling-holding block verbatim. Global record, chronology, linkage, and projection checks remain for the root operator.
 
 ## Public Projection
 

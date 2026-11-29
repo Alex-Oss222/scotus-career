@@ -1,7 +1,7 @@
 **Case and dockets:** City of Erie v. Pap's A.M.; No. 98-1161.
 **Event and date:** Merits decision; 2000-03-29; October Term 1999.
 **Result:** Reach the merits, 7–2; affirm the Pennsylvania judgment, 5–4. Six support the threshold rationale; five directly support the precise common content-selection rule across writings; the independent intermediate alternative has three votes.
-**Version / lineage:** Original decision. Durable filesystem commitment upon validation; repository commitment remains pending under the no-Git instruction. The original Erie model is preserved as superseded lineage; the revalidated model and released reconciled freeze supply the operative Associate commitments.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -352,7 +352,7 @@ The Supreme Court's review is complete. The Pennsylvania judgment is affirmed, l
 
 The exact ordinance retains the source quotation's wording, including anatomical simulation terms. The original source record supports the legal distinctions, not an invented theater exemption, exclusive enforcement motive, local crime, manipulation, business recurrence, waiver, default or fresh proceeding. No new research premise or substantive blocker remains in this bounded assembly. The source limits stated publicly remain operative.
 
-**Repository and stage status:** No Git command or subprocess was run. No hash is represented as a repository commit; the internal SHA-256 receipt verifies file content only. Durable validated filesystem commitment is complete upon the accompanying assembly receipt; operator repository commitment and global term integration remain pending. Writes are limited to this term and tmp. The locked top-level directory was not read, listed or searched. No global workspace, tracker or Render artifact is changed by this task. Model knowledge is not represented as erased; separate source/model/reconciliation stages and their limits are preserved truthfully.
+**Repository and stage status:** No subprocess was run. The internal SHA-256 receipt verifies file content only. Durable validated filesystem commitment is complete upon the accompanying assembly receipt; global term integration remains pending. Writes are limited to this term and tmp. The locked top-level directory was not read, listed or searched. No global workspace, tracker or Render artifact is changed by this task. Model knowledge is not represented as erased; separate source/model/reconciliation stages and their limits are preserved truthfully.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Bond v. United States; No. 98-9349.
 **Event and date:** Merits decision; 2000-04-17; October Term 1999.
 **Result:** Fifth Circuit judgment reversed and remanded, 7–2.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -85,11 +85,11 @@ The interior checkpoint, ownership, zipped bag, overhead location, ordinary pass
 
 The six support reversal of the no-search ruling and a bounded remand in the actual criminal case. Bond's suppression motion concerns drugs and subsequent confessions. The handoff neither reduces the motion to the drugs nor decides every causal question concerning later warned statements. The Government receives no invented consent hearing or revived admission defense. No preserved independent justification is newly found, and no automatic acquittal, release, new trial or all-statements suppression rule follows. The two would affirm on absence of a search without reaching fruits of illegality.
 
-**Readiness:** Reconciled for assembly. Full-Court arithmetic, authorship, final compatibility and public projection remain for that stage. The neutral packet identifies control-origin sanitized source facts; this review does not claim the control context lacked comparator exposure. The independent model reports no excluded material, and none has been sent back to it. No Git command executed.
+**Readiness:** Reconciled for assembly. Full-Court arithmetic, authorship, final compatibility and public projection remain for that stage. The neutral packet identifies control-origin sanitized source facts; this review does not claim the control context lacked comparator exposure. The independent model reports no excluded material, and none has been sent back to it.
 
 ## Validation and sources
 
-The fresh neutral/model and separate comparator stages are preserved; assembly first adds Stone. Frozen files remain unchanged. The original briefs and neutral sources establish record details and Government nonreliance; comparator review verified every historical writing and footnote. All eight historical alignments are retained on independently supported grounds. Assignment counts come from actual earlier opinion topologies including the earlier Reform Record, not prior tally statements. The canonical judgment, seven/two arithmetic, whole-opinion joins, actual suppression scope and eleven-block projection were checked. No Git operation or verification is claimed.
+The fresh neutral/model and separate comparator stages are preserved; assembly first adds Stone. Frozen files remain unchanged. The original briefs and neutral sources establish record details and Government nonreliance; comparator review verified every historical writing and footnote. All eight historical alignments are retained on independently supported grounds. Assignment counts come from actual earlier opinion topologies including the earlier Reform Record, not prior tally statements. The canonical judgment, seven/two arithmetic, whole-opinion joins, actual suppression scope and eleven-block projection were checked.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Carter v. United States; No. 99-5716.
 **Event and date:** Plenary merits decision, 2000-06-12; October Term 1999, chunk 8.
 **Result:** Affirmed, 5–4; the denied bank-larceny instruction does not disturb the robbery judgment.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Uses the revised Carter neutral and commitment handoffs and frozen reconciliation; the original commitment section is superseded only as documented there.
+**Version / lineage:** Original decision.
 
 ## Event and participation
 

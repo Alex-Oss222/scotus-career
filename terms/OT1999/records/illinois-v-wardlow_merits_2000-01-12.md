@@ -1,7 +1,7 @@
 **Case and dockets:** Illinois v. Wardlow; No. 98-1036
 **Event and date:** Plenary merits decision, 2000-01-12; October Term 1999, chunk 1.
 **Result:** Affirmed, 5–4.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -48,7 +48,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The clean original-record validation read the petition, both merits briefs and Joint Appendix in full. Its exact distinctions concerning testimony, trial inference and state appellate findings govern. JA 3–12 supplies the suppression testimony; the arrest-report time is only a state-court recitation. No missing source is treated as proof of litigant default. The final reconciliation confirms the eight Associates' preserved application split.
 
-Research cutoff: 2000-01-12. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 2000-01-12. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

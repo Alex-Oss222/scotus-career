@@ -1,7 +1,7 @@
 **Case and dockets:** Ratzlaf v. United States; No. 92-1196.
 **Event and date:** Merits decision — 1994-01-11; October Term 1993, chunk 1.
 **Result:** Ninth Circuit judgment reversed and remanded, 6–3.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable file prepared for operator validation; Git commitment deferred under the user's no-Git instruction. No commit hash asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel: event, participation, and entering law
 
@@ -102,7 +102,7 @@ Research cutoff: facts and legal materials effective on or before 1994-01-11; no
 
 [Official report, 510 U.S. 135–163](https://tile.loc.gov/storage-services/service/ll/usrep/usrep510/usrep510135/usrep510135.pdf), supports the docket, dates, charged provisions, reported instructions, party arguments, and co-petitioner status. [Ninth Circuit, 976 F.2d 1280](https://static.case.law/f2d/976/cases/1280-01.json), supplies both petitioners' actual convictions, quoted instructions, and Hunt's exclusion from that appeal. The full indictment and all trial materials are not independently available; no unreported count relationship, preserved issue, or acquittal basis is assumed. Later legislation is not used to define this charged offense.
 
-The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Ratzlaf_v_United_States_merits_1994-01-11.md`. Entry in Current Term State and Git commit are pending the operator's coordinated validation; no completion or commit hash is invented.
+The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Ratzlaf_v_United_States_merits_1994-01-11.md`. Entry in Current Term State is pending the operator's coordinated validation; no completion is invented.
 
 ## Public Projection
 

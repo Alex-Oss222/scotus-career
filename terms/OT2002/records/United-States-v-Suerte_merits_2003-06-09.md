@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Suerte; Fifth Circuit No. 01-20626; district No. H-00-CR-659-1.
 **Event and date:** Merits; 2003-06-09; October Term 2002.
 **Result:** Affirm the Fifth Circuit's vacatur of the pretrial dismissal and remand for further proceedings, 9–0; eight Justices adopt the no-additional-nexus rationale.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

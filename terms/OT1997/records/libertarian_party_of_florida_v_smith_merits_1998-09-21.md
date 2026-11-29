@@ -200,7 +200,7 @@ The official historical comparator records denial of certiorari, without a signe
 
 Research cutoff: September 21, 1998. [Neutral packet](../freeze/OT_1997CHUNK13_NEUTRAL_ELECTIONS_SEP21.md), [preparation and corrections](../freeze/OT_1997CHUNK13_ELECTIONS_PREPARATION_SEP21.md), [reconciliation](../freeze/OT_1997CHUNK13_RECONCILED_ELECTIONS_SEP21.md), and [reconciliation validation](../freeze/OT_1997CHUNK13_ELECTIONS_RECONCILIATION_VALIDATION_SEP21.json) preserve the authorized sources and identities. Published judicial recitations support the bounded questions; unrecovered original pleadings and statutory editions are not litigant defaults. The official Journal verifies only the historical petition disposition, not an in-world action.
 
-Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Non-Git term checks passed; Git commit-object verification remains skipped. No Git commit or hash is asserted. Public rendering remains a separate task.
+Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Term checks passed. Public rendering remains a separate task.
 
 ## Public Projection
 

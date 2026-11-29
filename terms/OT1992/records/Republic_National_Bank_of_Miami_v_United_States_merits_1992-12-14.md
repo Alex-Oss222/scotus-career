@@ -4,7 +4,7 @@
 
 **Record location:** terms/OT1992/records/Republic_National_Bank_of_Miami_v_United_States_merits_1992-12-14.md
 
-**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication; no Git operation.
+**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ No other earlier chunk event is identified as changing this issue’s legal rule
 
 ## Stone approval, fixed core and final joins
 
-The current instruction to run this chunk authorizes the supplied user-directed jurisprudence review revision v1.1 under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
+The current instruction to run this chunk authorizes the supplied jurisprudence review under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
 
 Reverse the appellate dismissal and remand for review of the forfeiture and the bank’s interest. A properly attached res’s transfer does not itself eliminate appellate power where effective lawful relief remains possible; absence of a stay bears on custody but is not an automatic jurisdictional forfeiture. Stone joins Blackmun’s jurisdiction and remand portions and authors the controlling statutory-payment portion. He does not join Blackmun’s appropriation-free constitutional theory. Any return or payment remains conditional on the bank prevailing and the applicable forfeiture and payment statutes; no freestanding judicial appropriation, automatic Judgment Fund guarantee, exemption from stay/bond rules, or final lien ruling. The majority reserves the intervening statute’s temporal application, so no unapproved Stone choice on that question is required. No standing-fallback use was necessary.
 
@@ -156,4 +156,4 @@ The exact payment-rationale coalition remains provisional; comparator reconcilia
 
 ## Validation and commitment status
 
-Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026; no Git commit.
+Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026.

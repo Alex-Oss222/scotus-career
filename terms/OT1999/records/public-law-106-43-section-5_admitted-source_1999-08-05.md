@@ -1,7 +1,7 @@
 **Case and dockets:** Public Law 106-43, section 5; no judicial docket.
 **Event and date:** Enactment, 1999-08-05, 113 Stat. 220.
 **Result:** Noncase-law source admitted at its exact scope; no Court action or vote.
-**Version / lineage:** Original source admission during OT1999 chunk 4; earlier-dated chronology insertion with no change to completed adjudications. Repository verification and commitment remain reserved to the operator.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and scope
 
@@ -32,7 +32,7 @@ The enactment postdates the June 23, 1999 opening-tracker cutoff and precedes th
 
 ## Validation
 
-Complete official Act read; section 5's text and approval date verified against the saved official source. The special effective/application provision in section 2(e) is expressly limited to that section. No separate section 5 transition is supplied by the Act; this admission does not decide retroactive application. Source extraction is exact, and the source's effect is stated separately from any unresolved temporal construction. Research cutoff: March 22, 2000, for the current issue. No later amendment or judicial decision supplies authority. This source is excluded from signed opinion counts and the Court-event Render Input. No Git command was run. Durable filesystem preservation is complete; repository verification and commit remain for the operator.
+Complete official Act read; section 5's text and approval date verified against the saved official source. The special effective/application provision in section 2(e) is expressly limited to that section. No separate section 5 transition is supplied by the Act; this admission does not decide retroactive application. Source extraction is exact, and the source's effect is stated separately from any unresolved temporal construction. Research cutoff: March 22, 2000, for the current issue. No later amendment or judicial decision supplies authority. This source is excluded from signed opinion counts and the Court-event Render Input. Durable filesystem preservation is complete.
 
 ## Public Projection
 

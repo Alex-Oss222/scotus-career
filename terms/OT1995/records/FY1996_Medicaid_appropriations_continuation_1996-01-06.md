@@ -1,7 +1,7 @@
 **Case and dockets:** Fiscal year 1996 Medicaid appropriations continuation, Public Law 104-91, title I; no Court docket.
 **Event and date:** Admitted statutory source; enactment 1996-01-06, with the covered period deemed to begin 1995-12-16 under section 110.
 **Result:** The Medicaid account continues under applicable fiscal year 1995 authority and conditions, subject to the enacted funding terms and earliest-ending-event provision. This source establishes no Court judgment or construction of the state amendment challenged in Dalton.
-**Version / lineage:** Initial Admitted Source Record during chunk 4; documented source insertion for the March 18 matter. No prior adjudication or existing source Record is replaced.
+**Version / lineage:** Original source admission.
 
 ## Exact source and scope
 

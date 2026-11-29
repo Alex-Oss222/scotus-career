@@ -29,7 +29,7 @@ The Clerk closes this writ. The lower judgment is not reversed or vacated, but t
 
 The official 1997 Rules, page 55, and the complete one-page contemporaneous reported docket document, 523 U.S. 1113, establish the rule, date, identity and procedural source status. The latter is preserved on page 90 of the larger government-hosted archival compilation saved under `../research/chunk8_control/lewis_reported_order.pdf` and its extracted text; only that bounded contemporary document is used. Unrelated later archival contents have no in-world force. The original agreement and merits papers are not represented as independently examined.
 
-Assembly verified the activated factual predicate, fixed Stone position, eight scoped procedural conclusions, absence of a judicial vote or assignment, untouched merits, no vacatur or mandate, and the complete eleven-block interface. This Record is durable for continuation; final non-Git chunk checks and integration are recorded separately. Repository verification and commit remain for the operator.
+Assembly verified the activated factual predicate, fixed Stone position, eight scoped procedural conclusions, absence of a judicial vote or assignment, untouched merits, no vacatur or mandate, and the complete eleven-block interface. This Record is durable for continuation; final chunk checks and integration are recorded separately.
 
 ## Public Projection
 

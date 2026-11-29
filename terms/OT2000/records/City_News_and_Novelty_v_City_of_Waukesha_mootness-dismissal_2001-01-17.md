@@ -1,7 +1,7 @@
 **Case and dockets:** City News & Novelty, Inc. v. City of Waukesha, No. 99-1680.
 **Event and date:** Dismissal of writ as moot after merits argument; 2001-01-17; argued November 28, 2000; October Term 2000, chunk 2.
 **Result:** Dismiss writ as moot and decline vacatur, 9–0; state judgment remains without a federal licensing merits ruling.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

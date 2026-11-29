@@ -1,7 +1,7 @@
 **Case and dockets:** Plakas v. Drinski; No. 93-1824.
 **Event and date:** Merits decision; 1995-01-09; October Term 1994, chunk 1.
 **Result:** The Seventh Circuit is affirmed, 9-0, as to Officer Drinski and Newton County. Summary judgment remains in force on the presented force and municipal claims.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and review channel
 
@@ -105,7 +105,7 @@ Research cutoff: immediately before 1995-01-09; February 2, 1991 separately fixe
 
 Assembly source draft: `tmp/ot1994-chunk1/assembly_c/Plakas_v_Drinski_merits_1995-01-09.md`. Preserved natural-key Record: `terms/OT1994/records/Plakas_v_Drinski_merits_1995-01-09.md`. The substantive inputs were preserved before Stone exposure in `OT_1994CHUNK1_RECONCILED_C_FINAL.md` and `OT_1994CHUNK1_RECONCILED_C_CHRONOLOGY.md`; the latter closes the earlier-law condition. Root's other-earlier-matter material-premise review found no additional affected issue. Assembly has changed no non-Stone commitment and invents no circulation history.
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

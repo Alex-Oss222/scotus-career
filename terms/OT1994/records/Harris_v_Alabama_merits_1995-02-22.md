@@ -1,7 +1,7 @@
 **Case and dockets:** Harris v. Alabama, No. 93-7659
 **Event and date:** Merits decision — 1995-02-22.
 **Result:** Alabama Supreme Court judgment affirmed, 7–2; no penalty rehearing ordered. Stone-Zsela and Stevens seek sentence relief on distinct grounds. Guilt remains undisturbed.
-**Version / lineage:** Initial durable file handoff; no superseded adjudication. Operator repository verification and commit pending. User-authorized nonadjudicative correction, 2026-09-30 (F07, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, route and questions
 

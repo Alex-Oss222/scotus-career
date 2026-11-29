@@ -24,7 +24,7 @@ Threshold and reach: Section 1983 supplies the action for the convicted prisoner
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The entering law and corrected argument date do not displace any fixed choice. Stone votes to reverse and remand; he joins Parts A and C at the scope stated below, which reproduce his approved injury rule, record application and express reservation. He does not join the proposed universal mental-state rule in Part B. No assumption about immunity at the 1983 incident is attributed to him.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The entering law and corrected argument date do not displace any fixed choice. Stone votes to reverse and remand; he joins Parts A and C at the scope stated below, which reproduce his approved injury rule, record application and express reservation. He does not join the proposed universal mental-state rule in Part B. No assumption about immunity at the 1983 incident is attributed to him.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -117,7 +117,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before February 25, 1992.
 * **Conditions:** Revalidate any effective same-term holding actually bearing on the presented force claim; defenses outside the grant remain outside this position.

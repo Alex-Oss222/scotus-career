@@ -1,7 +1,7 @@
 **Case and dockets:** Boisson v. Banian, Ltd.; judgment below, 273 F.3d 262
 **Event and date:** Merits decision; 2003-04-07; October Term 2002, chunk 8.
 **Result:** The Second Circuit's mixed judgment is affirmed, preserving the limited remedies remand.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, source map, and law entering
 

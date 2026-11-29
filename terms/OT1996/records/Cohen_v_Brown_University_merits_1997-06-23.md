@@ -201,7 +201,7 @@ Facts and competing paths: [final June23 neutral packet](../freeze/OT_1996CHUNK1
 
 The decisions below are Cohen v. Brown University, 101 F.3d 155 (1st Cir. 1996), and 879 F. Supp. 185 (D.R.I. 1995). The governing materials include 20 U.S.C. §1681(b), 34 C.F.R. §106.41 and the 1979 Policy Interpretation. May 19, 1997 is the argument date on this merits calendar; the supplied identifier 95-2205 is the First Circuit docket, and no separate Supreme Court docket number is supplied. The demand findings concern actual competitive interests and abilities; no later survey or compliance performance is assumed.
 
-Status: assembly completed and Record written for the chunk integration checks. Final compatibility, the four required opening labels, eleven ordered public blocks, exact controlling/public Holdings identity, opinion/coalition arithmetic and explanation ceilings were checked on readback. Fresh assignment evidence is linked above. The public holdings are copied from the controlling-law block, not separately composed. No earlier Record or adjudication is replaced. Operator Git verification and commitment remain external to this Run; no Git verification or commit is claimed.
+Status: assembly completed and Record written for the chunk integration checks. Final compatibility, the four required opening labels, eleven ordered public blocks, exact controlling/public Holdings identity, opinion/coalition arithmetic and explanation ceilings were checked on readback. Fresh assignment evidence is linked above. The public holdings are copied from the controlling-law block, not separately composed. No earlier Record or adjudication is replaced.
 
 ### Assembly input integrity
 

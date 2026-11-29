@@ -2,7 +2,7 @@
 
 Natural event key: Saudi Arabia v. Nelson; merits; 1993-03-23; October Term 1992; No. 91-522.
 
-Lineage: initial decision record; no superseded completed entry. Historical reporter locator 507 U.S.349 is source provenance, not an assertion that the historical lineup governs.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ Section 1604 presumptive immunity; §§1603(d),1603(e),1605(a)(2) first clause. 
 
 ## Stone — approved fixed core and exact participation
 
-Approved source: Section II v1.1 user-directed reviewed revision. Actual Weltover and Bancec permit the supplied position without material displacement. Stone joins Souter's first-clause and intentional-police-conduct portions; he refuses the warning paragraph. He does not join Kennedy's conclusion that jurisdiction already exists, because his explicit conditions require a claim-specific and defendant-specific attributable commercial undertaking, substantial United States contact and resolution of disputed jurisdictional facts. His separate opinion proposes a warning remand for those findings, then merits and possible HCA preclusion; none is presumed satisfied. He votes with the warning dissent, not the warning judgment. No standing fallback is used because both components and remedies are expressly addressed.
+Approved source: Section II. Actual Weltover and Bancec permit the supplied position without material displacement. Stone joins Souter's first-clause and intentional-police-conduct portions; he refuses the warning paragraph. He does not join Kennedy's conclusion that jurisdiction already exists, because his explicit conditions require a claim-specific and defendant-specific attributable commercial undertaking, substantial United States contact and resolution of disputed jurisdictional facts. His separate opinion proposes a warning remand for those findings, then merits and possible HCA preclusion; none is presumed satisfied. He votes with the warning dissent, not the warning judgment. No standing fallback is used because both components and remedies are expressly addressed.
 
 ## Public action
 
@@ -105,7 +105,7 @@ Official United States Reports full opinion and all separate writings: https://t
 
 Source discipline: Internet Archive docket discovery was attempted without obtaining a usable docket packet. CAP supplies the reported lower judgment, and the official United States Reports PDFs were downloaded and read as full texts including separate writings. No reliance on Justia alone; blocked OpenJurist responses supply no fact. Material quotations from briefs or transcripts are not invented, and no unavailable record supplies an unproved finding. Historical dates, allegations and lower findings are distinguished above from this Court's modeled votes and law.
 
-Research cutoff: 1993-03-23; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 8; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-23-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-23. No Git commit is made. Durable location: terms/OT1992/records/Saudi_Arabia_v_Nelson_merits_1993-03-23.md. Initial file preservation: September 16, 2026.
+Research cutoff: 1993-03-23; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 8; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-23-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-23. Durable location: terms/OT1992/records/Saudi_Arabia_v_Nelson_merits_1993-03-23.md. Initial file preservation: September 16, 2026.
 
 ## Adaptive audit annex
 

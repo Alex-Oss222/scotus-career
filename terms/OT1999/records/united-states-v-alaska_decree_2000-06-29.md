@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Alaska; No. 84, Original.
 **Event and date:** Original-jurisdiction implementing decree, October Term 1999, chunk 9; 2000-06-29; joint motion filed 2000-06-07.
 **Result:** Joint motion granted; proposed decree A-G and its original Exhibit A entered, with qualified reciprocal injunctions, lease and accounting directions, and retained implementation jurisdiction.
-**Version / lineage:** Original implementing decree. No completed adjudication is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -77,7 +77,7 @@ The [citation source note](../preparation/OT_1999CHUNK9_ALASKA_EO_CITATION_SOURC
 
 The new procedural consequence is a final implementing decree with continuing jurisdiction to effectuate and supplement it. The scheduled implementation matter is completed, not carried as an undecided merits case. The 180-day obligation begins at actual decree entry, not filing or preparation. No amount, delinquency, present boundary dispute, current physical movement, cancellation, waiver or litigant default is found. No roster, circuit allotment or standing practice changes. The prior Thomas/Scalia separate position remains noncontrolling continuity; no new published separate writing is created.
 
-The substantive assembly and source checks are distinct from repository commitment. No Git command or commit-reference existence check has been performed. This Record enters the current-term projections upon assembly and Run validation; repository commitment remains with the operator. The final Run receipt records checks actually completed and their limits.
+This Record enters the current-term projections upon assembly and Run validation. The final Run receipt records checks actually completed and their limits.
 
 ## Adaptive audit annex
 

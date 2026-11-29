@@ -1,7 +1,7 @@
 **Case and dockets:** Commissioner v. Estate of Hubert; No. 95-1402.
 **Event and date:** Merits decision; 1997-03-18; OT1996, chunk 5.
 **Result:** Affirm the Eleventh Circuit and the reviewed Tax Court result, 7–2; Scalia and Breyer dissent and would reverse and remand for calculation of a required reduction.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Written under the user-authorized no-Git workflow; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -40,7 +40,7 @@ The reviewed deficiency adjustment remains rejected. No reopened quantitative he
 
 ## Sources and validation
 
-The frozen neutral packet, regulation-validation appendix and reconciliation B supply the source-supported lower proceedings, operative regulation, special burden and exact calculation reservation. The original CFR volume was not independently recovered; the authenticated published quotation reproduces the operative provision, with its bracketed alternative-valuation phrase identified as the publisher’s gloss rather than certified literal text. The estate’s actual valuation setting does not decide the law for every later expense. Full separate Cornell writings and the official U.S. Reports cross-check underlie reconciliation. No current source adds a new numerical method or litigant proof. No Git operation is claimed or performed.
+The frozen neutral packet, regulation-validation appendix and reconciliation B supply the source-supported lower proceedings, operative regulation, special burden and exact calculation reservation. The original CFR volume was not independently recovered; the authenticated published quotation reproduces the operative provision, with its bracketed alternative-valuation phrase identified as the publisher’s gloss rather than certified literal text. The estate’s actual valuation setting does not decide the law for every later expense. Full separate Cornell writings and the official U.S. Reports cross-check underlie reconciliation. No current source adds a new numerical method or litigant proof.
 
 **Validation:** Nine participating judgment positions and each proposition-level join are identified in the bounded Public Projection below. Its Holdings are the controlling-holding section of this Record and are copied unchanged into Render Input by downstream tooling. No unresolved doctrinal source gap changes the chosen disposition. This Record does not publish a render or alter the term-opening trackers.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. O'Hagan; No. 96-842.
 **Event and date:** Merits decision, 1997-06-25; October Term 1996, chunk 12, matter 141.
 **Result:** Securities judgment reversed and remanded: §10(b) counts 21–37, 7–2; Rule 14e-3(a) counts 38–54, 8–1. Mail-fraud disposition reversed and remanded, 9–0. Unreviewed money-laundering disposition remains undisturbed.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 
@@ -110,7 +110,7 @@ Section 78ff(a) separately requires a willful violation for criminal punishment.
 
 ## Validation and durable status
 
-First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control. Git was not invoked and Git-dependent provenance verification is deferred under the user's prohibition.
+First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Voting Integrity Project, Inc. v. Keisling; reviewed judgment 259 F.3d 1169 (9th Cir. 2001); no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Affirmed, 9–0, on the separate congressional and presidential statutory components; Oregon's receipt-by-election-day system remains operative.
-**Version / lineage:** Initial decision record for this event; no existing adjudication is superseded. Durable filesystem handoff; no repository-commit claim.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Buchanan v. Angelone, No. 96-8400; review of 103 F.3d 344 (4th Cir. 1996).
 **Event and date:** Plenary merits decision, 1998-01-21; argued 1997-11-03; October Term 1997.
 **Result:** Reviewed constitutional mitigation-instruction denial affirmed, 6–3; distinct statutory-factor due-process contention rejected, 9–0. No writ or new sentencing proceeding is ordered.
-**Version / lineage:** Original decision for this event. No completed adjudication or frozen handoff is superseded; preserved durably without Git.
+**Version / lineage:** Original decision.
 
 ## Event, record and law entering the decision
 

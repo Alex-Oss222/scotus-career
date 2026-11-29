@@ -1,7 +1,7 @@
 **Case and dockets:** NYNEX Corp. v. Discon, Inc., No. 96-1570; reported at 525 U.S. 128.
 **Event and date:** Merits decision, 1998-12-14; October Term 1998, chunk 2.
 **Result:** Second Circuit judgment vacated in the specified §1 per se and derivative §2 respects and remanded, 9–0; surviving competitive-effects and conspiracy claims remain for proper consideration; dismissed claims are not revived.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and lawful channel
 
@@ -97,7 +97,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual earlier Records through Parker were checked. Rembert's fraud rule distinguishes deception from its own statutory discharge predicates; it does not make deception sufficient competitive injury under the Sherman Act. Parker's contractual-security and reaffirmation rules do not govern supplier choice or per se antitrust classification. The earlier arbitration, preclusion, standing, equality and search decisions add no contrary market-injury or conspiracy rule. Coleman and Haddle are independent same-date events and are not imported as entering law; Haddle nevertheless enters this fresh alphabetical assignment count, while Coleman's summary per curiam does not. The bounded section 1 and dependent section 2 correction, surviving theories and nonrevival of dismissed claims remain exactly as frozen.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Gitlitz v. Commissioner, No. 99-1295.
 **Event and date:** Merits decision; 2001-01-09; argued October 2, 2000; October Term 2000, chunk 2.
 **Result:** Reverse and remand, 8–1; qualifying excluded discharge income passes through and increases basis before the prescribed corporate attribute reduction.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

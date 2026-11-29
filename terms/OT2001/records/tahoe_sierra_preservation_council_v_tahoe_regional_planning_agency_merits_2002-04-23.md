@@ -1,7 +1,7 @@
 **Case and dockets:** Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency, No. 00-1167
 **Event and date:** Merits decision, 2002-04-23; October Term 2001, chunk 4.
 **Result:** Affirmed, 7–2; preserved categorical taking claim rejected.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

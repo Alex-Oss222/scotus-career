@@ -1,6 +1,6 @@
 # Canonical Decision Record — *Hunter v. Bryant*
 
-**Lineage:** version 1, commit **21710a1** (Run, OT1991 chunk 3); version 1.1, this correction, commit **052a0ad** and this pass, hand correction at the user's direction supplying the Engine §8 commitment-change audit for O'Connor's, Kennedy's, Souter's, and Blackmun's moves from their reconciled per curiam join to Stone's remand. This corrects the committed version 1 record and replaces the canonical file's content in place. It changes no judgment, vote count, authorship, or join; earlier versions remain in repository history and supply no entering precedent for this correction.
+**Lineage:** Run, OT1991 chunk 3; this correction and this pass, hand correction at the user's direction supplying the Engine §8 commitment-change audit for O'Connor's, Kennedy's, Souter's, and Blackmun's moves from their reconciled per curiam join to Stone's remand. This corrects the committed record and replaces the canonical file's content in place. It changes no judgment, vote count, authorship, or join.
 
 ## Event and chronology
 - **Natural key:** *Hunter v. Bryant*, 502 U.S. 224 (1991), No. 90-1440; merits decision; December 16, 1991; OT1991.
@@ -14,7 +14,7 @@
 - **Issues not reached:** Constitutional, as-applied, merits, damages, enforcement, or other collateral questions expressly reserved in the public action were not decided.
 
 ## Stone
-- The user approved Section II version 1 as written for this Run notwithstanding the source file's earlier proposed-status label. Stone authors the controlling opinion, votes to vacate and remand, and refuses to direct judgment for either party.
+- The user approved Section II as written for this Run notwithstanding the source file's earlier proposed-status label. Stone authors the controlling opinion, votes to vacate and remand, and refuses to direct judgment for either party.
 - No unapproved fallback was supplied or used. Stone's fixed boundaries were preserved; no clerical correction changed his substance.
 
 ## Public action, judgment, and opinions

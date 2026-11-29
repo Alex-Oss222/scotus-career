@@ -1,7 +1,7 @@
 **Case and dockets:** Mitchell v. Esparza; No. 02-1369; 540 U.S. 12
 **Event and date:** Merits decision, 2003-11-03; October Term 2003, chunk 2.
 **Result:** Reviewed omission ground rejected, 8–1; categorical premise rejected and independent sentence grounds remanded, 9–0.
-**Version / lineage:** Original decision record; supersedes no completed adjudication. Initial presentation validation separates shared precedent-treatment bullets into individual decisions; treatment, grounds, joins, assignment and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

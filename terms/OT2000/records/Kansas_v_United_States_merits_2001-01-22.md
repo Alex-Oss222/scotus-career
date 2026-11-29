@@ -1,7 +1,7 @@
 **Case and dockets:** Kansas v. United States; Tenth Circuit No. 98-3341, 214 F.3d 1196; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-01-22; October Term 2000, chunk 2.
 **Result:** Affirm dismissal of the reviewed coercion challenge, 9–0, preserving the genuine-choice boundary and enacted qualifications.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

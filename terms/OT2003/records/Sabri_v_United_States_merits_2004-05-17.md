@@ -1,7 +1,7 @@
 **Case and dockets:** Sabri v. United States; No. 03-44
 **Event and date:** Merits decision; 2004-05-17
 **Result:** Affirmed, 9–0; the indictment proceeds to trial.
-**Version / lineage:** Original adjudication; first durable Canonical Decision Record for this event. No repository-history operation or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

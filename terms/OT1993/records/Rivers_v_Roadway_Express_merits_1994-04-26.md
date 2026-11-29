@@ -1,7 +1,7 @@
 **Case and dockets:** Rivers v. Roadway Express, Inc., No. 92-938.
 **Event and date:** 1994-04-26; merits decision after Landgraf; October Term 1993, chunk 4.
 **Result:** Affirmed and remanded, 8–1; existing old-law enforcement jury remand preserved.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -171,7 +171,7 @@ A nonmaterial source discrepancy concerns suit filing: the official Supreme Cour
 
 ### Final compatibility and arithmetic
 
-Eight affirm the reviewed temporal judgment with remand; Blackmun would reverse that ruling. Each complete controlling explanation has five named supporters, with three additional judgment votes on different grounds. No new merits poll is invented for the surviving unreviewed enforcement remand. The formal remand qualification and Blackmun’s pre-Patterson limitation were fixed in reconciliation before Stone assembly. No material associate historical departure remains. The exact filing-date conflict is nonmaterial and openly bounded, not resolved by invention. No source-retrieval date enters the Court’s law. The durable stage freezes, source work and full reading receipts are in the separate neutral and reconciliation validations; no Git commitment is claimed.
+Eight affirm the reviewed temporal judgment with remand; Blackmun would reverse that ruling. Each complete controlling explanation has five named supporters, with three additional judgment votes on different grounds. No new merits poll is invented for the surviving unreviewed enforcement remand. The formal remand qualification and Blackmun’s pre-Patterson limitation were fixed in reconciliation before Stone assembly. No material associate historical departure remains. The exact filing-date conflict is nonmaterial and openly bounded, not resolved by invention. No source-retrieval date enters the Court’s law. The durable stage freezes, source work and full reading receipts are in the separate neutral and reconciliation validations.
 
 [Sixth Circuit opinion, 973 F.2d 490](https://law.resource.org/pub/us/case/reporter/F2/973/973.F2d.490.91-3348.html), supplies the pleaded enforcement theory and existing jury remand. [Civil Rights Act of 1991, 105 Stat. 1071](https://www.govinfo.gov/content/pkg/STATUTE-105/pdf/STATUTE-105-Pg1071.pdf), supplies §§3, 101, 109(c) and 402. [Official report, 511 U.S. 298–317](https://www.govinfo.gov/content/pkg/USREPORTS-511/pdf/USREPORTS-511-298.pdf), supplies docket, argument, decision and review scope. The Supreme Court and Sixth Circuit reports give different complaint-filing dates, both before Patterson and enactment; the exact date is omitted and would require the district docket or complaint. No unrecovered brief or exhibit is treated as a concession, finding or enlargement of review.
 

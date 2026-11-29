@@ -1,7 +1,7 @@
 **Case and dockets:** Beard v. Banks; No. 02-1603; 542 U.S. 406.
 **Event and date:** Merits decision; 2004-06-24; October Term 2003, chunk 8, matter 110.
 **Result:** Affirmed in part and vacated in part, 5–4; old-rule, constitutional-error and statutory-gateway conclusions affirmed; sentence relief returned solely for whole-record effect review.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

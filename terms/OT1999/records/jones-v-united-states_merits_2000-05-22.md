@@ -54,7 +54,7 @@ Stone publishes the noncontrolling active-commercial-employment requirement and 
 
 The validated packet supports the February 23, 1998 fire, residential function, convictions and three asserted interstate connections. The 1994 Code copy supplies the offense element, not a finding that every penalty provision governed the 1998 offense. Former rental use is unsupported and is not adopted. The controlling Hinds holdings and actual Morrison public copy are read at their exact scopes. No unrecovered record is treated as litigant default or as proof that some unknown evidence did not exist.
 
-Research cutoff: May 22, 2000. Structural, vote, assignment, link, source-identity and explanation-length checks are recorded in the [assembly validation receipt](../freeze/OT_1999CHUNK6_JONES_ASSEMBLY_VALIDATION.md). The natural-key Record is written for current-term integration. No Git operation, earlier Record modification, workspace update or generated Render Input verification is claimed here.
+Research cutoff: May 22, 2000. Structural, vote, assignment, link, source-identity and explanation-length checks are recorded in the [assembly validation receipt](../freeze/OT_1999CHUNK6_JONES_ASSEMBLY_VALIDATION.md). The natural-key Record is written for current-term integration. No earlier Record modification, workspace update or generated Render Input verification is claimed here.
 
 ## Public Projection
 

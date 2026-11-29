@@ -1,7 +1,7 @@
 **Case and dockets:** Plyler v. Moore; Fourth Circuit No. 96-6884; 100 F.3d 365; no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 134.
 **Result:** Affirm the termination judgment against the presented legal challenges, 9–0, with the original current-or-ongoing preservation safeguard intact.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 

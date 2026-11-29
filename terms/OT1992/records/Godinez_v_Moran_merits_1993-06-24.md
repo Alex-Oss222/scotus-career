@@ -2,7 +2,7 @@
 
 Natural event key: Godinez v. Moran, No.92-725, merits disposition, 1993-06-24, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Dusky supplies rational and factual understanding and present ability to consult
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II v1.2: reverse only the higher-competence-standard basis and remove its conditional-writ direction; remand for proper competence, inquiry, waiver and state-finding review. Do not restore the ex-wife murder death sentence, find all waivers valid, or treat old reports as conclusive. No missing choice or materially displaced premise; no fallback used. Common-capacity and independent-waiver joins are entailed by the express fixed core; the decision-complexity comparison and history-only approach are not attributed to Stone.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II: reverse only the higher-competence-standard basis and remove its conditional-writ direction; remand for proper competence, inquiry, waiver and state-finding review. Do not restore the ex-wife murder death sentence, find all waivers valid, or treat old reports as conclusive. No missing choice or materially displaced premise; no fallback used. Common-capacity and independent-waiver joins are entailed by the express fixed core; the decision-complexity comparison and history-only approach are not attributed to Stone.
 
 ## Approved Stone supplement — verbatim input
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** Godinez v. Moran; No. 92-725; event 1993-06-24.  
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-24 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Director, Office of Workers’ Compensation Programs v. Greenwich Collieries; No. 93-744, including Maher Terminals under Rule 12.2; 512 U.S. 267.
 **Event and date:** Signed merits decision, October Term 1993, 1994-06-20; argued April 25, 1994.
 **Result:** Both Third Circuit vacatur-and-remand judgments affirmed, 6–3; APA persuasion governs, with statutory presumptions preserved and no automatic final denial of benefits.
-**Version / lineage:** Original assembly of this event; supersedes no earlier adjudication. Preserved by file handoff, with repository-history commitment pending because the user prohibited Git operations.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and reach
 
@@ -103,7 +103,7 @@ This entire dissent, including its statutory-stare-decisis, standard/allocation,
 
 ## Adaptive audit annex — frozen commitments and reconciliation
 
-**Isolation and durable handoffs:** The source preflight disclosed source-worker exposure and supplied a sanitized neutral packet to fresh validation and independent modeling. The final commitments and subsequent reconciliation were physically separated from the current Stone supplement. This fresh assembly context received authorized frozen inputs and then matter 77 alone from Stone. It does not claim ignorance of general model knowledge. The original freeze files remain unchanged. `OT_1993CHUNK7_RECONCILED_B_1.md` SHA-256 is `73b133357ab14b0b1f1f7e5b359881ffa3ae0a95de06bc88cfe2e4631718a23d`; the neutral commitments SHA-256 is `a98a3792fbce0f15e94f1cf02e1c2ae1a8d6c707a25ef0385c5893ac6c790b9a`. These are content hashes, not commit hashes.
+**Isolation and durable handoffs:** The source preflight disclosed source-worker exposure and supplied a sanitized neutral packet to fresh validation and independent modeling. The final commitments and subsequent reconciliation were physically separated from the current Stone supplement. This fresh assembly context received authorized frozen inputs and then matter 77 alone from Stone. It does not claim ignorance of general model knowledge. The original freeze files remain unchanged. `OT_1993CHUNK7_RECONCILED_B_1.md` SHA-256 is `73b133357ab14b0b1f1f7e5b359881ffa3ae0a95de06bc88cfe2e4631718a23d`; the neutral commitments SHA-256 is `a98a3792fbce0f15e94f1cf02e1c2ae1a8d6c707a25ef0385c5893ac6c790b9a`. These are content hashes.
 
 The following eight rows reproduce the reconciled commitments. Each retains its judgment, sufficient ground, own-authority support and join boundary without alteration:
 
@@ -148,7 +148,7 @@ The source-to-fact map is the Public Source Notes below plus `../freeze/OT_1993C
 
 The reconciliation's Andrew Ondecko correction is adopted; the original neutral supplement is not altered. Both formal lower judgments are vacatur-and-remand judgments. No fact or new authority is inferred from a missing full CFR volume, brief or appendix. The source limitations do not prevent the bounded holdings or remands recorded here.
 
-This record is available as a durable file handoff at its natural-key path. Matter-level checks are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_GREENWICH_VALIDATION.md`; arithmetic is preserved in `../freeze/OT_1993CHUNK7_ASSEMBLY_GREENWICH_VOTES.json`. The root performs coordinated workspace, generated Render Input and whole-term checks afterward. Current-term projection application and Git commitment are not claimed by this assembly. No old adjudication, approved brief, foundation, state tracker or workspace file is edited. No Git command or Git-invoking helper is run, and no public render is authored.
+This record is available as a durable file handoff at its natural-key path. Matter-level checks are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_GREENWICH_VALIDATION.md`; arithmetic is preserved in `../freeze/OT_1993CHUNK7_ASSEMBLY_GREENWICH_VOTES.json`. The root performs coordinated workspace, generated Render Input and whole-term checks afterward. Current-term projection application is not claimed by this assembly. No old adjudication, approved brief, foundation, state tracker or workspace file is edited. No public render is authored.
 
 ## Public Projection
 

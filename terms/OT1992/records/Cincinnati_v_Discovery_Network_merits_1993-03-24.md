@@ -2,7 +2,7 @@
 
 Natural event key: Cincinnati v. Discovery Network; merits; 1993-03-24; October Term 1992; No. 91-1200.
 
-Lineage: initial decision record; no superseded completed entry. Historical reporter locator 507 U.S.410 is source provenance, not an assertion that the historical lineup governs.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -22,7 +22,7 @@ Central Hudson commercial-speech protection; Fox's reasonable proportional fit a
 
 ## Stone — approved fixed core and exact participation
 
-Approved source: Section II v1.1. Stone affirms under Central Hudson/Fox, rejects content neutrality, and preserves lawful neutral regulation. His express distinction is that a small improvement is not unconstitutional merely because it is small; the unexplained commercial-content selection among physically equivalent harms is the defect. The Court opinion expressly preserves incremental regulation, commercial classifications in appropriate circumstances and the absence of a least-restrictive-means command. Those terms allow a complete join without adding strict scrutiny or an all-harms-at-once demand. No fallback is used: both commercial fit and content-neutrality defense are addressed, and the unappealed due-process ruling presents no new Supreme Court disposition to fill.
+Approved source: Section II. Stone affirms under Central Hudson/Fox, rejects content neutrality, and preserves lawful neutral regulation. His express distinction is that a small improvement is not unconstitutional merely because it is small; the unexplained commercial-content selection among physically equivalent harms is the defect. The Court opinion expressly preserves incremental regulation, commercial classifications in appropriate circumstances and the absence of a least-restrictive-means command. Those terms allow a complete join without adding strict scrutiny or an all-harms-at-once demand. No fallback is used: both commercial fit and content-neutrality defense are addressed, and the unappealed due-process ruling presents no new Supreme Court disposition to fill.
 
 ## Public action
 
@@ -96,7 +96,7 @@ Official full opinion and separate writings: https://tile.loc.gov/storage-servic
 
 Source discipline: Internet Archive docket discovery was attempted without obtaining a usable docket packet. CAP supplies the reported lower judgment, and the official United States Reports PDFs were downloaded and read as full texts including separate writings. No reliance on Justia alone; blocked OpenJurist responses supply no fact. Material quotations from briefs or transcripts are not invented, and no unavailable record supplies an unproved finding. Historical dates, allegations and lower findings are distinguished above from this Court's modeled votes and law.
 
-Research cutoff: 1993-03-24; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 23; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-24-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-24. No Git commit is made. Durable location: terms/OT1992/records/Cincinnati_v_Discovery_Network_merits_1993-03-24.md. Initial file preservation: September 16, 2026.
+Research cutoff: 1993-03-24; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 23; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-24-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-24. Durable location: terms/OT1992/records/Cincinnati_v_Discovery_Network_merits_1993-03-24.md. Initial file preservation: September 16, 2026.
 
 ## Adaptive audit annex
 

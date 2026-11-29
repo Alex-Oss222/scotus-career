@@ -1,7 +1,7 @@
 **Case and dockets:** Nichols v. United States; No.92-8556; 511 U.S.738.
 **Event and date:** Merits decision; 1994-06-06.
 **Result:** Sixth Circuit affirmed, 5–4, on fractured grounds; general Baldasar overruling lacks five votes.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation QA completes the public imprisonment/definition/time-period/arrest-record terms, states Stone’s exact conditional exclusion, and distinguishes an unpresented departure contention from a failed showing; no vote, controlling scope or disposition changes; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_NICHOLS_QUALIFICATIONS.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation, record and governing Guidelines
 
@@ -25,7 +25,7 @@ Stone is outside the affirmance majority. O'Connor is its senior Justice and ass
 
 ## Sources and initial validation
 
-The source context read the complete official Nichols, Scott, Baldasar and Lewis reports, contemporaneous briefs and complete official1990 Guidelines ChapterFour. Clean source supplements identify exact text, corrections, procedural alternatives and personal prior joins. Historical reconciliation followed the independent freeze without Stone. It retained all eight judgments, completed Blackmun's support for the common later-use objection and the four broad affirmers' separate warning rationale, and preserved Souter's limits. The final model receipt supplies the last actual-law scope check. Five affirmers and four opponents, with separate grounds and remedy formulations, reconcile. This initial Record is durably preserved pending coordinated chunk checks; no Git action occurs.
+The source context read the complete official Nichols, Scott, Baldasar and Lewis reports, contemporaneous briefs and complete official1990 Guidelines ChapterFour. Clean source supplements identify exact text, corrections, procedural alternatives and personal prior joins. Historical reconciliation followed the independent freeze without Stone. It retained all eight judgments, completed Blackmun's support for the common later-use objection and the four broad affirmers' separate warning rationale, and preserved Souter's limits. The final model receipt supplies the last actual-law scope check. Five affirmers and four opponents, with separate grounds and remedy formulations, reconcile. This initial Record is durably preserved pending coordinated chunk checks.
 
 ## Controlling holdings
 

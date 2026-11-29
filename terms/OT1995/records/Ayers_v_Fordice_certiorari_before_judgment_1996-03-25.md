@@ -1,7 +1,7 @@
 **Case and dockets:** Ayers v. Fordice; lower-court No. 4:75CV009-B-O; 879 F. Supp. 1419. No authenticated current Supreme Court docket is assigned.
 **Event and date:** Dismissal of certiorari before appellate judgment, 1996-03-25; October Term 1995, chunk 5.
 **Result:** Writ dismissed as improvidently granted, 8–1. Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer support dismissal; Stone-Zsela dissents and would vacate only the denial of additional library relief and remand. No decree provision is affirmed on its merits.
-**Version / lineage:** Initial completed Record for this event, assembled from limited neutral freeze `d0fe1d0`, commitments `94a667d` and reconciliation `75c41df`. It replaces no completed adjudication and preserves the earlier broader preparation and frozen handoffs.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

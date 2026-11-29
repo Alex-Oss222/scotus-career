@@ -2,7 +2,7 @@
 
 October Term 1992; No. 91-1010; merits decision effective January 12, 1993. Historical reporter reference: 506 U.S. 139; it identifies source material, not an independently admitted historical holding.
 
-Lineage: initial adjudication; no superseded record or correction lineage.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -20,7 +20,7 @@ Section 1291, Cohen, Coopers & Lybrand and Mitchell govern finality and immediat
 
 ## Stone’s approved position and final participation
 
-The user’s present Run instruction adopts the runtime Section II user-directed review revision v1.1. Stone votes to reverse the jurisdictional dismissal and remand, based solely on Cohen and Mitchell: a conclusive denial of a substantial immunity-from-suit claim, separate from contract merits and effectively lost before final judgment, is immediately appealable. He does not join sovereign-dignity reasoning or decide entity status, waiver, abrogation, prospective-officer relief, or alternative contractual remedies. Union Gas remains undisturbed. His judgment concurrence states that frivolous or nonconclusive assertions do not obtain automatic review. No fallback is used; no material premise requires renewed approval.
+The user’s present Run instruction adopts the runtime Section II. Stone votes to reverse the jurisdictional dismissal and remand, based solely on Cohen and Mitchell: a conclusive denial of a substantial immunity-from-suit claim, separate from contract merits and effectively lost before final judgment, is immediately appealable. He does not join sovereign-dignity reasoning or decide entity status, waiver, abrogation, prospective-officer relief, or alternative contractual remedies. Union Gas remains undisturbed. His judgment concurrence states that frivolous or nonconclusive assertions do not obtain automatic review. No fallback is used; no material premise requires renewed approval.
 
 ## Public action, judgment and opinions
 
@@ -83,7 +83,7 @@ Stevens dissents. Under Van Cauwenberghe and Catlin, an objection to federal jur
 
 Historical dates, statutory text and lower proceedings are source facts. Final judgment, authorship, joins and holdings are the simulated Court’s action; assignment and compatibility are simulation inferences. No later law, invented quotation, factual concession or private conference dialogue is supplied.
 
-Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
+Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
 
 Durable record: terms/OT1992/records/puerto-rico-aqueduct-v-metcalf-eddy-merits-1993-01-12.md.
 

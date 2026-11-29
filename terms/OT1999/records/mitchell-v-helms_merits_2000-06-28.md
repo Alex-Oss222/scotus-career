@@ -55,7 +55,7 @@ All eight Associates accept the final confined actual-function rule and categori
 
 ## Continuity, sources and validation
 
-Research cutoff is June 28, 2000. The adopted premise is expressly distinguished internally from historical source evidence; published lower materials supply the actual program and categorical judgment. Exact source terms and prior public law were copied, not manually reconstructed. The source limits do not establish litigant default. The Court's rule and confined remand enter current law; Stone's limited-affirmance alternative remains noncontrolling. No institutional, participation or allotment change occurs. This Record is written and validated for current-term projection; repository commitment and provenance verification remain with the operator. No Git command is run.
+Research cutoff is June 28, 2000. The adopted premise is expressly distinguished internally from historical source evidence; published lower materials supply the actual program and categorical judgment. Exact source terms and prior public law were copied, not manually reconstructed. The source limits do not establish litigant default. The Court's rule and confined remand enter current law; Stone's limited-affirmance alternative remains noncontrolling. No institutional, participation or allotment change occurs. This Record is written and validated for current-term projection.
 
 ## Adaptive audit annex
 

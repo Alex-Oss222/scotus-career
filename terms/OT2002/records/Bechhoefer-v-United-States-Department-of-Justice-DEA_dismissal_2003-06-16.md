@@ -1,7 +1,7 @@
 **Case and dockets:** Bechhoefer v. United States Department of Justice, DEA; 209 F.3d 57; lower dockets 96-6229 and 01-6244.
 **Event and date:** Jurisdictional dismissal, 2003-06-16; October Term 2002, chunk 13, inventory 157.
 **Result:** Unanimous dismissal of the specified review as moot; both lower judgments remain effective.
-**Version / lineage:** Original decision for this event; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 

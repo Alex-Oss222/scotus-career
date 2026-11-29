@@ -1,7 +1,7 @@
 **Case and dockets:** Mosley v. United States, No. 97-7213.
 **Event and date:** Post-submission procedural disposition following death, 1998-12-08; October Term 1998, chunk 2.
 **Result:** Order granting certiorari vacated and petition dismissed; Third Circuit judgment undisturbed; no public tally.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and lawful channel
 
@@ -62,7 +62,7 @@ Internal handoffs: terms/OT1998/freeze/OT_1998CHUNK2_NEUTRAL.md (Mosley only); O
 
 The actual preceding Records through Equality were checked for any effective jurisdictional or vacatur rule affecting death during this criminal certiorari proceeding. Paradise concerns a live pre-enforcement injury inquiry; Carter corrects particular federal suppression judgments on a live merits record. Neither replaces Dove's treatment of death during certiorari review or makes judgment-below vacatur automatic. Knowles precedes Mosley alphabetically for assignment accounting only and supplies no entering law to this independent same-date event. The existing submitted petition, established death and absence of an independent surviving controversy support the exact frozen action. The nine internal dispositions remain distinct from the undisclosed public tally. No counted assignment, merits offense-elements ruling or collateral-rights adjudication is added.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Williams v. Taylor (Michael Wayne Williams); No. 99-6615.
 **Event and date:** Merits decision; 2000-04-18; October Term 1999.
 **Result:** Affirmed in part, reversed in part, and remanded; psychiatric-report hearing denial affirmed 8–1; two relationship-based hearing barriers set aside by all nine, with eight fixing diligence and cause and Stone-Zsela seeking further diligence inquiry.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -127,11 +127,11 @@ The report's known transcript references required more than an unsuccessful gene
 
 The earlier source-review context encountered post-divergence petition-treatment references in the lower procedural history and stopped before producing commitments. `../freeze/OT_1999CHUNK5_MICHAEL_WILLIAMS_PREFLIGHT_EXPOSURE.md` records that exposure without excluded substance. A mechanically sanitized lower source went to a fresh framing validator; its receipt and the later separate model establish the recovered scoped handoffs. This provenance must remain in the internal Record. It does not claim the original exposed context was blind, and none of the excluded substance was sent to the fresh model.
 
-**Readiness:** Reconciled for assembly with the two express clarifications. No writ, release, conviction or sentence vacatur, new trial, new deadline or universal hearing command follows. Full-Court joins and assignment remain outside this stage. No Git command executed.
+**Readiness:** Reconciled for assembly with the two express clarifications. No writ, release, conviction or sentence vacatur, new trial, new deadline or universal hearing command follows. Full-Court joins and assignment remain outside this stage.
 
 ## Validation and source limits
 
-All component counts, exact partial joins, legal trigger and cumulative exceptions, formal partial affirmance and the limited cause determination were checked. No original appendix, petition or affidavit is represented as recovered beyond the source review disclosed in the neutral packet. The published lower text and supported recitations establish the bounded facts, not ultimate bias, misconduct or credibility. Every material exception is stated in the public holding; no source gap establishes a default. Fresh assignment evidence will accompany the durable Record. No Git command, commit or verification is claimed.
+All component counts, exact partial joins, legal trigger and cumulative exceptions, formal partial affirmance and the limited cause determination were checked. No original appendix, petition or affidavit is represented as recovered beyond the source review disclosed in the neutral packet. The published lower text and supported recitations establish the bounded facts, not ultimate bias, misconduct or credibility. Every material exception is stated in the public holding; no source gap establishes a default. Fresh assignment evidence will accompany the durable Record.
 
 ## Public Projection
 

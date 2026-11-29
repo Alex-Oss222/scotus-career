@@ -1,7 +1,7 @@
 **Case and dockets:** Hopkins v. Reeves; No. 96-1693.
 **Event and date:** Plenary merits decision, 1998-06-08; argued February 23, 1998; OT1997.
 **Result:** Reverse and remand the Eighth Circuit's Beck-based conditional habeas grant, 8–1; Stevens dissents.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -56,7 +56,7 @@ The eight-to-one judgment and full-opinion joins reconcile. Stevens's published 
 
 The [frozen neutral packet](../freeze/OT_1997CHUNK10_NEUTRAL.md) and [neutral validation](../freeze/OT_1997CHUNK10_NEUTRAL_VALIDATION.md) supply authorized facts and posture. The reconciliation and [source audit](../freeze/OT_1997CHUNK10_SOURCE_AUDIT.md) report complete majority/dissent and prior-source review. The original trial materials and unavailable filings are not claimed independently recovered; no new instruction about sentencing responsibility is invented.
 
-Assembly validation completed: exact Stone core and complete join; final seven-Associate majority plus Stevens dissent; eight/one arithmetic; sequential actual-topology count and eligibility; substantive capital-culpability response; preserved sentencing and unpresented-claim limits; eleven-block public boundary. Repository-wide checks and workspace publication remain integration work. No Git commitment or term-wide validation is claimed. This is the durable Record; current-term projection commitment follows integration.
+Assembly validation completed: exact Stone core and complete join; final seven-Associate majority plus Stevens dissent; eight/one arithmetic; sequential actual-topology count and eligibility; substantive capital-culpability response; preserved sentencing and unpresented-claim limits; eleven-block public boundary. Repository-wide checks and workspace publication remain integration work. No term-wide validation is claimed. This is the durable Record; current-term projection commitment follows integration.
 
 ## Public Projection
 

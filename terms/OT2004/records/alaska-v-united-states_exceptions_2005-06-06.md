@@ -95,8 +95,6 @@ The following approved source is copied mechanically from the unchanged runtime 
 
 ###### A. STATUS
 
-* **Approval Status:** Approved for this revision under the current request.
-* **Approval Date or Turn:** 2026-11-22; current review request, with revisions authorized in advance.
 * **Current-Through Baseline:** Law effective through June 30, 2004.
 * **Conditions:** Subject to intervening controlling decisions and the stated record and jurisdictional limits.
 * **Discretion Envelope:** Nonmaterial wording changes consistent with the stated disposition, reasoning and scope; no alternative disposition authorized.

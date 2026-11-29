@@ -1,7 +1,7 @@
 **Case and dockets:** Drye v. United States; No. 98-1101
 **Event and date:** Plenary merits decision, 1999-12-07; October Term 1999, chunk 1.
 **Result:** Affirmed, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -47,7 +47,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The neutral Drye packet and final reconciliation supply the Eighth Circuit posture, argument date and state-created-control premise. The selected entering-law entries preserve Irvine's statutory holding and separate regulatory alternative, and Romani's precise priority rule. The historical published record at 528 U.S. 49 corroborates the same basic property/federal-classification distinction; its author is not adopted as the assignment.
 
-Research cutoff: 1999-12-07. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 1999-12-07. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

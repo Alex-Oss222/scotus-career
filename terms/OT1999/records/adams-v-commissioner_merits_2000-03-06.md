@@ -1,7 +1,7 @@
 **Case and dockets:** Adams v. Commissioner of Internal Revenue; No. 99-798; below No. 98-7200.
 **Event and date:** Merits decision; 2000-03-06; October Term 1999.
 **Result:** Vacated and remanded, 5–4, as to the RFRA collection determination and the RFRA determinations for the section 6651 failure-to-file and section 6654 estimated-tax additions; ungranted independent grounds left undisturbed.
-**Version / lineage:** Original decision. Durable filesystem commitment upon the accompanying validation; operator repository commitment remains pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -161,7 +161,7 @@ The frozen [neutral packet](../freeze/OT_1999CHUNK4_ADAMS_NEUTRAL.md) establishe
 
 The sources do not establish precise dollar calculations, a secular comparator receiving a waiver for comparable deliberate nonfiling, objective incapacity, an effective alternative payment arrangement, or a particular appropriation consequence as an adjudicated fact. None is needed for the bounded remand, and none is supplied by an unavailable filing. The contrary legal characterizations in the dissents remain opinion grounds, not new record findings.
 
-**Validation status:** Local section 15 compatibility, scope, chronology, participation, arithmetic, assignment, holdings, source-boundary and projection checks are documented in [the assembly validation receipt](../freeze/OT_1999CHUNK4_ADAMS_ASSEMBLY_VALIDATION.md). The completed Record is durable at this path on November 1, 2026, for operator integration into current term state. The public-only handoff is mechanically extracted after validation. Whole-chunk workspace reconciliation, generated chunk Render Input identity and the adapted term check remain the integrating operator's work; no public Render is performed here. No Git operation occurred. Git object existence, Git-derived history and repository commitment remain explicitly deferred under the user's no-Git instruction, not reported as passed.
+**Validation status:** Local section 15 compatibility, scope, chronology, participation, arithmetic, assignment, holdings, source-boundary and projection checks are documented in [the assembly validation receipt](../freeze/OT_1999CHUNK4_ADAMS_ASSEMBLY_VALIDATION.md). The completed Record is durable at this path on November 1, 2026, for operator integration into current term state. The public-only handoff is mechanically extracted after validation. Whole-chunk workspace reconciliation, generated chunk Render Input identity and the adapted term check remain the integrating operator's work; no public Render is performed here.
 
 ## Adaptive audit annex
 

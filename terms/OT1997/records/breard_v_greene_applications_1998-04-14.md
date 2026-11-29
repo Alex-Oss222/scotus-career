@@ -183,7 +183,7 @@ The material noncontrolling positions are preserved in full above: Scalia's addi
 
 ## Source map, research cutoff and validation status
 
-Substantive cutoff: April 14, 1998, before this order and the scheduled execution. Isolated assembly received only the scoped neutral and entering-law preparation before the reconciled freeze; the original and supplemental frozen commitments and final reconciliation were supplied before scoped Stone. No top-level private directory, combined brief, unrelated current-case private position or Git command was accessed. The already-disclosed earlier research boundary and source limitations remain in the source validation artifacts, not the public record.
+Substantive cutoff: April 14, 1998, before this order and the scheduled execution. Isolated assembly received only the scoped neutral and entering-law preparation before the reconciled freeze; the original and supplemental frozen commitments and final reconciliation were supplied before scoped Stone. No top-level private directory, combined brief or unrelated current-case private position was accessed. The already-disclosed earlier research boundary and source limitations remain in the source validation artifacts, not the public record.
 
 The source-to-fact map is the [validated neutral packet](../freeze/OT_1997CHUNK6_BREARD_VALIDATED_NEUTRAL.md), [clean validation](../freeze/OT_1997CHUNK6_BREARD_CLEAN_VALIDATION.md), [statutory/claim addendum](../freeze/OT_1997CHUNK6_BREARD_VALIDATED_ADDENDUM.md), [complete A-767 application supplement](../freeze/OT_1997CHUNK6_BREARD_VALIDATED_A767_STAY_SUPPLEMENT.md), and [interim-authority supplement](../freeze/OT_1997CHUNK6_BREARD_INTERIM_AUTHORITY_VALIDATED.md). Exact treaty/statutory source blocks remain there; this Record paraphrases rather than fabricates quotations. The addendum's former A-767 retrieval gap is superseded only as to the recovered application and certificate, not every exhibit. The original filing and public lower recitations have their separately identified authority. Source availability establishes no litigant default. No new reconstruction premise is adopted.
 
@@ -197,7 +197,7 @@ Preservation and statutory limits are supported by [Shipp, 203 U.S. 563](https:/
 
 The [original commitments](../freeze/OT_1997CHUNK6_BREARD_COMMITMENTS.md), [supplemental commitments](../freeze/OT_1997CHUNK6_BREARD_COMMITMENTS_SUPPLEMENT.md) and [final reconciliation](../freeze/OT_1997CHUNK6_BREARD_RECONCILED.md) are preserved unchanged. Final reconciliation SHA-256: D001548745BD43E144EA02002E054252819D7F8D10BAB1D8E1F7A4186A13362A. The audit below script-copies the final Justice-specific reconciliation and departure lines without independently reconstructing history. The official historical report was reviewed by reconciliation, not newly asserted read in full by this assembly.
 
-Local assembly validation is recorded in the receipt linked above: opening labels, eleven Public Projection blocks, exact kernel/Projection Holdings identity, vote/signature arithmetic, operative duration distinctions, explanation ceilings, links and frozen-source identity. This Record has not yet been committed to Current Term State by this assembly; root integration, workspace/Render Input generation, check_term and Git commitment remain required and are not claimed complete. No unresolved substantive blocker affects these three completed applications; A-732 remains the identified separate stop.
+Local assembly validation is recorded in the receipt linked above: opening labels, eleven Public Projection blocks, exact kernel/Projection Holdings identity, vote/signature arithmetic, operative duration distinctions, explanation ceilings, links and frozen-source identity. This Record has not yet been committed to Current Term State by this assembly; root integration, workspace/Render Input generation and check_term remain required and are not claimed complete. No unresolved substantive blocker affects these three completed applications; A-732 remains the identified separate stop.
 
 ## Adaptive audit annex — frozen Justice-specific reconciliation
 
@@ -285,7 +285,7 @@ No material Justice determination is accepted merely because it matches the repo
 
 ## Operator integration status
 
-**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged. Repository commitment and Git provenance verification remain with the operator; no Git command was run.
+**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged.
 
 **Validation:** The [chunk validation receipt](../freeze/OT_1997CHUNK6_VALIDATION.md) records final checks and limits. This paragraph updates the earlier assembly-stage integration status; it changes no adjudication, opinion join, remedy, source cutoff or public text.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Guest v. Leis; consolidated Sixth Circuit subscriber appeals reported at 255 F.3d 325; no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-02-27; October Term 2001, chunk 3.
 **Result:** Personal subscriber claims affirmed 8–1; institutional credential dismissal vacated 6–3 and broader confidential identifying-record dismissal vacated 5–4; limited remand.
-**Version / lineage:** Original decision. Before final Run validation, the separate-writing summary was completed with two express exclusions already present in the mechanically copied approved position. No judgment, controlling rule, join or assignment changed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

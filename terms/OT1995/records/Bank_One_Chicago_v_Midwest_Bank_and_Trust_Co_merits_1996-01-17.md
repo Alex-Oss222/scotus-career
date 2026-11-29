@@ -1,7 +1,7 @@
 **Case and dockets:** Bank One Chicago, N.A. v. Midwest Bank & Trust Co.; No. 94-1175; 516 U.S. 264; October Term 1995.
 **Event and date:** Argued merits decision, 1996-01-17; argued 1995-11-28.
 **Result:** Reverse the Seventh Circuit's jurisdictional judgment and remand, 9–0; Thomas for a unanimous Court; underlying regulatory liability remains undecided.
-**Version / lineage:** Initial completed adjudication of the previously stopped Bank One slot; no prior completed Bank One decision is superseded. The user identifies the original Run as d19340f; that identifier is not Git-verified because this resumed Run authorizes no Git operations. Durable filesystem preservation is the handoff, not a claimed Git commit.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 
@@ -85,7 +85,7 @@ The Seventh Circuit must consider properly remaining appellate challenges to the
 
 ## Adaptive audit annex: frozen commitments and reconciliation
 
-The [independent commitments](../freeze/OT_1995CHUNK3_RESUMED_BANK_COMMITMENTS.md) preceded the [historical reconciliation](../freeze/OT_1995CHUNK3_RESUMED_BANK_RECONCILED.md), which preceded this assembly's exposure to the current Stone supplement. The frozen files remain unchanged. This assembly reads only the authorized handoffs, public entering-law projections, assignment excerpts, governing rules and linked source materials. No combined brief, locked top-level Stone material, or Git operation was accessed. The context separation concerns supplied and opened material, not erasure of general model knowledge.
+The [independent commitments](../freeze/OT_1995CHUNK3_RESUMED_BANK_COMMITMENTS.md) preceded the [historical reconciliation](../freeze/OT_1995CHUNK3_RESUMED_BANK_RECONCILED.md), which preceded this assembly's exposure to the current Stone supplement. The frozen files remain unchanged. This assembly reads only the authorized handoffs, public entering-law projections, assignment excerpts, governing rules and linked source materials. No combined brief or locked top-level Stone material was accessed. The context separation concerns supplied and opened material, not erasure of general model knowledge.
 
 Each Associate retains three reconciled commitments: judicial enforcement of the distinct subsection (f) regime through subsection (d), with subsection (a)'s exclusion intact; independent statutory authorization without a necessary general deference ruling; and reversal with bounded appellate remand, leaving liability and damages unresolved. The strongest contrary route ties subsection (d) only to subsection (a), treating subsection (f) as administrative rulemaking. Its Touche Ross objection is substantial but fails here because subsection (f) affirmatively concerns interbank loss and liability and subsection (d) covers the whole section. No exclusive administrative damages tribunal is supplied by §4009. The actual text, not an enforcement gap or the Board's preference, answers that route. These conclusions preserve the frozen two-path comparison.
 
@@ -116,7 +116,7 @@ The official historical comparison records unanimous reversal and remand, with G
 
 No full petition, merits-brief, joint-appendix or oral-argument reading is claimed. The validated record and statutory texts suffice for the bounded categorical forum question and appellate remand. They do not authorize adjudication of negligence, causation, loss, a defense, particular remaining assignments of error or a newly material corporate question. None of those matters is used as a premise here. No unresolved source or Stone-choice blocker remains within the decided scope.
 
-This is a completed assembly preserved at the natural-key Record path. Event date, strict earlier-law cutoff, participation, one-component judgment, direct proposition support, assignment arithmetic, Stone's exact core, final joins and source boundaries have been checked. The Holdings text is copied unchanged into the Public Projection. Computational validation of block order, counts, explanation ceilings, local links and unchanged freeze bytes is recorded in [Bank assembly validation](../tmp/BANK_ASSEMBLY_VALIDATION.json). These checks validate consistency, not legal meaning. The operator must still integrate the Record into workspace projections, regenerate the chunk Render Input and perform term-wide checks; no such integration, public Render, tracker update or Git commit is claimed by this scoped assembly.
+This is a completed assembly preserved at the natural-key Record path. Event date, strict earlier-law cutoff, participation, one-component judgment, direct proposition support, assignment arithmetic, Stone's exact core, final joins and source boundaries have been checked. The Holdings text is copied unchanged into the Public Projection. Computational validation of block order, counts, explanation ceilings, local links and unchanged freeze bytes is recorded in [Bank assembly validation](../tmp/BANK_ASSEMBLY_VALIDATION.json). These checks validate consistency, not legal meaning. The operator must still integrate the Record into workspace projections, regenerate the chunk Render Input and perform term-wide checks; no such integration, public Render or tracker update is claimed by this scoped assembly.
 
 ## Public Projection
 

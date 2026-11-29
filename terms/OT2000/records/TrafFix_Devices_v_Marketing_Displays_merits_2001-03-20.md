@@ -1,7 +1,7 @@
 **Case and dockets:** TrafFix Devices, Inc. v. Marketing Displays, Inc., No. 99-1571; 532 U.S. 23.
 **Event and date:** Merits decision; 2001-03-20; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 9–0; restore judgment for TrafFix on the asserted functional dual-spring trade dress and implement the confined mandate.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

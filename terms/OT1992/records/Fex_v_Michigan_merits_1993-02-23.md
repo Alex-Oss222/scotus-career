@@ -1,7 +1,7 @@
 # Canonical Decision Record — Fex v. Michigan
 
 **Natural event key:** Fex v. Michigan, No. 91-7873, merits, 1993-02-23.
-**October Term:** 1992. **Version:** initial adjudication, v1.0; no correction lineage or repository commit asserted.
+**October Term:** 1992. Initial adjudication; no correction lineage asserted.
 **Effective date:** 1993-02-23. **Research cutoff:** 1993-02-23; retrieval through September 16, 2026. Later material is used only to retrieve date-eligible texts and historical comparison, never as later governing law.
 **Status:** Completed initial adjudication; root reviewed and preserved September 16, 2026, effective on the event date stated above. Durable record: terms/OT1992/records/Fex_v_Michigan_merits_1993-02-23.md; indexed in the replacement workspace.
 
@@ -19,7 +19,7 @@ The first granted question is a separate threshold/vehicle problem. Fex alleges 
 
 ## Stone: approval, fixed core, revalidation and final position
 
-The user directs adjudication using the runtime Section II, user-directed jurisprudence review revision v1.1. The supplied judgment, threshold reach, qualifying written custodial-submission trigger, delayed-certificate rule, ordinary evidentiary showing, official recording/forwarding duties, exceptions, conditional dismissal remedy and exclusions are fixed. No separate discretion envelope is expressly granted; none is used to add another ground, burden, exception or join. Stone's final merits vote is reverse and remand, and his separate dissent states his fixed core in full. He does not join the Court's actual-receipt reasoning or Blackmun's distinct formulation wholesale. His position remains factually and legally applicable after refreshed entering law; no changed premise requires renewed approval.
+The user directs adjudication using the runtime Section II. The supplied judgment, threshold reach, qualifying written custodial-submission trigger, delayed-certificate rule, ordinary evidentiary showing, official recording/forwarding duties, exceptions, conditional dismissal remedy and exclusions are fixed. No separate discretion envelope is expressly granted; none is used to add another ground, burden, exception or join. Stone's final merits vote is reverse and remand, and his separate dissent states his fixed core in full. He does not join the Court's actual-receipt reasoning or Blackmun's distinct formulation wholesale. His position remains factually and legally applicable after refreshed entering law; no changed premise requires renewed approval.
 
 **Standing fallback applied:** Section II is silent on the distinct first granted question concerning Article III(c)'s delayed notice. Stone joins the majority disposition dismissing that question as improvidently granted and adds no ground. This does not narrow his express position on the request-delivery trigger. The omitted first question was corrected in a separately frozen supplemental packet before Stone was opened.
 

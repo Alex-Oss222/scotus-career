@@ -1,7 +1,7 @@
 **Case and dockets:** Egelhoff v. Egelhoff, No. 99-1529; 532 U.S. 141.
 **Event and date:** Merits decision; 2001-03-21; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 7–2, on both the paid-insurance and pension-benefit claims; automatic divorce revocation is preempted at the asserted source.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

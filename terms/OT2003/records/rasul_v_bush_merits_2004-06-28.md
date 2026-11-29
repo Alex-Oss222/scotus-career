@@ -1,7 +1,7 @@
 **Case and dockets:** Rasul v. Bush; Al Odah v. United States; Nos. 03-334 and 03-343; 542 U.S. 466.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 112.
 **Result:** Habeas dismissal reversed, 7–2; categorical civil dismissal reversed and remanded, 7–2 as to its entirety, with all nine supporting reversal and remand of the genuinely independent statutory branch.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

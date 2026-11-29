@@ -1,7 +1,7 @@
 **Case and dockets:** Maryland v. Pringle; No. 02-809; 540 U.S. 366
 **Event and date:** Merits decision, 2003-12-15; October Term 2003, chunk 2.
 **Result:** Reversed and remanded, 9–0; O’Connor delivers the unanimous opinion on individualized common-possession probability, the actual combined-facts application and the confined derivative remedy.
-**Version / lineage:** Original decision; initial-validation completeness pass gives Wardlow and Valentine separate precedent-treatment lines. Judgment, grounds, joins, author and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and lawful channel
 

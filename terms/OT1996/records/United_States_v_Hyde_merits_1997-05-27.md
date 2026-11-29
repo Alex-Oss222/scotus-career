@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Hyde; No. 96-667. OT1996, chunk 8, inventory No. 94.
 **Event and date:** Merits decision — 1997-05-27; argued April 15, 1997.
 **Result:** Reverse the Ninth Circuit judgment and remand, 9–0.
-**Version / lineage:** Original Run adjudication; no completed adjudication superseded. Based on the immutable neutral, independent-model and reconciled handoffs identified below, followed by scoped Stone compatibility and fresh opinion assignment. No Git operation or Git-backed provenance claim is made.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -92,7 +92,7 @@ The following Justice-specific rows are mechanically copied from the authoritati
 
 The reconciled judgment matches the verified historical result; the present author and joins are independently assembled under the governing rules, not copied from historical authorship.
 
-**Validation status:** Participation, judgment totals, proposition joins, eligible full-opinion supporters, preserved objections, exact respondent/claim scope and remedy were checked in assembly. Holdings are copied byte-identically from this controlling-holdings section into the Public Projection. Every ordinary controlling explanation is within 350 words. The original Run creates this Record without modifying prior adjudications or frozen inputs. Repository-level workspace projection, Render Input generation and deterministic term validation are reserved to control; this Record does not claim those checks have already passed. Durable location: `terms/OT1996/records/United_States_v_Hyde_merits_1997-05-27.md`. Current-term integration occurs through the control operator's ledger/manifest rebuild; it is not backdated to a nonexistent Git commit.
+**Validation status:** Participation, judgment totals, proposition joins, eligible full-opinion supporters, preserved objections, exact respondent/claim scope and remedy were checked in assembly. Holdings are copied byte-identically from this controlling-holdings section into the Public Projection. Every ordinary controlling explanation is within 350 words. The original Run creates this Record without modifying prior adjudications or frozen inputs. Repository-level workspace projection, Render Input generation and deterministic term validation are reserved to control; this Record does not claim those checks have already passed. Durable location: `terms/OT1996/records/United_States_v_Hyde_merits_1997-05-27.md`. Current-term integration occurs through the control operator's ledger/manifest rebuild.
 
 ## Public Projection
 

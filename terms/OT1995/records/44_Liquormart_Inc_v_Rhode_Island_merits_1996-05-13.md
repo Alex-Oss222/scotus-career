@@ -1,7 +1,7 @@
 **Case and dockets:** 44 Liquormart, Inc. v. Rhode Island; No. 94-1140; operative First Circuit judgment, 39 F.3d 5. Historical reporter locator: 517 U.S. 484.
 **Event and date:** Argued merits decision, 1996-05-13; October Term 1995; argued 1995-11-01.
 **Result:** Reverse on both preserved First Amendment claims, 9–0. Eight Associates adopt an implementing remand preserving the district declaration; Stone-Zsela separately requires a prospective injunction. Advancement has five direct votes, fit seven, and the broader Twenty-first Amendment ground six.
-**Version / lineage:** Initial Canonical Decision Record for this event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Inputs, scope and entering law
 

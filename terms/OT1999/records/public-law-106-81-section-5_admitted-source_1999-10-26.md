@@ -1,7 +1,7 @@
 **Case and dockets:** Public Law 106-81, section 5; no judicial docket.
 **Event and date:** Enactment, 1999-10-26, 113 Stat. 1288–1289.
 **Result:** Noncase-law source admitted within its exact scope and timing; no Court action or vote.
-**Version / lineage:** Original source admission during OT1999 chunk 2; earlier-dated chronology insertion with no change to completed adjudications. The same-Run source summary was completed to state the exceptions already present in the mechanically copied enacted text; no source scope or effective date changed. Repository verification and commit remain for the operator.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and scope
 
@@ -95,7 +95,7 @@ This source was identified during chunk 2 preparation after the twelve chunk 1 C
 
 ## Validation
 
-The complete official Act was read, including all six sections and the approval line. Section 5 has no delayed effective-date clause. The saved source preserves the enacted subsection (i)(3)(A) cross-reference verbatim; this admission does not silently correct or construe it. Research cutoff: February 7, 2000. No later judicial or administrative development supplies an in-world result. This Record is excluded from Court opinion-assignment counts and the Court-event Render Input. No Git operation was performed.
+The complete official Act was read, including all six sections and the approval line. Section 5 has no delayed effective-date clause. The saved source preserves the enacted subsection (i)(3)(A) cross-reference verbatim; this admission does not silently correct or construe it. Research cutoff: February 7, 2000. No later judicial or administrative development supplies an in-world result. This Record is excluded from Court opinion-assignment counts and the Court-event Render Input.
 
 ## Public Projection
 

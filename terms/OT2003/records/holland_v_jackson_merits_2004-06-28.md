@@ -1,7 +1,7 @@
 **Case and dockets:** Holland v. Jackson; No. 03-1200; 542 U.S. 649.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 116.
 **Result:** Sixth Circuit judgment granting habeas relief reversed and remanded, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

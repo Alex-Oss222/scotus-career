@@ -1,7 +1,7 @@
 **Case and dockets:** Elder v. Holloway; No. 92-8579.
 **Event and date:** Merits decision; 1994-02-23; OT1993.
 **Result:** Ninth Circuit reversed and remanded, 9–0.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durable filesystem record for operator review; no Git operation or repository commitment is claimed, under the user's express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -92,7 +92,7 @@ Research cutoff: immediately before February 23, 1994; the distinct clearly-esta
 
 The neutral packet's shorthand arrest-without-a-warrant means that Idaho officers obtained no Idaho warrant; it does not deny the Florida warrants reported below. The internal posture erratum is limited to the single frozen sentence identified in `../freeze/OT_1993CHUNK2_ELDER_POSTURE_CLARIFICATION.md`; the record and public projection consistently state that summary judgment was granted. No extra source fact is inferred from the correction.
 
-Validation: all nine support the legal-source proposition and bounded remand; joins and judgment reconcile, the two temporal cutoffs stay separate, and the holdings text is identically copied into the Public Projection. Root coordination will perform complete-chunk checks and workspace updates. This natural-key filesystem record claims no Git commitment or public render.
+Validation: all nine support the legal-source proposition and bounded remand; joins and judgment reconcile, the two temporal cutoffs stay separate, and the holdings text is identically copied into the Public Projection. Root coordination will perform complete-chunk checks and workspace updates. This natural-key filesystem record claims no public render.
 
 ## Public Projection
 

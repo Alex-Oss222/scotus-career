@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Polk County; Eighth Circuit No. 93-3313, 61 F.3d 650 (en banc); no separate Supreme Court merits docket supplied.
 **Event and date:** Merits decision; 1997-03-17; OT1996, chunk 5.
 **Result:** Affirm the reviewed en banc judgment, 9–0; the statutory religious-discharge liability determination remains closed and the separate constitutional and statutory tracks return only for appropriate relief.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Written under the user-authorized no-Git workflow; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -38,7 +38,7 @@ The constitutional restrictions and statutory discharge remain separate. The Cou
 
 ## Sources and validation
 
-The complete lower majority, dissent, August 21, 1995 rehearing order and rehearing dissent were read in clean neutral and reconciliation contexts. The source-supported trial recitations establish the five-day trial, actual claims and relief, four activity categories and closed same-decision disposition; original transcripts, exhibits and complete pleadings were not independently recovered. The district finding and dissent’s competing performance account remain material adverse evidence, not erased facts. Reconciliation SHA-256 d64ae0490eeef234c627edc7a9b4620a80a3407a8d59cff0990acc90d6daa95e; the replacement independent handoff and exact sources are identified in its incorporated receipt. The August 21 rehearing date supersedes the packet’s clerical September date without changing an entered adjudication. November 13 argument and March 17 decision are authorized scheduling premises. No Git operation is claimed or performed.
+The complete lower majority, dissent, August 21, 1995 rehearing order and rehearing dissent were read in clean neutral and reconciliation contexts. The source-supported trial recitations establish the five-day trial, actual claims and relief, four activity categories and closed same-decision disposition; original transcripts, exhibits and complete pleadings were not independently recovered. The district finding and dissent’s competing performance account remain material adverse evidence, not erased facts. Reconciliation SHA-256 d64ae0490eeef234c627edc7a9b4620a80a3407a8d59cff0990acc90d6daa95e; the replacement independent handoff and exact sources are identified in its incorporated receipt. The August 21 rehearing date supersedes the packet’s clerical September date without changing an entered adjudication. November 13 argument and March 17 decision are authorized scheduling premises.
 
 **Validation:** Nine participating judgment positions and each proposition-level join are identified in the bounded Public Projection below. Its Holdings are the controlling-holding section of this Record and are copied unchanged into Render Input by downstream tooling. No unresolved doctrinal source gap changes the chosen disposition. This Record does not publish a render or alter the term-opening trackers.
 

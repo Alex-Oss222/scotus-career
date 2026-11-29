@@ -45,7 +45,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Strongest eligible pool alternative and comparison:** Kennedy, at 11, is the strongest pool alternative. His frozen grounds directly connect justification for the truthful-information restriction to the actual statutory mechanism, and he can carry both independent applications and bounded relief with equal fidelity. The Chief supplies the same precise formulation with the lower count. Every other eligible Justice remains able to write the complete shared reasoning; Thomas is ineligible because his judgment-only anti-suppression ground does not join either balancing proposition.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_BROADCASTING_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_BROADCASTING_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** Neder effective June 10 was reviewed in its complete public copy and changes no commercial-speech proposition. Richardson June 1, Goncalves and Bruneau June 3, and Amoco and OSullivan June 7 likewise introduce no changed premise. The June 10 B decisions change no governing advertising law. Cunningham June 14 enters this fresh chronological assignment count only; it is not substantive entering law for this same-day peer. No altered Stone condition or Associate commitment is identified.
 
@@ -161,7 +161,7 @@ The historical opinion expressly declined to decide whether a deficiency in adve
 
 **Source check:** CONTROL_HISTORICAL_VERIFICATION certifies full lead opinion, footnotes and both concurrences against Cornell and official report; material third/fourth-prong, proof reservation, Edge and remedy passages were additionally checked. [Lead opinion](https://www.law.cornell.edu/supct/html/98-387.ZO.html); [Thomas concurrence](https://www.law.cornell.edu/supct/html/98-387.ZC1.html); [official report, 527 U.S. 173](https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527173/usrep527173.pdf). Current Edge, Edenfield, Rubin and 44 Liquormart holdings/joins were read from B_READING. No new neutral fact is added.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

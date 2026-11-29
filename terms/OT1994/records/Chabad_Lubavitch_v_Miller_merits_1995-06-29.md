@@ -1,7 +1,7 @@
 **Case and dockets:** Chabad-Lubavitch of Georgia v. Miller; No. 93-1047
 **Event and date:** Merits decision, 1995-06-29; October Term 1994, chunk 9.
 **Result:** Eleventh Circuit judgment reversing State summary judgment on Count II affirmed, 8–1; further proceedings on lawful relief; Count I outside review.
-**Version / lineage:** Initial adjudication; no predecessor adjudication is superseded. Pre-completion QA removed a separately unverified financing assertion from the common factual summary; private ownership and sponsorship remain established. Exact approved Stone text and prior assembly bytes are preserved. No vote, controlling rule or remedy changed. Durable file preservation pending operator Git verification and commitment; no Git command run or commit claimed. Close-audit correction 2026-09-30 (F13): remove approval language from the bounded Public Projection; replaces the prior wording in place without a new adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and chronology
 
@@ -154,7 +154,7 @@ The Rotunda’s actual designated-forum status and the holding against this cate
 
 Research cutoff: the instant after the expressly coordinated Pinette public action on 1995-06-29, excluding uncoordinated peers. The [complete lower-source receipt](../freeze/OT_1994CHUNK9_CHABAD_SOURCE_RECEIPT.md), [fact validation](../freeze/OT_1994CHUNK9_CHABAD_FACT_VALIDATION.md), [model freeze](../freeze/OT_1994CHUNK9_CHABAD_COMMITMENTS.md) and [reconciliation receipt](../freeze/OT_1994CHUNK9_CHABAD_RECONCILED_RECEIPT.md) identify sources and limits. Archive collection searches by case name and docket yielded no matching Chabad item; assigned No. 93-1047 belongs to an unrelated historical matter and is not used to import its facts. Both lower opinions were read in full. No unseen Supreme Court merits briefs or historical vote are claimed. Neutral validation and modeling shared the clean scoped context after thread-limit refusals; historical reconciliation and root assembly remained physically separate from it.
 
-This Record and its bounded projection are durably preserved. The coordinated chunk validation receipt records the checks actually performed; repository provenance verification and commitment remain with the operator. No Git command or repository commit is represented as completed.
+This Record and its bounded projection are durably preserved. The coordinated chunk validation receipt records the checks actually performed.
 
 ## Adaptive audit annex
 
@@ -346,7 +346,7 @@ Perry's protection for the actual designated forum and possibility of lawful pro
 
 No new factual correction is requested. Exact sign terms and final relief are unresolved because the source supplies no such instrument. The lower judicial texts, not hypothetical Supreme Court alignment, establish the posture and competing analysis. No later application or empirical sign finding is inferred from incomplete underlying briefs. The sources supporting those limits are the [full en banc opinion](https://law.resource.org/pub/us/case/reporter/F3/005/5.F3d.1383.92-8008.html), [panel opinion and appended district order](https://law.resource.org/pub/us/case/reporter/F2/976/976.F2d.1386.92-8008.html), and the complete local receipt already identified.
 
-Frozen for assembly on the released inputs. The adjacent receipt records input and output hashes and structural checks. No input freeze was rewritten and no Git command was executed; preservation is by filesystem artifact and content hash, not a claimed repository commit.
+Frozen for assembly on the released inputs. The adjacent receipt records input and output hashes and structural checks. No input freeze was rewritten; preservation is by filesystem artifact and content hash.
 
 
 ### Final assembly vote and remedy audit

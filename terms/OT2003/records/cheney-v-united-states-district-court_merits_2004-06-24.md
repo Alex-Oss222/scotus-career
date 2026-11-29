@@ -1,7 +1,7 @@
 **Case and dockets:** Cheney v. United States District Court for the District of Columbia; No. 03-475; 542 U.S. 367.
 **Event and date:** Merits decision; 2004-06-24; October Term 2003, chunk 8, matter 109.
 **Result:** Vacated and remanded for appellate reconsideration, 5–4; two opposing Justices seek immediate issuance of the writ and two seek affirmance. The mandatory staged-discovery proposal lacks a majority.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

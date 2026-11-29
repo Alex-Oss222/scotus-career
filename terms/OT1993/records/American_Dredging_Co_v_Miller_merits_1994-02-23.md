@@ -1,7 +1,7 @@
 **Case and dockets:** American Dredging Co. v. Miller; No. 91-1950.
 **Event and date:** Merits decision; 1994-02-23; October Term 1993.
 **Result:** Louisiana Supreme Court affirmed, 7–2; state proceedings on the injury claims continue.
-**Version / lineage:** Initial durable record; supersedes none. Locally preserved under the no-Git Run instruction; operator integration pending.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and entering law
 
@@ -96,7 +96,7 @@ The reviewed issue is maritime preemption, not the constitutionality of every Ar
 
 The frozen neutral and reconciliation handoffs provide the verified record and Justice-specific grounds. The primary source map below supports the facts stated; no historical Supreme Court disposition becomes this Court's action merely by appearing in a report. Assignment and issuance of writings are Engine determinations from the final compatible commitments. No draft history is invented. The isolated fresh assembly context first received Stone after non-Stone commitments and reconciliation were frozen. The initial copyright search exposure in neutral A occurred before commitments and was cured through fresh neutral A2 modeling; its disclosure remains in [neutral A validation](../freeze/OT_1993CHUNK3_NEUTRAL_A_VALIDATION.md) and [neutral A2 validation](../freeze/OT_1993CHUNK3_NEUTRAL_A2_VALIDATION.md).
 
-The [assembly validation](../freeze/OT_1993CHUNK3_ASSEMBLY_A_VALIDATION.md) and [vote check data](../freeze/OT_1993CHUNK3_ASSEMBLY_A_VOTES.json) record performed structural, vote, join, explanation-length, source-link, and internal/public Holdings identity checks. No new material fact or ground required another neutral cycle. This is a durable local record, superseding none; no Git operation or Git preservation is claimed. Operator application to the coordinated workspace, generated Render Input, and whole-term check remains pending at this handoff. No substantive matter-specific blocker remains. Public rendering is a separate task.
+The [assembly validation](../freeze/OT_1993CHUNK3_ASSEMBLY_A_VALIDATION.md) and [vote check data](../freeze/OT_1993CHUNK3_ASSEMBLY_A_VOTES.json) record performed structural, vote, join, explanation-length, source-link, and internal/public Holdings identity checks. No new material fact or ground required another neutral cycle. This is a durable local record, superseding none. Operator application to the coordinated workspace, generated Render Input, and whole-term check remains pending at this handoff. No substantive matter-specific blocker remains. Public rendering is a separate task.
 
 ## Public Projection
 

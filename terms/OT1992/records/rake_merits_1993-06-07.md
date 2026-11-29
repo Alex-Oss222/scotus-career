@@ -2,7 +2,7 @@
 
 Natural event key: Rake v. Wade, No. 92-621, merits disposition, 1993-06-07, October Term 1992.
 
-Lineage: initial event, version 1.0; no superseded decision. Written September 16, 2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -30,7 +30,7 @@ Standards and Tests: “Chapter 7 strip-down of allowed real-property liens unde
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II, v1.1. The present express Run instruction authorizes adjudication using that user-directed revision under Engine §4. Stone affirms distinct preconfirmation interest and postconfirmation present value on these oversecured arrearage claims. The cure label displaces neither statute; calculation cannot duplicate recovery for the same period. Fees and charges retain their own statutory predicates, and other claim types and later amendments remain outside the decision.
+Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II. The present express Run instruction authorizes adjudication under Engine §4. Stone affirms distinct preconfirmation interest and postconfirmation present value on these oversecured arrearage claims. The cure label displaces neither statute; calculation cannot duplicate recovery for the same period. Fees and charges retain their own statutory predicates, and other claim types and later amendments remain outside the decision.
 
 No standing fallback is used. Current law was revalidated against the effective snapshot; no displaced premise or missing Stone choice remains. The final votes and joins below preserve the supplement’s stated boundaries. No clerical alteration of Stone’s text was made.
 
@@ -122,4 +122,4 @@ No unsupported prior writing or historical authorship is used to fill a simulate
 
 ## Validation and durable commitment
 
-Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/rake_merits_1993-06-07.md. Effective commitment to Current Term State: 1993-06-07; file written September 16, 2026 without a Git commit. No unresolved validation blocker for this event.
+Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/rake_merits_1993-06-07.md. Effective commitment to Current Term State: 1993-06-07; file written September 16, 2026. No unresolved validation blocker for this event.

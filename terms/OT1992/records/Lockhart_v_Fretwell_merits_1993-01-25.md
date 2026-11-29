@@ -18,7 +18,7 @@ Opening trackers: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md and state/STAN
 
 ## Stone's approved core and final use
 
-Runtime SectionII, user-directed review v1.1, is authorized for use by this Run. Its fixed core requires VACATE and REMAND, reassessment of original-trial probability independent of erroneous hierarchy, and conditional lawful resentencing if a constitutional violation is established. There is no express discretion to replace that choice with categorical denial of prejudice or automatic life without parole. Stone's separate writing below preserves every stated limit, including independent restrictions on new aggravating findings and punishment. Neither presented component is silent; no standing fallback is used. Revalidation found no legal displacement that prevents applying the core.
+Runtime SectionII is authorized for use by this Run. Its fixed core requires VACATE and REMAND, reassessment of original-trial probability independent of erroneous hierarchy, and conditional lawful resentencing if a constitutional violation is established. There is no express discretion to replace that choice with categorical denial of prejudice or automatic life without parole. Stone's separate writing below preserves every stated limit, including independent restrictions on new aggravating findings and punishment. Neither presented component is silent; no standing fallback is used. Revalidation found no legal displacement that prevents applying the core.
 
 ## Judgment and opinion topology
 

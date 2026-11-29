@@ -1,7 +1,7 @@
 **Case and dockets:** Pegram v. Herdrich; No. 98-1949.
 **Event and date:** Plenary merits decision, 2000-06-12; October Term 1999, chunk 8.
 **Result:** Reversed and remanded, 9–0, for dismissal of the reviewed amended ERISA fiduciary count; existing malpractice judgment undisturbed.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Uses the frozen A neutral and non-Carter reconciliation and approved October 31, 2026 Pegram supplement.
+**Version / lineage:** Original decision.
 
 ## Event and participation
 

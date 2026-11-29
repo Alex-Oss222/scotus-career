@@ -1,7 +1,7 @@
 **Case and dockets:** Zadvydas v. Davis and Ashcroft v. Ma, Nos. 99-7791 and 00-38; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-28; OT2000, chunk 8; argued 2001-02-21.
 **Result:** Vacate and remand both appellate judgments, each 6–3; five directly adopt the qualified six-month implementation.
-**Version / lineage:** Initial Canonical Decision Record; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

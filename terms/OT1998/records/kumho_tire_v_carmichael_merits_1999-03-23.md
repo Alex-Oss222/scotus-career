@@ -1,7 +1,7 @@
 **Case and dockets:** Kumho Tire Co. v. Carmichael; No. 97-1709; OT1998.
 **Event and date:** Merits decision, 1999-03-23; argued 1998-12-07.
 **Result:** Reversed and remanded: formal reversal 8–1; eight Justices support permissible exclusion, with Stevens reserving application; conforming summary-judgment remand 7–2; common Rule 702 and review rules unanimous.
-**Version / lineage:** Original decision; supersedes no adjudication. Written in the authorized chunk 6 Run; no Git operation or commit-hash verification performed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -140,7 +140,7 @@ Final compatibility preserves all frozen Associate commitments. Parts I–II exp
 
 Research cutoff: March 23, 1999. The frozen A_NEUTRAL, A_NEUTRAL_SUPPLEMENT, A_COMMITMENTS and A_FIRST3_RECONCILED handoffs, compact A_SELECTED_HOLDINGS, A_SELECTED_STANDARDS and A_PUBLISHED_POSITIONS, and the scoped A_CURRENT_PUBLIC handoff provide the permitted substantive record. The control-authorized runtime OT_1998CHUNK6_KUMHO_OBJECTIVE_RECORD.md supplies the complete sanitized proffer/reconsideration recitation. Official U.S. Reports 526 U.S. 137 establishes the objective argument/delivery and source facts; the Eleventh Circuit opinion and District Court reconsideration are used as authenticated recitations in that neutral handoff. The frozen reconciliation receipt reports full Cornell ZS, ZO, ZC and ZX readings and bounded official cross-checks; this assembly does not claim independent recovery or reading of the original depositions, petition, briefs, appendix or reconsideration order. No absence in unrecovered originals establishes litigant default. Historical opinion authorship and votes remain comparator evidence, not sources of this Court's assignment.
 
-The legal and remedial result and final authorship are assembly conclusions from frozen positions. No new historical fact or procedural reconstruction premise is introduced. Record-local deterministic validation, including the precommit component refinement and unchanged assignment-author consequence, is documented in ../freeze/OT_1998CHUNK6_KUMHO_PRECOMMIT_VALIDATION.json. The earlier runtime/OT_1998CHUNK6_EARLY_ASSEMBLY_VALIDATION.json records the initial assembly checks and does not override this final component validation. Required term-wide projection, ledger, manifest and check_term validation remain the root operator's work; this Record makes no claim that those later checks or Git commitment occurred. Record written to the natural-key path identified by this file; current-state publication follows the root's coordinated update.
+The legal and remedial result and final authorship are assembly conclusions from frozen positions. No new historical fact or procedural reconstruction premise is introduced. Record-local deterministic validation, including the precommit component refinement and unchanged assignment-author consequence, is documented in ../freeze/OT_1998CHUNK6_KUMHO_PRECOMMIT_VALIDATION.json. The earlier runtime/OT_1998CHUNK6_EARLY_ASSEMBLY_VALIDATION.json records the initial assembly checks and does not override this final component validation. Required term-wide projection, ledger, manifest and check_term validation remain the root operator's work; this Record makes no claim that those later checks occurred. Record written to the natural-key path identified by this file; current-state publication follows the root's coordinated update.
 
 ## Public Projection
 

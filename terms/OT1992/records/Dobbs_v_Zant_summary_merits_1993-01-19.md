@@ -20,7 +20,7 @@ Entering law is the OT1991 completed state/HOLDINGS.md, state/STANDARDS_AND_TEST
 
 ### Stone
 
-The user directs use of supplied revision v1.1 by the present Run request. Stone grants limited review, reverses, and remands for proper consideration of the material transcript, preserving ordinary burdens and procedures. He joins the narrow per curiam opinion in full. No final ineffectiveness, guilt, sentencing or deliberate-concealment finding is attributed to him. The associated pauper-filing motion is an unaddressed component; the approved standing fallback supplies his join in its grant, without a new ground. No discretion enlarges his fixed core.
+The user directs use of the supplied Section II position by the present Run request. Stone grants limited review, reverses, and remands for proper consideration of the material transcript, preserving ordinary burdens and procedures. He joins the narrow per curiam opinion in full. No final ineffectiveness, guilt, sentencing or deliberate-concealment finding is attributed to him. The associated pauper-filing motion is an unaddressed component; the approved standing fallback supplies his join in its grant, without a new ground. No discretion enlarges his fixed core.
 
 ## Public action, judgment, and opinions
 
@@ -71,7 +71,7 @@ Supreme Court review of the limited record question is complete. The case return
 
 Research cutoff: January 19, 1993. No subsequent execution, remand result or filing is admitted. Archive-first discovery did not recover a dossier; CAP supplied the entire lower opinion and LOC the official report, both read fully. Local source copies: tmp/ot1992-chunk2/capital/dobbs-lower.json and .txt, dobbs.pdf and .txt. The neutral packet, completed tracker entries and OT1991 public Keeney/Sawyer/Stringer renders establish in-world law and published positions. Historical Supreme Court reasoning supplies comparison, not automatic law.
 
-Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline.
+Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline.
 
 Durable record: terms/OT1992/records/Dobbs_v_Zant_summary_merits_1993-01-19.md.
 
@@ -98,7 +98,7 @@ The grant is part of this summary merits action, not a separately invented petit
 
 | Justice | Final review position | Case-specific institutional basis |
 |---|---|---|
-| Stone-Zsela | Grant limited review; expressly approved v1.1 | The transcript exclusion and circular refusal of manifest-injustice review warrant confined correction without deciding Strickland merits |
+| Stone-Zsela | Grant limited review; expressly approved | The transcript exclusion and circular refusal of manifest-injustice review warrant confined correction without deciding Strickland merits |
 | White | Grant for plenary consideration | The capital record issue merits review, but proper appellate treatment should receive full briefing and argument |
 | Blackmun | Grant and summarily reverse | Documented exclusion undermines reliable capital review; remand supplies correction without prejudging counsel's effectiveness |
 | Stevens | Grant and summarily reverse | Gardner's complete-record concern and the established contradiction make the narrow error sufficiently clear |

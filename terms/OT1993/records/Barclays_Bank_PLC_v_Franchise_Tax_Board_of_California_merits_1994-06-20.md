@@ -1,7 +1,7 @@
 **Case and dockets:** Barclays Bank PLC v. Franchise Tax Board of California; Nos. 92-1384 and 92-1839 (Colgate-Palmolive included within this entry).
 **Event and date:** Merits decision; 1994-06-20; October Term 1993, chunk 7, matter 78.
 **Result:** Barclays affirmed 7–2; Colgate-Palmolive affirmed 9–0; the distinct California appellate judgments stand on the presented federal challenges.
-**Version / lineage:** Original Canonical Decision Record; supersedes no completed adjudication. Assembly uses reconciled B2, which expressly corrects affected provisional grounds in the unchanged first commitment freeze. Operator commitment and projection application pending; no Git commit or hash-verification claim is made here.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and lawful channel
 
@@ -212,7 +212,7 @@ No later matter's necessary predicate is expressly displaced, so no Consequence 
 
 The full CAP lower opinions support assessments, tax years, accepted unitary status, separate-accounting comparison, mandates, costs, the §25137 alternatives and regulation §25137-6 qualifications. The official report supports argument, review scope and predecision record, and was used only in authorized reconciliation/assembly for its historical comparator. Its inaccurate Barclays parallel citation is not carried forward. The full-source receipt resides in SOURCE_PREFLIGHT_B; original briefs, appendix, treaty instruments and diplomatic communications were not independently retrieved. No missing original supplies an invented command or fact. The absent originals do not prevent the stated bounded conclusions; extension to an unquoted treaty term or binding Executive arrangement would require new source work.
 
-Checks completed in this assembly are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_BARCLAYS_VALIDATION.md`: participant and component arithmetic, final proposition support, first-label and natural-key structure, exact eleven-block order, identity of internal and Public Projection Holdings, explanation word lengths, source-link form and local handoff existence, Stone fixed-core compatibility, and B2 joining boundaries. Tools count and compare; they do not determine legal force. Final parent integration must verify repository commit preservation, generated Render Input identity, manifest/ledger/projection integration and `check_term.py`; these have not been performed by this assembly. Durable Record location is this file. No current-state commitment date or completed Git check is falsely asserted. No render is written.
+Checks completed in this assembly are recorded in `../freeze/OT_1993CHUNK7_ASSEMBLY_BARCLAYS_VALIDATION.md`: participant and component arithmetic, final proposition support, first-label and natural-key structure, exact eleven-block order, identity of internal and Public Projection Holdings, explanation word lengths, source-link form and local handoff existence, Stone fixed-core compatibility, and B2 joining boundaries. Tools count and compare; they do not determine legal force. Final parent integration must verify generated Render Input identity, manifest/ledger/projection integration and `check_term.py`; these have not been performed by this assembly. Durable Record location is this file. No current-state commitment date is falsely asserted. No render is written.
 
 ## Public Projection
 

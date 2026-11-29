@@ -1,7 +1,7 @@
 **Case and dockets:** Varity Corp. v. Howe, No. 94-1471; 516 U.S. 489.
 **Event and date:** Merits decision, 1996-03-19; October Term 1995; argued 1995-11-01.
 **Result:** Affirmed, 6–3, for both the 83-member Retired Class and the ten individual retirees, preserving the clarified restoration decree and its existing implementation proceedings.
-**Version / lineage:** Initial Canonical Decision Record; no earlier adjudication superseded. Neutral freeze af38ed4; independent commitments 81a8a68; reconciled commitments 6c293e9.
+**Version / lineage:** Original decision.
 
 ## Event, participation and chronology
 

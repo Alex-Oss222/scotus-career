@@ -1,7 +1,7 @@
 **Case and dockets:** Bates v. United States, No. 96-7185; Seventh Circuit No. 95-2203.
 **Event and date:** Plenary merits decision, 1997-11-04; argued 1997-10-07; October Term 1997.
 **Result:** Affirmed on the additional-intent question; the pretrial prosecution may proceed.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

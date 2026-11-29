@@ -1,7 +1,7 @@
 **Case and dockets:** Legal Services Corp. v. Velazquez / United States v. Velazquez, Nos. 99-603 and 99-960; 531 U.S. 533.
 **Event and date:** Merits decision; 2001-02-28; October Term 2000, chunk 3.
 **Result:** Affirmed in both dockets, 6–3; invalidate the individual-welfare-representation condition and leave the reviewed condition-only excision undisturbed.
-**Version / lineage:** Initial adjudication; supersedes no prior adjudication. Durable file preservation under the no-repository-command instruction.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 

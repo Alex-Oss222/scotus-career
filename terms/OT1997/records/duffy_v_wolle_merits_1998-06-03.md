@@ -1,7 +1,7 @@
 **Case and dockets:** Duffy v. Wolle; Eighth Circuit No. 96-3210, 123 F.3d 1026; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-06-03; October Term 1997, chunk 9; no separate Supreme Court argument date established.
 **Result:** Vacate the reviewed final defense judgment and remand for ordinary claim-specific consideration of the Rule 56(f) request and resulting summary-judgment record, 8–1 as to that mandate; Stone would reverse and require limited discovery.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -50,7 +50,7 @@ The Public Projection below is the complete controlling-holding section. The Cou
 
 Research cutoff: June 3, 1998; conduct-time notice concerns the actual 1993–1994 recruitment and selection. Appointment took effect May 2, 1994. The frozen source preparation and reconciliation read the complete published lower opinion and footnotes, including the reported affidavits and Rule 56(f) request. Original depositions, a complete joint appendix and complete EEO plan were not separately recovered. Their absence supplies no default or unknown plan term. Later public law informs current review but cannot retroactively establish notice. Assembly introduces no new neutral fact or reconstructed testimony.
 
-Internal validation: Parts I and II have nine direct joins; Part III's complete rule and operative vacatur/remand have eight. Stone's express reversal and required discovery appear separately, without a fictitious join in the lesser mandate. The eight-Justice author eligibility and Associate-assignment exception have been checked against all actual counts. This is the eighty-sixth counted lead, adding Stevens. Each of three controlling explanations is below 350 words; exact labels and eleven blocks preserve the legal and remedial distinctions. The file is the durable Record without a Git-commit claim; coordinated workspace and global validation remain for integration.
+Internal validation: Parts I and II have nine direct joins; Part III's complete rule and operative vacatur/remand have eight. Stone's express reversal and required discovery appear separately, without a fictitious join in the lesser mandate. The eight-Justice author eligibility and Associate-assignment exception have been checked against all actual counts. This is the eighty-sixth counted lead, adding Stevens. Each of three controlling explanations is below 350 words; exact labels and eleven blocks preserve the legal and remedial distinctions. The file is the durable Record; coordinated workspace and global validation remain for integration.
 
 ## Public Projection
 

@@ -1,6 +1,6 @@
 # Canonical Decision Record — Arave v. Creech
 
-October Term 1992. Effective date: 1993-03-30. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-03-30. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1254(1) certiorari review of the identified federal 
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 affirms facial invalidity, expressly accepts that mental states can be objectively found, and rejects the undefined boundary among detachment, lack of sympathy, calculation and furious violence. Stone preserves both independent resentencing grounds, the conviction and the unresolved application question. Revalidation against Stringer, Sochor, Espinosa and Richmond does not change that choice. Stone issues a separate dissent; he does not join language categorically rejecting mental-state aggravators. No standing fallback used.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. Approved Section II affirms facial invalidity, expressly accepts that mental states can be objectively found, and rejects the undefined boundary among detachment, lack of sympathy, calculation and furious violence. Stone preserves both independent resentencing grounds, the conviction and the unresolved application question. Revalidation against Stringer, Sochor, Espinosa and Richmond does not change that choice. Stone issues a separate dissent; he does not join language categorically rejecting mental-state aggravators. No standing fallback used.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

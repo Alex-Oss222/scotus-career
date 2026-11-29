@@ -1,7 +1,7 @@
 **Case and dockets:** Edwards v. Balisok; No. 95-1352.
 **Event and date:** Merits decision — 1997-05-19; October Term 1996, chunk 8.
 **Result:** Reverse the categorical procedural-claim exemption and remand for claim-specific dismissal and adjudication, 9–0.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -27,7 +27,7 @@ Research cutoff May 19, 1997. Approved neutral facts and published 520 U.S. 641 
 
 **Historical departure:** Current Heck expressly limits its decided prerequisite to the in-custody lawful-opportunity setting and preserves former-prisoner and unavailable-review questions, while its recorded Part II rationale has narrower joins. Accordingly Scalia, Kennedy, Thomas and Ginsburg apply the binding operative rule here without acquiring a statutory-coordination join they previously withheld; Stevens, O'Connor, Souter and Breyer preserve their limited rationale support. This changed controlling-law premise limits the explanation and reserved categories, not the outcome of the presented deceit/bias allegations. The independent-procedure qualification appears in the unanimous common text rather than a separate historical writing; its substantive scope is unchanged.
 
-Checks completed: nine reverse/remand votes match nine whole-opinion joins; actual invalidity, independent procedure, accrual/dismissal and prospective relief have explicit triggers and limits; four invalidation routes are specified; no allegation becomes a finding, no nominal-damages shortcut is created and no independent statutory exhaustion question is silently decided. Each controlling explanation is below 350 words; holdings are duplicated unchanged in the projection. Durable file written October 13, 2026; root workspace and full term-check integration remain pending. No Git verification is claimed.
+Checks completed: nine reverse/remand votes match nine whole-opinion joins; actual invalidity, independent procedure, accrual/dismissal and prospective relief have explicit triggers and limits; four invalidation routes are specified; no allegation becomes a finding, no nominal-damages shortcut is created and no independent statutory exhaustion question is silently decided. Each controlling explanation is below 350 words; holdings are duplicated unchanged in the projection. Durable file written October 13, 2026; root workspace and full term-check integration remain pending.
 
 ## Controlling holdings
 

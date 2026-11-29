@@ -60,7 +60,7 @@ Breyer and Scalia publish a noncontrolling strict-scrutiny position: defined def
 
 The source supplement establishes the district court's findings and qualifications, not independent inspection of every underlying deposition or exhibit. Distributions are not requests; notice adequacy is unresolved; potential exposure is not actual exposure; low empirical precision does not erase the susceptible-minor risk finding; and implementation objections are supported Government contentions without universal quantified findings. Cost scenarios and historically stated forecasts remain distinct. No missing research source establishes default or proves the merits. The Court's inference is the constitutional consequence of the supported comparison under the Government's burden, not a finding that the alternative already achieved perfect results.
 
-Research cutoff: May 22, 2000. The [assembly validation receipt](../freeze/OT_1999CHUNK6_PLAYBOY_ASSEMBLY_VALIDATION.md) records structural, coalition, assignment, source-identity, local-link and explanation-length checks. The Record is written at its natural event key for current-term integration. No Git operation, earlier Record rewrite, workspace integration or generated Render Input verification is represented as performed here.
+Research cutoff: May 22, 2000. The [assembly validation receipt](../freeze/OT_1999CHUNK6_PLAYBOY_ASSEMBLY_VALIDATION.md) records structural, coalition, assignment, source-identity, local-link and explanation-length checks. The Record is written at its natural event key for current-term integration. No earlier Record rewrite, workspace integration or generated Render Input verification is represented as performed here.
 
 ## Public Projection
 

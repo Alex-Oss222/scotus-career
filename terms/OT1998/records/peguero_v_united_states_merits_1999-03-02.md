@@ -47,7 +47,7 @@ The sentence remains in force. No resentencing, restored appeal or additional he
 
 Research cutoff: March 2, 1999. The [A neutral packet](../freeze/OT_1998CHUNK5_A_NEUTRAL.md), [commitments](../freeze/OT_1998CHUNK5_A_COMMITMENTS.md) and [reconciliation](../freeze/OT_1998CHUNK5_A_RECONCILED.md) preserve the lower findings, exact certificate, Government objection and reply. The historical majority and concurrence were read in full. Their unanimous merits result confirms unchanged actual-knowledge premises; historical silence does not decide the separate certificate objection. No historical author or separate-writing pattern is transferred.
 
-Assembly verified the scope of Stone's fallback, the eight/nine opinion joins, threshold-before-merits sequence, causal-loss qualification, unappealed findings, remedy and balance pool. Final mechanical checks are in the chunk validation receipt. The Record is durably written; Git verification and commitment remain with the operator.
+Assembly verified the scope of Stone's fallback, the eight/nine opinion joins, threshold-before-merits sequence, causal-loss qualification, unappealed findings, remedy and balance pool. Final mechanical checks are in the chunk validation receipt. The Record is durably written.
 
 ## Adaptive audit annex
 

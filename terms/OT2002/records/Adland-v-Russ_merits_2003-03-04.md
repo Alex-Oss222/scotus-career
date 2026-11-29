@@ -1,7 +1,7 @@
 **Case and dockets:** Adland v. Russ; 307 F.3d 471 (6th Cir. 2002).
 **Event and date:** Merits decision; 2003-03-04; October Term 2002.
 **Result:** Permanent injunction against the identified Section 8 proposal affirmed, 6–3.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and chronology
 

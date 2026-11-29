@@ -1,7 +1,7 @@
 **Case and dockets:** Stewart v. LaGrand; No. 98-1412; distinct State application A-735.
 **Event and date:** Application disposition and summary merits decision, 1999-03-03; OT1998, chunk 5.
 **Result:** Gas-specific injunction vacated and appellate judgment reversed at the confined election scope, 7–2 on each component; the distinct cause-error vacatur ground commands five votes.
-**Version / lineage:** Original completion of the application and summary-merits components stopped in the chunk 5 Run identified by the user as commit 0bdb63c7. Uses the revised Stone disposition approved October 27, 2026, identified by the user as commit dba1f2f8; the separate certiorari Record and every frozen Associate handoff remain unchanged. Git provenance verification and repository commitment are reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -138,7 +138,7 @@ Research cutoff: March 3, 1999 immediately before the action. The saved neutral 
 
 The full earlier Walter counsel section, preserved in the source set and validated in supplement 2, concerns the offered and declined examination by different counsel, the later withdrawal request and the particular sentencing issue. It supplies no global waiver of future ineffective-assistance claims. Exact current injunction terms remain unavailable beyond its established gas-only scope. No missing source is treated as default, noncompliance or proof of no cause. No new reconstruction premise is adopted.
 
-Record-level checks: final frozen Associate positions retained; Stone's current direction distinguished from stale issue text; component arithmetic and direct proposition coalitions reconciled; §8 form, counts, eligibility and assignment authority stated; §10 signed explanations/adoptions present; no categorical method holding or final all-cause bar; no later law or new event; eleven Public Projection blocks in order. The original certiorari Record and frozen handoffs remain byte-identical. The durable file and workspace integration make this completion effective on its existing date; repository commitment remains for the operator. Final projection, link, preservation and term-check results are recorded in the resumed-assembly validation receipt. Commit-object checks are deferred under the express prohibition on git commands, not reported as passed.
+Record-level checks: final frozen Associate positions retained; Stone's current direction distinguished from stale issue text; component arithmetic and direct proposition coalitions reconciled; §8 form, counts, eligibility and assignment authority stated; §10 signed explanations/adoptions present; no categorical method holding or final all-cause bar; no later law or new event; eleven Public Projection blocks in order. The original certiorari Record and frozen handoffs remain byte-identical. The durable file and workspace integration make this completion effective on its existing date. Final projection, link, preservation and term-check results are recorded in the resumed-assembly validation receipt.
 
 ## Public Projection
 

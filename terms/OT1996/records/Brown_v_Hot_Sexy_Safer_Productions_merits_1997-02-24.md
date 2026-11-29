@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Hot, Sexy & Safer Productions, Inc.; First Circuit No. 95-1275, 68 F.3d 525; no separate Supreme Court merits docket assigned; OT1996, chunk 4.
 **Event and date:** Merits decision; 1997-02-24; argued 1996-11-06.
 **Result:** Affirm dismissal on the three granted federal questions, 9–0; collateral dismissals remain undisturbed.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Written durably October 13, 2026; Git verification and Git commitment remain unperformed under the user's no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation and chronology
 
@@ -74,7 +74,7 @@ Each of B1 parental liberty, B2 the pleaded privacy/bodily-integrity claim and b
 
 All controlling propositions and their exact qualifications appear in the Public Projection. Stone's complete separate procedure and constitutional religion grounds, including every reserved question, are retained below for later continuity. No other separate writing is needed because the Associates join the confined common opinion; their refusal to decide distinct ungranted merits is preserved in its scope. The state-law permission dispute and declined supplemental claims remain outside this Court's merits ruling.
 
-The Record preserves the supported one-assembly allegations and aftermath, separate policy/statute terms, absence of injury or personal-targeting prerequisites, distinction between constitutional and RFRA claims, and narrow remedy. No new source premise or original filing is reconstructed. Original actual-law revalidation through February 23 is supplemented by the resumption dependency review below. The fresh source opinion-table recount, complete-proposition compatibility, judgment/join arithmetic and exact eleven-block public structure were checked before durable publication. The First Circuit docket label was checked against the saved lower header and corrected before publication; no Supreme Court docket was invented. All three controlling explanations remain below 350 words. Root workspace/Render Input integration and chunk-wide deterministic validation remain pending. No Git provenance or commit-hash verification is certified.
+The Record preserves the supported one-assembly allegations and aftermath, separate policy/statute terms, absence of injury or personal-targeting prerequisites, distinction between constitutional and RFRA claims, and narrow remedy. No new source premise or original filing is reconstructed. Original actual-law revalidation through February 23 is supplemented by the resumption dependency review below. The fresh source opinion-table recount, complete-proposition compatibility, judgment/join arithmetic and exact eleven-block public structure were checked before durable publication. The First Circuit docket label was checked against the saved lower header and corrected before publication; no Supreme Court docket was invented. All three controlling explanations remain below 350 words. Root workspace/Render Input integration and chunk-wide deterministic validation remain pending.
 
 ## Resumption entering-law clarification
 

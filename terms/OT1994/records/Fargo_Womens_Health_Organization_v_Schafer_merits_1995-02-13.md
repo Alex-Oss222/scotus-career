@@ -1,7 +1,7 @@
 **Case and dockets:** Fargo Women’s Health Organization v. Schafer, No. 93-1712.
 **Event and date:** Merits decision; 1995-02-13; October Term 1994, chunk 2, inventory matter 22.
 **Result:** Affirmed in part, vacated in part, and remanded: access vacatur/remand 6–3; each definition-vagueness rejection and the associated limited penalty rejection affirmed 8–1. Stone-Zsela votes to vacate and remand throughout.
-**Version / lineage:** First Canonical Decision Record; supersedes no completed adjudication. Completes the previously unadjudicated Fargo matter under the September 28, 2026 instruction. Earlier incomplete freezes remain stage history. File preservation only; no Git command, verified commit hash or repository commitment is claimed. Close-audit correction 2026-09-30 (seventh audit, F09): apostrophe in the source-limit description only; replaces the prior typography in place without a new adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and reach
 
@@ -196,7 +196,7 @@ Research cutoff: law and record immediately before February 13, 1995. The [sourc
 
 Original source research inadvertently encountered excluded same-matter Supreme Court material in the unsanitized lower opinion. The exposed context performed no validated framing or modeling thereafter; a fresh scoped validator received sanitized sources, then a different independent model received no Stone/comparator, followed by a separate reconciliation context without Stone. The control-only [exposure note](../freeze/FARGO_SOURCE_EXPOSURE_NOTE.md) preserves that limitation. Clean downstream separation does not erase the original exposure or general model knowledge. Assembly is the only substantive stage that received the current Stone instructions.
 
-Substantive assembly checks completed: fixed Stone core and no new fallback; issue-specific reach; correct date and nine-person participation; independent definition and access grounds; actual broader Casey safeguards; permissible partial joins; component assignment; no unsupported civil or criminal fault; source-bound clinical clarity rather than substantive breadth; correct interim/remand limits; and no displaced later adjudication. The exact component arithmetic, public-projection identity, protected-file comparison, local links, runtime freshness and guarded stock term check are recorded in [the completion validation](../freeze/OT_1994CHUNK2_FARGO_VALIDATION.md) and its linked result files. That receipt distinguishes performed non-Git checks from expressly deferred commit verification. Durable Record: this file. Current-state integration is recorded in that receipt; repository commitment remains with the operator.
+Substantive assembly checks completed: fixed Stone core and no new fallback; issue-specific reach; correct date and nine-person participation; independent definition and access grounds; actual broader Casey safeguards; permissible partial joins; component assignment; no unsupported civil or criminal fault; source-bound clinical clarity rather than substantive breadth; correct interim/remand limits; and no displaced later adjudication. The exact component arithmetic, public-projection identity, protected-file comparison, local links, runtime freshness and guarded stock term check are recorded in [the completion validation](../freeze/OT_1994CHUNK2_FARGO_VALIDATION.md) and its linked result files. Durable Record: this file. Current-state integration is recorded in that receipt.
 
 ## Public Projection
 

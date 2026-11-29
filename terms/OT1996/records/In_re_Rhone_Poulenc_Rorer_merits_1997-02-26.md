@@ -1,7 +1,7 @@
 **Case and dockets:** In re Rhone-Poulenc Rorer; Seventh Circuit No. 94-3912; 51 F.3d 1293.
 **Event and date:** Merits decision, 1997-02-26; OT1996, chunk 5, inventory 49.
 **Result:** Reversed and remanded with instructions to deny mandamus, 9-0.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Repository verification and commit are reserved to the operator under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and participation
 
@@ -100,7 +100,7 @@ Castano requires a law-and-proof showing before certification and rejects tort-m
 
 ## Validation and current-term status
 
-Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator. No Git verification or commit is claimed.
+Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator.
 
 ## Public Projection
 

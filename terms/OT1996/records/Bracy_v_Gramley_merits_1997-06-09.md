@@ -1,7 +1,7 @@
 **Case and dockets:** Bracy v. Gramley; No. 96-6133.
 **Event and date:** Plenary merits decision; 1997-06-09; October Term 1996, chunk 10, inventory item 109.
 **Result:** Reverse and remand, 9–0, for focused Rule 6 discovery on Bracy's constitutional judicial-bias claim; no finding of bias or habeas relief.
-**Version / lineage:** Original event record; supersedes no completed adjudication. Prepared from the frozen chunk-10 handoffs; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and reachability
 

@@ -1,7 +1,7 @@
 **Case and dockets:** In re Cohen; Third Circuit No. 96-5155; no separately supplied Supreme Court docket.
 **Event and date:** Plenary merits decision, 1997-06-30; October Term 1996, chunk 13.
 **Result:** Third Circuit affirmed, 9–0; full existing qualifying fraud liability, including treble damages and attributable fees/costs, remains nondischargeable.
-**Version / lineage:** Initial record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -94,7 +94,7 @@ All nine publish full agreement in Thomas's textual and structural opinion, incl
 
 ## Source and validation status
 
-Final compatibility preserves each frozen Associate component and the approved Stone core. There is no new join, changed vote, draft negotiation or invented objection. The frozen case sections and Justice-specific comparison are copied mechanically below, without retyping their long text. The holdings are copied unchanged into the bounded Public Projection; its eleven blocks are checked on creation. Assembly checked review route, chronology, participation, disposition and proposition coalitions, the actual source limits and remedies. The later validation receipt supplies deterministic results. Term-wide integration and repository commitment belong to the control context; no Git operation is claimed.
+Final compatibility preserves each frozen Associate component and the approved Stone core. There is no new join, changed vote, draft negotiation or invented objection. The frozen case sections and Justice-specific comparison are copied mechanically below, without retyping their long text. The holdings are copied unchanged into the bounded Public Projection; its eleven blocks are checked on creation. Assembly checked review route, chronology, participation, disposition and proposition coalitions, the actual source limits and remedies. The later validation receipt supplies deterministic results. Term-wide integration belongs to the control context.
 
 Durable Record: `terms/OT1996/records/In_re_Cohen_merits_1997-06-30.md`. Its write-order receipt is appended immediately after creation.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** McDermott, Inc. v. AmClyde; No. 92-1479.
 **Event and date:** Merits decision; 1994-04-20; OT1993.
 **Result:** Fifth Circuit reversed as to River Don’s dollar settlement credit and remanded, 9–0; the AmClyde contract ruling remains undisturbed.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Record, review scope and entering law
 
@@ -107,7 +107,7 @@ No material non-Stone judgment departure is retained. Changes attributable solel
 
 The [Fifth Circuit opinion](https://static.case.law/f2d/979/html/1068-01.html) supplies the trial allocations, contract disposition, dollar credit and unresolved evidentiary alternative at 1081 n.16. The [official report, 511 U.S. 202–221](https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511202/usrep511202.pdf), supplies the review chronology, requested recovery and settlement-method arguments. The reported facts do not divide the combined 30 percent allocation; no such division is required for River Don’s independently found share.
 
-The neutral source validation and full official-report review are preserved in [group C validation](../freeze/OT_1993CHUNK3_RECONCILED_C_VALIDATION.md). Full texts, including the judgments below, are saved in the chunk source directories. Question wording is reconstructed; no verbatim grant, additional order, concession, or absent finding is invented. The operator will perform Git verification and commitment separately. Public Projection contains no private assignment, comparison, or workflow narrative.
+The neutral source validation and full official-report review are preserved in [group C validation](../freeze/OT_1993CHUNK3_RECONCILED_C_VALIDATION.md). Full texts, including the judgments below, are saved in the chunk source directories. Question wording is reconstructed; no verbatim grant, additional order, concession, or absent finding is invented. Public Projection contains no private assignment, comparison, or workflow narrative.
 
 ## Public Projection
 

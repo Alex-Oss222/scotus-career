@@ -1,7 +1,7 @@
 **Case and dockets:** Williams v. Taylor (Terry Williams); No. 98-8384.
 **Event and date:** Merits decision; 2000-04-18; October Term 1999.
 **Result:** Fourth Circuit sentencing judgment reversed, 7–2; conditional relief from the death sentence, with a constitutionally adequate new sentencing proceeding within a reasonable period or a lawful noncapital sentence.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -183,13 +183,13 @@ The performance defense remains preserved and is resolved by the six on the docu
 
 The six support sentencing-only reversal and implementation of a conforming conditional writ, giving Virginia an appropriate opportunity for a lawful new penalty proceeding and requiring a lawful nondeath disposition if that opportunity is not used. No fixed period, acquittal, release, life-without-parole directive, expert appointment or new evidentiary hearing is added. Convictions and independent ungranted cross-appeal rulings remain. The two would affirm denial on the stated independent prejudice grounds. Neither group needs further factfinding to resolve its legal conclusion.
 
-**Readiness:** Reconciled for assembly. Preserve separate-writing functions for the general statutory fork and the dissent over prejudice; authorship and final full-Court topology depend on assembly. The source review used sanitized objective extracts and published lower/original-brief recitations at their stated limits; no excluded-source exposure is reported by the neutral/model receipts, and control-source use is not a claim that control was blind. The public current-term recheck adds no new legal premise and leaves frozen bytes unchanged. No Git operation was performed.
+**Readiness:** Reconciled for assembly. Preserve separate-writing functions for the general statutory fork and the dissent over prejudice; authorship and final full-Court topology depend on assembly. The source review used sanitized objective extracts and published lower/original-brief recitations at their stated limits; no excluded-source exposure is reported by the neutral/model receipts, and control-source use is not a claim that control was blind. The public current-term recheck adds no new legal premise and leaves frozen bytes unchanged.
 
 ## Validation and sources
 
 The neutral packet, copied statute, current-term supplement, frozen model and reconciliation remain unchanged. Their full primary lower-opinion reading and stated targeted original-brief review support the procedural history, legal alternatives, mixed mitigation, preserved performance defense and remedy. No complete original appendix or complete original-brief reading is falsely claimed. The decision uses no disputed diagnosis or new expert forecast that would require further source validation. The existing developed state record suffices for the legal conclusions.
 
-Assembly checks exact Stone scope, all three parts' distinct coalitions, the four/four general fork, all independently sufficient grounds, seven/two relief arithmetic, sentence-only remedy, eleven blocks, internal/public holding identity and explanation ceilings. Current-term source use does not include the independent same-day Michael holding. The actual Michael opinion table does enter the fresh author count, as does every earlier same-Run Record. No prior tally supplies a count and no Git command or verification is claimed. The overbroad initial Stone extraction described in the Gillespie Record supplied no unstated Terry ground and reached no upstream context.
+Assembly checks exact Stone scope, all three parts' distinct coalitions, the four/four general fork, all independently sufficient grounds, seven/two relief arithmetic, sentence-only remedy, eleven blocks, internal/public holding identity and explanation ceilings. Current-term source use does not include the independent same-day Michael holding. The actual Michael opinion table does enter the fresh author count, as does every earlier same-Run Record. No prior tally supplies a count. The overbroad initial Stone extraction described in the Gillespie Record supplied no unstated Terry ground and reached no upstream context.
 
 ## Public Projection
 

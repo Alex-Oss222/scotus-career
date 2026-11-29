@@ -2,7 +2,7 @@
 
 Natural event key: Austin v. United States, No.92-6073, merits disposition, 1993-06-28, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** Austin v. United States; No. 92-6073; event 1993-06-28.  
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-28 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  
 

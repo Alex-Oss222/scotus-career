@@ -1,7 +1,7 @@
 **Case and dockets:** Roell v. Withrow; No. 02-69; judgment below, 288 F.3d 199.
 **Event and date:** Plenary merits decision; 2003-04-29; October Term 2002, chunk 9.
 **Result:** The judgment is reversed and the case remanded, 5–4.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, record and chronology
 

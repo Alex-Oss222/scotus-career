@@ -134,7 +134,7 @@ No Associate changes the historical judgment vote. Historical O'Connor authorshi
 
 Research cutoff: June 26, 1998, with law effective before the independent June 26 group. The neutral official recitations supply the facts and state proceedings; underlying appendix and complete California opinions remain unrecovered. No old-assault fact is inferred from the prosecutor's assertion. Source limits do not create litigation default. Historical materials are comparison evidence only.
 
-Validation at writing: nine participants, five affirmance and four reversal votes; Court Parts I–II have five full joins; Scalia dissent has four and Stevens's additional ground one; distinct enhancement/range figures preserved; no Marks synthesis or later sentencing law; fresh preassignment count 115; main holdings reused unchanged in Public Projection. No substantive blocker remains. Whole-term checks and workspace publication remain with control; no Git action, commit hash or repository-check result is claimed. This file is the first Record for this event; June 26 is the legal effective date for subsequent integration.
+Validation at writing: nine participants, five affirmance and four reversal votes; Court Parts I–II have five full joins; Scalia dissent has four and Stevens's additional ground one; distinct enhancement/range figures preserved; no Marks synthesis or later sentencing law; fresh preassignment count 115; main holdings reused unchanged in Public Projection. No substantive blocker remains. Whole-term checks and workspace publication remain with control; no repository-check result is claimed. This file is the first Record for this event; June 26 is the legal effective date for subsequent integration.
 
 ## Public Projection
 

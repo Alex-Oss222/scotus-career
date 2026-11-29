@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Chesapeake & Potomac Telephone Co. of Virginia; National Cable Television Assn., Inc. v. Bell Atlantic Corp.; Nos. 94-1893 and 94-1900; 516 U.S. 415.
 **Event and date:** Post-argument statutory-change disposition; February 27, 1996 (1996-02-27); October Term 1995.
 **Result:** Fourth Circuit judgment vacated in both dockets; remanded to that court to consider mootness. No present dismissal, District Court vacatur or constitutional determination.
-**Version / lineage:** Initial canonical assembly from the Chesapeake commitments frozen at 62203ea and reconciliation frozen at f1d0b66; no earlier Decision Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -63,7 +63,7 @@ The official historical report, 516 U.S. 415–416, contains one per curiam appe
 
 Research cutoff: February 27, 1996. Source provenance is preserved in the frozen [validated neutral supplement](../freeze/OT_1995CHUNK4_B_NEUTRAL_VALIDATED.md), [safe receipt](../freeze/OT_1995CHUNK4_B_PREFLIGHT_SAFE.md), [commitments](../freeze/OT_1995CHUNK4_CHESAPEAKE_COMMITMENTS.md) and [reconciliation](../freeze/OT_1995CHUNK4_CHESAPEAKE_RECONCILED.md). Neutral review covered the complete safe complaint/answer/docket and three post-repeal filings numbered 23–25, plus the official §302 extract. Reconciliation checked the entire official report and relevant canonical public law. This assembly relies on those stated verifications and does not claim a new full source review. The original constitutional merits briefs, petition and remainder of the joint appendix are not certified fully read; no direct constitutional determination depends on them here. The complaint and party submissions are not converted into present-operation findings.
 
-Completed assembly checks: nine-participant quorum and internal 9–0 component arithmetic; the reconciled optional-further-proceedings mandate; Stone's exact threshold/remedy core; common pre-February 27 baseline; unchanged Associate commitments; assignment eligibility and accounting; no public poll; no final mootness, trial vacatur or successor-law merits holding; four opening labels and eleven ordered public blocks; exact safe-copy extraction. The Record and reading copy are prepared for parent review. Root owns Git commitment, state application and coordinated chunk checks; no commitment date or completed state update is claimed here.
+Completed assembly checks: nine-participant quorum and internal 9–0 component arithmetic; the reconciled optional-further-proceedings mandate; Stone's exact threshold/remedy core; common pre-February 27 baseline; unchanged Associate commitments; assignment eligibility and accounting; no public poll; no final mootness, trial vacatur or successor-law merits holding; four opening labels and eleven ordered public blocks; exact safe-copy extraction. The Record and reading copy are prepared for parent review. Root owns state application and coordinated chunk checks; no completed state update is claimed here.
 
 ## Public Projection
 

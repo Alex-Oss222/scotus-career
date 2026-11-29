@@ -111,7 +111,7 @@ The following frozen reconciliation is incorporated without changing any Associa
 
 **Case and docket:** De Buono v. NYSA-ILA Medical and Clinical Services Fund, No. 95-1594.
 **Event and research cutoff:** June 2, 1997; argued February 24, 1997.
-**Status:** Immutable reconciliation handoff. The independent eight-Justice dismissal proposal is corrected after source-based historical reconciliation. The original commitment file is unchanged. No author, final Court vote or Git preservation is claimed.
+**Status:** Immutable reconciliation handoff. The independent eight-Justice dismissal proposal is corrected after source-based historical reconciliation. The original commitment file is unchanged. No author or final Court vote is claimed.
 
 #### Authorized inputs and full comparator reading
 
@@ -184,7 +184,7 @@ No final material historical departure remains. All eight provisional actual dis
 
 Six Associates can join a common opinion explaining the limited state-remedy determination, rejecting preemption and reversing/remanding with the preserved repayment limits. Scalia and Thomas can join a dissent requesting jurisdictional briefing and argument; no opinion author is assigned. Their conditional nonpreemption view remains internal continuity material unless a later lawful stage produces an actual merits join. No Marks analysis applies.
 
-The controlling entering law, May 27 delta, complete historical writings and notes, and the material Tully/Morgan/lower-record comparison were read. The current tax's actual operations and exceptions, jurisdiction/merits separation, individual grounds, six/two arithmetic and repayment limits have been checked. No same-day precedent, invented state procedure, actual filing, tolling assurance or litigant default supplies the result. The jurisdictional disagreement is a supported judicial division, not an operator missing-file blocker. This handoff and its receipt are immutable on delivery; later Git preservation belongs to the operator.
+The controlling entering law, May 27 delta, complete historical writings and notes, and the material Tully/Morgan/lower-record comparison were read. The current tax's actual operations and exceptions, jurisdiction/merits separation, individual grounds, six/two arithmetic and repayment limits have been checked. No same-day precedent, invented state procedure, actual filing, tolling assurance or litigant default supplies the result. The jurisdictional disagreement is a supported judicial division, not an operator missing-file blocker. This handoff and its receipt are immutable on delivery.
 
 
 ## Sources and validation status

@@ -2,7 +2,7 @@
 
 Natural event key: Heller v. Doe, No.92-351, merits disposition, 1993-06-24, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Cleburne controls the preserved rational-basis challenge; Addington establishes 
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II v1.2: affirm proof invalidation under rational-basis review without adopting a disability tier or formal-findings demand; reverse family-party invalidation under equal protection and Mathews. Remand for severability and lawful equalization; no national criminal burden or automatic class release. Family preference supplies no confinement predicate. Fixed core revalidated against Foucha and Beach, neither of which resolves the questioned inequality. No fallback used.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II: affirm proof invalidation under rational-basis review without adopting a disability tier or formal-findings demand; reverse family-party invalidation under equal protection and Mathews. Remand for severability and lawful equalization; no national criminal burden or automatic class release. Family preference supplies no confinement predicate. Fixed core revalidated against Foucha and Beach, neither of which resolves the questioned inequality. No fallback used.
 
 ## Approved Stone supplement — verbatim input
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** Heller v. Doe; No. 92-351; event 1993-06-24.  
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-24 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  
 

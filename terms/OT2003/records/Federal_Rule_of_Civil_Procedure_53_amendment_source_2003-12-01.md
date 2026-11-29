@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Rule of Civil Procedure 53, 2003 amendment; House Document 108-56.
 **Event and date:** Admitted Source Record; amendment effective 2003-12-01.
 **Result:** Amended Rule 53 admitted as effective procedural law, with the pending-proceeding transition preserved.
-**Version / lineage:** Original source admission; no completed adjudication replaced.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and admission
 

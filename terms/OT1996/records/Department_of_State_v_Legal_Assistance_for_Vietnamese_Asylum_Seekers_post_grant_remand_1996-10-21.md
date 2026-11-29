@@ -1,7 +1,7 @@
 **Case and dockets:** Department of State v. Legal Assistance for Vietnamese Asylum Seekers, Inc.; No. 95-1521
 **Event and date:** Post-grant vacatur and remand; 1996-10-21; October Term 1996.
 **Result:** The D.C. Circuit judgment is vacated and the case remanded for consideration of IIRIRA §633, unanimously.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and independently frozen modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -67,7 +67,7 @@ The source-supported facts, adopted entry-stage and scheduling premises, and ana
 
 The statutory premise and procedural history appear in the D.C. Circuit decisions, including [45 F.3d 469](https://openjurist.org/45/f3d/469). [IIRIRA §633, Pub. L. 104-208, Division C, 110 Stat. 3009-701](https://www.govinfo.gov/content/pkg/PLAW-104publ208/html/PLAW-104publ208.htm), was enacted September 30, 1996 and carries no separate delayed effective date or express pending-case instruction. The parties' [supplemental briefs in No. 95-1521](https://archive.org/details/micro_IA40385013_0706), documents 09 and 10, establish their arguments, the surviving APA and constitutional theories, and respondents' asserted repatriation risk. The asserted foreign undertaking and October 11 declaration are not independently established findings, and no operative expiration or extension is adjudicated.
 
-Canonical record validation: root reviewed the approved Stone position, complete controlling holding, judgment and remedy, public projection and final assignment against the frozen reconciliation. All nine judgment votes and direct joins reconcile. The eleven Public Projection headings and first four labels are validated; the controlling Holdings text is identical in both locations and its explanation is within 350 words. This is the first OT1996 Court event; both admitted statutory sources precede it and no earlier Court decision changes its premise. Chief assignment 1 goes to Stevens. Neutral preparation, independent modeling, reconciliation and assembly used the scoped contexts documented in the preserved handoffs. No reconciled Associate commitment changed in assembly. Chunk-wide projection/check_term validation follows as additional Records are integrated; no public render or Git verification/commit is claimed.
+Canonical record validation: root reviewed the approved Stone position, complete controlling holding, judgment and remedy, public projection and final assignment against the frozen reconciliation. All nine judgment votes and direct joins reconcile. The eleven Public Projection headings and first four labels are validated; the controlling Holdings text is identical in both locations and its explanation is within 350 words. This is the first OT1996 Court event; both admitted statutory sources precede it and no earlier Court decision changes its premise. Chief assignment 1 goes to Stevens. Neutral preparation, independent modeling, reconciliation and assembly used the scoped contexts documented in the preserved handoffs. No reconciled Associate commitment changed in assembly. Chunk-wide projection/check_term validation follows as additional Records are integrated; no public render is claimed.
 
 ## Adaptive audit annex
 

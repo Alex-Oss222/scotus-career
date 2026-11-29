@@ -1,7 +1,7 @@
 **Case and dockets:** Lujan v. G & G Fire Sprinklers, Inc., No. 00-152; 532 U.S. 189.
 **Event and date:** Merits decision; 2001-04-17; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 9–0; constitutional declaration and dependent injunction set aside on the adequate-contract-process ground.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

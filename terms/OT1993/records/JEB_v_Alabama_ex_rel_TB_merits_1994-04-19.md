@@ -1,7 +1,7 @@
 **Case and dockets:** J.E.B. v. Alabama ex rel. T.B.; No. 92-1239.
 **Event and date:** Merits decision; 1994-04-19; OT1993.
 **Result:** Alabama Court of Civil Appeals reversed and remanded, 7–2, for the equal-protection jury-selection inquiry and a new trial if the strikes cannot lawfully be sustained.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Record, review scope and entering law
 
@@ -121,7 +121,7 @@ The alternative of preserving peremptories' traditional discretion has been test
 
 The [Alabama Court of Civil Appeals opinion](https://static.case.law/so2d/606/html/0156-01.html) supplies the paternity posture, preserved objection and separate evidentiary issues. The [official report, 511 U.S. 127–163](https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511127/usrep511127.pdf), supplies the venire counts, state strikes, chronology and competing equal-protection arguments. The selection facts establish the setting for the inquiry; they do not establish a neutral explanation, credibility determination or paternity finding by this Court.
 
-The neutral source validation and full official-report review are preserved in [group C validation](../freeze/OT_1993CHUNK3_RECONCILED_C_VALIDATION.md). Full texts, including the judgments below, are saved in the chunk source directories. Question wording is reconstructed; no verbatim grant, additional order, concession, or absent finding is invented. The operator will perform Git verification and commitment separately. Public Projection contains no private assignment, comparison, or workflow narrative.
+The neutral source validation and full official-report review are preserved in [group C validation](../freeze/OT_1993CHUNK3_RECONCILED_C_VALIDATION.md). Full texts, including the judgments below, are saved in the chunk source directories. Question wording is reconstructed; no verbatim grant, additional order, concession, or absent finding is invented. Public Projection contains no private assignment, comparison, or workflow narrative.
 
 ## Public Projection
 

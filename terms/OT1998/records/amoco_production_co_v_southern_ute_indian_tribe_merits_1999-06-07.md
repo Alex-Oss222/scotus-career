@@ -57,7 +57,7 @@ Chief Justice Stone-Zsela assigns because he joins the judgment and the entire g
 | Ginsburg | 10 |
 | Breyer | 10 |
 
-The fresh recount takes each author from the public opinion topology of the currently written Records, in effective-date and same-date alphabetical order. It counts 90 signed plenary lead opinions. The last counted event is Reno v. Goncalves, June 3, 1999, delivered by Stone-Zsela. The [recount receipt](../freeze/OT_1998CHUNK9_AMOCO_RECOUNT.json) preserves that enumeration; no earlier assignment total is adopted and Git verification remains deferred.
+The fresh recount takes each author from the public opinion topology of the currently written Records, in effective-date and same-date alphabetical order. It counts 90 signed plenary lead opinions. The last counted event is Reno v. Goncalves, June 3, 1999, delivered by Stone-Zsela. The [recount receipt](../freeze/OT_1998CHUNK9_AMOCO_RECOUNT.json) preserves that enumeration; no earlier assignment total is adopted.
 
 The minimum eligible count is Stone-Zsela's nine. The balance pool is Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Breyer, each at nine or ten. O'Connor is eligible on substance but outside the pool at 11.
 
@@ -72,7 +72,7 @@ Continuity should preserve Ginsburg's noncontrolling position that the coal owne
 
 Assembly sources are the frozen [neutral preparation](../freeze/OT_1998CHUNK9_A_NEUTRAL.md), [preflight](../freeze/OT_1998CHUNK9_A_PREFLIGHT.md), [independent commitments](../freeze/OT_1998CHUNK9_AMOCO_COMMITMENTS.md), [reconciliation](../freeze/OT_1998CHUNK9_AMOCO_RECONCILED.md), and approved [case supplement](../runtime/chunk9-scoped/AMOCO_STONE.md), together with safe group A law. Neutral preparation read the full [lower opinion](https://static.case.law/f3d/151/html/1251-01.html); that published account supports the property, bifurcation and remedial facts. Assembly makes no fresh full-original-record claim. The [statutory reading copy](../entering-law/OT_1998CHUNK9_A_sources/amoco_statutory_quotations.md) reproduces the 1909 Act and relevant 1910 provisions from the lower opinion; its 1910 source ellipses are disclosed and it is not represented as an unabridged official Act.
 
-Research cutoff: June 7, 1999. The scope does not require adjudicating unreported extraction mechanics, proportions, injury, damages, trust breaches, limitations or federal litigation changes. The incomplete original sources do not prove party default. Arithmetic, full joins, fixed-core compatibility, the ordinary explanation ceiling, assignment order and the bounded Public Projection were checked before this Record was written. This receipt does not certify repository commitment or deferred Git checks.
+Research cutoff: June 7, 1999. The scope does not require adjudicating unreported extraction mechanics, proportions, injury, damages, trust breaches, limitations or federal litigation changes. The incomplete original sources do not prove party default. Arithmetic, full joins, fixed-core compatibility, the ordinary explanation ceiling, assignment order and the bounded Public Projection were checked before this Record was written.
 
 ## Controlling holdings
 

@@ -1,7 +1,7 @@
 **Case and dockets:** JPMorgan Chase Bank v. Traffic Stream (BVI) Infrastructure Ltd.; No. 01-651.
 **Event and date:** Merits decision, 2002-06-10; October Term 2001, chunk 6.
 **Result:** Jurisdictional dismissal reversed and remanded, 9–0.
-**Version / lineage:** Original decision; initial-validation clarification makes the internal strongest-alternative assignment comparison explicit without changing author, counts or public decision.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

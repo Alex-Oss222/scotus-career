@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Lacy; Ninth Circuit No. 95-30370, 119 F.3d 742; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-05-28; October Term 1997, chunk 9; no separate Supreme Court argument date established.
 **Result:** Affirm the conviction judgment insofar as reviewed, 9–0, rejecting the ten-month staleness and facial-particularity challenges on their merits.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -48,7 +48,7 @@ The Public Projection contains the complete controlling-holding section, precede
 
 Research cutoff: May 28, 1998. The complete lower opinion, including every footnote and its excluded issues, is preserved at `research/lower/united_states_v_lacy_cap.txt` and checked against the Public.Resource.Org transcription. The original warrant and affidavit were not separately recovered. The reported categories and quoted affidavit propositions suffice for these two bounded questions; no missing incorporation term, unquoted category, warrant date, item-level execution fact, officer representation or default is invented. Some disks derive from a separate consent search and the previously suppressed documents remain suppressed. No later image discovery or admission supports the original warrant retroactively.
 
-Internal validation: nine votes and full joins support both merits grounds; no reliance rationale or excluded conviction component is added. Stone's fixed core, issuing-magistrate review standard, generic-equipment limits, existing partial suppression and unchanged consent-search treatment have been checked. Fresh actual-table recount yields 82 preceding counted opinions; this lead adds one. Both controlling explanations are under 350 words, and the exact eleven blocks preserve the scope and remedy. This file is the durable Record without a Git-commit claim. Coordinated workspace application and global chunk checks remain for integration.
+Internal validation: nine votes and full joins support both merits grounds; no reliance rationale or excluded conviction component is added. Stone's fixed core, issuing-magistrate review standard, generic-equipment limits, existing partial suppression and unchanged consent-search treatment have been checked. Fresh actual-table recount yields 82 preceding counted opinions; this lead adds one. Both controlling explanations are under 350 words, and the exact eleven blocks preserve the scope and remedy. This file is the durable Record. Coordinated workspace application and global chunk checks remain for integration.
 
 ## Public Projection
 

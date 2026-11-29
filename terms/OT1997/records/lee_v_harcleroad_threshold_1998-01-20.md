@@ -1,7 +1,7 @@
 **Case and dockets:** Lee v. Harcleroad; review of Lee v. Oregon, 107 F.3d 1382; Ninth Circuit Nos. 95-35804, 95-35805, 95-35854, 95-35948 and 95-35949. No separate Supreme Court docket is supplied.
 **Event and date:** Reasoned threshold decision after authorized plenary review, 1998-01-20; October Term 1997. No exact Supreme Court argument or submission date is established.
 **Result:** Compelled-participation injury and ripeness dismissal vacated and remanded, 6–3; remaining jurisdictional dismissals and vacatur of the District Court's declaration and injunction affirmed, 9–0. No assisted-death merits question is decided.
-**Version / lineage:** Original decision for this event; no prior completed adjudication or frozen handoff is superseded. Durable file preservation under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, record, participation and entering law
 

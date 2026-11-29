@@ -1,7 +1,7 @@
 **Case and dockets:** Rayphand v. Sablan / Torres v. Sablan; No. 99-475; below No. 97-0029, 95 F. Supp. 2d 1133
 **Event and date:** Plenary direct-appeal merits decision, 1999-12-13; October Term 1999, chunk 1.
 **Result:** Affirmed, 8–1; direct appellate jurisdiction sustained unanimously.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -48,7 +48,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The clean Rayphand validation and copied official Covenant/Title 48 provisions govern. The complete lower opinion and official jurisdictional recitations support the panel, noticed/heard injunction request, merits denial and direct-appeal timing; the unrecovered convening order and full panel roster are not invented. The reported census populations—38,932 for Saipan/northern islands, 2,118 for Tinian/Aguigan, and 2,295 for Rota—are judicial recitations, not independent census work or voter-registration counts. The final reconciliation identifies its qualitative corrections and preserves the distinction between a later unexplained historical institutional result and individual votes.
 
-Research cutoff: 1999-12-13. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 1999-12-13. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

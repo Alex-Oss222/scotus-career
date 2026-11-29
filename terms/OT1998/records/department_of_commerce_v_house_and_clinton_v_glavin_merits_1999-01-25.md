@@ -15,7 +15,7 @@ The operative register entries are concrete personal interests and procedural ci
 
 ## Stone compatibility
 
-The October 27 approval identified in commit c09ee281 is projected from the regenerated runtime split into [the refreshed scoped supplement](../runtime/OT_1998CHUNK4_RESUMED_STONE.md). The user expressly resolves the House threshold while retaining the Glavin reversal. Stone joins Parts I, III-A, III-B and IV at their stated scope: supported representation injury; permission for the proposed methods and the permission/duty reading; and rejection of a headcount-only rule on this reasonably explained plan, preserving actual implementation review and geographic accuracy. No perfect-count finding, national-total-only test, obligation to sample or advance approval of future changes is attributed to him. In the House action he expressly joins the jurisdictional disposition without additional ground; he is not counted as joining the six Associates' fuller Part II explanation. No standing fallback is used. A separate Stone writing would add nothing to his already published statutory and constitutional grounds and does not issue.
+The October 27 approval is projected from the regenerated runtime split into [the refreshed scoped supplement](../runtime/OT_1998CHUNK4_RESUMED_STONE.md). The user expressly resolves the House threshold while retaining the Glavin reversal. Stone joins Parts I, III-A, III-B and IV at their stated scope: supported representation injury; permission for the proposed methods and the permission/duty reading; and rejection of a headcount-only rule on this reasonably explained plan, preserving actual implementation review and geographic accuracy. No perfect-count finding, national-total-only test, obligation to sample or advance approval of future changes is attributed to him. In the House action he expressly joins the jurisdictional disposition without additional ground; he is not counted as joining the six Associates' fuller Part II explanation. No standing fallback is used. A separate Stone writing would add nothing to his already published statutory and constitutional grounds and does not issue.
 
 ## Form, assignment and final compatibility
 
@@ -104,7 +104,7 @@ These published positions retain the exact authors and joins in the topology; ne
 
 ## Adaptive audit annex
 
-The eight Associates' authoritative final positions are the Census section of [A_RECONCILED](../freeze/OT_1998CHUNK4_A_RECONCILED.md), after [A_COMMITMENTS](../freeze/OT_1998CHUNK4_A_COMMITMENTS.md). The combined handoffs bind those same sections and add no vote. They were frozen in the prior Run identified by the user as commit 3a04640b and are unchanged here. The old [pending receipt](../freeze/OT_1998CHUNK4_PENDING.md) describes the earlier stop, not the current state.
+The eight Associates' authoritative final positions are the Census section of [A_RECONCILED](../freeze/OT_1998CHUNK4_A_RECONCILED.md), after [A_COMMITMENTS](../freeze/OT_1998CHUNK4_A_COMMITMENTS.md). The combined handoffs bind those same sections and add no vote. They were frozen in the prior Run and are unchanged here. The old [pending receipt](../freeze/OT_1998CHUNK4_PENDING.md) describes the earlier stop, not the current state.
 
 ### Individual final Census commitments
 
@@ -127,7 +127,7 @@ Historical reconciliation, already frozen: Stevens's provisional adverse Glavin 
 
 Research cutoff: January 25, 1999. No new historical research or reconstructed follow-up is introduced. [Census neutral validation](../freeze/OT_1998CHUNK4_CENSUS_NEUTRAL.md), [A neutral handoff](../freeze/OT_1998CHUNK4_A_NEUTRAL.md), [A focused entering law](../entering-law/OT_1998CHUNK4_A_FOCUSED.md), [Akins reading](../entering-law/OT_1998CHUNK4_CENSUS_AKINS_FOCUSED.md) and [published standing positions](../entering-law/OT_1998CHUNK4_A_STANDING_PUBLIC_SUPPLEMENT.md) identify the underlying source and authority boundaries. The two lower judgments, statutory appendix, opposing evidence, plan and House order recitation remain at their saved locations linked by that packet. Source-to-fact support is summarized in Public Source Notes below; existing frozen source verification is reused, not represented as a new full archive reading.
 
-Assembly verifies docket-specific dispositions, nine participants, five-vote threshold, 5–4 and 7–2 judgments, nine/six/five/four/five proposition joins, one counted signed lead author and the unchanged Associate commitments. Holding text is copied unchanged into the Public Projection. Term-wide deterministic validation and the completed later dependency review are recorded in the linked resumed validation receipt. This Record is durably written for operator review; repository verification and commit remain with the operator under the no-git instruction.
+Assembly verifies docket-specific dispositions, nine participants, five-vote threshold, 5–4 and 7–2 judgments, nine/six/five/four/five proposition joins, one counted signed lead author and the unchanged Associate commitments. Holding text is copied unchanged into the Public Projection. Term-wide deterministic validation and the completed later dependency review are recorded in the linked resumed validation receipt. This Record is durably written for operator review.
 
 ## Public Projection
 

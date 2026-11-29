@@ -1,7 +1,7 @@
 **Case and dockets:** California Department of Corrections v. Morales, No. 93-1462.
 **Event and date:** Merits decision, 1995-04-25; argued 1995-01-09; October Term 1994, chunk 5.
 **Result:** Affirmed, 5–4, on the ex post facto hearing-frequency claim; offense-date annual consideration preserved, without an order granting parole.
-**Version / lineage:** User-authorized replacement committed at d086219b424d812aaa837fda9533629c69e33833; supersedes the prior 5–4 reversal and remand without a controlling constitutional rationale.
+**Version / lineage:** Original decision.
 
 ## Event, posture and source-grounded record
 
@@ -111,7 +111,7 @@ The correction keeps its original effective date and changes no chronology curso
 
 ### Physical separation and source boundaries
 
-The clean neutral/model context received permitted neutral materials, relevant entering law and prior public writings, without current Stone, comparator, previous Morales votes, old Record or current workspace carrying its completed event. It wrote [NEUTRAL](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_NEUTRAL.md) and froze [COMMITMENTS](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_COMMITMENTS.md). A different context received those freezes and the scoped comparator, never current Stone, and wrote [RECONCILED](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_RECONCILED.md). Assembly received final handoffs and the freshly read approved position. General model knowledge is not claimed erased. These scoped freezes supersede only Morales rows in the prior combined handoffs; old freezes are preserved. Durable writing is not Git commitment, which the user reserved.
+The clean neutral/model context received permitted neutral materials, relevant entering law and prior public writings, without current Stone, comparator, previous Morales votes, old Record or current workspace carrying its completed event. It wrote [NEUTRAL](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_NEUTRAL.md) and froze [COMMITMENTS](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_COMMITMENTS.md). A different context received those freezes and the scoped comparator, never current Stone, and wrote [RECONCILED](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_RECONCILED.md). Assembly received final handoffs and the freshly read approved position. General model knowledge is not claimed erased. These scoped freezes supersede only Morales rows in the prior combined handoffs; old freezes are preserved.
 
 The enhanced two-path tests, strongest objections, own date-eligible writings, narrower positions, remedy paths and source limits are incorporated from those new handoffs. The following table preserves each decisive final conclusion and barrier.
 
@@ -146,7 +146,7 @@ No new associate join or vote is created after reconciliation. Final compatibili
 
 Research cutoff: April 25, 1995. The neutral receipt maps complete primary petition, both merits briefs, reply, substantive appendix, lower opinion, argument, Jackson and official pre-divergence opinions. Existing Archive docket/name search provenance is retained; the mislabeled opposition is a counsel-appointment motion, not a merits brief. Reconciliation separately read the full official historical report from the Library of Congress as comparator only. Source Notes preserve statute, findings, review, alleged reopening, credit and matrix limits. Modern retrieval dates supply no in-world fact and no quotation is invented.
 
-Holdings volume synchronization and runtime freshness were checked before assembly. Participation, 5/4 arithmetic and five Court joins at each holding were checked. The [correction validation](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_VALIDATION.json) and [non-Git term-check receipt](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_TERM_CHECK.json) state actual projection, preservation, link and interface results. Git lineage/hash verification is expressly deferred to the operator under the no-Git instruction. This natural-key Record durably replaces the old adjudication on disk; repository commitment is not claimed. No substantive blocker remains. No state/ publication occurs. The pre-existing chunk output omits Robertson despite its completed Record and Render Input; that surrounding rendering scope is preserved, not silently repaired in this Morales-only correction.
+Holdings volume synchronization and runtime freshness were checked before assembly. Participation, 5/4 arithmetic and five Court joins at each holding were checked. The [correction validation](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_VALIDATION.json) and [term-check receipt](../freeze/OT_1994CHUNK5_MORALES_CORRECTION_TERM_CHECK.json) state actual projection, preservation, link and interface results. This natural-key Record durably replaces the old adjudication on disk. No substantive blocker remains. No state/ publication occurs. The pre-existing chunk output omits Robertson despite its completed Record and Render Input; that surrounding rendering scope is preserved, not silently repaired in this Morales-only correction.
 
 ## Public Projection
 

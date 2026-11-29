@@ -1,7 +1,7 @@
 **Case and dockets:** Christensen v. Harris County; No. 98-1167.
 **Event and date:** Merits decision; 2000-05-01; October Term 1999.
 **Result:** Fifth Circuit judgment for defendants affirmed, 6–3; Court statutory-letter ground has five votes and statutory-use/regulatory-fit grounds have six.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -138,11 +138,11 @@ Scalia's separate function remains different: he refuses a form-based categorica
 
 Assembly can use a shared dissent explanation plus a bounded agency explanation, or partial joins, provided these propositions and exclusions remain express. No present author or historical writing structure is prescribed.
 
-Validation: all three dissenting Associates retain the frozen consent-based remand; no stronger exclusive-text or necessary-Chevron agreement is inferred. The primary reconciled SHA-256 remains 19adc2bddc0e10ef92d93396ba61e7336701c9e758244c7e85a7d945903ebe3e. Frozen commitment SHA-256 remains 4e7134842f0fd06cdab1ac3829e5898e2c932b41ca8e2a1864e1684288cd0a3c. No Stone supplement, raw Record, new model interaction or Git operation was used.
+Validation: all three dissenting Associates retain the frozen consent-based remand; no stronger exclusive-text or necessary-Chevron agreement is inferred. The primary reconciled SHA-256 remains 19adc2bddc0e10ef92d93396ba61e7336701c9e758244c7e85a7d945903ebe3e. Frozen commitment SHA-256 remains 4e7134842f0fd06cdab1ac3829e5898e2c932b41ca8e2a1864e1684288cd0a3c. No Stone supplement, raw Record or new model interaction was used.
 
 ## Validation and sources
 
-The exposed earlier preflight stopped before modeling; fresh neutral validation received clean sources and objective letter contents, followed by a separate independent model. Reconciliation separately verified the historical writings and clarified the actual grounds. This assembly alone adds Stone. The old letter's missing original is specifically disclosed and supplies no party default or inference about agreement terms. Six/three judgment arithmetic, five/six proposition authority, all regulatory distinctions and exact remedy limits were checked. No Git command or verification is claimed.
+The exposed earlier preflight stopped before modeling; fresh neutral validation received clean sources and objective letter contents, followed by a separate independent model. Reconciliation separately verified the historical writings and clarified the actual grounds. This assembly alone adds Stone. The old letter's missing original is specifically disclosed and supplies no party default or inference about agreement terms. Six/three judgment arithmetic, five/six proposition authority, all regulatory distinctions and exact remedy limits were checked.
 
 ## Public Projection
 

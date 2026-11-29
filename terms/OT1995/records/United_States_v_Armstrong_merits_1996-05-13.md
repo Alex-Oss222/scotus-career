@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Armstrong, No. 95-157; 517 U.S. 456.
 **Event and date:** Argued merits decision, 1996-05-13; October Term 1995; argued February 26, 1996.
 **Result:** Vacatur and remand for a staged inquiry, 5–4; setting aside the discovery order and dependent dismissal is unanimous. Breyer writes for the Court; O'Connor, Scalia, Kennedy and Thomas would reverse and remand for ordinary pretrial proceedings.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

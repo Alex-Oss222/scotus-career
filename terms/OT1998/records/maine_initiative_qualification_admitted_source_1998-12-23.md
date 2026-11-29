@@ -1,7 +1,7 @@
 **Case and dockets:** Maine Secretary of State determination concerning the initiative at issue in Hart v. Gwadosky, No. 98-676.
 **Event and date:** Admitted Source Record; administrative determination effective 1998-12-23.
 **Result:** The Secretary found the resubmitted initiative petition valid, accepting 47,406 signatures against a threshold of 42,101; no Court judgment or constitutional holding is entered by this admission.
-**Version / lineage:** Original source admission during chunk 4 preparation; no completed adjudication is replaced. Repository provenance verification and commitment are reserved to the operator under the instruction prohibiting Git commands.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and exact text
 
@@ -25,7 +25,7 @@ The insertion corrects the preparation record's omission of an objective event, 
 
 The original opposition and appended determination were reviewed in neutral preflight. Control read the complete copied determination and checked the arithmetic: 69,354 minus 21,948 equals 47,406; 47,406 minus 42,101 equals 5,305. The source date is December 23, 1998; the Hart research cutoff is February 11, 1999. A typographical filing-year discrepancy on the opposition does not alter the signed determination's date, and no precise filing date is inferred from it.
 
-This source is durably preserved and admitted to current working state during this Run on October 27, 2026. It supplies no vote or opinion assignment and does not count as a Court event. Final deterministic term checks follow integration. Git provenance remains unverified by express instruction.
+This source is durably preserved and admitted to current working state during this Run on October 27, 2026. It supplies no vote or opinion assignment and does not count as a Court event. Final deterministic term checks follow integration.
 
 ## Public Projection
 

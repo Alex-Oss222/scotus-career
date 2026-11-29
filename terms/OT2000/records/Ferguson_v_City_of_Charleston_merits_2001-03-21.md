@@ -1,7 +1,7 @@
 **Case and dockets:** Ferguson v. City of Charleston, No. 99-936; 532 U.S. 67.
 **Event and date:** Merits decision; 2001-03-21; October Term 2000, chunk 4.
 **Result:** Reversed and remanded, 7–2; special needs do not justify the actual prosecution program on the assumed insufficiency of consent; consent and claim-specific consequences remain.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

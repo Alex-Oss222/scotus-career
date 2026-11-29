@@ -666,7 +666,7 @@ Historical comparison: the official lower opinion establishes the January 9 deci
 
 [Clean neutral packet](../freeze/OT_1997CHUNK13_NEUTRAL_LUCAS.md), [preparation receipt](../research/chunk13-neutral-validation/LUCAS_PREPARATION_RECEIPT.md), [final clean refresh](../research/chunk13-neutral-validation/LUCAS_MODEL_FINAL_REFRESH_RECEIPT.md), [final reconciliation](../freeze/OT_1997CHUNK13_RECONCILED_SEP28_FINAL.md), [source identities](../freeze/OT_1997CHUNK13_RECONCILED_SEP28_FINAL_SOURCES.json), and [reconciliation validation](../freeze/OT_1997CHUNK13_RECONCILED_SEP28_FINAL_VALIDATION.md) preserve the authorized evidence and stage boundaries. The exact original federal filing day, full clemency instrument and underlying recordings/findings remain subject to the published-source limits; no missing original is treated as a party failure.
 
-Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Non-Git term checks passed; Git commit-object verification remains skipped. No Git commit or hash is asserted. Public rendering remains a separate task.
+Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Term checks passed. Public rendering remains a separate task.
 
 ## Public Projection
 

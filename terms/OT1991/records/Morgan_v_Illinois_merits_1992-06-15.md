@@ -22,7 +22,7 @@ Wainwright v. Witt, 469 U.S. 412 (1985), implements the Adams v. Texas, 448 U.S.
 
 ## Stone’s approved position and implementation
 
-Version1 is expressly approved for adjudication despite the source’s stale approval label. Stone reaches the preserved inquiry, reverses only the death sentence, extends received impartiality principles while preserving Witt, and requires a properly selected jury if Illinois again seeks death. His fixed limits, including no actual-bias finding, no fixed questionnaire or proof quantum, and reserved collateral-review issues, appear in his published concurrence. No express discretion envelope authorizes formal or partial joins, so none is attributed. No fallback is used because the sentence, conviction, inquiry, and remand scope are expressly covered.
+Section II is expressly approved for adjudication despite the source’s stale approval label. Stone reaches the preserved inquiry, reverses only the death sentence, extends received impartiality principles while preserving Witt, and requires a properly selected jury if Illinois again seeks death. His fixed limits, including no actual-bias finding, no fixed questionnaire or proof quantum, and reserved collateral-review issues, appear in his published concurrence. No express discretion envelope authorizes formal or partial joins, so none is attributed. No fallback is used because the sentence, conviction, inquiry, and remand scope are expressly covered.
 
 ## Public action and judgment
 
@@ -94,7 +94,7 @@ Validation status: passed substantive, effective-state and structural review. Fi
 
 ## Validation and durable application
 
-The operator has validated identity, lawful channel and question scope, both participation milestones, quorum and majority arithmetic, approved Stone version 1 control and express discretion limits, exact writing joins, controlling authority, holdings, precedent treatment, remedy, source cutoff and reading limits. The four June 12 records were durably written before final June 15 revalidation. The refreshed public-law review found no material change to the neutral packet, reconciled non-Stone commitments, Stone core or final disposition. All five June 15 decisions share that entering state; no same-day sibling enters another. The eleven-block Render Input carries these Holdings unchanged, with the required explanation depth. No workflow blocker remains.
+The operator has validated identity, lawful channel and question scope, both participation milestones, quorum and majority arithmetic, approved Stone control and express discretion limits, exact writing joins, controlling authority, holdings, precedent treatment, remedy, source cutoff and reading limits. The four June 12 records were durably written before final June 15 revalidation. The refreshed public-law review found no material change to the neutral packet, reconciled non-Stone commitments, Stone core or final disposition. All five June 15 decisions share that entering state; no same-day sibling enters another. The eleven-block Render Input carries these Holdings unchanged, with the required explanation depth. No workflow blocker remains.
 
 Durable record: `terms/OT1991/records/Morgan_v_Illinois_merits_1992-06-15.md`. Written September 15, 2026; effective 1992-06-15. This record is committed to Current Term State and indexed in the replacement workspace. The adaptive annex retains historical-stage limitations as an audit trail; the completed validation here governs present status.
 

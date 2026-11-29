@@ -1,7 +1,7 @@
 **Case and dockets:** In re Maria Luisa Costell Gaydos; No. 96-5831.
 **Event and date:** Financial-leave and extraordinary-writ disposition; 1996-12-02; October Term 1996, chunk 1.
 **Result:** Financial leave granted; requested extraordinary and original relief denied; no prospective fee-and-form condition.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -117,13 +117,13 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 ## Sources and status
 
-**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, Git command, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
+**Research cutoff:** 1996-12-02. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
 
 **Source-to-fact support:** The petition, October supplement, current financial declaration and reproduced Clerk correspondence establish the complete current content. The February 28 letter order supplies existing reasons; it does not establish another opinion. [The complete filed papers](https://archive.org/details/micro_IA40385014_0082) and [1995 Rules](https://www.supremecourt.gov/ctrules/rules/Rules_1995.pdf) support the stated content and procedural limits. Assertions of timely correction and staff misconduct remain assertions, and no earlier Court-denial sequence is found.
 
 **Record limitations:** Truth of the applicant's correction assertions and any additional lower opinion remain unresolved. No adopted disposition depends on finding default, timely acceptance, misconduct, or absence of adequate ordinary avenues. No new in-world event is reconstructed.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

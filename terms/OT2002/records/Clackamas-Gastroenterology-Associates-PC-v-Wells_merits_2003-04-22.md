@@ -1,7 +1,7 @@
 **Case and dockets:** Clackamas Gastroenterology Associates, P.C. v. Wells; No. 01-1435; 538 U.S. 440.
 **Event and date:** Merits decision; 2003-04-22; October Term 2002, chunk 8.
 **Result:** Reversed and remanded, 7–2; necessary physician classification and its established numerical consequences.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and source-supported facts
 

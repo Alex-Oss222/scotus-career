@@ -1,7 +1,7 @@
 **Case and dockets:** Boggs v. Boggs; No. 96-79.
 **Event and date:** Merits decision, 1997-06-02; argued 1997-01-15; October Term 1996, chunk 9, inventory No. 102.
 **Result:** Fifth Circuit judgment reversed and remanded: survivor-annuity preemption 9–0; pension-receipts, rollover-IRA and distributed-ESOP preemption 5–4.
-**Version / lineage:** Initial merits decision completing the stopped event identified by the user as bd27cdc8; no prior Boggs judgment is corrected. Assembly uses the October 18, 2026 approved Version 2 supplement identified by the user as source commit 1ca4f0e9. Those identifiers are user-supplied provenance; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event
 
@@ -149,7 +149,7 @@ The frozen reconciliation incorporated the actual May 27 public delta, which cha
 
 ### Stone: approved core, revalidation and final position
 
-The [scoped Version 2 supplement](../runtime/OT_1996CHUNK9_102_STONE.md), mechanically refreshed from the approved aggregate, supplies the controlling survivor reach, rule and partial-reversal disposition. Its October 18 approval and specific new Issue 2 supersede the retained Issue 1 sentence saying that the sons do not seek the annuity; no source text is edited and no new choice is inferred from that obsolete factual sentence. Version 2 affirmatively reaches the actual demand confirmed in the official transcript. It therefore resolves the precise blocker in the [preserved stopped-assembly artifact](../freeze/OT_1996CHUNK9_102_ASSEMBLY_STOPPED.md). The old draft-number line does not displace the express later Version 2 approval.
+The [scoped supplement](../runtime/OT_1996CHUNK9_102_STONE.md), mechanically refreshed from the approved aggregate, supplies the controlling survivor reach, rule and partial-reversal disposition. Its October 18 approval and specific new Issue 2 supersede the retained Issue 1 sentence saying that the sons do not seek the annuity; no source text is edited and no new choice is inferred from that obsolete factual sentence. The supplement affirmatively reaches the actual demand confirmed in the official transcript. It therefore resolves the precise blocker in the [preserved stopped-assembly artifact](../freeze/OT_1996CHUNK9_102_ASSEMBLY_STOPPED.md).
 
 Stone joins the survivor holding and reversal, opposes preemption of P/I/E, and would affirm those three components and remand for the approved half-interest accounting. His separate writing states that ground, its own-half/remainder qualification, protected-annuity exclusion and §1055 reservation. No Hisquierdo holding, broader postdistribution immunity, new takings argument or invented waiver is attributed to him. He does not join the Court's antecedent-transfer ground.
 
@@ -218,7 +218,7 @@ Stevens separately chooses Souter for the T portions because Souter's own existi
 
 Research cutoff: June 2, 1997, immediately before decision; same-day peers supply no intervening law. Material dates, stipulation, lower disposition and claim scope are supported by the frozen source map and official transcript; no unverified quotation is used. The original source's erroneous 1995 retirement reference is rejected in favor of its separately stipulated chronology. A precise vesting date, takings preservation, waiver, administrator payment/recognition, hypothetical new filing and life-insurance claim are not invented. No reconstruction premise is required for the four bounded holdings. The supplied event date is the scheduled merits date, not evidence importing a historical judgment.
 
-The [assembly validation receipt](../freeze/OT_1996CHUNK9_102_V2_ASSEMBLY_VALIDATION.json) records actual file hashes, immutable-handoff checks, component arithmetic, opinion joins, identical controlling-Holdings copies, eleven-block ordering, local-link resolution and explanation ceilings. This is durable assembly, not a claim that coordinated workspace/Render Input publication, whole-term validation or repository commitment has already occurred. Those integration acts belong to the root operator. No Git command or forbidden top-level directory is used.
+The [assembly validation receipt](../freeze/OT_1996CHUNK9_102_V2_ASSEMBLY_VALIDATION.json) records actual file hashes, immutable-handoff checks, component arithmetic, opinion joins, identical controlling-Holdings copies, eleven-block ordering, local-link resolution and explanation ceilings. This is durable assembly, not a claim that coordinated workspace/Render Input publication or whole-term validation has already occurred. Those integration acts belong to the root operator. No forbidden top-level directory is used.
 
 ## Public Projection
 

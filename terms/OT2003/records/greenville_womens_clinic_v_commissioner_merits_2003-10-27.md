@@ -1,7 +1,7 @@
 **Case and dockets:** Greenville Women's Clinic v. Commissioner; Fourth Circuit Nos. 01-2090 and 01-2235; 317 F.3d 357
 **Event and date:** Merits decision, 2003-10-27; October Term 2003, chunk 2.
 **Result:** Affirmed in part, reversed in part, vacated in part and remanded; component coalitions stated below.
-**Version / lineage:** Original decision record; supersedes no completed adjudication. Initial presentation validation separates shared precedent-treatment bullets into individual decisions; treatment, grounds, joins, assignment and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

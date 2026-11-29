@@ -1,7 +1,7 @@
 **Case and dockets:** Mickens v. Taylor; No. 00-9285
 **Event and date:** Merits decision; 2002-03-27
 **Result:** Affirmed, 5–4.
-**Version / lineage:** Original adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 

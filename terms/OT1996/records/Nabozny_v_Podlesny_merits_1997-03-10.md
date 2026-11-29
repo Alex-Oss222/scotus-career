@@ -1,7 +1,7 @@
 **Case and dockets:** Nabozny v. Podlesny; Seventh Circuit No. 95-3634, 92 F.3d 446; no separate Supreme Court merits docket supplied.
 **Event and date:** Merits decision; 1997-03-10; OT1996, chunk 5.
 **Result:** Affirm the Seventh Circuit on all reviewed components, 9–0; surviving equal-protection claims return for ordinary proceedings; due-process dismissal stands.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Written under the user-authorized no-Git workflow; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -37,7 +37,7 @@ The equality case proceeds without a liability finding. The due-process dismissa
 
 ## Sources and validation
 
-The July 31, 1996 Seventh Circuit opinion, 92 F.3d 446, supplies the preserved theories, favorable facts, local-rule treatment and defendant identities; its complete judicial text was read in the clean neutral and reconciliation stages, as recorded in their receipts. Frozen neutral validation identifies paragraphs 8–21, 24–58 and footnotes 3, 4, 7, 11 and 13. Original complaint and complete district record were not independently recovered. The source-supported favorable account suffices for this record-specific summary-judgment decision; it does not prove Crawford’s employer, policymaking status, a named defendant’s culpable placement decision or a later injury from discouraging charges. The established grant and decision calendar are bounded scheduling premises. Frozen reconciliation B SHA-256: 07678590de0bac9d381dfd82e871b7eebea0faf2d717b90f742faae901492014. No Git command or operation was performed in this assembly.
+The July 31, 1996 Seventh Circuit opinion, 92 F.3d 446, supplies the preserved theories, favorable facts, local-rule treatment and defendant identities; its complete judicial text was read in the clean neutral and reconciliation stages, as recorded in their receipts. Frozen neutral validation identifies paragraphs 8–21, 24–58 and footnotes 3, 4, 7, 11 and 13. Original complaint and complete district record were not independently recovered. The source-supported favorable account suffices for this record-specific summary-judgment decision; it does not prove Crawford’s employer, policymaking status, a named defendant’s culpable placement decision or a later injury from discouraging charges. The established grant and decision calendar are bounded scheduling premises. Frozen reconciliation B SHA-256: 07678590de0bac9d381dfd82e871b7eebea0faf2d717b90f742faae901492014.
 
 **Validation:** Nine participating judgment positions and each proposition-level join are identified in the bounded Public Projection below. Its Holdings are the controlling-holding section of this Record and are copied unchanged into Render Input by downstream tooling. No unresolved doctrinal source gap changes the chosen disposition. This Record does not publish a render or alter the term-opening trackers.
 

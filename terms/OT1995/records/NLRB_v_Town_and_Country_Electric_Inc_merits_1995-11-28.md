@@ -1,7 +1,7 @@
 **Case and dockets:** NLRB v. Town & Country Electric, Inc., No. 94-947; October Term 1995; 516 U.S. 85.
 **Event and date:** Merits decision — 1995-11-28.
 **Result:** Reverse the Eighth Circuit categorical employee-exclusion ruling and remand, 9–0, reserving other liability, individual coverage and remedy questions.
-**Version / lineage:** October 2, 2026 user-authorized factual entering-law and opinion-assignment accounting update after the Wood correction and Tuggle completion; the original adjudication, result, reasoning, authorship and Public Projection are unchanged. Prior Run identifier 331aade is supplied by the user and unverified under the no-Git instruction; operator verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and review channel
 
@@ -123,7 +123,7 @@ Substantive inputs: validated C neutral packet, C factual/validator supplements,
 
 **Final actual-law refresh:** freeze/C_FINAL_B_ACTUAL_LAW_REFRESH.md, freeze/C_NOV20_ACTUAL_LAW_REFRESH.md record the completed prospective checks. Strumpf supplies only the specified bankruptcy-payment/stay and ordinary-remand rules; Louisiana supplies the original boundary and bounded implementation rules. Libretti distinguishes criminal forfeiture, actual waiver and statutory authority without a universal proof, classification or no-remand rule. American Life League preserves its distinct commerce, conduct-speech, damages-attribution and RFRA applications; its exclusive-own-minor exception creates no constitutional parental veto or general proof standard. These actual holdings change no frozen C ground or join. The actual A. St. P. C. heightened-proof rule concerns the severe statutory all-contact trigger, not ordinary fraud reliance, NLRA employee status or Miranda-custody review; its protective and restoration limits remain intact. 
 
-**Status:** Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility, actual-law and assignment review. C_PUBLIC_DRAFT_COMPATIBILITY_AUDIT.md and its final checks, the C assembly clerical audit and the dated refresh receipts identify the reviewed public bytes. Only private completion text and navigation metadata were finalized after that public review; the Public Projection remains unchanged. Git verification and commitment remain with the operator; repository projection checks are reported in the chunk validation. No public render is produced.
+**Status:** Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility, actual-law and assignment review. C_PUBLIC_DRAFT_COMPATIBILITY_AUDIT.md and its final checks, the C assembly clerical audit and the dated refresh receipts identify the reviewed public bytes. Only private completion text and navigation metadata were finalized after that public review; the Public Projection remains unchanged. Repository projection checks are reported in the chunk validation. No public render is produced.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Martinez v. Court of Appeal of California, Fourth Appellate District; No. 98-7809
 **Event and date:** Plenary merits decision, 2000-01-12; October Term 1999, chunk 2.
 **Result:** California Supreme Court denial of mandate affirmed, 9–0; eight full joins in the Court opinion, Scalia judgment-only.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -90,7 +90,7 @@ No material judgment departure from history is present. The common opinion omits
 
 Inputs are the frozen January 12 neutral packet, clarifications and CLEAN sources; focused entering-law slice; the two-case commitment and reconciliation freezes; and the scoped approved Stone supplement. Official 528 U.S. 152 supports objective case and route facts. Reconciliation read the complete official opinion and all three separate writings, cross-checked with Cornell's distinct writing pages; that establishes comparator content, not an assertion that original briefs were independently read. Source cutoff and current-law boundaries are stated above.
 
-Manual checks completed: exact California mandate route and dates, lawful question and relief, all nine participating, nine affirmance votes/eight lead joins, separate-author identities and zero additional joins, Stone fixed-core compatibility, unchanged non-Stone grounds, assignment classification/counts/eligibility/pool, trial-right preservation and exact procedural effect. Computational prewrite checks confirm four labels, eleven ordered public blocks, ordinary explanation ceilings, public/private separation, duplicated holding identity and natural filename. The assembly result JSON preserves performed checks. Durable file writing and public-law copying hand off the event for parent-owned workspace integration and final term validation; no Git or completed integration claim is made.
+Manual checks completed: exact California mandate route and dates, lawful question and relief, all nine participating, nine affirmance votes/eight lead joins, separate-author identities and zero additional joins, Stone fixed-core compatibility, unchanged non-Stone grounds, assignment classification/counts/eligibility/pool, trial-right preservation and exact procedural effect. Computational prewrite checks confirm four labels, eleven ordered public blocks, ordinary explanation ceilings, public/private separation, duplicated holding identity and natural filename. The assembly result JSON preserves performed checks. Durable file writing and public-law copying hand off the event for parent-owned workspace integration and final term validation; no completed integration claim is made.
 
 ## Public Projection
 

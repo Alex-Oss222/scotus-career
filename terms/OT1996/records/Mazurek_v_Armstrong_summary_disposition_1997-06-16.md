@@ -95,7 +95,6 @@ The following approved Section II is mechanically copied for audit. The final ap
 
 ## A. STATUS
 
-* **Version:** OT1996 supplemental draft 1.0
 - **Approval Status:** User-approved Stone position, including the stated reasoning and lawful conditional alternatives, October 11, 2026. This is not a Court holding.
 * **Current-Through Baseline:** June 16, 1997 (historical), subject to same-term revalidation.
 * **Conditions:** Proposed from the supplied sources. Revalidate the final grant scope, participation, and any earlier effective same-term holding before use.
@@ -170,11 +169,11 @@ No known injunction term is silently extended or dissolved. The lower courts ret
 
 ## Source integrity and validation status
 
-Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented. No Git operation or commit is represented.
+Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented.
 
 [Armstrong v. Mazurek, 94 F.3d 566](../sources/chunk10-neutral-control/Armstrong.txt), supplies the interlocutory posture and legislative and clinical record. The provision is Mont. Code Ann. §50-20-109 as amended by Chapter 321, 1995 Montana Session Laws. The District Court's no-substantial-obstacle finding does not establish absence of every lesser interference. The precise duration of the existing interim order is not determined here.
 
-Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks; repository commitment and Git verification remain for the operator.
+Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks.
 
 ## Controlling holdings
 

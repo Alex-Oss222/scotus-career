@@ -1,7 +1,7 @@
 **Case and dockets:** Honda Motor Co. v. Oberg, No. 93-644; 512 U.S. 415.
 **Event and date:** Merits decision, 1994-06-24; October Term 1993, chunk 7, matter 81.
 **Result:** Reverse and remand the punitive-award judgment for adequate review, 8–1; Blackmun's opinion for all participating Justices except Ginsburg.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded. Assembly completed September 28, 2026; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -101,7 +101,7 @@ These June 24, 1994 positions are noncontrolling. The full public projection ret
 
 In-world research cutoff: immediately before June 24, 1994; the same matter's historical report is authorized reconciliation/factual evidence only. Internal completion: September 28, 2026. Existing source retrievals retain September 27, 2026. The [source supplement](../freeze/OT_1993CHUNK7_SOURCE_NEUTRAL_C.md), [neutral validation](../freeze/OT_1993CHUNK7_NEUTRAL_VALIDATION_C.md), [preflight receipt](../freeze/OT_1993CHUNK7_SOURCE_PREFLIGHT_C.md) and C.1 reconciliation supply the source-to-fact map and honest exposure limits. Reconciliation C.1 reviewed the complete official Honda judicial text; the original neutral model fully reviewed Haslip. This assembly relies on those attributed checks and does not claim another complete PDF read. No complete inventory of briefs and exhibits or separately authenticated grant wording was retrieved; no holding depends on an unseen concession or preservation ground.
 
-Assembly checks and final SHA-256 are recorded in [C.1 assembly validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VALIDATION.md), with named arithmetic in [C.1 votes](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VOTES.json). The exact opening labels, eleven public blocks, identical internal/public Holdings, explanation lengths, joins, names and references were checked there. This initial Record is durably written at this natural-key path; the operator must integrate term projections and finish term-wide checks. No Git operation, public render or tracker publication is claimed by this assembly.
+Assembly checks and final SHA-256 are recorded in [C.1 assembly validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VALIDATION.md), with named arithmetic in [C.1 votes](../freeze/OT_1993CHUNK7_ASSEMBLY_C_1_VOTES.json). The exact opening labels, eleven public blocks, identical internal/public Holdings, explanation lengths, joins, names and references were checked there. This initial Record is durably written at this natural-key path; the operator must integrate term projections and finish term-wide checks. No public render or tracker publication is claimed by this assembly.
 
 ## Public Projection
 

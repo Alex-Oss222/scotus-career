@@ -1,7 +1,7 @@
 **Case and dockets:** Yarborough v. Alvarado; No. 02-1684; 541 U.S. 652
 **Event and date:** Merits decision; 2004-06-01.
 **Result:** Reversed, 5–4; denial of habeas relief on the presented Miranda-custody ground reinstated.
-**Version / lineage:** Original Run adjudication completed by final scoped circulation and validation before chunk commitment. Bounded additional joins and presentation clarifications are integrated in place; the judgment, signed author and assignment counts are unchanged. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and source status
 

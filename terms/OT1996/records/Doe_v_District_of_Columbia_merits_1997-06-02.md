@@ -1,7 +1,7 @@
 **Case and dockets:** Doe v. District of Columbia; D.C. Circuit No. 95-7077; 93 F.3d 861 (1996); no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 1997-06-02; October Term 1996, chunk 10, inventory item 108.
 **Result:** Affirm the reviewed federal dismissals: CAPTA claim, 5–4; investigative-procedure due-process claim, 9–0. Preserve local certification and the distinct local-remedy due-process question.
-**Version / lineage:** Original event record; supersedes no completed adjudication. Prepared from the frozen chunk-10 handoffs; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and reachability
 

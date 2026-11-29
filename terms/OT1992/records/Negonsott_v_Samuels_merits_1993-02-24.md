@@ -1,7 +1,7 @@
 # Canonical Decision Record — Negonsott v. Samuels
 
 **Natural event key:** Negonsott v. Samuels, No. 91-5397, merits, 1993-02-24.
-**October Term:** 1992. **Version:** initial adjudication, v1.0; no correction lineage or repository commit asserted.
+**October Term:** 1992.
 **Effective date:** 1993-02-24. **Research cutoff:** 1993-02-24; retrieval through September 16, 2026. Later material is used only to retrieve date-eligible texts and historical comparison, never as later governing law.
 **Status:** Completed initial adjudication; root reviewed and preserved September 16, 2026, effective on the event date stated above. Durable record: terms/OT1992/records/Negonsott_v_Samuels_merits_1993-02-24.md; indexed in the replacement workspace.
 
@@ -21,7 +21,7 @@ Section 1153 ordinarily assigns the listed major crimes committed by an Indian i
 
 ## Stone: approval, fixed core, revalidation and final position
 
-The current user-directed Section II revision v1.1 is authorized for this Run. Stone's fixed core reaches the preserved Kansas-jurisdiction question; affirms; gives effect to the affirmative state grant and federal saving clause; relies on this enactment rather than general state power or diminished tribal sovereignty; and leaves unrelated conviction claims and tribal jurisdiction unresolved. No express separate discretion envelope is supplied. Stone joins the unified opinion because every operative proposition and remedy is his approved rule; no legislative-history alternative, additional burden, or broader jurisdictional proposition is attributed to him. No fallback is needed. Refreshed opening/current law and the verified habeas posture do not displace any premise of his approved position.
+The current Section II is authorized for this Run. Stone's fixed core reaches the preserved Kansas-jurisdiction question; affirms; gives effect to the affirmative state grant and federal saving clause; relies on this enactment rather than general state power or diminished tribal sovereignty; and leaves unrelated conviction claims and tribal jurisdiction unresolved. No express separate discretion envelope is supplied. Stone joins the unified opinion because every operative proposition and remedy is his approved rule; no legislative-history alternative, additional burden, or broader jurisdictional proposition is attributed to him. No fallback is needed. Refreshed opening/current law and the verified habeas posture do not displace any premise of his approved position.
 
 ## Public action, judgment and remedy
 

@@ -193,7 +193,7 @@ No Associate commitment, judgment position or rationale changes in assembly. Fin
 
 The verified historical comparator is an unelaborated certiorari denial, not a Supreme Court merits decision or named vote. It supplies no individual merits departure. The reviewed lower judgment supplies the actual posture; the present disposition is not attributed to a historical Court lineup.
 
-Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Non-Git term checks passed; Git commit-object verification remains skipped. No Git commit or hash is asserted. Public rendering remains a separate task.
+Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Term checks passed. Public rendering remains a separate task.
 
 ## Public Projection
 

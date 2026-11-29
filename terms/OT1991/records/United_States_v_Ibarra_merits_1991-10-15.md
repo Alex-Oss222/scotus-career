@@ -11,7 +11,7 @@
 Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participated at submission and decision. The Marshall line was vacant; Thomas had not taken the oath. Quorum was present and five votes controlled. The Court reached timeliness only. Section 3731, former Rule 4(b), *Healy*, *Dieter*, and *Pink* supplied the entering law; no simulated holding or source conflict existed.
 
 ## Stone
-Version 1 was expressly approved by the user's September 14, 2026 Run instruction. Stone voted to vacate and remand, joined the per curiam opinion in full, and adhered to the fixed core: a single timely substantive reconsideration motion suspends finality without an abandoned-ground exception. No discretion-envelope change or clerical correction was used.
+Section II was expressly approved by the user's September 14, 2026 Run instruction. Stone voted to vacate and remand, joined the per curiam opinion in full, and adhered to the fixed core: a single timely substantive reconsideration motion suspends finality without an abandoned-ground exception. No discretion-envelope change or clerical correction was used.
 
 ## Public action, judgment, and opinions
 The Court granted certiorari, vacated the Tenth Circuit judgment, and remanded, 8-0 (Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter). Per curiam opinion; all participating Justices joined. No separate writing.

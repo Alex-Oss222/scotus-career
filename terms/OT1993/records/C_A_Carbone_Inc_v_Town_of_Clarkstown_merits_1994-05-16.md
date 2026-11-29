@@ -1,7 +1,7 @@
 **Case and dockets:** C & A Carbone, Inc. v. Town of Clarkstown, No. 92-1402; 511 U.S. 383.
 **Event and date:** Merits; May 16, 1994 (1994-05-16).
 **Result:** State enforcement judgment reversed and remanded, 7–2; six-Justice discrimination opinion; O'Connor judgment-only concurrence.
-**Version / lineage:** Initial canonical adjudication for OT1993 chunk 4; no prior completed Record superseded.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and entering-law kernel
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Department of Revenue of Oregon v. ACF Industries, Inc.; No. 92-74.
 **Event and date:** Merits decision; 1994-01-24; OT1993.
 **Result:** Ninth Circuit reversed and remanded, 8–1; ordinary exemptions within the generally applicable property tax do not support this §11503(b)(4) challenge. Stevens dissents and would vacate and remand for discrimination and remedy review.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -59,7 +59,7 @@ His disagreement is about cognizability and the necessary inquiry, not an endors
 
 ## Adaptive audit annex
 
-The [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md) were frozen in an isolated neutral context. The [A2 unaffected reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md), read before Stone, received the comparator but no Stone material. Freezes are on disk; no Git commitment is claimed. The enhanced two-path comparison tests structural no-coverage against residual cognizability followed by an actual-discrimination inquiry. The first path's strongest objection is evasion through exemptions; its answer preserves the targeted-tax boundary. The second path's strongest objection is nullification of the specific comparison design; Stevens answers with a materially different discrimination test that rejects automatic equalization. The disagreement is retained, not counted away through the word remand.
+The [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md) were frozen in an isolated neutral context. The [A2 unaffected reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md), read before Stone, received the comparator but no Stone material. Freezes are on disk. The enhanced two-path comparison tests structural no-coverage against residual cognizability followed by an actual-discrimination inquiry. The first path's strongest objection is evasion through exemptions; its answer preserves the targeted-tax boundary. The second path's strongest objection is nullification of the specific comparison design; Stevens answers with a materially different discrimination test that rejects automatic equalization. The disagreement is retained, not counted away through the word remand.
 
 | Justice | Frozen ground and historical reconciliation | Final join, barrier and minimum condition |
 |---|---|---|
@@ -76,7 +76,7 @@ The final judgment coalition has eight, the dissent one. Both controlling propos
 
 ## Sources, cutoff and validation status
 
-Research cutoff immediately before January 24, 1994; modern retrieval September 27, 2026 remains internal provenance. The [official report](https://www.loc.gov/item/usrep510332/), [complete local text](../freeze/chunk2-sources/ACF-510-332.txt) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) support the full statutes as reported, stipulated posture, lower remedies and the distinct calculations. The complete report was read; original briefs, stipulated record and full lower-court texts were not independently recovered in this context. The bounded construction requires no invented finding. Eight/one judgment arithmetic, two proposition coalitions, exact Stone scope, all eight non-Stone frozen commitments and remedy distinction are checked. Root deterministic term checks and coordinated workspace application remain pending; Git/history checks are not certified. Effective date upon validated application is January 24, 1994.
+Research cutoff immediately before January 24, 1994; modern retrieval September 27, 2026 remains internal provenance. The [official report](https://www.loc.gov/item/usrep510332/), [complete local text](../freeze/chunk2-sources/ACF-510-332.txt) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) support the full statutes as reported, stipulated posture, lower remedies and the distinct calculations. The complete report was read; original briefs, stipulated record and full lower-court texts were not independently recovered in this context. The bounded construction requires no invented finding. Eight/one judgment arithmetic, two proposition coalitions, exact Stone scope, all eight non-Stone frozen commitments and remedy distinction are checked. Root deterministic term checks and coordinated workspace application remain pending. Effective date upon validated application is January 24, 1994.
 
 ## Public Projection
 

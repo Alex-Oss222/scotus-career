@@ -1,7 +1,7 @@
 **Case and dockets:** Nelson v. Campbell; No. 03-6821; 541 U.S. 637
 **Event and date:** Merits decision; 2004-05-24.
 **Result:** Reversed and remanded, 9–0, for the section 1983 claim and independently governed interim-relief inquiry.
-**Version / lineage:** Original Run adjudication completed by final scoped circulation and validation before chunk commitment. Bounded additional joins and presentation clarifications are integrated in place; the judgment, signed author and assignment counts are unchanged. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and source status
 

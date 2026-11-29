@@ -45,7 +45,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Strongest eligible pool alternative and comparison:** The Chief, at ten like Breyer, is the strongest pool alternative: his approved formulation supplies the same intrinsic-guarantee analysis and the necessary fifth direct rationale vote. Both can carry the exact opinion; Breyer can express that objective with equal fidelity while preserving the received-framework boundary and distinct remedy inquiry. The fact that the Chief supplies a necessary vote does not itself require self-assignment. Stevens, Souter and Ginsburg are fully eligible at 11 and likewise support the complete grounds.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_LILLY_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_LILLY_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** Richardson June 1 reserves harmlessness availability for its distinct predicate-unanimity defect and does not displace the established Chapman treatment of this confrontation trial error. Goncalves and Bruneau June 3, and Amoco and OSullivan June 7, change no preserved direct-review premise here. The June 10 B decisions already written enter the author count, with no material confrontation dependency. No altered Stone condition or Associate commitment is identified.
 
@@ -178,7 +178,7 @@ Authority: [frozen reconciled commitments](../freeze/OT_1998CHUNK9_LILLY_RECONCI
 
 **Source check:** Full-reading receipt covers every writing and footnote; Thomas and the concurrence joined by O'Connor/Kennedy were reread in full here. [Lead opinion](https://www.law.cornell.edu/supct/html/98-5881.ZO.html); [Thomas](https://www.law.cornell.edu/supct/html/98-5881.ZC2.html); [concurrence joined by O'Connor/Kennedy](https://www.law.cornell.edu/supct/html/98-5881.ZC3.html); [official report, 527 U.S. 116](https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527116/usrep527116.pdf). Current White/Williamson/Gray propositions and joins were checked in B_READING. Neither original transcripts nor unrecovered briefs are claimed read. No new record fact, prosecution promise or preserved assertion enters through this reconciliation.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

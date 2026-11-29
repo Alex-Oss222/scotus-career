@@ -1,7 +1,7 @@
 **Case and dockets:** Swint v. Chambers County Commission; No. 93-1636; 514 U.S. 35
 **Event and date:** Decision, 1995-03-01; October Term 1994, chunk 3.
 **Result:** County appellate merits disposition vacated, 9–0; remand to dismiss the Commission's interlocutory appeal.
-**Version / lineage:** Initial durable event handoff; no earlier adjudication superseded. Operator repository verification and commitment remain pending; no Git operation is claimed. User-authorized nonadjudicative correction, 2026-09-30 (F07, F10, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event, posture and chronology
 

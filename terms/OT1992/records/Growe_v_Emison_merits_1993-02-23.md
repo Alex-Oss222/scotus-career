@@ -2,7 +2,7 @@
 
 **Natural event key:** Growe v. Emison, No.91-1420, merits, February 23, 1993, October Term 1992. Historical reporter locator: 507 U.S.25.
 
-**Lineage:** Initial OT1992 chunk 3 decision; no superseded simulated record. No git operation performed.
+**Lineage:** Initial OT1992 chunk 3 decision; no superseded simulated record.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ The strongest federal-intervention argument is the need for timely lawful electi
 
 ## Stone's approved position and application
 
-The user directed this Run using the matching runtime supplement, User-directed jurisprudence review revision v1.1; that direction supplies Engine §4 approval. Core: reach both issues; reverse the federal plans; extend Gingles only to this fragmentation claim; preserve supported coalition theories and proof flexibility; remand for deference subject to a properly presented, proved federal defect, with authority to retain jurisdiction and justified implementation safeguards when a genuine election deadline or violation requires them. No express envelope permits a different remedy or additional ground. Nonmaterial presentation and exact compatible proposition joins preserve the core; no substantive narrowing, burden shift or new exception is attributed to Stone.
+The user directed this Run using the matching runtime supplement; that direction supplies Engine §4 approval. Core: reach both issues; reverse the federal plans; extend Gingles only to this fragmentation claim; preserve supported coalition theories and proof flexibility; remand for deference subject to a properly presented, proved federal defect, with authority to retain jurisdiction and justified implementation safeguards when a genuine election deadline or violation requires them. No express envelope permits a different remedy or additional ground. Nonmaterial presentation and exact compatible proposition joins preserve the core; no substantive narrowing, burden shift or new exception is attributed to Stone.
 
 Stone joins the three holdings stated below and reversal of the federal plans. He does not join the instruction requiring dismissal. His separate concurrence in part and dissent in part preserves conditional retained jurisdiction and explains that federal preference cannot itself support a new map. He does not command retention or an injunction, and supplies no new claim. The standing fallback is not used: both merits issues and the remedy are expressly addressed. Source revalidation finds no displaced legal premise requiring a different Stone choice.
 

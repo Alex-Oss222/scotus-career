@@ -1,7 +1,7 @@
 **Case and dockets:** Metropolitan Washington Airports Authority v. Hechinger, No. 94-851
 **Event and date:** Merits decision, 1995-06-05; October Term 1994, chunk 7.
 **Result:** Affirmed, 9–0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and decision kernel
 
@@ -81,11 +81,11 @@ The lower judgment and statutory operation are supported by [36 F.3d 97](https:/
 
 Assembly citation review inspected the date-eligible petition page 3 note 2 and appendix introductory note, then the enacted §7(b) and the relevant 1986 Public Laws 99-500/99-591 schedule rows in the complete retrieved Public Law 103-272 PDF. The law repeals scheduled provisions; the relevant rows concern §101(n)[H.R.5205 §324], former §2311, rather than the Airports Act’s §6007. The governing amended Act remains identified by its former-code §2456 designation. No 1994 replacement numbering or substantive repeal is inferred; no correction to the operative statute is made. The primary PDF is preserved at `tmp/ot1994-chunk7-official/pub103272.pdf`; the extracted schedule excerpt is `tmp/ot1994-chunk7-official/pub103272_relevant.txt`.
 
-Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, Git/hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
+Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

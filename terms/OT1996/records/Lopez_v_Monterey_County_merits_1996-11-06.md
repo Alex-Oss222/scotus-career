@@ -1,7 +1,7 @@
 **Case and dockets:** Lopez v. Monterey County; No. 95-1201
 **Event and date:** Merits; 1996-11-06; October Term 1996.
 **Result:** The district court judgment is reversed and the case remanded for enforcement of §5 and lawful interim proceedings, unanimously.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -105,7 +105,7 @@ The source-supported facts, adopted entry-stage and scheduling premises, and ana
 
 The November 1, 1968 baseline, 1972–1983 consolidation sequence, disputed 1983 submission and order under review are the established record posture. The [appellants' merits brief, No. 95-1201](https://archive.org/details/micro_IA40385013_0689), document 08, identifies the temporary division proceedings (JA123–137), the challenged order (JA165–173, 180) and the March 6, 1995 preclearance letter (JS App53–55). Its account of state-law objections and the district court's reasons remains a source-specific account, not an independent finding that the temporary plan violates any law. This appeal establishes no intervening Supreme Court stay, completed March election, cancellation, holdover or vacancy; the decision's prospective commands do not depend on any such event.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Feltner v. Columbia Pictures Television, Inc., No. 96-1768.
 **Event and date:** Merits decision, 1998-03-31; October Term 1997, chunk 6.
 **Result:** Reversed and remanded, 9–0; jury determination of statutory-damages facts and amount required on the timely demand.
-**Version / lineage:** Original decision; durable Record integrated into the current-term workspace. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and source status
 
@@ -84,7 +84,7 @@ The Opinion Topology and Separate Writings below preserve every published materi
 
 ## Operator integration status
 
-**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged. Repository commitment and Git provenance verification remain with the operator; no Git command was run.
+**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged.
 
 **Validation:** The [chunk validation receipt](../freeze/OT_1997CHUNK6_VALIDATION.md) records final checks and limits. This paragraph updates the earlier assembly-stage integration status; it changes no adjudication, opinion join, remedy, source cutoff or public text.
 

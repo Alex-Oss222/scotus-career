@@ -1,7 +1,7 @@
 **Case and dockets:** Valeria v. Davis; Ninth Circuit No. 01-15219; judgment below, 307 F.3d 1036
 **Event and date:** Merits decision, 2003-11-25; October Term 2003, chunk 2.
 **Result:** Affirmed, 5–4; O'Connor for the Court; Breyer's partial dissent joined by Stevens, Souter and Ginsburg.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

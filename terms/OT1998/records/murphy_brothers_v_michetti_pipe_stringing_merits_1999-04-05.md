@@ -1,7 +1,7 @@
 **Case and dockets:** Murphy Brothers, Inc. v. Michetti Pipe Stringing, Inc., No. 97-1909; judgment below, 125 F.3d 1396.
 **Event and date:** merits decision, 1999-04-05; October Term 1998.
 **Result:** reverse and remand, 7–2; the courtesy fax did not start the §1446(b) period, and this removal was timely.
-**Version / lineage:** Original adjudication; supersedes no completed event. The frozen handoffs identified below supply the preparation lineage; no repository commit is represented as verified.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and reach
 

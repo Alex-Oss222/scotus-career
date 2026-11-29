@@ -1,7 +1,7 @@
 **Case and dockets:** Duncan v. Walker; No. 00-121; 533 U.S. 167.
 **Event and date:** Merits decision; 2001-06-18; OT2000 chunk 8.
 **Result:** The judgment of the Second Circuit is reversed and the case remanded, 7-2.
-**Version / lineage:** Original decision; prepared for operator verification and commitment; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Kyles v. Whitley, No. 93-7927.
 **Event and date:** Merits decision, 1995-04-19; October Term 1994, chunk 5.
 **Result:** Reverse and remand for a conditional habeas writ requiring release unless Louisiana retries Kyles within a reasonable time fixed by the district court, 6–3.
-**Version / lineage:** Initial canonical adjudication; supersedes nothing. Preserved for operator verification and commitment. No Git command was run; repository verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 
@@ -188,7 +188,7 @@ Research cutoff: immediately before 1995-04-19. Later law supplies no adjudicati
 
 [Fifth Circuit opinion, 5 F.3d 806](https://static.case.law/f3d/5/html/0806-01.html), including the majority and dissent, supplies the trial record and competing materiality assessments. The [filed record and briefs](https://archive.org/details/micro_IA40385013_0539) support the established suppression and adversarial submissions; disputed later evidence and material not securely identified as a party’s filing supply no additional finding. [Bagley, 473 U.S. 667](https://tile.loc.gov/storage-services/service/ll/usrep/usrep473/usrep473667/usrep473667.pdf) supplies the reasonable-probability standard. The receipt date, plate-list completeness, alleged planting, later recantations and unadmitted independent claims remain subject to the limits stated above.
 
-The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. The operator retains Git-object and repository-commit verification. Public rendering is a separate task.
+The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. Public rendering is a separate task.
 
 ## Public Projection
 

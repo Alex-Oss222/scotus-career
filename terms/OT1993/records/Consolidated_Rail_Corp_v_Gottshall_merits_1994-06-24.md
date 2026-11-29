@@ -1,7 +1,7 @@
 **Case and dockets:** Consolidated Rail Corp. v. Gottshall; No. 92-1956, including Carlisle under Rule 12.2; October Term 1993.
 **Event and date:** Merits decision, 1994-06-24; argued 1994-02-28.
 **Result:** Both Third Circuit judgments reversed and remanded, 5–4; Gottshall for first-instance zone-of-danger application, Carlisle for entry of judgment for Conrail.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable assembly file; operator Git verification and commitment pending. No Git command executed.
+**Version / lineage:** Original decision.
 
 ## Event, record and chronology
 
@@ -125,7 +125,7 @@ The underlying record and proceedings are supported by [Gottshall, 988 F.2d 355]
 
 The published district opinion verifies the negligence charge and quotes important limitations but does not reproduce the complete original charge. No unquoted instructional defect is asserted. Gottshall's disputed conditions remain evidence in a summary-judgment record, and coworker health testimony in Carlisle supplies notice rather than an adjudicated causal finding.
 
-Assigned frozen neutral packet and source supplement A, fresh June 24 preflight, immutable commitments, reconciled commitments and validation receipt supply source-to-fact support. The complete official reports were read by the source/reconciliation contexts; assembly relies on those validated handoffs and does not represent an independent full-transcript retrieval. No original source gap material to these bounded rulings remains. Deterministic assembly results are in [the June 24 receipt](../tmp/OT_1993CHUNK8_ASSEMBLY_JUNE24_CHECKS.json) and [validation note](../tmp/OT_1993CHUNK8_ASSEMBLY_JUNE24_VALIDATION.md). The receipt verifies named component partitions, proposition counts, eleven public blocks and internal/public Holdings identity. Operator ledger/manifest/projection integration, whole-term checks and Git verification/commitment remain pending; this Record does not claim completed Current Term State publication. No Git command ran.
+Assigned frozen neutral packet and source supplement A, fresh June 24 preflight, immutable commitments, reconciled commitments and validation receipt supply source-to-fact support. The complete official reports were read by the source/reconciliation contexts; assembly relies on those validated handoffs and does not represent an independent full-transcript retrieval. No original source gap material to these bounded rulings remains. Deterministic assembly results are in [the June 24 receipt](../tmp/OT_1993CHUNK8_ASSEMBLY_JUNE24_CHECKS.json) and [validation note](../tmp/OT_1993CHUNK8_ASSEMBLY_JUNE24_VALIDATION.md). The receipt verifies named component partitions, proposition counts, eleven public blocks and internal/public Holdings identity. Operator ledger/manifest/projection integration and whole-term checks remain pending; this Record does not claim completed Current Term State publication.
 
 ## Public Projection
 

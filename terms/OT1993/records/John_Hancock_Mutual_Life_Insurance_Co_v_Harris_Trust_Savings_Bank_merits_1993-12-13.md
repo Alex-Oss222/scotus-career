@@ -1,7 +1,7 @@
 **Case and dockets:** John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, No. 92-1074
 **Event and date:** Merits decision, 1993-12-13 (October Term 1993).
 **Result:** Affirmed, 6–3; further proceedings on the fiduciary claims.
-**Version / lineage:** Initial record; no superseded adjudication. Operator Git verification and commitment pending under the Run instruction.
+**Version / lineage:** Original decision.
 
 ## Event, record, and entering law
 
@@ -85,7 +85,7 @@ The strongest competing path reads a policy providing for future guaranteed paym
 
 In-world research cutoff: December 13, 1993. The [official report](../sources/chunk1/hancock_510_86.pdf), [full extracted text](../sources/chunk1/hancock_510_86.txt), [Second Circuit text](../freeze/sources-neutral/Hancock-below.txt), neutral packet and [source validation](../freeze/COMPARATOR_SOURCE_VALIDATION.md) support the material contract, statutory and procedural facts. The source context read the complete official opinion and dissent; assembly checked the statutory insurance/preemption text and material contract/agency limits. The complete contract and original bulletin were not separately recovered; no additional contract finding or broader agency rule is inferred. A later law-review citation appearing in the bound report is not event-date authority and is not relied on.
 
-Validation: 6–3 judgment and six-Justice Court-opinion arithmetic, nine participants, assignment, dissent scope, Stone fixed core, guarantees versus free funds, statutory insurance saving, deference boundary, and separation of status from remedies were checked. Identical authored holdings supply the internal law and Public Projection. Deterministic term/interface checks are recorded at chunk completion. Durable file is written for operator review; Git history verification and commitment are deferred by user instruction. No Git command executed.
+Validation: 6–3 judgment and six-Justice Court-opinion arithmetic, nine participants, assignment, dissent scope, Stone fixed core, guarantees versus free funds, statutory insurance saving, deference boundary, and separation of status from remedies were checked. Identical authored holdings supply the internal law and Public Projection. Deterministic term/interface checks are recorded at chunk completion. Durable file is written for operator review.
 
 ## Public Projection
 

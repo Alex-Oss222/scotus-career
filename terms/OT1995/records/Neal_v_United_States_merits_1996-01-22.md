@@ -1,7 +1,7 @@
 **Case and dockets:** Neal v. United States, No. 94-9088; 516 U.S. 284.
 **Event and date:** Argued merits decision; 1996-01-22; October Term 1995.
 **Result:** Affirmed, 9–0.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and sources
 

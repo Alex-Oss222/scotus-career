@@ -1,7 +1,7 @@
 **Case and dockets:** Ryder v. United States, No. 94-431
 **Event and date:** Merits decision, 1995-06-12; October Term 1994, chunk 7.
 **Result:** Reversed and remanded, 9–0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and decision kernel
 
@@ -67,11 +67,11 @@ Frozen neutral source framing and corrections: [NEUTRAL_A_VALIDATED](../freeze/O
 
 The conceded defect, timely objection and military review framework appear in the [94-431 records and briefs](https://archive.org/details/micro_IA40386012_0394). The Department of Transportation General Counsel also served as Coast Guard Judge Advocate General; those descriptions are not conflicting appointing identities. Article 66 and Article 67 have distinct review powers. No lower no-harm finding or preserved general harmless-error claim is supplied.
 
-Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, Git/hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
+Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness and local-link term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

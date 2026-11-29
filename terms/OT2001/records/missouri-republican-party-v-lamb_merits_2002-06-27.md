@@ -1,7 +1,7 @@
 **Case and dockets:** Missouri Republican Party v. Lamb; reviewed Eighth Circuit Nos. 00-1773 and 00-2686.
 **Event and date:** Merits decision; 2002-06-27; October Term 2001, chunk 8.
 **Result:** Vacated and remanded, 9–0; preventive interest established; actual Missouri ceilings require close-fit review.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

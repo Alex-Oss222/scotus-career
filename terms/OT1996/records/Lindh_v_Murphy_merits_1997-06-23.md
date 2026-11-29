@@ -1,7 +1,7 @@
 **Case and dockets:** Lindh v. Murphy; No. 96-6298.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 131.
 **Result:** Reverse and remand, 6–3, for pre-AEDPA adjudication of the pending noncapital application.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 

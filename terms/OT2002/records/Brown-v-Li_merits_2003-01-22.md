@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Li; Ninth Circuit No. 01-55930; judgment below, 308 F.3d 939; October Term 2002.
 **Event and date:** Merits decision, 2003-01-22, after full merits submission.
 **Result:** Federal judgment affirmed, 8–1; the awarded degree and separate state-constitutional remand remain intact.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, record, and entering law
 

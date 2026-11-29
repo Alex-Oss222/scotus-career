@@ -44,7 +44,7 @@ The alternative motive path's strongest argument is the concern about federalizi
 
 Final pre-completion review expanded the transfer-qualification paraphrase to state the notice, contemporaneous-information and on-call-physician conditions already preserved by the frozen statutory ground. This is a completeness repair to the original assembly before chunk completion; judgment, joins and reserved defenses are unchanged.
 
-Final compatibility, judgment arithmetic, proposition-level joins, Stone limits, source boundaries and internal/Public Projection holdings identity were checked in assembly. The sequential assignment and effective-date check appear below. This Record is durably written for current-term use. Final source-link and deterministic term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md. No Git operation or commit-reference verification is claimed.
+Final compatibility, judgment arithmetic, proposition-level joins, Stone limits, source boundaries and internal/Public Projection holdings identity were checked in assembly. The sequential assignment and effective-date check appear below. This Record is durably written for current-term use. Final source-link and deterministic term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md.
 
 
 ## Controlling holdings

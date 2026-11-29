@@ -1,7 +1,7 @@
 **Case and dockets:** Randell v. Johnson; judgment below, 227 F.3d 300; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-04-25; OT2000 chunk 5.
 **Result:** Vacate and remand, 9–0; five adopt the bounded no-realistic-review exception and complete conditional directions.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and effective-law comparison
 

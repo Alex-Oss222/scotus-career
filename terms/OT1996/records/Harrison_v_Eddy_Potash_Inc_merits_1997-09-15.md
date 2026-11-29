@@ -1,7 +1,7 @@
 **Case and dockets:** Harrison v. Eddy Potash, Inc.; Tenth Circuit Nos. 96-2045 and 96-2065; 112 F.3d 1437; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision, 1997-09-15; October Term 1996, chunk 13.
 **Result:** Both appellate results affirmed, 9–0; corrected-rule further district proceedings on Title VII and rejection of the contractual-exhaustion cross-appeal. The common mandate contemplates retrial subject to lawful resolution of genuinely preserved independent grounds.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, review route and participation
 
@@ -145,7 +145,7 @@ No separate writing issues. All nine Justices join the complete opinion and comm
 
 ## Source-copy method and final validation
 
-The two frozen handoffs below are mechanically rebased copies: only relative Markdown link targets are resolved from their original freeze directory to this records directory. Original frozen bytes remain unchanged. Text, including every individual commitment, rejected path, join barrier and historical-departure analysis, is otherwise preserved; no long passage is retyped. The exact instruction attachment is likewise copied from its saved file. The validation receipt checks raw source hashes and exact expected link-only transformations, internal/public holdings identity, eleven-block order, joins, census regrouping, local links and word ceilings. No new non-Stone commitment, fictional circulation exchange or independent historical vote is created. No Git operation or repository-commit claim is made.
+The two frozen handoffs below are mechanically rebased copies: only relative Markdown link targets are resolved from their original freeze directory to this records directory. Original frozen bytes remain unchanged. Text, including every individual commitment, rejected path, join barrier and historical-departure analysis, is otherwise preserved; no long passage is retyped. The exact instruction attachment is likewise copied from its saved file. The validation receipt checks raw source hashes and exact expected link-only transformations, internal/public holdings identity, eleven-block order, joins, census regrouping, local links and word ceilings. No new non-Stone commitment, fictional circulation exchange or independent historical vote is created.
 
 ## Adaptive audit annex — Frozen independent commitments
 
@@ -175,7 +175,7 @@ The following authorized materials were read in full. Hashes identify raw file b
 | [C neutral validation receipt](../freeze/OT_1996CHUNK13_C_NEUTRAL_VALIDATION.md) | `0a15e4362d61ec0a5975523c2bc14477a1648088276159735e3b0558dffe2b7d` |
 | [Complete original Harrison appellate opinion](../sources/chunk13_c/harrison_ca10_complete.txt) | `347a5a1a28a0ff0e200e4b10b3680f2379734e816c18df9a1d7cd93de725c4b4` |
 
-The refresh and Faragher fingerprints match those supplied at the gate. No raw Decision Record, current comparator, current or prior private Stone input, other commitment, reconciliation, assembly or control artifact was opened. The top-level private directory was not accessed. No historical-outcome search or Git command was run. The only new artifact is this handoff. General model knowledge cannot be erased; the separation claim concerns supplied context and accessed files, not an assertion of ignorance. Earlier published Stone positions appeared only in the authorized public law and do not supply his present-case position.
+The refresh and Faragher fingerprints match those supplied at the gate. No raw Decision Record, current comparator, current or prior private Stone input, other commitment, reconciliation, assembly or control artifact was opened. The top-level private directory was not accessed. No historical-outcome search was run. The only new artifact is this handoff. General model knowledge cannot be erased; the separation claim concerns supplied context and accessed files, not an assertion of ignorance. Earlier published Stone positions appeared only in the authorized public law and do not supply his present-case position.
 
 The complete trial transcript, every portion of the trial charge, original merits briefs and CBA are not claimed as recovered or read. The complete lower judicial text establishes the reported record, quoted instructions, preservation, challenged grounds and actual appellate omissions under Engine §14. Meritor, Gilmer and Gardner-Denver anchors below rest on the verified neutral source map and the supplied judicial recitations; this context did not independently open their original files. No source passage is retyped as an exact quotation here; the mechanically copied instruction attachment remains the exact-text reference.
 
@@ -339,7 +339,7 @@ Mechanically rebased copy of `freeze/OT_1996CHUNK13_HARRISON_RECONCILED.md`; 6 r
 
 ## Reconciliation boundary, preservation and source receipt
 
-The final independent model was received only after the operator opened the file-freeze gate. Its raw SHA-256 matched the supplied value and the durable model-freeze receipt, whose artifact and next-context fields identify this handoff chain. The original model and all source inputs remain unchanged. No Git command was invoked; no repository commit or commit verification is claimed.
+The final independent model was received only after the operator opened the file-freeze gate. Its raw SHA-256 matched the supplied value and the durable model-freeze receipt, whose artifact and next-context fields identify this handoff chain. The original model and all source inputs remain unchanged.
 
 This context read AGENTS.md and the necessary Engine provisions for modeling, historical reconciliation, controlling law and source integrity. Its authorized substantive readings were the Harrison-only base neutral, final Harrison refresh, selected C entering-law slice, complete final Faragher public dependency, exact reproduced Harrison instructions, relevant C validation passages, final independent commitments, scoped COMPARATOR D, and only the Harrison subsection of the later-control verification. Earlier preparation read the identical Harrison section within C_NEUTRAL; it did not expose the other case's private inputs. Published prior positions in authorized public law are distinct from private present-case instructions.
 
@@ -561,7 +561,7 @@ Assembly must test the Chief Justice's actual position and any proposed final op
 
 **Exact blocker:** None within the supported reconciliation scope. The absent appellate contract is the supported reason the asserted defense fails, not a missing source blocking disposition. Broader conclusions requiring a specific contract term, unreported instruction or special finding, precise policy promise, new incident, complete-defense formula or enlarged remedy remain outside this source floor and would require focused verification and any necessary fresh affected stages. No current production order, exploratory return, later historical GVR, new docket event or Court action is created by this handoff.
 
-**Durability:** This completed reconciliation is ready for a file-only freeze receipt before private present-case material enters assembly. No Git action or commit claim is made here.
+**Durability:** This completed reconciliation is ready for a file-only freeze receipt before private present-case material enters assembly.
 
 ## Adaptive audit annex — Exact reproduced challenged instructions
 

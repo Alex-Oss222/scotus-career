@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Fields / Crawley; Second Circuit Nos. 96-1168 and 96-1257, 113 F.3d 313. No separate Supreme Court docket is supplied.
 **Event and date:** Plenary merits decision on authorized review, 1998-02-09; October Term 1997. No exact Supreme Court argument or submission date is established.
 **Result:** The reviewed suppression determination and dependent appellate conviction affirmances are vacated to that extent and remanded, 5–4. Distinct majorities adopt personal-interest, limited-exposure, review and conditional-remedy propositions; no majority decides whether this observation was a search or this entry was unlawful.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No completed adjudication is superseded.
+**Version / lineage:** Original decision.
 
 ### Event, record, participation and reach
 

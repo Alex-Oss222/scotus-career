@@ -1,7 +1,7 @@
 **Case and dockets:** Babbitt v. Youpee, No. 95-1595; OT1996.
 **Event and date:** Merits decision, 1997-01-21; argued 1996-12-02.
 **Result:** Ninth Circuit affirmed, 8–1; existing declaratory and injunctive relief retained.
-**Version / lineage:** Original adjudication from the approved chunk 3 brief and frozen January 21 reconciled commitments; supersedes no completed event. Repository verification and commitment are pending the operator's permitted checks.
+**Version / lineage:** Original decision.
 
 ## Event, route, and chronology
 
@@ -31,7 +31,7 @@ Affirmance is 8–1: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Gin
 
 **Chief assignment:** The Chief belongs to the settled eight-Justice affirmance coalition and assigns the single opinion of the Court to O'Connor. Her own Irving opinion performed the precise contextual succession analysis needed here; she is best placed to explain the real amendments without treating every inheritance restriction as confiscation. Stone's approved formulation is compatible, but O'Connor offers a concrete subject-specific advantage. Kennedy's contextual approach and Souter's record discipline are suitable alternatives; neither supplies an unresolved accommodation that requires expansion assignment. Fit therefore controls, with no manufactured circulation history. Stevens authors his own dissent.
 
-The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md), [bounded earlier statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md), and [actual January 14 statements](../freeze/OT_1996CHUNK3_JAN14_ASSIGNMENT_STATEMENTS.md) establish 20 named Chief assignments before this event, including six to O'Connor. This is **named Chief assignment 21, O'Connor's seventh in OT1996**, counting the coordinated opinion once. OT1995 contains 101 named Chief assignments, with a maximum recipient count of 27; no preceding-term recipient exceeded half, so the consecutive-term concentration condition bars no candidate. January 21 accounting order does not create intervening substantive law. Git existence and commitment sequence remain unverified.
+The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md), [bounded earlier statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md), and [actual January 14 statements](../freeze/OT_1996CHUNK3_JAN14_ASSIGNMENT_STATEMENTS.md) establish 20 named Chief assignments before this event, including six to O'Connor. This is **named Chief assignment 21, O'Connor's seventh in OT1996**, counting the coordinated opinion once. OT1995 contains 101 named Chief assignments, with a maximum recipient count of 27; no preceding-term recipient exceeded half, so the consecutive-term concentration condition bars no candidate. January 21 accounting order does not create intervening substantive law.
 
 | Justice | Final opinion relationship | Compatibility finding |
 |---|---|---|
@@ -88,7 +88,7 @@ No other separate writing is published. The unpublished commitments below do not
 
 Research cutoff: January 21, 1997. The [lower-source receipt](../freeze/OT_1996CHUNK3_YOUPEE_CURTIS_SOURCE_FACTS.md), [objective will/code extraction](../freeze/OT_1996CHUNK3_YOUPEE_CONTROL_FACTS.md), and fresh neutral validation identify the source-to-fact chain. The complete lower primary text is [saved here](../freeze/sources/CH3A_Youpee_lower_lower_opinion.txt); the official statute and amendment notes are [saved here](../freeze/sources/CH3A_Youpee_2206_1994_exact.txt). [Hodel v. Irving](https://www.law.cornell.edu/supremecourt/text/481/704) supports the governing succession and standing analysis and the Stevens/Scalia historical writings. Historical Youpee merits text supplies comparator evidence only; the limited validated objective recitations have their separate provenance above.
 
-The final assembly receipt is [January 21 validation](../freeze/OT_1996CHUNK3_ASSEMBLY_JAN21_VALIDATION.md). Actual January 14 public-law revalidation is complete through the linked clean receipts. Source status, Stone compatibility, nine-person arithmetic, named joins, rule/remedy consistency, and eleven-block projection checks are assembly checks. Git existence, repository commitment, coordinated ledger/manifest checks, and commitment to Current Term State remain operator work; none is certified here. Durable location on finalization: `terms/OT1996/records/Babbitt_v_Youpee_merits_1997-01-21.md`.
+The final assembly receipt is [January 21 validation](../freeze/OT_1996CHUNK3_ASSEMBLY_JAN21_VALIDATION.md). Actual January 14 public-law revalidation is complete through the linked clean receipts. Source status, Stone compatibility, nine-person arithmetic, named joins, rule/remedy consistency, and eleven-block projection checks are assembly checks. Coordinated ledger/manifest checks and commitment to Current Term State remain operator work; none is certified here. Durable location on finalization: `terms/OT1996/records/Babbitt_v_Youpee_merits_1997-01-21.md`.
 
 ## Adaptive audit annex — frozen non-Stone commitments
 

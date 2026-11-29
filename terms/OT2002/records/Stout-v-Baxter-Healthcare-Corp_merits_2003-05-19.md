@@ -1,7 +1,7 @@
 **Case and dockets:** Stout v. Baxter Healthcare Corp.; 282 F.3d 856; Fifth Circuit No. 00-60542
 **Event and date:** Merits decision; 2003-05-19. October Term 2002, chunk 7.
 **Result:** Treatment summary judgment and denial of plaintiff liability motion affirmed; employer impact summary judgment vacated and remanded.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Cooper Industries, Inc. v. Leatherman Tool Group, Inc., No. 99-2035; historical record citation, 532 U.S. 424.
 **Event and date:** Merits decision; 2001-05-14; OT2000 chunk 5.
 **Result:** Vacate and remand, 7–2; independent constitutional appellate review with protection for historical facts.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

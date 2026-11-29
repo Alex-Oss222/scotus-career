@@ -1,7 +1,7 @@
 **Case and dockets:** Archer v. Warner; No. 01-1418; 538 U.S. 314.
 **Event and date:** Merits decision; 2003-03-31; October Term 2002, chunk 7.
 **Result:** Reverse and remand, 7–2.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and source map
 

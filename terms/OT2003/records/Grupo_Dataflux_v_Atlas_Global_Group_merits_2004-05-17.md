@@ -1,7 +1,7 @@
 **Case and dockets:** Grupo Dataflux v. Atlas Global Group, L.P.; No. 02-1689
 **Event and date:** Merits decision; 2004-05-17
 **Result:** Reversed and remanded for jurisdictional dismissal without prejudice, 5–4.
-**Version / lineage:** Original adjudication; first durable Canonical Decision Record for this event. No repository-history operation or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

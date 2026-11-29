@@ -28,7 +28,7 @@ Case-specific conclusion: New York asserts its own sovereign and presently conse
 
 ## Stone
 
-The user's September 15, 2026 instruction approves Section II version 1 as written and supersedes the stale unapproved label. Stone-Zsela affirms monetary/access in all three dockets, reverses compulsory title/possession/liability, severs and remands for declaratory relief, preserves the remaining scheme, and adds no federal replacement or duty on sited States. He reaches the limited institutional Guarantee claim under Baker and rejects it, with the stated reservations. This is a separate concurrence in the judgment because version 1 contains no express formal join; no opinion-level join is manufactured from agreement. No standing fallback is used because every presented component is addressed. No new numeric coercion rule, traditional-function immunity, or later anti-commandeering doctrine is supplied.
+The user's September 15, 2026 instruction approves Section II as written and supersedes the stale unapproved label. Stone-Zsela affirms monetary/access in all three dockets, reverses compulsory title/possession/liability, severs and remands for declaratory relief, preserves the remaining scheme, and adds no federal replacement or duty on sited States. He reaches the limited institutional Guarantee claim under Baker and rejects it, with the stated reservations. This is a separate concurrence in the judgment because Section II contains no express formal join; no opinion-level join is manufactured from agreement. No standing fallback is used because every presented component is addressed. No new numeric coercion rule, traditional-function immunity, or later anti-commandeering doctrine is supplied.
 
 ## Public action
 

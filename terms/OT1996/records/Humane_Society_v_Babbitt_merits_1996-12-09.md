@@ -1,7 +1,7 @@
 **Case and dockets:** Humane Society v. Babbitt; D.C. Circuit No. 93-5339; District of Columbia No. 92-cv-0952; no Supreme Court docket assigned.
 **Event and date:** Jurisdictional disposition after merits hearing; 1996-12-09; October Term 1996, chunk 1.
 **Result:** Affirm jurisdictional dismissal on independent causation and redressability failures, 9–0; actual injury assumed.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -111,13 +111,13 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 ## Sources and status
 
-**Research cutoff:** 1996-12-09. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, Git command, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
+**Research cutoff:** 1996-12-09. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
 
 **Source-to-fact support:** [The D.C. Circuit opinion, 46 F.3d 93](https://openjurist.org/46/f3d/93), supplies the sequence, requested relief, affidavits, treatment of the letters and alternative standing grounds. The hearing followed shortened briefing under Rule 25.4: opening November 1, response November 22 and reply December 2. That schedule establishes no disputed standing fact. No actual member is found to possess every fact assumed in the first question.
 
 **Record limitations:** The continuous-petition, October 7 grant and expedited briefing/hearing are adopted entry and scheduling premises, not reconstructed member evidence. No new affidavit, return plan, regulatory causal mechanism or enforceable section 1539 command is inferred.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

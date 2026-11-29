@@ -1,6 +1,6 @@
 # Canonical Decision Record — United States v. McDermott
 
-October Term 1992. Effective date: 1993-03-24. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-03-24. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1254(1) certiorari review of the identified federal 
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 directs reversal, recognizes simultaneous attachment at acquisition, distinguishes Vermont and preserves separately protected statutory categories. Revalidation found no changed priority premise. Stone joins the Court’s precise priority holding and remedy; no inference that federal ownership or attachment arose before acquisition. No standing fallback used.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. The approved position directs reversal, recognizes simultaneous attachment at acquisition, distinguishes Vermont and preserves separately protected statutory categories. Revalidation found no changed priority premise. Stone joins the Court’s precise priority holding and remedy; no inference that federal ownership or attachment arose before acquisition. No standing fallback used.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

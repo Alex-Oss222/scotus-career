@@ -1,7 +1,7 @@
 **Case and dockets:** Knowles v. Iowa, No. 97-7597; 569 N.W.2d 601 (Iowa 1997); reported at 525 U.S. 113.
 **Event and date:** Merits decision, 1998-12-08; October Term 1998, chunk 2.
 **Result:** Iowa Supreme Court judgment reversed and remanded unanimously; citation alone does not authorize the full arrest-incident search. Stone-Zsela joins the constitutional rule and separately would direct suppression of this search's fruits.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and participation
 
@@ -151,7 +151,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual intervening Records through Equality were checked. Carter establishes personal interests in shared domestic privacy and conditional remedy limits but deliberately establishes no Court search application; neither the four-Justice unaided-view position nor O'Connor's separate necessity rationale supplies a rule here. Carter's conditional source discipline creates no new evidentiary fact, search justification or suppression exception for Knowles. The preceding civil forum, preclusion, standing, fraud and equal-protection holdings do not relax the actual-custody predicate or provide an alternative search ground. The frozen constitutional rule, eight-Associate remand formulation and Stone's specific suppression position therefore remain compatible. Mosley's independent same-date action and later events are not used as entering law.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. White Mountain Apache Tribe; No. 01-1067.
 **Event and date:** Merits decision, 2003-03-04; October Term 2002.
 **Result:** Affirm the Federal Circuit and remand for further proceedings in the Court of Federal Claims, 6–3.
-**Version / lineage:** Original decision from frozen chunk 5 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

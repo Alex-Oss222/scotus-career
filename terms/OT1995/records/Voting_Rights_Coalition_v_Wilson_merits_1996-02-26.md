@@ -1,7 +1,7 @@
 **Case and dockets:** Voting Rights Coalition v. Wilson; petition identifier No. 95-673; Ninth Circuit No. 95-15449, 60 F.3d 1411.
 **Event and date:** Merits decision, 1996-02-26; October Term 1995.
 **Result:** Ninth Circuit judgment affirmed, 9–0, including the permanent compliance injunction, implementation remand and retained appellate jurisdiction.
-**Version / lineage:** Initial Canonical Decision Record; no earlier event Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -13,7 +13,7 @@ All nine seated Justices participate at submission and decision: Stone-Zsela, St
 
 ### Law entering February 26
 
-The October 1, 2026 tracker edition closes OT1994 through June 29, 1995; eligible earlier current-term public law supplements it. The February 21 Peacock public projection, committed f4a19f8, limits ancillary creation of a new judgment debtor and does not affect §11(a)'s independent enforcement action. Behrens and Fulton decide unrelated questions. The four admitted-source Records include no alteration to the NVRA or the governing constitutional grants. Jones and Maine share this baseline and supply no same-day intervening law. No later Seminole or other historical Supreme Court doctrine enters.
+The October 1, 2026 tracker edition closes OT1994 through June 29, 1995; eligible earlier current-term public law supplements it. The February 21 Peacock public projection limits ancillary creation of a new judgment debtor and does not affect §11(a)'s independent enforcement action. Behrens and Fulton decide unrelated questions. The four admitted-source Records include no alteration to the NVRA or the governing constitutional grants. Jones and Maine share this baseline and supply no same-day intervening law. No later Seminole or other historical Supreme Court doctrine enters.
 
 The operative Standards are **Compulsory state regulation or ownership of private obligations**, present operation effective *New York*, June 19, 1992, and **Exclusive congressional qualifications and ballot restrictions**, effective *Term Limits*, May 22, 1995. New York bars ordinary-commerce compulsion making an unwilling State regulate private waste generators or assume their property and liabilities; assent cannot enlarge Congress's power. Its lawful incentives and distinct generally applicable regulation remain intact, with compact, market, state-court and judicial duties reserved. Term Limits prohibits added substantive congressional qualifications through ordinary-ballot exclusions while preserving genuine time, place and manner administration; it does not itself adjudicate every voter-qualification question.
 
@@ -58,7 +58,7 @@ There is no historical Supreme Court plenary merits decision or lineup for this 
 
 The neutral source receipt, `sources/chunk4_a/MAINE_VRC_SOURCE_VALIDATION.md` §§1, 3–6, covers the substantive petition, both oppositions, complete reproduced district/appellate opinions, full 1993 enactment and federal-office definition. The frozen model independently read the complete supplied Smiley and Burroughs opinions, the supplied Siebold majority text, and bounded prior-public New York and Term Limits accounts. This assembly read the material receipt, actual lower opinion and relevant public rules; it does not claim a new full reading of every filing. Separate Supreme Court merits briefs, grant text, argument transcript, later implementation findings, unproduced legislative reports and the full evidentiary appendix remain unsupplied. The adopted grounds require none of those missing facts; California's $18 million/58-staff estimates remain disputed advocacy. The factual/legal cutoff is February 26, 1996; preparation/retrieval October 3, 2026. No later authority is imported.
 
-Completed checks: lawful established review channel and final-injunction posture; nine participants and unanimous judgment/proposition arithmetic; independent presidential explanation; statutory commands distinguished from lower findings; material exceptions and transmittal deadlines; whole-judgment affirmance and preserved implementation remand; fixed Stone core and compatible joins; assignment accounting; no in-world historical petition result; four opening labels and eleven Public Projection blocks. The Record and exact safe public copy are written. Root owns Git commitment, cumulative state application and final chunk consistency checks; those operations are not represented as completed here.
+Completed checks: lawful established review channel and final-injunction posture; nine participants and unanimous judgment/proposition arithmetic; independent presidential explanation; statutory commands distinguished from lower findings; material exceptions and transmittal deadlines; whole-judgment affirmance and preserved implementation remand; fixed Stone core and compatible joins; assignment accounting; no in-world historical petition result; four opening labels and eleven Public Projection blocks. The Record and exact safe public copy are written. Root owns cumulative state application and final chunk consistency checks; those operations are not represented as completed here.
 
 ## Public Projection
 

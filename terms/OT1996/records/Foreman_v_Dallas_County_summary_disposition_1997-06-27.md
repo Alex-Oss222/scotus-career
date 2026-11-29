@@ -1,7 +1,7 @@
 **Case and dockets:** Foreman v. Dallas County; Nos. 96-987 and 96-1389.
 **Event and date:** Reasoned summary disposition, 1997-06-27; October Term 1996, chunk 13.
 **Result:** No. 96-987 dismissed; No. 96-1389 vacated; consolidated cases remanded. All nine agree with these dispositions; eight join the supersession rationale and all nine join the remaining grounds.
-**Version / lineage:** Initial record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -92,7 +92,7 @@ Stone-Zsela's published judgment-only concurrence in dismissal of No. 96-987 sup
 
 Projection precision review disclosed the already fixed unanimous dispositions by docket and removed an immaterial lower-order-date research limitation from Source Notes. No vote, join, rationale, holding or remedy changed.
 
-The complete neutral and reconciled case sections establish each final non-Stone ground, operative limit and unresolved issue. Final compatibility introduces no material non-Stone shift and invents no draft dialogue. Assembly checked Stone support, dated law, review channel, participation, separate judgment/proposition arithmetic, opinion form, remedy, remaining claims, and source qualifications. The construction script checks exact eleven-block order and copies the controlling holdings unchanged into Public Projection. Frozen case-specific independent and reconciled sections are mechanically copied below. A later deterministic receipt records further completed checks. Repository commit existence and term-wide integration remain control tasks; no Git operation is claimed. Durable file: `terms/OT1996/records/Foreman_v_Dallas_County_summary_disposition_1997-06-27.md`; effective date June 27, 1997. Its write-order receipt is appended immediately after file creation.
+The complete neutral and reconciled case sections establish each final non-Stone ground, operative limit and unresolved issue. Final compatibility introduces no material non-Stone shift and invents no draft dialogue. Assembly checked Stone support, dated law, review channel, participation, separate judgment/proposition arithmetic, opinion form, remedy, remaining claims, and source qualifications. The construction script checks exact eleven-block order and copies the controlling holdings unchanged into Public Projection. Frozen case-specific independent and reconciled sections are mechanically copied below. A later deterministic receipt records further completed checks. Term-wide integration remains a control task. Durable file: `terms/OT1996/records/Foreman_v_Dallas_County_summary_disposition_1997-06-27.md`; effective date June 27, 1997. Its write-order receipt is appended immediately after file creation.
 
 ## Adaptive audit annex — frozen independent case
 

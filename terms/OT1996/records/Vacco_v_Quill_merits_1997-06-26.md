@@ -1,7 +1,7 @@
 **Case and dockets:** Vacco v. Quill; No. 95-1858; October Term 1996, chunk 13.
 **Event and date:** Plenary merits decision, 1997-06-26; argued January 8, 1997.
 **Result:** Reverse and remand, 9–0; five Justices join the controlling opinion, and four concur only in the judgment on their separate grounds.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 

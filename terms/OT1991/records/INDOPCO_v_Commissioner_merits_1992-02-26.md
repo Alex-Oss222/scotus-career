@@ -24,7 +24,7 @@ Threshold and reach: The legal asset-prerequisite argument and classification on
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The actual transaction, corporate benefits and relevant Code provisions match the approved core. Stone joins capitalization of these expenses and rejection of an exclusive asset prerequisite, preserving the incidental-benefit limitation and all later-cost-recovery questions.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The actual transaction, corporate benefits and relevant Code provisions match the approved core. Stone joins capitalization of these expenses and rejection of an exclusive asset prerequisite, preserving the incidental-benefit limitation and all later-cost-recovery questions.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -112,7 +112,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before February 26, 1992.
 * **Conditions:** Revalidate any actual applicable simulated tax holding.

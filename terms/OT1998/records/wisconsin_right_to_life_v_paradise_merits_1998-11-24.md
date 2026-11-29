@@ -1,7 +1,7 @@
 **Case and dockets:** Wisconsin Right to Life, Inc. v. Paradise, No. 98-118; Seventh Circuit No. 97-3668.
 **Event and date:** Post-grant merits decision, 1998-11-24; October Term 1998, chunk 2.
 **Result:** Seventh Circuit judgment vacated and remanded, 7–2, for the actual claim-specific jurisdictional inquiry; no standing or constitutional merits determination.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and source correction
 
@@ -121,7 +121,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The effective intervening Records were checked in order: Wright on November 16 concerns contractual statutory-forum assent; Dodd on November 19 distinguishes precluded state findings from independently adjudicated federal claims. Neither supplies standing to this speaker or binds absent private litigants. Dodd's lawful-recognition application is consistent with the preserved Baker limit and creates no broader remedial reach. The existing Maine, Lee, Steel Co. and NAACP rules therefore retain the operation identified above. The seven-Justice disposition and Scalia-Thomas dissent remain within their frozen grounds, with no new fact, mandatory hearing or change to Stone's approved core.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

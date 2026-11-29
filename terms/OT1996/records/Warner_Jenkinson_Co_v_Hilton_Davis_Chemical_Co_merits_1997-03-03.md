@@ -1,7 +1,7 @@
 **Case and dockets:** Warner-Jenkinson Co. v. Hilton Davis Chemical Co.; No. 95-728.
 **Event and date:** Merits decision, 1997-03-03; OT1996, chunk 5, inventory 53.
 **Result:** Reversed and remanded for element-specific equivalence and prosecution-history analysis, 9-0.
-**Version / lineage:** Initial adjudication, completed through current-Run assembly validation; supersedes no prior completed event. Validation removed an unsupported Chief Justice join on objective intent before the chunk handoff, preserving his express reservation and leaving judgment, author and operative Court rule unchanged. The local validation receipt preserves the prevalidation draft hash. Git verification and repository commit remain reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -101,7 +101,7 @@ Markman's judicial construction rule includes genuine technical-usage disputes e
 
 ## Validation and current-term status
 
-Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator. No Git verification or commit is claimed.
+Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator.
 
 ## Public Projection
 

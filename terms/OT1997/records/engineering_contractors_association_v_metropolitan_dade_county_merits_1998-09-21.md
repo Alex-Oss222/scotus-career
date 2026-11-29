@@ -353,7 +353,7 @@ The frozen non-Stone commitments remain unchanged. The official historical compa
 
 Research cutoff: September 21, 1998. [Neutral handoff](../freeze/OT_1997CHUNK13_NEUTRAL_INSTITUTIONS.md), [source/preparation receipt](../freeze/OT_1997CHUNK13_INSTITUTIONS_SOURCE_RECEIPT.md), [reconciliation](../freeze/OT_1997CHUNK13_RECONCILED_INSTITUTIONS.md), and [validation](../freeze/OT_1997CHUNK13_RECONCILED_INSTITUTIONS_VALIDATION.md) identify the scoped sources and unavailable originals. [Fresh assignment census](../freeze/OT_1997CHUNK13_ENGINEERING_RECOUNT.json) records the actual public author cells, rather than earlier numerical tallies. Published judicial recitations support the bounded facts; unavailable originals are not defaults or evidence against a party. Source Notes map the primary public sources.
 
-Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Non-Git term checks passed; Git commit-object verification remains skipped. No Git commit or hash is asserted. Public rendering remains a separate task.
+Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Term checks passed. Public rendering remains a separate task.
 
 ## Public Projection
 

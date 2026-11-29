@@ -66,7 +66,7 @@ No non-Stone ground, vote or join changes after reconciliation. The nine-Justice
 
 ## Validation and integration
 
-The [assembly receipt](../freeze/GRIFFIN_ASSEMBLY_VALIDATION.md) records actual component arithmetic, complete opinion joins, author count and pool, exact public-copy identity, source qualifications, explanation ceilings and frozen identities. Root handles workspace and generated handoff integration. No Git command, commit or commit-existence check is claimed. No unresolved source conflict or controlled-choice blocker remains for these bounded grounds.
+The [assembly receipt](../freeze/GRIFFIN_ASSEMBLY_VALIDATION.md) records actual component arithmetic, complete opinion joins, author count and pool, exact public-copy identity, source qualifications, explanation ceilings and frozen identities. Root handles workspace and generated handoff integration. No unresolved source conflict or controlled-choice blocker remains for these bounded grounds.
 
 ## Public Projection
 

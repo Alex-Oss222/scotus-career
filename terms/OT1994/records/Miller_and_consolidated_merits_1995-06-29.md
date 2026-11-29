@@ -1,7 +1,7 @@
 **Case and dockets:** Miller v. Johnson / Abrams v. Johnson / United States v. Johnson (appellate alignment: Johnson v. Miller); Nos. 94-631, 94-797, 94-929
 **Event and date:** Merits decision, 1995-06-29; October Term 1994, chunk 9.
 **Result:** Judgment for Georgia and denial of injunctive relief affirmed, 5–4; no remand; all nine reach the merits.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation, and chronology
 
@@ -33,7 +33,6 @@ The approved source position is preserved here for exact control (its preparatio
 
 #### A. Status
 
-- **Version:** 2. This approved revision supersedes every earlier Section II for this reconstruction in full. It aligns the six numbered questions with six express answers, adopts the affirmance disposition for the supplied judgment, and adds the accepted conditional statutory-justification analysis.
 - **Approval Status:** Approved by the user, who accepted the recommendations after review of the current brief and full doctrinal build and directed this update. The revised position stated below was user-approved 2026-10-30. Equal membership organizes the opinion; antisubordination explains history and institutional operation; individual rights and lawful authority constrain the means. This approval supplies Stone's position, not another Justice's vote or a completed Court decision.
 - **Approval Date or Turn:** September 28, 2026, the instruction accepting the recommendations and directing an update of Miller's reasoning and disposition. This is the preparation date, not an in-world event.
 - **Current-Through Baseline:** Section I's completed OT1993 baseline, including Shaw and the final Holder and De Grandy statutory holdings; actual earlier effective OT1994 law must still be checked before adjudication. The [Miller roadmap entry](../../../stone/STONE_FULL_BUILD_THROUGH_OT2001.md#miller-v-johnson-515-us-900-1995) is planning context, not law.
@@ -339,7 +338,7 @@ Shaw remains the controlling territorial-design rule, now expressly applied to a
 
 Research cutoff: immediately before 1995-06-29. See [full reading receipt](../freeze/OT_1994CHUNK9_FULL_READ_RECEIPT.md), [fact validation](../freeze/OT_1994CHUNK9_MILLER_FACT_VALIDATION.md), [commitment freeze](../freeze/OT_1994CHUNK9_MILLER_COMMITMENTS.md) and [reconciliation receipt](../freeze/OT_1994CHUNK9_MILLER_RECONCILED_RECEIPT.md). The independent neutral validator also modeled Miller after fresh-context tooling failures; that limitation is disclosed, and the context remained unexposed to comparator and Stone. A separate reconciliation context read the complete historical opinion and frozen clean inputs, never Stone. The historical opinion tests positions but supplies no new facts or in-world holding. Source gaps concerning transcript material, individual mail returns and the reconstructed argument date remain explicit.
 
-This Record and its bounded projection are durably preserved. The coordinated chunk validation receipt records the checks actually performed; repository provenance verification and commitment remain with the operator. No Git command or repository commit is represented as completed.
+This Record and its bounded projection are durably preserved. The coordinated chunk validation receipt records the checks actually performed.
 
 ## Adaptive audit annex
 
@@ -353,7 +352,7 @@ Comparison of the commitments with history began only after release of [MILLER_C
 
 The complete official historical report, 515 U.S. 900–949, was read from `tmp/ot1994_chunk9_comparator/Miller.txt`, all 2,031 extracted lines, in successive bounded portions without truncation. The corresponding PDF is `tmp/ot1994_chunk9_comparator/Miller.pdf`, from [the Library of Congress official report](https://tile.loc.gov/storage-services/service/ll/usrep/usrep515/usrep515900/usrep515900.pdf). The extracted text includes all majority and separate writings and map-appendix headings. No independent map measurement or new factual finding is drawn from an unexamined appendix image. The comparator supplies historical positions, not current law, admitted exhibits, or reconstructed adjudicative facts.
 
-The independent-model receipt discloses that neutral validation and modeling shared a clean scoped context after the tool refused further fresh threads. Those stages were not physically independent. Historical reconciliation remains a separate context from that validator/model and from Stone assembly. This context has received no private Stone material, unfiltered comparator, combined brief, root control document, raw Decision Record or private prior audit. Its earlier Pinette work exposed no such material. No Git command was executed. Durability is filesystem preservation and the accompanying content-hash receipt, not a claimed repository commit. The neutral and model freezes remain unchanged.
+The independent-model receipt discloses that neutral validation and modeling shared a clean scoped context after the tool refused further fresh threads. Those stages were not physically independent. Historical reconciliation remains a separate context from that validator/model and from Stone assembly. This context has received no private Stone material, unfiltered comparator, combined brief, root control document, raw Decision Record or private prior audit. Its earlier Pinette work exposed no such material. Durability is filesystem preservation and the accompanying content-hash receipt. The neutral and model freezes remain unchanged.
 
 ## Reconciled conclusions
 
@@ -580,7 +579,7 @@ Completed substantive checks: all eight threshold positions were compared with h
 
 The bounded source limits remain explicit: unprovided maps and witness exhibits were not independently verified; particular statutory mailing returns were not inspected; no individual standing finding is made for DeLoach; the exact reconstructed argument date remains unestablished. None is replaced by a guessed fact. These limits do not prevent the stated bounded commitments on the admitted reconstruction.
 
-Frozen for assembly on the identified inputs. The separate receipt records hashes and deterministic checks. No source freeze was rewritten, no Git operation was performed, and no Stone position was received or modeled.
+Frozen for assembly on the identified inputs. The separate receipt records hashes and deterministic checks. No source freeze was rewritten, and no Stone position was received or modeled.
 
 
 ### Final assembly authority audit

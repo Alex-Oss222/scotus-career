@@ -1,7 +1,7 @@
 **Case and dockets:** O'Hare Truck Service, Inc. v. City of Northlake, No. 95-191; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-28; argued 1996-03-20.
 **Result:** Reverse the First Amendment dismissal and remand, 7–2; extend the qualified affiliation rule to the pleaded existing recurring service relationship, preserving appropriate mixed-speech analysis, causal proof and lawful defenses. The separate due-process disposition is undisturbed.
-**Version / lineage:** Original chunk 10 assembly from the frozen neutral and reconciled Associate commitments, followed by the complete approved scoped Stone supplement. No completed adjudication is replaced. Filesystem preservation; operator integration, verification and commitment pending. No Git operation or verified commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Posture, facts, participation and entering law
 
@@ -29,7 +29,7 @@ Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer reverse the
 
 Stone is an eligible and strong alternative whose approved position precisely describes compelled campaign loyalty, functional qualifications and neutral service defenses. Stevens offers the more directly demonstrated authorship on the controlling patronage/unconstitutional-condition distinction, rather than merely agreement with the outcome. Souter's Settle work gives strong causal and genuine-ground fit but less direct authored treatment of the affiliation framework at issue. Kennedy is also suitable; his historical authorship supplies no preference. There is no expansion problem requiring a different author, and workload is not used to displace fit. Scalia writes the dissent because his own Rutan and actual NTEU writings supply its shared nonextension and administrative-cost grounds; Thomas joins through his independently supported positions.
 
-The assignment-only baseline supplied 95 named current Chief assignments. Colorado added none; Felker supplied number 96 to O'Connor and Umbehr number 97 to Souter. This opinion is number 98 and Stevens's eighth. OT1994 had 93 named assignments, maximum 18, so no consecutive-term concentration ceiling is triggered. The counts concern preserved assignment statements, not verified Git order. No same-day legal dependence follows from this accounting.
+The assignment-only baseline supplied 95 named current Chief assignments. Colorado added none; Felker supplied number 96 to O'Connor and Umbehr number 97 to Souter. This opinion is number 98 and Stevens's eighth. OT1994 had 93 named assignments, maximum 18, so no consecutive-term concentration ceiling is triggered. The counts concern preserved assignment statements. No same-day legal dependence follows from this accounting.
 
 ## Associate audit and reconciliation
 
@@ -56,7 +56,7 @@ The separate due-process disposition is undisturbed. No property entitlement, cr
 
 The frozen neutral source map supplies the complete lower-opinion reading and identified IA pleading/brief passages. The source documents were available and received targeted review; no full-record absence, waiver or default conclusion is certified. The accepted Rule12(b)(6) allegations remain allegations. Assembly used the validated inputs and complete reconciled grounds, not raw same-case history as current law. No reconstruction premise is needed.
 
-Assembly checked nine-member participation, seven/two judgment and complete joins, the precise appropriate-function qualification, speech/affiliation distinction, allegations-versus-findings boundary, separate due-process disposition, lawful causal defenses, assignment count and eleven public blocks. Whole-term checking, projections and commitment remain for control. No Git verification occurred. Durable path: `terms/OT1995/records/OHare_Truck_Service_Inc_v_City_of_Northlake_merits_1996-06-28.md`.
+Assembly checked nine-member participation, seven/two judgment and complete joins, the precise appropriate-function qualification, speech/affiliation distinction, allegations-versus-findings boundary, separate due-process disposition, lawful causal defenses, assignment count and eleven public blocks. Whole-term checking, projections and commitment remain for control. Durable path: `terms/OT1995/records/OHare_Truck_Service_Inc_v_City_of_Northlake_merits_1996-06-28.md`.
 
 ## Public Projection
 

@@ -50,7 +50,7 @@ Fresh actual-opinion-table recount immediately before assignment: Stone-Zsela 8;
 
 The holdings below supply the complete controlling-holding section and Public Projection, applying amended termination doctrine without overruling precedent. Remand has no predetermined findings, release, deadline, or automatic return. No new noncontrolling position, roster change, or institutional practice results.
 
-Compatibility, arithmetic, source scope, fallback limits, and explanation ceilings were checked. Assignment was completed after the preceding Record was durably written. Final non-Git integration checks are recorded separately; repository commit remains with the operator.
+Compatibility, arithmetic, source scope, fallback limits, and explanation ceilings were checked. Assignment was completed after the preceding Record was durably written. Final integration checks are recorded separately.
 
 ## Public Projection
 

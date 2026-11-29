@@ -2,7 +2,7 @@
 
 Natural event key: United States Department of Treasury v. Fabe, No. 91-1513, merits disposition, 1993-06-11, October Term 1992.
 
-Lineage: initial event, version 1.0; no superseded decision. Written September 16, 2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -30,7 +30,7 @@ Standards and Tests: the opening register contains no directly controlling insur
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II, v1.1. The present express Run instruction authorizes adjudication using that user-directed revision under Engine §4. Stone supports policyholder priority and administration necessary to fulfill that function, but rejects protection for ordinary wage and general-creditor preferences merely because they occur in an insurance statute. He expressly remands for lawful priority distribution and necessary classification of actual administration costs. An ordinary wage claim is not converted into administration without a legal basis. The antitrust business-of-insurance question and §1013(b) boycott provision remain separate.
+Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II. The present express Run instruction authorizes adjudication under Engine §4. Stone supports policyholder priority and administration necessary to fulfill that function, but rejects protection for ordinary wage and general-creditor preferences merely because they occur in an insurance statute. He expressly remands for lawful priority distribution and necessary classification of actual administration costs. An ordinary wage claim is not converted into administration without a legal basis. The antitrust business-of-insurance question and §1013(b) boycott provision remain separate.
 
 No standing fallback is used. Current law was revalidated against the effective snapshot; no displaced premise or missing Stone choice remains. The final votes and joins below preserve the supplement’s stated boundaries. No clerical alteration of Stone’s text was made.
 
@@ -142,4 +142,4 @@ No unsupported prior writing or historical authorship is used to fill a simulate
 
 ## Validation and durable commitment
 
-Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/fabe_merits_1993-06-11.md. Effective commitment to Current Term State: 1993-06-11; file written September 16, 2026 without a Git commit. No unresolved validation blocker for this event.
+Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/fabe_merits_1993-06-11.md. Effective commitment to Current Term State: 1993-06-11; file written September 16, 2026. No unresolved validation blocker for this event.

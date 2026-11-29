@@ -1,7 +1,7 @@
 **Case and dockets:** Reno v. American-Arab Anti-Discrimination Committee; No. 97-1252; Ninth Circuit judgment, 119 F.3d 1367.
 **Event and date:** Merits decision; 1999-02-24; OT1998 chunk 4.
 **Result:** Jurisdictional result affirmed on a confined constitutional-review construction, appellate preservation of relief set aside for limited reconsideration, and existing District Court injunctions provisionally retained without enlargement; 5–4. Remanded. No selection-merits or deportability ruling.
-**Version / lineage:** Original Canonical Decision Record for this event; supersedes no completed adjudication. The refreshed Reno commitment and reconciliation freezes replace only the earlier provisional Reno R3–R4 choices; all earlier frozen handoffs remain preserved. No repository-history operation was performed for this original assembly.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 

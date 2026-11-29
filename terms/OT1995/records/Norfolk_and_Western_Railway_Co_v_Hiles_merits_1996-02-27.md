@@ -1,7 +1,7 @@
 **Case and dockets:** Norfolk & Western Railway Co. v. Hiles; No. 95-6; 516 U.S. 400.
 **Event and date:** Argued merits decision; February 27, 1996 (1996-02-27); October Term 1995.
 **Result:** Reversed and remanded, 9–0; the directed statutory-liability premise and dependent damages foundation fall, with properly presented performance and causation issues preserved.
-**Version / lineage:** Initial canonical assembly from commitments frozen at 62203ea and reconciliation frozen at 0ce6a01; no earlier Decision Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -66,7 +66,7 @@ The strongest affirmance argument combines the danger of between-car work with a
 
 Research cutoff: February 27, 1996. The [validated neutral supplement](../freeze/OT_1995CHUNK4_B_NEUTRAL_VALIDATED.md) and [safe receipt](../freeze/OT_1995CHUNK4_B_PREFLIGHT_SAFE.md) supply the complete screened petition, both merits briefs, reply and substantive printed JA 1–25 review. The [commitments](../freeze/OT_1995CHUNK4_HILES_COMMITMENTS.md) certify full primary Affolder, Carter, O'Donnell, Wagner and Parker opinions with notes and separate writings, and full screened Lewis. The [reconciliation](../freeze/OT_1995CHUNK4_HILES_RECONCILED.md) certifies the full historical report, safe JA, Affolder and Carter recheck and pertinent Lewis passages. This assembly relies on those specific verifications, not a new full primary reread. Some source PDFs were unavailable and complete OCR carries visible quality limits; no omitted original text is treated as proof of factual absence.
 
-Completed assembly checks: final state-review channel; nine participants and 9–0 judgment/proposition arithmetic; former §2 rather than retroactive new law; approved Stone core and frozen H1–H3 compatibility; absolute performance, causal and ordinary-setting qualifications; proffer/findings distinction; exact reversal/remand and damages consequences; assignment authority/count; four opening labels and eleven ordered Public Projection blocks; safe-copy identity and public/private separation. Root owns Git commitment, state application and coordinated chunk validation, which are not claimed completed here.
+Completed assembly checks: final state-review channel; nine participants and 9–0 judgment/proposition arithmetic; former §2 rather than retroactive new law; approved Stone core and frozen H1–H3 compatibility; absolute performance, causal and ordinary-setting qualifications; proffer/findings distinction; exact reversal/remand and damages consequences; assignment authority/count; four opening labels and eleven ordered Public Projection blocks; safe-copy identity and public/private separation. Root owns state application and coordinated chunk validation, which are not claimed completed here.
 
 ## Public Projection
 

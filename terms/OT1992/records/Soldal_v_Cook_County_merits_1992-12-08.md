@@ -4,7 +4,7 @@
 
 **Record location:** terms/OT1992/records/Soldal_v_Cook_County_merits_1992-12-08.md
 
-**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication; no Git operation.
+**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication.
 
 ## Event and chronology
 
@@ -47,7 +47,7 @@ No other earlier chunk event is identified as changing this issue’s legal rule
 
 ## Stone approval, fixed core and final joins
 
-The current instruction to run this chunk authorizes the supplied user-directed jurisprudence review revision v1.1 under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
+The current instruction to run this chunk authorizes the supplied Section II position under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
 
 Reverse and remand the seizure claim. Meaningful government-attributable interference with possession of a home is a seizure without search or criminal investigation. Reject alternative summary judgment on state action without finally finding conspiracy; preserve reasonableness, individual responsibility, Monell policy, available immunity and relief. Stone joins White’s entire opinion as formulated below. Harlow and Anderson remain governing for any eligible official’s immunity; no immunity reform or new property-trespass search doctrine is adopted. No standing-fallback use was necessary.
 
@@ -125,7 +125,7 @@ Internet Archive Records and Briefs collection was searched first for dossier di
 
 Single-conversation mode; true blindness was unavailable. Only neutral runtime sections were initially opened. Searches unintentionally exposed historical result snippets, disclosed before commitments; the repository fallback was retained without any claim of blind modeling. Provisional commitments were durably frozen in tmp/ot1992_late_neutral.md before opening the supplied comparator; verified neutral source corrections and reconciliation were refrozen before the corresponding Stone section was opened. Historical judgments, sources, and simulated outcomes are distinguished throughout.
 
-Frozen rows for White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas all support reversal on possession-based seizure coverage and remand; each row’s authorities and the adversarial state-action/privacy alternatives appear in the frozen neutral handoff. Comparator confirms all eight with no changed premise. Stone’s v1.1 position is compatible with that limited rule. Stone, in the unanimous tentative judgment coalition, assigns White because his seizure and state-action experience fits the bounded question. Every Justice joins the coverage and constitutional-source holdings and reserves the unresolved liability questions. No revision changes a non-Stone commitment; no fictional circulation history is supplied. The final coverage formulation is confined to homes in accordance with Stone’s fixed core. Each Associate joins that sufficient subset of the frozen possession rule; none is made to reject coverage of other property. Broader property applications are reserved, so full form is required even though the judgment and non-Stone judgment votes match history.
+Frozen rows for White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas all support reversal on possession-based seizure coverage and remand; each row’s authorities and the adversarial state-action/privacy alternatives appear in the frozen neutral handoff. Comparator confirms all eight with no changed premise. Stone’s position is compatible with that limited rule. Stone, in the unanimous tentative judgment coalition, assigns White because his seizure and state-action experience fits the bounded question. Every Justice joins the coverage and constitutional-source holdings and reserves the unresolved liability questions. No revision changes a non-Stone commitment; no fictional circulation history is supplied. The final coverage formulation is confined to homes in accordance with Stone’s fixed core. Each Associate joins that sufficient subset of the frozen possession rule; none is made to reject coverage of other property. Broader property applications are reserved, so full form is required even though the judgment and non-Stone judgment votes match history.
 
 ### Frozen neutral packet and Justice-specific commitments
 
@@ -149,4 +149,4 @@ Law paths: A: reverse coverage ruling under Fourth Amendment text, United States
 
 ## Validation and commitment status
 
-Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026; no Git commit.
+Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026.

@@ -1,7 +1,7 @@
 **Case and dockets:** Whren v. United States, No. 95-5841, 517 U.S. 806.
 **Event and date:** Argued merits decision, 1996-06-10; October Term 1995.
 **Result:** Vacated insofar as the initial-stop Fourth Amendment suppression challenge was rejected, and remanded with instructions, including consideration of any properly submitted request for focused discovery of existing governmental records under Rule 16, 5–4. The completed vacatur of the lesser-included §841 convictions and resentencing concerning §860 remain undisturbed; the later sentencing appeals retain their own lawful posture.
-**Version / lineage:** Initial Canonical Decision Record, assembled from neutral 9f2189b, independent commitments 30fe693 and reconciliation c76df1f, with the case-only Stone supplement approved October 2, 2026. No prior adjudication is superseded.
+**Version / lineage:** Original decision.
 
 ## Event, record and scope
 

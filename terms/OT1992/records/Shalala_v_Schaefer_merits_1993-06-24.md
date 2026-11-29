@@ -2,7 +2,7 @@
 
 Natural event key: Shalala v. Schaefer, No.92-311, merits disposition, 1993-06-24, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ The event-date §405(g) authorizes sentence-four merits judgments with or withou
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II v1.2: affirm fee award on missing Rule 58 entry, recognize prevailing status and sentence-four finality, preserve remaining properly contested EAJA requirements and require proper entry where still needed. No enlargement for unrequested administrative services and no join attributed to Stone in the broader Hudson limitation. No fallback used.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. Section II: affirm fee award on missing Rule 58 entry, recognize prevailing status and sentence-four finality, preserve remaining properly contested EAJA requirements and require proper entry where still needed. No enlargement for unrequested administrative services and no join attributed to Stone in the broader Hudson limitation. No fallback used.
 
 ## Approved Stone supplement — verbatim input
 
@@ -42,8 +42,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 
 #### A. STATUS
 
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Revision Authority:** The current user request to make the necessary changes.  
 **Current-Through Baseline:** The sources and cutoff in Section I, subject to actual event-date revalidation.  
 **Conditions:** None beyond the event-date, source-state, and record conditions stated in Section I.

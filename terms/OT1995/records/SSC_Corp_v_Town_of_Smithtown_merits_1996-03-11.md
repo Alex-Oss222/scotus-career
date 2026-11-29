@@ -1,7 +1,7 @@
 **Case and dockets:** SSC Corp. v. Town of Smithtown; judgment below, 66 F.3d 502; historical petition No. 95-782 and cross-petition No. 95-1015 identify the supplied matters; no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, 1996-03-11; October Term 1995.
 **Result:** Second Circuit judgment affirmed, 9–0 on both components: the paid collection-and-disposal destination term survives the dormant-Commerce challenge, and invalidation of the separate compulsory-routing ordinance stands. Properly remaining contract proceedings are preserved without a finding of breach or payment entitlement.
-**Version / lineage:** Initial assembly from commitments frozen at cdb755f and reconciliation frozen at 06a57b2, including source corrections at 93f09dc; supersedes no completed event. Substantive root review complete; awaiting durable commitment and application to current term state.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and review
 
@@ -98,7 +98,7 @@ Source-to-fact support and actual reading scope:
 
 Completed substantive checks: assigned two-component review and exact appellate judgment; common effective law through March 4; nine participants, quorum and 9–0 component arithmetic; nine direct joins for Parts I–III; O'Connor/Souter reservations without an invented separate writing; Stone's fixed core and full-join compatibility; paid disposal versus unrelated transactions; private facility ownership; South-Central Timber's plurality status and corrected lineup; no historical Supreme Court merits import; limits on ordinary remaining proceedings; eligible fit assignment and 39-assignment census; public/private separation. No substantive incompatibility or unresolved material source blocker is identified for these bounded questions.
 
-Executed deterministic checks passed: four opening labels with the ISO event date; exactly eleven ordered level-two public blocks; existing local link targets; byte-identical Public Projection and safe PUBLIC copy; nine distinct participants and two 9–0 component coalitions; nine direct joins for each of Parts I–III; named Chief census of 39 with Kennedy at four; and no workflow vocabulary in the public projection. The two controlling explanations contain 254 and 219 words, each below the ordinary 350-word ceiling. Root's full substantive review is complete, and its ISO-date and payment-withholding-actor corrections are incorporated. Root owns Git preservation, commitment date, coordinated workspace application, generated chunk Render Input and term-wide validation. Those operations are not represented as completed by this candidate Record.
+Executed deterministic checks passed: four opening labels with the ISO event date; exactly eleven ordered level-two public blocks; existing local link targets; byte-identical Public Projection and safe PUBLIC copy; nine distinct participants and two 9–0 component coalitions; nine direct joins for each of Parts I–III; named Chief census of 39 with Kennedy at four; and no workflow vocabulary in the public projection. The two controlling explanations contain 254 and 219 words, each below the ordinary 350-word ceiling. Root's full substantive review is complete, and its ISO-date and payment-withholding-actor corrections are incorporated. Root owns coordinated workspace application, generated chunk Render Input and term-wide validation. Those operations are not represented as completed by this candidate Record.
 
 ## Public Projection
 

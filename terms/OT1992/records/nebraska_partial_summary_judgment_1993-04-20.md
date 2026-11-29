@@ -1,6 +1,6 @@
 # Canonical Decision Record — Nebraska v. Wyoming
 
-October Term 1992. Effective date: 1993-04-20. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-04-20. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: Article III interstate original jurisdiction and 28 U.S.C. §125
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 adopts the component dispositions, enforces existing Inland Lakes priority, rejects absolute canal caps and requires clear-and-convincing substantial injury for modification. His statement that Rule 56 governs is implemented through its guiding standard in this original proceeding; no substantive difference in burden or disposition results from Rule 17.2. He joins the decree-and-record Inland Lakes ground, not the independently sufficient acquiescence rationale that his supplement does not adopt. Standing fallback used only for the unaddressed intervention motions: deny as the other eight do, with no additional Stone ground. No new numerical allocation or finding of project injury attributed.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. The approved position adopts the component dispositions, enforces existing Inland Lakes priority, rejects absolute canal caps and requires clear-and-convincing substantial injury for modification. His statement that Rule 56 governs is implemented through its guiding standard in this original proceeding; no substantive difference in burden or disposition results from Rule 17.2. He joins the decree-and-record Inland Lakes ground, not the independently sufficient acquiescence rationale that his supplement does not adopt. Standing fallback used only for the unaddressed intervention motions: deny as the other eight do, with no additional Stone ground. No new numerical allocation or finding of project injury attributed.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

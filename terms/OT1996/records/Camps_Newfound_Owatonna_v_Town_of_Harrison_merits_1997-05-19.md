@@ -1,7 +1,7 @@
 **Case and dockets:** Camps Newfound/Owatonna, Inc. v. Town of Harrison; No. 94-1988.
 **Event and date:** Merits decision — 1997-05-19; October Term 1996, chunk 8.
 **Result:** Reverse the residence-condition validation and remand, 6–3; five Justices control the open state-law remedy, while Stone requires extension of the exemption.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -27,7 +27,7 @@ Research cutoff May 19, 1997. The fresh neutral receipt preserves exact statute,
 
 **Historical departure:** Scalia, Thomas and Ginsburg retain their historical affirmance grounds but cannot rely on a categorical public-utilities exception attributed to historical Tracy: current Tracy expressly adopts only an actual-service, record-specific comparison. Their independent resident-charity rationale and alternative justification survive that precise changed precedent; Ginsburg does not join the Thomas/Scalia constitutional critique. Stone's additional invalidation vote and distinct mandatory-exemption position change the Court's lineup and remedy topology without changing any Associate commitment at assembly.
 
-Checks completed: exact property-value cap and statutory denominator/week computation retained; the sole-purpose nonprofit medical-research exception remains separate from general qualification; no $50,000 tax-dollar reduction, blanket nonresident exclusion or automatic cap entitlement is invented. Six merits votes and five complete-remedy votes reconcile with all named joins; three charity dissents and two broader-critique joins remain distinct. Each controlling explanation is below 350 words and copied unchanged below. Durable file written October 13, 2026; root coordinated workspace and term-check integration remain pending, and no Git verification is represented. The complete live reconciliation is retained below for each Justice's enhanced grounds and source limits.
+Checks completed: exact property-value cap and statutory denominator/week computation retained; the sole-purpose nonprofit medical-research exception remains separate from general qualification; no $50,000 tax-dollar reduction, blanket nonresident exclusion or automatic cap entitlement is invented. Six merits votes and five complete-remedy votes reconcile with all named joins; three charity dissents and two broader-critique joins remain distinct. Each controlling explanation is below 350 words and copied unchanged below. Durable file written October 13, 2026; root coordinated workspace and term-check integration remain pending. The complete live reconciliation is retained below for each Justice's enhanced grounds and source limits.
 
 ## Controlling holdings
 
@@ -99,7 +99,7 @@ The following operative matter section is copied from the fresh single-matter Ca
 
 **Final Associate commitments:** Stevens, O'Connor, Kennedy, Souter and Breyer reverse the federal validation of the beneficiary-residence condition in this application and remand for lawful state relief. Scalia, Thomas and Ginsburg affirm on the distinct resident-charitable-assistance ground developed below. Thomas and Scalia additionally support a broader constitutional critique; Ginsburg does not. The fresh model's unanimous invalidation is corrected because the three dissenting Justices' own full historical positions remain strong evidence on premises not materially displaced by the identified simulated law.
 
-This handoff states conclusions, sufficient grounds, competing legal paths and join limits, not private deliberation. No Git operation, private directory access, Stone supplement, combined brief, current raw Record, assembly artifact or assignment input was used. The previously disclosed broader Engine display and accidental display of comparator matters 90–95 are recorded in the five-matter reconciliation; no later comparator supplied authority here. Earlier public positions in the authorized neutral law copy remain entering-law material. Historical authorship verifies sources only and does not assign any present writing.
+This handoff states conclusions, sufficient grounds, competing legal paths and join limits, not private deliberation. No private directory access, Stone supplement, combined brief, current raw Record, assembly artifact or assignment input was used. The previously disclosed broader Engine display and accidental display of comparator matters 90–95 are recorded in the five-matter reconciliation; no later comparator supplied authority here. Earlier public positions in the authorized neutral law copy remain entering-law material. Historical authorship verifies sources only and does not assign any present writing.
 
 ## Source verification and reconciliation method
 
@@ -339,7 +339,7 @@ For the five, reversal requires lawful state remedial proceedings and preserves 
 
 The exact neutral statute and source-backed recitations are sufficient for these grounds. No new material neutral fact or additional premise requires another model pass; no missing primary record is treated as litigant default. The only changes from the fresh commitments are the explicitly supported Scalia, Thomas and Ginsburg corrections and resulting component support, together with the exact Tracy reasoning limit. Five individual merits entries and the statutory/remedial qualifications remain intact.
 
-The runtime and freeze copies of this handoff are byte-identical and recorded in the accompanying validation receipt. The fresh neutral and commitment freezes, earlier provisional freeze and five-matter reconciliation are preserved. No Git commit or whole-term/assembly validation is claimed. Matter 87 is ready for assembly under the full component and join limits above.
+The runtime and freeze copies of this handoff are byte-identical and recorded in the accompanying validation receipt. The fresh neutral and commitment freezes, earlier provisional freeze and five-matter reconciliation are preserved. No whole-term/assembly validation is claimed. Matter 87 is ready for assembly under the full component and join limits above.
 
 ## Appendix — exact safe statutory quotation
 

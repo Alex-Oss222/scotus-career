@@ -1,7 +1,7 @@
 **Case and dockets:** Wood v. Meadows; Fourth Circuit No. 99-1069; district court No. CA-94-47-D; judgment below, 207 F.3d 708. No Supreme Court docket established.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000, chunk 7.
 **Result:** Affirmed, 7–2; the deadline challenge fails under contextual burden-and-justification review.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Scope, record and research cutoff
 

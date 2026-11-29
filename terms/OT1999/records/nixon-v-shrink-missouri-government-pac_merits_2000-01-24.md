@@ -1,7 +1,7 @@
 **Case and dockets:** Nixon v. Shrink Missouri Government PAC; No. 98-963
 **Event and date:** Plenary merits decision, 2000-01-24; October Term 1999, chunk 2.
 **Result:** Presented $1,075 ceiling sustained; Eighth Circuit reversed and remanded, 6–3.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -101,7 +101,7 @@ The historical six/three result is corroboration; current grounds rest on actual
 
 Sources: the frozen January 24 neutral subset; Shrink fresh validation, clean facts and focused entering law; actual Russell public opinion and separates; January 12 and now January 19 completed Public Projections; independent/reconciled commitments; the bounded mandate validation; and approved scoped Stone. Source research certified a complete reading of all 54 official Shrink pages and footnotes. Assembly relies on that source receipt and inspected handoffs, without claiming a separate full primary reread or an independently recovered Appendix/dataset.
 
-Manual checks: all nine participation, 6–3 judgment, six full common joins and three full dissent joins, actual office scope and indexed amount, all material counterevidence and its limits, government burden, mandate qualification, current-law comparison, Justice-specific departures, and actual count/pool/author comparison. Computational prewrite checks verify exact labels, eleven public blocks, internal/public holding identity, explanation ceiling, links and public/private separation. The durable file handoff does not claim Git validation or parent-owned workspace completion.
+Manual checks: all nine participation, 6–3 judgment, six full common joins and three full dissent joins, actual office scope and indexed amount, all material counterevidence and its limits, government burden, mandate qualification, current-law comparison, Justice-specific departures, and actual count/pool/author comparison. Computational prewrite checks verify exact labels, eleven public blocks, internal/public holding identity, explanation ceiling, links and public/private separation. The durable file handoff does not claim parent-owned workspace completion.
 
 ## Public Projection
 

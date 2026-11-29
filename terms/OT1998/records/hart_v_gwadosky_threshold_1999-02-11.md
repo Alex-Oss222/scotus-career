@@ -1,7 +1,7 @@
 **Case and dockets:** Hart v. Gwadosky; No. 98-676; Maine Supreme Judicial Court No. Ken-98-280.
 **Event and date:** Threshold decision after post-grant consideration, 1999-02-11; OT1998, chunk 4.
 **Result:** Vacated and remanded, 9–0, for federal mootness after initiative qualification; further state proceedings remain for Maine, with no Article III dismissal command or residency merits holding.
-**Version / lineage:** Original decision; the prior chunk 4 Run stopped this matter without a decision. Frozen Associate handoffs are reused unchanged; Stone's revised approval of October 27, 2026 supplies the formerly missing revalidation.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -75,7 +75,7 @@ Supreme Court review ends with vacatur and remand. Maine may conduct such furthe
 
 The original petition, appended lower orders and respondent opposition are preserved in the [Archive docket collection](https://archive.org/details/micro_IA40386003_1070) and in the saved chunk 4 B sources. The petition's own recurrence assertion concerned this same 1999 qualification effort; the appended judicial descriptions identify official-capacity declaratory and qualification claims. Those descriptions do not establish a surviving individual-capacity claim. The Secretary's signed determination is preserved by [mechanical text copy](../sources/chunk4_b/hart_1998-12-23_determination_exact_pdftext.txt). The [DeFunis reporter text](../sources/chunk4_b/defunis_416_312.txt) supports the federal-mootness/state-remand distinction. No long source quotation is retyped here.
 
-The research cutoff remains February 11, 1999. Later legislation, elections, filings and constitutional decisions are not imported. The petition-approval-date discrepancy and later circulation-period amendment do not affect the accepted qualification. Unrecovered papers are not treated as proof of a litigant's default. No material source gap remains for the bounded threshold disposition. The user identifies the frozen Run as commit 3a04640b and the revised approved brief as commit c09ee281; existence and provenance verification are reserved to the operator under the prohibition on git commands.
+The research cutoff remains February 11, 1999. Later legislation, elections, filings and constitutional decisions are not imported. The petition-approval-date discrepancy and later circulation-period amendment do not affect the accepted qualification. Unrecovered papers are not treated as proof of a litigant's default. No material source gap remains for the bounded threshold disposition.
 
 ## Audit annex: frozen Associate commitments and reconciliation
 
@@ -98,7 +98,7 @@ The frozen alternative-path assessment rejects a general election exception beca
 
 ## Validation status
 
-Assembly checks confirm nine participants, nine disposition votes, nine Part I joins and eight Part II joins; Stone's Part II assent remains judgment-only. The author is eligible and within the freshly recounted pool. The two controlling explanations are within the ordinary 350-word ceiling, and the controlling-holdings section and Public Projection Holdings block are identical. All eleven public blocks appear in the required order. The February 11 event date and frozen Associate positions are preserved. The [resumed Run validation receipt](../freeze/OT_1998CHUNK4_RESUMED_VALIDATION.md) records the dependency review, frozen-file and runtime checks, generated Render Input identity, and final term checks. Git provenance is reserved to the operator and is not certified by this Record.
+Assembly checks confirm nine participants, nine disposition votes, nine Part I joins and eight Part II joins; Stone's Part II assent remains judgment-only. The author is eligible and within the freshly recounted pool. The two controlling explanations are within the ordinary 350-word ceiling, and the controlling-holdings section and Public Projection Holdings block are identical. All eleven public blocks appear in the required order. The February 11 event date and frozen Associate positions are preserved. The [resumed Run validation receipt](../freeze/OT_1998CHUNK4_RESUMED_VALIDATION.md) records the dependency review, frozen-file and runtime checks, generated Render Input identity, and final term checks.
 
 ## Public Projection
 

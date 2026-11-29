@@ -1,7 +1,7 @@
 **Case and dockets:** Barnhart v. Walton; No. 00-1937
 **Event and date:** Merits decision; 2002-03-27
 **Result:** Reversed and remanded, 9–0.
-**Version / lineage:** Original adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Event, record and source limits
 

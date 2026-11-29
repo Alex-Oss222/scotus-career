@@ -85,7 +85,7 @@ The following frozen reconciliation is incorporated without changing any Associa
 
 **Case and docket:** Arkansas v. Farm Credit Services of Central Arkansas, No. 95-1918.
 **Event and cutoff:** June 2, 1997; argued April 21, 1997.
-**Status:** Immutable reconciliation handoff. All eight substantive independent commitments are preserved. The clean calendar addendum corrects the argument date; this file makes no claim of a Git commit.
+**Status:** Immutable reconciliation handoff. All eight substantive independent commitments are preserved. The clean calendar addendum corrects the argument date.
 
 #### Authorized inputs and source verification
 
@@ -128,7 +128,7 @@ The May 27 delta introduces no change to the Tax Injunction Act or the Farm Cred
 
 #### Validation result
 
-Eight participating Associates and A/B/C component commitments are accounted for; all remain supported at their recorded operative level. The complete comparator writing and syllabus were read, their lineup reconciled and the argument-date discrepancy corrected through a clean additive handoff. No historical authorship or final Court vote is assigned; no substantive departure or unresolved source limitation prevents assembly at this scope. The accompanying receipt hashes the frozen inputs and this output. This handoff is immutable on delivery; the operator performs any later Git preservation.
+Eight participating Associates and A/B/C component commitments are accounted for; all remain supported at their recorded operative level. The complete comparator writing and syllabus were read, their lineup reconciled and the argument-date discrepancy corrected through a clean additive handoff. No historical authorship or final Court vote is assigned; no substantive departure or unresolved source limitation prevents assembly at this scope. The accompanying receipt hashes the frozen inputs and this output. This handoff is immutable on delivery.
 
 
 ## Sources and validation status

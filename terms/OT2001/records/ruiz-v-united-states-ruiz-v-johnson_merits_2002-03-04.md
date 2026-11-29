@@ -1,7 +1,7 @@
 **Case and dockets:** Ruiz v. United States (Ruiz v. Johnson); Fifth Circuit No. 99-20228; 243 F.3d 941; no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-03-04; October Term 2001, chunk 3.
 **Result:** Affirmed 9–0 at the reviewed legal scope, with completed-June and mandate qualifications.
-**Version / lineage:** Original decision after renewed neutral preparation resolved the earlier posture hold. No earlier adjudication of this matter is replaced. Pre-finalization review corrected the Rouse citation caption and an internal freeze link; no vote, rule or remedy changed.
+**Version / lineage:** Original decision.
 
 ## Channel, participation, sources and entering law
 

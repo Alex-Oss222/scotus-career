@@ -1,7 +1,7 @@
 **Case and dockets:** Jeffries v. Harleston; Second Circuit No. 93-7876; no separate Supreme Court docket assigned.
 **Event and date:** Plenary merits decision on authorized submission, 1997-11-17; October Term 1997.
 **Result:** Appellate judgment vacated and case remanded, 6–3 as to vacatur; the bounded mandate commands five votes. Stone-Zsela would require a limited new trial on his different substantive rule.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

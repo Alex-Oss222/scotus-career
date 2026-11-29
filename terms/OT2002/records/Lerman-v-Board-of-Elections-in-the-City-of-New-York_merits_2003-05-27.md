@@ -1,7 +1,7 @@
 **Case and dockets:** Lerman v. Board of Elections in the City of New York; lower judgment 232 F.3d 135.
 **Event and date:** October Term 2002; plenary merits decision; 2003-05-27.
 **Result:** Condition-specific facial invalidation affirmed and remanded, 9–0.
-**Version / lineage:** Original event; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, sources and status
 

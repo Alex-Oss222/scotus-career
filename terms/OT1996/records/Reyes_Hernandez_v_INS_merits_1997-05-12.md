@@ -1,7 +1,7 @@
 **Case and dockets:** Reyes-Hernandez v. INS; Seventh Circuit No. 95-3677, 89 F.3d 490; Supreme Court docket unassigned.
 **Event and date:** Merits decision — 1997-05-12; October Term 1996, chunk 8.
 **Result:** Affirm the judgment denying the petition for review, 6–3; dissenters would vacate and direct jurisdictional dismissal.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -29,7 +29,7 @@ Preintegration drafting refinement: the section 309(c)(2) and (3) exception pred
 
 Research cutoff May 12, 1997. The full lower-court opinion was verified during neutral preparation and reconciliation; it supports the reasons and procedural history, not a fictional Supreme Court comparator. Enacted statutory copies supply precise timing, subject and exception text. No specific defense, additional conviction, agency election, reopening, waiver, habeas adequacy or execution fact is invented. The frozen independent and reconciliation analyses preserve each Justice's own Landgraf/Felker/Yang basis. There is no historical Supreme Court disposition from which this event departs; the changed statutory date from the lower-court comparator requires the separately reasoned IIRIRA threshold.
 
-Assembly checks completed: nine participants; eight §242(g) rationale joins plus Stone's result-only agreement; six review/eligibility/merits joins versus three jurisdictional vacatur votes; two merits challenges receive distinct operative rules; no dissenting conditional merits view inflates the majority. The exact statutory corrections and §440(f) limitation were read. Each controlling explanation is below 350 words; the full holdings are duplicated unchanged below. Durable file written October 13, 2026; coordinated workspace and term-check integration remain pending with the root operator. No Git provenance verification is claimed.
+Assembly checks completed: nine participants; eight §242(g) rationale joins plus Stone's result-only agreement; six review/eligibility/merits joins versus three jurisdictional vacatur votes; two merits challenges receive distinct operative rules; no dissenting conditional merits view inflates the majority. The exact statutory corrections and §440(f) limitation were read. Each controlling explanation is below 350 words; the full holdings are duplicated unchanged below. Durable file written October 13, 2026; coordinated workspace and term-check integration remain pending with the root operator.
 
 ## Controlling holdings
 

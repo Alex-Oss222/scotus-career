@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Oakland Cannabis Buyers' Cooperative, No. 00-151; historical record citation, 532 U.S. 483.
 **Event and date:** Merits decision; 2001-05-14; OT2000 chunk 5.
 **Result:** Reverse and remand, 8–0 among participants; distributor medical-necessity exemption unavailable in statute or equivalent equity.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

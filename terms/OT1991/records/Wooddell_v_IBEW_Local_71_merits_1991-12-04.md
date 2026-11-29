@@ -16,7 +16,7 @@
 
 ## Stone
 
-- Section II version 1 is approved by direct user instruction. Stone votes to reverse both components and joins the Court's opinion.
+- Section II is approved by direct user instruction. Stone votes to reverse both components and joins the Court's opinion.
 - Fixed limits: jury entitlement attaches only to legal damages issues; equitable relief remains separately tried. Section 301 reaches the qualifying interunion constitution described, not every local bylaw or internal dispute. Liability, breach, defenses, and amount remain open.
 - Only compatible wording and a full join were used.
 

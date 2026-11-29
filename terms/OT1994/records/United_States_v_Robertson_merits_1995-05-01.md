@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Robertson, No. 94-251.
 **Event and date:** Merits decision, 1995-05-01; October Term 1994, chunk 5.
 **Result:** Reverse the Ninth Circuit’s commerce-based reversal of Count Six and remand for remaining appellate proceedings, 9–0.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, posture and scope
 
@@ -90,7 +90,7 @@ The May 1 stopped matter is now completed as an expressly authorized initial adj
 
 ### Scoped stages and reconciliation
 
-Fresh independent modeling received neutral materials and lawful public entering law, preserving [eight provisional commitments](../freeze/OT_1994CHUNK5_ROBERTSON_VERIFIED_COMMITMENTS.md) before comparator exposure. Fresh [historical reconciliation](../freeze/OT_1994CHUNK5_ROBERTSON_VERIFIED_RECONCILED.md) received that freeze, neutral/source materials and comparator without Robertson’s Stone supplement. Root is the exposed control and assembly context, not either independent stage. General model knowledge is not claimed erased. File preservation is durable; Git freeze commits are deferred under the user’s prohibition.
+Fresh independent modeling received neutral materials and lawful public entering law, preserving [eight provisional commitments](../freeze/OT_1994CHUNK5_ROBERTSON_VERIFIED_COMMITMENTS.md) before comparator exposure. Fresh [historical reconciliation](../freeze/OT_1994CHUNK5_ROBERTSON_VERIFIED_RECONCILED.md) received that freeze, neutral/source materials and comparator without Robertson’s Stone supplement. Root is the exposed control and assembly context, not either independent stage. General model knowledge is not claimed erased. File preservation is durable.
 
 The provisional model reserved attribution of retained output and proposed an independently sufficient procurement/work rule. Reconciliation expressly repaired that unsupported case-specific reservation after testing the complete historical unanimous cumulative application. No changed factual or Justice-specific legal premise justified eight attribution departures: actual Lopez and Harris reject remote or generalized substitutes, not proved current mine-output movement. The original freeze remains unchanged; the second freeze identifies the repair. Assembly adopts only the reconciled cumulative ground, not the provisional independent-sufficiency alternative. No circulation change after reconciliation is needed.
 
@@ -113,7 +113,7 @@ Each associate’s two-path test, strongest counterargument and narrower positio
 
 Stone is in the secure nine-Justice judgment and cumulative-rule majority and assigns. Fit controls: Breyer’s authored actual Allied-Bruce opinion makes him well suited to distinguish actual multistate transactions from remote-history and effects formulations and write the usable statutory rule, factual application and limited appellate remedy. Expansion is unnecessary: no bargain, indispensable fifth vote or cross-ground majority is needed. All eight frozen associates already directly support this ground. Institutional anonymity is not substituted for the fit inquiry; workload is not a deciding premise. Breyer writes the Opinion of the Court with the other eight joining. No fictional conference or draft history is supplied.
 
-Every final join excludes aggregate-effects adjudication, export-sale findings, an exact export fraction, universal owner attribution and unconditional reinstatement. Stone’s complete core is preserved. The eleven public blocks, named vote and joins, effective-date placement, unchanged earlier entries and coordinated workspace are checked in [completion validation](../freeze/OT_1994CHUNK5_ROBERTSON_COMPLETION_VALIDATION.md). Existing operator issues affecting other matters are not reported resolved. Git-object checks and repository commitment remain deferred; no Git command is run. This durable Record is applied as May 1 law upon completion of those checks.
+Every final join excludes aggregate-effects adjudication, export-sale findings, an exact export fraction, universal owner attribution and unconditional reinstatement. Stone’s complete core is preserved. The eleven public blocks, named vote and joins, effective-date placement, unchanged earlier entries and coordinated workspace are checked in [completion validation](../freeze/OT_1994CHUNK5_ROBERTSON_COMPLETION_VALIDATION.md). Existing operator issues affecting other matters are not reported resolved. This durable Record is applied as May 1 law upon completion of those checks.
 
 ## Public Projection
 

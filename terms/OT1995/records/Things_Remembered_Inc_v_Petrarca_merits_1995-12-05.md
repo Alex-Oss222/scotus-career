@@ -1,7 +1,7 @@
 **Case and dockets:** Things Remembered, Inc. v. Petrarca, No. 94-1530; 516 U.S. 124; October Term 1995.
 **Event and date:** Merits decision — 1995-12-05.
 **Result:** Affirm the Sixth Circuit appellate-jurisdiction dismissal, 9–0; covered-remand restriction applies notwithstanding bankruptcy removal.
-**Version / lineage:** Initial assembly of this distinct chunk 2 event from frozen reconciled commitments and the approved Stone supplement; supersedes no adjudication. File preservation only; repository verification and commitment remain for the operator under the user's no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation, entering law and Stone
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Board of Education of Kiryas Joel Village School District v. Grumet; Nos. 93-517, 93-527 and 93-539; 512 U.S. 687.
 **Event and date:** Merits decision; 1994-06-27; October Term 1993, chunk 8; argued March 30, 1994.
 **Result:** Affirm federal invalidation of Chapter 748 in all three dockets, 7–2; deliberate denominational allocation of general civil authority has five direct supporters, and the particular-benefit/equal-treatment ground has six.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable scoped handoffs support assembly; operator Git verification and commitment remain pending under the current no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, threshold, participation and chronology
 
@@ -153,7 +153,7 @@ The scoped NEUTRAL_B section 88, SOURCE_NEUTRAL_B_EARLY Kiryas portion and NEUTR
 
 The official 512 U.S. 687 report supplies the complete act at 693 n.1, historical chronology, posture and reported program facts. The Court of Appeals judgment, 81 N.Y.2d 518, 618 N.E.2d 94, supplies the federal disposition and reservation; Wieder supplies state-law educational discretion as source-qualified above. The recovered No. 93-517 petition establishes the express Lemon-replacement request but not an expanded in-world review order. A complete original state session-law scan, all companion briefs and new placement records remain unexhausted; no final ground depends on filling those gaps.
 
-The companion ASSEMBLY_KIRYAS_VOTES.json and ASSEMBLY_KIRYAS_VALIDATION.md verify the nine participants, identical docket dispositions, five- and six-Justice rationale coalitions, independent grounds, explanation depths, exact internal/public Holdings identity and eleven public blocks. No stopped matter remains at this bounded scope. No Git command executed, and no source, brief, foundation, state, earlier Record, workspace or public output was edited. Root integration of ledger, manifest, continuity, neutral projection and final term check remains pending, as does operator Git verification and commitment; this file does not claim those steps occurred.
+The companion ASSEMBLY_KIRYAS_VOTES.json and ASSEMBLY_KIRYAS_VALIDATION.md verify the nine participants, identical docket dispositions, five- and six-Justice rationale coalitions, independent grounds, explanation depths, exact internal/public Holdings identity and eleven public blocks. No stopped matter remains at this bounded scope. No source, brief, foundation, state, earlier Record, workspace or public output was edited. Root integration of ledger, manifest, continuity, neutral projection and final term check remains pending; this file does not claim those steps occurred.
 
 ## Public Projection
 

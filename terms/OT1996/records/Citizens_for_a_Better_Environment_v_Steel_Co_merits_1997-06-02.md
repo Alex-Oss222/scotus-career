@@ -1,7 +1,7 @@
 **Case and dockets:** Citizens for a Better Environment v. Steel Co.; Seventh Circuit No. 96-1136, 90 F.3d 1237.
 **Event and date:** Plenary merits decision, 1997-06-02.
 **Result:** Vacated and remanded with instructions to direct dismissal, 9–0; six adopt Article III nonredressability, three a statutory ground. Five join the qualified jurisdiction-first holding.
-**Version / lineage:** Original adjudication of inventory matter 107 in chunk 10; durable Record prepared for operator verification and commitment. No superseded adjudication or repository-commit claim.
+**Version / lineage:** Original decision.
 
 ## Event, participation and source status
 

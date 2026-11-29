@@ -1,7 +1,7 @@
 **Case and dockets:** Hamdi v. Rumsfeld; No. 03-6696; 542 U.S. 507.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 113.
 **Result:** Fourth Circuit judgment vacated and remanded for meaningful status adjudication, 6–3; two dissenters require release or the specified criminal-process or suspension alternative; one would affirm.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

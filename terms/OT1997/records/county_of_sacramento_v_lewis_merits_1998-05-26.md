@@ -1,7 +1,7 @@
 **Case and dockets:** County of Sacramento v. Lewis, No. 96-1337.
 **Event and date:** Plenary merits decision, 1998-05-26; argued 1997-12-09; October Term 1997, chunk 9.
 **Result:** Reverse the Ninth Circuit's reviewed ruling against Deputy Smith, 9–0; return for proceedings consistent with termination of the reviewed federal individual claim.
-**Version / lineage:** Original decision record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -50,7 +50,7 @@ The controlling-holding section is the complete Holdings block in the Public Pro
 
 Research cutoff: May 26, 1998; immunity notice cutoff: May 22, 1990. The full lower opinion in `research/lower/lewis_v_sacramento_cap.txt` supplies the procedural scope, favorable record, unintended collision and lower-court notice analysis. The neutral packet and exact annex supply the inherited component rules; the authorized entering slice supplies actual Glucksberg. The reconciler records full official historical-opinion review, including all five separate writings. No original merits briefs or appendix are asserted to have been independently recovered. No new motive, causal finding, serious underlying offense, factual concession, damages entitlement or lower hearing is invented.
 
-Internal validation: the nine judgment votes reconcile to six contextual-framework joins, two distinct merits votes and one immunity-only vote. All supported record assumptions, Stone's full contextual join, objective-method limits, separate-law notice date, excluded claims and operative remedy have been checked. The actual-table recount contains 77 earlier counted opinions; this lead adds one. No constitutional finding rests on postconduct notice and no historical universal Glucksberg premise is imported. The eleven blocks preserve each writing and its actual joins; the controlling explanation is under 350 words. This file is the durable Record; no Git commitment is asserted. Coordinated workspace projection and global chunk checks remain for integration.
+Internal validation: the nine judgment votes reconcile to six contextual-framework joins, two distinct merits votes and one immunity-only vote. All supported record assumptions, Stone's full contextual join, objective-method limits, separate-law notice date, excluded claims and operative remedy have been checked. The actual-table recount contains 77 earlier counted opinions; this lead adds one. No constitutional finding rests on postconduct notice and no historical universal Glucksberg premise is imported. The eleven blocks preserve each writing and its actual joins; the controlling explanation is under 350 words. This file is the durable Record. Coordinated workspace projection and global chunk checks remain for integration.
 
 ## Public Projection
 

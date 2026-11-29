@@ -1,7 +1,7 @@
 **Case and dockets:** Allied-Bruce Terminix Cos. v. Dobson; No. 93-1001.
 **Event and date:** Merits decision, 1995-01-18; October Term 1994, chunk 2.
 **Result:** Alabama Supreme Court reversed and remanded, 7–2; Scalia and Thomas would affirm on state-court nonapplication.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. File preserved under the user's no-Git instruction; no Git operation or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -58,7 +58,7 @@ Research cutoff: immediately before January 18, 1995. Pre-decision statutory and
 
 Chronology validation: the actual public-law supplement `entering-law/OT_1994CHUNK2_EFFECTIVE_BEFORE_1995-01-18.md` was read and compared before Record preservation. Tome, effective January 10, construes Rule 801(d)(1)(B)'s premotive condition and preserves separate admission and error-review requirements; Young, effective January 17, supplies a claim-specific ministerial-selection defense and distinguishes merits from substantial-federal-question jurisdiction. Neither changes the ADA, National Bank Act, FAA, participation, established merits route, record or available remedy here. Neither creates a general evidentiary, contractual or agency rule altering the frozen alternatives. Stone's fixed core likewise encounters no material changed premise. The frozen positions therefore stand without a clean-stage return. These uncoordinated January 18 matters use the common pre-January-18 baseline. No Asgrow, Mezzanatto, Wolens, NationsBank or Allied-Bruce decision of January 18 supplies entering law to another. The date is an adopted merits-event scheduling premise, not an imported historical grant or poll.
 
-Preservation and validation: assembly has checked the actual earlier-effective public law, fixed-core compatibility, source bounds, component vote arithmetic, final joins and exact holding/projection identity. The authoritative file is preserved under records with its natural filename on September 28, 2026, for operator incorporation with legal effect January 18, 1995. Exact component vote, opinion-join and controlling-coalition arithmetic is recorded in freeze/OT_1994CHUNK2_VOTES_B.json. No term-wide check, ledger rebuild, manifest rebuild, Render Input generation, repository commit or current-workspace update is claimed by this assembly. Parent/operator validation and those coordinated projections remain required before declaring the chunk complete. No Git command or Git-dependent script was run.
+Preservation and validation: assembly has checked the actual earlier-effective public law, fixed-core compatibility, source bounds, component vote arithmetic, final joins and exact holding/projection identity. The authoritative file is preserved under records with its natural filename on September 28, 2026, for operator incorporation with legal effect January 18, 1995. Exact component vote, opinion-join and controlling-coalition arithmetic is recorded in freeze/OT_1994CHUNK2_VOTES_B.json. No term-wide check, ledger rebuild, manifest rebuild, Render Input generation or current-workspace update is claimed by this assembly. Parent/operator validation and those coordinated projections remain required before declaring the chunk complete.
 
 ## Controlling holdings
 

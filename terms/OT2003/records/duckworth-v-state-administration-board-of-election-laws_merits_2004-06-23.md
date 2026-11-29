@@ -1,7 +1,7 @@
 **Case and dockets:** Duckworth v. State Administration Board of Election Laws; judgment below, 332 F.3d 769.
 **Event and date:** Merits decision; 2004-06-23; October Term 2003, chunk 8, matter 105.
 **Result:** Vacated and remanded unanimously for the three-judge district court required by §2284.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -151,11 +151,11 @@ The historical per curiam relied on twenty-six prior denials and the supposed fa
 
 ## Source integrity and validation status
 
-Research cutoff: 1997-06-09. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented. No Git operation or commit is represented.
+Research cutoff: 1997-06-09. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented.
 
 The April 25, 1997 petition and attachments supply the February 27 appellate order and the petition's process and injury allegations. Supreme Court Rules 33.1, 35.3–4, 38 and 39 govern the distinct filing questions. The present ruling assumes financial eligibility and does not determine the contents or sufficiency of the financial declaration. The allegations remain allegations; the Court makes no merits findings.
 
-Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks; repository commitment and Git verification remain for the operator.
+Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks.
 
 ## Controlling holdings
 

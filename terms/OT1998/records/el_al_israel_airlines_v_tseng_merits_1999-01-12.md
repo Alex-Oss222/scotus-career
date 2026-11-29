@@ -41,7 +41,7 @@ Research cutoff: January 12, 1999. The frozen C_NEUTRAL packet supports dates, r
 
 The no-willfulness determination is a finding; the preservation objection is disputed advocacy. The Court's factual ground assumes availability without deciding preservation. No new willfulness fact, concession, factual reconstruction or recovered-document claim is made. The genuine unresolved Article 25 issues do not prevent the supported disposition. Sources were consulted through their scoped handoffs; no new complete merits-brief audit is represented.
 
-Assembly checks completed: fixed-core comparison, distinct judgment/rationale counts, partial-join compatibility, remedy matching and public/private separation. No material Associate commitment changes after reconciliation. The final assignment and preceding-event check appear below. This Record is durably written for current-term use. Final link and term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md; no Git operation or commit-reference verification is claimed.
+Assembly checks completed: fixed-core comparison, distinct judgment/rationale counts, partial-join compatibility, remedy matching and public/private separation. No material Associate commitment changes after reconciliation. The final assignment and preceding-event check appear below. This Record is durably written for current-term use. Final link and term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md.
 
 ## Adaptive audit annex
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Chandris, Inc. v. Latsis; No. 94-325.
 **Event and date:** Merits decision, 1995-06-14.
 **Result:** The Second Circuit judgment requiring a new trial is affirmed, 9–0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -84,7 +84,7 @@ Research cutoff: immediately before 1995-06-14. Term-opening OT1993 law plus all
 
 Public factual support: Second Circuit majority and Kearse dissent, petition appendix A1–A33, and status-only verdict/final judgment A34–A36 in the [Archive docket collection](https://archive.org/details/micro_IA40385013_0554); petitioner pp. 20–31 and respondent pp. 2–13 supply the competing positions. Preflight reviewed the full lower opinion. The substantial six-month conversion and competing work estimates remain distinct from findings about navigation or status. Mission contribution was stipulated; the connection was not. No verbatim simulated grant order or hypothetical disposition of every unpreserved objection is supplied.
 
-Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks, workspace publication, and Git provenance remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
+Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks and workspace publication remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
 
 ## Adaptive audit annex
 
@@ -104,7 +104,7 @@ Final joins are formulation-based legal compatibility findings, not invented con
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

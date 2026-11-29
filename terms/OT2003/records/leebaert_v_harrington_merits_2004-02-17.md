@@ -1,7 +1,7 @@
 **Case and dockets:** Leebaert v. Harrington; judgment below, 332 F.3d 134 (2d Cir. 2003).
 **Event and date:** MERITS; 2004-02-17; October Term 2003.
 **Result:** Federal judgment affirmed; state-law dismissal without prejudice preserved, 9–0.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

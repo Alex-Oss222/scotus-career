@@ -1,7 +1,7 @@
 **Case and dockets:** Krislov v. Rednour; Seventh Circuit No. 99-3801, 226 F.3d 851.
 **Event and date:** Merits decision; 2003-06-02; October Term 2002, chunk 11, item 139.
 **Result:** Affirmed; geographic invalidations 9–0, eligible-resident enrollment invalidation and full injunction 7–2.
-**Version / lineage:** Original decision from frozen chunk 11 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Assembly scope, chronology and source status
 

@@ -1,7 +1,7 @@
 **Case and dockets:** In re Sealed Case; No. 98-93; judgment below, 148 F.3d 1073.
 **Event and date:** merits decision, 1999-04-13; October Term 1998.
 **Result:** Affirmed, 9–0; no protective-function privilege recognized.
-**Version / lineage:** Original adjudication; supersedes no completed event. Frozen preparation handoffs below establish stage lineage. No Git command or repository commitment is claimed; verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, reach, record and entering law
 

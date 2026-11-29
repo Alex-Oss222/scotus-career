@@ -1,7 +1,7 @@
 **Case and dockets:** Haddle v. Garrison, No. 97-1472; reported at 525 U.S. 121.
 **Event and date:** Merits decision, 1998-12-14; October Term 1998, chunk 2.
 **Result:** Eleventh Circuit judgment reversed and remanded, 9–0; loss of at-will employment may constitute the statutory injury alleged under the federal-witness portion of §1985(2).
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and lawful channel
 
@@ -112,7 +112,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual earlier Records through Parker were checked. Wright preserves an independent statutory claim against an inferred forum waiver, but creates no constitutional-entitlement prerequisite for section 1985 injury. Rembert's fraud-intent conditions and Parker's distinct lien and reaffirmation rights do not displace the federal-witness provision's own interference and injury terms. The preclusion, standing, equal-protection and Fourth Amendment decisions likewise supply no contrary statutory element. Coleman, although entered earlier on the same date for accounting, is an independent summary habeas event and supplies no entering law here; it adds no counted lead. All alleged conspiracy facts remain allegations, and capacity, prohibited purpose, causation, defenses and damages remain undecided as frozen.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Reno v. Condon; No. 98-1464
 **Event and date:** Plenary merits decision, 2000-01-12; October Term 1999, chunk 2.
 **Result:** Fourth Circuit judgment reversed and remanded, 9–0; facial injunction dissolved and judgment for the United States directed on the Commerce Clause and structural challenge.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -90,7 +90,7 @@ All eight Associates retain the independently chosen reversal and common grounds
 
 Sources: the frozen January 12 neutral packet/clarifications/CLEAN extracts; fresh interstate-use validation and its mechanically copied objective supplement; the focused entering-law slice; source-admission Record for section 350; two-case frozen commitments/reconciliation; the no-Stone mandate validation; and approved scoped Stone supplement. Official 528 U.S. 141 supplies docket, argument, decision date, lower dispositions, statutory description and objective market recitation; the enacted public law supplies exact transition. Reconciliation separately read the complete official opinion and footnotes. Assembly claims no independent recovery of all underlying merits briefs or appendix.
 
-Manual checks completed: route and question, all nine seated at argument/decision, both component grounds and common 9–0 remedy, nine full joins, exact statutory transition/no assumed session, Stone compatibility, every Associate's remedy compatibility, actual lead counts including newly committed Martinez, eligibility/pool and fit/self-assignment comparison. Computational prewrite checks verify opening labels, eleven public blocks in order, exact internal/public holding identity, ordinary explanation ceilings, local-link resolution, public/private separation and filename. The assembly check JSON preserves results; workspace/ledger/manifest and final term checks remain parent-owned integration. Durable file handoff asserts no Git operation or completed repository validation.
+Manual checks completed: route and question, all nine seated at argument/decision, both component grounds and common 9–0 remedy, nine full joins, exact statutory transition/no assumed session, Stone compatibility, every Associate's remedy compatibility, actual lead counts including newly committed Martinez, eligibility/pool and fit/self-assignment comparison. Computational prewrite checks verify opening labels, eleven public blocks in order, exact internal/public holding identity, ordinary explanation ceilings, local-link resolution, public/private separation and filename. The assembly check JSON preserves results; workspace/ledger/manifest and final term checks remain parent-owned integration. Durable file handoff asserts no completed repository validation.
 
 ## Public Projection
 

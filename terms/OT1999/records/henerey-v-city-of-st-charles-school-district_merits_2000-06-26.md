@@ -49,7 +49,7 @@ Final join test: O'Connor, Scalia, Kennedy and Thomas each accept the actual war
 
 Research cutoff is June 26, 2000 for merits, with April 1997 retained for unadjudicated immunity notice. The official complete fourteen-page lower opinion supports the described facts and competing inferences; no complete KJ-R, exact damages prayer or unrecited trial testimony is claimed. The public partial dissent preserves all four Justices' actual-ground and sanction views, defendant-specific limits and noncontrolling status. No institutional, roster or allotment change occurs.
 
-The Record enters current-term projections on writing and validation; no repository commit or Git verification is claimed. Earlier adjudications remain unchanged. Required tool and content checks are recorded in the Run validation, including full-participation arithmetic, partial joins, assignment count, source limits and explanation lengths.
+The Record enters current-term projections on writing and validation. Earlier adjudications remain unchanged. Required tool and content checks are recorded in the Run validation, including full-participation arithmetic, partial joins, assignment count, source limits and explanation lengths.
 
 ## Adaptive audit annex
 

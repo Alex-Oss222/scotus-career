@@ -1,7 +1,7 @@
 **Case and dockets:** Albright v. Oliver; No. 92-833.
 **Event and date:** Merits decision; 1994-01-24; OT1993.
 **Result:** Seventh Circuit affirmed, 7–2; dismissal of the presented substantive-due-process claim stands; no opinion supplies a controlling rationale.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -47,7 +47,7 @@ Stevens dissents, joined by Blackmun. They would permit development of a due-pro
 
 ## Adaptive audit annex
 
-Frozen sources: [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md), [clean Albright addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ALBRIGHT_NEUTRAL_ADDENDUM.md) and [A2 unaffected reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md), read before Stone. Neutral and reconciliation contexts were physically separate with the specified withheld files absent. File freezes are durable; Git commitment is not claimed.
+Frozen sources: [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md), [clean Albright addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ALBRIGHT_NEUTRAL_ADDENDUM.md) and [A2 unaffected reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md), read before Stone. Neutral and reconciliation contexts were physically separate with the specified withheld files absent. File freezes are durable.
 
 | Justice | Frozen ground and historical reconciliation | Final join, barrier and minimum condition |
 |---|---|---|
@@ -64,7 +64,7 @@ The neutral two-path test compared confined affirmance with reversal for affirma
 
 ## Sources, cutoff and validation status
 
-Research cutoff immediately before January 24, 1994; modern retrieval September 27, 2026 is provenance only. [Official complete report](https://www.loc.gov/item/usrep510266/) and its [local text](../freeze/chunk2-sources/Albright-510-266.txt), together with [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md), support dates, lower judgment, allegations and preservation. The report was read in full; original briefs, complete trial materials and the full lower-court record were not independently obtained. No missing findings or quotations are supplied. Assignment and final compatible topology are Engine inferences, not historical source facts. Assembly checks establish nine participants, seven/two judgment arithmetic, four/two/one nonnested affirming rationales, preserved Stone scope and all eight frozen non-Stone positions. The record awaits root deterministic term validation and coordinated workspace application. Effective law date is January 24, 1994 upon validated application; no Git/history validation is certified.
+Research cutoff immediately before January 24, 1994; modern retrieval September 27, 2026 is provenance only. [Official complete report](https://www.loc.gov/item/usrep510266/) and its [local text](../freeze/chunk2-sources/Albright-510-266.txt), together with [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md), support dates, lower judgment, allegations and preservation. The report was read in full; original briefs, complete trial materials and the full lower-court record were not independently obtained. No missing findings or quotations are supplied. Assignment and final compatible topology are Engine inferences, not historical source facts. Assembly checks establish nine participants, seven/two judgment arithmetic, four/two/one nonnested affirming rationales, preserved Stone scope and all eight frozen non-Stone positions. The record awaits root deterministic term validation and coordinated workspace application. Effective law date is January 24, 1994 upon validated application.
 
 ## Public Projection
 

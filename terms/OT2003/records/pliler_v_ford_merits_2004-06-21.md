@@ -1,7 +1,7 @@
 **Case and dockets:** Pliler v. Ford; No. 03-221; 542 U.S. 225.
 **Event and date:** Merits; 2004-06-21; October Term 2003.
 **Result:** Repeated-claim dispositions vacated and remanded, 7–2; independent new-claim branches preserved, 9–0; controlling notice and defined equitable rules have five direct joins.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

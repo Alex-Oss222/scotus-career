@@ -1,7 +1,7 @@
 **Case and dockets:** Waters v. Churchill; No.92-1450; 511 U.S.661.
 **Event and date:** Merits decision; 1994-05-31.
 **Result:** Vacate and remand, 7–2; defendants' summary judgment remains set aside; fractured rationales.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation QA clarifies that personal immunity is considered only if necessary and keeps the common remand explanation within shared reasoning; no vote, holding scope or disposition changes; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_WATERS_QUALIFICATION.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and entering law
 
@@ -19,7 +19,7 @@ Stone, in the seven-Justice vacatur majority, assigns O'Connor the opinion annou
 
 ## Sources and validation
 
-The source context read the complete official 511 U.S.661–699 report, relevant lower-court material and complete prior Pickering, Mt. Healthy, Givhan, Connick and Rankin reports. Sanitized facts and prior-authority attributions traveled separately to the clean model. Reconciliation corrected Kennedy's unsupported objective-care join and the unsupported reservations of the three objective-care associates on the unchanged completed investigation and reported-account application. Those are preassembly corrections to provisional commitments, not adjudication revisions. The source context remained Stone-free. No full trial transcript or finding of a witness's ultimate truthfulness is claimed. All Git work is deferred; this initial Record awaits coordinated chunk validation.
+The source context read the complete official 511 U.S.661–699 report, relevant lower-court material and complete prior Pickering, Mt. Healthy, Givhan, Connick and Rankin reports. Sanitized facts and prior-authority attributions traveled separately to the clean model. Reconciliation corrected Kennedy's unsupported objective-care join and the unsupported reservations of the three objective-care associates on the unchanged completed investigation and reported-account application. Those are preassembly corrections to provisional commitments, not adjudication revisions. The source context remained Stone-free. No full trial transcript or finding of a witness's ultimate truthfulness is claimed. This initial Record awaits coordinated chunk validation.
 
 ## Controlling holdings
 

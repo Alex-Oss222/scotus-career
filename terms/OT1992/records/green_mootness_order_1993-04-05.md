@@ -1,6 +1,6 @@
 # Canonical Decision Record — United States v. Green
 
-October Term 1992. Effective date: 1993-04-05. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-04-05. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1257 review of the state or D.C. high-court judgment
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 vacates only the grant and dismisses the petition as moot, expressly excluding lower-judgment vacatur, conviction abatement and any interrogation holding. Verified March 24 death satisfies the approved premise. Internally concurs in the procedural action; no published individual tally or separate statement. No standing fallback used.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. The approved position vacates only the grant and dismisses the petition as moot, expressly excluding lower-judgment vacatur, conviction abatement and any interrogation holding. Verified March 24 death satisfies the approved premise. Internally concurs in the procedural action; no published individual tally or separate statement. No standing fallback used.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

@@ -187,7 +187,7 @@ Only the district's Title IX judgment is within this appeal. Neither disposition
 
 **Matter and cutoff:** Gebser v. Lago Vista Independent School District, No. 96-1866; June 22, 1998.
 
-**Scope:** Engine §3.C clarification of the independently reconciled positions of Stevens, Souter, Ginsburg and Breyer. It addresses only whether their frozen legal-error grounds and requested further proceedings support formal reversal with remand as well as the frozen formulation of vacatur with remand. No merits position is remodeled, no additional rationale join is supplied, and no private Stone material or proposed assembly was received. Existing runtime and freeze files remain unchanged. No Git command was used.
+**Scope:** Engine §3.C clarification of the independently reconciled positions of Stevens, Souter, Ginsburg and Breyer. It addresses only whether their frozen legal-error grounds and requested further proceedings support formal reversal with remand as well as the frozen formulation of vacatur with remand. No merits position is remodeled, no additional rationale join is supplied, and no private Stone material or proposed assembly was received. Existing runtime and freeze files remain unchanged.
 
 ## Conclusion and precise judgment
 

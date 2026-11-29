@@ -1,7 +1,7 @@
 **Case and dockets:** United Dominion Industries, Inc. v. United States; No. 00-157; 532 U.S. 822.
 **Event and date:** Merits decision; 2001-06-04; October Term 2000, chunk 7.
 **Result:** Reversed and remanded, 8–1.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event and Chronology
 

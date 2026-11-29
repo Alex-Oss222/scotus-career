@@ -1,7 +1,7 @@
 **Case and dockets:** State Oil Co. v. Khan, No. 96-871.
 **Event and date:** Plenary merits decision, 1997-11-04; argued 1997-10-07; October Term 1997.
 **Result:** Antitrust disposition vacated and remanded for rule-of-reason review; separate state-contract dismissal undisturbed.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

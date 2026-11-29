@@ -1,7 +1,7 @@
 **Case and dockets:** Minnesota Laws 1996, chapter 419, S.F. No. 2720; conditional simultaneous-nomination legislation.
 **Event and date:** Admitted noncase enactment; 1996-04-02; operative election scope begins with the 1996 state primary, subject to section 10.
 **Result:** Admit the official enactment and its express suspension, expiration and revival conditions; no Supreme Court stay, judgment or statutory construction is thereby admitted.
-**Version / lineage:** Initial source admission during OT1996 chunk 7. Retrospective inventory insertion under Engine section 2 corrects an omitted noncase source and supersedes no adjudication or frozen commitment. No Git verification or commitment was performed; the operator retains those steps.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and text
 
@@ -19,7 +19,7 @@ Section 10 makes the act effective for the 1996 state primary and thereafter. It
 
 This enactment predates the April 21, 1997 cursor and was absent from the existing source inventory. Review of the 71 completed OT1996 Court-event identities and results found no adjudication of this Minnesota nomination scheme or any remedy whose legal predicate depends upon it. The election-related events in Lopez, Young v. Fordice and Chandler concern respectively California section 5 enforcement, Mississippi registration preclearance and Georgia candidate drug testing; none applies Minnesota's nomination law. FEC v. Legi-Tech concerns federal enforcement procedure. The other completed events concern different subject matter and sources. The two prior admitted sources concern federal immigration legislation. The Minnesota enactment therefore changes no completed event's entering law, participation, posture, judgment, remedy or institutional setting. It does not amend a general constitutional rule in the opening trackers. No completed Record or frozen commitment is rewritten.
 
-The pending Timmons matter is the first identified affected adjudication. Its fresh neutral packet received the source before independent modeling. The manifest receives a separate noncase-source row, not a new Court action. Authority, signature date, chapter boundary, conditional transition and scope were checked against the official source; no historical Supreme Court action has been imported. Research cutoff for application in Timmons: April 28, 1997. Repository provenance remains unverified under the no-Git instruction.
+The pending Timmons matter is the first identified affected adjudication. Its fresh neutral packet received the source before independent modeling. The manifest receives a separate noncase-source row, not a new Court action. Authority, signature date, chapter boundary, conditional transition and scope were checked against the official source; no historical Supreme Court action has been imported. Research cutoff for application in Timmons: April 28, 1997.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Adarand Constructors, Inc. v. Slater; No. 99-295
 **Event and date:** Summary merits disposition, 2000-01-12; October Term 1999, chunk 2.
 **Result:** Tenth Circuit mootness judgment reversed and remanded, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -76,7 +76,7 @@ No historical named certiorari poll or authorship is imported. Historical revers
 
 Sources: `../freeze/OT_1999CHUNK2_JAN12_NEUTRAL.md` (Adarand only); `../freeze/OT_1999CHUNK2_JAN12_NEUTRAL_CLARIFICATIONS.md`; `../freeze/OT_1999CHUNK2_JAN12_SOURCE_EXTRACTS_CLEAN.md`; fresh Adarand neutral validation; focused entering-law slice; the Adarand frozen commitments and reconciliation; and the approved scoped Stone supplement. The official report establishes date, posture and facts; entering-law authorities establish current law; final votes and joins are supported assembly determinations. Reconciliation verified the full official opinion, including footnotes, independently of the unrecovered underlying briefs.
 
-Manual checks completed: route and question, January 12 common baseline, nine participants and 9–0 threshold judgment, all nine full joins, Stone compatibility, no program-merits reach, bounded remedy, summary classification and actual prior lead rows. Computational checks before durable write verify the four opening labels, eleven ordered public blocks, identical internal/public holding text, ordinary explanation ceiling, public/private separation and natural filename. The assembly check JSON records the performed results. The Record is a durable handoff for current-state integration; parent operator owns ledger/manifest/continuity and the final term check. No final integration or Git validation is claimed here.
+Manual checks completed: route and question, January 12 common baseline, nine participants and 9–0 threshold judgment, all nine full joins, Stone compatibility, no program-merits reach, bounded remedy, summary classification and actual prior lead rows. Computational checks before durable write verify the four opening labels, eleven ordered public blocks, identical internal/public holding text, ordinary explanation ceiling, public/private separation and natural filename. The assembly check JSON records the performed results. The Record is a durable handoff for current-state integration; parent operator owns ledger/manifest/continuity and the final term check. No final integration validation is claimed here.
 
 ## Public Projection
 

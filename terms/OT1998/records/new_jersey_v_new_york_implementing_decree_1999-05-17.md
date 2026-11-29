@@ -1,7 +1,7 @@
 **Case and dockets:** New Jersey v. New York; No. 120, Original.
 **Event and date:** original implementing decree, 1999-05-17; October Term 1998.
 **Result:** Six-part boundary decree and map entered; retained jurisdiction and equal Special Master expenses; public tally undisclosed.
-**Version / lineage:** Original adjudication; supersedes no completed event. Frozen handoffs identified below establish stage lineage. Repository verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation and law entering implementation
 

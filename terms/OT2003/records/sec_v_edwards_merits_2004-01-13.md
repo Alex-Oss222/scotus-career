@@ -1,7 +1,7 @@
 **Case and dockets:** SEC v. Edwards; No. 02-1196; 540 U.S. 389.
 **Event and date:** Merits decision; 2004-01-13; October Term 2003, chunk 3.
 **Result:** Reverse and remand, 9–0, rejecting fixed return and contractual entitlement as categorical exclusions from the investment-contract definition.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

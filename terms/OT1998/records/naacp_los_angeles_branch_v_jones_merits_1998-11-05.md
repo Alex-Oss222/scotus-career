@@ -1,7 +1,7 @@
 **Case and dockets:** NAACP, Los Angeles Branch v. Jones, No. 97-1840; Ninth Circuit No. 96-56455; judgment below, 131 F.3d 1317.
 **Event and date:** Reasoned threshold decision after full merits briefing; 1998-11-05; October Term 1998, chunk 1.
 **Result:** Vacate the Ninth Circuit judgment and remand for an actual Article III standing determination before any merits ruling, 9-0; both constitutional merits components remain unadjudicated.
-**Version / lineage:** Original decision completing the previously stopped matter. The user identifies commit 6dc56753 as the chunk 1 Run preserving the Associates' freezes and commit 95515c52 as the approved October 27, 2026 Stone revision. No completed NAACP adjudication is replaced; those commit references are supplied provenance, with Git verification reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, channel and source boundaries
 
@@ -84,7 +84,7 @@ The opinion remains one signed lead after full merits briefing although the cons
 
 The source map consists of the unchanged [neutral packet](../freeze/OT_1998CHUNK1_NAACP_NEUTRAL.md), [neutral supplement](../freeze/OT_1998CHUNK1_NAACP_NEUTRAL_SUPPLEMENT.md), [commitments](../freeze/OT_1998CHUNK1_NAACP_COMMITMENTS.md), [final reconciliation](../freeze/OT_1998CHUNK1_NAACP_RECONCILED.md), refreshed Stone copy and entering-law copy. The supplement's published Ninth Circuit source supplies procedural facts; the opening authorities and earlier effective current Records supply law. The ordinary briefing premise and final assignment are simulation inferences, not recovered historical filings or author facts. No original complaint or unreported allegation is claimed read. No fresh external fact, reconstruction of a material injury, post-event authority or statutory quotation is added.
 
-Validated substantive assembly: revised Stone compatibility; unchanged eight-Associate commitments; nine participants and nine full joins; component-specific nonreach and remedy; signed opinion form and balance pool; earlier-law confirmation; and no material dependence of a later result or author. Mechanical projection, preservation and workspace checks are recorded with actual results in the linked assembly validation receipt. The Record is durably written at `records/naacp_los_angeles_branch_v_jones_merits_1998-11-05.md` and incorporated in the current-term workspace on October 27, 2026, effective November 5, 1998. No Git command or repository commit is performed; Git provenance checking and commitment remain with the operator.
+Validated substantive assembly: revised Stone compatibility; unchanged eight-Associate commitments; nine participants and nine full joins; component-specific nonreach and remedy; signed opinion form and balance pool; earlier-law confirmation; and no material dependence of a later result or author. Mechanical projection, preservation and workspace checks are recorded with actual results in the linked assembly validation receipt. The Record is durably written at `records/naacp_los_angeles_branch_v_jones_merits_1998-11-05.md` and incorporated in the current-term workspace on October 27, 2026, effective November 5, 1998.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Cabrales, No. 97-643; Eighth Circuit No. 96-3080WM, 109 F.3d 471, amended at 115 F.3d 621.
 **Event and date:** Plenary merits decision, 1998-06-01; argued April 29, 1998; October Term 1997, chunk 9.
 **Result:** Affirm dismissal of Counts II and III for improper Missouri venue, 9–0; Count I and guilt are not adjudicated.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -48,7 +48,7 @@ The Public Projection below is the complete controlling-holding section. Both su
 
 Research cutoff: June 1, 1998. The complete lower opinion and its authoritative amendment are reproduced in the neutral companion; the official section 3237 text and amendment notes establish the pertinent language before the January 1991 transactions. The verified complete official same-matter opinion supplies the comparator, not replacement evidence of current authorship or joins. No unrecovered filing establishes litigant default, omitted transport, Missouri conduct or a concession beyond the published account. The exact indictment's supported scope confines the decision.
 
-Internal validation: nine full joins and nine judgment votes on both counts; Count I excluded; all elements and actual continuing offenses preserved; no new fact or allegation. The actual-table recount gives 84 preceding counted leads; this one makes 85. The single controlling explanation is below 350 words. Exact labels and eleven Public Projection blocks preserve venue, remedy and source limits. This file is a durable Record without a Git-commit claim; coordinated workspace and global checks remain for integration.
+Internal validation: nine full joins and nine judgment votes on both counts; Count I excluded; all elements and actual continuing offenses preserved; no new fact or allegation. The actual-table recount gives 84 preceding counted leads; this one makes 85. The single controlling explanation is below 350 words. Exact labels and eleven Public Projection blocks preserve venue, remedy and source limits. This file is a durable Record; coordinated workspace and global checks remain for integration.
 
 ## Public Projection
 

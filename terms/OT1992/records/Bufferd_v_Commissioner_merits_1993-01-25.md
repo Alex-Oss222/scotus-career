@@ -24,7 +24,7 @@ The issue-specific snapshot contains 26 U.S.C. §§ 6501(a), 6501(c)(4), 6503 an
 
 ## Stone approval, fixed core and exact joins
 
-The matching Section II supplement is the user-directed jurisprudence review revision v1.1; the authorized Run supplies approval to apply its stated position, not to change it. Fixed core: affirm, preserve the individual assessment under the applicable shareholder extension, and hold that the shareholder’s own return starts the shareholder assessment period. Entity information useful in an audit does not become another taxpayer’s return. No universal entity-filing irrelevance rule is adopted; special audit and limitation statutes govern when applicable. Stone joins White’s entire opinion only at that approved scope. No separately authorized merits discretion is inferred from the absence of a labeled envelope. No clerical correction, standing fallback, new tax presumption, or separate writing is used.
+Fixed core: affirm, preserve the individual assessment under the applicable shareholder extension, and hold that the shareholder’s own return starts the shareholder assessment period. Entity information useful in an audit does not become another taxpayer’s return. No universal entity-filing irrelevance rule is adopted; special audit and limitation statutes govern when applicable. Stone joins White’s entire opinion only at that approved scope. No separately authorized merits discretion is inferred from the absence of a labeled envelope. No clerical correction, standing fallback, new tax presumption, or separate writing is used.
 
 ## Public action and judgment
 

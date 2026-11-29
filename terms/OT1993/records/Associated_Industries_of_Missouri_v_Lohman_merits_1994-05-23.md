@@ -1,7 +1,7 @@
 **Case and dockets:** Associated Industries of Missouri v. Lohman; No. 93-397; 511 U.S. 641.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** Missouri Supreme Court reversed and remanded, 9–0.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, procedure, entering law and participation
 
@@ -23,7 +23,7 @@ Reverse and remand, 9–0. Stone is in the judgment majority and assigns the Cou
 
 Research cutoff: immediately before May 23, 1994. Source support is the complete official report at https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511641/usrep511641.pdf, the source-recovery extraction OT_1993CHUNK5_SOURCE_NEUTRAL_B.md, and the actual public-law reading copies identified in OT_1993CHUNK5_NEUTRAL_VALIDATED_B.md. The source context read the full report; neutral/model contexts received the sanitized handoff. The lower-court posture, statute identifiers and stipulation are historical facts; this Court's judgment, assignment and joins are Engine adjudication. No complete Missouri statutory compilation or taxpayer-specific refund record is claimed recovered. Those limits prevent invented exemption, payment or remedial findings.
 
-This initial assembly draft is durably written, pending coordinated chunk verification. Local checks establish nine participants, nine judgment votes, eight direct controlling joins, and a distinct Blackmun judgment-only position. Each explanation is 120–200 words and the internal/public Holdings strings are identical under the writer. Required chunk-wide interface and chronology checks remain for the operator; Git execution and commit-object checks are deferred under the user's no-Git instruction. No earlier adjudication is overwritten.
+This initial assembly draft is durably written, pending coordinated chunk verification. Local checks establish nine participants, nine judgment votes, eight direct controlling joins, and a distinct Blackmun judgment-only position. Each explanation is 120–200 words and the internal/public Holdings strings are identical under the writer. Required chunk-wide interface and chronology checks remain for the operator. No earlier adjudication is overwritten.
 
 ## Controlling holdings
 

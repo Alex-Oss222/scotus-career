@@ -1,7 +1,7 @@
 **Case and dockets:** PUD No. 1 of Jefferson County v. Washington Department of Ecology; No. 92-1911; 511 U.S. 700.
 **Event and date:** Merits decision; 1994-05-31.
 **Result:** Washington Supreme Court affirmed, 7–2; minimum-flow certification condition sustained.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, posture, facts and participation
 
@@ -27,7 +27,7 @@ Stone assigns O'Connor the Court opinion as a present exercise of majority assig
 
 The separate source context read the complete official 38-page report, https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511700/usrep511700.pdf. The immutable SOURCE_NEUTRAL_PUD and SOURCE_NEUTRAL_C_COMPLETION packets establish the exact operative text and facts; COMMITMENTS_PUD and its source-validation addendum preceded comparator exposure, and RECONCILED_PUD preceded Stone exposure. The former neutral-preflight reviewer had transitioned to assembly of other matters before receiving this separate PUD assembly task, and does not claim to model or reconcile PUD independently now. The original clean C release is not changed.
 
-This initial Record is durable pending coordinated chunk checks. Local generation verifies 120–200 words per explanation and identical internal/public Holdings. Arithmetic is nine participants, seven affirmances, two reversals and seven direct joins to all seven holdings. No existing Record is overwritten. Git execution and commit-object verification remain deferred under the user's instruction.
+This initial Record is durable pending coordinated chunk checks. Local generation verifies 120–200 words per explanation and identical internal/public Holdings. Arithmetic is nine participants, seven affirmances, two reversals and seven direct joins to all seven holdings. No existing Record is overwritten.
 
 ## Controlling holdings
 

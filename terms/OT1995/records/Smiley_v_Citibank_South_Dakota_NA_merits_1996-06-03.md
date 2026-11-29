@@ -1,7 +1,7 @@
 **Case and dockets:** Smiley v. Citibank (South Dakota), N.A., No. 95-860, 517 U.S. 735; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-03; argued 1996-04-24.
 **Result:** California Supreme Court affirmed, 9–0. Souter writes; every Associate joins throughout, and Stone-Zsela joins Parts I, II, IV and VI and the judgment. Parts III-A, III-B and V have eight votes.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

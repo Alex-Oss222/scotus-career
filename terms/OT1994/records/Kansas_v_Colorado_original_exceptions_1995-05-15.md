@@ -1,7 +1,7 @@
 **Case and dockets:** Kansas v. Colorado, No. 105, Original.
 **Event and date:** Original proceeding on exceptions to the Special Master’s liability report, 1995-05-15; October Term 1994, chunk 5.
 **Result:** All seven exceptions overruled, the pumping liability and three unexcepted recommendations adopted on the stated grounds, and the original action recommitted to the Special Master for remedy; 9–0.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 
@@ -419,7 +419,7 @@ The governing text is the [Arkansas River Compact and congressional consent, 63 
 
 Earlier official water authorities include [Texas v. New Mexico, 462 U.S. 554](https://tile.loc.gov/storage-services/service/ll/usrep/usrep462/usrep462554/usrep462554.pdf), [Texas v. New Mexico, 482 U.S. 124](https://tile.loc.gov/storage-services/service/ll/usrep/usrep482/usrep482124/usrep482124.pdf), [Colorado v. New Mexico, 467 U.S. 310](https://tile.loc.gov/storage-services/service/ll/usrep/usrep467/usrep467310/usrep467310.pdf), and [Illinois v. Kentucky, 500 U.S. 380](https://tile.loc.gov/storage-services/service/ll/usrep/usrep500/usrep500380/usrep500380.pdf). Nebraska and Daubert are applied at the actual scope stated in the holdings. The substantive source cutoff precedes May 15, 1995. March 21, 1995 is the supplied argument date. The report is a liability recommendation, not a final remedial decree; its illustrative volumes do not establish compensable loss. The report and substantive briefs do not reproduce every trial transcript page or engineering assumption, and the Court makes no independent reconstruction of the H-I model or final remedial calculation.
 
-The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. The operator retains Git-object and repository-commit verification. Public rendering is a separate task.
+The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. Public rendering is a separate task.
 
 ## Public Projection
 

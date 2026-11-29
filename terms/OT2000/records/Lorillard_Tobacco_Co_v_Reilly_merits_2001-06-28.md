@@ -1,7 +1,7 @@
 **Case and dockets:** Lorillard Tobacco Co. v. Reilly and Altadis U.S.A. Inc. v. Reilly, Nos. 00-596 and 00-597; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-28; OT2000, chunk 8; argued 2001-04-25.
 **Result:** Affirm in part, reverse in part, and remand; component coalitions and nonreach specified below.
-**Version / lineage:** Initial assembly; clarified the frozen indoor geographic scope during current-Run validation; no completed adjudication superseded. Prior assembly bytes retained in the validation evidence.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

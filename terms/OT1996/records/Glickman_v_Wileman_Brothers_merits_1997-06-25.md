@@ -1,7 +1,7 @@
 **Case and dockets:** Glickman v. Wileman Brothers & Elliott, Inc.; No. 95-1184.
 **Event and date:** Merits decision, 1997-06-25; October Term 1996, chunk 12, matter 139.
 **Result:** Reversed and remanded, 6–3, on the reviewed First Amendment judgment; generic advertising assessments sustained at the stated comprehensive-program scope.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 
@@ -74,7 +74,7 @@ The following case section is copied by script from the frozen reconciliation, r
 
 ## Validation and durable status
 
-First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control. Git was not invoked and Git-dependent provenance verification is deferred under the user's prohibition.
+First labels, exact eleven-block order, internal/Public Holdings identity, assignment census, named judgment memberships, partial joins, explanation ceilings, source boundaries and remedy limits were checked. No unresolved blocker prevents this bounded adjudication. This file is the durable event Record; coordinated workspace and downstream projection checks remain with control.
 
 ## Public Projection
 

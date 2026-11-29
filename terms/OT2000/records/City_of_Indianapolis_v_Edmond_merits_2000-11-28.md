@@ -1,7 +1,7 @@
 **Case and dockets:** City of Indianapolis v. Edmond, No. 99-1030; 531 U.S. 32.
 **Event and date:** Merits decision; 2000-11-28; argued October 3, 2000; October Term 2000, chunk 1.
 **Result:** Affirm the Seventh Circuit and remand for appropriate preliminary prospective relief against the identified drug-interdiction checkpoint program, 7–2.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and entering law
 

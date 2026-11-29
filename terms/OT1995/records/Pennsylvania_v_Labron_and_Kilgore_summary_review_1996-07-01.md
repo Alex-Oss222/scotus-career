@@ -1,7 +1,7 @@
 **Case and dockets:** Pennsylvania v. Labron, No. 95-1691; Pennsylvania v. Kilgore, No. 95-1738; October Term 1995.
 **Event and date:** Grants of certiorari and reasoned summary merits decisions, 1996-07-01; no plenary argument.
 **Result:** Grant each petition; summarily reverse each Pennsylvania Supreme Court judgment and remand, 7–2 on each judgment. Apply the automobile exception to the reviewed searches without an additional federal exigency requirement; preserve the decision's scope and any properly available independent state-law ground. Stevens and Ginsburg oppose review on distinct jurisdictional and discretionary grounds, not an affirmative additional-exigency merits holding.
-**Version / lineage:** Original chunk 10 assembly after final frozen Associate reconciliation and the separately frozen final neutral Stone petition-stage commitment, followed by the approved scoped Stone merits supplement. The validated Kilgore docket is 95-1738; the obsolete 95-1692 intake reference is not carried into the decision. No earlier adjudication, original brief or freeze is replaced. Filesystem preservation; operator integration, verification and commitment pending. No Git operation or verified commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, sources, chronology and participation
 
@@ -31,7 +31,7 @@ The judgment coalition for each docket is Stone-Zsela, O'Connor, Scalia, Kennedy
 
 Stone is a strong alternative: his approved supplement articulates the precise no-additional-exigency rule with object/scope, home, curtilage and state-law limits. O'Connor has a meaningful advantage in applying her own directly pertinent Johns treatment of police custody without turning that rule into premises-entry authority, together with her demonstrated factual-review and independent-state-ground work. Kennedy's actual Evans authorship fits the jurisdictional portion but is less directly matched to that vehicle/custody task. Workload, a perceived inability to draft, and historical authorship do not drive the choice. Ginsburg writes the dissent, joined by Stevens, because her actual Evans jurisdictional opinion supplies the concrete independence and federal-intervention reasoning; Stevens's own Carney restraint reinforces the discretionary portion. Historical dissent authorship is not imported.
 
-Denver left 99 named current Chief assignments and Souter at 22. This opinion is Chief assignment 100 and O'Connor's 27th. Each opinion counts once, not once per petition or grant/merits step. The preceding term had 93 named assignments with a maximum of 18 to any author, so no consecutive-term concentration ceiling is triggered. These are source-statement counts with operator commitment verification pending, not an invented Git sequence.
+Denver left 99 named current Chief assignments and Souter at 22. This opinion is Chief assignment 100 and O'Connor's 27th. Each opinion counts once, not once per petition or grant/merits step. The preceding term had 93 named assignments with a maximum of 18 to any author, so no consecutive-term concentration ceiling is triggered. These are source-statement counts.
 
 | Justice | Final petition position and case-specific institutional basis | Reconciled merits/review ground and final join |
 |---|---|---|
@@ -56,7 +56,7 @@ The Lincoln's failed start at attempted impoundment, its apparently highway-lega
 
 Recovered original filings, lower opinions and targeted transcript passages supply the source facts. The preparation receipts do not certify exhaustive reading of all petition pages and large appendices, including the complete Kilgore appendix. That limit establishes no default, absence of evidence, waiver or required production. The historical comparator supplies reconciliation evidence, not hidden new neutral facts. No reconstruction premise is used. No independent pauper motion or other ancillary component is added from history alone.
 
-Assembly checks encompass corrected docket identity; separate Rule-of-Four and summary-majority decisions; nine-person participation; two seven-to-two judgments; full seven-Justice opinion joins; dissent scope; Cox/Long versus merits; accurate failed-start and farm/consent limits; ordinary remand; author counts; explanation ceilings; and the eleven-block Public Projection. Term-wide checks and workspace/Render Input integration remain for control. Git verification remains deferred. Durable path: `terms/OT1995/records/Pennsylvania_v_Labron_and_Kilgore_summary_review_1996-07-01.md`.
+Assembly checks encompass corrected docket identity; separate Rule-of-Four and summary-majority decisions; nine-person participation; two seven-to-two judgments; full seven-Justice opinion joins; dissent scope; Cox/Long versus merits; accurate failed-start and farm/consent limits; ordinary remand; author counts; explanation ceilings; and the eleven-block Public Projection. Term-wide checks and workspace/Render Input integration remain for control. Durable path: `terms/OT1995/records/Pennsylvania_v_Labron_and_Kilgore_summary_review_1996-07-01.md`.
 
 ## Public Projection
 

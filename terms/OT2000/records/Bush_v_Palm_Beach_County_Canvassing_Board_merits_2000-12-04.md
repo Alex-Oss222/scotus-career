@@ -1,7 +1,7 @@
 **Case and dockets:** Bush v. Palm Beach County Canvassing Board, No. 00-836; 531 U.S. 70.
 **Event and date:** Merits decision; 2000-12-04; argued December 1, 2000; October Term 2000, chunk 1.
 **Result:** Vacate the Florida Supreme Court's November 21 certification judgment and remand for immediate, defined clarification of its state-law authority and federal-timing premise; no independent stay or recount prohibition.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and entering law
 

@@ -47,7 +47,7 @@ Fresh receipt: [Ruhrgas recount](../freeze/OT_1998CHUNK8_RUHRGAS_RECOUNT.json), 
 
 The Public Projection's Holdings block is the controlling kernel. The decision answers an open sequencing question without permitting hypothetical merits jurisdiction or deciding any removal theory. Lower proceedings continue, with no new Supreme Court event, discovery command, liability ruling or statutory construction beyond the stated sequence. No material published separate position, institutional change or cross-case dependency results.
 
-The [neutral validation](../freeze/OT_1998CHUNK8_NEUTRAL_VALIDATION.md), clean Ruhrgas packet and immutable model/reconciliation establish the actual source boundaries. Prior preflight exposure is disclosed in the separate internal control receipts; the fresh neutral packet and independent model received sanitized authorized material, and this Record does not claim the earlier exposed stages were blind. Original petition, briefs and appendix were not independently recovered, and no litigant default or final disputed contact finding is inferred. Final joins, nine-person count, remedy, source scope and assignment pool were checked before durable writing. The Record enters Current Term State on preservation; final chunk checks follow after generated projections. Git verification and commitment remain with the operator.
+The [neutral validation](../freeze/OT_1998CHUNK8_NEUTRAL_VALIDATION.md), clean Ruhrgas packet and immutable model/reconciliation establish the actual source boundaries. Prior preflight exposure is disclosed in the separate internal control receipts; the fresh neutral packet and independent model received sanitized authorized material, and this Record does not claim the earlier exposed stages were blind. Original petition, briefs and appendix were not independently recovered, and no litigant default or final disputed contact finding is inferred. Final joins, nine-person count, remedy, source scope and assignment pool were checked before durable writing. The Record enters Current Term State on preservation; final chunk checks follow after generated projections.
 
 ## Adaptive audit annex
 
@@ -99,7 +99,7 @@ The existing neutral-law cursor reaches May 17, but same-day Saenz or other unre
 
 # OT1998 chunk 8 — Ruhrgas historical reconciliation
 
-**Stage and cutoff:** Reconciliation of the frozen clean neutral model; May 17, 1999. Stone has not entered this context. No combined brief, private Stone material or raw Decision Record was opened. This immutable disk freeze supplies Associate commitments, not a Court judgment, assignment or historical authorship transfer. No Git command was used.
+**Stage and cutoff:** Reconciliation of the frozen clean neutral model; May 17, 1999. Stone has not entered this context. No combined brief, private Stone material or raw Decision Record was opened. This immutable disk freeze supplies Associate commitments, not a Court judgment, assignment or historical authorship transfer.
 
 **Inputs:** RUHRGAS_NEUTRAL, COMMITMENTS_RUHRGAS, NEUTRAL_VALIDATION, LAW_04, the Ruhrgas comparator and COMPARATOR_VERIFICATION. The full official opinion and every footnote at 526 U.S. 574–588 were read from `../sources/chunk8-comparator/ruhrgas-official.txt`. The law slice supplies current Steel Co., Jones, Murphy Brothers and El Paso holdings and exact joins. Earlier source-validation limits remain operative.
 

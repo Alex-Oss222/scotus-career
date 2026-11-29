@@ -1,7 +1,7 @@
 **Case and dockets:** Mariani v. United States; Third Circuit No. 99-3875; judgment below, 212 F.3d 761 (en banc).
 **Event and date:** Merits decision; 2000-12-12; October Term 2000, chunk 1; no separate argument date supplied.
 **Result:** Affirm both corporate-source constitutional answers, each 6–3, and the independent false-source answer, 9–0; return for the pending criminal process under the applicable elements and defenses.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and operative inputs
 

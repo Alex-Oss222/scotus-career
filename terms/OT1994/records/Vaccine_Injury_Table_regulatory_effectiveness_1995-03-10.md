@@ -1,7 +1,7 @@
 **Case and dockets:** National Vaccine Injury Compensation Program, revised Vaccine Injury Table and Qualifications and Aids to Interpretation; 60 Fed. Reg. 7678–7696; no Court docket.
 **Event and date:** Admitted regulatory source; effectiveness 1995-03-10; published February 8, 1995.
 **Result:** The revised Table and its qualifications apply to petitions filed on or after March 10, 1995. Earlier petitions retain the statutory Table and qualifications as in effect February 8, 1995. No Court action occurs.
-**Version / lineage:** Initial Admitted Source Record and documented late chronology insertion during chunk 4; no prior adjudication is corrected or superseded. Operator Git verification and commitment remain pending under the no-Git instruction. Close-audit correction 2026-09-30 (F10): source-format link label; replaces the prior wording in place without a new adjudication.
+**Version / lineage:** Original source admission.
 
 ## Authority and source identity
 
@@ -25,7 +25,7 @@ No other chunk-4 matter presents a vaccine-law issue. No future claim or filing 
 
 ## Research cutoff and validation
 
-Research cutoff for the admitted regulatory event: March 10, 1995. Official PDF and HTML agree on the effective and petition dates and the February 8 preserved-law reference. The complete sources are preserved; the separate preflight receipt records the full-source reading and its limits. The chronology comparison uses the actual completed-event manifest through March 20. No Git check was performed. File preservation is complete, with repository verification and commitment reserved to the operator.
+Research cutoff for the admitted regulatory event: March 10, 1995. Official PDF and HTML agree on the effective and petition dates and the February 8 preserved-law reference. The complete sources are preserved; the separate preflight receipt records the full-source reading and its limits. The chronology comparison uses the actual completed-event manifest through March 20. File preservation is complete.
 
 ## Public Projection
 

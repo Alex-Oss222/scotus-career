@@ -1,7 +1,7 @@
 **Case and dockets:** In re Dorsainvil; Third Circuit No. 96-8074, 119 F.3d 245. No separate Supreme Court docket is supplied.
 **Event and date:** Jurisdictional disposition, 1998-04-02; October Term 1997, chunk 6.
 **Result:** Attempted ordinary review dismissed for want of jurisdiction, 9–0. No merits adjudication or remand.
-**Version / lineage:** Original decision of the previously open matter. User-supplied lineage: c964d3b2 (open matter), 3d3224a4 (approved operative Stone supplement); no Git verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, channel and participation
 
@@ -69,7 +69,7 @@ There is no historical Supreme Court merits alignment for this lower-court addit
 
 ## Validation status
 
-Assembly checked the nine-seat participation and threshold, 9–0 arithmetic, exact joins, jurisdiction rather than merits effect, fixed-core compatibility, source cutoff, no unauthorized relief, and eleven-block projection. The frozen reconciliation's hash was checked against the authorized value. This file is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide links/dependencies and deterministic checks are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md). No Git operation was run.
+Assembly checked the nine-seat participation and threshold, 9–0 arithmetic, exact joins, jurisdiction rather than merits effect, fixed-core compatibility, source cutoff, no unauthorized relief, and eleven-block projection. The frozen reconciliation's hash was checked against the authorized value. This file is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide links/dependencies and deterministic checks are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md).
 
 ## Public Projection
 

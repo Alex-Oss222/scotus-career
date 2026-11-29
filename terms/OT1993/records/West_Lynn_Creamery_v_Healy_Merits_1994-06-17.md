@@ -1,7 +1,7 @@
 **Case and dockets:** West Lynn Creamery, Inc. v. Healy — No. 93-141.
 **Event and date:** Merits decision — 1994-06-17.
 **Result:** Reversed and remanded, 8–1; integrated-discrimination rationale controls with six votes; two concur on a narrower ground.
-**Version / lineage:** Initial chunk-7 assembly under the approved Section II; operator verification and repository commitment pending. No earlier completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -102,7 +102,7 @@ Root served as a clean neutral validator before any comparator or Stone exposure
 
 The complete official West Lynn report (32 pages), lower Massachusetts opinion, and New Energy report were read in the source stage. Original briefs, joint appendix, and full standalone amended order were not independently recovered. The judicially reproduced mechanics support this bounded decision; no absent clause supplies severability, a refund, or a new factual finding. The fuller source audit is linked above. Public-source links are carried in Source Notes below. Research-retrieval date is not the in-world cutoff.
 
-The two operative explanations have been checked for required depth. Judgment and proposition arithmetic reconcile to the opinion topology. Holding text below is mechanically copied from the same string as the internal controlling holdings. No public Render is produced by this Run; no Git command executes.
+The two operative explanations have been checked for required depth. Judgment and proposition arithmetic reconcile to the opinion topology. Holding text below is mechanically copied from the same string as the internal controlling holdings. No public Render is produced by this Run.
 
 ## Public Projection
 

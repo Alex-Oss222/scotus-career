@@ -1,7 +1,7 @@
 **Case and dockets:** Jones v. R. R. Donnelley & Sons Co., No. 02-1205; 541 U.S. 369
 **Event and date:** Merits decision; 2004-05-03; October Term 2003, chunk 6, inventory case 72.
 **Result:** Reversed and remanded, 9–0.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

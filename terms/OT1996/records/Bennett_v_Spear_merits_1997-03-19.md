@@ -1,7 +1,7 @@
 **Case and dockets:** Bennett v. Spear; No. 95-813.
 **Event and date:** Merits decision; 1997-03-19; OT1996, chunk 5.
 **Result:** Reverse dismissal of the reviewed ESA/APA claims and remand, 9–0; leave the unchallenged NEPA dismissal undisturbed.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Written under the user-authorized no-Git workflow; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -40,7 +40,7 @@ The ESA/APA claims return for claim-specific merits proceedings and any properly
 
 ## Sources and validation
 
-The frozen Bennett neutral packet, clean unchallenged-claim validation and reconciled Appendix B provide the pleaded water injury, consultation, Bureau compliance and fourth-claim boundary. The original complaint and Biological Opinion were not independently recovered; supported published recitations suffice for pleading-stage reviewability. The 1994 official Code copies were read at each operative qualification used; this assembly additionally checked the precise §1536(b)(4), §702 and §704 terms rather than repeating unspecified exceptions. No actual notice compliance, agency error or final water outcome is established by a source gap. Cornell’s complete opinion and official U.S. Reports were used in the prior reconciliation for comparator checking, not as controlling post-divergence law. No Git operation is claimed or performed.
+The frozen Bennett neutral packet, clean unchallenged-claim validation and reconciled Appendix B provide the pleaded water injury, consultation, Bureau compliance and fourth-claim boundary. The original complaint and Biological Opinion were not independently recovered; supported published recitations suffice for pleading-stage reviewability. The 1994 official Code copies were read at each operative qualification used; this assembly additionally checked the precise §1536(b)(4), §702 and §704 terms rather than repeating unspecified exceptions. No actual notice compliance, agency error or final water outcome is established by a source gap. Cornell’s complete opinion and official U.S. Reports were used in the prior reconciliation for comparator checking, not as controlling post-divergence law.
 
 **Validation:** Nine participating judgment positions and each proposition-level join are identified in the bounded Public Projection below. Its Holdings are the controlling-holding section of this Record and are copied unchanged into Render Input by downstream tooling. No unresolved doctrinal source gap changes the chosen disposition. This Record does not publish a render or alter the term-opening trackers.
 

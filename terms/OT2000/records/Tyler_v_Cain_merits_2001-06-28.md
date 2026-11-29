@@ -1,7 +1,7 @@
 **Case and dockets:** Tyler v. Cain, No. 00-5961; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-28; OT2000, chunk 8; argued 2001-04-16.
 **Result:** Reverse and remand, 5–4; the confined Supreme-Court-retroactivity condition is met, with separate merits review remaining.
-**Version / lineage:** Initial assembly; removed public source-verification phrasing during current-Run validation without changing adjudication; no completed adjudication superseded. Prior assembly bytes retained in the validation evidence.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

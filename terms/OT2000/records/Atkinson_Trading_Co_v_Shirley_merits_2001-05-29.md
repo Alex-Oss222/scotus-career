@@ -1,7 +1,7 @@
 **Case and dockets:** Atkinson Trading Co. v. Shirley; No. 00-454.
 **Event and date:** Merits decision; 2001-05-29.
 **Result:** Reversed and remanded, 9-0.
-**Version / lineage:** Initial decision; supersedes no prior completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and legal basis
 
@@ -73,7 +73,7 @@ Remand work: The returned court must conform its judgment to the tax-authority h
 
 **Historical departure:** The unanimous tax result remains the same, but the controlling rationale preserves actual Strate's source-specific authority inquiry and each distinct limb of Montana's second exception rather than adopting the historical opinion's broader land-based tax formula or reducing the exception to imperiling political integrity. Scalia's Strate opinion and the complete Strate joins of Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer supply that concrete changed legal premise; Kennedy's C & L opinion and the others' joins independently require the actual-consent and distinct-remedy limits. The three-Justice additional starting-rule view remains separate and does not change any judgment or full lead join.
 
-Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_atkinson.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen. No git operation is claimed or performed; repository verification is left to the operator.
+Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_atkinson.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen.
 
 ### Atkinson Trading — frozen historical reconciliation
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Reform Party of Allegheny County v. Allegheny County Department of Elections; review of Third Circuit Nos. 96-3677 and 97-3359.
 **Event and date:** Merits decision; 2000-04-10; October Term 1999.
 **Result:** Rule 60(b)(6) denial and Childress's timely-filing entitlement affirmed unanimously; Childress prospective relief vacated in part and remanded, 5–4, within the bounds of that appeal.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -113,11 +113,11 @@ The section 2870(f) offices are common-pleas judge, Philadelphia Municipal Court
 
 The published opinion does not establish whether the December order combined, replaced, duplicated or supplemented the earlier decrees. The narrowing position therefore requires identification and adjustment of relief lawfully within the Childress appeal, expressly preserving Eshenbaugh's final judgment and obligations outside that review. It cannot be described as automatically restoring all post-primary enforcement against the Party. Original decrees and consolidation/amendment entries would resolve the operational relationship; the bounded implementation remand does not need that relationship assumed. The five do not hold that every post-primary restriction is constitutional. The three do not forbid future lawful neutral timing rules.
 
-**Readiness:** Reconciled and ready for Stone assembly on these exact grounds and remedial limits. Assignment, full-Court counts, final joins and public projection remain for assembly. The frozen neutral and modeling receipts disclose no matter-specific excluded exposure; this reconciliation context's authorized comparator exposure is not carried back into modeling. No Git operation was performed.
+**Readiness:** Reconciled and ready for Stone assembly on these exact grounds and remedial limits. Assignment, full-Court counts, final joins and public projection remain for assembly. The frozen neutral and modeling receipts disclose no matter-specific excluded exposure; this reconciliation context's authorized comparator exposure is not carried back into modeling.
 
 ## Validation and sources
 
-The neutral, independent-model and reconciliation contexts were separated. This assembly context first adds Stone after reconciliation. Frozen handoffs are durable filesystem copies; no Git operation or Git verification is claimed. The assignment evidence is OT_1999CHUNK5_REFORM_ASSIGNMENT.json, recomputed from actual prior opinion topologies. Judgment arithmetic, proposition joins, all decree and Rule 60 limits, and eleven-block projection order were checked before writing. The source limit is bounded by the implementation remand rather than silently supplied. No historical Supreme Court merits comparator exists for this lower-court addition, and no historical Supreme Court poll is inferred.
+The neutral, independent-model and reconciliation contexts were separated. This assembly context first adds Stone after reconciliation. Frozen handoffs are durable filesystem copies. The assignment evidence is OT_1999CHUNK5_REFORM_ASSIGNMENT.json, recomputed from actual prior opinion topologies. Judgment arithmetic, proposition joins, all decree and Rule 60 limits, and eleven-block projection order were checked before writing. The source limit is bounded by the implementation remand rather than silently supplied. No historical Supreme Court merits comparator exists for this lower-court addition, and no historical Supreme Court poll is inferred.
 
 ## Public Projection
 

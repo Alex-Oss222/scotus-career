@@ -1,7 +1,7 @@
 **Case and dockets:** Turner Broadcasting System, Inc. v. Federal Communications Commission; No. 95-992.
 **Event and date:** Merits decision; 1997-03-31; OT1996, chunk 6.
 **Result:** Affirm reviewed full-power must-carry core, 5–4; all nine decline separate low-power and market-modification classifications.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -38,7 +38,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 #### Turner Broadcasting System, Inc. v. FCC — refreshed independent non-Stone commitments
 
-No. 95-992; argued October 7, 1996; decision event March 31, 1997. This is a full durable refreshed independent-model handoff under Engine §§3B and 7, incorporating the newly validated exact statutory supplement. The original freeze is preserved. Work is operator-pending; no Git operation is performed or planned. No final assignment, Stone modeling or final Court count occurs here.
+No. 95-992; argued October 7, 1996; decision event March 31, 1997. This is a full durable refreshed independent-model handoff under Engine §§3B and 7, incorporating the newly validated exact statutory supplement. The original freeze is preserved. Work is operator-pending. No final assignment, Stone modeling or final Court count occurs here.
 
 ##### Authorized inputs and chronology
 
@@ -175,7 +175,7 @@ The common statutory account is acceptable to all eight; their constitutional vo
 
 #### Turner Broadcasting System, Inc. v. FCC — historical reconciliation
 
-No. 95-992; event March 31, 1997. This is the physically durable reconciliation handoff under Engine §§3B and 7. No Git command was run and no commit is claimed. The independent commitment file remains unchanged. No current Stone material, combined brief, private exposure receipt, or assembly material was read. Final compatibility, opinion assignment and §8 counts belong to assembly.
+No. 95-992; event March 31, 1997. This is the physically durable reconciliation handoff under Engine §§3B and 7. The independent commitment file remains unchanged. No current Stone material, combined brief, private exposure receipt, or assembly material was read. Final compatibility, opinion assignment and §8 counts belong to assembly.
 
 ##### Sources and review boundary
 
@@ -233,7 +233,7 @@ The March 19 public Oncale and Ingebretsen rulings change no premise of this cab
 
 #### Turner II — reconciliation after exact statutory validation
 
-No. 95-992; event March 31, 1997. This physically durable supplemental handoff incorporates the clean statutory refresh into `OT_1996CHUNK6_64_RECONCILED.md`. Read the two together; the original freeze and independent commitments remain unchanged. No Git command was performed and no commit is claimed. No current Stone material, raw Record, assembly draft, private exposure receipt or combined brief was read. Final compatibility and Engine §8 assignment remain for assembly.
+No. 95-992; event March 31, 1997. This physically durable supplemental handoff incorporates the clean statutory refresh into `OT_1996CHUNK6_64_RECONCILED.md`. Read the two together; the original freeze and independent commitments remain unchanged. No current Stone material, raw Record, assembly draft, private exposure receipt or combined brief was read. Final compatibility and Engine §8 assignment remain for assembly.
 
 ##### New inputs and relation to the historical comparison
 

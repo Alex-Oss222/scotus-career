@@ -1,7 +1,7 @@
 **Case and dockets:** Lewis v. United States, No. 95-6465, 518 U.S. 322; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-24.
 **Result:** Affirmed, 7-2, with no majority rationale for affirmance; five Justices separately support the exact aggregate-imprisonment prohibition stated below.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication is replaced. Preserved in the filesystem under the no-Git instruction; operator verification and current-term integration remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -47,7 +47,7 @@ The decision adds the narrow sentencing prohibition while leaving no common Cour
 
 The complete lower opinion supplies dates, completed trial, penalties, the advance announcement, the grounds below and actual concurrent probation. The original neutral preparation and later objective addition are not substitutes for its full text. Blanton was read in full from the official report; relevant actual Nachtigal, Bagwell and Gaudin holdings were read from the authorized slice. Frozen neutral, commitments and reconciliation were read completely. The reconciliation supplies the full historical-writings receipt, including the detected Cornell header omissions and complete official-report cross-check; assembly does not claim an independent full rereading of those same-case historical writings.
 
-Research and substantive-law cutoff: June 24, 1996, without unsequenced peers. No later event, probation completion, waiver, cap violation or sentencing proceeding is presumed. No roster, allotment or institutional practice changes. This Record is locally checked for structure, participation and vote arithmetic, full opinion topology, exact majority proposition, source links, explanation ceiling and encoding. Term-wide validation, projection integration and operator preservation remain pending; no repository commitment or Git verification is claimed. No workspace, Render Input or public output is edited.
+Research and substantive-law cutoff: June 24, 1996, without unsequenced peers. No later event, probation completion, waiver, cap violation or sentencing proceeding is presumed. No roster, allotment or institutional practice changes. This Record is locally checked for structure, participation and vote arithmetic, full opinion topology, exact majority proposition, source links, explanation ceiling and encoding. Term-wide validation, projection integration and operator preservation remain pending. No workspace, Render Input or public output is edited.
 
 ## Adaptive audit annex
 
@@ -99,7 +99,7 @@ The common pre-June-24 assignment baseline contains 88 named Chief assignments, 
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

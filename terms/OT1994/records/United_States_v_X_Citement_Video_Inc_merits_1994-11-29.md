@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. X-Citement Video, Inc.; No. 93-723; 513 U.S. 64
 **Event and date:** Decision, 1994-11-29; October Term 1994, chunk 1.
 **Result:** Ninth Circuit reversed and remanded, 7–2; knowledge construction has seven joins, renewed-definition rationales six.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture and chronology
 
@@ -257,7 +257,7 @@ The actual trial finding and two renewed alternative grounds were supplied throu
 
 Full trial findings, the indictment, complete Supreme Court briefs and a transaction-by-transaction session-law comparison are not certified recovered. No complete count mapping, harmlessness determination, further concession or renewal of the third definition claim is inferred. The record is sufficient for the statutory and two facial rulings with a bounded remand; a new terminal count-specific result would require the missing findings and preservation materials. Prior public positions and actual current-law coalitions are supplied by entering-law A and the clean original/refreshed frozen commitments. No historical earlier opinion is substituted for a current simulated holding.
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

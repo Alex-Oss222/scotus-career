@@ -1,7 +1,7 @@
 **Case and dockets:** Crawford v. Washington, No. 02-9410
 **Event and date:** MERITS; 2004-03-08; October Term 2003.
 **Result:** Reversed and remanded, 9–0; seven Justices adopt a testimonial rule defined by a statement’s principal evidentiary character and require confrontation for testimonial statements offered for their truth; Thomas concurs in the judgment on a formal-materials ground; O’Connor concurs in the judgment under received reliability law.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

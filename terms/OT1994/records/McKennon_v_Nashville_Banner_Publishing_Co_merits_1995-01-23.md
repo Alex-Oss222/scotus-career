@@ -1,7 +1,7 @@
 **Case and dockets:** McKennon v. Nashville Banner Publishing Co., No. 93-1543
 **Event and date:** Merits decision, 1995-01-23.
 **Result:** Reversed and remanded, 9–0.
-**Version / lineage:** First adjudication; supersedes no Record. File preservation in this Run; operator Git commitment pending. Close-audit correction 2026-09-30 (F01): approval-record certification; no remedial rule or join changes; replaces the prior wording in place without a new adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -68,7 +68,7 @@ The record and lower-court grounds appear in [9 F.3d 539](https://law.resource.o
 
 Research cutoff: 1995-01-23, excluding later events and the comparator as entering authority. Verified lower opinions and enacted text establish the public facts; the Court’s disposition, assignment and joins are simulation inferences constrained by the frozen handoffs. The official historical opinion was read in full during reconciliation and is comparison evidence only. Original trial/arbitration exhibits and all merits briefing are not independently certified; the legal disposition requires no new finding from them.
 
-Validation at file preservation: nine participants, nine votes for each stated component and holding, eight full joins to the author, assignment authority, fixed-core compatibility, eleven-block order, identical kernel/public Holdings, and controlling explanation lengths checked. No separate rationale or historical departure is inferred. The Record becomes effective in Current Term State on January 23, 1995 and is available to fresh continuation contexts. Aggregate workspace, Render Input, link, and guarded term checks are recorded in the final chunk validation; no Git verification or commitment is claimed.
+Validation at file preservation: nine participants, nine votes for each stated component and holding, eight full joins to the author, assignment authority, fixed-core compatibility, eleven-block order, identical kernel/public Holdings, and controlling explanation lengths checked. No separate rationale or historical departure is inferred. The Record becomes effective in Current Term State on January 23, 1995 and is available to fresh continuation contexts. Aggregate workspace, Render Input, link, and guarded term checks are recorded in the final chunk validation.
 
 ## Adaptive audit annex
 

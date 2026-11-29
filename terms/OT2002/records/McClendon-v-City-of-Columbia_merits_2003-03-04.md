@@ -1,7 +1,7 @@
 **Case and dockets:** McClendon v. City of Columbia; judgment below, 305 F.3d 314; October Term 2002.
 **Event and date:** Merits decision, 2003-03-04, after full merits submission.
 **Result:** Carney's individual judgment affirmed on qualified immunity, 8–1; City's independent judgment preserved, 9–0.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

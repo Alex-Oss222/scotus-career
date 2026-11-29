@@ -1,7 +1,7 @@
 **Case and dockets:** Washington State Department of Social and Health Services v. Guardianship Estate of Keffeler; No. 01-1420; October Term 2002.
 **Event and date:** Merits decision, 2003-02-25; argued December 3, 2002.
 **Result:** Categorical §407 ruling reversed, 9–0; remanded for surviving properly presented grounds and the corresponding injunction, restitution and fee consequences.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

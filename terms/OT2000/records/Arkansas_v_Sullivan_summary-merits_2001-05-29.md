@@ -1,7 +1,7 @@
 **Case and dockets:** Arkansas v. Sullivan; No. 00-262.
 **Event and date:** Certiorari grant and reasoned summary merits disposition; 2001-05-29.
 **Result:** Certiorari granted; judgment vacated and remanded, 9-0 on merits.
-**Version / lineage:** Initial decision; supersedes no prior completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and legal basis
 
@@ -74,7 +74,7 @@ Remand work: Certiorari is granted. The state court must reconsider the challeng
 
 ## Audit annex: frozen commitments and reconciliation
 
-Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_sullivan.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen. No git operation is claimed or performed; repository verification is left to the operator.
+Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_sullivan.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen.
 
 ### Arkansas v. Sullivan — frozen historical reconciliation
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Navajo Nation; No. 01-1375.
 **Event and date:** Merits decision, 2003-03-04; October Term 2002.
 **Result:** Reverse the Federal Circuit’s recognition of the asserted IMLA damages duty and remand, 5–4.
-**Version / lineage:** Original decision from frozen chunk 5 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

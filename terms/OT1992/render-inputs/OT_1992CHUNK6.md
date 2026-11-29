@@ -2,7 +2,7 @@
 
 ## Chunk metadata
 
-October Term: 1992. Chunk: 6. Completed events supplied for rendering: 12. Chronological range: April 26–May 17, 1993. No stopped matter remains in this chunk; Moreau v. Klevenhagen, No.92-1, is completed by correction at commit `e147769` (see below) and record-completeness-corrected at commit `3cc14e4` to version 1.1. Same-day display order creates no legal priority. This is the eleven-block projection, not a public render.
+October Term: 1992. Chunk: 6. Completed events supplied for rendering: 12. Chronological range: April 26–May 17, 1993. No stopped matter remains in this chunk; Moreau v. Klevenhagen, No.92-1, is completed by correction (see below). Same-day display order creates no legal priority. This is the eleven-block projection, not a public render.
 
 - 1993-04-26 — United States v. Olano; No. 91-1306.
 - 1993-04-26 — United States v. California; No. 91-2003.
@@ -16,7 +16,7 @@ October Term: 1992. Chunk: 6. Completed events supplied for rendering: 12. Chron
 - 1993-05-14 — Blodgett v. Campbell; No. A-851.
 - 1993-05-17 — Cardinal Chemical Co. v. Morton International, Inc.; No. 92-114.
 
-No stopped matter remains in this chunk. Moreau v. Klevenhagen, No.92-1, is completed by correction, implementing Stone's approved v1.2 supplement; see its Render Input block above and its Canonical Decision Record at `terms/OT1992/records/Moreau_v_Klevenhagen_merits_1993-05-03.md`.
+No stopped matter remains in this chunk. Moreau v. Klevenhagen, No.92-1, is completed by correction, implementing Stone's approved supplement; see its Render Input block above and its Canonical Decision Record at `terms/OT1992/records/Moreau_v_Klevenhagen_merits_1993-05-03.md`.
 
 Standing-fallback use: none. No provisional commitments, historical reconciliation or private Stone substance is supplied.
 

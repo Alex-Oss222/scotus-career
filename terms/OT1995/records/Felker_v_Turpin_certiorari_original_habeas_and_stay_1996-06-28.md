@@ -1,7 +1,7 @@
 **Case and dockets:** Felker v. Turpin, No. 95-8836; associated application A-890; October Term 1995.
 **Event and date:** Combined certiorari-jurisdiction, original-habeas and stay disposition, 1996-06-28; argued 1996-06-03.
 **Result:** Dismiss ordinary certiorari for want of jurisdiction, deny the original habeas petition and deny pending application A-890, each 9–0; original jurisdiction remains. Eight Associates separately reject the presented trial grounds and innocence gateway; Stone rests on the specified successive/extraordinary-review grounds.
-**Version / lineage:** Original chunk 10 assembly from the frozen neutral, exact-source validation and reconciled Associate commitments, followed by the approved October 7 scoped Stone supplement. No earlier adjudication is replaced. Filesystem preservation only; operator integration, verification and commitment pending. No Git operation or verified commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and procedural channels
 
@@ -37,7 +37,7 @@ Stone joins O'Connor's Parts I–II, IV-B and V. He concurs in the judgment on P
 
 Stone is a strong alternative for the separation of jurisdiction, lawful statutory limits and relief. His approved position, however, deliberately withholds the trial-charge merits and rests his medical conclusion at an extraordinary threshold. O'Connor can write the additional eight-Justice grounds she actually adopts while preserving Stone's partial join. Stevens's Schlup and Lonchar work also fits parts of the task, but O'Connor's direct charge analysis and particular-submission innocence approach best fit the whole proposed writing. No historical Felker author, general stylistic reputation or capacity limit determines the choice.
 
-The assignment baseline reports 93 named Chief assignments in OT1994 (maximum 18) and 95 before chunk 10 (O'Connor 25). Colorado added none. Felker adds one Chief assignment to O'Connor: 96 total and 26 to her at this assignment point. No preceding-term recipient exceeded half, so the consecutive-term ceiling is not triggered. Unattributed institutional opinions remain unnamed; no Git commitment order is claimed.
+The assignment baseline reports 93 named Chief assignments in OT1994 (maximum 18) and 95 before chunk 10 (O'Connor 25). Colorado added none. Felker adds one Chief assignment to O'Connor: 96 total and 26 to her at this assignment point. No preceding-term recipient exceeded half, so the consecutive-term ceiling is not triggered. Unattributed institutional opinions remain unnamed.
 
 O'Connor's principal opinion has these precise joins:
 
@@ -76,7 +76,7 @@ Sources: frozen neutral and exact-source validation; exact JA 26–36 charge, JA
 
 Historical-opinion verification is documented only in the frozen reconciliation, using the complete official 518 U.S.651–667 report and each Cornell writing. Its historical procedural orders are not current Court actions. The modern Cornell citation-header error is not imported into the case identity.
 
-Assembly checked nine-member participation, component votes, partial joins, each required attributable application explanation, precise statutory alternatives, separate innocence inquiries, the instruction nonjoin, no invented stay chronology, assignment count and the eleven-block public interface. Whole-term checking and control integration remain pending; no Git validation occurred. Durable path: `terms/OT1995/records/Felker_v_Turpin_certiorari_original_habeas_and_stay_1996-06-28.md`.
+Assembly checked nine-member participation, component votes, partial joins, each required attributable application explanation, precise statutory alternatives, separate innocence inquiries, the instruction nonjoin, no invented stay chronology, assignment count and the eleven-block public interface. Whole-term checking and control integration remain pending. Durable path: `terms/OT1995/records/Felker_v_Turpin_certiorari_original_habeas_and_stay_1996-06-28.md`.
 
 Pending Run validation clarification: the Rule20 cross-reference now states §2254(b)'s enacted exhaustion alternatives, discretionary merits-denial permission and express-waiver condition without deciding an exhaustion question. The unchanged signed Part V adoptions have been placed in Opinion Topology. These are completeness and placement edits only; every disposition, vote, join, ground and freeze remains unchanged.
 

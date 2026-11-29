@@ -1,7 +1,7 @@
 **Case and dockets:** Romano v. Oklahoma, No. 92-9093; 512 U.S. 1 (1994).
 **Event and date:** Merits decision, 1994-06-13; October Term 1993, chunk 6, inventory matter 67.
 **Result:** Vacate the Oklahoma appellate judgment insofar as it sustains the Sarfaty death sentence and remand, 5–4; five-Justice responsibility holding; further remedial instructions fractured.
-**Version / lineage:** Initial assembly; supersedes no completed adjudication. Git verification and repository commitment remain pending under the user's no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and participation
 
@@ -170,7 +170,7 @@ Research cutoff: June 13, 1994, immediately before this event; earlier effective
 
 Source limitations: no complete original trial transcript, actual instruction sheets, exhaustive briefs or preserved general capital challenge is invented. The reported official exhibit, instructions, appeal information and appellate posture suffice for this bounded responsibility holding and common remand. Additional prosecutorial emphasis and actual juror thoughts remain unfound. Broader general-challenge preservation is unnecessary to Blackmun's individual publication and is not used for a Court holding.
 
-Local validation is recorded in [the assembly check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_ROMANO_CHECKS.md), with [the vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_ROMANO_VOTES.json). These check structure and arithmetic, not legal meaning. Parent review, coordinated workspace/ledger/manifest updates, generated Render Input identity, term-wide checks, and Git verification/commit remain pending. No state file or public output is changed. The record is durably written at `terms/OT1993/records/Romano_v_Oklahoma_merits_1994-06-13.md`; date of commitment to Current Term State remains pending the parent's coordinated pass. No substantive blocker remains in this bounded assembly.
+Local validation is recorded in [the assembly check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_ROMANO_CHECKS.md), with [the vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_ROMANO_VOTES.json). These check structure and arithmetic, not legal meaning. Parent review, coordinated workspace/ledger/manifest updates, generated Render Input identity, and term-wide checks remain pending. No state file or public output is changed. The record is durably written at `terms/OT1993/records/Romano_v_Oklahoma_merits_1994-06-13.md`; date of commitment to Current Term State remains pending the parent's coordinated pass. No substantive blocker remains in this bounded assembly.
 
 ## Public Projection
 

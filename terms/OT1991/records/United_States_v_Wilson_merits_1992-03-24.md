@@ -24,7 +24,7 @@ The opening Holdings and Standards and Tests contain no completed simulated term
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK6.md was expressly approved as written by the user’s instruction to Run chunk 6 on September 14, 2026. That direction supersedes the preserved input label “Proposed and unapproved.” The runtime core was mechanically matched to the combined brief.
+Section II in briefs/OT_1991CHUNK6.md was expressly approved as written by the user’s instruction to Run chunk 6 on September 14, 2026. That direction supersedes the preserved input label “Proposed and unapproved.” The runtime core was mechanically matched to the combined brief.
 
 The approved actor, timing, anti-double-credit rule, and proper review channels match Thomas’s opinion. McCarthy is revalidated as a claim-and-remedy-specific holding, not a general bar to credit exhaustion. The actual state credit and custody sequence are consistent with Stone’s approved premise. No choice concerning what qualifies as official detention is supplied.
 
@@ -107,7 +107,7 @@ Source-to-fact map:
 
 The in-world source and connected-event cutoff is 1992-03-24. Research was performed September 14, 2026. All ten official report PDFs for this chunk were downloaded and their full extracted texts, including separate opinions and footnotes, were reviewed before final assembly; archival typesetting dates are not later legal authority. Internet Archive Records and Briefs catalog searches were attempted first for the captions; returned catalog entries are discovery only, not a claim that the underlying briefs were read. No Justia source was used. The CAP lower opinion is available at the linked source; material issue and disposition support was checked against the official report, without claiming that every lengthy lower opinion or the complete party-brief set was independently read. No quotation, concession, docket event or factual finding is supplied from an unread brief. No intervening Wyoming implementation filing is established, and no follow-on event is automatically admitted.
 
-Validation: the local build checks protected-file integrity, ten approved version-1 runtime cores against the brief, all 42 opening ledger targets, participant membership, unique vote entries and complete nine-person judgment partitions, majority support for each holding, opinion join membership, 120–200 words for every controlling explanation, exact Holdings identity in the eleven-block projection, block order and append-only destination absence. These checks passed before this record was written. Substantive review separately checked legal reach, fixed-core compatibility, correct lower-court remedy, same-day independence, proposition-level joins and the historical reconciliation below. Mechanical tools checked consistency and did not choose legal outcomes. No unresolved event blocker remains for this completed matter.
+Validation: the local build checks protected-file integrity, ten approved runtime cores against the brief, all 42 opening ledger targets, participant membership, unique vote entries and complete nine-person judgment partitions, majority support for each holding, opinion join membership, 120–200 words for every controlling explanation, exact Holdings identity in the eleven-block projection, block order and append-only destination absence. These checks passed before this record was written. Substantive review separately checked legal reach, fixed-core compatibility, correct lower-court remedy, same-day independence, proposition-level joins and the historical reconciliation below. Mechanical tools checked consistency and did not choose legal outcomes. No unresolved event blocker remains for this completed matter.
 
 Durable location: records/United_States_v_Wilson_merits_1992-03-24.md. Committed to Current Term State on September 14, 2026, effective 1992-03-24; see the cumulative workspace ledger. Full check output is retained in tmp/OT1991CHUNK6/validation-1992-03-24.json. No prior immutable record is corrected or replaced.
 
@@ -134,7 +134,6 @@ Final compatibility: Stone assigns Thomas from the seven-Justice reversing coali
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** The entering-law baseline in I.B, not the historical comparator.
 * **Conditions:** Revalidate any specifically identified earlier simulated dependency when its actual holding becomes effective. No prior approved case-specific position has been supplied.

@@ -1,7 +1,7 @@
 **Case and dockets:** Wal-Mart Stores, Inc. v. Samara Brothers, Inc.; No. 99-150.
 **Event and date:** Merits decision; 2000-03-22; October Term 1999.
 **Result:** Reversed and remanded, 9–0 in judgment, on the product-design distinctiveness question; eight Associates join the complete opinion and Stone-Zsela concurs in the judgment.
-**Version / lineage:** Original decision. Durable filesystem commitment upon validation; repository commitment remains pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -134,7 +134,7 @@ The concurrence supplies the Chief Justice's public grounds without a full lead 
 
 This assembly read the complete authorized handoffs, entering-law text and admitted-source public copy; it did not independently retrieve the originals or claim to read unrecovered merits briefs, petition or appendix. The lower opinion governs the precise denial of prejudgment interest rather than the historical opinion's compressed background reference. No postjudgment interest or aggregate award is newly determined. The tow-truck copyright component, circus-car trade-dress reduction, remaining claim bases and cents inconsistency are not silently merged. The received record supplies no acquired-source survey, functionality finding, preserved reopening request or hybrid fact. Source absence establishes no litigant default.
 
-**Validation status:** Local section 15 checks are completed as documented in [the assembly validation receipt](../freeze/OT_1999CHUNK4_WALMART_ASSEMBLY_VALIDATION.md). This Record is durable on November 1, 2026 for parent integration; the public handoff is extracted from the saved Public Projection. Whole-chunk workspace, ledger, manifest, Render Input and adapted term check remain parent work. No Render task or Git operation occurred; Git object/history checks and repository commitment remain deferred under the no-Git instruction rather than falsely certified.
+**Validation status:** Local section 15 checks are completed as documented in [the assembly validation receipt](../freeze/OT_1999CHUNK4_WALMART_ASSEMBLY_VALIDATION.md). This Record is durable on November 1, 2026 for parent integration; the public handoff is extracted from the saved Public Projection. Whole-chunk workspace, ledger, manifest, Render Input and adapted term check remain parent work. No Render task occurred.
 
 ## Adaptive audit annex
 

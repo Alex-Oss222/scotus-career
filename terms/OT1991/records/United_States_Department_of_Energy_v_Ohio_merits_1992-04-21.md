@@ -31,7 +31,7 @@ Each numbered holding states the applicable source, operative rule, and limiting
 
 ## 4. Approved Stone fixed core and assembly control
 
-The current user instruction expressly approves Section II version 1 as written and supersedes the stale Proposed and unapproved label without editing the input. The parent mechanically verified all runtime sections against the original brief. The approved source is terms/OT1991/briefs/OT_1991CHUNK8.md, corresponding Section II, with the runtime text reproduced below.
+The current user instruction expressly approves Section II as written and supersedes the stale Proposed and unapproved label without editing the input. The parent mechanically verified all runtime sections against the original brief. The approved source is terms/OT1991/briefs/OT_1991CHUNK8.md, corresponding Section II, with the runtime text reproduced below.
 
 # United States Department of Energy v. Ohio
 
@@ -208,11 +208,11 @@ Final arithmetic and proposition support are displayed in §5 and §6. Any diffe
 
 The common entering baseline is the unchanged opening trackers plus all 60 previously preserved effective records through April 6, including the March 24 Holmes correction. No April 21 sibling supplies law to another. Alaska and the separate A-766/A-768 source-identified applications remain unresolved and supply no adjudication.
 
-The expressly approved Section II version 1 controls Stone. All 24 runtime sections match the original brief. Final component votes, participation, authorships, joins, controlling authority, remedy, preserved issues and source-date boundaries were reviewed. Exact Holdings projection and eleven ordered Render Input blocks passed for this event; all 13 chunk explanations contain 120–200 words. The final integration preserves all 60 previous ledger rows, adds seven decisions in effective-date order, and carries 125 manifest items including the two unadjudicated source-identified Harris applications. All 146 preexisting protected files passed the SHA-256 comparison before preservation. No source, brief, tracker or foundation was edited.
+The expressly approved Section II controls Stone. All 24 runtime sections match the original brief. Final component votes, participation, authorships, joins, controlling authority, remedy, preserved issues and source-date boundaries were reviewed. Exact Holdings projection and eleven ordered Render Input blocks passed for this event; all 13 chunk explanations contain 120–200 words. The final integration preserves all 60 previous ledger rows, adds seven decisions in effective-date order, and carries 125 manifest items including the two unadjudicated source-identified Harris applications. All 146 preexisting protected files passed the SHA-256 comparison before preservation. No source, brief, tracker or foundation was edited.
 
 # Fresh precommit audit — October Term 1991, chunk 8
 
-Scope: the six Barker, Department of Energy, Taylor, Gomez, Keeney, and Denton draft Decision Records and Render Inputs; their metadata; the Alaska stopped-matter notice; approved Section II version 1; relevant current-term neutral law and local primary-source checks. Williams and final workspace integration are outside this audit. Only discrepancies are listed below.
+Scope: the six Barker, Department of Energy, Taylor, Gomez, Keeney, and Denton draft Decision Records and Render Inputs; their metadata; the Alaska stopped-matter notice; approved Section II; relevant current-term neutral law and local primary-source checks. Williams and final workspace integration are outside this audit. Only discrepancies are listed below.
 
 ## 1. Historical comparison and seat-substitution material enters the Render Inputs
 
@@ -250,4 +250,4 @@ At the controlling operator's direction, all three discrepancies above were corr
 Verification after the edits: all six inputs have exactly eleven required blocks in their required order. Each extracted Holdings block is byte-identical in UTF-8 to its Decision Record counterpart, with no newline normalization required. Holdings byte counts: Barker 2,801; Energy 10,129; Taylor 3,252; Gomez 3,563; Keeney 3,183; Denton 5,449. No holding, controlling explanation, vote, join, remedy, or substantive limit changed. The three reported presentation discrepancies are resolved; final integration remains with the controlling operator.
 
 
-Final preservation is append-only at the durable path named above; its hash and actual write time are recorded in tmp/OT1991CHUNK8/preservation-receipt.json. The legal effective date is 1992-04-21. Replacement of the term workspace and creation of the chunk Render Input apply these completed holdings to Current Term State. This task produces no public render and performs no git operation.
+Final preservation is append-only at the durable path named above; its hash and actual write time are recorded in tmp/OT1991CHUNK8/preservation-receipt.json. The legal effective date is 1992-04-21. Replacement of the term workspace and creation of the chunk Render Input apply these completed holdings to Current Term State. This task produces no public render.

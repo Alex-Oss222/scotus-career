@@ -53,7 +53,7 @@ The Public Projection states each controlling proposition, precedent's current f
 
 Research cutoff: June 26, 2000. Historical facts derive from the lower opinions and saved record submissions; simulated prior law derives from the entering-law authorities. Final votes, author and joins are Engine inferences from frozen commitments plus approved Stone. The neutral correction of O'Connor's Tashjian attribution was completed before modeling; historical reconciliation then corrected unsupported Stevens/Ginsburg reversal votes and Souter's severity limitation before Stone entered. No historical vote or authorship was automatically imported.
 
-This Record enters the current term upon writing and validation in this Run; repository commitment remains for the operator. No Git command or commit-reference existence check has been performed. Runtime split identity, source limits, full-participation arithmetic, proposition joins, assignment eligibility and explanation ceilings are checked in the Run validation; no public Render is authored by this task.
+This Record enters the current term upon writing and validation in this Run. Runtime split identity, source limits, full-participation arithmetic, proposition joins, assignment eligibility and explanation ceilings are checked in the Run validation; no public Render is authored by this task.
 
 ## Adaptive audit annex
 

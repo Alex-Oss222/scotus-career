@@ -22,7 +22,7 @@ The preserved instruction permitted the jury to consider whether the murder was 
 
 ## Stone's approved position
 
-Section II version 1 was expressly approved by the user in the Run instruction; that approval overrides the stale proposed/unapproved label. Stone supports reversal of the preserved sentencing claim, the indirect-weighing rule, and remand for lawful reweighing or Chapman review addressing the recommendation's influence, with new sentencing if lawful cure is unavailable. He joins the per curiam opinion as formulated here. Guilt and unrelated questions are not adjudicated, so no standing-fallback merits disposition is invented for them. The contemporaneous grant and in-forma-pauperis leave are ancillary to the authorized summary merits action, not a separate unsupplied petition-stage poll. No external Master document is authority.
+Section II was expressly approved by the user in the Run instruction; that approval overrides the stale proposed/unapproved label. Stone supports reversal of the preserved sentencing claim, the indirect-weighing rule, and remand for lawful reweighing or Chapman review addressing the recommendation's influence, with new sentencing if lawful cure is unavailable. He joins the per curiam opinion as formulated here. Guilt and unrelated questions are not adjudicated, so no standing-fallback merits disposition is invented for them. The contemporaneous grant and in-forma-pauperis leave are ancillary to the authorized summary merits action, not a separate unsupplied petition-stage poll. No external Master document is authority.
 
 ## Public action, judgment and remedy
 

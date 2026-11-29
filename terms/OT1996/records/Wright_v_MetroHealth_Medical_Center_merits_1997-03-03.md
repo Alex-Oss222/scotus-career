@@ -1,7 +1,7 @@
 **Case and dockets:** Wright v. MetroHealth Medical Center; Sixth Circuit No. 94-3548; 58 F.3d 1130.
 **Event and date:** Merits decision, 1997-03-03; OT1996, chunk 5, inventory 54.
 **Result:** Affirmed on the granted federal questions, 9-0; ungranted Ohio-law dispositions left undisturbed.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Repository verification and commit are reserved to the operator under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, corrected record and participation
 
@@ -72,7 +72,7 @@ The frozen reconciliation below is copied mechanically; its incorporated indepen
 
 ## Scope and authority
 
-This additive historical-reconciliation handoff resolves only matter 54, Wright v. MetroHealth Medical Center. It leaves the five ready matters in `OT_1996CHUNK5_RECONCILED_A_READY.md` unchanged. The affected neutral facts and independent commitments have now passed through fresh, separate contexts. This reconciliation receives no private Stone supplement or assignment material; no Git operation or commit is claimed.
+This additive historical-reconciliation handoff resolves only matter 54, Wright v. MetroHealth Medical Center. It leaves the five ready matters in `OT_1996CHUNK5_RECONCILED_A_READY.md` unchanged. The affected neutral facts and independent commitments have now passed through fresh, separate contexts. This reconciliation receives no private Stone supplement or assignment material.
 
 Inputs: `OT_1996CHUNK5_WRIGHT_NEUTRAL_REPAIR.md`; `OT_1996CHUNK5_COMMITMENTS_WRIGHT_REPAIR.md`, supplied SHA-256 `2a4932dbbf0b4363b72dd6ef683f8d06dd4bd45700f41e0b405356c9b923df21`; and the unchanged original neutral/current-law references. The repair supersedes the original Wright commitment's affected application, scope and remedy while preserving that earlier freeze as provenance. The new independent commitment's complete operative propositions, alternatives and Justice-specific support are incorporated without alteration. The exact hashes and runtime identity check are recorded in `RECONCILED_WRIGHT_RECEIPT.json`.
 
@@ -133,7 +133,7 @@ The eight federal dispositions remain unchanged after independent reconsideratio
 
 ## Validation and current-term status
 
-Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator. No Git verification or commit is claimed.
+Assembly checked the approved Stone core, each Associate's frozen proposition-level support, separate disposition and join arithmetic, the exact remedy, chronological scope, assignment eligibility and actual-table recount, and the eleven public blocks. No change to a reconciled commitment is made. The Record is written in this Run as authority for the coordinated workspace update; final chunk projection identity, protected-file and deterministic checks remain with the operator.
 
 ## Public Projection
 

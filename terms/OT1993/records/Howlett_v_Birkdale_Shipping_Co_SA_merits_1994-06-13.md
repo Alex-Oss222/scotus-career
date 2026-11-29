@@ -1,7 +1,7 @@
 **Case and dockets:** Howlett v. Birkdale Shipping Co., S.A., No. 93-670; 512 U.S. 92.
 **Event and date:** Merits decision, 1994-06-13.
 **Result:** Vacated and remanded, 9–0.
-**Version / lineage:** Initial assembly; supersedes no completed adjudication. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and chronology
 
@@ -109,7 +109,7 @@ The [official report, 512 U.S. 92](https://tile.loc.gov/storage-services/service
 
 Governing-law and connected-event cutoff: immediately before June 13, 1994, including the completed June 6 update. Same-case historical reports are comparison/source evidence, not earlier in-world law. Research preparation and assembly: September 27, 2026. This context read the scoped neutral packet, Stone supplement, reconciled scope and receipt, relevant provisional material, applicable entering-law selections, the June 6 public update, and the governing rules. The freezes' complete prior-report and same-case-report receipts are inherited evidence; this context does not claim personally to have read every underlying PDF, brief or deposition. No new material neutral fact was introduced.
 
-Initial assembly supersedes no completed adjudication. Local checks are recorded in [assembly C checks](../freeze/OT_1993CHUNK6_ASSEMBLY_C_CHECKS.md), with [vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_C_VOTES.json). Parent coordinated workspace, generated Render Input identity, term checks, durable state commitment and operator Git verification/commit remain pending. No Git command was run or Git verification claimed. Record location: `terms/OT1993/records/Howlett_v_Birkdale_Shipping_Co_SA_merits_1994-06-13.md`. No unresolved substantive blocker exists at the bounded scope adjudicated here.
+Initial assembly supersedes no completed adjudication. Local checks are recorded in [assembly C checks](../freeze/OT_1993CHUNK6_ASSEMBLY_C_CHECKS.md), with [vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_C_VOTES.json). Parent coordinated workspace, generated Render Input identity, term checks and durable state commitment remain pending. Record location: `terms/OT1993/records/Howlett_v_Birkdale_Shipping_Co_SA_merits_1994-06-13.md`. No unresolved substantive blocker exists at the bounded scope adjudicated here.
 
 ## Public Projection
 

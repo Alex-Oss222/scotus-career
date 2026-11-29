@@ -1,7 +1,7 @@
 **Case and dockets:** LaChance v. Erickson, No. 96-1395, with the Rule 12.4 McManus companion; review of King v. Erickson, 89 F.3d 1575, and the separate appellate judgment reported at 92 F.3d 1208.
 **Event and date:** Plenary merits decision, 1998-01-21; argued 1997-12-02; October Term 1997.
 **Result:** Both judgments reversed insofar as they protect knowing false denials and impose dependent charge, penalty and impeachment bars; reporting disposition set aside to its dependent extent; remanded for lawful case-specific proceedings, 9–0 on every component. No individual falsity finding or final sanction is entered.
-**Version / lineage:** Original decision for this event. No completed adjudication or frozen handoff is superseded; preserved durably without Git.
+**Version / lineage:** Original decision.
 
 ## Event, record, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Breuer v. Jim's Concrete of Brevard, Inc.; No. 02-337.
 **Event and date:** Merits decision; 2003-05-19; October Term 2002, chunk 10.
 **Result:** Affirmed, 9–0; the FLSA action remains in federal court.
-**Version / lineage:** Initial decision record from the approved chunk 10 brief and frozen ready-matter commitments; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and legal reach
 

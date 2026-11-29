@@ -1,7 +1,7 @@
 **Case and dockets:** A&M Records, Inc. v. Napster, Inc.; review of 239 F.3d 1004
 **Event and date:** Merits decision, 2002-04-23; October Term 2001, chunk 4.
 **Result:** Affirmed and remanded, 9–0; original preliminary injunction remains stayed pending conformity.
-**Version / lineage:** Original adjudication in this Court; no prior completed event is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, sources and chronology
 

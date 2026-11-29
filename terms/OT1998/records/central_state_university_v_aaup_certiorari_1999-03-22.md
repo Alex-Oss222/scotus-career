@@ -35,7 +35,7 @@ The access action is an unsigned order, selected for its petition-management fun
 
 The neutral, commitment and reconciliation handoffs are the frozen chunk 6 A packet, supplement, commitments and `OT_1998CHUNK6_A_FIRST3_RECONCILED.md`. They remain unchanged. The root assembly context received the separately frozen Stone petition position only after Associate reconciliation; the reconciliation context did not receive it. Manual checks confirm the approved/default position source, nine participants, eight affirmative votes, the distinct thresholds, bounded question and same-day sequence. Research cutoff: March 22, 1999. Authenticated published recitations establish the lower judgment; no original petition or complete litigation file is represented as independently read.
 
-This file is durably written for the current Run, subject to the chunk's deterministic validation and the operator's repository verification and commitment. No Git command was run and no Git commitment is claimed. See `../audit/OT_1998CHUNK6_CONTROL.md` and the final chunk validation receipt when produced. No prior adjudication is changed.
+This file is durably written for the current Run, subject to the chunk's deterministic validation. See `../audit/OT_1998CHUNK6_CONTROL.md` and the final chunk validation receipt when produced. No prior adjudication is changed.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Arizona v. Evans, No. 93-1660; October Term 1994.
 **Event and date:** Merits decision, 1995-03-01; argued 1994-12-07.
 **Result:** Federal jurisdiction sustained 7-2; Arizona judgment reversed and remanded by six, with one vote to affirm and two to dismiss.
-**Version / lineage:** Completed, preserved and validated Canonical Decision Record; initial adjudication, no superseded adjudication. Chronology review complete; repository verification and commitment remain with the operator. Close-audit correction 2026-09-30 (seventh audit, F06): current completion and validation status replaces the prior draft/promotion wording in place without a new adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, record, participation and reach
 

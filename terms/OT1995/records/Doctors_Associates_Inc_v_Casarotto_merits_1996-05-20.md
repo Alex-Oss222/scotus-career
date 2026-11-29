@@ -1,7 +1,7 @@
 **Case and dockets:** Doctor's Associates, Inc. v. Casarotto, No. 95-559; 517 U.S. 681.
 **Event and date:** Argued merits decision, 1996-05-20; October Term 1995; argued April 16, 1996.
 **Result:** Reversed and remanded, 8–1; FAA §2 preempts Montana's arbitration-specific first-page notice condition, with ordinary contract defenses and actual party and agreement limits preserved. All nine join the reviewability holding.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

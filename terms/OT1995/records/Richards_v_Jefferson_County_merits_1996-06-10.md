@@ -1,7 +1,7 @@
 **Case and dockets:** Richards v. Jefferson County, No. 95-386; 517 U.S. 793.
 **Event and date:** Argued merits decision, 1996-06-10; October Term 1995; argued March 26, 1996.
 **Result:** Reversed and remanded, 9–0, as to the dispositive nonparty-preclusion bar on Richards and Hill's reviewed federal claims; no tax-merits or Buck Act determination follows.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

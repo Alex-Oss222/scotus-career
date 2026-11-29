@@ -1,7 +1,7 @@
 **Case and dockets:** Peacock v. Thomas, No. 94-1453; 516 U.S. 349.
 **Event and date:** Argued merits decision, 1996-02-21; October Term 1995; argued November 6, 1995.
 **Result:** Reversed and remanded for dismissal of the later independent-liability action for lack of subject-matter jurisdiction, 8–1; Stevens dissents from the jurisdictional dismissal.
-**Version / lineage:** Initial Canonical Decision Record; no earlier event Record superseded. Public-block heading depth corrected during this Run to the required interface; no adjudicative or public substantive text changed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -39,7 +39,7 @@ Stevens's published dissent is noncontrolling continuity: an actor's deliberate 
 
 The frozen neutral supplement and terminology addendum establish the petition scope, dates, judgment, upheld findings versus disputed inferences, timing of transfers, fees and expenses, and preserved objections. The Fourth Circuit opinion and petition/merits/appendix sources listed there provide public factual support. Some transfers preceded judgment; no finding establishes that Peacock received assets equal to the debt. The incomplete government-amicus OCR, summary-only reading of other amici and unreproduced full trial transcript remain source limits. This Record does not turn any uncertain OCR or aggregate figure from a comparator into a fact. Research cutoff for facts and law is February 21, 1996; preparation/retrieval occurred October 3, 2026. No later law is admitted.
 
-Validation completed here: frozen reconciled components checked against the approved Stone core; nine participants and 8–1 judgment arithmetic; seven-Justice original-jurisdiction and eight-Justice ancillary/disposition propositions; exact lower-judgment and monetary consequences; assignment eligibility and concentration baseline; same-day exclusion; public/private separation and eleven-block projection structure. Frozen input provenance: Peacock commitments c7b8be1 and reconciliation 40bd93a. The deterministic format check is recorded by the assembly handoff. Filesystem Record and safe public copy are written; root owns Git commitment, application to current state and coordinated chunk checks. Those latter operations are not represented as completed by this Record.
+Validation completed here: frozen reconciled components checked against the approved Stone core; nine participants and 8–1 judgment arithmetic; seven-Justice original-jurisdiction and eight-Justice ancillary/disposition propositions; exact lower-judgment and monetary consequences; assignment eligibility and concentration baseline; same-day exclusion; public/private separation and eleven-block projection structure. Frozen input provenance: Peacock commitments c7b8be1 and reconciliation 40bd93a. The deterministic format check is recorded by the assembly handoff. Filesystem Record and safe public copy are written; root owns application to current state and coordinated chunk checks. Those latter operations are not represented as completed by this Record.
 
 ## Adaptive audit annex
 

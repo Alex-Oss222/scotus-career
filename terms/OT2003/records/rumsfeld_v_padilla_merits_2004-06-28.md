@@ -1,7 +1,7 @@
 **Case and dockets:** Rumsfeld v. Padilla; No. 03-1027; 542 U.S. 426.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 111.
 **Result:** New York forum ruling reversed, merits adjudication vacated and case remanded for lawful transfer consideration or dismissal without prejudice, 5–4.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

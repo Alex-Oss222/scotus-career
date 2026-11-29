@@ -1,7 +1,7 @@
 **Case and dockets:** INS v. St. Cyr, No. 00-767; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-04-24.
 **Result:** Affirmed, 7-2; unanimous present jurisdiction application, seven-Justice eligible-plea temporal rule and agency-consideration remedy.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

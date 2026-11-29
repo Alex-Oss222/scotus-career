@@ -1,7 +1,7 @@
 **Case and dockets:** Circuit City Stores, Inc. v. Adams, No. 99-1379; 532 U.S. 105.
 **Event and date:** Merits decision; 2001-03-21; October Term 2000, chunk 4.
 **Result:** Affirmed, 5–4; FAA section 1 excludes the retail employment contract, leaving the compulsion and injunction order reversed.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

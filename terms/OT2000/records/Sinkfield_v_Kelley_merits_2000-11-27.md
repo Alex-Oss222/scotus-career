@@ -1,7 +1,7 @@
 **Case and dockets:** Sinkfield v. Kelley, Nos. 00-132 and 00-133; 531 U.S. 28.
 **Event and date:** Merits submission and decision; 2000-11-27; October Term 2000, chunk 1.
 **Result:** Vacate the seven-district injunction in both consolidated appeals and remand with instructions to dismiss the asserted complaint for lack of personal Article III standing.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and law entering the event
 

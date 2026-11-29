@@ -1,7 +1,7 @@
 **Case and dockets:** Henderson v. United States, No. 95-232; 517 U.S. 654.
 **Event and date:** Argued merits decision, 1996-05-20; October Term 1995; argued March 19, 1996.
 **Result:** Reversed and remanded, 7–2; the applicable Rule 4 timing scheme displaces the Suits in Admiralty Act's procedural forthwith-service timetable, without deciding the existing extension's validity or the injury merits.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

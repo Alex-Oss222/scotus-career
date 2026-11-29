@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Patane; No. 02-1183; 542 U.S. 630.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 115.
 **Result:** Warning-only suppression of the pistol reversed and remanded, 5–4; three would affirm suppression and Breyer would remand for good faith.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

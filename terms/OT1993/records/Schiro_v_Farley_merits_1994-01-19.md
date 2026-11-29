@@ -1,7 +1,7 @@
 **Case and dockets:** Schiro v. Farley; No. 92-7549.
 **Event and date:** Merits decision; 1994-01-19; OT1993.
 **Result:** Seventh Circuit affirmed, 7–2; no habeas relief on the presented claims.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durably preserved for operator review; Git commitment and history verification deferred by express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -67,7 +67,7 @@ Blackmun also dissents separately to explain the capital-sentencing protection s
 
 ## Adaptive audit annex
 
-Frozen initial source: [A1 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A1.md). Frozen reconciliation: [A1 reconciled](../freeze/OT_1993CHUNK2_RECONCILED_A1.md). The neutral context received no current comparator or Stone file. Separate source/reconciliation control received the historical report and no Stone; root assembly opened Stone only after reconciliation was written. Freezes are on disk pending operator Git commitment.
+Frozen initial source: [A1 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A1.md). Frozen reconciliation: [A1 reconciled](../freeze/OT_1993CHUNK2_RECONCILED_A1.md). The neutral context received no current comparator or Stone file. Separate source/reconciliation control received the historical report and no Stone; root assembly opened Stone only after reconciliation was written. Freezes are on disk.
 
 | Non-Stone Justice | Frozen and reconciled commitment | Final compatibility |
 |---|---|---|
@@ -84,7 +84,7 @@ All eight decline tardy Teague for the reasons in the frozen threshold compariso
 
 ## Sources, cutoff and validation status
 
-Source control read the full official Schiro report and supplied only predecision extracts to the fresh model. Trial/lower-court facts, statutory aggravator and Teague presentation are mapped in `OT_1993CHUNK2_NEUTRAL_SOURCE_FACTS.md`; the original transcript and every brief were not independently recovered. The chosen paths need no additional invented finding. Research cutoff January 19, 1994; later law excluded. Arithmetic, argument/decision membership, two components, remedy, exact Stone scope and unchanged non-Stone commitments checked at assembly. File preservation is complete; final deterministic term validation is recorded in `../freeze/OT_1993CHUNK2_VALIDATION.md` when performed. Git-object/history checks are explicitly deferred, not certified. Current-term effectiveness is January 19, 1994 upon this durable record's validated application.
+Source control read the full official Schiro report and supplied only predecision extracts to the fresh model. Trial/lower-court facts, statutory aggravator and Teague presentation are mapped in `OT_1993CHUNK2_NEUTRAL_SOURCE_FACTS.md`; the original transcript and every brief were not independently recovered. The chosen paths need no additional invented finding. Research cutoff January 19, 1994; later law excluded. Arithmetic, argument/decision membership, two components, remedy, exact Stone scope and unchanged non-Stone commitments checked at assembly. File preservation is complete; final deterministic term validation is recorded in `../freeze/OT_1993CHUNK2_VALIDATION.md` when performed. Current-term effectiveness is January 19, 1994 upon this durable record's validated application.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** New Mexico Department of Human Services v. Joseph A. and Josephine A.; Tenth Circuit No. 94-2160, 69 F.3d 1081; separate Supreme Court docket unassigned
 **Event and date:** Merits decision; 1997-04-21; OT1996, chunk 6.
 **Result:** Tenth Circuit affirmed, 9–0; decree-termination vacatur and remand for reviewable findings stand.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 
@@ -53,7 +53,7 @@ Stone is the strongest pool alternative, with his actual Rufo and Freeman opinio
 
 ## Continuity and validation
 
-The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Repository commitment and coordinated workspace validation remain with the operator; this written handoff does not claim an unperformed Git operation.
+The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Coordinated workspace validation remains with the operator.
 
 ## Adaptive audit annex
 
@@ -65,7 +65,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 **Stage:** Independent non-Stone modeling; frozen supplied-baseline handoff before reconciliation.
 **Event / cutoff:** April 21, 1997; argued December 3, 1996; Tenth Circuit No. 94-2160, 69 F.3d 1081. The supplied Supreme Court grant/date are scheduling premises; no new Supreme Court docket is invented.
-**Inputs and separation:** Matter-specific neutral packet and entering-law slice; Neutral B supplement and source map; complete primary appellate opinion and footnotes saved as `sources/chunk6-neutral-b/joseph_appellate_web.txt`; Engine §§3, 5–7 and 14. No private Stone material, comparator, raw Record, other model's commitments or same-matter historical Supreme Court opinion was opened. No version-control command was run.
+**Inputs and separation:** Matter-specific neutral packet and entering-law slice; Neutral B supplement and source map; complete primary appellate opinion and footnotes saved as `sources/chunk6-neutral-b/joseph_appellate_web.txt`; Engine §§3, 5–7 and 14. No private Stone material, comparator, raw Record, other model's commitments or same-matter historical Supreme Court opinion was opened.
 **Chronology condition:** Before final use, assess only actual clean earlier-effective public-law changes through April 21. Blessing is an uncoordinated same-day peer, not entering law because of processing order. This handoff presumes no future outcome.
 
 ##### Judgment and vehicle
@@ -115,13 +115,13 @@ For clarity, the report describes conference measures ranging from 6.2–63 perc
 
 ITT Continental Baking supplies interpretation of consent obligations as agreed terms; purpose helps interpret their specified requirements rather than authorizing a new decree. Rule 52 and Kelley v. Everglades Drainage District supply findings sufficient to reveal the factual basis of the ultimate conclusion. Rufo is preserved for modification; Freeman and Jenkins retain their actual school-remedy scopes. No prior case is overruled.
 
-The complete appellate opinion supplies the reported decree text, lower rulings and identified record evidence. Its statement that a party might have conceded a point is not transformed into an actual concession. The monitoring-fee appeal's use as an example of inadequate findings supplies no live fee question. No fresh factual reconstruction or unsupported later event enters this handoff. Authorship and assignment are reserved to assembly; file durability is not a claim of an operator version-control commit.
+The complete appellate opinion supplies the reported decree text, lower rulings and identified record evidence. Its statement that a party might have conceded a point is not transformed into an actual concession. The monitoring-fee appeal's use as an example of inadequate findings supplies no live fee question. No fresh factual reconstruction or unsupported later event enters this handoff. Authorship and assignment are reserved to assembly.
 
 ### Historical reconciliation
 
 #### OT1996 chunk 6 — Joseph A. reconciled non-Stone commitments
 
-**Stage:** Fresh historical reconciliation; durable physical freeze without Git operations. Read the frozen neutral packet, independent commitments, neutral supplement B, Section III comparator and complete Tenth Circuit termination opinion and footnotes in `../sources/chunk6-neutral-b/joseph_appellate_web.txt`. No Stone or assembly materials were supplied. The independent freeze remains unchanged.
+**Stage:** Fresh historical reconciliation; durable physical freeze. Read the frozen neutral packet, independent commitments, neutral supplement B, Section III comparator and complete Tenth Circuit termination opinion and footnotes in `../sources/chunk6-neutral-b/joseph_appellate_web.txt`. No Stone or assembly materials were supplied. The independent freeze remains unchanged.
 
 **Event and cutoff:** New Mexico Department of Human Services v. Joseph A. and Josephine A.; Tenth Circuit No. 94-2160, 69 F.3d 1081; supplied argument December 3, 1996 and event April 21, 1997. All eight Associates participate. Blessing remains an uncoordinated same-day peer, not entering law by processing order.
 

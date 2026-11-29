@@ -1,7 +1,7 @@
 **Case and dockets:** United States Postal Service v. Flamingo Industries (USA) Ltd., No. 02-1290
 **Event and date:** MERITS; 2004-02-25; October Term 2003.
 **Result:** Reversed, 9–0; remanded for dismissal of the antitrust claims against the Postal Service.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

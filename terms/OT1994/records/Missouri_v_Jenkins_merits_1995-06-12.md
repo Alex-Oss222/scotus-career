@@ -1,7 +1,7 @@
 **Case and dockets:** Missouri v. Jenkins, No. 93-1823
 **Event and date:** Merits decision, 1995-06-12; October Term 1994, chunk 7.
 **Result:** Both reviewed judgments affirmed, 5–4.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed. Tenth-audit F01 clerical correction (2026-09-30): residual spacing/citation typography only; prior text replaced in place. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Event, participation and decision kernel
 
@@ -90,11 +90,11 @@ Frozen neutral source framing and corrections: [NEUTRAL_A_VALIDATED](../freeze/O
 
 [11 F.3d 755](https://openjurist.org/11/f3d/755) and [13 F.3d 1170](https://openjurist.org/13/f3d/1170) supply the reviewed orders. The [93-1823 records and briefs](https://archive.org/details/micro_IA40385013_0512) contain the petition appendix and three joint-appendix volumes: salary necessity and review distinctions at petition A21–35 and A76–109; contextual education orders at A122–143; injury findings at JA23, 58 and 126; and the distinction between internal numerical goals and court requirements at JA412–413. No universal judicial numerical-parity condition is attributed. The settled liability and remedial findings are not new appellate factfinding.
 
-Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity, Git/hash checks and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
+Manual validation completed: final votes, named proposition coalitions, scope, remedy, participation, fixed Stone qualifications and compatibility against frozen commitments. No non-Stone judgment commitment changed in assembly. Initial draft structural/holding-depth arithmetic checks are written to the assembly receipt. Repository-wide checks, link checks, render-input identity and coordinated workspace application are pending operator completion and are not represented as passed. No unresolved substantive blocker is found for this event.
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

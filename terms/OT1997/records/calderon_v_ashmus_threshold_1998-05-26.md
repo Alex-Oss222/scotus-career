@@ -1,7 +1,7 @@
 **Case and dockets:** Calderon v. Ashmus, No. 97-391.
 **Event and date:** Reasoned Article III threshold decision, 1998-05-26; argued 1998-03-24; October Term 1997, chunk 9.
 **Result:** Reverse and remand with instructions to dismiss the complaint for want of an Article III controversy, 9–0; eliminate the declaration and anti-assertion injunction.
-**Version / lineage:** Original decision record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -46,7 +46,7 @@ The Public Projection's Holdings is the complete controlling-holding section, wi
 
 Research cutoff: May 26, 1998. The complete lower opinion in `research/lower/ashmus_v_calderon_cap.txt`, the neutral May 26 packet and exact law annex supply the interlocutory channel, counsel-delay findings, asserted qualification and lower injunction. The frozen reconciliation records complete official-opinion verification through 523 U.S. 740–750. No original merits briefs or appendix are represented as separately recovered; the precise grant is supported by the official published recitation, not a reconstructed order. No factual response or default is invented.
 
-Internal validation: nine votes support reversal and jurisdictional dismissal; all nine join the single threshold rule; the concurrence has only Breyer and Souter. The declaration/injunction disposition, granted questions not reached, statutory exceptions left intact, Stone's current express recognition of Seminole and actual claim-dismissal extent have been checked. Assignment recount is from 77 counted opinions, ending with ALPA; this threshold opinion adds none. The eleven Public Projection blocks preserve the mandate and contain no workflow material; the explanation is within 350 words. This file is the durable Record, without a claim of Git commitment. Workspace application and global chunk checks remain for integration.
+Internal validation: nine votes support reversal and jurisdictional dismissal; all nine join the single threshold rule; the concurrence has only Breyer and Souter. The declaration/injunction disposition, granted questions not reached, statutory exceptions left intact, Stone's current express recognition of Seminole and actual claim-dismissal extent have been checked. Assignment recount is from 77 counted opinions, ending with ALPA; this threshold opinion adds none. The eleven Public Projection blocks preserve the mandate and contain no workflow material; the explanation is within 350 words. This file is the durable Record. Workspace application and global chunk checks remain for integration.
 
 ## Public Projection
 

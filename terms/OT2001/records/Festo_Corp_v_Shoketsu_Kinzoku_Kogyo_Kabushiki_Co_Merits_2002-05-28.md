@@ -1,7 +1,7 @@
 **Case and dockets:** Festo Corp. v. Shoketsu Kinzoku Kogyo Kabushiki Co.; No. 00-1543; 535 U.S. 722.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** En banc judgment vacated and remanded, 9–0; the three patentability-related narrowing triggers are established, with particular-equivalent surrender rebuttal and surviving ordinary issues for remand.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

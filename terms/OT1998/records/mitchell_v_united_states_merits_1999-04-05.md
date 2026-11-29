@@ -67,7 +67,7 @@ The five prevailing Associates' separate Chapman analysis rests on the authentic
 
 ## Status and sources
 
-The bounded [validation receipt](../freeze/OT_1998CHUNK6_MITCHELL_ASSEMBLY_VALIDATION.json) records structure, arithmetic, author, links, limits and content identities. Workspace integration and whole-term checking remain with the root operator. No Git operation or commit is claimed. The complete primary-text verification and source-to-fact limitations remain in the reconciliation receipt; assembly adds no source fact. No substantive blocker remains.
+The bounded [validation receipt](../freeze/OT_1998CHUNK6_MITCHELL_ASSEMBLY_VALIDATION.json) records structure, arithmetic, author, links, limits and content identities. Workspace integration and whole-term checking remain with the root operator. The complete primary-text verification and source-to-fact limitations remain in the reconciliation receipt; assembly adds no source fact. No substantive blocker remains.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Franconia Associates v. United States; No. 01-455; related specified Grass Valley petitioners; reviewed Federal Circuit Nos. 99-5123 and 00-5094.
 **Event and date:** Merits decision, 2002-06-10; October Term 2001, chunk 6.
 **Result:** Both reviewed contract dismissals reversed and the reviewed Franconia taking disposition vacated/remanded, each 9–0; separate Grass Valley taking order outside review.
-**Version / lineage:** Original decision; initial-validation completeness repair restores statutory conditions in the Event description without changing holdings, votes, scope or remedy.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

@@ -2,7 +2,7 @@
 
 **Natural event key:** Itel Containers International Corp. v. Huddleston, No.91-321, merits, February23, 1993, October Term1992.
 
-**Lineage:** Initial chunk3 decision; no superseded simulated entry; no git operation.
+**Lineage:** Initial chunk3 decision; no superseded simulated entry.
 
 ## Event and chronology
 
@@ -22,7 +22,7 @@ The statutory source and the state court's application are kept distinct: Tennes
 
 ## Stone approval, core and exact joins
 
-Matching runtime supplement: User-directed jurisprudence review revision v1.1; approved by the user's direction to run this chunk. Stone reaches all four source-specific grounds, affirms, and preserves the state-law reduction. His fixed rule treats this as a nondiscriminatory local lease event, maintains all Complete Auto/ Japan Line/ Michelin safeguards, and treats Executive views as supportive rather than controlling. Domestic ownership is not a substitute for foreign-commerce scrutiny; lack of demonstrated foreign conflict is evidence, not an express-conflict-only requirement. No broader permission to change his core is supplied. His complete join is limited to those exact compatible propositions and their adopted explanations; no additional legal ground or changed burden is attributed to him. No separate writing is needed to preserve a qualification because the majority includes each. No standing fallback used: SectionII covers every live component.
+Matching runtime supplement: approved by the user's direction to run this chunk. Stone reaches all four source-specific grounds, affirms, and preserves the state-law reduction. His fixed rule treats this as a nondiscriminatory local lease event, maintains all Complete Auto/ Japan Line/ Michelin safeguards, and treats Executive views as supportive rather than controlling. Domestic ownership is not a substitute for foreign-commerce scrutiny; lack of demonstrated foreign conflict is evidence, not an express-conflict-only requirement. No broader permission to change his core is supplied. His complete join is limited to those exact compatible propositions and their adopted explanations; no additional legal ground or changed burden is attributed to him. No separate writing is needed to preserve a qualification because the majority includes each. No standing fallback used: SectionII covers every live component.
 
 ## Public action and judgment
 

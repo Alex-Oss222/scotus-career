@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Rodriguez-Moreno, No. 97-1139.
 **Event and date:** merits decision, 1999-03-30; October Term 1998.
 **Result:** reverse and remand, 7–2; restore the §924(c) conviction and its sentence subject to genuinely unresolved, properly available claims.
-**Version / lineage:** Original adjudication; supersedes no completed event. The frozen handoffs identified below supply the preparation lineage; no repository commit is represented as verified.
+**Version / lineage:** Original decision.
 
 ## Event, reach and entering law
 

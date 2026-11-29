@@ -1,7 +1,7 @@
 **Case and dockets:** Stone v. Immigration and Naturalization Service, No. 93-1199.
 **Event and date:** Merits decision, 1995-04-19; October Term 1994, chunk 5.
 **Result:** Affirm the dismissal of review of the original deportation order as untimely, 5–4; the separate reconsideration-denial component is undisturbed.
-**Version / lineage:** Canonical adjudication with assignment-paragraph correction committed at 8d98261d33b6d39fda8a9ccc52ab5ad7ed3be02a; judgment and Public Projection unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 
@@ -182,7 +182,7 @@ Research cutoff: immediately before 1995-04-19. Later law supplies no adjudicati
 
 [Sixth Circuit opinion, 13 F.3d 934](https://static.case.law/f3d/13/html/0934-01.html) supplies the dates, two lower components, and agency posture. The [filed briefs and appendices](https://archive.org/details/micro_IA40385013_0488) supply the competing statutory submissions. [Former §1105a in the 1994 Code](https://www.govinfo.gov/content/pkg/USCODE-1994-title8/pdf/USCODE-1994-title8.pdf) supplies text and applicability notes; the later amendment is not applied to this earlier proceeding. [Locomotive Engineers, 482 U.S. 270](https://tile.loc.gov/storage-services/service/ll/usrep/usrep482/usrep482270/usrep482270.pdf) supplies the ordinary administrative-review rule. The underlying immigration merits and a separate new challenge to reconsideration are not adjudicated.
 
-The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. The operator retains Git-object and repository-commit verification. Public rendering is a separate task.
+The scoped frozen handoffs identified in the audit supply the independent non-Stone commitments and historical reconciliation. The final assembly tests the approved Section II against those commitments. Durable validation is recorded in [chunk validation](../freeze/OT_1994CHUNK5_VALIDATION.md). Record preservation makes this event effective at its stated date; file order does not create a release sequence among uncoordinated same-date peers. Public rendering is a separate task.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Ammex, Inc. v. United States; review of 334 F.3d 1052 (Federal Circuit, July 1, 2003), lower-court No. 02-1498.
 **Event and date:** Merits decision; 2004-04-20; October Term 2003.
 **Result:** Affirmed, 9–0, rejecting the asserted preclusive bar and contempt remedy against the later tax-dependent revocation.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication of this event is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and judicial channel
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Dalton v. Specter; No. 93-289; 511 U.S. 462.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** The Third Circuit is reversed and the case remanded for dismissal of the presented selection challenge, 9–0.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation source completion supplies the exact preserved §2905(c) NEPA channel and time trigger; no judgment, coalition or holding changes; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_DALTON_NEPA.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, statute, participation and entering law
 
@@ -15,7 +15,7 @@ Assembly read Stone only after the Dalton reconciled freeze. His approved ground
 
 ## Sources and validation
 
-The source context read the entire official 511 U.S.462–484 report, the relevant actual Franklin projection and the enacted closure structure. Its separate exact §2905(c) completion verifies the original 104 Stat.1815 text: NEPA applies to the specified disposal/relocation phases only, the three selection/alternative considerations may be omitted rather than must be ignored, and the 60 days run from the challenged Defense Department act or failure. The complete terms appear in the public procedural block; they clarify the channel already reserved without changing the common preclusion holding. Neutral source and independent model handoffs preceded comparator reconciliation, which identified the actual changed premise. Counts are nine reversal votes and nine statutory-preclusion joins, with four additional noncontrolling finality joins. No broad finality, political-question or President-as-nonagency holding is created. File freeze is durable; no Git command or commit verification occurs.
+The source context read the entire official 511 U.S.462–484 report, the relevant actual Franklin projection and the enacted closure structure. Its separate exact §2905(c) completion verifies the original 104 Stat.1815 text: NEPA applies to the specified disposal/relocation phases only, the three selection/alternative considerations may be omitted rather than must be ignored, and the 60 days run from the challenged Defense Department act or failure. The complete terms appear in the public procedural block; they clarify the channel already reserved without changing the common preclusion holding. Neutral source and independent model handoffs preceded comparator reconciliation, which identified the actual changed premise. Counts are nine reversal votes and nine statutory-preclusion joins, with four additional noncontrolling finality joins. No broad finality, political-question or President-as-nonagency holding is created. File freeze is durable.
 
 ## Controlling holdings
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Breard v. Greene, application A-732, associated petition No. 97-8214.
 **Event and date:** Court order on referred stay application, 1998-04-14; October Term 1997, chunk 6.
 **Result:** A-732 denied, 6–3; no accompanying petition or companion action.
-**Version / lineage:** Original decision of the previously open A-732 application. User-supplied lineage: c964d3b2 (open matter), 3d3224a4 (approved operative Stone supplement); no Git verification is claimed. The separate completed A-738/A-767/A-771 Record is not replaced or amended.
+**Version / lineage:** Original decision.
 
 ## Event, route and participation
 
@@ -148,7 +148,7 @@ There is no material final Associate disposition departure from the actual histo
 
 ## Validation status
 
-Assembly checked both claims, exact source qualifications, all nine signed positions/adoptions, 6–3 relief arithmetic, 9/5/8 proposition joins, Souter's distinct ground, Circuit Justice classification, certification, Stone fixed core, no petition poll or disposition, preservation of companion procedure, research cutoff and eleven-block projection. The Record is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide dependency/link checks and check_term are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md). No Git operation ran.
+Assembly checked both claims, exact source qualifications, all nine signed positions/adoptions, 6–3 relief arithmetic, 9/5/8 proposition joins, Souter's distinct ground, Circuit Justice classification, certification, Stone fixed core, no petition poll or disposition, preservation of companion procedure, research cutoff and eleven-block projection. The Record is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide dependency/link checks and check_term are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md).
 
 ## Public Projection
 

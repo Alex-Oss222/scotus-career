@@ -1,7 +1,7 @@
 **Case and dockets:** Kyllo v. United States; No. 99-8508; 533 U.S. 27.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000.
 **Result:** Reject the no-search ruling and vacate the dependent conviction affirmance to the necessary extent, 7–2; remand for lawful disposition of the preserved suppression claim.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, Sources, and Entering Law
 

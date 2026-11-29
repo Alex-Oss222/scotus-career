@@ -1,7 +1,7 @@
 **Case and dockets:** Davis v. United States, No. 92-1949; 512 U.S. 452; OT1993 matter 83.
 **Event and date:** Merits decision, 1994-06-24; argued 1994-03-29.
 **Result:** Affirm the Court of Military Appeals, 9–0; mandatory neutral clarification has five votes; actual lawful clarification and clear-request cessation have nine.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed event. Final assembly from the content-hash-frozen C.2 reconciliation on September 28, 2026; no Git command or commit-existence check was performed or claimed.
+**Version / lineage:** Original decision.
 
 ## Event, source posture and chronology
 
@@ -117,7 +117,7 @@ In-world research cutoff: immediately before June 24, 1994, with earlier Court l
 
 The full underlying record, all merits briefs and original exhibits were not independently recovered. No new credibility finding, government §3501 concession, verbatim grant or precise mandate date is invented. The source record supplies no needed unresolved fact for this bounded decision. An expansion depending on another preserved issue would require that source and the clean staged return.
 
-Actual structure, explanation lengths, arithmetic and hashes are recorded in [assembly C.2 validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_2_VALIDATION.md). This natural-key record is durably written for parent review and integration; whole-term projection validation and application to Current Term State are the parent's subsequent stage. No Git commit or completed integration is claimed. No remaining substantive blocker is identified.
+Actual structure, explanation lengths, arithmetic and hashes are recorded in [assembly C.2 validation](../freeze/OT_1993CHUNK7_ASSEMBLY_C_2_VALIDATION.md). This natural-key record is durably written for parent review and integration; whole-term projection validation and application to Current Term State are the parent's subsequent stage. No completed integration is claimed. No remaining substantive blocker is identified.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Barnhart v. Thomas; No. 02-763; 540 U.S. 20
 **Event and date:** Merits decision, 2003-11-12; October Term 2003, chunk 2.
 **Result:** Reversed and remanded, 9–0; Souter for the Court.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Andrade v. Mayfair Management, Inc.; Fourth Circuit No. 95-2476; 88 F.3d 258.
 **Event and date:** Merits decision, 1997-02-26.
 **Result:** Vacated on hostile-environment employer attribution and remanded, 9-0; constructive discharge remains outside review.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Git verification and repository commitment are reserved to the operator under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, record and participation
 

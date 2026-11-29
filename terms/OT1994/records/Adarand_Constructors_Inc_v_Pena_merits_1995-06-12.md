@@ -1,7 +1,7 @@
 **Case and dockets:** Adarand Constructors, Inc. v. Peña, No. 93-1841.
 **Event and date:** Merits decision, 1995-06-12.
 **Result:** The Tenth Circuit's judgment is vacated and the case is remanded for application of the common standard, 9–0 on the judgment.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

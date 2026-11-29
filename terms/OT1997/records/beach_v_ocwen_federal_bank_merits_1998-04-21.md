@@ -1,7 +1,7 @@
 **Case and dockets:** Beach v. Ocwen Federal Bank, No. 97-5310.
 **Event and date:** Merits decision, 1998-04-21; October Term 1997, chunk 7.
 **Result:** Florida Supreme Court affirmed, 9–0; expired federal rescission cannot be revived as a foreclosure defense.
-**Version / lineage:** Original decision in this run; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

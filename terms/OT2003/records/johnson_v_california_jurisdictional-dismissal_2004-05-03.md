@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. California, No. 03-6539; 541 U.S. 428
 **Event and date:** Jurisdictional dismissal; 2004-05-03; October Term 2003, chunk 6, inventory case 75.
 **Result:** Dismissed for want of jurisdiction, 9–0.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

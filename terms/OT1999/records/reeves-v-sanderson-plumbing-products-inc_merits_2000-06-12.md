@@ -1,7 +1,7 @@
 **Case and dockets:** Reeves v. Sanderson Plumbing Products, Inc.; No. 99-536.
 **Event and date:** Plenary merits decision, 2000-06-12; October Term 1999, chunk 8.
 **Result:** Reversed and remanded, 9–0; the age-discrimination verdict is supported by sufficient evidence, subject only to genuinely independent preserved grounds.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Uses the frozen A neutral and non-Carter reconciliation and approved October 31, 2026 Reeves supplement.
+**Version / lineage:** Original decision.
 
 ## Event and participation
 

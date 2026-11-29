@@ -1,7 +1,7 @@
 **Case and dockets:** National Railroad Passenger Corp. v. Morgan; No. 00-1614.
 **Event and date:** Merits decision, 2002-06-10; October Term 2001, chunk 6.
 **Result:** Discrete revival reversed 9–0; connected-environment route affirmed 6–3; remanded for actual remaining appellate work.
-**Version / lineage:** Original decision; initial-validation completeness repair states the statutory charge-filing anchor for the backpay limit, without changing votes, scope or remedy.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

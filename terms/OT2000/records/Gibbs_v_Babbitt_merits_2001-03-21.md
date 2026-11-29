@@ -1,7 +1,7 @@
 **Case and dockets:** Gibbs v. Babbitt; judgment below 214 F.3d 483, Fourth Circuit No. 99-1218; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision after full submission; 2001-03-21; October Term 2000, chunk 4.
 **Result:** Affirmed, 7–2: the experimental red-wolf taking rule on private land is an integral, reasonably adapted part of the Endangered Species Act's valid interstate scheme; the regulation remains enforceable within its exceptions.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

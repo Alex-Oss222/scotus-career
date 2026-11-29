@@ -1,7 +1,7 @@
 **Case and dockets:** Fiore v. White; No. 98-942
 **Event and date:** Certification of state-law question, 1999-11-30; October Term 1999, chunk 1.
 **Result:** Certified question; jurisdiction retained; federal judgment and relief reserved, unanimously.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -47,7 +47,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The frozen neutral packet identifies the parallel prosecutions, existing permit, Scarpone, 535 Pa. 273, 634 A.2d 1109, and the Third Circuit posture. The final reconciliation confirms the temporal question and reservation. Historical source 528 U.S. 23 supplies source support for this intermediate setting only; no subsequent Pennsylvania or federal result is imported.
 
-Research cutoff: 1999-11-30. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 1999-11-30. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Landry v. Federal Deposit Insurance Corporation; D.C. Circuit No. 99-1230; agency FDIC 95-65e; judgment below, 204 F.3d 1125. No Supreme Court docket established.
 **Event and date:** Merits decision; 2001-06-15; October Term 2000, chunk 7.
 **Result:** Vacated and remanded, 9–0; set aside the challenged order and provide a fresh lawful hearing and Board decision.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Scope, record and research cutoff
 

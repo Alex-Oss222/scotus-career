@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. De Grandy, No. 92-519; De Grandy v. Johnson, No. 92-593; United States v. Florida, No. 92-767.
 **Event and date:** Merits decision, 1994-06-30; argued 1993-10-04.
 **Result:** House Section 2 liability and dependent Plan 268 remedy reversed; Senate judgment affirmed, each 7–2. Thomas and Scalia would vacate and remand to dismiss the consolidated Section 2 actions.
-**Version / lineage:** Initial assembly from the frozen, reconciled chunk 8 De Grandy handoffs and the user's approval to adjudicate Section II as written. No prior De Grandy adjudication is replaced. Durable file preservation and assembly checks are recorded below; operator Git verification and commitment remain pending under the no-Git instruction. No commit hash is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and chronology
 
@@ -247,7 +247,7 @@ Entering law: the actual bounded public Holder, Growe, Voinovich, Shaw and Presl
 
 No complete merits-brief, authenticated jurisdictional question, joint-appendix or independent full Florida-validation-opinion review is claimed. The preserved factual-review scope is reproduced in the federal primary sources. No new statewide claim, general waiver holding, citizen-VAP method or out-of-record census premise is supplied. Those limits do not prevent the bounded disposition and would require targeted neutral review before expanding its grounds. No Justia page is relied upon as sole authority; the inherited links in Stone's text are not new research.
 
-Assembly operated in a fresh scoped context after the durable reconciled handoff. No combined brief or other matter's private adjudicative annex entered, and no new source correction or materially altered associate commitment was introduced. The actual checks, hashes, word counts and Holdings identity are recorded in `freeze/OT_1993CHUNK8_ASSEMBLY_VALIDATION_DEGRANDY.md`; vote/part arithmetic is in `freeze/OT_1993CHUNK8_ASSEMBLY_DEGRANDY_VOTES.json`. No Git command ran. This record is durably written; operator Git verification/commit, coordinated workspace integration, generated Render Input and whole-term validation remain root tasks. This status does not claim those unperformed checks passed. No substantive blocker remains in the bounded assembly.
+Assembly operated in a fresh scoped context after the durable reconciled handoff. No combined brief or other matter's private adjudicative annex entered, and no new source correction or materially altered associate commitment was introduced. The actual checks, hashes, word counts and Holdings identity are recorded in `freeze/OT_1993CHUNK8_ASSEMBLY_VALIDATION_DEGRANDY.md`; vote/part arithmetic is in `freeze/OT_1993CHUNK8_ASSEMBLY_DEGRANDY_VOTES.json`. This record is durably written; coordinated workspace integration, generated Render Input and whole-term validation remain root tasks. This status does not claim those unperformed checks passed. No substantive blocker remains in the bounded assembly.
 
 ## Public Projection
 

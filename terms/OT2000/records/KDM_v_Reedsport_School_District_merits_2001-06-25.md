@@ -1,7 +1,7 @@
 **Case and dockets:** K.D.M. v. Reedsport School District; Ninth Circuit judgment, 196 F.3d 1046; Supreme Court docket unassigned; OT2000 chunk 8.
 **Event and date:** Merits decision, 2001-06-25; no separate argument date supplied.
 **Result:** Constitutional disposition reversed and remanded, 6-3; constitutional Parts I–II six joins, complete remedial Part III five joins.
-**Version / lineage:** Original decision prepared for operator verification. No completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and law entering
 

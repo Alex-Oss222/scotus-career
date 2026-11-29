@@ -1,7 +1,7 @@
 **Case and dockets:** Staples v. United States; No. 92-1441; 511 U.S. 600.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** Tenth Circuit reversed and remanded, 7–2.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation public-completeness pass carries the already considered complete-weapon definition and the expressly unadjudicated statutory branches/exclusions into the public entry; no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_STAPLES_PUBLIC_STATUTE.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and participation
 
@@ -23,7 +23,7 @@ Reverse the Tenth Circuit judgment and remand, 7–2: Stone, O'Connor, Scalia, K
 
 Research cutoff: immediately before May 23, 1994. The complete official U.S. Reports source is [511 U.S. 600](https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511600/usrep511600.pdf), with record/instruction facts at pp.602–604 and 622–623; the [Archive docket collection](https://archive.org/details/micro_IA40385013_0386) supplies the actual United States merits brief and full definitions. Full report reading and extraction occurred in the separate source context. Lower-court judgment, dates, evidence and challenged instruction are historical facts; this judgment, assignment and joins are Engine adjudication. The full trial transcript was not recovered; no ultimate factual or error-review determination is invented. Thomas's unverified Harris panel participation is expressly unused.
 
-Neutral preflight, independent modeling, historical reconciliation, and assembly occurred in distinct authorized contexts. Local checks: nine participants; seven plus two judgment votes; five direct controlling joins; two narrower judgment concurrences; two dissenters; full statutory alternatives preserved; Stone core and remedy compatible. Holdings explanation and internal/Public Projection identity are checked by the assembly writer. Chunk-wide interface and preservation checks are recorded in OT_1993CHUNK5_VALIDATION.md when completed. This file is durably preserved for the dependent Posters event; Git execution and commit-object checks are deferred by user instruction.
+Neutral preflight, independent modeling, historical reconciliation, and assembly occurred in distinct authorized contexts. Local checks: nine participants; seven plus two judgment votes; five direct controlling joins; two narrower judgment concurrences; two dissenters; full statutory alternatives preserved; Stone core and remedy compatible. Holdings explanation and internal/Public Projection identity are checked by the assembly writer. Chunk-wide interface and preservation checks are recorded in OT_1993CHUNK5_VALIDATION.md when completed. This file is durably preserved for the dependent Posters event.
 
 ## Controlling holdings
 

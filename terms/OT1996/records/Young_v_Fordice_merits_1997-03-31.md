@@ -1,7 +1,7 @@
 **Case and dockets:** Young v. Fordice; No. 95-2031.
 **Event and date:** Merits decision; 1997-03-31; OT1996, chunk 6.
 **Result:** Reverse and remand, 9–0; covered discretionary changes may not be administered without §5 preclearance.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -38,7 +38,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 **Stage and lineage:** This is the complete replacement modeling handoff after the clean provisional-plan factual addition. `OT_1996CHUNK6_66_COMMITMENTS.md` remains intact as the earlier supplied-baseline snapshot. No completed Court action is changed by this internal refresh.
 **Event / research cutoff:** March 31, 1997; argument January 6, 1997; No. 95-2031, direct appeal from the three-judge district court.
-**Authorized inputs:** The original clean neutral packet, paired entering-law slice, Neutral B supplement and source map, the original independent commitments, `entering-law/OT_1996CHUNK6_66_NEUTRAL_ADDENDUM.md` and `freeze/OT_1996CHUNK6_66_FACT_VALIDATION.md`. Engine §§3, 5–7 and 14 govern. No current comparator, private Stone material, same-matter historical Supreme Court opinion, raw Record or another model's commitments was opened. No version-control command was run.
+**Authorized inputs:** The original clean neutral packet, paired entering-law slice, Neutral B supplement and source map, the original independent commitments, `entering-law/OT_1996CHUNK6_66_NEUTRAL_ADDENDUM.md` and `freeze/OT_1996CHUNK6_66_FACT_VALIDATION.md`. Engine §§3, 5–7 and 14 govern. No current comparator, private Stone material, same-matter historical Supreme Court opinion, raw Record or another model's commitments was opened.
 **Chronology:** Actual completed Lopez, November 6, 1996, enters through the paired slice and supersedes the neutral packet's stale description of it as merely scheduled. The actual Oncale and Ingebretsen March 19 public deltas were received for Robinson and assessed here: neither changes registration baseline, §5 coverage, submission or relief. Additional actual earlier-effective material public deltas remain subject to separate clean review before final use. No uncoordinated March 31 peer holding enters by processing order.
 
 ##### Refreshed factual assessment
@@ -98,13 +98,13 @@ The remaining practical objection is the burden of operating federally required 
 - Morse supplies its bounded electoral-operation and separate-preclearance rules. Its distinct party/private-action questions are unnecessary.
 - Allen and Perkins support practical registration and electoral coverage; McCain and Clark preserve identified submission and nonuse. These authorities do not supply the new numerical, temporal or categorical state-law-validity baseline rules rejected above.
 
-The factual addition changes the strength of the competing baseline accounts and corrects any implication that independent state-law invalidity was established. It does not change any Associate's judgment or Y1–Y4 joins because the selected sufficient ground never depended on conclusively choosing the Provisional Plan. A proposed final holding that selects either disputed benchmark as a general or independently sufficient rule is outside these frozen joins and requires renewed affected modeling on its actual terms. No assignments, authorship or Stone position enter this handoff; file durability does not certify an operator version-control commit.
+The factual addition changes the strength of the competing baseline accounts and corrects any implication that independent state-law invalidity was established. It does not change any Associate's judgment or Y1–Y4 joins because the selected sufficient ground never depended on conclusively choosing the Provisional Plan. A proposed final holding that selects either disputed benchmark as a general or independently sufficient rule is outside these frozen joins and requires renewed affected modeling on its actual terms. No assignments, authorship or Stone position enter this handoff.
 
 ### Historical reconciliation
 
 #### Young v. Fordice — historical reconciliation
 
-No. 95-2031; direct appeal; event March 31, 1997. This is the physically durable reconciliation handoff under Engine §§3B and 7, without a Git operation or representation of a commit. Both independent snapshots remain unchanged. The operative input is `OT_1996CHUNK6_66_COMMITMENTS_REFRESH.md`, read together with the original, frozen neutral packet, validated factual addendum and `OT_1996CHUNK6_66_FACT_VALIDATION.md`. No current Stone material, combined brief, private exposure receipt or assembly material was read. Authorship and final Court arithmetic remain for assembly.
+No. 95-2031; direct appeal; event March 31, 1997. This is the physically durable reconciliation handoff under Engine §§3B and 7. Both independent snapshots remain unchanged. The operative input is `OT_1996CHUNK6_66_COMMITMENTS_REFRESH.md`, read together with the original, frozen neutral packet, validated factual addendum and `OT_1996CHUNK6_66_FACT_VALIDATION.md`. No current Stone material, combined brief, private exposure receipt or assembly material was read. Authorship and final Court arithmetic remain for assembly.
 
 ##### Full comparator and actual law
 

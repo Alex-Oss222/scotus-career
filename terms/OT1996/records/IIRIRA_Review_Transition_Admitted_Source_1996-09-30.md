@@ -1,7 +1,7 @@
 **Case and dockets:** IIRIRA §§306 and 309, Pub. L. No. 104-208, Division C, Title III-A, as amended by Pub. L. No. 104-302 §2, 110 Stat. 3657.
 **Event and date:** Admitted statutory review-and-transition source; effective 1996-09-30; technical correction enacted October 11, 1996.
 **Result:** Admit the enacted review provisions, their express transition clauses and the technical correction; their disputed application to Yang remains for adjudication.
-**Version / lineage:** Initial bounded source admission; supersedes no adjudication or frozen commitment. Durably saved during this Run; Git verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Authority, source and exact text
 

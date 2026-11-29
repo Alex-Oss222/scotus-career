@@ -1,7 +1,7 @@
 **Case and dockets:** Minnesota v. Carter and Minnesota v. Johns, No. 97-1147.
 **Event and date:** Merits decision, 1998-12-01; argued 1998-10-06.
 **Result:** both reviewed judgments vacated to the extent they dispose of the federal suppression claims through the observation determination, and remanded, 5–4; five direct personal-interest joins; no controlling search application.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Certified circulation
 
@@ -218,7 +218,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual earlier current-term Records and the complete effective Carter refresh and supplemental circulation certification were checked before entry. Wright's forum rule, Dodd's preclusion and takings holdings, and Paradise's concrete pre-enforcement standing rule do not alter the Fourth Amendment relationship, observation or remedy questions. Rembert is counted as the alphabetical earlier same-date assignment but supplies no new entering law to this independent same-date event. The certified judgment-only changes, their Justice-specific grounds and their limited scope are preserved; no Court search answer or necessity rationale is manufactured. The Record follows the final certified conditional mandate rather than the initial circulation test's superseded judgment-only refusals. Stone's express affirmance remains intact. The later Carter assembly audit and chunk validation receipt record the remaining integration checks.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

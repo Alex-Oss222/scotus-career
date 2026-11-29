@@ -1,7 +1,7 @@
 **Case and dockets:** Danahy v. Buscaglia; Second Circuit No. 97-7264, 134 F.3d 1185. No separate Supreme Court docket is supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-02-12; October Term 1997. No separate Supreme Court argument date is established.
 **Result:** Affirm the judgment granting personal damages immunity on the seven appellees' reviewed First Amendment affiliation claims, 9–0, without deciding the constitutional permissibility of the dismissals.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Event, review and lawful record
 

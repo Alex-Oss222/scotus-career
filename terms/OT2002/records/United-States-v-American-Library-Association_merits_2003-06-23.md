@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. American Library Association, Inc.; No. 02-361; 539 U.S. 194.
 **Event and date:** Merits decision, 2003-06-23; October Term 2002, chunk 13; argued 2003-03-05.
 **Result:** Reverse both library-program facial invalidations and remand for judgment rejecting the facial claims, 8–1; five Justices join the controlling adult-access and funding holdings.
-**Version / lineage:** Initial decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

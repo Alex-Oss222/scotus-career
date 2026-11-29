@@ -1,7 +1,7 @@
 **Case and dockets:** Olympic Airways v. Husain; No. 02-1348.
 **Event and date:** MERITS; 2004-02-24; October Term 2003.
 **Result:** Treaty-liability judgment affirmed 6–2; Breyer did not participate.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

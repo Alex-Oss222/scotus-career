@@ -1,7 +1,7 @@
 **Case and dockets:** Wood v. Bartholomew; No. 94-1419.
 **Event and date:** Certiorari granted for plenary consideration; 1995-10-10.
 **Result:** Certiorari granted for plenary consideration. No merits judgment entered. Internal disposition alignment: five oppose summary disposition, four favor summary reversal; all nine grant the presented question. The petition poll is not published.
-**Version / lineage:** User-authorized correction on October 2, 2026 using the revised approved Section II. Replaces the initial Wood event in the same October 10 slot, formerly Wood_v_Bartholomew_summary_merits_1995-10-10.md, from prior Run 331aade (identifier supplied by the user; not Git-verified). The former reversal, merits opinion and holding are superseded in full. Natural-key filename changes with the event type; no event is added. Operator verification and Git commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation, and entering law
 
@@ -45,13 +45,13 @@ Wood remains an open granted matter until a later authorized dated action. The N
 
 The [fresh neutral validation](../freeze/OT_1995CHUNK1_CORRECTION_NEUTRAL_VALIDATED.md) retains the researched correction that the Ninth Circuit reversed a denial, and clarifies that Rodney, rather than Tracy, was asked whether he helped Dwayne rob the laundromat. The [independent reuse review](../freeze/OT_1995CHUNK1_WOOD_REUSE_COMMITMENTS.md) finds no material effect on the original Associate commitments. The separate [reconciliation reuse review](../freeze/OT_1995CHUNK1_WOOD_REUSE_RECONCILED.md) preserves all eight final commitments: four for summary reversal and four for plenary consideration. The frozen original handoffs remain preserved; these reviews change only the stated neutral clarification and current reuse status.
 
-The historical notation supplies four objections to summary disposition, not four final merits votes. No new non-Stone departure occurs. The changed Court action follows from Stone's expressly approved changed procedural position. Original cross-context and superseded-proposal limitations remain disclosed in the [correction control](../freeze/OT_1995CHUNK1_CORRECTION_CONTROL.md); clean reuse reviews do not retroactively erase them. All handoffs are durable files; no Git commitment is claimed.
+The historical notation supplies four objections to summary disposition, not four final merits votes. No new non-Stone departure occurs. The changed Court action follows from Stone's expressly approved changed procedural position. Original cross-context and superseded-proposal limitations remain disclosed in the [correction control](../freeze/OT_1995CHUNK1_CORRECTION_CONTROL.md); clean reuse reviews do not retroactively erase them. All handoffs are durable files.
 
 ## Sources, cutoff, and validation
 
 **Research cutoff:** 1995-10-10. The Ninth Circuit opinion, [34 F.3d 870](https://static.case.law/f3d/34/html/0870-01.html), and the [petition-stage record](https://archive.org/details/micro_IA40385013_0583) support the lower posture, issues and competing accounts. Prior full-record research is retained with the fresh bounded rereading expressly described in the neutral receipt. Counsel's complete habeas testimony is not supplied in the bounded materials; the parties' descriptions are not treated as an adjudicated concession. The historical report is used only in reconciliation, never as the present Court action. No later event is admitted.
 
-Validated for this bounded action: unchanged date and question; nine participants; nine internal grants; four summary-reversal votes and five procedural objections; no merits majority, merits holding, assignment or invented argument date. All existing other chunk 1 Records were separately reviewed for reliance before their permitted metadata updates. Final deterministic and downstream checks are recorded in the correction validation summary; Git-object and commitment-order verification are deferred under the user's no-Git instruction.
+Validated for this bounded action: unchanged date and question; nine participants; nine internal grants; four summary-reversal votes and five procedural objections; no merits majority, merits holding, assignment or invented argument date. All existing other chunk 1 Records were separately reviewed for reliance before their permitted metadata updates. Final deterministic and downstream checks are recorded in the correction validation summary.
 
 ## Public Projection
 

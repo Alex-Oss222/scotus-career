@@ -45,7 +45,7 @@ The form, governing propositions, component coalitions and full-rationale eligib
 
 **Eligibility comparison:** The Chief, at ten, is substantively eligible and in the pool: his approved separation of finality, interrelated discovery conduct and effective later correction would fully carry the opinion. Kennedy offers a direct integration of the common rule with its boundary against an assumption of universal remedilessness, while preserving the Chief materially different finality reservation. The other seven Justices fully support the grounds and each has eleven leads, within the minimum-ten, ceiling-eleven pool.
 
-**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_CUNNINGHAM_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals. Git verification remains deferred under the authorized no-Git workflow.
+**Fresh-count evidence:** [recount](../runtime/OT_1998CHUNK9_CUNNINGHAM_FINAL_RECOUNT.json); every prior author was recounted from actual opinion tables and form classifications, not previous totals.
 
 **Dated-law checkpoint:** The complete public Neder decision effective June 10 was reviewed after Richardson June 1, Goncalves and Bruneau June 3, and Amoco and OSullivan June 7. Its fraud-element and actual-verdict harmlessness holdings change no Rule 37 collateral-order premise. The earlier June 10 B decisions likewise change no applicable finality rule. This June 14 decision uses no same-date peer as substantive entering law. No altered Stone condition or frozen Associate commitment is identified.
 
@@ -150,7 +150,7 @@ Authority: [frozen reconciled commitments](../freeze/OT_1998CHUNK9_CUNNINGHAM_RE
 
 **Source check:** CONTROL_HISTORICAL_VERIFICATION certifies complete Court/footnote and Kennedy reading against Cornell and official report. Kennedy's complete separate writing was additionally read here: [Kennedy concurrence](https://www.law.cornell.edu/supct/html/98-727.ZC.html); [official report, 527 U.S. 198](https://tile.loc.gov/storage-services/service/ll/usrep/usrep527/usrep527198/usrep527198.pdf). Incoming law checked in B_READING: Digital Equipment, Swint, Behrens. No new neutral facts are added.
 
-**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical; Git durability belongs to the parent operator.
+**Validation:** Eight Associate positions and proposition scopes reconciled; no new neutral fact, current adjudication, public projection or assignment generated. Runtime and freeze are byte-identical.
 
 ## Public Projection
 

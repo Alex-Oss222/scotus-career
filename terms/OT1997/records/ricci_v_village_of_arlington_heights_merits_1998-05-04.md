@@ -76,7 +76,7 @@ The count was recomputed from actual current-term opinion tables immediately bef
 
 ## Validation and durable status
 
-Assembled from the frozen neutral and reconciled handoffs and the approved case-specific Stone supplement. The nine participants provide a quorum; five votes suffice. Final component votes and exact joins were checked against those handoffs, with the limits below preserved. The controlling propositions and complete operative remedy are stated in the bounded Public Projection; no separate internal rule changes them. Source cutoffs and independent-stage limits are retained in the audit. All eleven public blocks occur once in contract order, and each ordinary controlling explanation is within 350 words. This file is the durable event Record effective 1998-05-04; root integration into the term projections and final chunk checks remain to be completed. No Git operation was used for this assembly.
+Assembled from the frozen neutral and reconciled handoffs and the approved case-specific Stone supplement. The nine participants provide a quorum; five votes suffice. Final component votes and exact joins were checked against those handoffs, with the limits below preserved. The controlling propositions and complete operative remedy are stated in the bounded Public Projection; no separate internal rule changes them. Source cutoffs and independent-stage limits are retained in the audit. All eleven public blocks occur once in contract order, and each ordinary controlling explanation is within 350 words. This file is the durable event Record effective 1998-05-04; root integration into the term projections and final chunk checks remain to be completed.
 
 ## Public Projection
 

@@ -2,7 +2,7 @@
 
 Natural event key: St. Mary's Honor Center v. Hicks, No.92-602, merits disposition, 1993-06-25, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Title VII §703(a)(1) prohibits specified discrimination; McDonnell Douglas/Burd
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. SectionII v1.3 is fully preserved as a separate position: vacate appellate and Title VII district judgments; after employee proves the applicable prima-facie case and affirmatively disproves every material offered nondiscriminatory actual reason by a preponderance, shift persuasion to employer to prove absence of prohibited cause by a preponderance. Equipoise on either predicate prevents the shift; equipoise after a valid shift favors the employee on causation. Retain valid findings; focused supplemental evidence only for fairness, with reciprocal response. Section1983 remains source-specific. This expressly limited departure from Burdine is proposed only by Stone, not established law. No missing choice or fallback use.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. SectionII is fully preserved as a separate position: vacate appellate and Title VII district judgments; after employee proves the applicable prima-facie case and affirmatively disproves every material offered nondiscriminatory actual reason by a preponderance, shift persuasion to employer to prove absence of prohibited cause by a preponderance. Equipoise on either predicate prevents the shift; equipoise after a valid shift favors the employee on causation. Retain valid findings; focused supplemental evidence only for fairness, with reciprocal response. Section1983 remains source-specific. This expressly limited departure from Burdine is proposed only by Stone, not established law. No missing choice or fallback use.
 
 ## Approved Stone supplement — verbatim input
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** St. Mary's Honor Center v. Hicks; No. 92-602; event 1993-06-25.  
-**Version:** OT1992 user-supplied Hicks revision, v1.3.  
-**Approval Status:** USER-DIRECTED REVISION. The user supplied and authorized this replacement proof rule. It is Stone's proposed position, not a rendered simulated decision.  
 **Direction Source:** The user's attached Hicks proposal dated June 25, 1993, treated as substantive direction rather than as an independent source of law.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-25 event. The supplied OT1991 holdings register has been checked. Its fractured *United States v. Burke* tax judgment establishes no controlling Title VII proof rule and does not alter the allocation adopted here. Earlier same-day law counts only where its effective sequence is established.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  

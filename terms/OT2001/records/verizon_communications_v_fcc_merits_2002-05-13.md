@@ -1,7 +1,7 @@
 **Case and dockets:** Verizon Communications Inc. v. FCC; Nos. 00-511, 00-555, 00-587, 00-590 and 00-602; 535 U.S. 467.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Affirmed in part, reversed in part, and remanded; pricing authority and present constitutional rulings unanimous; TELRIC restoration 8–1; bounded combination restoration unanimous.
-**Version / lineage:** Initial decision record for this event; no existing adjudication is superseded. Durable filesystem handoff; no repository-commit claim.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 

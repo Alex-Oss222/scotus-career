@@ -2,7 +2,7 @@
 
 Natural event key: Wisconsin v. Mitchell, No. 92-515, merits disposition, 1993-06-11, October Term 1992.
 
-Lineage: initial event, version 1.0; no superseded decision. Written September 16, 2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -30,7 +30,7 @@ Standards and Tests: no distinct opening Mitchell rule exists. Opening Holdings 
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II, v1.2. The present express Run instruction authorizes adjudication using that user-directed revision under Engine §4. Stone reverses and remands on the First Amendment validity of enhancement for intentional victim selection in an independently criminal battery. Mere racist belief or group membership cannot itself be punished. Entered R.A.V. and Dawson must be applied at their actual scopes; the State must prove the enacted selection predicate through lawful relevant evidence. No new offense, automatic admissibility rule or unrelated sentencing issue is approved.
+Source: unchanged runtime/OT_1992CHUNK8_STONE.md, this case’s Section II. The present express Run instruction authorizes adjudication under Engine §4. Stone reverses and remands on the First Amendment validity of enhancement for intentional victim selection in an independently criminal battery. Mere racist belief or group membership cannot itself be punished. Entered R.A.V. and Dawson must be applied at their actual scopes; the State must prove the enacted selection predicate through lawful relevant evidence. No new offense, automatic admissibility rule or unrelated sentencing issue is approved.
 
 The approved standing fallback is used only for the distinct facial-overbreadth claim based on hypothetical chilling of future speech through its possible evidentiary use. Stone follows the majority disposition without adding any ground; it does not authorize an additional opinion join. Current law was revalidated against the effective snapshot; no displaced premise or missing Stone choice remains. The final votes and joins below preserve the supplement’s stated boundaries. No clerical alteration of Stone’s text was made.
 
@@ -140,4 +140,4 @@ No unsupported prior writing or historical authorship is used to fill a simulate
 
 ## Validation and durable commitment
 
-Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/mitchell_merits_1993-06-11.md. Effective commitment to Current Term State: 1993-06-11; file written September 16, 2026 without a Git commit. No unresolved validation blocker for this event.
+Validated before durable entry: participation and quorum; nine named votes per judgment component; author membership and exact joins; at least five named supporters per holding; statutory qualifications and reserved questions; Stone-source compatibility; chronological peer treatment; complete eleven-block projection; 120–200-word controlling explanations; exact holdings projection; natural record, manifest and ledger references. Computational results are retained in tmp/ot1992-chunk8/validation.json. Source and legal-scope checks are recorded above; no claim is made to have reviewed every downloaded lower-court page or Archive filing. Durable location: records/mitchell_merits_1993-06-11.md. Effective commitment to Current Term State: 1993-06-11; file written September 16, 2026. No unresolved validation blocker for this event.

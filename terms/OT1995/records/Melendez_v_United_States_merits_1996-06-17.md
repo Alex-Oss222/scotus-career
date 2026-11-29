@@ -1,7 +1,7 @@
 **Case and dockets:** Melendez v. United States, No. 95-5661, 518 U.S. 120.
 **Event and date:** Argued merits decision, 1996-06-17; October Term 1995.
 **Result:** Third Circuit affirmed, 7–2; the 120-month sentence remains. O'Connor and Breyer would remand under their conditional, coordinated-Guidelines construction.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 validated neutral, independent and reconciled Melendez freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; repository verification and commit remain for the operator.
+**Version / lineage:** Original decision.
 
 ## Event, supported record and entering law
 
@@ -57,7 +57,7 @@ The outcome leaves the 120-month sentence and five years of supervised release u
 
 The neutral and [C source receipt](../freeze/OT_1995CHUNK8_C_SOURCE_PREFLIGHT.md) identify the recovered petition, merits briefs, JA, sentencing transcript, plea agreement and letter. The [comparator verification](../freeze/OT_1995CHUNK8_C_COMPARATOR_VERIFIED.md) and reconciliation preserve complete official writings and ten notes, curing incomplete separate-writing retrievals. Readiness rests on the actual terms and the bounded statutory question, not a reconstructed promise or inferred waiver.
 
-Research cutoff is immediately before June 17, 1996, on effective public law through June 14. Assembly checked the 7–2 judgment, eight/six reasoning coalitions, Souter's full join and qualification, Stevens's distinct judgment ground, both dissenters' exact remand, Stone compatibility, nonreach and ordinary explanation limits. This Record claims no Git-object verification, repository commit, public Render or completed term-wide validation.
+Research cutoff is immediately before June 17, 1996, on effective public law through June 14. Assembly checked the 7–2 judgment, eight/six reasoning coalitions, Souter's full join and qualification, Stevens's distinct judgment ground, both dissenters' exact remand, Stone compatibility, nonreach and ordinary explanation limits. This Record claims no public Render or completed term-wide validation.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** City of Los Angeles v. Alameda Books, Inc.; No. 00-799.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Vacated and remanded, 5–4; initial-inference holding with preserved classification, fit and expressive-access review, without final validation.
-**Version / lineage:** Original adjudication for OT2001 inventory 63, chunk 4; no prior completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, record and sources
 

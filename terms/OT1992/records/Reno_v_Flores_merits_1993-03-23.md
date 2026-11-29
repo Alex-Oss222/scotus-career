@@ -2,7 +2,7 @@
 
 Natural event key: Reno v. Flores; merits; 1993-03-23; October Term 1992; No. 91-905.
 
-Lineage: initial decision record; no superseded completed entry. Historical reporter locator 507 U.S.292 is source provenance, not an assertion that the historical lineup governs.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -22,7 +22,7 @@ Statutory channel: §1252(a)(1), 8 C.F.R. §§242.24, 242.2 and 287.3; Carlson a
 
 ## Stone — approved fixed core and exact participation
 
-Approved source: relevant Section II v1.1 user-directed reviewed revision, CHUNK4_STONE. The current-law revalidation preserves actual NCIR and Foucha without importing historical postdivergence versions. Fixed core: reverse facial relief, preserve the conditions agreement and narrower supported challenges; liberty is substantial; temporary safe-placement authority does not justify unnecessary or indefinite custody; effective request access must be evaluated under Mathews. Stone joins no part of Scalia's complete rationale because the Court's placement-right formulation does not state his liberty framework. He publishes the judgment concurrence summarized above. The standing fallback is used only for the separate facial equal-protection component, on which Section II is silent: reject it with the majority, add no ground. This is not permission to narrow his expressed liberty or review protections. No other discretion or clerical alteration is used.
+Approved source: relevant Section II, CHUNK4_STONE. The current-law revalidation preserves actual NCIR and Foucha without importing historical postdivergence versions. Fixed core: reverse facial relief, preserve the conditions agreement and narrower supported challenges; liberty is substantial; temporary safe-placement authority does not justify unnecessary or indefinite custody; effective request access must be evaluated under Mathews. Stone joins no part of Scalia's complete rationale because the Court's placement-right formulation does not state his liberty framework. He publishes the judgment concurrence summarized above. The standing fallback is used only for the separate facial equal-protection component, on which Section II is silent: reject it with the majority, add no ground. This is not permission to narrow his expressed liberty or review protections. No other discretion or clerical alteration is used.
 
 ## Public action
 
@@ -129,7 +129,7 @@ Official United States Reports full opinion and separate writings: https://tile.
 
 Source discipline: Internet Archive docket discovery was attempted without obtaining a usable docket packet. CAP supplies the reported lower judgment, and the official United States Reports PDFs were downloaded and read as full texts including separate writings. No reliance on Justia alone; blocked OpenJurist responses supply no fact. Material quotations from briefs or transcripts are not invented, and no unavailable record supplies an unproved finding. Historical dates, allegations and lower findings are distinguished above from this Court's modeled votes and law.
 
-Research cutoff: 1993-03-23; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 8; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-23-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-23. No Git commit is made. Durable location: terms/OT1992/records/Reno_v_Flores_merits_1993-03-23.md. Initial file preservation: September 16, 2026.
+Research cutoff: 1993-03-23; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 8; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-23-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-23. Durable location: terms/OT1992/records/Reno_v_Flores_merits_1993-03-23.md. Initial file preservation: September 16, 2026.
 
 ## Adaptive audit annex
 

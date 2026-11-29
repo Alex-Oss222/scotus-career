@@ -1,7 +1,7 @@
 **Case and dockets:** City of Ladue v. Gilleo, No. 92-1856; October Term 1993.
 **Event and date:** Merits decision, 1994-06-13; argued 1994-02-23.
 **Result:** Affirmed, 9–0; the residential-sign injunction remains effective.
-**Version / lineage:** Initial assembly; supersedes no completed adjudication. Content preservation and local validation are recorded below; operator Git verification and repository commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, posture and review scope
 
@@ -98,7 +98,7 @@ The [official report, 512 U.S. 43](https://tile.loc.gov/storage-services/service
 
 
 
-Local substantive checks cover Stone's exact core, every final join against the frozen commitments, proposition-level authority, remedy, participation and chronology. The [B local check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_CHECKS.md) reports deterministic results actually obtained and the [B vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_VOTES.json) checks named component partitions; neither replaces this Record's legal analysis. Operator review, coordinated workspace updates, generated Render Input identity, check_term.py and repository commitment remain pending. The Record is durably written at `terms/OT1993/records/City_of_Ladue_v_Gilleo_merits_1994-06-13.md` for fresh review; it is not represented as already committed to Current Term State. No Git command was run, no state tracker or workspace was changed, and no public render was produced.
+Local substantive checks cover Stone's exact core, every final join against the frozen commitments, proposition-level authority, remedy, participation and chronology. The [B local check receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_CHECKS.md) reports deterministic results actually obtained and the [B vote receipt](../freeze/OT_1993CHUNK6_ASSEMBLY_B_VOTES.json) checks named component partitions; neither replaces this Record's legal analysis. Operator review, coordinated workspace updates, generated Render Input identity and check_term.py remain pending. The Record is durably written at `terms/OT1993/records/City_of_Ladue_v_Gilleo_merits_1994-06-13.md` for fresh review; it is not represented as already committed to Current Term State. No state tracker or workspace was changed, and no public render was produced.
 
 ## Public Projection
 

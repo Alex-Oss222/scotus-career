@@ -1,7 +1,7 @@
 **Case and dockets:** Foster v. Love, No. 96-670.
 **Event and date:** Plenary merits decision, 1997-12-02; argued 1997-10-06; October Term 1997.
 **Result:** Affirmed; Louisiana may not finally elect a congressional majority winner in October while leaving no selection for the prescribed November election day.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

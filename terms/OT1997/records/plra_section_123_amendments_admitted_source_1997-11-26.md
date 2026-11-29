@@ -1,7 +1,7 @@
 **Case and dockets:** Prison Litigation Reform Act amendments; Pub. L. 105-119, §123, 111 Stat. 2470–2471.
 **Event and date:** Admitted noncase statutory source, effective 1997-11-26; October Term 1997.
 **Result:** Section 123 amendments to 18 U.S.C. §3626 admitted from enactment, including application to pending cases; no Court action or judgment.
-**Version / lineage:** Original source admission. Inserted in effective order during chunk 2 after the completed chunk-1 Records; no completed adjudication is altered.
+**Version / lineage:** Original source admission.
 
 ## Source, authority, and effective operation
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Maryland v. Wilson; No. 95-1268; OT1996, chunk 4.
 **Event and date:** Merits decision; 1997-02-19; argued 1996-12-11.
 **Result:** Reverse and remand, 6–3.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Written durably October 13, 2026; Git verification and Git commitment remain unperformed under the user’s no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation and chronology
 
@@ -56,7 +56,7 @@ The historical comparison supports all eight retained positions on materially un
 
 The public holdings and precedent treatment below are the complete controlling law established by this decision. The public separate-writing summaries preserve all material published noncontrolling positions: Stone's modest stop-related objective-reason rule; Stevens's objection to aggregate risk as a basis for arbitrary passenger restraint; Kennedy's insistence on accountable circumstance-based justification. None becomes Court law. The remand leaves ordinary state proceedings and genuinely independent state protection available; no new hearing or deadline is imposed.
 
-Sources: the supplied neutral packet and [clean B validation](../freeze/OT_1996CHUNK4_NEUTRAL_B_VALIDATED.md); record facts verified by control from the official reporter, with the original suppression transcript and Maryland opinion not newly read in this assembly; the B slice and preserved reconciled source receipt. Missing originals establish no litigant default. The lack of a preserved fact-specific alternative is an affirmative supplied procedural fact, not an inference from research absence. Governing sources and all qualifications were checked against the approved core. Local component arithmetic, full-proposition compatibility, source-based assignment count and public/internal fidelity were checked before durable publication. The Record now exists at its natural-key path; root integration of the workspace and generated Render Input and chunk-wide deterministic validation remain pending. No prior adjudication was altered. Git verification and commit-hash checks are intentionally unperformed, not certified.
+Sources: the supplied neutral packet and [clean B validation](../freeze/OT_1996CHUNK4_NEUTRAL_B_VALIDATED.md); record facts verified by control from the official reporter, with the original suppression transcript and Maryland opinion not newly read in this assembly; the B slice and preserved reconciled source receipt. Missing originals establish no litigant default. The lack of a preserved fact-specific alternative is an affirmative supplied procedural fact, not an inference from research absence. Governing sources and all qualifications were checked against the approved core. Local component arithmetic, full-proposition compatibility, source-based assignment count and public/internal fidelity were checked before durable publication. The Record now exists at its natural-key path; root integration of the workspace and generated Render Input and chunk-wide deterministic validation remain pending. No prior adjudication was altered.
 
 ## Public Projection
 

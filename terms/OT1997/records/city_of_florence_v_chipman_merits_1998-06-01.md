@@ -1,7 +1,7 @@
 **Case and dockets:** City of Florence v. Chipman / Stemler v. City of Florence; Sixth Circuit Nos. 96-5993 and 96-5996, 126 F.3d 856; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision on authorized submission, 1998-06-01; October Term 1997, chunk 9; no separate Supreme Court argument date established.
 **Result:** Affirm the reinstatement of Black's individual substantive-due-process claim and Stemler's individual equal-protection claim, 9–0 on each, for ordinary further proceedings under the stated limits.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -50,7 +50,7 @@ The Public Projection below is the complete controlling-holding section. It cont
 
 Research cutoff: June 1, 1998; conduct-time notice cutoff: February 18–19, 1994. The full lower opinion, concurrence, rehearing addition and footnotes are preserved in `research/lower/city_of_florence_v_chipman_cap.txt` and checked against the Public.Resource.Org transcription in the frozen preparation. No new source fact was introduced in assembly. The packet's explicit absence of a separate Supreme Court docket or argument date is preserved. The source's disputed voluntary-departure account, Alsip knowledge limitation, uncertain steering cause and state causal ruling are not erased. Later cases supply current doctrine or method only, not retrospective notice.
 
-Internal validation: both judgment components have nine supporters; all nine directly join the narrow operative rules, and the concurrence adds no vote or broader ground. No unreviewed disposition is reopened. Nine actual-table counts, eligible authors, pool and concrete fit are stated; the eighty-fourth counted lead belongs to O'Connor. The four controlling explanations stay below 350 words each. Exact labels and eleven Public Projection blocks preserve all material qualifications. This file is the durable Record without a Git-commit claim; coordinated workspace and global chunk validation remain for integration.
+Internal validation: both judgment components have nine supporters; all nine directly join the narrow operative rules, and the concurrence adds no vote or broader ground. No unreviewed disposition is reopened. Nine actual-table counts, eligible authors, pool and concrete fit are stated; the eighty-fourth counted lead belongs to O'Connor. The four controlling explanations stay below 350 words each. Exact labels and eleven Public Projection blocks preserve all material qualifications. This file is the durable Record; coordinated workspace and global chunk validation remain for integration.
 
 ## Public Projection
 

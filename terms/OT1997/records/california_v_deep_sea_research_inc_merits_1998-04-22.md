@@ -1,7 +1,7 @@
 **Case and dockets:** California v. Deep Sea Research, Inc., No. 96-1400.
 **Event and date:** Plenary merits decision, 1998-04-22; October Term 1997, chunk 7.
 **Result:** Affirmed in part, vacated in part and remanded, 9–0; in-rem jurisdiction sustained, premature ASA and title-related conclusions vacated.
-**Version / lineage:** Original decision in this run; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

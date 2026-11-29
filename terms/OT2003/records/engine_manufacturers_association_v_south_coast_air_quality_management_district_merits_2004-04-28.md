@@ -1,7 +1,7 @@
 **Case and dockets:** Engine Manufacturers Association v. South Coast Air Quality Management District; No. 02-1343; 541 U.S. 246.
 **Event and date:** Merits decision; 2004-04-28; October Term 2003.
 **Result:** Vacated and remanded, 9–0; eight-Justice purchaser-directed-standard rationale; Souter concurs only in the judgment on the prospective rule set’s unresolved operation.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication of this event is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and judicial channel
 

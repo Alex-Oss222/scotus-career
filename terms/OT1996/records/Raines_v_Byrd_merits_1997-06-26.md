@@ -1,7 +1,7 @@
 **Case and dockets:** Raines v. Byrd; No. 96-1671.
 **Event and date:** Plenary merits decision, 1997-06-26; October Term 1996, chunk 13.
 **Result:** Vacated and remanded with instructions to dismiss for lack of Article III jurisdiction, 7–2.
-**Version / lineage:** Initial record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture and participation
 
@@ -90,7 +90,7 @@ All these separate propositions are noncontrolling except any independently iden
 
 ## Validation and durable status
 
-Assembly checked the approved Stone core against each final disposition, operative qualification and join; final non-Stone commitments against the frozen reconciliation; nine-Justice participation; judgment and proposition arithmetic; the fresh author census and pool; the remedy against the judgment below; chronological independence of same-day peers; and the exact eleven-block order. The internal controlling-holdings text is copied without alteration into the public Holdings block by the construction script. Frozen case-specific model and reconciliation bytes are copied below, not rewritten. Source receipts: [A](../freeze/OT_1996CHUNK13_A_CONTROL_VERIFICATION.md), [Glucksberg completion](../freeze/OT_1996CHUNK13_BC_CONTROL_VERIFICATION.md), [model freeze](../freeze/OT_1996CHUNK13_A_MODEL_FREEZE.json), and [reconciliation freeze](../freeze/OT_1996CHUNK13_A_RECONCILIATION_FREEZE.json). Repository commit verification and term-wide integration are reserved to control; no Git operation is claimed. Durable file: `terms/OT1996/records/Raines_v_Byrd_merits_1997-06-26.md`. Current-term effective date: June 26, 1997; physical file preservation occurs in this assembly, with the write-order receipt appended immediately afterward.
+Assembly checked the approved Stone core against each final disposition, operative qualification and join; final non-Stone commitments against the frozen reconciliation; nine-Justice participation; judgment and proposition arithmetic; the fresh author census and pool; the remedy against the judgment below; chronological independence of same-day peers; and the exact eleven-block order. The internal controlling-holdings text is copied without alteration into the public Holdings block by the construction script. Frozen case-specific model and reconciliation bytes are copied below, not rewritten. Source receipts: [A](../freeze/OT_1996CHUNK13_A_CONTROL_VERIFICATION.md), [Glucksberg completion](../freeze/OT_1996CHUNK13_BC_CONTROL_VERIFICATION.md), [model freeze](../freeze/OT_1996CHUNK13_A_MODEL_FREEZE.json), and [reconciliation freeze](../freeze/OT_1996CHUNK13_A_RECONCILIATION_FREEZE.json). Term-wide integration is reserved to control. Durable file: `terms/OT1996/records/Raines_v_Byrd_merits_1997-06-26.md`. Current-term effective date: June 26, 1997; physical file preservation occurs in this assembly, with the write-order receipt appended immediately afterward.
 
 ## Adaptive audit annex — frozen independent case
 

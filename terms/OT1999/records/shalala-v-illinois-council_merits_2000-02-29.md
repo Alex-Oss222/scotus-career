@@ -1,7 +1,7 @@
 **Case and dockets:** Shalala v. Illinois Council on Long Term Care, Inc.; No. 98-1109
 **Event and date:** Merits decision on jurisdiction; 2000-02-29; October Term 1999.
 **Result:** Seventh Circuit jurisdictional judgment affirmed within the surviving claims; 9–0. Five direct joins to the practical-foreclosure construction.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 
@@ -200,7 +200,7 @@ The unchallenged APA notice-and-comment ripeness determination remains; vaguenes
 
 Frozen neutral framing, statutory completion and the later independent/reconciled handoffs have separate provenance and remain unaltered. The original model is reproduced for audit only and is expressly superseded by the reconciled proposition scopes; C4 supplies no operative vote. The exact official §1395cc(h)(2) source gap was closed before the clean neutral handoff. Assembly reviewed the complete supplied statutory appendix and h(2) completion; saved primary-source verification is used at the control receipt's recorded scope. Research cutoff is February 29, 2000. No later historical or external follow-on event is imported.
 
-Assembly checked route, nine-participant threshold, full statutory qualifications material to the analysis, adopted-premise scope, Stone's fixed condition and judgment, the nine/five/four/three proposition sets, partial joins, independent ripeness and remedy limits, and the Justice-specific departures. The writer checks counts against actual earlier opinion tables, balance pool and eleven-block order. Final chunk validation is separately preserved; no unperformed repository-history check is claimed. No Git command is used.
+Assembly checked route, nine-participant threshold, full statutory qualifications material to the analysis, adopted-premise scope, Stone's fixed condition and judgment, the nine/five/four/three proposition sets, partial joins, independent ripeness and remedy limits, and the Justice-specific departures. The writer checks counts against actual earlier opinion tables, balance pool and eleven-block order. Final chunk validation is separately preserved.
 
 The issues in freeze/OT_1999CHUNK3_COUNCIL_DRAFT_REVIEW.md were resolved before writing: the controlling explanation uses only the adopted catastrophic-exposure premise; the hearing scope, institutional substitutions, §§1331/1346 bar and materially described §405(g) conditions are explicit. The final record is preserved at records/shalala-v-illinois-council_merits_2000-02-29.md and enters Current Term State effective 2000-02-29. Repository commitment is not claimed.
 

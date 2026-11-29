@@ -1,7 +1,7 @@
 **Case and dockets:** Church of Scientology Flag Service Organization, Inc. v. City of Clearwater, No. 93-1062.
 **Event and date:** Merits decision, 1994-12-05; October Term 1994, chunk 1.
 **Result:** Vacated in part and remanded, 8–1; favorable relief and existing purpose/severability remand undisturbed, 9–0.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -11,7 +11,7 @@ Opening authority is the synchronized September 28, 2026 edition of Holdings, St
 
 The seated roster at argument and decision is Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, and Breyer, subject only to the case-specific exclusion stated below. Breyer took office August 3, 1994. The August 3 circuit allotment and standing referral practice remain unchanged. Six qualified Justices constitute a quorum; five votes suffice for a judgment of either the nine-participant or eight-participant Court here. Merits posture is established by the admitted inventory and frozen packets; no grant date, new grant, petition poll, or earlier post-divergence Supreme Court action is invented.
 
-No Git command was used. This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
+This first adjudication is validated and preserved in the authoritative Records directory; it supersedes no prior adjudication. Chunk-wide projection and tool checks are reported separately. No public render is created by this Run.
 
 ## Participation and law entering the event
 
@@ -101,13 +101,13 @@ Stevens is senior in the eight-Justice coalition reopening adverse determination
 
 [Eleventh Circuit, 2 F.3d 1514](https://static.case.law/f3d/2/html/1514-01.html) and [district court, 756 F. Supp. 1498](https://static.case.law/f-supp/756/html/1498-01.html) support the lower judgment, record and reproduced ordinance. [RFRA, 107 Stat. 1488–1490](https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1488.pdf) supplies the original enacted provisions. The precise surviving subsection labels follow the lower holding. Conflicting criminal-history subsection references and unverified exemption/severability language are not resolved because the bounded remand does not depend on them. The argument and decision dates are the established calendar for this merits proceeding. No decisional quotation is supplied.
 
-Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. No Git provenance check is claimed. Exact event research cutoff: 1994-12-05. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
+Manual assembly review performed: approved-core revalidation against frozen neutral scope; each non-Stone row checked against reconciled commitments; final grounds, joins, exceptions and remedies compared; participation and assignment reviewed; public/private boundary and controlling-versus-separate distinctions reviewed. Deterministic arithmetic and eleven-block/holding-identity checks are run by this draft builder and reported in assembly_b_summary.md. These are the assembly-stage checks; the additional root event review and aggregate checks are separately identified below. Exact event research cutoff: 1994-12-05. Date-eligible public facts come from the frozen neutral source map; same-case official Reports are comparator evidence only. No later substantive authority is used. No matter-level blocker prevents this bounded decision.
 
 **Internal render classification:** full — partial vacatur differs from the lower-court comparator and no historical Supreme Court merits decision establishes compact-form eligibility.
 
 
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

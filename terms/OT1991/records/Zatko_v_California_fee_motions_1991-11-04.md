@@ -9,7 +9,7 @@
 Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participated. Thomas took no part; no public reason was stated. Eight Justices participated; quorum was present and five votes controlled. Rule 39.8, *McDonald*, and *Sindram* supplied the filing-administration law. Earlier current-term cases did not change it.
 
 ## Stone
-Approved version 1 controls. Stone voted to allow IFP and joined Stevens's dissent in full, along with Blackmun. He accepted current frivolousness for this discretionary choice but opposed fee denial and any prospective ban. This did not alter his controlled judgment or boundary.
+Stone voted to allow IFP and joined Stevens's dissent in full, along with Blackmun. He accepted current frivolousness for this discretionary choice but opposed fee denial and any prospective ban. This did not alter his controlled judgment or boundary.
 
 ## Public action, judgment, and opinions
 The Court denied all seventeen fee-waiver motions, 5-3 (White, O'Connor, Scalia, Kennedy, and Souter; Stone, Blackmun, and Stevens opposed). Per curiam opinion for the majority. Stevens dissented, joined by Stone and Blackmun. Thomas did not participate.

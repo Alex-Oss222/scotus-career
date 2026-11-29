@@ -1,7 +1,7 @@
 **Case and dockets:** Posters ’N’ Things, Ltd. v. United States; No. 92-903; 511 U.S. 513.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** Eighth Circuit affirmed on reviewed questions, 9–0; no separate count or sentence altered.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation caption typography now matches the inventory’s curly apostrophes for deterministic matching; no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_POSTERS_CAPTION.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction. Prevalidation public wording clarification removes an operator-style authority qualifier without changing any holding, vote or remedy; preceding draft preserved in freeze/OT_1993CHUNK5_POSTERS_PREVALIDATION_WORDING.md (SHA-256 a582b8fee932e9b40cb2025b937797b5401f29e353ff15e324a828bcdf8e8b34). The wording edit's duplicated carriage returns were normalized; the intermediate whitespace-only draft is separately preserved in freeze/OT_1993CHUNK5_POSTERS_PREVALIDATION_NEWLINES.md.
+**Version / lineage:** Original decision.
 
 ## Event, facts, procedure and participation
 
@@ -35,7 +35,7 @@ Stone is in the judgment majority and assigns the Court opinion to Blackmun, who
 
 The complete official report is https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511513/usrep511513.pdf. OT_1993CHUNK5_SOURCE_NEUTRAL_B.md transmits the record, exact material statutory text and preservation facts; OT_1993CHUNK5_NEUTRAL_VALIDATED_B.md supplies the clean release and actual Staples dependency. The source-recovery context read all 18 official PDF pages. This assembly relies on the exact frozen source facts and reconciled scope, not the brief's aggregator links alone. A full trial transcript was not independently recovered; the quoted instruction excerpts are not represented as the complete charge.
 
-This initial Record is durably written pending coordinated chunk verification. Local checks enforce nine participants and judgment votes, six direct joins to Parts I–III, five to Part IV, 120–200-word explanations and internal/public Holdings identity. No previous Record is overwritten. Git execution and commit-object verification are deferred under the user's no-Git instruction.
+This initial Record is durably written pending coordinated chunk verification. Local checks enforce nine participants and judgment votes, six direct joins to Parts I–III, five to Part IV, 120–200-word explanations and internal/public Holdings identity. No previous Record is overwritten.
 
 ## Controlling holdings
 

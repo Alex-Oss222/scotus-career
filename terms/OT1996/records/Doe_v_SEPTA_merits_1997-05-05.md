@@ -1,7 +1,7 @@
 **Case and dockets:** Doe v. Southeastern Pennsylvania Transportation Authority; Third Circuit No. 95-1559; no separate Supreme Court merits docket supplied.
 **Event and date:** Merits decision, 1997-05-05; October Term 1996.
 **Result:** Affirmed, 5–4, on an expressly assumed-right and confined no-violation ground.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and rolling law
 

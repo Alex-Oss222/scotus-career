@@ -1,7 +1,7 @@
 **Case and dockets:** Pic-A-State Pennsylvania, Inc. v. Reno; Third Circuit No. 95-7137; no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, 1997-04-28; October Term 1996.
 **Result:** Affirmed, 9–0; federal declaratory and prospective injunctive relief denied.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and Stone
 

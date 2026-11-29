@@ -13,7 +13,7 @@ Opening trackers are OT1991, processed July 17, 1992, edition September15, 2026.
 
 ## Stone's approved position and final participation
 
-Boston Harbor v1.1, the user-directed reviewed revision in the STONE runtime file, is approved for use by the instruction to Run. Fixed core: reverse/remand the NLRA preemption judgment in both dockets because MWRA acts as owner/purchaser on a lawful private analogue; remove that injunction basis only; preserve all independent federal prohibitions and other properly preserved grounds. Final judgment vote: reverse/remand in both; full join in Blackmun's opinion at that bounded scope. No fallback, conditional branch or substantive discretion is used.
+Boston Harbor in the STONE runtime file is approved for use by the instruction to Run. Fixed core: reverse/remand the NLRA preemption judgment in both dockets because MWRA acts as owner/purchaser on a lawful private analogue; remove that injunction basis only; preserve all independent federal prohibitions and other properly preserved grounds. Final judgment vote: reverse/remand in both; full join in Blackmun's opinion at that bounded scope. No fallback, conditional branch or substantive discretion is used.
 
 ## Public action and law of the decision
 
@@ -125,4 +125,4 @@ The actual March 8 refresh in a/march8-refresh.md incorporates the durably prese
 
 ## Validation and preservation status
 
-Validated for initial file publication September 16, 2026. Source facts, statutory qualifications, Stone compatibility, each named judgment and proposition coalition, assignments, exact joins, reservations and remedies have been checked. The March 3 entering-law refresh is complete; all March 8 peers use that common prior-date baseline. Computational checks confirm eleven ordered Render Input blocks, identical Holdings, and explanations within 120–200 words. Results: tmp/ot1992-chunk4/march8-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation at terms/OT1992/records/building-construction-trades-v-associated-builders-boston-harbor-merits-1993-03-08.md enters Current Term State with effect March 8, 1993. No Git commit is made.
+Validated for initial file publication September 16, 2026. Source facts, statutory qualifications, Stone compatibility, each named judgment and proposition coalition, assignments, exact joins, reservations and remedies have been checked. The March 3 entering-law refresh is complete; all March 8 peers use that common prior-date baseline. Computational checks confirm eleven ordered Render Input blocks, identical Holdings, and explanations within 120–200 words. Results: tmp/ot1992-chunk4/march8-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation at terms/OT1992/records/building-construction-trades-v-associated-builders-boston-harbor-merits-1993-03-08.md enters Current Term State with effect March 8, 1993.

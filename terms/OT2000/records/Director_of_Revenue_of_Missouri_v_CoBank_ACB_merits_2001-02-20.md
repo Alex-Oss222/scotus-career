@@ -1,7 +1,7 @@
 **Case and dockets:** Director of Revenue of Missouri v. CoBank ACB, No. 99-1792.
 **Event and date:** Merits decision; 2001-02-20; argued November 28, 2000; October Term 2000, chunk 2.
 **Result:** Reverse and remand, 9–0; cooperative-bank federal exemption rejected, independent state tax and refund questions preserved.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

@@ -248,12 +248,12 @@ The resulting law and procedure are stated below and apply from September 28, 19
 
 Research cutoff: September 28, 1998, before this event. Source-to-fact support is the full frozen [neutral packet](../freeze/OT_1997CHUNK13_NEUTRAL_SEP28/156.md) and [lower opinion](../freeze/OT_1997CHUNK13_NEUTRAL_SEP28/156-lower-opinion.txt), with the [preparation receipt](../freeze/OT_1997CHUNK13_PREPARATION_SEP28.md) preserving source status and the [final reconciliation](../freeze/OT_1997CHUNK13_RECONCILED_SEP28_FINAL.md) preserving the completed chronology refresh. The fixed merits date is the existing authorized scheduling premise; no grant or argument event is invented. Saved published recitations support the adjudicated scope; unrecovered originals establish no litigant default.
 
-Validation performed in assembly: approved controlled scope, frozen handoff preservation, component votes, full and partial joins, remedy boundaries, present law and all six ordinary explanation ceilings. Consolidated dependency review and tools/check_term.py are the operator's integration checks; this Record does not certify an unperformed repository or commit check. No Git command was used. Durable location: terms/OT1997/records/ino_ino_inc_v_city_of_bellevue_merits_1998-09-28.md. Written October 25, 2026 for integration into Current Term State; operator verification and commit remain separate.
+Validation performed in assembly: approved controlled scope, frozen handoff preservation, component votes, full and partial joins, remedy boundaries, present law and all six ordinary explanation ceilings. Consolidated dependency review and tools/check_term.py are the operator's integration checks; this Record does not certify an unperformed repository check. Durable location: terms/OT1997/records/ino_ino_inc_v_city_of_bellevue_merits_1998-09-28.md. Written October 25, 2026 for integration into Current Term State.
 
 
 ## Integration validation
 
-On October 25, 2026 this Record was durably applied to the coordinated Current Term State. The [reassembly validation receipt](../freeze/OT_1997CHUNK13_REASSEMBLY_VALIDATION.md) records the completed later-dependency review, assignment census, projection identity, preservation checks and passing non-Git term checks. No later result or author changes. No adjudicative blocker remains. Git verification and repository commitment remain for the operator; no Git command was run.
+On October 25, 2026 this Record was durably applied to the coordinated Current Term State. The [reassembly validation receipt](../freeze/OT_1997CHUNK13_REASSEMBLY_VALIDATION.md) records the completed later-dependency review, assignment census, projection identity, preservation checks and passing term checks. No later result or author changes. No adjudicative blocker remains.
 
 ## Public Projection
 

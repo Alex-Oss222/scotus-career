@@ -1,7 +1,7 @@
 **Case and dockets:** Richardson v. McKnight; No. 96-318.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 133.
 **Result:** Affirm denial of qualified immunity and remand for ordinary further proceedings, 6–3.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 
@@ -13,7 +13,7 @@ The Public Projection below supplies the event chronology, requested questions, 
 
 ## Stone fixed-core revalidation
 
-The controlling assembly source is the fully superseding Version 2 approved October 20, 2026. It requires affirmance/remand, denies qualified immunity in this commercial contractor setting on historical/functional grounds, distinguishes eligibility from his proposed Contextual Fair-Notice and Reasonable-Conduct Test, and reserves a private good-faith defense and all actual liability questions. The complete Court join preserves that core. The proposed test has no operative role because eligibility fails and is not inserted into the Court's law or remand; neither a new burden nor an ultimate defense ruling is attributed to Stone. No fallback or renewed premise is required. Earlier published proposals remain noncontrolling and are not silently adopted.
+The controlling assembly source is the Stone supplement approved October 20, 2026. It requires affirmance/remand, denies qualified immunity in this commercial contractor setting on historical/functional grounds, distinguishes eligibility from his proposed Contextual Fair-Notice and Reasonable-Conduct Test, and reserves a private good-faith defense and all actual liability questions. The complete Court join preserves that core. The proposed test has no operative role because eligibility fails and is not inserted into the Court's law or remand; neither a new burden nor an ultimate defense ruling is attributed to Stone. No fallback or renewed premise is required. Earlier published proposals remain noncontrolling and are not silently adopted.
 
 ## Opinion form, assignment and final compatibility
 

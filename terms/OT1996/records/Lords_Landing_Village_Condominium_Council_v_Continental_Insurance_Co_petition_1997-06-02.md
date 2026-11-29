@@ -72,7 +72,7 @@ The following frozen reconciliation is incorporated without changing any Associa
 
 **Matter and docket:** Lords Landing Village Condominium Council of Unit Owners v. Continental Insurance Co., No. 96-1033.
 **Event and research cutoff:** Petition consideration, June 2, 1997; no plenary Supreme Court argument.
-**Status:** Immutable reconciliation handoff. The independent model file remains unchanged. Breyer's provisional remedial commitment is corrected for the reasons below; the other seven commitments and all eight threshold conclusions are retained. No Git preservation or final Court action is claimed.
+**Status:** Immutable reconciliation handoff. The independent model file remains unchanged. Breyer's provisional remedial commitment is corrected for the reasons below; the other seven commitments and all eight threshold conclusions are retained. No final Court action is claimed.
 
 #### Authorized sources and complete comparator reading
 
@@ -127,7 +127,7 @@ The internal reconciled alignment is five Associates for limited GVR and three f
 
 The GVR would vacate the August merits judgment and return the case for consideration of *Sheets*. It makes no separate holding that the December denial was unlawful, orders no independent mandate recall, restores no forfeited claim and requires no particular coverage result, full merits argument or evidentiary hearing. The denial position supplies no coverage merits holding either.
 
-The complete official comparator and footnote, fresh packet, frozen commitments, applicable *Lawrence* public positions and all five May 27 projections were read. Each Associate's grounds, contrary path and limits are accounted for; the correction and two supported departures are identified. No June 2 peer is antecedent law. No unresolved source gap prevents assembly within this envelope. This file and its receipt are immutable on delivery; the operator performs later Git preservation.
+The complete official comparator and footnote, fresh packet, frozen commitments, applicable *Lawrence* public positions and all five May 27 projections were read. Each Associate's grounds, contrary path and limits are accounted for; the correction and two supported departures are identified. No June 2 peer is antecedent law. No unresolved source gap prevents assembly within this envelope. This file and its receipt are immutable on delivery.
 
 
 ## Sources and validation status

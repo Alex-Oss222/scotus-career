@@ -2,7 +2,7 @@
 
 October Term 1992; No. 91-871; merits decision effective January 12, 1993. Historical reporter reference: 506 U.S. 153; it identifies source material, not an independently admitted historical holding.
 
-Lineage: initial adjudication; no superseded record or correction lineage.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -20,7 +20,7 @@ The 1984 LHWCA amendments and Potomac Electric Power Co. v. Director, OWCP, 449 
 
 ## Stone’s approved position and final participation
 
-The current Run instruction adopts runtime Section II v1.1. Stone votes to affirm compensation under the hearing-loss schedule, rejects converting immediate injury into a latent disease merely through later awareness or filing, and rejects an ongoing wage-loss prerequisite. His instruction to use applicable wage/disability provisions is reconciled with the actual preserved issue: affirmance does not reopen the waived wage calculation or invent a percentage. He joins Stevens’s opinion in full at that scope. The distinct true-latent-disease branch remains intact. No fallback is used and no missing choice blocks the matter.
+The current Run instruction adopts runtime Section II. Stone votes to affirm compensation under the hearing-loss schedule, rejects converting immediate injury into a latent disease merely through later awareness or filing, and rejects an ongoing wage-loss prerequisite. His instruction to use applicable wage/disability provisions is reconciled with the actual preserved issue: affirmance does not reopen the waived wage calculation or invent a percentage. He joins Stevens’s opinion in full at that scope. The distinct true-latent-disease branch remains intact. No fallback is used and no missing choice blocks the matter.
 
 ## Public action, judgment and opinions
 
@@ -78,7 +78,7 @@ No separate writing is published.
 
 Historical dates, statutory text and lower proceedings are source facts. Final judgment, authorship, joins and holdings are the simulated Court’s action; assignment and compatibility are simulation inferences. No later law, invented quotation, factual concession or private conference dialogue is supplied.
 
-Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
+Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
 
 Durable record: terms/OT1992/records/bath-iron-works-v-director-owcp-merits-1993-01-12.md.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** California First Amendment Coalition v. Woodford; judgment below, 299 F.3d 868; October Term 2002.
 **Event and date:** Merits decision, 2003-02-25, after full merits submission.
 **Result:** Permanent observation injunction affirmed, 6–3.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, record, and entering law
 

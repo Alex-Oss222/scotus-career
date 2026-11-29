@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. National Treasury Employees Union, No. 93-1170
 **Event and date:** Merits decision — 1995-02-22.
 **Result:** Affirmed in part, reversed in part, and remanded. Unrelated-expression invalidity 7–2; class-wide nonenforcement 5–4; Crane’s existing individual relief retained 6–3; all nine remove relief for unrepresented senior employees on differing grounds.
-**Version / lineage:** Initial durable file handoff; no superseded adjudication. Operator repository verification and commit pending. User-authorized nonadjudicative correction, 2026-09-30 (F07, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, route and questions
 

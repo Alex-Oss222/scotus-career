@@ -1,7 +1,7 @@
 **Case and dockets:** Garner v. Jones; No. 99-137.
 **Event and date:** Merits decision; 2000-03-28; October Term 1999.
 **Result:** Eleventh Circuit vacated and remanded, 7-2, for application of the existing Morales opportunity-and-substitute inquiry; officials' summary judgment is not restored.
-**Version / lineage:** Original decision; durable filesystem preservation pending operator repository verification and commitment under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -122,7 +122,7 @@ Ordinary proceedings resume under the actual opportunity/substitute inquiry. No 
 
 The Board historically invoked historical Morales to resume its schedule; preserve the act and account without inventing a new explanation, defiance, request by Jones, denial of expedited review or rehabilitation finding. The current law governs that act. Historical public statistics and later examples are not adopted as new evidence.
 
-The Record is durably preserved in the current term during the November 1, 2026 Run. Repository verification and commitment remain with the operator under the no-Git instruction. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task. No Git-dependent check is represented as passed.
+The Record is durably preserved in the current term during the November 1, 2026 Run. Assembly validation is recorded in the accompanying case-specific freeze receipt; global workspace and Render Input integration remain the parent operator's task.
 
 ## Adaptive audit annex
 

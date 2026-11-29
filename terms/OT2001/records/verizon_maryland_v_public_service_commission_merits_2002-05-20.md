@@ -1,7 +1,7 @@
 **Case and dockets:** Verizon Maryland Inc. v. Public Service Commission of Maryland; United States v. Public Service Commission of Maryland; Nos. 00-1531 and 00-1711; 535 U.S. 635.
 **Event and date:** Merits decision; 2002-05-20.
 **Result:** Vacate and remand both dockets, eight votes; Stone-Zsela favors reversal and remand. Jurisdictional and confined prospective-officer grounds have nine direct joins.
-**Version / lineage:** Initial Canonical Decision Record; operator commit pending. The approved brief is unchanged. The final reconciled Associate disposition governs; Stone's distinct approved formal remedy is preserved.
+**Version / lineage:** Original decision.
 
 ## Sources, posture and chronology
 

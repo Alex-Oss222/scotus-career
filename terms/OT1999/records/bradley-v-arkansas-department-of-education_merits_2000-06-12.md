@@ -1,7 +1,7 @@
 **Case and dockets:** Bradley v. Arkansas Department of Education; Eighth Circuit No. 98-1010; no Supreme Court docket number supplied.
 **Event and date:** Plenary merits decision, 2000-06-12; October Term 1999, chunk 8.
 **Result:** IDEA immunity denial affirmed, 9–0, on actual acceptance of the disclosed funding condition; ordinary adjudication on remand, without an award.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Derived from the frozen chunk 8 A neutral and non-Carter reconciled handoffs and the approved October 31, 2026 Bradley supplement.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and participation
 

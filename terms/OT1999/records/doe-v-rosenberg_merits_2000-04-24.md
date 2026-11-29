@@ -1,7 +1,7 @@
 **Case and dockets:** Doe v. Rosenberg; review of Second Circuit No. 98-7803, S.D.N.Y. No. 97 CIV. 3205(RWS).
 **Event and date:** Merits decision; 2000-04-24; October Term 1999.
 **Result:** Second Circuit judgment affirmed, 9–0, on the private-conduct attribution ground.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -94,11 +94,11 @@ No historical Supreme Court departure is possible to identify from the lower-onl
 
 The rule preserves the distinction among section 9.27(a)'s permission, section 9.27(d)'s alternatives requirement, section 9.01's definitions and the state courts' dangerousness construction. Dangerousness is not rewritten as express section 9.27(a) text. The disputed accounts remain disputed. Unused restraint authorization and other emergency/licensing provisions supply no separate holding. The Court determines no damages, tort liability, actual dangerousness, new confinement, release, mandatory discovery or hearing. The ungranted discovery ruling remains undisturbed.
 
-Ready for assembly on these grounds. The frozen neutral and modeling receipts identify no excluded exposure; no comparator substance has been sent to modeling. Original filings remain unclaimed as read, and no missing record is treated as litigant failure. No Git operation was performed.
+Ready for assembly on these grounds. The frozen neutral and modeling receipts identify no excluded exposure; no comparator substance has been sent to modeling. Original filings remain unclaimed as read, and no missing record is treated as litigant failure.
 
 ## Validation and sources
 
-Neutral framing, independent modeling and reconciliation were separate; Stone enters only in assembly. The eight individual grounds and lower-only comparator are copied above. No historical Supreme Court poll exists or is inferred. Full published lower opinions support the bounded attribution record; original filings are not claimed read, and no absent source becomes litigant default. Nine-vote arithmetic, exact components, statutory distinctions and eleven-block projection order were checked. The assignment receipt identifies actual prior opinion topologies; no Git command or verification is claimed.
+Neutral framing, independent modeling and reconciliation were separate; Stone enters only in assembly. The eight individual grounds and lower-only comparator are copied above. No historical Supreme Court poll exists or is inferred. Full published lower opinions support the bounded attribution record; original filings are not claimed read, and no absent source becomes litigant default. Nine-vote arithmetic, exact components, statutory distinctions and eleven-block projection order were checked. The assignment receipt identifies actual prior opinion topologies.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Duncan v. General Motors Corp.; lower judgment 300 F.3d 928.
 **Event and date:** October Term 2002; plenary merits decision; 2003-05-27.
 **Result:** Harassment sufficiency reversed 7–2; discharge sufficiency affirmed 6–3; remanded.
-**Version / lineage:** Original event; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, sources and status
 

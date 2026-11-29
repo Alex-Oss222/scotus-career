@@ -64,7 +64,7 @@ Research cutoff: May 14, 1998. The complete pertinent judicial record account, a
 
 No new Supreme Court proceeding or institutional change follows. There is no published noncontrolling writing. Later cases must preserve the motion-only posture, material assistance, intentional purpose and ordinary causal requirements; the decision supplies no lesser-mental-state standard.
 
-Assembly checked the fixed core, all frozen joins, jurisdiction and scope, nine-Justice arithmetic, assignment count and pool, source limits, remedy and eleven-block interface. The single controlling explanation is below 350 words. The Record is durable; final projection and non-Git checks appear in the chunk receipt. The operator retains repository verification and commit.
+Assembly checked the fixed core, all frozen joins, jurisdiction and scope, nine-Justice arithmetic, assignment count and pool, source limits, remedy and eleven-block interface. The single controlling explanation is below 350 words. The Record is durable; final projection checks appear in the chunk receipt.
 
 ## Public Projection
 

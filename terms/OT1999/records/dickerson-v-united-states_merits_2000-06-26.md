@@ -1,7 +1,7 @@
 **Case and dockets:** Dickerson v. United States; No. 99-5525.
 **Event and date:** Plenary merits decision, October Term 1999, chunk 8; 2000-06-26; argued 2000-04-19.
 **Result:** Reversed and remanded at the section-3501 statement-admission scope; statement suppression restored, 7–2.
-**Version / lineage:** Version 1; new event, supersedes none. Filesystem Record only; no Git operation or commit hash is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -243,7 +243,7 @@ All eight Associate judgment directions match the verified historical judgment d
 
 The [validated neutral packet](../freeze/OT_1999CHUNK8_C_NEUTRAL.md) supplies objective record facts and the exact grant limits, with its source map. Petition, merits and appendix documents were located in the Archive collection by the preparation stage; the assembly stage relies on those validated extractions and does not claim a new full-document review. The official Code text saved in `sources/chunk8/c/3501_1994_statute.txt` was read for all statutory qualifications. Frozen reconciliation verifies all historical writings and footnotes from the official report; historical current-case reasoning is comparator evidence, not controlling entering law. No unavailable-document or reconstructed-procedure premise is used. No long source quotation is manually transcribed; the frozen annex is copied mechanically.
 
-The complete Public Projection below supplies the mandatory public decision kernel. Controlling holdings are generated from the identical text used in the internal holding section. The companion validation receipt records actual arithmetic, block-order, identity, explanation-length, link and prohibited-link checks. Substantive self-review confirms the limited grant, interlocutory remedy, statutory exceptions, every Justice's frozen or approved scope and date-eligible grounds. Root integration into the current-term workspace and generated Render Input remains pending; no workspace, output, Render Input, opening tracker, foundation or earlier Record is altered by this assembly task. The Record was written to its natural-key location on November 3, 2026; no Git commitment is claimed under the user's prohibition.
+The complete Public Projection below supplies the mandatory public decision kernel. Controlling holdings are generated from the identical text used in the internal holding section. The companion validation receipt records actual arithmetic, block-order, identity, explanation-length, link and prohibited-link checks. Substantive self-review confirms the limited grant, interlocutory remedy, statutory exceptions, every Justice's frozen or approved scope and date-eligible grounds. Root integration into the current-term workspace and generated Render Input remains pending; no workspace, output, Render Input, opening tracker, foundation or earlier Record is altered by this assembly task. The Record was written to its natural-key location on November 3, 2026.
 
 ## Public Projection
 

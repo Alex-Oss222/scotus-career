@@ -1,7 +1,7 @@
 **Case and dockets:** Wyoming v. Houghton; No. 98-184.
 **Event and date:** Plenary merits decision; 1999-04-05; October Term 1998, chunk 6.
 **Result:** Reversed and remanded, 5–4, under the existing object-based automobile exception.
-**Version / lineage:** Original decision; supersedes no adjudication. Written in the authorized chunk 6 Run; no Git operation or commit-hash verification performed.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -82,7 +82,7 @@ The historical Breyer concurrence's statement placing the ownership claim after 
 
 Supreme Court review is complete and the cause returns under the controlling automobile rule. The Court does not unconditionally reinstate a conviction, erase properly available independent issues, adjudicate every later intrusion or find an independent source. The common four-Justice dissent is a published noncontrolling proposal; Labron remains in force without its modification. Breyer's person/effect boundary is preserved in the lead, and no further separately published position is manufactured.
 
-Research cutoff: April 5, 1999. Facts rest on the frozen authenticated recitation, with the identified sequence conflict preserved internally; original petition, merits briefs and appendix are not represented as independently recovered. Record-local headers, chronology, arithmetic, author/pool consistency, Holdings identity and explanation limits are documented in ../freeze/OT_1998CHUNK6_HOUGHTON_ASSEMBLY_VALIDATION.json. Coordinated workspace, ledger, manifest, generated Render Input and term-wide check_term checks remain for the root operator; no such later check or Git commitment is asserted here. This original Record changes no earlier adjudication or frozen commitment.
+Research cutoff: April 5, 1999. Facts rest on the frozen authenticated recitation, with the identified sequence conflict preserved internally; original petition, merits briefs and appendix are not represented as independently recovered. Record-local headers, chronology, arithmetic, author/pool consistency, Holdings identity and explanation limits are documented in ../freeze/OT_1998CHUNK6_HOUGHTON_ASSEMBLY_VALIDATION.json. Coordinated workspace, ledger, manifest, generated Render Input and term-wide check_term checks remain for the root operator; no such later check is asserted here. This original Record changes no earlier adjudication or frozen commitment.
 
 ## Public Projection
 

@@ -11,7 +11,7 @@
 Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, and Souter participated at argument and decision. Thomas did not participate because argument preceded his oath. Quorum present; five votes controlled. Sections 1818, 362, and 1334 plus *Kyne* and *Boire* supplied the entering law. Earlier simulated holdings did not affect the issue.
 
 ## Stone
-Approved version 1 controls. Stone voted to reverse No. 90-913 and affirm No. 90-914 and joined Stevens's opinion in full. Regulation validity, final demand, and actual estate enforcement remain reserved as required.
+Stone voted to reverse No. 90-913 and affirm No. 90-914 and joined Stevens's opinion in full. Regulation validity, final demand, and actual estate enforcement remain reserved as required.
 
 ## Public action, judgment, and opinions
 No. 90-913 reversed and No. 90-914 affirmed, 8-0 in each (Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter). Stevens delivered the opinion of the Court; all participating Justices joined. Thomas took no part.

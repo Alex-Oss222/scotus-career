@@ -1,7 +1,7 @@
 **Case and dockets:** Cass County v. Leech Lake Band of Chippewa Indians; No. 97-174.
 **Event and date:** Plenary merits decision, 1998-06-08; argued February 24, 1998; OT1997.
 **Result:** Reverse and remand concerning the eight Nelson Act sale parcels, 9–0, for parcel-specific application of the statutory authorization and independent federal protection.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -56,7 +56,7 @@ The quoted historical comparator is not current law. No non-Stone commitment cha
 
 The [frozen neutral packet](../freeze/OT_1997CHUNK10_NEUTRAL.md), [Nelson Act handoff](../freeze/OT_1997CHUNK10_NEUTRAL_CASS_STATUTE.md), [complete sections 5–6 extract](../freeze/OT_1997CHUNK10_NEUTRAL_CASS_STATUTE_EXTRACT.txt), and [statutory validation](../freeze/OT_1997CHUNK10_STATUTORY_NEUTRAL_VALIDATION.md) establish the authorized record and statutory text. The [Indian-law slice](../entering-law/OT_1997CHUNK10_LAW_INDIAN.md) supplies current law. The [source audit](../freeze/OT_1997CHUNK10_SOURCE_AUDIT.md) reports complete opinion verification; assembly does not claim independent recovery of original briefs or parcel patents. The reported completed-sale provenance is used as supplied, without finding an uncompleted entry perfected. Cornell resolves the reporter's malformed note 5 by confirming that the Nonintercourse Act question was not decided.
 
-Assembly checks completed: exact Stone core and full join, preserved non-Stone commitments, nine participants and votes, assignment recount and pool, source/date scope, eight/thirteen parcel distinction, independent protection and remedial limits, and eleven-block public boundary. Repository-wide validation and projection updates remain the integrating operator's separate checks; no Git commitment or completed term-wide check is claimed here. Durable location is this Record; current-term projection commitment occurs upon integration.
+Assembly checks completed: exact Stone core and full join, preserved non-Stone commitments, nine participants and votes, assignment recount and pool, source/date scope, eight/thirteen parcel distinction, independent protection and remedial limits, and eleven-block public boundary. Repository-wide validation and projection updates remain the integrating operator's separate checks; no completed term-wide check is claimed here. Durable location is this Record; current-term projection commitment occurs upon integration.
 
 ## Public Projection
 

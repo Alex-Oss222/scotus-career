@@ -1,7 +1,7 @@
 **Case and dockets:** National Organization for Women, Inc. v. Scheidler; No. 92-780.
 **Event and date:** Merits decision; 1994-01-24; OT1993.
 **Result:** Seventh Circuit reversed, 9–0; the two clinics' affected §1962(c) and dependent §1962(d) claims return for further proceedings without an economic-motive requirement.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -57,7 +57,7 @@ Souter concurs, joined by Kennedy, while joining the Court's opinion in full. Th
 
 ## Adaptive audit annex
 
-The [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md) were frozen in a physically separate neutral context before comparator or Stone exposure. [A2 reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md) was frozen without Stone and was read before the selected Stone file. No Git freeze is claimed. The two-path comparison tested enacted-text reversal against an implied economic-motive/avoidance restriction. Every non-Stone Justice rejected the latter; the serious speech objection is met by preservation of actual elements and constitutional limits, without determining their application.
+The [A2 commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md) were frozen in a physically separate neutral context before comparator or Stone exposure. [A2 reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_A2_UNAFFECTED.md) was frozen without Stone and was read before the selected Stone file. The two-path comparison tested enacted-text reversal against an implied economic-motive/avoidance restriction. Every non-Stone Justice rejected the latter; the serious speech objection is met by preservation of actual elements and constitutional limits, without determining their application.
 
 | Justice | Frozen ground and historical reconciliation | Final join, barrier and minimum condition |
 |---|---|---|
@@ -74,7 +74,7 @@ All eight non-Stone judgment and proposition commitments survive without changed
 
 ## Sources, cutoff and validation status
 
-Research cutoff immediately before January 24, 1994; retrieval September 27, 2026 is internal provenance only. The [official full report](https://www.loc.gov/item/usrep510249/), [local full text](../freeze/chunk2-sources/NOW-510-249.txt) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) support the predecision record, dates, lower opinion and preservation. The complete report was read; complete original briefs and trial record were not independently recovered. The neutral packet's incidental description of NOW among those seeking relief is controlled by the verified fact that only the two clinics asserted RICO counts. No class or additional claim is reinstated by inference. Both holdings have complete operative qualifications, named unanimous authority, substantive explanations and precedent treatment; numerical and topology checks agree. Final term checks and coordinated state application remain with the root operator; Git/history checks are not certified. Effective date upon validated application is January 24, 1994.
+Research cutoff immediately before January 24, 1994; retrieval September 27, 2026 is internal provenance only. The [official full report](https://www.loc.gov/item/usrep510249/), [local full text](../freeze/chunk2-sources/NOW-510-249.txt) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) support the predecision record, dates, lower opinion and preservation. The complete report was read; complete original briefs and trial record were not independently recovered. The neutral packet's incidental description of NOW among those seeking relief is controlled by the verified fact that only the two clinics asserted RICO counts. No class or additional claim is reinstated by inference. Both holdings have complete operative qualifications, named unanimous authority, substantive explanations and precedent treatment; numerical and topology checks agree. Final term checks and coordinated state application remain with the root operator. Effective date upon validated application is January 24, 1994.
 
 ## Public Projection
 

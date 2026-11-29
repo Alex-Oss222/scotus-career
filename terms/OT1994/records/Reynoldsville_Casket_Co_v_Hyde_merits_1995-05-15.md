@@ -1,7 +1,7 @@
 **Case and dockets:** Reynoldsville Casket Co. v. Hyde; No. 94-3
 **Event and date:** Merits decision, 1995-05-15; October Term 1994, chunk 6.
 **Result:** The Supreme Court of Ohio is reversed, 9-0, and the case remanded.
-**Version / lineage:** Initial adjudication; no predecessor is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -56,7 +56,7 @@ Remand to the Ohio courts for application of Bendix and remaining lawful issues.
 
 Official United States Reports, 514 U.S. 749, supplies public posture and historical source comparison. Governing simulated authorities are Harper, June 18, 1993, and Reich, December 6, 1994. No factual entitlement to an independent remedy has been established. Research cutoff: 1995-05-15; no later authority is used. Inputs are frozen Neutral, A_COMMITMENTS, A_RECONCILED, comparator, entering-law slice and current-term public neutral projection. Those projections are reading copies; operative simulated Records and trackers remain authority. Source limitations: Archive filings have not been read in full; no additional petition concession, transcript fact, factual finding or unidentified agency interpretation is adopted. Reconciliation recovers Day's full lower opinion and official statutory texts.
 
-Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for operator commit and workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made. No Git command was run.
+Validation: component totals and named joins reconciled; holdings repeated byte-identically in Public Projection; dates, limited reach and remand preserved. Record is durably written for workspace validation; final check_term remains the operator's coordinated chunk check. Assembly followed the durable reconciled freeze in the same scoped context because tool attempts at a fresh agent returned the thread limit. This is disclosed single-conversation assembly fallback; Stone was first opened after reconciliation was written and copied byte-identically to freeze. Neutral matters 61-63 retain their original scoped modeling provenance; matter 64 retains its disclosed historical-dissent search exposure and single-conversation modeling fallback. No claim of blind assembly is made.
 
 ## Adaptive audit annex
 
@@ -64,7 +64,7 @@ Every Associate's frozen judgment is reversal, retained. Grounds/individual anch
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

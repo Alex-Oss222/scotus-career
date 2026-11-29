@@ -126,11 +126,11 @@ Every Associate's judgment position matches the verified historical alignment. C
 
 ## Source integrity and validation status
 
-Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented. No Git operation or commit is represented.
+Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented.
 
 The [en banc opinion, 90 F.3d 1036](../sources/chunk10-neutral-control/Rash.txt) (July 30, 1996), supplies the record, estimates and preservation limits. The governing enacted provisions are 11 U.S.C. §§506(a) and 1325(a)(5). No separately quantified foreclosure expenses were established below.
 
-Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks; repository commitment and Git verification remain for the operator.
+Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks.
 
 ## Controlling holdings
 

@@ -1,7 +1,7 @@
 **Case and dockets:** National Mining Association v. United States Department of the Interior; review of 177 F.3d 1; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 2000-05-08; October Term 1999.
 **Result:** Affirmed in part, reversed in part, and remanded: present/former-control limitation and express permit-correction authority affirmed 9–0; categorical pre-November 2, 1988 temporal bar reversed at the current-control/current-violation scope 8–1.
-**Version / lineage:** Original adjudication of this event; supersedes no completed adjudication. The source-supported neutral validation and frozen reconciliation govern the corrected review scope. No repository-history verification was performed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and sources
 
@@ -92,7 +92,7 @@ The Court adds the statute-specific current/former-control, current-eligibility 
 
 Stone's published concurrence in part and dissent in part is noncontrolling: it retains the objection to new permit disabilities for completed pre-rule violations and control transactions without clear statutory retroactive authority, while preserving prospective regulation, current-control enforcement, independently valid willful-pattern consequences and statutory reopening. It supplies neither a general final-permit rule nor a new factual claim. All eight Associates' published common grounds and Scalia, Kennedy and Thomas's preserved methodological nonadoption are recorded above and in the Public Projection's exact authority statements.
 
-Assembly validation is recorded in [the validation receipt](../freeze/OT_1999CHUNK6_MINING_ASSEMBLY_VALIDATION.md). Arithmetic, component remedies, eligible-author pool, frozen-commitment compatibility, complete qualifications and bounded eleven-block structure were checked before final save. Public Projection text has not been rendered by this stage. Durable Record location: `terms/OT1999/records/national-mining-association-v-department-of-interior_merits_2000-05-08.md`. Effective current-term date: May 8, 2000; workspace integration is the root operator's subsequent task. No Git operation or history verification is claimed.
+Assembly validation is recorded in [the validation receipt](../freeze/OT_1999CHUNK6_MINING_ASSEMBLY_VALIDATION.md). Arithmetic, component remedies, eligible-author pool, frozen-commitment compatibility, complete qualifications and bounded eleven-block structure were checked before final save. Public Projection text has not been rendered by this stage. Durable Record location: `terms/OT1999/records/national-mining-association-v-department-of-interior_merits_2000-05-08.md`. Effective current-term date: May 8, 2000; workspace integration is the root operator's subsequent task.
 
 ## Public Projection
 

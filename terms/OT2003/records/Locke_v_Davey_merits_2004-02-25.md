@@ -1,7 +1,7 @@
 **Case and dockets:** Locke v. Davey, No. 02-1315
 **Event and date:** MERITS; 2004-02-25; October Term 2003.
 **Result:** Reversed within the granted Free Exercise claim: 6–3 concerning the pastoral-degree refusal; 5–4 for restoration of the State judgment without the proposed separate secular-component remand.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Tenafly Eruv Association, Inc. v. Borough of Tenafly; 309 F.3d 144 (3d Cir. 2002).
 **Event and date:** Merits decision; 2003-03-05; October Term 2002.
 **Result:** Judgment directing preliminary protection affirmed, 9–0; remanded for implementation and merits proceedings.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and chronology
 

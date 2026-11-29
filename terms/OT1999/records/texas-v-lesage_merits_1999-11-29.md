@@ -1,7 +1,7 @@
 **Case and dockets:** Texas v. Lesage; No. 98-1111
 **Event and date:** Summary merits disposition, 1999-11-29; October Term 1999, chunk 1.
 **Result:** Reversed in the stated respect and remanded, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -47,7 +47,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The neutral packet identifies the district summary-judgment findings and Fifth Circuit opinion at 158 F.3d 213. The final reconciliation and entering-law Hopwood entry establish the distinct prior proposition-level joins. Historical source 528 U.S. 18 is used solely for procedural/factual reconciliation. 
 
-Research cutoff: 1999-11-29. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 1999-11-29. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

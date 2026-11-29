@@ -1,7 +1,7 @@
 **Case and dockets:** Caspari v. Bohlen; No. 92-1500.
 **Event and date:** Merits decision; 1994-02-23; OT1993.
 **Result:** Eighth Circuit habeas judgment reversed, 8–1, under Teague; the constitutional merits remain unresolved.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durable file assembly for operator review; Git commitment and history verification deferred under the user's express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -100,7 +100,7 @@ All eight Court Justices agree on fair inclusion, new rule, failure of both exce
 
 Research cutoff immediately before February 23, 1994; the dictated-law landscape ends January 2, 1986. Source control read the complete official sixteen-page report before Stone exposure. Clean targeted modeling read the complete Eighth Circuit opinion and the earlier Bullington/Rumsey texts; the exact scope of other source reads is recorded in [B validation](../freeze/NEUTRAL_VALIDATION_B.md) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION_22_24.md). The full certiorari petition and trial appendix were not independently recovered; the official report supports the stated-question and preservation account. No missing quotation, prior-conviction finding, deadline or replacement sentence is invented. Both contemporary Teague exceptions remain real law; no later Monge rule or later exception elimination is imported.
 
-Nine participants, eight/one judgment arithmetic, full Court joins, the distinct dissent's remedy, finality-date convention and three 120–200-word controlling explanations checked. Final coordinated results are in ../freeze/OT_1993CHUNK2_VALIDATION.md. Git checks are deferred, not passed. This initial Record is durably preserved for operator verification and coordinated workspace application.
+Nine participants, eight/one judgment arithmetic, full Court joins, the distinct dissent's remedy, finality-date convention and three 120–200-word controlling explanations checked. Final coordinated results are in ../freeze/OT_1993CHUNK2_VALIDATION.md. This initial Record is durably preserved for operator verification and coordinated workspace application.
 
 ## Public Projection
 

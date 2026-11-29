@@ -1,7 +1,7 @@
 **Case and dockets:** Williamson v. United States; No. 93-5256; source locator 512 U.S. 594 (1994).
 **Event and date:** Merits decision, 1994-06-27; October Term 1993, chunk 8, matter 89; argued 1994-04-25.
 **Result:** Eleventh Circuit judgment vacated and remanded, 9–0; assertion-specific contextual Rule 804(b)(3) construction commands seven votes; application paths remain 4 / 3 / 2, with a two-Justice affirmative qualification position within the three-Justice narrow-remand path.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Assembled from the preserved neutral commitments and final reconciled Williamson handoff after introduction of the currently authorized Stone supplement. Durable file preservation only; operator Git verification and commitment pending under the current no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, record and lawful review
 
@@ -118,13 +118,13 @@ Research cutoff: law, objective case predicates and published positions availabl
 - `freeze/OT_1993CHUNK8_NEUTRAL_A.md` and `_SOURCE_NEUTRAL_A.md`, matter 89 only: posture, issue, argument date, Rule text and reported record. The latter corrects any suggestion of articulated appellate reasoning.
 - `freeze/OT_1993CHUNK8_SOURCE_NEUTRAL_WILLIAMSON_ADDITIONAL.md`: original Advisory note and enactment materials, full Harrell/Taggart sources and distinct circuit corroboration. The note supports a serious related-statement alternative while its custody/favor-seeking warning limits it. Removing the proposed constitutional accomplice exclusion did not enact every collateral-statement theory.
 - `freeze/OT_1993CHUNK8_COMMITMENTS_WILLIAMSON.md` and `_FRESH_NEUTRAL_VALIDATION_WILLIAMSON.md`: preserved independent commitments, fresh validation and actual June 24 refresh.
-- `freeze/OT_1993CHUNK8_RECONCILED_WILLIAMSON.md` and `_RECONCILIATION_VALIDATION_WILLIAMSON.md`: final positions and Justice-specific comparison following complete official 512 U.S. 594–621 review. Original commitment SHA-256: `DA40026DA375E5C93933004606738CD632386937856D6057C424440B8CD18EC0`. Reconciled SHA-256: `B01648BB42D27BFDFCE51B5C17993CC5A12C396AFB0C85038ACD274CC3E553E2`. These are file hashes, not Git commit hashes.
+- `freeze/OT_1993CHUNK8_RECONCILED_WILLIAMSON.md` and `_RECONCILIATION_VALIDATION_WILLIAMSON.md`: final positions and Justice-specific comparison following complete official 512 U.S. 594–621 review. Original commitment SHA-256: `DA40026DA375E5C93933004606738CD632386937856D6057C424440B8CD18EC0`. Reconciled SHA-256: `B01648BB42D27BFDFCE51B5C17993CC5A12C396AFB0C85038ACD274CC3E553E2`. These are file hashes.
 - Official report 596–598: trial record and silent affirmance; 610: reported coconspirator/conditional mistrial exchange; 611: operative Rule. Historical comparison at 598–605, 605–607, 607–611 and 611–621 supports the exact competing applications and constructions. Authorship in this Record is independently assigned.
 - Public reading copies identified above establish actual Salerno, White, Olano, Zobrest and pre-June-27 law. Stone's input and method supplement control Stone alone.
 
 The complete trial transcript and independently authenticated appellate order remain unavailable. Those limits bar a full-evidence harmlessness finding, unreported waiver, invented exact testimony or panel rationale, but do not block this bounded merits remand. No new material factual source or unmodeled associate ground has been introduced. No directly connected later event or institutional change is admitted. Lower-court proceedings remain the procedural dependency.
 
-Assembly results are in `freeze/OT_1993CHUNK8_ASSEMBLY_WILLIAMSON_VALIDATION.md`; arithmetic is in `freeze/OT_1993CHUNK8_ASSEMBLY_WILLIAMSON_VOTES.json`. Exact opening labels, eleven public blocks, identical internal/public Holdings, nonbinary application and explanation lengths are checked there. Scripts check consistency, not law. Coordinated Current Term State integration, term-wide validation and operator Git verification/commit remain root tasks. No workspace, Render Input or public output is written here, and no unperformed check is described as complete.
+Assembly results are in `freeze/OT_1993CHUNK8_ASSEMBLY_WILLIAMSON_VALIDATION.md`; arithmetic is in `freeze/OT_1993CHUNK8_ASSEMBLY_WILLIAMSON_VOTES.json`. Exact opening labels, eleven public blocks, identical internal/public Holdings, nonbinary application and explanation lengths are checked there. Scripts check consistency, not law. Coordinated Current Term State integration and term-wide validation remain root tasks. No workspace, Render Input or public output is written here, and no unperformed check is described as complete.
 
 ## Public Projection
 

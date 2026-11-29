@@ -1,7 +1,7 @@
 **Case and dockets:** Rosenberger v. Rector and Visitors of the University of Virginia; No. 94-329
 **Event and date:** Merits decision, 1995-06-29; October Term 1994, chunk 8.
 **Result:** Fourth Circuit reversed and remanded, 5–4; religious-viewpoint exclusion removed from the printing benefit on otherwise lawful terms.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Durable file preservation pending operator Git verification and commitment; no Git command run or commit claimed. Close-audit correction 2026-09-30 (F08, F12): precedent-treatment departure label and empty-heading cleanup; replaces the prior wording in place without a new adjudication. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03/F05): audited citation symbols and missing spaces corrected; official-opinion reading completion recorded from the operator’s direct report; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering-law validation
 
@@ -75,13 +75,13 @@ Otherwise eligible private student publications receive viewpoint-neutral access
 
 Research cutoff: immediately before 1995-06-29, with historical Court opinion used only at reconciliation for the dated comparator. Full reading of Kennedy’s opinion of the Court, O’Connor’s and Thomas’s concurrences, and Souter’s dissent, including every footnote, is now complete as personally reported by the operator on October 1, 2026; the completed Source receipt and limits below records the scope and unchanged reconciliation. Source-to-fact support and precise actual full/targeted-reading limits are in the incorporated immutable handoffs; retrieval alone is not certified reading. No later external event is admitted. The lower opinion and actual Guidelines were read from the petition; respondent opposition confirms an asserted Virginia Article IV §16 funding defense. Its text/applicability/preservation is not established. The appendix extraction lacks pp7–103; no labeled respondent merits component was recovered although the reply confirms it existed. These are precise source limits, not absence findings or an automatic merits blocker. No historical Zobrest merits proposition is imported.
 
-Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md). Operator Git-object verification and repository commitment remain pending and are not represented as completed.
+Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md).
 
 ## Adaptive audit annex
 
 # OT1994 chunk8 neutral freeze B ? case95
 
-**READY for fresh historical reconciliation.** Immutable neutral handoff, no Git per user. Cutoff June 29, 1995; no same-day peer law; no Stone/comparator/matter Supreme Court outcome/authorship/joins. IA 94-329 opposition fully read; petitioner merits factual/core equality/aid sections read, not certified full; petition appellate opinion pp. 14a–42a and actual Guidelines 61a–67a read (some introductory/other lower pages not fully read); JA 07 text fully read but it is defective: pp. 1–6 then 104, omitting 7–103. PDF extraction similarly short. Certiorari reply 04 contains reproduced JA material, portions positively inspected; not complete substitute read. IA listing has no separate respondent-merits-labeled component; petitioners' merits reply 09 pp. 1 ff. explicitly quotes that respondent merits existed and abandoned Establishment-as-required argument in favor of reasonable-content funding defense. This is a RETRIEVAL/LABEL gap, not nonfiling or concession by independent finding. No absence asserted from unread components. No outcome exposure.
+**READY for fresh historical reconciliation.** Immutable neutral handoff. Cutoff June 29, 1995; no same-day peer law; no Stone/comparator/matter Supreme Court outcome/authorship/joins. IA 94-329 opposition fully read; petitioner merits factual/core equality/aid sections read, not certified full; petition appellate opinion pp. 14a–42a and actual Guidelines 61a–67a read (some introductory/other lower pages not fully read); JA 07 text fully read but it is defective: pp. 1–6 then 104, omitting 7–103. PDF extraction similarly short. Certiorari reply 04 contains reproduced JA material, portions positively inspected; not complete substitute read. IA listing has no separate respondent-merits-labeled component; petitioners' merits reply 09 pp. 1 ff. explicitly quotes that respondent merits existed and abandoned Establishment-as-required argument in favor of reasonable-content funding defense. This is a RETRIEVAL/LABEL gap, not nonfiling or concession by independent finding. No absence asserted from unread components. No outcome exposure.
 
 ## Threshold and policy
 
@@ -123,7 +123,7 @@ No authorship/assignment. Five associates freeze antecedent remand with federal 
 
 ## Historical reconciliation — READY durable freeze
 
-This is a separate reconciliation artifact; original neutral commitments remain immutable. No Stone or combined brief read. Because fresh spawning failed with agent-thread-limit, the parent expressly reused the preflight context, which generated no operative neutral commitments. This is disclosed context reuse, not a claim of fresh-stage blindness. No Git used under the user's instruction; this file is the durable freeze. Historical 94 details previously sent to model B after its 94 freeze are separately disclosed; no 95 historical results were sent before 95 froze.
+This is a separate reconciliation artifact; original neutral commitments remain immutable. No Stone or combined brief read. Because fresh spawning failed with agent-thread-limit, the parent expressly reused the preflight context, which generated no operative neutral commitments. This is disclosed context reuse, not a claim of fresh-stage blindness. This file is the durable freeze. Historical 94 details previously sent to model B after its 94 freeze are separately disclosed; no 95 historical results were sent before 95 froze.
 
 ### Corrected commitments
 

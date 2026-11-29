@@ -1,7 +1,7 @@
 **Case and dockets:** Kadic v. Karadzic; Doe v. Karadzic; Second Circuit Nos. 94-9035 and 94-9069.
 **Event and date:** Merits decision — 1997-04-21; October Term 1996, chunk 7, inventory 73.
 **Result:** Affirm the reversal of dismissal and remand both actions, 7–2; all nine support the common jurisdictional, justiciability, surviving official-torture/TVPA, immunity and qualified procedural grounds.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -58,7 +58,7 @@ Kadic v. Karadzic; Doe v. Karadzic, April 21, 1997 — Scalia, joined by Thomas,
 
 Both actions remain open in the lower courts after this Court's completed merits event. The new law is confined to Parts II–III; the other propositions apply and clarify existing sources at their stated limits. No automatic damages, class action, diplomatic recognition, future immunity determination, or foreign-government supervision is created. No identified later matter's necessary predicate is expressly displaced by this decision.
 
-The first assembly context read the frozen neutral/reconciled handoffs and the authorized exact Stone extracts for matters 72 and 73, together with the authorized entering-law and assignment-source materials. Both reconciled freezes preceded those disclosures. It did not read raw comparator, approved brief, unrelated or later Stone, or top-level stone material. The no-Stone reconciled commitments remain untouched. This Record's durable write precedes the fresh count and assignment of Metropolitan. Header, eleven-block order, explanation ceilings, direct-join arithmetic, and input hashes are checked in the accompanying local assembly validation; root performs integrated term/projection checks. No Git provenance is asserted. The Record becomes available to the Current Term State at this durable assembly write; coordinated projections remain root's task.
+The first assembly context read the frozen neutral/reconciled handoffs and the authorized exact Stone extracts for matters 72 and 73, together with the authorized entering-law and assignment-source materials. Both reconciled freezes preceded those disclosures. It did not read raw comparator, approved brief, unrelated or later Stone, or top-level stone material. The no-Stone reconciled commitments remain untouched. This Record's durable write precedes the fresh count and assignment of Metropolitan. Header, eleven-block order, explanation ceilings, direct-join arithmetic, and input hashes are checked in the accompanying local assembly validation; root performs integrated term/projection checks. The Record becomes available to the Current Term State at this durable assembly write; coordinated projections remain root's task.
 
 - `freeze/OT_1996CHUNK7_73_NEUTRAL.md` — SHA-256 `385742de90cfddcb6e1a5432c1dcd7be4fb3ae5a37a03f88772e188a633560df`.
 - `freeze/OT_1996CHUNK7_73_RECONCILED.md` — SHA-256 `611037968ef9f1f460add848694646147073e404b78c9ba3a094efba98c67dac`.

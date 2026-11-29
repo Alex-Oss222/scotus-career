@@ -1,7 +1,7 @@
 **Case and dockets:** Cartwright v. Barnes; judgment below, 304 F.3d 1138; October Term 2002.
 **Event and date:** Merits decision, 2003-02-25, after full merits submission.
 **Result:** Additional-qualification dismissal affirmed, 9–0; First and Fourteenth Amendment access dismissal vacated and remanded, 5–4.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

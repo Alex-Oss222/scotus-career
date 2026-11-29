@@ -2,7 +2,7 @@
 
 Natural event key: Mertens v. Hewitt Associates, No.91-1671, merits disposition, 1993-06-01, October Term1992.
 
-Lineage: initial event, version1.0; no superseded record. Written September16,2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Reach and limits: the question, holdings and remedy state all issues reached and
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII, v1.1. The present express Run instruction directs adjudication using that version and supplies approval under Engine§4. Approved v1.1 vacates the rejection of the preserved make-whole claim and remands, without awarding payment. Traditional trust restoration for knowing participation is appropriate equitable relief; the Court’s opinion adopts that remedial position, together with the traditional surcharge remedy against fiduciaries on which it rests, and Stone-Zsela joins White’s opinion in full. Section502(l) is context, not an independent private action. Hewitt expressly disclaimed the separate contention that §502(a)(3) supplies no action against a nonfiduciary, and that antecedent question is reserved, not decided. Actual knowledge, participation, causation and equitable limits require proof. Nonfiduciary status, unchallenged restitution, dismissed parties/claims and the malpractice disposition remain fixed. Stone-Zsela does not join a formulation extending to every incidental equitable-court remedy, and the Court’s opinion adopts none. No fallback is used.
+Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII. The present express Run instruction directs adjudication and supplies approval under Engine§4. The approved core vacates the rejection of the preserved make-whole claim and remands, without awarding payment. Traditional trust restoration for knowing participation is appropriate equitable relief; the Court’s opinion adopts that remedial position, together with the traditional surcharge remedy against fiduciaries on which it rests, and Stone-Zsela joins White’s opinion in full. Section502(l) is context, not an independent private action. Hewitt expressly disclaimed the separate contention that §502(a)(3) supplies no action against a nonfiduciary, and that antecedent question is reserved, not decided. Actual knowledge, participation, causation and equitable limits require proof. Nonfiduciary status, unchallenged restitution, dismissed parties/claims and the malpractice disposition remain fixed. Stone-Zsela does not join a formulation extending to every incidental equitable-court remedy, and the Court’s opinion adopts none. No fallback is used.
 
 Earlier actual simulated law was checked at this event’s cutoff. No displaced premise requires renewed approval: the supplement expressly conditions its application on actual current law and preserves the operative scope stated here. Choice of compatible expression, assignment and separate-writing form does not enlarge the fixed core. Exact final joins and the final vote appear below.
 

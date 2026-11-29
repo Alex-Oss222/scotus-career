@@ -1,7 +1,7 @@
 **Case and dockets:** Trans Union LLC v. Federal Trade Commission; D.C. Circuit No. 01-5202; 295 F.3d 42.
 **Event and date:** Merits decision, 2003-04-22; October Term 2002, chunk 8, inventory item 100.
 **Result:** Affirm, 9–0; reject the ripe statutory and speech challenges on the merits and affirm withholding both aggregate-use merits questions as unripe. Thomas concurs while joining the complete Court opinion.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Chronology, posture and source map
 

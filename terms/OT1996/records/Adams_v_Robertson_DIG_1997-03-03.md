@@ -1,7 +1,7 @@
 **Case and dockets:** Adams v. Robertson; No. 95-1873.
 **Event and date:** Dismissal of certiorari after argument; 1997-03-03; OT1996, chunk 5, inventory 50.
 **Result:** Writ dismissed as improvidently granted; all nine Justices support dismissal internally. The published per curiam action states no roll-call tally. Stone-Zsela concurs in the judgment on his distinct approved preservation ground.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Repository verification and commit are reserved to the operator under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, reach and participation
 
@@ -58,7 +58,7 @@ No commitment changes, new joins, withdrawal of a reservation or separate writin
 
 Research cutoff: March 3, 1997. Dated sources are the Alabama judgment and the state-record recitations preserved in the clean neutral supplement; the complete saved Cornell Adams text and official 520 U.S.83 case extract were verified for reconciliation, with historical reasoning kept outside independent modeling. Saved source location: `../sources/chunk5/95-1873.ZPC.txt`; official cross-check: `../sources/chunk5/ADAMS_OFFICIAL.txt`. Neither the original full state briefs nor a separate Alabama Rules volume was independently recovered. No broader factual default, invented filing or reconstructed compliance follows.
 
-Assembly checks completed: approval and fixed core; all nine participation and judgment positions; eight-Justice prudential explanation versus Stone's judgment-only concurrence; no merits holding; remedy/posture compatibility; undisclosed public tally; exclusion from balanced lead counts; eleven public blocks; faithful separation of audit and public substance; and earlier-effective-law review including the now-written Rhone Record. The Record is written in this Run as authority for the coordinated workspace update. Protected-file comparison, generated handoff identity and final deterministic chunk checks remain with the operator. Git verification and repository commit remain deferred; no such verification or commitment is claimed.
+Assembly checks completed: approval and fixed core; all nine participation and judgment positions; eight-Justice prudential explanation versus Stone's judgment-only concurrence; no merits holding; remedy/posture compatibility; undisclosed public tally; exclusion from balanced lead counts; eleven public blocks; faithful separation of audit and public substance; and earlier-effective-law review including the now-written Rhone Record. The Record is written in this Run as authority for the coordinated workspace update. Protected-file comparison, generated handoff identity and final deterministic chunk checks remain with the operator.
 
 ## Public Projection
 

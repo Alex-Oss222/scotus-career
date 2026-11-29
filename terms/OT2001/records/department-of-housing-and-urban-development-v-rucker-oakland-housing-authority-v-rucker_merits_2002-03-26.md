@@ -1,7 +1,7 @@
 **Case and dockets:** Department of Housing and Urban Development v. Rucker / Oakland Housing Authority v. Rucker; Nos. 00-1770 and 00-1781.
 **Event and date:** Merits decision; 2002-03-26.
 **Result:** Reversed and remanded in both dockets, 8–0; seven join every rationale, Stone-Zsela joins Parts I, II and VI and agrees only in the judgment on Parts III–V; Breyer does not participate.
-**Version / lineage:** Original decision after the final source-complete reconciliation. No earlier adjudication of this matter is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

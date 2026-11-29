@@ -1,7 +1,7 @@
 **Case and dockets:** In re Askin; Fourth Circuit No. 94-5428, 47 F.3d 100; no separate Supreme Court docket supplied; October Term 1996.
 **Event and date:** Merits decision, 1996-12-09; argued 1996-10-08.
 **Result:** Fourth Circuit's judgment affirming civil contempt vacated and cause remanded, 9–0, with an eight-Justice controlling oral-coverage and bounded-remedy rationale; Stone-Zsela concurs in part and in the judgment on distinct grounds.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, authority and entering law
 
@@ -182,7 +182,7 @@ The coordinated opinion counts once as a Chief assignment. Root supplies the ord
 
 Authoritative final reconciliation is `freeze/OT_1996CHUNK1_RECONCILED_B_REPAIRS_VALIDATED.md`, at the verified hash recorded in the audit. The repaired neutral authorities are `ASKIN_NEUTRAL_REPAIR_VALIDATED.md` and `ASKIN_STATUTORY_SOURCE_CORRECTION.md`, with validated B's Askin facts only where not superseded. Complete lower-opinion and statutory-source reading is certified by those frozen receipts and the final reconciliation; assembly does not claim fresh full readings of the PDFs. Long exact statutory text remains only in mechanically copied source pages. This record uses paraphrase, not reconstructed quotation.
 
-The legal remand rests on identified erroneous categorical rulings, not modern research inconvenience. Remaining unknowns—knowledge, later-use timing, actual derivation, personal suppression entitlement and exception predicates—are preserved as actual unresolved merits or remedy matters. No stronger disposition is selected by assuming them. Source hashes and checks appear in `audit/REPAIRS_ASSEMBLY.md`; no Git command occurred. Root must complete chronology, canonical promotion, state projections, Render Input generation and term checks. No public workflow statement is projected.
+The legal remand rests on identified erroneous categorical rulings, not modern research inconvenience. Remaining unknowns—knowledge, later-use timing, actual derivation, personal suppression entitlement and exception predicates—are preserved as actual unresolved merits or remedy matters. No stronger disposition is selected by assuming them. Source hashes and checks appear in `audit/REPAIRS_ASSEMBLY.md`. Root must complete chronology, canonical promotion, state projections, Render Input generation and term checks. No public workflow statement is projected.
 
 
 

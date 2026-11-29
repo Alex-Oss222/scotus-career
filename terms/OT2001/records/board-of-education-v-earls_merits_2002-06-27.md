@@ -1,7 +1,7 @@
 **Case and dockets:** Board of Education of Independent School District No. 92 of Pottawatomie County v. Earls; No. 01-332.
 **Event and date:** Merits decision; 2002-06-27; October Term 2001, chunk 8.
 **Result:** Affirmed, 5–4; challenged nonathletic expansion rejected; return for declaratory and appropriate prospective relief.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Lawrence v. Chater, No. 94-9323; 516 U.S. 163
 **Event and date:** Petition-stage GVR; 1996-01-08; October Term 1995.
 **Result:** Certiorari granted; Fourth Circuit judgment vacated and remanded. Internal disposition support 7–2; no petition poll published.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Durable file preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 
@@ -46,7 +46,7 @@ Internal disposition: Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg,
 
 This event changes law and procedure only at its stated effective date. The Public Projection's Law After Decision, Separate Writings, and Procedure After Action supply the exact controlling, published noncontrolling, and procedural continuity respectively. It makes no roster, allotment, or standing-practice change. No later historical predicate is expressly displaced.
 
-All nine judgment positions and each opinion join have been checked against the frozen commitments and Stone's approved supplement. Component totals and direct majority authority are recorded above and below; relief does not exceed the reviewed judgment. Unresolved factual matters are preserved as remand limits, not invented findings. This file is the durable event record available to continuation contexts; incorporation in the ledger, manifest, continuity, neutral projection, generated Render Input, and term check belongs to the coordinating operator. No Git operation has been run and no repository commitment is claimed. No existing adjudication, brief, foundation file, or state tracker was edited.
+All nine judgment positions and each opinion join have been checked against the frozen commitments and Stone's approved supplement. Component totals and direct majority authority are recorded above and below; relief does not exceed the reviewed judgment. Unresolved factual matters are preserved as remand limits, not invented findings. This file is the durable event record available to continuation contexts; incorporation in the ledger, manifest, continuity, neutral projection, generated Render Input, and term check belongs to the coordinating operator. No existing adjudication, brief, foundation file, or state tracker was edited.
 
 ## Entering-law reconciliation after Love completion
 

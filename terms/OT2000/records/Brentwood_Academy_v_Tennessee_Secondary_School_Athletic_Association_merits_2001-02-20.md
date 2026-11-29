@@ -1,7 +1,7 @@
 **Case and dockets:** Brentwood Academy v. Tennessee Secondary School Athletic Association, No. 99-901.
 **Event and date:** Merits decision; 2001-02-20; argued October 11, 2000; October Term 2000, chunk 2.
 **Result:** Reverse and remand, 6–3, on governmental attribution; constitutional merits and relief remain for adjudication.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

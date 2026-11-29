@@ -1,7 +1,7 @@
 **Case and dockets:** Nevada v. Hicks, No. 99-1994; OT2000 chunk8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-03-21.
 **Result:** Reversed and remanded; five reject tribal tort authority, seven reject the §1983 forum, with distinct contrary remands and Stone's partial affirmance.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

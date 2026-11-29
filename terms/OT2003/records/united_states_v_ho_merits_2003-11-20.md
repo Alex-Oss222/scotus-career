@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Ho; judgment below, 311 F.3d 589
 **Event and date:** Merits decision, 2003-11-20; October Term 2003, chunk 2.
 **Result:** Both convictions affirmed against the Commerce Clause challenge, 9–0; separate sentence vacatur and remand preserved.
-**Version / lineage:** Original decision record; supersedes no completed adjudication. Initial presentation validation separates shared precedent-treatment bullets into individual decisions; treatment, grounds, joins, assignment and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

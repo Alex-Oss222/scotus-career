@@ -1,7 +1,7 @@
 **Case and dockets:** ABF Freight System, Inc. v. NLRB; No. 92-1550.
 **Event and date:** Merits decision; 1994-01-24; OT1993.
 **Result:** Tenth Circuit enforcement judgment affirmed, 9–0; reinstatement and backpay remain enforceable.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durable assembly for operator review; Git commitment and history verification deferred under the user's express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -52,7 +52,7 @@ Scalia concurs in the judgment, joined by O'Connor. They agree that the Board ac
 
 ## Adaptive audit annex
 
-The [original A2 commitment](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md), [first ABF addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ABF_NEUTRAL_ADDENDUM.md), and controlling [second clean addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ABF_NEUTRAL_ADDENDUM_2.md) remain intact. The second addendum withdraws the unsupported assertion of express sanction balancing and the first addendum's unsupported exclusion of ordinary abuse/explanation review. The clean model reconsidered both legal paths before [no-Stone reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_ABF.md). Only assembly then received the approved Stone supplement. A freeze denotes preserved files, not a Git commit.
+The [original A2 commitment](../freeze/OT_1993CHUNK2_COMMITMENTS_A2.md), [first ABF addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ABF_NEUTRAL_ADDENDUM.md), and controlling [second clean addendum](../freeze/OT_1993CHUNK2_COMMITMENTS_ABF_NEUTRAL_ADDENDUM_2.md) remain intact. The second addendum withdraws the unsupported assertion of express sanction balancing and the first addendum's unsupported exclusion of ordinary abuse/explanation review. The clean model reconsidered both legal paths before [no-Stone reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_ABF.md). Only assembly then received the approved Stone supplement. A freeze denotes preserved files.
 
 | Justice | Frozen ground and date-eligible personal support | Final join and barrier |
 |---|---|---|
@@ -69,7 +69,7 @@ Each Justice's adversarial alternatives were mandatory forfeiture versus reviewa
 
 ## Sources, cutoff and validation
 
-Research cutoff: immediately before January 24, 1994. Source control and assembly read the complete official report, including both separate opinions. The Board opinion and Tenth Circuit account are supported by the report's reproduced findings; the full original hearing transcript and every brief were not independently obtained. [Source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) records this limit. The actual discharge and original-excuse assumptions are jurisdictionally distinct from the hearing-testimony question. Nine judgment votes, seven Court joins, separate writings, Stone's limits and the 120–200-word explanations were checked in assembly. Final deterministic results belong to ../freeze/OT_1993CHUNK2_VALIDATION.md; Git-dependent checks are deferred, not passed.
+Research cutoff: immediately before January 24, 1994. Source control and assembly read the complete official report, including both separate opinions. The Board opinion and Tenth Circuit account are supported by the report's reproduced findings; the full original hearing transcript and every brief were not independently obtained. [Source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION.md) records this limit. The actual discharge and original-excuse assumptions are jurisdictionally distinct from the hearing-testimony question. Nine judgment votes, seven Court joins, separate writings, Stone's limits and the 120–200-word explanations were checked in assembly. Final deterministic results belong to ../freeze/OT_1993CHUNK2_VALIDATION.md.
 
 ## Public Projection
 

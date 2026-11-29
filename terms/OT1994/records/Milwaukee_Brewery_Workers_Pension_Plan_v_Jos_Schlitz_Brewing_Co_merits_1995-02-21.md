@@ -1,7 +1,7 @@
 **Case and dockets:** Milwaukee Brewery Workers' Pension Plan v. Jos. Schlitz Brewing Co., No. 93-768
 **Event and date:** Merits decision, 1995-02-21.
 **Result:** Affirmed, 9–0.
-**Version / lineage:** First adjudication; supersedes no Record. File preservation in this Run; operator Git commitment pending. User-authorized nonadjudicative correction, 2026-09-30 (F07, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -57,7 +57,7 @@ The record, preserved computation question, and award-enforcement disposition ap
 
 Research cutoff: 1995-02-21, excluding later events and the comparator as entering authority. Verified lower opinions and enacted text establish the public facts; the Court’s disposition, assignment and joins are simulation inferences constrained by the frozen handoffs. The official historical opinion was read in full during reconciliation and is comparison evidence only. Original trial/arbitration exhibits and all merits briefing are not independently certified; the legal disposition requires no new finding from them.
 
-Validation at file preservation: nine participants, nine votes for each stated judgment component and controlling proposition, eight complete joins to Breyer, assignment authority, fixed-core compatibility, eleven public blocks, kernel/public Holdings identity, and the 120–200-word explanation requirement checked. The twenty-year cap, mass-withdrawal exception, actual-payment deadline, quarterly interval qualification, prepayment redetermination and separate default triggers remain expressed in full. The Record becomes effective February 21, 1995, using only law effective before that common decision-date group. Aggregate workspace, generated Render Input, link and guarded term checks are reported in final chunk validation. No Git verification or commitment is claimed.
+Validation at file preservation: nine participants, nine votes for each stated judgment component and controlling proposition, eight complete joins to Breyer, assignment authority, fixed-core compatibility, eleven public blocks, kernel/public Holdings identity, and the 120–200-word explanation requirement checked. The twenty-year cap, mass-withdrawal exception, actual-payment deadline, quarterly interval qualification, prepayment redetermination and separate default triggers remain expressed in full. The Record becomes effective February 21, 1995, using only law effective before that common decision-date group. Aggregate workspace, generated Render Input, link and guarded term checks are reported in final chunk validation.
 
 ## Adaptive audit annex
 

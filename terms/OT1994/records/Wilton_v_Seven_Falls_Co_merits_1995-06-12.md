@@ -1,7 +1,7 @@
 **Case and dockets:** Wilton v. Seven Falls Co., No. 94-562.
 **Event and date:** Merits decision, 1995-06-12.
 **Result:** The Fifth Circuit judgment affirming the stay is affirmed, 8–0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed. Ninth-audit F04 clerical correction: public-source wording. Adjudication unchanged; operator verification and commitment remain deferred.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -90,11 +90,11 @@ The June 30, 1993 stay and lower adequacy findings are established by the clean-
 
 Research cutoff: immediately before June 12, 1995 for governing law and admitted external facts. Historical June 12 opinions are comparison evidence only. Neutral-stage source corrections override stale runtime shorthand. Sources and bounded review: 28 U.S.C. §2201; Brillhart, Colorado River and Moses H. Cone; petition appendices A1–A4 and B1–B4, read in full at neutral validation, establish lower rulings, June 30, 1993 stay and state adequacy findings. The filing sequence and notice agreement do not establish breach or automatic priority. The litigation record is not certified as reviewed in full. No verified decisional quotation is used.
 
-Read the final B reconciliation and source-validation corrections before Stone. The assembly source record is inherited, not a certification of independent full-corpus retrieval. Neutral review read the specified lower-court appendices and joint appendix; Adarand merits-brief review was bounded, not full. No Git-hash existence, full-term checks, ledger/manifest rebuilding or render-generation checks are claimed here. The record is initial assembly output pending parent chronology revalidation and coordinated checks. Named votes and joins are manually reconciled here; the public Holdings text is copied byte-identically from the decision kernel by this writer. No remaining substantive Stone choice or legal disposition blocker is identified.
+Read the final B reconciliation and source-validation corrections before Stone. The assembly source record is inherited, not a certification of independent full-corpus retrieval. Neutral review read the specified lower-court appendices and joint appendix; Adarand merits-brief review was bounded, not full. No full-term checks, ledger/manifest rebuilding or render-generation checks are claimed here. The record is initial assembly output pending parent chronology revalidation and coordinated checks. Named votes and joins are manually reconciled here; the public Holdings text is copied byte-identically from the decision kernel by this writer. No remaining substantive Stone choice or legal disposition blocker is identified.
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

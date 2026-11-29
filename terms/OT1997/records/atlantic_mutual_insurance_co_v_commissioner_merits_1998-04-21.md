@@ -1,7 +1,7 @@
 **Case and dockets:** Atlantic Mutual Insurance Co. v. Commissioner of Internal Revenue, No. 97-147.
 **Event and date:** Merits decision, 1998-04-21; October Term 1997, chunk 7.
 **Result:** Third Circuit affirmed, 9–0; Treasury's challenged reserve-strengthening construction sustained within its stated scope and exceptions.
-**Version / lineage:** Original decision in this run; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

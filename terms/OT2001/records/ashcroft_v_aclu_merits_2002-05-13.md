@@ -1,7 +1,7 @@
 **Case and dockets:** Ashcroft v. American Civil Liberties Union; No. 00-1293; 535 U.S. 564.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Vacated and remanded, 8–1; preliminary injunction remains; seven-Justice confined rationale.
-**Version / lineage:** Initial decision record for this event; no existing adjudication is superseded. Durable filesystem handoff; no repository-commit claim.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 

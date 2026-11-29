@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Hambrick; judgment below, 225 F.3d 656 (table).
 **Event and date:** Merits decision; 2003-03-31; October Term 2002, chunk 7.
 **Result:** Suppression disposition vacated and remanded, 5–4; the conditional-plea conviction is not automatically reversed.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

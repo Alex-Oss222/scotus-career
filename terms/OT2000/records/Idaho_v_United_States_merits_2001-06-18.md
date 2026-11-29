@@ -1,7 +1,7 @@
 **Case and dockets:** Idaho v. United States; No. 00-189; 533 U.S. 262.
 **Event and date:** Merits decision; 2001-06-18; OT2000 chunk 8.
 **Result:** The Ninth Circuit judgment sustaining the geographically bounded trust-title decree is affirmed, 6-3.
-**Version / lineage:** Original decision; prepared for operator verification and commitment; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

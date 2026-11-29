@@ -109,7 +109,7 @@ The following frozen reconciliation is incorporated without changing any Associa
 
 **Status:** Substantive reconciliation complete. All eight Associate commitments are retained: O'Connor, Scalia, Kennedy and Thomas favor affirmance; Stevens, Souter, Ginsburg and Breyer favor reversal and remand. This is a non-Stone handoff, not a final Court disposition, opinion assignment or final-join determination. The argument-date discrepancy identified below requires a metadata correction before the Decision Record is finalized.
 
-**Stage boundary:** The frozen fresh neutral packet, frozen independent commitments and their receipts, entering-law slice, actual May 27 public delta, and Engine reconciliation rules were read before the matter's comparator. The complete saved Cornell syllabus, Court opinion, dissent and every footnote were then read. No current Stone supplement, raw combined brief, full assembly Record, control-only material or top-level Stone directory was accessed. No Git command was run. This delivered handoff is immutable; the operator must perform the later repository commitment and must not describe this file as already Git-committed.
+**Stage boundary:** The frozen fresh neutral packet, frozen independent commitments and their receipts, entering-law slice, actual May 27 public delta, and Engine reconciliation rules were read before the matter's comparator. The complete saved Cornell syllabus, Court opinion, dissent and every footnote were then read. No current Stone supplement, raw combined brief, full assembly Record, control-only material or top-level Stone directory was accessed. This delivered handoff is immutable.
 
 #### Inputs and complete historical comparison
 

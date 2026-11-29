@@ -1,7 +1,7 @@
 **Case and dockets:** Campbell v. Louisiana, No. 96-1584.
 **Event and date:** Threshold decision after plenary review, 1998-04-21; October Term 1997, chunk 7.
 **Result:** Louisiana Supreme Court reversed and remanded, 9–0; personal due-process standing is unanimous; third-party equal-protection standing has six votes.
-**Version / lineage:** Original decision in this run; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

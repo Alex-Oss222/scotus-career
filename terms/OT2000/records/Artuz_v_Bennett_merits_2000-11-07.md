@@ -1,7 +1,7 @@
 **Case and dockets:** Artuz v. Bennett, No. 99-1238; 531 U.S. 4.
 **Event and date:** Merits decision; 2000-11-07; argued October 10, 2000; October Term 2000, chunk 1.
 **Result:** Affirm the Second Circuit on proper filing under 28 U.S.C. §2244(d)(2); leave its remand for further habeas proceedings in place.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** BedRoc Limited, LLC v. United States; No. 02-1593; 541 U.S. 176.
 **Event and date:** Merits decision; 2004-03-31; October Term 2003.
 **Result:** Reversed and remanded, 6–3; four-Justice plurality rationale, separate two-Justice judgment concurrence, and three-Justice dissent.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication of this event is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and judicial channel
 

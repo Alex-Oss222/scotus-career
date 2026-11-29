@@ -1,7 +1,7 @@
 **Case and dockets:** Gisbrecht v. Barnhart; No. 01-131; 535 U.S. 789.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** Ninth Circuit judgment reversed as to the three reviewed fee determinations and remanded, 8–1, for those determinations to be set aside and redetermined.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

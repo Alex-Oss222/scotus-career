@@ -1,7 +1,7 @@
 **Case and dockets:** Beck v. Prupis; No. 98-1480.
 **Event and date:** Merits decision; 2000-04-26; October Term 1999.
 **Result:** Eleventh Circuit termination-conspiracy summary judgment affirmed, 7–2; independent dispositions and existing pendent-state-claim remand preserved.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -103,11 +103,11 @@ Under the six-Associate position, the granted termination-conspiracy summary jud
 
 The later section 1964(c) securities-fraud restriction, criminal-conviction exception and final-conviction limitations trigger retain their terms; this termination case decides no temporal application or securities claim. No fraud, conspiracy, amount of damages or personal wrongdoing is newly found. The allegations remain the favorable summary-judgment account, not adjudicated facts.
 
-**Readiness:** Reconciled for assembly, with the express completed-substantive-violation and investment-injury reservations. Original frozen bytes are untouched. The neutral/model receipts disclose no excluded exposure; original briefs and appendix remain unclaimed as read. No comparator substance was returned to modeling and no Git command was performed.
+**Readiness:** Reconciled for assembly, with the express completed-substantive-violation and investment-injury reservations. Original frozen bytes are untouched. The neutral/model receipts disclose no excluded exposure; original briefs and appendix remain unclaimed as read. No comparator substance was returned to modeling.
 
 ## Validation and sources
 
-The frozen neutral, model and reconciliation remain unchanged. The complete lower opinion and official statute support the allegations' status, summary-judgment posture, independent components, common-law state-claim remand and securities qualification. Original briefs and appendix are not claimed read. The verified comparator supplies the argued date and express reservations but no present author or vote. Final checks cover the seven/two arithmetic, whole-opinion joins, direct injury distinct from compensable injury, all material reservations, preserved state-law remand, eleven blocks and explanation ceiling. Fresh assignment uses actual earlier opinion tables, including the just-written Nelson Record; prior tally statements do not supply counts. No Git operation or verification is claimed.
+The frozen neutral, model and reconciliation remain unchanged. The complete lower opinion and official statute support the allegations' status, summary-judgment posture, independent components, common-law state-claim remand and securities qualification. Original briefs and appendix are not claimed read. The verified comparator supplies the argued date and express reservations but no present author or vote. Final checks cover the seven/two arithmetic, whole-opinion joins, direct injury distinct from compensable injury, all material reservations, preserved state-law remand, eleven blocks and explanation ceiling. Fresh assignment uses actual earlier opinion tables, including the just-written Nelson Record; prior tally statements do not supply counts.
 
 ## Public Projection
 

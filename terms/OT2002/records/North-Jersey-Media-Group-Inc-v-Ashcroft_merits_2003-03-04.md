@@ -1,7 +1,7 @@
 **Case and dockets:** North Jersey Media Group, Inc. v. Ashcroft; 308 F.3d 198 (3d Cir. 2002).
 **Event and date:** Merits decision; 2003-03-04; October Term 2002.
 **Result:** Appellate no-right judgment vacated and remanded, 6–3; preliminary equities, closure applications and necessary decree scope return to the lower courts.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** FCC v. NextWave Personal Communications, Inc.; Nos. 01-653 and 01-657, consolidated; October Term 2002.
 **Event and date:** Merits decision, 2003-01-27; argued October 8, 2002.
 **Result:** D.C. Circuit judgment setting aside the license cancellation affirmed, 8–1.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

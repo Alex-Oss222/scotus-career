@@ -1,7 +1,7 @@
 **Case and dockets:** Cook v. Gralike, No. 99-929; 531 U.S. 510.
 **Event and date:** Merits decision; 2001-02-28; October Term 2000, chunk 3.
 **Result:** Affirmed, 9–0; the injunction against Missouri Article VIII sections 15–19 stands, with eight supporting the ballot-authority ground and O'Connor the speech ground.
-**Version / lineage:** Initial adjudication; supersedes no prior adjudication. Durable file preservation under the no-repository-command instruction.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 

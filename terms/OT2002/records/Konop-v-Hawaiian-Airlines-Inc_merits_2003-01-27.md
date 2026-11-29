@@ -1,7 +1,7 @@
 **Case and dockets:** Konop v. Hawaiian Airlines, Inc.; Ninth Circuit No. 99-55106; judgment below, 302 F.3d 868; October Term 2002.
 **Event and date:** Merits decision, 2003-01-27, after full merits submission.
 **Result:** Both reviewed appellate privacy dispositions affirmed, 9–0; surviving Stored Communications Act claim remanded for further proceedings.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

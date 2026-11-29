@@ -145,7 +145,7 @@ The authoritative [reconciliation](../freeze/OT_1997CHUNK12_RECONCILED_ELLERTH.m
 
 Research cutoff: June 26, 1998, with law effective before the common June 26 group. Historical record recitations are confined to the neutral packet; the reconciliation's complete official-writing review supplies comparison support and is not a recovered underlying petition or appendix. Source gaps stated below are not litigation omissions. No new fact, preserved constructive-discharge appeal, effective policy or default is inferred.
 
-Validation at writing: nine participants and nine judgment supporters; nine joins to all holdings; exactly three concurrence supporters; no defense or burden imported from history; remedy matches summary-judgment posture; fresh preassignment count 114; main holdings mechanically reused unchanged in Public Projection. No substantive blocker remains. Whole-term checks, workspace commitment and any repository action remain with control; no Git operation or commit claim is made. Durable Record is this file, the first for this event; workspace integration will carry the June 26 effective date.
+Validation at writing: nine participants and nine judgment supporters; nine joins to all holdings; exactly three concurrence supporters; no defense or burden imported from history; remedy matches summary-judgment posture; fresh preassignment count 114; main holdings mechanically reused unchanged in Public Projection. No substantive blocker remains. Whole-term checks and workspace commitment remain with control. Durable Record is this file, the first for this event; workspace integration will carry the June 26 effective date.
 
 ## Public Projection
 

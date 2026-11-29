@@ -15,7 +15,7 @@
 
 ## Stone
 
-- Section II version 1 is approved. Stone votes to affirm and joins O'Connor's opinion.
+- Section II is approved. Stone votes to affirm and joins O'Connor's opinion.
 - Fixed rule: a deportation proceeding governed by the INA rather than §554 is outside administrative EAJA §504. Leave asylum and its factual basis undisturbed; do not assess whether INS was substantially justified, restrict a covered judicial EAJA claim, or decide constitutional claims.
 - No residual waiver canon is needed after the statutory structure resolves coverage. Only compatible wording and full join used.
 

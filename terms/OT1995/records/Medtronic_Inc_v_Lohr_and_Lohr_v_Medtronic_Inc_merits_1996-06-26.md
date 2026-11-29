@@ -1,7 +1,7 @@
 **Case and dockets:** Medtronic, Inc. v. Lohr; Lohr v. Medtronic, Inc.; Nos. 95-754 and 95-886; October Term 1995.
 **Event and date:** Merits decision, 1996-06-26; argued April 23, 1996.
 **Result:** No. 95-754 affirmed on the restored design claims, 9-0; No. 95-886 reversed as to the challenged manufacturing and warning preemption barriers, 6-3, with unanimous rejection of the categorical parallel-duty bar; remanded for ordinary proceedings.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -106,7 +106,7 @@ The assignment-only baseline and completed chunk 9 statements through Settle sup
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

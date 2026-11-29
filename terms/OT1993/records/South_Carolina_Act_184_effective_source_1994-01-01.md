@@ -1,7 +1,7 @@
 **Case and dockets:** South Carolina 1993 Act No. 184, H.3151; relevant to Cavanaugh v. Roller, No. 92-1510.
 **Event and date:** Admitted Source Record — relevant statutory provisions become effective 1994-01-01.
 **Result:** The enacted amendment to S.C. Code §16-1-60 and its transition rule take effect according to §§266 and 269; no Court disposition or judicial construction is supplied.
-**Version / lineage:** Initial source admission in OT1993 chunk 1. Written before assembly of the January Court events. Git execution and commitment deferred by the user's express instruction; no commit hash asserted.
+**Version / lineage:** Original source admission.
 
 ## Source, authority, and effective time
 

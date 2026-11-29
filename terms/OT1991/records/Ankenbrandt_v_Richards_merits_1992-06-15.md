@@ -22,7 +22,7 @@ Diversity jurisdiction is supplied by 28 U.S.C. §1332. Barber v. Barber, 62 U.S
 
 ## Stone’s approved position and implementation
 
-Version 1 is approved by the user’s express instruction to adjudicate using it, superseding its stale “Proposed and unapproved” label. Every approved qualification is carried into Stone’s judgment concurrence. He votes to reverse and reinstate ordinary damages proceedings, assumes rather than decides the traditional exception’s foundation, rejects both stated abstention grounds on this record, and reserves future changed facts and merits. No discretion envelope authorizes compatible formal joins; none is invented. No fallback is used: the supplement addresses each ground and remedy component presented here.
+Section II is approved by the user’s express instruction to adjudicate using it, superseding its stale “Proposed and unapproved” label. Every approved qualification is carried into Stone’s judgment concurrence. He votes to reverse and reinstate ordinary damages proceedings, assumes rather than decides the traditional exception’s foundation, rejects both stated abstention grounds on this record, and reserves future changed facts and merits. No discretion envelope authorizes compatible formal joins; none is invented. No fallback is used: the supplement addresses each ground and remedy component presented here.
 
 ## Public action and judgment
 
@@ -107,7 +107,7 @@ Validation status: passed substantive, effective-state and structural review. Fi
 
 ## Validation and durable application
 
-The operator has validated identity, lawful channel and question scope, both participation milestones, quorum and majority arithmetic, approved Stone version 1 control and express discretion limits, exact writing joins, controlling authority, holdings, precedent treatment, remedy, source cutoff and reading limits. The four June 12 records were durably written before final June 15 revalidation. The refreshed public-law review found no material change to the neutral packet, reconciled non-Stone commitments, Stone core or final disposition. All five June 15 decisions share that entering state; no same-day sibling enters another. The eleven-block Render Input carries these Holdings unchanged, with the required explanation depth. No workflow blocker remains.
+The operator has validated identity, lawful channel and question scope, both participation milestones, quorum and majority arithmetic, approved Stone control and express discretion limits, exact writing joins, controlling authority, holdings, precedent treatment, remedy, source cutoff and reading limits. The four June 12 records were durably written before final June 15 revalidation. The refreshed public-law review found no material change to the neutral packet, reconciled non-Stone commitments, Stone core or final disposition. All five June 15 decisions share that entering state; no same-day sibling enters another. The eleven-block Render Input carries these Holdings unchanged, with the required explanation depth. No workflow blocker remains.
 
 Durable record: `terms/OT1991/records/Ankenbrandt_v_Richards_merits_1992-06-15.md`. Written September 15, 2026; effective 1992-06-15. This record is committed to Current Term State and indexed in the replacement workspace. The adaptive annex retains historical-stage limitations as an audit trail; the completed validation here governs present status.
 

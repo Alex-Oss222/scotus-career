@@ -1,7 +1,7 @@
 **Case and dockets:** Vieth v. Jubelirer; No. 02-1580; 241 F. Supp. 2d 478
 **Event and date:** MERITS; 2004-04-28; October Term 2003.
 **Result:** Partisan equal-protection dismissal vacated and remanded, 5–4; independent Article I seat-ratio dismissal affirmed, 9–0.
-**Version / lineage:** Initial decision. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Calderon v. Coleman, No. 98-437; Ninth Circuit Nos. 97-99013 and 97-99014; District Court No. C89-1906 RMW.
 **Event and date:** Certiorari grant and summary merits disposition, 1998-12-14, October Term 1998.
 **Result:** Certiorari granted on the presented effect question; commutation-based appellate sentence disposition vacated and remanded, 7–2. Chapman governs by five direct doctrinal joins; guilt is undisturbed.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 
 ## Event, review channel and chronology
@@ -197,7 +197,7 @@ For Souter and Breyer, moving to the more protective Chapman standard alone woul
 
 ### Validation status and outstanding integration
 
-Substantive checks completed: nine participants; internal petition poll seven/two; merits judgment seven/two; direct Chapman coalition five; Part III and Part V coalitions eight; final Stone core preserved; no new factual premise or fallback use; all four certified Justice-specific departure lines preserved; source and record categories separated. The full operative holdings are reproduced without alteration in the Public Projection. The explanation bodies respect the ordinary 350-word ceiling.  No Git command or indirect Git operation was used; no existing Record or workspace was written.
+Substantive checks completed: nine participants; internal petition poll seven/two; merits judgment seven/two; direct Chapman coalition five; Part III and Part V coalitions eight; final Stone core preserved; no new factual premise or fallback use; all four certified Justice-specific departure lines preserved; source and record categories separated. The full operative holdings are reproduced without alteration in the Public Projection. The explanation bodies respect the ordinary 350-word ceiling. No existing Record or workspace was written.
 
 ## Assignment classification
 
@@ -209,7 +209,7 @@ Thomas delivers the joint concurrence in part and in the judgment, with Scalia j
 
 The actual intervening current-term Records through Parker were checked against the refreshed Coleman source packet and effective reconciled positions. No intervening decision alters Brecht's general rule, its O'Neal and Roy applications, Carriger's pending-capital temporal rule, or the former section 2254(d) historical-fact conditions. Carter's conditional factual safeguards and fractured Fourth Amendment application do not supply a missing Coleman finding or replace its actual whole-record effect inquiry. Knowles's search disposition and Parker's bankruptcy approval conditions supply no harmless-error or habeas burden rule. Haddle and NYNEX are independent same-date matters and are not entering law. The renewed Coleman model and reconciliation, rather than superseded C-stage Coleman material, control. The actual district analysis, excluded juror proffer, distinct jury requests, instruction components and preserved independent habeas limits are retained. The internal petition vote remains private; the seven-to-two merits judgment and five direct Chapman joins remain separately stated.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

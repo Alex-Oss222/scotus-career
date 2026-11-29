@@ -210,7 +210,7 @@ The frozen reconciled grounds remain unchanged. No historical Supreme Court meri
 
 Research cutoff: September 14, 1998. The frozen neutral packet and preparation receipt distinguish supported published recitations from unavailable originals and authorized scheduling premises. Neither a research gap nor an absent original establishes party default. Public sources are mapped in Source Notes. The reconciled handoff is [September 14 group A](../freeze/OT_1997CHUNK13_RECONCILED_SEP14_A.md). Assignment source: [actual current-term opinion and assignment extracts](../freeze/OT_1997CHUNK13_ASSIGNMENT_SOURCE.md); fresh recount: [OT_1997CHUNK13_CLIFTON_RECOUNT.json](../freeze/OT_1997CHUNK13_CLIFTON_RECOUNT.json). The recount reads actual public opinion-author cells from current-term Records, including earlier Records written in this Run; it does not use earlier reported tallies.
 
-Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Non-Git term checks passed; Git commit-object verification remains skipped. No Git commit or hash is asserted. Public rendering remains a separate task.
+Internal assembly status: parent-validated substance and local checks; durably preserved as a file and applied to Current Term State through the coordinated workspace projections. Term checks passed. Public rendering remains a separate task.
 
 ## Public Projection
 

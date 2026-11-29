@@ -1,7 +1,7 @@
 **Case and dockets:** Conant v. Walters; judgment below 309 F.3d 629; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision, 2003-05-19; October Term 2002.
 **Result:** Permanent class injunction affirmed as construed, 9–0.
-**Version / lineage:** Original adjudication from the frozen chunk 10 group A handoff; supersedes no completed adjudication. Serial assignment is recorded below; repository-history commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources and entering law
 

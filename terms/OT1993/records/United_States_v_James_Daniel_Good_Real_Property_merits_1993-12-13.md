@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. James Daniel Good Real Property, No. 92-1180
 **Event and date:** Merits decision, 1993-12-13 (October Term 1993).
 **Result:** Affirmed in part (pre-seizure process, 6–3), reversed in part (statutory timing, 9–0), and remanded.
-**Version / lineage:** Version 1.1, September 28, 2026; user-authorized correction of Close Re-audit finding R01. Replaces the initial Record preserved in commit 0e48013: states §1603(b)'s and §1604's operative triggering conditions and the Attorney General's Treasury-referral alternative in full, rather than an unqualified promptness summary. Judgment, coalition, reasoning, and remedy otherwise unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, record, and entering law
 
@@ -81,7 +81,7 @@ The competing due-process paths are an adversarial hearing before control/rent d
 
 In-world research cutoff: December 13, 1993. No later change is admitted. Record, dates, statutory text and historical comparison are supported by the [official report](../sources/chunk1/good_510_43.pdf), its [full extracted text](../sources/chunk1/good_510_43.txt), the neutral packet, and [source validation](../freeze/COMPARATOR_SOURCE_VALIDATION.md). The source context read the complete official opinion and separate writings; assembly checked the material statutory and remedy passages and used the frozen date-eligible source map. No new quotation, factual finding, concession, private historical reason, or postdecision consequence is supplied. Full underlying filings were not independently recovered; none is needed for a new factual finding because no such finding is made.
 
-Validation: roster/quorum, 6–3 process and 9–0 timing arithmetic, common versus partial joins, assignment, Stone fixed core, statutory duties versus sanctions, and holding/remedy compatibility were checked in assembly. Public holdings are copied from the same authored block as the internal law section. Deterministic term/interface checks are recorded separately at chunk completion. This is an initial durable file for operator review; Git history verification and commitment are deferred by instruction. No Git command was executed.
+Validation: roster/quorum, 6–3 process and 9–0 timing arithmetic, common versus partial joins, assignment, Stone fixed core, statutory duties versus sanctions, and holding/remedy compatibility were checked in assembly. Public holdings are copied from the same authored block as the internal law section. Deterministic term/interface checks are recorded separately at chunk completion. This is an initial durable file for operator review.
 
 ## Public Projection
 

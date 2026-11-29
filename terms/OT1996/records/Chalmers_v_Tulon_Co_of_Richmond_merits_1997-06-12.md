@@ -1,7 +1,7 @@
 **Case and dockets:** Chalmers v. Tulon Co. of Richmond; Fourth Circuit No. 95-2594, 101 F.3d 1012; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision, 1997-06-12.
 **Result:** The summary judgment is SET ASIDE and the accommodation claim REMANDED, 5–4 on that common component. Stone would reverse and require trial; Stevens, Souter, Ginsburg and Breyer would vacate with ordinary further proceedings. O'Connor, Scalia, Kennedy and Thomas would affirm. Neither formal vacatur nor compulsory trial receives five votes.
-**Version / lineage:** Original event Record, replacing no completed adjudication; assembled from the frozen C reconciliation and approved Stone source. Operator verification and repository commitment remain pending; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Status and source boundary
 
@@ -106,7 +106,7 @@ The complete controlling rules, explanations, authorities, applications, qualifi
 
 **Continuity of published noncontrolling positions:** Stone retains his full notice formulation, trial position and third-party limits, as stated in the separate-writing summary. The four dissenters retain particular untimely notice and concrete hardship as independently sufficient grounds, without universal advance authorization, a categorical ban, mandatory warning or presumed harassment liability. These are published positions for future Justice-specific continuity, not rules governing remand.
 
-**Validation status:** Source, component and final-compatibility review are complete to the stated scope. The assignment above records the fresh count and selected author. The chunk validation receipt reports final paths, chronology, workspace integration and generated Render Input identity. Operator verification and Git commitment remain pending; no unperformed Git check is marked passed.
+**Validation status:** Source, component and final-compatibility review are complete to the stated scope. The assignment above records the fresh count and selected author. The chunk validation receipt reports final paths, chronology, workspace integration and generated Render Input identity.
 
 ## Controlling holdings
 

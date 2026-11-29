@@ -1,7 +1,7 @@
 **Case and dockets:** Holly Farms Corp. v. NLRB, No. 95-210; 517 U.S. 392.
 **Event and date:** Argued merits decision, 1996-04-23; October Term 1995; argued February 21, 1996.
 **Result:** Fourth Circuit enforcement affirmed: driver coverage 9–0; catcher and forklift-operator coverage 6–3. The primary-harvesting objection is not considered, 9–0 in disposition, with eight Justices adopting the preservation ground.
-**Version / lineage:** Initial Canonical Decision Record. No completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -67,7 +67,7 @@ The four controlling propositions, complete precedent treatment, resulting law a
 
 The two clean source files support the statute, posture and actual lower/agency reasoning: JA 21a–23a for the Regional Director's farmer-status and integration grounds; JA 28a–29a for schedules and plant-side handling; Board brief 14–15 and n.13 for preservation; Board brief 3–4 n.2 for the contract's status; 311 N.L.R.B. 273 and 48 F.3d 1360 for the unit, unfair-labor-practice findings, card-majority premise and enforcement. The growing contract was marked and discussed but not admitted as a documentary exhibit. Worker totals establish no authorization-card arithmetic. The verified 1994 appropriation documents the incorporation linkage without proving extension of that enactment's fiscal duration; the applicable agricultural definition is undisputed here. Described Part 780 interpretations are not presented as verbatim text from a separately verified 1996 edition. No source-access limitation is treated as litigant default or as proof of an absent filing.
 
-Legal and connected-event research cutoff: April 23, 1996, with the common substantive baseline ending April 16. Modern assembly: October 4, 2026. Historical facts, operative current law and final assembly inferences remain distinct. Assembly has checked the preserved scope, nine participants, all component coalitions and exact joins, statutory and record qualifications, fixed-core/fallback compatibility, assignment authority/count, unchanged Associate commitments, limited minority remedy and ordinary majority mandate. Mechanical checks cover the four opening labels, eleven ordered public blocks, exact PUBLIC counterpart, coalition arithmetic, explanation ceilings and local links. Root final review, Git commitment, workspace projection and term-level validation remain to be completed by the integrator; no date of commitment to Current Term State is asserted here. Durable location is this natural-key Record.
+Legal and connected-event research cutoff: April 23, 1996, with the common substantive baseline ending April 16. Modern assembly: October 4, 2026. Historical facts, operative current law and final assembly inferences remain distinct. Assembly has checked the preserved scope, nine participants, all component coalitions and exact joins, statutory and record qualifications, fixed-core/fallback compatibility, assignment authority/count, unchanged Associate commitments, limited minority remedy and ordinary majority mandate. Mechanical checks cover the four opening labels, eleven ordered public blocks, exact PUBLIC counterpart, coalition arithmetic, explanation ceilings and local links. Root final review, workspace projection and term-level validation remain to be completed by the integrator; no date of commitment to Current Term State is asserted here. Durable location is this natural-key Record.
 
 ## Public Projection
 

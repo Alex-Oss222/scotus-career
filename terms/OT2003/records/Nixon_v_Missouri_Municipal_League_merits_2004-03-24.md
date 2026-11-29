@@ -1,7 +1,7 @@
 **Case and dockets:** Nixon v. Missouri Municipal League; Nos. 02-1238, 02-1386 and 02-1405
 **Event and date:** Merits decision; 2004-03-24; October Term 2003, chunk 5, inventory case 60.
 **Result:** Reversed in all three dockets, 8-1; FCC refusal to preempt sustained.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

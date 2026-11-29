@@ -1,7 +1,7 @@
 **Case and dockets:** Blakely v. Washington; No. 02-1632; 542 U.S. 296.
 **Event and date:** Merits decision; 2004-06-24; October Term 2003, chunk 8, matter 107.
 **Result:** Reversed, 6–3; exceptional 90-month sentence vacated and case remanded for lawful sentencing; plea and conviction preserved.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

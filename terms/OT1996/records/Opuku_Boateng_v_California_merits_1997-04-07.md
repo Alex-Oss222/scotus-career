@@ -1,7 +1,7 @@
 **Case and dockets:** Opuku-Boateng v. California; Ninth Circuit No. 94-16542, 95 F.3d 1461; separate Supreme Court docket unassigned
 **Event and date:** Merits decision; 1997-04-07; OT1996, chunk 6.
 **Result:** Ninth Circuit affirmed, 9–0; liability resolved and appropriate Title VII relief remains on remand.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 
@@ -51,7 +51,7 @@ The Chief joins the unanimous judgment and every governing proposition and assig
 
 ## Continuity and validation
 
-The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Repository commitment and coordinated workspace validation remain with the operator; this written handoff does not claim an unperformed Git operation.
+The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Coordinated workspace validation remains with the operator.
 
 ## Adaptive audit annex
 
@@ -63,7 +63,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 **Stage:** Independent non-Stone modeling; frozen supplied-baseline handoff before reconciliation.
 **Event / research cutoff:** April 7, 1997. Ninth Circuit No. 94-16542, 95 F.3d 1461; supplied merits grant and decision date, no invented Supreme Court docket.
-**Inputs and separation:** Matter-specific neutral packet and entering-law slice; Neutral B supplement/source map; complete saved primary appellate opinion, dissent and footnotes at `sources/chunk6-neutral-b/opuku_appellate_web.txt`. Engine §§3, 5–7 and 14. No comparator, private Stone material, raw Record, another model's commitment or same-matter Supreme Court opinion was read. No version-control command was run.
+**Inputs and separation:** Matter-specific neutral packet and entering-law slice; Neutral B supplement/source map; complete saved primary appellate opinion, dissent and footnotes at `sources/chunk6-neutral-b/opuku_appellate_web.txt`. Engine §§3, 5–7 and 14. No comparator, private Stone material, raw Record, another model's commitment or same-matter Supreme Court opinion was read.
 **Chronology condition:** Supplied law includes completed Brown, March 17. Later use requires a clean review of actual earlier-effective chunk-6 public-law changes through April 7, particularly any relevant Title VII construction. No anticipated outcome is authority.
 
 ##### Reachability and judgment
@@ -111,13 +111,13 @@ The poll's occurrence was admitted, but its reported results were expressly not 
 
 Hardison's then-effective cost threshold, bona fide seniority protection and legitimate third-party concerns remain. Ansonia's sufficient-accommodation rule remains; none was offered here. Beadle's distinct-proposal and predictive-proof holdings are applied. Brown Part II supplies the same practice-specific rule and permits sustaining completed liability without realized harm; its free-exercise and mixed-motive holdings do not expand this grant. Brown's temporal remedial boundary preserves the pre-1991 regime.
 
-The saved complete appellate opinion establishes its reported trial record, rulings, judgment and dissent; its argumentative characterizations are not accepted as independent underlying facts. No same-matter historical Supreme Court merits disposition supplies a vote. All proposed joins are conclusion-level commitments, not private dialogue or assignment decisions. Operator commitment remains separate from file durability.
+The saved complete appellate opinion establishes its reported trial record, rulings, judgment and dissent; its argumentative characterizations are not accepted as independent underlying facts. No same-matter historical Supreme Court merits disposition supplies a vote. All proposed joins are conclusion-level commitments, not private dialogue or assignment decisions.
 
 ### Historical reconciliation
 
 #### OT1996 chunk 6 — Opuku-Boateng reconciled non-Stone commitments
 
-**Stage:** Fresh historical reconciliation; durable physical freeze, with no Git operation claimed. Read the frozen neutral packet, independent commitments, neutral supplement B, Section III comparator, and complete Ninth Circuit opinion, dissent and footnotes in `../sources/chunk6-neutral-b/opuku_appellate_web.txt`. No Stone or assembly material was read. The independent freeze is unchanged.
+**Stage:** Fresh historical reconciliation; durable physical freeze. Read the frozen neutral packet, independent commitments, neutral supplement B, Section III comparator, and complete Ninth Circuit opinion, dissent and footnotes in `../sources/chunk6-neutral-b/opuku_appellate_web.txt`. No Stone or assembly material was read. The independent freeze is unchanged.
 
 **Event:** April 7, 1997 supplied merits event, Ninth Circuit No. 94-16542, 95 F.3d 1461. All eight Associate Justices participate. Law and factual cutoff is the event date; conduct-time remedy limits concern 1982 separately. The ordinary earlier-effective law refresh remains necessary before assembly.
 

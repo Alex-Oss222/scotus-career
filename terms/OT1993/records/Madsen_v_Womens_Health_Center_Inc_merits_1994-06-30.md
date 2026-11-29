@@ -1,7 +1,7 @@
 **Case and dockets:** Madsen v. Women's Health Center, Inc., No. 93-880; 512 U.S. 753.
 **Event and date:** Merits decision, 1994-06-30; argued 1994-04-28; October Term 1993, chunk 8.
 **Result:** Affirmed in part, reversed in part, and remanded, with component judgments and scope distinctions stated below; no mandatory new personal-separation order.
-**Version / lineage:** Initial Run assembly from the final frozen Madsen neutral commitments and clean reconciliation; no earlier Canonical Decision Record is superseded. File preservation is complete; operator Git verification and commitment remain pending under the current no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering-law kernel
 
@@ -364,7 +364,7 @@ The complete certified evidentiary record, full appearance transcript, video, jo
 
 Primary fact sources are the full lower opinion and reproduced injunction (CAP 626 So. 2d 664), authenticated Internet Archive petition and merits-brief coverage, and the predecision material passed in SOURCE_NEUTRAL_B_LATE, SOURCE_NEUTRAL_MADSEN_SCOPE and SOURCE_NEUTRAL_MADSEN_MERITS_SCOPE. The later merits-scope supplement controls over the earlier erroneous no-challenge statement. The clean RECONCILED_MADSEN and its validation supply historical comparison without adopting that report as law. Source facts, party assertions, legal conclusions and assembly assignment inferences remain distinct. The full reconciliation and exact Stone input were read; the assembly did not reopen the combined brief, other cases' private materials or later law.
 
-Durable paths: this natural-key Record; freeze/OT_1993CHUNK8_ASSEMBLY_MADSEN_VOTES.json; freeze/OT_1993CHUNK8_ASSEMBLY_MADSEN_VALIDATION.md. The assembly script and mechanical receipt reside under term tmp/. The receipt checks participant partitions, majority counts, required opening labels, eleven projection blocks, byte-identical Holdings, explanation lengths and frozen input hashes. It does not decide legal meaning. No substantive source blocker remains for the bounded decision; operator Git verification/commitment, root integration and final term checks remain pending. No public Render or workspace edit is performed by this assembly.
+Durable paths: this natural-key Record; freeze/OT_1993CHUNK8_ASSEMBLY_MADSEN_VOTES.json; freeze/OT_1993CHUNK8_ASSEMBLY_MADSEN_VALIDATION.md. The assembly script and mechanical receipt reside under term tmp/. The receipt checks participant partitions, majority counts, required opening labels, eleven projection blocks, byte-identical Holdings, explanation lengths and frozen input hashes. It does not decide legal meaning. No substantive source blocker remains for the bounded decision; root integration and final term checks remain pending. No public Render or workspace edit is performed by this assembly.
 
 
 ## Public Projection

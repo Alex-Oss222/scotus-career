@@ -2,7 +2,7 @@
 
 **Natural event key:** Reiter v. Cooper; merits; March8,1993; October Term1992.
 
-**Lineage:** Initial chunk4 event; no superseded decision or correction. No commit was created by this Run.
+**Lineage:** Initial chunk4 event; no superseded decision or correction.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ Opening tracker headers: Last completed October Term: 1991; Processed through: J
 
 ## Stone
 
-Section II v1.1 is approved by the instruction to Run. Stone reverses/remands; joins availability of the statutory counterclaim and same-transaction recoupment, no payment-first bar, preserved filed tariff, ICC initial rate determination, retained judicial jurisdiction and individual Rule 54(b) consideration. These qualifications preserve every stated limit: no automatic unreasonableness from insolvency, no unlimited tolling or unrelated affirmative claims, and no judicial substitution for the ICC. The opinion applies existing statutory and procedural sources to that core; no separate Stone theory, fallback or new equitable defense is added.
+Section II is approved by the instruction to Run. Stone reverses/remands; joins availability of the statutory counterclaim and same-transaction recoupment, no payment-first bar, preserved filed tariff, ICC initial rate determination, retained judicial jurisdiction and individual Rule 54(b) consideration. These qualifications preserve every stated limit: no automatic unreasonableness from insolvency, no unlimited tolling or unrelated affirmative claims, and no judicial substitution for the ICC. The opinion applies existing statutory and procedural sources to that core; no separate Stone theory, fallback or new equitable defense is added.
 
 ## Public action, judgment and opinions
 
@@ -114,7 +114,7 @@ No roster, allotment or standing-practice change. No directly connected later ex
 
 Source distinctions: objective chronology, filings and lower rulings are historical facts; final votes, authorship, holdings and the mandate are this simulation's action; internal assignments and compatibility conclusions are simulation inference. Supplied briefs and runtime files remain unchanged. Internet Archive Records and Briefs was searched first for docket material; retrieved original papers supplement the official reports. CourtListener/OpenJurist discovery did not furnish usable independent full text for all lower rulings, so the original appendices and the official report's reproduced unreasoned order supply that evidence. No Justia text is relied upon.
 
-Validation: dates, participation, lawful channel, question scope, named votes and joins, proposition support, remedy and nonreach have been checked against the above sources and approved core. Source limitations: no new factual findings or unsupplied later orders are inferred; Ortega's lower action contains no reasoned opinion, and Reiter's Blackmun dissent supplies no public reasons. Holding/Render Input identity, block order and explanation-length results are in the integration validation log. Validated for initial file publication September 16, 2026. Source facts, statutory qualifications, Stone compatibility, each named judgment and proposition coalition, assignments, exact joins, reservations and remedies have been checked. The March 3 entering-law refresh is complete; all March 8 peers use that common prior-date baseline. Computational checks confirm eleven ordered Render Input blocks, identical Holdings, and explanations within 120–200 words. Results: tmp/ot1992-chunk4/march8-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation at terms/OT1992/records/Reiter_v_Cooper_merits_1993-03-08.md enters Current Term State with effect March 8, 1993. No Git commit is made.
+Validation: dates, participation, lawful channel, question scope, named votes and joins, proposition support, remedy and nonreach have been checked against the above sources and approved core. Source limitations: no new factual findings or unsupplied later orders are inferred; Ortega's lower action contains no reasoned opinion, and Reiter's Blackmun dissent supplies no public reasons. Holding/Render Input identity, block order and explanation-length results are in the integration validation log. Validated for initial file publication September 16, 2026. Source facts, statutory qualifications, Stone compatibility, each named judgment and proposition coalition, assignments, exact joins, reservations and remedies have been checked. The March 3 entering-law refresh is complete; all March 8 peers use that common prior-date baseline. Computational checks confirm eleven ordered Render Input blocks, identical Holdings, and explanations within 120–200 words. Results: tmp/ot1992-chunk4/march8-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation at terms/OT1992/records/Reiter_v_Cooper_merits_1993-03-08.md enters Current Term State with effect March 8, 1993.
 
 Durable target: terms/OT1992/records/Reiter_v_Cooper_merits_1993-03-08.md. Effective law date: March8,1993. Initial file preservation: September 16, 2026.
 

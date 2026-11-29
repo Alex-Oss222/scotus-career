@@ -1,7 +1,7 @@
 **Case and dockets:** Custis v. United States; No. 93-5209; 511 U.S. 485.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** The Fourth Circuit is affirmed, 6–3.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation clerical citation-date correction (Parke v. Raley, November 16, 1992 to Parke v. Raley, December 1, 1992); no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_CUSTIS_CITATION.txt. Prevalidation public-completeness pass carries the already considered complete §921(a)(20) removal events and ship/transport/possess/receive proviso into the public entry; no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_CUSTIS_PUBLIC_STATUTE.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -15,7 +15,7 @@ Stone's approved supplement was read only after the Custis reconciliation freeze
 
 ## Source and validation
 
-The separate source context read the complete official report, 511 U.S.485–512, and checked the neutral packet against the lower-court account and date-eligible writings. The neutral Custis authority addendum correctly identifies Blackmun as Lewis's author and Stevens as a joiner; it does not invent a Stevens dissent or a Ginsburg Parke join. Historical outcomes were withheld from the independent model. Six plus three judgment votes and six direct joins reconcile. No later habeas restrictions, expired-conviction rules, limitation periods or automatic resentencing mechanism enter. Durable file freeze and assembly are complete; Git verification is deferred under the operator instruction.
+The separate source context read the complete official report, 511 U.S.485–512, and checked the neutral packet against the lower-court account and date-eligible writings. The neutral Custis authority addendum correctly identifies Blackmun as Lewis's author and Stevens as a joiner; it does not invent a Stevens dissent or a Ginsburg Parke join. Historical outcomes were withheld from the independent model. Six plus three judgment votes and six direct joins reconcile. No later habeas restrictions, expired-conviction rules, limitation periods or automatic resentencing mechanism enter. Durable file freeze and assembly are complete.
 
 ## Controlling holdings
 

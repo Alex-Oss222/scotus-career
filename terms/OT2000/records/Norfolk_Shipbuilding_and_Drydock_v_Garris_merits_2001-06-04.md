@@ -1,7 +1,7 @@
 **Case and dockets:** Norfolk Shipbuilding & Drydock Corp. v. Garris; No. 00-346; 532 U.S. 811.
 **Event and date:** Merits decision; 2001-06-04; October Term 2000, chunk 7.
 **Result:** Affirmed and remanded for ordinary adjudication, 9–0.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event and Chronology
 

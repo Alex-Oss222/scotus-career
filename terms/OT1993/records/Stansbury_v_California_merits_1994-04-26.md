@@ -1,7 +1,7 @@
 **Case and dockets:** Stansbury v. California, No. 93-5770.
 **Event and date:** 1994-04-26; merits decision; October Term 1993, chunk 4.
 **Result:** Reversed and remanded, 9–0.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

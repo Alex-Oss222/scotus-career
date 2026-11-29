@@ -52,7 +52,7 @@ Fresh actual-opinion-table recount immediately before assignment: Stone-Zsela 8;
 
 The holdings in the Public Projection constitute the complete controlling-holding section. The conviction and approved sentence remain in force without remand, evidentiary hearing, release, or further prescribed Supreme Court proceedings. No new noncontrolling position, institutional practice, roster change, or broader Article 125 answer is created.
 
-Commitments, Stone positions, source support, arithmetic, scope, and explanation ceilings were checked. Assignment was completed after the preceding Record was durably written. Final non-Git integration checks are recorded separately; repository commit remains with the operator.
+Commitments, Stone positions, source support, arithmetic, scope, and explanation ceilings were checked. Assignment was completed after the preceding Record was durably written. Final integration checks are recorded separately.
 
 ## Public Projection
 

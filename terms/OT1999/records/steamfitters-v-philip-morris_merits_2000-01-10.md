@@ -1,7 +1,7 @@
 **Case and dockets:** Steamfitters Local Union No. 420 Welfare Fund v. Philip Morris, Inc.; Third Circuit No. 98-1426; 171 F.3d 912; no Supreme Court docket supplied
 **Event and date:** Plenary merits decision, 2000-01-10; October Term 1999, chunk 1.
 **Result:** Federal RICO and Clayton Act dismissals affirmed, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -47,7 +47,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The frozen neutral packet, complete lower-opinion verification recorded in final reconciliation, and controlling Holmes entry supply the pleaded chains and scope. The Third Circuit's notes distinguish remoteness from its questioned no-economic-injury/subrogation rationale and do not adopt pleading-specific Rule 9(b) grounds. The supplemented appellate docket and dates are supported lower-court metadata, not a supplied Supreme Court docket.
 
-Research cutoff: 2000-01-10. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 2000-01-10. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

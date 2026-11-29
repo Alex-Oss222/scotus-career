@@ -1,7 +1,7 @@
 **Case and dockets:** Boca Grande Club, Inc. v. Florida Power & Light Co., No. 93-180.
 **Event and date:** 1994-04-20; merits decision; October Term 1993, chunk 4.
 **Result:** Vacated and remanded, 9–0.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

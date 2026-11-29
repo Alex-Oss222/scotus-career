@@ -1,7 +1,7 @@
 **Case and dockets:** Lotus Development Corp. v. Borland International, Inc., No. 94-2003; 516 U.S. 233.
 **Event and date:** Argued merits decision; 1996-01-16; October Term 1995.
 **Result:** Vacated and remanded, 5–3; no majority substantive copyright rationale; Stevens does not participate.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

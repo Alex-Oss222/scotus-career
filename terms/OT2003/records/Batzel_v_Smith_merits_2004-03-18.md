@@ -1,7 +1,7 @@
 **Case and dockets:** Batzel v. Smith
 **Event and date:** Merits decision; 2004-03-18; October Term 2003, chunk 5, inventory case 57.
 **Result:** Vacated and remanded with instructions to dismiss the interlocutory appeal, 9-0.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

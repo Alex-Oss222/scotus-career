@@ -1,7 +1,7 @@
 **Case and dockets:** Cuyahoga Falls v. Buckeye Community Hope Foundation; No. 01-1269; 538 U.S. 188
 **Event and date:** Merits decision, 2003-03-25; October Term 2002, chunk 6.
 **Result:** Constitutional judgment reversed (equal protection 9–0; due process 8–1); abandoned FHA adjudication vacated for dismissal with prejudice, 9–0.
-**Version / lineage:** Original decision; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

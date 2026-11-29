@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Lanier; No. 95-1717.
 **Event and date:** Merits decision; 1997-03-31; OT1996, chunk 6.
 **Result:** Vacate the en banc Sixth Circuit judgment and remand, 9–0; no automatic restoration of convictions or sentence.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -34,7 +34,7 @@ The following two frozen stage artifacts are copied by script without substantiv
 
 #### United States v. Lanier — independent non-Stone commitments
 
-No. 95-1717; argued January 7, 1997; event March 31, 1997. Independent model-stage handoff under Engine §§3B and 7, physically written and frozen pending operator Git preservation. No Git operation, final opinion assignment or Stone modeling occurred.
+No. 95-1717; argued January 7, 1997; event March 31, 1997. Independent model-stage handoff under Engine §§3B and 7, physically written and frozen. No final opinion assignment or Stone modeling occurred.
 
 ##### Inputs, chronology and question reached
 
@@ -91,7 +91,7 @@ The common legal standard, limited disposition, criminal/civil distinction and n
 
 #### United States v. Lanier — historical reconciliation
 
-No. 95-1717; event March 31, 1997. Physically durable handoff under Engine §§3B and 7; no Git command was run or commit claimed. The independent commitments remain unchanged. No current Stone position, combined brief, private exposure receipt or assembly material was read. Final assignment and compatibility belong to assembly.
+No. 95-1717; event March 31, 1997. Physically durable handoff under Engine §§3B and 7. The independent commitments remain unchanged. No current Stone position, combined brief, private exposure receipt or assembly material was read. Final assignment and compatibility belong to assembly.
 
 ##### Sources and comparison
 

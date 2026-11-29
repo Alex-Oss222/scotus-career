@@ -1,7 +1,7 @@
 **Case and dockets:** Church on the Rock v. City of Albuquerque; Tenth Circuit No. 95-2009, 84 F.3d 1273; no separate Supreme Court docket assigned. OT1996, chunk 8, inventory No. 91.
 **Event and date:** Merits decision — 1997-05-27; argued February 18, 1997.
 **Result:** Affirm the Tenth Circuit judgment, 9–0; six Justices join the complete contextual establishment explanation.
-**Version / lineage:** Original Run adjudication; no completed adjudication superseded. Based on the immutable neutral, independent-model and reconciled handoffs identified below, followed by scoped Stone compatibility and fresh opinion assignment. No Git operation or Git-backed provenance claim is made.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -112,7 +112,7 @@ The following Justice-specific rows are mechanically copied from the authoritati
 
 No historical Supreme Court merits comparator exists for this specially granted lower-court matter; neither a historical denial nor a fictional Supreme Court coalition is imported.
 
-**Validation status:** Participation, judgment totals, proposition joins, eligible full-opinion supporters, preserved objections, exact respondent/claim scope and remedy were checked in assembly. Holdings are copied byte-identically from this controlling-holdings section into the Public Projection. Every ordinary controlling explanation is within 350 words. The original Run creates this Record without modifying prior adjudications or frozen inputs. Repository-level workspace projection, Render Input generation and deterministic term validation are reserved to control; this Record does not claim those checks have already passed. Durable location: `terms/OT1996/records/Church_on_the_Rock_v_City_of_Albuquerque_merits_1997-05-27.md`. Current-term integration occurs through the control operator's ledger/manifest rebuild; it is not backdated to a nonexistent Git commit.
+**Validation status:** Participation, judgment totals, proposition joins, eligible full-opinion supporters, preserved objections, exact respondent/claim scope and remedy were checked in assembly. Holdings are copied byte-identically from this controlling-holdings section into the Public Projection. Every ordinary controlling explanation is within 350 words. The original Run creates this Record without modifying prior adjudications or frozen inputs. Repository-level workspace projection, Render Input generation and deterministic term validation are reserved to control; this Record does not claim those checks have already passed. Durable location: `terms/OT1996/records/Church_on_the_Rock_v_City_of_Albuquerque_merits_1997-05-27.md`. Current-term integration occurs through the control operator's ledger/manifest rebuild.
 
 ## Public Projection
 

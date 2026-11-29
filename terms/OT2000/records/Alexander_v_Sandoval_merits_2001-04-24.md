@@ -1,7 +1,7 @@
 **Case and dockets:** Alexander v. Sandoval, No. 99-1908; historical record citation, 532 U.S. 275.
 **Event and date:** Merits decision; 2001-04-24; OT2000 chunk 5.
 **Result:** Affirm the Eleventh Circuit's judgment on the granted private-action question, 9–0; Powell's direct-action holding applied, and the injunction is not vacated for absence of a private cause of action.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, posture and chronology
 

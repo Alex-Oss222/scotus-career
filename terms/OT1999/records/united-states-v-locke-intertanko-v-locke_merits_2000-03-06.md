@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Locke / International Association of Independent Tanker Owners v. Locke; Nos. 98-1701 and 98-1706
 **Event and date:** Merits decision; 2000-03-06; October Term 1999.
 **Result:** In both dockets, the Court reverses the approvals of the specified training, language, general-watch and worldwide reporting requirements, leaves the equipment invalidation undisturbed, and vacates and remands the remaining approvals for provision-specific review.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 

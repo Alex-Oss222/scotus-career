@@ -1,7 +1,7 @@
 **Case and dockets:** Holder v. Hall, No. 91-2012; October Term 1993.
 **Event and date:** Merits decision, 1994-06-30; argued 1993-10-04.
 **Result:** Affirm the Eleventh Circuit's Section 2 liability judgment and preserve its existing remand for formulation of a remedy, 5–4; six Justices adopt threshold coverage.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Derived from the frozen Holder neutral, reconciliation and approved Stone handoffs. Operator Git verification and commitment remain pending; no Git command was executed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and participation
 
@@ -194,7 +194,7 @@ Internal handoffs: `../freeze/OT_1993CHUNK8_NEUTRAL_C.md` (Holder section); `../
 
 The complete local act and every original merits filing were not independently exhausted. No unreported duty allocation, concession, mandatory remedial detail or exact grant language is inferred. Those bounded omissions do not prevent the supported comparison and affirmance, but a different proposal depending on omitted terms would require clean source review and affected remodeling. The event has no remaining substantive blocker within the present scope. Historical facts, actual prior law, comparator evidence and assembly authorship/join inferences are distinguished above.
 
-The companion `../freeze/OT_1993CHUNK8_ASSEMBLY_HOLDER_VALIDATION.md` reports the checks actually performed; `../freeze/OT_1993CHUNK8_ASSEMBLY_HOLDER_VOTES.json` supplies the arithmetic receipt. This is a written initial Record, not a representation of a Git commit or completed workspace update. The root operator must preserve it, coordinate the dependent public-law refresh, rebuild the workspace and generated Render Input, and perform the term checks. No state tracker, workspace projection, Render Input or public output is changed by this assembly context.
+The companion `../freeze/OT_1993CHUNK8_ASSEMBLY_HOLDER_VALIDATION.md` reports the checks actually performed; `../freeze/OT_1993CHUNK8_ASSEMBLY_HOLDER_VOTES.json` supplies the arithmetic receipt. This is a written initial Record, not a representation of a completed workspace update. The root operator must preserve it, coordinate the dependent public-law refresh, rebuild the workspace and generated Render Input, and perform the term checks. No state tracker, workspace projection, Render Input or public output is changed by this assembly context.
 
 ## Public Projection
 

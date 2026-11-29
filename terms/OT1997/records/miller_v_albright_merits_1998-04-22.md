@@ -1,7 +1,7 @@
 **Case and dockets:** Miller v. Albright, No. 96-1060.
 **Event and date:** Plenary merits decision, 1998-04-22; October Term 1997, chunk 7.
 **Result:** D.C. Circuit affirmed, 5–4, without a controlling merits or citizenship-remedy rationale; six Justices accept permission to assert the father's equality claim.
-**Version / lineage:** Original decision in this run; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

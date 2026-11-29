@@ -1,7 +1,7 @@
 **Case and dockets:** Hiibel v. Sixth Judicial District Court of Nevada; No. 03-5554; 542 U.S. 177.
 **Event and date:** Merits; 2004-06-21; October Term 2003.
 **Result:** Affirmed, 5–4; the five-Justice Court opinion controls both constitutional grounds.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

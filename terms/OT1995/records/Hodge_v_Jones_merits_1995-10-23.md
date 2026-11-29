@@ -1,7 +1,7 @@
 **Case and dockets:** Hodge v. Jones; Fourth Circuit No. 93-1182; no separate Supreme Court docket supplied.
 **Event and date:** Assigned merits decision on immunity and prospective mootness; 1995-10-23.
 **Result:** Judgment for individual defendants affirmed, 9–0; eight Justices rest damages on qualified immunity, while Stone-Zsela concurs on the merits. Prospective expunction/declaratory relief is moot, unanimously.
-**Version / lineage:** October 2, 2026 user-authorized factual entering-law and opinion-assignment accounting update after the Wood correction and Tuggle completion; the original adjudication, result, reasoning, authorship and Public Projection are unchanged. Prior Run identifier 331aade is supplied by the user and unverified under the no-Git instruction; operator verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation, and entering law
 
@@ -88,7 +88,7 @@ Judgment for the individual defendants stands within the presented damages claim
 
 Historical comparison: the historical certiorari denial disclosed no merits holding, individual merits position or poll. The assigned merits event therefore has no historical Supreme Court merits lineup to import. Judge Powell’s lower immunity-only approach is an adversarial source, not a present Justice’s vote. Actual Doe law changes no frozen premise: deliberate personal participation in physical abuse does not decide this information claim or confer conduct-time notice years earlier. No material circulation revision occurs.
 
-The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), [independent merits commitments](../freeze/OT_1995CHUNK1_A_COMMITMENTS.md), and [final clean reconciliation](../freeze/OT_1995CHUNK1_A_RECONCILED.md) preserve each Associate's original alternatives, strongest counterargument, authorities, barriers, and comparator test. The final table above records compatibility with this opinion, not fictional draft exchanges. There is no material post-reconciliation change to a non-Stone commitment. The [control record](../freeze/OT_1995CHUNK1_CONTROL.md) discloses the cross-context fallback and the superseded cert-exposed reconciliation proposal; only the subsequent Stone-clean audit is the final A reconciliation. No pristine-context or Git-commit claim is made.
+The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), [independent merits commitments](../freeze/OT_1995CHUNK1_A_COMMITMENTS.md), and [final clean reconciliation](../freeze/OT_1995CHUNK1_A_RECONCILED.md) preserve each Associate's original alternatives, strongest counterargument, authorities, barriers, and comparator test. The final table above records compatibility with this opinion, not fictional draft exchanges. There is no material post-reconciliation change to a non-Stone commitment. The [control record](../freeze/OT_1995CHUNK1_CONTROL.md) discloses the cross-context fallback and the superseded cert-exposed reconciliation proposal; only the subsequent Stone-clean audit is the final A reconciliation. No pristine-context claim is made.
 
 
 
@@ -98,7 +98,7 @@ The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), 
 
 [Fourth Circuit judgment and separate concurrence, 31 F.3d 157](https://static.case.law/f3d/31/html/0157-01.html) supply the record, the separate unpleaded coding episode, and the prospective posture. The five-year condition and separate later 120-day rule remain distinct. The full historical Maryland provisions are not conclusively reconstructed here; the Court resolves immunity without deciding a new statutory entitlement. Expunction is not independently certified: plaintiffs’ lack of a contrary contention supplies the stated mootness premise.
 
-Assembly review separates judgment counts from opinion joins, legal review from new factual findings, and controlling rules from separate positions. Companion metadata records component arithmetic. Canonical preservation, actual intervening-law refresh, Public Projection identity and deterministic results are reported in the chunk validation artifact; this Record makes no claim that operator Git verification has occurred.
+Assembly review separates judgment counts from opinion joins, legal review from new factual findings, and controlling rules from separate positions. Companion metadata records component arithmetic. Canonical preservation, actual intervening-law refresh, Public Projection identity and deterministic results are reported in the chunk validation artifact.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Freiler v. Tangipahoa Parish Board of Education; 185 F.3d 337; Fifth Circuit Nos. 97-30879 and 98-30132.
 **Event and date:** Merits decision; 2001-06-18; OT2000 chunk 8.
 **Result:** The judgment sustaining the injunction against the mandatory disclaimer is affirmed, 6-3.
-**Version / lineage:** Original decision; prepared for operator verification and commitment; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

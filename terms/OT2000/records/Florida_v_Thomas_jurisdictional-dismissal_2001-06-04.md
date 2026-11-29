@@ -1,7 +1,7 @@
 **Case and dockets:** Florida v. Thomas; No. 00-391; 532 U.S. 774.
 **Event and date:** Jurisdictional dismissal; 2001-06-04; October Term 2000, chunk 7.
 **Result:** Dismissed for want of jurisdiction, 9–0.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event and Chronology
 

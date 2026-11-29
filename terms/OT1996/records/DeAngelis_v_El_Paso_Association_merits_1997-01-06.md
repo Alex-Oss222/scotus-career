@@ -1,7 +1,7 @@
 **Case and dockets:** DeAngelis v. El Paso Municipal Police Officers' Association; Fifth Circuit No. 93-8700, 51 F.3d 591; no separate Supreme Court docket supplied
 **Event and date:** Merits decision, 1997-01-06; October Term 1996, chunk 2, matter 17.
 **Result:** Affirm the judgment for the Association: hostile environment, 7–2; retaliation, 9–0. No damages restored.
-**Version / lineage:** Initial canonical record; supersedes none. Repository verification and commitment remain pending with the operator; no Git operation was performed in this assembly.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -162,7 +162,7 @@ All eight apply the actual Harris rule: severe or pervasive discriminatory alter
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

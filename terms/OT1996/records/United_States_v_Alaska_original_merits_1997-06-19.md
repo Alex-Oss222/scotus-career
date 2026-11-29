@@ -136,7 +136,6 @@ The following is a mechanical copy of the approved case supplement, with heading
 
 #### A. STATUS
 
-* **Version:** OT1996 supplemental draft 1.0
 * **Approval Status:** proposed to the Court and user-approved
 * **Current-Through Baseline:** June 19, 1997 (historical), subject to same-term revalidation.
 * **Conditions:** Proposed from the supplied sources. Revalidate the final grant scope, participation, and any earlier effective same-term holding before use.
@@ -255,7 +254,7 @@ Section 6(m)'s incorporation of the Submerged Lands Act remains distinct from §
 
 ## Final validation receipt
 
-Readback completed for chronology, participation at both milestones, exact Stone compatibility, frozen final Associate commitments, component arithmetic, opinion joins, remedy and source qualifications. The signed-lead form was settled before the fresh per-event assignment recount. All eleven Public Projection blocks occur once and in order; internal and public Holdings are identical. Every ordinary controlling explanation is within 350 words. No unresolved substantive blocker remains. Cumulative workspace, Render Input and whole-term checks are performed by the integrating operator; this local receipt does not claim those later checks have already run. The Record is entered for the June 19, 1997 effective event; no Git command or Git provenance is asserted.
+Readback completed for chronology, participation at both milestones, exact Stone compatibility, frozen final Associate commitments, component arithmetic, opinion joins, remedy and source qualifications. The signed-lead form was settled before the fresh per-event assignment recount. All eleven Public Projection blocks occur once and in order; internal and public Holdings are identical. Every ordinary controlling explanation is within 350 words. No unresolved substantive blocker remains. Cumulative workspace, Render Input and whole-term checks are performed by the integrating operator; this local receipt does not claim those later checks have already run. The Record is entered for the June 19, 1997 effective event.
 
 ## Public Projection
 

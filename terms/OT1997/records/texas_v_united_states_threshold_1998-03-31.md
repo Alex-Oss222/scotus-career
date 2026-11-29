@@ -1,7 +1,7 @@
 **Case and dockets:** Texas v. United States, No. 97-29.
 **Event and date:** Threshold decision, 1998-03-31; October Term 1997, chunk 6.
 **Result:** Ripeness dismissal affirmed, 9–0; neither merits theory reached.
-**Version / lineage:** Original decision; durable Record integrated into the current-term workspace. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering-law snapshot
 
@@ -68,7 +68,7 @@ The Opinion Topology and Separate Writings below preserve every published materi
 
 ## Operator integration status
 
-**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged. Repository commitment and Git provenance verification remain with the operator; no Git command was run.
+**Current-Term State:** Integrated into the coordinated OT1997 workspace on October 24, 2026, with legal effect only from this event's stated date. The generated chunk-6 Render Input copies the Public Projection unchanged.
 
 **Validation:** The [chunk validation receipt](../freeze/OT_1997CHUNK6_VALIDATION.md) records final checks and limits. This paragraph updates the earlier assembly-stage integration status; it changes no adjudication, opinion join, remedy, source cutoff or public text.
 

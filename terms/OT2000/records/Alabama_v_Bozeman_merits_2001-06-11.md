@@ -1,7 +1,7 @@
 **Case and dockets:** Alabama v. Bozeman; No. 00-492; 533 U.S. 146.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000, chunk 7.
 **Result:** Affirmed, 9–0; dismissal with prejudice of the covered charges is required.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Scope, record and research cutoff
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Harris, No. 94-297.
 **Event and date:** Merits decision, 1995-04-27; October Term 1994, chunk 5.
 **Result:** Affirmed, 9–0, on all three presented challenges; each defendant’s forty-one-month Count One term and consecutive sixty-month Count Two term remain in force. Chief Justice Stone-Zsela delivers the opinion of the Court, including the controlling direct-instrumentality commerce ground.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

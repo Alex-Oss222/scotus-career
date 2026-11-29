@@ -1,7 +1,7 @@
 **Case and dockets:** Lewis v. Casey, No. 94-1511, 518 U.S. 343; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-24.
 **Result:** Unsupported classwide approval set aside, 8-1; prospective-decree approval set aside and remanded, 9-0 on distinct grounds, preserving the demonstrated access wrong and supported findings.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication is replaced. Preserved in the filesystem under the no-Git instruction; operator verification and current-term integration remain pending.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -59,7 +59,7 @@ No numerical library, staffing, telephone, equipment or supply standard becomes 
 
 Research and substantive-law cutoff: June 24, 1996, excluding unsequenced peers. Frozen neutral, commitments and reconciliation and the identity/submissions addenda were read completely, including the complete original enacted section 802 reproduced in the neutral. The staged receipt identifies the primary lower opinions, original submissions, actual public precedents and the complete official historical report read in reconciliation. Assembly does not claim another complete reading of every trial transcript, submission or historical writing. Prior control-source exposure is disclosed; this is assembly, not comparator-blind modeling. No locked Stone source or unrelated unfinished-case Stone block was opened.
 
-The Record is locally checked for four labels, natural key, eleven Public Projection blocks, participation, component votes and joins, explanation ceilings, encoding and source links. Operator integration and term-wide verification remain pending. No Git command, repository commitment, projection update or public render is claimed.
+The Record is locally checked for four labels, natural key, eleven Public Projection blocks, participation, component votes and joins, explanation ceilings, encoding and source links. Operator integration and term-wide verification remain pending. No projection update or public render is claimed.
 
 ## Adaptive audit annex
 
@@ -113,7 +113,7 @@ The assignment-only baseline and completed Brown, Lane, CF&I, Baby Richard, Lewi
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

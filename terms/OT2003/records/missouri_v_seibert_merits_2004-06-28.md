@@ -1,7 +1,7 @@
 **Case and dockets:** Missouri v. Seibert; No. 02-1371; 542 U.S. 600.
 **Event and date:** Merits; 2004-06-28; October Term 2003; chunk 8, inventory item 114.
 **Result:** Missouri judgment suppressing the repeated confession and reversing the conviction affirmed, 6–3.
-**Version / lineage:** Initial Canonical Decision Record; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and entering law
 

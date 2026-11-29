@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Miami University; judgment below, 294 F.3d 797; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 2003-04-29; October Term 2002, chunk 9.
 **Result:** The judgment, limited permanent injunction and discovery ruling are affirmed, 9–0.
-**Version / lineage:** Original decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, record and chronology
 

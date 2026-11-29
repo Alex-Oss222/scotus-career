@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Gilmore; reviewed judgment 258 F.3d 265 (4th Cir. 2001); no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-05-20.
 **Result:** Affirm rejection of the facial Establishment Clause challenge, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; operator commit pending. The approved brief is unchanged.
+**Version / lineage:** Original decision.
 
 ## Authority, chronology and source status
 

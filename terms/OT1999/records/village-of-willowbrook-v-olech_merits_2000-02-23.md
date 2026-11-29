@@ -1,7 +1,7 @@
 **Case and dockets:** Village of Willowbrook v. Olech; No. 98-1288
 **Event and date:** Merits decision; 2000-02-23; October Term 1999.
 **Result:** Affirmed; 9–0.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 
@@ -146,7 +146,7 @@ All eight reconciled Associates affirm the pleading judgment; seven adopt O1–O
 
 ## Sources and validation
 
-Research cutoff: 2000-02-23. Source facts, preexisting text and entering law come from the validated frozen handoffs; historical comparison is confined to the audit annex. No new material neutral premise, invented circulation, unpublished exchange or unsupported commitment change is used. The final judgment, every opinion join, holding, remedy and limit were compared with the reconciled commitments and approved Stone core. Local checks cover participation and quorum, judgment and join arithmetic, assignment eligibility and fresh opinion-table counts, eleven-block order, Holdings identity, explanation lengths and public/private separation. Full-term deterministic validation, workspace synchronization and repository commitment remain for the central operator. No Git check or commitment is claimed. The written Record is the durable source for subsequent same-Run assignment counts. Original petitions, merits briefs and joint appendices are not represented as fully read by this assembly context.
+Research cutoff: 2000-02-23. Source facts, preexisting text and entering law come from the validated frozen handoffs; historical comparison is confined to the audit annex. No new material neutral premise, invented circulation, unpublished exchange or unsupported commitment change is used. The final judgment, every opinion join, holding, remedy and limit were compared with the reconciled commitments and approved Stone core. Local checks cover participation and quorum, judgment and join arithmetic, assignment eligibility and fresh opinion-table counts, eleven-block order, Holdings identity, explanation lengths and public/private separation. Full-term deterministic validation and workspace synchronization remain for the central operator. The written Record is the durable source for subsequent same-Run assignment counts. Original petitions, merits briefs and joint appendices are not represented as fully read by this assembly context.
 
 Assignment recount evidence: OT_1999CHUNK3_ASSIGNMENT_village-of-willowbrook-v-olech_merits_2000-02-23.json.
 

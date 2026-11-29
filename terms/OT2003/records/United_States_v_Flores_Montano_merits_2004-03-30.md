@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Flores-Montano; No. 02-1794
 **Event and date:** Merits decision; 2004-03-30; October Term 2003, chunk 5, inventory case 62.
 **Result:** Reversed and remanded, 9-0; categorical fuel-tank suppression ground rejected.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

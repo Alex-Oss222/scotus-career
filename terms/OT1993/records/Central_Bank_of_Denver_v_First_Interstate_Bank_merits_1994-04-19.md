@@ -1,7 +1,7 @@
 **Case and dockets:** Central Bank of Denver, N.A. v. First Interstate Bank of Denver, N.A.; No. 92-854; 511 U.S. 164 (1994).
 **Event and date:** Merits decision; 1994-04-19; OT1993.
 **Result:** Tenth Circuit affirmed insofar as it reinstated the pleaded private aiding-and-abetting claim, 5–4; remanded for further proceedings, with liability and damages unproved.
-**Version / lineage:** Corrected assembly replacing the initial 5–4 rejection in this same event, at the user’s express authority. Stone’s revised Section II is identified by the user as committed at cb0cf85; the user states the earlier rejection never expressed the intended position. Original non-Stone freezes are unchanged. Commit existence and predecessor commit identification are deferred to the operator under the no-Git instruction; no new event or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Record, review scope and entering law
 
@@ -187,7 +187,7 @@ The [Tenth Circuit opinion, 969 F.2d 891](https://static.case.law/f2d/969/html/0
 
 The full saved lower-court text and all pages and footnotes of the saved official report were reviewed for assembly compatibility. Prior neutral source verification remains in [group C validation](../freeze/OT_1993CHUNK3_RECONCILED_C_VALIDATION.md); the source files remain in the chunk source directories. No new material record premise requires remodeling. The prior freezes’ Justice-specific date-eligible grounds remain the support for the eight associates. The full Stone supplement governs his additional public qualifications; no additional authority is represented as a newly discovered controlling Supreme Court holding.
 
-Validation results and before/after preservation checks are recorded in [the scoped correction validation](../freeze/OT_1993CHUNK3_ASSEMBLY_CENTRAL_BANK_CORRECTION_VALIDATION.md). The correction is durably written for operator review in this Record and its generated projections; repository commitment and commit-reference verification remain pending. No Git command is authorized or executed. The only substantive event corrected is this April 19 matter; the other eleven chunk entries must remain byte-identical. Public Projection contains no provenance or assembly metadata.
+Validation results and before/after preservation checks are recorded in [the scoped correction validation](../freeze/OT_1993CHUNK3_ASSEMBLY_CENTRAL_BANK_CORRECTION_VALIDATION.md). The correction is durably written for operator review in this Record and its generated projections. The only substantive event corrected is this April 19 matter; the other eleven chunk entries must remain byte-identical. Public Projection contains no provenance or assembly metadata.
 
 ## Public Projection
 

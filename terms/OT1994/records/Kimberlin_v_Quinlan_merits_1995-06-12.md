@@ -1,7 +1,7 @@
 **Case and dockets:** Kimberlin v. Quinlan; No. 93-2068.
 **Event and date:** Merits decision, 1995-06-12.
 **Result:** The D.C. Circuit judgment directing First Amendment summary judgment is vacated and remanded, 9–0.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed. Close-audit correction 2026-09-30 (seventh audit, F07): Anderson v. Creighton authorship corrected to Scalia, with O'Connor's join retained as supporting evidence; replaces the prior attribution in place without changing any judgment, vote, coalition, modeled position or remedy.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -75,7 +75,7 @@ Research cutoff: immediately before 1995-06-12. Term-opening OT1993 law plus all
 
 Public factual support: Kimberlin v. Quinlan, 6 F.3d 789; petition appendices 1a–43a, including the majority, Williams concurrence and Edwards dissent; petitioner merits brief pp. 35–42 and respondents merits brief pp. 2–11, 26–35 in the [Archive docket collection](https://archive.org/details/micro_IA40386003_1788). The full lower opinion and material opposing brief passages were reviewed in preflight. Respondents sought a clear-and-convincing alternative; it is not adopted. No verbatim simulated grant order is available; the questions above state admitted operational scope. No quotation from a Court opinion is manufactured.
 
-Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks, workspace publication, and Git provenance remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
+Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks and workspace publication remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
 
 ## Adaptive audit annex
 
@@ -93,7 +93,7 @@ Final joins are formulation-based legal compatibility findings, not invented con
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

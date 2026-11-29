@@ -1,7 +1,7 @@
 **Case and dockets:** NLRB v. Health Care & Retirement Corp. of America; No. 92-1964; 511 U.S. 571.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** The Sixth Circuit is reversed on the supervisory-status issue and the case remanded, 5–4.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Prevalidation clerical citation-date correction (Boston & Maine Corp., June 22, 1992 to Boston & Maine Corp., March 25, 1992); no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_NLRB_HEALTH_CARE_CITATION.txt. Prevalidation public-completeness pass carries the already considered complete §2(11) alternative-function list and its retained conditions into the public entry; no adjudicative change; earlier draft bytes preserved in freeze/OT_1993CHUNK5_PREVALIDATION_NLRB_HEALTH_CARE_PUBLIC_STATUTE.txt. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation, statute and entering law
 
@@ -11,13 +11,13 @@ Section 2(11)'s alternatives are authority to hire, transfer, suspend, lay off, 
 
 ## Stone, compatibility, assignment and remedy
 
-Only after the reconciled handoff was frozen did assembly read Stone's approved second revision. His primary mandatory construction receives no additional full-framework join. Blackmun, Stevens, Souter and Ginsburg retain their frozen permissible-interpretation ground and do not undertake to bind every future Board to Stone's complete construction. His express Option 4 fallback therefore activates: Stone joins their narrower ground directly and sustains the supported employee-status determination. This is a specified substantive fallback, not the standing silence fallback. The primary reasoning is preserved in his separate concurrence, not silently deleted or promoted into Court law.
+Only after the reconciled handoff was frozen did assembly read Stone's approved position. His primary mandatory construction receives no additional full-framework join. Blackmun, Stevens, Souter and Ginsburg retain their frozen permissible-interpretation ground and do not undertake to bind every future Board to Stone's complete construction. His express Option 4 fallback therefore activates: Stone joins their narrower ground directly and sustains the supported employee-status determination. This is a specified substantive fallback, not the standing silence fallback. The primary reasoning is preserved in his separate concurrence, not silently deleted or promoted into Court law.
 
 Stone, in the five-Justice judgment majority, assigns Ginsburg the Court opinion. Blackmun, Stevens and Souter join it; Stone joins without reservation on its permissible scope. Kennedy authors the four-Justice dissent; O'Connor, Scalia and Thomas join. No frozen non-Stone vote or ground changes. Reverse the Sixth Circuit insofar as it rejected the Board's interpretation and employee-status determination; remand for enforcement consequences and independently unresolved issues. Protected status alone does not establish protected conduct, every unfair labor practice, backpay or another remedy. The Court does not salvage the order through a separately invented independent-judgment rationale.
 
 ## Source and validation
 
-The source context read the complete official 511 U.S.571–599 report and the complete statutory account; it supplied sanitized facts to a separate model. The preflight removed a private advocacy sentence from the derived packet without modifying the approved brief or canonical runtime split. Neither the independent model nor reconciliation received Stone. Counts reconcile at five to four, with five direct permissible-construction joins and one noncontrolling mandatory-construction position. No Marks aggregation is necessary. File preservation replaces Git execution under the user's instruction.
+The source context read the complete official 511 U.S.571–599 report and the complete statutory account; it supplied sanitized facts to a separate model. The preflight removed a private advocacy sentence from the derived packet without modifying the approved brief or canonical runtime split. Neither the independent model nor reconciliation received Stone. Counts reconcile at five to four, with five direct permissible-construction joins and one noncontrolling mandatory-construction position. No Marks aggregation is necessary.
 
 ## Controlling holdings
 

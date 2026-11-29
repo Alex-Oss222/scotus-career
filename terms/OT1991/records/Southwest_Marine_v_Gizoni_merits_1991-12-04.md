@@ -16,7 +16,7 @@
 
 ## Stone
 
-- Section II version 1 is approved by direct user instruction. Stone votes to affirm, joins the Court's opinion, and adheres to the approved rule that listed repair work and unadjudicated benefits do not foreclose crew status or a Jones Act action.
+- Section II is approved by direct user instruction. Stone votes to affirm, joins the Court's opinion, and adheres to the approved rule that listed repair work and unadjudicated benefits do not foreclose crew status or a Jones Act action.
 - Stone requires factfinding on vessel and employment connection, preserves summary judgment on a conclusive record, leaves final awards and settlements open, and requires statutory credit against overlapping recovery.
 - No discretion beyond wording and compatible full join was used.
 

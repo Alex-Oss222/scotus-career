@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. United Foods, Inc., No. 00-276; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-04-17.
 **Result:** Affirmed, 6-3; challenged compulsory private advertising obligation rejected with bounded statutory and remedial implementation.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

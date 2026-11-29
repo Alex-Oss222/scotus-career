@@ -1,7 +1,7 @@
 **Case and dockets:** Lambrix v. Singletary; No. 96-5658; OT1996, chunk 7, matter 83.
 **Event and date:** Argued merits decision, 1997-05-12; argued 1997-01-15.
 **Result:** Appellate disposition of the Espinosa claim vacated and remanded; six support setting aside and remanding, with five adopting the binding old-rule instruction and Stone-Zsela retaining a distinct default-first mandate. Three would affirm under Teague.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Final reconciliation and the subsequent limited mandate-compatibility audit together control; the original freezes remain unchanged. No Git operation or commitment claim is made.
+**Version / lineage:** Original decision.
 
 ## Event, channel, record and chronology
 
@@ -128,7 +128,7 @@ Research cutoff May 12, 1997; finality cutoff November 24, 1986. Assembly direct
 
 Material reservations are specific. The supplied sources do not establish adequacy of the direct-appeal rule when compliance was required, an actual excuse, a narrower federal forfeiture, harmful instruction transmission, an adequate cure or the applicable AEDPA transition. They remain ordinary judicial tasks under the mandate, not invented litigant omissions or reasons for an in-world production order. The established trial request and direct-appeal omission must remain distinct. No newly reconstructed event, filing, stay, elapsed relief clock or execution is posited.
 
-Assembly checks include nine participants, separate sequence and old-rule coalitions, each audited mandate join and Stone refusal, proper ordinary explanation depth, no backdated authority or invented formal reversal vote, preserved current merits/cure law and eleven bounded public blocks. Final mechanical checks, projection generation, coordinated workspace integration and any repository commitment remain root tasks. No Git operation, commitment date or unperformed downstream validation is claimed.
+Assembly checks include nine participants, separate sequence and old-rule coalitions, each audited mandate join and Stone refusal, proper ordinary explanation depth, no backdated authority or invented formal reversal vote, preserved current merits/cure law and eleven bounded public blocks. Final mechanical checks, projection generation and coordinated workspace integration remain root tasks. No unperformed downstream validation is claimed.
 
 ## Public Projection
 

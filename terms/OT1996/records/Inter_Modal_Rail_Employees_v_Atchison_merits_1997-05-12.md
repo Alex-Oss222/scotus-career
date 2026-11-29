@@ -1,7 +1,7 @@
 **Case and dockets:** Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co.; No. 96-491; OT1996, chunk 7, matter 81.
 **Event and date:** Argued merits decision, 1997-05-12; argued 1997-03-17.
 **Result:** Welfare-interference dismissal vacated and remanded, eight Justices; Stone-Zsela would reverse and remand with reinstatement directions. All nine join the §510 coverage holding.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. The validated neutral and final reconciliation govern; original freezes remain preserved. No Git operation or commitment claim is made.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -78,7 +78,7 @@ Stone-Zsela's May 12, 1997 concurrence in Part I and dissent from the formal dis
 
 Research cutoff is May 12, 1997. The neutral packet inherits a full reading of the Ninth Circuit opinion with all footnotes and the contemporary §510 quotation; the final reconciliation verifies the docket and complete reserved-issues discussion through Cornell's primary syllabus/opinion and the official reporter. Assembly relies on those scoped receipts without claiming a new reading of missing complaint, agreements or merits filings. The operative text is the event-date attainment clause, ERISA's inclusion of welfare plans and the §1051(1) vesting exemption; no later-added employer protection is used.
 
-Assembly checked nine participants, eight vacatur votes and one distinct reversal vote, nine coverage joins, eight mandate joins, actual Associate assignment authority, count evidence, fixed Stone compatibility and all eleven public blocks. No blocker is identified for this bounded disposition. Final mechanical checks, render-input generation, coordinated state integration and any repository commitment remain root tasks; no unperformed check or Git commitment is represented as complete.
+Assembly checked nine participants, eight vacatur votes and one distinct reversal vote, nine coverage joins, eight mandate joins, actual Associate assignment authority, count evidence, fixed Stone compatibility and all eleven public blocks. No blocker is identified for this bounded disposition. Final mechanical checks, render-input generation and coordinated state integration remain root tasks; no unperformed check is represented as complete.
 
 ## Public Projection
 

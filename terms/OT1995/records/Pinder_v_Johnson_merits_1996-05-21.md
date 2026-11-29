@@ -1,7 +1,7 @@
 **Case and dockets:** Pinder v. Johnson; Fourth Circuit No. 93-2125; judgment below reported at 54 F.3d 1169 (en banc).
 **Event and date:** Merits decision, 1996-05-21; October Term 1995; authorized inventory date, with no supplied Supreme Court docket or argument/submission date.
 **Result:** Affirmed, 5–4, on Johnson's individual qualified immunity for lack of sufficiently established March 10, 1989 notice; the distinct affirmative-danger merits and excluded claims remain unresolved.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced; the assigned merits event is not represented as a recovered historical Supreme Court decision.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Semtek International Inc. v. Lockheed Martin Corp., No. 99-1551; 531 U.S. 497.
 **Event and date:** Merits decision; 2001-02-27; October Term 2000, chunk 3.
 **Result:** Reversed and remanded, 9–0; federal common law incorporates California claim-preclusion law for this diversity limitations dismissal.
-**Version / lineage:** Initial adjudication; supersedes no prior adjudication. Durable file preservation under the no-repository-command instruction.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and entering law
 

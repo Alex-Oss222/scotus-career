@@ -1,7 +1,7 @@
 **Case and dockets:** Baral v. United States; No. 98-1667
 **Event and date:** Merits decision; 2000-02-22; October Term 1999.
 **Result:** Affirmed; 9–0.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 
@@ -160,7 +160,7 @@ The judgment and operative law appear in the Public Projection below. No pending
 
 ## Sources and validation
 
-Research cutoff: 2000-02-22. Factual provenance and source limits are reproduced in the event kernel; historical comparator and simulated current law remain distinct. The final proposed public text was compared with the eight reconciled commitments and approved Stone core. No invented circulation history, new fact, unsupported changed vote or material historical departure is used. Quorum, judgment counts, proposition joins, disposition/remedy consistency, form-before-count ordering, fresh sequential assignment arithmetic, eleven-block order and public/private separation were checked locally. Full term deterministic validation, workspace synchronization and repository commitment remain pending with the central operator; no Git check or commit is claimed. This Record becomes the durable source for subsequent same-Run assignment counts once written. No original merits filing or joint appendix is represented as fully read by this assembly context.
+Research cutoff: 2000-02-22. Factual provenance and source limits are reproduced in the event kernel; historical comparator and simulated current law remain distinct. The final proposed public text was compared with the eight reconciled commitments and approved Stone core. No invented circulation history, new fact, unsupported changed vote or material historical departure is used. Quorum, judgment counts, proposition joins, disposition/remedy consistency, form-before-count ordering, fresh sequential assignment arithmetic, eleven-block order and public/private separation were checked locally. Full term deterministic validation and workspace synchronization remain pending with the central operator. This Record becomes the durable source for subsequent same-Run assignment counts once written. No original merits filing or joint appendix is represented as fully read by this assembly context.
 
 Assignment recount evidence: OT_1999CHUNK3_ASSIGNMENT_baral-v-united-states_merits_2000-02-22.json.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Ortiz; United States v. Hurtado; Seventh Circuit Nos. 95-1386 and 95-1869, 84 F.3d 977; Supreme Court dockets unassigned.
 **Event and date:** Merits decision — 1997-05-12; October Term 1996, chunk 8.
 **Result:** Ortiz affirmed, 8–1; Hurtado sentence vacatur preserved, 9–0, but mandatory §2J1.5 direction vacated for supported guideline comparison, 5–4.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -25,7 +25,7 @@ Fresh recount `freeze/OT_1996CHUNK8_85_ASSEMBLY_RECOUNT.json` includes the newly
 
 Research cutoff May 12, 1997. Source map: 84 F.3d 977 and the approved packet establish the immediate on-person retrieval, lack of particular overwrite facts, two defendants and guideline dispute; the opening and current-term reading copies supply operative Court law. Historical comparison is to the lower-court opinion only, not to nonexistent historical Supreme Court votes. The five-Justice Hurtado mandate changes the lower court's required guideline selection on the frozen Stinson/Koon grounds; no Supreme Court historical departure is claimed. The original eight-row search and eight-row sentencing tables remain in the annex.
 
-Assembly checks completed: each defendant has a distinct lawful mandate; 8–1 Ortiz, unanimous sentence vacatur and 5–4 Hurtado instruction reconcile with named opinion joins; the protected-search rule does not imply automatic exclusion; the five-Justice instruction preserves possible obstruction and material-witness analogies; Stone's exception limits and remedial position remain exact. Explanations are below 350 words each, and holdings are duplicated unchanged in the bounded projection. Durable file written October 13, 2026; coordinated workspace integration and the full term checker remain for the root operator, not represented as completed here. No Git verification is claimed.
+Assembly checks completed: each defendant has a distinct lawful mandate; 8–1 Ortiz, unanimous sentence vacatur and 5–4 Hurtado instruction reconcile with named opinion joins; the protected-search rule does not imply automatic exclusion; the five-Justice instruction preserves possible obstruction and material-witness analogies; Stone's exception limits and remedial position remain exact. Explanations are below 350 words each, and holdings are duplicated unchanged in the bounded projection. Durable file written October 13, 2026; coordinated workspace integration and the full term checker remain for the root operator, not represented as completed here.
 
 ## Controlling holdings
 

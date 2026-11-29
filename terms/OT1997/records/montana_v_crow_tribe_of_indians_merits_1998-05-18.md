@@ -44,7 +44,7 @@ Stone-Zsela writes. His approved formulation directly supplies the opinion's nec
 
 Severance receipts at issue cover 1975–1982, approximately $46.8 million; gross-proceeds receipts cover 1975–1987, approximately $11.4 million. Registry deposits began January 1983 and November 1987 respectively. These periods, the 1982 agreement, registry distributions and the taxpayer's separate refund position are not collapsed. The pleadings seek restitution and interest, not a proved compensatory-loss award. No decision permitting a proposed amendment or finding a new loss is supplied.
 
-Souter/O'Connor's concurrence preserves an independent property-based partial-restitution approach, with all, some or none of the excessive share recoverable after proper analysis. It does not control the nine-Justice opinion's additional remedial method. Vote, joins, law/remedy distinctions and the limited mandate have been checked; all eleven Public Projection blocks follow. Final non-Git checks are separate.
+Souter/O'Connor's concurrence preserves an independent property-based partial-restitution approach, with all, some or none of the excessive share recoverable after proper analysis. It does not control the nine-Justice opinion's additional remedial method. Vote, joins, law/remedy distinctions and the limited mandate have been checked; all eleven Public Projection blocks follow. Final checks are separate.
 
 ## Public Projection
 

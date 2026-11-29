@@ -1,7 +1,7 @@
 **Case and dockets:** Hagen v. Utah; No. 92-6281.
 **Event and date:** Merits decision; 1994-02-23; OT1993.
 **Result:** Utah Supreme Court affirmed, 6–3.
-**Version / lineage:** Initial adjudication; supersedes no completed event. Durable filesystem record for operator review; no Git operation or repository commitment is claimed, under the user's express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -104,7 +104,7 @@ Research cutoff: immediately before February 23, 1994; no later law or external 
 
 The material statutes are the May 27, 1902 Act, 32 Stat. 263–264; June 19, 1902 resolution, 32 Stat. 744–745; March 3, 1903 Act, 32 Stat. 997–998; April 21, 1904 Act, 33 Stat. 207–208; March 3, 1905 Act, 33 Stat. 1069–1070; and July 14, 1905 proclamation, 34 Stat. 3119–3120. The statute, not an administrator or later demographic fact, supplies the boundary authority. Source facts and comparator facts remain distinct from this Court's entered holding.
 
-Validation: the assembly compares every final join with the frozen scope, reconciles six affirming and three dissenting participants, preserves all approved Stone limits, and uses the identical holding text in the Public Projection. The record is durably written at the natural-key location below; root coordination will validate the complete chunk and update the workspace. This statement claims no Git commit or completed downstream render.
+Validation: the assembly compares every final join with the frozen scope, reconciles six affirming and three dissenting participants, preserves all approved Stone limits, and uses the identical holding text in the Public Projection. The record is durably written at the natural-key location below; root coordination will validate the complete chunk and update the workspace. This statement claims no completed downstream render.
 
 ## Public Projection
 

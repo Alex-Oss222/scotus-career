@@ -1,7 +1,7 @@
 **Case and dockets:** McKune v. Lile; No. 00-1187.
 **Event and date:** Merits decision, 2002-06-10; October Term 2001, chunk 6.
 **Result:** Confined prospective Fifth Amendment restraint affirmed, 5–4.
-**Version / lineage:** Original decision; initial-validation audit clarification removes unrelated superseded handoff conditions and makes the author comparison explicit, without changing the decision.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

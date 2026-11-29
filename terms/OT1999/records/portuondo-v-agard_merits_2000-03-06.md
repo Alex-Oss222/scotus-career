@@ -1,7 +1,7 @@
 **Case and dockets:** Portuondo v. Agard; No. 98-1170
 **Event and date:** Merits decision; 2000-03-06; October Term 1999.
 **Result:** The Court reverses the Second Circuit judgment on the presence-comment ground and remands for proceedings consistent with the decision.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 

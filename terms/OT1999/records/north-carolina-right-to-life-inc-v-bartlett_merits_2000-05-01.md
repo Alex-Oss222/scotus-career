@@ -1,7 +1,7 @@
 **Case and dockets:** North Carolina Right to Life, Inc. v. Bartlett; review of 168 F.3d 705; no separate Supreme Court docket supplied.
 **Event and date:** Plenary merits decision; 2000-05-01; October Term 1999.
 **Result:** Affirm the judgment within the two granted questions, 9–0: preserve facial invalidation of the political-committee definition and relief against expenditure coverage of independent issue advocacy merely because it seeks to influence an election; ungranted components remain undisturbed.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. No Git-history verification was performed in this assembly context.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -58,7 +58,7 @@ Published noncontrolling position: Kennedy, Scalia and Thomas join the common op
 
 Research cutoff: immediately before May 1, 2000. The complete permitted Fourth Circuit opinion and its three footnotes were validated by the neutral stage, using the Public.Resource.Org primary-opinion reproduction and OpenJurist cross-check. It supplies the parties' separate conduct, the official response, statutory recitations, pre-enforcement posture and separate lower-judgment components. Assembly consulted the source receipt to reproduce the public URL and found no new material fact. No original petition, merits brief, complete statutory compilation or exact second guide is represented as independently read in assembly. The bounded decision requires none of the unavailable guide wording; that absence creates no default or adverse finding.
 
-Validation: the immediate Stone comparison, distinct grant limits, nine-person participation, nine-to-zero component judgments, complete common-rationale joins, all-member eligible pool and ordinary explanation ceilings were checked before the final Record was written. The [assembly validation](../freeze/OT_1999CHUNK6_NCRL_ASSEMBLY_VALIDATION.md) records the computational results. Durable location: `records/north-carolina-right-to-life-inc-v-bartlett_merits_2000-05-01.md`. Workspace integration, generated Render Input identity and the complete chunk check remain subsequent operator work. No Git verification or completed chunk certification is claimed.
+Validation: the immediate Stone comparison, distinct grant limits, nine-person participation, nine-to-zero component judgments, complete common-rationale joins, all-member eligible pool and ordinary explanation ceilings were checked before the final Record was written. The [assembly validation](../freeze/OT_1999CHUNK6_NCRL_ASSEMBLY_VALIDATION.md) records the computational results. Durable location: `records/north-carolina-right-to-life-inc-v-bartlett_merits_2000-05-01.md`. Workspace integration, generated Render Input identity and the complete chunk check remain subsequent operator work. No completed chunk certification is claimed.
 
 ## Public Projection
 

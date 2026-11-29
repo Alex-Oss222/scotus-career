@@ -1,7 +1,7 @@
 **Case and dockets:** Trans Union Corp. v. Federal Trade Commission; D.C. Circuit No. 00-1141; 245 F.3d 809 and 267 F.3d 1138; no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-06-24; October Term 2001, chunk 8.
 **Result:** Affirm the denial of relief on the identified First Amendment challenge, 9–0.
-**Version / lineage:** Initial Record; statutory wording completed during initial validation; votes and controlling holdings unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and participation
 

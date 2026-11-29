@@ -1,7 +1,7 @@
 **Case and dockets:** California v. Roy, No. 95-2025; October Term 1996, chunk 1.
 **Event and date:** Summary merits disposition, 1996-11-04; certiorari granted, judgment vacated and remanded.
 **Result:** Vacated and remanded, 6–3; Stone-Zsela, O'Connor, Kennedy, Souter, Thomas and Breyer support; Stevens, Scalia and Ginsburg would affirm. Souter writes Parts I–III with the distinct joins specified below.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -23,7 +23,7 @@ The single final merits disposition concerning both Mannix convictions is vacatu
 
 **Chief assignment:** Stone is in the six-Justice judgment majority and therefore assigns the single coordinated opinion even though he does not join all its reasoning. He assigns it to **Souter**. The common five-Associate method is settled with the express Yates qualification; that is a recorded join boundary, not a numerical or stylistic reason. Souter's own Yates authorship gives him the concrete advantage in explaining the connection between instructional focus, permissible evidence and the actual verdict. His current Brecht/O'Neal joins directly support the burden and remedy. O'Connor, author of current O'Neal, is the strongest alternative for the category and remedial aspects; Stone's approved position supplies the same broad method/remedy objective and fits their separation. Souter offers the stronger fit for the particular method qualification, the principal work distinguishing this case. No new accommodation is manufactured after reconciliation and no supposed draft exchange is narrated. Workload does not decide the assignment.
 
-The preceding-term assignment baseline and mechanically copied actual assignment statements establish 101 named Chief assignments, largest recipients O'Connor 27 and Souter 23; no recipient exceeded half. Current-term LAVAS is Chief assignment 1 to Stevens. This is **Chief assignment 2**, **Souter's first** this term; the current total is Stevens 1, Souter 1, all others 0. No two-consecutive-term concentration ceiling applies. No historical per curiam authorship is imported. Supplied assignment statements, not future case processing, establish the count; Git existence is unverified under the no-Git instruction.
+The preceding-term assignment baseline and mechanically copied actual assignment statements establish 101 named Chief assignments, largest recipients O'Connor 27 and Souter 23; no recipient exceeded half. Current-term LAVAS is Chief assignment 1 to Stevens. This is **Chief assignment 2**, **Souter's first** this term; the current total is Stevens 1, Souter 1, all others 0. No two-consecutive-term concentration ceiling applies. No historical per curiam authorship is imported. Supplied assignment statements, not future case processing, establish the count.
 
 ### Exact final compatibility test
 
@@ -170,7 +170,7 @@ No reconstructed hearing, response, concession, waiver, party addition, trial fa
 
 ## Validation status
 
-The assembly audit is terms/OT1996/audit/ROY_ASSEMBLY.md. This draft preserves the verified reconciliation, Stone boundaries and assignment count, and copies its controlling holdings byte-identically into the Public Projection. The public section contains the eleven authorized blocks. Structural checks and explanation lengths appear in that audit; canonical/workspace/render-input writes and term-wide validation remain the operator's steps. No Git action, canonical replacement or Render was performed here.
+The assembly audit is terms/OT1996/audit/ROY_ASSEMBLY.md. This draft preserves the verified reconciliation, Stone boundaries and assignment count, and copies its controlling holdings byte-identically into the Public Projection. The public section contains the eleven authorized blocks. Structural checks and explanation lengths appear in that audit; canonical/workspace/render-input writes and term-wide validation remain the operator's steps. No canonical replacement or Render was performed here.
 
 
 

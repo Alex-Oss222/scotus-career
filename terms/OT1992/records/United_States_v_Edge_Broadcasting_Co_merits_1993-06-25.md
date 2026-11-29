@@ -2,7 +2,7 @@
 
 Natural event key: United States v. Edge Broadcasting Co., No.92-486, merits disposition, 1993-06-25, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Central Hudson supplies the four commercial-speech inquiries; Fox requires reaso
 
 ## Stone’s approved position and revalidation
 
-The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. SectionII v1.2: reverse and remand on actual meaningful reduction and reasonable accommodation, without a vice exception or prohibition of individual as-applied claims. Resolve any preserved alternative claim below; retain the commercial-advertisement limitation. No displaced premise, missing choice or fallback use.
+The express Run instruction authorizes use of the unchanged case-specific Section II in runtime/OT_1992CHUNK10_STONE.md under Engine §4. SectionII: reverse and remand on actual meaningful reduction and reasonable accommodation, without a vice exception or prohibition of individual as-applied claims. Resolve any preserved alternative claim below; retain the commercial-advertisement limitation. No displaced premise, missing choice or fallback use.
 
 ## Approved Stone supplement — verbatim input
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** United States v. Edge Broadcasting Co.; No. 92-486; event 1993-06-25.  
-**Version:** OT1992 reviewed revision, v1.2.  
-**Approval Status:** USER-DIRECTED REVISION. The user authorized implementation of the jurisprudence review. This is a proposed Stone position, not a rendered simulated decision.  
 **Current-Through Baseline:** The user-authorized pre-OT1992 historical baseline, independently date-eligible law, and actual simulated law effective immediately before the 1993-06-25 event. Earlier same-day law counts only where its effective sequence is established. This is an authoring baseline, not certification against an unsupplied live decision record.  
 **Conditions:** Revalidate material changes in effective simulated law, record, or review scope. This authoring revision enters no simulated judgment.  
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Calcano-Martinez v. INS, No. 00-1011; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-04-24.
 **Result:** Affirmed, 6-3, without prejudice to independently proper §2241 proceedings; unanimous ordinary-review-bar proposition.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and entering law
 

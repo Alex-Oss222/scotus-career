@@ -1,7 +1,7 @@
 **Case and dockets:** Bowersox v. Williams, application No. A-828; 517 U.S. 345; October Term 1995, chunk 5.
 **Event and date:** Final application disposition, 1996-04-09, after the separate same-day interim order.
 **Result:** Missouri's application is granted, 5–4, and the March 8 Eighth Circuit execution stay is vacated. O'Connor, Scalia, Kennedy, Souter and Thomas support vacatur; Stone-Zsela, Stevens, Ginsburg and Breyer would deny. The habeas appeal is not dismissed or finally adjudicated; no substitute Supreme Court stay is entered.
-**Version / lineage:** Initial final-application Record; follows and preserves the completed interim Record. Supersedes no prior adjudication. Assembly follows independent commitments 0cf4502 and unchanged reconciliation 7064b0c.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

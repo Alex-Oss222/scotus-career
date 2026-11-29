@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Rule of Criminal Procedure 57, amendment prescribed April 27, 1995; no merits docket.
 **Event and date:** Admitted noncase rule source, effectiveness 1995-12-01, with the qualified pending-case transition quoted below.
 **Result:** The amended district-court practice rule enters the source record. No case is disposed of and no procedural default, sanction, judgment or pending claim is changed by this admission alone.
-**Version / lineage:** Initial Admitted Source Record during chunk 6. This is a late source insertion at its actual effective date, supported by the scoped completed-record review linked below. It does not replace any Canonical Decision Record or relabel earlier frozen handoffs as having considered this source. The coordinated workspace records its admission separately from the unchanged Court events.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and exact operative text
 

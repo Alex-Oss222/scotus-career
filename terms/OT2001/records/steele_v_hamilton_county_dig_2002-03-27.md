@@ -1,7 +1,7 @@
 **Case and dockets:** Steele v. Hamilton County Community Mental Health Board; Ohio No. 99-1771
 **Event and date:** Dismissal as improvidently granted; 2002-03-27
 **Result:** Writ dismissed; Ohio judgment undisturbed.
-**Version / lineage:** Original adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Event, source limits and entering law
 

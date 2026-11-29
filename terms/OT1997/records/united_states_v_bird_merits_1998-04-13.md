@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Bird; Fifth Circuit No. 95-20792, 124 F.3d 667; petition No. 97-1270 identifies the review proceeding.
 **Event and date:** Plenary merits decision on authorized submission, 1998-04-13; October Term 1997, chunk 6. No Supreme Court argument date is established.
 **Result:** Conviction affirmed against the Commerce challenge, 9–0; appellate supervision-component disposition vacated, 9–0; exact jurisdictional remand and merits reservation, 8–1.
-**Version / lineage:** Original decision of the previously open matter. User-supplied lineage: c964d3b2 (open matter), 3d3224a4 (approved operative Stone supplement); no Git verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, channel, record and participation
 
@@ -33,7 +33,7 @@ Final compatibility is direct: each Associate fully joins all three parts; Stone
 
 ## Stone fixed-core check
 
-The express Commerce position is applied without a generalized crime-effects theory or new FACE element. His revised judgment permits immediate vacatur of the appellate component while preserving the district condition until the liveness-dependent step. His required first inquiry and prohibition on moot merits are in Part II-A. His express conditional command to replace the blanket condition is preserved only in his separate writing; it is neither silently omitted nor imposed on colleagues who reserve the merits. No approved fallback substitutes for these stated choices. The unaccepted peripheral issues require no fallback disposition.
+The express Commerce position is applied without a generalized crime-effects theory or new FACE element. His judgment permits immediate vacatur of the appellate component while preserving the district condition until the liveness-dependent step. His required first inquiry and prohibition on moot merits are in Part II-A. His express conditional command to replace the blanket condition is preserved only in his separate writing; it is neither silently omitted nor imposed on colleagues who reserve the merits. No approved fallback substitutes for these stated choices. The unaccepted peripheral issues require no fallback disposition.
 
 ## Judgment, law and continuity
 
@@ -111,7 +111,7 @@ No historical Supreme Court merits lineup exists for this lower-court addition. 
 
 ## Validation status
 
-Assembly checked scope, channel, all nine participants, 9–0/9–0/8–1 component arithmetic, exact 9/9/8 joins, both independent author recounts, eligibility/pools, opinion-count increment, Stone's conditional remedy, separate jurisdiction and merits, law cutoff, source limits and the eleven-block projection. The Record is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide links/dependencies and deterministic checks are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md); no Git command ran.
+Assembly checked scope, channel, all nine participants, 9–0/9–0/8–1 component arithmetic, exact 9/9/8 joins, both independent author recounts, eligibility/pools, opinion-count increment, Stone's conditional remedy, separate jurisdiction and merits, law cutoff, source limits and the eleven-block projection. The Record is durably written for continuation. Parent workspace publication, generated Render Input identity, term-wide links/dependencies and deterministic checks are complete; see the [final Run validation](../freeze/OT_1997CHUNK6_RESUMED_FINAL_VALIDATION.md).
 
 ## Public Projection
 

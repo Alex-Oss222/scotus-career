@@ -1,7 +1,7 @@
 **Case and dockets:** Gray v. Netherland, 518 U.S. 152, No. 95-6510; OT1995-084, chunk 8.
 **Event and date:** Argued merits decision, 1996-06-20; argued 1996-04-15.
 **Result:** Reversed in part and remanded, 5-4, for restoration and implementation of conditional sentencing relief on the reopened meaningful-opportunity claim, subject to genuinely applicable unadjudicated statutory requirements; the independent Sorrell Brady dismissal remains undisturbed, 9-0. The old-rule holding has six joins.
-**Version / lineage:** Initial Canonical Decision Record. Supersedes no completed adjudication. Assembled from the released Gray reconciliation and its expressly superseded provisional commitments; no Git operation or commit verification performed in this task.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, and participation
 
@@ -92,7 +92,7 @@ The Chief belongs to both judgment coalitions and assigns the coordinated opinio
 
 Stone is fully eligible. His approved position clearly distinguishes authority, injury, procedure, and conditional remedy, and he can carry Parts II-IV. But it supplies no unique accommodation needed to obtain an otherwise unavailable join; his silence on independent Brady requires judgment-only treatment. Souter offers the stronger demonstrated coordination of the actual prior functional holdings and can write the eight-Associate Part I without attributing its reasons to Stone. Ginsburg can carry the accepted whole-record application and its limits; historical Gray authorship is not a fit ground, and Souter's actual paired Graham/Simmons work offers the more specific coordination advantage. Stevens offers direct Gardner expertise, but his additional reliability ground must remain separate and supplies no superior common-ground accommodation. Workload does not overcome these fit conclusions.
 
-Per the [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md), this is **named Chief assignment 82** in OT1995, Souter's **15th**. Before it, 81 named assignments were Stone-Zsela 3, Stevens 7, O'Connor 21, Scalia 5, Kennedy 10, Souter 14, Thomas 9, Ginsburg 11, Breyer 1. OT1994 had 93 named Chief assignments and no recipient above half; the consecutive-term ceiling creates no restriction here. These are the authorized preserved assignment counts, not newly verified Git history. Root maintains the reference after release.
+Per the [assignment reference](../freeze/OT_1995CHUNK8_ASSIGNMENT_REFERENCE.md), this is **named Chief assignment 82** in OT1995, Souter's **15th**. Before it, 81 named assignments were Stone-Zsela 3, Stevens 7, O'Connor 21, Scalia 5, Kennedy 10, Souter 14, Thomas 9, Ginsburg 11, Breyer 1. OT1994 had 93 named Chief assignments and no recipient above half; the consecutive-term ceiling creates no restriction here. These are the authorized preserved assignment counts. Root maintains the reference after release.
 
 ### Final circulation compatibility
 
@@ -123,7 +123,7 @@ Material source facts come from the [neutral packet](../freeze/OT_1995CHUNK8_GRA
 
 The accepted federal findings and application are judicial conclusions of this decision, not neutral-source concessions. Claim-specific source limits do not create litigant default or justify an open-ended remand. No factual reconstruction, fabricated quotation, new submission, or missing original's language is supplied. Full comparator reading and note coverage are preserved in the final reconciliation and linked source review, not falsely attributed to this assembly.
 
-**Validation status:** Initial assembly complete. Final reconciliation digest, named coalitions, opinion-part joins, fallback boundary, assignment arithmetic, chronology, and mandate qualifications checked in this context. The exact Public Projection reading copy is derived from this Record. Root performs independent whole-record QA and term tools; coordinated workspace publication and durable Git commitment are not claimed by this record. No foundation, state, brief, existing freeze, public render, or prohibited personal directory was modified.
+**Validation status:** Initial assembly complete. Final reconciliation digest, named coalitions, opinion-part joins, fallback boundary, assignment arithmetic, chronology, and mandate qualifications checked in this context. The exact Public Projection reading copy is derived from this Record. Root performs independent whole-record QA and term tools; coordinated workspace publication is not claimed by this record. No foundation, state, brief, existing freeze, public render, or prohibited personal directory was modified.
 
 ## Public Projection
 

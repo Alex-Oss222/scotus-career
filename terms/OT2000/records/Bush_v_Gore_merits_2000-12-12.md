@@ -1,7 +1,7 @@
 **Case and dockets:** Bush v. Gore, No. 00-949; review of Florida Supreme Court No. SC00-2431.
 **Event and date:** Merits decision; 2000-12-12; argued December 11, 2000; October Term 2000, chunk 1.
 **Result:** Vacate the affected inclusion and examination directions and remand immediately for constitutional correction, 5–2–2: five favor corrective vacatur, two independent Article II reversal, and two affirmance. The Court supplies no winner, assumed count, or categorical termination date.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and source boundary
 

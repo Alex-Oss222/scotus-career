@@ -1,7 +1,7 @@
 **Case and dockets:** Federal Maritime Commission v. South Carolina State Ports Authority; No. 01-46; 535 U.S. 743.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** Reversed and remanded, 5–4, for Commission adjudication; four Justices would instead vacate and return a distinct statutory-authorization inquiry.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

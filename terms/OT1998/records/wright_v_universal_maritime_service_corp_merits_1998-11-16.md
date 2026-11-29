@@ -1,7 +1,7 @@
 **Case and dockets:** Wright v. Universal Maritime Service Corp., No. 97-889; Fourth Circuit No. 96-2850; reported at 525 U.S. 70.
 **Event and date:** Merits decision, 1998-11-16; October Term 1998, chunk 2.
 **Result:** Fourth Circuit judgment vacated and remanded, 9–0; neither instrument clearly and unmistakably waives the judicial forum for this independent ADA claim.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, lawful channel, and participation
 
@@ -96,7 +96,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 This is the first event of chunk 2. The effective current-term public law through Kravitz, November 12, was checked against the actual preexisting Records. Marquez's permission to use lawful statutory membership wording does not create an agreement surrendering an independent statutory forum; its conduct and notice reservations remain intact. The preceding jurisdiction, firearms, criminal, original-boundary, political-process, patent and broker-duty decisions supply no contrary arbitration-scope rule. No later event is used as entering law. The separate CBA and Seniority Plan applications retain the single approved statutory-forum question and introduce no new Stone choice.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

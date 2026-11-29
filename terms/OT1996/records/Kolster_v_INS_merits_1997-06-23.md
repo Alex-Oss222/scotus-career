@@ -1,7 +1,7 @@
 **Case and dockets:** Kolster v. INS; First Circuit No. 96-1194; 101 F.3d 785; no separate Supreme Court docket assigned.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 136.
 **Result:** Affirm dismissal of the ordinary petition, 9–0; retained §2241 construction has six votes.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 

@@ -22,7 +22,7 @@ Lucas bought two Isle of Palms residential lots in December 1986 for $975,000; t
 
 ## Stone's approved position
 
-Section II version 1 was expressly approved by the user in the Run instruction; that approval overrides the stale proposed/unapproved label. Stone reverses and remands; reaches the original-prohibition interval; requires proved complete economic deprivation and a substantiated background-law exception; permits ordinary state adjudication without a special clear-and-convincing quantum; reserves later permission, actual duration and valuation; and rejects automatic reinstatement of a permanent-loss award. Every operative proposition, explanation and join attributed to Stone is confined to that approved core. No external Master document enters as authority. He joins Scalia's complete opinion as formulated in this record. No standing-fallback component is needed.
+Section II was expressly approved by the user in the Run instruction; that approval overrides the stale proposed/unapproved label. Stone reverses and remands; reaches the original-prohibition interval; requires proved complete economic deprivation and a substantiated background-law exception; permits ordinary state adjudication without a special clear-and-convincing quantum; reserves later permission, actual duration and valuation; and rejects automatic reinstatement of a permanent-loss award. Every operative proposition, explanation and join attributed to Stone is confined to that approved core. No external Master document enters as authority. He joins Scalia's complete opinion as formulated in this record. No standing-fallback component is needed.
 
 ## Public action, judgment and remedy
 

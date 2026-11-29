@@ -1,7 +1,7 @@
 **Case and dockets:** Lopez v. Davis, No. 99-7504.
 **Event and date:** Merits decision; 2001-01-10; argued October 30, 2000; October Term 2000, chunk 2.
 **Result:** Affirm, 6–3; the challenged reasoned firearm-conduct category is within section 3621(e)(2)(B) discretion.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

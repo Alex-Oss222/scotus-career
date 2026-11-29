@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Martinez-Salazar; No. 98-1255
 **Event and date:** Plenary merits decision, 2000-01-19; October Term 1999, chunk 2.
 **Result:** Ninth Circuit lost-peremptory judgment reversed and remanded, 9–0; conviction undisturbed against this claim.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -120,7 +120,7 @@ The recorded no-waiver assurance is absent from the final common text. The permi
 
 Sources are the frozen Martinez-Salazar neutral subset, fresh validation, clean neutral facts, exact Rule 24 handoff, focused law, January 12 public projections, frozen independent/reconciled commitments and approved scoped Stone. The independent model read the complete official Ross majority, dissent and footnotes. Reconciliation used certified complete target-opinion research and additionally inspected target pages 313–319, including the separate writings; it did not claim a second full read. Current-law source limits and later-compilation status remain as stated above.
 
-Manual checks completed: route, dates, preserved issue and actual remedy, nine participants and nine full joins, separate constitutional/rule interests, every conditional join and exact reservation, Stone compatibility, source cutoff, actual prior author count and pool/fit comparison. Computational prewrite checks verify four labels, eleven public blocks, identical internal/public holdings, ordinary explanation ceilings, source/link resolution and public/private separation. The assembly JSON reports results. Durable handoff does not claim Git validation or parent-owned workspace integration.
+Manual checks completed: route, dates, preserved issue and actual remedy, nine participants and nine full joins, separate constitutional/rule interests, every conditional join and exact reservation, Stone compatibility, source cutoff, actual prior author count and pool/fit comparison. Computational prewrite checks verify four labels, eleven public blocks, identical internal/public holdings, ordinary explanation ceilings, source/link resolution and public/private separation. The assembly JSON reports results. Durable handoff does not claim parent-owned workspace integration.
 
 ## Public Projection
 

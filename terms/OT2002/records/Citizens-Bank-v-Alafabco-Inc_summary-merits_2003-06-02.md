@@ -1,7 +1,7 @@
 **Case and dockets:** Citizens Bank v. Alafabco, Inc., No. 02-1295
 **Event and date:** Summary merits; 2003-06-02; October Term 2002.
 **Result:** Reverse and remand, 9–0, on FAA commerce coverage; preserved enforcement issues receive ordinary adjudication.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

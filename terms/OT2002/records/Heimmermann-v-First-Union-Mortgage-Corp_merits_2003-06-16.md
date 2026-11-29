@@ -1,7 +1,7 @@
 **Case and dockets:** Heimmermann v. First Union Mortgage Corp.; 305 F.3d 1257; lower docket 99-14066.
 **Event and date:** Merits decision, 2003-06-16; October Term 2002, chunk 13, inventory 155.
 **Result:** Affirm certification vacatur and remand, 9–0; eight Associates join H1–H3, Stone-Zsela joins H3 and gives a distinct temporal ground.
-**Version / lineage:** Original decision for this event; no prior adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 

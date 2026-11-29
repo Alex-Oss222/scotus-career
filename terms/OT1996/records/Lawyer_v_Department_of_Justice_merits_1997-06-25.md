@@ -1,7 +1,7 @@
 **Case and dockets:** Lawyer v. Department of Justice; No. 95-2024.
 **Event and date:** Merits decision, 1997-06-25; October Term 1996, chunk 12, matter 140.
 **Result:** Approval and decree vacated and remanded, 8–1, for confined current-law consideration of decree authority and actually preserved claims; no Article III dismissal or map-invalidity judgment.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, scope, participation and entering law
 
@@ -233,7 +233,7 @@ Judgment arithmetic is eight named vacaters against one named affirmer. The lead
 
 ## Validation and durable status
 
-The exact first four labels, natural-key path, eleven Public Projection blocks and order, internal/Public Holdings identity, participation and named coalition arithmetic, three separate writings, assignment census, local-link targets and controlling-explanation ceilings were mechanically checked by tmp/lawyer_assembly_validate.py. The fixed-core, claim-preservation, authority-scope and remedy checks above are legal assessments, not script-generated decisions. This file is the durable event Record; coordinated workspace integration, generated Render Input and term-wide checks remain with control. No output render is written. No Git command is invoked, and Git-dependent provenance verification remains deferred under the user's prohibition. No unresolved substantive blocker is identified for this bounded disposition.
+The exact first four labels, natural-key path, eleven Public Projection blocks and order, internal/Public Holdings identity, participation and named coalition arithmetic, three separate writings, assignment census, local-link targets and controlling-explanation ceilings were mechanically checked by tmp/lawyer_assembly_validate.py. The fixed-core, claim-preservation, authority-scope and remedy checks above are legal assessments, not script-generated decisions. This file is the durable event Record; coordinated workspace integration, generated Render Input and term-wide checks remain with control. No output render is written. No unresolved substantive blocker is identified for this bounded disposition.
 
 ## Public Projection
 

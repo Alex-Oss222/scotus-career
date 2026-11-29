@@ -70,7 +70,7 @@ The present participation premise is nine eligible Justices without an admitted 
 
 ## Validation and durable record status
 
-Final compatibility, judgment arithmetic, proposition-level joins, Stone limits, source boundaries and internal/Public Projection holdings identity were checked in assembly. The sequential assignment and effective-date check appear below. This Record is durably written for current-term use. Final source-link and deterministic term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md. No Git operation or commit-reference verification is claimed.
+Final compatibility, judgment arithmetic, proposition-level joins, Stone limits, source boundaries and internal/Public Projection holdings identity were checked in assembly. The sequential assignment and effective-date check appear below. This Record is durably written for current-term use. Final source-link and deterministic term checks are documented in freeze/OT_1998CHUNK3_VALIDATION.md.
 
 
 ## Controlling holdings

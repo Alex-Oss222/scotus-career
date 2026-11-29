@@ -4,7 +4,7 @@
 
 **Record location:** terms/OT1992/records/District_of_Columbia_v_Greater_Washington_Board_of_Trade_merits_1992-12-14.md
 
-**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication; no Git operation.
+**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication.
 
 ## Event and chronology
 
@@ -50,7 +50,7 @@ No other earlier chunk event is identified as changing this issue’s legal rule
 
 ## Stone approval, fixed core and final joins
 
-The current instruction to run this chunk authorizes the supplied user-directed jurisprudence review revision v1.1 under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
+The current instruction to run this chunk authorizes the supplied Section II position under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
 
 Affirm the covered-plan application, using the existing reference-to-plan branch: mandatory replacement coverage incorporates the covered plan as its legal measure. Separate administration does not remove that dependence. Preserve §514(b) exceptions and exempt-plan applications; decide neither every ordinary cost influence nor a generally applicable payment obligation. Stone joins Thomas’s opinion limited to the controlling rule and necessary explanation stated here; the opinion announces no broader new rule. No fallback use was necessary.
 
@@ -142,4 +142,4 @@ Path A: affirm preemption in covered-plan application: the mandated benefit is l
 
 ## Validation and commitment status
 
-Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026; no Git commit.
+Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026.

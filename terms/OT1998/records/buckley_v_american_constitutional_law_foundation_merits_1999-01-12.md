@@ -112,7 +112,7 @@ The [frozen commitments](../freeze/OT_1998CHUNK3_A_COMMITMENTS.md) and [reconcil
 
 These separate positions are published but noncontrolling at their differing scopes. There is no new institutional or roster state. The [neutral preflight](../runtime/OT_1998CHUNK3_A_PREFLIGHT.md) documents complete lower-opinion review, exact statutory distinctions, source limits and corrected grant/report scope; complete historical writings were reviewed separately in reconciliation.
 
-Research cutoff: 1999-01-12; later developments are excluded. Assembly checks completed: participation and judgment arithmetic, proposition-level joins, Stone's fixed core and limits, effective-date order, opinion form and assignment, complete remedy, and the eleven-block public interface. No fictional draft exchange is asserted. The Record is durably written for current-term use; final chunk checks and source limitations are recorded in freeze/OT_1998CHUNK3_VALIDATION.md when completed. No git operation or commit-reference verification is claimed. Durable location: records/buckley_v_american_constitutional_law_foundation_merits_1999-01-12.md.
+Research cutoff: 1999-01-12; later developments are excluded. Assembly checks completed: participation and judgment arithmetic, proposition-level joins, Stone's fixed core and limits, effective-date order, opinion form and assignment, complete remedy, and the eleven-block public interface. No fictional draft exchange is asserted. The Record is durably written for current-term use; final chunk checks and source limitations are recorded in freeze/OT_1998CHUNK3_VALIDATION.md when completed. Durable location: records/buckley_v_american_constitutional_law_foundation_merits_1999-01-12.md.
 
 ## Public Projection
 

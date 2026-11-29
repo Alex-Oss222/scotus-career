@@ -1,7 +1,7 @@
 **Case and dockets:** Slack v. McDaniel; No. 98-6322.
 **Event and date:** Plenary merits and threshold decision; 2000-04-26; October Term 1999.
 **Result:** Ninth Circuit certificate denial reversed and remanded, 7–2; amended certificate regime applies, 6–3, with a five-Justice rationale; no certificate or writ issued.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -196,7 +196,7 @@ The handoff is ready for assembly. Preserve the S1 correction, formal reversal c
 
 The neutral, original model and reconciled handoffs remain unchanged. The original preflight's excluded-source encounter and recovery through fresh neutral validation are disclosed in the reconciliation. Assembly does not claim that the exposed preparer was blind or that the fresh validator read every original filing unredacted. The reviewed lower orders, selected original passages, objective extracts and enacted text support all facts used; an unread source portion supplies no litigant default or negative fact. No additional reconstruction is adopted.
 
-Assembly tested the approved core and named fallback component, all four parts' exact joins, the distinct six/three regime and seven/two reversal coalitions, the nine conditional-threshold joins, the five-Justice transition rationale, the claim map, retained temporal boundaries and bounded remedy. The exact initial labels, eleven public blocks, internal/public holding identity and 350-word explanation ceiling are checked before writing. Actual earlier opinion tables through Beck, including earlier same-Run Records, supply the fresh count; no reported tally was used. No Git operation, public render or whole-term validation is claimed.
+Assembly tested the approved core and named fallback component, all four parts' exact joins, the distinct six/three regime and seven/two reversal coalitions, the nine conditional-threshold joins, the five-Justice transition rationale, the claim map, retained temporal boundaries and bounded remedy. The exact initial labels, eleven public blocks, internal/public holding identity and 350-word explanation ceiling are checked before writing. Actual earlier opinion tables through Beck, including earlier same-Run Records, supply the fresh count; no reported tally was used. No public render or whole-term validation is claimed.
 
 ## Public Projection
 

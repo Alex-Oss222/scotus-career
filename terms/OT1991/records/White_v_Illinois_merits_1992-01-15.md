@@ -20,11 +20,11 @@ Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas parti
 
 ## Stone — approved control and revalidation
 
-The user expressly approved every Section II version 1 position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
+The user expressly approved every Section II position in OT_1991CHUNK4.md for this Run, superseding the runtime's obsolete proposed/unapproved labels. The runtime Section II text was mechanically checked against the combined brief without supplying the combined brief to substantive runtime analysis. No fixed judgment, remedy, burden, condition, or reservation was changed. No substantive narrowing or additional fallback was assumed.
 
 Stone affirms solely on the approved no-universal-prerequisite ground, authors the Court's exception-based opinion and its rejection of the government's narrow formal-affidavit argument, and adopts no later testimonial or primary-purpose test. The opinion preserves his fixed premise that disputed exception foundations cannot be made true by a label. No broader harmlessness or state-evidence ruling is attributed to him.
 
-**Source:** `../briefs/OT_1991CHUNK4.md`, Section II, version 1 for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
+**Source:** `../briefs/OT_1991CHUNK4.md`, Section II for this case; mechanically matching `../runtime/OT_1991CHUNK4_STONE.md`. The current user instruction supplies approval. Compatible authorship represents the approved grounds directly; no unsupported partial join or implicit substantive-narrowing permission is used.
 
 ## Public action, judgment, and opinions
 

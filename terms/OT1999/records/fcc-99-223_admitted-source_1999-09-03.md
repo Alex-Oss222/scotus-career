@@ -1,7 +1,7 @@
 **Case and dockets:** FCC 99-223, CC Docket 96-115; telecommunications CPNI reconsideration.
 **Event and date:** Agency release, 1999-09-03, following adoption August 16; publication October 1, 1999, 64 FR 53242–53264, with separately conditioned rule effectiveness.
 **Result:** Noncase-law source admitted within its exact scope and timing; no Court action or vote.
-**Version / lineage:** Original source admission during OT1999 chunk 2; earlier-dated chronology insertion with no change to completed adjudications. Repository verification and commit remain for the operator.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and scope
 
@@ -63,7 +63,7 @@ This source was identified during chunk 2 preparation after the twelve chunk 1 C
 
 ## Validation
 
-The full official publication is saved. Validation read the source identification, affirmative-consent provision, operative changes and ordering clauses; it does not certify full reading of every explanatory paragraph. No date-eligible later effective-date announcement is admitted. Review of the original approval determination may proceed without deciding implementation of each collateral amended rule, and any remedy must preserve that boundary. Research cutoff: February 7, 2000. No later judicial or administrative development supplies an in-world result. This Record is excluded from Court opinion-assignment counts and the Court-event Render Input. No Git operation was performed.
+The full official publication is saved. Validation read the source identification, affirmative-consent provision, operative changes and ordering clauses; it does not certify full reading of every explanatory paragraph. No date-eligible later effective-date announcement is admitted. Review of the original approval determination may proceed without deciding implementation of each collateral amended rule, and any remedy must preserve that boundary. Research cutoff: February 7, 2000. No later judicial or administrative development supplies an in-world result. This Record is excluded from Court opinion-assignment counts and the Court-event Render Input.
 
 ## Public Projection
 

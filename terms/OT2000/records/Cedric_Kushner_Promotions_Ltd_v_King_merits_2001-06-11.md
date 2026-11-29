@@ -1,7 +1,7 @@
 **Case and dockets:** Cedric Kushner Promotions, Ltd. v. King; No. 00-549; 533 U.S. 158.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000.
 **Result:** Reverse the Second Circuit’s distinctness dismissal and remand, 9–0; no final liability or monetary relief.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, Sources, and Entering Law
 

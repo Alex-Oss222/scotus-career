@@ -1,7 +1,7 @@
 **Case and dockets:** Liteky v. United States; No. 92-6921.
 **Event and date:** Merits decision; 1994-03-07; October Term 1993, chunk 3.
 **Result:** Eleventh Circuit affirmed, 9–0; ordinary objective §455(a) appearance rule controls by five votes; four concur in the judgment.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication. Assembled from OT_1993CHUNK3_RECONCILED_LT_FINAL, which resolves the earlier Liteky source-completeness stop; original freezes remain intact. No Git commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and entering law
 
@@ -119,7 +119,7 @@ The complete official Liteky report was read in assembly, including both histori
 
 The authoritative assembly handoff is freeze/OT_1993CHUNK3_RECONCILED_LT_FINAL.md, with its validation; COMMITMENTS_LT_REFRESH and both neutral supplements preserve the clean refresh. The earlier COMMITMENTS_A and RECONCILED_A remain historical stage artifacts, not operative final application determinations. No excluded Stone material entered those clean stages through this assembly. General prior model knowledge is not claimed erased.
 
-This new record is durable at records/Liteky_v_United_States_merits_1994-03-07.md. The assembly checks and exact vote data are in freeze/OT_1993CHUNK3_ASSEMBLY_LT_VALIDATION.md and freeze/OT_1993CHUNK3_ASSEMBLY_LT_VOTES.json. Local record validation is complete as recorded there; coordinated workspace publication, Render Input generation and whole-term validation remain the operator's next stage. No Git operation or commitment to the coordinated Current Term State is claimed by this isolated assembly.
+This new record is durable at records/Liteky_v_United_States_merits_1994-03-07.md. The assembly checks and exact vote data are in freeze/OT_1993CHUNK3_ASSEMBLY_LT_VALIDATION.md and freeze/OT_1993CHUNK3_ASSEMBLY_LT_VOTES.json. Local record validation is complete as recorded there; coordinated workspace publication, Render Input generation and whole-term validation remain the operator's next stage. No commitment to the coordinated Current Term State is claimed by this isolated assembly.
 
 ## Public Projection
 

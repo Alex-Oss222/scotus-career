@@ -1,7 +1,7 @@
 **Case and dockets:** Solid Waste Agency of Northern Cook County v. U.S. Army Corps of Engineers, No. 99-1178.
 **Event and date:** Merits decision; 2001-01-09; argued October 31, 2000; October Term 2000, chunk 2.
 **Result:** Reverse and remand, 5–4, on confined statutory exclusion of this sole migratory-bird jurisdictional ground; Commerce question not reached.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

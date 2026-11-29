@@ -1,7 +1,7 @@
 **Case and dockets:** Strout v. Albanese; review of 178 F.3d 57 (1st Cir. 1999)
 **Event and date:** Merits decision; 2000-02-28; October Term 1999.
 **Result:** Affirmed as applied to integrated devotional tuition; 6–3.
-**Version / lineage:** Original decision. No prior adjudication is replaced. Repository commitment is reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK3.
 
@@ -183,7 +183,7 @@ S1 permits Maine to refuse purchase of the integrated devotional instructional f
 
 The input handoffs are the frozen later neutral, source facts, neutral excerpts, readiness and law supplement; LATER_COMMITMENTS and LATER_RECONCILED retain their distinct stages. Their original modeled and reconciled positions are copied above by script, not independently rewritten. Source review uses the saved primary statutory appendix and verified complete-file control receipt at its recorded scope. The merits research cutoff is February 28, 2000; no later external event is admitted. The approved Strout calendar is a scheduling premise, not a recovered historical Supreme Court event; it creates no new litigant concession or waiver.
 
-Assembly checked the granted questions, route, nine-person participation and threshold, operative statutory qualifications, Stone's two stated issues, the six/three judgment and proposition sets, remedy limits, all published separate positions, and absence of future-law reasoning. The writer independently verifies the fresh assignment count and pool against actual earlier opinion tables, and the eleven public blocks. No Git command is used; repository history and commit-hash existence remain reserved to the operator. Final chunk checks are recorded in the chunk validation receipt.
+Assembly checked the granted questions, route, nine-person participation and threshold, operative statutory qualifications, Stone's two stated issues, the six/three judgment and proposition sets, remedy limits, all published separate positions, and absence of future-law reasoning. The writer independently verifies the fresh assignment count and pool against actual earlier opinion tables, and the eleven public blocks. Final chunk checks are recorded in the chunk validation receipt.
 
 The Strout draft review in freeze/OT_1999CHUNK3_STROUT_DRAFT_REVIEW.md was resolved before writing: the transferring-student trigger, previous-year assessment average, incorporation and reporting terms, receiving-school alternatives, and full granted-question scope are supplied in the final public statutory account. Final form, all joins, and the fresh count were checked before this Record was written. The Record is durably preserved at records/strout-v-albanese_merits_2000-02-28.md and enters Current Term State effective 2000-02-28; repository commitment remains pending.
 

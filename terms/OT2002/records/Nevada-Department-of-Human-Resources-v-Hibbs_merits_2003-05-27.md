@@ -1,7 +1,7 @@
 **Case and dockets:** Nevada Department of Human Resources v. Hibbs; No. 01-1368.
 **Event and date:** Merits decision; 2003-05-27.
 **Result:** Immunity rejection affirmed, 6–3; Article I and Section 5 each independently supported by five different direct joins.
-**Version / lineage:** Initial assembly draft derived from the approved immutable chunk brief, regenerated scoped Stone handoff, and frozen reconciled non-Stone handoff. No earlier completed adjudication is replaced. Filesystem handoffs were durably written and checked; this context performed no repository commitment. Assignment and publication remain the root operator's serial steps.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

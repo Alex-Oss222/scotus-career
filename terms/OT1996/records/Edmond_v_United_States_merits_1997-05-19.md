@@ -1,7 +1,7 @@
 **Case and dockets:** Edmond v. United States; No. 96-262, including Lazenby, Leaver, Leonard, Nichols and Venable under Rule 12.4.
 **Event and date:** Merits decision — 1997-05-19; October Term 1996, chunk 8.
 **Result:** Affirm every one of the six military appellate judgments, 9–0; eight join the common classification rationale, Souter concurs on a distinct ground.
-**Version / lineage:** Initial decision; supersedes no completed adjudication. Durable file handoff under the user's no-Git instruction; no Git commit or hash verification is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -29,7 +29,7 @@ Preintegration drafting refinement: the saved Article 67(c) scope and minimum is
 
 Research cutoff May 19, 1997. The frozen packet supplies the Secretary's actual appointments and military judgments; exact statutory copies establish the authority, assignments, functions and legal review. The reconciliation fully verified the historical Court and Souter writings, then preserved his distinct sufficiency rationale. No same-case opinion is treated as prior law, no historical author is imported and no post-event event is assumed. No material Associate historical departure is claimed: the eight affirmances and Souter distinction remain supported.
 
-Checks completed: six named petitioners each receive nine affirmance votes; nine statutory joins, eight common classification joins and one separate classification ground reconcile; Article 67 death/JAG/petition-and-good-cause classes and matters-of-law limit remain explicit; no defect remedy is awarded after validation. Both explanations are below 350 words and the exact holdings are repeated below. Durable file written October 13, 2026; root workspace and term-check integration remain pending. No Git verification is claimed.
+Checks completed: six named petitioners each receive nine affirmance votes; nine statutory joins, eight common classification joins and one separate classification ground reconcile; Article 67 death/JAG/petition-and-good-cause classes and matters-of-law limit remain explicit; no defect remedy is awarded after validation. Both explanations are below 350 words and the exact holdings are repeated below. Durable file written October 13, 2026; root workspace and term-check integration remain pending.
 
 ## Controlling holdings
 

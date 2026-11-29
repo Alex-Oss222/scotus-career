@@ -15,7 +15,7 @@
 
 ## Stone
 
-- Section II version 1 is approved. Stone votes to reverse and remand and joins Stevens's Court opinion.
+- Section II is approved. Stone votes to reverse and remand and joins Stevens's Court opinion.
 - Fixed limits: long-term payments are eligible, not presumed ordinary; the Bank retains its statutory burden; the Court does not exempt all interest or commitment fees or decide appellate challenges the categorical ruling bypassed.
 - Compatible full join; no substantive discretion used.
 

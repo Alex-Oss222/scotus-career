@@ -1,7 +1,7 @@
 **Case and dockets:** Martinez v. Bush; lower Nos. 02-20244-CIV-JORDAN and 02-10028-CIV-JORDAN
 **Event and date:** Merits decision; 2004-04-29; October Term 2003, chunk 5, inventory case 71.
 **Result:** Intentional-racial and Section 2 judgments affirmed9–0; congressional and House partisan judgments vacated and remanded5–4; Senate partisan judgment affirmed8–1; independent automatic theories rejected9–0.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

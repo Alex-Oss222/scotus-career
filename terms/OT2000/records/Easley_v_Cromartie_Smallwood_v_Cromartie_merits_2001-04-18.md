@@ -1,7 +1,7 @@
 **Case and dockets:** Easley v. Cromartie / Smallwood v. Cromartie, Nos. 99-1864 and 99-1865; 532 U.S. 234.
 **Event and date:** Merits decision; 2001-04-18; October Term 2000, chunk 4.
 **Result:** Both judgments vacated and remanded; nine support immediate vacatur, while the actual-law mandate has five votes against four supporting a different constitutional rule and remand.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

@@ -21,7 +21,7 @@ No separate writing performs additional legal work in this opinion. The common o
 
 ## Assignment statement
 
-The fixed form is one signed plenary lead. The Chief is a member of the tentative judgment coalition and directly supports the whole opinion, so Chief Justice Stone-Zsela assigns. The following counts were independently checked against the actual earlier Records' Public Projection opinion tables, with the no-Git counting helper as a cross-check; no prior assignment tally supplies a count.
+The fixed form is one signed plenary lead. The Chief is a member of the tentative judgment coalition and directly supports the whole opinion, so Chief Justice Stone-Zsela assigns. The following counts were independently checked against the actual earlier Records' Public Projection opinion tables, with the counting helper as a cross-check; no prior assignment tally supplies a count.
 
 | Justice | Signed plenary leads before assignment | Eligible for entire lead | In balance pool |
 |---|---:|---|---|
@@ -71,7 +71,7 @@ Authoritative inputs are `freeze/MARQUEZ_NEUTRAL.md`, `freeze/MARQUEZ_NEUTRAL_SU
 
 This assembly context earlier encountered the historical Marquez disposition, rationale and lineup during source retrieval and immediately ceased Marquez modeling without producing commitments. A fresh neutral validator then checked the sanitized objective procedural extract; a separate clean model froze the replacement commitments before historical reconciliation. This Record relies on those clean frozen commitments and preserves the original exposure receipt. It does not claim that the source extractor or this assembly context was blind. Reconciliation verified all historical writings, retained the eight Associates' full substantive joins, and identified no material departure. Historical authorship does not determine the assignment.
 
-The source basis for lower procedure is the controlled published account of the September 1997 proceedings, validated under Engine §14.2. The complete Ninth Circuit opinion, original petition, merits briefs and transcript are not claimed recovered. The source specifically supports the unaddressed Beck-notice claim; no extra General Motors-notice judgment is inferred. No reconstruction premise, litigant default, new filing or new record-production order is adopted. No Git operation has been used.
+The source basis for lower procedure is the controlled published account of the September 1997 proceedings, validated under Engine §14.2. The complete Ninth Circuit opinion, original petition, merits briefs and transcript are not claimed recovered. The source specifically supports the unaddressed Beck-notice claim; no extra General Motors-notice judgment is inferred. No reconstruction premise, litigant default, new filing or new record-production order is adopted.
 
 ## Controlling holdings
 

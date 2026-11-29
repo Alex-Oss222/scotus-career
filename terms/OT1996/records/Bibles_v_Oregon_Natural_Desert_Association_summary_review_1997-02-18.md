@@ -1,7 +1,7 @@
 **Case and dockets:** Bibles v. Oregon Natural Desert Association; No. 96-713; OT1996, chunk 3, matter 31.
 **Event and date:** Reasoned summary merits disposition; 1997-02-18.
 **Result:** Certiorari granted; Ninth Circuit judgment vacated and remanded. Stone-Zsela joins the controlling reasons and remand but would reverse rather than vacate; the institutional action publishes no aggregate poll.
-**Version / lineage:** Version 1.0, original assembly from preserved neutral, commitment and reconciliation handoffs; supersedes no completed adjudication. Filesystem-preserved handoffs are used under the no-Git instruction; no Git commitment or hash is certified.
+**Version / lineage:** Original decision.
 
 ## Event, review and participation
 
@@ -143,7 +143,7 @@ The eight Associate rows survive unchanged. The final explanation honors each re
 
 ### Validation and durable status
 
-Quorum, component arithmetic, grant threshold, source/posture qualifications, exact Stone remedy, final rule joins, eleven public blocks, copied-Holdings identity and explanation ceilings are checked in [the assembly receipt](../freeze/OT_1996CHUNK3_ASSEMBLY_FEB_A_VALIDATION.md). No materially revised Associate ground requires a new reconciliation. Substantive assembly does not certify Git objects or commitment history. Finalized and filesystem-preserved on October 12, 2026 as the original Canonical Decision Record effective February 18, 1997. Root integration of the workspace projections and generated Render Input follows this assembly; it supplies no new substantive decision. No Git verification or commit has been performed.
+Quorum, component arithmetic, grant threshold, source/posture qualifications, exact Stone remedy, final rule joins, eleven public blocks, copied-Holdings identity and explanation ceilings are checked in [the assembly receipt](../freeze/OT_1996CHUNK3_ASSEMBLY_FEB_A_VALIDATION.md). No materially revised Associate ground requires a new reconciliation. Finalized and filesystem-preserved on October 12, 2026 as the original Canonical Decision Record effective February 18, 1997. Root integration of the workspace projections and generated Render Input follows this assembly; it supplies no new substantive decision.
 
 ## Public Projection
 

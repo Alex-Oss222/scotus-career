@@ -3,7 +3,7 @@
 **Public action:** Vacated and remanded, 6–3 in the judgment.
 
 **Natural key:** October Term 1992; No.91-1826; merits disposition; 1993-06-18.
-**Lineage:** Original chunk 9 event record; no superseded decision or correction commit. Written September 17, 2026 without a Git commit.
+**Lineage:** Original chunk 9 event record; no superseded decision or correction. Written September 17, 2026.
 **Mode:** Single-conversation fallback. True blindness was unavailable. Provisional commitments were frozen in tmp/ot1992-chunk9/provisional.md before the comparator; reconciliation was frozen before substantive Stone intake. Concrete Pipe’s historical syllabus appeared in a neutral-stage search; the exposure is disclosed, not described as cured by ignoring it. A preliminary Stone-file read exposed only caption/status/version, not substantive positions.
 
 ## Event, chronology and neutral record
@@ -28,7 +28,7 @@ Stone-Zsela, White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thom
 
 ## Stone — controlling source and final compatibility
 
-The current user direction to Run this chunk approves use of the supplied v1.1 supplement under Engine §4. The case-specific core is reproduced below as input, not as a holding. Its event-date conditions were compared with the actual entering snapshot. No standing fallback is used: every material component is expressly addressed. No Master or character file was used as authority.
+The current user direction to Run this chunk approves use of the supplied supplement under Engine §4. The case-specific core is reproduced below as input, not as a holding. Its event-date conditions were compared with the actual entering snapshot. No standing fallback is used: every material component is expressly addressed. No Master or character file was used as authority.
 
 **Listed docket:** 91-1826. **Event:** 1993-06-18.
 
@@ -36,8 +36,6 @@ The current user direction to Run this chunk approves use of the supplied v1.1 s
 
 #### A. STATUS
 
-**Version:** v1.1 — user-directed implementation of the completed jurisprudence review.  
-**Approval Status:** USER-DIRECTED REVIEWED REVISION. The user requested implementation of the completed review. This text states Stone's proposed simulated disposition and reasoning; it is not a rendered decision, an entered holding, or a claim of earlier case-specific approval.  
 **Approval Date or Turn:** Current request to make the necessary changes following the completed review.  
 **Current-Through Baseline:** The sources and cutoff in Section I, subject to actual event-date revalidation.  
 **Conditions:** Subject to the event-date, source-state, preserved-scope, and record conditions in Section I. Incorporate materially relevant actual simulated law effective before the event and revalidate material changes before adjudication. Any conditional reasoning below is a proposal within those limits; this revision enters no simulated holding.

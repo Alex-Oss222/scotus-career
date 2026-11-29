@@ -1,7 +1,7 @@
 **Case and dockets:** In re Anderson, No. 93-8312.
 **Event and date:** 1994-05-02; Rule 39 fee and prospective-control order; October Term 1993, chunk 4.
 **Result:** Current fee motion granted and new prospective extraordinary-writ condition declined, each 9–0; underlying writ remains pending.
-**Version / lineage:** Initial canonical assembly; supersedes no completed adjudication. Durable handoffs and this Record are saved for operator review. No Git command or commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

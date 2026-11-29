@@ -1,7 +1,7 @@
 **Case and dockets:** Drummond ex rel. Drummond v. City of Anaheim; judgment below, 343 F.3d 1052 (9th Cir. 2003).
 **Event and date:** Merits; 2004-06-17; October Term 2003.
 **Result:** Affirmed, 9–0, with the individual, municipal and state-law branches returning for further proceedings.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

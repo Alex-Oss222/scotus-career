@@ -1,7 +1,7 @@
 **Case and dockets:** Illinois v. McArthur, No. 99-1132.
 **Event and date:** Merits decision; 2001-02-20; argued November 1, 2000; October Term 2000, chunk 2.
 **Result:** Reverse suppression on the temporary-restraint ground and remand, 7–2; Stevens first prefers dismissal as improvidently granted.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

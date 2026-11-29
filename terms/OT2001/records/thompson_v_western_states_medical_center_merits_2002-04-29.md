@@ -1,7 +1,7 @@
 **Case and dockets:** Thompson v. Western States Medical Center; No. 01-344.
 **Event and date:** Merits decision; 2002-04-29.
 **Result:** Affirmed, 6–3; complete ordinary reasonable-fit rationale, with consumer-limited dissent and physician-directed reservation.
-**Version / lineage:** Original adjudication for OT2001 inventory 61, chunk 4; no prior completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, record and research boundary
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Wallis v. Spencer; Ninth Circuit No. 97-55579, 202 F.3d 1126; no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-04-02; October Term 2000, chunk 4.
 **Result:** Affirmed in part, vacated in part and remanded, 9–0; Stevens for the Court; Stone-Zsela concurs in part and in the judgment.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

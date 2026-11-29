@@ -1,7 +1,7 @@
 **Case and dockets:** Nebraska Department of Revenue v. Loewenstein; No. 93-823.
 **Event and date:** Merits decision; 1994-12-12; October Term 1994, chunk 1.
 **Result:** The Nebraska Supreme Court is reversed as to Revenue Ruling 22-85-1, and the case is remanded, 9-0. The challenged tax on this repo income is permissible on the grounds presented.
-**Version / lineage:** First event record; no earlier Canonical Decision Record superseded. Validated event preserved in its own file. Repository verification and Git commitment are reserved to the operator; no Git operation is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and review channel
 
@@ -116,7 +116,7 @@ Research cutoff: immediately before 1994-12-12; no later external event or follo
 
 Assembly source draft: `tmp/ot1994-chunk1/assembly_c/Nebraska_Department_of_Revenue_v_Loewenstein_merits_1994-12-12.md`. Preserved natural-key Record: `terms/OT1994/records/Nebraska_Department_of_Revenue_v_Loewenstein_merits_1994-12-12.md`. The substantive inputs were preserved before Stone exposure in `OT_1994CHUNK1_RECONCILED_C_FINAL.md` and `OT_1994CHUNK1_RECONCILED_C_CHRONOLOGY.md`; the latter closes the earlier-law condition. Root's other-earlier-matter material-premise review found no additional affected issue. Assembly has changed no non-Stone commitment and invents no circulation history.
 
-**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md). Git history and commit checks are not performed under the user instruction.
+**Validation status:** Event-level legal and clerical review completed before preservation: approved Stone scope, frozen non-Stone compatibility, participation, judgment and proposition coalitions, assignment, source limits, operative remedy, chronology and Public Projection were checked. The controlling explanation length and eleven-block interface were checked mechanically. No unresolved blocker prevents this bounded decision. This Record is preserved and available to continuation contexts; it governs current-term state from its effective date, subject to the common baseline for uncoordinated same-day events. Aggregate runtime, projection, inventory and protected-file checks are reported in [chunk validation](../freeze/OT_1994CHUNK1_VALIDATION.md).
 
 ## Public Projection
 

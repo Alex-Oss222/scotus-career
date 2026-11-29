@@ -1,7 +1,7 @@
 **Case and dockets:** Lockheed Corp. v. Spink, No. 95-809, 517 U.S. 882.
 **Event and date:** Argued merits decision, 1996-06-10; October Term 1995.
 **Result:** Reversed in the reviewed adverse portions and remanded, 9–0 overall. Seven decide the release-conditioned benefit-payment question; Souter and Breyer reserve it. Eight join the OBRA rationale; Stone joins that disposition only.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 Spink neutral, independent and reconciled freezes and the approved Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; operator repository verification and commit remain pending. Presentation-only normalization before final Run release is documented in the [form-repair receipt](../freeze/OT_1995CHUNK8_PUBLIC_FORM_REPAIRS.md); no adjudicative proposition changed.
+**Version / lineage:** Original decision.
 
 ## Record, scope and entering law
 
@@ -54,7 +54,7 @@ Breyer and Souter's published reservation remains useful continuity on prudentia
 
 The neutral receipt identifies the complete lower opinion and official ERISA/OBRA text, including section 9204 at 100 Stat.1979–1980. The modeler checked the full lower opinion and the cited statutory terms; reconciliation independently checked the lower decree, alternatives and fee basis. The complete [historical comparator](../freeze/OT_1995CHUNK8_A_COMPARATOR_VERIFIED.md) includes all writings and notes. No full original release instrument or original Supreme Court brief set is certified as read; the bounded statutory disposition requires no unreported term or fact.
 
-Research cutoff is immediately before June 10, 1996, using the complete June 3 entering state. Assembly checked nine-person arithmetic, proposition-level joins, both fallback uses, capacities and distinct claims, the actual mixed decree, all operative transitions and remand limits. Final term-wide deterministic validation and operator repository verification remain separate; no Git command, commit or public Render is claimed.
+Research cutoff is immediately before June 10, 1996, using the complete June 3 entering state. Assembly checked nine-person arithmetic, proposition-level joins, both fallback uses, capacities and distinct claims, the actual mixed decree, all operative transitions and remand limits. Final term-wide deterministic validation and operator repository verification remain separate; no public Render is claimed.
 
 ## Public Projection
 

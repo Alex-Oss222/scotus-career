@@ -1,7 +1,7 @@
 **Case and dockets:** Flippo v. West Virginia; No. 98-8770; Fayette County Circuit Court indictment No. 96-F-119
 **Event and date:** Summary merits disposition, 1999-10-18; October Term 1999, chunk 1.
 **Result:** Certiorari granted; reversed and remanded, 9–0.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -47,7 +47,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 Material factual and procedural support: the frozen neutral Flippo packet, Fayette County suppression order dated May 28, 1997, and state discretionary denial identified there. The final reconciliation verifies the published record at 528 U.S. 11 as source evidence, not as the authority for this Court's vote. No original filing is represented as independently read by assembly. The frozen neutral validation confirms the bounded remand path.
 
-Research cutoff: 1999-10-18. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 1999-10-18. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

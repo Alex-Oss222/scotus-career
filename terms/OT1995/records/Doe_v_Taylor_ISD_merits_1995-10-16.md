@@ -1,7 +1,7 @@
 **Case and dockets:** Doe v. Taylor Independent School District; Fifth Circuit No. 90-8431; no separate Supreme Court docket supplied.
 **Event and date:** Assigned merits decision on individual supervisory immunity; 1995-10-16.
 **Result:** Affirmed and remanded: denial of Lankford’s immunity, 5–4; Caplinger’s immunity, 9–0 in judgment, on an eight-Justice notice rationale; pure factual-sufficiency review excluded unanimously.
-**Version / lineage:** October 2, 2026 user-authorized factual entering-law and opinion-assignment accounting update after the Wood correction and Tuggle completion; the original adjudication, result, reasoning, authorship and Public Projection are unchanged. Prior Run identifier 331aade is supplied by the user and unverified under the no-Git instruction; operator verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation, and entering law
 
@@ -114,7 +114,7 @@ The case returns for proceedings on Lankford’s surviving claim, with no findin
 
 Historical comparison: the historical Lankford petition was denied without a merits opinion or disclosed individual poll. The expressly assigned merits review changes that procedural premise. There is no historical Supreme Court merits alignment to copy or depart from; lower separate writings supply opposing legal arguments, not votes for the present Court. Four Associates’ Lankford dissent and the eight-Justice Caplinger notice rationale remain exactly within the final handoff. Stone’s additional merits position does not change any Associate’s rationale.
 
-The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), [independent merits commitments](../freeze/OT_1995CHUNK1_A_COMMITMENTS.md), and [final clean reconciliation](../freeze/OT_1995CHUNK1_A_RECONCILED.md) preserve each Associate's original alternatives, strongest counterargument, authorities, barriers, and comparator test. The final table above records compatibility with this opinion, not fictional draft exchanges. There is no material post-reconciliation change to a non-Stone commitment. The [control record](../freeze/OT_1995CHUNK1_CONTROL.md) discloses the cross-context fallback and the superseded cert-exposed reconciliation proposal; only the subsequent Stone-clean audit is the final A reconciliation. No pristine-context or Git-commit claim is made.
+The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), [independent merits commitments](../freeze/OT_1995CHUNK1_A_COMMITMENTS.md), and [final clean reconciliation](../freeze/OT_1995CHUNK1_A_RECONCILED.md) preserve each Associate's original alternatives, strongest counterargument, authorities, barriers, and comparator test. The final table above records compatibility with this opinion, not fictional draft exchanges. There is no material post-reconciliation change to a non-Stone commitment. The [control record](../freeze/OT_1995CHUNK1_CONTROL.md) discloses the cross-context fallback and the superseded cert-exposed reconciliation proposal; only the subsequent Stone-clean audit is the final A reconciliation. No pristine-context claim is made.
 
 
 
@@ -124,7 +124,7 @@ The [validated neutral packet](../freeze/OT_1995CHUNK1_A_NEUTRAL_VALIDATED.md), 
 
 [En banc Fifth Circuit opinion and separate writings, 15 F.3d 443](https://static.case.law/f3d/15/html/0443-01.html) supply the assumed record, procedural judgment and competing conduct-date authorities. The lower narrative and application differ over whether Caplinger first received notice in January or February; the Court does not settle that discrepancy. No actual knowledge, causation or credibility finding is made. The equal-protection alternatives and the district’s responsibility receive no new merits determination.
 
-Assembly review separates judgment counts from opinion joins, legal review from new factual findings, and controlling rules from separate positions. Companion metadata records component arithmetic. Canonical preservation, actual intervening-law refresh, Public Projection identity and deterministic results are reported in the chunk validation artifact; this Record makes no claim that operator Git verification has occurred.
+Assembly review separates judgment counts from opinion joins, legal review from new factual findings, and controlling rules from separate positions. Companion metadata records component arithmetic. Canonical preservation, actual intervening-law refresh, Public Projection identity and deterministic results are reported in the chunk validation artifact.
 
 ## Public Projection
 

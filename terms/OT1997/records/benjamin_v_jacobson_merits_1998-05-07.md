@@ -66,7 +66,7 @@ Research cutoff: May 7, 1998. The complete Second Circuit opinion and notes were
 
 This disposition enters Gavin's later baseline only through its public projection. It creates no institutional change or new Supreme Court return. The record-specific proof obligation does not contradict Rouse's rejection of a speculative new inquiry. All published noncontrolling content is the identified judgment-only relationship; no additional separate theory is published.
 
-The fixed Stone core, all eight frozen commitments, quorum, component vote and join arithmetic, form-before-count sequence, author eligibility and pool, complete remedial qualifications, source cutoff, and eleven-block interface were checked in assembly. Each controlling explanation is below the ordinary 350-word ceiling. The Record is durably written for continuation; final chunk integration and non-Git deterministic validation are recorded in the chunk validation receipt. Git verification and repository commit are reserved to the operator under the task instruction.
+The fixed Stone core, all eight frozen commitments, quorum, component vote and join arithmetic, form-before-count sequence, author eligibility and pool, complete remedial qualifications, source cutoff, and eleven-block interface were checked in assembly. Each controlling explanation is below the ordinary 350-word ceiling. The Record is durably written for continuation; final chunk integration and deterministic validation are recorded in the chunk validation receipt.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Carmell v. Texas; No. 98-7540.
 **Event and date:** Plenary merits decision; 2000-05-01; October Term 1999.
 **Result:** Reverse the judgment concerning counts 7–10 and remand under former Article 38.07, 6–3; the State's preserved corroboration contention remains for the existing record, and the eleven other counts remain undisturbed.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. No Git-history verification was performed in this assembly context.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -58,7 +58,7 @@ Published noncontrolling position: O'Connor, joined by Kennedy and Ginsburg, wou
 
 Research cutoff: immediately before May 1, 2000, for law and directly connected events. The official reported recitation, 529 U.S. 513, 516–521 and notes 1–4, and its Cornell reproduction support the objective record only. The neutral packet's saved pre-divergence sources support Calder, Collins, Hopt and Thompson. Original trial papers, petitions and briefs are not represented as read here. No later event, new factual premise or independent source discovery enters this decision.
 
-Validation: exact Stone core, question scope, former and amended conditions, participation, vote/join arithmetic, assignment pool, no-new-proof remedy and unchanged frozen Associate commitments have been reviewed. The [assembly validation](../freeze/OT_1999CHUNK6_CARMELL_ASSEMBLY_VALIDATION.md) records the deterministic checks. This initial Record is durably written to `records/carmell-v-texas_merits_2000-05-01.md`; chunk workspace integration and generated Render Input validation remain the operator's subsequent steps. No Git-history check or completed chunk certification is claimed.
+Validation: exact Stone core, question scope, former and amended conditions, participation, vote/join arithmetic, assignment pool, no-new-proof remedy and unchanged frozen Associate commitments have been reviewed. The [assembly validation](../freeze/OT_1999CHUNK6_CARMELL_ASSEMBLY_VALIDATION.md) records the deterministic checks. This initial Record is durably written to `records/carmell-v-texas_merits_2000-05-01.md`; chunk workspace integration and generated Render Input validation remain the operator's subsequent steps. No completed chunk certification is claimed.
 
 ## Public Projection
 

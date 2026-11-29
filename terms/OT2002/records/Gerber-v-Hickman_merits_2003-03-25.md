@@ -1,7 +1,7 @@
 **Case and dockets:** Gerber v. Hickman; Ninth Circuit No. 00-16494; district No. CV-99-01315-FCD; judgment below, 291 F.3d 617 (en banc).
 **Event and date:** Merits decision; 2003-03-25; October Term 2002, chunk 7.
 **Result:** Vacated and remanded on the preserved federal procreative-liberty claim, 7–2; ungranted rulings undisturbed.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

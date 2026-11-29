@@ -1,7 +1,7 @@
 **Case and dockets:** United Food & Commercial Workers Union Local 751 v. Brown Group, Inc.; No. 95-340; Eighth Circuit judgment reported at 50 F.3d 1426. Historical reporter locator: 517 U.S. 544.
 **Event and date:** Argued merits decision, 1996-05-13; October Term 1995; argued 1996-02-20.
 **Result:** Reverse the categorical representational-standing dismissal and remand, 9–0. WARN authorizes the representative action and displaces Hunt's prudential third condition; constitutional standing and independent substantive and procedural requirements remain.
-**Version / lineage:** Initial Canonical Decision Record for this event. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Authorized inputs, scope and entering law
 

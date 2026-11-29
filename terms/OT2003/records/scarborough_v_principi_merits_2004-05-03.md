@@ -1,7 +1,7 @@
 **Case and dockets:** Scarborough v. Principi, No. 02-1657; 541 U.S. 401
 **Event and date:** Merits decision; 2004-05-03; October Term 2003, chunk 6, inventory case 74.
 **Result:** Reversed and remanded, 7–2.
-**Version / lineage:** Original adjudication. This durable Record supersedes no prior decision in this matter; no repository commit is represented.
+**Version / lineage:** Original decision.
 
 ## Event, reach and chronology
 

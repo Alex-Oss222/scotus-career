@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Myers; review of Seventh Circuit No. 94-1912, 46 F.3d 668. No separate Supreme Court docket is supplied.
 **Event and date:** Merits decision, 1996-06-11; October Term 1995.
 **Result:** Vacated insofar as the judgment sustains denial of the preserved suppression claim and the dependent conviction affirmance on the no-search premise, and remanded, 7–2.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 validated neutral, independent and reconciled Myers freezes and the approved current Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; repository verification and commit remain for the operator.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and supported record
 
@@ -58,7 +58,7 @@ The lower panel's emphasis on uncontained heat, passive reception and absence of
 
 The [validated neutral packet](../freeze/OT_1995CHUNK8_MYERS_NEUTRAL_VALIDATED.md) and [lower-only comparator verification](../freeze/OT_1995CHUNK8_A_COMPARATOR_VERIFIED.md#3-myers--46-f3d-668-7th-cir-february-1-1995) preserve the complete Seventh Circuit opinion and sole footnote, cross-checked through CAP and OpenJurist. The reconciliation verifies the complete actual Pinson public entry and the effective June 10 refresh. Fresh modeling and reconciliation preceded Stone exposure; source-control exposure and its separation are documented in the corresponding freezes.
 
-Research cutoff is immediately before June 11, 1996, using effective law through June 10. Assembly checked Stone compatibility, the nine-person participation and 7–2 judgment, each proposition's direct joins, exact preservation, the conditional scope of exclusionary alternatives, assignment fit and public explanation limits. The bounded remedy needs no further reconstructed premise. Final disposition of untainted sufficiency, reliance, independent source, inevitable discovery or any newly specified procedural ground would require the corresponding actual record and preservation support; none is decided here. This Record claims no Git-object check, repository commit, completed term-wide validation or public Render.
+Research cutoff is immediately before June 11, 1996, using effective law through June 10. Assembly checked Stone compatibility, the nine-person participation and 7–2 judgment, each proposition's direct joins, exact preservation, the conditional scope of exclusionary alternatives, assignment fit and public explanation limits. The bounded remedy needs no further reconstructed premise. Final disposition of untainted sufficiency, reliance, independent source, inevitable discovery or any newly specified procedural ground would require the corresponding actual record and preservation support; none is decided here. This Record claims no completed term-wide validation or public Render.
 
 ## Public Projection
 

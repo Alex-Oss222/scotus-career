@@ -1,7 +1,7 @@
 **Case and dockets:** LaVine v. Blaine School District; 257 F.3d 981; Ninth Circuit No. 00-35303; October Term 2002.
 **Event and date:** Merits decision after full merits review, 2003-04-07.
 **Result:** Affirmed in part, vacated in part, and remanded; exclusion defense judgment vacated 5–4 on fractured grounds; fitted file relief 7–2; blanket negative-documentation prohibition vacated 9–0.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 

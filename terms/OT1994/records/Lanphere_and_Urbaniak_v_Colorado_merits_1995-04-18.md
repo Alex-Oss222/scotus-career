@@ -1,7 +1,7 @@
 **Case and dockets:** Lanphere & Urbaniak v. Colorado, No. 94-38.
 **Event and date:** Merits decision, 1995-04-18; October Term 1994, chunk 4.
 **Result:** Reverse and remand, 7–2; the categorical use/access restriction fails the governing commercial-speech standard as applied.
-**Version / lineage:** Initial canonical adjudication; supersedes nothing. Preserved for operator verification and commitment; no Git command was run.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and chronology
 
@@ -165,13 +165,13 @@ The complete lower opinion, [Lanphere & Urbaniak v. Colorado, 21 F.3d 1508](http
 
 The validated neutral packet and scoped supplements establish objective source facts; frozen independent commitments and reconciliation establish the non-Stone inputs. This assembly does not claim independent full-PDF reading performed by the earlier source validators. Assignment and final compatibility are assembly inferences, not documented historical draft exchanges. No fictional conference dialogue or automatic historical authorship is supplied.
 
-The operator reviewed this complete Record against the released commitments, reconciliation and approved Stone position. Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_42_46.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. Workspace application and generated Render Input identity are documented in the chunk validation summary. Git verification and commitment remain with the user. Research cutoff is immediately before the decision’s stated effective date; later Court actions supply no earlier law.
+The operator reviewed this complete Record against the released commitments, reconciliation and approved Stone position. Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_42_46.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. Workspace application and generated Render Input identity are documented in the chunk validation summary. Research cutoff is immediately before the decision’s stated effective date; later Court actions supply no earlier law.
 
 
 
 ## Final chronology and preservation
 
-Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_42_46.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. This canonical Record was preserved only after the root review of its substantive draft and named vote and join arithmetic. Repository verification and commitment remain with the operator.
+Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_42_46.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. This canonical Record was preserved only after the root review of its substantive draft and named vote and join arithmetic.
 
 ## Public Projection
 

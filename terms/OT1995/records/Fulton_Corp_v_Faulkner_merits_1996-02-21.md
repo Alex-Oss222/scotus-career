@@ -1,7 +1,7 @@
 **Case and dockets:** Fulton Corp. v. Faulkner, No. 94-1239; 516 U.S. 325.
 **Event and date:** Merits decision, 1996-02-21; argued October 31, 1995; October Term 1995, chunk 3.
 **Result:** Reversed and remanded, 9–0. Thomas writes the unanimous Opinion of the Court. The discriminatory intangibles tax fails the compensatory-tax defense; Darnell is overruled within the stated Commerce Clause scope. Severability and lawful tax relief remain for state proceedings.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record, assembled from filesystem-frozen neutral, commitment, reconciliation and approved-position handoffs on October 2, 2026; supersedes no completed adjudication. No Git operation or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

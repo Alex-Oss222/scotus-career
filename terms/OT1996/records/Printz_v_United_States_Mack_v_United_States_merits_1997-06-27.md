@@ -1,7 +1,7 @@
 **Case and dockets:** Printz v. United States; Mack v. United States; Nos. 95-1478 and 95-1503; OT1996, chunk 13.
 **Event and date:** Plenary merits decision, 1997-06-27; argued December 3, 1996.
 **Result:** Reversed in both dockets, 5–4; Congress may not command unwilling state executive officers to administer federal regulation of private persons; declaratory relief for the officers and remand for conforming judgments; the rule's reach to purely ministerial record-processing has four joins.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, route and chronology
 
@@ -281,7 +281,7 @@ The approved neutral record, official statute, actual entering law and clean sup
 
 **Other authorized sources:** Frozen B neutral packet; its B entering-law slice and exact official Brady text; June 26 public-law delta and June 27 neutral dependency review; scoped comparator B; the complete historical verification in `OT_1996CHUNK13_BC_CONTROL_VERIFICATION.md`; and its saved primary opinions. The complete Souter primary text was directly read during the source issue, and the precise Court-opinion statutory-disposition paragraphs were checked directly. The existing control receipt covers full reading of all seven Cornell writings, every supplied footnote, and the missing final official-report page. Historical writings are comparator evidence, not prior governing law.
 
-**Boundary:** No controlled Stone supplement, separately frozen Stone certiorari position, raw brief, private Record, locked directory or Git operation entered this review. The new objective party assertions went through fresh neutral review and fresh affected modeling before this reconciliation. No new party fact is supplied below. The June 27 cases use the same earlier-law baseline; their processing order creates no dependency.
+**Boundary:** No controlled Stone supplement, separately frozen Stone certiorari position, raw brief, private Record or locked directory entered this review. The new objective party assertions went through fresh neutral review and fresh affected modeling before this reconciliation. No new party fact is supplied below. The June 27 cases use the same earlier-law baseline; their processing order creates no dependency.
 
 ## 1. Reconciliation result and component boundaries
 
@@ -428,7 +428,7 @@ This handoff is ready for the separate assembly stage. The original and replacem
 
 **Frozen baseline:** `OT_1996CHUNK13_PRINTZ_RECONCILED.md`, SHA256 `33b1cd0d584b69abaeb34657069f7fe35721e8a3187055d64fd7ef1ed7800d9a`. The original and replacement independent models and neutral files remain unchanged. Cutoff: June 27, 1997. General model knowledge is not described as erased.
 
-**Access boundary actually observed:** No controlled current position, Stone certiorari artifact, raw current-term Record, private annex, locked directory or Git operation was accessed. Lawyer's holdings and published separate positions were already mechanically copied into the authorized B entering-law slice; no linked Record was opened. Vernonia, Lawrence, Stutson and Montana were read only in the authorized P entering-law copy. Existing New York, Voting Rights Coalition, Bossier, Lambrix and other public authority already read supplies the additional Justice-specific comparisons. No new factual research or party assertion enters this audit.
+**Access boundary actually observed:** No controlled current position, Stone certiorari artifact, raw current-term Record, private annex or locked directory was accessed. Lawyer's holdings and published separate positions were already mechanically copied into the authorized B entering-law slice; no linked Record was opened. Vernonia, Lawrence, Stutson and Montana were read only in the authorized P entering-law copy. Existing New York, Voting Rights Coalition, Bossier, Lambrix and other public authority already read supplies the additional Justice-specific comparisons. No new factual research or party assertion enters this audit.
 
 ## 1. Decision and controlling conditions
 

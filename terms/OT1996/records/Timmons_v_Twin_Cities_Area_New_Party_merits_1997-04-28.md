@@ -1,7 +1,7 @@
 **Case and dockets:** Timmons v. Twin Cities Area New Party; No. 95-1608.
 **Event and date:** Merits decision, 1997-04-28; October Term 1996.
 **Result:** Affirmed, 5–4; old restriction invalid as applied to the consenting nomination; chapter 419's amendments remain effective by their terms.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 

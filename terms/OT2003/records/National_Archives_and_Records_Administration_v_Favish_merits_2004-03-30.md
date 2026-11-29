@@ -1,7 +1,7 @@
 **Case and dockets:** National Archives and Records Administration v. Favish; No. 02-954
 **Event and date:** Merits decision; 2004-03-30; October Term 2003, chunk 5, inventory case 63.
 **Result:** Reversed and remanded, 9-0; protected four-image material may be withheld, subject to mandatory segregation.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

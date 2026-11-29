@@ -1,7 +1,7 @@
 **Case and dockets:** Palazzolo v. Rhode Island, No. 99-2047; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-28; OT2000, chunk 8; argued 2001-02-26.
 **Result:** Affirm retained-use rejection of complete deprivation; reverse categorical barriers and remand, 5–4, with six direct joins to Parts I–III.
-**Version / lineage:** Initial Canonical Decision Record; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

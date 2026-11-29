@@ -1,6 +1,6 @@
 # Canonical Decision Record — Conroy v. Aniskoff
 
-October Term 1992. Effective date: 1993-03-31. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-03-31. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: 28 U.S.C. §1257 review of the state or D.C. high-court judgment
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 requires reversal and remand with military service excluded from the redemption computation, no impairment showing and no tax exemption. Revalidation confirms the equally divided state judgment and distinguishes its trial rationale. Stone joins the text, inter-section comparison, operative tolling rule and remedy. His supplement supplies no position on the broader legislative-intent debate, so no join in that discussion is attributed. No separate writing is necessary to give his identical operative ground effect. No standing fallback used.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. Approved Section II requires reversal and remand with military service excluded from the redemption computation, no impairment showing and no tax exemption. Revalidation confirms the equally divided state judgment and distinguishes its trial rationale. Stone joins the text, inter-section comparison, operative tolling rule and remedy. His supplement supplies no position on the broader legislative-intent debate, so no join in that discussion is attributed. No separate writing is necessary to give his identical operative ground effect. No standing fallback used.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

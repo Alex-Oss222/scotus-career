@@ -1,7 +1,7 @@
 **Case and dockets:** Kansas v. Colorado; No. 105, Original; 533 U.S. 1.
 **Event and date:** Merits decision on exceptions to the Third Report; 2001-06-11; argued March 19, 2001; October Term 2000, chunk 7.
 **Result:** Specified principal and crop exceptions overruled; additional interest and rate method approved; component judgments retain the Master's 1969 cutoff; calculation recommitted and original action remains open.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event and Chronology
 

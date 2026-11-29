@@ -1,7 +1,7 @@
 **Case and dockets:** Interstate Commerce Commission v. Transcon Lines; No. 93-1318; 513 U.S. 138.
 **Event and date:** Merits decision; 1995-01-10; October Term 1994, chunk 1.
 **Result:** The Ninth Circuit is reversed and the case remanded, 9-0, for implementation of an injunction confined to the admitted-unlawful loss-of-discount liquidated-damages class, with genuine scope, inclusion and amount questions beyond the concessions preserved. Ordinary unpaid freight principal and other estate receivables are excluded from the restraint.
-**Version / lineage:** First Canonical Decision Record; no completed adjudication superseded. Completes the preassembly revalidation identified in OT_1994CHUNK1_TRANSCON_REVALIDATION.md under the user's express September 28, 2026 remedy approval. Repository verification and commitment remain with the operator; no Git operation or commit hash is claimed. User-authorized nonadjudicative correction, 2026-09-30 (F06, current 17-finding audit): replaces only the identified annex, chronology, status or wording defects in place. All adjudicated judgments, votes, coalitions and remedies are preserved.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and review channel
 
@@ -141,7 +141,7 @@ No published separate writing or new noncontrolling position is created. Existin
 - The lower opinions at 9 F.3d 64 and 990 F.2d 1503 establish the lower proceedings and reproduce statutory/regulatory text. Modern retrieval is not in-world law. The Cornell primary opinion reproduction was checked in assembly only to corroborate the existing source facts and correct the Title 49 citation, without changing any neutral fact, commitment or legal ground.
 - Research cutoff: immediately before the January 10, 1995 decision. No later external consequence is admitted. Review stage, dates and public facts are source-supported; this Court's judgment, assignment and joins are assembled here, not historical facts imported into the timeline.
 
-The event is durably preserved in this Record and integrated into the four workspace projections and generated chunk Render Input on September 28, 2026. Final verification results and material tool limitations are recorded in [Transcon completion validation](../freeze/OT_1994CHUNK1_TRANSCON_COMPLETION_VALIDATION.md). Git-history and commit-reference checks remain explicitly deferred under the user's no-Git instruction; no repository commit is asserted. The other eleven adjudications and their projected event entries are preserved unchanged. No unresolved Transcon adjudicative blocker remains.
+The event is durably preserved in this Record and integrated into the four workspace projections and generated chunk Render Input on September 28, 2026. Final verification results and material tool limitations are recorded in [Transcon completion validation](../freeze/OT_1994CHUNK1_TRANSCON_COMPLETION_VALIDATION.md). The other eleven adjudications and their projected event entries are preserved unchanged. No unresolved Transcon adjudicative blocker remains.
 
 ## Public Projection
 

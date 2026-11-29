@@ -1,7 +1,7 @@
 **Case and dockets:** Florida Bar v. Went For It, Inc.; No. 94-226
 **Event and date:** Merits decision, 1995-06-21; October Term 1994, chunk 8.
 **Result:** Eleventh Circuit affirmed, 5–4, on the targeted-mail waiting period and its referral-service incorporation; injunction remains in force.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Durable file preservation pending operator Git verification and commitment; no Git command run or commit claimed. Close-audit correction 2026-09-30 (F12): empty-heading cleanup; replaces the prior wording in place without a new adjudication. Ninth-audit F03 clerical correction: completed-validation wording. Adjudication unchanged; operator verification and commitment remain deferred. October 1, 2026 audit correction (F03): audited citation symbols and missing spaces corrected; prior text replaced in place. Judgment, votes, coalitions, holdings and remedy unchanged; operator verification and commitment remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering-law validation
 
@@ -58,13 +58,13 @@ The specific waiting-period restriction and its referral incorporation cannot be
 
 Research cutoff: immediately before 1995-06-21, with historical Court opinion used only at reconciliation for the dated comparator. Source-to-fact support and precise actual full/targeted-reading limits are in the incorporated immutable handoffs; retrieval alone is not certified reading. No later external event is admitted. Both predecision merits briefs were fully read, including the exact rule appendix; the parties agreed no separate joint appendix was necessary. The study summary and public submissions are not independently authenticated survey percentages or new trial findings. McHenry’s disbarment does not moot the firm/Blakely live action.
 
-Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md). Operator Git-object verification and repository commitment remain pending and are not represented as completed.
+Record and bounded projection are durably written; coordinated arithmetic, identity, link and term checks are complete, as documented in the [chunk validation receipt](../freeze/OT_1994CHUNK8_VALIDATION.md).
 
 ## Adaptive audit annex
 
 # Historical reconciliation ? OT1994 chunk8, case93
 
-**READY; durable immutable reconciliation handoff.** No Git per user. Fresh context creation was unavailable (agent thread limit reached); the parent reused the prior neutral-preflight coordinator, which authored no operative provisional commitments and has never received Stone or the combined brief. This is a separately scoped reconciliation stage, distinct from the fresh model that generated this case's commitments. Prior source-framing exposure and clean restoration remain disclosed in PREFLIGHT.md. This context receives the frozen commitment, sanitized neutral packet, entering law and only the case's historical comparator. No assembly, authorship assignment or Stone inference is made.
+**READY; durable immutable reconciliation handoff.** Fresh context creation was unavailable (agent thread limit reached); the parent reused the prior neutral-preflight coordinator, which authored no operative provisional commitments and has never received Stone or the combined brief. This is a separately scoped reconciliation stage, distinct from the fresh model that generated this case's commitments. Prior source-framing exposure and clean restoration remain disclosed in PREFLIGHT.md. This context receives the frozen commitment, sanitized neutral packet, entering law and only the case's historical comparator. No assembly, authorship assignment or Stone inference is made.
 
 **Frozen input:** `OT_1994CHUNK8_COMMITMENTS_B93_FINAL.md`; SHA-256 `65306a33677d93c66d4aa7cbaa666deb258ff7de9917be9daa4c36746c4b87ee`. The input is preserved unchanged.
 
@@ -72,7 +72,7 @@ Record and bounded projection are durably written; coordinated arithmetic, ident
 
 # OT1994 chunk8 neutral freeze B ? case93
 
-**READY for fresh historical reconciliation.** Immutable neutral handoff; no Git per user. Eight associates only, no Stone, comparator, historical outcome, authorship or joins imported. Event cutoff June 21,1995; contemporaneous peer law excluded. Source basis: sanitized packet93; entering-law/current-neutral projection; IA94-226 petitioner merits component04 and respondent merits05 fully read, including complete rules appendix. Petition retrieved, not fully read. Both merits expressly state parties agreed petition appendix suffices, so no separate JA was prepared. No inference that unexamined sources omit a fact. No outcome exposure.
+**READY for fresh historical reconciliation.** Immutable neutral handoff. Eight associates only, no Stone, comparator, historical outcome, authorship or joins imported. Event cutoff June 21,1995; contemporaneous peer law excluded. Source basis: sanitized packet93; entering-law/current-neutral projection; IA94-226 petitioner merits component04 and respondent merits05 fully read, including complete rules appendix. Petition retrieved, not fully read. Both merits expressly state parties agreed petition appendix suffices, so no separate JA was prepared. No inference that unexamined sources omit a fact. No outcome exposure.
 
 ## Threshold and component precision
 

@@ -2,7 +2,7 @@
 
 Natural event key: El Vocero de Puerto Rico v. Puerto Rico, No.92-949, reasoned summary merits disposition, 1993-05-17, October Term1992.
 
-Lineage: initial event, version1.0; no superseded record. Written September16,2026 without a Git commit.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Reach and limits: the question, holdings and remedy state all issues reached and
 
 ## Stone’s approved fixed core and revalidation
 
-Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII, v1.1. The present express Run instruction directs adjudication using that version and supplies approval under Engine§4. Approved v1.1 grants review, reverses and remands for the qualified access standard, with specifically justified protective orders preserved. The exact historical decree is reversal alone; adding an express implementing remand is within Stone’s stated relief and is separately tested for all associates. No fallback is used.
+Source: unchanged OT_1992CHUNK7_STONE.md, this case’s SectionII. The present express Run instruction directs adjudication and supplies approval under Engine§4. The approved position grants review, reverses and remands for the qualified access standard, with specifically justified protective orders preserved. The exact historical decree is reversal alone; adding an express implementing remand is within Stone’s stated relief and is separately tested for all associates. No fallback is used.
 
 Earlier actual simulated law was checked at this event’s cutoff. No displaced premise requires renewed approval: the supplement expressly conditions its application on actual current law and preserves the operative scope stated here. Choice of compatible expression, assignment and separate-writing form does not enlarge the fixed core. Exact final joins and the final vote appear below.
 

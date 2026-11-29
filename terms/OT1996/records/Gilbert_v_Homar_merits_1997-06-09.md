@@ -1,7 +1,7 @@
 **Case and dockets:** Gilbert v. Homar; No. 96-651.
 **Event and date:** Plenary merits decision; 1997-06-09; October Term 1996, chunk 10, inventory item 110.
 **Result:** Reverse and remand, 8–1, on the initial unpaid-suspension ruling; all nine require an inquiry into prompt and effective process during the continuing deprivation. Stone would affirm reversal of summary judgment and remand.
-**Version / lineage:** Original event record; supersedes no completed adjudication. Prepared from the frozen chunk-10 handoffs; no repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and reachability
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Oklahoma Tax Commission v. Jefferson Lines, Inc., No. 93-1677.
 **Event and date:** Merits decision, 1995-04-03; October Term 1994, chunk 4.
 **Result:** Reverse the Commerce-ground disallowance and remand, 7–2; five Justices join the complete Complete Auto analysis.
-**Version / lineage:** Initial canonical adjudication; supersedes nothing. Preserved for operator verification and commitment; no Git command was run.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and chronology
 
@@ -190,7 +190,7 @@ The Eighth Circuit's opinion, 15 F.3d 90, supplies its judgment and limited grou
 
 The validated neutral packet and scoped supplements establish objective source facts; frozen independent commitments and reconciliation establish the non-Stone inputs. This assembly does not claim independent full-PDF reading performed by the earlier source validators. Assignment and final compatibility are assembly inferences, not documented historical draft exchanges. No fictional conference dialogue or automatic historical authorship is supplied.
 
-The operator reviewed this complete Record against the released commitments, reconciliation and approved Stone position. Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_41.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. Workspace application and generated Render Input identity are documented in the chunk validation summary. Git verification and commitment remain with the user. Research cutoff is immediately before the decision’s stated effective date; later Court actions supply no earlier law.
+The operator reviewed this complete Record against the released commitments, reconciliation and approved Stone position. Actual prior-law review is complete in the [scoped chronology/reconciliation receipt](../freeze/OT_1994CHUNK4_CHRONOLOGY_41.md). No material intervening premise requires a change to this event’s frozen commitments. Equal-date peers remain excluded as entering law. Workspace application and generated Render Input identity are documented in the chunk validation summary. Research cutoff is immediately before the decision’s stated effective date; later Court actions supply no earlier law.
 
 
 

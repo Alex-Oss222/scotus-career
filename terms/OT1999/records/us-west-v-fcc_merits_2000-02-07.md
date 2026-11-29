@@ -1,7 +1,7 @@
 **Case and dockets:** U.S. West, Inc. v. Federal Communications Commission; Tenth Circuit No. 98-9518; no Supreme Court docket supplied.
 **Event and date:** Plenary merits decision, 2000-02-07; October Term 1999, chunk 2.
 **Result:** Identified speech and approval-construction grounds reversed; residual claims remanded, 7–2.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and authorized event
 
@@ -505,7 +505,7 @@ No Historical departure label invents a nonexistent historical Supreme Court mer
 
 Authorized sources: frozen neutral and fresh validation; full saved objective lower opinion; official operative text and admitted-law neutral handoff; scoped entering law; the three completed-date public-law handoffs; independent and reconciled freezes; and approved scoped Stone. Exact source excerpts were copied by script, not retyped. Assembly's full lower-opinion reading is genuine; original briefs, complete administrative papers and the entire 1999 reconsideration publication are not claimed read.
 
-Manual checks completed: route and supplied scheduling; ongoing approval dispute; nine participants; all nine Part I joins, seven Parts II–IV joins, two confined invalidity positions and solo concurrence; separate advancement/fit analysis and government burden; material adverse evidence and exact response categories; general statutory permission versus distinct later commands; all invoked exception terms and separate agency timing; untouched takings/APA claims; actual lead count, eligible pool and author/self-assignment comparison; source cutoff and no future law. Computational prewrite checks verify opening labels, eleven public blocks, internal/public holding identity, ordinary explanation ceilings, source/link resolution and public/private separation. Parent owns workspace, term-wide checks and Render Input generation; this durable file handoff makes no Git claim.
+Manual checks completed: route and supplied scheduling; ongoing approval dispute; nine participants; all nine Part I joins, seven Parts II–IV joins, two confined invalidity positions and solo concurrence; separate advancement/fit analysis and government burden; material adverse evidence and exact response categories; general statutory permission versus distinct later commands; all invoked exception terms and separate agency timing; untouched takings/APA claims; actual lead count, eligible pool and author/self-assignment comparison; source cutoff and no future law. Computational prewrite checks verify opening labels, eleven public blocks, internal/public holding identity, ordinary explanation ceilings, source/link resolution and public/private separation. Parent owns workspace, term-wide checks and Render Input generation.
 
 ## Public Projection
 

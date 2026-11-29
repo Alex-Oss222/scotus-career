@@ -1,7 +1,7 @@
 **Case and dockets:** Bunkley v. Florida; No. 02-8636.
 **Event and date:** October Term 2002; certiorari grant; 2003-05-27.
 **Result:** Certiorari granted; petition poll undisclosed.
-**Version / lineage:** Original event; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, sources and status
 

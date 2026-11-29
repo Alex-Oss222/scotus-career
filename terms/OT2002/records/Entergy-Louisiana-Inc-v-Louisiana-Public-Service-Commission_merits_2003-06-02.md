@@ -1,7 +1,7 @@
 **Case and dockets:** Entergy Louisiana, Inc. v. Louisiana Public Service Commission, No. 02-299
 **Event and date:** Merits; 2003-06-02; October Term 2002.
 **Result:** Reverse, 9–0; remand for rate proceedings giving effect to the binding federal allocation.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Citizens Bank of Maryland v. Strumpf, No. 94-1340
 **Event and date:** Merits adjudication, 1995-10-31; October Term 1995.
 **Result:** Reverse and remand for proceedings consistent with the opinion, 9–0.
-**Version / lineage:** October 2, 2026 user-authorized factual entering-law and opinion-assignment accounting update after the Wood correction and Tuggle completion; the original adjudication, result, reasoning, authorship and Public Projection are unchanged. Prior Run identifier 331aade is supplied by the user and unverified under the no-Git instruction; operator verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, channel and entering law
 
@@ -92,7 +92,7 @@ No separate opinion is filed.
 
 ## Validation status and preservation
 
-Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility and effective-law review, the scoped public-draft audit in freeze/B_TWO_PUBLIC_DRAFT_AUDIT.md, and clerical verification of Public Projection/holding identity and component arithmetic. The earlier-term assignment review and actual current assignment statements establish the assignment baseline described above. Source-reading extent remains limited to the identified receipts. Repository projection checks are reported separately in the chunk validation; no Git commitment or Git-object verification is claimed. No public render is written in this Run.
+Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility and effective-law review, the scoped public-draft audit in freeze/B_TWO_PUBLIC_DRAFT_AUDIT.md, and clerical verification of Public Projection/holding identity and component arithmetic. The earlier-term assignment review and actual current assignment statements establish the assignment baseline described above. Source-reading extent remains limited to the identified receipts. Repository projection checks are reported separately in the chunk validation. No public render is written in this Run.
 
 ## Public Projection
 

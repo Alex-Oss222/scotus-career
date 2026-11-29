@@ -1,7 +1,7 @@
 **Case and dockets:** Caterpillar Inc. v. Lewis; No. 95-1263.
 **Event and date:** Merits decision; 1996-12-10; October Term 1996, chunk 1.
 **Result:** Reverse jurisdictional vacatur; restore district judgment against that ground and remand for five remaining appellate issues, 9–0.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -117,13 +117,13 @@ No unresolved substantive choice remains in the selected path. The fresh isolate
 
 ## Sources and status
 
-**Research cutoff:** 1996-12-10. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, Git command, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
+**Research cutoff:** 1996-12-10. Modern retrieval dates do not enter in-world law. This assembly used scoped frozen handoffs and entering law, and only afterward the approved B Stone split. No independent legal research, top-level private directory access, canonical Record, workspace mutation or public render was performed here.
 
 **Source-to-fact support:** [The Sixth Circuit opinion, 68 F.3d 474](https://openjurist.org/68/f3d/474), and [the complete reported record chronology](https://www.law.cornell.edu/supct/html/95-1263.ZO.html) support removal, the preserved motion, pretrial party dismissal and the five remaining issues. The operative premise is actual complete diversity before trial and through judgment. No collusion or manipulation is established, and the separate partial-settlement contention at removal need not be resolved.
 
 **Record limitations:** Actual pretrial complete diversity is the adopted record premise. No collusion or manipulation is found. The five appellate merits are not established or adjudicated. A materially different assertion that a jurisdictional party remained at trial would require affected-stage revalidation.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Adaptive audit annex
 

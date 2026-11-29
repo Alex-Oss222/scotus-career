@@ -1,6 +1,6 @@
 # Canonical Decision Record — Delaware v. New York
 
-October Term 1992. Effective date: 1993-03-30. Initial event, version 1.0; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026. No Git commit was made or assigned.
+October Term 1992. Effective date: 1993-03-30. Initial event; no superseded decision or correction lineage. File publication and Current Term State commitment: September 16, 2026.
 
 ## Event, review and chronology
 
@@ -30,7 +30,7 @@ Lawful channel: Article III interstate original jurisdiction and 28 U.S.C. §125
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, v1.1, used under the user’s express Run instruction. Approved v1.1 sustains rejection of issuer and headquarters rules, rejects the offered statistical shortcut, grants appropriate participation motions and remands for actual obligations and proper address proof. Stone permits indirect evidence that genuinely establishes addresses; he does not demand a particular evidentiary format or award every fund to Delaware. Revalidation finds no displaced premise. Full join on these propositions; no standing fallback used.
+Source: unchanged briefs/OT_1992CHUNK5.md, matching runtime/OT_1992CHUNK5_STONE.md, Section II for this case, used under the user’s express Run instruction. Approved Section II sustains rejection of issuer and headquarters rules, rejects the offered statistical shortcut, grants appropriate participation motions and remands for actual obligations and proper address proof. Stone permits indirect evidence that genuinely establishes addresses; he does not demand a particular evidentiary format or award every fund to Delaware. Revalidation finds no displaced premise. Full join on these propositions; no standing fallback used.
 
 Discretion was limited to compatible expression, opinion organization and exact joins supported by that fixed core; no new substantive choice or exception was supplied. His final vote and public joins appear with every other Justice below.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Chen v. City of Houston; Fifth Circuit No. 98-20440; 206 F.3d 502.
 **Event and date:** Merits submission and decision; 2001-05-21.
 **Result:** Affirmed on the accepted population-base question, 9-0.
-**Version / lineage:** Initial decision; supersedes no prior completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and legal basis
 
@@ -65,7 +65,7 @@ Remand work: The mandate leaves the Fifth Circuit's judgment intact on the revie
 
 ## Audit annex: frozen commitments and reconciliation
 
-Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_chen.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen. No git operation is claimed or performed; repository verification is left to the operator.
+Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_chen.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen.
 
 ### Chen — frozen historical reconciliation
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Peavy v. WFAA-TV, Inc.; 221 F.3d 158; Fifth Circuit No. 99-10272
 **Event and date:** Procedural dismissal; 2003-04-07. October Term 2002, chunk 7.
 **Result:** Review dismissed as moot; vacatur denied; Fifth Circuit judgment remains undisturbed.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, source map and entering law
 

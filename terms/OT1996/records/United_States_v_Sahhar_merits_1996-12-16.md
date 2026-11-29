@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Sahhar; Ninth Circuit Nos. 94-50186 and 94-50356; separate Supreme Court docket unassigned
 **Event and date:** 1996-12-16; October Term 1996, chunk 2.
 **Result:** Ninth Circuit judgment affirmed, 9–0, with current-predicate and state-placement remand; dismissal undisturbed.
-**Version / lineage:** Initial Canonical Decision Record; supersedes none. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, record and lawful reach
 
@@ -198,13 +198,13 @@ The validated packet's objective extracts and corrections supply the material re
 
 The [complete Ninth Circuit opinion, 56 F.3d 1026](https://openjurist.org/56/f3d/1026), supplies the charge, competence history, stayed release order, unappealed indictment dismissal, earlier Arizona placement and judgment under review. It states that Arizona was not asked to assume responsibility after dismissal; it establishes neither current willingness nor refusal. The [official 1994 Title 18](https://www.govinfo.gov/content/pkg/USCODE-1994-title18/pdf/USCODE-1994-title18.pdf), §§4246–4247, supplies the distinct commitment, discharge, unrelated-dismissal, counsel, reporting and review provisions. Historical clinical findings are not present findings by this Court. October 9 and December 16 are the governing argument and decision dates for this review; no additional docket number is supplied.
 
-Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation and Git verification/commit remain pending; no commit is certified. Initial record; no completed adjudication is replaced. Durable location: records/United_States_v_Sahhar_merits_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
+Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation remains pending. Initial record; no completed adjudication is replaced. Durable location: records/United_States_v_Sahhar_merits_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
 
 ## Final validation and Current Term State entry
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Brewer v. West Irondequoit Central School District; 212 F.3d 738; no separate Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-01-09; October Term 2000, chunk 2.
 **Result:** Affirm vacatur of mandatory preliminary admission, vacate inconsistent substantive directions, and remand, 7–2; six direct joins to the affirmative integration objective.
-**Version / lineage:** Initial Canonical Decision Record; durable file storage complete; operator repository verification and commitment pending. No superseded adjudication or unverified commit identifier is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 

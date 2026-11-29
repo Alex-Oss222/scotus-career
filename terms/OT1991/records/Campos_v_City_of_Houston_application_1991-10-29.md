@@ -10,7 +10,7 @@
 All nine Justices—Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas—participated after Thomas's oath. Quorum was present; five votes controlled each component. The Court considered authority, likelihood of error, irreparable injury, urgency, and public consequences under §1651, §5, *McDaniel*, *Upham*, *Clark*, and *Ripon Society*. It did not decide permanent districting or the §2 claim.
 
 ## Stone
-Approved version 1 controls. Stone voted to deny the free-standing injunction and grant only a stay of Plan 2. He authored a dissent from denial of the alternative stay, joined by Blackmun and Stevens, using the approved statutory and equitable ground and exact limits. No plan was prescribed.
+Stone voted to deny the free-standing injunction and grant only a stay of Plan 2. He authored a dissent from denial of the alternative stay, joined by Blackmun and Stevens, using the approved statutory and equitable ground and exact limits. No plan was prescribed.
 
 ## Public action, judgment, and opinions
 The application was denied by order of the Court. The broad injunction was denied 9-0. The alternative stay was denied 6-3: White, O'Connor, Scalia, Kennedy, Souter, and Thomas denied; Stone, Blackmun, and Stevens would grant the limited stay. The order stated no controlling rationale. Stone dissented from the alternative-stay denial, joined by Blackmun and Stevens. No other writing issued.

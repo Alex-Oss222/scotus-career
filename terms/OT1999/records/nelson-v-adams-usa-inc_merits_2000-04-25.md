@@ -1,7 +1,7 @@
 **Case and dockets:** Nelson v. Adams USA, Inc.; No. 99-502.
 **Event and date:** Merits decision; 2000-04-25; October Term 1999.
 **Result:** Federal Circuit judgment reversed, 9–0; remanded to vacate Nelson's personal judgment and permit a meaningful opportunity to answer and defend.
-**Version / lineage:** Original decision; no prior adjudication replaced. Repository verification and commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -96,11 +96,11 @@ The then-operative Rule 15(a) response period is the remaining original period o
 
 The $178,888.51 personal fee-and-cost judgment cannot stand as entered. Remand permits response and ordinary consideration of lawful claims, defenses and preclusion contentions. It does not decide personal liability, guarantee recovery, revive the disclaimed veil-piercing theory, find a fraudulent transfer, impose sanctions or require a new trial or discovery. Patent invalidity and Ohio Cellular's original fee obligation remain undisturbed.
 
-**Readiness:** Reconciled for assembly. The neutral and modeling receipts disclose no excluded exposure, and no comparator information has been sent to the independent model. Original briefs are not claimed as read. No Git operation was performed.
+**Readiness:** Reconciled for assembly. The neutral and modeling receipts disclose no excluded exposure, and no comparator information has been sent to the independent model. Original briefs are not claimed as read.
 
 ## Validation and sources
 
-The frozen neutral, model and reconciliation remain unchanged. The complete lower majority, dissent and footnotes and event-effective Rule 15 text support the bounded issue. The official later Rules print is used only as a retrospective source for the unchanged event-effective provision and its amendment history; no later rule is applied. Original briefs are not claimed read. The final compatibility, nine complete joins, exact personal-versus-corporate remedy, eleven blocks, internal/public holding identity and explanation ceiling are checked before writing. Fresh assignment counts use actual earlier opinion tables, including earlier same-day Records; prior tallies supply no count. No Git operation or verification is claimed.
+The frozen neutral, model and reconciliation remain unchanged. The complete lower majority, dissent and footnotes and event-effective Rule 15 text support the bounded issue. The official later Rules print is used only as a retrospective source for the unchanged event-effective provision and its amendment history; no later rule is applied. Original briefs are not claimed read. The final compatibility, nine complete joins, exact personal-versus-corporate remedy, eleven blocks, internal/public holding identity and explanation ceiling are checked before writing. Fresh assignment counts use actual earlier opinion tables, including earlier same-day Records; prior tallies supply no count.
 
 ## Public Projection
 

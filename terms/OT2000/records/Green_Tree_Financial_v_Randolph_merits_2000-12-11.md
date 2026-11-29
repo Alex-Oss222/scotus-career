@@ -1,7 +1,7 @@
 **Case and dockets:** Green Tree Financial Corp.-Alabama v. Randolph, No. 99-1235; 531 U.S. 79.
 **Event and date:** Merits decision; 2000-12-11; argued October 3, 2000; October Term 2000, chunk 1.
 **Result:** Affirm appellate jurisdiction, 9–0; vacate the categorical cost-based unenforceability ruling and require focused cost-access proceedings, 5–4, preserving properly presented unresolved alternatives.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Kernel, participation, and entering law
 

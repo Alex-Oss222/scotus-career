@@ -49,7 +49,7 @@ Final joins preserve the reconciled division. Stevens, Souter, Ginsburg and Brey
 
 Research cutoff: June 28, 2000. The lower opinion and saved record support objective facts; actual prior public law supplies the doctrinal baseline. The source map makes no claim to complete rereading of every appendix page and identifies conditional precise-testimony and remedy limits. No missing source creates default or a new evidentiary fact. In reconciliation, the complete official historical reporter, all writings and footnotes, and O'Connor's Roberts concurrence were read. Final votes and writing choices are Engine inferences, not automatic historical assignments.
 
-Part IV's four-Justice additional advocacy requirement and intimate-association analysis and the four reversing Justices' chosen-adult-example analysis remain published noncontrolling positions at the exact scope stated in Separate Writings. No institutional or roster change occurs. This Record enters the current term on writing and validation; the operator alone handles repository verification and commitment. No Git command is used. Run validation covers arithmetic, assignment, source precision, explanations and mechanical Public Projection identity.
+Part IV's four-Justice additional advocacy requirement and intimate-association analysis and the four reversing Justices' chosen-adult-example analysis remain published noncontrolling positions at the exact scope stated in Separate Writings. No institutional or roster change occurs. This Record enters the current term on writing and validation. Run validation covers arithmetic, assignment, source precision, explanations and mechanical Public Projection identity.
 
 ## Adaptive audit annex
 

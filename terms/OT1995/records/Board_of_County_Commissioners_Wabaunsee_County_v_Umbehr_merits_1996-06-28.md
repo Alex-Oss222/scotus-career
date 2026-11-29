@@ -1,7 +1,7 @@
 **Case and dockets:** Board of County Commissioners, Wabaunsee County v. Umbehr, No. 94-1654; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-28; argued 1995-11-28.
 **Result:** Affirm the Tenth Circuit's rejection of categorical contractor exclusion and remand the reviewed official-capacity claims under the adjusted Pickering and Mt. Healthy rules, 7–2; no actual retaliation, injury or entitlement to a remedy is determined.
-**Version / lineage:** Original chunk 10 assembly from the frozen neutral and reconciled Associate commitments, followed by the complete approved scoped Stone supplement. No earlier adjudication is replaced. Filesystem preservation; operator integration, verification and commitment pending. No Git operation or verified commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Event, posture, participation and entering law
 
@@ -25,7 +25,7 @@ Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer affirm and 
 
 Stone is a strong alternative: his approved position precisely distinguishes continued-contract entitlement from retaliatory withdrawal and coordinates performance interests with lawful remedies. Souter offers a concrete, recently demonstrated advantage in stating the genuine-authority/actual-cause boundary with the same-decision qualification, while carrying all seven joins. O'Connor's Waters work also fits the balance, but does not displace that more directly demonstrated combined causation work. No historical Umbehr author or presumed drafting capacity supplies the choice. Scalia writes the shared dissent because his own Rutan dissent and actual NTEU dissent supply its nonextension, tradition and administration grounds; Thomas supports them through his own actual positions, not an invented Rutan participation.
 
-The baseline supplied 95 named current Chief assignments; Colorado added zero, and Felker assigned O'Connor number 96. This opinion is assignment 97 and Souter's 21st. The prior term's 93 named assignments had a maximum of 18, so no consecutive-term concentration ceiling is triggered. These are statement-based assignment counts, not verified Git order; unnamed institutional opinions remain unnamed.
+The baseline supplied 95 named current Chief assignments; Colorado added zero, and Felker assigned O'Connor number 96. This opinion is assignment 97 and Souter's 21st. The prior term's 93 named assignments had a maximum of 18, so no consecutive-term concentration ceiling is triggered. These are statement-based assignment counts; unnamed institutional opinions remain unnamed.
 
 ## Final compatibility and reconciliation audit
 
@@ -52,7 +52,7 @@ The reviewed official-capacity claims return for application of those rules and 
 
 The frozen neutral and reconciled handoffs provide the source-to-fact and Justice-specific basis. The lower opinion, 44 F.3d 876, was read in full in source preparation; the IA petition, briefs and Appendix received identified targeted review, not a certified full-record examination. Assembly relies on those validated recitations and makes no exhaustive absence, waiver or default finding. No reconstruction premise is adopted. The original approved brief remains untouched; the corrected lower-record framing controls the derived packet and this adjudication.
 
-Assembly checked participation, seven/two judgment and join arithmetic, the common framework, limited remand, unreviewed dispositions, assignment counts, ordinary explanation ceilings and the eleven-block interface. Workspace integration and term-wide deterministic checks remain for control. No Git verification occurred. Durable path: `terms/OT1995/records/Board_of_County_Commissioners_Wabaunsee_County_v_Umbehr_merits_1996-06-28.md`.
+Assembly checked participation, seven/two judgment and join arithmetic, the common framework, limited remand, unreviewed dispositions, assignment counts, ordinary explanation ceilings and the eleven-block interface. Workspace integration and term-wide deterministic checks remain for control. Durable path: `terms/OT1995/records/Board_of_County_Commissioners_Wabaunsee_County_v_Umbehr_merits_1996-06-28.md`.
 
 ## Public Projection
 

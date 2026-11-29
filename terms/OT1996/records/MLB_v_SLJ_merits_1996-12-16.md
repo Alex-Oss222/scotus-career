@@ -1,7 +1,7 @@
 **Case and dockets:** M.L.B. v. S.L.J.; No. 95-853
 **Event and date:** 1996-12-16; October Term 1996, chunk 2.
 **Result:** Mississippi cost-bar judgment reversed and remanded, 7–2; six-Justice Court opinion; Kennedy judgment-only due process.
-**Version / lineage:** Initial Canonical Decision Record; supersedes none. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, record and lawful reach
 
@@ -157,13 +157,13 @@ The validated packet's objective extracts and corrections supply the material re
 
 The [official reported record](https://www.supremecourt.gov/opinions/boundvolumes/519bv.pdf), pages 106–109 and notes 1–3, supplies the family proceeding, dates, fee amounts, preserved federal objection, indigency and appellate dismissal. The charge comprises $1,900 for transcript, $438 for other record documents, $4.36 for binders and $10 for mailing; it is separate from the paid filing fee. The decree's sparse explanation is not a finding that the evidence was insufficient. No adequate substitute actually offered is established. [Griffin](https://www.law.cornell.edu/supremecourt/text/351/12), [Mayer](https://www.law.cornell.edu/supremecourt/text/404/189), [Boddie](https://www.law.cornell.edu/supremecourt/text/401/371), [Kras](https://www.law.cornell.edu/supremecourt/text/409/434) and [Ortwein](https://www.law.cornell.edu/supremecourt/text/410/656) supply the distinct access and economic-fee rules discussed above.
 
-Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation and Git verification/commit remain pending; no commit is certified. Initial record; no completed adjudication is replaced. Durable location: records/MLB_v_SLJ_merits_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
+Validation: first-label and eleven-block structure, exact internal/Public Projection Holdings identity, explanation ceilings, named-vote arithmetic, final join scope and local links checked by assembly. Operator-wide ledger/manifest/Render Input validation remains pending. Initial record; no completed adjudication is replaced. Durable location: records/MLB_v_SLJ_merits_1996-12-16.md. Current-Term State integration remains the operator's next step. No open substantive blocker remains within this decision's stated limits.
 
 ## Final validation and Current Term State entry
 
 The [final Run validation](../freeze/OT_1996CHUNK2_VALIDATION.md) records completed substantive review, actual deterministic checks, coordinated workspace integration and exact generated Render Input identity. The [chronology and assignment census](../audit/OT_1996CHUNK2_CHRONOLOGY_ASSIGNMENTS.md) supplies the final earlier-event comparisons and recorded assignment totals. This status supersedes earlier provisional validation or pending-integration language in this initial Record. No commitment, adjudication, join, holding, remedy or Public Projection changes through this final metadata step.
 
-Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. Operator Git verification and commitment remain pending under the user's no-Git instruction; no Git command was executed. The separate public Render is not part of this Run.
+Current Term State integration was completed on October 12, 2026, with this event's stated legal effective date. No adjudicative blocker remains. The separate public Render is not part of this Run.
 
 ## Public Projection
 

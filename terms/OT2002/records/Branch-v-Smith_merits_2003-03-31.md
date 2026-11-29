@@ -1,7 +1,7 @@
 **Case and dockets:** Branch v. Smith; No. 01-1437, consolidated with Smith v. Branch, No. 01-1596; 538 U.S. 254; judgment below, 189 F. Supp. 2d 548.
 **Event and date:** Merits decision; 2003-03-31; October Term 2002, chunk 7.
 **Result:** Nonuse of the state plan affirmed, 9–0; alternative Article I ground vacated, 9–0; federal single-member remedy affirmed, 7–2.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

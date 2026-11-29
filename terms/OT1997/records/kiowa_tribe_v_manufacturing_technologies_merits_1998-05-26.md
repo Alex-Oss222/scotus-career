@@ -1,7 +1,7 @@
 **Case and dockets:** Kiowa Tribe of Oklahoma v. Manufacturing Technologies, Inc., No. 96-1037.
 **Event and date:** Plenary merits decision, 1998-05-26; argued 1998-01-12; October Term 1997, chunk 9.
 **Result:** Reverse and remand with instructions to dismiss the direct contract action against the Tribe on sovereign-immunity grounds, 6–3.
-**Version / lineage:** Original decision record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -48,7 +48,7 @@ The Public Projection's Holdings is the complete controlling-holding section, fo
 
 Research cutoff: May 26, 1998. The neutral May 26 packet and objective official recitation supply the transaction, note, disputed location, state review channel and direct defendant. The full Potawatomi and Puyallup texts were read in neutral preflight and retained under `research/chunk9_neutral_may26/`; the exact law annex supplies inherited and current-term rules. Reconciliation records full official-opinion comparison through 523 U.S. 751–766, including the complete dissent. No original petition, merits briefs, appendix or separate complete lower opinion is falsely claimed as recovered. Published recitations suffice for the categorical immunity issue; the decision does not fill the location dispute, invent a statutory waiver or determine a different remedy.
 
-Internal validation: six judgment and full-rationale votes support the dismissal mandate; the three opposing votes support the same bounded alternative and not an unconditional money judgment. Stone's exact approved immunity rule, geographical irrelevance, source-specific limits, waiver distinction and preserved remedy questions have been checked. Fresh actual-table recount yields 78 preceding counted opinions; this lead adds one. The eleven-block projection preserves the dissent's conditional location treatment and each material qualification; the controlling explanation is under 350 words. This file is the durable Record; no Git commitment is asserted. Coordinated workspace application and global chunk checks remain for integration.
+Internal validation: six judgment and full-rationale votes support the dismissal mandate; the three opposing votes support the same bounded alternative and not an unconditional money judgment. Stone's exact approved immunity rule, geographical irrelevance, source-specific limits, waiver distinction and preserved remedy questions have been checked. Fresh actual-table recount yields 78 preceding counted opinions; this lead adds one. The eleven-block projection preserves the dissent's conditional location treatment and each material qualification; the controlling explanation is under 350 words. This file is the durable Record. Coordinated workspace application and global chunk checks remain for integration.
 
 ## Public Projection
 

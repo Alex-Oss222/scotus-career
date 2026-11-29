@@ -1,7 +1,7 @@
 **Case and dockets:** Harbor Tug & Barge Co. v. Papai; No. 95-1621; OT1996, chunk 7, matter 80.
 **Event and date:** Argued merits decision, 1997-05-12; argued 1997-01-13.
 **Result:** Status reopening reversed, 6–3; status summary judgment reinstated only for seaman-dependent claims. Separate vessel-negligence appeal returned for consideration, 9–0 in disposition. Both final-award foreclosure theories reserved by the controlling status majority.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Based on the supplemented neutral packet and final reconciled commitments, with the earlier freezes preserved. No Git operation or commitment claim is made.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and chronology
 
@@ -96,7 +96,7 @@ Research cutoff is May 12, 1997. The frozen neutral and full-source handoffs ide
 
 Source-supported award facts include a counseled June 2, 1992 hearing, express status adjudication, order signed August 27 and filed/served August 31, and no appeal. Thirty-day initial finality and sixty-day judicial review of a final Board order remain distinct. No exact last-day or unavailable modification finding is made. The February 2/5 internal medical-date discrepancy is immaterial and not corrected.
 
-Assembly checked participation, components (6–3 status; 9–0 vessel remand), proposition joins (six/six/eight), full-opinion eligibility and fresh counts, fixed Stone scope, reservations and public/private separation. The mechanical statutory annex below is copied by script. Root's coordinated validation, projection generation, repository commitment and final term checks remain integration tasks; this Record claims no Git commitment date or completed downstream check.
+Assembly checked participation, components (6–3 status; 9–0 vessel remand), proposition joins (six/six/eight), full-opinion eligibility and fresh counts, fixed Stone scope, reservations and public/private separation. The mechanical statutory annex below is copied by script. Root's coordinated validation, projection generation and final term checks remain integration tasks; this Record claims no completed downstream check.
 
 ## Internal statutory reading annex
 

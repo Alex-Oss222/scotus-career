@@ -1,7 +1,7 @@
 **Case and dockets:** Regents of the University of California v. Doe; No. 95-1694; OT1996, chunk 4.
 **Event and date:** Merits decision; 1997-02-19; argued 1996-12-02.
 **Result:** Reverse and remand on the indemnification question, 9–0.
-**Version / lineage:** Original Canonical Decision Record; supersedes no adjudication. Written durably October 13, 2026; Git verification and Git commitment remain unperformed under the user’s no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, channel, participation and chronology
 
@@ -37,7 +37,7 @@ The [reconciled B handoff](../freeze/OT_1996CHUNK4_RECONCILED_B.md), matter 43, 
 
 All nine reach the narrow question, join the single proposition and support its bounded remedy: arithmetic 9–0 at each level. No Marks analysis is needed. The reversal removes the indemnity premise, not every possible independent claim. No published noncontrolling position is necessary at this complete shared scope. Structural financing remains relevant in a genuine antecedent arm inquiry; collateral reimbursement alone is insufficient to destroy immunity.
 
-Sources: [neutral extract](../freeze/OT_1996CHUNK4_NEUTRAL_B_EXTRACT.md), clean B validation, Ninth Circuit full-source receipt, original reconciled source receipt and B slice. The complete DOE contract is not independently recovered here; the published lower opinion's recitation establishes the reimbursement undertaking and primary-obligation distinction. No private contract term beyond that support is found. Local full-proposition compatibility, judgment/join arithmetic, actual-table assignment recount and public/internal fidelity were checked before durable publication at the natural-key path. Root workspace/Render Input integration and chunk-wide deterministic checks remain pending. Git verification and commit-hash checks remain intentionally unperformed, not certified.
+Sources: [neutral extract](../freeze/OT_1996CHUNK4_NEUTRAL_B_EXTRACT.md), clean B validation, Ninth Circuit full-source receipt, original reconciled source receipt and B slice. The complete DOE contract is not independently recovered here; the published lower opinion's recitation establishes the reimbursement undertaking and primary-obligation distinction. No private contract term beyond that support is found. Local full-proposition compatibility, judgment/join arithmetic, actual-table assignment recount and public/internal fidelity were checked before durable publication at the natural-key path. Root workspace/Render Input integration and chunk-wide deterministic checks remain pending.
 
 ## Public Projection
 

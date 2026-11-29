@@ -2,7 +2,7 @@
 
 Natural event key: Pioneer Investment Services Co. v. Brunswick Associates Limited Partnership; merits; 1993-03-24; October Term 1992; No. 91-1695.
 
-Lineage: initial decision record; no superseded completed entry. Historical reporter locator 507 U.S.380 is source provenance, not an assertion that the historical lineup governs.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -22,7 +22,7 @@ Bankruptcy Rule9006(b)(1), read with (b)(2) and (b)(3), and the Chapter 11 proof
 
 ## Stone — approved fixed core and exact participation
 
-Approved source: Section II v1.1, user-directed reviewed revision. Current-law revalidation preserves actual Taylor and Link and identifies excusability as the open Rule9006(b)(1) issue. Stone affirms; counsel's inadvertence can be neglect, but actual excusability requires explanation and the relevant equities. His precise notice, delay, lack-of-prejudice and attribution grounds appear in the Court opinion. Good faith alone never guarantees relief, and different express limits remain untouched. He authors the Court opinion and makes no separate writing; all four associate joiners accept his entire adopted reasoning. No fallback or discretionary substitution is used.
+Approved source: Section II. Current-law revalidation preserves actual Taylor and Link and identifies excusability as the open Rule9006(b)(1) issue. Stone affirms; counsel's inadvertence can be neglect, but actual excusability requires explanation and the relevant equities. His precise notice, delay, lack-of-prejudice and attribution grounds appear in the Court opinion. Good faith alone never guarantees relief, and different express limits remain untouched. He authors the Court opinion and makes no separate writing; all four associate joiners accept his entire adopted reasoning. No fallback or discretionary substitution is used.
 
 ## Public action
 
@@ -103,7 +103,7 @@ Official full opinion and dissent: https://tile.loc.gov/storage-services/service
 
 Source discipline: Internet Archive docket discovery was attempted without obtaining a usable docket packet. CAP supplies the reported lower judgment, and the official United States Reports PDFs were downloaded and read as full texts including separate writings. No reliance on Justia alone; blocked OpenJurist responses supply no fact. Material quotations from briefs or transcripts are not invented, and no unavailable record supplies an unproved finding. Historical dates, allegations and lower findings are distinguished above from this Court's modeled votes and law.
 
-Research cutoff: 1993-03-24; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 23; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-24-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-24. No Git commit is made. Durable location: terms/OT1992/records/Pioneer_Investment_Services_Co_v_Brunswick_Associates_Limited_Partnership_merits_1993-03-24.md. Initial file preservation: September 16, 2026.
+Research cutoff: 1993-03-24; no external event after that date is used. The historical event-date argument/decision schedule is retained as the bounded scheduling premise. Validated for initial file publication September 16, 2026. The operator checked source qualifications, Stone compatibility, named judgment and proposition coalitions, exact joins, assignments, remedy and nonreach. Chronological refresh is complete through March 23; same-day uncoordinated peers supply no entering law. Eleven ordered Render Input blocks, identical Holdings and 120–200-word controlling explanations are verified in tmp/ot1992-chunk4/1993-03-24-validation.json. No unresolved adjudicative or validation blocker remains for this event. Initial preservation enters Current Term State with effect 1993-03-24. Durable location: terms/OT1992/records/Pioneer_Investment_Services_Co_v_Brunswick_Associates_Limited_Partnership_merits_1993-03-24.md. Initial file preservation: September 16, 2026.
 
 ## Adaptive audit annex
 

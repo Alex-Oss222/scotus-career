@@ -1,7 +1,7 @@
 **Case and dockets:** Center for Reproductive Law and Policy v. Bush; Second Circuit No. 01-6168; 304 F.3d 183
 **Event and date:** Merits decision, 2003-06-16; October Term 2002, chunk 6.
 **Result:** Speech and equality dismissal reversed on five-Justice merits mandate; Stone separately votes to vacate; notice dismissal affirmed 9–0; derivative international dismissal vacated 6–3.
-**Version / lineage:** Original decision; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

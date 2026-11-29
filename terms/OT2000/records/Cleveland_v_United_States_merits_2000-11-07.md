@@ -1,7 +1,7 @@
 **Case and dockets:** Cleveland v. United States, No. 99-804; 531 U.S. 12.
 **Event and date:** Merits decision; 2000-11-07; argued October 10, 2000; October Term 2000, chunk 1.
 **Result:** Reverse the judgment sustaining the two mail-fraud convictions on the charged license-property theory and remand for count-specific consequences to actually dependent convictions and sentences.
-**Version / lineage:** Original Record; supersedes no prior adjudication. Repository commitment awaits operator verification.
+**Version / lineage:** Original decision.
 
 ## Decision kernel, participation, and entering law
 

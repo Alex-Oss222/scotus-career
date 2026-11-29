@@ -1,7 +1,7 @@
 **Case and dockets:** Tuan Anh Nguyen v. INS; No. 99-2071; 533 U.S. 53.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000.
 **Result:** Reverse rejection of the equality claim and vacate the removal affirmance to the extent dependent on the paternal-recognition deadline, 5–4; remand for conditional statutory citizenship relief.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, Sources, and Entering Law
 

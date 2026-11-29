@@ -1,7 +1,7 @@
 **Case and dockets:** Tennessee Student Assistance Corporation v. Hood; No. 02-1606
 **Event and date:** Merits decision; 2004-05-17
 **Result:** Affirmed and remanded, 7–2; the bankruptcy court may adjudicate undue hardship and dischargeability.
-**Version / lineage:** Original adjudication; first durable Canonical Decision Record for this event. No repository-history operation or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Scope, source cutoff and participation
 

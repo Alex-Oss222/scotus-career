@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Parker; Third Circuit No. 95-2018, 108 F.3d 28.
 **Event and date:** Plenary merits decision on authorized submission, 1997-12-01; October Term 1997.
 **Result:** Affirmed; the prosecution reinstated by the Third Circuit may proceed.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

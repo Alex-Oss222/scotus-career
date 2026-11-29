@@ -1,7 +1,7 @@
 **Case and dockets:** Star Scientific, Inc. v. Beales; also captioned Star Scientific, Inc. v. Kilgore; No. 01-1719; Fourth Circuit No. 01-1502.
 **Event and date:** Merits; 2003-06-16; October Term 2002.
 **Result:** Affirm the dismissal of the facial due-process, equal-protection, Commerce Clause, and Compact Clause challenges, 9–0; recognize standing for the causally connected settlement challenge.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and source-supported record
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Kimel v. Florida Board of Regents / United States v. Florida Board of Regents; Nos. 98-791 and 98-796
 **Event and date:** Plenary merits decision, 2000-01-11; October Term 1999, chunk 1.
 **Result:** Reversed and remanded, 5–4.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 
@@ -49,7 +49,7 @@ The controlling holdings, proposition-level authority, exact judgment and remedy
 
 The frozen neutral packet and final reconciled section supply posture and distinct statutory/power commitments. The mechanically copied official 1994/1999 Code provisions and validated legislative-source recitations preserve the exact defenses and termination provisions; original congressional volumes were not recovered and their absence proves nothing about Congress's record. The final reconciliation supplies the Justice-specific source comparisons and the bounded statutory correction for Kennedy and Thomas.
 
-Research cutoff: 2000-01-11. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration. No Git command or repository-commit verification is performed by assembly.
+Research cutoff: 2000-01-11. The frozen neutral packet, neutral validation, supplements and final reconciled handoff govern the identified source limits. Original-record facts, published recitations, reconstructed scheduling and this Court's legal conclusions remain distinct. No later historical action is admitted. Local validation checks the four opening labels, eleven-block order, authored topology, assignment arithmetic from actual earlier opinion tables, and durable sequence; the operator performs the coordinated workspace and term checks. Durably preserved October 31, 2026, for current-term integration.
 
 ## Adaptive audit annex
 

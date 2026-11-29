@@ -2,7 +2,7 @@
 
 October Term 1992. Natural event key: Stinson v. United States, No.91-8685, merits disposition, 1993-05-03.
 
-Lineage: initial event, version1.0; no superseded decision or correction lineage. File publication September16 2026; no Git commit created.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -32,7 +32,7 @@ Opening trackers: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md and state/STAN
 
 ## Stone’s approved position and revalidation
 
-Source: unchanged briefs/OT_1992CHUNK6.md and matching runtime/OT_1992CHUNK6_STONE.md, SectionII for this case, approved v1.1 used under the present express Run instruction. Approved v1.1: vacate/remand for erroneous categorical interpretation under the applicable guideline, independently construed. Commentary receives substantial reasoned Skidmore-type weight, not mandatory Seminole Rock deference. Preserve binding guideline text and Williams policy rules; residual-risk language and listed examples, not absence of a force element alone, defeat categorical possession classification. Preserve original-text/version distinction, temporal contention, lawful alternative sentencing grounds and §3742(f) consequences. No automatic reopening of final judgments. No fallback used.
+Source: unchanged briefs/OT_1992CHUNK6.md and matching runtime/OT_1992CHUNK6_STONE.md, SectionII for this case, approved and used under the present express Run instruction. Approved position: vacate/remand for erroneous categorical interpretation under the applicable guideline, independently construed. Commentary receives substantial reasoned Skidmore-type weight, not mandatory Seminole Rock deference. Preserve binding guideline text and Williams policy rules; residual-risk language and listed examples, not absence of a force element alone, defeat categorical possession classification. Preserve original-text/version distinction, temporal contention, lawful alternative sentencing grounds and §3742(f) consequences. No automatic reopening of final judgments. No fallback used.
 
 Discretion is confined to compatible expression, assignment and supported opinion structure. Final vote, authorship and joins appear alongside the other Justices. No substantive Stone exception is invented.
 
@@ -106,7 +106,7 @@ Source-to-fact map: the official report’s caption and procedural account suppo
 
 Research cutoff: 1993-05-03; retrieval September16 2026. True blindness was unavailable in this single conversation. The neutral handoff was frozen before opening the comparator, and reconciliation before opening Stone; general historical knowledge remained available. Incidental Olano result/authorship exposure in search is disclosed. The Cardinal factual refresh and each comparator refinement are identified in the annex; no claim of restored isolation is made.
 
-Validation: complete for this event after substantive review and deterministic checks of input identity, participation, votes, joins, dates, holding depth and exact downstream projection. Checks and their actual results: tmp/ot1992-chunk6/validation.json; frozen handoffs: provisional.md and reconciliation.md in that directory. Protected-path comparison covers foundation, state and all pre-existing term files. No unresolved event-specific blocker. Durable location: terms/OT1992/records/stinson_merits_1993-05-03.md; applied to the Current Term State by the September16 file publication, effective 1993-05-03. No Git commit, checkout, branch or push.
+Validation: complete for this event after substantive review and deterministic checks of input identity, participation, votes, joins, dates, holding depth and exact downstream projection. Checks and their actual results: tmp/ot1992-chunk6/validation.json; frozen handoffs: provisional.md and reconciliation.md in that directory. Protected-path comparison covers foundation, state and all pre-existing term files. No unresolved event-specific blocker. Durable location: terms/OT1992/records/stinson_merits_1993-05-03.md; applied to the Current Term State by the September16 file publication, effective 1993-05-03.
 
 ## Adaptive audit annex
 

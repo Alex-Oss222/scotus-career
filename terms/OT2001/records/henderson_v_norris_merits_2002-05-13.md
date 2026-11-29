@@ -1,7 +1,7 @@
 **Case and dockets:** Henderson v. Norris; reviewed Eighth Circuit No. 00-2203, 258 F.3d 706 (2001); no Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-05-13.
 **Result:** Affirmed, 5–4; conditional sentence-only relief under pre-AEDPA review and a dictated application of existing gross-disproportionality law.
-**Version / lineage:** Original adjudication for OT2001 inventory 64, chunk 4; no prior completed adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Stage, chronology and sources
 

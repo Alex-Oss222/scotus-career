@@ -24,7 +24,7 @@ Threshold and reach: The existing cause of action is accepted. Only the categori
 
 ## Stone: approval, fixed core and revalidation
 
-Section II version 1 in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The completed February 25 decisions change no defendant, cause, remedy or governing notice premise. Stone joins the opinion’s ordinary-remedy and intentional-condition holdings with their stated limits. His approval permits compensation for proved injury, not punishment, an automatic attribution rule or an award on allegations.
+Section II in briefs/OT_1991CHUNK5.md was expressly approved as written by the user's instruction to Run chunk 5 on September 14, 2026. That instruction supersedes the unchanged input label “Proposed and unapproved.” The matching runtime section was mechanically verified against the combined brief. The completed February 25 decisions change no defendant, cause, remedy or governing notice premise. Stone joins the opinion’s ordinary-remedy and intentional-condition holdings with their stated limits. His approval permits compensation for proved injury, not punishment, an automatic attribution rule or an award on allegations.
 
 No additional discretion envelope is inferred. No new Stone ground, burden, remedy, fallback or substantive narrowing is supplied. The final public joins specified below are confined to his expressly approved propositions, reasoning and limits; any broader writing is withheld from his join. The source core is preserved verbatim at the end of this record.
 
@@ -128,7 +128,6 @@ STONE POSITION SUPPLEMENT
 
 ## A. STATUS
 
-* **Version:** 1.
 * **Approval Status:** Proposed and unapproved.
 * **Current-Through Baseline:** Immediately before February 26, 1992.
 * **Conditions:** Revalidate actual earlier simulated remedies decisions to the extent their defendant, source and relief rules apply.

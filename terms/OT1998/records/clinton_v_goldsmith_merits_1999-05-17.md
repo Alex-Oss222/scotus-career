@@ -47,7 +47,7 @@ Every full join is supported by reconciliation. No universal adequacy assertion,
 
 The Public Projection's Holdings block is the controlling-holding kernel and is copied unchanged to the Render Input. The decision applies the auxiliary-writ limit to military appellate jurisdiction; it changes no constitutional test or entitlement elsewhere. No material published noncontrolling position, roster or allotment change, or Court-calendar dependency results.
 
-The [neutral validation](../freeze/OT_1998CHUNK8_NEUTRAL_VALIDATION.md), A model and [G1 reconciliation](../freeze/OT_1998CHUNK8_RECONCILED_GOLDSMITH_G1.md) establish the handoffs. The extracts below are mechanically copied, with relative links adjusted. Final compatibility, nine-person arithmetic, statutory scope, remedy and pool were checked before durable writing. Runtime freshness and opening non-Git checks passed in [intake validation](../audit/OT_1998CHUNK8_INTAKE_CHECK.md). Final chunk validation reports downstream projection and link checks after generation. The Record enters Current Term State when durably written; repository verification and commitment remain with the operator.
+The [neutral validation](../freeze/OT_1998CHUNK8_NEUTRAL_VALIDATION.md), A model and [G1 reconciliation](../freeze/OT_1998CHUNK8_RECONCILED_GOLDSMITH_G1.md) establish the handoffs. The extracts below are mechanically copied, with relative links adjusted. Final compatibility, nine-person arithmetic, statutory scope, remedy and pool were checked before durable writing. Runtime freshness and opening checks passed in [intake validation](../audit/OT_1998CHUNK8_INTAKE_CHECK.md). Final chunk validation reports downstream projection and link checks after generation. The Record enters Current Term State when durably written.
 
 ## Adaptive audit annex
 
@@ -82,7 +82,7 @@ All eight adopt G1 on the same statutory ground. Their common rule is that the A
 
 # OT1998 chunk 8 — Goldsmith jurisdictional reconciliation
 
-**Stage and cutoff:** Historical reconciliation after frozen neutral modeling; May 17, 1999. This is an immutable component handoff, not an entered decision. No Stone supplement, combined brief, private Stone material or raw Decision Record was opened. No assignment or authorship is supplied. The approved disk freeze is preserved without Git under the user's restriction.
+**Stage and cutoff:** Historical reconciliation after frozen neutral modeling; May 17, 1999. This is an immutable component handoff, not an entered decision. No Stone supplement, combined brief, private Stone material or raw Decision Record was opened. No assignment or authorship is supplied. The approved disk freeze is preserved.
 
 **Inputs:** Frozen NEUTRAL_A and COMMITMENTS_A; LAW_01; NEUTRAL_VALIDATION; the Goldsmith comparator; COMPARATOR_VERIFICATION; full official Goldsmith opinion, including every footnote, at 526 U.S. 529–540, mechanically preserved in `../sources/chunk8-comparator/goldsmith-official.txt`.
 

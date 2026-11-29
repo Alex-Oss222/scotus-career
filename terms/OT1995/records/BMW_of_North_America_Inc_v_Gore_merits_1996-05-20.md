@@ -1,7 +1,7 @@
 **Case and dockets:** BMW of North America, Inc. v. Gore; No. 94-896; Alabama judgment, 646 So. 2d 619. Historical reporter locator: 517 U.S. 559.
 **Event and date:** Argued merits decision, 1996-05-20; October Term 1995; argued 1995-10-11.
 **Result:** Reverse the judgment insofar as it sustains $2 million in punitive damages and remand, 5–4. Five adopt substantive excessiveness, fair notice and qualified guideposts; Stone-Zsela additionally joins the severable territorial/evidence section while dissenting from the judgment.
-**Version / lineage:** Initial Canonical Decision Record for this event, with prepublication wording clarified after 3798463. The judgment, joins, holdings and remedy are unchanged; no earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Authorized inputs and entering law
 

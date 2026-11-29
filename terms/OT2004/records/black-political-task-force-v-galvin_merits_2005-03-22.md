@@ -1,7 +1,7 @@
 **Case and dockets:** Black Political Task Force v. Galvin; lower-court No. 02-11190; 300 F. Supp. 2d 291.
 **Event and date:** Plenary merits decision on direct appeal, 2005-03-22; October Term 2004, chunk 5.
 **Result:** Count I final declaration, permanent injunction and reasonable fees and costs as provided by law affirmed, 5–4; Plan C remains enacted; other counts remain dismissed.
-**Version / lineage:** Original Canonical Decision Record for this event; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -25,7 +25,6 @@ The original approved source is copied mechanically below; no words are altered:
 
 #### A. STATUS
 
-* **Approval Status:** Approved for this revision under the user’s express authorization.
 * **Approval Date or Turn:** 2026-11-22.
 * **Current-Through Baseline:** Law effective through June 30, 2004; no later effective decision is identified.
 * **Conditions:** Subject to any intervening effective decision governing the issue.

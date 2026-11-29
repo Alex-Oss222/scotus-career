@@ -1,7 +1,7 @@
 **Case and dockets:** Inyo County v. Paiute-Shoshone Indians of Bishop Community of Bishop Colony; No. 02-281.
 **Event and date:** Merits decision; 2003-05-19; October Term 2002, chunk 10.
 **Result:** Vacated and remanded, 9–0; eight join the claimant-capacity rationale, Stevens concurs in the judgment on the asserted-right ground.
-**Version / lineage:** Initial decision record from the approved chunk 10 brief and frozen ready-matter commitments; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and legal reach
 

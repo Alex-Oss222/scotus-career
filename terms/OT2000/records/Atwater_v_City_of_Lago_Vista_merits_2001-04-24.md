@@ -1,7 +1,7 @@
 **Case and dockets:** Atwater v. City of Lago Vista, No. 99-1408; historical record citation, 532 U.S. 318.
 **Event and date:** Merits decision; 2001-04-24; OT2000 chunk 5.
 **Result:** Vacate categorical custody summary judgment and remand, 5–4; five adopt functional rule, four adopt constitutional-insufficiency application.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

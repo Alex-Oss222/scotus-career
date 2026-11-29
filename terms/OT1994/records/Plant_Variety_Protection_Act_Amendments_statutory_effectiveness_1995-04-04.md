@@ -1,7 +1,7 @@
 **Case and dockets:** Plant Variety Protection Act Amendments of 1994; Pub. L. 103-349, 108 Stat. 3136; no Court docket.
 **Event and date:** Admitted statutory source; effectiveness 1995-04-04; enacted October 6, 1994.
 **Result:** The amendments become effective subject to their express transition provisions; existing certificates and pending applications retain former-law treatment except as enacted. No Court action or adjudication occurs.
-**Version / lineage:** Initial Admitted Source Record; supersedes no adjudication. Durable file preservation during chunk 4; operator Git verification and commitment pending under the express no-Git instruction.
+**Version / lineage:** Original source admission.
 
 ## Source identity, authority, and scope
 
@@ -147,7 +147,7 @@ The [Asgrow Record](Asgrow_Seed_Co_v_Winterboer_merits_1995-01-18.md) remains th
 
 ## Validation and cutoff
 
-Research cutoff for admitted legislative developments: April 4, 1995. All ten PDF pages were downloaded and read; the complete enrolled text supports the quoted provisions and cures obvious OCR defects. Effective-date arithmetic checked with calendar-day addition. Official PDF screenshot retrieval failed and local PDF rendering dependencies are unavailable; the text comparison, not an unperformed visual check, supports transcription validation. Authority, statutory date, timeline applicability, transition and nonadjudicative character were checked. File preservation is complete; Git provenance checks and commitment are reserved to the operator. This record enters current state at its effective date, without advancing earlier cases beyond their own cutoffs.
+Research cutoff for admitted legislative developments: April 4, 1995. All ten PDF pages were downloaded and read; the complete enrolled text supports the quoted provisions and cures obvious OCR defects. Effective-date arithmetic checked with calendar-day addition. Official PDF screenshot retrieval failed and local PDF rendering dependencies are unavailable; the text comparison, not an unperformed visual check, supports transcription validation. Authority, statutory date, timeline applicability, transition and nonadjudicative character were checked. File preservation is complete. This record enters current state at its effective date, without advancing earlier cases beyond their own cutoffs.
 
 ## Public Projection
 

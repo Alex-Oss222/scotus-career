@@ -1,7 +1,7 @@
 **Case and dockets:** South Camden Citizens in Action v. New Jersey Department of Environmental Protection; review of 274 F.3d 771 (3d Cir. 2001), lower-court Nos. 01-2224 and 01-2296. No Supreme Court docket supplied.
 **Event and date:** Merits decision; 2002-05-28; October Term 2001, chunk 5.
 **Result:** Affirmed in part, vacated in part and remanded: the §1983 effects basis fails under Powell, 5–4; all nine hold that the directly implied Title VI prospective claim proceeds under Powell and Sandoval, and all nine support the vacatur and remand of that claim and of the preserved §601 intentional-discrimination claim.
-**Version / lineage:** Initial Canonical Decision Record; pending operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

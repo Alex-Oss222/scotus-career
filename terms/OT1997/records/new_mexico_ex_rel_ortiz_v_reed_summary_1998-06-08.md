@@ -1,7 +1,7 @@
 **Case and dockets:** New Mexico ex rel. Ortiz v. Reed, No. 97-1217
 **Event and date:** Summary merits disposition; 1998-06-08
 **Result:** Certiorari granted; summarily reversed and remanded. No public numerical tally.
-**Version / lineage:** Original decision; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Appalachian Power Co. v. EPA; D.C. Circuit Nos. 98-1512, 98-1536, 98-1537, 98-1538, 98-1540 and 98-1542; 208 F.3d 1015.
 **Event and date:** Merits submission and decision; 2001-05-29.
 **Result:** Affirmed; whole guidance vacatur sustained, 9-0.
-**Version / lineage:** Initial decision; supersedes no prior completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and legal basis
 
@@ -75,7 +75,7 @@ Remand work: The mandate preserves whole-document vacatur. EPA and permitting au
 
 ## Audit annex: frozen commitments and reconciliation
 
-Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_appalachian.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen. No git operation is claimed or performed; repository verification is left to the operator.
+Frozen reconciliation copied mechanically from `../freeze/OT_2000CHUNK6_RECONCILED_appalachian.md`; its stage descriptions concern that earlier handoff, not missing assembly. Stone entered only after that reconciliation was frozen.
 
 ### Appalachian Power — frozen historical reconciliation
 

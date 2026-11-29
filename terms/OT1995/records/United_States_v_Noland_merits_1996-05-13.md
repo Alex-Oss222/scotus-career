@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Noland, No. 95-323; 517 U.S. 535.
 **Event and date:** Argued merits decision, 1996-05-13; October Term 1995; argued March 25, 1996.
 **Result:** Reversed and remanded, 9–0, because the stated grounds impermissibly replace Congress's priority classification; lawful claim-specific equitable subordination remains available within its own predicates.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

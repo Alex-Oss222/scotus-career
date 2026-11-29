@@ -1,7 +1,7 @@
 **Case and dockets:** Jaffee v. Redmond, No. 95-266, 518 U.S. 1.
 **Event and date:** Argued merits decision, 1996-06-13; October Term 1995.
 **Result:** Affirmed, 8–1; the Seventh Circuit's new-trial judgment stands, with its case-specific balancing rule rejected.
-**Version / lineage:** Initial Canonical Decision Record from the chunk 8 Jaffee validated neutral, independent and reconciled freezes and approved Stone supplement. No prior adjudication is replaced. Durable file handoffs implement the express no-Git instruction; operator repository verification and commit remain pending. Presentation-only normalization before final Run release is documented in the [form-repair receipt](../freeze/OT_1995CHUNK8_PUBLIC_FORM_REPAIRS.md); no adjudicative proposition changed.
+**Version / lineage:** Original decision.
 
 ## Record, scope and chronology
 
@@ -46,7 +46,7 @@ Assembly adopts the seven's affirmative core without changing a commitment. The 
 
 The source receipts verify the complete lower opinion, official Rule501 enactment and full historical Court and dissenting writings, including every note. [Own-authority support](../research/chunk8-model-b/AUTHORITY_SUPPORT.md) distinguishes personal joins from governing background and Butt's reservation. The decision uses no unverified uniform fifty-state scope, new waiver finding, dangerous-patient fact or unsupported examination circumstance.
 
-Assembly checked participation, 8–1 arithmetic, every operative join, the reserved illustration's separate scope, assignment authority, the mixed-claim qualification, the actual sanction and appellate remedy, and explanation ceilings. Term-wide deterministic validation and operator repository checks remain separate; no Git operation, completed commit or public Render is claimed.
+Assembly checked participation, 8–1 arithmetic, every operative join, the reserved illustration's separate scope, assignment authority, the mixed-claim qualification, the actual sanction and appellate remedy, and explanation ceilings. Term-wide deterministic validation and operator repository checks remain separate; no public Render is claimed.
 
 ## Public Projection
 

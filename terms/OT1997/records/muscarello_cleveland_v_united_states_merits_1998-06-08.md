@@ -1,7 +1,7 @@
 **Case and dockets:** Muscarello v. United States, No. 96-1654; Cleveland et al. v. United States, No. 96-8837.
 **Event and date:** Consolidated plenary merits decision, 1998-06-08; both dockets argued March 23, 1998; OT1997.
 **Result:** Affirm both appellate judgments on the reviewed carrying issue, 6–3; Scalia, Souter and Ginsburg dissent.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -60,7 +60,7 @@ No sentence is imposed, no unrelated conviction is reopened, and no subsequent S
 
 The [frozen neutral packet](../freeze/OT_1997CHUNK10_NEUTRAL.md), [source supplement](../freeze/OT_1997CHUNK10_NEUTRAL_SOURCE_SUPPLEMENT.md), and [neutral validation](../freeze/OT_1997CHUNK10_NEUTRAL_VALIDATION.md) resolve the two dockets, appellate courts, dates and bounded question. The [source audit](../freeze/OT_1997CHUNK10_SOURCE_AUDIT.md) reports complete majority/dissent and footnote verification. Original trial records and briefs are not claimed independently recovered; neither a weapon's proximity nor its drug-related purpose supplies an unproved conduct element. Affirmance is confined to the reviewed construction, not a new finding about every element or unpresented instruction claim.
 
-Assembly validation completed: Stone's exact construction and both-docket disposition; final five/three Associate commitments; six/three arithmetic for each docket; independent conduct and relation; sequential topology recount, complete eligibility and pool; statutory-version and remedy limits; eleven-block public boundary. Term-wide checks and workspace commitment remain separate integration work. No Git commitment is claimed. This file is the durable Record; current-term projection commitment occurs upon integration.
+Assembly validation completed: Stone's exact construction and both-docket disposition; final five/three Associate commitments; six/three arithmetic for each docket; independent conduct and relation; sequential topology recount, complete eligibility and pool; statutory-version and remedy limits; eleven-block public boundary. Term-wide checks and workspace commitment remain separate integration work. This file is the durable Record; current-term projection commitment occurs upon integration.
 
 ## Public Projection
 

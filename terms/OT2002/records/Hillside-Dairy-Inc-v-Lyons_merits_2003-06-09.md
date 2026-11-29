@@ -1,7 +1,7 @@
 **Case and dockets:** Hillside Dairy, Inc. v. Lyons; Ponderosa Dairy v. Lyons; Nos. 01-950 and 01-1018
 **Event and date:** Consolidated merits; 2003-06-09; October Term 2002.
 **Result:** Vacate and remand the Commerce dismissal, 8–1, and the individual Article IV dismissal, 9–0, in both consolidated dockets.
-**Version / lineage:** Original decision from frozen chunk 12 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, posture, and record
 

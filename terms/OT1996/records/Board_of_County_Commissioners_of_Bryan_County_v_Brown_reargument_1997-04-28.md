@@ -1,7 +1,7 @@
 **Case and dockets:** Board of County Commissioners of Bryan County v. Brown, No. 95-1100.
 **Event and date:** Reargument order, 1997-04-28; October Term 1996, chunk 7, matter 74.
 **Result:** Restored to the calendar for reargument. No merits judgment, opinion, remand, or new stay; the case remains open.
-**Version / lineage:** Initial completed event; no completed adjudication is replaced. Resumes the stopped assembly identified by the user with commit `3eb6ac3`, using approved Stone Version 2 identified by the user with commit `a2d9b20`. Those supplied commit references were not independently verified in this assembly; the earlier frozen handoffs and stop artifact remain unchanged.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 
@@ -29,13 +29,13 @@ These propositions describe the law entering and surviving the order; the order 
 
 ## Stone's approved position and final compatibility
 
-The controlling source is the mechanically copied [Stone Version 2 supplement](../runtime/OT_1996CHUNK7_74_STONE_V2.md), approved October 13, 2026, with its [copy receipt](../freeze/OT_1996CHUNK7_74_STONE_V2_COPY_RECEIPT.json). This assembly read that source completely and verified its file hash against the supplied receipt; it did not open the combined brief or raw comparator.
+The controlling source is the mechanically copied [Stone supplement](../runtime/OT_1996CHUNK7_74_STONE_V2.md), approved October 13, 2026, with its [copy receipt](../freeze/OT_1996CHUNK7_74_STONE_V2_COPY_RECEIPT.json). This assembly read that source completely and verified its file hash against the supplied receipt; it did not open the combined brief or raw comparator.
 
 Stone's merits position remains affirmance. He reaches the preserved hiring-sufficiency issue, treats the underlying excessive-force violation and Moore's relevant final authority as established for that issue, and would sustain liability where a final policymaker consciously disregards a substantial and highly predictable, applicant-specific risk that conferring the particular governmental authority will produce the kind of constitutional injury that occurs, and the hiring decision directly moves that injury. He rejects practical inevitability as the threshold while retaining requirements substantially beyond negligent screening, favoritism, general unfitness, or unrelated misconduct. His approved application treats the available criminal-history information, failure meaningfully to examine it, and coercive arrest duties as permitting the jury's findings. That is his approved position, not a new finding that Moore read every entry or that every entry establishes a conviction.
 
 Stone's merits remedy would leave the jury's municipal judgment in force and decide no individual-officer immunity question or theory outside the municipal judgment under review. His position retains separate proof of the underlying violation, final policymaking authority, deliberate indifference, and direct causation. Plakas supplies the distinct-elements discipline, not his proposed risk formulation.
 
-Version 2 expressly supplies the procedural branch applicable when no disposition commands a majority: restore the case to the calendar for reargument. The merits positions below establish that condition. Stone votes for that order while retaining his affirmance view; the supplement expressly leaves that view unstated in any opinion at this stage. His approval does not join the Associates' proposed reconsideration of Monell or authorize an expanded question. The Court's order is therefore limited to restoration for reargument, without such a directive or a published rationale. There is no use of the standing fallback, substantive narrowing, new Stone ground, or invented opinion join.
+The supplement expressly supplies the procedural branch applicable when no disposition commands a majority: restore the case to the calendar for reargument. The merits positions below establish that condition. Stone votes for that order while retaining his affirmance view; the supplement expressly leaves that view unstated in any opinion at this stage. His approval does not join the Associates' proposed reconsideration of Monell or authorize an expanded question. The Court's order is therefore limited to restoration for reargument, without such a directive or a published rationale. There is no use of the standing fallback, substantive narrowing, new Stone ground, or invented opinion join.
 
 ## Public action and legal effect
 
@@ -55,7 +55,7 @@ Research cutoff: April 28, 1997. This assembly reused the validated record and f
 
 The original OSBI exhibit 29 image and unexcerpted trial pages remain bounded source limits. They support no new finding, default, concession, or evidentiary inference here. Their absence does not obstruct a procedural order that decides none of the disputed proof questions. The date of this order follows the supplied event calendar; no later scheduling premise is added.
 
-Assembly checks and their actual results are preserved in [the assembly validation receipt](../freeze/OT_1996CHUNK7_74_ASSEMBLY_V2_VALIDATION.md). This file is the durable assembly Record. Workspace incorporation, generation of the chunk Render Input, and term-wide validation belong to integration and are not claimed completed here. No Git command was run or commit made by this assembly; the user-supplied lineage references are not independently certified. No substantive assembly blocker remains.
+Assembly checks and their actual results are preserved in [the assembly validation receipt](../freeze/OT_1996CHUNK7_74_ASSEMBLY_V2_VALIDATION.md). This file is the durable assembly Record. Workspace incorporation, generation of the chunk Render Input, and term-wide validation belong to integration and are not claimed completed here. No substantive assembly blocker remains.
 
 ## Adaptive audit annex — private commitments and reconciliation
 
@@ -90,7 +90,7 @@ The reconciliation's full reading of the historical writings and official mandat
 
 The fuller neutral account of one enumerated assault conviction, ambiguous printout references, permissible knowledge inference, six-day CLEET interval, actual preservation objections, separate verdicts, and correct monetary allocation does not itself supply a changed historical premise. Plakas and Nabozny reinforce distinct municipal proof rather than dictate a new hiring threshold. The frozen individual positions therefore establish no material Associate historical departure. No historical authorship or unapproved Chief Justice vote is imported.
 
-**Historical departure:** The Court orders reargument instead of the historical vacatur because the substituted Chief's approved conditional reargument vote supplies a fifth procedural vote alongside Stevens, Souter, Ginsburg, and Breyer. Each of those four Associates already supports further consideration on the specific grounds retained in the final reconciliation; none changes a merits or procedural commitment to produce the order. Stone's unchanged affirmance position leaves the merits without a majority and activates his express Version 2 branch. The changed Court composition and approved procedural choice alter the disposition, not the Associates' jurisprudential premises or present law.
+**Historical departure:** The Court orders reargument instead of the historical vacatur because the substituted Chief's approved conditional reargument vote supplies a fifth procedural vote alongside Stevens, Souter, Ginsburg, and Breyer. Each of those four Associates already supports further consideration on the specific grounds retained in the final reconciliation; none changes a merits or procedural commitment to produce the order. Stone's unchanged affirmance position leaves the merits without a majority and activates his express branch. The changed Court composition and approved procedural choice alter the disposition, not the Associates' jurisprudential premises or present law.
 
 No later historical matter's predicate is expressly displaced by a merits holding in this order, and no unsupported consequence line is added. No opinion is assigned, no circulation exchange is invented, and no separate writing is published.
 

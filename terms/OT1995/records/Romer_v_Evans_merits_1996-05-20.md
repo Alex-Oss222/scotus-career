@@ -1,7 +1,7 @@
 **Case and dockets:** Romer v. Evans, No. 94-1039; 517 U.S. 620.
 **Event and date:** Argued merits decision, 1996-05-20; October Term 1995; argued October 10, 1995.
 **Result:** Affirmed, 7–2, on ordinary rational-basis review; the permanent injunction against Amendment 2 remains effective in full.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

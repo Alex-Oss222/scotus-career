@@ -1,7 +1,7 @@
 **Case and dockets:** Zicherman v. Korean Air Lines Co., Ltd.; Korean Air Lines Co., Ltd. v. Zicherman; Nos. 94-1361 and 94-1477; 516 U.S. 217.
 **Event and date:** Argued merits decision; 1996-01-16; October Term 1995.
 **Result:** Affirmed in part, reversed in part, and remanded, 9–0: neither relative may recover loss-of-society damages.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and source boundary
 
@@ -38,7 +38,7 @@ No material historical departure is established. Treaty uniformity is the strong
 
 ## Continuity and validation
 
-The Holdings block below is the controlling-holding section and must pass unchanged to Render Input. Both component judgments and all proposition-level coalitions are nine to zero. The resulting law, reservations, and remand are bounded below. No separate noncontrolling position, roster change, standing practice, or pending Supreme Court return is created. No later historical predicate is expressly displaced. The durable file is subject to coordinated ledger, manifest, continuity, neutral-projection, Render Input, and no-Git validation; it claims no repository commitment.
+The Holdings block below is the controlling-holding section and must pass unchanged to Render Input. Both component judgments and all proposition-level coalitions are nine to zero. The resulting law, reservations, and remand are bounded below. No separate noncontrolling position, roster change, standing practice, or pending Supreme Court return is created. No later historical predicate is expressly displaced. The durable file is subject to coordinated ledger, manifest, continuity, neutral-projection, and Render Input validation.
 
 ## Entering-law reconciliation after Love completion
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Van Susteren v. Jones; Ninth Circuit No. 01-57210; judgment below, 331 F.3d 1024
 **Event and date:** Merits decision, 2003-12-04; October Term 2003, chunk 2.
 **Result:** Affirmed on both granted constitutional grounds, 9–0; Thomas for the Court.
-**Version / lineage:** Original decision. Initial presentation validation separates shared precedent-treatment bullets into individual decisions; treatment, grounds, joins, assignment and remedy are unchanged.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and lawful channel
 

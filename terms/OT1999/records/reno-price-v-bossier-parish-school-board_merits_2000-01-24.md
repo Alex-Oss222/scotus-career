@@ -1,7 +1,7 @@
 **Case and dockets:** Reno v. Bossier Parish School Board / Price v. Bossier Parish School Board; Nos. 98-405 and 98-406
 **Event and date:** Plenary merits decision, 2000-01-24; October Term 1999, chunk 2.
 **Result:** Preclearance judgment reversed in both appeals with directions to deny clearance of the 1992 plan, 5–4.
-**Version / lineage:** Original decision. Durable file handoff; no repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -173,7 +173,7 @@ The independent-to-reconciled change is four remedial votes from vacatur/open in
 
 Sources: frozen January 24 neutral subset; Bossier fresh validation and clean factual extracts; focused entering law and actual Bossier I public entry; January 12 and completed January 19 Public Projections; original independent and final reconciled commitments; and approved scoped Stone. Reconciliation certified reading all 57 official pages, separate writings and footnotes; assembly relies on that complete research and scoped saved factual recitations, not a newly claimed full Appendix or target-primary reread.
 
-Manual checks completed: both dockets and dates, direct-review route, nine participants, actual prior holdings and individual joins, 9/5/4/1 proposition support, source character and counterevidence, each remand/denial ground, exact same-decision availability versus proof distinction, Stone compatibility, all eight Justice-specific reconciliations, actual author count and pool, prior-day law refresh and bounded remedy. Computational prewrite checks verify labels, eleven blocks, internal/public holding identity, explanation ceilings, links and public/private separation. Durable handoff asserts no Git validation or parent-owned integration.
+Manual checks completed: both dockets and dates, direct-review route, nine participants, actual prior holdings and individual joins, 9/5/4/1 proposition support, source character and counterevidence, each remand/denial ground, exact same-decision availability versus proof distinction, Stone compatibility, all eight Justice-specific reconciliations, actual author count and pool, prior-day law refresh and bounded remedy. Computational prewrite checks verify labels, eleven blocks, internal/public holding identity, explanation ceilings, links and public/private separation. Durable handoff asserts no parent-owned integration.
 
 ## Public Projection
 

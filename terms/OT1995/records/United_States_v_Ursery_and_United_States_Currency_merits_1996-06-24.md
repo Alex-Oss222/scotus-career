@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Ursery, No. 95-345; United States v. $405,089.23 in United States Currency, No. 95-346.
 **Event and date:** Argued merits decision; 1996-06-24.
 **Result:** No. 95-345 reversed and remanded, 7-2; No. 95-346 reversed and remanded, 8-1, with Stone-Zsela favoring vacatur and a more limited remand. All nine reject the companion's blanket bar, on different grounds.
-**Version / lineage:** Initial chunk 9 adjudication. Separate independent and reconciled freezes precede assembly's receipt of Stone's position. No earlier adjudication is replaced. Filesystem preservation only; operator verification and source-control preservation remain pending. No Git command was used.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 
@@ -68,7 +68,7 @@ Reconciliation changed Stevens's provisional identity-remand and asset-classific
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

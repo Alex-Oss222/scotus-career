@@ -1,7 +1,7 @@
 **Case and dockets:** Attwood v. Singletary, No. 95-6710; 516 U.S. 297.
 **Event and date:** Financial-leave and filing-control order, with disposition of the present petition; 1996-01-22; October Term 1995.
 **Result:** Financial leave granted; no new prospective filing condition; certiorari denied. No public poll is announced.
-**Version / lineage:** October 2, 2026 authorized entering-law note update after Love completion; operative substance and Public Projection unchanged. Prior lineage: Initial Canonical Decision Record; supersedes no adjudication. Filesystem preservation only; no Git verification or repository commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and verified record
 

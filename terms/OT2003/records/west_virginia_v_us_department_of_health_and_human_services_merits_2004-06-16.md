@@ -238,7 +238,7 @@ The §8 negative-statement check was applied to Judgment & Remedy, Holdings, Pre
 
 Holdings are copied unchanged into the Public Projection. The accompanying mechanical receipt checks exact labels and blocks, Holdings identity, counts, arithmetic and explanation lengths. Workspace integration, generated chunk Render Input, whole-term checks and public Render are separate work and are not certified here.
 
-Durable Record location: `records/west_virginia_v_us_department_of_health_and_human_services_merits_2004-06-16.md`. Effective date: June 16, 2004. Written during the authorized OT2003 chunk 1 Run; integration records Current Term State publication. No Git command is authorized, so preservation through Git remains for the user; no commit hash or commit-existence check is claimed.
+Durable Record location: `records/west_virginia_v_us_department_of_health_and_human_services_merits_2004-06-16.md`. Effective date: June 16, 2004. Written during the authorized OT2003 chunk 1 Run; integration records Current Term State publication.
 
 ## Public Projection
 

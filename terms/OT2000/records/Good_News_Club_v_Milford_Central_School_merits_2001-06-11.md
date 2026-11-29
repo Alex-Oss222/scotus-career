@@ -1,7 +1,7 @@
 **Case and dockets:** Good News Club v. Milford Central School; No. 99-2036; 533 U.S. 98.
 **Event and date:** Merits decision; 2001-06-11; October Term 2000.
 **Result:** Reject the speech exclusion, 8–1; reverse the judgment for Milford and remand to implement equal access, 6–3, with the asserted establishment defense resolved.
-**Version / lineage:** Original decision; prepared for operator verification and commitment.
+**Version / lineage:** Original decision.
 
 ## Event, Sources, and Entering Law
 

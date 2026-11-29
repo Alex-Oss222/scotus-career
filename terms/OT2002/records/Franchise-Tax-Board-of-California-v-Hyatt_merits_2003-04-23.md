@@ -1,7 +1,7 @@
 **Case and dockets:** Franchise Tax Board of California v. Hyatt; No. 02-42; 538 U.S. 488.
 **Event and date:** Merits decision; 2003-04-23; October Term 2002, chunk 8.
 **Result:** Affirmed, 9–0; intentional-tort proceedings may continue; negligence dismissal stands.
-**Version / lineage:** Original decision from frozen chunk 8 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and source-supported facts
 

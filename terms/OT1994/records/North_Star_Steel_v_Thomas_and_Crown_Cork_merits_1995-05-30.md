@@ -1,7 +1,7 @@
 **Case and dockets:** North Star Steel Co. v. Thomas / Crown Cork & Seal Co., Inc. v. United Steelworkers of America, AFL-CIO-CLC, Nos. 94-834 and 94-835. October Term 1994; inventory matter 69.
 **Event and date:** Merits decision, 1995-05-30.
 **Result:** Both Third Circuit judgments affirmed, 9–0.
-**Version / lineage:** Original completed-event assembly; supersedes no adjudication. Frozen neutral and reconciliation handoffs precede Stone assembly; operator validation and commitment follow.
+**Version / lineage:** Original decision.
 
 ## Event, review and participation
 
@@ -179,11 +179,11 @@ There is no non-Stone judgment departure from a historical Supreme Court result 
 
 ## Internal validation status
 
-Assembly ready for parent arithmetic, chronology, projection-identity and term checks. Four opening labels, natural case/event/date key, eleven public blocks, direct authority, independently recorded judgment/joins, unchanged kernel-to-public Holdings and retained source limitations are present. No Git operation or actual Git commitment is claimed. No substantive blocker remains within the bounded scope; operator commits after validation.
+Assembly ready for parent arithmetic, chronology, projection-identity and term checks. Four opening labels, natural case/event/date key, eleven public blocks, direct authority, independently recorded judgment/joins, unchanged kernel-to-public Holdings and retained source limitations are present. No substantive blocker remains within the bounded scope.
 
 ## Coordinated chunk validation
 
-Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks. Git-object verification and repository preservation remain with the operator.
+Parent arithmetic, chronology, public interface, holding-depth, manifest/ledger and projection checks are complete; see [chunk-six validation](../freeze/OT_1994CHUNK6_VALIDATION.md). Earlier assembly-ready statements describe the pre-parent-check handoff. No adjudicative correction or commitment change follows from these checks.
 
 ## Public Projection
 

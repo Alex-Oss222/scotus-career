@@ -1,7 +1,7 @@
 **Case and dockets:** BFP v. Resolution Trust Corp.; No. 92-1370; 511 U.S. 531.
 **Event and date:** Merits decision; 1994-05-23.
 **Result:** Ninth Circuit categorical value ruling reversed and remanded on both consolidated routes, 5–4.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -25,7 +25,7 @@ The Ninth Circuit's categorical value ruling is reversed and the case remanded, 
 
 Research cutoff: immediately before May 23, 1994. The separate source context read the entire official [511 U.S. 531–570 report](https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511531/usrep511531.pdf), the recovered petitioner brief in the [Archive docket collection](https://archive.org/details/micro_IA40385013_0383), and the [Ninth Circuit text](https://openjurist.org/974/f2d/1144). The statutory insolvency/value clauses and transfer definition are verified; the full statutory appendix, trial record and every brief are not represented as recovered. No unasserted statutory branch supplies a ground. Lower-court history and record facts are source facts; this Court's outcome, author and joins are Engine adjudication.
 
-Local assembly checks reconcile nine participants, both 5–4 components, five direct joins to each controlling proposition, Stone's complete valuation/relief boundaries, and the immutable independent/reconciled handoffs. The writer checks 120–200-word explanations and internal/public Holdings identity. Chunk-wide checks and deferred Git verification are recorded in OT_1993CHUNK5_VALIDATION.md. This initial Record is durably preserved; no Git operation is performed.
+Local assembly checks reconcile nine participants, both 5–4 components, five direct joins to each controlling proposition, Stone's complete valuation/relief boundaries, and the immutable independent/reconciled handoffs. The writer checks 120–200-word explanations and internal/public Holdings identity. Chunk-wide checks are recorded in OT_1993CHUNK5_VALIDATION.md. This initial Record is durably preserved.
 
 ## Controlling holdings
 

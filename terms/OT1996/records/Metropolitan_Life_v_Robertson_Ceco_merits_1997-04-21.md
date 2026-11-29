@@ -1,7 +1,7 @@
 **Case and dockets:** Metropolitan Life Insurance Co. v. Robertson-Ceco Corp.; Second Circuit No. 95-7370; companion petition identifiers 96-306 and 96-472.
 **Event and date:** Merits decision — 1997-04-21; October Term 1996, chunk 7, inventory 72.
 **Result:** Reversal and remand, six votes; Stone-Zsela would vacate and remand; Ginsburg and Breyer would affirm. All nine leave the discovery limit undisturbed.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel and entering law
 
@@ -60,7 +60,7 @@ Ginsburg, joined by Breyer, dissent: the aggregate sustained sales/support cours
 
 The merits event is completed; the underlying action returns for ordinary adjudication. No construction liability, limitation period, specific transfer, actual waiver, registration consent, final jurisdictional factfinding or decision about the nonappealing defendant follows. No identified later historical event's necessary predicate is expressly displaced. The new general-jurisdiction propositions enter on April 21 but not into the uncoordinated same-day peers.
 
-Assembly used only the authorized frozen neutral/reconciled and entering-law handoffs, the exact Stone extracts and copy receipts for matters 72 and 73, and actual opinion-topology assignment sources. Both reconciled freezes preceded those disclosures. No raw comparator, approved brief, unrelated or later Stone, or top-level stone material was read. The Kadic/Doe Record entered only the fresh assignment count and supplied no entering law. No Git command or provenance assertion is made. The bounded Record is durably written before any later assignment may count it. Local validation checks the header, eleven blocks, explanation ceilings, direct support and hashes; root performs coordinated term/projection checks. No unresolved substantive blocker is identified.
+Assembly used only the authorized frozen neutral/reconciled and entering-law handoffs, the exact Stone extracts and copy receipts for matters 72 and 73, and actual opinion-topology assignment sources. Both reconciled freezes preceded those disclosures. No raw comparator, approved brief, unrelated or later Stone, or top-level stone material was read. The Kadic/Doe Record entered only the fresh assignment count and supplied no entering law. The bounded Record is durably written before any later assignment may count it. Local validation checks the header, eleven blocks, explanation ceilings, direct support and hashes; root performs coordinated term/projection checks. No unresolved substantive blocker is identified.
 
 - `freeze/OT_1996CHUNK7_72_NEUTRAL.md` — SHA-256 `c10a183158b7960df5381338ddceb9939855cc232a84670646c8145e403fd1d7`.
 - `freeze/OT_1996CHUNK7_72_RECONCILED.md` — SHA-256 `7a0c675229e4c0e1ec4a945a11644c1c3d3d2ef74551ec4126a809880251d5ad`.

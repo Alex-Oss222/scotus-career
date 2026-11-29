@@ -1,7 +1,7 @@
 **Case and dockets:** Burden v. Zant; No. 92-8836.
 **Event and date:** Summary merits decision — 1994-01-10; October Term 1993, chunk 1.
 **Result:** Leave to proceed without prepaying fees and certiorari granted; judgment reversed and remanded, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable file prepared for operator validation; Git commitment deferred under the user's no-Git instruction. No commit hash asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel: event, participation, and entering law
 
@@ -82,7 +82,7 @@ Research cutoff: facts and legal materials effective on or before 1994-01-10; no
 
 [Official report, 510 U.S. 132–134](https://tile.loc.gov/storage-services/service/ll/usrep/usrep510/usrep510132/usrep510132.pdf), supports the docket, date, summary posture, leave motion, record description, and available remand. [Eleventh Circuit, 975 F.2d 771](https://static.case.law/f2d/975/cases/0771-01.json), supplies the competing record accounts and quoted district-court findings. Burden v. Zant, 498 U.S. 433, was decided February 19, 1991 and supplies the earlier mandate. The underlying district-court transcript is not independently available here; no additional finding of a bargain or adverse effect is made. The grant of fee leave resolves the submitted motion without a broader financial finding.
 
-The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Burden_v_Zant_summary_merits_1994-01-10.md`. Entry in Current Term State and Git commit are pending the operator's coordinated validation; no completion or commit hash is invented.
+The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Burden_v_Zant_summary_merits_1994-01-10.md`. Entry in Current Term State is pending the operator's coordinated validation; no completion is invented.
 
 ## Public Projection
 

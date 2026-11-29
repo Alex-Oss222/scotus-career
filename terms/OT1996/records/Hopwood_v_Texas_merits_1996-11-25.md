@@ -1,7 +1,7 @@
 **Case and dockets:** Hopwood v. Texas; Fifth Circuit No. 94-50664, 78 F.3d 932; no invented Supreme Court docket; OT1996, chunk 1, matter 6.
 **Event and date:** Merits decision, 1996-11-25, supplied term-calendar scheduling premise; October Term 1996.
 **Result:** Affirm in part, vacate in part, and remand; actual-process invalidity unanimous; diversity-direction vacatur 7–2; remedial-unit correction 8–1; remaining individual-remedy components unanimous with the opinion joins distinguished below.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Event, participation and lawful channel
 
@@ -15,7 +15,7 @@ The authorized A entering-law slice supplies the opening law through July 1, 199
 
 The validated packet establishes the factual exceptions, findings and lower positions relied on in the Public Projection from the complete saved panel and rehearing texts. The four original trial files and a complete replacement-program record are not claimed recovered. The panel’s historical descriptions of post-divergence Supreme Court law are not imported. The absence of a research source is never litigant noncompliance. The assembled path does not depend on additional individualized admission findings, an immunity waiver, or a proved current remnant. Research cutoff: 1996-11-25; assembly review date: 2026-10-12.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 ## Stone compatibility and controlled disposition
 
@@ -41,7 +41,7 @@ The Chief is in each prevailing judgment coalition, including the individual-rem
 
 Fit favors O’Connor’s own Croson opinion and Wygant concurrence: they perform the precise evidence, governmental-purpose, individual-burden, alternatives and remedial-fit work needed to distinguish a possibly important educational objective from an unconstitutional admissions implementation. Her Metro dissent distinguishes individualized higher-education diversity from a racial viewpoint proxy. Her present commitment supports every Court part without an unresolved accommodation. Souter is the strongest alternative for precedent scope and institutional remedy through his actual Adarand concurrence and Jenkins authorship. Stone is a serious alternative for practical operation and separating injury from remedy, but his additional operational/repair conditions and unadopted proof quantum would require more partial principal-opinion sections. O’Connor’s already shared scrutiny-and-fit formulation offers the concrete coordination advantage. This is fit, not an invented expansion history or a workload quota.
 
-The assignment-only baseline and terminal preceding-term source statements establish 101 named Chief assignments in OT1995, maximum O’Connor 27 and Souter 23. No recipient exceeded half, so the two-term ceiling disqualifies no author here. This event adds one named Chief assignment to O’Connor on promotion; its ordinal must follow the genuinely completed earlier OT1996 assignment statements. None was available at draft assembly. No Git check occurred. Prior assignment-only extracts supply no substantive law or Justice position.
+The assignment-only baseline and terminal preceding-term source statements establish 101 named Chief assignments in OT1995, maximum O’Connor 27 and Souter 23. No recipient exceeded half, so the two-term ceiling disqualifies no author here. This event adds one named Chief assignment to O’Connor on promotion; its ordinal must follow the genuinely completed earlier OT1996 assignment statements. None was available at draft assembly. Prior assignment-only extracts supply no substantive law or Justice position.
 
 ## Controlling holdings, precedent and current-law effect
 
@@ -174,7 +174,7 @@ The material published noncontrolling positions, all dated 1996-11-25 in Hopwood
 
 Source map: validated neutral packet for lower facts/grant/schedule; complete saved lower and rehearing primary texts for their attributed recitations; A entering-law slice for actual Adarand/Fordice/Jenkins law; reconciled commitments and incorporated clean prior-public/primary-writing references for every Associate’s ground; exact Stone-only runtime section for Stone; preceding-term assignment-only baseline and the Virginia/Winstar source statements for assignment fit/accounting. No prohibited source or original brief was accessed. The public source links are limited to legally relevant primary lower texts; internal source limits remain disclosed here.
 
-**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event; Git verification and repository commit remain for the operator.
+**Final validation scope:** Independent stages, Stone compatibility and effective-order clearance are recorded in [the chunk integration receipt](../audit/CHUNK1_FINAL_VALIDATION.md). Frozen annexes retain their stage-specific provenance. This initial Record establishes the dated event.
 
 
 

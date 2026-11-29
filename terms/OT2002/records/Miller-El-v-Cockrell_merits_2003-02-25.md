@@ -1,7 +1,7 @@
 **Case and dockets:** Miller-El v. Cockrell; No. 01-7662; October Term 2002.
 **Event and date:** Merits decision, 2003-02-25; argued October 16, 2002.
 **Result:** Certificate denial reversed, 8–1; remanded with directions to issue a certificate of appealability on the Batson claim.
-**Version / lineage:** Original decision; supersedes no adjudication. Run validation complete; repository commitment reserved to the operator.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

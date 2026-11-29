@@ -1,7 +1,7 @@
 **Case and dockets:** Thunder Basin Coal Co. v. Reich; No. 92-896.
 **Event and date:** Merits decision — 1994-01-19; October Term 1993, chunk 1.
 **Result:** Tenth Circuit jurisdictional judgment affirmed, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication. Durable file prepared for operator validation; Git commitment deferred under the user's no-Git instruction. No commit hash asserted.
+**Version / lineage:** Original decision.
 
 ## Decision kernel: event, participation, and entering law
 
@@ -110,7 +110,7 @@ Research cutoff: facts and legal materials effective on or before 1994-01-19; no
 
 [Official report, 510 U.S. 200–222](https://tile.loc.gov/storage-services/service/ll/usrep/usrep510/usrep510200/usrep510200.pdf), supports the dates, docket, reported enforcement posture, party objections, and statutory review structure. [Tenth Circuit, 969 F.2d 970](https://static.case.law/f2d/969/cases/0970-01.json), supplies the injunction appeal and jurisdictional ruling. The underlying complete agency and trial record is not independently available here, and no additional injury or penalty fact is found. Sections 815(b)(2), 815(d), 816(a)(2), and 816(c) supply the stated expedition and interim-relief limits; the 1977/1984 text is preserved in the [official U.S. Code, title 30, pages 141–144](https://www.govinfo.gov/content/pkg/USCODE-1994-title30/pdf/USCODE-1994-title30.pdf).
 
-The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Thunder_Basin_Coal_Co_v_Reich_merits_1994-01-19.md`. Entry in Current Term State and Git commit are pending the operator's coordinated validation; no completion or commit hash is invented.
+The authoritative texts for controlling prior simulated law remain the term-opening trackers and effective Records; the reading slice is derivative. Frozen rows, approved Stone disposition, named arithmetic, proposition joins, bounded remand, and kernel/Public Projection holdings identity were checked during assembly. Global chronology, ledger/manifest rebuild, render-input generation, and check_term remain for the root operator. No unresolved substantive blocker is identified. Durable location: `terms/OT1993/records/Thunder_Basin_Coal_Co_v_Reich_merits_1994-01-19.md`. Entry in Current Term State is pending the operator's coordinated validation; no completion is invented.
 
 ## Public Projection
 

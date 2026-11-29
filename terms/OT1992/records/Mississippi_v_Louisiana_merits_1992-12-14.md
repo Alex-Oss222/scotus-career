@@ -4,7 +4,7 @@
 
 **Record location:** terms/OT1992/records/Mississippi_v_Louisiana_merits_1992-12-14.md
 
-**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication; no Git operation.
+**Status:** Validated and entered by file publication September 16, 2026, effective on the event date. Initial record; no superseded adjudication.
 
 ## Event and chronology
 
@@ -28,9 +28,9 @@ No other earlier chunk event is identified as changing this issue’s legal rule
 
 ## Stone approval, fixed core and final joins
 
-The current instruction to run this chunk authorizes the supplied user-directed jurisprudence review revision v1.1 under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
+The current instruction to run this chunk authorizes the supplied jurisprudence review under Engine §4. No Master Jurisprudence or upstream review file was used as law or as a substitute Stone instruction. The corrected opening baseline and source facts were checked against the fixed core below; no substantive premise requiring renewed approval was displaced.
 
-Reverse and remand to remove the interstate adjudication; preserve lawful private-title questions and enter no new interstate boundary decree. Stone’s v1.1 core depends on §1251(a)’s allocation and actual interstate complaint, not on which state urged jurisdiction. The verified party-position correction and full granted scope therefore do not alter his approved choice. Stone authors the unanimous opinion and joins both holdings. No fallback use was necessary.
+Reverse and remand to remove the interstate adjudication; preserve lawful private-title questions and enter no new interstate boundary decree. Stone’s core depends on §1251(a)’s allocation and actual interstate complaint, not on which state urged jurisdiction. The verified party-position correction and full granted scope therefore do not alter his approved choice. Stone authors the unanimous opinion and joins both holdings. No fallback use was necessary.
 
 ## Public action, judgment and remedy
 
@@ -131,4 +131,4 @@ Alternative: characterize action as solely private boundary-dependent title liti
 
 ## Validation and commitment status
 
-Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026; no Git commit.
+Stage order, approved Stone scope, participating roster, assignment source, judgment/opinion distinction, source cutoffs and remedy correspondence were reviewed in assembly. The companion RI’s Holdings block is generated from the exact same string as this record’s Law of the decision. Arithmetic and block-count results are in tmp/ot1992-late-drafts/validation.json. Entering-record chronology, common same-day baseline, required block structure, unchanged Holdings projection, and authorized output paths were checked at final publication. Results: tmp/ot1992-root/validation.json. Entered by file publication September 16, 2026.

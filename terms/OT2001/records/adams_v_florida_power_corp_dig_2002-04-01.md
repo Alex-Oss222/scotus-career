@@ -1,7 +1,7 @@
 **Case and dockets:** Adams v. Florida Power Corp.; No. 01-584
 **Event and date:** Dismissal as improvidently granted; 2002-04-01
 **Result:** Writ dismissed; Stone-Zsela dissents.
-**Version / lineage:** Original adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Event, sources and entering law
 

@@ -86,7 +86,7 @@ The competing path gives independent weight to official-function harm and would 
 
 The Court applies existing expenditure doctrine to this ceiling; no institutional, roster, allotment or other-case stage changes. No separate published noncontrolling position is created. The source-supported exclusions and summary-judgment posture are retained, and no remedy outside the reviewed ceiling is granted. Research cutoff: December 16, 1998; later developments excluded. Sources and full lower-opinion review are documented in the [clean preflight](../runtime/OT_1998CHUNK3_A_PREFLIGHT.md). Original Supreme Court exhibits or a separate argument date are not claimed as recovered.
 
-Assembly checks completed: nine judgment votes, nine complete rationale joins, valid quorum, compatible Stone core, correct date/order, one eligible author inside the section 8 pool and an exact eleven-block Public Projection. The Record is durably written for current-term use; chunk-level interface and workspace checks will be documented in the chunk validation summary. No git operation or commit-object verification is represented. Record location: records/city_of_cincinnati_v_kruse_merits_1998-12-16.md.
+Assembly checks completed: nine judgment votes, nine complete rationale joins, valid quorum, compatible Stone core, correct date/order, one eligible author inside the section 8 pool and an exact eleven-block Public Projection. The Record is durably written for current-term use; chunk-level interface and workspace checks will be documented in the chunk validation summary. Record location: records/city_of_cincinnati_v_kruse_merits_1998-12-16.md.
 
 ## Public Projection
 

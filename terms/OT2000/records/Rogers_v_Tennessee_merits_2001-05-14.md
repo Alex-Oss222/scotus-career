@@ -1,7 +1,7 @@
 **Case and dockets:** Rogers v. Tennessee, No. 99-6218; historical record citation, 532 U.S. 451.
 **Event and date:** Merits decision; 2001-05-14; OT2000 chunk 5.
 **Result:** Reverse and remand, 5–4; bounded insufficient-warning holding with a distinct five-Justice common-law framework.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

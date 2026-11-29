@@ -1,7 +1,7 @@
 **Case and dockets:** Board of Regents of the University of Wisconsin System v. Southworth; No. 98-1189; below Nos. 97-3510 and 97-3548.
 **Event and date:** Merits decision; 2000-03-22; October Term 1999.
 **Result:** Reversed and remanded only on the referendum issue, 9–0 in judgment; six Justices join the complete framework and three concur in the judgment.
-**Version / lineage:** Original decision. Durable filesystem commitment upon validation; repository commitment remains pending under the no-Git instruction.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK4.
 
@@ -137,7 +137,7 @@ This concurrence is noncontrolling and supplies no extra join in the Court's nec
 
 The record does not resolve every WISPIRG use, equate the different reported monetary amounts, establish a devotional payment, or prove written restrictions amended or rescinded. No missing research file establishes litigant default. No new evidence or filing is reconstructed. The three dissenting positions in the initial model are not current commitments; reconciliation replaces their disposition and also preserves Stevens's and Breyer's supported judgment-only framework limit.
 
-**Validation status:** Local section 15 checks are completed as recorded in [the validation receipt](../freeze/OT_1999CHUNK4_SOUTHWORTH_ASSEMBLY_VALIDATION.md). This Record is durable on November 1, 2026, for parent integration. Its public-only handoff is extracted from the saved Public Projection. Global workspace, ledger, manifest, chunk Render Input and adapted term check remain the parent operator's work; no Render is performed. No Git operation occurred; Git object/history verification and repository commitment remain deferred rather than certified.
+**Validation status:** Local section 15 checks are completed as recorded in [the validation receipt](../freeze/OT_1999CHUNK4_SOUTHWORTH_ASSEMBLY_VALIDATION.md). This Record is durable on November 1, 2026, for parent integration. Its public-only handoff is extracted from the saved Public Projection. Global workspace, ledger, manifest, chunk Render Input and adapted term check remain the parent operator's work; no Render is performed.
 
 ## Adaptive audit annex
 

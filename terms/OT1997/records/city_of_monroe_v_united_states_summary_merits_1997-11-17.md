@@ -1,7 +1,7 @@
 **Case and dockets:** City of Monroe v. United States, No. 97-122.
 **Event and date:** Summary merits disposition on direct appeal, 1997-11-17; October Term 1997.
 **Result:** Reversed and remanded, 7–2, insofar as the §5 injunction bars the independently precleared statewide majority-vote default.
-**Version / lineage:** Original decision of this Run; durable file-based preservation under the no-Git instruction. No earlier completed Record is superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Major League Baseball Players Association v. Garvey, No. 00-1210; historical record citation, 532 U.S. 504.
 **Event and date:** Certiorari grant and summary merits disposition; 2001-05-14; OT2000 chunk 5.
 **Result:** Grant certiorari; summarily reverse and remand, 8–1 on summary disposition; restore denial of vacatur.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

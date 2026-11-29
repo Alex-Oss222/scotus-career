@@ -1,7 +1,7 @@
 **Case and dockets:** Lane v. Peña, No. 95-365; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-20; argued April 15, 1996.
 **Result:** Affirmed, 7–2, on the federal compensatory-damages waiver question; existing reinstatement undisturbed.
-**Version / lineage:** Original event record; no earlier adjudication superseded. Filesystem preservation only; operator verification and current-term projection integration pending. No Git operation or commit is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -69,11 +69,11 @@ The Ginsburg and Breyer changes occurred in the physically separate reconciliati
 
 The assignment-only census in `../freeze/OT_1995CHUNK9_ASSIGNMENT_BASELINE.md` records 93 named Chief assignments in OT1994, maximum 18, so no recipient exceeded half and no consecutive-term restriction is triggered. It records 84 in OT1995 before chunk9, Souter 16. The root's already assembled Brown assignment to Breyer adds one; this assignment adds one to Souter, giving the scoped accounting total 86 and Souter 17 before other new assignments. These are assignment counts, not merits chronology. Workload does not displace the case-specific fit. Exact earlier assignment statements are preserved in that baseline.
 
-**Sources and status:** The frozen neutral/statutory handoff, its source-copy receipt and the separate reconciliation are the procedural inputs. Official 1994 Title 29 and the 1986 Statutes at Large establish the enactments. Authenticated published narrative supplies the Academy facts and lower-court sequence; no unexamined original pleading is treated as read. The separate control receipt preserves full Cornell writings and official-report cross-checks for reconciliation only. Research cutoff: June 20, 1996. The final opinion allocation and joins are simulation inferences under Engine §8, not historical draft exchanges. No new neutral fact, statutory ground or remedial path is supplied after Stone exposure. The record's kernel and Public Projection are checked for matching disposition, roster, joins and limits; operator term-wide checks, projection integration and source-control preservation remain pending. No Git command was run. Durable path: `terms/OT1995/records/Lane_v_Pena_merits_1996-06-20.md`.
+**Sources and status:** The frozen neutral/statutory handoff, its source-copy receipt and the separate reconciliation are the procedural inputs. Official 1994 Title 29 and the 1986 Statutes at Large establish the enactments. Authenticated published narrative supplies the Academy facts and lower-court sequence; no unexamined original pleading is treated as read. The separate control receipt preserves full Cornell writings and official-report cross-checks for reconciliation only. Research cutoff: June 20, 1996. The final opinion allocation and joins are simulation inferences under Engine §8, not historical draft exchanges. No new neutral fact, statutory ground or remedial path is supplied after Stone exposure. The record's kernel and Public Projection are checked for matching disposition, roster, joins and limits; operator term-wide checks and projection integration remain pending. Durable path: `terms/OT1995/records/Lane_v_Pena_merits_1996-06-20.md`.
 
 ## Final Run validation reference
 
-The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed, and identifies unperformed Git verification. This reference is administrative and changes no adjudicative or public substance.
+The [chunk 9 operator validation](../freeze/OT_1995CHUNK9_VALIDATION.md) records the completed root review, coordinated integration and checks actually performed. This reference is administrative and changes no adjudicative or public substance.
 
 ## Public Projection
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Day v. Day, Nos. 92-8788, 92-8792, 92-8888, 92-8905, 92-8906, 92-9018, 92-9101, and 93-5430.
 **Event and date:** Prospective filing-control decision, 1993-10-12; October Term 1993, chunk 1; current fee components not adjudicated.
 **Result:** Decline the new prospective noncriminal-certiorari fee-and-form condition, 9–0; eight current Rule 39 motions permanently closed by express operator scope decision, without adjudication or further Court action.
-**Version / lineage:** Version 1.1 replaces the initial record's current-fee status only. By express operator decision on September 27, 2026, the eight current motions are permanently closed without further Court action because the petitions and affidavits needed to adjudicate them do not exist and are not expected to become available; this is a scope decision, not a Court finding. The prospective adjudication is unchanged. Git verification and commitment are deferred.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 
@@ -67,7 +67,7 @@ No new prospective fee-and-form condition is imposed. The current Rule 39 motion
 
 ## Adaptive Audit Annex
 
-The frozen current-fee descriptions below document the source stop at the original assembly. They do not survive as open commitments after the express scope closure in Version 1.1. No private approved position is converted into a Court vote.
+The frozen current-fee descriptions below document the source stop at the original assembly. They do not survive as open commitments after the express scope closure. No private approved position is converted into a Court vote.
 
 ### Authorized stages and compatibility
 
@@ -99,7 +99,7 @@ Research cutoff: October 12, 1993. In-world law and facts are limited to that ev
 
 Former source blocker and permanent scope closure: The eight current fee motions are permanently closed without further Court action because the underlying current petitions and financial affidavits needed to adjudicate them do not exist and are not expected to become available. This is the operator's expressly authorized scope decision of September 27, 2026, not a Court finding or disposition. No Justice is assigned a current-fee vote, eligibility determination, finding of frivolousness or malice, or other finding. The published prospective filing-control decision, its votes, reasoning, and effect remain unchanged. No current-fee matter is carried forward. The missing source material remains a limit on what can truthfully be adjudicated, not an outstanding task or a public claim that the Court lacks its own papers.
 
-Performed checks: comparison with the exact approved prospective core; every frozen Justice's sufficient ground and join barrier; distinct treatment of current fees and future controls; lawful referred channel; all nine participants, quorum, majority and 9–0 arithmetic; statutory/precedent limits; exact eleven-block Public Projection order; internal/public Holdings identity; controlling explanation within 120–200 words; and local link resolution. The mechanical vote aid is [assembly D votes](../freeze/OT_1993CHUNK1_ASSEMBLY_D_VOTES.json). Whole-term validation, effective-date propagation, the clean Sassower refresh, and operator Git preservation remain outside this assembly; none is represented as already performed. This is initial durable component output pending those coordinated operations.
+Performed checks: comparison with the exact approved prospective core; every frozen Justice's sufficient ground and join barrier; distinct treatment of current fees and future controls; lawful referred channel; all nine participants, quorum, majority and 9–0 arithmetic; statutory/precedent limits; exact eleven-block Public Projection order; internal/public Holdings identity; controlling explanation within 120–200 words; and local link resolution. The mechanical vote aid is [assembly D votes](../freeze/OT_1993CHUNK1_ASSEMBLY_D_VOTES.json). Whole-term validation, effective-date propagation, and the clean Sassower refresh remain outside this assembly; none is represented as already performed. This is initial durable component output pending those coordinated operations.
 
 ## Public Projection
 

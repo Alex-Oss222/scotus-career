@@ -43,7 +43,7 @@ The Public Projection supplies the complete controlling-law kernel. Nine direct 
 
 Research cutoff: March 2, 1999. [A neutral](../freeze/OT_1998CHUNK5_A_NEUTRAL.md), [A commitments](../freeze/OT_1998CHUNK5_A_COMMITMENTS.md), and [A reconciliation](../freeze/OT_1998CHUNK5_A_RECONCILED.md) preserve the record, source coverage and stage boundaries. The petition appendix and federal amicus text support the taxpayer status, transaction period, credits and former 25 CFR 271.4(d)-(e). The complete historical Court opinion and notes confirm the federal-contract rule; its author is not transferred. No missing-file inference, fabricated road-mile loss, new fiscal finding or factual reconstruction is used.
 
-Assembly verified nine judgment and full-opinion joins, Stone's actual exemptions reservation, distinct regulations and procurement argument, the credit remand and section 8 pool. Final mechanical checks are recorded in the chunk validation receipt. This Record is durably written for current-term use; Git verification and commitment are deferred to the operator.
+Assembly verified nine judgment and full-opinion joins, Stone's actual exemptions reservation, distinct regulations and procurement argument, the credit remand and section 8 pool. Final mechanical checks are recorded in the chunk validation receipt. This Record is durably written for current-term use.
 
 ## Adaptive audit annex
 

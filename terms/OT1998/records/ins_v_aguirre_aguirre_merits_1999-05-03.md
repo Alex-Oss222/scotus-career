@@ -72,7 +72,7 @@ The following bounded extracts are copied mechanically from the immutable indepe
 
 The context read the frozen neutral packet's Aguirre section, the complete applicable supplement/source-neutral correction, COMMON and preflight, and **all of LAW_07_aguirre**, including the complete selected current public AT&T, NFFE and Reno/AADC material. A truncated AT&T passage was reread in a bounded call; no missing passage is certified as read merely because a tool command ran. The actual [Haggar public projection](../entering-law/OT_1998CHUNK7_HAGGAR_PUBLIC.md), effective April 21, was read in full. The actual UNUM public projection, effective April 20, was also read; its ERISA holdings do not supply an immigration rule. The research cutoff is May 3, 1999. No same-day LaSalle or Neztsosie holding enters Aguirre's law.
 
-No same-matter historical Supreme Court opinion, comparator, reconciliation, raw Record, private Stone material, combined brief or ledger was opened. The earlier unrelated independent commitments remain in context, but supply no current law. General model knowledge is not claimed erased. No Git command occurred, and writes remain confined to the term or tmp. This is an internal decisional handoff, not a Court action or transcript of deliberation.
+No same-matter historical Supreme Court opinion, comparator, reconciliation, raw Record, private Stone material, combined brief or ledger was opened. The earlier unrelated independent commitments remain in context, but supply no current law. General model knowledge is not claimed erased. Writes remain confined to the term or tmp. This is an internal decisional handoff, not a Court action or transcript of deliberation.
 
 All eight Associates were seated at argument and decision. No supported nonparticipation or threshold defect prevents certiorari review of the preserved Board-construction question. The Court reviews the Ninth Circuit's judgment granting review and remanding; it does not treat the immigration judge's superseded grant as the operative agency decision.
 
@@ -248,7 +248,7 @@ The independent [Aguirre commitments](../freeze/OT_1998CHUNK7_AGUIRRE_COMMITMENT
 
 After the commitment freeze, the Aguirre comparator and complete Cornell opinion were read, including all of Parts II.B–C and III that the earlier source-control receipt had left unread. The opinion has no separate writing and no numbered footnotes. Its syllabus and the official report confirm that inventory. The official report was used for corroboration of the header, lineup, conditional-burden text and closing procedure; this receipt does not claim that every page of the duplicate official transcription was separately read. Research cutoff: May 3, 1999. No later doctrine enters the analysis.
 
-Historical Kennedy authorship and the historical ninth vote provide no assignment or vote here. Only the eight Associates are reconciled. No private position, combined brief, raw Record, assembly file or top-level private directory was opened; no Git command occurred. The pending neutral repair does not reopen completed unrelated cases.
+Historical Kennedy authorship and the historical ninth vote provide no assignment or vote here. Only the eight Associates are reconciled. No private position, combined brief, raw Record, assembly file or top-level private directory was opened. The pending neutral repair does not reopen completed unrelated cases.
 
 #### A1–A3 retained operative commitments
 
@@ -338,7 +338,7 @@ The [additive independent commitments](../freeze/OT_1998CHUNK7_AGUIRRE_ADDITIVE_
 
 Research cutoff is May 3, 1999. Complete LAW07 and the actual earlier Haggar and UNUM public law were read in the initial reconciliation; no same-day LaSalle or Neztsosie decision is used as entering law. Haggar's later naming of cleaning, lubricating and painting is editorial and changes no administrative-law premise. Its former exact public bytes remain preserved for the original source receipt.
 
-The complete historical Cornell opinion, including Parts II.B–C and III, was read in the initial reconciliation; its sole writing and absence of numbered notes were verified. The official report corroborates inventory, dates, burden and closing procedure. No historical authorship or assignment follows. No private position, combined brief, raw Record or assembly material was read, and no Git command occurred.
+The complete historical Cornell opinion, including Parts II.B–C and III, was read in the initial reconciliation; its sole writing and absence of numbered notes were verified. The official report corroborates inventory, dates, burden and closing procedure. No historical authorship or assignment follows. No private position, combined brief, raw Record or assembly material was read.
 
 #### Retained A1 and exact final A2–A4
 

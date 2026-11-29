@@ -1,7 +1,7 @@
 **Case and dockets:** Tennard v. Dretke; No. 02-10038; 542 U.S. 274.
 **Event and date:** Merits decision; 2004-06-24; October Term 2003, chunk 8, matter 106.
 **Result:** Reversed and remanded, 7–2; an issue-specific certificate must issue for the mitigation claim, with final merits and relief reserved to the authorized appeal.
-**Version / lineage:** Original Decision Record for this event; supersedes no completed adjudication. Pending final chunk validation and operator commitment.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

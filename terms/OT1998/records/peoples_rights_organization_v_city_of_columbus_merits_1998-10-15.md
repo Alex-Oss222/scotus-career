@@ -1,7 +1,7 @@
 **Case and dockets:** Peoples Rights Organization, Inc. v. City of Columbus; Sixth Circuit Nos. 96-3468 and 96-3495; 152 F.3d 522. No separately established Supreme Court docket.
 **Event and date:** Plenary merits decision after full merits briefing; 1998-10-15; October Term 1998, chunk 1.
 **Result:** Affirm in part, reverse in part and remand: preserve both modification-branch invalidations, reverse the other categorical definition invalidations, and sustain the challenged grandfather exceptions at their exact scopes.
-**Version / lineage:** Original decision assembled from physically frozen reconciled commitments. Filesystem preservation only; no Git commitment is claimed.
+**Version / lineage:** Original decision.
 
 ## Authority, chronology and participation
 
@@ -68,7 +68,7 @@ The comparator contains no historical Supreme Court merits disposition, vote or 
 
 ## Validation status
 
-The [assembly validation receipt](../freeze/PEOPLES_RIGHTS_ASSEMBLY_VALIDATION.md) records actual checks of component arithmetic, exact opinion joins, form-first recount and author pool, all definition and exception conditions, explanation ceilings, frozen identities and exact effective-copy identity. Root integration remains responsible for the workspace, generated chunk Render Input and full-term check. No Git command or commit-existence check is claimed. No source, controlled-choice or legal-assembly blocker remains.
+The [assembly validation receipt](../freeze/PEOPLES_RIGHTS_ASSEMBLY_VALIDATION.md) records actual checks of component arithmetic, exact opinion joins, form-first recount and author pool, all definition and exception conditions, explanation ceilings, frozen identities and exact effective-copy identity. Root integration remains responsible for the workspace, generated chunk Render Input and full-term check. No source, controlled-choice or legal-assembly blocker remains.
 
 ## Public Projection
 

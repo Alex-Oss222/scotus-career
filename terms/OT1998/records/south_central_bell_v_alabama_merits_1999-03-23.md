@@ -1,7 +1,7 @@
 **Case and dockets:** South Central Bell Telephone Co. v. Alabama; No. 97-2045; OT1998.
 **Event and date:** Merits decision, 1999-03-23; argued 1999-01-19.
 **Result:** Eleventh Amendment objection rejected; preclusion and Commerce Clause judgments reversed; remanded for constitutionally adequate state relief, 9–0.
-**Version / lineage:** Original decision; supersedes no adjudication. Written in the authorized chunk 6 Run; no Git operation or commit-hash verification performed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -144,7 +144,7 @@ Final compatibility leaves all eight Associate commitments unchanged. Each joins
 
 Research cutoff: March 23, 1999. Authorized inputs are the frozen A_NEUTRAL, A_NEUTRAL_SUPPLEMENT, A_COMMITMENTS, A_FIRST3_RECONCILED, compact A_SELECTED_HOLDINGS, A_SELECTED_STANDARDS and A_PUBLISHED_POSITIONS, scoped A_CURRENT_PUBLIC and the approved runtime A_FIRST_STONE supplement. The official U.S. Reports source at 526 U.S. 160 authenticates objective chronology and the supplied lower-court and tax-structure recitations. The frozen reconciliation receipt reports complete Cornell ZS, ZO, ZC and ZC1 readings and bounded official cross-checks; historical reasoning, assignment and unimported procedural facts do not amend the neutral record. This assembly does not claim recovery or independent reading of original petitions, merits briefs, joint appendix, taxpayer payment records or every prior-case participation fact. No exact tax ratio, abeyance letter, concession or finding outside the frozen record is added.
 
-The resulting law, joins and assignment are assembly conclusions, distinct from authenticated historical facts and comparator evidence. No new historical factual or reconstruction premise is necessary. Record-local deterministic validation is documented in runtime/OT_1998CHUNK6_EARLY_ASSEMBLY_VALIDATION.json. The root operator must still perform coordinated workspace, ledger, manifest, Render Input and check_term validation; neither those checks nor a Git commitment is asserted here. Record written to the natural-key path identified by this file; current-state publication follows the root's coordinated update.
+The resulting law, joins and assignment are assembly conclusions, distinct from authenticated historical facts and comparator evidence. No new historical factual or reconstruction premise is necessary. Record-local deterministic validation is documented in runtime/OT_1998CHUNK6_EARLY_ASSEMBLY_VALIDATION.json. The root operator must still perform coordinated workspace, ledger, manifest, Render Input and check_term validation; those checks are not asserted here. Record written to the natural-key path identified by this file; current-state publication follows the root's coordinated update.
 
 ## Public Projection
 

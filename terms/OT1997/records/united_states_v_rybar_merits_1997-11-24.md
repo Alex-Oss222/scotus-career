@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Rybar; Third Circuit No. 95-3185; no separate Supreme Court docket assigned.
 **Event and date:** Plenary merits decision on authorized submission, 1997-11-24; October Term 1997.
 **Result:** Commerce challenge rejected unanimously; appellate affirmance of possession Counts I and III vacated and remanded on the arms question, 8–1. Stone-Zsela would affirm those convictions.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

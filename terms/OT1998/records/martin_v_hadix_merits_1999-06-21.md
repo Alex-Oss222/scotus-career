@@ -116,7 +116,7 @@ The Record preserves both actual judgment components; its prework vote is nine a
 
 The required recount and author selection are complete as recorded above; the existing recount was not repeated by this writer. One final mechanical check verifies the exact four opening labels, original-decision lineage, internal counted-lead marker, final author, eleven Public Projection headings, public/private boundary, explanation ceilings and consistency with the completed count and lawful pool. Substantive review preserves the frozen service-date grounds, all partial joins, the two component judgments, express reservations and bounded remand. No new legal or factual premise is introduced during finalization.
 
-The canonical event is completed at `terms/OT1998/records/martin_v_hadix_merits_1999-06-21.md` on the operator's October 29, 2026 work date, effective June 21, 1999. No Git commit or unperformed whole-term audit is asserted. The controller owns coordinated workspace, Render Input and publication integration. The completed Acker and Jones Records enter the assignment count but, as uncoordinated June 21 peers, not Martin's entering law.
+The canonical event is completed at `terms/OT1998/records/martin_v_hadix_merits_1999-06-21.md` on the operator's October 29, 2026 work date, effective June 21, 1999. No unperformed whole-term audit is asserted. The controller owns coordinated workspace, Render Input and publication integration. The completed Acker and Jones Records enter the assignment count but, as uncoordinated June 21 peers, not Martin's entering law.
 
 ## Public Projection
 

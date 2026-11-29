@@ -1,7 +1,7 @@
 **Case and dockets:** Blessing v. Freestone, No. 95-1441
 **Event and date:** Merits decision; 1997-04-21; OT1996, chunk 6.
 **Result:** Ninth Circuit vacated and remanded, 9–0; no individual programwide-compliance right; provision-specific claims and lawful relief remain.
-**Version / lineage:** Initial Canonical Decision Record for this event; supersedes no completed adjudication. Durable written handoff under the user-authorized no-Git workflow; repository commitment and provenance verification remain with the operator.
+**Version / lineage:** Original decision.
 
 ## Event, sources, and entering law
 
@@ -64,7 +64,7 @@ The separate concurrence is assigned to Scalia, joined by Kennedy. This does not
 
 ## Continuity and validation
 
-The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Repository commitment and coordinated workspace validation remain with the operator; this written handoff does not claim an unperformed Git operation.
+The public holdings, remedies, exclusions and ordinary postdecision stage below are the event's entire law and procedural delta. The Public Projection retains each source-material qualification. The opinion table contains nine Justices once each as author or joiner; the judgment coalition contains the same nine. All eight Associate commitments remain exactly as reconciled. The existing records are untouched. Coordinated workspace validation remains with the operator.
 
 ## Supplemental independent scope handoff incorporated without alteration
 
@@ -72,7 +72,7 @@ The public holdings, remedies, exclusions and ordinary postdecision stage below 
 
 **Stage:** Fresh, narrowly scoped non-Stone modeling clarification. This supplemental handoff preserves `OT_1996CHUNK6_70_COMMITMENTS.md` without rewriting it. It supplies no opinion assignment, final authorship, Stone position, historical reconciliation or completed adjudication.
 **Event / research cutoff:** April 21, 1997; No. 95-1441.
-**Authorized inputs:** Engine §§1, 3, 5–7 and 14; the original frozen matter-70 commitments; matter-70 neutral packet and entering-law slice; the Blessing portion of the Neutral B supplement; `runtime/OT_1996CHUNK6_BLESSING_FRESH_NEUTRAL_FACTS.md`; official historical §§654 (1994 and 1996), 657 (1994), 1320a-2 and 1320a-10 (1996); and the subsequently supplied official 1996 §654a text. No current-matter Supreme Court opinion, comparator, reconciled handoff, private Stone material, raw Decision Record or exposure receipt was opened. No Git command or external research was used.
+**Authorized inputs:** Engine §§1, 3, 5–7 and 14; the original frozen matter-70 commitments; matter-70 neutral packet and entering-law slice; the Blessing portion of the Neutral B supplement; `runtime/OT_1996CHUNK6_BLESSING_FRESH_NEUTRAL_FACTS.md`; official historical §§654 (1994 and 1996), 657 (1994), 1320a-2 and 1320a-10 (1996); and the subsequently supplied official 1996 §654a text. No current-matter Supreme Court opinion, comparator, reconciled handoff, private Stone material, raw Decision Record or exposure receipt was opened. No external research was used.
 
 ##### Clarified commitment
 
@@ -214,7 +214,7 @@ The sanctioned objective extraction reports Madrid's allegation at Appendix 13 p
 
 #### Blessing v. Freestone — historical reconciliation
 
-No. 95-1441; event April 21, 1997. Physically durable handoff under Engine §§3B and 7; no Git command was run and no commit is claimed. The original `OT_1996CHUNK6_70_COMMITMENTS.md` remains unchanged and is read with the fresh independent `OT_1996CHUNK6_70_SCOPE_CLARIFICATION.md`. No current Stone position, combined brief, raw Decision Record, private exposure receipt or assembly material was read. Final opinion assignment and §8 counts are reserved for assembly.
+No. 95-1441; event April 21, 1997. Physically durable handoff under Engine §§3B and 7. The original `OT_1996CHUNK6_70_COMMITMENTS.md` remains unchanged and is read with the fresh independent `OT_1996CHUNK6_70_SCOPE_CLARIFICATION.md`. No current Stone position, combined brief, raw Decision Record, private exposure receipt or assembly material was read. Final opinion assignment and §8 counts are reserved for assembly.
 
 ##### Authorized sources and comparison
 

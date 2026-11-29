@@ -1,7 +1,7 @@
 **Case and dockets:** Thornton v. United States; No. 03-5165; 541 U.S. 615
 **Event and date:** Merits decision; 2004-05-24.
 **Result:** Affirmed, 6–3; the bounded offense-evidence permission controls under Marks from the two-Justice concurrence and four broader categorical positions; seven direct joins support the limited first-contact proposition.
-**Version / lineage:** Original Run adjudication completed by final scoped circulation and validation before chunk commitment. Bounded additional joins and presentation clarifications are integrated in place; the judgment, signed author and assignment counts are unchanged. No repository commit is asserted.
+**Version / lineage:** Original decision.
 
 ## Chronology, participation and source status
 

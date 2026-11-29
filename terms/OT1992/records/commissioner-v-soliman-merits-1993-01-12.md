@@ -2,7 +2,7 @@
 
 October Term 1992; No. 91-998; merits decision effective January 12, 1993. Historical reporter reference: 506 U.S. 168; it identifies source material, not an independently admitted historical holding.
 
-Lineage: initial adjudication; no superseded record or correction lineage.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -20,7 +20,7 @@ Section 162(a) generally permits ordinary and necessary business expenses, but t
 
 ## Stone’s approved position and final participation
 
-The present Run instruction adopts runtime Section II v1.1. Stone votes to reverse and disallow the principal-place deduction on this record. His fixed core compares relative importance and time: hospitals supply the central anesthesiology service and substantially greater work time, outweighing indispensable administration. He rejects a conclusive customer-contact rule, an alternate-office requirement and exclusion of businesses whose main activities occur at home. He joins Kennedy’s opinion in full as confined to the actual statutory branch and those operative qualifications. Other deductions and different qualifying situations are not decided. No fallback is used; no unprovided choice is supplied.
+The present Run instruction adopts runtime Section II. Stone votes to reverse and disallow the principal-place deduction on this record. His fixed core compares relative importance and time: hospitals supply the central anesthesiology service and substantially greater work time, outweighing indispensable administration. He rejects a conclusive customer-contact rule, an alternate-office requirement and exclusion of businesses whose main activities occur at home. He joins Kennedy’s opinion in full as confined to the actual statutory branch and those operative qualifications. Other deductions and different qualifying situations are not decided. No fallback is used; no unprovided choice is supplied.
 
 ## Public action, judgment and opinions
 
@@ -82,7 +82,7 @@ Stevens dissents. He would treat the sole office maintained for management of th
 
 Historical dates, statutory text and lower proceedings are source facts. Final judgment, authorship, joins and holdings are the simulated Court’s action; assignment and compatibility are simulation inferences. No later law, invented quotation, factual concession or private conference dialogue is supplied.
 
-Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
+Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline. Research cutoff for law, facts and admitted consequences: January 12, 1993. Retrieval occurred September 16, 2026. No later external consequence is admitted.
 
 Durable record: terms/OT1992/records/commissioner-v-soliman-merits-1993-01-12.md.
 

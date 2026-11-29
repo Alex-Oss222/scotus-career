@@ -1,7 +1,7 @@
 **Case and dockets:** Libretti v. United States, No. 94-7427
 **Event and date:** Merits adjudication, 1995-11-07; October Term 1995.
 **Result:** Affirm the Tenth Circuit on the questions reviewed, 8–1; no new forfeiture proceeding ordered.
-**Version / lineage:** October 2, 2026 user-authorized factual entering-law and opinion-assignment accounting update after the Wood correction and Tuggle completion; the original adjudication, result, reasoning, authorship and Public Projection are unchanged. Prior Run identifier 331aade is supplied by the user and unverified under the no-Git instruction; operator verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Event, channel and entering law
 
@@ -163,7 +163,7 @@ The record supports portions of the order and expressly designates a substitute 
 
 ## Validation status and preservation
 
-Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility, actual-law and assignment review; scoped public review is documented in freeze/LIBRETTI_PUBLIC_DRAFT_AUDIT.md and its checks receipt. Clerical checks verify the exact eleven Public Projection blocks, unchanged matching Holdings and named component arithmetic. The final text restores the already authenticated statutory duty, timing and burden qualifications and positive third-party findings without a new asset determination. The chunk validation separately reports repository projection checks. No Git commitment, Git-object verification, public render or unperformed source reading is claimed.
+Initial Canonical Decision Record authorized for durable preservation after root Stone-compatibility, actual-law and assignment review; scoped public review is documented in freeze/LIBRETTI_PUBLIC_DRAFT_AUDIT.md and its checks receipt. Clerical checks verify the exact eleven Public Projection blocks, unchanged matching Holdings and named component arithmetic. The final text restores the already authenticated statutory duty, timing and burden qualifications and positive third-party findings without a new asset determination. The chunk validation separately reports repository projection checks. No public render or unperformed source reading is claimed.
 
 ## Public Projection
 

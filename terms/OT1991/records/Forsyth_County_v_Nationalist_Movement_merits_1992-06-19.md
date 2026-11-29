@@ -28,7 +28,7 @@ Case-specific conclusion: Forsyth concerns an ordinance directly licensing this 
 
 ## Stone
 
-The user's September 15, 2026 instruction expressly approves Section II version 1 as written; it overrides its stale 'proposed and unapproved' status. Stone-Zsela affirms facial relief on both stated defects, rejects a universal nominal ceiling, and preserves the specified reservations. No standing fallback is used. No formal join is expressly authorized, so he publishes a concurrence in the judgment with no joins; his independently matching rule is not misreported as a Blackmun join. No clerical alteration is made to the input.
+The user's September 15, 2026 instruction expressly approves Section II as written; it overrides its stale 'proposed and unapproved' status. Stone-Zsela affirms facial relief on both stated defects, rejects a universal nominal ceiling, and preserves the specified reservations. No standing fallback is used. No formal join is expressly authorized, so he publishes a concurrence in the judgment with no joins; his independently matching rule is not misreported as a Blackmun join. No clerical alteration is made to the input.
 
 ## Public action
 

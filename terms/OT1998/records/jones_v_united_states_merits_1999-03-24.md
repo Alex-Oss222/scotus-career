@@ -126,7 +126,7 @@ The [frozen neutral Jones entry](../freeze/OT_1998CHUNK6_A_NEUTRAL.md) and its [
 
 Public objective support is [United States v. Oliver, 60 F.3d 547](https://openjurist.org/60/f3d/547/united-states-v-oliver), the [Jones official United States Reports entry, 526 U.S. 227](https://www.supremecourt.gov/opinions/boundvolumes/526bv.pdf), and the [Cornell Jones syllabus](https://www.law.cornell.edu/supct/html/97-6203.ZS.html). Original petition and complete briefs are not newly represented as inspected by this assembly; no unverified transcript citation or additional record finding is introduced. The applicable text is paraphrased, so Oliver's transcription defects are not quoted. Historical objective fact, entering law and supported assembly inference remain distinct.
 
-Durable location: this natural-key Record. The [validation receipt](../freeze/OT_1998CHUNK6_JONES_ASSEMBLY_VALIDATION.json) records structural, arithmetic, relative-link, source-hash and opinion-count checks actually performed after writing. No Git operation is performed. Workspace integration and the whole-term check remain the root operator's subsequent tasks; this Record does not claim those have already completed. No substantive blocker remains in Jones.
+Durable location: this natural-key Record. The [validation receipt](../freeze/OT_1998CHUNK6_JONES_ASSEMBLY_VALIDATION.json) records structural, arithmetic, relative-link, source-hash and opinion-count checks actually performed after writing. Workspace integration and the whole-term check remain the root operator's subsequent tasks; this Record does not claim those have already completed. No substantive blocker remains in Jones.
 
 ## Public Projection
 

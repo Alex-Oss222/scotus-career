@@ -1,7 +1,7 @@
 **Case and dockets:** FEC v. Colorado Republican Federal Campaign Committee, No. 00-191; OT2000, chunk 8.
 **Event and date:** Merits decision, 2001-06-25; argued 2001-02-28.
 **Result:** Reversed and remanded, 6-3; categorical facial exemption rejected, independent-advertisement judgment preserved.
-**Version / lineage:** Original decision prepared for operator verification. No prior adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology, participation and entering law
 

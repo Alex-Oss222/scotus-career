@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Legal Foundation of Washington; No. 01-1325; 538 U.S. 216; judgment below, 271 F.3d 835.
 **Event and date:** Merits decision; 2003-03-26; October Term 2002, chunk 7.
 **Result:** Affirmed, 6–3; compensation is zero on the adjudicated premise.
-**Version / lineage:** Original decision from frozen chunk 7 handoffs; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and source map
 

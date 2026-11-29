@@ -1,7 +1,7 @@
 **Case and dockets:** Department of Defense v. Federal Labor Relations Authority; No. 92-1223.
 **Event and date:** Merits decision; 1994-02-23; OT1993.
 **Result:** Fifth Circuit enforcement judgment reversed, 9–0 on both Gulfport and Lowry components; the asserted Privacy Act FOIA exception does not authorize compelled release of these home addresses.
-**Version / lineage:** Initial assembly, pending operator verification; supersedes no completed event. Durable file preservation only; no Git command or repository commit was performed, pursuant to the user's instruction.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -71,7 +71,7 @@ Souter's previously identified limit on other Privacy Act routes is incorporated
 
 ## Adaptive audit annex
 
-Inputs: [fresh neutral validation](../freeze/NEUTRAL_VALIDATION_DOD.md), [fresh commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_DOD.md), [original reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_DOD.md) and [compatibility addendum](../freeze/OT_1993CHUNK2_RECONCILED_DOD_COMPATIBILITY_ADDENDUM.md). The addendum reviewed the [bounded public proposal](../freeze/OT_1993CHUNK2_DOD_COMPATIBILITY_PROPOSAL.md), not Stone or a requested author. This assembly read both reconciliations before the selected Stone file. The earlier B research context accidentally received a current-opinion search snippet; it produced no initial DoD commitment used here. Fresh scoped neutral validation and modeling, without that snippet or current comparator/Stone, replaced it. General model knowledge is not claimed absent. The exposure and restoration of clean handoffs are disclosed; no false assertion that every context was blind is made. No Git operation is claimed.
+Inputs: [fresh neutral validation](../freeze/NEUTRAL_VALIDATION_DOD.md), [fresh commitments](../freeze/OT_1993CHUNK2_COMMITMENTS_DOD.md), [original reconciliation](../freeze/OT_1993CHUNK2_RECONCILED_DOD.md) and [compatibility addendum](../freeze/OT_1993CHUNK2_RECONCILED_DOD_COMPATIBILITY_ADDENDUM.md). The addendum reviewed the [bounded public proposal](../freeze/OT_1993CHUNK2_DOD_COMPATIBILITY_PROPOSAL.md), not Stone or a requested author. This assembly read both reconciliations before the selected Stone file. The earlier B research context accidentally received a current-opinion search snippet; it produced no initial DoD commitment used here. Fresh scoped neutral validation and modeling, without that snippet or current comparator/Stone, replaced it. General model knowledge is not claimed absent. The exposure and restoration of clean handoffs are disclosed; no false assertion that every context was blind is made.
 
 The competing enforcement path would bring Congress's declared bargaining interest into the incorporated FOIA balance, emphasizing representational duties and modest address privacy. The reversal path gives the unmodified cross-references and retained precedent their effect and tests actual incremental transparency. Its strongest objection is the resulting labor-policy cost; its sufficient answer does not dismiss that cost, inflate privacy, or call the disputed original FOIA construction textually inevitable. The final opinion uses the audited narrow ground.
 
@@ -94,7 +94,7 @@ Both enforcement judgments and both holdings have all nine supporters. Before th
 
 Legal cutoff immediately before February 23, 1994; modern retrieval September 27, 2026 is internal provenance only. The [complete official report](https://tile.loc.gov/storage-services/service/ll/usrep/usrep510/usrep510487/usrep510487.pdf), [local text](../freeze/chunk2-sources/DOD-510-487.txt), [Fifth Circuit source](https://static.case.law/f2d/975/cases/1105-01.json) and [source validation](../freeze/OT_1993CHUNK2_SOURCE_VALIDATION_22_24.md) support chronology, posture, statutory chain and record distinctions. This assembly read the complete current report and relevant lower-opinion passages; the fresh neutral validation independently read the full lower judgment, Reporters Committee, Treasury/IRS and Ginsburg's 1989 concurrence. Those attestations are distinguished from this assembly's own reading. Complete administrative files, all briefs and authenticated verbatim grant language remain unavailable. No missing fact is invented.
 
-Compatibility preserves each frozen objection, the supported Ginsburg cure, nine-member participation, both 9–0 components, the two unanimous proposition coalitions and exact Stone limits. No other February 23 law is used. Final deterministic term checks and coordinated workspace application remain with the root operator. Initial preservation is not a claim of completed term validation or Git history verification; effectiveness upon validated application is February 23, 1994.
+Compatibility preserves each frozen objection, the supported Ginsburg cure, nine-member participation, both 9–0 components, the two unanimous proposition coalitions and exact Stone limits. No other February 23 law is used. Final deterministic term checks and coordinated workspace application remain with the root operator. Initial preservation is not a claim of completed term validation; effectiveness upon validated application is February 23, 1994.
 
 ## Public Projection
 

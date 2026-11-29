@@ -1,7 +1,7 @@
 **Case and dockets:** Exxon Co., U.S.A. v. Sofec, Inc., No. 95-129, 517 U.S. 830; October Term 1995.
 **Event and date:** Argued merits decision, 1996-06-10; argued 1996-03-19.
 **Result:** Ninth Circuit affirmed, 9–0, on the submitted tort and warranty components of the stranding-only judgment. Stevens writes for the unanimous Court; all nine join Parts I–V throughout.
-**Version / lineage:** Original decision
+**Version / lineage:** Original decision.
 
 ## Governing handoffs and chronology
 

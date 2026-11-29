@@ -1,7 +1,7 @@
 **Case and dockets:** Ornelas v. United States, No. 95-5257; 517 U.S. 690; reviewed Seventh Circuit Nos. 94-3349 and 94-3350 and the preceding appellate judgment.
 **Event and date:** Merits decision, 1996-05-28; October Term 1995; no argument date is supplied by the authorized packet.
 **Result:** Both reviewed appellate judgments vacated and remanded, 8–1; ultimate reasonable suspicion and probable cause receive independent review, with clear-error factual review and genuine due weight to grounded contextual inferences.
-**Version / lineage:** Initial Canonical Decision Record. No earlier adjudication is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

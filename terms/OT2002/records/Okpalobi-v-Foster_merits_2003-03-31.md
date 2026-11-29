@@ -1,7 +1,7 @@
 **Case and dockets:** Okpalobi v. Foster; Fifth Circuit No. 98-30228; 244 F.3d 405 (en banc)
 **Event and date:** Merits decision, 2003-03-31; October Term 2002, chunk 6.
 **Result:** Broad officer injunction remains vacated, 9–0; complete officer dismissal vacated for bounded remand, 6–3.
-**Version / lineage:** Original decision; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

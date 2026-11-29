@@ -1,7 +1,7 @@
 **Case and dockets:** McKnight v. General Motors Corp.; No. 92-1113; 511 U.S. 659.
 **Event and date:** Summary merits decision; 1994-05-23.
 **Result:** Counsel sanction vacated and remanded, 9–0; underlying employment disposition undisturbed.
-**Version / lineage:** Initial decision; supersedes no earlier adjudication. Durable file preservation in the September 27, 2026 Run; operator Git commitment pending under the no-Git instruction. Prevalidation wording clarification: a research nonrecovery is no longer phrased as a Court-access fact; public temporal references and the merits-vote label are clarified. No vote, holding or remedy changes. The preceding draft is preserved in freeze/OT_1993CHUNK5_MCKNIGHT_PREVALIDATION_WORDING.md (SHA-256 874ace57adf2c1cc9d8225f009ff18779368af91dd2efb93082e3fdfcb10c17a). The wording edit's duplicated carriage returns were normalized; the intermediate whitespace-only draft is separately preserved in freeze/OT_1993CHUNK5_MCKNIGHT_PREVALIDATION_NEWLINES.md.
+**Version / lineage:** Original decision.
 
 ## Event, procedure, entering law and participation
 
@@ -23,7 +23,7 @@ The Court issues a per curiam opinion by agreement of all nine participating Jus
 
 Research cutoff: immediately before May 23, 1994. Source support is the complete official report at https://tile.loc.gov/storage-services/service/ll/usrep/usrep511/usrep511659/usrep511659.pdf and the actual petition, lower-order appendix and opposition at https://archive.org/details/micro_IA40385013_0374, read by the source-recovery context. OT_1993CHUNK5_SOURCE_NEUTRAL_B.md transmits the sanitized procedural record and exact sanction target/source. Actual public-law reading copies are identified by OT_1993CHUNK5_NEUTRAL_VALIDATED_B.md. No independent bad-faith finding, favorable circuit precedent at sanction time, full Circuit Rule 38 text, or verified OCR terminal year is claimed.
 
-This initial assembly is durably preserved pending coordinated chunk verification. Local checks enforce nine participants, nine votes on each component, nine direct controlling joins, 120–200-word explanations and internal/public Holdings identity. No prior adjudication is overwritten. Git execution and commit-object verification remain deferred under the user's no-Git instruction.
+This initial assembly is durably preserved pending coordinated chunk verification. Local checks enforce nine participants, nine votes on each component, nine direct controlling joins, 120–200-word explanations and internal/public Holdings identity. No prior adjudication is overwritten.
 
 ## Controlling holdings
 

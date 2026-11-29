@@ -1,7 +1,7 @@
 **Case and dockets:** Banks v. Dretke; No. 02-8286.
 **Event and date:** MERITS; 2004-02-24; October Term 2003.
 **Result:** Farr sentence-relief denial reversed 7–2; Cook certificate denial reversed 9–0; component-specific remand.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP; No. 02-682.
 **Event and date:** Merits decision; 2004-01-13; October Term 2003, chunk 3.
 **Result:** Reversed in part, vacated in part and remanded; damages dismissal 5–4; bounded conduct and prospective-relief remand 6–3.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel and participation
 

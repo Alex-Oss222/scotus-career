@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Weston; D.C. Circuit No. 99-3119; judgment below, 206 F.3d 9.
 **Event and date:** Merits decision; 2001-04-17; October Term 2000, chunk 4.
 **Result:** Appellate judgment setting aside the medication authorization affirmed, 9–0; prospective trial-effects ground has seven direct joins, with the distinct qualifications stated below.
-**Version / lineage:** Original decision; supersedes no prior adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

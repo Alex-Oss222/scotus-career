@@ -124,11 +124,11 @@ The submission of the allegedly false claims and disclosure of the information t
 
 ## Source integrity and validation status
 
-Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented. No Git operation or commit is represented.
+Research cutoff: 1997-06-16. Verified historical record facts, current judicial law, and assembly inference are distinguished above. Frozen source verification identifies the complete primary texts read by the earlier stages; this record does not claim recovery of every original merits brief or appendix. The selected current dates are the inherited calendar; historical Supreme Court actions supply no separate intervening action. No factual reconstruction, default, waiver, new filing or concession is invented.
 
 The [lower opinion, 63 F.3d 1512](../sources/chunk10-neutral-control/Schumer.txt), supplies the government-possession predicate and procedural posture. The 1986 amendment became effective October 27, 1986. The precise January 1989 filing day is immaterial to the temporal ruling; no exact day is adopted. The alleged fraud is not a finding.
 
-Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks; repository commitment and Git verification remain for the operator.
+Assembly and independent legal review checked the formal disposition, Stone's exact core, eight frozen rows, component arithmetic, complete and partial joins, explanation ceilings and public boundaries. The final assignment or excluded-form statement appears above. The chunk's durable validation receipt reports generated Render Input identity, Record integrity and term-wide checks.
 
 ## Controlling holdings
 

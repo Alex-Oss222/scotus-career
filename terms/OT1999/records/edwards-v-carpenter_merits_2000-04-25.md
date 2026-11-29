@@ -1,7 +1,7 @@
 **Case and dockets:** Edwards v. Carpenter; No. 98-2060.
 **Event and date:** Merits decision; 2000-04-25; October Term 1999.
 **Result:** Sixth Circuit judgment reversed and remanded, 9–0; seven join the rule governing a defaulted ineffective-assistance claim used as cause, while Stevens and Breyer agree with the judgment only.
-**Version / lineage:** Original decision, with a clerical join-list clarification before chunk completion: the six joiners are enumerated directly instead of listing seven including the author and then excluding him. Authorship, votes, grounds and relief are unchanged; no earlier adjudication is replaced. Repository verification and commitment remain with the operator.
+**Version / lineage:** Original decision.
 
 **Source chunk:** OT_1999CHUNK5.
 
@@ -134,7 +134,7 @@ This is ready for assembly with the explicit E1 correction. Preserve the six-Ass
 
 ## Validation and source limits
 
-The neutral Edwards preflight itself reports no same-matter excluded exposure. Earlier source-search recoveries concerned Slack and Christensen; they are not inaccurately attributed to Edwards. Neutral, independent model, comparator reconciliation and assembly were separated. Reconciliation expressly corrected Stevens and Breyer's provisional rule joins because no concrete changed premise supported departure from their historical objection. Their judgment votes were not changed. Source recitations suffice for the bounded rule and remand; a final Ohio-adequacy, recital-consent or merits decision would require the fuller respective materials. No absent source establishes default. Counts, partial joins, actual lower remedies and eleven-block order were checked; no Git command or verification is claimed.
+The neutral Edwards preflight itself reports no same-matter excluded exposure. Earlier source-search recoveries concerned Slack and Christensen; they are not inaccurately attributed to Edwards. Neutral, independent model, comparator reconciliation and assembly were separated. Reconciliation expressly corrected Stevens and Breyer's provisional rule joins because no concrete changed premise supported departure from their historical objection. Their judgment votes were not changed. Source recitations suffice for the bounded rule and remand; a final Ohio-adequacy, recital-consent or merits decision would require the fuller respective materials. No absent source establishes default. Counts, partial joins, actual lower remedies and eleven-block order were checked.
 
 ## Public Projection
 

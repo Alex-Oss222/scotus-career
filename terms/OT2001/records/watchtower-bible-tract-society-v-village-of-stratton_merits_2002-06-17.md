@@ -1,7 +1,7 @@
 **Case and dockets:** Watchtower Bible & Tract Society of New York, Inc. v. Village of Stratton; No. 00-1737.
 **Event and date:** Merits decision, 2002-06-17; October Term 2001, chunk 6.
 **Result:** Reviewed registration/permit prerequisite reversed and remanded for confined noncommercial-advocacy relief, 9–0; eight common-rationale joins, Thomas judgment-only on distinct method.
-**Version / lineage:** Original decision; initial-validation Event completeness repair expressly includes misrepresentation during activity among the ordinance's revocation grounds, without changing holdings, votes or remedy.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and entering law
 

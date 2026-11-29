@@ -1,7 +1,7 @@
 **Case and dockets:** McClellan Federal Credit Union v. Parker, No. 98-618.
 **Event and date:** Post-grant merits decision, 1998-12-09; October Term 1998, chunk 2.
 **Result:** Ninth Circuit judgment affirmed, 9–0; §521(2) does not compel reaffirmation or redemption solely as a condition of otherwise lawful continued-payment retention; refusal of this reaffirmation stands.
-**Version / lineage:** Original decision; no earlier adjudication of this event is replaced. Files are prepared for operator verification; Git operations are expressly deferred.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and lawful channel
 
@@ -107,7 +107,7 @@ All final joins remain within the approved and frozen grounds. No circulation hi
 
 The actual earlier Records through December 8 were checked. Rembert addresses the distinct conditions for a fraud exception to discharge; its refusal to substitute insolvency for subjective fraud neither creates an exclusive collateral-retention election nor displaces section 524 approval. Wright's instrument-specific forum holding does not supply an unproduced security-agreement term. Carter and Knowles preserve claim-specific search and remedy inquiries, not a bankruptcy forfeiture consequence; Mosley is a death disposition. The remaining preclusion, standing and equal-protection rulings add no contrary section 521 or 524 rule. All contract uncertainties, statutory deadlines, extension conditions, lien remedies and the debtor-or-dependent hardship criterion remain explicit. The supplied lawful continued-payment premise is preserved without adjudicating an unknown default clause.
 
-The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt. No Git command is run; Git-object and commit-order verification remain for the operator.
+The judgment and proposition-level joins were checked against each frozen reconciled commitment and Stone's approved core; any expressly recorded separate position remains distinct. Participation, remedy and the eleven Public Projection blocks were checked locally before entry. The chunk-wide generated-input and workspace checks are recorded in the final validation receipt.
 
 ## Public Projection
 

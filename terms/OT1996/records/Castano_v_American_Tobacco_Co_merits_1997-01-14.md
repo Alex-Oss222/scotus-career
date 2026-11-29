@@ -1,7 +1,7 @@
 **Case and dockets:** Castano v. American Tobacco Co.; Fifth Circuit No. 95-30725; 84 F.3d 734; interlocutory appeal under 28 U.S.C. §1292(b).
 **Event and date:** Merits decision — 1997-01-14 — October Term 1996, chunk 3.
 **Result:** Affirmed in part, vacated in part, and remanded, 9–0 on each component; the existing class remains uncertified.
-**Version / lineage:** Initial adjudication from the approved chunk 3 brief and separately preserved January 14 modeling/reconciliation handoffs; supersedes no completed adjudication. Filesystem-saved; operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 # Canonical Decision Record
 
@@ -17,7 +17,7 @@ The fresh reconciliation preserved every Associate commitment. Assembly introduc
 
 Internal sources: [frozen neutral packet](../freeze/OT_1996CHUNK3_NEUTRAL.md), [fresh neutral A validation](../freeze/OT_1996CHUNK3_NEUTRAL_A_VALIDATED.md), [entering-law slice](../entering-law/OT_1996CHUNK3.md), [reconciled January 14 commitments](../freeze/OT_1996CHUNK3_RECONCILED_JAN14.md), [independent commitments](../freeze/OT_1996CHUNK3_COMMITMENTS_JAN14.md), [sanitized comparator](../freeze/OT_1996CHUNK3_COMPARATOR_SANITIZED.md), [boundary-recovery receipt](../freeze/OT_1996CHUNK3_RECONCILIATION_BOUNDARY.md), [private revalidation control](../freeze/OT_1996CHUNK3_CONTROL.md), and the assigned case's section of [runtime Stone supplement](../runtime/OT_1996CHUNK3_STONE.md).
 
-Research cutoff: January 14, 1997. Earlier neutral/model stages read the complete saved lower opinions; assembly relies on their validated recitations and component-specific source support, without claiming a newly recovered petition, merits brief, transcript or factual finding. The original comparator was not used. The initial infrastructure read displayed Engine sections beyond the assigned assembly sections; it supplied no excluded case material. No top-level private directory was read, searched or enumerated. No Git command was run. Filesystem preservation and separate-context handoff do not establish a Git commit.
+Research cutoff: January 14, 1997. Earlier neutral/model stages read the complete saved lower opinions; assembly relies on their validated recitations and component-specific source support, without claiming a newly recovered petition, merits brief, transcript or factual finding. The original comparator was not used. The initial infrastructure read displayed Engine sections beyond the assigned assembly sections; it supplied no excluded case material. No top-level private directory was read, searched or enumerated.
 
 
 ## Case-specific chronology, question and public action
@@ -139,7 +139,7 @@ The eight Associates support both decertification components and the defined cor
 
 All nine tentatively support both decertification components and removal of the categorical tort-maturity dismissal instruction. They already share the actual-law-and-proof ground and the possibility, not entitlement, of a supported narrower proposal. The Chief assigns the coordinated Opinion of the Court to Ginsburg. Her own Walsh treatment performs this case's exact work: credible state-law analysis, meaningful groupings and proof, while avoiding an automatic bar based on diversity of state law. This is fit, not expansion or a manufactured accommodation. O'Connor's Matsushita opinion makes her a strong alternative on representative authority, but the central defect here is prospective certification across state-law regimes, the task most directly addressed in Walsh. Stone's approved distinction between an unsupported present class and a lawful future proposal supports self-authorship, but Ginsburg's direct formulation offers the stronger case-specific fit. Historical authorship and generic reputation play no role.
 
-The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md) and [actual bounded assignment statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md) were read. OT1995 has 101 named Chief assignments, with a maximum recipient count of 27; no recipient exceeded half. The start of chunk 3 has 17 named Chief assignments. The three January 14 additions are counted in record-preparation order for bookkeeping only: Reich to Kennedy, Castano to Ginsburg, Deuel to O'Connor. This opinion is **named Chief assignment 19, Ginsburg's 2 in OT1996**, counting this coordinated opinion once. The preceding-term concentration condition bars no candidate. No separate writing adds an assignment. Git existence and commitment order are not certified.
+The [assignment baseline](../freeze/OT_1996CHUNK3_ASSIGNMENT_BASELINE.md) and [actual bounded assignment statements](../freeze/OT_1996CHUNK3_ASSIGNMENT_STATEMENTS.md) were read. OT1995 has 101 named Chief assignments, with a maximum recipient count of 27; no recipient exceeded half. The start of chunk 3 has 17 named Chief assignments. The three January 14 additions are counted in record-preparation order for bookkeeping only: Reich to Kennedy, Castano to Ginsburg, Deuel to O'Connor. This opinion is **named Chief assignment 19, Ginsburg's 2 in OT1996**, counting this coordinated opinion once. The preceding-term concentration condition bars no candidate. No separate writing adds an assignment.
 
 | Component | Tentative judgment support | Final judgment support | Final opinion support | Change |
 |---|---|---|---|---|
@@ -158,7 +158,7 @@ The [Fifth Circuit opinion](https://static.case.law/f3d/84/cases/0734-01.json), 
 
 Local assembly review checked the nine participating names, the four issue-level votes, all judgment components, complete joins, assignment authority, approved Stone scope, reserved questions, remedy and present law. The internal controlling-holding text and Public Projection Holdings are generated from one unchanged text value and checked for identity. Each ordinary controlling explanation remains below 350 words. The eleven Public Projection headings are checked in exact contract order. No public workflow, private approval, comparator, lineage or assignment-accounting material is intentionally projected. See [assembly validation](../freeze/OT_1996CHUNK3_ASSEMBLY_JAN14_VALIDATION.md).
 
-Status: assembly-ready and filesystem-preserved, subject to the root's final chunk checks, refreshed workspace/manifest/ledger projections and generated Render Input. Full chunk deterministic checks, repository hash verification and Git commitment remain unperformed here; no completion of those checks or committed Current Term State date is claimed. No substantive blocker is identified for this confined decision.
+Status: assembly-ready and filesystem-preserved, subject to the root's final chunk checks, refreshed workspace/manifest/ledger projections and generated Render Input. Full chunk deterministic checks and repository hash verification remain unperformed here; no completion of those checks or committed Current Term State date is claimed. No substantive blocker is identified for this confined decision.
 
 ## Public Projection
 

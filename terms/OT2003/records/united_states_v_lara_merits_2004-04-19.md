@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Lara; No. 03-107; 541 U.S. 193.
 **Event and date:** Merits decision; 2004-04-19; October Term 2003.
 **Result:** Reversed and remanded, 7–2; five-Justice constitutional-restoration majority; Kennedy and Thomas concur only in the judgment.
-**Version / lineage:** Original Canonical Decision Record; no earlier adjudication of this event is replaced.
+**Version / lineage:** Original decision.
 
 ## Event, chronology and judicial channel
 

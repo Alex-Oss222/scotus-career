@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Wells; No. 95-1228; respondents Jerry E. Wells and Kenneth R. Steele.
 **Event and date:** Merits decision — 1997-02-26; argued 1996-11-04; October Term 1996, chunk 4, matter 47.
 **Result:** Vacatur and remand of the appellate new-trial judgment on the two appealed convictions, 8–1; statutory reviewability has nine votes; Stevens retains materiality and would affirm the new-trial judgment. The two acquittals remain untouched.
-**Version / lineage:** Original assembly Record; supersedes no completed adjudication. Operator Git verification and commitment pending.
+**Version / lineage:** Original decision.
 
 ## Assembly status, lawful channel and participation
 
@@ -78,7 +78,7 @@ No material historical departure remains. The reconciliation considered the comp
 
 Authorized sources are the Wells sections of `../freeze/OT_1996CHUNK4_NEUTRAL_B_EXTRACT.md`, `../freeze/OT_1996CHUNK4_NEUTRAL_B_VALIDATED.md`, `../freeze/OT_1996CHUNK4_NEUTRAL_B_SOURCE_EXCERPTS.md`, `../freeze/OT_1996CHUNK4_RECONCILED_B.md`, its February 18, February 19, February 24 and final February 25 revalidation addenda, and `../freeze/OT_1996CHUNK4_STONE_ASSEMBLY_B.md`; the selected Gaudin, Lebron and Roy readings and actual preceding-date public deltas retain their limits. No original brief, raw historical Supreme Court opinion or top-level Stone material was accessed by this assembly context.
 
-The neutral validator read the complete Eighth Circuit source including its footnotes and checked the official §1014 text and relevant revision note. It did not certify every predecessor statute, complete jury-charge passage or independent issue's preservation. Those matters remain reserved where material; source incompleteness supplies no litigant default. No reconstruction premise is adopted. Law/record cutoff is immediately before February 26, 1997. Final clean revalidation and historical reconciliation completed the original earlier-law review through February 25; the resumption dependency note below accounts for the later-entered earlier-date events. Assembly checked the 9/8/9 direct-rationale structure, Stevens's distinct new-trial route, the acquittal and preservation limits, complete-author eligibility and fresh source count. Durable location: `records/United_States_v_Wells_merits_1997-02-26.md`. Operator Git verification, projection integration and final term checks remain pending; the final freeze receipt records subsequent status.
+The neutral validator read the complete Eighth Circuit source including its footnotes and checked the official §1014 text and relevant revision note. It did not certify every predecessor statute, complete jury-charge passage or independent issue's preservation. Those matters remain reserved where material; source incompleteness supplies no litigant default. No reconstruction premise is adopted. Law/record cutoff is immediately before February 26, 1997. Final clean revalidation and historical reconciliation completed the original earlier-law review through February 25; the resumption dependency note below accounts for the later-entered earlier-date events. Assembly checked the 9/8/9 direct-rationale structure, Stevens's distinct new-trial route, the acquittal and preservation limits, complete-author eligibility and fresh source count. Durable location: `records/United_States_v_Wells_merits_1997-02-26.md`. Projection integration and final term checks remain pending; the final freeze receipt records subsequent status.
 
 ## Resumption entering-law clarification
 

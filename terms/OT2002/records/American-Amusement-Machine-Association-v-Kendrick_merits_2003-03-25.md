@@ -1,7 +1,7 @@
 **Case and dockets:** American Amusement Machine Association v. Kendrick; Seventh Circuit No. 00-3643; 244 F.3d 572
 **Event and date:** Merits decision, 2003-03-25; October Term 2002, chunk 6.
 **Result:** Preliminary-relief judgment affirmed, 9–0; eight join the demanding-scrutiny rationale and O’Connor uses a narrower ground.
-**Version / lineage:** Original decision; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event and chronology
 

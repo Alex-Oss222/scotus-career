@@ -1,7 +1,7 @@
 **Case and dockets:** Metro-North Commuter Railroad Co. v. Buckley; No. 96-320.
 **Event and date:** Merits decision, 1997-06-23; October Term 1996, chunk 12, matter 132.
 **Result:** Reverse the emotional-distress determination, 9–0 in judgment with six votes for the impact rationale; reverse the monitoring determination, 6–3; remand consistently with those holdings.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, entering law and stage receipt
 

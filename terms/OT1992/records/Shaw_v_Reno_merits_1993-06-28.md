@@ -2,7 +2,7 @@
 
 Natural event key: Shaw v. Reno, No.92-357, merits disposition, 1993-06-28, October Term 1992.
 
-Lineage: initial record v1.0; no completed decision superseded. Written September 17, 2026; no Git commit made.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -41,8 +41,6 @@ The express Run instruction authorizes use of the unchanged case-specific Sectio
 #### A. STATUS
 
 **Case:** Shaw v. Reno; No. 92-357; event 1993-06-28.  
-**Version:** OT1992 reviewed revision, v1.5.  
-**Approval Status:** USER-DIRECTED REVISION. The user expressly selected dismissal of the racial-design-only equal-protection claim and authorized implementation of the review. This text records Stone's proposed disposition and reasoning; it does not enter a simulated judgment.  
 **Direction Source:** The user's supplied Shaw baseline, subsequent combined text, and instructions to implement the researched revisions and historical foundation. This retains dismissal of the design-only claim, grounds equal political membership in the legal expansion and protection of participation, and preserves the precedent, individual-rights, civic-status, statutory, and broader-doctrinal distinctions.  
 **Current-Through Baseline:** Independently eligible authorities effective before this event, together with any actually effective earlier simulated rulings. Prepared positions and historical same-matter opinions are not entering precedent.  
 **Conditions:** Reassess any material change in the actual complaint, preserved issues, or effective simulated law. The reported posture supplies no adjudicated factual basis for invalidating this map.

@@ -13,7 +13,7 @@ The questions are whether this §1983 damages action carries a Seventh Amendment
 
 At submission and decision, all nine Justices participate: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. No Justice is disqualified or otherwise absent. The Court has a quorum.
 
-Research cutoff: June 16, 1997. The common pre-June-16 entering-law baseline governs; processing order among uncoordinated June 16 matters supplies no new substantive law. [Final neutral packet](../freeze/OT_1996CHUNK11_NEUTRAL_JUNE16.md), [entering-law slice](../entering-law/OT_1996CHUNK11_A.md), [independent commitments](../freeze/OT_1996CHUNK11_COMMITMENTS_JUNE16.md) and [frozen reconciliation](../freeze/OT_1996CHUNK11_RECONCILED_JUNE16.md) are the authorized handoffs. The grant and scheduled submission are adopted procedural premises under Engine section 14, not claims of recovered historical Supreme Court proceedings. No oral-argument date is established. No Git command or provenance claim is made.
+Research cutoff: June 16, 1997. The common pre-June-16 entering-law baseline governs; processing order among uncoordinated June 16 matters supplies no new substantive law. [Final neutral packet](../freeze/OT_1996CHUNK11_NEUTRAL_JUNE16.md), [entering-law slice](../entering-law/OT_1996CHUNK11_A.md), [independent commitments](../freeze/OT_1996CHUNK11_COMMITMENTS_JUNE16.md) and [frozen reconciliation](../freeze/OT_1996CHUNK11_RECONCILED_JUNE16.md) are the authorized handoffs. The grant and scheduled submission are adopted procedural premises under Engine section 14, not claims of recovered historical Supreme Court proceedings. No oral-argument date is established.
 
 ## Final compatibility and Stone application
 

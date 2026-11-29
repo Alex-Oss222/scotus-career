@@ -1,7 +1,7 @@
 **Case and dockets:** Lewis v. United States, No. 96-7151.
 **Event and date:** Plenary merits decision, 1998-03-09; October Term 1997, chunk 5.
 **Result:** Affirm in part, vacate in part, and remand, 8–1: no assimilation; the uncontested federal second-degree murder conviction stands; only the sentence affirmance is vacated for federal resentencing.
-**Version / lineage:** Original decision. The earlier stopped-matter receipt created no adjudication or assignment. Assembly uses the revised Stone supplement expressly approved October 23, 2026, from brief revision e406d0cf, with the unchanged final frozen non-Stone reconciliation.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -56,7 +56,7 @@ Whole-opinion eligible authors: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg
 
 ### Validation and durable status
 
-Assembly checks confirm the approved Stone disposition, use of the final rather than provisional reconciliation, nine-person participation, both 8–1 judgment components, six Part I joins and eight Part II joins, sentence-only vacatur, source-date limits, the permitted assignment pool, and the eleven-block public handoff. The durable record is this file. The assembly receipt is freeze/OT_1997CHUNK5_RESUMPTION_ASSEMBLY_VALIDATION.md. Current-term workspace and generated Render Input integration are control's next step; this record does not certify checks not yet run. No Git command was used to verify the supplied revision identifier. No unresolved substantive assembly blocker remains.
+Assembly checks confirm the approved Stone disposition, use of the final rather than provisional reconciliation, nine-person participation, both 8–1 judgment components, six Part I joins and eight Part II joins, sentence-only vacatur, source-date limits, the permitted assignment pool, and the eleven-block public handoff. The durable record is this file. The assembly receipt is freeze/OT_1997CHUNK5_RESUMPTION_ASSEMBLY_VALIDATION.md. Current-term workspace and generated Render Input integration are control's next step; this record does not certify checks not yet run. No unresolved substantive assembly blocker remains.
 
 ## Public Projection
 

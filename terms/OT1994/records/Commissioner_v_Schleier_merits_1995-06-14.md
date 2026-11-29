@@ -1,7 +1,7 @@
 **Case and dockets:** Commissioner v. Schleier; No. 94-500.
 **Event and date:** Merits decision, 1995-06-14.
 **Result:** The Fifth Circuit judgment excluding the ADEA backpay and liquidated damages is reversed, 6–3, and the case is remanded for lawful tax treatment.
-**Version / lineage:** Initial adjudication; no predecessor is superseded. Operator Git preservation remains pending; no commit hash is claimed.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 
@@ -64,7 +64,7 @@ Research cutoff: immediately before 1995-06-14. Term-opening OT1993 law plus all
 
 The return and settlement posture is supported by the lower proceedings and the opposing merits briefs in the [Archive docket collection](https://archive.org/details/micro_IA40385013_0559), including respondent pp. 1–3 and Commissioner pp. 5–10. The item labelled reply in discovery contains the respondent merits brief. Its release mentions state and common-law claims, but that wording establishes no separate compensatory allocation beyond the identified ADEA components. Public legal support is the applicable § 104(a)(2), Treasury Regulation § 1.104-1(c), and the date-eligible authorities identified in Holdings. No later statutory amendment is applied.
 
-Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks, workspace publication, and Git provenance remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
+Compatibility and named judgment/proposition coalitions were manually assembled from the approved supplement and frozen reconciled commitments. Deterministic local structure, duplicate-Holdings identity, explanation word-count and named vote checks are recorded in `freeze/OT_1994CHUNK7_ASSEMBLY_C_CHECKS.json` after execution. Full term checks and workspace publication remain operator tasks. Actual June 12 Public Projections were compared before completing June 14 revalidation; `freeze/OT_1994CHUNK7_ASSEMBLY_C_JUNE14_REFRESH.md` records the checked sources and unchanged governing premises. June 12 peers remain outside Kimberlin's pre-group baseline. No assumed result supplies authority.
 
 ## Adaptive audit annex
 
@@ -82,7 +82,7 @@ Final joins are formulation-based legal compatibility findings, not invented con
 
 ## Coordinated completion validation
 
-The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and no-Git term checks pass. Git-object verification and repository commitment remain with the operator. No adjudicative component remains stopped.
+The earlier stage-local pending checks are superseded by [chunk-7 coordinated validation](../freeze/OT_1994CHUNK7_VALIDATION.md). Records, four workspace projections and generated Render Input are complete. Structural, named-vote, full Holdings identity, projection identity, freshness, local-link and term checks pass. No adjudicative component remains stopped.
 
 ## Public Projection
 

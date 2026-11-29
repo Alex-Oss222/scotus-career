@@ -1,7 +1,7 @@
 **Case and dockets:** Hope v. Pelzer; No. 01-309.
 **Event and date:** Merits decision; 2002-06-27; October Term 2001, chunk 8.
 **Result:** Reversed, 7–2; both-occasion legal notice resolved; ordinary individual-responsibility proceedings follow; Stone expressly directs remand.
-**Version / lineage:** Initial Canonical Decision Record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, chronology and entering law
 

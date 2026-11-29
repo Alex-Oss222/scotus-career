@@ -1,7 +1,7 @@
 **Case and dockets:** Mathias v. WorldCom Technologies, Inc.; No. 00-878; 535 U.S. 682.
 **Event and date:** Dismissal of certiorari as improvidently granted; 2002-05-20.
 **Result:** Writ dismissed; lower judgment undisturbed. Public action announces no numerical tally.
-**Version / lineage:** Initial Canonical Decision Record; operator commit pending. The approved brief is unchanged.
+**Version / lineage:** Original decision.
 
 ## Authority, sources and chronology
 

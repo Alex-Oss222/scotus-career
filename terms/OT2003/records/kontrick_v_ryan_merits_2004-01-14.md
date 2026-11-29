@@ -1,7 +1,7 @@
 **Case and dockets:** Kontrick v. Ryan; No. 02-819; 540 U.S. 443.
 **Event and date:** Merits decision; 2004-01-14; October Term 2003, chunk 3.
 **Result:** Affirm the Seventh Circuit and leave the denial of discharge in force, 9–0.
-**Version / lineage:** Initial adjudication; supersedes no completed event.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

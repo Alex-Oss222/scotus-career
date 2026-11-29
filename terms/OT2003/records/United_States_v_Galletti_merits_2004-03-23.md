@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Galletti; No. 02-1389
 **Event and date:** Merits decision; 2004-03-23; October Term 2003, chunk 5, inventory case 59.
 **Result:** Reversed and remanded, 9-0; duplicate partner assessments are unnecessary for judicial collection of the same debt.
-**Version / lineage:** Original completed adjudication; supersedes no earlier adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Muhammad v. Close, No. 02-9065
 **Event and date:** MERITS; 2004-02-25; October Term 2003.
 **Result:** Vacated and remanded, 9–0, for consideration of the independent retaliation-evidence ground and remaining preserved defenses; Heck does not bar the claim.
-**Version / lineage:** Initial decision in this matter. Durable Run artifact; operator verification and repository commit remain pending.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

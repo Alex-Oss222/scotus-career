@@ -1,7 +1,7 @@
 # Canonical Decision Record — Spectrum Sports v. McQuillan
 
 **Natural key:** Spectrum Sports v. McQuillan; merits; 1993-01-25; OT1992; No. 91-10; 506 U.S. 447.
-**Lineage:** Initial event, version1.0; no superseded record or prior-event commit hash. User prohibits Git operations; durable file publication supplies commitment.
+**Lineage:** Initial event; no superseded record.
 **Mode:** Single-conversation mode; true blindness was unavailable. Neutral provisional conclusions froze before runtime comparator; reconciliation froze before Stone. Incidental search exposure is disclosed in the adaptive annex.
 
 ## Event and chronology
@@ -26,7 +26,7 @@ Sherman Act §2, Swift,196 US375, and Copperweld,467 US752, retain a threatened-
 
 ## Stone
 
-Current Run approves supplied user-directed v1.1. Fixed core: reverse and remand; require anticompetitive conduct, specific intent and independent dangerous probability in a relevant market; permit circumstantial proof, no small-firm immunity or ultimate merits finding; leave further trial or another supported disposition and preserved independent grounds to the lower court. Stone joins the precise Court opinion. No standing fallback or substantive narrowing is used. Chief assigns White from the unanimous judgment coalition, supported by White’s specific date-eligible Lessig objection in Mobil Oil v Blanton. Assignment and final joins are simulation inferences.
+Current Run approves supplied Section II position. Fixed core: reverse and remand; require anticompetitive conduct, specific intent and independent dangerous probability in a relevant market; permit circumstantial proof, no small-firm immunity or ultimate merits finding; leave further trial or another supported disposition and preserved independent grounds to the lower court. Stone joins the precise Court opinion. No standing fallback or substantive narrowing is used. Chief assigns White from the unanimous judgment coalition, supported by White’s specific date-eligible Lessig objection in Mobil Oil v Blanton. Assignment and final joins are simulation inferences.
 
 ## Public action, judgment and opinions
 
@@ -86,7 +86,7 @@ No roster, allotment or standing-practice change. No directly connected external
 
 [Official report, all pages](https://tile.loc.gov/storage-services/service/ll/usrep/usrep506/usrep506447/usrep506447.pdf) verifies dates, limited first question, instruction, posture and historical comparison. [Archive records-and-briefs item](https://archive.org/details/micro_IA40385013_0165), file “02. Docket.pdf,” is actually the June28,1991 petition with complete lower memorandum (A1–A28), district judgment (A29–A31) and rehearing amendment (A32–A33); the downloaded PDF was extracted and read through its final page. The corrected objection statement and district judgment control their respective facts. Actual simulated Kodak and Griffin come from the opening trackers and prior public law. No verbatim judicial quotation is projected. No claim that every separate merits brief or joint-appendix page was reviewed.
 
-Research retrieved September16,2026; in-world cutoff 1993-01-25, with later historical events excluded. The historical report supplies verification/comparison, never predecision authority. Sources, neutral freeze and reconciliation are preserved at tmp/ot1992-chunk2/local/. Exact rule scope, posture, remedy, Stone approval/core, participation, assignment, named vote/joins, precedent treatment and absence of future-law reliance checked in this initial assembly. Required deterministic checks are recorded in tmp/ot1992-chunk2/validation.json before durable publication. Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026; no Git operation performed. Same-day events retain their common entering baseline. Durable location: terms/OT1992/records/Spectrum_Sports_v_McQuillan_merits_1993-01-25.md; file-publication date September16,2026.
+Research retrieved September16,2026; in-world cutoff 1993-01-25, with later historical events excluded. The historical report supplies verification/comparison, never predecision authority. Sources, neutral freeze and reconciliation are preserved at tmp/ot1992-chunk2/local/. Exact rule scope, posture, remedy, Stone approval/core, participation, assignment, named vote/joins, precedent treatment and absence of future-law reliance checked in this initial assembly. Required deterministic checks are recorded in tmp/ot1992-chunk2/validation.json before durable publication. Validation complete: opening-state and chronology dependency screen, source and scope, Stone approval and fixed core, participation, named judgment and proposition coalitions, opinion joins, remedy, eleven ordered Render Input blocks and unchanged Holdings projection checked. No unresolved blocker. Initial durable publication September 16, 2026. Same-day events retain their common entering baseline. Durable location: terms/OT1992/records/Spectrum_Sports_v_McQuillan_merits_1993-01-25.md; file-publication date September16,2026.
 
 ## Adaptive audit annex
 

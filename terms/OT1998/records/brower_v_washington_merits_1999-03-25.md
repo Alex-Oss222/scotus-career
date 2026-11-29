@@ -1,7 +1,7 @@
 **Case and dockets:** Brower v. Washington; No. 98-1510; judgment below Brower v. State, 137 Wash. 2d 44, 969 P.2d 42.
 **Event and date:** Post-grant merits decision; 1999-03-25; October Term 1998, chunk 6.
 **Result:** Affirmed on all presented federal components, 9–0.
-**Version / lineage:** Original decision; no completed adjudication superseded.
+**Version / lineage:** Original decision.
 
 ## Chronology, record and reach
 
@@ -68,11 +68,11 @@ No historical Supreme Court merits comparator, lineup or authorship exists for t
 
 The affirmance ends review of the presented federal claims, leaves the separate state rulings undisturbed and orders no new election, changed tally, reimbursement unwinding, damages or continuing supervision. No separate published position, roster change or institutional rule results.
 
-Research cutoff: March 25, 1999. Reconciliation read the full lower majority, dissent and footnotes and checked the official reimbursement provision and its enactment provenance. It did not claim a complete reading of the fifty-page act. The approved neutral recitation supplies the reviewed scope; original Supreme Court grant text, petition, merits briefs and appendix are not independently represented as recovered. No holding depends on an unexamined financing provision, emergency finding or invented procedural event. Assembly relies on the frozen source verification without claiming a second full primary-source read. Git verification and repository commitment are reserved to the operator.
+Research cutoff: March 25, 1999. Reconciliation read the full lower majority, dissent and footnotes and checked the official reimbursement provision and its enactment provenance. It did not claim a complete reading of the fifty-page act. The approved neutral recitation supplies the reviewed scope; original Supreme Court grant text, petition, merits briefs and appendix are not independently represented as recovered. No holding depends on an unexamined financing provision, emergency finding or invented procedural event. Assembly relies on the frozen source verification without claiming a second full primary-source read.
 
 ## Assembly validation
 
-All nine directly support each of the three distinct grounds and the same federal affirmance. The final opinion preserves every frozen qualification and Stone's fixed disposition, including practical suppression without a universal purpose requirement. All eleven public blocks are present; the three explanations are within the ordinary ceiling. Source custody and unavailable-original limits remain stated above. The Record is complete for Run integration; repository verification and commitment remain with the operator.
+All nine directly support each of the three distinct grounds and the same federal affirmance. The final opinion preserves every frozen qualification and Stone's fixed disposition, including practical suppression without a universal purpose requirement. All eleven public blocks are present; the three explanations are within the ordinary ceiling. Source custody and unavailable-original limits remain stated above. The Record is complete for Run integration.
 
 ## Public Projection
 

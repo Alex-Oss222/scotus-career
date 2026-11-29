@@ -1,7 +1,7 @@
 **Case and dockets:** Kansas v. Nebraska; No. 126, Original.
 **Event and date:** Settlement approval and conditional decree; 2003-05-19.
 **Result:** Integrated stipulation approved; limited recommittal; covered claims await final model-adoption certification before dismissal.
-**Version / lineage:** Initial assembly draft derived from the approved immutable chunk brief, regenerated scoped Stone handoff, and frozen reconciled non-Stone handoff. No earlier completed adjudication is replaced. Filesystem handoffs were durably written and checked; this context performed no repository commitment. Assignment and publication remain the root operator's serial steps.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

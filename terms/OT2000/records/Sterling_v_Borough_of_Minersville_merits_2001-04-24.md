@@ -1,7 +1,7 @@
 **Case and dockets:** Sterling v. Borough of Minersville; Third Circuit No. 99-1768; 232 F.3d 190; no additional Supreme Court docket supplied.
 **Event and date:** Merits decision; 2001-04-24; OT2000 chunk 5.
 **Result:** Affirm Wilinsky's legal immunity denial, 5–4; dismiss Hoban's factual-sufficiency appellate contention, 9–0; seven adopt the bounded present right.
-**Version / lineage:** Original decision; supersedes no prior Record.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

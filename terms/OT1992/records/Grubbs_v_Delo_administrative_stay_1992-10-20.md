@@ -6,7 +6,7 @@ Mode: single-conversation mode; true blindness was unavailable. Provisional neut
 
 Opening trackers: state/HOLDINGS.md, state/STANDARDS_AND_TESTS.md and state/STANDING_STATE.md; Last completed October Term 1991; Processed through July 17, 1992, after Benten v. Kessler.; Edition September 15, 2026. The opening baseline was validated and the full manifest established before commitment. User's September 16, 2026 instruction to Run authorizes the supplied event-specific Stone version under Engine §4 despite its earlier preparation-status label. No master jurisprudence file is an input.
 
-Lineage: initial OT1992 record; no superseded adjudication. File publication only; no Git commit, checkout, branch or push. Research retrieved September 16, 2026; in-world cutoff is the event date stated below. No subsequent action is imported.
+Lineage: Original decision.
 
 ## Event and chronology
 
@@ -24,7 +24,7 @@ No applicant-caused delay is identified; no substantive habeas claim is found me
 
 ## Stone's approved position and assembly
 
-Runtime STONE, Grubbs, **User-directed jurisprudence review revision, v1.1**, is approved for use by the present Run instruction. Fixed core: grant temporary administrative preservation pending further Court order; obtain and inspect the papers and identify lawful jurisdiction promptly; terminate if authority or the further showing fails; no fixed duration, perpetual stay, merits relief or unilateral Circuit Justice disposition. Event-date revalidation changes the packet's stale empty-tracker statement but no fixed component: Coleman and Gomez preserve the distinction between temporary inspection and substantive relief. Stone votes to grant the limited order and joins no merits opinion. No fallback use, substantive narrowing or additional ground.
+Runtime STONE, Grubbs, is approved for use by the present Run instruction. Fixed core: grant temporary administrative preservation pending further Court order; obtain and inspect the papers and identify lawful jurisdiction promptly; terminate if authority or the further showing fails; no fixed duration, perpetual stay, merits relief or unilateral Circuit Justice disposition. Event-date revalidation changes the packet's stale empty-tracker statement but no fixed component: Coleman and Gomez preserve the distinction between temporary inspection and substantive relief. Stone votes to grant the limited order and joins no merits opinion. No fallback use, substantive narrowing or additional ground.
 
 Judgment coalition is all nine. Chief Stone-Zsela has assignment authority as a member of that coalition; the selected public form is an unsigned Court order, not an invented authored opinion. No circulation change is needed: every Justice's provisional commitment matches the order's exact limited terms. No merits rationale is published merely because the private administrative ground is recorded here.
 

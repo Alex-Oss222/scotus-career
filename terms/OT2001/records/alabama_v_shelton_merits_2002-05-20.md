@@ -1,7 +1,7 @@
 **Case and dockets:** Alabama v. Shelton; No. 00-1214; 535 U.S. 654.
 **Event and date:** Merits decision; 2002-05-20.
 **Result:** Affirm suspended-jail invalidation, 6–3; preserve the conviction and independent monetary punishment, 9–0.
-**Version / lineage:** Initial Canonical Decision Record; operator commit pending. The approved brief is unchanged.
+**Version / lineage:** Original decision.
 
 ## Authority, chronology and source status
 

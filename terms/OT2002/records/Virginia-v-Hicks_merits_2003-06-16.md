@@ -1,7 +1,7 @@
 **Case and dockets:** Virginia v. Hicks; No. 02-371; 539 U.S. 113.
 **Event and date:** Merits decision, 2003-06-16; October Term 2002, chunk 13; argued 2003-04-30.
 **Result:** Reverse the whole-policy facial-overbreadth judgment unanimously and remand for remaining preserved grounds.
-**Version / lineage:** Initial decision record; supersedes no completed adjudication.
+**Version / lineage:** Original decision.
 
 ## Event, participation, and entering law
 

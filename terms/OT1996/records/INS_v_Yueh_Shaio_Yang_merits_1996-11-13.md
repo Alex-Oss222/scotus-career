@@ -1,7 +1,7 @@
 **Case and dockets:** INS v. Yueh-Shaio Yang, No. 95-938; October Term 1996.
 **Event and date:** Merits decision, 1996-11-13; argued 1996-10-15.
 **Result:** Ninth Circuit reversed and cause remanded, 9–0; eight-Justice threshold rationale and unanimous merits/policy holdings.
-**Version / lineage:** Initial Canonical Decision Record from preserved neutral and frozen independent modeling/reconciliation handoffs; supersedes no completed adjudication. Operator Git verification and commit are deferred under the express no-Git instruction.
+**Version / lineage:** Original decision.
 
 ## Event, authority and entering law
 
@@ -124,7 +124,7 @@ The final reconciliation confirms historical unanimous agreement with the patter
 
 Authoritative final reconciliation: `freeze/OT_1996CHUNK1_RECONCILED_B_REPAIRS_VALIDATED.md`; the scope read here was its global receipt, Yang, Askin and final validation only. Original root reconciliation drafts were not consulted. Repaired neutral facts and statutes are `YANG_NEUTRAL_REPAIR_VALIDATED.md` and `YANG_TRANSITION_CORRECTION.md`, with the retained clean A material only where not superseded. The agency and Ninth Circuit reasons are supported by the petition appendices and complete lower opinion described in those receipts; assembly makes no claim of a new complete merits-brief or appendix audit. No exact primary-source passage is manually recreated.
 
-Source hashes and deterministic validations are in `audit/REPAIRS_ASSEMBLY.md`. No Git command occurred. Current files are drafts only; canonical filename, effective-state update, ledger/manifest rebuilding, final cumulative chronology verification, Render Input generation and check_term remain operator tasks. These workflow limits are excluded from the Public Projection.
+Source hashes and deterministic validations are in `audit/REPAIRS_ASSEMBLY.md`. Current files are drafts only; canonical filename, effective-state update, ledger/manifest rebuilding, final cumulative chronology verification, Render Input generation and check_term remain operator tasks. These workflow limits are excluded from the Public Projection.
 
 
 
