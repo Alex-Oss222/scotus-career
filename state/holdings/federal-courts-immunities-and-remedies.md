@@ -4969,13 +4969,19 @@ The Medicaid provisions and fractured preliminary application are under Administ
 **Docket or dockets:** No. 01-1444.
 **Decided:** May 27, 2003.
 
-##### Authority of the rejection of the no-use Self-Incrimination Clause damages theory
+##### Whether coercive questioning without criminal use or penalty supports Self-Incrimination Clause damages
 
-**Authority of the judgment:** The judgment sustaining Martinez's Fifth Amendment damages theory is reversed, 5–4, by O'Connor, Scalia, Souter, Thomas and Breyer. No rationale controls under Marks. Souter and Breyer find insufficient justification for adding the requested damages protection to existing privilege safeguards; Thomas, O'Connor and Scalia find the required criminal-case event absent. A showing sufficient to justify added protection would not answer the latter ground, and the textual ground does not depend on the former inquiry. Neither rationale is a logical subset of the other.
+**Holding:** Coercive police questioning seeking potentially incriminating statements, where the statements are never used against the questioned person in a criminal proceeding and no independently unconstitutional penalty for asserting the privilege is imposed, does not by itself establish a deprivation of the Self-Incrimination Clause for which damages may be recovered under section 1983. This holding does not diminish the privilege's protection against compelled testimonial use, its protection against unconstitutional penalties for asserting the privilege, or the availability of appropriate relief against independently unconstitutional executive abuse. Allegedly abusive interrogation methods must receive independent constitutional examination under the applicable substantive-due-process standard when no more specific constitutional provision governs the asserted injury.
 
-**Limits and questions not reached:** This theory cannot support further damages proceedings in this case, but the judgment supplies no general majority rule resolving all coercion-without-use claims. Neither judgment-supporting rationale becomes law by combining the votes for reversal.
+**Proposition-level authority:** Souter's opinion of the Court, Part II, supported at this scope by O'Connor, Scalia, Souter, Thomas and Breyer; each joins its rule, limits and reasons. Stone-Zsela, Stevens, Kennedy and Ginsburg dissent from this component; Kennedy's Part II, joined by Stevens, Ginsburg and Stone-Zsela, is the principal dissent. Thomas, joined by Scalia, would also rest the reversal on a broader textual criminal-case rule that the Court does not adopt.
 
-**Treatment of earlier authority:** Dickerson's constitutional protection against case-in-chief use and McKune's protection against substantial automatic penalties for refusing incriminating disclosures remain effective; neither decided this damages question. Marks preserves the separation between judgment agreement and a controlling rationale. Verdugo-Urquidez's precedential scope is recorded in Criminal Procedure: Search, Seizure and Interrogation, Chavez, No. 01-1444, decided May 27, 2003.
+**Material application:** Martinez was not prosecuted, his statements were not used against him in a criminal proceeding, and he does not establish an independent penalty for asserting the privilege.
+
+**Limits and questions not reached:** Within this confined scope the triggering constitutional event, rather than the degree of coercion, determines whether this damages claim exists; the degree of coercion bears on the independent due-process inquiry. The holding confers no constitutional immunity on interrogators: the privilege's prospective assertion, its use and derivative-use protection and its protection against penalties all operate before any prosecution. This record presents no reliance on compelled statements before trial, so the constitutional significance of particular pretrial uses, such as reliance on compelled statements in charging or adjudicative proceedings, remains open. Whether the absence of Miranda warnings, as distinct from actual compulsion, can support a section 1983 action where an unwarned statement is used is not presented by this actual-compulsion case.
+
+**Operative remedy or transition:** The judgment sustaining Martinez's Self-Incrimination Clause damages theory is reversed, 5–4; that theory cannot support further damages proceedings in this case.
+
+**Treatment of earlier authority:** Miranda, Dickerson's constitutional protection against case-in-chief use, Kastigar's use and derivative-use immunity rule, Malloy's application of the privilege against the States and the unconstitutional-penalty precedents, including McKune's protection against substantial automatic penalties for refusing incriminating disclosures, remain intact; none decided this damages question. Cooper v. Dupnik is disapproved insofar as it recognizes a standalone Fifth Amendment damages claim inconsistent with this holding; its relevance to conduct-date notice and independently abusive interrogation remains subject to careful examination. Verdugo-Urquidez's precedential scope is recorded in Criminal Procedure: Search, Seizure and Interrogation, Chavez, No. 01-1444, decided May 27, 2003.
 
 ##### Objective immunity on the independently remanded interrogation claim
 
@@ -6938,7 +6944,7 @@ For McCreary's preliminary actual-function holding, No. 03-1693, decided June 27
 
 **Holding:** Relief must address proved infringement and culpable conduct through feasible measures that stop any established continuing inducement practice and its supported effects while preserving lawful operation; an equally effective narrower measure can satisfy that obligation.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part III, unanimous.
 
 **Limits and questions not reached:** Relief follows defendant-specific proof of conduct and causal infringement. Mixed lawful and unlawful file sharing alone cannot justify a blanket technology ban. A defendant may establish a fully effective narrower measure; any invoked statutory service protection keeps its own conditions and remedial limits.
 

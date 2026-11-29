@@ -7451,10 +7451,10 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Holding:** Earlier conduct may show the purpose and character of current software distribution when the record supplies an actual connection; its date alone does not exclude its evidentiary use. Review of the current-version judgment nevertheless remains distinct from adjudication of damages for excluded past versions or activities, and each party's motion and each distributor's conduct must receive separate application of the summary-judgment standard.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part II, unanimous.
 
 **Limits and questions not reached:** An unpublished promotional draft can evidence purpose but does not prove publication or a resulting transfer. No rule requires a published message to reach every user; resulting infringement still needs a causal connection to culpable conduct.
 
-**Operative remedy or transition:** The distributors' summary judgment is vacated. Both actual motions must be reconsidered separately for each defendant, using the inferences proper to each motion. The uncontested direct-infringement determination remains; vacatur neither grants the owners' motion nor requires trial of every issue. Past-version and other past-activity damages remain outside this judgment.
+**Operative remedy or transition:** The distributors' summary judgment is vacated. Both actual motions must be reconsidered separately for each defendant and each liability theory, using the inferences proper to each motion. The uncontested direct-infringement determination remains; vacatur neither grants the owners' motion nor requires trial of every issue. Past-version and other past-activity damages remain outside this judgment.
 
 For Grokster's inducement and independent copyright rules, No. 04-480, decided June 27, 2005, see [Business and Commercial Law](../HOLDINGS.md#copyright-inducement-and-independent-secondary-liability-rules); for fitted relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#feasible-relief-for-proved-copyright-inducement-and-its-effects).

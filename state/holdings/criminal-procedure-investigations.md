@@ -2598,7 +2598,7 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 
 **Limits and questions not reached:** The Court does not finally adjudicate the independent claim's availability, scope or merits. Supported assumptions govern legal review; disputed historical facts remain for the proper forum.
 
-**Operative remedy or transition:** The due-process disposition is vacated and remanded for independent merits and conduct-date immunity analysis. The separate Fifth Amendment damages judgment and the personal-defense instruction are recorded in Federal Courts: Immunities and Remedies, Chavez, No. 01-1444, decided May 27, 2003.
+**Operative remedy or transition:** The due-process disposition is vacated and remanded for independent merits and conduct-date immunity analysis. The separate Fifth Amendment no-use damages rule and the personal-defense instruction are recorded in Federal Courts: Immunities and Remedies, Chavez, No. 01-1444, decided May 27, 2003.
 
 **Treatment of earlier authority:** County of Sacramento v. Lewis supplies a setting-dependent culpability inquiry; its rapid-pursuit purpose-to-harm requirement is not made universal. Rochin supplies the investigative-abuse boundary. Mincey supplies the hospital-statement exclusion rule without converting every involuntary statement into damages liability.
 
@@ -2993,7 +2993,7 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Treatment of earlier authority:** - **Miranda v. Arizona; Dickerson v. United States, 530 U.S. 428:** Their constitutional case-in-chief warning-and-waiver core is preserved; Dickerson's open physical-fruits question is resolved at the voluntary, nontestimonial scope here.
 - **Michigan v. Tucker, 417 U.S. 433; Oregon v. Elstad, 470 U.S. 298:** Their differentiated consequences support this physical-remedy distinction without replacing the original statement's warning requirement.
-- **Chavez v. Martinez, 538 U.S. 760:** Its no-use damages judgment had no controlling Fifth Amendment rationale and does not decide admissibility; its separate interrogation-abuse inquiry survives at its actual scope.
+- **Chavez v. Martinez, 538 U.S. 760:** Its confined no-use damages rule leaves criminal admissibility and actual coercion to their independent constitutional standards; its separate interrogation-abuse inquiry survives at its actual scope.
 
 ### Discovery concerning discriminatory investigative selection
 

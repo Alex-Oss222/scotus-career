@@ -12604,11 +12604,11 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Holding:** Earlier conduct may show the purpose and character of current software distribution when the record supplies an actual connection; its date alone does not exclude its evidentiary use. Review of the current-version judgment nevertheless remains distinct from adjudication of damages for excluded past versions or activities, and each party's motion and each distributor's conduct must receive separate application of the summary-judgment standard.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part II, unanimous.
 
 **Limits and questions not reached:** An unpublished promotional draft can evidence purpose but does not prove publication or a resulting transfer. No rule requires a published message to reach every user; resulting infringement still needs a causal connection to culpable conduct.
 
-**Operative remedy or transition:** The distributors' summary judgment is vacated. Both actual motions must be reconsidered separately for each defendant, using the inferences proper to each motion. The uncontested direct-infringement determination remains; vacatur neither grants the owners' motion nor requires trial of every issue. Past-version and other past-activity damages remain outside this judgment.
+**Operative remedy or transition:** The distributors' summary judgment is vacated. Both actual motions must be reconsidered separately for each defendant and each liability theory, using the inferences proper to each motion. The uncontested direct-infringement determination remains; vacatur neither grants the owners' motion nor requires trial of every issue. Past-version and other past-activity damages remain outside this judgment.
 
 For Grokster's inducement and independent copyright rules, No. 04-480, decided June 27, 2005, see [Business and Commercial Law](#copyright-inducement-and-independent-secondary-liability-rules); for fitted relief, see [Federal Courts: Immunities and Remedies](#feasible-relief-for-proved-copyright-inducement-and-its-effects).
 
@@ -24688,13 +24688,19 @@ The Medicaid provisions and fractured preliminary application are under Administ
 **Docket or dockets:** No. 01-1444.
 **Decided:** May 27, 2003.
 
-##### Authority of the rejection of the no-use Self-Incrimination Clause damages theory
+##### Whether coercive questioning without criminal use or penalty supports Self-Incrimination Clause damages
 
-**Authority of the judgment:** The judgment sustaining Martinez's Fifth Amendment damages theory is reversed, 5–4, by O'Connor, Scalia, Souter, Thomas and Breyer. No rationale controls under Marks. Souter and Breyer find insufficient justification for adding the requested damages protection to existing privilege safeguards; Thomas, O'Connor and Scalia find the required criminal-case event absent. A showing sufficient to justify added protection would not answer the latter ground, and the textual ground does not depend on the former inquiry. Neither rationale is a logical subset of the other.
+**Holding:** Coercive police questioning seeking potentially incriminating statements, where the statements are never used against the questioned person in a criminal proceeding and no independently unconstitutional penalty for asserting the privilege is imposed, does not by itself establish a deprivation of the Self-Incrimination Clause for which damages may be recovered under section 1983. This holding does not diminish the privilege's protection against compelled testimonial use, its protection against unconstitutional penalties for asserting the privilege, or the availability of appropriate relief against independently unconstitutional executive abuse. Allegedly abusive interrogation methods must receive independent constitutional examination under the applicable substantive-due-process standard when no more specific constitutional provision governs the asserted injury.
 
-**Limits and questions not reached:** This theory cannot support further damages proceedings in this case, but the judgment supplies no general majority rule resolving all coercion-without-use claims. Neither judgment-supporting rationale becomes law by combining the votes for reversal.
+**Proposition-level authority:** Souter's opinion of the Court, Part II, supported at this scope by O'Connor, Scalia, Souter, Thomas and Breyer; each joins its rule, limits and reasons. Stone-Zsela, Stevens, Kennedy and Ginsburg dissent from this component; Kennedy's Part II, joined by Stevens, Ginsburg and Stone-Zsela, is the principal dissent. Thomas, joined by Scalia, would also rest the reversal on a broader textual criminal-case rule that the Court does not adopt.
 
-**Treatment of earlier authority:** Dickerson's constitutional protection against case-in-chief use and McKune's protection against substantial automatic penalties for refusing incriminating disclosures remain effective; neither decided this damages question. Marks preserves the separation between judgment agreement and a controlling rationale. Verdugo-Urquidez's precedential scope is recorded in Criminal Procedure: Search, Seizure and Interrogation, Chavez, No. 01-1444, decided May 27, 2003.
+**Material application:** Martinez was not prosecuted, his statements were not used against him in a criminal proceeding, and he does not establish an independent penalty for asserting the privilege.
+
+**Limits and questions not reached:** Within this confined scope the triggering constitutional event, rather than the degree of coercion, determines whether this damages claim exists; the degree of coercion bears on the independent due-process inquiry. The holding confers no constitutional immunity on interrogators: the privilege's prospective assertion, its use and derivative-use protection and its protection against penalties all operate before any prosecution. This record presents no reliance on compelled statements before trial, so the constitutional significance of particular pretrial uses, such as reliance on compelled statements in charging or adjudicative proceedings, remains open. Whether the absence of Miranda warnings, as distinct from actual compulsion, can support a section 1983 action where an unwarned statement is used is not presented by this actual-compulsion case.
+
+**Operative remedy or transition:** The judgment sustaining Martinez's Self-Incrimination Clause damages theory is reversed, 5–4; that theory cannot support further damages proceedings in this case.
+
+**Treatment of earlier authority:** Miranda, Dickerson's constitutional protection against case-in-chief use, Kastigar's use and derivative-use immunity rule, Malloy's application of the privilege against the States and the unconstitutional-penalty precedents, including McKune's protection against substantial automatic penalties for refusing incriminating disclosures, remain intact; none decided this damages question. Cooper v. Dupnik is disapproved insofar as it recognizes a standalone Fifth Amendment damages claim inconsistent with this holding; its relevance to conduct-date notice and independently abusive interrogation remains subject to careful examination. Verdugo-Urquidez's precedential scope is recorded in Criminal Procedure: Search, Seizure and Interrogation, Chavez, No. 01-1444, decided May 27, 2003.
 
 ##### Objective immunity on the independently remanded interrogation claim
 
@@ -26657,7 +26663,7 @@ For McCreary's preliminary actual-function holding, No. 03-1693, decided June 27
 
 **Holding:** Relief must address proved infringement and culpable conduct through feasible measures that stop any established continuing inducement practice and its supported effects while preserving lawful operation; an equally effective narrower measure can satisfy that obligation.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part III, unanimous.
 
 **Limits and questions not reached:** Relief follows defendant-specific proof of conduct and causal infringement. Mixed lawful and unlawful file sharing alone cannot justify a blanket technology ban. A defendant may establish a fully effective narrower measure; any invoked statutory service protection keeps its own conditions and remedial limits.
 
@@ -35067,7 +35073,7 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 
 **Limits and questions not reached:** The Court does not finally adjudicate the independent claim's availability, scope or merits. Supported assumptions govern legal review; disputed historical facts remain for the proper forum.
 
-**Operative remedy or transition:** The due-process disposition is vacated and remanded for independent merits and conduct-date immunity analysis. The separate Fifth Amendment damages judgment and the personal-defense instruction are recorded in Federal Courts: Immunities and Remedies, Chavez, No. 01-1444, decided May 27, 2003.
+**Operative remedy or transition:** The due-process disposition is vacated and remanded for independent merits and conduct-date immunity analysis. The separate Fifth Amendment no-use damages rule and the personal-defense instruction are recorded in Federal Courts: Immunities and Remedies, Chavez, No. 01-1444, decided May 27, 2003.
 
 **Treatment of earlier authority:** County of Sacramento v. Lewis supplies a setting-dependent culpability inquiry; its rapid-pursuit purpose-to-harm requirement is not made universal. Rochin supplies the investigative-abuse boundary. Mincey supplies the hospital-statement exclusion rule without converting every involuntary statement into damages liability.
 
@@ -35462,7 +35468,7 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Treatment of earlier authority:** - **Miranda v. Arizona; Dickerson v. United States, 530 U.S. 428:** Their constitutional case-in-chief warning-and-waiver core is preserved; Dickerson's open physical-fruits question is resolved at the voluntary, nontestimonial scope here.
 - **Michigan v. Tucker, 417 U.S. 433; Oregon v. Elstad, 470 U.S. 298:** Their differentiated consequences support this physical-remedy distinction without replacing the original statement's warning requirement.
-- **Chavez v. Martinez, 538 U.S. 760:** Its no-use damages judgment had no controlling Fifth Amendment rationale and does not decide admissibility; its separate interrogation-abuse inquiry survives at its actual scope.
+- **Chavez v. Martinez, 538 U.S. 760:** Its confined no-use damages rule leaves criminal admissibility and actual coercion to their independent constitutional standards; its separate interrogation-abuse inquiry survives at its actual scope.
 
 ### Discovery concerning discriminatory investigative selection
 
@@ -73878,7 +73884,7 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Holding:** A distributor that distributes a device with the object of promoting copyright infringement, shown by clear expression or other affirmative steps directed to that object, is responsible for resulting direct infringement when the owner proves the culpable promotion and causal connection. Substantial lawful capability defeats culpability inferred from distribution alone, but does not immunize this proved inducement.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part I, unanimous.
 
 **Limits and questions not reached:** The distributors' strongest objection is that an intent inquiry could penalize ordinary innovation because users infringe. The rule requires affirmative culpable promotion and resulting infringement under the ordinary civil burden. Ordinary distribution, neutral technical support, product updates, lawful advertising and general awareness of misuse are insufficient by themselves. Infringement volume, advertising revenue and nonfiltering may bear on purpose with other supported affirmative evidence, but none independently supplies the required conduct and connection. The rule creates no freestanding monitoring or redesign duty. Patent inducement provisions illustrate the distinction; the copyright ground rests on the recognized purposeful-promotion principle.
 
@@ -73888,21 +73894,25 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Holding:** Knowing material assistance to identified infringement remains a distinct contributory theory, and vicarious liability requires both direct financial benefit and a right and practical ability to supervise.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+**Proposition-level authority:** Opinion of the Court (Stevens), Part III, unanimous.
 
 **Material application:** Napster's actual account-exclusion and index-control capacities cannot be inferred here from advertising receipts or a theoretical ability to stop distributing software. Inducement does not establish missing supervision.
 
 **Treatment of earlier authority:** Napster's actual knowledge and material assistance, practical supervision and statutory-protection conditions remain independent.
 
-##### What Sony rule survives when the product-specific applications lack a majority
+##### What genuine lawful capability Sony requires and when disputed capability evidence precludes summary judgment for a distributor on the distribution-only theory
 
-**Holding:** Genuine current and prospective substantial lawful capability protects against liability inferred from product distribution alone. Present infringement percentages are not the exclusive measure; Napster's independent knowing-assistance route and today's inducement rule remain available on their own facts.
+**Holding:** A distributor is protected against copyright liability inferred solely from product distribution when the product is genuinely capable of substantial noninfringing use. Commercial significance may be established through supported current lawful uses or reasonably supported prospective lawful uses. Neither the proportion of infringing activity nor the abstract possibility of lawful activity independently determines substantial noninfringing capability. Where evidence material to that capability remains genuinely disputed, a court may not grant summary judgment for the distributor on the distribution-only theory merely because some lawful application is conceivable. The copyright owner retains the ultimate burden of establishing the elements of secondary liability. The record in this case does not establish the distributors' entitlement to favorable summary judgment on that independent theory.
 
-**Proposition-level authority:** Opinion of the Court (Stevens), unanimous as to the capability rule. Ginsburg and Kennedy would reject the favorable Sony application; Breyer, Stevens and O'Connor would preserve it. Stone-Zsela, Scalia, Souter and Thomas join neither application. No application commands a majority and the opposing applications are not logical subsets yielding a Marks rule.
+**Proposition-level authority:** Opinion of the Court (Ginsburg), Part IV, joined by Stone-Zsela, Scalia, Kennedy and Souter; five direct joins give the rule and its application to this record controlling force. Breyer, Stevens and O'Connor join Parts I–III but not Part IV and would preserve the favorable Sony determination; Thomas joins Parts I–III and concurs in the judgment without reaching this question. Direct majority support; no Marks synthesis.
 
-**Limits and questions not reached:** The survey classified available files rather than actual downloads. Its residual ten percent was unknown, not established lawful use; copyrighted status likewise did not alone prove unauthorized use. Identified authorized and public-domain uses and their prospective development must be distinguished from an unsupported numerical conclusion. The differing legal evaluations of those qualified facts appear in the separate writings.
+**Material application:** On the distributors' motion, the evidence of authorized and public-domain distribution and of possible future applications is met by substantial evidence disputing the characterization and significance of those uses, so the motion does not establish the protection as a matter of law. The survey classified available files rather than actual downloads, so it does not conclusively establish the proportion of actual downloads that infringed. Its residual ten percent was unknown, not established lawful use. Copyrighted status likewise did not alone prove unauthorized use: owners may authorize distribution, and some uses may qualify for statutory protection independently of express authorization. Identified authorized and public-domain uses and their prospective development must be distinguished from an unsupported numerical conclusion in either direction.
 
-**Operative remedy or transition:** The separate distribution claim remains available without a controlling resolution of this contested product-specific showing or a new minimum-use threshold.
+**Limits and questions not reached:** Reasonably supported prospective uses count, and lawful use need not predominate; a technically imaginable application, or benefits of peer-to-peer technology in general, does not by itself establish a substantial lawful use of the actual products. Sony continues to permit summary judgment where the evidence establishes its protection; it does not require a court to characterize contested evidence favorably to a defendant moving for summary judgment. The ruling establishes no infringement liability, makes no finding of ultimate incapability and does not limit the protection Sony affords a technology whose substantial lawful capability is properly established. The Court adopts no numerical safe harbor, minimum percentage of lawful downloads, general obligation to redesign software, or balancing of a technology's social value against copyright losses. The inducement, knowing-assistance and vicarious-liability theories remain independently governed by their respective requirements.
+
+**Operative remedy or transition:** The distributors' summary judgment cannot rest on the distribution-only theory; that theory returns for adjudication under this standard, with each side's motion receiving separate consideration under Rule 56 and inferences drawn against the moving party. The copyright owners receive no automatic liability judgment.
+
+**Treatment of earlier authority:** Sony is followed. It retains its protection against imputing culpability from distribution alone of a product genuinely capable of substantial noninfringing use, including reasonably supported prospective lawful capability, and whether that protection applies is decided under ordinary adjudicative standards, including Rule 56 on a summary-judgment motion. No established lawful-use protection is eliminated.
 
 For Grokster's current-version evidence and cross-motion ruling, No. 04-480, decided June 27, 2005, see [Federal Courts](#earlier-promotion-evidence-within-current-version-software-review); for its fitted-relief holding, see [Federal Courts: Immunities and Remedies](#feasible-relief-for-proved-copyright-inducement-and-its-effects).
 

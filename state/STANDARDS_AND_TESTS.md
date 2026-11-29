@@ -4833,6 +4833,25 @@ A showing that the requested reassignment conflicts with an established seniorit
 
 **Exceptions and limits:** Relief no longer attainable under either theory is not a present access remedy. A surviving underlying action may supply the same relief; failure of that action for a reason independent of the alleged obstruction cannot establish a viable predicate. The constitutional source and availability of a Bivens damages channel were assumed for disposition, not recognized. Deception alone therefore creates no automatic additional damages cause.
 
+### Self-Incrimination Clause damages for coercive questioning without criminal use
+
+**Governing question:** When coercive questioning whose statements are never used in a criminal proceeding establishes a Self-Incrimination Clause deprivation for which damages may be recovered under section 1983.
+
+**Current rule:** Coercive police questioning seeking potentially incriminating statements, where the statements are never used against the questioned person in a criminal proceeding and no independently unconstitutional penalty for asserting the privilege is imposed, does not by itself establish a deprivation of the Self-Incrimination Clause for which damages may be recovered under section 1983. Within that confined scope the rule is categorical: the triggering constitutional event, rather than the degree of coercion, determines whether the damages claim exists.
+
+The rule does not diminish the privilege’s protection against compelled testimonial use, its protection against unconstitutional penalties for asserting the privilege, or the availability of appropriate relief against independently unconstitutional executive abuse. The privilege may be asserted wherever compelled disclosure creates a substantial danger of later criminal use, and it does not depend on the government’s later decision to prosecute: its prospective assertion, its use and derivative-use protection and its protection against penalties all operate before any prosecution. Allegedly abusive interrogation methods must receive independent constitutional examination under the applicable substantive-due-process standard when no more specific constitutional provision governs the asserted injury; the degree of coercion bears on that inquiry.
+
+**Authority by component:**
+
+- No-use damages rule, its confined categorical scope, the undiminished testimonial-use and penalty protections and the independent due-process path: Canonical Decision Record `Chavez-v-Martinez_merits_2003-05-27.md`, Public Projection / Holdings / II. The Self-Incrimination Clause claim, 2003-05-27; Souter’s opinion of the Court, joined by O’Connor, Scalia, Thomas and Breyer (five direct joins).
+- Persuasive rather than controlling force of Verdugo-Urquidez’s trial-right comparison: the same Record, Holdings / I. The precedent question, 2003-05-27; all nine Justices.
+
+**Present operation effective:** Chavez, May 27, 2003.
+
+**Exceptions and limits:** The constitutional significance of particular pretrial uses, such as reliance on compelled statements in charging or adjudicative proceedings, remains open. Whether the absence of Miranda warnings, as distinct from actual compulsion, can support a section 1983 action where an unwarned statement is used is not decided. Criminal admissibility and actual coercion retain their independent constitutional standards; Miranda, Dickerson, Kastigar, Malloy and the unconstitutional-penalty precedents, including McKune, remain intact. Verdugo-Urquidez’s trial-right comparison has persuasive rather than controlling force on this question. Cooper v. Dupnik is disapproved insofar as it recognizes a standalone Fifth Amendment damages claim inconsistent with this rule; its relevance to conduct-date notice and independently abusive interrogation remains subject to careful examination. The rule confers no constitutional immunity on interrogators.
+
+**Related current rules:** Independent due-process review of coercive interrogation governs the separate executive-abuse claim and its objective-immunity inquiry. Miranda safeguards and the voluntariness-only admission rule governs criminal admissibility of custodial statements and their physical fruits.
+
 ### Independent due-process review of coercive interrogation
 
 **Governing question:** A civil claimant alleges conscience-shocking interrogation without criminal use of the resulting statements.
@@ -4845,7 +4864,9 @@ A showing that the requested reassignment conflicts with an established seniorit
 
 **Present operation effective:** Chavez, May 27, 2003.
 
-**Exceptions and limits:** No majority rationale resolves the distinct Self-Incrimination Clause damages theory: the criminal-use theory and additional-protection theory are not logical subsets. Verdugo-Urquidez’s trial-right description does not itself decide this domestic civil question.
+**Exceptions and limits:** Failure of the distinct Self-Incrimination Clause damages theory does not dispose of this independent claim. Verdugo-Urquidez’s trial-right description does not itself decide this domestic civil question.
+
+**Related current rules:** Self-Incrimination Clause damages for coercive questioning without criminal use governs the distinct Fifth Amendment damages theory.
 
 
 ### Reasonable judicial access, accommodation defenses and effective relief
@@ -19985,9 +20006,25 @@ Relief must reach proved culpable conduct and causally attributable infringement
 
 **Present operation effective:** Grokster, June 27, 2005.
 
-**Related current rules:** Knowing material assistance and beneficial supervision of infringement retains its separate knowledge/contribution and financial-benefit/practical-supervision predicates. Function-specific copyright protections and injunction limits governs any actually invoked statutory protection.
+**Related current rules:** Knowing material assistance and beneficial supervision of infringement retains its separate knowledge/contribution and financial-benefit/practical-supervision predicates. Function-specific copyright protections and injunction limits governs any actually invoked statutory protection. Sony protection against liability inferred from distribution alone governs the distinct distribution-only theory.
 
-**Open question:** The competing applications of Sony’s substantial-lawful-capability rule in Grokster lack a controlling coalition; no new minimum-use threshold or product-specific resolution is adopted. Genuine present and prospective substantial lawful capability remains protected against liability inferred from distribution alone.
+### Sony protection against liability inferred from distribution alone
+
+**Governing question:** When a product’s capability for substantial noninfringing use protects its distributor against copyright liability inferred solely from distribution, and how that protection is decided on summary judgment.
+
+**Current rule:** A distributor is protected against copyright liability inferred solely from product distribution when the product is genuinely capable of substantial noninfringing use. Commercial significance may be established through supported current lawful uses or reasonably supported prospective lawful uses; lawful use need not predominate. Neither the proportion of infringing activity nor the abstract possibility of lawful activity independently determines substantial noninfringing capability. A technically imaginable application, or the general benefits of a kind of technology, does not by itself establish a substantial lawful use of the actual product.
+
+Whether the protection applies is decided under ordinary adjudicative standards, which distinguish the existence of some lawful use from the legal and factual conclusion that the product is genuinely capable of substantial lawful employment. Each side’s summary-judgment motion receives separate consideration under Rule 56, with inferences drawn against the moving party. Where evidence material to that capability remains genuinely disputed, a court may not grant summary judgment for the distributor on the distribution-only theory merely because some lawful application is conceivable; summary judgment remains available where the evidence establishes the protection. The copyright owner retains the ultimate burden of establishing the elements of secondary liability.
+
+**Authority by component:**
+
+- Genuine capability, current and prospective lawful uses, the Rule 56 standard and its application to the distributors’ motion: Canonical Decision Record `metro-goldwyn-mayer-studios-v-grokster_merits_2005-06-27.md`, Public Projection / Holdings / IV. Genuine lawful capability governs Sony protection, and this record does not entitle the distributors to summary judgment on the distribution-only theory, 2005-06-27; Ginsburg’s opinion of the Court in Part IV, joined by Stone-Zsela, Scalia, Kennedy and Souter (five direct joins).
+
+**Present operation effective:** Grokster, June 27, 2005.
+
+**Exceptions and limits:** No numerical safe harbor, minimum percentage of lawful downloads, general obligation to redesign software, or balancing of a technology’s social value against copyright losses is adopted. A classification of available files does not conclusively establish the proportion of actual downloads that infringed; unidentified files are not established lawful uses; and copyrighted status alone does not prove unauthorized use, because owners may authorize distribution and some uses may qualify for statutory protection without express authorization. Rejecting a distributor’s motion on a genuinely disputed record establishes no infringement liability and does not limit the protection for a technology whose substantial lawful capability is properly established. The protection concerns only liability inferred from distribution and does not immunize affirmative inducement or knowing material assistance.
+
+**Related current rules:** Affirmative inducement of resulting copyright infringement states the separate purposeful-promotion rule. Knowing material assistance and beneficial supervision of infringement retains its separate knowledge/contribution and financial-benefit/practical-supervision predicates.
 
 ## Public benefits and health law
 
