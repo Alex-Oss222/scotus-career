@@ -664,6 +664,7 @@
 * **Essential Reasoning and Record Application:** Congress used “national bank” in § 484(a). The bank may employ a subsidiary as an authorized means of carrying on its business, and a State cannot veto that choice simply by regulating the subsidiary. Neither proposition resolves the effect of every report or examination. The OCC’s corporate treatment deserves weight only within the statutory power Congress conferred. Under Brand X, the regulation earns weight for concrete supervisory expertise about a specific conflict. Its assertion of across-the-board equivalence with a national bank lacks statutory support.
 * **Precedent Treatment:** Extend Barnett’s significant-interference analysis to protected activities performed through an authorized subsidiary. Apply Brand X to the scope of OCC authority.
 * **Boundary or Reserved Question:** None.
+* **Approved Conditional Position or Fallback:** If no five Justices support vacatur and requirement-specific remand, Stone joins the Justices who would reverse and adds no ground.
 
 ### Issue 2: State chartering authority
 
