@@ -2,7 +2,7 @@
 
 ## Calendar
 
-The Court has processed chunk 2 through March 20, 2007. Twenty-five scheduled events are complete. Fifty-six scheduled events and three undated original actions remain open. Rockwell International and Limtiaco are scheduled for March 27.
+The Court has processed chunk 3 through April 25, 2007. Thirty-seven scheduled events are complete. Watters remains under submission. Forty-three other scheduled events and three undated original actions remain open. The next five merits matters are scheduled for April 30.
 
 The OT2005 close published all three trackers in the November 29, 2026 edition. Each is processed through June 29, 2006, after 106 completed Court events and four admitted sources. The 23 [doctrinal Holdings volumes](../../../state/holdings/INDEX.md) govern prior holdings and their treatment. The [continuous Holdings register](../../../state/HOLDINGS.md) matches the volumes. [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies the operative tests and their limits. [Standing State](../../../state/STANDING_STATE.md) supplies the Court’s setting and open docket.
 
@@ -488,6 +488,270 @@ Vacated and remanded as to punitive damages, 5–4. **Supporting:** Stone-Zsela,
 - *Security Mortgage Co. v. Powers* recognizes the enforceability in bankruptcy of an otherwise valid contractual fee obligation subject to the governing bankruptcy law.
 - *Raleigh v. Illinois Department of Revenue* preserves the substantive incidents of the underlying claim absent a contrary Code rule. Its treatment of a state-law burden of persuasion supports looking to the underlying fee obligation here.
 
+**Limtiaco v. Camacho (2007-03-27).** A genuine pending grant followed by withdrawal of the reviewing court’s jurisdiction postpones finality until that court disposes of the case. The Guam Organic Act uses the assessed tax base in force at the time of the proposed borrowing. It sets the federal percentage and leaves the territory to establish its lawful tax assessments.
+
+All nine Justices hold the petition timely. On the valuation question the judgment of the Supreme Court of Guam is reversed and the case remanded, 6–3. **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts. **Opposing:** Stevens, Souter and Ginsburg would affirm the declaration allowing full appraised value.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Part I, timeliness: all nine. Part II, valuation and mandate: Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts. |
+| Concurrence in part and dissent in part | Souter | Stevens and Ginsburg join. All three agree on timeliness and would affirm on valuation. |
+
+*Hibbs v. Winn*, 542 U.S. 88. Its distinction between genuine judicial reconsideration and an artificial extension of a review deadline applies to review actually granted before a congressional change of jurisdiction.
+
+*Santos v. Guam*, 436 F.3d 1051. Its application of the jurisdictional repeal explains why the Ninth Circuit dismissed. The order in this proceeding supplies the finality date. [Record](../records/limtiaco-v-camacho_merits_2007-03-27.md)
+
+**Rockwell International Corp. v. United States (2007-03-27).** A private relator’s original-source qualification under the 1986 public-disclosure bar follows the operative claim through amendment and the final pretrial order. Qualification on a different transaction cannot sustain a share of the verdict. A successful intervening United States may retain its judgment on its own statutory authority.
+
+The judgment sustaining the relator’s recovery is reversed. **Supporting disqualification and reversal (6):** Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Roberts. **Opposing (2):** Stevens and Ginsburg would vacate and take findings on the source of the public disclosures. All eight agree that the United States retains its recovery. Scalia, Kennedy, Souter, Thomas and Roberts enter a simple reversal. Stone-Zsela would also direct dismissal and correction of the judgment, distribution and fees.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Thomas | Parts I–II, jurisdiction and the relator’s disqualification: Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Roberts. Part III, independent recovery of the United States: the same six join the opinion and the other two agree with the result. Mandate as entered: Scalia, Kennedy, Souter, Thomas and Roberts. |
+| Concurrence in part and dissent in part as to the mandate | Stone-Zsela | Parts I–III and reversal. Would add directions on remand. |
+| Dissent | Stevens | Ginsburg joins. Would vacate and remand the private entitlement for findings. |
+
+*United States ex rel. McKenzie v. BellSouth Telecommunications*. Its knowledge and prefiling-disclosure requirements apply separately to the operative allegations supporting each publicly disclosed claim.
+
+*Vermont Agency of Natural Resources v. United States ex rel. Stevens*, 529 U.S. 765. Its partial-assignment rule establishes Article III standing while leaving statutory qualifications for recovery in force. [Record](../records/rockwell-international-corp-v-united-states_merits_2007-03-27.md)
+
+**Environmental Defense v. Duke Energy Corp (2007-04-02).** The statutory cross-reference leaves room for program-specific measurements within the common definition. Under the governing PSD rules a qualifying project can cause a significant increase in annual emissions without raising the hourly rate. An enforcement court must distinguish a defense under the regulation from a challenge to its validity that belonged in direct review.
+
+The Fourth Circuit’s judgment is vacated and the case remanded, 9–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Part I, effect of the cross-reference: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Ginsburg, Breyer and Roberts. Parts II and III, governing regulations, direct review and mandate: all nine. |
+| Concurrence in part | Thomas | Joins Parts II and III and the judgment. No other Justice joins his writing. |
+
+*National Cable & Telecommunications Assn. v. Brand X Internet Services*. The Court applies its distinction between judicial determination of statutory limits and implementation within a delegation.
+
+*Gonzales v. Oregon*. Its treatment of a regulation that simply restates a statute is distinguished. These regulations do the additional work of specifying the emissions comparison.
+
+*Atlantic Cleaners & Dyers v. United States*, 286 U.S. 427, 433. The Court applies its presumption that repeated words have a consistent meaning and its qualification for different statutory settings.
+
+*Robinson v. Shell Oil Co.*, 519 U.S. 337, 343?344. A defined term takes its operative content from the provision using it.
+
+*United States v. Cleveland Indians Baseball Co.*, 532 U.S. 200, 213. Its context-sensitive treatment of statutory language illustrates the limits of an inflexible rule of uniformity.
+
+*Rowan Cos. v. United States*. The coordination that the tax statutes there required explains the matching constructions. The Clean Air Act cross-reference carries no comparable command about measurement intervals.
+
+*Whitman v. American Trucking Assns.* Its treatment of § 307(b) preserves direct review of covered final agency action and the enforcement-stage limits Congress imposed. [Record](../records/environmental-defense-v-duke-energy-corp_merits_2007-04-02.md)
+
+**Massachusetts v. Environmental Protection Agency (2007-04-02).** An owner can establish standing on evidence that relief could slow a cumulative injury to its land. Five Justices also give weight to a State’s surrendered sovereign powers and statutory procedural right when its own territory is threatened. The four gases are within the new-vehicle program. EPA must give a scientifically grounded decision on endangerment and contribution. If the answer is affirmative, standards are mandatory.
+
+The judgment denying the petitions for review is reversed and the case remanded with instructions to set aside EPA’s denial and return the petition to the agency, 6–3. **Supporting:** Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. **Opposing:** Scalia, Thomas and Roberts would vacate and remand for dismissal for lack of standing. If the merits are reached, those three would uphold EPA’s denial.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stevens | Parts I, III and IV, proprietary standing, statutory coverage, reconsideration and mandate: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Part II, special solicitude: Stevens, Kennedy, Souter, Ginsburg and Breyer. |
+| Concurrence in part | Stone-Zsela | Joins Parts I, III and IV and the judgment. |
+| Dissent on standing | Roberts | Scalia and Thomas join. |
+| Dissent on the statutory issues, assuming standing | Scalia | Thomas and Roberts join. |
+
+*Lujan v. Defenders of Wildlife*, 504 U.S. 555. A claimant asserting a procedural right must show a concrete interest affected by the challenged decision.
+
+*Friends of the Earth v. Laidlaw*, 528 U.S. 167. The Court applies its redress requirement to evidence of an achievable reduction in an ongoing risk.
+
+*Georgia v. Tennessee Copper Co.*, 206 U.S. 230. Five Justices extend its recognition of a State’s territorial interest to this procedural challenge. *Massachusetts v. Mellon*, 262 U.S. 447, is distinguished because Massachusetts asserts its own injury.
+
+*Brand X*, 545 U.S. 967. Courts independently establish the delegated subject matter. *FDA v. Brown & Williamson*, 529 U.S. 120, is distinguished because the two vehicle statutes impose compatible responsibilities.
+
+*Whitman v. American Trucking Assns.*, 531 U.S. 457. Congress’s chosen standard governs the Administrator’s judgment. *Norton v. Southern Utah Wilderness Alliance*, 542 U.S. 55, preserves entrusted discretion over the technical determination on remand. [Record](../records/massachusetts-v-environmental-protection-agency_merits_2007-04-02.md)
+
+**County of Sutter v. Guru Nanak Sikh Society of Yuba City (2007-04-09).** Individualized permit refusals may be considered together where the applicant’s response to the first decision and the breadth of the second show realistic foreclosure. The congregation bears the burden on that issue. If it succeeds, the County must justify imposing the burden on that applicant by the least restrictive means. Section 5 supports this application of the individualized-assessment provision.
+
+The Ninth Circuit is affirmed and the district court’s permit injunction stands, 7–2. **Supporting:** Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. **Opposing:** Scalia and Thomas would vacate the order and remand for any preserved independent ground.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts join each holding and the permit remedy. |
+| Dissent | Scalia | Thomas joins. Both accept the substantial-burden analysis assuming statutory authority and reject the exercise of § 5 power here. |
+
+*Employment Division v. Smith*, 494 U.S. 872. Its distinction between a generally applicable rule and individualized decisions informs the constitutional risk Congress addressed.
+
+*Church of Lukumi Babalu Aye v. Hialeah*, 508 U.S. 520. Its practical examination of unequal treatment bears on the risk of discrimination through selective permitting.
+
+*Tenafly Eruv Assn. v. Borough of Tenafly*. Its treatment of selective enforcement illustrates the risks of formally neutral rules applied through discretion.
+
+*City of Boerne v. Flores*, 521 U.S. 507. Its proportionality requirement and rejection of universal state RFRA remain in force. This statute fits the narrower risk and remedy here.
+
+*Cutter v. Wilkinson*, 544 U.S. 709. Its separation of the claimant’s burden from government justification applies by analogy. The land-use provision supplies its own coverage. [Record](../records/county-of-sutter-v-guru-nanak-sikh-society-of-yuba-city_merits_2007-04-09.md)
+
+**Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc (2007-04-17).** An FCC compensation rule can specify the conduct constituting the carrier’s own unreasonable practice under § 201(b). A person injured by that statutory violation may invoke the express damages and forum provisions. Another regulatory claim likewise requires an actionable statutory duty, authority for the Commission’s specification, breach and resulting loss.
+
+The Ninth Circuit’s judgment allowing the federal damages action is affirmed, 7–2. **Supporting:** Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. **Opposing:** Scalia and Thomas would reverse.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts join the opinion throughout. |
+| Dissent | Scalia | No join. Disputes the existence of an independently unlawful practice supporting private damages. |
+| Dissent | Thomas | No join. Disputes whether payment in the carrier’s capacity as purchaser is a § 201(b) practice and contests the asserted geographic reach. |
+
+*AT&T Corp. v. Iowa Utilities Board*, 525 U.S. 366. The Commission’s § 201(b) authority extends to implementing the Communications Act within the assignments Congress made.
+
+*National Cable & Telecommunications Assn. v. Brand X Internet Services*, 545 U.S. 967, and *United States v. Mead Corp.*, 533 U.S. 218. Their delegation inquiry identifies congressional authority over unreasonable carrier practices and the limits on its exercise.
+
+*Alexander v. Sandoval*, 532 U.S. 275. Its Title VI equitable remedy rests on that statute. The Communications Act itself supplies damages and election of forum for the underlying carrier violation. [Record](../records/global-crossing-telecommunications-inc-v-metrophones-telecommunications-inc_merits_2007-04-17.md)
+
+**Zuni Public School District No. 89 v. Department of Education (2007-04-17).** Throughout the Impact Aid equalization program, the local educational agency is the unit for locating the fifth and ninety-fifth percentiles under § 7709(b)(2)(B)(i). Each agency’s per-pupil figure counts once. The separate adjustment for educational costs and the 25 percent comparison continue to govern certification. The pupil-weighting instruction in the regulation cannot govern the disputed calculation.
+
+The Tenth Circuit’s judgment is reversed and the case remanded for a new determination of the 1999–2000 certification, 5–4. **Supporting:** Stone-Zsela, Scalia, Souter, Thomas and Roberts. **Opposing:** Stevens, Kennedy, Ginsburg and Breyer would affirm the judgment sustaining the certification.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Scalia, Souter, Thomas and Roberts join the opinion of the Court in full, including the statutory calculation and mandate. |
+| Concurrence | Scalia | Thomas and Roberts join in full. All three also join the Court. |
+| Concurrence | Souter | No other Justice joins. Souter also joins the Court. |
+| Dissent | Breyer | Stevens, Kennedy and Ginsburg join in full. |
+| Additional dissent | Stevens | No other Justice joins. Stevens also joins Breyer. |
+| Additional dissent | Kennedy | No other Justice joins. Kennedy also joins Breyer. |
+
+*United States v. Mead Corp.*, 533 U.S. 218. The Court applies its requirement that an agency invoking controlling interpretive authority identify a congressional delegation covering the choice at issue. Administering the certification program leaves the Secretary bound by its enacted method.
+
+*National Cable & Telecommunications Assn. v. Brand X Internet Services*, 545 U.S. 967. The Court applies its distinction between a statutory boundary that a court must identify and a technical choice left for the agency. The percentile unit falls on the statutory side of that line. [Record](../records/zuni-public-school-district-no-89-v-department-of-education_merits_2007-04-17.md)
+
+**Gonzales v. Carhart / Gonzales v. Planned Parenthood Federation of America, Inc (2007-04-18).** Section 1531 gives fair notice of a specified course of intentional conduct. A method name or partial delivery alone cannot establish liability. Courts apply the same definition in both dockets. The Fifth Amendment bars federal enforcement against covered care that competent individualized medical judgment shows is necessary for timely, safe and suitable treatment when substitution creates a material risk of death or serious injury to health. That rule applies before and after viability. The comparative physical-risk evidence establishes a violation in each action. Any future claim based on grave mental danger requires evidence both of the danger from continued pregnancy and of the need for this method for safe treatment. Each existing decree continues to protect its own beneficiaries. Any narrowing must protect the full injury already adjudicated and respect Rule 65(d) and the separate statutory rights of private claimants.
+
+**No. 05-380, Eighth Circuit.** The health judgment is affirmed for the medically necessary applications established in the Nebraska action. The cause is remanded solely to review the reach of that injunction, 5–4. **Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Kennedy and Roberts would vacate the health determination for further findings, with interim protection. Scalia and Thomas would reverse and dissolve the injunction.
+
+**No. 05-1382, Ninth Circuit.** The health judgment is affirmed at the scope proved in the California action, with the same limited remand, 5–4. **Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Kennedy and Roberts would vacate for further findings while preserving protection. Scalia and Thomas would reverse and dissolve the injunction. The general ordinary-D&E and facial vagueness rulings are each reversed, 9–0. **Supporting both reversals:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Protection pending remand in each docket.** Effective protection must continue during the remands, 7–2. **Supporting:** Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. **Opposing:** Scalia and Thomas. The five Justices affirming the health judgments keep the existing orders in force pending equally effective, lawful replacement and limit each return to the reach of relief.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Chief Justice Stone-Zsela delivers the signed opinion. Parts I (statutory coverage and notice), II.A (necessary-care rule), II.B (completed adjudications), III.A (continuing effective protection and limits on whom a decree binds) and III.B (scope-only remands) are joined throughout by Stevens, Souter, Ginsburg and Breyer. Kennedy and Roberts join Parts I, II.A and III.A. Scalia and Thomas join Part I. Thus Part I has nine votes, Parts II.A and III.A have seven, and Parts II.B and III.B have five. |
+| Concurring in part and dissenting in part | Kennedy | Roberts joins the grounds for further clinical findings and continuous interim protection. Kennedy alone maintains his qualification concerning residual previability review. |
+| Concurring in part and dissenting in part | Thomas | Scalia joins in full. Both join the Court’s construction and notice ruling. |
+
+*Planned Parenthood of Southeastern Pennsylvania v. Casey* supplies the protected previability decision, individualized viability and timely necessary care on either side of viability. Its rules for other previability interference continue to govern actual burdens proved under a challenged law.
+
+*Fargo Women’s Health Organization v. Schafer* requires separate consideration of notice, fault and interference with care. An identifiable criminal boundary answers the notice question even where enforcement at that boundary can injure a patient.
+
+*Women’s Medical Professional Corp. v. Voinovich* requires an inquiry into usable alternatives and recognizes grave medically established mental danger from continued pregnancy. The patient’s particular clinical circumstances determine whether safe treatment requires the method.
+
+*Stenberg v. Carhart* rested on two independent grounds. Nebraska’s broader substantial-portion language reached ordinary D&E on that record. The federal Act specifies narrower landmarks and a separate intentional act. Stenberg’s independent protection for medically necessary care applies to the conduct the federal text actually reaches.
+
+*Women’s Medical Professional Corp. v. Taft* supplies the complete-elements inquiry, the test for serious risk from compelled substitution and the requirement to protect against enforcement consequent upon a proved injury. Its test governs the federal Act on the evidence in each action.
+
+*Ayotte v. Planned Parenthood of Northern New England* requires continuous protection against a proved health injury while the court tests the legal and practical effectiveness of narrower relief. It permits separation of lawful applications by decree and forecloses judicial insertion of a medical exception into the statute. [Record](../records/gonzales-v-carhart-gonzales-v-planned-parenthood-federation-of-america-inc_merits_2007-04-18.md)
+
+**James v. United States (2007-04-18).** Under the residual provision in force for this prosecution, the characteristic confrontation risk of a Florida attempt directed toward unlawful entry of a dwelling or its enclosed curtilage suffices. A sentencing court applies that legal rule to the charged and admitted offense. The State’s treatment of acts short of preparation or entry remains important in classifying a different attempt statute.
+
+The Eleventh Circuit’s judgment directing sentencing under ACCA is affirmed, 5–4. **Supporting:** Stone-Zsela, Kennedy, Souter, Breyer and Roberts. **Opposing:** Stevens, Scalia, Thomas and Ginsburg would reverse on the attempted-burglary question.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Kennedy, Souter, Breyer and Roberts join throughout. |
+| Dissent | Scalia | Stevens and Ginsburg join throughout. |
+| Dissent | Thomas | No other Justice joins his separate statutory ground. |
+
+*Taylor v. United States*, 495 U.S. 575. Its categorical, generic-burglary comparison distinguishes a completed unlawful entry from this attempt and supplies the comparator for the residual provision.
+
+*Shepard v. United States*, 544 U.S. 13. Its limits on plea records preserve the difference between legal classification of admitted elements and judicial reconstruction of earlier conduct.
+
+*United States v. Gatewood*. Its charging and proof rule governs disputed facts indispensable to an enhanced range. James admitted the pertinent offense.
+
+*Jones v. State*, 608 So. 2d 797, and *State v. Hamilton*, 660 So. 2d 1038. Florida law supplies the directed overt act and enclosed-curtilage limits, respectively. [Record](../records/james-v-united-states_merits_2007-04-18.md)
+
+**Abdul-Kabir v. Quarterman (2007-04-25).** Texas may use factual sentencing questions and leave the jury free to weigh each mitigating circumstance. When supported evidence bears on blame independently of those questions, the verdict mechanism must let the jury choose life on that ground while answering the questions truthfully. Independent culpability remains material when the same evidence also supports a finding of danger. The prisoner bears the statutory burden as of the state merits decision. The State bears the distinct burden concerning the effect of preserved error on the actual sentence. The Court applies those rules to Cole’s record.
+
+On the statutory and constitutional claim, the Court reverses the Fifth Circuit, 7–2. Supporting reversal are Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Scalia and Thomas would affirm the denial. On the mandate, Stone-Zsela, Stevens, Souter, Ginsburg and Breyer direct conditional relief now. Kennedy and Roberts would remand for a determination of harmlessness. Scalia and Thomas would leave the death sentence in force. The directions for a conditional writ thus carry 5–4. The conviction stands.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela delivered the opinion of the Court. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer support Parts I–III in full. Kennedy and Roberts also join Part I (the state adjudication and constitutional defect) and Part II (the separate inquiry into the effect on the sentence). Part III applies that inquiry and directs the conditional writ. Scalia and Thomas join no part. |
+| Concurring in part and dissenting in part | Kennedy | Roberts, in full. Joins Parts I and II of the Court’s opinion and dissents from Part III and the direction to grant a conditional writ now. |
+| Dissenting | Scalia | Thomas, in full. Would affirm the denial of relief. |
+
+*Lockett v. Ohio*, 438 U.S. 586, protects the defendant’s opportunity to offer relevant background and character as reasons for a sentence short of death.
+
+*Eddings v. Oklahoma*, 455 U.S. 104, leaves the weight of that evidence to the sentencer once it is legally available for mitigating use.
+
+*Jurek v. Texas*, 428 U.S. 262, permits structured sentencing questions where they accommodate relevant mitigation.
+
+*Penry v. Lynaugh*, 492 U.S. 302, requires a lawful means of acting on evidence that can aggravate a prediction of danger while reducing culpability.
+
+*Graham v. Collins*, 506 U.S. 461, governs the independent significance of disturbed upbringing. Its application of pre-existing law also resolves the question of a new rule under *Teague v. Lane*, 489 U.S. 288.
+
+*Johnson v. Texas*, 509 U.S. 350, requires an outlet for independently mitigating culpability evidence even when some of the evidence favors the defendant on a factual issue.
+
+*Delo v. Lashley*, 507 U.S. 272, requires evidentiary support for a proposed mitigating use. The family and expert testimony supplies it here.
+
+*Boyde v. California*, 494 U.S. 370, directs the court to read the charge in its trial setting for a reasonable likelihood of exclusion.
+
+*Williams v. Taylor*, 529 U.S. 362, explains objective unreasonableness under § 2254(d)(1). *Carey v. Musladin*, 549 U.S. 70, permits application of an established rule to different facts when the earlier rule supplies the answer.
+
+*Chapman v. California*, 386 U.S. 18, allocates the burden of proving noncontribution beyond reasonable doubt to the State. *Brecht v. Abrahamson*, 507 U.S. 619, applies that burden to preserved constitutional trial error properly reached in habeas.
+
+*O’Neal v. McAninch*, 513 U.S. 432, requires the whole-record inquiry and conditional correction when the State fails its burden.
+
+*Calderon v. Coleman*, 525 U.S. 141, distinguishes instructional error from proof of its effect on the particular sentence.
+
+*Penry v. Johnson*, 532 U.S. 782, applies the preserved-error inquiry to a capital mitigation restriction. It governs review of the penalty’s validity after the statutory showing. [Record](../records/abdul-kabir-v-quarterman_merits_2007-04-25.md)
+
+**Brewer v. Quarterman (2007-04-25).** The source, strength and duration of evidence can affect the weight jurors give it. Once lay testimony supports a judgment of reduced blame, the verdict mechanism must permit the jurors to choose life for that reason even when they also find future danger. The statutory cutoff, the prisoner’s burden of showing an unreasonable state adjudication, and the State’s subsequent obligation to establish harmlessness govern independently in each prisoner’s case. Brewer satisfies the statutory requirement and receives the sentence-only remedy.
+
+Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts vote to reverse the Fifth Circuit on the constitutional error and the showing required by § 2254(d)(1). Scalia and Thomas would affirm, a division of 7–2. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer vote to restore the district court’s conditional punishment writ now. Kennedy and Roberts would return the case for a harmlessness determination before deciding whether to restore it. Scalia and Thomas would deny relief. Reinstatement therefore carries 5–4. The guilt judgment remains in force.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela delivered the opinion of the Court. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer support the entire opinion. Kennedy and Roberts join Parts I and II, which decide the statutory and constitutional issues and set the burden on effect. They dissent from Part III, which finds that Texas failed its burden and reinstates the writ. Scalia and Thomas join no part. |
+| Concurring in part and dissenting in part | Kennedy | Roberts, in full. Joins Parts I and II and dissents from Part III and immediate reinstatement. |
+| Dissenting | Scalia | Thomas, in full. Would affirm the denial of the writ. |
+
+*Lockett v. Ohio*, 438 U.S. 586, protects relevant circumstances of the accused’s background and offense as bases for a sentence short of death.
+
+*Eddings v. Oklahoma*, 455 U.S. 104, distinguishes a juror’s freedom to discount difficult family history from a legal constraint barring that history from the sentencing choice.
+
+*Penry v. Lynaugh*, 492 U.S. 302, requires an effective means of giving culpability evidence weight when the factual answers cannot express it.
+
+*Graham v. Collins*, 506 U.S. 461, established the independent mitigating significance of supported evidence of disturbed upbringing under existing law. It governs this application to lay testimony.
+
+*Johnson v. Texas*, 509 U.S. 350, distinguishes a circumstance’s bearing on predicted future conduct from its significance to blame for the crime.
+
+*Delo v. Lashley*, 507 U.S. 272, requires a basis in the evidence for the proposed mitigating consideration.
+
+*Boyde v. California*, 494 U.S. 370, supplies the reasonable-likelihood test for how the jury understood the charge in context.
+
+*Williams v. Taylor*, 529 U.S. 362, requires objective unreasonableness in applying holdings available by the state court’s decision.
+
+*Tennard v. Dretke*, 542 U.S. 274, later confirmed the ordinary relevance threshold for culpability evidence. The pre-2001 cases supply the governing merits rule here.
+
+*Chapman v. California*, 386 U.S. 18, places proof of harmlessness beyond reasonable doubt on the State.
+
+*Brecht v. Abrahamson*, 507 U.S. 619, applies that burden to properly reached, preserved trial error in federal habeas proceedings.
+
+*O’Neal v. McAninch*, 513 U.S. 432, requires whole-record review of the effect of the error before granting a conditional writ.
+
+*Calderon v. Coleman*, 525 U.S. 141, keeps the test for restricted use of evidence distinct from the inquiry into the contribution to the sentence.
+
+*Penry v. Johnson*, 532 U.S. 782, applies the latter inquiry to a preserved capital-instruction defect. That procedural holding governs present review. [Record](../records/brewer-v-quarterman_merits_2007-04-25.md)
+
+**Smith v. Texas (2007-04-25).** In implementing a federal mandate, a state court must identify the constitutional claim the mandate decided before applying its preservation rules. A timely objection to an original restriction remains effective on that claim after an unsuccessful attempt to cure it. Texas may enforce a valid separate-objection rule against a genuinely distinct complaint. On Smith’s preserved claim the State’s failure to establish harmlessness requires a new lawful penalty decision or a lawful noncapital sentence. The Court applies the standards already fixed in Smith I.
+
+All nine Justices—Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts—vote to reverse. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer find the State has failed its burden, set aside Smith’s death sentence, and remand for a timely new punishment proceeding or a lawful noncapital sentence. Kennedy, Scalia, Thomas and Roberts would remand first for Texas to decide harmlessness under the proper standard. The penalty-correction direction carries 5–4. Smith’s conviction remains in force.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela delivered the opinion of the Court. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer support Parts I–III. Scalia, Kennedy, Thomas and Roberts also join Parts I and II, concerning jurisdiction, the prior mandate, preservation and the burden of proof. They dissent from Part III’s disposition of actual effect and immediate direction to correct the sentence. |
+| Concurring in part and dissenting in part | Kennedy | Scalia, Thomas and Roberts, in full. Joins Parts I and II and votes to reverse, but dissents from Part III and the direction to correct the penalty now. |
+
+*Smith v. Texas*, 543 U.S. 37 (Smith I), controls the identity of the error, the failure of the attempted cure, the preservation condition, and the State’s burden and duty to correct a harmful restriction. The Court enforces that mandate on this return.
+
+*Penry v. Johnson*, 532 U.S. 782, distinguishes hearing mitigation from the power to choose life on its strength. Smith I applied it to the contradictory factual certification.
+
+*Ake v. Oklahoma*, 470 U.S. 68, permits review of the federal premise on which an asserted state procedural ground depends.
+
+*Stewart v. Smith*, 536 U.S. 856, preserves an independent state procedural judgment when its application turns on state law. Texas’s identification of Smith’s claim here turned on the meaning of the earlier federal mandate.
+
+*Lee v. Kemna*, 534 U.S. 362, requires examination of how the procedural rule operated in the particular case, including whether the defendant already gave notice of the complaint at issue.
+
+*Almanza v. State*, 686 S.W.2d 157 (Tex. Crim. App.), distinguishes Texas charge-error review according to preservation. The three written objections preserved the original restriction in this case.
+
+*Chapman v. California*, 386 U.S. 18, requires the State to establish beyond reasonable doubt that the preserved error did not contribute to the sentence. The prior mandate expressly prescribed that inquiry. [Record](../records/smith-v-texas_merits_2007-04-25.md)
+
 ## Court and procedure
 
 The [Composition register](../../../foundation/COURT_COMPOSITION.md) and [Standing State](../../../state/STANDING_STATE.md) agree. All nine seats are occupied throughout OT2006. John G. Roberts Jr. took the oath for O’Connor’s associate seat on January 31, 2006. He serves as the most junior Associate Justice. The February 1, 2006 allotment order governs all thirteen circuits.
@@ -546,7 +810,7 @@ Three original actions also remain pending. None has a scheduled OT2006 event da
 
 If liability is established, give Georgia a defined opportunity to enact a full lawful cure, retain jurisdiction and require a timely compliance submission. If Georgia fails to cure in time, implement a lawful remedy confined to the proved impairment and necessary adjoining changes. Georgia may choose a lawful cure different from the voters' evidentiary comparison.
 
-The completed Kidd and Bruning grants leave four additional granted matters on the inventory (rows 30, 44, 58 and 78). Lower-court remands appear above at their mandate stages. The next scheduled date is March 27, 2007.
+Kidd, Bruning and County of Sutter are complete. Three additional granted matters await their calendar dates (rows 44, 58 and 78). Lower-court remands appear above at their mandate stages. The next scheduled date is April 30, 2007.
 
 For later election disputes, distinguish Purcell’s interim-equity inquiry from Kidd’s evidence of district-specific partisan impairment. In the later Texas mitigation cases, Ayers applied independent pre-Act review; the dates and the precise Texas special issues control the threshold there. In Panetti, the emergence of a claim of incompetence for execution requires a distinct inquiry from the sentencing challenge already available in Burton. Cunningham and the retained binding-Guidelines rule concern facts authorizing punishment; their respective ceilings and remedies must be applied on each sentencing record. The Osborn forum holding rests on the Westfall Act’s special certification provision.
 
@@ -571,6 +835,30 @@ Roberts and Breyer took no part in BP America at argument or disposition. That c
 **Citizens for Equal Protection v. Bruning; 455 F.3d 859 (2007-03-12).** On remand the district court must enter and maintain effective declaratory and injunctive relief against the recurring use of the second sentence to block particular nonmarital protections. It must preserve the independently operative first sentence, determine whether a broader decree is necessary under Part IV-B, and determine entitlement and any amount under § 1988 in light of the organizations’ actual success.
 
 **Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.; 05-1429; 549 U.S. 443 (2007) (2007-03-20).** The lower courts must determine whether the indemnities cover the work Travelers performed on the plan and disclosure statement, whether the asserted obligation is enforceable under applicable law, which independent objections remain available, and the amount established. Allowance of any resulting amount determines Travelers’ participation in the estate’s distribution.
+
+**Limtiaco v. Camacho (2007-03-27).** On remand Guam’s courts must apply ten percent of the aggregate assessed tax valuation to the debt the proposed bonds would create before requiring the Attorney General to approve the financing. The Governor may propose obligations within the recomputed limit. [Record](../records/limtiaco-v-camacho_merits_2007-03-27.md)
+
+**Rockwell International Corp. v. United States (2007-03-27).** The mandate reverses the judgment upholding the relator’s recovery. The judgment for the United States survives. The private claimant has no share on the claims tried to verdict. [Record](../records/rockwell-international-corp-v-united-states_merits_2007-03-27.md)
+
+**Environmental Defense v. Duke Energy Corp (2007-04-02).** The enforcement claims return for determination of each project’s coverage, the applicable exclusions and its effect on actual annual emissions. The court may hear the asserted inconsistency and lack-of-notice defense to retrospective enforcement to the extent it is procedurally available. [Record](../records/environmental-defense-v-duke-energy-corp_merits_2007-04-02.md)
+
+**Massachusetts v. Environmental Protection Agency (2007-04-02).** The D.C. Circuit must set aside the denial and return the rulemaking petition to EPA. The Administrator must give a reviewable statutory disposition. EPA retains responsibility for the scientific judgment and, upon an affirmative finding, for prescribing standards. [Record](../records/massachusetts-v-environmental-protection-agency_merits_2007-04-02.md)
+
+**County of Sutter v. Guru Nanak Sikh Society of Yuba City (2007-04-09).** Sutter County and its responsible officials must approve and issue the second permit immediately on the accepted conditions. The district court may enforce its decree. A materially different expansion requires the approvals applicable to that project. [Record](../records/county-of-sutter-v-guru-nanak-sikh-society-of-yuba-city_merits_2007-04-09.md)
+
+**Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc (2007-04-17).** The federal damages claim proceeds under the governing payment rules. Metrophones bears the burden of proving covered calls, the amount due and loss caused by nonpayment. [Record](../records/global-crossing-telecommunications-inc-v-metrophones-telecommunications-inc_merits_2007-04-17.md)
+
+**Zuni Public School District No. 89 v. Department of Education (2007-04-17).** The case returns to the Tenth Circuit for remand to the Secretary. Using the fiscal 1998 figures, the Secretary must rank each local educational agency once, apply the statutory exclusions and cost adjustments, and redetermine the disparity for New Mexico’s 1999–2000 program. If the highest retained figure exceeds the lowest by more than 25 percent, New Mexico cannot offset Impact Aid on the basis of equalization for that year. The Secretary must address the resulting allocations affecting the plaintiff districts through the program’s procedures. [Record](../records/zuni-public-school-district-no-89-v-department-of-education_merits_2007-04-17.md)
+
+**Gonzales v. Carhart / Gonzales v. Planned Parenthood Federation of America, Inc (2007-04-18).** The cases return separately for prompt review of the reach of relief. Each district court must identify the providers and patients protected, the applications requiring protection and the officials and dependent enforcement covered by any replacement. The Nebraska court must respect its decree’s nonviability or reasonable-doubt limit and professional relationships. The California court must account for the plaintiff organizations, the municipal intervenor and the providers and others protected through them. Each may use its existing findings, with expedited proceedings for genuinely disputed material facts. Continue the existing order until the Government establishes that a lawful narrower order will fully cure the injury and that order takes effect. Otherwise retain the protection necessary for the beneficiaries of that decree. [Record](../records/gonzales-v-carhart-gonzales-v-planned-parenthood-federation-of-america-inc_merits_2007-04-18.md)
+
+**James v. United States (2007-04-18).** The Eleventh Circuit’s vacatur of the 71-month sentence and direction to resentence under the fifteen-year statutory minimum stand. [Record](../records/james-v-united-states_merits_2007-04-18.md)
+
+**Abdul-Kabir v. Quarterman (2007-04-25).** The Fifth Circuit must remand for the district court to grant the conditional penalty writ. Execution under the defective judgment is barred. The district court shall fix and enforce a definite, reasonable period and require Texas to report its election. Texas must begin a constitutionally adequate new punishment proceeding within that period or impose the lawful noncapital sentence. If Texas fails to begin timely correction, the district court shall vacate the death sentence and enforce the lawful noncapital consequence. Cole’s conviction and custody under a lawful noncapital judgment remain intact. [Record](../records/abdul-kabir-v-quarterman_merits_2007-04-25.md)
+
+**Brewer v. Quarterman (2007-04-25).** The Fifth Circuit’s judgment is reversed and the district court’s conditional writ is reinstated. The district court shall set again and enforce a definite, reasonable period for Texas to provide a constitutionally adequate punishment proceeding or to impose the lawful noncapital sentence. It shall require notice of Texas’s election, bar execution under the defective sentence and enforce the lawful noncapital consequence if Texas fails to act in time. Brewer’s conviction stands. [Record](../records/brewer-v-quarterman_merits_2007-04-25.md)
+
+**Smith v. Texas (2007-04-25).** The judgment of the Texas Court of Criminal Appeals is reversed and the death sentence is set aside. On remand the state court shall specify a definite, reasonable deadline for Texas to undertake a constitutionally adequate new punishment proceeding or impose the lawful noncapital sentence. Its order shall specify the lawful noncapital sentence that applies if Texas fails to proceed in time. No execution may take place under the defective judgment. Smith’s guilt judgment stands. [Record](../records/smith-v-texas_merits_2007-04-25.md)
 
 ## Material Published Noncontrolling Positions
 
@@ -656,6 +944,54 @@ The four would reverse and remand for a determination whether Marrama meets §§
 
 **Justice Scalia, joined by Justice Thomas, concurring in part and dissenting in part.** Both would hear the members’ concrete access claim. The Attorney General’s official application of the amendment distinguishes *Okpalobi*, where enforcement rested in private hands. On the merits they would replace *Shahar*’s intermediate scrutiny with ordinary rational-basis review, as they urged in *Equality Foundation* and *Lofton*. They distinguish *Romer*’s broad exclusion from civic protection. In their view Nebraska may encourage responsible procreation within marriage by reserving legal incidents of recognized relationships to that institution. Even the limited donation and burial bill made eligibility turn on partner status. A durable, administrable distinction about the relationships to which incidents attach is rational under the standard they would apply. *Department of Agriculture v. Moreno* forbids a bare desire to harm a class. Their ground is the institution Nebraska chose to recognize. They would reject legislative punishment as a basis for relief because § 29 sets a rule of recognition and imposes no punishment by legislative adjudication. Assuming the First Amendment issue was properly before the Court, partners remain free to associate, speak and petition for amendment. The right to advocate carries no right to political success. They would leave both sentences and the reversal of fees in force. Given the Court’s contrary merits ruling, *Ayotte* supports relief confined to the unlawful operation and preservation of the severable remainder.
 
+**Limtiaco v. Camacho (2007-03-27).** **Souter, joined by Stevens and Ginsburg, concurring in part and dissenting in part.** Section 2101(c) allowed review within ninety days of the Ninth Circuit’s dismissal. On the debt ceiling, the dissent reads § 1423a to measure Guam’s capacity to support debt from taxable wealth. The appraiser determines that wealth for taxation. Guam then chooses the fraction it wishes to assess. Doubling that fraction and halving the rate would double allowable debt under the Court’s reading without changing a single taxpayer’s bill or adding to Guam’s resources. Territorial and state statutes using other valuation language or taxing at full assessed value do little to choose between the two figures in Guam. Souter would uphold the territorial court’s appraisal-based declaration.
+
+**Rockwell International Corp. v. United States (2007-03-27).** **Stone-Zsela, concurring in part and dissenting in part as to the mandate.** The engineer’s knowledge concerned a different event from the false claims that yielded a verdict. The Chief agrees with reversal under § 3730(e)(4) and with maintaining the United States’ recovery. He would expressly remand for dismissal of the barred private claims, correction of the judgment, and recalculation of the distribution and any fee entitlement on that basis.
+
+**Stevens, joined by Ginsburg, dissenting.** Subparagraph (A) describes the public disclosures that trigger the bar. In their reading subparagraph (B) asks whether the relator was an original source of those disclosures when he brought suit. A qualified whistleblower may be one of several sources. The Government’s subsequent amendment of the theory it prosecutes does not deprive that whistleblower of a share. The 1989 warrant and affidavit drew in part on information the engineer supplied. The connection between him and the 1988 news coverage was less certain. His contacts, documents and assistance provide evidence on that question. The lower courts did not make the findings this reading requires. Stevens would vacate and remand for the relator to establish the connection and his qualification, leaving the Government’s verdict in place.
+
+**Environmental Defense v. Duke Energy Corp (2007-04-02).** **Thomas, concurring in part.** Explicit incorporation of an enacted definition carries that definition into the second program. Drawing on *IBP, Inc. v. Alvarez*, Thomas would give the incorporated term one legal meaning throughout. The rules can use annual and hourly units to measure the increase specified by Congress. That suffices to reject Duke’s claim that only the hourly rate matters and to permit inquiry into emissions resulting from the projects. He joins the regulatory reading, review rule and mandate, and withholds assent from the broader latitude Part I attributes to implementing agencies.
+
+**Massachusetts v. Environmental Protection Agency (2007-04-02).** **Stone-Zsela, concurring in part.** Massachusetts proved ordinary proprietary standing under *Lujan* and *Laidlaw*. The owner identified land exposed to an ongoing injury, a material contribution by the regulated source and achievable reductions that could slow its loss. A later claimant must establish its own protected interest and the evidence connecting the challenged activity to possible relief. The Chief joins the coverage and reasoned-decision holdings and would rest jurisdiction on the ordinary evidentiary showing alone.
+
+**Roberts, joined by Scalia and Thomas, dissenting.** Article III requires a concrete injury to a particular claimant, fairly traceable to the challenged decision and likely to be redressed by the judgment. For Roberts the evidence of global sea-level change does not establish the required injury to identified state land from EPA’s refusal to regulate emissions of new domestic vehicles. The fleet changes gradually, and emissions from other countries and sources may continue rising. An order requiring reconsideration is another step removed from an actual reduction. In his reading of *Lujan*, Congress may provide the procedure but cannot relieve the claimant of these showings. *Tennessee Copper* concerned a different controversy between sovereigns. He would require dismissal.
+
+**Scalia, joined by Thomas and Roberts, dissenting on the statutory issues.** Assuming standing, they would sustain the denial. Section 202(a)(1) requires regulation after an affirmative judgment but, in their view, leaves room to decide when to form one. Coordination with other federal programs and foreign policy can support deferral. Alternatively, the agency sufficiently explained the uncertainties in predicting climate effects. Scalia also reads § 302(g) to require an agent of air pollution, in addition to emission into ambient air. He would accept EPA’s distinction between local air pollution and gases affecting global climate and its resulting construction of its authority.
+
+**County of Sutter v. Guru Nanak Sikh Society of Yuba City (2007-04-09).** **Scalia, joined by Thomas, dissenting.** The Society encountered a substantial obstacle and the County did not justify denial under the statute. The two Justices nevertheless find *Boerne*’s constitutional fit lacking. Ordinary discretionary zoning frequently imposes serious obstacles. The findings here establish neither a discriminatory criterion nor selective religious disqualification or exemption like the treatment in *Lukumi* and *Tenafly*. To impose strict justification whenever discretion and burden coincide would give Congress power to change the governing constitutional standard. They would vacate the permit injunction and allow consideration of any preserved independent basis for relief.
+
+**Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc (2007-04-17).** **Scalia, dissenting.** He distinguishes a rule interpreting a prohibition already in the Communications Act from a substantive rule creating a new payment obligation. Apart from the compensation plan the carrier had no independent duty to collect and transmit money to the payphone operator. The Commission cannot turn the breach of that new obligation into a primary § 201(b) violation merely by describing nonpayment as unreasonable. *MCI Telecommunications* and *Sandoval* require a statutory basis for the particular duty and remedy. Agency enforcement and enforcement of an adjudicated compliance order stand on different statutory authority. He would dismiss the damages claim.
+
+**Thomas, dissenting.** In context § 201(b) applies to practices of a carrier acting as a provider of interstate or foreign communications. Thomas views payment for payphone access as conduct by a purchaser dealing with its supplier. The congressional assignment in § 276 concerns the FCC’s compensation plan and cannot expand that statutory category or erase the geographic limits on § 201. He would resolve those questions independently under *Iowa Utilities Board* and the delegation principles applied in *Gonzaga*. On his reading the provider cannot establish the underlying chapter violation needed for §§ 206 and 207.
+
+**Zuni Public School District No. 89 v. Department of Education (2007-04-17).** **Scalia, joined by Thomas and Roberts, concurring.** The wording of the percentile provision settles the case. These Justices add that a judge has no warrant to substitute a formula thought better suited to the statute’s purpose, even on a showing that officials or legislators expected the old rule to survive. A rule used since 1976 and a draft prepared by the Department help explain how the discrepancy arose. Neither carries the authority of the words Congress actually passed. They join the Court’s calculation and remand.
+
+**Souter, concurring.** Souter considers it likely that Congress meant the Secretary to continue calculating the percentiles as before. That conclusion gives the districts’ statutory argument a genuine difficulty. It does not change that argument’s answer. Congress described a distribution of agencies’ spending figures. On that wording a district appears once, regardless of how many pupils it serves. Souter joins the Court’s opinion and the new determination it orders. His reason is specific to the clarity of this provision. He does not join Scalia’s broader discussion of interpretive method.
+
+**Breyer, joined by Stevens, Kennedy and Ginsburg, dissenting.** The provision identifies what must be ranked and which entities must be removed. In the dissent’s reading it leaves open how to locate a percentile in the ranked data. The Secretary still ranks agencies by per-pupil expenditure and removes whole agencies. Counting pupils to find the cutoffs measures the spending experienced by children and prevents small districts with exceptional costs from dominating the comparison. The Department had used that method for years before Congress took up language it had helped prepare. The text, the formula’s purpose and that history support treating pupil weighting as a reasonable exercise of the Secretary’s assigned technical judgment. The four would affirm the certification for 1999–2000. They would permit pupil weighting without requiring it in every case.
+
+**Stevens, dissenting separately.** Stevens joins Breyer’s reading. He would also sustain the certification even if the districts had the stronger literal construction. The Department prepared the statutory language against the background of its own established formula. For Stevens that unusually direct connection establishes a specific legislative intention to keep the existing calculation. His conclusion turns on that history, independently of whether the Secretary would devise the same formula as a matter of education policy today.
+
+**Kennedy, dissenting separately.** Kennedy joins Breyer’s conclusion and reasons. He would begin with the text and structure of § 7709. In his reading Congress prescribed which agencies to exclude by reference to per-pupil figures and left the choice of percentile weighting open. Once the court identifies that choice, the administrative history and the practical fit of enrollment weighting support its reasonableness. That order of analysis preserves the court’s responsibility to enforce a method Congress has actually specified.
+
+**Gonzales v. Carhart / Gonzales v. Planned Parenthood Federation of America, Inc (2007-04-18).** Justice Kennedy, joined by Justice Roberts on the disposition, clinical inquiry and interim remedy, would vacate each health judgment. They join the Court’s construction of §1531 and the constitutional necessary-care rule. In their view, evidence that a technique reduces serious risk calls for protection while the district court determines on each record which conduct satisfies the federal elements, which patients face that risk, and whether timely, safe substitutes are available. In those circumstances, Congress may regulate a defined method in furtherance of professional and potential-life interests outside a demonstrated denial of protected care. Both would permit the courts to proceed on the existing evidence where sufficient and preserve protection during that inquiry under *Taft* and *Ayotte*. Their disagreement concerns who should first make the conclusive application, with consequences for what remains to be decided on remand. Kennedy separately adheres to his *Casey* position permitting reasonable regulation outside practical denial of protected choice or necessary care. Roberts would apply existing *Casey* to any genuinely remaining access claim.
+
+Justice Thomas, joined by Justice Scalia, agrees that the Act specifies the prohibited conduct with sufficient precision. He would reverse the health judgments and return both cases for dissolution of the injunctions. As in their *Stenberg* and *Taft* positions, Thomas and Scalia reject the constitutional abortion and method-specific health entitlement underlying the Court’s judgment. In their view Congress could reasonably distinguish this intentional procedure to protect potential life and medical ethics despite disagreement about comparative safety. They do not premise reversal on finding every substitute equally safe. They accept that a decree implementing a binding constitutional ruling must match the violation, but vote against any continuing health injunction on their own constitutional ground. Whether Congress had power under the Commerce Clause to enact the ban was neither raised nor briefed and supplies no ground for their disposition.
+
+**James v. United States (2007-04-18).** **Scalia, joined by Stevens and Ginsburg, dissenting.** They would use the least dangerous crime Congress listed as the floor for residual-clause liability. Arson and use of explosives entail grave risks. They read generic extortion to involve actual or threatened force against a person or property and identify completed burglary as the lowest relevant measure. An attempt interrupted outside ordinarily presents a better opportunity for flight and less risk of a close confrontation than an intruder’s presence inside. Calling the two risks alike because discovery is possible gives a defendant little guidance about which attempt counts. Their limiting construction avoids the serious fair-notice difficulty of leaving judges to rank risks without a discernible standard. They would reverse on the statutory ground. More documents about the underlying conduct could not convert an attempt into a completed burglary.
+
+**Thomas, dissenting.** He would reverse on narrower statutory grounds. Florida permits conviction for an act that fails outside the dwelling or enclosure. In his view that category does not establish a risk sufficiently comparable to completed burglary. The remaining penal uncertainty favors the accused. *Shepard* permits the judge to classify the admitted elements as a legal matter. Thomas’s objection is to the resulting classification, and does not require a ranking of all four enumerated offenses.
+
+**Abdul-Kabir v. Quarterman (2007-04-25).** **Kennedy, concurring in part and dissenting in part, joined by Roberts.** A juror might infer from the expert’s testimony that Cole would become less dangerous. The argument and the exclusive factual questions still left the juror who rejected that inference without a lawful way to act on culpability. Graham and Johnson had settled that point by 1999. Kennedy and Roberts join Parts I and II. Penry v. Johnson illustrates the remaining question after a reviewing court identifies a defective verdict mechanism. The lower federal court should weigh the explanatory and predictive uses of the impairment evidence, the aggravation, the arguments and the instructions together under the State’s burden. They would reverse and remand for that determination, with conditional correction if the State fails. They dissent from deciding contribution and ordering the writ here.
+
+**Scalia, dissenting, joined by Thomas.** They would reconsider the requirement of a mitigating choice beyond Texas’s structured sentencing criteria. Their objection in Johnson and their position in Tennard rest on Furman’s concern with arbitrary and uneven death sentences. The State may guide the jury through factual questions while allowing it to hear personal evidence and use that evidence in answering them. They would permit Texas to confine Cole’s jurors to deliberateness and danger even though the questions foreclose a distinct culpability judgment. That constitutional ground would sustain denial. They do not treat a prediction of decreasing violence as a substitute outlet under Graham and Johnson as decided, and do not decide whether the restriction contributed to the sentence.
+
+**Brewer v. Quarterman (2007-04-25).** **Kennedy, concurring in part and dissenting in part, joined by Roberts.** The evidence of abuse and depression could bear on future conduct. The prosecution also used it as a reason to predict danger, and the two questions gave jurors who agreed with that inference no further opportunity to choose life on grounds of blame. Graham’s holding on disturbed upbringing supplies the answer to § 2254(d)(1) even though these witnesses were lay observers. Kennedy and Roberts join Parts I and II. They read Penry v. Johnson and the whole-record inquiry required by Brecht as leaving a distinct remedial task after the merits determination. The district court’s earlier grant identifies the relief at stake. The lower courts should apply the State’s burden to the complete penalty record before that relief is restored. They would permit conditional correction if Texas fails that inquiry. They dissent from present reinstatement.
+
+**Scalia, dissenting, joined by Thomas.** They would allow Texas to confine sentencing discretion to deliberateness and dangerousness even when lay evidence bears on moral culpability apart from either finding. In their view, expressed in Johnson and Tennard, Furman’s concern about unguided sentencing permits the State to give jurors defined factual criteria and to admit personal history insofar as it informs those criteria. They would reconsider the broader entitlement to an independent mitigating choice and affirm the denial. Their ground applies to evidence of abuse whether episodic or persistent and whether given by relatives or experts. They make no finding about the effect of the charge on this death sentence.
+
+**Smith v. Texas (2007-04-25).** **Kennedy, concurring in part and dissenting in part, joined by Scalia, Thomas and Roberts.** They join Parts I and II. The judge’s opportunity to respond to a fresh objection matters when a defendant attacks new words for the first time. Here the three written challenges addressed a limitation already present in the original charge, and Smith I settled that the supplement left that limitation in place. Texas’s contrary characterization cannot support dismissal or place on Smith the burden of proving egregious harm. The four would reverse and return the case for the Texas court to conduct the complete-record inquiry Smith I directed. The faulty verdict form establishes the restriction, while the separate Chapman question concerns its contribution in the setting of all the evidence and argument. The state court has yet to decide that question under the correct burden. They would require penalty correction within a reasonable period, or a lawful noncapital sentence, if Texas then fails to prove harmlessness. They dissent from setting aside the death sentence on this Court’s present assessment.
+
 ## Open matters
 
-All twenty-five decisions scheduled through March 20 have been entered. Public Law 109-246 has governed covered voting changes since July 27, 2006.
+Thirty-seven scheduled decisions have been entered through April 25. Watters remains under submission without a judgment. Public Law 109-246 has governed covered voting changes since July 27, 2006.
