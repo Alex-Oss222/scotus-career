@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-The Court has processed chunk 3 through April 25, 2007. Thirty-eight scheduled events are complete. Forty-three scheduled events and three undated original actions remain open. The next five merits matters are scheduled for April 30.
+The Court has processed chunk 4 through May 29, 2007. 52 scheduled events are complete. Twenty-nine further matters are scheduled, beginning June 4 with Uttecht, Safeco and Sole. Three original actions remain undated.
 
 The OT2005 close published all three trackers in the November 29, 2026 edition. Each is processed through June 29, 2006, after 106 completed Court events and four admitted sources. The 23 [doctrinal Holdings volumes](../../../state/holdings/INDEX.md) govern prior holdings and their treatment. The [continuous Holdings register](../../../state/HOLDINGS.md) matches the volumes. [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies the operative tests and their limits. [Standing State](../../../state/STANDING_STATE.md) supplies the Court’s setting and open docket.
 
@@ -87,6 +87,34 @@ The [current manifest](manifest.md) covers 81 inventory events in six chunks and
 **Brewer v. Quarterman (2007-04-25).** The Court reverses the Fifth Circuit’s judgment denying habeas relief, 7–2, and reinstates the district court’s conditional punishment writ, 5–4. [Record](../records/brewer-v-quarterman_merits_2007-04-25.md)
 
 **Smith v. Texas (2007-04-25).** The Court unanimously reverses the Texas Court of Criminal Appeals’ renewed denial of collateral relief. By 5–4 it sets aside the death sentence and directs a timely new punishment proceeding or a lawful noncapital sentence. [Record](../records/smith-v-texas_merits_2007-04-25.md)
+
+**EC Term of Years Trust v. United States (2007-04-30).** Affirmed, 9–0. The wrongful-levy action was the Trust’s exclusive remedy for the bank funds. [Record](../records/ec-term-of-years-trust-v-united-states_merits_2007-04-30.md)
+
+**KSR International Co. v. Teleflex Inc. (2007-04-30).** Reversed and remanded, 9–0, to restore summary judgment that patent claim 4 is invalid for obviousness. [Record](../records/ksr-international-co-v-teleflex-inc_merits_2007-04-30.md)
+
+**Microsoft Corp. v. AT&T Corp. (2007-04-30).** Reversed, 7–1. Copies made and installed abroad were outside §271(f)(1). Roberts took no part. [Record](../records/microsoft-corp-v-att-corp_merits_2007-04-30.md)
+
+**Scott v. Harris (2007-04-30).** Reversed and remanded for entry of summary judgment for Scott, 8–1. [Record](../records/scott-v-harris_merits_2007-04-30.md)
+
+**United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority (2007-04-30).** Affirmed, 7–2. Six find the routing evenhanded. Five uphold its incidental burden under Pike. [Record](../records/united-haulers-association-inc-v-oneida-herkimer-solid-waste-management-authority_merits_2007-04-30.md)
+
+**Blackwell v. Libertarian Party of Ohio (2007-05-07).** 9–0 on both threshold rulings; 6–3 to affirm invalidation of the presidential-year combination. Five direct relief fitted to the party’s recurring injury; the Chief would require a broader statewide cure. [Record](../records/blackwell-v-libertarian-party-of-ohio_merits_2007-05-07.md)
+
+**Schriro v. Landrigan (2007-05-14).** Limited evidentiary hearing sustained, 5–4. The District Court must determine deficient investigation and prejudice on the developed record. [Record](../records/schriro-v-landrigan_merits_2007-05-14.md)
+
+**Bell Atlantic Corp. v. Twombly (2007-05-21).** Reversed and remanded, 6–3. Neither alleged course states a claim of concerted action on this complaint. [Record](../records/bell-atlantic-corp-v-twombly_merits_2007-05-21.md)
+
+**Hinck v. United States (2007-05-21).** Affirmed, 9–0. The Tax Court has exclusive authority to review the Secretary’s discretionary refusal to abate interest under §6404(e)(1). [Record](../records/hinck-v-united-states_merits_2007-05-21.md)
+
+**Los Angeles County v. Rettele (2007-05-21).** Certiorari granted. The Ninth Circuit is reversed and the case remanded to reinstate summary judgment for the defendants on the challenged execution. Six Justices find no Fourth Amendment violation. Two others concur in reversal as to the deputies on personal immunity alone. Justice Souter would deny the petition. [Record](../records/los-angeles-county-v-rettele_summary-merits_2007-05-21.md)
+
+**Office of Senator Mark Dayton v. Hanson (2007-05-21).** The eight participating Justices dismiss the direct appeal for want of jurisdiction under §412 of the Congressional Accountability Act. The Court treats the jurisdictional statement as a certiorari petition and denies it. Roberts took no part. [Record](../records/office-of-senator-mark-dayton-v-hanson_direct-appeal_2007-05-21.md)
+
+**Roper v. Weaver (2007-05-21).** The writ of certiorari is dismissed as improvidently granted. The conditional writ governing Weaver’s sentence remains in effect. [Record](../records/roper-v-weaver_dismissal-of-writ_2007-05-21.md)
+
+**Winkelman v. Parma City School District (2007-05-21).** Reversed and remanded. All nine permit personal litigation of the parents’ procedural and reimbursement claims. Seven also permit their independent challenge to the educational offer itself. [Record](../records/winkelman-v-parma-city-school-district_merits_2007-05-21.md)
+
+**Ledbetter v. Goodyear Tire & Rubber Co. (2007-05-29).** Reversed and remanded, 5–4. Each timely paycheck at a rate depressed by intentional sex discrimination is a separately chargeable practice. The Eleventh Circuit must review the remaining preserved objections to the verdict and award. [Record](../records/ledbetter-v-goodyear-tire-and-rubber-co_merits_2007-05-29.md)
 
 ## Current Law
 
@@ -832,6 +860,240 @@ All nine Justices—Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsb
 
 *Chapman v. California*, 386 U.S. 18, requires the State to establish beyond reasonable doubt that the preserved error did not contribute to the sentence. The prior mandate expressly prescribed that inquiry. [Record](../records/smith-v-texas_merits_2007-04-25.md)
 
+**EC Term of Years Trust v. United States (2007-04-30).** The method of collection determines which remedy covers the claim. A third-party owner whose property is levied on receives the remedy and filing period Congress assigned to a wrongful levy, including when a bank has already surrendered the funds. Expiration of that remedy leaves the collection classified as a levy.
+
+The judgment dismissing the Trust’s refund action is affirmed, 9–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts join throughout. |
+
+*Block v. North Dakota* supplies the rule giving effect to the conditions on Congress’s specific remedy where another action would evade them.
+
+*United States v. Williams* continues to govern coerced lien-discharge payments within its terms, including the refund waiver and its independently sufficient application of the taxpayer definition. The availability of a wrongful-levy action from the outset distinguishes the Trust’s case. [Record](../records/ec-term-of-years-trust-v-united-states_merits_2007-04-30.md)
+
+**KSR International Co. v. Teleflex Inc. (2007-04-30).** The required reason to combine may arise from the evidence of ordinary design practice or market demand. Courts must explain how that evidence supports the particular arrangement and expected result. The presumption of validity, the challenger’s burden and the ordinary rules for resolving genuine factual disputes govern issued patents.
+
+Reversed and remanded, 9–0, to give effect to the District Court’s summary judgment of invalidity on claim 4. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | All eight Associates join in full. |
+
+*Graham v. John Deere Co.* controls both the factual inquiries and the ultimate legal determination of obviousness.
+
+*In re Deuel* requires a supported route to the claimed product and rejects a requirement of exact prior disclosure. That reasoning applies to mechanical combinations as well as to the chemical art at issue there. [Record](../records/ksr-international-co-v-teleflex-inc_merits_2007-04-30.md)
+
+**Microsoft Corp. v. AT&T Corp. (2007-04-30).** For foreign assembly of a patented computer, a court must trace the usable copy incorporated into the machine to the act of supply alleged in the United States. Exporting a master to make new copies abroad does not establish that domestic act for each foreign copy.
+
+Reversed, 7–1. **Supporting:** Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. **Opposing:** Stevens. **Not participating:** Roberts. The disputed foreign installations are excluded from the §271(f) recovery. The parties’ resolution of domestic infringement stands.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Scalia, Kennedy, Souter and Ginsburg join throughout. Thomas and Breyer join Part I, the ground for reversal. |
+| Concurrence in part and in the judgment | Thomas | Breyer joins. Both would resolve the physical-incorporation question addressed in Part II. |
+| Dissent | Stevens | Writes alone. |
+
+*Deepsouth* construed the domestic infringement law before §271(f). The amendment reaches specified domestic supply for foreign combination and leaves the territorial principle in force beyond its terms. [Record](../records/microsoft-corp-v-att-corp_merits_2007-04-30.md)
+
+**Scott v. Harris (2007-04-30).** A recording can narrow the factual dispute at summary judgment only as far as its content compels. In a vehicle pursuit the lawfulness of potentially lethal intervention turns on the continuing serious danger and the reasonableness of the response when the officer acts. Flight alone does not supply that justification.
+
+Reversed, 8–1. **Supporting:** Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. **Opposing:** Stevens. The case returns with instructions to enter summary judgment for Scott on Harris’s individual force claim.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts join throughout. |
+| Concurrence | Ginsburg | Writes alone and joins the Court. |
+| Concurrence | Breyer | Writes alone and joins the Court. |
+| Dissent | Stevens | Writes alone. |
+
+*Anderson v. Liberty Lobby* supplies the reasonable-jury standard for determining what a recording settles. *Plakas* distinguishes the relevance of safer options from a requirement to try every alternative.
+
+*Mitchell* and *Johnson* preserve immediate review of a legal question on claimant-favorable facts and exclude an independent appeal over evidentiary sufficiency.
+
+*Garner* supplies the serious-threat limit on potentially lethal force. *Graham* supplies the objective assessment in the circumstances confronting the officer. Both apply to deliberate vehicle contact.
+
+*Brosseau v. Haugen* remains controlling on its assumed absence of an immediate serious threat. *Saucier v. Katz* permits the Court to resolve the adequately presented constitutional merits here. [Record](../records/scott-v-harris_merits_2007-04-30.md)
+
+**United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority (2007-04-30).** A court reviewing compulsory routing must identify the actual beneficiary and then apply the Commerce Clause standard appropriate to that beneficiary. Public systems that exclude private firms evenhandedly remain accountable for clearly excessive interstate burdens. A separate charge discriminating by origin requires its own justification.
+
+Affirmed, 7–2. **Supporting:** Stone-Zsela, Scalia, Souter, Thomas, Ginsburg, Breyer and Roberts. **Opposing:** Stevens and Kennedy. The counties may enforce the delivery requirements and the Authority may collect its tipping fees.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Souter, Ginsburg, Breyer and Roberts join in full. Scalia also joins Part I, on discrimination. |
+| Concurrence in part and in the judgment | Scalia | Writes alone. Joins Part I and the judgment. |
+| Concurrence in the judgment | Thomas | Writes alone. |
+| Dissent | Kennedy | Stevens joins throughout. |
+
+*Carbone* continues to govern compulsory routing to a favored private processor.
+
+*Nashville* supplies the distinction between an operating public service and a nominal public beneficiary. The developed record here permits a final judgment under that rule.
+
+*SSC Corp. v. Town of Smithtown* protects genuine government procurement within the market in which the government participates. Compulsion of haulers by ordinance requires regulatory review.
+
+*Pike v. Bruce Church* governs the incidental interstate burden of this evenhanded system. [Record](../records/united-haulers-association-inc-v-oneida-herkimer-solid-waste-management-authority_merits_2007-04-30.md)
+
+**Blackwell v. Libertarian Party of Ohio (2007-05-07).** In presidential years Ohio must offer a workable way for a new party to qualify a common ticket. A state’s administrative calendar is reviewed in combination with its nomination requirements and the actual opportunities left to an organization and its voters. The court must secure the successful party’s recurring access while allowing the State to select the lawful correction.
+
+| Component | Disposition and votes | Supporting and opposing Justices |
+|---|---|---|
+| Challenge to the rejected 2004 petition | Affirm dismissal as moot, 9–0. | All nine: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. |
+| Continuing calendar challenge | Reach the party’s prospective claim, 9–0. | The same nine. |
+| Combined presidential-year requirements | Affirm invalidation, 6–3. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer support. Scalia, Thomas and Roberts would restore judgment for Ohio. |
+| Scope of relief | Remand for an enforceable injunction fitted to the party’s proved recurring injury. | Stevens, Kennedy, Souter, Ginsburg and Breyer direct this mandate. Stone-Zsela would require statewide correction for similarly situated parties unless Ohio justifies a narrower order. Scalia, Thomas and Roberts would deny relief. |
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Souter | Stevens, Kennedy and Ginsburg join throughout. Stone-Zsela joins Parts I and II. Breyer joins Parts I, III and IV. Scalia, Thomas and Roberts join Part I. |
+| Concurrence in part and dissent in part | Stone-Zsela | Writes alone. Agrees on the threshold, strict scrutiny and invalidity. Gives a distinct mandate. |
+| Concurrence in part and dissent in part | Scalia | Thomas and Roberts join. All three join Part I and would uphold the calendar. |
+
+*Belitskus v. Pizzingrilli* supplies separate rules for claimant-specific recurrence and an effective, injury-fitted injunction. Both apply to a continuing party.
+
+*Nader* requires a reasonable expectation of personal recurrence, which distinguishes the calendar from the obsolete form. *Burdick v. Takushi* requires consideration of all practical routes through the system.
+
+*Cartwright v. Barnes* supplies the severe-burden and substantial-burden standards. Each independently supports the judgment at the level of agreement stated above. *Wood v. Meadows* sustains a different deadline on its own electoral record. [Record](../records/blackwell-v-libertarian-party-of-ohio_merits_2007-05-07.md)
+
+**Schriro v. Landrigan (2007-05-14).** A sentencing refusal remains evidence of the directions the defendant actually gave. A court assessing an investigation claim must determine whether those directions and the proffer reasonably settle what competent preparation and advice would have changed. The state-record gateway, statutory limits on development and petitioner’s obligation to prove ineffective assistance remain distinct.
+
+The order requiring a limited evidentiary hearing is affirmed with a modified remand, 5–4. **Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Scalia, Kennedy, Thomas and Roberts. On remand the parties may offer and test evidence on the preserved investigation claim. The District Court must determine both elements of ineffective assistance on the developed record.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Souter, Ginsburg and Breyer join throughout. |
+| Concurrence | Stevens | Souter, Ginsburg and Breyer join. Additional grounds concerning the scope of the factual finding and the State’s waiver argument. |
+| Dissent | Thomas | Scalia, Kennedy and Roberts join throughout. |
+
+*Strickland* governs reasonable investigation and prejudice. Its existing rule supplies the governing law at the state decision date.
+
+*Wiggins v. Smith* and *Rompilla v. Beard* illustrate the earlier duty to follow material leads before making a reasoned choice about presentation. *Terry Williams v. Taylor* distinguishes objectively unreasonable application from ordinary error under §2254(d)(1). *Michael Williams v. Taylor* supplies the diligence inquiry for federal factual development. [Record](../records/schriro-v-landrigan_merits_2007-05-14.md)
+
+**Bell Atlantic Corp. v. Twombly (2007-05-21).** Across claims governed by Rule 8(a)(2), courts accept adequately alleged facts and ask whether they support a plausible inference of the asserted entitlement. In an agreement case, an independently rational parallel course can contribute to that inference when its alleged context points to coordination. An unsupported assertion that competitors agreed cannot supply the missing connection. The ordinary amendment rules govern any properly presented request to amend.
+
+Reversed and remanded, 6–3, for proceedings consistent with dismissal of the present complaint as to both alleged courses. **Supporting:** Scalia, Kennedy, Souter, Thomas, Breyer and Roberts. **Opposing:** Stone-Zsela, Stevens and Ginsburg.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Scalia | Kennedy, Souter, Thomas, Breyer and Roberts join throughout. |
+| Dissent | Stevens | Stone-Zsela and Ginsburg join the fair-notice, application and discovery grounds. Stevens alone adds the objection about changing the Rules by judicial decision. |
+
+*Conley* retains its fair-notice holding. Its conceivable-facts formulation no longer governs whether a complaint adequately states grounds for relief.
+
+*Leatherman* continues to bar judge-made heightened particularity. *Swierkiewicz* continues to bar pleading demands for the evidence needed to establish a prima facie case. *Dura Pharmaceuticals* illustrates the need to allege grounds connecting the asserted wrong to a necessary element.
+
+*Verizon Communications Inc. v. Trinko* preserves an independently supported claim of unilateral monopolization in its statutory setting. Violation of an access duty by one firm does not supply the agreement that §1 requires.
+
+*Theatre Enterprises* distinguishes agreement from conscious parallelism without excluding circumstantial evidence. *Monsanto* and *Matsushita* retain their force at the evidentiary stage. *Jones v. Bock* leaves an affirmative defense for the defendant to plead; agreement is part of the subscribers’ own claim. [Record](../records/bell-atlantic-corp-v-twombly_merits_2007-05-21.md)
+
+**Hinck v. United States (2007-05-21).** A taxpayer’s basis for demanding repayment determines the route to court. If repayment requires setting aside a discretionary refusal under §6404(e)(1), the Tax Court’s exclusive review provision controls. A claim that the assessment or collection independently violated another law proceeds under the statute authorizing that claim.
+
+The Federal Circuit’s judgment affirming the dismissal for lack of jurisdiction is affirmed, 9–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts join throughout. |
+
+*Block v. North Dakota* supplies the principle that the conditions Congress attached to a specifically fitted remedy govern the claim it covers.
+
+*EC Term of Years Trust v. United States* applied that principle to a wrongful levy. The same principle preserves the separate forum and limits Congress prescribed for discretionary interest abatement.
+
+*Browne v. United States* distinguished discretionary abatement from recovery under an independent legal entitlement. Today’s decision resolves its reservation about the exclusive forum for the abatement claim.
+
+*United States v. Williams* sustained a refund suit by a person compelled to pay another’s tax to release a lien. That independent right of recovery remains in force. [Record](../records/hinck-v-united-states_merits_2007-05-21.md)
+
+**Los Angeles County v. Rettele (2007-05-21).** A court reviewing forced exposure during a search must identify the safety task for which officers restricted movement and determine when covering became reasonably safe. Recognizing an innocent occupant matters immediately to the assessment of danger. So do hazards that recognition leaves unaccounted for. The permissible duration depends on those conditions as they change.
+
+The Ninth Circuit’s judgment is reversed. The case is remanded with instructions to reinstate summary judgment for the defendants on the challenged execution of the warrant.
+
+| Component | Supporting | Scope |
+|---|---|---|
+| Reverse as to the deputies | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts (8) | Six find no constitutional injury. Stevens and Ginsburg concur on personal immunity. |
+| Reinstate judgment for the County on the same alleged injury | Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts (6) | The Fourth Amendment ground disposes of this claim. |
+
+Justice Souter’s published position concerns the petition alone.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Per curiam | Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts join the Fourth Amendment rule and its application throughout. |
+| Concurrence in the judgment as to the deputies | Stevens | Ginsburg joins throughout. The deputies receive personal immunity. |
+| Notation on the petition | Souter | Would deny certiorari. |
+
+*Michigan v. Summers* supplies the authority for initial control of the occupants during a lawful premises search.
+
+*Graham v. Connor* supplies the objective standard for assessing the commands and the use of guns under the conditions in the bedroom.
+
+*Muehler v. Mena* requires continuing justification for force during occupant detention. The Court extends that protection to enforced bodily exposure.
+
+*Saucier v. Katz* permits the Court to decide the adequately presented constitutional question on the occupants’ account. [Record](../records/los-angeles-county-v-rettele_summary-merits_2007-05-21.md)
+
+**Office of Senator Mark Dayton v. Hanson (2007-05-21).** Application of the Act to a suit over a constitutional defense does not, by itself, give the losing party a direct appeal. Counsel seeking that route must identify the statutory provision whose validity the lower court adjudicated and the ruling that decided it. Section 2103 preserves access to discretionary review when the papers invoke the wrong route. The denial of certiorari establishes no rule about immunity for personnel decisions involving legislative staff.
+
+Dismissal of the direct appeal is unanimous among the eight participating Justices, 8–0. **Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. The judgment of the D.C. Circuit remains in place.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed procedural opinion | Ginsburg | All eight participating Justices join the jurisdictional opinion throughout. |
+
+*Perry Education Association v. Perry Local Educators’ Association* supplies the requirement to construe carefully the statutory grant of direct appellate jurisdiction.
+
+*Fornaris v. Ridge Tool Co.* likewise confines direct review to the category of lower-court rulings Congress specified.
+
+*Steel Co.* supplies the prohibition on assuming jurisdiction to decide disputed merits. [Record](../records/office-of-senator-mark-dayton-v-hanson_direct-appeal_2007-05-21.md)
+
+**Roper v. Weaver (2007-05-21).** Lindh and Garceau continue to govern the filing inquiry. The existing standards for reviewing sentencing argument retain their force. The court of appeals’ judgment remains binding in Weaver’s case.
+
+Dismissal leaves the Eighth Circuit’s judgment and the District Court’s conditional penalty-phase writ operative. Weaver’s murder conviction stands.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Explanation of the dismissal | Per curiam | The Court’s reasons for relinquishing review of the granted question. |
+| Concurrence in the result | Roberts | Concurs in dismissal alone. |
+| Dissent | Scalia | Thomas joins throughout. They would reverse the grant of penalty-phase relief and remand. |
+
+*Lindh v. Murphy* and *Carriger v. Stewart* give legal significance to a pending application at enactment. *Woodford v. Garceau* distinguishes a petition submitting a claim from measures preparatory to one. The Court leaves those rules in place.
+
+*Shurn v. Delo* and *Newlon v. Armontrout* supply the comparison with sentences reviewed under former law. Their circuit holdings do not establish federal law within §2254(d)(1). [Record](../records/roper-v-weaver_dismissal-of-writ_2007-05-21.md)
+
+**Winkelman v. Parma City School District (2007-05-21).** Parents may seek administrative and judicial review of their child’s educational offer in their own right. Section 1654 lets them conduct the judicial case personally. Independent access to court applies equally to families that keep the child in public school and those that choose a private placement.
+
+The Sixth Circuit’s counsel order is reversed and the case remanded. The extent of the reversal differs by claim.
+
+| Component | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| The parents’ own procedural and tuition-reimbursement claims | Remove the counsel requirement, 9–0. | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts | None |
+| The parents’ independent claim that Parma offered an inadequate education | Remove the counsel requirement, 7–2. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts | Scalia and Thomas |
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts join throughout. |
+| Concurrence in the judgment in part and dissent in part | Scalia | Thomas joins throughout. Both would permit the procedural and reimbursement claims and retain the counsel requirement on the separate claim of educational inadequacy. |
+
+*School Committee of Burlington v. Department of Education* supplies the authority for equitable tuition reimbursement and the parents’ financial-risk rule.
+
+*Florence County School District Four v. Carter* preserves the public-inadequacy and private-appropriateness requirements, including the possibility of reimbursement for a private placement lacking state approval.
+
+*Schaffer v. Weast* continues to place the ultimate burden of persuasion in the administrative hearing on the party seeking relief under the federal default.
+
+*Arlington Central School District Board of Education v. Murphy* required clear notice before treating professional expert fees as an obligation of federal funding recipients. Parental enforcement here concerns the educational commitment the State already undertook.
+
+*Cavanaugh v. Cardinal Local School District* can no longer support requiring counsel on the ground that only the child may enforce the educational offer. [Record](../records/winkelman-v-parma-city-school-district_merits_2007-05-21.md)
+
+**Ledbetter v. Goodyear Tire & Rubber Co. (2007-05-29).** An employee who timely charges a paycheck may prove that an earlier discriminatory choice set the rate actually paid. The employer may contest the causal link, including by showing an independent lawful pay determination. Earlier evaluations may establish causation, including evaluations predating the 1991 Act. Liability and relief attach under the law governing the actionable payment. A prejudicial-delay defense requires unreasonable delay and resulting harm.
+
+Reversed and remanded, 5–4. **Supporting:** Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. **Opposing:** Scalia, Kennedy, Thomas and Roberts. The Eleventh Circuit must review the remaining preserved challenges to the verdict and award using the correct charge rule.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Souter, Ginsburg and Breyer join throughout. |
+| Dissent | Thomas | Scalia, Kennedy and Roberts join throughout. |
+
+*Bazemore v. Friday* extends to present compensation determined by discriminatory individual evaluations as well as by a discriminatory scale.
+
+*National Railroad Passenger Corp. v. Morgan* continues to give completed discrete decisions separate charge periods and permits their evidentiary use. *United Air Lines v. Evans* and *Delaware State College v. Ricks* continue to distinguish a completed decision’s consequences from a new actionable practice.
+
+*Reeves v. Sanderson Plumbing Products* governs review of the jury’s evidentiary inferences. *Desert Palace v. Costa* permits circumstantial motivating-factor proof and preserves the statutory same-decision limits on relief. [Record](../records/ledbetter-v-goodyear-tire-and-rubber-co_merits_2007-05-29.md)
+
 ## Material Published Noncontrolling Positions
 
 **Purcell v. Gonzalez / Arizona v. Gonzalez; Nos. 06-532 and 06-533 (applications 06A375 and 06A379), 549 U.S. 1 (2006). (2006-10-20).** **Chief Justice Stone-Zsela, concurring.** The Chief Justice joins the judgment in full and the parts of the Court's opinion identified above. The election date works through demonstrated consequences. Ordinary preliminary equity requires the challenger to identify who is threatened by each rule and whether a proposed safeguard will reach that person. The party asserting material disruption must identify the procedures affected, the work and time required, the consequences for voters, and reasonably available alternatives. Specific evidence or a reliable operational forecast will suffice. For example, if instructions have already gone out, identify which must be replaced, how new instructions can reach the polls, and whether targeted notice could prevent the harm. A forecast about retraining poll workers cannot establish how long it would take to process a timely rejected registration.
@@ -964,6 +1226,44 @@ Justice Thomas, joined by Justice Scalia, agrees that the Act specifies the proh
 
 **Smith v. Texas (2007-04-25).** **Kennedy, concurring in part and dissenting in part, joined by Scalia, Thomas and Roberts.** They join Parts I and II. The judge’s opportunity to respond to a fresh objection matters when a defendant attacks new words for the first time. Here the three written challenges addressed a limitation already present in the original charge, and Smith I settled that the supplement left that limitation in place. Texas’s contrary characterization cannot support dismissal or place on Smith the burden of proving egregious harm. The four would reverse and return the case for the Texas court to conduct the complete-record inquiry Smith I directed. The faulty verdict form establishes the restriction, while the separate Chapman question concerns its contribution in the setting of all the evidence and argument. The state court has yet to decide that question under the correct burden. They would require penalty correction within a reasonable period, or a lawful noncapital sentence, if Texas then fails to prove harmlessness. They dissent from setting aside the death sentence on this Court’s present assessment.
 
+**Microsoft Corp. v. AT&T Corp. (2007-04-30).** **Thomas, concurring in part and in the judgment, joined by Breyer.** They read the statutory words describing components and their combination to require an actual constituent of the finished machine. A supplied disk removed after installation is a tool used to make the computer, even if the code goes directly from that disk onto a foreign hard drive. A disk that must stay in the computer for it to work presents a different case. They join the Court’s foreign-copy ground and would also decide the direct-installation question on this physical-incorporation ground.
+
+**Stevens, dissenting.** Windows performs a function in the patented computer. The master delivers that operative software, and replication is the expected means of combining it with the foreign machines. In his view the distinction between exporting a separate disk for each machine and sending one master for exact duplication elevates packaging over the identity of the functional component. Congress enacted §271(f) to reach domestic supply intended for foreign assembly after *Deepsouth*. He would affirm on that ground. [Record](../records/microsoft-corp-v-att-corp_merits_2007-04-30.md)
+
+**Scott v. Harris (2007-04-30).** **Ginsburg, concurring.** Under *Graham* and *Garner*, the decisive comparison concerns the people actually exposed, the time available for the officer to act, and the danger of continuing or ending the chase. She joins because the record establishes a grave ongoing hazard even on Harris’s favorable reading. A different opportunity to end a pursuit safely can change the constitutional balance.
+
+**Breyer, concurring.** The recording makes it possible to answer the constitutional question on a concrete set of observable facts. The discretion recognized in *Saucier* is valuable because a different case could require a constitutional judgment on poorly developed facts even though the officer clearly lacked notice. He joins the Court’s fact-dependent rule and rejects an automatic authorization to use potentially lethal force in high-speed chases.
+
+**Stevens, dissenting.** Rule 56, *Johnson* and *Garner* require a trial when reasonable jurors can disagree about a threat serious enough to justify potentially lethal force. A viewer could see a relatively empty nighttime road, traffic yielding and a driver who retained control. A jury could also find that ending the chase would have reduced the risk. The video records movement but cannot dictate those conclusions. On that favorable account, the prohibition against potentially lethal force solely to stop flight gave fair warning in March 2001. Stevens would affirm the denial of summary judgment and permit a trial. [Record](../records/scott-v-harris_merits_2007-04-30.md)
+
+**United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority (2007-04-30).** **Scalia, concurring in part and in the judgment.** He would enforce the prohibition against facial discrimination and apply controlling precedents to materially indistinguishable measures. His positions in *Nashville* and *Camps Newfound/Owatonna* allow him to join the distinction between the private processor in *Carbone* and this public service. Weighing the social value of recycling or public control against commercial burdens would put judges in charge of a policy judgment he understands the Constitution to entrust to Congress.
+
+**Thomas, concurring in the judgment.** Congress has power to regulate commerce among the States. Thomas finds no constitutional authority for judicial invalidation of this local waste rule in the absence of congressional action. His objections in *Camps Newfound/Owatonna* and *Nashville* go to the implied prohibition itself. Public ownership, private competition and the balance of burdens therefore do not determine his vote.
+
+**Kennedy, dissenting, joined by Stevens.** As in their dissent in *Nashville*, the protected market is the sale of processing services to generators and haulers. The counties compel those customers to purchase from one local seller. Competing interstate processors lose that business regardless of who holds title to the facility. *Carbone* looks to the reservation of market access. The counties can finance recycling and disposal by nondiscriminatory means, including general revenues or evenhanded safeguards. Kennedy and Stevens would reconsider the contrary distinction in *Nashville*, reverse, and remand for relief against the discriminatory rule. [Record](../records/united-haulers-association-inc-v-oneida-herkimer-solid-waste-management-authority_merits_2007-04-30.md)
+
+**Blackwell v. Libertarian Party of Ohio (2007-05-07).** **Stone-Zsela, concurring in part and dissenting in part.** The previous-year cutoff imposes a severe burden and fails narrow tailoring. Because the identical statewide rule confronts every similarly situated new party, he would enjoin its presidential-year use statewide unless Ohio showed that narrower relief fully cured the proved injury. Applying *Belitskus* and the principles of timely electoral protection in *Purcell*, he would hear the parties about the next cycle, set a deadline for adoption and public notice of a workable route, and retain jurisdiction to secure compliance. A request for delay would require evidence of the administrative work, time available, voter injury and feasible partial protection. Any interim arrangement must have an independent legal basis, preserve lawful support and verification requirements, and end when a lawful cure takes effect.
+
+**Scalia, concurring in part and dissenting in part, joined by Thomas and Roberts.** They join the distinct Article III dispositions. *Norman v. Reed*, *Burdick* and *Wood* permit a State to coordinate proof of support with its own primary. The timely tender demonstrates that the schedule was workable for an organized party. Later independent candidacies permit voters to support new candidates even without an official party line. These Justices find an ordinary organizational burden under *Cartwright*. Verification and coordination justify that burden without proof of past disorder or proof that the State selected the shortest possible interval. They would uphold the combination. [Record](../records/blackwell-v-libertarian-party-of-ohio_merits_2007-05-07.md)
+
+**Schriro v. Landrigan (2007-05-14).** **Stevens, concurring, joined by Souter, Ginsburg and Breyer.** The sentencing discussion concerned Landrigan’s former wife, birth mother and counsel’s efforts to describe information then at hand. Reading those words as a comprehensive factual instruction against investigation or all future testimony following informed advice would also be unreasonable on the state record under §2254(d)(2). The court may credit the sentencing judge’s firsthand observations without extending them beyond what the judge observed. Under *Johnson v. Zerbst* and *Schneckloth v. Bustamonte*, the State’s reliance on a purported complete waiver makes the defendant’s understanding relevant. He may answer that defense to his preserved investigation claim. The four conclude on their own assessment that counsel’s failure to pursue available leads fell below professional standards. They join the mandate requiring Landrigan to substantiate the claim and show prejudice at the hearing.
+
+**Thomas, dissenting, joined by Scalia, Kennedy and Roberts.** *Strickland*, §2254(d) and the respect due state findings permit the original judge to understand Landrigan’s repeated interruptions, rejection of the proffer and acceptance of death as opposition to presenting mitigation generally. A different permissible inference does not render the state finding unreasonable. Independently, even assuming deficient preparation, the proffer could repeat evidence of prenatal exposure and add a history suggesting violence or dangerousness. In light of the aggravating evidence, the four regard the state prejudice decision as reasonable and the federal refusal to hold a hearing as within the District Court’s discretion. They would reverse the Ninth Circuit and reinstate denial of the claim. [Record](../records/schriro-v-landrigan_merits_2007-05-14.md)
+
+**Bell Atlantic Corp. v. Twombly (2007-05-21).** **Stevens, dissenting, joined on the following grounds by Stone-Zsela and Ginsburg.** The subscribers identify who agreed, the reciprocal division of markets, the shared obstruction of new entrants and the commercial setting that made both undertakings worthwhile. They allege an historical agreement, a fact to which the companies can respond. *Conley*, *Leatherman* and *Swierkiewicz* assign the plaintiff the task of notifying defendants of the claim and its grounds. They reserve substantiation for discovery and proof. *Dura* involved an omitted allegation about loss and causation. Here the participants and the claimed restraints are identified. *Theatre Enterprises* may defeat an evidentiary case based on parallel conduct alone, but independent action’s plausibility does not defeat this complaint. The information about private communications is largely in the carriers’ hands. The three would require a response and let the judge sequence discovery concerning communications, access decisions and adjacent-market entry before considering proof or class treatment.
+
+**Stevens, separately within his dissent.** In his view the Sherman Act’s protection against concerted restraint, Congress’s opening of local markets and the Federal Rules’ allocation of pleading and proof each weigh against a judicially imposed entry barrier. A change driven by concern about the cost and settlement pressure of antitrust discovery belongs in the established process for amending the Rules. He alone adopts that additional criticism. [Record](../records/bell-atlantic-corp-v-twombly_merits_2007-05-21.md)
+
+**Los Angeles County v. Rettele (2007-05-21).** Justice Stevens, joined by Justice Ginsburg, would reverse as to the deputies on qualified immunity. Even assuming a jury could find that the deputies could safely have allowed the occupants to cover sooner, the question of personal damages depends on what the law made clear on December 19, 2001. A decision on identical facts is unnecessary when a rule plainly applies. In *Franklin v. Foxworth*, officers exposed a gravely ill man to 23 strangers for more than two hours without a reason for withholding clothing. *Smith v. Mattox* addressed gratuitous additional force after danger had ended. *Wilson v. Layne* concerned the admission of private visitors who served no purpose of the warrant. Those decisions did not give fair warning about the transition from initially necessary control of hands near bedding to a safe opportunity to dress in this brief encounter. The concurrence would leave the constitutional question open. Personal immunity affords no defense to the County. [Record](../records/los-angeles-county-v-rettele_summary-merits_2007-05-21.md)
+
+**Roper v. Weaver (2007-05-21).** **Justice Scalia, joined by Justice Thomas, dissenting.** The District Court erred, but its judgment of dismissal became final. After the court of appeals denied a certificate to appeal it, Weaver sought neither rehearing nor certiorari from that denial. He did not challenge the use of the amended statute in either of his later appearances in the court of appeals or in his brief opposing certiorari, where Rule 15.2 calls for objections to review. The dissent would apply §2254(d)(1) to the new application and answer the granted question. Under *Darden v. Wainwright*, the prosecutor’s statements must be assessed in the whole proceeding. Missouri could reasonably conclude that urging jurors to do their duty and impose death did not render the sentencing fundamentally unfair. Nor did the exhortation necessarily mislead the jurors about their responsibility for the decision within the meaning of *Caldwell v. Mississippi*. The other circuit judgments cannot supply clearly established Supreme Court law or justify withholding Missouri’s benefit of the federal statute. The dissent would reverse the penalty writ and remand.
+
+**Justice Roberts** concurs in the result alone. [Record](../records/roper-v-weaver_dismissal-of-writ_2007-05-21.md)
+
+**Winkelman v. Parma City School District (2007-05-21).** **Justice Scalia, joined by Justice Thomas, concurring in the judgment in part and dissenting in part.** Congress directs the State to make an appropriate education available to the child. It expressly gives the parents rights of notice, participation and reimbursement. On the dissent’s reading, the authority of an aggrieved party to sue presupposes an injury to a right that party holds. It does not give parents a separate right to the educational services promised to the child. A parent challenging the rejection of tuition reimbursement may personally prove that the public program was inadequate, just as a parent may challenge an interference with participation. A separate declaration of inadequacy, standing alone, seeks to vindicate the child’s right. Congress authorized parents to take part in administrative proceedings but did not thereby authorize them to act as the child’s lawyer in court. These Justices would permit the parents to pursue the procedural and repayment claims themselves and sustain the counsel requirement for the separate declaration. [Record](../records/winkelman-v-parma-city-school-district_merits_2007-05-21.md)
+
+**Ledbetter v. Goodyear Tire & Rubber Co. (2007-05-29).** **Thomas, dissenting, joined by Scalia, Kennedy and Roberts.** Under *Morgan*, *Evans*, *Ricks* and *Chardon*, a discrete discriminatory pay choice starts the charge period when it is made and communicated. A timely decision can execute an earlier discriminatory intention for the first time. Deliberately retaining a sex-based rate, or each present application of a discriminatory wage structure as in *Bazemore*, can also supply a timely practice. None requires personal bias by a payroll clerk. On this record Goodyear used an individual merit system, and the court of appeals found the evidence insufficient to establish discrimination in the two in-window raise denials. The four would not impute a prior supervisor’s intent to later checks solely because an old evaluation affected their amount. Congress expressly enacted distinct triggers for an intentionally discriminatory seniority system: adoption, becoming subject to it, or injury from its application. The dissent would give no comparable continuing effect to individual merit decisions under the compensation provision. Stale proof of a past supervisor’s motive, illustrated by the death of a supervisor here, is precisely the difficulty timely charges address. The two-year backpay ceiling and equitable defenses do not replace that statutory protection. The four would affirm judgment for Goodyear. [Record](../records/ledbetter-v-goodyear-tire-and-rubber-co_merits_2007-05-29.md)
+
 ## Current Procedure and Institution
 
 The [Composition register](../../../foundation/COURT_COMPOSITION.md) and [Standing State](../../../state/STANDING_STATE.md) agree. All nine seats are occupied throughout OT2006. John G. Roberts Jr. took the oath for O’Connor’s associate seat on January 31, 2006. He serves as the most junior Associate Justice. The February 1, 2006 allotment order governs all thirteen circuits.
@@ -1022,7 +1322,7 @@ Three original actions also remain pending. None has a scheduled OT2006 event da
 
 If liability is established, give Georgia a defined opportunity to enact a full lawful cure, retain jurisdiction and require a timely compliance submission. If Georgia fails to cure in time, implement a lawful remedy confined to the proved impairment and necessary adjoining changes. Georgia may choose a lawful cure different from the voters' evidentiary comparison.
 
-Kidd, Bruning and County of Sutter are complete. Three additional granted matters await their calendar dates (rows 44, 58 and 78). Lower-court remands appear above at their mandate stages. The next scheduled date is April 30, 2007.
+Kidd, Bruning, County of Sutter and Blackwell are complete. The two remaining granted lower-court matters await their calendar dates (rows 58 and 78). The first scheduled release after May 29 is June 4, 2007.
 
 For later election disputes, distinguish Purcell’s interim-equity inquiry from Kidd’s evidence of district-specific partisan impairment. In the later Texas mitigation cases, Ayers applied independent pre-Act review; the dates and the precise Texas special issues control the threshold there. In Panetti, the emergence of a claim of incompetence for execution requires a distinct inquiry from the sentencing challenge already available in Burton. Cunningham and the retained binding-Guidelines rule concern facts authorizing punishment; their respective ceilings and remedies must be applied on each sentencing record. The Osborn forum holding rests on the Westfall Act’s special certification provision.
 
@@ -1074,13 +1374,41 @@ Roberts and Breyer took no part in BP America at argument or disposition. That c
 
 **Smith v. Texas (2007-04-25).** The judgment of the Texas Court of Criminal Appeals is reversed and the death sentence is set aside. On remand the state court shall specify a definite, reasonable deadline for Texas to undertake a constitutionally adequate new punishment proceeding or impose the lawful noncapital sentence. Its order shall specify the lawful noncapital sentence that applies if Texas fails to proceed in time. No execution may take place under the defective judgment. Smith’s guilt judgment stands. [Record](../records/smith-v-texas_merits_2007-04-25.md)
 
+**EC Term of Years Trust v. United States (2007-04-30).** Dismissal of the Trust’s demand for repayment stands. The case is concluded. [Record](../records/ec-term-of-years-trust-v-united-states_merits_2007-04-30.md)
+
+**KSR International Co. v. Teleflex Inc. (2007-04-30).** The Federal Circuit shall restore the District Court’s summary judgment that claim 4 is invalid. Teleflex cannot recover against KSR for infringement of that claim. [Record](../records/ksr-international-co-v-teleflex-inc_merits_2007-04-30.md)
+
+**Microsoft Corp. v. AT&T Corp. (2007-04-30).** The Federal Circuit’s judgment imposing liability for the foreign-made copies is reversed. The reserved foreign-copy claim is resolved. [Record](../records/microsoft-corp-v-att-corp_merits_2007-04-30.md)
+
+**Scott v. Harris (2007-04-30).** The Eleventh Circuit shall return the case to the District Court for entry of judgment for Scott on this seizure. [Record](../records/scott-v-harris_merits_2007-04-30.md)
+
+**United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority (2007-04-30).** The Second Circuit’s judgment stands. The haulers’ claims for relief from compulsory delivery are concluded. [Record](../records/united-haulers-association-inc-v-oneida-herkimer-solid-waste-management-authority_merits_2007-04-30.md)
+
+**Blackwell v. Libertarian Party of Ohio (2007-05-07).** The form claim remains dismissed. The case returns for entry of an enforceable prospective order addressing the combined presidential-year requirements. Ohio may select a workable lawful route in time for the next affected qualification cycle. [Record](../records/blackwell-v-libertarian-party-of-ohio_merits_2007-05-07.md)
+
+**Schriro v. Landrigan (2007-05-14).** The District Court shall hold a prompt hearing and make written findings on both deficient investigation and prejudice. If Landrigan proves both elements, the court shall issue a conditional sentence writ requiring Arizona within a definite reasonable period to provide a constitutionally adequate new sentencing or impose a lawful noncapital sentence. Otherwise it shall deny relief. The conviction and existing custody remain in force. [Record](../records/schriro-v-landrigan_merits_2007-05-14.md)
+
+**Bell Atlantic Corp. v. Twombly (2007-05-21).** The case returns to the Second Circuit for proceedings consistent with dismissal of the current §1 complaint. [Record](../records/bell-atlantic-corp-v-twombly_merits_2007-05-21.md)
+
+**Hinck v. United States (2007-05-21).** The Court of Federal Claims action is concluded. The IRS’s refusal remains in force. [Record](../records/hinck-v-united-states_merits_2007-05-21.md)
+
+**Los Angeles County v. Rettele (2007-05-21).** On remand the lower court must enter judgment for the defendants on the occupants’ damages claim arising from this restraint and exposure. [Record](../records/los-angeles-county-v-rettele_summary-merits_2007-05-21.md)
+
+**Office of Senator Mark Dayton v. Hanson (2007-05-21).** The employment litigation returns to its ordinary course. The lower courts must address any question of a live controversy and the proper party after Dayton’s departure, and any concrete objection to discovery or evidence involving a legislative act as it arises. The continuing demand for money and the Senate’s appearance as a friend of the Court do not settle who can answer for a judgment. [Record](../records/office-of-senator-mark-dayton-v-hanson_direct-appeal_2007-05-21.md)
+
+**Roper v. Weaver (2007-05-21).** Proceedings here are concluded. The District Court administers the existing conditional order. Missouri may give Weaver a new penalty trial or sentence him to life imprisonment without the possibility of parole. [Record](../records/roper-v-weaver_dismissal-of-writ_2007-05-21.md)
+
+**Winkelman v. Parma City School District (2007-05-21).** The Sixth Circuit must allow the Winkelmans to conduct the appeal on their own claims and review the judgment on the pleadings. Their challenge to the educational program, their demand for tuition reimbursement under the statutory and equitable conditions, and their request for previously incurred fees remain for the lower courts. [Record](../records/winkelman-v-parma-city-school-district_merits_2007-05-21.md)
+
+**Ledbetter v. Goodyear Tire & Rubber Co. (2007-05-29).** The Eleventh Circuit shall decide the remaining preserved challenges to the verdict, instructions and relief on the timely-payment theory. If the verdict stands, the award must reflect the proved differential and the statutory limits. A new trial is appropriate only for prejudicial error or a matter requiring trial. [Record](../records/ledbetter-v-goodyear-tire-and-rubber-co_merits_2007-05-29.md)
+
 ## Blockers and Revalidation Needs
 
 Public Law 109-246 is effective from July 27, 2006. The prospective remedy in Kidd must comply with §5 if Georgia adopts a covered voting change.
 
 ## Source and Research Cutoff
 
-The opening trackers establish prior law through June 29, 2006. Each linked decision identifies the evidence and cutoff at its own event date. Current-term legal and procedural coverage extends through 2007-04-25.
+The opening trackers establish prior law through June 29, 2006. Each linked decision identifies the evidence and cutoff at its own event date. Current-term legal and procedural coverage extends through 2007-05-29.
 
 The latest completed Court events of the preceding terms are identified below by effective date. Matters sharing a date form one calendar group.
 
