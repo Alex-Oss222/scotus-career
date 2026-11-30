@@ -10,6 +10,7 @@
 | April 2, 2007 | *Massachusetts v. Environmental Protection Agency* | Plenary merits decision | The D.C. Circuit must set aside EPA’s denial and return the rulemaking petition to the agency. |
 | April 9, 2007 | *County of Sutter v. Guru Nanak Sikh Society of Yuba City* | Plenary merits decision | Sutter County must issue the second permit immediately on the accepted conditions. |
 | April 17, 2007 | *Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc.* | Plenary merits decision | Metrophones’ federal damages claim proceeds under the governing payment rules. |
+| April 17, 2007 | *Watters v. Wachovia Bank, N.A.* | Affirmance by an equally divided Court | The declaration and injunction against the commissioner remain in force. |
 | April 17, 2007 | *Zuni Public School District No. 89 v. Department of Education* | Signed opinion after plenary review | The Tenth Circuit must remand to the Secretary for a new determination of New Mexico’s 1999–2000 certification. |
 | April 18, 2007 | *Gonzales v. Carhart / Gonzales v. Planned Parenthood Federation of America, Inc.* | Plenary merits decision | Both cases return separately for review limited to the reach of relief. The existing injunctions continue pending any equally effective, lawful replacement. |
 | April 18, 2007 | *James v. United States* | Plenary merits decision | The 71-month sentence remains vacated. The Eleventh Circuit’s direction to resentence under the fifteen-year statutory minimum stands. |
@@ -476,6 +477,38 @@ The federal damages claim proceeds under the governing payment rules. Metrophone
 47 U.S.C. §§ 201(b), 206, 207, 276(b)(1)(A). FCC, Pay Telephone Reclassification and Compensation Provisions, 18 FCC Rcd. 19975 (2003). 423 F.3d 1056 (9th Cir.). *AT&T Corp. v. Iowa Utilities Board*, 525 U.S. 366. *Brand X*, 545 U.S. 967. *Sandoval*, 532 U.S. 275.
 
 **End of entry: Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc., Plenary merits decision, April 17, 2007.**
+
+---
+
+### Watters v. Wachovia Bank, N.A., No. 05-1342
+
+Affirmance by an equally divided Court, April 17, 2007
+
+#### Chronology and Posture
+
+Argued November 29, 2006. On writ of certiorari to the United States Court of Appeals for the Sixth Circuit.
+
+Wachovia Mortgage gave up its Michigan registration when it became a wholly owned operating subsidiary of a national bank. Michigan’s commissioner advised the company that it could no longer make mortgage loans in the State without registering. The Sixth Circuit upheld a declaration and injunction against state supervision. The commissioner sought to resume enforcement. The questions were whether federal banking law displaces the State’s requirements, what weight courts owe the Comptroller of the Currency’s regulation applying federal limits on bank supervision to the subsidiary, and whether that regulation infringes the State’s chartering authority under the Tenth Amendment.
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Ginsburg, Breyer and Roberts participated. Justice Thomas took no part in the consideration or decision.
+
+#### Public Action
+
+The judgment is affirmed by an equally divided Court. The unsigned order does not disclose individual votes.
+
+#### Precedent Treatment and Current-Law Effect
+
+The equal division establishes no holding of this Court on federal preemption of Michigan’s supervision of Wachovia Mortgage, deference to the Comptroller’s regulation, or Michigan’s Tenth Amendment objection. The affirmance has no precedential effect as a decision of this Court. Prior decisions retain their existing force.
+
+#### Mandate, Remedy, and Stage
+
+The Sixth Circuit’s judgment stands between the parties. The declaration and injunction barring the commissioner from enforcing Michigan’s registration, reporting and examination requirements against Wachovia Mortgage’s lending operation remain in force. Review in this Court is concluded.
+
+#### Source Notes
+
+U.S. Const. amend. X. 12 U.S.C. §§ 24(Seventh), 24a(g)(3)(A), 371, 484(a). 12 C.F.R. §§ 5.34, 7.4006 (2006). 431 F.3d 556 (6th Cir. 2005). No. 05-1342, April 17, 2007.
+
+**End of entry: Watters v. Wachovia Bank, N.A., Affirmance by an equally divided Court, April 17, 2007.**
 
 ---
 
@@ -1020,9 +1053,3 @@ U.S. Const. amends. VIII, XIV. 28 U.S.C. § 1257(a). Tex. Code Crim. Proc. art. 
 **End of entry: Smith v. Texas, Plenary merits decision, April 25, 2007.**
 
 ---
-
-## Workflow Blockers
-
-| Case or matter | Exact blocker |
-| --- | --- |
-| Watters v. Wachovia Bank, N.A. | Eight Justices participated. Four support affirmance, three support reversal, and one supports vacatur and requirement-specific remand with interim protection as warranted. No five support a common operative decree, no actual equal division is established, and no procedural order resolves the outstanding disagreement. |
