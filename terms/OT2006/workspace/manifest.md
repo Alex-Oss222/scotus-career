@@ -6,6 +6,10 @@ Each event takes the law effective before its event date, including earlier effe
 
 Every row carries the category MERITS. The event types schedule 70 decisions on historical dates, five dispositions on historical dates with threshold review, and six decisions on assigned dates. The Court determines the proper form and result in each case.
 
+| Effective date | Enacted source | Status |
+|---|---|---|
+| 2006-07-27 | Fannie Lou Hamer, Rosa Parks, and Coretta Scott King Voting Rights Act Reauthorization and Amendments Act of 2006, Pub. L. 109-246, 120 Stat. 577–581 | In force as enacted before the October 20 applications. [Record](../records/voting-rights-act-reauthorization-pub-l-109-246_enactment_2006-07-27.md) |
+
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law | Entry stage |
 |---|---|---|---|---|---|---|---:|---|---|
 | 2006-10-20 | OT_2006CHUNK1 | Purcell v. Gonzalez / Arizona v. Gonzalez | 06-532 (application 06A375); 06-533 (application 06A379); 549 U.S. 1 (2006) | MERITS | Merits decision (historical date) | Completed: purcell-v-gonzalez-and-arizona-v-gonzalez_application_2006-10-20.md | 1 | Election Law and Equitable Relief | Emergency applications by Arizona and county election officials for review of an injunction pending appeal. |
