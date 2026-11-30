@@ -1,9 +1,6 @@
 # OT_2006CHUNK3 Render Input
 
-**October Term:** 2006. **Completed events:** 12. **Chronological range:** 2007-03-27 through 2007-04-25.
-
-**Stopped matters:**
-- Watters v. Wachovia Bank, N.A. — Eight Justices participated. Four support affirmance, three support reversal, and one supports vacatur and requirement-specific remand with interim protection as warranted. No five support a common operative decree, no actual equal division is established, and no procedural order resolves the outstanding disagreement.
+**October Term:** 2006. **Completed events:** 13. **Chronological range:** 2007-03-27 through 2007-04-25.
 
 <!-- source-record: limtiaco-v-camacho_merits_2007-03-27.md -->
 ## Event
@@ -372,6 +369,53 @@ The federal damages claim proceeds under the governing payment rules. Metrophone
 ## Source Notes
 
 47 U.S.C. §§ 201(b), 206, 207, 276(b)(1)(A). FCC, Pay Telephone Reclassification and Compensation Provisions, 18 FCC Rcd. 19975 (2003). 423 F.3d 1056 (9th Cir.). *AT&T Corp. v. Iowa Utilities Board*, 525 U.S. 366. *Brand X*, 545 U.S. 967. *Sandoval*, 532 U.S. 275.
+
+---
+
+<!-- source-record: watters-v-wachovia-bank-na_merits_2007-04-17.md -->
+## Event
+
+Watters v. Wachovia Bank, N.A., No. 05-1342. Argued November 29, 2006. Decided April 17, 2007. On writ of certiorari to the United States Court of Appeals for the Sixth Circuit. Wachovia Mortgage gave up its Michigan registration when it became a wholly owned operating subsidiary of a national bank. Michigan’s commissioner advised the company that it could no longer make mortgage loans in the State without registering. The Sixth Circuit upheld a declaration and injunction against state supervision. The commissioner sought to resume enforcement. The questions were whether federal banking law displaces the State’s requirements, what weight courts owe the Comptroller of the Currency’s regulation applying federal limits on bank supervision to the subsidiary, and whether that regulation infringes the State’s chartering authority under the Tenth Amendment.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Ginsburg, Breyer and Roberts participated. Justice Thomas took no part in the consideration or decision.
+
+## Public Action
+
+The judgment is affirmed by an equally divided Court.
+
+## Judgment & Remedy
+
+The Sixth Circuit’s judgment stands between the parties. The declaration and injunction barring the commissioner from enforcing Michigan’s registration, reporting and examination requirements against Wachovia Mortgage’s lending operation remain in force.
+
+## Opinion Topology
+
+Unsigned order by an equally divided Court. The order does not disclose individual votes.
+
+## Holdings
+
+The equal division establishes no holding of this Court on federal preemption of Michigan’s supervision of Wachovia Mortgage, deference to the Comptroller’s regulation, or Michigan’s Tenth Amendment objection.
+
+## Precedent Treatment
+
+Prior decisions retain their existing force.
+
+## Law After Decision
+
+The affirmance binds the parties and has no precedential effect as a decision of this Court.
+
+## Separate Writings
+
+No separate writing.
+
+## Procedure After Action
+
+Review in this Court is concluded.
+
+## Source Notes
+
+U.S. Const. amend. X. 12 U.S.C. §§ 24(Seventh), 24a(g)(3)(A), 371, 484(a). 12 C.F.R. §§ 5.34, 7.4006 (2006). 431 F.3d 556 (6th Cir. 2005). No. 05-1342, April 17, 2007.
 
 ---
 

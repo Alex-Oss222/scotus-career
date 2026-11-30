@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-The Court has processed chunk 3 through April 25, 2007. Thirty-seven scheduled events are complete. Watters remains under submission. Forty-three other scheduled events and three undated original actions remain open. The next five merits matters are scheduled for April 30.
+The Court has processed chunk 3 through April 25, 2007. Thirty-eight scheduled events are complete. Forty-three scheduled events and three undated original actions remain open. The next five merits matters are scheduled for April 30.
 
 The OT2005 close published all three trackers in the November 29, 2026 edition. Each is processed through June 29, 2006, after 106 completed Court events and four admitted sources. The 23 [doctrinal Holdings volumes](../../../state/holdings/INDEX.md) govern prior holdings and their treatment. The [continuous Holdings register](../../../state/HOLDINGS.md) matches the volumes. [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies the operative tests and their limits. [Standing State](../../../state/STANDING_STATE.md) supplies the Court’s setting and open docket.
 
@@ -73,6 +73,8 @@ The [current manifest](manifest.md) covers 81 inventory events in six chunks and
 **County of Sutter v. Guru Nanak Sikh Society of Yuba City (2007-04-09).** Affirmed, 7–2. The County must issue the second conditional-use permit on the conditions the Society accepted. [Record](../records/county-of-sutter-v-guru-nanak-sikh-society-of-yuba-city_merits_2007-04-09.md)
 
 **Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc (2007-04-17).** Affirmed, 7–2. Metrophones may pursue statutory damages for the carrier’s alleged failure to compensate it for covered completed calls. [Record](../records/global-crossing-telecommunications-inc-v-metrophones-telecommunications-inc_merits_2007-04-17.md)
+
+**Watters v. Wachovia Bank, N.A. (2007-04-17).** The Sixth Circuit’s judgment is affirmed by an equally divided Court, 4–4. Thomas took no part. [Record](../records/watters-v-wachovia-bank-na_merits_2007-04-17.md)
 
 **Zuni Public School District No. 89 v. Department of Education (2007-04-17).** Reverse and remand for redetermination of New Mexico’s equalization certification for 1999–2000 and correction of affected allocations under the program’s procedures, 5–4. [Record](../records/zuni-public-school-district-no-89-v-department-of-education_merits_2007-04-17.md)
 
@@ -1058,6 +1060,8 @@ Roberts and Breyer took no part in BP America at argument or disposition. That c
 
 **Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc (2007-04-17).** The federal damages claim proceeds under the governing payment rules. Metrophones bears the burden of proving covered calls, the amount due and loss caused by nonpayment. [Record](../records/global-crossing-telecommunications-inc-v-metrophones-telecommunications-inc_merits_2007-04-17.md)
 
+**Watters v. Wachovia Bank, N.A. (2007-04-17).** Affirmance by equal division concludes review in this Court. The declaration and injunction barring the commissioner from enforcing Michigan’s registration, reporting and examination requirements against Wachovia Mortgage remain in force between the parties. [Record](../records/watters-v-wachovia-bank-na_merits_2007-04-17.md)
+
 **Zuni Public School District No. 89 v. Department of Education (2007-04-17).** The case returns to the Tenth Circuit for remand to the Secretary. Using the fiscal 1998 figures, the Secretary must rank each local educational agency once, apply the statutory exclusions and cost adjustments, and redetermine the disparity for New Mexico’s 1999–2000 program. If the highest retained figure exceeds the lowest by more than 25 percent, New Mexico cannot offset Impact Aid on the basis of equalization for that year. The Secretary must address the resulting allocations affecting the plaintiff districts through the program’s procedures. [Record](../records/zuni-public-school-district-no-89-v-department-of-education_merits_2007-04-17.md)
 
 **Gonzales v. Carhart / Gonzales v. Planned Parenthood Federation of America, Inc (2007-04-18).** The cases return separately for prompt review of the reach of relief. Each district court must identify the providers and patients protected, the applications requiring protection and the officials and dependent enforcement covered by any replacement. The Nebraska court must respect its decree’s nonviability or reasonable-doubt limit and professional relationships. The California court must account for the plaintiff organizations, the municipal intervenor and the providers and others protected through them. Each may use its existing findings, with expedited proceedings for genuinely disputed material facts. Continue the existing order until the Government establishes that a lawful narrower order will fully cure the injury and that order takes effect. Otherwise retain the protection necessary for the beneficiaries of that decree. [Record](../records/gonzales-v-carhart-gonzales-v-planned-parenthood-federation-of-america-inc_merits_2007-04-18.md)
@@ -1072,7 +1076,7 @@ Roberts and Breyer took no part in BP America at argument or disposition. That c
 
 ## Blockers and Revalidation Needs
 
-Watters remains open. Eight Justices participated. Four support affirmance, three support reversal, and one supports vacatur and requirement-specific remand with interim protection as warranted. No five support a common operative decree, no actual equal division is established, and no procedural order resolves the outstanding disagreement. Public Law 109-246 is effective from July 27, 2006. The prospective remedy in Kidd must comply with §5 if Georgia adopts a covered voting change.
+Public Law 109-246 is effective from July 27, 2006. The prospective remedy in Kidd must comply with §5 if Georgia adopts a covered voting change.
 
 ## Source and Research Cutoff
 

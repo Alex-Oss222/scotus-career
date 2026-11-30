@@ -43,3 +43,9 @@ Passed. Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and
 ## Mechanical verification
 
 All twelve natural-key Records have the four opening fields and the eleven Public Projection blocks in order. Each controlling-holdings section matches the public Holdings block. Every ordinary controlling explanation is within the 350-word ceiling. The generated Render Input matches all twelve source projections and separately identifies the open matter. Public text uses Stone-Zsela for the Chief. James Stone is the relator in Rockwell. The four workspace projections reconcile with the Records and the open inventory. Rebuilding used the ledger’s no-history option. The term checker examined the synchronized Holdings volumes, six briefs, 81 inventory rows, three Render Inputs, 38 Records and the two earlier outputs; it passed with zero warnings. There is no public output for this Run. The files await operator review and commitment.
+
+## Watters v. Wachovia Bank, N.A. · April 17, 2007
+
+Section 15 negative-statement check passed for the Record and its generated Render Input. Judgment & Remedy identifies the declaration and injunction that survive. Holdings and Law After Decision state the legal effect of equal division. Precedent Treatment preserves the existing force of prior decisions. Procedure After Action records the conclusion of review. These blocks contain no excluded negative statement.
+
+The eight participating votes divide four to affirm and four to reverse the Sixth Circuit’s judgment. The unsigned order identifies no individual votes. The equal division produces no opinion assignment or counted lead. All thirteen chunk 3 matters are complete, bringing the term to thirty-eight completed scheduled events through April 25.
