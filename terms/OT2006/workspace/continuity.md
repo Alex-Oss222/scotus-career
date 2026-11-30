@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-The Court has processed chunk 1 through 2007-01-29. The manifest records 15 completed Court events, 0 stopped matters, and 66 other scheduled matters open. The next scheduled open event is Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co. on 2007-02-20. The three undated originals remain pending.
+The Court has processed chunk 2 through March 20, 2007. Twenty-five scheduled events are complete. Fifty-six scheduled events and three undated original actions remain open. Rockwell International and Limtiaco are scheduled for March 27.
 
 The OT2005 close published all three trackers in the November 29, 2026 edition. Each is processed through June 29, 2006, after 106 completed Court events and four admitted sources. The 23 [doctrinal Holdings volumes](../../../state/holdings/INDEX.md) govern prior holdings and their treatment. The [continuous Holdings register](../../../state/HOLDINGS.md) matches the volumes. [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies the operative tests and their limits. [Standing State](../../../state/STANDING_STATE.md) supplies the Court’s setting and open docket.
 
@@ -39,6 +39,26 @@ The [current manifest](manifest.md) covers 81 inventory events in six chunks and
 **Osborn v. Haley; 05-593; 549 U.S. 225 (2007). (2007-01-22).** Sixth Circuit judgment affirmed. Seven Justices sustain immediate review of the legal denial of substitution. Six sustain review of the linked remand and mandatory federal retention. Six sustain the ruling allowing certification despite a factual denial, with one Justice opposed on the merits and two declining to reach it. [Record](../records/osborn-v-haley_merits_2007-01-22.md)
 
 **Kidd v. Cox; 1:06-cv-0997-BBM; 2006 WL 1341302. (2007-01-29).** Rejection of the partisan equal-protection claim vacated and remanded, 6–3. Rejection of the independent First Amendment claim affirmed for the voters with an ongoing personal stake, 9–0. Georgia's enacted districts remain operative. [Record](../records/kidd-v-cox_merits_2007-01-29.md)
+
+**Lawrence v. Florida; 05-8820; 549 U.S. 327 (2007) (2007-02-20).** Affirmed, 5–4. Lawrence’s federal habeas application is untimely. [Record](../records/lawrence-v-florida_merits_2007-02-20.md)
+
+**Philip Morris USA v. Williams; 05-1256; 549 U.S. 346 (2007) (2007-02-20).** Vacated as to punitive damages and remanded, 5–4. The compensatory judgment stands. [Record](../records/philip-morris-usa-v-williams_merits_2007-02-20.md)
+
+**Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co.; 05-381; 549 U.S. 312 (2007) (2007-02-20).** Vacated and remanded, 9–0. The submitted predatory-bidding theory fails. [Record](../records/weyerhaeuser-co-v-ross-simmons-hardwood-lumber-co_merits_2007-02-20.md)
+
+**Marrama v. Citizens Bank of Massachusetts; 05-996; 549 U.S. 365 (2007) (2007-02-21).** The judgment of the First Circuit is affirmed, 5–4. The order denying Marrama’s request to convert remains in force, and his case continues under Chapter 7. [Record](../records/marrama-v-citizens-bank-of-massachusetts_merits_2007-02-21.md)
+
+**Wallace v. Kato; 05-1240; 549 U.S. 384 (2007) (2007-02-21).** Affirmed, 7–2. Summary judgment for the officers stands because the limitations period expired after Wallace was bound over and before he sued. [Record](../records/wallace-v-kato_merits_2007-02-21.md)
+
+**Whorton v. Bockting; 05-595; 549 U.S. 406 (2007) (2007-02-28).** Reversed and remanded, 9–0. Crawford does not apply on federal collateral review to Bockting’s conviction, which was already final when Crawford was decided. [Record](../records/whorton-v-bockting_merits_2007-02-28.md)
+
+**Lance v. Coffman; 06-641; 549 U.S. 437 (2007) (2007-03-05).** Affirmed as to the Petition Clause count. Vacated as to the Elections Clause count and remanded with directions to dismiss that count without prejudice for lack of Article III standing. Both dispositions are unanimous. [Record](../records/lance-v-coffman_threshold_2007-03-05.md)
+
+**Sinochem International Co. v. Malaysia International Shipping Corp.; 06-102; 549 U.S. 422 (2007) (2007-03-05).** Reversed and remanded, 9–0, for reinstatement of the district court’s dismissal in favor of the Chinese forum. Neither United States jurisdiction nor liability for the arrest is adjudicated. [Record](../records/sinochem-international-co-v-malaysia-international-shipping-corp_merits_2007-03-05.md)
+
+**Citizens for Equal Protection v. Bruning; 455 F.3d 859 (2007-03-12).** Reversed and remanded, 7–2. The organizations established a present denial of equal access to ordinary legislation for particular nonmarital protections. The district court must enter a declaration and prospective injunction against that common barrier, preserve the separate marriage definition, and determine fees in light of the resulting relief. [Record](../records/citizens-for-equal-protection-v-bruning_merits_2007-03-12.md)
+
+**Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.; 05-1429; 549 U.S. 443 (2007) (2007-03-20).** Vacated and remanded, 9–0. The Ninth Circuit may not disallow Travelers’ contractual fee claim solely because the work concerned federal bankruptcy law. [Record](../records/travelers-casualty-surety-co-v-pacific-gas-electric-co_merits_2007-03-20.md)
 
 ## Current Law
 
@@ -329,6 +349,177 @@ The enacted assignments remain in force. The population and Georgia constitution
 - Mt. Healthy City School District Board of Education v. Doyle supplies the retaliation inquiry and the government's lawful same-decision defense.
 - Bennett v. Hendrix supplies the ordinary-firmness measure for materially adverse treatment. Actual abandonment of protected speech is unnecessary.
 
+**Lawrence v. Florida; 05-8820; 549 U.S. 327 (2007) (2007-02-20).** For an initial federal habeas petition, the § 2244(d)(2) exclusion runs through completion of the State’s collateral proceedings as determined under state law. Time spent seeking or awaiting federal certiorari from that disposition counts against the remaining federal period. The existing protection for court-caused loss remains in force. The decision establishes that the circumstances Lawrence showed furnish no equitable excuse.
+
+Affirmed, 5–4. **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. **Opposing:** Stevens, Souter, Ginsburg and Breyer. The dismissal of Lawrence’s federal petition as untimely stands. The four dissenters would reverse and return the timely application for ordinary habeas proceedings.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Scalia | Stone-Zsela, Scalia, Kennedy, Thomas and Roberts join the statutory holding and the conclusion that the alleged obstacles do not excuse this filing even under the equitable standard Lawrence invokes. |
+| Concurrence | Stone-Zsela | Joins the Court. Would also recognize general equitable tolling, with the burden and conditions explained in his writing. |
+| Dissent | Ginsburg | Stevens, Souter and Breyer join. Would reverse on statutory pendency. |
+
+- *Duncan v. Walker* supplies the state-proceeding limitation in § 2244(d)(2). The Court applies it to federal certiorari from a state collateral judgment.
+- *Carey v. Saffold* continues to exclude intervals of timely review within the state system. Its rule ends when that system completes the collateral proceeding.
+- *Pace v. DiGuglielmo* supplies the requirements of diligence and an extraordinary impediment when broader equity is assumed. The lack of an impediment disposes of this request.
+- *Pliler v. Ford* continues to protect a diligent prisoner who proves by a preponderance that materially misleading judicial direction caused the loss of timely federal review. Counsel’s mistake here differs from that judicial act.
+
+**Philip Morris USA v. Williams; 05-1256; 549 U.S. 346 (2007) (2007-02-20).** A jury may use injuries caused by the same misconduct to assess its culpability toward the plaintiff. An award punishing the independent injuries of people outside the case violates due process. When the risk of that use is substantial and the defendant requests protection, the State must provide an effective safeguard. The established constitutional review of amount follows resolution of that objection.
+
+Vacated and remanded as to punitive damages, 5–4. **Supporting:** Stone-Zsela, Kennedy, Souter, Breyer and Roberts. **Opposing:** Stevens, Scalia, Thomas and Ginsburg. The estate’s compensatory judgment stands. Oregon must reconsider the preserved instructional objection under the federal rule and apply its procedural law consistently with that protection.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Souter | Stone-Zsela, Kennedy, Souter, Breyer and Roberts join the Court’s opinion and mandate in full. |
+| Dissent | Ginsburg | Scalia and Thomas join the objection concerning the proposed charge and the adequacy of Oregon’s review. |
+| Dissent | Stevens | Would affirm on the uses of actual harm to Oregonians and the amount of this award. Agrees with the objection to the proposed instruction. |
+| Separate dissent | Thomas | Joins Ginsburg and separately addresses the constitutional source of the asserted limits. |
+
+- *State Farm Mutual Automobile Insurance Co. v. Campbell* requires a nexus to the plaintiff’s wrong. Its limit on punishment extends to independent injuries to absent persons within the same State. Its guidance on the relationship between harm and amount remains in force.
+- *BMW of North America, Inc. v. Gore* supplies the three guideposts for constitutional review and confines punishment to the State’s legitimate interests. Those inquiries apply to a lawfully based award.
+- *Honda Motor Co. v. Oberg* requires meaningful safeguards against arbitrary punitive sanctions. The Court applies that concern to a substantial risk of nonparty punishment at trial.
+- *Cooper Industries, Inc. v. Leatherman Tool Group, Inc.* continues to require independent appellate review of the constitutional limit while respecting supported historical findings.
+
+**Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co.; 05-381; 549 U.S. 312 (2007) (2007-02-20).** A rival buyer pursuing a unilateral predatory-bidding claim under § 2 must establish both a bidding-induced loss on the defendant’s output and a dangerous probability of recoupment through below-competitive input prices. The showing turns on the defendant’s costs, revenues and prospective buyer power. A jury’s assessment of how many inputs the defendant needed or what price was fair cannot substitute for either finding.
+
+**Vacated and remanded, 9–0.** **Supporting:** Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. **Opposing:** None. Ross-Simmons conceded that its predatory-bidding theory could not sustain the verdict if the two economic requirements applied. The award therefore falls insofar as it rests on that theory.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stevens | Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts agree in full on both elements, their application to the instruction and the mandate. |
+
+- *Brooke Group Ltd. v. Brown & Williamson Tobacco Corp.*, 509 U.S. 209 (1993). The Court extends its sacrifice and recoupment requirements from predatory selling to unilateral predatory bidding, adapting the loss comparison to the buyer’s output and the recovery inquiry to the input market. The reasonable-prospect formulation for primary-line price discrimination remains in its own statutory setting.
+- *Spectrum Sports, Inc. v. McQuillan*, 506 U.S. 447 (1993). The Court applies its dangerous-probability requirement for attempted monopolization under § 2 to the prospect of recovering a bidding loss through power over the purchase price.
+
+**Marrama v. Citizens Bank of Massachusetts; 05-996; 549 U.S. 365 (2007) (2007-02-21).** A debtor who meets Chapter 13’s income and debt requirements may nevertheless be denied a first conversion when established, exceptional bad faith would justify immediate removal under § 1307(c). The bankruptcy judge must afford the debtor a fair opportunity to contest the charge and must be able to point to cause of that gravity. Section 105(a) permits the judge to give that cause immediate effect within the limits of the Code.
+
+**Affirmed, 5–4.** **Supporting:** Justices Stevens, Kennedy, Souter, Ginsburg and Breyer. **Opposing:** Chief Justice Stone-Zsela and Justices Scalia, Thomas and Roberts. The bankruptcy judge’s order denying Marrama’s conversion request stands.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Ginsburg | Justices Stevens, Kennedy, Souter, Ginsburg and Breyer agree in full on the authority to deny a first conversion for established abusive conduct warranting immediate removal from Chapter 13, the role of § 105(a), and the judgment. |
+| Dissent | Stone-Zsela | Scalia, Thomas and Roberts join in full. All four would reverse and remand for conversion if the express statutory conditions are met. |
+
+- *Owens Corning*. The Court applies the requirement that bankruptcy relief affecting substantive rights have an identified legal basis. Here the Code itself supplies the ground for refusing the chapter change.
+- *United States v. Noland*, 517 U.S. 535 (1996). The Court applies its limit on equitable departures from the Code’s distribution scheme. A judge needs more than a view that a different result would be fairer.
+- *Taylor v. Freeland & Kronz*, 503 U.S. 638 (1992). The Court preserves the effect of express Code and Rule provisions, including the time limit for objecting to an exemption at issue there. *Taylor* reserved a fraud-remedy issue and did not determine the effect of proven abuse on a first conversion.
+
+**Wallace v. Kato; 05-1240; 549 U.S. 384 (2007) (2007-02-21).** A claimant seeking compensation for detention without legal process can identify the filing deadline from release or the start of legal process and the applicable state limitations and tolling rules. Pending charges can warrant a stay of a timely suit. Favorable termination of a future prosecution is no condition of filing. An actual conflict with an outstanding judgment remains subject to *Heck* and *Randell*.
+
+**Affirm summary judgment for the officers, 7–2.**
+
+**Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Roberts.
+
+**Opposing:** Ginsburg and Breyer would vacate and remand for consideration of equitable tolling.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Scalia, Kennedy, Thomas and Roberts adopt the opinion of the Court in full. Stevens and Souter concur in the judgment on a separate statutory ground. Breyer and Ginsburg dissent from the limitations disposition. |
+| Concurrence in the judgment | Stevens | Souter. Agrees that Wallace could have sued for the completed detention and that the Illinois period expired. Relies on the relationship between the civil and habeas statutes. |
+| Dissent | Breyer | Ginsburg. Would vacate for consideration of equitable tolling while a litigant reasonably contests the same conduct in criminal proceedings. |
+
+- *Heck v. Humphrey* governs claims necessarily inconsistent with a judgment already in force. Its deferred-accrual rule does not reach a conviction that might be obtained after an independent injury is complete.
+- *Muhammad v. Close* requires comparison of the actual civil claim and the legal consequence of success for the operative criminal judgment. Shared evidence alone does not establish that consequence.
+- *Randell v. Johnson* preserves the former prisoner’s realistic-opportunity exception, including faultless loss despite timely pursuit. Release alone neither invalidates a judgment nor excuses an unexcused failure to use an available remedy.
+- *Stone v. Powell* limits federal habeas review of an exclusionary-rule claim after a full and fair state opportunity to litigate it. Stevens and Souter apply that limit to their distinct statutory reason for affirmance.
+
+**Whorton v. Bockting; 05-595; 549 U.S. 406 (2007) (2007-02-28).** *Crawford* governs convictions open on direct review when it was decided. Its testimonial-evidence rule cannot support collateral relief for an earlier final conviction through either *Teague* exception. Courts must distinguish a new confrontation theory from a preserved objection under the law then governing admission. The existing watershed holdings remain operative. The relationship between a genuinely qualifying exception and the requirements of § 2254(d)(1) and (2) remains open.
+
+**Reverse and remand, 9–0.**
+
+**Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Opposing:** None.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Breyer | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts adopt the opinion of the Court in full. |
+
+- *Teague v. Lane* supplies the finality-date test, the substantive-rule exception, and the two requirements for watershed procedure. Both exceptions retain their established scope.
+- *Ohio v. Roberts* furnished the governing admissibility standard at the time of the Nevada adjudication. Its allowance for trustworthiness establishes why the later testimonial rule was new.
+- *Crawford v. Washington* governs testimonial statements on direct review. Its change in the test for those statements does not become retroactive through the watershed exception.
+- *Davis v. Washington* applies the testimonial rule in light of the circumstances of a statement. The Court has no occasion to classify the two accounts in this case or to change existing protections outside the testimonial category.
+- *Idaho v. Wright* retains its standards for assessing particularized trustworthiness, where applicable to an independently preserved claim under the older law. *Crawford* also preserved established exception-specific protections outside the testimonial category.
+- *O’Dell v. Netherland* retains its confined watershed protection when future dangerousness is at issue, the only lawful alternative to death excludes ordinary parole, and the defense lacks an effective opportunity to correct a materially misleading premise about release.
+- *Tyler v. Cain* retains its holding for the reasonable-doubt defect that destroys the validity of the entire jury verdict. This ordinary petition does not present its separate successive-application requirement.
+- *Schriro v. Summerlin* retains its watershed holding for the indispensable jury determination of a present-offense fact authorizing death in a jury-tried case, subject to valid admission or lawful waiver.
+- *Lindh v. Murphy* makes the 1998 application subject to the relevant amended habeas provisions despite the earlier conviction.
+- *Horn v. Banks* requires a federal court to resolve a preserved, dispositive *Teague* defense before granting a writ. It leaves the statutory incorporation question open.
+- *Williams v. Taylor* measures the state ruling under subsection (d)(1) against Supreme Court law clearly established when the state court acted.
+- *Carey v. Musladin* preserves the distinction between applying an established rule to different facts and imposing a genuinely new obligation under subsection (d)(1).
+
+**Lance v. Coffman; 06-641; 549 U.S. 437 (2007) (2007-03-05).** A voter challenging which institution drew a map must identify a personal electoral injury, connect it to the asserted defect, and show that the requested order could redress it. A dismissal for failure to do so leaves the allocation of districting authority open. The Petition Clause protects these voters’ continued access to their representatives, including advocacy to change the law that limits redistricting.
+
+| Claim | Judgment and ground | Supporting | Opposing |
+|---|---|---|---|
+| Elections Clause | 9–0. Vacated and remanded for dismissal without prejudice for lack of standing. | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts | None |
+| Petition Clause | 9–0. Affirmed the dismissal for failure to state a claim. | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts | None |
+
+| Writing | Author | Joins | Scope |
+|---|---|---|---|
+| Opinion of the Court | Per curiam | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts | Both counts, their distinct grounds and the remand. |
+
+- *Lujan v. Defenders of Wildlife* supplies the requirement of concrete injury personal to the plaintiff. A structural districting objection must satisfy that requirement.
+- *Lance v. Dennis* permits an original federal action by these nonparties despite the state judgment. Its mandate leaves ordinary standing requirements in force and does not resolve issue preclusion.
+- *Smith v. Arkansas State Highway Employees, Local 1315* protects the opportunity to petition without requiring a favorable response. It governs a petition seeking a map the legislature presently lacks power to enact.
+- *Minnesota State Board for Community Colleges v. Knight* preserves the distinction between making an appeal to government and compelling official consideration.
+
+**Sinochem International Co. v. Malaysia International Shipping Corp.; 06-102; 549 U.S. 422 (2007) (2007-03-05).** A federal court may resolve a demonstrably nonmerits forum motion before a difficult inquiry into its own power. The moving party still must establish an available, adequate alternative and a balance strongly favoring displacement of the plaintiff’s choice. Neither the international character of a dispute nor the existence of a parallel action is by itself sufficient. The Court’s decision rests on China’s actual availability and leaves conditional access for a future case.
+
+**Reverse and remand for reinstatement of the forum dismissal, 9–0.**
+
+**Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Opposing:** None.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Thomas | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts adopt the opinion of the Court in full. Stone-Zsela also concurs separately on conditions to secure future access to an alternative forum. |
+| Concurrence | Stone-Zsela | None. Joins the Court in full and addresses a future case in which consent or a return condition is needed to make the alternative forum available. |
+
+- *Citizens for a Better Environment v. Steel Co.* continues to prohibit deciding contested merits on assumed Article III jurisdiction. Its reservation for genuine threshold grounds permits the present sequence.
+- *Ruhrgas AG v. Marathon Oil Co.* permitted a straightforward personal-jurisdiction dismissal before a difficult subject-matter inquiry. Its reasoning extends to a fully supported forum dismissal that decides no merits, subject to applicable statutory commands.
+- *Gulf Oil Corp. v. Gilbert* supplies the private and public interests and the strong showing for displacing the chosen forum. Its discussion of a court of competent jurisdiction did not prescribe an order of decision where competence is disputed.
+- *Piper Aircraft Co. v. Reyno* supplies the requirements of availability, adequacy and appropriate deference, including the weight owed to a foreign plaintiff’s choice. The foreign law’s comparative disadvantages alone do not establish inadequacy.
+- *Van Cauwenberghe v. Biard* concerned immediate appeal of an order retaining a suit. Potential overlap with trial facts in that setting does not make every forum dismissal a merits determination.
+
+**Citizens for Equal Protection v. Bruning; 455 F.3d 859 (2007-03-12).** Nebraska may not make constitutional amendment the price of pursuing ordinary legislation for particular nonmarital civil protections for same-sex partners. Intermediate scrutiny governs the classification. Five Justices independently hold that the demonstrated barrier fails even ordinary rational-basis review. The scope of the declaration and injunction turns on removing the common injury and, if broader excision is needed, on Nebraska severability law. The legislature retains responsibility for the content of otherwise lawful protections.
+
+| Component | Disposition and count | Supporting | Opposing |
+|---|---|---|---|
+| Standing and ripeness | The organizations may pursue their members’ present equal-access claim, 9–0. | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts | None |
+| Equal protection and prospective relief | Reverse and remand for a declaration and an effective injunction against the common barrier to ordinary legislation for particular nonmarital protections, 7–2. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts | Scalia, Thomas |
+| Further reach of the injunction | 6–3 on the scope of relief. Additional findings about effective relief or Nebraska severability law are required before the injunction may reach other applications of the second sentence. | Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts | Stone-Zsela would reach legislation recognizing civil unions and domestic partnerships now. Scalia and Thomas would deny relief on the merits. |
+| Fees | Set aside the reversal of the fee award and remand for a determination under 42 U.S.C. § 1988 in light of the organizations’ actual success, 7–2. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts | Scalia, Thomas |
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Kennedy | Stevens, Kennedy, Souter, Ginsburg and Breyer join the whole opinion. Stone-Zsela and Roberts also join Parts I, II and IV-A. Roberts also joins Part IV-B. Scalia and Thomas join Part I only. |
+| Concurring in part and dissenting in part as to relief | Stone-Zsela | None. Joins Parts I, II and IV-A. Would immediately protect ordinary consideration of legislation recognizing civil unions, domestic partnerships and comparable relationships. |
+| Concurring in part and dissenting in part | Scalia | Thomas. Join Part I. Would uphold both sentences, affirm dismissal and leave the fee reversal in effect. |
+
+- *Northeastern Florida Chapter, Associated General Contractors v. Jacksonville* applies to identified members who encountered a discriminatory barrier while seeking particular legislation. Redress consists in restoring the opportunity.
+- *Shahar v. Bowers* supplies the rule for deliberate orientation classifications and places the substantial-fit burden on Nebraska.
+- *Lofton v. Secretary of the Department of Children & Family Services* applies intermediate scrutiny to a family-policy classification and requires relief effective against a common exclusion.
+- *Equality Foundation of Greater Cincinnati, Inc. v. City of Cincinnati* extends to statewide foreclosure of ordinary consideration of particular nonmarital protections. Its substantial-fit and ordinary-rationality grounds retain independent force.
+- *Romer v. Evans* supplies an independent ordinary-review ground tied to the actual breadth of the unequal disability.
+- *Ayotte v. Planned Parenthood of Northern New England* requires preservation of severable lawful applications within an effective remedy and leaves the state-law severability inquiry to the court framing the decree.
+
+**Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.; 05-1429; 549 U.S. 443 (2007) (2007-03-20).** Courts must test a creditor’s contractual entitlement and available statutory objections under § 502 even where counsel litigated exclusively federal bankruptcy issues. Whether § 506(b) independently excludes contractual postpetition fees on an unsecured claim remains open in this Court. A lower court faced with a properly preserved objection on that ground applies governing circuit law.
+
+**Judgment.** Vacated and remanded, 9–0. The disallowed portion of Travelers’ claim returns for consideration under the Bankruptcy Code and the governing agreements.
+
+**Supporting.** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. **Opposing.** None.
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Roberts | All nine join the complete opinion, the rejection of Fobian, the scope of the grant and the limited remand. |
+
+- *In re Fobian* is rejected. Its circuit rule cannot disallow contractual fees solely because the issue litigated arose under federal bankruptcy law.
+- *Butner v. United States* preserves the applicable nonbankruptcy definition of rights in the absence of federal displacement. The same starting point governs the asserted entitlement here.
+- *Security Mortgage Co. v. Powers* recognizes the enforceability in bankruptcy of an otherwise valid contractual fee obligation subject to the governing bankruptcy law.
+- *Raleigh v. Illinois Department of Revenue* preserves the substantive incidents of the underlying claim absent a contrary Code rule. Its treatment of a state-law burden of persuasion supports looking to the underlying fee obligation here.
+
 ## Material Published Noncontrolling Positions
 
 **Purcell v. Gonzalez / Arizona v. Gonzalez; Nos. 06-532 and 06-533 (applications 06A375 and 06A379), 549 U.S. 1 (2006). (2006-10-20).** Chief Justice Stone-Zsela concurs, joining Kennedy in full. Under Growe, Vieth and Belitskus, once an electoral violation and the need for protection are shown, the party asking for delay must establish practical impossibility or sufficiently serious harm from immediate correction and show why reasonably available partial, phased or temporary protection will not adequately avoid it. A deferral may last only as long as that necessity. A court must fix a date, identify the responsible official and provide a means of enforcement. The State may choose among timely, lawful, effective remedies. For Stone-Zsela the party invoking disruption must identify reasonably available alternatives. Officials can claim no equitable advantage from urgency they unreasonably manufactured; actual injuries to other people still count. He would have the Ninth Circuit identify the affected voters and officials, the work required, the implementation period and the means of checking timely compliance. Stevens concurs, joining Kennedy in full. Experience with registration rejections, identification cures and fraud can test predictions on a developed record. Such evidence can sharpen final adjudication; the need for evidence does not justify postponing relief that the showing already warrants. Roberts concurs in part and in the judgment. He requires a reasoned record on disruption, responsibility and alternatives in this dispute but reserves the general burdens and duties stated by the six. Scalia and Thomas each concur in part and in the judgment, adopting the common grounds on appellate review, the prospective risks on both sides and ordinary equity, including prejudice actually caused by unreasonable delay. Each accepts reasonable inferences from experience about the change requested and tailored relief for an established injury. Their adoptions exclude the special production burden and general duties for discounting a party’s urgency and supervising deferred protection. [Record](../records/purcell-v-gonzalez-and-arizona-v-gonzalez_application_2006-10-20.md)
@@ -380,6 +571,30 @@ Antonin Scalia, joined by Clarence Thomas, dissents from the entire judgment for
 **Kidd v. Cox; 1:06-cv-0997-BBM; 2006 WL 1341302. (2007-01-29).** Antonin Scalia, joined by Clarence Thomas, concurs in the speech judgment and dissents from vacatur of the partisan judgment. They would reconsider Vieth and Martinez and adhere to their position on the partisan issue in Perry. An alternative map may serve legitimate administrative ends, but its feasibility cannot identify an allocation of constituents that the Constitution owes. They would treat this kind of partisan districting claim as a political question. They join the common speech-injury rule and its application; a redrawing that itself penalized organizing could be challenged, but the loss of a more favorable electoral audience supplies no such penalty here. Their Green Party and O'Hare positions distinguish a concrete government penalty from diminished political advantage.
 
 Anthony M. Kennedy, writing alone, concurs in part and dissents in part. As in Vieth, Martinez and Perry, he would require an independently defined personal injury, which the asserted loss of a locally advantageous distribution of political support does not establish for him. He would affirm on this showing while leaving other claims of exclusion or impairment available. He joins the independent retaliation rule and judgment, drawing the distinction, illustrated by Cook, between an actual state-imposed electoral penalty and an electorate less receptive to a candidate's message. [Record](../records/kidd-v-cox_merits_2007-01-29.md)
+
+**Lawrence v. Florida; 05-8820; 549 U.S. 327 (2007) (2007-02-20).** Chief Justice Stone-Zsela would hold that § 2244(d) permits ordinary equitable tolling. The time limit addresses the applicant and does not withdraw jurisdiction. In his view the presumption of equitable relief and the standard assumed in *Pace* require a prisoner to prove by a preponderance that, despite reasonable diligence, an extraordinary circumstance actually prevented a timely filing. The proof must cover the period needed to make the application timely. A specific, disputed proffer of disabling illness, abandonment or state obstruction could call for factfinding. He joins affirmance because Lawrence’s lawyer miscalculated the date, no court or state official directed the delay, and nothing identifies a disabling interval.
+
+Justice Ginsburg, joined by Justices Stevens, Souter and Breyer, would count the period of actual certiorari review. The object that remains pending under § 2244(d)(2) is the state application. Seeking appellate review of its disposition continues that proceeding, unlike the separate federal habeas application in *Duncan*. Exhausting state remedies establishes that the applicant may turn to federal court. It does not establish that an application actually under review has ceased to be pending. Congress expressly limited a different exclusion in § 2263(b)(2) to final disposition in state court. The dissent sees no reason to read that language into § 2244(d)(2) and require protective filings while this Court considers the same judgment. It would return Lawrence’s timely petition without deciding equitable tolling or the treatment of a period in which no certiorari petition is filed.
+
+**Philip Morris USA v. Williams; 05-1256; 549 U.S. 346 (2007) (2007-02-20).** Justice Ginsburg would affirm. Justices Scalia and Thomas join her discussion of the requested charge and the adequacy of Oregon’s review. Oregon allowed the jury to consider the danger the company’s conduct posed to the public. The only preserved instructional objection concerned the refusal to deliver charge 34. The proposed charge allowed the jury to use other injuries in comparing punishment with harm, then told it not to punish for those injuries. Refusing that confusing direction did not deprive Philip Morris of fair procedure. In Ginsburg’s view, the Oregon courts supplied the review required by *Oberg*. Deliberate deception threatening life, its duration and the potential harm sustained the award. Under *BMW* and *State Farm*, a ratio by itself supplies no ground to reduce it.
+
+Justice Stevens would also affirm. Under *TXO Production Corp. v. Alliance Resources Corp.* and *BMW*, the extent of the harm caused or threatened by a repeated, deliberate wrong bears on its proper punishment. Conduct dangerous to many Oregon residents can justify a sterner public response to the wrong against Williams even though the jury awards no compensation to the other smokers. Stevens sees no workable distinction between taking that local harm into account as reprehensible and reflecting that reprehensibility in the punishment. He also agrees with the objection to the requested wording. He would uphold the amount after independent review given the lethal risk and the character of the deceit.
+
+Justice Thomas separately objects that due process supplies neither a federal measure of permissible punishment nor the substantive restriction the Court describes as a trial safeguard. His position in *BMW* and *State Farm* leaves the State’s traditional procedures and judicial review available. He joins Ginsburg’s additional ground that the trial court could refuse this request.
+
+**Marrama v. Citizens Bank of Massachusetts; 05-996; 549 U.S. 365 (2007) (2007-02-21).** **Chief Justice Stone-Zsela, dissenting, joined by Justices Scalia, Thomas and Roberts.** Eligibility and cause call for different decisions. Sections 706(a) and (d) give a debtor who has not previously converted the case under the enumerated provisions a first conversion if the debtor meets Chapter 13’s requirements, including § 109(e). Section 1307(c) then lets the judge choose dismissal or reconversion of an existing case for cause, after a proper request, notice and an opportunity to be heard. The choice depends on the interests of creditors and the estate. A debtor may offer a plan with the conversion under Rule 3015(b), and its terms could affect those interests. Predicting reconversion deprives the parties of that decision. *Noland* limits the use of equity to displace the Code, and *Taylor* enforces stated consequences without deciding this fraud question. Section 105(a) cannot make preconversion misconduct an additional eligibility condition.
+
+The four would reverse and remand for a determination whether Marrama meets §§ 706(a) and (d), including § 109(e). If he does, the judge should enter conversion and promptly hear a properly noticed § 1307(c) motion. Rules 1017(f)(1) and 9014 provide the contested-motion procedure. The judge may schedule the matters together if notice and findings permit each order to be made in its proper sequence. The trustee may seek independently authorized orders to secure the house while the dispute proceeds. Concealment remains open to investigation and to sanctions on their own grounds.
+
+**Wallace v. Kato; 05-1240; 549 U.S. 384 (2007) (2007-02-21).** **Stevens, joined by Souter, concurring in the judgment.** Wallace had two remedies for different purposes. He could sue for the injury from arrest, and he could seek exclusion of the confession at trial and on appeal. He successfully used the latter route. *Stone v. Powell* ordinarily forecloses federal habeas relitigation of an exclusionary-rule claim after a full and fair opportunity in state court. Nothing here required deferring the civil action to preserve the function of federal habeas. Stevens accepts bindover as the endpoint, the expiration of the period even allowing for minority, and the availability of a stay. He declines to ground the result independently on common-law tort elements and reserves a claim for which an actual legal obstacle deprives the claimant of a usable opportunity to file. His reasoning creates no exemption from *Heck* for Fourth Amendment claims generally.
+
+**Breyer, joined by Ginsburg, dissenting.** Breyer agrees that an anticipated conviction does not defer accrual. He would vacate and remand because equitable tolling was not fully argued. A reasonable claim that the challenged conduct was or will be necessary to the conviction would warrant examining suspension from the filing of charges until dismissal, acquittal or conviction. After conviction, suspension could continue through direct review, state collateral proceedings or federal habeas while the defendant reasonably invokes that conduct to overturn the conviction. The litigant need not establish in advance that an eventual damages judgment necessarily would contradict the criminal judgment. Here the state court overturned Wallace’s conviction on the very ground that connected the arrest to the confession. Requiring parallel civil filings and requests for stays risks needless suits and conflicting decisions. Illinois tolling rules ordinarily govern. If they inadequately protect the federal remedy, Breyer would allow consideration of federal equitable principles. He finds no present entitlement to tolling or to damages.
+
+**Sinochem International Co. v. Malaysia International Shipping Corp.; 06-102; 549 U.S. 422 (2007) (2007-03-05).** **Stone-Zsela, concurring.** Stone-Zsela joins the Court’s opinion. He would require an enforceable condition if a defendant’s consent is necessary to make it amenable to suit abroad and the federal court relies on that consent to dismiss. The defendant must establish that the alternative is actually open and that litigation there would be substantially more convenient. When necessary to secure access, he would permit dismissal on a condition requiring consent or allowing the plaintiff to return to the United States court if the foreign forum proves unavailable. China had already accepted this dispute. Neither device is needed in the carrier’s case. No other Justice joins this view.
+
+**Citizens for Equal Protection v. Bruning; 455 F.3d 859 (2007-03-12).** **Chief Justice Stone-Zsela, concurring in part and dissenting in part as to relief.** Stone-Zsela joins the jurisdictional holding, the intermediate-scrutiny holding, relief against the demonstrated common barrier and reconsideration of fees. He would give immediate protection to the ordinary legislative consideration, enactment and enforcement of laws recognizing civil unions, domestic partnerships or comparable nonmarital relationships. Under *Shahar* and *Equality Foundation*, Nebraska’s family objectives do not substantially justify requiring same-sex partners to amend the constitution even to seek those protections. A statewide disability requires a decree binding the responsible officers in their dealings with everyone subject to it. Nebraska would have to show that any narrower order fully cures the barrier. Stone-Zsela would keep that relief effective while the district court applies Nebraska severability law to the separate marriage sentence. His proposed decree would restore legislative choice and would itself confer no status or benefit. He does not join the independent ordinary-rationality holding or Part IV-B’s narrower immediate reach.
+
+**Justice Scalia, joined by Justice Thomas, concurring in part and dissenting in part.** Both would hear the members’ concrete access claim. The Attorney General’s official application of the amendment distinguishes *Okpalobi*, where enforcement rested in private hands. On the merits they would replace *Shahar*’s intermediate scrutiny with ordinary rational-basis review, as they urged in *Equality Foundation* and *Lofton*. They distinguish *Romer*’s broad exclusion from civic protection. In their view Nebraska may encourage responsible procreation within marriage by reserving legal incidents of recognized relationships to that institution. Even the limited donation and burial bill made eligibility turn on partner status. A durable, administrable distinction about the relationships to which incidents attach is rational under the standard they would apply. *Department of Agriculture v. Moreno* forbids a bare desire to harm a class. Their ground is the institution Nebraska chose to recognize. They would reject legislative punishment as a basis for relief because § 29 sets a rule of recognition and imposes no punishment by legislative adjudication. Assuming the First Amendment issue was properly before the Court, partners remain free to associate, speak and petition for amendment. The right to advocate carries no right to political success. They would leave both sentences and the reversal of fees in force. Given the Court’s contrary merits ruling, *Ayotte* supports relief confined to the unlawful operation and preservation of the severable remainder.
 
 ## Current Procedure and Institution
 
@@ -439,11 +654,31 @@ Three original actions also remain pending. None has a scheduled OT2006 event da
 
 If liability is established, give Georgia a defined opportunity to enact a full lawful cure, retain jurisdiction and require a timely compliance submission. If Georgia fails to cure in time, implement a lawful remedy confined to the proved impairment and necessary adjoining changes. Georgia may choose a lawful cure different from the voters' evidentiary comparison.
 
-The completed Kidd grant leaves five originally listed additional grants awaiting their scheduled events (inventory rows 24, 30, 44, 58 and 78). Lower-court remands appear above at their mandate stages. The next inventory event is Weyerhaeuser on February 20, 2007.
+The completed Kidd and Bruning grants leave four additional granted matters on the inventory (rows 30, 44, 58 and 78). Lower-court remands appear above at their mandate stages. The next scheduled date is March 27, 2007.
 
 For later election disputes, distinguish Purcell’s interim-equity inquiry from Kidd’s evidence of district-specific partisan impairment. In the later Texas mitigation cases, Ayers applied independent pre-Act review; the dates and the precise Texas special issues control the threshold there. In Panetti, the emergence of a claim of incompetence for execution requires a distinct inquiry from the sentencing challenge already available in Burton. Cunningham and the retained binding-Guidelines rule concern facts authorizing punishment; their respective ceilings and remedies must be applied on each sentencing record. The Osborn forum holding rests on the Westfall Act’s special certification provision.
 
 Roberts and Breyer took no part in BP America at argument or disposition. That case-specific participation fact carries no presumption in the remaining cases.
+
+**Lawrence v. Florida; 05-8820; 549 U.S. 327 (2007) (2007-02-20).** The Eleventh Circuit’s judgment affirming the dismissal concludes this application.
+
+**Philip Morris USA v. Williams; 05-1256; 549 U.S. 346 (2007) (2007-02-20).** The case returns to the Supreme Court of Oregon for proceedings consistent with the judgment.
+
+**Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co.; 05-381; 549 U.S. 312 (2007) (2007-02-20).** The Ninth Circuit may consider any independent ground actually submitted and preserved that it previously left open. Ross-Simmons’s conceded bidding theory cannot support further proceedings, and the jury’s rejection of its downstream monopolization theory stands.
+
+**Marrama v. Citizens Bank of Massachusetts; 05-996; 549 U.S. 365 (2007) (2007-02-21).** Marrama’s case remains in Chapter 7. The trustee may continue administering the estate under that chapter.
+
+**Wallace v. Kato; 05-1240; 549 U.S. 384 (2007) (2007-02-21).** The Seventh Circuit’s judgment is affirmed. Summary judgment ends Wallace’s claim for the period of detention before bindover.
+
+**Whorton v. Bockting; 05-595; 549 U.S. 406 (2007) (2007-02-28).** The Ninth Circuit must set aside relief based on *Crawford*. Bockting receives no writ or new trial on that ground. The remand permits disposition of any still-live, independently preserved claim under the law and statutory requirements governing it.
+
+**Lance v. Coffman; 06-641; 549 U.S. 437 (2007) (2007-03-05).** The three-judge district court must substitute a jurisdictional dismissal without prejudice for its issue-preclusion judgment on the Elections Clause count. The Petition Clause dismissal stands. The congressional map remains in effect.
+
+**Sinochem International Co. v. Malaysia International Shipping Corp.; 06-102; 549 U.S. 422 (2007) (2007-03-05).** The case returns to the Third Circuit for reinstatement of the District Court’s dismissal. The Chinese litigation may proceed.
+
+**Citizens for Equal Protection v. Bruning; 455 F.3d 859 (2007-03-12).** On remand the district court must enter and maintain effective declaratory and injunctive relief against the recurring use of the second sentence to block particular nonmarital protections. It must preserve the independently operative first sentence, determine whether a broader decree is necessary under Part IV-B, and determine entitlement and any amount under § 1988 in light of the organizations’ actual success.
+
+**Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.; 05-1429; 549 U.S. 443 (2007) (2007-03-20).** The lower courts must determine whether the indemnities cover the work Travelers performed on the plan and disclosure statement, whether the asserted obligation is enforceable under applicable law, which independent objections remain available, and the amount established. Allowance of any resulting amount determines Travelers’ participation in the estate’s distribution.
 
 ## Blockers and Revalidation Needs
 
@@ -451,7 +686,7 @@ No stopped matter. A future case that actually requires §5 of Pub. L. 109-246 n
 
 ## Source and Research Cutoff
 
-The opening trackers establish prior law through June 29, 2006. Each linked decision identifies the evidence and cutoff at its own event date. Current-term legal and procedural coverage extends through 2007-01-29.
+The opening trackers establish prior law through June 29, 2006. Each linked decision identifies the evidence and cutoff at its own event date. Current-term legal and procedural coverage extends through 2007-03-20.
 
 The latest completed Court events of the preceding terms are identified below by effective date. Matters sharing a date form one calendar group.
 

@@ -1,0 +1,163 @@
+**Case and dockets:** Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.; 05-1429; 549 U.S. 443 (2007)
+**Event and date:** October Term 2006, merits decision, 2007-03-20.
+**Result:** Vacated and remanded, 9–0. The Ninth Circuit may not disallow Travelers’ contractual fee claim solely because the work concerned federal bankruptcy law.
+**Version / lineage:** Original decision.
+
+## Event, participation and entering law
+
+**Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.** · 05-1429; 549 U.S. 443 (2007). Argued January 16, 2007. Decided March 20, 2007. On certiorari to the Ninth Circuit, the question is whether a creditor’s contractual attorney’s fees can be disallowed solely because the work concerned federal bankruptcy law. Travelers issued surety bonds for PG&E under prepetition indemnity agreements. During PG&E’s Chapter 11 case, Travelers incurred fees protecting its asserted rights under the proposed plan and disclosure statement. A court-approved stipulation permitted Travelers to claim the fees subject to objection. The Ninth Circuit sustained the contested disallowance under *In re Fobian*.
+
+Travelers supplied surety bonds for PG&E under prepetition agreements providing for fees. After litigating protection of its contractual rights during Chapter 11, Travelers submitted an unsecured claim for its fees. The courts below excluded the portion incurred litigating bankruptcy law.
+
+Ninth Circuit rejected contractual attorneys' fees for litigation of bankruptcy issues under its Fobian rule. Vacate the categorical disallowance or uphold denial under the circuit rule and PG&E’s alternative grounds.
+
+All nine participated at argument and at decision: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. All seats occupied. Six constitute a quorum and five control a judgment.
+
+### Issue 1: Contractual fees for bankruptcy litigation
+
+* **Controlling Simulated Law:** Raleigh v. Illinois Department of Revenue preserves the substantive burden governing a tax claim absent a contrary bankruptcy rule. Security Mortgage Co. v. Powers recognizes the role of applicable nonbankruptcy law in determining a contractual obligation.
+* **Current Reusable Doctrine:** Section 502(b) directs allowance of claims except to the extent disallowed on an enacted ground, including unenforceability under the agreement or applicable law.
+* **Other Governing Law:** 11 U.S.C. §§ 101(5), 502(b), 506(b).
+* **Existing Rule’s Reach:** Raleigh identifies what survives bankruptcy in the absence of statutory displacement. It did not approve or disapprove fees for postpetition litigation of a bankruptcy issue.
+* **Open Point:** Is the subject of the litigation an independent federal ground for disallowing contractual fees?
+
+The term-opening rule in Raleigh supplies the underlying-entitlement starting point. The intervening decision in Marrama addresses first conversion and Chapter 13 eligibility under different Code provisions and supplies no separate § 502 ground for disallowance. No same-term holding resolves the § 506(b) question.
+
+## Chief Justice and final joins
+
+Stone-Zsela joins the complete narrow rule, vacatur and the limited remand on the disputed portion of Travelers’ unsecured claim. The source of the obligation, the applicable defenses, proof of coverage and the amount remain distinct from the legal subject of the work. His direction concerning a preserved § 506(b) objection is implemented without treating PG&E’s objection as preserved or announcing its merits. Section II resolves every component. No fallback applies.
+
+* **Current-Through Baseline:** June 29, 2006.
+* **Discretion Envelope:** Nonmaterial wording consistent with the judgment, rule and remedy.
+* **Stone’s Controlled Judgment or Disposition:** Vacate the Ninth Circuit’s judgment and remand.
+* **Stone’s Remedy and Remand Position:** Apply § 502(b) without Fobian’s subject-matter exclusion. Resolve the agreement’s coverage, enforceability, amounts and other properly available Code objections in the first instance.
+* **Remedial Reach:** The judgment reopens only the disallowed portion of Travelers’ claim against PG&E’s estate.
+* **Practical Relief:** Determine whether the prepetition indemnities cover Travelers’ work protecting its surety claim in the Chapter 11 plan and disclosure statement. Allow the amount established under applicable nonbankruptcy law, subject to a properly preserved Code objection. Claim allowance determines participation in distribution, with no order for immediate payment in full.
+* **Threshold and Merits Reach:** Allowance turns on an enforceable agreement, applicable nonbankruptcy law and any independent Code defense. The amount has not been determined.
+* **Question Stone Resolves:** Is the subject of the litigation an independent federal ground for disallowing contractual fees?
+* **Stone’s Legal Position:** Reject the circuit’s subject-matter exception and test the fee claim under the Code’s allowance provisions.
+* **Reach Calibration:** Intermediate. The question concerns a categorical objection to a class of fees. A rule limited to this agreement would leave that objection intact. Resolving every ground for disallowance would decide matters left open below.
+* **Stone’s Proposed Holding:** Bankruptcy litigation does not itself disqualify an otherwise enforceable contractual fee claim under § 502(b). The claimant must establish entitlement under the agreement and governing law, subject to defenses Congress supplied.
+* **Reach Within the Question:** Fees under a prepetition contract incurred after filing in litigation over bankruptcy-law questions.
+* **Next-Case Guidance:** Until this Court decides whether § 506(b) bars postpetition fees on an unsecured claim, courts apply § 502(b) to the enforceable obligation and consider a properly preserved § 506(b) objection under the governing circuit law.
+* **Transition:** Not applicable.
+* **Essential Reasoning and Record Application:** The forum and subject of the litigation do not extinguish the underlying promise. Fobian adds a disallowance ground that Congress omitted. Raleigh’s treatment of substantive tax burdens illustrates that filing for bankruptcy changes an ordinary entitlement only where the Code makes the change. Section 502(b)(1) directs the court to test enforceability of the underlying obligation. The general American Rule permits agreements allocating fees. Whether § 506(b) separately confines postpetition fees to oversecured claims was neither raised nor decided below.
+* **Precedent Treatment:** Reject the Ninth Circuit’s Fobian rule. Apply the substantive-law principle illustrated by Raleigh.
+* **Boundary or Reserved Question:** Independent objections under § 506(b) and the scope of Travelers’ agreement were not decided below.
+
+## Controlling holdings
+
+The signed opinion of the Court speaks for all nine Justices.
+
+**The subject counsel litigated does not disqualify the fee claim.** When a creditor claims fees under a prepetition contract for work performed after filing, § 502(b) does not permit disallowance solely because counsel litigated federal bankruptcy issues. The obligation must be enforceable under the agreement and applicable nonbankruptcy law, subject to any independent ground for disallowance supplied by the Code. Under § 502(a), a filed proof of claim is deemed allowed unless a party in interest objects. On objection, § 502(b) calls for determination and allowance of the claim except to the extent an enacted ground disallows it. Section 502(b)(1) preserves defenses based on the agreement or applicable law. A right to payment is not disallowed under that paragraph merely because it is contingent or unmatured. The ordinary rule that each side bears its own lawyer’s fees permits enforceable agreements assigning those costs. *Butner* and *Security Mortgage* direct attention to the rights created under applicable law, including a contractual promise to pay fees. *Raleigh* preserves the substantive incidents of an underlying claim unless federal bankruptcy law changes them. Congress expressly limited claims for services rendered by an insider or an attorney of the debtor to their reasonable value in § 502(b)(4). Travelers seeks fees of its own counsel. Congress supplied no parallel exclusion for work on bankruptcy issues. The circuit decisions *Fobian* invoked turned on whether the fee demands met state-law requirements. Their results cannot supply a new federal exception for counsel’s work on a plan or disclosure statement.
+
+**PG&E’s alternative objection raises a different legal question.** Section 506(b) expressly allows interest and reasonable contractual fees, costs or charges to the extent the collateral securing an allowed claim is worth more than the claim. PG&E relies on that express protection for oversecured creditors. PG&E conceded at argument that *Fobian* drew the wrong distinction. It argued instead that § 506(b), the Code’s distribution scheme and pre-Code practice exclude all unsecured contractual claims for postpetition fees. That proposition would apply even when counsel litigated state law. The grant concerned the legal subject of counsel’s work. The broader unsecured-creditor objection was neither raised nor addressed below, was omitted from the opposition to certiorari and falls outside the question granted. No exceptional circumstance justifies deciding it here. PG&E’s additional contentions that the work was unnecessary to protect Travelers’ rights or outside the indemnities were likewise unaddressed below and outside the grant. The stipulation preserved an opportunity to seek allowance subject to objection. The lower courts must determine what the agreements and applicable law permit and address any independent Code objection properly available there.
+
+## Published positions for continuity
+
+No separate writing.
+
+## Audit annex
+
+One signed plenary opinion. Resolving the circuit conflict requires a nationally applicable rule about § 502, together with a precise account of how the broader § 506(b) question differs from the question granted. The rule and disposition have one coalition.
+
+Stone-Zsela assigns. Counted signed plenary leads immediately before assignment: Stone-Zsela 2, Stevens 2, Scalia 2, Kennedy 3, Souter 2, Thomas 2, Ginsburg 3, Breyer 3, Roberts 2. Last counted event: Citizens for Equal Protection v. Bruning (2007-03-12). Full-opinion eligibility: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts. Balance pool: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts. Roberts writes. His work in MedImmune separates a threshold question from the contract issues remaining below. His Jones v. Bock join likewise distinguishes the enacted conditions from an additional court-made bar. Both tasks recur here: identify the missing statutory basis for Fobian, then return the actual entitlement and any available objections to the bankruptcy court. Thomas’s Code analysis also fits, but Roberts’s treatment of an underlying contract provides the closer fit for the reservation and the remand.
+
+The same nine join the complete subject-matter rule and scope of review. The operative right, contract coverage, the amount and available Code objections remain distinct from Fobian’s exclusion. The § 506(b) argument is not a second holding on fee allowance. Its reach to all unsecured creditors, even for state-law work, explains why it was not fairly included. PG&E’s structural and pre-Code arguments and objections to authorization and necessity are separately accounted for. Overruling the categorical ground does not itself preserve any objection otherwise forfeited. Concerns about statutory structure, relative distributions and payment conditions survive as grounds the relevant Justice could consider in a properly presented case. They require no separate writing on this common judgment.
+
+### Independent commitments
+
+Certiorari, No. 05-1429, argued January 16, decided March 20, 2007. All eight would vacate the Ninth Circuit's judgment and remand. On objection, § 502(b) starts with an obligation enforceable under the agreement and applicable law and calls for allowance except to the extent an enacted ground disallows it. Section 101(5)'s definition includes contingent rights to payment. The fact that work concerned a federal bankruptcy issue supplies no independent ground to disallow a contract claim. This is a question of allowance, distinct from priority, distribution and an estate professional's claim to compensation. Section 506(b) expressly provides for reasonable contractual fees within an oversecured creditor's collateral cushion. PG&E's proposed negative inference about unsecured claims raises an independent Code objection, not a subject-matter test. Whether that objection is properly available and sound, agreement coverage, applicable nonbankruptcy-law defenses, other properly available Code defenses, and the reasonableness and amount of any provable fees remain open. No party is awarded money by this disposition.
+
+- **Stevens.** Joins vacatur, rejection of *Fobian* and remand. His *Dewsnup* join gives weight to established nonbankruptcy rights where the Code has not displaced them. *Raleigh* and *Security Mortgage* support that starting point for this prepetition undertaking. His *Rash* dissent took seriously the effect of awarding one creditor an advantage at the expense of others; his *Taylor* dissent identified an enacted cross-reference as a potential ground for denial. Neither approach supplies a free-standing exception keyed to the legal issue counsel argued. He would entertain the § 506(b) structural objection in a properly presented case, without accepting or rejecting it in this one. Determine agreement scope, enforceability, Code objections and any amount below. He would not announce an automatic exception to the American Rule for every litigant in bankruptcy.
+- **Scalia.** Joins the full narrow rule and disposition. Sections 101(5) and 502(b), read together in the manner of his *Patterson* concurrence, provide a claim and allowance inquiry independent of labels for the work. *Key Tronic* distinguishes the default treatment of fees from the actual words that authorize recovery. Here a private indemnity, if enforceable, supplies the entitlement claimed. Nothing in the Code text identified for *Fobian* singles out bankruptcy arguments. An express fee authorization for oversecured creditors poses a different statutory-construction question, not an exclusion from contractual allowance for a particular subject. He would not answer it, assume all postpetition work is covered, set an amount or award fees; remand for independent, properly available defenses and proof.
+- **Kennedy.** Joins vacatur and remand. *Security Mortgage* and *Raleigh* protect underlying substantive rights subject to specific federal displacement. His *BFP* join cautions against replacing the legal setting of a transaction with a judge-created standard. His *Howard Delivery* dissent distinguishes eligibility under a particular bankruptcy section from satisfaction of its remaining conditions. A uniform federal regime and concern for unsecured distributions support attention to statutory limitations, but they do not mark fees for bankruptcy-related litigation as a distinct class of unenforceable promises. He reserves § 506(b)'s reach beyond an oversecured claim, the meaning of the agreements, applicable defenses and proof of amount. No rule fixing priority, reasonableness or immediate payment receives his join.
+- **Souter.** Joins the subject-matter holding, vacatur and limited remand. His *Lamie* join applies the enacted recipient categories for compensation from an estate; his *Howard Delivery* dissent tests an asserted priority against its own words and leaves conditions and amount for remand. The same care distinguishes this unsecured contract claim under § 502 from professional compensation or priority. The opposing structural argument draws on the express treatment of oversecured fees in § 506(b). It does not sustain the precise circuit distinction between advice about the contract and litigation about bankruptcy, and the broader question should not be answered first here. *Raleigh* supplies the ordinary survival principle; he would require proof of contractual coverage and enforceability plus consideration of applicable Code defenses before distribution could follow.
+- **Thomas.** Joins the full agreed rule and remedy. His opinion in *In re Cohen* looked to the debt actually created by applicable law, including a fee award, while his *Archer* dissent looked to whether the parties had extinguished an obligation. Here the enforceable terms likewise matter. His *Rake* opinion respects the specified treatment of oversecured claims. That statute may support a properly presented independent objection to unsecured postpetition fees, but it does not classify the fee by the subject litigated. He would vacate the decision resting solely on that classification, without resolving the negative inference, scope of the agreement, any other defense or amount. No equitable entitlement, fee priority or categorical allowance of every unsecured fee is his ground.
+- **Ginsburg.** Joins vacatur and remand. *Raleigh* and *Security Mortgage* preserve the applicable nonbankruptcy obligation unless displaced. Excluding charges for briefing the Code while admitting charges for briefing the contract lacks an enacted basis and can split work undertaken to protect the same asserted contractual interest. Her Court's *Howard Delivery* treatment of a claim to priority required actual satisfaction of Congress's preference rather than an addition for policy reasons. The claim here seeks ordinary allowance. Equal distribution and the possible special treatment of oversecured claims warrant careful application of the Code, but neither justifies *Fobian*'s separate rule. She reserves the § 506(b) contention, other available statutory objections, whether the agreement covers the work, state-law limits and the amount. She would not award compensation or place the surety ahead of other creditors.
+- **Breyer.** Joins the statutory holding, vacatur and remand. His *Raleigh* opinion preserved the tax claim's prebankruptcy burden absent Code displacement. His *NextWave* dissent considered consequences for the statutory structure, and his *Lamie* join accepted an express compensation limit. A rule limiting depletion of an estate may have practical force, but neither the statutory text nor that objective explains allowance turning on whether counsel argued state law or the Bankruptcy Code. A properly presented objection resting on § 506(b)'s oversecurity condition might turn on different structural considerations. He would leave it open alongside the agreement’s meaning, actual fee liability, reasonable amount and independent defenses. Rejection of one absolute bar is the complete appellate relief available on this record.
+- **Roberts.** Joins vacatur, the categorical-rule holding and the limited remand. Under *Security Mortgage* and *Raleigh*, Congress can alter the consequences of a state-law agreement, but *Fobian* identifies no statutory provision making a lawyer's subject matter a ground for disallowance. The availability of expressly enumerated fees to an oversecured creditor presents the strongest statutory alternative, but could bar the entire type of unsecured claim, without reference to the subject of particular work. The grant and decision below do not require adoption or rejection of that different rule. As in his *MedImmune* join, distinct questions about the actual contract may remain after reversal of a threshold ruling. He would preserve the parties' properly available defenses, applicability of § 506(b), proof and amount and would grant no priority, fees or directive to pay.
+
+### Historical reconciliation
+
+Certiorari, No. 05-1429, argued January 16, 2007 and decided March 20, 2007. Historically Alito wrote for a unanimous Court, vacating and remanding, 549 U.S. 443, 447–456. All eight Associates sitting here appeared on that historical Court, Roberts then as Chief. Alito's historical authorship is no assignment here. There was no separate writing.
+
+Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts join the complete narrow statutory ground, vacatur and remand, including the limits on the grant. A proof of claim is deemed allowed unless a party in interest objects. Upon objection, § 502(b) directs allowance except to the extent an applicable statutory ground disallows it. Under § 502(b)(1), unenforceability under the agreement or applicable law ordinarily remains a defense, except that contingency or lack of maturity alone does not establish unenforceability. The American Rule supplies the fee default; an enforceable contract may assign fees. *Raleigh*, *Butner* and *Security Mortgage* supply the underlying-obligation starting point. No Code provision makes litigating federal bankruptcy issues a disallowance ground. The earlier circuit authorities on which *Fobian* relied denied fees under applicable state law. Section 502(b)(4) actually limits fees of an insider or attorney of the debtor to the reasonable value of services. The fees claimed here are those of the creditor's counsel.
+
+At oral argument PG&E conceded that *Fobian* drew an erroneous distinction between federal and state-law litigation. Its proposed ground for affirmance would deny all unsecured contractual postpetition fee claims regardless of the nature of the work. PG&E argued that § 506(b) expressly authorizes interest and reasonable fees, costs or charges provided by agreement or state statute to the extent an allowed secured claim is oversecured and thereby excludes unsecured creditors. It also relied on the Code's structure and purpose and pre-Code bankruptcy practice. The arguments were neither raised nor addressed below, were absent from the brief in opposition, and were not fairly included in the question asking about the circuit conflict over *Fobian*. PG&E identified no exceptional reason to reach them. The proposed § 506(b) rule would reach state-law litigation that even *Fobian* would permit. No Associate votes to adopt it or to reject it on the merits. The stipulation permitted Travelers to assert its claim subject to objection. It did not establish PG&E's liability for the fees.
+
+The separate objections that the work was unnecessary to preserve Travelers' rights or unauthorized by the agreement were not addressed below, included in the opposition to certiorari, or encompassed by the question presented. See 549 U.S. at 455 n.5, 456. Remand allows further proceedings on any objections properly available there, including actual contractual coverage, applicable law and allowable amount. It does not revive a forfeited objection, establish priority, or require payment. The reasonableness requirement for an oversecured claim under § 506(b) does not itself supply a holding on the unsecured claim.
+
+| Associate | Basis for full join and retained limit |
+|---|---|
+| Stevens | His *Dewsnup* and *Raleigh* commitments preserve underlying rights in the absence of displacement. His *Rash* and *Taylor* dissents allow attention to distributional effects and statutory objections. They do not supply a litigation-subject exception or justify deciding the unpresented § 506(b) question. |
+| Scalia | His *Patterson* concurrence and *Key Tronic* distinguish the right created by the agreement from the default fee rule. Sections 101(5) and 502(b) supply no subject-matter limitation. Reserve distinctly statutory and contractual objections. |
+| Kennedy | His *BFP* join and *Howard Delivery* dissent direct attention to the right created and the conditions of the particular Code provision. That supports rejection of *Fobian* without determining § 506(b), priority, amount or payment. |
+| Souter | His *Lamie* and *Howard Delivery* positions distinguish compensation, priority and ordinary allowance. Section 506(b) poses an analytically different question and he joins its reservation. |
+| Thomas | His *In re Cohen* opinion and *Archer* dissent examine what debt applicable law and the contract have actually created. His *Rake* opinion respects express treatment of oversecured claims. Neither resolves the broader statutory objection to unsecured fees. |
+| Ginsburg | Her *Howard Delivery* opinion requires an enacted basis for a particular priority. The underlying right belongs in the ordinary allowance inquiry, with agreement scope, defenses and the meaning of § 506(b) left open. |
+| Breyer | His *Raleigh* opinion preserves underlying law absent displacement. His *NextWave* dissent and *Lamie* join allow genuine structural objections, but the distributional concern fails to distinguish counsel's work by legal subject. He reserves the broader question. |
+| Roberts | *Security Mortgage* and *Raleigh* place the focus on the agreement subject to the Code. Section 506(b) could pose an issue affecting an entire category of creditors. Neither the decision below nor the grant calls for its resolution, and his *MedImmune* join supports leaving distinct contractual issues open. |
+
+The unchanged stipulation, statutory text and limits of the grant support the historical result and the operative scope of every Associate's join. No material departure or unresolved discrepancy remains for these commitments.
+
+## Sources and validation
+
+Research cutoff 2007-03-20. 11 U.S.C. §§ 101(5)(A), 502(a), 502(b)(1), (4), 506(b). Sup. Ct. R. 14.1(a). 167 F. App’x 593 (9th Cir. 2006). *In re Fobian*, 951 F.2d 1149. *Butner v. United States*, 440 U.S. 48. *Security Mortgage Co. v. Powers*, 278 U.S. 149. *Raleigh v. Illinois Department of Revenue*, 530 U.S. 15. The dated event fixes the addition to current law. Participation, assignment, joins, judgment, remedy and the five public law-and-remedy blocks have been checked against the governing grounds.
+
+## Public Projection
+
+## Event
+
+**Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co.** · 05-1429; 549 U.S. 443 (2007). Argued January 16, 2007. Decided March 20, 2007. On certiorari to the Ninth Circuit, the question is whether a creditor’s contractual attorney’s fees can be disallowed solely because the work concerned federal bankruptcy law. Travelers issued surety bonds for PG&E under prepetition indemnity agreements. During PG&E’s Chapter 11 case, Travelers incurred fees protecting its asserted rights under the proposed plan and disclosure statement. A court-approved stipulation permitted Travelers to claim the fees subject to objection. The Ninth Circuit sustained the contested disallowance under *In re Fobian*.
+
+## Participation
+
+All nine participated at argument and at decision: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+## Public Action
+
+The Court vacates the Ninth Circuit’s judgment and remands for further proceedings on the disputed portion of the unsecured claim.
+
+## Judgment & Remedy
+
+**Judgment.** Vacated and remanded, 9–0. The disallowed portion of Travelers’ claim returns for consideration under the Bankruptcy Code and the governing agreements.
+
+**Supporting.** Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts. **Opposing.** None.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Roberts | All nine join the complete opinion, the rejection of Fobian, the scope of the grant and the limited remand. |
+
+## Holdings
+
+The signed opinion of the Court speaks for all nine Justices.
+
+**The subject counsel litigated does not disqualify the fee claim.** When a creditor claims fees under a prepetition contract for work performed after filing, § 502(b) does not permit disallowance solely because counsel litigated federal bankruptcy issues. The obligation must be enforceable under the agreement and applicable nonbankruptcy law, subject to any independent ground for disallowance supplied by the Code. Under § 502(a), a filed proof of claim is deemed allowed unless a party in interest objects. On objection, § 502(b) calls for determination and allowance of the claim except to the extent an enacted ground disallows it. Section 502(b)(1) preserves defenses based on the agreement or applicable law. A right to payment is not disallowed under that paragraph merely because it is contingent or unmatured. The ordinary rule that each side bears its own lawyer’s fees permits enforceable agreements assigning those costs. *Butner* and *Security Mortgage* direct attention to the rights created under applicable law, including a contractual promise to pay fees. *Raleigh* preserves the substantive incidents of an underlying claim unless federal bankruptcy law changes them. Congress expressly limited claims for services rendered by an insider or an attorney of the debtor to their reasonable value in § 502(b)(4). Travelers seeks fees of its own counsel. Congress supplied no parallel exclusion for work on bankruptcy issues. The circuit decisions *Fobian* invoked turned on whether the fee demands met state-law requirements. Their results cannot supply a new federal exception for counsel’s work on a plan or disclosure statement.
+
+**PG&E’s alternative objection raises a different legal question.** Section 506(b) expressly allows interest and reasonable contractual fees, costs or charges to the extent the collateral securing an allowed claim is worth more than the claim. PG&E relies on that express protection for oversecured creditors. PG&E conceded at argument that *Fobian* drew the wrong distinction. It argued instead that § 506(b), the Code’s distribution scheme and pre-Code practice exclude all unsecured contractual claims for postpetition fees. That proposition would apply even when counsel litigated state law. The grant concerned the legal subject of counsel’s work. The broader unsecured-creditor objection was neither raised nor addressed below, was omitted from the opposition to certiorari and falls outside the question granted. No exceptional circumstance justifies deciding it here. PG&E’s additional contentions that the work was unnecessary to protect Travelers’ rights or outside the indemnities were likewise unaddressed below and outside the grant. The stipulation preserved an opportunity to seek allowance subject to objection. The lower courts must determine what the agreements and applicable law permit and address any independent Code objection properly available there.
+
+## Precedent Treatment
+
+- *In re Fobian* is rejected. Its circuit rule cannot disallow contractual fees solely because the issue litigated arose under federal bankruptcy law.
+- *Butner v. United States* preserves the applicable nonbankruptcy definition of rights in the absence of federal displacement. The same starting point governs the asserted entitlement here.
+- *Security Mortgage Co. v. Powers* recognizes the enforceability in bankruptcy of an otherwise valid contractual fee obligation subject to the governing bankruptcy law.
+- *Raleigh v. Illinois Department of Revenue* preserves the substantive incidents of the underlying claim absent a contrary Code rule. Its treatment of a state-law burden of persuasion supports looking to the underlying fee obligation here.
+
+## Law After Decision
+
+Courts must test a creditor’s contractual entitlement and available statutory objections under § 502 even where counsel litigated exclusively federal bankruptcy issues. Whether § 506(b) independently excludes contractual postpetition fees on an unsecured claim remains open in this Court. A lower court faced with a properly preserved objection on that ground applies governing circuit law.
+
+## Separate Writings
+
+No separate writing.
+
+## Procedure After Action
+
+The lower courts must determine whether the indemnities cover the work Travelers performed on the plan and disclosure statement, whether the asserted obligation is enforceable under applicable law, which independent objections remain available, and the amount established. Allowance of any resulting amount determines Travelers’ participation in the estate’s distribution.
+
+## Source Notes
+
+11 U.S.C. §§ 101(5)(A), 502(a), 502(b)(1), (4), 506(b). Sup. Ct. R. 14.1(a). 167 F. App’x 593 (9th Cir. 2006). *In re Fobian*, 951 F.2d 1149. *Butner v. United States*, 440 U.S. 48. *Security Mortgage Co. v. Powers*, 278 U.S. 149. *Raleigh v. Illinois Department of Revenue*, 530 U.S. 15.
