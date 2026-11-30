@@ -1,7 +1,7 @@
 **Case and dockets:** Day v. McDonough, No. 04-1324.
 **Event and date:** Merits, 2006-04-25, October Term 2005.
 **Result:** Affirmed, 5–4. Stevens, Kennedy, Souter, Ginsburg and Roberts sustain dismissal. Scalia, Thomas and Breyer would reverse and remand. Stone-Zsela would vacate and remand.
-**Version / lineage:** Original decision of April 25, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

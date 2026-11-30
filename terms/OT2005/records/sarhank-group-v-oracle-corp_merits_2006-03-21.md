@@ -1,7 +1,7 @@
 **Case and dockets:** Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below).
 **Event and date:** Plenary merits decision on written submission, 2006-03-21, October Term 2005.
 **Result:** Affirmed, 9–0. Federal jurisdiction sustained. The amended judgment confirming the Egyptian award against Oracle remains vacated. Remand for independent findings on whether Oracle is bound and for a new enforcement decision.
-**Version / lineage:** Original decision of March 21, 2006. Supersedes none.
+**Version / lineage:** Original decision.
 
 ## Event, channel and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Northern Insurance Co. of New York v. Chatham County, No. 04-1618.
 **Event and date:** Merits, 2006-04-25, October Term 2005.
 **Result:** Reversed and remanded, 9–0. The County’s immunity judgment is set aside and the insurer’s maritime claim returns for adjudication.
-**Version / lineage:** Original decision of April 25, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

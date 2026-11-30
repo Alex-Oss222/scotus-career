@@ -1,7 +1,7 @@
 **Case and dockets:** Rice v. Collins. No. 04-52, 546 U.S. 333.
 **Event and date:** October Term 2005, plenary merits decision, 2006-01-18.
 **Result:** Reversed and remanded, 9–0. On this record §2254(d)(2) bars relief on the preserved racial-strike claim.
-**Version / lineage:** Original decision record.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -11,9 +11,9 @@ Batson, Hernandez, J.E.B. and Franklyn govern the trial inquiry. Miller-El v. Dr
 
 Plenary merits review on certiorari. All nine participated at argument and decision. Participating roster: Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer. Six constitute a quorum. Five votes carry a disposition and five joins establish majority reasoning. Research cutoff: 2006-01-18. The controlling law is that effective before this decision. Same-date opinions are independent. The record facts and proceedings below come from the authorities identified in Source Notes. The present judgment, opinion assignments and joins are determined for this Court.
 
-## Chief Justice’s approved position and final joins
+## Chief Justice’s position and final joins
 
-The November 24, 2026 approved revision permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the full opinion and reversal, including comparison and cumulative review, the statutory reservation, the separate treatment of the gender statement as credibility evidence and the remand to deny this claim without disturbing the conviction on that ground. Every presented component is expressly addressed, so no standing fallback was used.
+Section II permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the full opinion and reversal, including comparison and cumulative review, the statutory reservation, the separate treatment of the gender statement as credibility evidence and the remand to deny this claim without disturbing the conviction on that ground. Every presented component is expressly addressed, so no standing fallback was used.
 
 * **Stone's Controlled Judgment or Disposition:** Reverse the Ninth Circuit’s grant of relief on the preserved racial-strike claim.
 * **Stone's Remedy and Remand Position:** Remand to deny relief on that claim, leaving any genuinely separate preserved claims to their lawful procedural disposition.

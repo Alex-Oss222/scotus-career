@@ -1,7 +1,7 @@
 **Case and dockets:** Burlington Northern & Santa Fe Railway Co. v. White, No. 05-259.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Affirm the judgment for White on both retaliation claims, 9–0.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Clark v. Arizona, No. 05-5966.
 **Event and date:** Merits, 2006-06-29, October Term 2005.
 **Result:** Uphold the insanity statute, 9–0; vacate the conviction-sustaining appellate judgment on the evidence issue and remand, 6–3.
-**Version / lineage:** Original decision of 2006-06-29.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Alaska v. United States, No. 128, Original, 546 U.S. 413.
 **Event and date:** Final decree in the original action, 2006-01-23. Submitted on the papers without a new oral argument.
 **Result:** Master's report received and ordered filed; joint motion granted; four-part final decree entered; Special Master discharged. The decree announces no tally or individual lineup.
-**Version / lineage:** Canonical decree for the January 23 event, implementing the June 6, 2005 merits decision on the joint December submission. Frozen chunk 2 neutral packet, preflight and reconciled part C, matter 29, and approved Section II.
+**Version / lineage:** Original decision.
 
 ### Original jurisdiction, chronology and legal record
 

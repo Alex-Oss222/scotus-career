@@ -1,7 +1,7 @@
 **Case and dockets:** Fernandez-Vargas v. Gonzales, No. 04-1376.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Affirmed, 8–1. Section 1231(a)(5) governs this reinstatement and bars the later marriage-based adjustment request.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

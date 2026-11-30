@@ -1,7 +1,7 @@
 **Case and dockets:** Salinas v. United States, No. 05-8400.
 **Event and date:** Merits, reasoned summary disposition on submission, 2006-04-24, October Term 2005.
 **Result:** Vacated as to the affected affirmance of the prison sentence and remanded to the Fifth Circuit, 9–0. Both convictions and the independently modified supervised-release condition stand.
-**Version / lineage:** Original decision of April 24, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

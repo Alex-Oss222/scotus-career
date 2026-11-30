@@ -1,7 +1,7 @@
 **Case and dockets:** Hamdan v. Rumsfeld, No. 05-184.
 **Event and date:** Merits, 2006-06-29, October Term 2005.
 **Result:** Reverse and remand to prohibit trial before this commission, 6–2. Five also hold the charged conspiracy unauthorized and the undisclosed-evidence rule unlawful. Roberts took no part.
-**Version / lineage:** Original decision of 2006-06-29.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Gonzales v. Oregon. No. 04-623, 546 U.S. 243.
 **Event and date:** October Term 2005, plenary merits decision, 2006-01-17.
 **Result:** Affirmed, 7–2. The November 2001 directive is set aside.
-**Version / lineage:** Original decision record.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -11,9 +11,9 @@ Mead, Brand X and Auer require the identification of a delegated choice at the s
 
 Plenary merits review on certiorari. All nine participated at argument and decision. Participating roster: Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer. Six constitute a quorum. Five votes carry a disposition and five joins establish majority reasoning. Research cutoff: 2006-01-17. The controlling law is that effective before this decision. Same-date opinions are independent. The record facts and proceedings below come from the authorities identified in Source Notes. The present judgment, opinion assignments and joins are determined for this Court.
 
-## Chief Justice’s approved position and final joins
+## Chief Justice’s position and final joins
 
-The November 24, 2026 approved revision permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the Court in full, including independent statutory and regulatory construction, persuasive review, directive-specific relief and the preservation of valid prescribing, scheduling, diversion and registration law. Every presented component is expressly addressed, so no standing fallback was used.
+Section II permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the Court in full, including independent statutory and regulatory construction, persuasive review, directive-specific relief and the preservation of valid prescribing, scheduling, diversion and registration law. Every presented component is expressly addressed, so no standing fallback was used.
 
 * **Stone's Controlled Judgment or Disposition:** Affirm the judgment setting aside the challenged interpretive rule.
 * **Stone's Remedy and Remand Position:** Prevent enforcement founded on that unauthorized categorical directive while preserving proceedings based on independently applicable lawful requirements.

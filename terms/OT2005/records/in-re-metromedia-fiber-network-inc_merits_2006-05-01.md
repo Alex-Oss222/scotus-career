@@ -1,7 +1,7 @@
 **Case and dockets:** In re Metromedia Fiber Network, Inc., Second Circuit No. 04-2112-BK, 416 F.3d 136.
 **Event and date:** Plenary merits decision on written submission, 2006-05-01, October Term 2005.
 **Result:** Unanimous partial vacatur of the release-related affirmance and remand for correction of the continuing compulsory bars. The warrant-subordination judgment stands.
-**Version / lineage:** Original decision of May 1, 2006. No earlier Record superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

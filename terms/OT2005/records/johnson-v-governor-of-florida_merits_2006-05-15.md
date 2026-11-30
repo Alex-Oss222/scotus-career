@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. Governor of Florida, Eleventh Circuit No. 02-14469, 405 F.3d 1214 (judgment below).
 **Event and date:** Merits, 2006-05-15, October Term 2005.
 **Result:** Categorical statutory exclusion reversed and summary judgment on the Voting Rights Act claim vacated, 6–3. Equal-protection summary judgment vacated, 5–4. Both claims remanded.
-**Version / lineage:** Original merits Record on review of the final en banc judgment.
+**Version / lineage:** Original decision.
 
 ## Case, participation and entering law
 

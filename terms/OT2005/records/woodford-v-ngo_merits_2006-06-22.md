@@ -1,7 +1,7 @@
 **Case and dockets:** Woodford v. Ngo, No. 05-416.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Reverse and remand, 5–4, for application of the ordinary proper-exhaustion rule.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

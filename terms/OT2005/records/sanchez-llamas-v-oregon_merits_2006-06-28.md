@@ -1,7 +1,7 @@
 **Case and dockets:** Sanchez-Llamas v. Oregon, Nos. 04-10566 and 05-51.
 **Event and date:** Merits, 2006-06-28, October Term 2005.
 **Result:** Affirm Oregon, 6–3, and Virginia, 5–4. Five expressly recognize individual invocation; nine reject automatic exclusion.
-**Version / lineage:** Original decision of 2006-06-28.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

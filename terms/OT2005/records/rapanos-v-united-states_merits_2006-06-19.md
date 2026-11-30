@@ -1,7 +1,7 @@
 **Case and dockets:** Rapanos v. United States, No. 04-1034, and Carabell v. United States Army Corps of Engineers, No. 04-1384.
 **Event and date:** Merits, 2006-06-19, October Term 2005.
 **Result:** Affirm both Sixth Circuit judgments, 9–0; the independent-construction explanation has six votes.
-**Version / lineage:** Original decision of 2006-06-19.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

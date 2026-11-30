@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Betancourt, review of 422 F.3d 240 (5th Cir. 2005), No. 03-41590 below.
 **Event and date:** Merits, 2006-06-12, October Term 2005.
 **Result:** Statutory forfeiture coverage affirmed, 9–0; punitive classification and governing standard adopted, 9–0; constitutional amount judgment vacated and remanded, 7–2.
-**Version / lineage:** Original decision of 2006-06-12.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

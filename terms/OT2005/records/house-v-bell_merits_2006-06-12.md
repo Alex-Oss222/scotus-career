@@ -1,7 +1,7 @@
 **Case and dockets:** House v. Bell, No. 04-8990.
 **Event and date:** Merits, 2006-06-12, October Term 2005.
 **Result:** Reversed as to the procedural gateway, 6–2; an immediate freestanding innocence writ denied, 8–0. Remanded.
-**Version / lineage:** Original decision of 2006-06-12.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

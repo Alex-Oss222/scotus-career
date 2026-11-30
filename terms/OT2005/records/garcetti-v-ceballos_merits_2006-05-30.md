@@ -1,7 +1,7 @@
 **Case and dockets:** Garcetti v. Ceballos, No. 04-473, on review of 361 F.3d 1168.
 **Event and date:** Merits, 2006-05-30, October Term 2005. Argued October 12, 2005, reargued March 21, 2006.
 **Result:** Affirm the Ninth Circuit's rejection of the official-duty ground for summary judgment and remand the memorandum retaliation claim, 5–4.
-**Version / lineage:** Original merits Record.
+**Version / lineage:** Original decision.
 
 ## Case, chronology, and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Howard Delivery Service, Inc. v. Zurich American Insurance Co., No. 05-128.
 **Event and date:** Merits, 2006-06-15, October Term 2005.
 **Result:** Reverse and remand; employee-benefit priority denied, 7–2.
-**Version / lineage:** Original decision of 2006-06-15.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

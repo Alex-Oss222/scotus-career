@@ -1,7 +1,7 @@
 **Case and dockets:** Ayotte v. Planned Parenthood of Northern New England. No. 04-1144, 546 U.S. 320.
 **Event and date:** October Term 2005, plenary merits decision, 2006-01-18.
 **Result:** Affirmed in part, vacated in part and remanded. Necessary-health ruling affirmed and continuous protection ordered, 7–2. Unsupported permanent foreclosure of all lawful applications vacated and remanded, 9–0.
-**Version / lineage:** Original decision record.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -11,9 +11,9 @@ Section 1983 permits prospective constitutional relief against responsible offic
 
 Plenary merits review on certiorari. All nine participated at argument and decision. Participating roster: Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer. Six constitute a quorum. Five votes carry a disposition and five joins establish majority reasoning. Research cutoff: 2006-01-18. The controlling law is that effective before this decision. Same-date opinions are independent. The record facts and proceedings below come from the authorities identified in Source Notes. The present judgment, opinion assignments and joins are determined for this Court.
 
-## Chief Justice’s approved position and final joins
+## Chief Justice’s position and final joins
 
-The November 24, 2026 approved revision permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief supports all four parts. He affirms the health predicate and requires the full existing injunction until an equally protective replacement; he would preserve whole-law relief if effective, independently workable, legislatively permitted partial relief is unavailable. Confidentiality must be adjudicated if material after severability. Every presented component is expressly addressed, so no standing fallback was used.
+Section II permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief supports all four parts. He affirms the health predicate and requires the full existing injunction until an equally protective replacement; he would preserve whole-law relief if effective, independently workable, legislatively permitted partial relief is unavailable. Confidentiality must be adjudicated if material after severability. Every presented component is expressly addressed, so no standing fallback was used.
 
 * **Stone's Controlled Judgment or Disposition:** Affirm the established constitutional protection against dangerous emergency delay; vacate only the unresolved scope determination and remand for lawful, effective severability analysis.
 * **Stone's Remedy and Remand Position:** Maintain the existing injunction pending an equally protective replacement. If a lawful partial injunction is possible, specify emergency coverage and dependent sanctions and decide surviving confidentiality claims. Otherwise preserve whole-law relief.

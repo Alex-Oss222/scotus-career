@@ -1,7 +1,7 @@
 **Case and dockets:** S. D. Warren Co. v. Maine Board of Environmental Protection, No. 04-1527.
 **Event and date:** Merits, 2006-05-15, October Term 2005.
 **Result:** Maine Supreme Judicial Court affirmed, 9–0. The releases from all five hydroelectric facilities require state certification.
-**Version / lineage:** Original decision of May 15, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

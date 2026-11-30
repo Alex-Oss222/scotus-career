@@ -1,7 +1,7 @@
 **Case and dockets:** Zedner v. United States, No. 05-5992.
 **Event and date:** Merits, 2006-06-05, October Term 2005.
 **Result:** Reversed and remanded for dismissal of the indictment, 9–0. The district court must decide whether dismissal is with or without prejudice.
-**Version / lineage:** Original decision of June 5, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Warner-Lambert Co. v. United States, Federal Circuit No. 04-1489, 407 F.3d 1207.
 **Event and date:** Plenary merits decision on written submission, 2006-04-17.
 **Result:** Affirmed, 8–1. These sugar-free Certs Powerful Mints enter duty-free under HTSUS 3306.90.00. All nine agree on the scope and order of the two statutory headings. Justice Scalia would restore the counterclaim judgment under 2106.90.99.
-**Version / lineage:** Original OT2005 Decision Record for inventory 51. The November 24, 2026 approved position entered final assembly after the corrected, isolated April 17 reconciliation. No earlier adjudication superseded.
+**Version / lineage:** Original decision.
 
 ### Form, eligibility and exact joins before assignment
 
@@ -39,7 +39,7 @@ Under *United States v. Mead Corp.*, binding interpretive force requires that Co
 
 Customers bought Powerful Mints for the breath care advertised, and the trial findings establish what the formulation delivered. The mints stimulate saliva that dissolves odor-producing material and carries it and bacteria from the mouth, a cleansing action the Government's expert acknowledged. The copper gluconate neutralizes odor-producing sulfur compounds, the partially hydrogenated cottonseed oil absorbs them, and the flavor masks odor. The Government's commercial reading gives real weight to the way these tablets are sold and eaten, but too little to the buyers' purpose and the combination of physical and chemical functions that serves it. The tariff draws no line between a rinse and an edible preparation on the basis of retail placement or form. Once 3306 describes these goods, the 2106 examples cannot assign them to the residual heading. The settled facts permit final classification here.
 
-### Approved position and final compatibility
+### Chief Justice’s position and final compatibility
 
 The Chief's supplement expressly supports the scope and ordering of the headings, actual persuasive assessment under *Mead*, classification of these imports under 3306.90.00 and ordinary implementation at the actual entries. Nothing in the supplement depends on the absence of a product-specific heading 2106 explanation. It requires independent evaluation of what Customs actually said. The final opinion recognizes Customs' explanation for sugar-free Powerful Mints and identifies the functions it failed to account for adequately. Its precise scope also preserves the Chief's conditions that the holding governs the established goods and that the trade proceedings implement any duty adjustment or refund according to the entries. The Chief joins Parts I and II and the judgment in full, writes no separate opinion, and relies on no fallback. Only nonmaterial wording discretion was used.
 

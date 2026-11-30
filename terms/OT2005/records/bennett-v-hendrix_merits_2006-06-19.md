@@ -1,7 +1,7 @@
 **Case and dockets:** Bennett v. Hendrix, 423 F.3d 1247 (11th Cir. 2005).
 **Event and date:** Merits, 2006-06-19, October Term 2005.
 **Result:** Affirmed and remanded, 9–0. Denial of individual qualified immunity stands on the supported plaintiff-favorable facts.
-**Version / lineage:** Original decision of 2006-06-19.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

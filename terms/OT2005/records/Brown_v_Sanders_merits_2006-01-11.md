@@ -1,7 +1,7 @@
 **Case and dockets:** Brown v. Sanders, No. 04-980, 546 U.S. 212.
 **Event and date:** Plenary merits decision, OT2005, 2006-01-11; argued 2005-10-11.
 **Result:** Affirmed as to conditional relief from the death sentence and remanded for a confined, enforceable conditional writ, 5–4. Convictions and surviving eligibility findings stand.
-**Version / lineage:** First merits Record in No. 04-980; no earlier merits Record superseded.
+**Version / lineage:** Original decision.
 
 ### Stage, parties, chronology and governing law
 

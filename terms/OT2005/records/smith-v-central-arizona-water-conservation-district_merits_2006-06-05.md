@@ -1,7 +1,7 @@
 **Case and dockets:** Smith v. Central Arizona Water Conservation District, Ninth Circuit No. 03-16962, District of Arizona No. CV-03-00505-EHC, October Term 2005.
 **Event and date:** Merits on submission, 2006-06-05.
 **Result:** Ninth Circuit affirmed, 9–0, as to retained jurisdiction, federal law and dismissal of both asserted project-contract beneficiary claims.
-**Version / lineage:** Original decision of June 5, 2006. Supersedes no earlier decision of this Court in this case.
+**Version / lineage:** Original decision.
 
 ## Case, chronology, reach and restrictions
 

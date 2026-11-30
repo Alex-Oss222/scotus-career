@@ -1,7 +1,7 @@
 **Case and dockets:** Kehoe v. Fidelity Federal Bank & Trust, on review of 421 F.3d 1209 (11th Cir. 2005), district No. 03-80593-CV-DTKH.
 **Event and date:** Merits, 2006-06-15, October Term 2005.
 **Result:** Affirm and remand on all three statutory questions, 9–0.
-**Version / lineage:** Original decision of 2006-06-15.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

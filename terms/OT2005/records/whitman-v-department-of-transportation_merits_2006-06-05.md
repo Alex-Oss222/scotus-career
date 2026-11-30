@@ -1,7 +1,7 @@
 **Case and dockets:** Whitman v. Department of Transportation, No. 04-1131, 382 F.3d 938 (judgment below).
 **Event and date:** Merits, 2006-06-05, October Term 2005. Argued December 5, 2005.
 **Result:** Vacate the Ninth Circuit's judgment and remand Whitman's as-applied statutory and constitutional claims, 8–0.
-**Version / lineage:** Original merits Record.
+**Version / lineage:** Original decision.
 
 ## Case, participation, and law entering decision
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Kansas v. Marsh, No. 04-1170.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Reach the conclusive federal issue, 8–1; affirm invalidation of the mandatory death-at-equipoise command, 5–4. Independent new trial intact.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** eBay Inc. v. MercExchange, L.L.C., No. 05-130.
 **Event and date:** Merits, 2006-05-15, October Term 2005.
 **Result:** Vacated and remanded on the permanent-injunction question, 9–0. The district court must exercise equitable discretion on the evidence. Adjudicated infringement and surviving monetary relief stand.
-**Version / lineage:** Original decision of May 15, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

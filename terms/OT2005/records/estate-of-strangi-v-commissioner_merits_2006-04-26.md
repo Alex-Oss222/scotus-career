@@ -1,7 +1,7 @@
 **Case and dockets:** Estate of Strangi v. Commissioner, Fifth Circuit No. 03-60992, 417 F.3d 468.
 **Event and date:** Merits on written submission, 2006-04-26, October Term 2005.
 **Result:** Affirmed, 9–0. All nine sustain inclusion under §2036(a)(1) and the resulting deficiency. Six join the objective nontax-purpose requirement for the asserted family sale.
-**Version / lineage:** Original decision of April 26, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision, entering law and scope
 

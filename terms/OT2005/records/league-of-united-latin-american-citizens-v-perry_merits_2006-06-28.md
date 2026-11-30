@@ -1,7 +1,7 @@
 **Case and dockets:** League of United Latin American Citizens v. Perry, Nos. 05-204, 05-254, 05-276 and 05-439.
 **Event and date:** Merits, 2006-06-28, October Term 2005.
 **Result:** Statewide challenges rejected, 9–0. District 23 §2 liability and a local cure, 6–1–2; local partisan rejection set aside, 5–4, without directed partisan liability. District 23 intent disposition vacated and reserved, 6–3; District 25 design ruling affirmed, 6–3; District 24 judgment affirmed, 5–4.
-**Version / lineage:** Original decision of 2006-06-28.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

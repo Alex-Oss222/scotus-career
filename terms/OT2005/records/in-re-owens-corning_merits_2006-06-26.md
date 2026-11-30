@@ -1,7 +1,7 @@
 **Case and dockets:** In re Owens Corning, Third Circuit No. 04-4080 below.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Affirm the appellate jurisdiction and reversal of consolidation, 9–0.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** O’Connor v. Washburn University, Tenth Circuit No. 04-3103 below.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Affirm both components, 9–0: prospective claims dismissed as moot with the trial judgment on them vacated; judgment for defendants on the live nominal-damages claim.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

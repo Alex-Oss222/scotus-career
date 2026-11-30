@@ -1,7 +1,7 @@
 **Case and dockets:** Arizona v. California, No. 8, Original.
 **Event and date:** Consolidated decree on joint written motion, 2006-03-27.
 **Result:** Fort Yuma settlements approved and consolidated Colorado River decree entered. The Special Master is discharged and original jurisdiction retained. The decree announces no individual votes or tally.
-**Version / lineage:** Original decree.
+**Version / lineage:** Original decision.
 
 ## Event and participation
 

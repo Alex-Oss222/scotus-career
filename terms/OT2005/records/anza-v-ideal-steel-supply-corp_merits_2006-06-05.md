@@ -1,7 +1,7 @@
 **Case and dockets:** Anza v. Ideal Steel Supply Corp., No. 04-433, October Term 2005.
 **Event and date:** Merits after argument, 2006-06-05.
 **Result:** Second Circuit reversed as to the §1962(c) pricing claim, 6–3 (two would affirm, one would vacate); vacated as to the §1962(a) investment claim, 8–1; remanded.
-**Version / lineage:** Original decision of June 5, 2006. Supersedes no earlier decision of this Court in this case.
+**Version / lineage:** Original decision.
 
 ## Case, record and law entering
 

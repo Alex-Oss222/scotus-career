@@ -1,7 +1,7 @@
 **Case and dockets:** Hosty v. Carter, Seventh Circuit No. 01-4155, 412 F.3d 731 (judgment below).
 **Event and date:** Merits, 2006-05-22, October Term 2005.
 **Result:** Vacate and remand the personal damages claim against Carter, 7–2. All nine agree that the students' supported account establishes a First Amendment violation.
-**Version / lineage:** Original merits Record on the scheduled review of the en banc judgment.
+**Version / lineage:** Original decision.
 
 ## Case, participation and entering law
 

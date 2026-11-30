@@ -1,7 +1,7 @@
 **Case and dockets:** Arkansas Department of Health and Human Services v. Ahlborn, No. 04-1506.
 **Event and date:** Merits, 2006-05-01, October Term 2005.
 **Result:** Affirmed, 9–0. Arkansas may recover $35,581.47 from the settlement and must release its lien on the excess.
-**Version / lineage:** Original decision of May 1, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision, chronology and entering law
 

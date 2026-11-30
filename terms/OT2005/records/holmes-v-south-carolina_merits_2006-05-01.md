@@ -1,7 +1,7 @@
 **Case and dockets:** Holmes v. South Carolina, No. 04-1327.
 **Event and date:** Merits, 2006-05-01, October Term 2005.
 **Result:** Vacated and remanded, 9–0. The state court must reconsider the defense proffer under valid evidentiary rules and order a new trial if an established constitutional exclusion cannot be shown harmless beyond a reasonable doubt.
-**Version / lineage:** Original decision of May 1, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision, chronology and entering law
 

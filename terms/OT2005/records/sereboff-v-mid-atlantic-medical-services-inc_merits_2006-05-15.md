@@ -1,7 +1,7 @@
 **Case and dockets:** Sereboff v. Mid Atlantic Medical Services, Inc., No. 05-260.
 **Event and date:** Merits, 2006-05-15, October Term 2005.
 **Result:** Affirmed in relevant part, 9–0. The plan may collect its net reimbursement share from the preserved settlement proceeds.
-**Version / lineage:** Original decision of May 15, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

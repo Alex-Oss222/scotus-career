@@ -1,7 +1,7 @@
 **Case and dockets:** Seegars v. Gonzales, No. 05-365, D.C. Circuit Nos. 04-5016 and 04-5081.
 **Event and date:** Merits on written submission, 2006-04-24, October Term 2005.
 **Result:** Both injury rulings reversed and remanded, 8–0. Justice Roberts took no part.
-**Version / lineage:** Original decision of April 24, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision, date and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Gonzalez-Lopez, No. 05-352.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Affirm vacatur of conviction and remand permitting retrial, 6–3.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

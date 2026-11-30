@@ -1,7 +1,7 @@
 **Case and dockets:** Davis v. Washington, No. 05-5224, and Hammon v. Indiana, No. 05-5705.
 **Event and date:** Merits, 2006-06-19, October Term 2005.
 **Result:** Affirm Davis, 9–0. Reverse Hammon and remand, 8–1.
-**Version / lineage:** Original decision of 2006-06-19.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

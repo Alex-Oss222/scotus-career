@@ -1,7 +1,7 @@
 **Case and dockets:** Washington v. Recuenco, No. 05-83.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Set aside categorical federal ruling and remand, 8–1. Seven join full actual-verdict review, all nine reject invariably structural classification, and no Justice finds this omission harmless.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

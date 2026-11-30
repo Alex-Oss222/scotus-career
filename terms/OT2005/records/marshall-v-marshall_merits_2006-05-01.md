@@ -1,7 +1,7 @@
 **Case and dockets:** Marshall v. Marshall, No. 04-1544.
 **Event and date:** Plenary merits decision, 2006-05-01, October Term 2005.
 **Result:** Unanimous reversal of the Ninth Circuit’s jurisdictional dismissal. The personal tort counterclaim returns for consideration of the remaining preserved issues.
-**Version / lineage:** Original decision of May 1, 2006. No earlier Record superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

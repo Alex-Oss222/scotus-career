@@ -1,7 +1,7 @@
 **Case and dockets:** Samson v. California, No. 04-9728.
 **Event and date:** Merits, 2006-06-19, October Term 2005.
 **Result:** California judgment reversed and remanded for application of the exclusion rule to the conviction, 5–4.
-**Version / lineage:** Original decision of 2006-06-19.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Wisconsin Right to Life, Inc. v. Federal Election Commission, No. 04-1581, 546 U.S. 410.
 **Event and date:** Merits on direct appeal from the three-judge District Court for the District of Columbia, 2006-01-23. Argued January 17, 2006.
 **Result:** Dismissal with prejudice vacated and the case remanded expeditiously, 9–0. Six direct the district court to adjudicate each advertisement in the first instance; three would decide the speech claims here.
-**Version / lineage:** Canonical decision for the January 23 event, based on the frozen chunk 2 neutral packet, preflight supplement and reconciled part C, matter 28, and the approved Section II.
+**Version / lineage:** Original decision.
 
 ### Posture, chronology and record
 

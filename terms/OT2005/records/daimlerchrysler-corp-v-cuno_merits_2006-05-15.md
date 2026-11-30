@@ -1,7 +1,7 @@
 **Case and dockets:** DaimlerChrysler Corp. v. Cuno, No. 04-1704, and Wilkins v. Cuno, No. 04-1724, consolidated.
 **Event and date:** Merits, 2006-05-15, October Term 2005.
 **Result:** Vacated in part and remanded in both dockets, 9–0. The removed state-credit challenge returns to Ohio court. The municipal-exemption judgment stands.
-**Version / lineage:** Original decision of May 15, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

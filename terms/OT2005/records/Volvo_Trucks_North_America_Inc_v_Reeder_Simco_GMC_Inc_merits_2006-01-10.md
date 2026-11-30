@@ -1,7 +1,7 @@
 **Case and dockets:** Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc., No. 04-905, 546 U.S. 164.
 **Event and date:** Plenary merits decision, OT2005, 2006-01-10; argued 2005-10-31.
 **Result:** Reversed and remanded as to the federal award, 7–2. The independent Arkansas franchise judgment stands.
-**Version / lineage:** Initial merits Record in No. 04-905; no earlier merits Record superseded.
+**Version / lineage:** Original decision.
 
 ### Stage, chronology, and law entering decision
 
@@ -21,7 +21,7 @@ Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer reverse th
 
 Counted leads before assignment: Stone-Zsela 1, Stevens 1, O'Connor 1, Scalia 1, Kennedy 2, Souter 2, Thomas 1, Ginsburg 2, Breyer 1. Last counted lead: United States v. Georgia, No. 04-1203, and Goodman v. Georgia, No. 04-1236, consolidated, 546 U.S. 151 (2006-01-10). Eligible authors: O'Connor, Scalia, Kennedy, Souter, Ginsburg, Breyer. Balance pool: O'Connor, Scalia, Kennedy, Souter, Ginsburg, Breyer. Stone-Zsela assigns the opinion to Breyer. His treatment of the bidding evidence explains how a manufacturer might impair access to invitations and why the two proved contests and unrelated purchases did not demonstrate that effect here. He joins both the evidentiary holding and the additional account of competition across brands.
 
-### Approval, joins and historical reconciliation
+### Joins and historical reconciliation
 
 The November 24, 2026 approved matter 17 supplement directs a sufficiency decision on the federal claim and the separation of any state-law relief in the accounting. Stone treats competition proved across a real market as sufficient despite customer-specific orders; he expressly rejects a legal immunity for competitive bidding. His element-specific use of Brooke Group and Spectrum Sports supports Part I. The additional interbrand-policy construction of Part II and its reservation about the special-order two-purchaser structure are not part of his approved rationale; he states the operative boundary he would adopt separately. This respects his prescribed proof rule and limited discretion. He independently covers preservation and accounting of the state award. No component uses a fallback.
 

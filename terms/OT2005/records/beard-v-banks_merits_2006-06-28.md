@@ -1,7 +1,7 @@
 **Case and dockets:** Beard v. Banks, No. 04-1739.
 **Event and date:** Merits, 2006-06-28, October Term 2005.
 **Result:** Reverse on publications, 6–3, and photographs, 5–4. Deny both class cross-motions, 8–1. Restore the Secretary’s judgment.
-**Version / lineage:** Original decision of 2006-06-28.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

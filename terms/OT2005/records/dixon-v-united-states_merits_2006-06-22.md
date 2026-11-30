@@ -1,7 +1,7 @@
 **Case and dockets:** Dixon v. United States, No. 05-7053.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Affirmed, 6–3. The preponderance instruction on the separate duress excuse applies to the one receipt and eight false-statement convictions.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

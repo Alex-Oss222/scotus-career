@@ -1,7 +1,7 @@
 **Case and dockets:** Central Virginia Community College v. Katz, No. 04-885, 546 U.S. 356.
 **Event and date:** Merits on certiorari to the Sixth Circuit, 2006-01-23. Argued October 31, 2005.
 **Result:** Denial of all four state institutions' immunity motions affirmed, 6–3. Five Justices adopt the Article I enforcement ground.
-**Version / lineage:** Canonical decision for the January 23 event, based on the frozen chunk 2 neutral packet and preflight, reconciled part C, matter 26, and the approved Section II.
+**Version / lineage:** Original decision.
 
 ### Posture, sources and chronology
 

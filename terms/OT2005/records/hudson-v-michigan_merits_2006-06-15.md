@@ -1,7 +1,7 @@
 **Case and dockets:** Hudson v. Michigan, No. 04-1360.
 **Event and date:** Merits, 2006-06-15, October Term 2005.
 **Result:** Michigan Court of Appeals reversed and case remanded for suppression and resulting criminal proceedings, 5–4.
-**Version / lineage:** Original decision of 2006-06-15.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

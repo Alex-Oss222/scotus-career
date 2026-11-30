@@ -1,7 +1,7 @@
 **Case and dockets:** Detainee Treatment Act of 2005, Pub. L. 109-163, § 1405(e)–(h). No judicial docket.
 **Event and date:** Enactment, 2006-01-06.
 **Result:** Effective statutory amendment to 28 U.S.C. § 2241 and provisions for D.C. Circuit review of final combatant-status and military-commission decisions.
-**Version / lineage:** Original Admitted Source Record for the January 6, 2006 enactment. Calendar insertion before the June 22, 2006 cursor.
+**Version / lineage:** Original source admission.
 
 ## Source, authority and effective date
 

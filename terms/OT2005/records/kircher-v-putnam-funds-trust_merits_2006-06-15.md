@@ -1,7 +1,7 @@
 **Case and dockets:** Kircher v. Putnam Funds Trust, No. 05-409.
 **Event and date:** Merits, 2006-06-15, October Term 2005.
 **Result:** Seventh Circuit judgment vacated and remanded with instructions to dismiss the appeals, 9–0. Eight Justices join the SLUSA construction; all nine join the state-forum ground and mandate.
-**Version / lineage:** Original decision of 2006-06-15.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

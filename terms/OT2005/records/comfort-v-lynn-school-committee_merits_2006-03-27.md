@@ -1,7 +1,7 @@
 **Case and dockets:** Comfort v. Lynn School Committee, First Circuit No. 03-2415, 418 F.3d 1.
 **Event and date:** Plenary merits decision on written submission, 2006-03-27.
 **Result:** Affirmed, 5–4. The judgment denying relief from Lynn's voluntary transfer system stands. Six Justices join the educational-objective holding. Five join the holding sustaining the actual restriction.
-**Version / lineage:** Original Decision Record for OT2005 inventory 49. The approved position of November 24, 2026 enters at assembly after the freeze of the eight Associates' reconciled commitments.
+**Version / lineage:** Original decision.
 
 ### Posture, chronology and authority
 

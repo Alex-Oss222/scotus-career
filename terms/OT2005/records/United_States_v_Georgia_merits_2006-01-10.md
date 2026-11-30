@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Georgia, No. 04-1203, and Goodman v. Georgia, No. 04-1236, consolidated, 546 U.S. 151.
 **Event and date:** Plenary merits decision, OT2005, 2006-01-10; argued 2005-11-09.
 **Result:** In both dockets, reversed as to the immunity bar for overlapping violations; categorical disposal of residual applications vacated and cause remanded, 9–0, by one mandate.
-**Version / lineage:** First decision of these consolidated petitions; no earlier merits Record superseded.
+**Version / lineage:** Original decision.
 
 ### Posture, participation, and governing law
 

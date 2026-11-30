@@ -318,19 +318,27 @@ Travelers’ locally stored files fall within the cargo inspection power. The Go
 
 ### Detainee Treatment Act of 2005, Pub. L. 109-148, § 1005(e)–(h). No judicial docket. · 2005-12-30
 
+Congress enacted and the President approved section 1005. Subsection (e)(1) amends the federal habeas statute. Subject to the exception for review provided in section 1005, its text withdraws jurisdiction over habeas applications by or for aliens detained by the Department of Defense at Guantánamo. It separately addresses other actions against the United States or its agents concerning any aspect of such detention when the alien is in military custody or the D.C. Circuit has determined under the prescribed procedure that the alien was properly detained as an enemy combatant.
+
 Subsection (e)(2) gives the D.C. Circuit exclusive review of a final Combatant Status Review Tribunal decision that an alien is properly detained as an enemy combatant. Review is limited to claims brought by or for an alien held by the Department of Defense at Guantánamo when review is requested and for whom a tribunal has been conducted under the Secretary's applicable procedures. The court may examine consistency with those standards and procedures, including the preponderance requirement and the rebuttable presumption for government evidence, and whether use of those standards and procedures complies with applicable federal constitutional and statutory law. Its jurisdiction under this paragraph ends upon release from Department of Defense custody.
 
 Subsection (e)(3) gives the D.C. Circuit exclusive review of a final decision under Military Commission Order No. 1 of August 31, 2005, or a successor order. The appeal must be brought by or for an alien who was in Department of Defense custody at Guantánamo when the commission proceedings occurred and for whom a final decision was rendered. Review is as of right in a capital case or after a sentence of at least ten years' imprisonment, and discretionary otherwise. The court may examine compliance with the military order's standards and procedures and whether use of those standards and procedures complies with applicable federal constitutional and statutory law. The Secretary of Defense is the named respondent in any appeal under subsection (e).
 
 Subsection (f) disclaims the conferral of constitutional rights by this section on an alien detained as an enemy combatant outside the United States. For this section, subsection (g) adopts the geographic definition of the United States in § 101(a)(38) of the Immigration and Nationality Act and expressly excludes the naval station at Guantánamo.
+
+The section took effect on December 30, 2005. Subsection (h)(2) expressly applies (e)(2) and (e)(3) to claims governed by those paragraphs that are pending on or after enactment. It does not name (e)(1). The enactment determines no individual petition.
 
 ### Detainee Treatment Act of 2005, Pub. L. 109-163, § 1405(e)–(h). No judicial docket. · 2006-01-06
 
+Congress enacted and the President approved section 1405. Subsection (e)(1) amends the federal habeas statute. Subject to the exception for review provided in section 1405, its text withdraws jurisdiction over habeas applications by or for aliens detained by the Department of Defense at Guantánamo. It separately addresses other actions against the United States or its agents concerning any aspect of such detention when the alien is in military custody or the D.C. Circuit has determined under the prescribed procedure that the alien was properly detained as an enemy combatant.
+
 Subsection (e)(2) gives the D.C. Circuit exclusive review of a final Combatant Status Review Tribunal decision that an alien is properly detained as an enemy combatant. Review is limited to claims brought by or for an alien held by the Department of Defense at Guantánamo when review is requested and for whom a tribunal has been conducted under the Secretary's applicable procedures. The court may examine consistency with those standards and procedures, including the preponderance requirement and the rebuttable presumption for government evidence, and whether use of those standards and procedures complies with applicable federal constitutional and statutory law. Its jurisdiction under this paragraph ends upon release from Department of Defense custody.
 
 Subsection (e)(3) gives the D.C. Circuit exclusive review of a final decision under Military Commission Order No. 1 of August 31, 2005, or a successor order. The appeal must be brought by or for an alien who was in Department of Defense custody at Guantánamo when the commission proceedings occurred and for whom a final decision was rendered. Review is as of right in a capital case or after a sentence of at least ten years' imprisonment, and discretionary otherwise. The court may examine compliance with the military order's standards and procedures and whether use of those standards and procedures complies with applicable federal constitutional and statutory law. The Secretary of Defense is the named respondent in any appeal under subsection (e).
 
 Subsection (f) disclaims the conferral of constitutional rights by this section on an alien detained as an enemy combatant outside the United States. For this section, subsection (g) adopts the geographic definition of the United States in § 101(a)(38) of the Immigration and Nationality Act and expressly excludes the naval station at Guantánamo.
+
+The section took effect on January 6, 2006. Subsection (h)(2) expressly applies (e)(2) and (e)(3) to claims governed by those paragraphs that are pending on or after enactment. It does not name (e)(1). The enactment determines no individual petition.
 
 ### Evans v. Chavis, No. 04-721, 546 U.S. 189. · 2006-01-10
 
@@ -2579,7 +2587,7 @@ Since October 7, 1991, the Circuit Justice refers a listed application for inter
 
 The Alaska implementation matter reached its final decree on January 23. The Court acted on the Fort Yuma settlement and consolidated decree on March 27. The other three original actions remain open outside the 106 scheduled events. [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up)
 
-| Original action | Stage carried from OT2004 | OT2005 calendar |
+| Original action | Stage at OT2005 close | OT2005 calendar |
 |---|---|---|
 | *Alaska v. United States*, No. 128, Original | Final decree entered. Jurisdiction retained for implementation. | Row 29 completed January 23, 2006. |
 | *Arizona v. California*, No. 8, Original | Fort Yuma settlements approved and consolidated Colorado River decree entered. The Special Master is discharged and original jurisdiction retained. The decree announces no individual votes or tally. | Row 48 completed March 27, 2006. See the [decree Record](../records/arizona-v-california_decree_2006-03-27.md). |

@@ -1,7 +1,7 @@
 **Case and dockets:** Wachovia Bank, N.A. v. Schmidt. No. 04-1186, 546 U.S. 303.
 **Event and date:** October Term 2005, plenary merits decision, 2006-01-17.
 **Result:** Reversed and remanded, 8–0. Justice Thomas took no part.
-**Version / lineage:** Original decision record.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 
@@ -11,9 +11,9 @@ The FAA petition requires a source of federal jurisdiction independent of 9 U.S.
 
 Plenary merits review on certiorari. Eight participated at argument and decision. Justice Thomas took no part at either stage. No reason was publicly given. Participating roster: Stone-Zsela, Stevens, O’Connor, Scalia, Kennedy, Souter, Ginsburg, Breyer. Six constitute a quorum. Five votes carry a disposition and five joins establish majority reasoning. Research cutoff: 2006-01-17. The controlling law is that effective before this decision. Same-date opinions are independent. The record facts and proceedings below come from the authorities identified in Source Notes. The present judgment, opinion assignments and joins are determined for this Court.
 
-## Chief Justice’s approved position and final joins
+## Chief Justice’s position and final joins
 
-The November 24, 2026 approved revision permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the main-office and branch holdings, preserves the separate-headquarters question and returns the preserved arbitration appeal after confirmation of the other jurisdictional predicates. Every presented component is expressly addressed, so no standing fallback was used.
+Section II permits nonmaterial wording changes. The fixed judgment, remedy, legal rules, burdens and conditions govern. The Chief joins the main-office and branch holdings, preserves the separate-headquarters question and returns the preserved arbitration appeal after confirmation of the other jurisdictional predicates. Every presented component is expressly addressed, so no standing fallback was used.
 
 * **Stone's Controlled Judgment or Disposition:** Reverse the Fourth Circuit’s jurisdictional dismissal based on South Carolina branches.
 * **Stone's Remedy and Remand Position:** Remand for the appellate court to address the preserved arbitration appeal after confirming the remaining jurisdictional predicates.

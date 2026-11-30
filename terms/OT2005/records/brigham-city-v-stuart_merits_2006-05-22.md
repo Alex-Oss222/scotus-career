@@ -1,7 +1,7 @@
 **Case and dockets:** Brigham City v. Stuart, No. 05-502.
 **Event and date:** Merits, 2006-05-22, October Term 2005.
 **Result:** Reversed and remanded, 9–0. The observed fight justified the initial entry. The federal suppression ground falls.
-**Version / lineage:** Original decision of May 22, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

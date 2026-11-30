@@ -1,7 +1,7 @@
 **Case and dockets:** Hartman v. Moore, No. 04-1495.
 **Event and date:** Plenary merits decision, 2006-04-26, October Term 2005.
 **Result:** The D.C. Circuit’s judgment rejecting a categorical probable-cause defense is affirmed, 5–3. The case returns for further proceedings.
-**Version / lineage:** Original decision of April 26, 2006. No earlier Record superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

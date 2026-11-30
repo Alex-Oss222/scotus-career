@@ -1,7 +1,7 @@
 **Case and dockets:** Laboratory Corp. of America Holdings v. Metabolite Laboratories, Inc., No. 04-607.
 **Event and date:** Merits, 2006-06-22, October Term 2005.
 **Result:** Federal Circuit judgment affirmed by an equally divided Court. Unsigned; Roberts took no part.
-**Version / lineage:** Original decision of 2006-06-22.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

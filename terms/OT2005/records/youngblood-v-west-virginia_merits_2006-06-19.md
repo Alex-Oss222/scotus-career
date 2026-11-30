@@ -1,7 +1,7 @@
 **Case and dockets:** Youngblood v. West Virginia, No. 05-6997.
 **Event and date:** Merits, 2006-06-19, October Term 2005.
 **Result:** State judgment vacated and remanded for adjudication of the preserved disclosure claim, 9–0.
-**Version / lineage:** Original decision of 2006-06-19.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

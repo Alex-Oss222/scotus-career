@@ -1,7 +1,7 @@
 **Case and dockets:** Mohawk Industries, Inc. v. Williams, No. 05-465, October Term 2005.
 **Event and date:** Merits after argument, 2006-06-05.
 **Result:** Federal enterprise-sufficiency ruling affirmed, 9–0, on petition question one; remanded for further proceedings.
-**Version / lineage:** Original decision of June 5, 2006. Supersedes no earlier decision of this Court in this case.
+**Version / lineage:** Original decision.
 
 ## Case, record and governing law
 

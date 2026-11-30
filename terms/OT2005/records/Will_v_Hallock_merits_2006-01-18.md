@@ -1,7 +1,7 @@
 **Case and dockets:** Will v. Hallock, No. 04-1332, 546 U.S. 345.
 **Event and date:** Merits on certiorari to the Second Circuit, 2006-01-18. Argued November 28, 2005.
 **Result:** Vacated and remanded with instructions to dismiss the interlocutory appeal, 9–0.
-**Version / lineage:** Canonical decision for the January 18 event, based on the frozen chunk 2 neutral packet, preflight supplement and reconciled part C, matter 25, and the approved Section II.
+**Version / lineage:** Original decision.
 
 ### Posture and record
 

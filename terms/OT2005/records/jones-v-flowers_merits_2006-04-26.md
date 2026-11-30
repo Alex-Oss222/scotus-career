@@ -1,7 +1,7 @@
 **Case and dockets:** Jones v. Flowers, No. 04-1477.
 **Event and date:** Plenary merits decision, 2006-04-26, October Term 2005.
 **Result:** Arkansas Supreme Court reversed, 6–2, and case remanded for effective relief from a tax sale conducted after both direct notices came back unclaimed.
-**Version / lineage:** Original decision of April 26, 2006. No earlier Record superseded.
+**Version / lineage:** Original decision.
 
 ## Decision kernel
 

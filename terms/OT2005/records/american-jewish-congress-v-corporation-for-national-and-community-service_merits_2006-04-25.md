@@ -1,7 +1,7 @@
 **Case and dockets:** American Jewish Congress v. Corporation for National and Community Service, D.C. Circuit, 399 F.3d 351.
 **Event and date:** Merits on written submission, 2006-04-25, October Term 2005.
 **Result:** Affirmed as to the participant awards and sponsor payments, 8–0 on each. Justice Roberts took no part.
-**Version / lineage:** Original decision of April 25, 2006.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

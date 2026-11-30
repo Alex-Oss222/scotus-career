@@ -1,7 +1,7 @@
 **Case and dockets:** Randall v. Sorrell, Nos. 04-1528, 04-1530 and 04-1697.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Compulsory candidate spending ceilings invalid, 9–0; integrated candidate-contribution limits invalid, 6–3. Second Circuit reversed on those components and the cases remanded.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

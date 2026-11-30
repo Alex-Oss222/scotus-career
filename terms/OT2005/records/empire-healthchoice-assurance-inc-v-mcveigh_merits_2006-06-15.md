@@ -1,7 +1,7 @@
 **Case and dockets:** Empire HealthChoice Assurance, Inc. v. McVeigh, No. 05-200.
 **Event and date:** Merits, 2006-06-15, October Term 2005.
 **Result:** Affirm dismissal for lack of federal subject-matter jurisdiction, 6–3.
-**Version / lineage:** Original decision of 2006-06-15.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

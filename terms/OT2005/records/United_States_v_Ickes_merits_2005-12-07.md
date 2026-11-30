@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Ickes, review of 393 F.3d 501 (4th Cir. 2005).
 **Event and date:** Plenary merits decision, OT2005, 2005-12-07.
 **Result:** Affirmed, 9–0. The preserved suppression claim fails and the conviction stands.
-**Version / lineage:** First decision on this Court’s review of the Fourth Circuit judgment; no earlier merits Record superseded.
+**Version / lineage:** Original decision.
 
 ### Event, participation, and entering law
 

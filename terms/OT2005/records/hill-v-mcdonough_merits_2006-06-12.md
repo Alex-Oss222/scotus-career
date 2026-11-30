@@ -1,7 +1,7 @@
 **Case and dockets:** Hill v. McDonough, No. 05-8794.
 **Event and date:** Merits, 2006-06-12, October Term 2005.
 **Result:** Reversed and remanded, 9–0; the personal §1983 action is reinstated.
-**Version / lineage:** Original decision of 2006-06-12.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Arlington Central School District Board of Education v. Murphy, No. 05-18.
 **Event and date:** Merits, 2006-06-26, October Term 2005.
 **Result:** Reversed as to expert compensation and remanded, 6–3. The tuition judgment stands.
-**Version / lineage:** Original decision of 2006-06-26.
+**Version / lineage:** Original decision.
 
 ### Decision and entering law
 

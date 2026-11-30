@@ -1,7 +1,7 @@
 **Case and dockets:** Georgia v. Randolph, No. 04-1067.
 **Event and date:** Plenary merits decision, 2006-03-22.
 **Result:** Affirmed, 6–2. The present resident’s express refusal defeats reliance on his wife’s permission alone for this evidentiary search against him. Suppression stands.
-**Version / lineage:** Original decision of March 22, 2006. Supersedes no earlier Record.
+**Version / lineage:** Original decision.
 
 ## Form and governing propositions before assignment
 
