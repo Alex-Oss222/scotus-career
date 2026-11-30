@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Labor and Employment
 
@@ -646,6 +646,34 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 - Fort Halifax Packing Co. v. Coyne, 482 U.S. 1: preserves independent minimum labor standards and does not authorize this penalty for protected bargaining.
 
 **Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for source-authorized relief against the official-capacity policy. Monetary-relief and Eleventh Amendment constraints remain distinct. No employer wage penalty, personal damages or automatic reinstatement of a money award is ordered; willfulness, the effect of backpay and other penalty defenses remain unresolved.
+
+### Protective gear and the continuous workday
+
+#### IBP, Inc. v. Alvarez, 546 U.S. 21
+
+**Docket or dockets:** Nos. 03-1238 and 04-66.
+**Decided:** November 8, 2005.
+**Companion or consolidated matters:** Tum v. Barber Foods, Inc., No. 04-66, was consolidated with Alvarez, No. 03-1238. One opinion resolves both dockets.
+
+##### Whether walks between an integral gear change and the production floor fall within the compensable workday
+
+**Holding:** Putting on or removing protective gear that is integral and indispensable to production is itself a principal activity. The Portal-to-Portal Act, 29 U.S.C. §254(a), excludes the travel and preliminary or concluding activities it describes only outside the first and last principal activities. The Fair Labor Standards Act therefore covers travel to production after the initial gear change and back before final removal.
+
+**Proposition-level authority:** Stevens’s opinion for a unanimous Court on both dockets.
+
+**Treatment of earlier authority:** Steiner v. Mitchell establishes that integral and indispensable work is a principal activity. Mitchell v. King Packing Co. applies that principle to knife sharpening for production. Congress limited Anderson v. Mt. Clemens Pottery Co. as to travel before work, while preserving continuous-workday coverage between principal activities.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment compensating the Alvarez employees for their walking time is affirmed. The First Circuit’s exclusion of those walks at Barber Foods is reversed.
+
+##### Whether waiting to obtain the first piece of gear or to remove gear at day’s end is compensable in Tum
+
+**Holding:** The queue for final removal of integral gear is inside the workday. Ordinary waiting to obtain the first piece before donning begins is preliminary. Prework waiting can itself be work if employees are required to report at a specified time and place for principal work, do so ready and willing, and then must wait for reasons beyond their control. Under §254(b), an otherwise excluded interval is compensable to the extent an express provision of an applicable written or unwritten contract covers it, or an applicable practice or custom at the establishment covers it consistently with the governing contract.
+
+**Proposition-level authority:** Stevens’s opinion for a unanimous Court on both dockets.
+
+**Material application:** The Barber employees established neither required early reporting nor a compensating contract or practice. The jury found only the time spent putting on and removing gear negligible. Its finding did not measure the intervening walks or the queue before removal.
+
+**Operative remedy or transition:** In Tum, the First Circuit is affirmed on the initial queue and reversed on the final queue and intervening walks. The lower court must measure those intervals and the complete compensable period for the rotating, setup, meatroom, and shipping and receiving employees, resolve preserved negligible-time objections and determine compensation. The maintenance and sanitation workers withdrew their separate claims from the appeal.
 
 ### Railroad emotional-injury liability
 
@@ -1840,6 +1868,23 @@ The industry-affecting-commerce requirement and employer-agent language remain. 
 
 **Treatment of earlier authority:** Zafiro's distinction between nonreview and merits adjudication governs the promotion limit; Darden and Town & Country provide no automatic liability or remedial award from employee classification.
 
+#### Arbaugh v. Y & H Corp., 546 U.S. 500 — Title VII coverage
+
+**Docket or dockets:** No. 04-944.
+**Decided:** February 22, 2006.
+
+For the general rule distinguishing coverage from federal jurisdiction, see [Federal Courts](../HOLDINGS.md#when-a-statutory-coverage-condition-limits-federal-subject-matter-jurisdiction).
+
+##### Whether an employer may first contest Title VII’s fifteen-employee threshold after trial and judgment
+
+**Holding:** The plaintiff must prove covered-employer status when timely disputed. Title VII’s requirement of at least fifteen employees on each working day of at least twenty calendar weeks in the current or preceding calendar year is an element of the claim under 42 U.S.C. §2000e(b). Neither federal-question jurisdiction nor Title VII’s jurisdictional grant depends on that count. A defendant that first contests the count after trial and judgment forfeits the defense and cannot reopen the judgment under Civil Rule 12(h)(3).
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), all eight participating Justices.
+
+**Operative remedy or transition:** Reverse and remand to undo the jurisdictional vacatur and restore the adjudication of the federal and supplemental state claims, subject to independently preserved outstanding matters. The Court does not recount the drivers or owners.
+
+**Treatment of earlier authority:** *Walters* supplies the rule for counting actual employment relationships and reserved the jurisdictional question resolved here. *Zipes* distinguished a Title VII filing requirement from jurisdiction. *Young* likewise treated a substantive defense as compatible with jurisdiction over a substantial federal claim.
+
 ### Title VII retaliation after employment
 
 #### Robinson v. Shell Oil Co.
@@ -1858,6 +1903,31 @@ The industry-affecting-commerce requirement and employer-agent language remain. 
 **Operative remedy or transition:** The former-employee coverage dismissal is reversed and the retaliation claim returns for unresolved elements, defenses and relief. Discriminatory-discharge merits are not reopened, and no trial, hiring, reinstatement or recovery is ordered.
 
 **Treatment of earlier authority:** Walters's §701(b) daily-count rule still excludes separated workers on later days; it does not control §704(a)'s different temporal setting. Darden and Town & Country retain their distinct relationship and statutory-context inquiries.
+
+### Title VII retaliation and material adversity
+
+#### Burlington Northern & Santa Fe Railway Co. v. White, 548 U.S. 53
+
+**Docket or dockets:** No. 05-259.
+**Decided:** June 22, 2006.
+
+##### Which employer reprisals fall within Title VII’s protection for opposition and participation
+
+**Holding:** Section 704(a) protects an employee, former employee or applicant who opposes a practice Title VII makes unlawful, or charges, testifies, assists or participates in a Title VII investigation, hearing or proceeding. It reaches employer reprisals inside and outside the workplace, even without a change to employment terms. The plaintiff must prove the protected activity, materially adverse action and retaliatory causation by the ordinary civil standard.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Robinson v. Shell Oil Co.* includes former employees in the retaliation provision. Section 703(a)’s restrictions on employment discrimination do not confine §704(a). *Burlington Industries v. Ellerth* concerns supervisory authority and harassment, not the reach of the retaliation provision.
+
+##### What makes retaliation materially adverse and whether a reassignment or temporary loss of pay qualifies
+
+**Holding:** Employer action is materially adverse when it might well deter a reasonable worker in the employee’s circumstances from making or supporting a charge. Conditions affecting the practical burden matter. A worker’s persistence does not defeat the claim, unusual sensitivity does not make ordinary slights actionable, and the seriousness of the initial discrimination does not measure the harm from retaliation.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous.
+
+**Material application:** A jury could separately find material adversity in the transfer from preferred forklift work to harder, dirtier duties within the same job description and the 37-day suspension without pay or assurance of repayment. Restored wages did not erase hardship and distress during the suspension.
+
+**Operative remedy or transition:** Affirm the verdict on both acts. The jury found cause and used a more restrictive employment-terms instruction, so the railroad was not entitled to another trial. The $43,500 compensatory award, including $3,250 for medical expenses, stands. The railroad had already paid the lost wages.
 
 ### ERISA interference with prospective welfare benefits
 
@@ -2843,6 +2913,27 @@ No independent disclosure, benefits-reimbursement, contract, malpractice-preempt
 - **O'Connor v. Consolidated Coin Caterers Corp.:** Preserves the evidentiary significance of relative age without an under-forty replacement condition or a categorical result from workforce ages.
 
 For the whole-record Rule 50 standard, see Reeves v. Sanderson Plumbing Products, Inc., No. 99-536, June 12, 2000, under Federal Courts, judgment as a matter of law.
+
+#### Ash v. Tyson Foods, Inc., 546 U.S. 454
+
+**Docket or dockets:** No. 05-379.
+**Decided:** February 21, 2006.
+
+##### How must a court evaluate a decisionmaker’s potentially racial language when reviewing a discrimination verdict?
+
+**Holding:** On a claim of intentional race discrimination under Title VII or 42 U.S.C. §1981, a court must evaluate the decisionmaker’s language in context. The term “boy” can carry racial meaning without a racial modifier. Speaker, tone, inflection, local custom, historical usage and the circumstances of the remark bear on its meaning. On a Rule 50 motion, the court considers the full record and draws reasonable inferences for the verdict winner. Where the evidence reasonably supports competing interpretations, the jury may choose between them.
+
+**Proposition-level authority:** Unanimous per curiam opinion on both questions.
+
+##### What can a disparity in qualifications establish about the employer’s stated reason for a promotion decision?
+
+**Holding:** A sufficiently probative difference in qualifications may establish pretext by itself or contribute to that inference together with other evidence. The employee retains the ultimate burden of proving intentional discrimination by a preponderance. A reviewing court cannot require an extraordinary disparity or independent direct evidence before allowing the jury to consider comparative qualifications. The Court reserved a comprehensive rule for cases resting on qualifications alone.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Operative remedy or transition:** The Court vacated as to both plaintiffs without reinstating either verdict. For Ash the Eleventh Circuit must reconsider its judgment as a matter of law for Tyson and, if necessary, the alternative new-trial order. For Hithon it must assess whether either error affected its decision and the independent new-trial grounds concerning proof of punitive damages and the amount of compensation.
+
+**Treatment of earlier authority:** *Hicks* and *Reeves* permit an inference of discrimination from a prima facie case and disbelief of the employer’s explanation on the whole record. *Burdine* permits a choice among equally qualified applicants. *Patterson*’s recognition of comparative proof survives Congress’s separate expansion of §1981 coverage. Tyson renewed its Rule 50 motion, satisfying the preservation requirement in *Unitherm*.
 
 ### Labor arbitration and public policy
 

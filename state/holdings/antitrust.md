@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Antitrust
 
@@ -223,6 +223,41 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 - Cargill, 479 U.S. 104 — rival losses do not alone establish competitive harm.
 - Utah Pie, 386 U.S. 685 — circumstantial proof permitted, but necessary recovery inference absent here.
 
+### Purchaser competition and discriminatory concessions in competitive bidding
+
+#### Volvo Trucks North America, Inc. v. Reeder-Simco GMC, Inc., 546 U.S. 164 (2006)
+
+**Docket or dockets:** No. 04-905.
+**Decided:** January 10, 2006.
+
+##### What a dealer must prove to establish injury to purchaser competition under §2(a) of the Clayton Act
+
+**Holding:** A plaintiff must identify differently priced sales of commodities of like grade and quality to different purchasers, with at least one compared sale in interstate commerce, and show a reasonable possibility that the difference harmed competition between those purchasers. A substantial, sustained differential in a market where the purchasers compete may support that inference across customers. Diversion of sales or profits, or supported evidence that a pricing reputation affected invitations to bid, may also establish the competitive connection. Damages under §4 require causally related injury to the claimant’s own business or property.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by Stone-Zsela, O’Connor, Scalia, Kennedy, Souter and Ginsburg.
+
+**Treatment of earlier authority:** *FTC v. Morton Salt Co.* permits the inference from a sustained and substantial advantage. *Falls City Industries v. Vanco Beverage* requires competing purchasers in the relevant market. *FTC v. Sun Oil Co.* looks to actual rivalry and diverted business.
+
+##### Whether Reeder’s completed purchases and bid comparisons supported the federal damages verdict
+
+**Holding:** Reeder’s purchases for unrelated orders and comparisons of losing quotes with another dealer’s sales did not establish a sustained pricing disadvantage in actual competition between purchasers. An unsuccessful quotation is no purchase. Shared territory, lower profits and Volvo’s plan to reduce the dealer network could not supply the missing competitive connection.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by Stone-Zsela, O’Connor, Scalia, Kennedy, Souter and Ginsburg.
+
+**Material application:** In one direct contest Volvo equalized concessions and neither dealer won. In the other the customer chose its incumbent on equal bids and concessions. The later concession allowed the incumbent to honor its bid after a general price increase.
+
+**Operative remedy or transition:** The lower court must eliminate the federal damages and trebling and enter judgment on the completed trial record. The independent Arkansas franchise judgment stands.
+
+**Treatment of earlier authority:** *Brooke Group v. Brown & Williamson* and *Spectrum Sports v. McQuillan* distinguish a rival’s loss from the competitive harm the particular offense requires. The below-cost and recoupment conditions for predatory pricing do not govern this purchaser-level claim.
+
+##### What competition between manufacturers contributes to the construction of the purchaser-injury requirement
+
+**Holding:** Selective bid concessions may help a dealer win sales from competing manufacturers. Section 2(a) therefore requires comparable purchases and injury to competition between purchasers. It gives no right to equal margins or continued dealership, and imposes no additional requirement to prove market power or harm to competition between brands.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by O’Connor, Scalia, Kennedy, Souter and Ginsburg. This six-Justice reasoning supports the construction adopted in Part I.
+
+**Limits and questions not reached:** The Court assumed that §2(a) could reach the two matched contests and left open whether a single special-order contest in which only the winner purchases can meet the two-purchaser requirement.
+
 ### Insurance antitrust exemptions and foreign conduct
 
 #### Hartford Fire Insurance v. California, 509 U.S. 764 (1993)
@@ -324,6 +359,41 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Treatment of earlier authority:** Albrecht v. Herald Co., 390 U.S. 145, loses its per se rule for vertical maximum resale prices. Sylvania's vertical-distribution analysis and Business Electronics' distinction concerning genuine price agreements inform classification without deciding every restraint. Atlantic Richfield and Brunswick preserve the independent antitrust-injury requirement. Kodak and Brooke Group retain their own rules about evidence and competitive harm. Hubbard's divided reasoning supplies no general controlling precedent-reconsideration test.
 
+
+### Common pricing by an integrated joint venture
+
+#### Texaco Inc. v. Dagher, 547 U.S. 1
+
+**Docket or dockets:** Nos. 04-805 and 04-814.
+**Decided:** February 28, 2006.
+
+**Companion or consolidated matters:** Shell Oil Co. v. Dagher, No. 04-814, was decided in the same opinion.
+
+##### Whether an integrated venture’s common price for its own output is per se unlawful or requires an ancillary-restraints justification
+
+**Holding:** A lawful venture that pools the relevant production and selling operations and their risks and profits may set a common price for the goods it sells without committing per se horizontal price fixing under Sherman Act §1. The choice of price for those goods is an internal operating decision. Ancillary-restraints scrutiny concerns a distinct restraint on otherwise independent activity and does not require the owners to prove that uniform pricing was necessary.
+
+**Proposition-level authority:** Souter’s opinion, all eight participating Justices in both dockets.
+
+**Independent alternative holding:** Even if ancillary-restraints scrutiny applied, setting a price for the venture’s own goods is integral to selling them. The owners need not prove that this particular price or uniformity across brands was indispensable.
+
+**Proposition-level authority for alternative holding:** Souter, Stevens, Scalia, Kennedy, Thomas, Ginsburg and Breyer.
+
+**Material application:** Equilon produced and sold both brands of gasoline through its genuinely pooled western operations. Retaining separate brands or having the option to charge different prices did not make Texaco and Shell independent sellers of that gasoline.
+
+**Limits and questions not reached:** Neither the venture form nor regulatory approval immunizes a restraint on a parent’s independent business. Formation of the venture was unchallenged. The Court leaves open the claim of complete §1 immunity.
+
+**Treatment of earlier authority:** *State Oil* confines per se condemnation to established categories such as naked horizontal price fixing. *Broadcast Music* and *Copperweld* require attention to who actually produces, sells and makes independent economic decisions. *Microsoft* and *Eichorn* preserve scrutiny of restraints on independent activity even where genuine integration exists.
+
+##### Whether common pricing of an integrated venture’s two brands warrants abbreviated proof of competitive harm
+
+**Holding:** A quick-look §1 claim requires a competitive injury evident to an observer with basic economic understanding. Even taking the reported price increase as true, a single seller’s choice between one price and two for its pooled output does not by itself show the loss of competition between independent sellers. The dealers did not pursue a full effects-based claim.
+
+**Proposition-level authority:** Souter, Stevens, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Stone-Zsela joined the judgment on this claim in both dockets only.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgments are reversed in both dockets. Summary judgment for Texaco and Shell stands on the per se and quick-look theories.
+
+**Treatment of earlier authority:** *California Dental* requires fuller competitive evidence when harm cannot reliably be inferred from the nature and circumstances of the restraint.
 
 ### Coverage includes an association serving its members' commercial profit
 
@@ -631,3 +701,59 @@ For the utility-patent and contract holding of this April 19, 2005 decision, Fed
 **Material application:** The requested reproduction-license characterization is a substantial element-based defense. The court below nevertheless bypassed the acknowledged demand inquiry in favor of patent-scope immunity; that unresolved inquiry cannot be replaced by a conclusive appellate product-identity finding.
 
 **Operative remedy or transition:** The antitrust rejection is vacated, 6–3, for application of the independent elements to the preserved record. Renewed summary judgment remains available on an actual element failure. Any consequence for contract enforcement must rest on a proved violation or defense and its governing requirements; the remand itself establishes neither a tie nor antitrust damages or compulsory licensing.
+
+#### Illinois Tool Works Inc. v. Independent Ink, Inc., 547 U.S. 28
+
+**Docket or dockets:** No. 04-1329.
+**Decided:** March 1, 2006.
+
+##### Whether a patent or an exclusive supply requirement shifts the burden of proving tying-market power
+
+**Holding:** A Sherman Act §1 tying plaintiff must prove that the seller has enough power in the market for the tying product to force the purchase of a separate tied product. Owning a patent, even coupled with a requirement that customers buy all their supplies for the patented machine from its seller, neither establishes power nor shifts the burden. Ordinary direct or circumstantial proof is available without a fixed market-share threshold or prescribed study.
+
+**Proposition-level authority:** Souter’s opinion, all eight participating Justices.
+
+**Treatment of earlier authority:** *Monsanto v. McFarling*, Part II, already required actual power and excluded patent ownership alone as proof. *International Salt* still denies immunity for a condition on purchases of unpatented goods, but its patent-only inference cannot operate as automatic proof or a rebuttable presumption. *Loew’s* supplies no such patent inference. Its film judgment stands, and the Court reserves any copyright-specific inference. *Jefferson Parish* retains its economic-power and separate-purchase requirements, but its illustration presuming power from a patent is disapproved. The two *Fortner* decisions require actual economic leverage. *Kodak* permits evidence of real substitutes, information costs and switching barriers, including in an aftermarket. *Morton Salt* concerned a patent-misuse defense. The market-power qualification in 35 U.S.C. §271(d)(5) governs misuse, while §1 governs the antitrust claim.
+
+##### Whether use-based pricing or differential prices establish market power
+
+**Holding:** Metering use through supply purchases or charging different effective prices, alone or in combination with a patent, creates no presumption of market power. Price differences and their practical effects can support an inference when evidence ties them to buyers’ alternatives in the relevant market.
+
+**Proposition-level authority:** Souter, Stevens, Scalia, Kennedy, Thomas, Ginsburg and Breyer.
+
+##### Whether the actual-power requirement applies on pending review and whether the plaintiff may develop its proof
+
+**Holding:** The actual-power rule in *Monsanto* governs this pending case even though the Federal Circuit ruled before *Monsanto* was decided. Independent Ink’s reasonable reliance on the former presumption at summary judgment entitles it to a fair opportunity to prove power under the governing rule.
+
+**Proposition-level authority:** Souter’s opinion, all eight participating Justices.
+
+**Operative remedy or transition:** Vacate the Federal Circuit’s judgment on §1 and allow both sides to develop and contest market evidence. Ordinary rules of summary judgment and trial govern separate products shown by demand, conditioning, actual tying power, substantial tied commerce, and the injury and causation needed for the relief sought. Judgment on §2 stands.
+
+### Patent settlements and delayed generic competition
+
+#### Schering-Plough Corp. v. Federal Trade Commission, 402 F.3d 1056 (judgment below) — patent settlements
+
+**Docket or dockets:** Eleventh Circuit No. 04-10688, reported below at 402 F.3d 1056.
+**Decided:** March 6, 2006.
+
+For judicial review of the Commission’s factual findings, see [Administrative Law](../HOLDINGS.md#how-a-court-reviews-disputed-ftc-findings-when-the-commission-and-its-hearing-judge-disagree). For the permissible scope of its prospective order, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-prospective-ftc-restraints-may-be-enforced-after-review-of-the-two-settlement-findings).
+
+##### Whether value transferred in a patent settlement bought a real loss of generic competition
+
+**Holding:** Ordinary antitrust review applies to an agreement with a potential rival even if the entry restriction falls within the patent’s possible duration and product coverage. On an FTC Act §5 theory corresponding to Sherman Act §1, the Commission must prove that consideration induced the challenger to surrender a real opportunity for earlier competition and that the resulting restraint was unreasonable. The patent is presumed valid under 35 U.S.C. §282. The analysis weighs its actual scope and enforcement prospects, the risks of litigation, and the demonstrated benefits of settlement against the realistic alternatives of continued litigation, lawful entry or an earlier license.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
+
+**Limits and questions not reached:** The Commission need not retry the patent case, show that the generic certainly would have prevailed or identify a single but-for entry date. It must connect the consideration to a real competitive loss. Neither payment alone, the patent alone, nor the ordinary effects of generic competition establishes causation. A settlement saving costs or permitting licensed entry before expiration receives the weight the evidence warrants.
+
+**Treatment of earlier authority:** *CSU v. Xerox* and *Monsanto v. McFarling* distinguish lawful patent exclusion from an independently proved restraint. *Indiana Federation of Dentists* permits direct proof of competitive harm in place of an inference from market power. *California Dental* requires examination of plausible commercial explanations, and *State Oil* limits automatic condemnation. *Illinois Tool Works* concerns actual power in a tying market, *Dagher* the internal pricing of an integrated venture, and *Professional Real Estate Investors* the protection of nonsham litigation. None conclusively protects agreements between separate potential rivals. *Valley Drug* cannot govern to the extent it treats potential patent scope as conclusive.
+
+##### Whether the patent-scope error required renewed review of each settlement
+
+**Holding:** The Eleventh Circuit assessed both agreements on the mistaken premise that Schering was entitled to exclude each applicant until it proved invalidity or noninfringement. Because that premise affected the comparison with the competition otherwise possible, each violation finding requires renewed review on its own record.
+
+**Proposition-level authority:** Roberts’s Part III, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Scalia and Thomas joined the governing legal standards but would have affirmed as to both agreements.
+
+**Material application:** For Upsher, evaluate September 2001 licensed entry and the unconditional $60 million obligation alongside the genuine product rights Schering bought, contemporaneous niacin forecasts, valuation and negotiations. For ESI, distinguish $15 million for licenses, $5 million described as legal expenses and the additional $10 million actually paid upon FDA approval. Test that last contingency against mediation, infringement risk and the evidence concerning the January 2004 entry date.
+
+**Operative remedy or transition:** Vacate and remand on both agreements. Neither the alleged violations nor immediate reinstatement of the order was established by the Court’s judgment.

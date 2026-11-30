@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Criminal Procedure
 
@@ -213,6 +213,48 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - Chapman v. California, 386 U.S. 18, supplies the State's beyond-a-reasonable-doubt harmlessness burden for constitutional trial error, without an application finding here.
 - Williamson v. United States, 512 U.S. 594, preserves separate analysis of error and remedy; its assertion-specific evidentiary holding and different nonconstitutional harmlessness standard are not displaced.
 - White v. Illinois, 502 U.S. 346, retains its exception-specific confrontation rules; no new categorical testimonial definition or exception for an accusatory police confession is adopted.
+
+#### Davis v. Washington and Hammon v. Indiana, 547 U.S. 813
+
+**Docket or dockets:** Nos. 05-5224 and 05-5705.
+**Decided:** June 19, 2006.
+**Companion or consolidated matters:** Davis (No. 05-5224) concerns the Washington emergency call. Hammon (No. 05-5705) concerns the Indiana interview and affidavit.
+
+##### How to distinguish emergency assistance from substitute testimony within a single exchange
+
+**Holding:** A statement is testimonial if, judged objectively when made, its principal evidentiary character is to substitute for testimony in a criminal adjudication. Classify each material portion by its function in light of the danger, information needed, questions, events described and setting. An identification needed to respond to ongoing danger ordinarily serves immediate assistance. An officer’s deliberate questioning to establish completed criminal events ordinarily elicits testimonial evidence even without an oath, recording, formal interview or police station.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Crawford* governs testimonial statements offered for their truth and is applied to emergency calls and on-scene questioning. Within that category *Ohio v. Roberts* supplies no alternative based on reliability. Outside it, ordinary hearsay law and exception-specific constitutional restrictions, including those in *Lilly* and *Idaho v. Wright*, remain applicable.
+
+##### Whether the initial emergency identification in Davis was admissible
+
+**Holding:** The distressed caller’s identification of her current assailant helped the dispatcher assess the danger to the caller and responding officers. It was nontestimonial and had an adequate foundation as a spontaneous declaration. Later narrative after the emergency need subsided requires separate classification.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Thomas concurred in the Washington judgment on a separate ground.
+
+**Operative remedy or transition:** Affirm Davis’s conviction, 9–0. The admissible identification linked Davis to the fresh injuries, and Washington’s harmlessness ruling on later testimonial portions stands on the challenge presented.
+
+**Treatment of earlier authority:** *White v. Illinois* permits a nontestimonial spontaneous declaration upon a sufficient foundation of immediacy, distress and surrounding circumstances.
+
+##### Whether the separated spouse’s oral account and affidavit in Hammon could be used for their truth
+
+**Holding:** After officers had separated the spouses, both the account elicited to reconstruct past events and the ensuing signed battery affidavit were testimonial. An officer cannot avoid confrontation by repeating the witness’s oral accusation. For substantive use, the declarant must appear for adequate cross-examination or, if absent, the State must establish unavailability and a prior adequate opportunity to cross-examine, subject to a recognized exception. Forfeiture by wrongdoing requires a properly available and supported showing that the defendant procured the absence.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** Hammon had no demonstrated prior adequate opportunity to cross-examine. A domestic-violence charge, an unanswered subpoena and nonappearance do not themselves establish forfeiture.
+
+##### How Indiana must assess the combined error in admitting the two testimonial accusations
+
+**Holding:** Unless a properly established independent ground permits use of either account, harmlessness must be assessed on both. Indiana cannot treat the affidavit as cumulative of the officer’s testimony when his repetition of the underlying accusation was also inadmissible. The State must prove beyond a reasonable doubt that the erroneous admissions did not contribute to the criminal conviction.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Operative remedy or transition:** Reverse Hammon’s judgment, 8–1, and remand to consider any properly available forfeiture ground and any preserved harmlessness argument. If the State cannot establish harmlessness of the inadmissible evidence, set the conviction aside. Retrial on lawful evidence is permissible.
+
+**Treatment of earlier authority:** *Chapman v. California* places the harmlessness burden on the State for the entire confrontation error.
 
 ### Double jeopardy
 
@@ -740,6 +782,43 @@ For the conditional-plea holding in *Doggett v. United States*, June 24, 1992, N
 **Operative remedy or transition:** Reverse the Eleventh Circuit and remand through it for dismissal of the indictment and consequent vacatur of the conditional conviction and sentence. The violation is established; no additional trial-prejudice finding, retrial, sentence-only adjustment or new factual hearing is authorized.
 
 **Treatment of earlier authority:** Barker, 407 U.S. 514, is applied and specified for extraordinary negligent delay while preserving the distinct threshold and contextual balance. Moore, 414 U.S. 25, defeats a categorical actual-prejudice prerequisite. Loud Hawk, 474 U.S. 302, retains the relevance of justified delay and the insufficiency of possible prejudice alone. Strunk, 412 U.S. 434, requires dismissal and vacatur rather than sentence credit or a new trial.
+
+#### Zedner v. United States, 547 U.S. 489
+
+**Docket or dockets:** No. 05-5992.
+**Decided:** June 5, 2006.
+
+##### Whether a defendant may waive the Speedy Trial Act’s clock before the violation occurs
+
+**Holding:** After a not-guilty plea, 18 U.S.C. §3161(c)(1) generally requires trial within 70 days of the later of public filing of the indictment or information and the defendant’s first appearance before a judicial officer of the court in which the charge is pending. The public shares the interest in timely trial. Consent to future delay therefore cannot replace a statutory exclusion. Section 3162(a)(2) waives dismissal for a completed violation if the defendant fails to move before trial or a plea of guilty or no contest.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for the Court. All nine joined the operative rule. Scalia withheld assent only from the paragraph relying on committee reports.
+
+**Treatment of earlier authority:** *New York v. Hill* allowed counsel to agree to a particular trial date under the Interstate Agreement on Detainers. Its different statutory terms do not permit a prospective waiver under this Act.
+
+##### Whether the waiver form or request for preparation time estopped Zedner from seeking dismissal
+
+**Holding:** A promise not to seek dismissal cannot alone estop the defendant from challenging delay the Act does not permit him to waive. The judge proposed and defended the form, and Zedner’s request for preparation time did not represent that the judge had weighed the statutory interests or found the balance favored delay.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for all nine participating Justices.
+
+**Treatment of earlier authority:** *New Hampshire v. Maine* tests the inconsistency, judicial acceptance and unfair advantage of the litigant’s actual positions. None of the Government’s estoppel theories succeeded on these facts.
+
+##### When an ends-of-justice continuance excludes elapsed time
+
+**Holding:** Under then-applicable §3161(h)(8)(A), the judge must actually determine when granting a continuance that its ends outweigh the public’s and defendant’s interests in a speedy trial. The judge must put the reasons on the record, orally or in writing, by the ruling on dismissal. A later explanation may document the contemporaneous balance. Neither the trial judge nor a reviewing court may supply a balance first struck in hindsight.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for all nine participating Justices.
+
+**Material application:** A need for preparation could have supported a continuance, but no timely balancing was shown. January 31 to May 2, 1997 contributed 91 countable days. That interval alone exceeded the limit, so the Court did not decide how to count the separate competency interval.
+
+##### What remedy follows a timely motion after the statutory clock expires
+
+**Holding:** An overrun requires dismissal on a timely defense motion. A fair trial, or a continuance that could have been justified, does not make the failure to satisfy the exclusion harmless. In choosing dismissal with or without prejudice, the judge must consider at least the offense’s seriousness, the circumstances leading to dismissal and the effect of reprosecution on administration of the Act and of justice. The defendant’s part in the delay may bear on that choice.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for all nine participating Justices.
+
+**Operative remedy or transition:** The conviction is reversed and the indictment must be dismissed. The district judge must explain whether dismissal permits another prosecution and address custody or release in light of the proceedings that remain.
 
 ### Collateral challenges to prior convictions
 
@@ -2022,6 +2101,31 @@ For the other questions in this decision, see Constitutional Structure — Comme
 
 **Operative remedy or transition:** The judgment is reversed and remanded for a conditional habeas writ requiring release unless Louisiana retries Kyles within a reasonable time fixed by the District Court. No acquittal, immediate unconditional release, fixed number of days, penalty-only relief or adjudication of other claims is ordered.
 
+#### Youngblood v. West Virginia, 547 U.S. 867
+
+**Docket or dockets:** No. 05-6997.
+**Decided:** June 19, 2006.
+
+##### Whether the State’s disclosure duty reaches favorable impeachment evidence known to an investigating officer
+
+**Holding:** The accused must prove that evidence favorable to the defense was suppressed by the State and was material. Favorable evidence includes impeachment. Knowledge acquired by officers investigating on the prosecution’s behalf is attributable to the State even if the prosecutor never personally received the evidence.
+
+**Proposition-level authority:** Per curiam opinion, unanimous.
+
+**Material application:** A note attributed to two principal witnesses could undermine their accounts and support the defense of consent. An investigating trooper allegedly saw it and directed its holder to destroy it. The state court must determine authorship, the trooper’s role and knowledge, the handling of the note and whether it was accessible to the defense.
+
+**Treatment of earlier authority:** *Brady v. Maryland* imposes disclosure, *United States v. Bagley* includes favorable impeachment and *Kyles v. Whitley* reaches the investigating team. Under *Strickler v. Greene*, attribution does not dispense with proof of suppression or materiality. *Banks v. Dretke* precludes inferring defense access from the very concealment attributed to the State.
+
+##### How a court determines whether suppressed evidence requires a new trial
+
+**Holding:** The court must assess all suppressed favorable evidence together against the full trial record, including its possible uses in preparation, cross-examination and presentation. If timely disclosure creates a reasonable probability of a different result sufficient to undermine confidence in the verdict, a new trial is required on each affected conviction without a second showing of prejudice.
+
+**Proposition-level authority:** Per curiam opinion, unanimous.
+
+**Operative remedy or transition:** Vacate the state judgment for decision on the preserved disclosure claim, with a focused hearing if needed. If the predicates are proved, set aside the affected convictions and order a new trial. Otherwise decide the new-trial request on legally sufficient grounds.
+
+**Treatment of earlier authority:** *Bagley* supplies the probability standard. *Kyles* rejects assessing the sufficiency of the remaining prosecution evidence in place of examining the combined effect of disclosure.
+
 ### Constitutional trial error on habeas
 
 #### O'Neal v. McAninch
@@ -2740,6 +2844,33 @@ No precedent is overruled. The separate writings' broader or contrary theories a
 
 **Treatment of earlier authority:** *Morgan*'s extraordinary coram nobis remedy is not another deadline for this ongoing prosecution. *Jackson*'s sufficiency protection survives; *Wilson* permits the Government appeal because restoration requires no new trial. *Harris Truck Lines* and *Thompson* supply no missing judicial-assurance predicate. *Olano* and *Libretti* retain distinct authority, forfeiture, waiver, and lawful-correction inquiries.
 
+### New-trial deadlines and forfeiture
+
+#### Eberhart v. United States, 546 U.S. 12
+
+**Docket or dockets:** No. 04-9949.
+**Decided:** October 31, 2005.
+
+##### Whether the deadline for a new-trial motion under the applicable Criminal Rules limits subject-matter jurisdiction
+
+**Holding:** Under the version of Rules 33 and 45 governing this motion, a defendant seeking a new trial on a ground other than newly discovered evidence had seven days after the verdict or finding of guilt to move, unless the court fixed further time during those seven days. The court must enforce that limit on timely objection and may enlarge it only as Rule 33 allows. Subject-matter jurisdiction comes from 18 U.S.C. §3231 and survives a filing defect.
+
+**Proposition-level authority:** Unanimous per curiam opinion, joined by all nine Justices.
+
+**Treatment of earlier authority:** Carlisle v. United States enforced the Rules 29 and 45 restriction when the Government invoked it in time and denied the use of inherent authority to avoid it. United States v. Robinson enforced a criminal appeal deadline on a motion to dismiss. Its use of jurisdictional language does not compel enforcement after forfeiture.
+
+##### Whether the Government forfeits a Rule 33 timing objection by litigating the late grounds through an adverse merits decision
+
+**Holding:** When the Government contests late grounds in a pending new-trial motion on their merits and first objects to filing time after the court has granted relief, it forfeits that defense. The court need not grant an extension for the forfeiture to take effect.
+
+**Proposition-level authority:** Unanimous per curiam opinion, joined by all nine Justices.
+
+**Limits and questions not reached:** The Court leaves open the last point at which an objection made before the merits ruling would be timely.
+
+**Treatment of earlier authority:** Kontrick v. Ryan’s rule for a postdecision bankruptcy filing defense extends to the parallel criminal filing and enlargement rules. Carlisle reserved forfeiture. United States v. Smith restricted reopening a judgment after appellate affirmance, whereas Eberhart’s original new-trial motion was pending.
+
+**Operative remedy or transition:** The Seventh Circuit must review the preserved objections to the new-trial order on their merits. Eberhart receives a new trial if the order survives that review.
+
 ### Reasonable-doubt instructions and expert evidence
 
 #### Felker v. Turpin, 518 U.S. 651 (1996)
@@ -2801,6 +2932,66 @@ No precedent is overruled. The separate writings' broader or contrary theories a
 **Operative remedy or transition:** Montana Supreme Court affirmed, 5–4; its new-trial judgment on both homicide counts stands. Otherwise admissible intoxication evidence must be usable on purpose or knowledge. No precise impairment, insufficiency or harmlessness finding, acquittal, release or determination of the remaining lay-opinion, sufficiency and dangerous-offender assignments follows.
 
 **Treatment of earlier authority:** Winship protects proof beyond reasonable doubt of actual elements. Martin distinguishes a separate defense burden from evidence remaining usable against the prosecution's elements. Chambers and Rock protect a meaningful defense subject to justified evidence limits. Victor's whole-charge review does not make general burden language cure an express contrary restriction. Medina's California competency allocation and Cooper's higher-burden prohibition remain distinct. Sullivan's structural-error rule is not extended to every defense-evidence restriction.
+
+### Elements, excuses and proof of duress
+
+#### Dixon v. United States, 548 U.S. 1
+
+**Docket or dockets:** No. 05-7053.
+**Decided:** June 22, 2006.
+
+##### When coercion bears on an element and when it is a separate excuse for a firearm offense
+
+**Holding:** The Government must prove every element beyond reasonable doubt, and the defendant may use admissible evidence of coercion to contest any element to which it is relevant. Where threats explain conduct the defendant deliberately undertook with the required knowledge, duress may excuse the completed offense. Due process permits the defendant to bear persuasion on that separate excuse.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
+
+**Material application:** The prosecution had to prove knowing falsity and a statement intended or likely to deceive a licensed dealer about a fact material to a lawful sale under §922(a)(6). The §922(n) receipt count required willful receipt of a firearm previously transported in interstate or foreign commerce while Dixon was under indictment for an offense punishable by more than a year. She acknowledged knowing of the indictment and of the illegality. Threats against her and her daughters were consistent with the required knowledge.
+
+**Treatment of earlier authority:** *In re Winship* assigns the elements to the prosecution. *Martin v. Ohio* permits a distinct defense burden, and *Montana v. Egelhoff* preserves the opportunity to rebut the mental state retained by law. *United States v. Gatewood* looks to the actual function of the fact at issue. Under *Bryan v. United States*, willfulness here requires knowledge of illegality, not knowledge of the federal provision’s terms.
+
+##### Who must persuade the jury of duress on the receipt and false-statement charges
+
+**Holding:** Once the evidence warrants submitting duress as a separate excuse, the defendant must prove it by a preponderance on these federal firearm charges. The jury must acquit if that burden is met, or independently if reasonable doubt remains about an element. Congress may assign the burden differently.
+
+**Proposition-level authority:** Roberts’s Part II, joined by Stevens, Scalia, Kennedy, Thomas and Ginsburg.
+
+**Limits and questions not reached:** The Court accepted the trial instruction’s conditions for purposes of allocating proof. Dixon had to show an imminent unlawful threat and well-grounded fear of death or serious injury, no reckless or negligent exposure of herself to likely compulsion, no reasonable lawful means both to refuse and to avoid the harm, and a reasonably anticipated direct connection between committing the offense and preventing the harm.
+
+**Operative remedy or transition:** Affirm the one receipt and eight false-statement convictions and the dependent sentence.
+
+**Treatment of earlier authority:** *United States v. Bailey* distinguishes an excuse with its own requirements, including the absence of a reasonable lawful alternative, from the offense elements. *Davis v. United States* concerned insanity bearing on criminal intent and does not require the Government to disprove duress here.
+
+#### Clark v. Arizona, 548 U.S. 735
+
+**Docket or dockets:** No. 05-5966.
+**Decided:** June 29, 2006.
+
+##### Whether Arizona may confine insanity to inability to know the act was wrong
+
+**Holding:** Arizona may require the accused to prove by clear and convincing evidence that a mental disease or defect prevented him from knowing his act was wrong when he committed it. Due process does not require inability to appreciate the nature and quality of the act to furnish an independent excuse. A factual mistake may bear on wrongfulness. The State still must prove each element of the offense beyond a reasonable doubt.
+
+**Proposition-level authority:** Souter’s Part I, unanimous.
+
+**Treatment of earlier authority:** *Patterson v. New York* and *Leland v. Oregon* permit a genuine affirmative excuse and its burden to be assigned to the accused. *Medina v. California* and *Cooper v. Oklahoma* address competence to stand trial, a separate question.
+
+##### Whether Arizona may confine reliable clinical explanations of actual perception to the insanity defense
+
+**Holding:** When the offense requires actual knowledge or intent, the factfinder must be allowed to use otherwise admissible, reliable mental-disease evidence that materially explains the defendant’s perception at the time of the act to assess reasonable doubt. A State may impose restrictions justified in scope by relevance, reliability, confusion or trial management. The evidence’s bearing on a separately burdened insanity defense cannot itself justify confining its use to that defense.
+
+**Proposition-level authority:** Souter’s Part II, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Material application:** Either a lay or a clinical witness could describe what Clark said and did. The diagnosis of schizophrenia did not establish whether he recognized the officer he shot. Clinical evidence connecting particular delusions about impostors to that disputed perception could explain the observations. Arizona could exclude unsupported diagnostic inferences, speculative or cumulative explanations and unreliable capacity opinions. The distinction turns on how the evidence is used, whoever offers it.
+
+**Treatment of earlier authority:** *Winship* assigns proof of the offense to the State. *Egelhoff*’s protection for rebuttal of a retained mental element extends from intoxication to reliable explanatory evidence of mental disease. *Martin v. Ohio* and *Dixon v. United States* distinguish an excuse from element rebuttal. *Chambers* and *Rock* protect the opportunity to present a defense. *Scheffer* permits categorical reliability limits whose reasons reach the evidence excluded, and *Holmes* requires assessment of the offered evidence and the grounds for excluding it.
+
+##### How a preserved restriction on the use of mental-disease evidence affects Clark’s bench verdict
+
+**Holding:** Clark preserved the constitutional challenge to the general use restriction. The state court must identify the explanatory use actually denied and apply ordinary state preservation rules to any distinct claim that the judge excluded observations. To sustain the conviction despite preserved constitutional error, Arizona must prove beyond a reasonable doubt that the restriction did not contribute to this judge’s actual verdict.
+
+**Proposition-level authority:** Souter’s Part III, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Operative remedy or transition:** Vacate the appellate judgment upholding the evidentiary restriction and remand. Under *Chapman*, assess the rulings, findings, excluded use and evidence on both sides. The sufficiency of the prosecution’s evidence, a prediction about another judge or rejection of the insanity defense cannot establish harmlessness. If Arizona carries its burden the conviction may stand. Otherwise set it aside, with retrial permitted under the valid insanity standard.
 
 ### Selective prosecution and discovery
 
@@ -3449,6 +3640,39 @@ Rule 707(a) excludes polygraph results, examiner opinions, and references to off
 - **Daubert v. Merrell Dow Pharmaceuticals:** Preserved as construction of the original general Federal Rules, with flexible reliability-and-fit screening; its architecture is not imposed as a constitutional requirement.
 - **General Electric Co. v. Joiner:** Preserved for inferential fit and abuse-of-discretion review under those Rules; it does not invalidate Rule 707's separate categorical scheme.
 
+### Third-party guilt and the strength of the prosecution’s evidence
+
+#### Holmes v. South Carolina, 547 U.S. 319
+
+**Docket or dockets:** No. 04-1327.
+**Decided:** May 1, 2006.
+
+##### Whether a court may exclude evidence of another person’s guilt because the prosecution has strong evidence against the defendant
+
+**Holding:** The Sixth and Fourteenth Amendments forbid excluding otherwise competent third-party-guilt evidence because the prosecution’s evidence, if credited, would strongly support conviction. A court may apply rules that serve legitimate trial interests by proportionate means. It may examine the defense evidence’s relevance, reliability and connection to the offense and weigh the dangers of unfair prejudice, confusion and waste of time.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Chambers* protects material exculpatory evidence supported by substantial assurances of reliability. *Crane* protects a defendant’s opportunity to challenge the source and credibility of the prosecution’s evidence. *Scheffer* permits a proportionate restriction grounded in a reliability problem with the evidence offered.
+
+##### Whether South Carolina assessed the defense proffer on its own evidentiary merits
+
+**Holding:** The state court violated the right to present a defense when it credited disputed forensic evidence in applying *State v. Gay* to exclude witnesses who placed White near the crime or reported statements implicating White or exonerating Holmes. White’s denial and alibi did not dispose of the proffer’s admissibility. The state appellate judgment established no independent basis to exclude the entire proffer.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** *State v. Gay* cannot justify exclusion on the strength of the prosecution’s case. *State v. Gregory* permits a court to require a reasoned connection between the proffer and the offense. Foundation, relevance and hearsay rules remain available, subject to *Chambers* where an important statement bears substantial assurances of reliability.
+
+##### How a court must review individual exclusions and decide whether Holmes is entitled to a new trial
+
+**Holding:** On direct review the state court must assess each proffered item. An independent, sufficient evidentiary objection supports exclusion only of the items it covers. For any material evidence excluded unconstitutionally, the State must prove beyond a reasonable doubt that the exclusion did not contribute to the actual verdict, taking account of how the omitted evidence might have affected the jury’s view of the prosecution’s proof. Reasserting the strength of the prosecution’s case cannot meet that burden.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Operative remedy or transition:** Vacate and remand. If the State fails to prove harmlessness as to any material constitutional exclusion, grant a new trial and admit the competent evidence if offered on the same foundation. South Carolina may not execute Holmes during corrective review.
+
+**Treatment of earlier authority:** *Chapman* places the burden of proving harmlessness beyond a reasonable doubt on the State for this preserved constitutional error.
+
 ### Federal arson and the property-use element
 
 #### United States v. Hinds
@@ -3569,6 +3793,21 @@ Rule 707(a) excludes polygraph results, examiner opinions, and references to off
 - **United States v. Scheffer:** Its category-specific evidentiary permission does not authorize ex parte proceedings or erase participation protections.
 - **Rushen v. Spain; United States v. Gagnon:** Support assessable-error treatment without making every judge-member contact harmless or deciding their distinct constitutional conditions here.
 - **Sullivan v. Louisiana:** Distinguished because the supported record establishes completed findings rather than an absent valid verdict.
+
+### Military commission evidence withheld from the accused
+
+#### Hamdan v. Rumsfeld, 548 U.S. 557 — the accused’s opportunity to meet the commission’s evidence
+
+**Docket or dockets:** No. 05-184.
+**Decided:** June 29, 2006.
+
+##### Whether Commission Order No. 1 secures an opportunity to answer evidence used for conviction
+
+**Holding:** Common Article 3 requires a meaningful opportunity for the accused to learn and answer evidence on which a commission may convict. Order No. 1 violates that guarantee by allowing the presiding officer to exclude the accused and civilian counsel for security, safety or protection of information and sources, forbid military defense counsel to tell the accused what occurred, and admit undisclosed information on findings that it has probative value to a reasonable person and its admission preserves a fair trial. Counsel’s presence and the officer’s assessment cannot supply facts or explanations known only to the accused.
+
+**Proposition-level authority:** Stevens’s Part VII, joined by Stone-Zsela, Souter, Ginsburg and Breyer, supplies an independent ground barring trial under the order. Kennedy reserved this ground. Roberts did not participate.
+
+**Limits and questions not reached:** The standing rule itself exposed Hamdan to conviction on evidence he could not answer. He could challenge it before any specific item was withheld. Tailored safeguards for sensitive information remain available if they preserve an effective opportunity to answer. See [the other commission grounds and remedy](../HOLDINGS.md#whether-common-article-3-permits-this-commission-to-pass-sentence-as-a-regularly-constituted-court).
 
 ### Venue for substantive money-laundering transactions
 
@@ -5025,6 +5264,25 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 
 **Treatment of earlier authority:** Bouie and Lanier preserve objective fair warning with room for foreseeable interpretation. Calder and Collins retain their legislative categories without automatic transposition to every judicial clarification. The stronger structural concurrence does not become a Court rule.
 
+### Fair warning and transferred intent under state murder law
+
+#### Bradshaw v. Richey, 546 U.S. 74 — fair warning
+
+**Docket or dockets:** No. 05-101.
+**Decided:** November 28, 2005.
+
+For the state-law sufficiency and ineffective-assistance questions on habeas review, see Federal Courts: Habeas and Collateral Review, *Bradshaw v. Richey*, No. 05-101, decided November 28, 2005.
+
+##### Whether Ohio gave fair warning in 1986 that a proved purpose to kill the adults could transfer to the child who died
+
+**Holding:** Assuming the federal objection was available, Ohio’s use of transferred intent on direct proof of a purpose to kill the adults was reasonably foreseeable at the time of the fire. Ohio Rev. Code §2903.01(D) always required a specific finding of lethal purpose. Its instruction about purpose to kill the actual victim applied when purpose was inferred from a common violent design or the manner of committing the underlying felony. The prosecution offered direct proof of lethal purpose here.
+
+**Proposition-level authority:** Per curiam, Part I-B, joined by all eight Associate Justices. The Chief Justice joined the judgment and Parts I-A and II.
+
+**Limits and questions not reached:** Section 2254(b)(2) permitted rejection of the objection on its merits without deciding whether Richey exhausted a separate federal notice claim. Later decisions could not themselves supply warning in 1986, and knowledge that arson was unlawful did not establish notice of the murder rule.
+
+**Treatment of earlier authority:** *Bouie v. City of Columbia* forbids retroactive judicial enlargement of liability that was unexpected and indefensible under previously expressed law. *Rogers v. Tennessee* distinguishes a foreseeable application from retrospective removal of a substantive limit. Ohio recognized transferred intent in *Wareham v. State* before the fire. *Sowell*, *Mullins* and *Richey* postdated it.
+
 ### Medical necessity and prohibited marijuana distribution
 
 #### United States v. Oakland Cannabis Buyers' Cooperative, 532 U.S. 483
@@ -5263,6 +5521,35 @@ Rule 16(d)(1) permits protective relief on sufficient showing, including an ex p
 
 **Treatment of earlier authority:** Armstrong’s Rule 16(a)(1)(C) construction and three-stage framework are applied, and its first stage is directed on this record. Wade’s Part B substantial threshold for discovery informs the first stage. Kimberlin preserves circumstantial proof within meaningful procedural limits. Carlisle confines supervision to governing legal authority.
 
+
+### Wrongful exclusion of retained trial counsel
+
+#### United States v. Gonzalez-Lopez, 548 U.S. 140
+
+**Docket or dockets:** No. 05-352.
+**Decided:** June 26, 2006.
+
+##### When excluding a retained attorney from trial violates the Sixth Amendment right of choice
+
+**Holding:** A defendant who retains a willing, available and qualified attorney has the right to that attorney’s representation at trial, subject to lawful admission requirements, actual or serious potential conflicts, and reasonable trial management. The defendant establishes the deprivation by proving the lawyer was wrongfully excluded through trial. Competent assistance from another lawyer does not cure it.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** The Government accepted for purposes of review that the trial court wrongly excluded retained attorney Joseph Low. The Court had no occasion to determine an independent basis for disqualification.
+
+**Treatment of earlier authority:** *Wheat v. United States* permits lawful admission and conflict rulings. *Strickland*, *Bell v. Cone* and *Mickens* concern performance or conflicts of a lawyer who actually represented the accused. Their prejudice or adverse-effect inquiries do not define the right to retained counsel of choice.
+
+##### Whether complete wrongful exclusion of chosen trial counsel is harmless on preserved direct review
+
+**Holding:** Wrongful deprivation of the chosen retained attorney throughout trial is structural error on preserved direct review. The conviction must be vacated without requiring proof of inferior performance, an identifiable adverse difference or a probable change in the verdict. The prosecution cannot establish harmlessness from the trial conducted by the substitute advocate.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** The case does not decide the consequences of partial interruption or waiver, or change the rules governing appointed counsel.
+
+**Operative remedy or transition:** Affirm vacatur of the conviction and permit retrial. A renewed request to appear must be allowed unless a lawful independent admission, conflict or scheduling ground applies.
+
+**Treatment of earlier authority:** *Arizona v. Fulminante* distinguishes discrete trial mistakes from defects in the proceeding’s framework. *Sullivan v. Louisiana* requires an actual adjudication to review, while *Neder v. United States* allows review of a discrete jury omission against the actual verdict. That record cannot reveal how excluded counsel would have investigated, negotiated or tried the case, so *Chapman* harmless-error review is unavailable.
 
 ### Retrial after rejection of a constitutional prosecution bar
 

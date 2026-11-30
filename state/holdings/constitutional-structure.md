@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Constitutional Structure
 
@@ -4314,6 +4314,27 @@ For this case's local insurance connection holding, see Property and Economic Ri
 **Treatment of earlier authority:** Dole’s bar on conditions inducing unconstitutional conduct remains intact and is applied: these conditions do not facially require such conduct because the disabling provisions permit compliance, but Congress may not condition covered assistance on a recipient's refusal to provide the adult-access protection the First Amendment requires.
 
 
+### Federal funding and equal access for military recruiters
+
+#### Rumsfeld v. Forum for Academic and Institutional Rights, Inc., 547 U.S. 47 — federal recruiting funds
+
+**Docket or dockets:** No. 04-1152.
+**Decided:** March 6, 2006.
+
+For FAIR’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-fair-may-seek-prospective-relief-on-behalf-of-its-member-schools). For the validity of a direct access requirement under the First Amendment, see [First Amendment](../HOLDINGS.md#whether-providing-military-recruiters-the-services-given-other-employers-compels-speech-or-impairs-expressive-association).
+
+##### What access the Solomon Amendment conditions funding on and whether Congress may attach that condition
+
+**Holding:** For funds available in fiscal year 2005 and later, 10 U.S.C. §983(b)(1) makes covered contracts and grants unavailable to an institution and its subelements upon the Secretary of Defense’s determination that any of them has a policy or practice prohibiting or effectively preventing the Secretary of a military department or Homeland Security from obtaining recruiting access to campus, or to students aged seventeen or older on campus, equal in quality and scope to the best access actually offered any other employer. Formally applying a common policy does not suffice if it denies equivalent access in practice. Congress may condition the specified funds on access that it could constitutionally require directly.
+
+**Proposition-level authority:** Ginsburg’s Parts I and IV, all eight participating Justices.
+
+**Limits and questions not reached:** Section 983(d) covers Defense funds, the specified Labor–Health and Human Services–Education and related-agency appropriations, and Homeland Security, National Nuclear Security Administration, Transportation and Central Intelligence Agency funds. Funds solely for student financial assistance, related administrative expenses or costs of attendance remain available for those purposes. Under §983(c), the restriction ends or does not apply upon the Secretary’s determination that the institution and all subelements have ended the policy or practice, or that the institution has a longstanding pacifist policy based on historical religious affiliation. Neither determination was established. The separate ROTC and student-directory provisions, any personnel classification or individual discharge, and an independent claim of coercion were outside the decision.
+
+**Operative remedy or transition:** Reverse the Third Circuit and remand for proceedings consistent with denial of preliminary relief. Actual withholding depends on the Secretary’s statutory determination.
+
+**Treatment of earlier authority:** *Velazquez* bars funding restrictions that distort independent advocacy within the funded activity. The access condition allows schools to continue advocating their own views. *Kansas v. United States* preserves separate scrutiny of a developed claim that threatened funding losses leave no genuine choice.
+
 ### Commerce authority over asbestos-abatement services
 
 #### United States v. Ho
@@ -4864,6 +4885,47 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Federal Cou
 
 **Treatment of earlier authority:** - **Zadvydas v. Davis:** Its purpose-bound method informs the duration limit; its immigration-specific six-month framework and security reservation retain their original scope.
 
+### War powers and the authority of military commissions
+
+#### Hamdan v. Rumsfeld, 548 U.S. 557 — authority and constitution of a law-of-war commission
+
+**Docket or dockets:** No. 05-184.
+**Decided:** June 29, 2006.
+
+##### What authority is required to try an offense by law-of-war commission
+
+**Holding:** Article 21 of the Uniform Code of Military Justice preserves military commission jurisdiction over offenders or offenses triable under a statute or the established law of war. The Executive must show authority for the particular tribunal and offense and meet the conditions Congress imposed. The authorization to use force after September 11, the President’s November 2001 order and legislation providing review of commission judgments do not alone establish that authority.
+
+**Proposition-level authority:** Stevens’s Part III, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer. Roberts did not participate.
+
+**Treatment of earlier authority:** *Hamdi v. Rumsfeld* recognizes battlefield detention as an incident of authorized military force within its defined category. Trial and punishment require a separate legal basis. *Loving v. United States* permits presidential implementation of military powers within the bounds of the congressional delegation.
+
+##### Whether the agreement charged against Hamdan was triable as a law-of-war offense
+
+**Holding:** Neither a statute nor sufficiently clear law-of-war practice made Hamdan’s alleged standalone agreement triable before this commission. Allegations that he drove, guarded, transported weapons and trained in furtherance of the agreement did not charge him with a completed attack or with a recognized form of responsibility for one. Repairing the commission’s procedures would still leave this charge beyond its authority under the same law.
+
+**Proposition-level authority:** Stevens’s Part IV, joined by Stone-Zsela, Souter, Ginsburg and Breyer, is an independently sufficient ground. Kennedy reserved the question.
+
+**Treatment of earlier authority:** *Quirin* sustained a completed offense and reserved conspiracy. *In re Yamashita* concerned command responsibility for violations troops actually committed. Conspiracy prosecutions under martial law or military government do not establish an unwritten law-of-war offense without proof that the earlier tribunal applied that law.
+
+##### Whether Article 36 permits material departures from regular military procedure on a general finding about civilian trials
+
+**Holding:** Article 36(a) directs the President to follow federal criminal trial principles and evidence rules so far as he considers practicable, subject to the Code. Article 36(b) separately requires regulations to be uniform so far as practicable. To depart materially from regular courts-martial, the commission needs a practical justification for the military difference. A general determination about the difficulty of applying civilian rules cannot supply it.
+
+**Proposition-level authority:** Stevens’s Part V, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer, independently bars trial under the existing rules.
+
+**Material application:** Article 39 court-martial procedures furnished a comparison. The Government did not show a practical need for the commission order’s standing differences in presiding and appointing authority, closed sessions and use of evidence unknown to the accused. Concrete security needs may justify particular protective measures.
+
+##### Whether Common Article 3 permits this commission to pass sentence as a regularly constituted court
+
+**Holding:** Through UCMJ Article 21, Common Article 3 binds the commission in the conflict between a state and a nonstate armed group on the territory of a contracting party, even when operations cross borders. A detainee taking no active part in hostilities may invoke its requirement of a regularly constituted court affording indispensable judicial guarantees before sentence or execution. A special tribunal that materially departs from the military courts Congress established requires demonstrated practical need.
+
+**Proposition-level authority:** Stevens’s Part VI, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer. Irregular constitution independently precludes trial, whether or not the commission has excluded the accused from any hearing.
+
+**Material application:** The selection of the presiding officer, the appointing authority’s role in deciding disputed matters, and the differences in trial and review safeguards lacked an adequate justification. Hamdan did not have to prove full prisoner-of-war status or an independent treaty cause of action. Unlike the individual treaty right in *Sanchez-Llamas v. Oregon*, Article 21 makes the applicable law of war a domestic limit on the tribunal’s authority.
+
+**Operative remedy or transition:** Reverse the D.C. Circuit and remand for the District Court to prohibit this commission from trying Hamdan on the present charge under the present rules. A renewed prosecution requires a lawful tribunal, a triable offense and lawful procedures. The judgment leaves the legality of custody for separate adjudication. See also [pretrial habeas review](../HOLDINGS.md#whether-a-habeas-court-must-await-a-judgment-from-the-commission-whose-authority-to-try-the-detainee-is-challenged) and [the accused’s opportunity to answer the evidence](../HOLDINGS.md#whether-commission-order-no-1-secures-an-opportunity-to-answer-evidence-used-for-conviction).
+
 ### Legislation affecting pending cases and independent adjudication
 
 #### Roeder v. Islamic Republic of Iran — Legislation affecting pending cases and independent adjudication
@@ -5156,3 +5218,31 @@ Section 802 includes planting, cultivation, growing and harvesting in production
 **Operative remedy or transition:** Affirmed; statutory invalidation and refund relief are denied. The separate constitutional challenge is outside the grant.
 
 **Treatment of earlier authority:** Yellow Transportation, Inc. v. Michigan is applied for its enforcement of the delegated registration benchmark, qualifying reciprocity and express system-specific boundary. The present decision resolves which subject section 14504 governs; Yellow's separate fee-calculation holding remains in force.
+
+### Domestic judicial enforcement of consular notification rights
+
+#### Sanchez-Llamas v. Oregon, 548 U.S. 331 — personal invocation and treaty interpretation
+
+**Docket or dockets:** Nos. 04-10566 and 05-51.
+**Decided:** June 28, 2006.
+**Companion or consolidated matters:** Bustillo v. Johnson (No. 05-51) presents the Virginia collateral claim. Sanchez-Llamas (No. 04-10566) presents the Oregon suppression claim.
+
+For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-advice-required-oregon-to-exclude-statements-taken-after-miranda-warnings) and [the Virginia collateral claim](../HOLDINGS.md#whether-virginia-could-enforce-timely-presentation-against-bustillos-direct-treaty-claim-in-state-habeas), see the corresponding holdings.
+
+##### Whether a detained foreign national may invoke Article 36 in an existing domestic proceeding
+
+**Holding:** A detained national covered by the Vienna Convention on Consular Relations may invoke Article 36 in a properly presented criminal or collateral proceeding and must prove coverage and breach under that proceeding’s ordinary factual standard. Domestic procedures govern subject to Article 36(2)’s requirement that they allow the treaty’s purposes full effect.
+
+**Proposition-level authority:** Ginsburg’s Part I, joined by Stone-Zsela, Stevens, Souter and Breyer.
+
+**Material application:** Article 36(1)(b) requires prompt advice to the detainee of the option to request consular notification, notice to the consulate without delay if requested, and forwarding communications addressed to the post without delay. Consular representatives must respect a national’s express objection to action on the national’s behalf. The choice belongs to the individual. Oregon erred in denying the national authority to invoke the right. Relief depends on the demonstrated injury and the law of the existing proceeding.
+
+**Treatment of earlier authority:** Breard considered prospects for interim relief, and Medellín v. Dretke did not decide the merits of individual invocation or the remedies addressed here.
+
+##### What force domestic courts must give the ICJ’s Article 36 decisions in these prosecutions
+
+**Holding:** Domestic courts must give respectful consideration to the International Court of Justice’s interpretation in LaGrand and Avena, including its account of meaningful review and reconsideration. The judgments operate for the parties and cases they cover. Neither claimant showed a judgment applicable to his case, so the domestic court had to interpret the Convention and apply domestic procedures consistent with Article 36(2).
+
+**Proposition-level authority:** Ginsburg’s Part II, unanimous.
+
+**Limits and questions not reached:** The United States’ 2005 withdrawal from the Optional Protocol left its substantive Article 36 obligations in force.

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Federal Courts: Justiciability
 
@@ -96,6 +96,27 @@ For this case’s other questions, see *Suter v. Artist M.*, March 25, 1992, No.
 
 - Rufo v. Inmates of Suffolk County Jail, January 15, 1992, decision — its preservation of consent obligations beyond constitutional minima provides analogous support; its Rule 60(b)(5) standard is not applied to modify B.H., and its holding remains unchanged.
 
+### Quiet Title Act disclaimer and the Tongass submerged lands
+
+#### Alaska v. United States, 546 U.S. 413 — qualified disclaimer
+
+**Docket or dockets:** No. 128, Original.
+**Decided:** January 23, 2006.
+
+See also [the decree’s award of submerged lands](../HOLDINGS.md#which-archipelago-and-glacier-bay-submerged-lands-the-final-decree-awards-to-the-united-states) and [enforcement of the decree](../HOLDINGS.md#what-authority-the-court-retains-after-entry-of-the-final-archipelago-glacier-bay-and-tongass-decree).
+
+##### Which adverse claims the confirmed Tongass disclaimer removes under §2409a(e)
+
+**Holding:** Confirmation of the United States’ qualified disclaimer removes the adverse federal claim to the covered marine submerged lands within the Tongass National Forest’s exterior boundaries at statehood. Count III is dismissed for lack of jurisdiction and Alaska’s summary-judgment motion is moot. The decree decides neither ownership of excluded parcels nor the rights of nonparties.
+
+**Proposition-level authority:** Unsigned decree of the Court. The decree discloses neither a tally nor an individual lineup.
+
+**Limits and questions not reached:** The disclaimer excludes submerged lands within the exceptions in 43 U.S.C. §1313, those more than three geographic miles seaward of the coastline, those under an agency other than Agriculture when the complaint was filed, and those held for military, naval, Air Force or Coast Guard purposes at admission. Submerged lands are lands beneath navigable waters under §1301(a). The coast is ordinary low water along the open sea and the seaward limit of inland waters under §1301(c). Agency jurisdiction has the meaning specified in 28 U.S.C. §2409a(m).
+
+**Material application:** For Agriculture lands, the §1313(a) exception for land expressly retained by or ceded to the United States applies only if at admission the land was independently withdrawn by Act of Congress, presidential proclamation, executive order or Interior public land order, or was subject to one of the decree’s enumerated pending withdrawal applications under 43 C.F.R. Part 295. The proclamations of August 20, 1902, September 10, 1907, February 16, 1909, and June 10, 1925, establishing or expanding the forests do not count. The listed applications are AKA 022828, AKA 026916, AKA 029820, AKA 031178, AKA 032449, AKA 033871, AKA 034383, AKJ 010461, AKJ 010598, AKJ 010761, AKJ 011157, AKJ 011168, AKJ 011203, AKJ 011210, AKJ 011212, AKJ 011213, and AKJ 011291. These qualifications do not narrow the separate military-use exception.
+
+**Treatment of earlier authority:** The June 2005 Alaska judgment directed use of the qualified federal disclaimer on count III. The January decree gives that disclaimer its jurisdictional effect.
+
 ### Mootness and election disputes
 
 #### Norman v. Reed, 502 U.S. 279 (1992)
@@ -129,6 +150,25 @@ For the party-name and signature holdings in Norman v. Reed, decided January 14,
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
 **Operative remedy or transition:** Prospective declaratory and injunctive relief against the unconstitutional testing condition does not require undoing a past election. For the search and special-needs holdings and the full remedial limits, see *Chandler*, April 15, 1997, No. 96-126 (Criminal Procedure — Suspicionless candidate drug testing).
+
+#### Nader v. Connor, 388 F.3d 137 (judgment below)
+
+**Docket or dockets:** No. A-04-CA-264-LY (W.D. Tex.).
+**Decided:** November 14, 2005.
+
+See also [vacatur of the two unreviewable judgments](../HOLDINGS.md#whether-the-end-of-the-election-required-vacatur-of-both-federal-merits-judgments).
+
+##### Whether any of the four individual plaintiffs retained a live ballot-access claim after the 2004 election
+
+**Holding:** An individual seeking prospective relief after an election must show a continuing redressable injury or a reasonable expectation of personally facing the challenged restriction again in a dispute too short for full judicial review. The short election cycle satisfied the duration requirement. Each of the four claims was moot because the record established neither a continuing injury nor a reasonable expectation of renewed exposure for that person.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), joined by the seven other Associate Justices. The Chief Justice joined only the vacatur of the appellate judgment.
+
+**Material application:** Nader established no objective basis to expect another Texas candidacy. Smaha’s petition work and offer to serve as an elector, and Russo’s and Krause’s volunteering, voting interests and willingness to serve as electors, concerned only the completed campaign. A date for the next campaign is unnecessary, but an unchanged law and requests for prospective relief and fees do not establish recurrence for any plaintiff. There was no continuing organizational plaintiff or damages claim.
+
+**Limits and questions not reached:** Article III foreclosed decision of the constitutionality of the different petition routes for independent candidates and minor parties.
+
+**Treatment of earlier authority:** *Hart v. Gwadosky* and *Spencer v. Kemna* require recurrence for the same claimant as well as a dispute too short for full review. *Belitskus v. Pizzingrilli* requires claimant-specific evidence. *Norman v. Reed* and *Marcus v. Iowa Public Television* involved continuing organizational interests, and the candidate in *Chandler v. Miller* had an established intention to run again.
 
 ### Political questions and constitutional review
 
@@ -643,6 +683,25 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Treatment of earlier authority:** Church of Scientology and Calderon v. Moore preserve review when some concrete effective relief remains despite completion of underlying events.
 
+### Review of a continuing nondebtor release in a consummated plan
+
+#### In re Metromedia Fiber Network, Inc., 416 F.3d 136 (judgment below) — review after plan implementation
+
+**Docket or dockets:** Second Circuit No. 04-2112-BK.
+**Decided:** May 1, 2006.
+
+##### Whether implementation of a Chapter 11 plan ends a timely challenge to a continuing release
+
+**Holding:** An appeal from a continuing release remains live if the court can afford any practical relief, including partial relief. Before denying correction on account of disruption to a consummated plan, the court must identify the affected claims, examine concrete reliance and changes in consideration, and assess less disruptive effective remedies. Failure to seek a stay or expedited review and substantial consummation bear on the choice of relief. They cannot validate an ongoing unauthorized bar when effective relief remains possible.
+
+**Proposition-level authority:** Thomas’s opinion, unanimous.
+
+**Material application:** Section 1101(2) measures substantial consummation by transfer of all or substantially all property proposed for transfer, assumption of the business or management of substantially all plan property by the debtor or successor, and commencement of distributions. The Kluge Trust’s contributions, distributions of stock and cash, and continued operation warranted findings about reliance and severability. Uncertainty about the cost of a carveout did not establish that every remedy would unravel the plan.
+
+**Treatment of earlier authority:** *Church of Scientology* and *Calderon v. Moore* preserve jurisdiction when practical partial relief remains. *In re Trans World Airlines* distinguishes the merits appeal from an ancillary request for a stay.
+
+For the release’s statutory authority and the required correction, see [Bankruptcy](../HOLDINGS.md#whether-general-chapter-11-plan-powers-authorize-permanent-release-of-an-independent-creditor-claim-against-a-nondebtor) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-a-confirmation-court-must-remove-an-unauthorized-continuing-nondebtor-release).
+
 ### Legislative reenactment and mootness
 
 #### FCC v. Beach Communications, Inc., 508 U.S. 307 (1993)
@@ -939,6 +998,25 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Treatment of earlier authority:** Ordinary live-controversy principles govern the specific relief sought; immunity is not a basis for prospective mootness.
 
+#### O’Connor v. Washburn University, 416 F.3d 1216 (judgment below) — personal exposure and redress
+
+**Docket or dockets:** Tenth Circuit No. 04-3103.
+**Decided:** June 22, 2006.
+
+For the [constitutional limits on university exhibitions](../HOLDINGS.md#when-a-public-universitys-curated-exhibition-adopts-religious-hostility-as-its-own), see First Amendment.
+
+##### Whether ordinary campus exposure supports standing and what relief survives a scheduled exhibition’s end
+
+**Holding:** Repeated personal encounters with an allegedly hostile work during ordinary campus use, or changes of route to avoid it, can establish concrete injury traceable to the university that selected and displayed it. A nominal-damages claim pleaded against an institution answerable for its conduct remains live after the display ends because a nominal award can redress a proved violation without compensable loss. An injunction or prospective declaration is moot when the exhibition ends as scheduled and the plaintiffs show no reasonable prospect of encountering it again.
+
+**Proposition-level authority:** Ginsburg’s opinion, unanimous.
+
+**Material application:** The professor regularly passed the sculpture on his way between his office and the student union. The student changed routes between his residence hall, classes and university offices. The July 2004 removal followed the exhibition schedule, with no evidence of an effort to evade review.
+
+**Operative remedy or transition:** Affirm dismissal of the prospective demands and vacatur of the trial judgment on those demands. Adjudicate the pleaded nominal claim on its merits.
+
+**Treatment of earlier authority:** *Lujan* requires personal injury, traceability and redressability. *Carey v. Piphus* and *Farrar v. Hobby* establish the redress available for a proved past violation. Unlike *Arizonans for Official English*, these plaintiffs sought enforceable damages against the proper defendant from the outset. *Bauchman v. West High School* distinguishes past injury from continuing exposure.
+
 ### Intervening statutory change and mootness
 
 #### United States v. Chesapeake & Potomac Telephone Co. of Virginia; National Cable Television Assn., Inc. v. Bell Atlantic Corp., 516 U.S. 415
@@ -1020,6 +1098,19 @@ For Wisconsin's constitutional census-method holding and bounded three-docket re
 **Operative remedy or transition:** Reverse the categorical standing dismissal without prejudice and remand, 9–0. No back pay, benefits, or fees are awarded. Direct organizational injury is unnecessary and undecided; the unpetitioned amendment ruling is untouched, and no new declaratory claim is added. Notice to the International, alleged early layoffs, and notice exceptions remain merits issues.
 
 **Treatment of earlier authority:** *Hunt*'s first condition and *Lujan*'s constitutional minimum remain unchanged; the third condition is displaced only within the statutory authorization. *Northeastern Florida* did not classify every *Hunt* condition as constitutional. *Rowland*'s association-capacity ruling is statutory rather than Article III law. *Matsushita* preserves actual adequacy and binding-effect protections without making possible individual issues a categorical bar to filing this action.
+
+#### Rumsfeld v. Forum for Academic and Institutional Rights, Inc., 547 U.S. 47 — associational standing
+
+**Docket or dockets:** No. 04-1152.
+**Decided:** March 6, 2006.
+
+For the recruiting-access condition and congressional funding power, see [Constitutional Structure](../HOLDINGS.md#what-access-the-solomon-amendment-conditions-funding-on-and-whether-congress-may-attach-that-condition). For speech, association and expressive conduct, see [First Amendment](../HOLDINGS.md#whether-providing-military-recruiters-the-services-given-other-employers-compels-speech-or-impairs-expressive-association).
+
+##### Whether FAIR may seek prospective relief on behalf of its member schools
+
+**Holding:** FAIR has associational standing to seek an injunction where at least one member must change its recruiting practices or risk covered federal funds. That injury is traceable to enforcement and redressable by an injunction. The claim concerns the members’ common recruiting interests and does not require individual participation. One plaintiff with standing suffices.
+
+**Proposition-level authority:** Ginsburg’s Part I, joined by all eight participating Justices.
 
 ### Mootness and educational placement
 
@@ -2286,6 +2377,25 @@ For the public-nudity holding in City of Erie v. Pap's A.M., March 29, 2000, No.
 
 For the political-committee and expenditure coverage holdings in North Carolina Right to Life v. Bartlett, May 1, 2000, review of 168 F.3d 705 (no Supreme Court docket supplied), see Election Law — Political-committee and independent-issue-expenditure coverage.
 
+### Recurring restrictions on a speaker’s pre-election broadcasts
+
+#### Wisconsin Right to Life, Inc. v. Federal Election Commission, 546 U.S. 410 — recurring exposure
+
+**Docket or dockets:** No. 04-1581.
+**Decided:** January 23, 2006.
+
+See also [review of the messages and their financing](../HOLDINGS.md#whether-statutory-coverage-of-a-broadcast-forecloses-a-constitutional-challenge-to-its-financing-restriction).
+
+##### Whether expiration of the 2004 broadcast windows mooted this speaker’s challenge
+
+**Holding:** The three-judge court’s final denial of permanent relief was directly appealable under BCRA §403(a)(3) and 28 U.S.C. §1253. At filing, identified scripts, airtime purchases and intended in-window broadcasts established a concrete, redressable threat. The 30-day primary and 60-day general-election windows were too short for full review, and the same speaker’s verified intentions, paid campaign and continuing legislative concerns supported a reasonable expectation of another restricted campaign.
+
+**Proposition-level authority:** O’Connor’s opinion, Part I, unanimous.
+
+**Limits and questions not reached:** The speaker need not book the same script for a specified future date. There was no pending enforcement for an in-window airing. Before entering prospective relief the district court must resolve any remaining live dispute about the speaker’s future exposure.
+
+**Treatment of earlier authority:** Nader v. Connor requires evidence of recurrence for the claimant itself. First National Bank of Boston v. Bellotti permits review of a short restriction likely to reach the same speaker again.
+
 ### Mootness and equitable vacatur after voluntary abandonment
 
 #### City News & Novelty, Inc. v. City of Waukesha, 531 U.S. 278
@@ -2474,6 +2584,51 @@ For Steele’s actual-financed-function holding, March 3, 2003, Sixth Circuit No
 **Limits and questions not reached:** No assumption that the whole project would proceed unchanged, exact tax loss, standing from every exemption or standing from public-financing objection alone is adopted.
 
 **Treatment of earlier authority:** Frothingham preserves the direct municipal financial relationship. Valley Forge excludes abstract constitutional objection. Lujan supplies injury, causation and redress, and Laidlaw permits supported likely redress without certainty.
+
+### Taxpayer standing to challenge religious use of a congressional appropriation
+
+#### American Jewish Congress v. Corporation for National and Community Service, 399 F.3d 351 (judgment below) — taxpayer standing
+
+**Docket or dockets:** D.C. Circuit judgment reported at 399 F.3d 351.
+**Decided:** April 25, 2006.
+
+For the two expenditures, see [First Amendment](../HOLDINGS.md#whether-an-americorps-participant-may-earn-an-education-award-for-secular-service-at-a-religious-school). For the scope of the requested injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-evidence-of-devotional-hours-supported-an-injunction-against-the-entire-class-of-americorps-awards).
+
+##### Whether an association may challenge the AmeriCorps disbursements on behalf of its taxpayer members
+
+**Holding:** The association’s taxpayer members could challenge the participant awards and sponsor payments under the Establishment Clause because Congress specifically authorized and funded the program, the association identified actual disbursements, and the claimed constitutional limit concerned congressional financing of religion. The challenge was germane to the association’s purposes. Prospective relief against the Corporation, which controls the payments, could address them without individual members’ participation.
+
+**Proposition-level authority:** Thomas’s opinion, all eight participating Justices. Roberts took no part.
+
+**Treatment of earlier authority:** *Flast* requires a connection to congressional spending and to its specific constitutional limitation. *Bowen v. Kendrick* extends review to the administration of that appropriation. *Meek* recognizes the members’ taxpayer status as a basis for representation. *Freedom From Religion Foundation v. McCallum* directs attention to the actual public disbursement.
+
+### Taxpayer standing to challenge distinct state and municipal tax incentives
+
+#### DaimlerChrysler Corp. v. Cuno, 547 U.S. 332 — taxpayer standing
+
+**Docket or dockets:** Nos. 04-1704 and 04-1724.
+**Decided:** May 15, 2006.
+**Companion or consolidated matters:** DaimlerChrysler Corp. v. Cuno and Wilkins v. Cuno were decided together.
+
+For return of the removed claim, see [Federal Courts](../HOLDINGS.md#whether-a-removed-state-credit-challenge-must-return-to-the-originating-state-court).
+
+##### Whether Toledo taxpayers showed a redressable injury from Ohio’s investment credit
+
+**Holding:** A taxpayer challenging a state tax credit in federal court must show, with proof appropriate to the stage of the case, a concrete personal injury fairly traceable to the credit that the requested relief is likely to redress. A shared interest in the size of the state treasury does not establish that the plaintiff pays more tax or receives fewer services.
+
+**Proposition-level authority:** Ginsburg’s opinion, unanimous.
+
+**Material application:** Ohio’s receipts depended in part on how much investment the credit induced, and the legislature repeatedly suspended the formula for distributing franchise-tax receipts to municipalities. The evidence did not connect the credit to an actual fiscal burden on these plaintiffs or show that invalidation would increase Toledo’s receipts.
+
+**Treatment of earlier authority:** *Frothingham* and *Doremus* require a personal fiscal injury. *Flast* permits a taxpayer challenge to legislative spending alleged to violate the Establishment Clause’s specific constraint on expenditure. It does not supply standing under the Commerce Clause. *Lujan* and *Laidlaw* require a practical showing of injury, causation and redress. *Steele* permits proof of probable local fiscal harm from the municipality’s own financing decision without requiring an exact loss calculation.
+
+##### Whether standing to challenge Toledo’s exemption extends to the separate state credit
+
+**Holding:** A plaintiff must establish standing for each claim and the relief it seeks. Toledo’s property-tax exemption and Ohio’s franchise-tax credit exercise different taxing powers. Combining them in one development agreement does not extend municipal taxpayer standing to the state measure. Supplemental jurisdiction under 28 U.S.C. §1367 requires an Article III case and cannot supply the missing injury.
+
+**Proposition-level authority:** Ginsburg’s opinion, unanimous.
+
+**Limits and questions not reached:** The federal courts may not decide whether the credit discriminates against interstate commerce. The judgment sustaining the municipal exemption stands.
 
 ### Continued legal demand for an original preclearance plan
 
@@ -2848,6 +3003,47 @@ The independent injunction and collateral-fee holding is under Federal Courts: I
 **Limits and questions not reached:** The plaintiffs seek prospective constitutional relief from responsible officials; they present neither an advisory medical question nor an invented damages action.
 
 The speech and criminal-participation boundaries are under First Amendment, and the class decree is under Federal Courts: Immunities and Remedies, Conant, May 19, 2003, judgment below 309 F.3d 629.
+
+### Pre-enforcement challenges to home possession and storage restrictions
+
+#### Seegars v. Gonzales, 396 F.3d 1248 (judgment below)
+
+**Docket or dockets:** No. 05-365. Consolidated D.C. Circuit Nos. 04-5016 and 04-5081.
+**Decided:** April 24, 2006.
+
+##### Whether a pre-enforcement plaintiff must violate the law or receive a personal threat of prosecution
+
+**Holding:** A person who intends specific, arguably constitutionally protected conduct that an operative criminal law prohibits and faces a credible enforcement risk may seek prospective review. An individual warning or an initial violation is unnecessary, including outside the First Amendment. A general objection, a statutory penalty alone or the government’s silence about enforcement alone is insufficient. At dismissal the court accepts well-pleaded facts. Disputed jurisdictional facts later require evidence.
+
+**Proposition-level authority:** Stevens’s opinion, all eight participating Justices. Roberts took no part.
+
+**Treatment of earlier authority:** *Babbitt* supplies the credible-threat rule and *Lujan* requires personal injury. *Pic-A-State* recognizes present injury from giving up identified conduct under a real criminal constraint. The personal warning in *Peoples Rights Organization* sufficed there. *Navegar* cannot make such a warning indispensable.
+
+##### Whether the five residents had to apply for registration before challenging the home-possession bar
+
+**Holding:** Definite plans to possess pistols at home, frustrated by the District’s categorical registration bar and criminal prohibition of unregistered possession, plead personal injury. Sections 7-2502.01 and 7-2502.02(a)(4) barred the described pistols because they had not been registered in the District before September 24, 1976. An application to test the owner’s other qualifications could not make those pistols registrable.
+
+**Proposition-level authority:** Stevens’s opinion, all eight participating Justices.
+
+**Treatment of earlier authority:** *Love v. Pepersack* and *United States v. Wright* made the asserted home-possession interest at least arguable. *Maine Right to Life* distinguishes a legally mandatory administrative route from an available one. *Reno v. Catholic Social Services* concerned a statutory channel for review of individual decisions and the actual obstruction of applications.
+
+##### Whether present compliance with the shotgun-storage duty supplies injury without an impending emergency
+
+**Holding:** An owner who keeps her registered shotgun locked at home under D.C. Code §7-2507.02 and would remove the lock when needed for self-defense alleges a present restraint. The statute requires unloading and disassembly or a trigger lock or similar device, subject to exceptions at the registrant’s place of business and for lawful recreational use in the District. Neither exception covered Hailes’s home storage. She need not predict an emergency, and a possible defense if one occurs does not relieve the present duty.
+
+**Proposition-level authority:** Stevens’s opinion, all eight participating Justices.
+
+**Treatment of earlier authority:** *Lee v. Harcleroad* recognizes injury from compliance with a legal duty already in force against the plaintiff. Registration review could not address that duty.
+
+##### What enforcement authority and effective relief each plaintiff must establish against each defendant
+
+**Holding:** On each claim, the plaintiff must connect the restraint to an official with actual authority over it and show that relief against that official would likely remove a material barrier. Other remaining barriers do not necessarily defeat redressability. The Mayor’s and federal Attorney General’s responsibilities require separate examination in light of the police chief’s registration powers, the rules for review and carry licensing, and the United States Attorney’s prosecutorial responsibilities under §23-101.
+
+**Proposition-level authority:** Stevens’s opinion, all eight participating Justices.
+
+**Limits and questions not reached:** Section 1983 reaches a local officer acting under color of District law. Federal office alone does not bring the Attorney General within it. The Declaratory Judgment Act supplies a remedy only where jurisdiction independently exists. *Okpalobi* requires a connection to the defendant and *Pic-A-State* permits meaningful partial relief.
+
+**Operative remedy or transition:** Reverse both injury rulings and remand for the remaining jurisdictional inquiries, including any eligibility or licensing issue affecting relief. The lower courts may consider a properly requested correction of parties. Dismiss without prejudice any claim lacking attribution or effective relief. Only a claim within jurisdiction may proceed to the constitutionality of the restrictions. The district court’s earlier merits ruling on Hailes’s claim remains subject to ordinary appellate disposition after jurisdiction is resolved.
 
 ### Continuing injury in school-policy litigation
 

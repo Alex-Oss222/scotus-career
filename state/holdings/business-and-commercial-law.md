@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Business and Commercial Law
 
@@ -165,6 +165,33 @@ No earlier decision is independently construed, extended or overruled by this pr
 **Limits and questions not reached:** The exact lowest operational level, general aiding-and-abetting or conspiracy liability, predicate acts, injury and causation remain unresolved. No professional immunity, significant-control requirement, lenity alternative holding or displacement of Holmes causation follows. Sections 1962(a), (b) and (d) remain distinct.
 
 **Operative remedy or transition:** Affirm summary judgment for the accountant on the reviewed §1962(c) component. The seven-Justice construction and six-Justice application are distinct; separate securities and other lower-court rulings are not adopted.
+
+### A corporation and outside recruiters as a RICO enterprise
+
+#### Mohawk Industries, Inc. v. Williams, 411 F.3d 1252 (judgment below)
+
+**Docket or dockets:** No. 05-465.
+**Decided:** June 5, 2006.
+
+##### When an association including a corporation can be an enterprise distinct from that corporation
+
+**Holding:** Under 18 U.S.C. §§1961(4) and 1962(c), a corporation and genuinely independent businesses may form a distinct enterprise if they act together as a continuing unit for a common purpose. The enterprise must be alleged and proved even if its organization and the racketeering pattern share evidence. A charter, separate management, lawful purpose or identical financial interests are unnecessary. Separate names, ordinary commerce or relabeling the corporation and its own staff do not by themselves establish the association.
+
+**Proposition-level authority:** Justice Scalia’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Cedric Kushner* recognized distinctness between a natural person and a corporation and reserved the corporate-defendant configuration decided here. *Turkette* requires a continuing organization distinct as an element from the pattern of offenses.
+
+##### Whether the employer was alleged to direct the affairs of the recruiting association
+
+**Holding:** The defendant must take some part in the operation or management of the larger enterprise through the racketeering pattern. The alleged repeated coordination of recruitment, transport, placement and concealment, and Mohawk’s role directing placement and concealment with independent paid recruiters, sufficiently allege both the unit and Mohawk’s direction of its affairs.
+
+**Proposition-level authority:** Justice Scalia’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The limited grant leaves wage causation, the alleged predicates, class certification and state-law issues outside the holding. Proof only of directing one’s own staff or buying ordinary vendor services would fail the enterprise theory. Unauthorized employment alone does not prove an offense under 8 U.S.C. §1324 satisfying §1961(1)’s financial-gain requirement.
+
+**Operative remedy or transition:** The enterprise-sufficiency ruling is affirmed and the case remanded. The employees still must prove the qualifying pattern and sufficiently direct, actual wage loss.
+
+**Treatment of earlier authority:** *Reves* requires participation in managing the enterprise itself. *Holmes v. Securities Investor Protection Corp.* governs the separate causal showing for private damages.
 
 ### Contribution under the implied securities action
 
@@ -895,6 +922,21 @@ The district court's invocation of §3 does not incorporate §§3–4 wholesale 
 **Operative remedy or transition:** Reverse and remand, 8–1, for resolution of the existing stay request under those limits; no unconditional reinstatement or arbitration of all persons and claims.
 
 **Treatment of earlier authority:** First Options preserves antecedent assent, actual delegation, ordinary legal/factual review and unresolved nonsignatory theories; its conditional review rule remains in its own setting. Allied-Bruce preserves the separate reservation concerning wholesale §§3–4 incorporation into state courts.
+
+#### Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440
+
+**Docket or dockets:** No. 04-1264.
+**Decided:** February 21, 2006.
+
+##### Who initially decides whether illegality invalidates a transaction governed by a written arbitration agreement?
+
+**Holding:** Under §2 of the Federal Arbitration Act, a written arbitration promise in a transaction involving commerce is separable from the rest of the contract. Once an agreement covering the dispute is established, the arbitrator first decides a generally applicable defense to the validity of the whole contract. This rule applies in state and federal court whether state law describes the contract as void from inception or voidable. The court decides whether the parties ever agreed to arbitrate and whether they clearly and unmistakably delegated a gateway issue. Absent a valid delegation covering the issue, the court determines a challenge specific to the arbitration clause or a genuine dispute over its scope.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), seven Justices. Thomas dissented on §2’s application in state court.
+
+**Operative remedy or transition:** The Court reversed. The borrowers acknowledged signing and attacked the entire loan transaction as usurious. Florida must order arbitration of that defense and the requested relief unless a preserved challenge to the arbitration agreement itself defeats enforcement. The usury merits remain open.
+
+**Treatment of earlier authority:** *Prima Paint* extends from whole-contract fraud to illegality alleged to invalidate the whole transaction. *Southland* and *Allied-Bruce* make §2 substantive federal law in state court notwithstanding the federal procedures in §§3 and 4. *Casarotto* preserves ordinary contract defenses, and *First Options* and *Specht* preserve judicial determination of assent and valid delegation. See [Federal Courts](../HOLDINGS.md#when-is-a-state-courts-allocation-of-a-contract-defense-to-a-judge-final-for-supreme-court-review) for review of Florida’s allocation decision.
 
 ### Government contracts and regulatory-change risk
 
@@ -1875,6 +1917,33 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 
 
 
+#### Anza v. Ideal Steel Supply Corp., 547 U.S. 451
+
+**Docket or dockets:** No. 04-433.
+**Decided:** June 5, 2006.
+
+##### Whether a competitor’s lost sales resulted directly from false tax returns under §1962(c)
+
+**Holding:** Civil RICO damages under 18 U.S.C. §1964(c) require injury in fact to business or property and a direct relation between the injury and the particular §1962 violation. A rival’s alleged fraud on the taxing State does not directly cause the plaintiff’s lost sales where the rival separately chose its prices and customers independently chose their suppliers. An intent to divert customers and a loss distinct from the State’s lost revenue do not cure that causal gap.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, joined by Stevens, Scalia, Kennedy and Souter. Breyer supplied a sixth vote for dismissal on a different ground.
+
+**Limits and questions not reached:** The Court leaves open whether every private plaintiff alleging mail or wire fraud must personally have relied on the misrepresentation.
+
+**Operative remedy or transition:** Reinstatement of the pricing claim is reversed. The complaint itself establishes the intervening decisions that defeat this count as pleaded.
+
+**Treatment of earlier authority:** *Holmes v. Securities Investor Protection Corp.* requires direct injury. The difficulty of attributing lost sales and the State’s ability to pursue its own loss bear on that inquiry even though the two recoveries would not duplicate each other. *Associated General Contractors* informs the assessment of intervening causes and damages. *Sedima* permits an ordinary business loss if the statutory causal connection is established.
+
+##### What injury must follow the investment of racketeering income under §1962(a)
+
+**Holding:** The private plaintiff must show a direct injury to business or property from the use or investment of racketeering income itself. Where a rival allegedly invested the proceeds in a new competing outlet, the court must assess the injury caused by that investment separately from the injury attributed to the acts that generated the income.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg. Breyer dissented from the investment disposition.
+
+**Operative remedy or transition:** Reinstatement of this count is vacated. The Second Circuit must determine whether the alleged investment directly injured Ideal. If the count proceeds, Ideal must prove the investment, resulting loss and damages.
+
+**Treatment of earlier authority:** *Holmes* measures the direct relation to the violation charged here, funding the competing outlet with racketeering proceeds.
+
 ### Acquired distinctiveness of product-design trade dress
 
 #### Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)
@@ -2002,6 +2071,37 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 - Roehm v. Horst supplies anticipatory-repudiation principles and the distinction between urging performance and surrendering a restoration election. It is applied to the essential future process, not every prospective administrative delay.
 - United States v. Behan supplies the distinction between recovery of value after prevented performance and proof of anticipated profits; independent obstacles to profitable production do not erase the restitution claim established here.
 - Pence v. Langdon supplies the distinction between preservation of a restoration right and conduct inconsistent with that election; the Court rejects waiver from the documented acts without assuming an unproved acceptance of significant substitute performance.
+
+### Intended beneficiaries of federal reclamation contracts
+
+#### Smith v. Central Arizona Water Conservation District, 418 F.3d 1028 (judgment below) — federal reclamation contracts
+
+**Docket or dockets:** Ninth Circuit No. 03-16962. District of Arizona No. CV-03-00505-EHC.
+**Decided:** June 5, 2006.
+
+##### What law governs a claimed power to enforce federal project allocations
+
+**Holding:** Federal law governs enforcement rights under the master repayment contract and subcontracts where the United States signed the instruments and the requested declaration would directly determine its own water-allocation and repayment obligations. Ordinary contract principles govern, including incorporated state water rules to the extent consistent with congressional directives.
+
+**Proposition-level authority:** Justice Stevens’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *O’Melveny* and *Atherton* preserve state rules for private obligations and reject displacement based only on uniformity or federal financial exposure. *Kimbell Foods* distinguishes federal authority over the obligation from the law adopted to give it content.
+
+##### Whether the landowners may enforce existing water deliveries as third-party beneficiaries
+
+**Holding:** An unnamed individual or identifiable class may enforce a benefit promised by a federal reclamation contract only when the instrument in context clearly shows an intent to confer that particular enforceable right. Neither the master contract nor the subcontracts give these landowners an individual right against the Conservation District to insist on the existing allocation or to bar modification.
+
+**Proposition-level authority:** Justice Stevens’s opinion for a unanimous Court.
+
+**Material application:** Master §§8.3, 8.17 and 10.5 condition deliveries on legally available water, provide for arrangements with the Secretary and require judicial validation. Subcontract §§2, 4.1 and 4.3(a) identify irrigation among several purposes, promise reasonable diligence in deliveries to the irrigation districts, and incorporate compatible Arizona law. None promises an individual allocation. The landowners’ separate bargains exchanging fees, taxes or groundwater rights for district service do not enlarge the upstream obligations. The 2004 settlement authorization supplies no individual veto.
+
+**Limits and questions not reached:** The ruling leaves the landowners’ distinct service-agreement claims and the alternative Rule 19 issue undecided.
+
+**Operative remedy or transition:** Dismissal of both beneficiary claims is affirmed. The state proceedings remain subject to the state court’s mandate.
+
+**Treatment of earlier authority:** *Orff* distinguishes permission to join the United States under 43 U.S.C. §390uu from a substantive right to enforce a water contract.
+
+For the decision to retain federal jurisdiction in *Smith*, No. 03-16962, decided June 5, 2006, see Federal Courts.
 
 ### Effective financial access to arbitration
 
@@ -2430,6 +2530,27 @@ For Napster's separate §512 protections and fitted preliminary relief, April 23
 **Treatment of earlier authority:**
 
 - Central Bank of Denver, N.A. v. First Interstate Bank of Denver, N.A., decided April 19, 1994: its confined private affirmative-assistance action remains undisturbed; this claim concerns primary conduct in an SEC action.
+
+### SLUSA and holder class actions
+
+#### Merrill Lynch, Pierce, Fenner & Smith Inc. v. Dabit, 547 U.S. 71
+
+**Docket or dockets:** No. 04-1371.
+**Decided:** March 21, 2006.
+
+##### Whether purchases or sales by others bring a holder class within the Securities Litigation Uniform Standards Act
+
+**Holding:** Under 15 U.S.C. §78bb(f)(1), a private party cannot maintain a covered state- or local-law class action in state or federal court if it alleges a material misstatement or omission, or the defendant’s use of a manipulative or deceptive device, in connection with a purchase or sale of a covered security. A trade by someone outside the class suffices when the deception works through, or is integral to, that trade. Mere trading at the same time as an unrelated breach of duty does not suffice.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous among the eight participating Justices.
+
+**Material application:** Both theories of liability depended on biased research that allegedly inflated the prices at which others traded. Limiting the class to brokers who retained securities could not sever that connection.
+
+**Limits and questions not reached:** Individual state-law actions remain available on their own terms. Under the law of the issuer’s State of incorporation or organization, the Act preserves classes involving an issuer’s or affiliate’s trades exclusively with the issuer’s equity holders, and qualifying communications by or for the issuer or an affiliate to those holders about sales of the issuer’s securities and voting, tender or exchange offers, or dissenters’ or appraisal rights. States, political subdivisions and pension plans established and maintained for public employees by those governments or their agencies or instrumentalities may sue alone or in a class composed solely of named, authorizing public plaintiffs of those kinds. The Act preserves enforcement of issuer–indenture trustee contracts by a party or successor and state securities authorities’ investigative and enforcement powers. An exclusively derivative shareholder suit on the corporation’s behalf falls outside the covered-class definition.
+
+**Operative remedy or transition:** The judgment was vacated and remanded to withdraw leave to pursue the same ownership claims for a holder-only class. Ordinary pleading rules govern a genuinely different claim. The separate remand on lost clients and commissions stands. The IJG Investments claims were outside the grant.
+
+**Treatment of earlier authority:** *Bankers Life*, *O’Hagan* and *Zandford* supply the transaction connection where a trade executes the deception. *Blue Chip Stamps* limits plaintiffs seeking implied federal damages to purchasers and sellers. That limit does not define whose trade counts under the express class-action statute. *Dura* governs loss causation and *Central Bank* governs culpable affirmative substantial assistance in private federal damages actions.
 
 ### Accrual after repudiation of federal prepayment promises
 
@@ -2915,6 +3036,39 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 
 **Treatment of earlier authority:** Karaha Bodas, decided March 9, 2004, supplies the distinction between ordinary recognition adjudication and extraordinary foreign anti-suit relief. This decision resolves its reserved annulment-country issue at the scope of the actual clauses and Indonesian order; it does not change the earlier injunction judgment or its necessity rule.
 
+
+### Enforcement of a foreign award against a nonsignatory parent
+
+#### Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below)
+
+**Docket or dockets:** No Supreme Court docket supplied. Review of the Second Circuit’s judgment.
+**Decided:** March 21, 2006.
+
+##### Whether a foreign panel’s decision that an American parent was bound by its subsidiary’s agreement controls a United States enforcement court
+
+**Holding:** The enforcing court must independently apply the governing American contract or agency law to determine whether the parent agreed or the subsidiary’s written agreement binds it. The creditor bears the ordinary civil burden under the applicable theory. The court decides assent and the scope of submission unless clear and unmistakable evidence establishes that the parent delegated that question to the arbitrators. A valid delegation entitles the panel’s determination to the limited review applicable to awards.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Material application:** Assent may follow from the parent’s conduct or legally effective silence. Attribution may rest on assumption, incorporation by reference, actual authority, apparent authority arising from the parent’s manifestations, estoppel or disregard of the corporate form when the theory’s elements are met. Ownership, shared branding or incidental benefit alone is insufficient. Oracle’s objections before the panel and the Egyptian courts preserved its challenge.
+
+**Limits and questions not reached:** Article II recognizes written arbitration agreements, including a signed contract clause or an exchange of letters or telegrams. Article IV requires the authenticated original award or a certified copy and the original agreement or a certified copy, with a translation into an official language, certified by an official or sworn translator or diplomatic or consular agent, when needed. Producing the subsidiary’s contract establishes its signature. Article V(1)(a) tests validity under the parties’ chosen law, or, absent a choice, the law of the award’s country of origin. The Egyptian choice-of-law clause cannot by itself make the parent a party. The court must give Egyptian evidence its proper effect under the governing principles. The Court reserved the broader validity of foreign group-enterprise law.
+
+**Treatment of earlier authority:** *First Options* governs independent review and clear delegation, including when the respondent appeared to protest arbitral authority. *Specht* requires assent or a recognized basis to bind a nonsignatory. *Buckeye* assigns a whole-contract validity challenge to the arbitrator once agreement is established.
+
+##### When the enforcing court must confirm or refuse the award against the parent
+
+**Holding:** On a petition brought within §207’s three-year period, the court must deny enforcement against the parent on the merits if the creditor fails to establish that the parent is bound. Once it establishes that the parent is bound and that the dispute was submitted, the court must confirm to the extent authorized unless the Convention permits refusal or deferral. The respondent bears the burden on an Article V(1) defense. Article V(1)(c) permits enforcement of a separable decision within the submission.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** Article V(2) permits refusal if the enforcing country’s law precludes arbitration of the subject or recognition would violate its public policy. A difference between domestic and Egyptian law does not by itself establish a public-policy violation. The American proceeding governs domestic enforcement alone.
+
+**Operative remedy or transition:** Affirmance leaves the amended confirmation judgment against Oracle and its interest award vacated. On remand the court must identify the applicable law, hear genuinely disputed material evidence as required, make findings on agreement, attribution and delegation, and enter a new enforcement judgment against Oracle only to the extent authorized. On appeal legal conclusions receive independent review and factual findings stand absent clear error. The Egyptian award itself stands.
+
+**Treatment of earlier authority:** *Karaha Bodas* distinguishes supervision of the award in the country of arbitration from recognition in an enforcing country.
+
+For jurisdiction over the petition despite the disputed agreement, see *Sarhank Group v. Oracle Corp.*, March 21, 2006, judgment below 404 F.3d 657, in [Federal Courts](../HOLDINGS.md#whether-a-nonsignatorys-denial-of-agreement-defeats-federal-jurisdiction-to-enforce-a-foreign-commercial-award).
 
 ### Securities fraud economic loss and pleading
 

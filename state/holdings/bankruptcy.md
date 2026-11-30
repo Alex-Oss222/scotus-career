@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Bankruptcy
 
@@ -540,6 +540,31 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 - **United States v. Noland, May 13, 1996:** Applies the limit on class-based equitable reprioritization, including recurring reasons described as balancing. Preserves statutory equitable susceptibility even for priority claims. Its distinct administrative classification of postpetition tax penalties is not extended to this prepetition assessment.
 - **Pepper v. Litton, 308 U.S. 295 (1939):** Preserves its misconduct-based equitable application without converting misconduct into a necessary condition for every section 510(c) case. No precedent is overruled.
 
+### Employee benefit contributions and wage priority
+
+#### Howard Delivery Service, Inc. v. Zurich American Insurance Co., 547 U.S. 651
+
+**Docket or dockets:** No. 05-128.
+**Decided:** June 15, 2006.
+
+##### Whether premiums securing an employer’s workers’ compensation liability qualify for employee benefit priority
+
+**Holding:** The creditor must establish that its allowed claim is for contributions financing employee compensation within former 11 U.S.C. §507(a)(4). Premiums that fund the employer’s reciprocal liability under a workplace injury regime do not qualify merely because the insurance benefits workers. Courts classify the obligation by its actual legal operation under the bankruptcy statute. Qualifying noncash compensation may include insurance.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Stone-Zsela, Stevens, Scalia, Thomas, Ginsburg and Roberts.
+
+**Material application:** Zurich’s $410,215 premium claim financed Howard’s statutory occupational-injury liability while protecting the enterprise against tort exposure. Employee benefit, compulsion, agency labels, creditor identity and employer advantage do not individually decide priority. Residual doubt after the statutory inquiry weighs against displacing equal unsecured treatment.
+
+**Operative remedy or transition:** Reverse and return the case for ordinary unsecured treatment of the premium claim. Correct the priority schedule before inconsistent distributions. Allowance, other claims and estate assets determine the ultimate payment.
+
+**Treatment of earlier authority:** *Reorganized CF&I* looks to the obligation’s operation, and *PBGC v. CF&I* respects an expressly incorporated classification. Congress did not incorporate ERISA’s terminology or workers’ compensation exclusion here. *Noland* preserves statutory ranks. *Embassy Restaurant* and *Joint Industry Board* addressed the earlier wage-only priority, before Congress added qualifying benefit contributions.
+
+##### Which time limit and shared dollar cap governed a qualifying plan contribution on the 2002 petition
+
+**Holding:** Former §507(a)(4) covers contributions arising from services within 180 days before the petition or cessation of business, whichever occurred first. For Howard’s January 30, 2002 petition, each plan’s ceiling equals $4,650 times its number of covered employees, less the aggregate wage-priority payments to those employees under former §507(a)(3) and payments by the estate on their behalf to other employee benefit plans. The calculation yields no priority for the ineligible premiums.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Stone-Zsela, Stevens, Scalia, Thomas, Ginsburg and Roberts.
+
 ### Valuation of retained-use collateral
 
 #### Associates Commercial Corp. v. Rash
@@ -600,6 +625,23 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 **Treatment of earlier authority:**
 
 Barnhill retains its federal honor-date rule for ordinary-check transfers under §547(b); its reservation of §547(c) is respected and the present enabling-loan issue is decided on its own text. BFP retains the independent federal value inquiry for its foreclosure setting and does not supply a universal property-law displacement rule. Rash retains adjusted replacement valuation for retained-use Chapter 13 collateral, not preference timing. Butner and McKenzie preserve the role of state property interests within the applicable federal bankruptcy rules. No precedent is overruled.
+
+### Avoidance and recovery of preferential transfers to state creditors
+
+#### Central Virginia Community College v. Katz, 546 U.S. 356
+
+**Docket or dockets:** No. 04-885.
+**Decided:** January 23, 2006.
+
+See also [Congress’s authority to subject state creditors to recovery](../HOLDINGS.md#whether-congress-validly-subjected-state-instrumentalities-to-affirmative-recovery-of-bankruptcy-preferences).
+
+##### What an estate may recover from a state transferee for distribution to creditors
+
+**Holding:** An estate may use §547 to avoid a preferential transfer to an arm of a State and §550 to recover for distribution the property transferred or, if the court orders, its value, to the extent of avoidance and limited to one satisfaction. Recovery may compel payment after the funds have left the bankruptcy court’s control. The State cannot defeat that restoration by invoking immunity. This power restores the challenged transfer and does not authorize collection of an independent debt.
+
+**Proposition-level authority:** Stevens’s opinion, Parts I and III, joined by Stone-Zsela, O’Connor, Souter, Ginsburg and Breyer.
+
+**Operative remedy or transition:** Affirm denial of all four immunity motions. The estate must establish that the insolvent debtor transferred an interest in property to or for a creditor on an antecedent debt within 90 days before the petition, or between 90 days and one year if the creditor was then an insider, and that the transfer yielded more than the creditor would receive in a Chapter 7 liquidation without it. Address properly raised §547(c) defenses and identify the liable transferee and authorized recovery under §550. The judgment awards no payment by itself.
 
 ### Injury-intent discharge exception
 
@@ -930,6 +972,52 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 - Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A.: applies the requirement that independent remedial power have its actual statutory source; its separate remedy reservations remain intact.
 - United States v. Noland: applies the distinction between lawful statutory equity and replacing the Code's allocation for collective financial benefit.
 - United States v. Reorganized CF&I Fabricators of Utah, Inc.: applies the same allocation principle without extending its tax-classification ruling or imposing a universal misconduct prerequisite.
+
+#### In re Metromedia Fiber Network, Inc., 416 F.3d 136 (judgment below) — nondebtor releases
+
+**Docket or dockets:** Second Circuit No. 04-2112-BK.
+**Decided:** May 1, 2006.
+
+For continued appellate review and the scope of corrective relief, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-implementation-of-a-chapter-11-plan-ends-a-timely-challenge-to-a-continuing-release) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-a-confirmation-court-must-remove-an-unauthorized-continuing-nondebtor-release).
+
+##### Whether general Chapter 11 plan powers authorize permanent release of an independent creditor claim against a nondebtor
+
+**Holding:** Sections 105(a) and 1123(b)(6) do not authorize extinguishment of a nonconsenting creditor’s independent claim against a nondebtor. The debtor’s discharge ordinarily leaves another entity’s liability intact under §524(e). A plan contribution, even an indispensable one, aligned interests, economic benefits and approval by a majority of creditors cannot supply that power or the individual creditor’s consent. Payment on a note does not itself settle a different claim.
+
+**Proposition-level authority:** Thomas’s opinion, unanimous.
+
+**Limits and questions not reached:** The estate may settle claims it owns under §1123(b)(3). A creditor may settle its own claim, and satisfaction may independently dispose of it. Section 524(g) expressly authorizes relief for qualifying asbestos claims. It did not apply to this plan.
+
+**Treatment of earlier authority:** *In re Dow Corning* governs compulsory releases of independent claims even after implementation of the plan. *Celotex v. Edwards* requires obedience to an independently authorized temporary injunction pending review. *In re Trans World Airlines* rests on the separate requirements for a sale free of qualifying interests under §363(f).
+
+### Substantive consolidation and separate creditor recourse
+
+#### In re Owens Corning, 419 F.3d 195 (judgment below) — substantive consolidation
+
+**Docket or dockets:** Third Circuit No. 04-4080 below.
+**Decided:** June 26, 2006.
+
+For [finality of the consolidation order](../HOLDINGS.md#whether-creditors-conclusively-bound-by-a-district-courts-consolidation-order-could-appeal-before-confirmation), see the corresponding holdings.
+
+##### What a Chapter 11 proponent must prove to pool separate estates over a creditor’s objection
+
+**Holding:** The proponent must establish by a preponderance either that the entities so disregarded their boundaries before bankruptcy that creditors actually relied on dealing with them as one, or that postpetition entanglement makes segregation prohibitively costly to creditors generally by consuming distributable value. An objector can rebut the first ground as to itself by showing actual reliance on a separate obligor and harm from pooling.
+
+**Proposition-level authority:** Souter’s opinion, unanimous.
+
+**Limits and questions not reached:** Common management, administrative convenience and shifting value to improve average recoveries do not establish either ground. The Court leaves open whether an otherwise justified consolidation requires an exception for a successful objector or must be refused altogether.
+
+**Treatment of earlier authority:** Sampsell permits consolidation as a remedy for abused separateness. Noland requires a proved legal ground for equitable alteration of creditor treatment. Grupo Mexicano requires a source of equitable power. Sections 105(a) and 1123(a)(5)(C) enable lawful plan measures but do not confer discretion to redistribute entitlements merely to improve a plan.
+
+##### Whether distribution-only consolidation could extinguish the banks’ negotiated subsidiary guarantees
+
+**Holding:** Keeping corporations distinct for other purposes does not permit a plan to pool distributions and eliminate separate guarantees without the same proof required for outright consolidation. The banks’ negotiated recourse to specific subsidiaries induced the loans and its loss would harm them. The records were reconstructible and no general creditor loss from the cost of segregation was proved.
+
+**Proposition-level authority:** Souter’s opinion, unanimous.
+
+**Operative remedy or transition:** Affirm reversal of the consolidation authorization. Voting and distributions must proceed separately absent consent or a genuinely different lawful basis. Joint administration remains available on its own terms.
+
+**Treatment of earlier authority:** Dow Corning separately governs any attempt to extinguish a nonconsenting creditor’s independent claim against a nondebtor, including by a nominal consolidation. Section 524(e) preserves that separate liability. Section 524(g)’s channeling of asbestos claims through a confirmed-plan trust does not authorize elimination of bank guarantees under this proposal.
 
 ### Dischargeable auction debt and government license cancellation
 

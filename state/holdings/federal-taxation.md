@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Federal Taxation
 
@@ -671,6 +671,47 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Operative remedy or transition:** The judgment sustaining both deductions is affirmed without a new calculation, hearing, deficiency amount or evidentiary opportunity.
 
+### Retained enjoyment and transfers to a family partnership
+
+#### Estate of Strangi v. Commissioner, 417 F.3d 468 (judgment below)
+
+**Docket or dockets:** Fifth Circuit No. 03-60992.
+**Decided:** April 26, 2006.
+
+##### Who bears the burden on a §2036 inclusion theory first asserted in an amended answer and how the findings are reviewed
+
+**Holding:** Tax Court Rule 142(a) places on the Commissioner the burden of establishing the new matter by a preponderance of the evidence. The estate’s invocation of the sale exception does not transfer that burden. The appellate court independently reviews the statutory rule and legal characterization but reviews subsidiary findings, including an understanding at the time of transfer, for clear error. Another plausible inference does not compel reversal.
+
+**Proposition-level authority:** Kennedy’s Part I, unanimous.
+
+##### Whether an implied understanding at transfer may establish retained enjoyment under §2036(a)(1)
+
+**Holding:** An express or implied arrangement at transfer can reserve possession, enjoyment or a right to income for life, for a period ascertainable only by reference to death, or for a period that actually continues to death. Treasury Regulation §20.2036-1(a) permits evidence of the transaction and subsequent conduct to establish the arrangement. Kinship and expected generosity alone are insufficient.
+
+**Proposition-level authority:** Kennedy’s Part II, unanimous.
+
+**Material application:** After transferring over 98 percent of his wealth to the family partnership, Strangi continued living in the house without paying rent during life and the partnership met personal expenses. Available securities, accrued rent and proportionate accounting did not require rejection of the finding of continuing actual access. Post-death payment of estate debts could corroborate the earlier understanding.
+
+**Treatment of earlier authority:** *United States v. Byrum* distinguishes a present economic benefit from a possible advantage constrained by others’ legal rights.
+
+##### Whether adequate consideration and state-law title establish a bona fide sale for federal estate-tax purposes
+
+**Holding:** Section 2036(a) separately requires a genuine sale and adequate and full consideration in money or money’s worth. The Commissioner conceded full value for the proportionate interests. The partnership’s valid ownership and accounting did not establish a genuine exchange when the parties continued the decedent’s personal use of the assets.
+
+**Proposition-level authority:** Kennedy’s Part III-A, unanimous.
+
+**Treatment of earlier authority:** *United States v. Irvine* recognizes that state law defines property rights and federal law determines the tax consequences of their transfer.
+
+##### When a non-arm’s-length contribution to a closely held family partnership requires an objectively substantial nontax function
+
+**Holding:** Where the family arranged both sides of the contribution without arm’s-length bargaining and preserved the transferor’s personal enjoyment, an objectively substantial business or other nontax function must distinguish a genuine sale from conversion of title into partnership interests. A practical or personal purpose can qualify without generating profit or outweighing tax planning. A credible purpose alone cannot turn an unreal exchange into a sale.
+
+**Proposition-level authority:** Kennedy’s Part III-B, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Scalia, Thomas and Roberts joined the other parts and the judgment.
+
+**Material application:** Neither age, kinship nor tax planning alone defeats the exception. The Tax Court could reject the asserted purposes of creditor protection, discouraging a will contest, changing executors, pooling assets and centralized management on the evidence of what the family actually did.
+
+**Limits and questions not reached:** The supported findings sustained inclusion and the existing deficiency under §2036(a)(1) as applicable at Strangi’s October 1994 death. The Court did not reach a retained power to designate enjoyment under §2036(a)(2).
+
 ### Income exclusions and erroneous refunds
 
 #### O'Gilvie v. United States
@@ -749,6 +790,33 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 - **United States v. International Business Machines Corp.:** Applied to reject nondiscrimination as a defense to an actual federal export tax; its reservation for genuinely distinct service transactions remains intact.
 - **Pace v. Burgess:** Applied to preserve genuine compensation for governmental services and safeguards through reasonable approximation; a service label or dedicated fund alone is insufficient.
 - **Northwest Airlines, Inc. v. County of Kent:** Distinguished as construction of the Anti-Head Tax Act; its facility-use analysis supplies an analogy, not a substitute constitutional test.
+
+### Import duties on oral-hygiene preparations
+
+#### Warner-Lambert Co. v. United States, 407 F.3d 1207 (judgment below) — classification of oral-hygiene preparations
+
+**Docket or dockets:** Federal Circuit No. 04-1489.
+**Decided:** April 17, 2006.
+
+For [the weight due the Customs ruling](../HOLDINGS.md#what-weight-a-court-gives-the-headquarters-ruling-classifying-sugar-free-powerful-mints), see Administrative Law.
+
+##### When an oral-care preparation qualifies under tariff heading 3306 before resort to residual food heading 2106
+
+**Holding:** Under the 2000 Harmonized Tariff Schedule, a preparation can serve oral hygiene through physical cleansing and odor control. Heading 3306 requires neither an antimicrobial ingredient or result nor a therapeutic claim. A court must decide whether that heading covers the goods before using heading 2106, which reaches only food preparations not specified or included elsewhere.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
+
+**Material application:** Denture fixatives and retail dental floss appear in the enacted provision. Explanatory notes on oral perfumes and mouthwashes aid interpretation. The FDA discussion of how products control odor did not impose the trade court’s antimicrobial test.
+
+##### Which tariff subheading governs the protested sugar-free Certs Powerful Mints
+
+**Holding:** These Powerful Mints enter duty-free under 3306.90.00. Consumers bought them for breath care, and the formulation stimulated cleansing saliva, neutralized sulfur compounds, absorbed odor-producing material and masked odor. Their edibility, sweeteners and sale near candy could not put goods described by heading 3306 in the residual food provision.
+
+**Proposition-level authority:** Roberts’s Part II for eight Justices. Scalia joined Part I only and dissented from the classification and judgment.
+
+**Limits and questions not reached:** Classification turns on the formulation, functions and use of the protested goods. The separate sugary Cool Mint Drops addressed by Customs were outside these entries.
+
+**Operative remedy or transition:** Affirm rejection of the Government’s 6.4% counterclaim under 2106.90.99. Customs must reliquidate the protested entries duty-free and refund the excess shown by the entry accounts.
 
 ### Reserve-strengthening transition rules
 

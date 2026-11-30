@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -158,6 +158,27 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 - Chapman v. California, 386 U.S. 18 (1967): applies harmlessness beyond a reasonable doubt; no lesser standard or burden on the defendant is created.
 - Stringer v. Black, simulated March 9, 1992, and Sochor v. Florida, simulated June 8, 1992: apply actual cure requirements to the recommendation's transmitted influence; no unreasoned harmlessness label suffices.
 - Parker v. Dugger, 498 U.S. 308 (1991): applies review grounded in the real sentencing record and mitigation, not an assumed alternative record.
+
+#### Kansas v. Marsh, 548 U.S. 163 — mandatory death at equipoise
+
+**Docket or dockets:** No. 04-1170.
+**Decided:** June 26, 2006.
+
+For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-be-reviewed-before-kansas-retried-marsh), see the corresponding holdings.
+
+##### Whether Kansas may require death when aggravation and mitigation carry equal weight
+
+**Holding:** The Eighth and Fourteenth Amendments require an affirmative, individualized choice of death after eligibility is established and supported mitigation has received full effect. A State cannot make the balance itself dispositive for death when the sentencer has found the considerations on both sides genuinely equal.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part II, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** Kansas required unanimous findings beyond a reasonable doubt of a statutory aggravator and that mitigation did not outweigh aggravation. Failure of proof or unanimity meant life, but a unanimous finding of equality required death even after jurors considered all mitigation, including mercy. The defect applies whenever that command governs. Marsh need not show that his original jury actually found a tie.
+
+**Limits and questions not reached:** The rule concerns the selection of punishment after eligibility. It prescribes no numerical weighting formula and leaves the burdens of proving guilt and the eligibility facts intact.
+
+**Operative remedy or transition:** The independent order for a new trial stands. Kansas may seek death again only under statutory authority and a lawful instruction eliminating the compulsory tie result. State courts determine severability. If no lawful capital route remains, the noncapital sentence applies. The rule governs cases on ordinary direct review. Review of final judgments follows its own rules.
+
+**Treatment of earlier authority:** Walton v. Arizona retains its surviving rule on who proves mitigation, limited to exclude mandatory death at an actual tie. Ring requires jury proof of death eligibility and leaves selection distinct. Lockett, Eddings and Buchanan protect mitigation’s independent effect, and Woodson requires individualized selection. Tuilaepa, Proctor and Harris permit flexibility in the form and weight of sentencing considerations without authorizing compulsory death at equality.
 
 ### Capital sentencing and habeas retroactivity
 
@@ -677,6 +698,23 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Operative remedy or transition:** Reverse the denial of sentence relief and remand for a conditional writ allowing a reasonable period for constitutional correction or vacation of death and imposition of a lawful lesser sentence. The conviction is untouched; no automatic life sentence is imposed.
 
+#### Brown v. Sanders, 546 U.S. 212 (2006)
+
+**Docket or dockets:** No. 04-980.
+**Decided:** January 11, 2006.
+
+##### Whether lawful use of the same evidence cures an instruction giving an invalid aggravating finding a formal role in choosing death
+
+**Holding:** When a penalty instruction directs jurors to consider an invalid statutory finding in selecting death, allowing them to weigh the underlying facts under a valid factor does not itself cure the added aggravation. The reviewing court must examine the instructions and findings to determine the role assigned to the invalid finding. The defendant need not show that the jurors gave it a fixed numerical weight.
+
+**Proposition-level authority:** Stone-Zsela for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** Two eligibility findings remained valid. California had struck the burglary-murder finding because the instructions permitted reliance on merged assaultive intent, and the especially heinous, atrocious or cruel finding for vagueness. Penal Code §190.3(a) directed jurors to consider both the circumstances of the crime and the special circumstances found true. Lawful consideration of brutality thus left the two invalid findings with separate statutory significance in the penalty choice.
+
+**Treatment of earlier authority:** *Zant v. Stephens* concerned an invalid eligibility finding without a comparable formal role in selecting punishment. *Tuilaepa v. California* allows broad consideration of the crime in choosing the penalty. *Stringer v. Black* requires correction once invalid aggravation enters that choice even though eligibility survives.
+
+For the habeas burden, available cures and conditional writ in *Brown v. Sanders*, No. 04-980, decided January 11, 2006, see Federal Courts: Habeas and Collateral Review.
+
 ### Effective capital mitigation under Texas special issues
 
 #### Graham v. Collins, 506 U.S. 461 (1993)
@@ -1182,6 +1220,27 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Operative remedy or transition:** The death-sustaining judgment is reversed, 7–2, and the case remanded. Five Justices require a constitutionally adequate new penalty proceeding if the State continues to seek death; the State may instead pursue a lawful noncapital disposition. The existing death sentence cannot be retained by a further harmlessness finding on this omission. Guilt and the separate life and thirty-day sentences remain undisturbed.
 
+### Alibi and impeachment evidence at capital resentencing
+
+#### Oregon v. Guzek, 546 U.S. 517 — evidence at capital resentencing
+
+**Docket or dockets:** No. 04-928.
+**Decided:** February 22, 2006.
+
+For review of Oregon’s federal evidentiary direction, see [Federal Courts](../HOLDINGS.md#whether-a-possible-independent-state-ground-defeats-review-of-a-conclusive-federal-direction-for-resentencing).
+
+##### Whether a new capital sentencing jury must hear a rejected alibi repeated or supplemented to dispute guilt
+
+**Holding:** When the defense offers the alibi solely to disprove guilt, the trial jury heard and rejected it, and the defense may place all of the trial evidence before the new sentencing jury through transcripts and exhibits, the State may limit that use of innocence evidence to the trial record. The Eighth and Fourteenth Amendments did not require live repetition of the mother’s alibi or additional alibi testimony that Guzek did not claim had been unavailable at trial.
+
+**Proposition-level authority:** Breyer, joined by Stevens, Kennedy, Souter and Ginsburg. Scalia and Thomas joined only the judgment vacating the federal direction. Stone-Zsela dissented on the merits.
+
+**Limits and questions not reached:** The Court leaves open residual doubt outside these circumstances. Evidence of a lesser role consistent with guilt may bear directly on punishment. Oregon may consider whether the mother can impeach the codefendants’ accounts of Guzek’s role if the prosecution offers their earlier testimony and the defense presses that distinct proffer. The state court had not ruled on it.
+
+**Operative remedy or transition:** Vacate the federal evidentiary direction and remand. The convictions stand, the fourth sentencing hearing remains required, and the third death sentence is not reinstated. Oregon may independently admit evidence under its own law.
+
+**Treatment of earlier authority:** *Lockett*, *Eddings* and *Penry* protect effective consideration of evidence bearing on punishment. *Boyde* allows the State to regulate how the jury considers it. *Green* concerned an unusually trustworthy confession bearing on responsibility that the State itself had used. *Franklin* did not decide a general right to present residual doubt. *Allen v. McCurry* supplies the finality interest in a fully adjudicated issue.
+
 ### Advisory jury recommendations in capital sentencing
 
 #### Harris v. Alabama
@@ -1565,6 +1624,47 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 **Limits and questions not reached:** Section 3582(c)(2) requires a sentence based on a range lawfully lowered under §994(o), consideration of applicable §3553(a) factors and consistency with policy statements; the defendant, Bureau of Prisons Director or court may initiate consideration, and an authorized reduction remains discretionary.
 
 **Operative remedy or transition:** Reverse the affirmed LaBonte reduction from 188 to 151 months and the Amendment 506 premises for Hunnewell's and Dyer's possible-reduction remands, 6–3 each. Dyer's non-sentencing §2255 dismissal and Piper's separate appeal are untouched. No original term is automatically reinstated, replacement sentence fixed or every final career-offender judgment reopened.
+
+### Simple possession, prior robbery sentences and career-offender eligibility
+
+#### Salinas v. United States, 547 U.S. 188
+
+**Docket or dockets:** No. 05-8400.
+**Decided:** April 24, 2006.
+
+##### Whether a felony conviction for simple possession qualifies as a drug predicate under the 2003 career-offender Guidelines
+
+**Holding:** Simple possession cannot count under §§4B1.1(a) and 4B1.2(b). A qualifying state or federal drug offense must carry a possible term exceeding one year and prohibit manufacture, import, export, distribution or dispensing of a controlled or counterfeit substance, or possession with intent to do one of those things. The career-offender provision requires a defendant who was at least eighteen when committing the present violent or drug felony and at least two prior violent or drug felony convictions whose sentences count separately.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Treatment of earlier authority:** *Stinson* requires the court to construe the guideline itself and gives commentary force within the choices the text leaves open. *LaBonte* requires the Commission to respect the governing statute. Nothing in the text allows possession alone to qualify.
+
+##### Whether the two earlier robbery sentences count separately as career-offender predicates
+
+**Holding:** For the robberies to supply two predicates, their sentences must count separately under §4A1.1(a), (b) or (c). Under §4A1.2(a)(2) and Note 3, an arrest for the first offense before commission of the second separates them. Absent such an arrest, the cases are related if they arose on the same occasion, were part of one common scheme or plan, or were consolidated for trial or sentencing. Additional points under §4A1.1(f) for a related crime of violence cannot supply a separate predicate.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Material application:** The Fifth Circuit had bypassed the counting question by relying on the possession conviction. A common hearing alone does not prove functional consolidation, and the lack of a formal order does not preclude it. *Buford* requires appellate deference to a supported determination based on how the prior proceedings were conducted.
+
+##### How the court must review sentencing error and counsel’s failure to object after the drug predicate falls away
+
+**Holding:** A preserved Guidelines error requires inquiry under 18 U.S.C. §3742 and *Williams* into its effect on the sentence selected. For a forfeited error under Rule 52(b) and *Olano*, the defendant ordinarily must show plain error affecting substantial rights. Correction then remains discretionary and requires serious impairment of the fairness, integrity or public reputation of judicial proceedings. The ineffective-assistance claim separately requires deficient performance and a reasonable probability of a different outcome under *Strickland*.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Material application:** Counsel did not object at sentencing, and Salinas raised his mandatory-Guidelines contention only in his reply. The Fifth Circuit must address the effect of both omissions. The judge’s reluctance and bottom-of-range sentence bear on prejudice. *Glover* permits any increment of additional imprisonment to count and *Massaro* allows collateral development if the direct record cannot resolve counsel’s performance.
+
+##### What facts may support a binding enhanced range on renewed review
+
+**Holding:** The court may classify elements established by an earlier judgment. Under *Booker* and *Gatewood*, a disputed prior-offense fact indispensable to a higher binding floor or ceiling requires the applicable federal charge and unanimous jury proof beyond reasonable doubt, subject to valid admission or lawful waiver. After a valid jury waiver, the judge may find the charged fact beyond reasonable doubt. A preserved omission of an indispensable charge bars enhancement absent a valid charging waiver. A forfeited objection receives plain-error review.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Material application:** Under *Shepard*, only facts necessarily admitted by a plea may be taken as established by it. The present pleas did not admit the sequence or relationship of the earlier robberies. The possibility of 120 months under advisory Guidelines cannot sustain a binding-range sentence. *Gatewood* forecloses a categorical prior-conviction exception based on *Almendarez-Torres*.
+
+**Operative remedy or transition:** Vacate the affirmance of the 120-month prison sentence on the challenged grounds and remand for appellate review. Two independently sufficient lawful predicates or failure to show the requisite prejudice may sustain the sentence. Any new enhancement proceeding needs its own charging and procedural authority. Both convictions and the separate modification of supervised release limiting the substance restriction to alcohol and unprescribed narcotic or controlled drugs stand.
 
 ### Contempt sentencing
 
@@ -3049,6 +3149,27 @@ For Nelson, No. 03-6821, decided May 24, 2004, the §1983/habeas boundary is in 
 
 
 
+### Execution stays during civil litigation
+
+#### Hill v. McDonough, 437 F.3d 1084 (judgment below) — execution stay
+
+**Docket or dockets:** No. 05-8794.
+**Decided:** June 12, 2006.
+
+For the underlying action and the scope of relief, see [Habeas and Collateral Review](../HOLDINGS.md#when-a-challenge-to-an-execution-protocol-may-proceed-under-section-1983) and [Immunities and Remedies](../HOLDINGS.md#how-an-injunction-regulating-an-execution-procedure-must-be-framed).
+
+##### What justifies a stay while a prisoner litigates an execution procedure
+
+**Holding:** A cognizable civil claim does not itself justify a stay. The court must assess likelihood of success, comparative and potentially irreversible harm, the State’s interest in timely enforcement, when the factual basis and necessary information were available, and the reasons for delay. A strong equitable presumption weighs against a stay if timely filing could have allowed adjudication without one.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Material application:** The interval between Florida’s adoption of injection in 2000 and Hill’s filing four days before execution warranted inquiry. It did not establish when he could have brought this particular claim.
+
+**Operative remedy or transition:** Address any live stay request promptly and give reasons for the equitable ruling.
+
+**Treatment of earlier authority:** *Nelson v. Campbell* requires an independent equitable decision on interim protection even when a procedure challenge may proceed.
+
 ### Relevant capital mitigation and intellectual functioning
 
 #### Tennard v. Dretke, 542 U.S. 274
@@ -3096,6 +3217,41 @@ For Tennard v. Dretke, 542 U.S. 274, 2004-06-24, No. 02-10038, see Federal Court
 **Limits and questions not reached:** Notice of broader felony exposure is neither admission of the aggravating element nor waiver of its adjudication. The judge's repeated finding, evidentiary strength or hypothetical replacement verdict does not cure the omission.
 
 **Operative remedy or transition:** Reverse the sentence-sustaining judgment and vacate the 90-month sentence. The plea and conviction remain intact. On the existing admissions, sentence within the lawful standard range; further aggravated proceedings need independent Washington authority and compliance with charging, plea, waiver and double-jeopardy limits.
+
+### Jury findings for sentencing enhancements and actual-verdict review
+
+#### Washington v. Recuenco, 548 U.S. 212 — firearm enhancement
+
+**Docket or dockets:** No. 05-83.
+**Decided:** June 26, 2006.
+
+For [review of a state judgment](../HOLDINGS.md#whether-an-unresolved-state-objection-precluded-review-of-washingtons-categorical-federal-sentencing-ruling), see the corresponding holdings.
+
+##### Whether omission of the firearm finding invalidated the enhanced sentence without any harmless-error inquiry
+
+**Holding:** A present-offense fact needed to raise the punishment authorized by the verdict must be admitted validly or found by the jury beyond a reasonable doubt. Omission of a discrete punishment element from an otherwise valid trial can be harmless when another finding the actual jury necessarily made is equivalent.
+
+**Proposition-level authority:** Thomas’s Part I, unanimous.
+
+**Treatment of earlier authority:** Apprendi and Blakely measure the authorized punishment by the verdict or a valid admission. Sullivan still bars harmless-error review where a defective reasonable-doubt charge invalidates the entire verdict.
+
+##### What Washington must establish to uphold the higher enhancement despite the missing jury finding
+
+**Holding:** The State first must have lawful authority to seek and submit the higher enhancement, with any dispositive state-law objection resolved. It then bears the burden of proving beyond a reasonable doubt that the omission did not contribute to this jury’s verdict. A necessary equivalent finding suffices. Other reliable inferences must rest on the instructions given, the issues and evidence submitted, the findings necessary to the answers and any material conflicts.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Stevens, Kennedy, Souter, Breyer and Roberts.
+
+**Limits and questions not reached:** An appellate court cannot resolve credibility anew or supply a verdict a hypothetical reasonable jury would have reached. Even overwhelming evidence alone cannot establish the effect on the actual verdict.
+
+**Treatment of earlier authority:** Chapman assigns the burden to the State. Roy and Neder require attention to what the jury actually adjudicated, and Ring applied that qualified inquiry to a death-eligibility finding. The Court extends it to this noncapital punishment element.
+
+##### What remained for decision on the one-year deadly-weapon finding and the three-year firearm enhancement
+
+**Holding:** The jury’s deadly-weapon answer did not expressly determine the firearm’s capacity to expel a projectile by explosive force. Describing the weapon as a handgun in the assault charge, presenting handgun evidence and obtaining a judicial firearm finding did not settle whether Washington law permitted the higher allegation or whether the omission affected the jury’s verdict.
+
+**Proposition-level authority:** Thomas’s Part III, joined by all except Ginsburg. Scalia joined the remand and the necessary-equivalence rule but did not join the wider Part II inquiry.
+
+**Operative remedy or transition:** Reverse the categorical federal ruling and remand without reinstating the three-year enhancement. The conviction and deadly-weapon verdict stand. Resolve the state charging, notice and submission issues first. If state law forecloses the higher enhancement, apply that law. If the State fails to prove harmlessness, sentence within the verdict’s authority, including the one-year enhancement. Any further factfinding needs an independent state-law basis and must respect constitutional limits.
 
 ### Individual-juror mitigation and capital unanimity instructions
 
@@ -3417,3 +3573,36 @@ Bradshaw, No. 04-637, decided June 13, 2005, separately preserves the informed p
 **Treatment of earlier authority:** Strickland supplies reasonable probability; Terry Williams and Wiggins require cumulative comparison of the full penalty case.
 
 Rompilla, No. 04-5462, decided June 20, 2005, states the distinct §2254(d)(1) gate and conditional sentence writ under [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#review-of-capital-investigation-adjudications-and-conditional-sentence-relief).
+
+### Forfeiture of gains traceable to a drug offense
+
+#### United States v. Betancourt, 422 F.3d 240 (judgment below)
+
+**Docket or dockets:** Fifth Circuit No. 03-41590.
+**Decided:** June 12, 2006.
+
+##### Whether drug proceeds used to buy a lottery interest make the resulting winnings forfeitable
+
+**Holding:** Under 21 U.S.C. §853(a)(1), once the Government traces the defendant’s lottery interest to proceeds of the drug offense of conviction, the entire payment on that interest is indirectly derived property. Chance affects the value of the asset without breaking the chain of derivation. The alternative fine of up to twice gross profits or other proceeds does not cap paragraph (1) forfeiture.
+
+**Proposition-level authority:** Thomas’s Part I, unanimous.
+
+**Material application:** The jury traced Betancourt’s ticket share to drug proceeds. His $5,481,462.91 share was within the statute despite a proposed $152,000 ceiling based on twice $76,000 in gross proceeds. The neighbor’s independent interest was outside the verdict.
+
+##### Whether tracing a punitive forfeiture to criminal proceeds forecloses an excessive fines challenge
+
+**Holding:** A conviction-based forfeiture imposed at least partly as punishment is a fine under the Eighth Amendment. A defendant may defeat the otherwise authorized amount by showing gross disproportionality to the gravity of the actual offense. The proceeds connection and authorized penalties can weigh heavily in favor of forfeiture, but tracing does not establish proportionality.
+
+**Proposition-level authority:** Thomas’s Part II, unanimous.
+
+**Limits and questions not reached:** The rule concerns punitive exactions. The Court does not decide the treatment of a genuinely restorative recovery.
+
+**Treatment of earlier authority:** *Austin* tests whether the forfeiture actually punishes. *Alexander* subjects punitive criminal forfeiture to constitutional review. *Bajakajian* supplies gross disproportionality, although substantial drug proceeds distinguish this case from lawful money in a reporting offense. *United States v. $100,348.00 in U.S. Currency* separates statutory coverage from the constitutional amount.
+
+##### Who must decide whether forfeiture of the entire lottery interest is grossly disproportionate
+
+**Holding:** Where the appeals court treated tracing as dispositive and the jury found only how the money was acquired, the amount requires a reasoned constitutional comparison on the forfeiture and sentencing record, with necessary factual findings. Appellate review of proportionality is independent and supported factual findings receive clear-error review.
+
+**Proposition-level authority:** Thomas’s Part III, joined by Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts. Kennedy and Scalia joined the governing rule but would have affirmed the full amount.
+
+**Operative remedy or transition:** Affirm statutory coverage and vacate the amount judgment. Reenter the full amount if Betancourt fails to prove gross disproportionality. If he succeeds, order the constitutionally permissible sum and return or release the excess. The conviction and prison sentence stand.

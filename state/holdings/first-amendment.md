@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## First Amendment
 
@@ -1677,6 +1677,25 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
+### Religious content in public university art exhibitions
+
+#### O’Connor v. Washburn University, 416 F.3d 1216 (judgment below) — public exhibitions
+
+**Docket or dockets:** Tenth Circuit No. 04-3103.
+**Decided:** June 22, 2006.
+
+For the [effect of removal on each form of relief](../HOLDINGS.md#whether-ordinary-campus-exposure-supports-standing-and-what-relief-survives-a-scheduled-exhibitions-end), see Federal Courts: Justiciability.
+
+##### When a public university’s curated exhibition adopts religious hostility as its own
+
+**Holding:** The Establishment Clause permits a public university to present religiously charged art for study or discussion in a secular exhibition. It forbids institutional use of a display to prescribe or discredit religious doctrine, even without compelled assent. The challenger must show by ordinary civil proof that selection, setting, text, history, purposes, effects and subsequent official conduct, considered together, establish the institution’s own prohibited position.
+
+**Proposition-level authority:** Ginsburg’s opinion, unanimous.
+
+**Material application:** Approving, prominently placing and retaining the sculpture made its exhibition an official act. Attribution of the account of confession to the artist, the rotating multiwork collection, its map and the president’s invitation to discuss the work showed presentation for examination rather than institutional adoption of contempt for Catholic belief. Affirm judgment for the defendants on nominal damages.
+
+**Treatment of earlier authority:** *Agostini* supplies the inquiry into the attribution and function of the official act. *Van Orden* involved an official adoption of religious commands, and *McCreary County* makes presentation history relevant. *Pinette* concerned private use of public space rather than a curated exhibition. *Bauchman* distinguishes academic examination from religious practice, and *Finley* recognizes selection for artistic purposes.
+
 ### Private student publications and religious viewpoints
 
 #### Rosenberger v. Rector and Visitors of the University of Virginia
@@ -1722,6 +1741,27 @@ The denial concerned religious activity, defined by the Guidelines as primarily 
 **Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms. It concerns financing, not merely facility access; it neither decided Agostini's public-teaching case nor authorized every devotional expenditure.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
+
+### Editorial authority over an independent public university newspaper
+
+#### Hosty v. Carter, 412 F.3d 731 (judgment below) — student editorial control
+
+**Docket or dockets:** Seventh Circuit No. 01-4155.
+**Decided:** May 22, 2006.
+
+For the dean’s personal defense, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-dean-had-fair-warning-against-using-printing-support-to-veto-independent-student-criticism).
+
+##### Whether a public university may require approval of criticism in an independently edited student newspaper
+
+**Holding:** When a public university opens a publication for independent student expression, it may not require discretionary approval before printing to suppress an editorial viewpoint the forum allows. The students must establish their editorial independence under the governing terms and actual practice and prove the interference. The university may administer viewpoint-neutral eligibility and financial requirements within its lawful program.
+
+**Proposition-level authority:** Kennedy’s Part I, unanimous.
+
+**Material application:** On the students’ supported account the board chose the editor and funded the paper but left final editorial decisions to students. After they criticized administrators and refused demands to retract or reply, the dean required the outside printer to obtain her approval. Threatening payment on those terms intruded on the students’ editorial authority. An adviser’s presence, university funding, the students’ age and the absence of course credit do not by themselves settle who controlled publication.
+
+**Limits and questions not reached:** The Court leaves open whether *Hazelwood* applies to a university publication that is genuinely curricular. The students’ conditional damages concession if that rule applied did not dispose of their independent-publication claim.
+
+**Treatment of earlier authority:** *Rosenberger* distinguishes paying a printer from deciding the viewpoints an independent publication may express. *Southworth* requires viewpoint neutrality in activity-fee support for independent speech. *Boring* permits institutional control of assigned instructional work. *Hazelwood* concerns a school-supervised curricular paper.
 
 ### Clinic access, expression and religious exercise
 
@@ -3088,6 +3128,46 @@ Related questions in Ino Ino, Inc. v. City of Bellevue, 1998-09-28, dockets 97-8
 - **Crawford-El v. Britton:** Ordinary direct and circumstantial motive proof governs without a special quantum; its separate conduct-date immunity defense is not adjudicated here.
 - **Mt. Healthy City School District Board of Education v. Doyle:** Its motivating-factor inquiry and defendant’s preponderance same-decision defense apply; possible lawful reasons are not proof of that defense.
 
+### Retaliatory procurement of a criminal prosecution
+
+#### Hartman v. Moore, 547 U.S. 250
+
+**Docket or dockets:** No. 04-1495.
+**Decided:** April 26, 2006.
+
+##### Whether a person seeking damages for retaliatory procurement of criminal charges must prove lack of probable cause
+
+**Holding:** A claimant must prove by a preponderance that he engaged in protected expression, that the defendant investigator personally acted in retaliation, and that this conduct was a substantial or motivating factor in bringing about the prosecution. The claimant must show that the investigator actually induced the prosecutor to charge. Once the claimant meets that burden, the investigator defeats liability by proving by a preponderance that the same prosecution would have occurred without retaliation. The claimant need neither plead nor prove absence of probable cause.
+
+**Proposition-level authority:** Souter’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Material application:** The prosecutor is ordinarily presumed to exercise independent charging judgment. Evidence of pressure, fabrication or concealment can show actual influence. Hostility followed by indictment does not establish procurement, and a prosecutor’s signature does not conclusively establish independence. Probable cause is strong evidence of independent charging and of the same-decision defense. Acquittal alone establishes neither the grounds for charging nor the actual cause of the decision.
+
+**Limits and questions not reached:** The interlocutory appeal presents a legal question on facts taken favorably to Moore. The Court resolves neither the sufficiency of his evidence nor whether the law at the time of each inspector’s acts gave the notice required to defeat individual immunity.
+
+**Operative remedy or transition:** Affirm the denial of summary judgment on the asserted categorical defense. The district court must consider the evidence against each inspector, independent charging, the actual same-decision defense and any preserved personal immunity before awarding any damages in the existing action. The claims against the prosecutor remain dismissed.
+
+**Treatment of earlier authority:** *Mt. Healthy* supplies the motivating-factor and same-decision burdens where an investigator acts through a prosecutor. *Crawford-El* permits ordinary direct and circumstantial proof and ordinary judicial control of discovery. *Zahrey* distinguishes an investigator’s actual causal responsibility from a genuinely independent intervening decision. *Harlow* and *Anderson* measure each officer’s immunity against the law when he acted, a question *Saucier* keeps distinct from the constitutional violation.
+
+### Police retaliation against private political speakers
+
+#### Bennett v. Hendrix, 423 F.3d 1247 (judgment below) — retaliation
+
+**Docket or dockets:** Eleventh Circuit judgment reported at 423 F.3d 1247.
+**Decided:** June 19, 2006.
+
+For the officers’ defense, see [conduct-date fair warning](../HOLDINGS.md#whether-the-officers-had-fair-warning-that-the-alleged-referendum-reprisals-were-unlawful) in Federal Courts: Immunities and Remedies.
+
+##### Whether private referendum supporters must give up protected speech to establish official retaliation
+
+**Holding:** In a §1983 action for direct police retaliation, a private citizen must show protected activity and official conduct that would deter a person of ordinary firmness in the circumstances. The citizen must prove by a preponderance that the activity was a substantial or motivating factor in each defendant’s materially adverse conduct. An official may defeat liability by showing by a preponderance that the same action would have been taken for a lawful reason.
+
+**Proposition-level authority:** Stevens’s opinion, unanimous.
+
+**Material application:** Targeted surveillance, baseless stops and citations, misuse of official information and intimidation could cumulatively deter an ordinarily firm referendum supporter even if that particular voter continued to contribute and vote. Each officer’s responsibility remains to be proved.
+
+**Treatment of earlier authority:** *Laird v. Tatum* distinguishes subjective apprehension from concrete and targeted burdens. *Perry v. Sindermann* and *Mt. Healthy* prohibit penalties for protected speech, subject to the latter’s same-decision defense. *Crawford-El v. Britton* permits ordinary proof of retaliatory motive. *Hartman v. Moore* addresses the distinct causal role of an independent prosecutor.
+
 ### Selective arts grants and facial constitutional review
 
 #### National Endowment for the Arts v. Finley
@@ -3150,6 +3230,45 @@ The circuit's personal salary-immunity disposition remains in effect for every i
 
 No ultimate liability, damages, reinstatement, restoration of salary, costs, compulsory trial, discovery or hearing is ordered. Ordinary proceedings and genuinely supported independent defenses remain, subject to the settled mandate and rules for authorized review.
 
+
+### Assigned reporting of suspected government wrongdoing
+
+#### Garcetti v. Ceballos, 547 U.S. 410
+
+**Docket or dockets:** No. 04-473.
+**Decided:** May 30, 2006.
+
+##### When assigned reporting of suspected official wrongdoing can qualify for First Amendment protection
+
+**Holding:** A public employee’s duty to prepare a report does not by itself deprive the employee of a personal interest in speaking on a matter of public concern. Courts examine the content, capacity, audience and purpose of the communication. The government retains authority to prescribe its own message, decide what action to take and supervise the work.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** Ceballos investigated suspected inaccuracies in a warrant affidavit and recommended dismissal to his supervisors. His concern about misuse of the warrant process could qualify for protection even though the office could reject his recommendation and continue the prosecution.
+
+**Treatment of earlier authority:** Under *Connick*, public concern depends on content, form and context. *Givhan* permits protection for a report made privately to a supervisor. *Boring* permits institutional control of assigned curriculum. *Brewster* recognizes a personal interest in reporting an internal funding error. *Urofsky* and *Hosty* look to the actual expressive function and editorial authority when identifying the speaker.
+
+##### How a public employer’s operational interests bear on discipline for an assigned report
+
+**Holding:** Under *Pickering*, weigh the employee’s and public’s interest in the report against demonstrated or reasonably anticipated impairment of the office’s work. An office may demand accurate, competent and confidential advice, workable relationships and faithful execution of lawful directions. Disagreement with the recommendation and the employee’s duty to make it do not, without supporting evidence, establish a sufficient operational ground.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** On this record the memorandum could proceed past summary judgment. Supported deficient performance or misconduct may justify discipline, and the governing limits on knowingly or recklessly false statements remain applicable.
+
+**Treatment of earlier authority:** *Jeffries* requires support for an employer’s forecast of disruption. Under *Waters*, genuine reliance on an objectively reasonable account of disciplinable speech can protect an employer who was mistaken. An unreasonable false account or an investigation used to conceal retaliation does not excuse discipline caused by protected speech.
+
+##### What causal showing and defenses govern the alleged retaliation for the memorandum
+
+**Holding:** The employee must show that protected speech was a substantial or motivating factor in a particular actionable employment decision and must establish each defendant’s responsibility. A defendant defeats liability by proving, by a preponderance of the evidence, that the same decision would actually have been made without the speech. A possible lawful reason is insufficient.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** The Court resolves neither disputed motive nor liability. Ceballos’s later testimony at the warrant hearing falls outside the memorandum question.
+
+**Operative remedy or transition:** The rejection of the official-duty ground for summary judgment is affirmed. On remand each personal damages claim requires assessment of the official’s conduct and fair warning when the official acted in 2000. County liability requires a causative county policy or custom. Relief must redress the proved employment injury.
+
+**Treatment of earlier authority:** *Mt. Healthy* supplies the two causal burdens. *Hartman* concerns an intervening prosecutor and imposes no probable-cause requirement on retaliation by the supervisors who themselves took the employment action. *Harlow* and *Anderson* require objective, particularized notice at the time of conduct. *Brewster* and *Boring* were then available. *Urofsky*, *Hope* and *Hosty* came later.
 
 ### Assigned instructional production and the asserted personal speech right
 
@@ -3679,6 +3798,37 @@ For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 
 - Hurley v. Irish-American Gay, Lesbian and Bisexual Group of Boston remains controlling for private expressive composition, independent review and credibility deference. Its rule does not demand a single parade theme, and its direct expressive predicate is not established by mere status inclusion here.
 - California Democratic Party v. Jones retains its severe-burden holding for compelled outsider selection of official party nominees. The present record has not established the analogous material control of expression; Jones does not automatically decide every leadership or admission dispute.
 
+### Military recruiting access, compelled speech and expressive association
+
+#### Rumsfeld v. Forum for Academic and Institutional Rights, Inc., 547 U.S. 47 — speech and association
+
+**Docket or dockets:** No. 04-1152.
+**Decided:** March 6, 2006.
+
+For the fiscal-year reach, terms and exceptions of the funding condition, see [Constitutional Structure](../HOLDINGS.md#what-access-the-solomon-amendment-conditions-funding-on-and-whether-congress-may-attach-that-condition). For associational standing, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-fair-may-seek-prospective-relief-on-behalf-of-its-member-schools).
+
+##### Whether providing military recruiters the services given other employers compels speech or impairs expressive association
+
+**Holding:** Schools may be required to provide equal recruiting facilities, interviews, schedules, notices and ordinary recruiting emails when the military speaks for itself. Schools need not endorse the military’s policy or use prescribed wording and may criticize, disclaim or protest. An outside recruiter joins neither faculty nor student body and does not speak for or teach on behalf of the school. Giving the visitor access does not materially impair the members’ collective advocacy.
+
+**Proposition-level authority:** Ginsburg’s Part II, all eight participating Justices.
+
+**Limits and questions not reached:** Compelled ideological affirmations, changes to curriculum, and interference with membership, editorial decisions or a school’s own teaching present different questions.
+
+**Treatment of earlier authority:** *Barnette* and *Wooley* protect against compelled affirmations or displays. *Hurley*, *Tornillo* and *Pacific Gas* protect a speaker’s editorial product. *PruneYard* permits access where visitors speak for themselves and the host may disavow their views. Under *Dale*, the organization’s actual message, the visitor’s role and material impairment matter. An outside recruiter has no responsibility for conveying a school’s message.
+
+##### Whether moving the interviews off campus is expressive conduct and whether equal access is justified even if it is
+
+**Holding:** Requiring military interviews to take place off campus does not of itself convey why the school objects. The access requirement leaves schools free to express their objections.
+
+**Proposition-level authority:** Ginsburg’s Part III, joined by Stevens, Scalia, Kennedy, Souter, Thomas and Breyer.
+
+**Independent alternative holding:** Even assuming a school’s exclusion of recruiters is expressive, the access requirement satisfies *O’Brien*. Congress acts within its military powers. Effective recruiting is a substantial interest unrelated to suppressing criticism. Inferior access would impair recruiting, and requiring the same opportunity given other employers imposes no greater incidental restriction than essential. Advertising, financial incentives and off-site interviews do not provide equivalent campus access.
+
+**Proposition-level authority for alternative holding:** Ginsburg and the same six Justices in Part III.
+
+**Treatment of earlier authority:** *Albertini* does not require the least restrictive conceivable means under *O’Brien*. This alternative ground concerns an incidental burden on conduct and supplies no license to compel an ideological affirmation.
+
 ### Government-organized religious exercise in public schools
 
 #### Santa Fe Independent School District v. Doe, 530 U.S. 290 (2000)
@@ -4038,6 +4188,39 @@ Incorporated section 18.2-390 definitions:
 **Operative remedy or transition:** Reverse and remand for ordinary review of the actual regulation, application and preserved claims. No cancellation of discipline, damages or injunction follows merely from the legal-advice content.
 
 **Treatment of earlier authority:** Turner retains contextual deference and its connection, alternatives, accommodation-impact and ready-alternative considerations; unsupported administrative assertions are not conclusive. Johnson v. Avery protects necessary assistance, not a preferred adviser. Lewis v. Casey retains actual-obstruction access protection without imposing a lost-lawsuit element on an independent speech claim. Pearson v. Hines retains protected-conduct, causation and same-decision requirements for retaliation. Denius's public-employment consultation rule supplies no prison-specific enhancement.
+
+### Access to news and photographs in prison segregation
+
+#### Beard v. Banks, 548 U.S. 521
+
+**Docket or dockets:** No. 04-1739.
+**Decided:** June 28, 2006.
+
+##### Whether withholding publications until promotion within the segregation unit reasonably serves a prison objective
+
+**Holding:** A prison may reserve newspapers and magazines as a reward for advancement when it supports the link to improved conduct and the class fails to show a ready alternative that would fully accommodate the asserted interest at little cost to that objective. In applying *Turner*, courts examine the connection to a legitimate neutral objective, remaining means of communication, the institutional effects of accommodation and ready alternatives. Officials may support a prediction with professional experience. The prisoners bear ultimate persuasion, and each party moving for summary judgment must establish entitlement with reasonable inferences drawn for its opponent.
+
+**Proposition-level authority:** Breyer’s publication ruling, joined by Scalia, Kennedy, Souter, Thomas and Roberts. Scalia and Thomas agreed on the application assuming the communication interests asserted.
+
+**Material application:** After ninety days a level 2 prisoner could earn promotion and receive one newspaper and five magazines. Letters, books and legal or religious materials allowed some reading but did not replace current news. The class did not show that allowing a smaller publication allotment at level 2 would preserve the promotion incentive at little cost.
+
+**Treatment of earlier authority:** *Turner v. Safley* and *Shaw v. Murphy* govern restrictions on prison communications. *Pell v. Procunier* directs attention to channels actually retained, *Overton v. Bazzetta* to the conditions for restoring a privilege and *Gerber v. Hickman* to what a proposed accommodation would cost in practice. Under *Celotex Corp. v. Catrett*, admitting the policy facts and the superintendent’s testimony left their legal sufficiency open.
+
+##### Whether personal photographs may be reserved for exit from the segregation unit
+
+**Holding:** A prison may reserve personal photographs as an incentive to complete segregation and avoid return when the progression system and professional evidence support that connection. Here promotion alone restored no photographs and exit had no guaranteed date, but the class did not show that permitting a few screened photographs would preserve the reward for leaving.
+
+**Proposition-level authority:** Breyer’s photograph ruling, joined by Scalia, Kennedy, Thomas and Roberts. Scalia and Thomas joined on assumed communication interests.
+
+**Limits and questions not reached:** Letters permitted contact but could not replace a family image. The combined figure for prisoners promoted or released from the unit did not establish how often prisoners actually left. The classwide judgment leaves open an individual challenge to irrationally prolonged deprivation.
+
+##### Whether the prisoner class established entitlement to judgment on either restriction
+
+**Holding:** On the class’s own motions, the progression system and the superintendent’s explanation supported a reasonable inference for the Secretary that each restriction promoted conduct the institution sought to encourage. The class therefore could not establish either restriction’s invalidity as a matter of law.
+
+**Proposition-level authority:** All eight Associate Justices agreed on this ground and on denial of both class motions.
+
+**Operative remedy or transition:** Reverse and restore summary judgment for the Secretary on publications, 6–3, and photographs, 5–4. Deny each class cross-motion, 8–1. The judgment ends the class challenge.
 
 ### Religious nonmedical care and effective public control
 
@@ -5245,6 +5428,31 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 **Treatment of earlier authority:** Church of Scientology Flag Service Organization v. City of Clearwater and Swanner v. Anchorage Equal Rights Commission supply separate claimant proof and governmental production and persuasion on a person-specific compelling interest and least restrictive means, within the valid territorial field.
 
+### Claim-specific justification for federal restrictions on religious exercise
+
+#### Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418
+
+**Docket or dockets:** No. 04-1084.
+**Decided:** February 21, 2006.
+
+##### Can Schedule I classification, uniform enforcement or treaty compliance justify denying this church a RFRA exemption for sacramental hoasca?
+
+**Holding:** Federal RFRA requires evidence of how allowing the claimant’s particular practice would impair the asserted compelling interest. Schedule I findings, a general interest in enforcing the drug laws uniformly, and the importance of treaty compliance do not establish that a regulated exemption for this church would harm public health, increase diversion, or impair international cooperation.
+
+**Proposition-level authority:** Opinion of the Court (Kennedy), all eight participating Justices.
+
+**Material application:** The existing federal peyote accommodations undercut the claim that admitting any religious exception would defeat enforcement. The Attorney General’s authority under 21 U.S.C. §822(d) to waive registration requirements for certain manufacturers, distributors or dispensers when consistent with public health and safety gives the regime flexibility, but does not authorize sacramental use. State Department declarations identified no particular diplomatic or enforcement harm from this church’s use.
+
+**Treatment of earlier authority:** *Smith* supplies the constitutional baseline for neutral laws of general application, and *Boerne* limits RFRA’s reach against the States. In federal enforcement, RFRA incorporates the attention to individual practices reflected in *Sherbert* and *Yoder*. *Clearwater* and *Guerrero* govern the sequence and specificity of proof, and *Cutter* permits account of concrete safety and third-party harms. *Lee*, *Hernandez* and *Braunfeld* recognize uniformity interests supported by the actual operation of a program. For the allocation of proof and the injunction’s conditions, see this case under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-bears-the-risk-of-evenly-balanced-evidence-when-a-federal-rfra-claimant-seeks-a-preliminary-injunction).
+
+##### Does the Convention on Psychotropic Substances cover brewed hoasca containing DMT?
+
+**Holding:** Articles 1(f)(i) and 3 of the 1971 Convention subject a preparation containing a scheduled substance to the controls on that substance. Hoasca is a brewed solution containing DMT and comes within those controls regardless of the status of the unprocessed plants.
+
+**Proposition-level authority:** Kennedy, Stevens, Scalia, Souter, Thomas, Ginsburg and Breyer joined the treaty construction. All eight participants joined the separate conclusion that coverage leaves the Government’s RFRA burden in place.
+
+**Limits and questions not reached:** The Court left open whether article 22(5) independently allows an exception required by domestic law.
+
 ### Intentional intimidating cross burning and contextual proof
 
 #### Virginia v. Black, 538 U.S. 343
@@ -5529,6 +5737,35 @@ The unequal-treatment holding is under Civil Rights, and the correct-rule remand
 **Limits and questions not reached:** Equal treatment is not an unconditional subsidy entitlement or relaxation of lawful use restrictions. The free-exercise ground supplies complete relief; additional speech and equal-protection holdings are unnecessary.
 
 **Treatment of earlier authority:** K.D.M. v. Reedsport School District is extended from controlled secular service and site eligibility to the defined direct grant while preserving neutral conditions. Church of the Lukumi Babalu Aye v. City of Hialeah supplies compelling justification and narrow tailoring. Tenafly Eruv Association v. Borough of Tenafly requires scrutiny of actual unequal treatment and its establishment justification, while retaining its distinct private-attachment setting.
+
+### Education awards for secular service and payments to religious sponsors
+
+#### American Jewish Congress v. Corporation for National and Community Service, 399 F.3d 351 (judgment below) — participant awards and direct sponsor payments
+
+**Docket or dockets:** D.C. Circuit judgment reported at 399 F.3d 351.
+**Decided:** April 25, 2006.
+
+For taxpayer standing, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-an-association-may-challenge-the-americorps-disbursements-on-behalf-of-its-taxpayer-members). For the scope of the requested injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-evidence-of-devotional-hours-supported-an-injunction-against-the-entire-class-of-americorps-awards).
+
+##### Whether an AmeriCorps participant may earn an education award for secular service at a religious school
+
+**Holding:** The Establishment Clause permits an individual education award for reliably recorded secular teaching at a religious school even when the participant separately teaches religion there. The $4,725 award follows 1,700 qualifying hours and may pay approved education expenses or student loans. Religious instruction, worship and proselytizing earn no credit. Participants may undertake those activities independently on personal time without program insignia.
+
+**Proposition-level authority:** Thomas’s opinion, all eight participating Justices. Roberts took no part.
+
+**Material application:** Teachers identified the work they counted. Training, activity records, certifications, reporting and site visits made separation practical. Three discriminatory recruitment postings were corrected. Shared staff and location did not establish public payment for religious teaching.
+
+**Treatment of earlier authority:** *Agostini* identifies the function financed. *Zelman* and *Eulitt* concern public purchases of integrated religious education. Here the participant earned a personal benefit for separable secular work. Private selection of a sponsor could not justify credit for devotional hours.
+
+##### Whether the government may pay a religious sponsor directly for the secular costs of administering AmeriCorps
+
+**Holding:** The Corporation may pay a religious sponsor $400 toward the demonstrated costs of training and supervising participants, recordkeeping and reporting when the program prohibits sectarian use and the work and its costs are reliably separated. Those costs exceeded the allowance and the evidence showed neither excess reimbursement nor sectarian use. Separate tracing of each grant dollar was unnecessary on this record.
+
+**Proposition-level authority:** Thomas’s opinion, all eight participating Justices.
+
+**Limits and questions not reached:** Payment size and participant choice alone do not establish a secular use. The separate training and technical-assistance grant to the Catholic Network of Volunteer Service fell outside the injunction and the grant of review. No statutory claim was decided.
+
+**Treatment of earlier authority:** *Regan* permits payment for secular administrative work actually performed. *Columbia Union College* permits equal access to support for accountable secular functions at a religious institution, and *McCallum* requires attention to the service the public payment bought.
 
 ### Freedom of thought and justified restoration treatment
 

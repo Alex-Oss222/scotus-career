@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Administrative Law
 
@@ -221,6 +221,23 @@ For the private-rate-fixing supervision rule and Wisconsin/Montana application i
 **Treatment of earlier authority:**
 
 - California Retail Liquor Dealers Assn. v. Midcal Aluminum, Inc., 445 U.S. 97 (1980), and Patrick v. Burget, 486 U.S. 94 (1988): applied as the governing legal framework on remand; no appellate freedom to replace supported agency findings is derived from them.
+
+#### Schering-Plough Corp. v. Federal Trade Commission, 402 F.3d 1056 (judgment below) — review of Commission findings
+
+**Docket or dockets:** Eleventh Circuit No. 04-10688, reported below at 402 F.3d 1056.
+**Decided:** March 6, 2006.
+
+For the two settlements and their antitrust review, see [Antitrust](../HOLDINGS.md#whether-value-transferred-in-a-patent-settlement-bought-a-real-loss-of-generic-competition). For limits on prospective relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-prospective-ftc-restraints-may-be-enforced-after-review-of-the-two-settlement-findings).
+
+##### How a court reviews disputed FTC findings when the Commission and its hearing judge disagree
+
+**Holding:** Under 15 U.S.C. §45(c), the court of appeals reviews the governing law independently. It must accept a Commission finding supported by substantial evidence on the whole record, including contrary evidence and testimony the administrative law judge credited. The Commission may disagree with that judge. The significance of the disagreement depends on whether it concerns observation of a witness or inferences from documents and negotiations.
+
+**Proposition-level authority:** Roberts’s Part II, unanimous.
+
+**Limits and questions not reached:** The court must test the finding the Commission made under the standard it professes to apply. It may neither displace a supported inference with its preferred explanation nor sustain the agency by assuming an earlier cost-free settlement was available.
+
+**Treatment of earlier authority:** *Universal Camera* requires consideration of evidence detracting from the agency’s finding, including the hearing judge’s assessment. *Allentown Mack* directs review to the agency’s actual finding. *Ticor* distinguishes correction of a legal error from acceptance of disputed agency findings.
 
 ### Federal permit interpretation and review
 
@@ -753,6 +770,39 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Operative remedy or transition:** Reverse the Third Circuit and remand for dismissal of the claim seeking to stop implementation because of alleged selection defects. No finding that all procedures were followed, advisory injunction or remedy for reserved claims is entered.
 
+### Federal personnel grievances and exhaustion of administrative review
+
+#### Whitman v. Department of Transportation, 547 U.S. 512 — personnel review and exhaustion
+
+**Docket or dockets:** No. 04-1131.
+**Decided:** June 5, 2006.
+
+##### How to identify the statutory route for the FAA employee’s challenge to testing
+
+**Holding:** Preclusion depends on the personnel action actually challenged, the statutory and contractual routes that cover it and the judicial review those routes afford. Under 49 U.S.C. §40122(g)(2)(C), chapter 71 grievance procedures apply to FAA personnel. The court must examine the scope of §40122(g)(2)(A) before classifying the testing selection under 5 U.S.C. §2302(b). The parties’ agreement on its classification does not bind the court.
+
+**Proposition-level authority:** Per curiam opinion joined by all eight participating Justices. O’Connor retired after argument and Roberts took no part.
+
+**Material application:** A negotiated agreement may exclude matters under §7121(a)(2). For covered discrimination, §7121(d) allows election of a statutory or grievance route. Under §7121(e), covered performance or adverse actions permit an available personnel appeal or grievance. For other prohibited practices, §7121(g) allows a single available route among a Board appeal, a grievance and Office of Special Counsel corrective procedures. Certain adverse-action arbitration awards receive judicial review under §7121(f). Other awards may go to the Federal Labor Relations Authority under §7122. Section 7123(a)(1) generally forecloses appellate review of an Authority order concerning such an award unless the order involves an unfair labor practice.
+
+**Limits and questions not reached:** The Court does not decide whether the scheme covers Whitman’s claims, which court may hear them, or whether the testing violated federal law.
+
+**Treatment of earlier authority:** *Thunder Basin* calls for examination of the particular claim and the meaningful review provided in the statutory channel. Under *Webster*, a clear congressional indication is required to close every judicial forum to a colorable constitutional claim.
+
+##### What the employee’s failure to pursue a negotiated grievance establishes
+
+**Holding:** A court must identify the legal source, availability, coverage and consequence of any exhaustion requirement. If the Administrative Procedure Act applies, §702’s waiver for nonmonetary relief and §704’s conditions for review must be addressed. An optional superior-agency appeal does not defeat finality of otherwise reviewable action. A further appeal may be required by express statute, or by an agency rule that requires the appeal and suspends the initial action while it is pending.
+
+**Proposition-level authority:** Per curiam opinion joined by all eight participating Justices. O’Connor retired after argument and Roberts took no part.
+
+**Material application:** The Authority rejected Whitman’s unfair-labor-practice charge for lack of an allegation of discrimination based on protected union activity and referred him to the grievance process. He did not file a grievance. The court must distinguish failure to invoke a mandatory initial process from failure to pursue optional further review. For discretionary exhaustion outside the APA rule, it must examine the actual administrative remedy and its capacity to provide relief.
+
+**Operative remedy or transition:** On remand the court must distinguish a jurisdictional requirement from a forfeitable objection and address preservation where applicable. A ruling on exhaustion, preservation, finality or the presence of another adequate judicial remedy may dispose of the case.
+
+**Treatment of earlier authority:** *Darby* governs further administrative appeals in an APA action. Section 704 reaches action made reviewable by statute or final agency action for which another adequate judicial remedy is unavailable.
+
+For the §1331 basis for hearing these claims in *Whitman*, No. 04-1131, decided June 5, 2006, see Federal Courts.
+
 ### Administrative burdens of persuasion
 
 #### Director, Office of Workers’ Compensation Programs v. Greenwich Collieries, 512 U.S. 267
@@ -1273,6 +1323,59 @@ For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1
 **Limits and questions not reached:** Substantive expertise may support an interpretation where the question genuinely implicates it but cannot itself supply authority. No interpretation may amend a regulation, override a binding judicial construction that left no delegated choice open, or establish disputed adjudicative facts; agency legal interpretation does not establish unproved employer facts. Because no genuine uncertainty remains, the Court does not decide whether the remaining conditions are met. Narrow construction of exemptions is one ordinary tool of construction and does not turn an abstract disciplinary possibility into practical exposure. Lawful delegated policy choices, binding regulations and statute-specific allocations of interpretive authority remain, and no completed judgment is reopened.
 
 **Treatment of earlier authority:** Seminole Rock's general controlling-weight formulation is narrowed to interpretations satisfying the five conditions, and Tallman is narrowed to the same extent; Skidmore supplies the weight an interpretation receives when they are absent. Martin is applied: interpretive authority follows the actual statutory allocation of administrative functions, and its statute-specific allocation is retained. Stinson's treatment of commentary as implementing only a choice the governing text lawfully leaves open is applied without transfer of its Sentencing Commission setting. Thomas Jefferson University's independent construction and its holding that a reading does not control merely because it is permissible are carried forward, with Part III supplying the conditions it left open; its judgment and construction are unaffected. Bowen excludes unsupported litigation rationalizations from the agency's authoritative position.
+
+#### Rapanos v. United States and Carabell v. United States Army Corps of Engineers, 547 U.S. 715 — regulatory interpretation
+
+**Docket or dockets:** Nos. 04-1034 and 04-1384.
+**Decided:** June 19, 2006.
+**Companion or consolidated matters:** Rapanos (No. 04-1034) concerns civil enforcement at three sites. Carabell (No. 04-1384) concerns the Corps’ permit jurisdiction.
+
+For geographic coverage, civil enforcement and review of the permit denial, see [Environmental Law](../HOLDINGS.md#which-wetlands-next-to-tributary-channels-qualify-for-federal-dredge-and-fill-regulation).
+
+##### How courts interpret the tributary and adjacency regulations and evaluate technical proof
+
+**Holding:** Courts independently determine the meaning of the governing regulations. Ordinary interpretive tools resolve the feeder question and the express adjacency definition covers qualifying barriers. An agency’s reasoning may persuade and its inspections, measurements and technical evidence may prove physical facts. Its expertise cannot replace judicial construction, and no ambiguity on these issues makes its interpretation controlling. The rule demands neither immediate confluence with navigable waters nor an additional site-specific showing of significant ecological effects for each proved tributary wetland.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, joined by Scalia, Souter, Ginsburg, Breyer and Roberts. Stevens, Kennedy and Thomas joined the coverage rule and both applications but withheld assent from Part II.
+
+**Treatment of earlier authority:** *Deaton* distinguishes interpretation of the tributary rule from proof of the physical route. *Auer v. Robbins* requires independent judicial examination under the controlling standard before an agency’s reading of its regulation can govern.
+
+### Controlled-substance prescribing and the limits of delegated medical judgment
+
+#### Gonzales v. Oregon, 546 U.S. 243 (2006)
+
+**Docket or dockets:** No. 04-623.
+**Decided:** January 17, 2006.
+
+##### Whether the prescription regulation delegates a categorical judgment about physician-assisted death
+
+**Holding:** On the disputed medical use, 21 C.F.R. §1306.04(a)’s requirements of legitimate medical purpose and usual professional practice repeat the statutory prescription condition. A regulation that leaves no independent choice on that question gives the Attorney General no authority to decide it by binding interpretation. Congress’s later expansion of individual registration powers did not invest the earlier regulation with a new grant of nationwide medical authority.
+
+**Proposition-level authority:** O’Connor for the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** Under *Auer v. Robbins*, a court construes the regulation independently and gives controlling force only to an authorized resolution of a genuine uncertainty the regulation leaves open.
+
+##### Whether the Controlled Substances Act’s prescription and registration powers authorize the directive
+
+**Holding:** The Controlled Substances Act does not allow the Attorney General to prohibit an entire class of prescriptions for otherwise prescribable drugs solely by declaring a disputed state-permitted medical use illegitimate. Sections 823(f) and 824(a)(4) authorize individual public-interest determinations. Applicable drug-law compliance and other conduct threatening public health or safety are distinct factors. That individual authority supplies no generally applicable offense on which to predicate registration sanctions.
+
+**Proposition-level authority:** O’Connor for the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Congress gave the Attorney General scheduling, registration and enforcement functions and assigned specified medical and scientific judgments in scheduling to the Secretary of Health and Human Services. The November 2001 directive treated the Oregon prescriptions as unlawful without considering any individual physician’s registration under the statutory factors.
+
+**Treatment of earlier authority:** *United States v. Mead Corp.* requires Congress to authorize the particular interpretive choice and the means of making it. *National Cable & Telecommunications Association v. Brand X Internet Services* requires a court to identify that choice by independent construction consistent with binding judicial interpretations.
+
+##### Whether the directive’s interpretation persuades on the merits and what relief follows
+
+**Holding:** The Act’s focus on drug traffic and misuse, the allocation of medical responsibilities, and the Attorney General’s expertise in diversion do not support a categorical federal prohibition of prescribing to assist death under Oregon’s safeguards. Section 903 preserves compatible state law. Applicable federal scheduling, prescription, diversion and registration rules remain enforceable on their own terms.
+
+**Proposition-level authority:** O’Connor for the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** The Court leaves open the persuasive weight of a different interpretation more closely concerned with illicit drug distribution.
+
+**Operative remedy or transition:** The Court affirmed the judgment setting aside the directive. Federal officials may pursue an individual proceeding on independently lawful grounds but cannot sanction physicians solely on the directive’s categorical premise.
+
+**Treatment of earlier authority:** *Christensen v. Harris County* and *Skidmore v. Swift & Co.* make the directive’s weight depend on its reasons and relevant expertise. *United States v. Moore* sustains enforcement against a practitioner dealing drugs through prescriptions. *Gonzales v. Raich* sustains Congress’s power to include unauthorized local activity in the drug regime. *Washington v. Glucksberg* and *Vacco v. Quill* concern constitutional challenges to state prohibitions and supply no federal prescription ban.
 
 ### Review of completed biological consultation
 
@@ -1983,6 +2086,23 @@ For Appalachian Power Co. v. EPA, decided May 29, 2001, D.C. Circuit Nos. 98-151
 
 **Operative remedy or transition:** The Federal Circuit must independently classify the planners while considering the actual persuasive force of Customs' reasons. Any assessment or refund depends on that classification and entry calculations; no amount, new hearing, signature search or future rulemaking is required.
 
+#### Warner-Lambert Co. v. United States, 407 F.3d 1207 (judgment below) — authority of the Customs ruling
+
+**Docket or dockets:** Federal Circuit No. 04-1489.
+**Decided:** April 17, 2006.
+
+For [the scope of the tariff headings and classification of the protested entries](../HOLDINGS.md#when-an-oral-care-preparation-qualifies-under-tariff-heading-3306-before-resort-to-residual-food-heading-2106), see Federal Taxation.
+
+##### What weight a court gives the Headquarters ruling classifying sugar-free Powerful Mints
+
+**Holding:** A revisable, transaction-specific Customs letter earns the weight warranted by its experience, care, consistency and reasons. Binding interpretive authority depends on both delegation by Congress and its exercise in the instrument at issue. On settled product facts the court independently decides the tariff’s meaning and classification.
+
+**Proposition-level authority:** Roberts’s Part II for eight Justices. Scalia withheld assent.
+
+**Material application:** HQ 963764 separately analyzed the sugar-free mints and sugary drops. For the sugar-free product Customs relied on samples, sweeteners, packaging, placement and the examples of edible scented tablets and confectionery. Its commercial reasoning deserved consideration, but understated the established cleansing and odor-control functions and the purpose for which purchasers bought these mints. The agency’s official choice and the Government’s defense of it did not give the letter binding force.
+
+**Treatment of earlier authority:** United States v. Mead Corp. distinguishes revisable letters from the delegated tariff regulations governed by United States v. Haggar Apparel Co. Skidmore and Christensen require an independent interpretation informed by the persuasive reasoning of the particular instrument. The settled entry facts allowed final classification here.
+
 ### FCC pole-attachment coverage and mandatory rate formulas
 
 #### National Cable & Telecommunications Assn., Inc. v. Gulf Power Co., 534 U.S. 327
@@ -2065,6 +2185,33 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 - Good Samaritan Hospital v. Shalala: applied to considered administration within statutory commands and to the requirement of actual agency reasons; counsel's litigation assertions receive no substitute status.
 - Wisconsin Department of Health and Family Services v. Blumer: applied to distinguish permission to use a method from the independent circumstances in which the statute commands action; no general exemption from a corrective duty follows.
 
+### Wholesale electricity tariffs and refunds for misbilling
+
+#### Entergy Services, Inc. v. Federal Energy Regulatory Commission, 400 F.3d 5 (judgment below)
+
+**Docket or dockets:** D.C. Circuit No. 03-1271.
+**Decided:** January 17, 2006.
+
+##### Whether FERC may refund retail charges imposed for a generator’s wholesale energy shortfall
+
+**Holding:** When a generator should have had the option to supply its host first and buy energy to cover its own wholesale commitments, FERC may use §205 of the Federal Power Act to refund excess charges for billing the host at retail. Section 201(b) makes the nature of the service decisive. The utility cannot change the purchaser or convert a wholesale sale to retail by allocating the generator’s output to its wholesale schedule first.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Limits and questions not reached:** The host-first allocation is optional. State rates govern actual retail purchases. The unchallenged discrimination finding and correction under §206 do not supply §205’s refund authority.
+
+**Treatment of earlier authority:** New York v. FERC locates jurisdiction by the service supplied. Entergy Louisiana and Nantahala require state pricing to respect a binding federal wholesale allocation.
+
+##### When FERC may correct past bills despite its policy of changing rate design prospectively
+
+**Holding:** FERC may distinguish a refund of charges billed to the wrong customer for the wrong service from retroactive repricing of a completed sale. Its orders must explain the distinction and the tariff’s operation must support it. Here the difference between the host’s retail bill and the generator’s proper wholesale bill meets those conditions.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Operative remedy or transition:** Affirm the denial of Entergy’s petition. Calculate refunds through the tariff and accounting process for the covered payors, periods and actual excess charges, subject to the statutory limits.
+
+**Treatment of earlier authority:** State Farm requires review of the reason FERC gave. Brand X allows the agency to draw a reasoned distinction within its delegated authority.
+
 ### Medicaid spousal income and resource protection
 
 #### Wisconsin Department of Health and Family Services v. Blumer, 534 U.S. 473
@@ -2102,6 +2249,37 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 - Christensen v. Harris County, May 1, 2000: an advisory interpretation's authority and persuasive quality remain distinct; optional conduct is not converted into a compulsory transfer.
 - Skidmore v. Swift & Co., 323 U.S. 134: the actual reasoning and experience receive the persuasive weight they earn.
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837: its role for lawful delegated choices remains; the independent construction here creates no broader revision.
+
+### Medicaid recovery from an allocated tort settlement
+
+#### Arkansas Department of Health and Human Services v. Ahlborn, 547 U.S. 268
+
+**Docket or dockets:** No. 04-1506.
+**Decided:** May 1, 2006.
+
+##### Which third-party payment rights Medicaid assigns and how a State must distribute the money collected
+
+**Holding:** Under 42 U.S.C. §1396a(a)(25)(A), (B) and (H), the State must take reasonable measures to identify third-party liability, seek recovery to the extent of that liability when expected reimbursement exceeds collection costs, and acquire the payment rights for health care it funded. A legally able recipient must assign the covered rights to medical support and third-party payments for medical care under §1396k(a)(1)(A). From collections on those rights, the State retains what is necessary to reimburse assistance, pays the appropriate federal share and gives any remainder to the recipient under §1396k(b). Settlement of medical and nonmedical claims together gives the State priority only within the assigned recovery.
+
+**Proposition-level authority:** Thomas’s opinion, unanimous.
+
+##### Whether a State may secure reimbursement by placing a lien on a living recipient’s nonmedical recovery
+
+**Holding:** Sections 1396a(a)(18) and 1396p(a)(1) protect a living recipient’s property against a Medicaid lien. Reimbursement from the assigned medical recovery may reach the State’s outlay. Compensation for such distinct losses as pain or lost earning capacity remains the recipient’s property. Arkansas Code §§20-77-301 through -307 cannot be enforced insofar as they impose a lien on that compensation.
+
+**Proposition-level authority:** Thomas’s opinion, unanimous.
+
+**Limits and questions not reached:** The federal law permits a lien under a court judgment for incorrectly paid benefits and, subject to statutory safeguards, on certain real property of an institutionalized recipient. Neither exception covers correctly paid medical assistance and the proceeds of this injury settlement. The Court does not decide private enforcement of other Medicaid obligations.
+
+**Treatment of earlier authority:** *West Virginia v. U.S. Department of Health and Human Services* addressed the separate statutory duty to recover from certain estates after death. It supplies no authority for this lifetime lien.
+
+##### How the parties’ allocation agreement limits reimbursement from the Ahlborn settlement
+
+**Holding:** The parties’ stipulation fixed the assigned medical recovery at $35,581.47 out of the $550,000 settlement, resolving the claim to the tort and underinsured-motorist proceeds without another valuation. Their estimated percentage of total damages supplies no allocation formula for other settlements. A State disputing an allocation must have a meaningful opportunity to protect its medical share through agreement or factfinding.
+
+**Proposition-level authority:** Thomas’s opinion, unanimous.
+
+**Operative remedy or transition:** Affirm the judgment limiting recovery and release the lien above $35,581.47 so the protected funds can be distributed. Any adjustment of money already withheld depends on the relief available against the parties.
 
 ### Pending grievances and review of prior federal employee discipline
 
@@ -2274,6 +2452,27 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 - Florida Power & Light Co. v. Lorion, 470 U.S. 729: applies ordinary remand where lawful administrative work remains, preserving the exceptional case in which remand could serve no lawful purpose.
 - INS v. Elias-Zacarias, 502 U.S. 478: preserves the distinct discipline for reviewing agency factual determinations; the present correction does not reopen the unrelated nexus ruling.
 
+### Initial agency determination of social group and targeting
+
+#### Gonzales v. Thomas, 547 U.S. 183 (2006) — initial agency determination
+
+**Docket or dockets:** No. 05-552.
+**Decided:** April 17, 2006.
+
+For [the family-specific group and motive inquiries](../HOLDINGS.md#what-the-board-must-determine-when-relatives-claim-persecution-because-of-family-membership), see Immigration.
+
+##### When an appellate court must return a preserved question of refugee status to the immigration agency
+
+**Holding:** When the immigration agency has yet to decide a preserved, material question assigned to it by statute, a reviewing court must ordinarily return that question if it requires applying law to particular facts. A reviewing court may resolve it without remand only if the court identifies why the governing law and established record leave the agency no lawful work. Courts retain independent review of law and may leave a separately resolved issue intact.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court.
+
+**Material application:** The application, testimony about Boss Ronnie and administrative appeal preserved the family theory. The immigration judge ruled on race, politics and ordinary crime, and the Board affirmed without opinion. Neither the family’s statutory status as a group nor the assailants’ reason for targeting its members had received an agency decision.
+
+**Operative remedy or transition:** Vacate only the two binding family-specific determinations and return both through the Ninth Circuit to the Board. The preservation ruling and the return of the remaining issues stand.
+
+**Treatment of earlier authority:** INS v. Ventura applies its remand rule and exception to each issue separately. SEC v. Chenery Corp. confines review to actual agency grounds, and Florida Power & Light Co. v. Lorion calls for remand when a lawful administrative determination remains.
+
 ### Delegated interstate motor-carrier registration fees
 
 #### Yellow Transportation, Inc. v. Michigan, 537 U.S. 36
@@ -2345,6 +2544,25 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 - Philpott v. Essex County Welfare Board, 409 U.S. 413, and Bennett v. Arkansas, 485 U.S. 395, are distinguished as State resort to collection process reaching protected benefits; their antiattachment protection remains in force.
 - Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A., 530 U.S. 1, supplies attention to the enacted statutory act and conditions rather than a policy substitute.
 - Blessing v. Freestone (April 21, 1997) preserves separate questions of a particular right, enforcement route, defendant and fitted relief for any properly presented alternative; it supplies no blanket approval of payee conduct or new §1983 right here.
+
+### Administrative offset of Social Security benefits for education debts
+
+#### Lockhart v. United States, 546 U.S. 142
+
+**Docket or dockets:** No. 04-881.
+**Decided:** December 7, 2005.
+
+##### Whether Social Security benefits may be offset to collect a covered student loan more than ten years old
+
+**Holding:** The express reference to 42 U.S.C. §407 in 31 U.S.C. §3716(c)(3)(A)(i) opens the specified Social Security payments to administrative offset despite their general protection from legal process. For the loans covered by 20 U.S.C. §1091a(a)(2)(D), Congress separately removed the time limit on offset. That exception reaches payment sources made available after its enactment in 1991, so §3716(e)(1)’s general ten-year limit did not bar collection of Lockhart’s certified education debts.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Limits and questions not reached:** The general time limit continues for debts subject to it. Supplemental Security Income is excluded, and $9,000 in covered benefits is protected in each twelve-month period. Under 31 C.F.R. §285.4(e)(1), the monthly deduction may not exceed the least of the outstanding debt including interest, penalties and administrative costs, 15 percent of the monthly covered payment, or the amount of that payment above $750. Section 3716(a) requires prior notice and an opportunity to inspect records, obtain administrative review and arrange repayment. Since §3716 expressly names §407, the Court did not decide whether §407(b) could bind a later Congress to use particular words.
+
+**Operative remedy or transition:** The Court affirmed dismissal of the age-of-debt challenge. Collection may continue subject to the applicable offset safeguards.
+
+**Treatment of earlier authority:** *Union Bank v. Wolas* applies an enactment throughout its written scope even when Congress may not have anticipated a particular use. Under *United States v. Craft* and *Pension Benefit Guaranty Corp. v. LTV Corp.*, a later failed proposal cannot displace the enacted rules. *Washington State Department of Social and Health Services v. Guardianship Estate of Keffeler* concerned a representative payee’s use of funds for current needs. Here §3716 authorizes collection of an outstanding debt.
 
 ### EMTALA stabilization duty
 

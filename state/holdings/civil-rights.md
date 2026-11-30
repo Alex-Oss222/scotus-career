@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Civil Rights
 
@@ -1807,6 +1807,25 @@ For the other questions in Landgraf v. USI Film Products, 1994-04-26, No. 92-757
 **Limits and questions not reached:** Public inadequacy and Trident's appropriateness are settled for this review. The four public-education conditions in §1401(a)(18) are public expense, supervision and direction without charge; state standards; appropriate education at the relevant school level; and conformity with an individualized education program. Their wholesale transfer to the corrective parental remedy is rejected; the rule does not abolish public-placement standards or establish a constitutional funding right.
 
 **Operative remedy or transition:** The Fourth Circuit reimbursement judgment is affirmed. Equitable authority over reasonable amounts remains; no compulsory approval of Trident or new merits remand is ordered.
+
+### Disability education and administrative burdens of persuasion
+
+#### Schaffer v. Weast, 546 U.S. 49
+
+**Docket or dockets:** No. 04-698.
+**Decided:** November 14, 2005.
+
+For the effect of the evidentiary tie on the parents’ tuition claim in this case, see [Schaffer, No. 04-698, November 14, 2005, under Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-an-evidentiary-tie-on-the-public-offer-permits-reimbursement-for-unilateral-private-placement).
+
+##### Who bears the risk of evenly balanced evidence in an IDEA hearing challenging an individualized education program
+
+**Holding:** Under the Individuals with Disabilities Education Act governing the 1997 plan, the party seeking relief from the hearing officer bears the ultimate burden of persuading the officer about the program’s appropriateness. Whether that party is a parent or a school district, a tie after weighing the evidence defeats its claim.
+
+**Proposition-level authority:** O’Connor’s opinion of the Court, joined in full by Stevens, Scalia, Kennedy, Souter and Thomas.
+
+**Limits and questions not reached:** The allocation concerns only ultimate persuasion. The district retains its substantive duty to offer an appropriate education, and existing rights to information, evidence and parental participation continue. No contrary state rule was asserted. Whether a State may expressly select a different allocation remains open.
+
+**Treatment of earlier authority:** Board of Education v. Rowley preserves the educational obligation and parents’ procedural role. Director, OWCP v. Greenwich Collieries distinguishes production from persuasion, but its express Administrative Procedure Act allocation does not govern IDEA hearings. Cedar Rapids Community School District v. Garret F. enforced a covered-service duty and left the general hearing burden open.
 
 ### Equal protection in jury selection
 
@@ -5385,6 +5404,27 @@ For the other questions in Fraternal Order of Police v. United States, decided 1
 - Robinson v. Shell Oil Co.: uses its distinction between specific statutory retaliation protection and permanence of employment, without importing Title VII's elements.
 - Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co.: uses the distinction between lawful power to end a benefit and interference independently prohibited by statute; its ERISA coverage and remedy rules remain separate.
 
+### Personal contractual rights and private racial discrimination
+
+#### Domino’s Pizza, Inc. v. McDonald, 546 U.S. 470
+
+**Docket or dockets:** No. 04-593.
+**Decided:** February 22, 2006.
+
+##### Whose actual or prospective contractual rights must racial discrimination impair for a plaintiff to sue under 42 U.S.C. §1981?
+
+**Holding:** The claimant must identify a right the claimant holds under an existing contract or would have acquired under a proposed contract that racial discrimination prevented. Section 1981 protects formation, performance, modification, termination and enjoyment of contractual benefits, including against private interference by a third party. Racial hostility directed at the claimant and distinct personal losses caused by a breach of someone else’s contract do not establish impairment of the claimant’s own contractual rights.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), all eight participating Justices on the personal-right requirement and both applications. Thomas, Stevens, Scalia, Kennedy, Souter, Ginsburg and Breyer joined the reservation concerning intended beneficiaries.
+
+**Material application:** JWM alone acquired rights under the development contracts. McDonald’s sole ownership and his signature as its agent did not give him personal rights in them. He also identified no impaired right under his separate agreements with JWM. His losses therefore did not support either theory.
+
+**Limits and questions not reached:** The Court reserved whether an intended beneficiary with enforceable rights may sue under §1981. McDonald claimed no such status. The corporation’s capacity to assert its own claim was outside this action.
+
+**Operative remedy or transition:** The Court reversed and restored dismissal of McDonald’s individual claim on the pleadings.
+
+**Treatment of earlier authority:** *Runyon* protects a claimant’s opportunity to enter a proposed private contract. The 1991 amendment displaced *Patterson*’s limit on postformation conduct while retaining the need for an affected contractual right, as *Rivers* explains. *Shaare Tefila* addressed protected groups and *Goodman* addressed a union’s refusal to press grievances. Neither authorizes recovery on corporate rights belonging solely to another.
+
 ### March 1993 law does not defeat immunity on this reviewed media theory
 
 #### Hanlon v. Berger
@@ -6528,6 +6568,35 @@ For the commerce and municipal-staffing holdings in Gillespie, April 17, 2000, N
 - Sinkfield v. Kelley: distinguishes a claim lacking personal exposure from the withdrawal of this child's actual educational opportunity; the personal-injury requirement remains in force.
 
 
+#### Comfort v. Lynn School Committee, 418 F.3d 1 (judgment below)
+
+**Docket or dockets:** First Circuit No. 03-2415.
+**Decided:** March 27, 2006.
+
+##### When educational integration can justify considering race in voluntary public-school transfers
+
+**Holding:** A district may rely on concrete educational benefits from sustained interaction and avoidance of serious racial isolation. Under Adarand the district bears the burden of substantial justification. It must prove a lawful, important educational end beyond numerical balance and separately justify the burdens its classification imposes.
+
+**Proposition-level authority:** Breyer’s Part I, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Roberts (six Justices).
+
+**Material application:** Trial evidence linked Lynn’s white/nonwhite categories to the local pattern of isolation and showed educational benefits from repeated contact supported by teaching and cooperative work. The district could establish that purpose without assigning viewpoints to individual pupils or attributing all gains in scores and attendance to transfers.
+
+**Treatment of earlier authority:** Adarand supplies the common standard for governmental racial classifications. Eisenberg and Brewer permit proof of educational benefits without an adjudicated segregation violation. Their preliminary records left the fit of the particular restrictions open.
+
+##### When a district may let race decide a transfer initially and hear family reasons on a hardship appeal
+
+**Holding:** The district must prove that the particular categories and thresholds substantially serve its educational purpose, justify their costs to individual children and answer concrete, practicable alternatives that would secure comparable benefits with materially less racial disadvantage. Courts independently assess legal justification on trial findings reviewed for clear error. Lynn met its burden even though it first decided requests by race and considered individual hardship on appeal.
+
+**Proposition-level authority:** Breyer’s Part II, joined by Stone-Zsela, Stevens, Souter and Ginsburg (five Justices). Roberts joined only Part I.
+
+**Material application:** A guaranteed seat in an educationally equal neighborhood school did not erase the loss of access to a program, convenient location or child-care arrangement. Transfers affected contact at both the sending and receiving schools. The ranges reflected local evidence, had been adjusted, and allowed variation. Roughly half of hardship appeals succeeded. These facts and the evidence on cumulative movement and workable alternatives justified hearing family reasons on appeal. The estimate for unrestricted transfers alone could not answer the proposal to weigh family reasons at the outset.
+
+**Limits and questions not reached:** The district must continue to support its categories, thresholds and individual burdens with evidence and reassess workable alternatives as conditions change. The decision concerns voluntary transfers among equal schools with an assured neighborhood place. It supplies no general authority for compulsory racial assignments or unequal schooling.
+
+**Operative remedy or transition:** Affirm the denial of a policy injunction on this trial record, 5–4. Federal statutory, statewide-law and recusal questions lay outside the grant.
+
+**Treatment of earlier authority:** Gratz requires justification of the actual individual burden of automatic racial weight. Lynn measured the effect of a move on school contact. Hopwood’s individual competition requirement concerned competitive university admission. Grutter requires supported consideration of practicable alternatives and continuing justification, without requiring experiments with every variation.
+
 ### Emergency child removal and municipal responsibility
 
 #### Wallis v. Spencer
@@ -7282,6 +7351,37 @@ For the distinct six-Justice severability and injunction holding in Owens, Febru
 **Limits and questions not reached:** Challengers establish duty, causation, affected population and triggering interference. Baseline violations, proved obstructive purpose and substantial obstacles independently fail. Other severe interference requires compelling justification and narrow tailoring; meaningful interference requires substantiated permissible reasons and fit, answering a concrete practicable substantially less burdensome adequate alternative. Experience and reasonable prediction may suffice without a new study, certainty or the cheapest policy. Below meaningful interference, the heightened access inquiry ends but independent protections remain. This application is resolved by necessary care.
 
 **Treatment of earlier authority:** Casey’s full rule remains controlling as applied in Fargo and Stenberg. Salerno’s no-valid-application condition does not defeat this Casey-governed health challenge; no general constitutional revision of Salerno is adopted.
+
+### Emergency care and surviving parental-notice requirements
+
+#### Ayotte v. Planned Parenthood of Northern New England, 546 U.S. 320
+
+**Docket or dockets:** No. 04-1144.
+**Decided:** January 18, 2006.
+
+See also [severability and continuous injunctive protection](../HOLDINGS.md#when-a-decree-may-preserve-lawful-applications-of-new-hampshires-parental-notice-law).
+
+##### When parental notice, waiting or judicial bypass would delay medically necessary care
+
+**Holding:** A State must permit timely abortion care when competent, reasonable medical judgment identifies an established significant threat to a minor’s life or of serious injury to her health, and delay for notice, waiting or a court order would cause the danger treatment must avert. The physician must identify the clinical risk and time available. Medical preference alone is insufficient.
+
+**Proposition-level authority:** Souter’s opinion, Part I, joined by Stone-Zsela, Stevens, O’Connor, Kennedy, Ginsburg and Breyer.
+
+**Material application:** For an unemancipated minor New Hampshire required personal or certified-mail notice to an entitled parent or guardian and a 48-hour wait. Notice could be omitted upon an entitled recipient’s written certification that notice had already been given. A separate medical-record certification required both necessity to prevent death and insufficient time for notice. It omitted serious nonfatal injury. The lower courts found that the death exception in practice demanded intolerable certainty.
+
+**Limits and questions not reached:** The confidential bypass required authorization on either maturity and capacity for informed consent or the minor’s best interests. Around-the-clock access allowed up to seven days at trial and seven more on appeal. For patients at risk sooner, a later competing-harms defense or prosecutorial restraint could not protect timely treatment.
+
+**Treatment of earlier authority:** Casey protects necessary care before deterioration. Owens applies that protection to notice-related delay. Stenberg requires an effective safeguard for supported health risks as well as risk of death.
+
+##### How to assess previability burdens if part of New Hampshire’s notice law survives
+
+**Holding:** Identify the duty, affected patients and additional interference compared with available care without it. Examine the provision’s function, objectively established purpose, supported subgroups and actual operation, including bypass timing. Any prohibition of protected previability choice, effective third-party veto, denial of timely necessary care, established obstructive purpose or substantial practical obstacle independently invalidates the affected requirement.
+
+**Proposition-level authority:** Souter’s opinion, Part II, joined by Stone-Zsela, Stevens, O’Connor, Ginsburg and Breyer. Kennedy’s assent to the necessary-care holding does not extend to these residual tiers.
+
+**Limits and questions not reached:** For other severe interference the State must establish a compelling permissible objective and narrow tailoring. For other meaningful interference it must substantiate a permissible justification and fit, including an answer to a concrete, practicable, substantially less burdensome alternative that would adequately serve that objective. Below meaningful interference, heightened access review ends, but purpose, independent protections, clinical judgment and truthful communication still matter. The proven emergency denial requires no further justification. The validity of ordinary notice remains open.
+
+**Treatment of earlier authority:** Casey and Owens govern any surviving applications and tie relief to the injury established.
 
 ### Prospective proof and burdens of compulsory advance physical attendance
 

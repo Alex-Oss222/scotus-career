@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Environmental Law
 
@@ -153,6 +153,29 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 - Escondido Mutual Water Co. v. La Jolla Band of Mission Indians, 466 U.S. 765: preserves available judicial review in the federal licensing process; no future license dispute is decided.
 
 **Operative remedy or transition:** The Washington Supreme Court is affirmed, 7–2, sustaining seasonal residual flows of 100–200 cubic feet per second for the bypassed 1.2-mile reach. This preserves the existing fish use without a new optimal-flow calculation. The certificate grants neither the separate water-right permit required before construction nor a federal license; no future conflict with a FERC condition is adjudicated.
+
+#### S. D. Warren Co. v. Maine Board of Environmental Protection, 547 U.S. 370
+
+**Docket or dockets:** No. 04-1527.
+**Decided:** May 15, 2006.
+
+##### Whether returning water to the same river can trigger state certification under Clean Water Act §401
+
+**Holding:** When an activity requiring a federal license or permit may produce an identifiable outflow into navigable waters, §401(a)(1) requires certification from the State of origin unless the State fails or refuses to act within a reasonable time, at most one year after receiving the request. The unqualified term “discharge” includes water released from generating works into the river from which it came. The certifying authority must identify a possible outflow but need not establish an added pollutant.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Miccosukee* concerns an addition of pollutants under §402. Its inquiry into whether water bodies are distinct does not govern a §401 discharge. *PUD No. 1* assumed a qualifying discharge and left the same-river question open.
+
+##### What certification may require after a qualifying discharge from a hydroelectric facility
+
+**Holding:** Once §401(a) applies, §401(d) permits conditions on the licensed activity that are necessary to assure compliance with applicable federal limitations and other appropriate state water-quality requirements. Changes in the quantity or movement of the water can affect water quality and designated uses even where the dam adds no pollutant.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous.
+
+**Operative remedy or transition:** Affirm the judgment sustaining certification at all five facilities. Minimum-flow and fish-and-eel passage requirements remain enforceable on the schedules in the existing certificates and licenses. Warren challenged the discharge trigger. No independent objection to an individual condition was decided.
+
+**Treatment of earlier authority:** *PUD No. 1* distinguishes the threshold discharge from the permissible reach of conditions needed to protect water quality across the licensed activity.
 
 ### CERCLA response costs and legal services
 
@@ -781,6 +804,46 @@ The judgment under review addresses the enacted prospective rules. April 28 prec
 **Treatment of earlier authority:** Borden Ranch Partnership v. Army Corps of Engineers is applied to the requirement of actual conveyance and addition and to rejection of an origin prerequisite; its § 404 soil-deposit and farming-recapture application retains its distinct setting. Arkansas v. Oklahoma preserves the Act's water-quality and supported-record requirements in its federal permitting context. United States v. Deaton remains controlling on the demonstrated connected-system coverage it decided; coverage does not merge all connected waters for the addition inquiry.
 
 
+
+### Clean Water Act coverage of wetlands adjacent to tributaries
+
+#### Rapanos v. United States and Carabell v. United States Army Corps of Engineers, 547 U.S. 715 — adjacent wetlands
+
+**Docket or dockets:** Nos. 04-1034 and 04-1384.
+**Decided:** June 19, 2006.
+**Companion or consolidated matters:** Rapanos (No. 04-1034) concerns civil enforcement at three sites. Carabell (No. 04-1384) concerns the Corps’ permit jurisdiction.
+
+For the six-Justice ruling on independent regulatory construction, see [Administrative Law](../HOLDINGS.md#how-courts-interpret-the-tributary-and-adjacency-regulations-and-evaluate-technical-proof).
+
+##### Which wetlands next to tributary channels qualify for federal dredge and fill regulation
+
+**Holding:** Clean Water Act §§301 and 404 prohibit unauthorized point-source discharges of dredged or fill material into covered waters. Under 33 C.F.R. §328.3(a)(7), a wetland must border, be contiguous to or neighbor a water described in paragraphs (a)(1)–(6) other than a wetland itself. An actual tributary may reach traditionally navigable waters through intermediate channels, even if seasonal, artificial or not independently navigable. Under §328.3(c), qualifying separation by a man-made dike or barrier, natural river berm, beach dune or comparable feature preserves adjacency.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, unanimous on coverage and the site applications.
+
+**Limits and questions not reached:** Coverage requires proof of an actual wetland, an identified receiving network and their requisite geographic relationship. A generalized ecological benefit or use of an isolated pond by migratory birds does not establish those elements.
+
+**Treatment of earlier authority:** *Deaton* recognizes connected feeder branches through intermediate channels. *Riverside Bayview* permits protection of adjacent wetlands that are not themselves navigable. *SWANCC* excludes the migratory-bird basis for isolated ponds, and *S. D. Warren* governs discharge certification rather than geographic coverage.
+
+##### What the Government must prove in civil enforcement at the three Rapanos fill sites
+
+**Holding:** The Government must prove by a preponderance an actual wetland, its adjacency to a covered water, the tributary route and the unpermitted addition of dredged or fill material from a point source. Bench-trial findings are reviewed for clear error and their legal sufficiency is reviewed independently.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, unanimous on coverage and the site applications.
+
+**Material application:** Observations and testimony traced Salzburg through the Hoppler Drain and Creek to the Kawkawlin River and Saginaw Bay. Evidence of seasonal runoff predating later excavation connected Hines Road through the Rose Drain to the Tittabawassee River. Credited expert testimony established the Pine River route to Lake Huron despite incomplete maps.
+
+**Operative remedy or transition:** Affirm the enforcement judgment for 22 acres at Salzburg, 17 at Hines Road and 15 at Pine River. The Government failed to prove coverage at the two other alleged sites.
+
+##### Whether the Carabell berm and uncertainty about the direction of ditch flow defeat federal permit jurisdiction
+
+**Holding:** A man-made berm impeding direct drainage does not break regulatory adjacency where a forested wetland borders the berm at a ditch and either possible direction of flow reaches traditionally navigable water. In reviewing the permit denial, the court independently construes the regulation and reviews the agency’s record-based exercise of discretion under 5 U.S.C. §706(2)(A) for arbitrary or capricious action or abuse of discretion.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, unanimous on coverage and the site applications.
+
+**Material application:** Both outlets reached Auvase Creek and Lake St. Clair, one through the Sutherland-Oemig Drain. Storage, habitat, water quality, erosion and less damaging practicable alternatives informed permit review after the geographic predicates had been established.
+
+**Operative remedy or transition:** Affirm the judgment upholding federal jurisdiction over the Carabell site. The modified state permit left the independent federal authorization requirement in force, and the owners acquired no entitlement to the federal permit.
 
 ### Agency authority and environmental causation
 

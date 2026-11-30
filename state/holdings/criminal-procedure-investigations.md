@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -228,6 +228,31 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Operative remedy or transition:** The Court of Military Appeals is affirmed unanimously on the postwaiver invocation issue. No exclusion, new trial or remand follows; the separate October 20 dispute and any §3501 ground remain undecided.
 
+#### Maryland v. Blake, 381 Md. 218, 849 A.2d 410 (judgment below)
+
+**Docket or dockets:** No. 04-373.
+**Decided:** November 14, 2005.
+
+##### Whether an invitation to talk coupled with a false death-penalty warning constitutes interrogation after a request for counsel
+
+**Holding:** After a seventeen-year-old in custody unequivocally requested counsel, an officer invited him to talk while giving him charging papers falsely indicating he could be put to death. The combination constituted interrogation because the officers should have known it was reasonably likely to elicit an incriminating response.
+
+**Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
+
+**Treatment of earlier authority:** *Edwards v. Arizona* bars further police-initiated interrogation after a clear request for counsel. Under *Davis v. United States*, later elicited answers cannot undo that request. *Rhode Island v. Innis* requires the court to assess the words and conduct together in their actual setting.
+
+##### Whether intervention by another officer allowed Blake to initiate renewed questioning and waive counsel
+
+**Holding:** When police have improperly invited discussion after a suspect invokes counsel, renewed interrogation in counsel’s absence requires a genuine decision by the suspect to reopen substantive communication. The court must determine whether the intervention or other circumstances actually broke the connection to the inducement. If the suspect independently initiated, the State must still prove a knowing, intelligent and voluntary waiver by a preponderance of the evidence.
+
+**Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
+
+**Material application:** A second officer reminded his colleague of Blake’s wish to remain silent but left the false threat uncorrected. The trial court found that the threat prompted Blake’s request to talk about twenty-eight minutes later. Blake’s speaking first and receiving fresh warnings did not establish independent initiation on those findings.
+
+**Operative remedy or transition:** The Court affirmed suppression of the statements. Maryland may prosecute on other lawfully admissible evidence.
+
+**Treatment of earlier authority:** *Oregon v. Bradshaw* requires separate findings on initiation and waiver. A waiver cannot cure the absence of independent initiation.
+
 ### Federal presentment and confessions
 
 #### United States v. Alvarez-Sanchez, 511 U.S. 350
@@ -433,6 +458,8 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Proposition-level authority:** Thomas's Opinion of the Court; Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer directly join this proposition.
 
+**Current-force modification:** Under Hudson v. Michigan, a state criminal court must suppress evidence the officers obtained by exploiting an announcement violation unless the prosecution establishes a lawful basis for admission. A valid warrant and a hypothetical lawful wait alone do not establish inevitable discovery. The announcement rule and its fact-specific exceptions continue to govern whether the entry was lawful.
+
 **Limits and questions not reached:** The exact quantum of suspicion required for each exception and whether every violation requires suppression remain undecided. The federal entry statutes' every detail is not constitutionalized.
 
 **Treatment of earlier authority:**
@@ -443,7 +470,34 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Operative remedy or transition:** Reverse and remand for the state court to evaluate the actual entry, record-supported excuses and remedy. No violation, automatic suppression or final vacation of the conviction is established.
 
-**Later-authority backlinks:** Richards v. Wisconsin, April 28, 1997, resolves the reserved quantum for the identified warrant-execution exceptions as particularized reasonable suspicion and rejects the categorical felony-drug exception; constitutional exclusion after a violation remains open.
+**Later-authority backlinks:** Richards v. Wisconsin, April 28, 1997, resolves the reserved quantum for the identified warrant-execution exceptions as particularized reasonable suspicion and rejects the categorical felony-drug exception. [Hudson v. Michigan](../HOLDINGS.md#when-evidence-obtained-through-a-knock-and-announce-violation-must-be-suppressed), No. 04-1360, June 15, 2006, resolves the reserved suppression question.
+
+### Suppression after unlawful entry to execute a warrant
+
+#### Hudson v. Michigan, 547 U.S. 586
+
+**Docket or dockets:** No. 04-1360.
+**Decided:** June 15, 2006.
+
+##### When evidence obtained through a knock-and-announce violation must be suppressed
+
+**Holding:** In a state criminal trial, ordinary exclusionary principles govern each item obtained by exploiting a breach of the constitutional duty to knock and announce. A valid warrant supplies authority to search but does not excuse unlawful means of access. The prosecution must establish a ground for admission.
+
+**Proposition-level authority:** Souter’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Material application:** The officers announced and waited about three to five seconds before crossing the threshold. Michigan conceded that the entry was unreasonable. The drugs were obtained in the search immediately following it.
+
+**Treatment of earlier authority:** *Wilson v. Arkansas* makes the manner of entry subject to the Fourth Amendment and reserved the evidentiary remedy now decided. *Richards v. Wisconsin* permits prompt entry on particular facts reasonably indicating danger, futility or interference with the investigation, including destruction of evidence. *United States v. Banks* assesses the wait in the circumstances the officers actually faced. A justified immediate entry presents no violation. *Mapp v. Ohio* supplies exclusion in a state criminal trial.
+
+##### What can establish an independent source, inevitable discovery or attenuation after an unlawful entry
+
+**Holding:** The State must identify a genuinely independent source, prove by a preponderance that lawful means would inevitably have uncovered the evidence, or show that an intervening circumstance sufficiently dissipated the taint. A warrant in the hands of the same officers and the possibility they could have waited longer during the same search do not themselves establish any exception.
+
+**Proposition-level authority:** Souter’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Operative remedy or transition:** Reverse and remand. Suppress the evidence acquired through the unlawful entry absent a preserved exception supported by facts. On any available, preserved harmless-error inquiry the State must prove beyond a reasonable doubt that admission did not contribute to the drug verdict. Otherwise vacate that conviction and conduct further proceedings on admissible evidence. The firearm acquittal stands.
+
+**Treatment of earlier authority:** *Murray* governs independent source, *Nix* inevitable discovery and *Wong Sun* attenuation. *Pennsylvania Board of Probation & Parole v. Scott* directs attention to the incentive of the institution that gains from the search. *Evans* and *Leon* concern reasonable reliance on an erroneous court record or a defective warrant, respectively. They do not excuse the executing officers’ own unjustified entry.
 
 ### Student searches and athletic drug testing
 
@@ -1058,6 +1112,78 @@ The directly supported propositions above control their subjects. The two judgme
 - Payton and Hayden retain the need for an actual home-entry exception. Wilson and Richards retain separate, particularized announcement rules and Richards's already governing independent ultimate review. No general police-created-exigency doctrine or announcement-exclusion rule is adopted.
 - Murray and Karo retain genuine independence and supported untainted-warrant possibilities. Leon, Evans and Olano retain their stated institutional, factual and procedural limits; no later warrant or consent is treated as an automatic cure.
 
+### Emergency aid during a violent altercation in the home
+
+#### Brigham City v. Stuart, 547 U.S. 398
+
+**Docket or dockets:** No. 05-502.
+**Decided:** May 22, 2006.
+
+##### When threatened serious injury justifies warrantless entry into a home
+
+**Holding:** Officers may enter without a warrant when facts known at the threshold objectively establish a reasonable basis to believe that someone inside needs immediate aid for serious injury or faces imminent serious injury. The government must identify the particular danger and show that the intrusion was reasonably confined in scope and time to addressing it. A simultaneous investigative or arrest purpose does not defeat that justification.
+
+**Proposition-level authority:** Scalia’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Mincey* authorizes immediate protective entry and limits its duration and scope. *Kirk* requires a demonstrated exception to the home-warrant rule. *Randolph* distinguishes emergency protection from entry based on contested consent to an evidentiary search. *Welsh* restricts entry to secure evidence of a minor offense. *Whren*’s traffic-stop presumption and focused-discovery standard confer no authority to enter a home. *Flippo* requires independent authority for further investigation after the emergency ends.
+
+##### Whether officers had to wait longer after announcing themselves during an ongoing assault
+
+**Holding:** After a juvenile struck an adult hard enough to draw blood and the struggle continued, officers could intervene to prevent further serious injury without waiting for another blow or diagnosing an injury. They reasonably announced at the open screen door, entered when nobody responded in the noise, and announced again inside. The officers could reasonably enter without waiting longer while the assault continued.
+
+**Proposition-level authority:** Scalia’s opinion, unanimous.
+
+**Operative remedy or transition:** Reverse and remand. The initial entry supplies no federal ground for suppression. Prosecution may proceed subject to other preserved objections to particular evidence or later police action.
+
+**Treatment of earlier authority:** *Wilson v. Arkansas* treats announcement as part of overall reasonableness. *Banks* makes the necessary wait depend on circumstances, including the danger that delay would create.
+
+### Consent to a shared-home search over a present resident’s objection
+
+#### Georgia v. Randolph, 547 U.S. 103
+
+**Docket or dockets:** No. 04-1067.
+**Decided:** March 22, 2006.
+
+##### Whether one resident’s consent authorizes a police search for evidence against a present co-resident who expressly refuses
+
+**Holding:** When an equally entitled resident is physically present and expressly objects, a co-resident’s consent alone cannot justify a warrantless search of their shared home for evidence against the objector. Officers need a warrant or a separate ground for entry. This personal right does not depend on title or marital status.
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer controls each question in this entry.
+
+**Limits and questions not reached:** When no objector participates in the encounter, officers may rely on voluntary consent within another resident’s actual or reasonably apparent common authority. They need not seek out an absent or sleeping resident, but may not remove a potential objector to avoid objection. The duration of a refusal after an independently lawful removal or a change in occupancy remains open.
+
+**Treatment of earlier authority:** *Matlock* makes mutual use and joint access or control the basis of common authority. *Rodriguez* protects reasonable reliance on apparent authority. Neither resolves conflicting instructions at the door in favor of a search. *Frazier v. Cupp* concerned joint use of a container. *Minnesota v. Olson* bases home privacy on the resident’s personal relationship to the dwelling.
+
+##### Whether a resident’s voluntary cooperation makes an officer’s own entry and discovery a private search
+
+**Holding:** A resident may report facts, give information to a magistrate or retrieve and deliver evidence herself despite a co-resident’s objection. Showing the officer where to search does not make the officer’s own entry and discovery private. Plain-view seizure requires a lawful vantage point, lawful access to the item and probable cause to recognize its incriminating character.
+
+**Proposition-level authority:** Kennedy’s six-Justice Court opinion.
+
+**Material application:** The officer entered after Scott Randolph refused and personally spotted the straw upstairs. Janet Randolph’s ability to bring it outside did not supply authority for that entry.
+
+**Treatment of earlier authority:** *Coolidge* permits officers to receive evidence a resident voluntarily produces.
+
+##### What protective action remains available despite a resident’s objection to an evidentiary search
+
+**Holding:** Officers with good reason to believe a resident faces domestic violence may enter to check on the resident or help the resident collect belongings and leave safely. The danger limits the scope of entry. Lawfully present officers may seize items in plain view under the ordinary requirements. A particularized risk of imminent destruction of evidence can justify proportionate preservation measures.
+
+**Proposition-level authority:** Kennedy’s six-Justice Court opinion.
+
+**Material application:** Neither the domestic-dispute call nor the report of drugs established an emergency justifying the officer’s upstairs search for narcotics.
+
+**Treatment of earlier authority:** *Kirk v. Louisiana* requires a warrant or an exception even when officers have probable cause. *Illinois v. McArthur* permits a limited restraint to preserve evidence while officers diligently obtain a warrant. *Wilson v. Layne* confines an authorized entry to its purpose.
+
+##### Whether the later warrant saved evidence after the unlawful consent search
+
+**Holding:** To establish an independent source, the State must show that the unlawful entry did not prompt the decision to seek the warrant and that information from the entry did not affect issuance. Alternatively, the State must establish by a preponderance that lawful means would inevitably have revealed the evidence. An available but unpursued lawful course does not alone establish inevitable discovery.
+
+**Proposition-level authority:** Kennedy’s six-Justice Court opinion.
+
+**Operative remedy or transition:** The Court affirmed suppression of the straw and the 25 additional items seized under the warrant. The state appellate court found neither probable cause independent of the entry nor proof that lawful discovery would have occurred. Janet’s ability to report or produce the drugs did not overcome those findings. The prosecution resumes subject to suppression.
+
+**Treatment of earlier authority:** *Murray* governs independent sources and *Nix* governs inevitable discovery. The Court did not adopt the state court’s separate active-pursuit formulation as a federal requirement.
+
 ### Additional custody for civil licensing violations
 
 #### Ricci v. Village of Arlington Heights
@@ -1132,6 +1258,41 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 - **United States v. Pinson, May 8, 1995:** Its protection of concealed home information remains; it neither invalidates an adequately supported warrant nor licenses unrelated digital examination.
 - **United States v. Myers, June 11, 1996:** Its distinction between authority for an intrusion and derivative remedies remains. No earlier unauthorized intrusion is found in this case.
 - **United States v. Leon, 468 U.S. 897:** Not reached. No good-faith exception or reliance finding supplies an alternative holding.
+
+### Anticipatory warrants and triggering conditions
+
+#### United States v. Grubbs, 547 U.S. 90
+
+**Docket or dockets:** No. 04-1414.
+**Decided:** March 21, 2006.
+
+##### What probable cause must support an anticipatory warrant and when officers may execute it
+
+**Holding:** A judge may issue a warrant before the specified triggering event when the evidence at issuance gives the judge a substantial basis to find a fair probability both that the event will occur and that evidence will then be at the particular place to be searched. Officers may begin the search only after the judicial condition occurs.
+
+**Proposition-level authority:** Kennedy’s opinion for all eight participating Justices on conditional issuance.
+
+**Material application:** Grubbs ordered the tape and inspectors controlled delivery. They entered only after his wife accepted the package and took it inside the specified home.
+
+**Treatment of earlier authority:** *Illinois v. Gates* permits a finding of probable cause on sufficiently supported predictions, applied here to both the expected delivery and the presence of evidence upon delivery.
+
+##### Whether omission of the delivery condition from the warrant’s face invalidated this search
+
+**Holding:** The warrant identified the place and items with particularity, the judge approved a specific condition in the affidavit, the inspectors knew that limit and they observed it. Under those circumstances the omission of the trigger from the warrant’s face did not invalidate the search. The result did not turn on whether the warrant’s references to its attachments incorporated the entire affidavit.
+
+**Proposition-level authority:** Kennedy, Stevens, Scalia, Souter, Thomas, Ginsburg and Breyer directly agreed on the validity of this search. Only Kennedy, Scalia, Thomas and Breyer would hold that a warrant need never state or incorporate this kind of trigger. No general rule on documentary omission controls.
+
+**Operative remedy or transition:** The Court reversed the Ninth Circuit’s suppression ruling, 7–1, and remanded. The conviction on the conditional plea could stand against this warrant challenge.
+
+**Treatment of earlier authority:** *Groh v. Ramirez* required a judicial description of the objects subject to seizure, which the warrant here supplied. *Wilson v. Layne* confines execution to the judicially authorized purpose and scope.
+
+##### Whether officers had to show the warrant and affidavit to the occupants before entry
+
+**Holding:** The Fourth Amendment imposes no categorical requirement to exhibit the warrant or supporting papers before entry. Failure to show the affidavit did not independently warrant suppression. Rule 41 separately requires the officer to give the person a copy of the warrant and a receipt for property taken, or leave both where the property was taken.
+
+**Proposition-level authority:** Kennedy’s opinion for all eight participating Justices on nonpresentation.
+
+**Limits and questions not reached:** As in *Groh*, the Court left open the reasonableness of refusing a specific inspection request from a present, nonthreatening occupant. No finding established an unjustified refusal here.
 
 ### Exclusion in parole revocation proceedings
 
@@ -1756,6 +1917,59 @@ No automatic civil liability, general fruit-of-the-statement rule, mandatory war
 - **Stansbury v. California, 511 U.S. 318 (1994), and Thompson v. Keohane, 516 U.S. 99 (1995):** Their objective custody rule and distinction between ultimate constitutional classification and historical facts remain; no new custody or credibility finding is made.
 - **Davis v. United States, 512 U.S. 452 (1994):** Its actual postwaiver clarification, clear-invocation and waiver rules remain; its reservation of the overall section-3501 question is not treated as an earlier answer.
 
+### Consular advice and admissibility of custodial statements
+
+#### Sanchez-Llamas v. Oregon, 548 U.S. 331 — the Oregon statements
+
+**Docket or dockets:** Nos. 04-10566 and 05-51.
+**Decided:** June 28, 2006.
+**Companion or consolidated matters:** Bustillo v. Johnson (No. 05-51) presents the Virginia collateral claim. Sanchez-Llamas (No. 04-10566) presents the Oregon suppression claim.
+
+For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-detained-foreign-national-may-invoke-article-36-in-an-existing-domestic-proceeding) and [the Virginia collateral claim](../HOLDINGS.md#whether-virginia-could-enforce-timely-presentation-against-bustillos-direct-treaty-claim-in-state-habeas), see the corresponding holdings.
+
+##### Whether a failure to give consular advice required Oregon to exclude statements taken after Miranda warnings
+
+**Holding:** Omitting consular advice does not by itself require suppression of a statement or reversal of a conviction. The Convention secures the opportunity to seek help. It requires neither a delay of interrogation pending consular contact nor any particular consular service. Federal supervision of federal trials does not authorize an exclusionary rule for state courts.
+
+**Proposition-level authority:** Ginsburg’s Part II, unanimous. Ginsburg, Scalia, Kennedy, Souter, Thomas and Roberts joined Part III’s denial of suppression or another hearing in Oregon.
+
+**Material application:** Sanchez-Llamas received constitutional warnings in English and Spanish, renewed in Spanish after a break. The trial court found by clear and convincing evidence that he understood and voluntarily waived those rights and spoke voluntarily. Officers nevertheless failed to give the separate consular advice.
+
+**Limits and questions not reached:** No majority foreclosed all exceptional, injury-specific relief. Four found no treaty exclusionary command. Ginsburg and Souter also found no identified timely consular intervention that could have changed this decision to speak. Independent constitutional involuntariness was outside the grant.
+
+**Operative remedy or transition:** Affirm Oregon’s denial of suppression and the conviction.
+
+**Treatment of earlier authority:** Dickerson protects the constitutional safeguards for custodial questioning. Giving those warnings did not discharge Article 36.
+
+### Customs inspection of electronic files at the border
+
+#### United States v. Ickes, reviewing 393 F.3d 501 (4th Cir. 2005)
+
+**Docket or dockets:** No Supreme Court docket number supplied.
+**Decided:** December 7, 2005.
+
+##### Whether customs officers may inspect locally stored files as cargo entering the country
+
+**Holding:** At an actual border crossing, 19 U.S.C. §1581(a) authorizes customs officers to open files stored on a computer or disk carried in an entering vehicle to identify the articles being imported. The First Amendment affords no categorical exemption to a medium that can contain protected expression.
+
+**Proposition-level authority:** Kennedy for a unanimous Court.
+
+**Treatment of earlier authority:** *United States v. Ramsey* recognizes the power to inspect entering articles. Its postal regulation separately restricted reading correspondence, leaving the reach of an inspection of expressive material unresolved.
+
+##### Whether the grounds known before officers opened the files and the manner of inspection justified the warrantless search
+
+**Holding:** The Government must establish that the border exception applies to the examination actually made and that its scope and execution were reasonable. Particularized facts linking the carried media to prohibited images, known before access, justified an examination confined to searching the local files for those images.
+
+**Proposition-level authority:** Kennedy for a unanimous Court.
+
+**Material application:** The videotape and photographic albums discovered before digital access connected the suspected import to the media in the van. The files recovered and Ickes’s subsequent statements could not retrospectively justify opening them.
+
+**Limits and questions not reached:** The Court did not decide whether officers could inspect personal files in the absence of comparable grounds.
+
+**Operative remedy or transition:** The Court affirmed the denial of suppression and Ickes’s conviction for transporting child pornography.
+
+**Treatment of earlier authority:** *United States v. Flores-Montano* requires reasonable execution of border inspections. Its ruling on a removable fuel tank does not determine the grounds required to read private files. *Kyllo v. United States* requires a warrant or a recognized exception for protected informational access.
+
 ### Immunized document production and derivative evidence
 
 #### United States v. Hubbell, 530 U.S. 27 (2000)
@@ -2137,6 +2351,27 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 - City of Indianapolis v. Edmond, 531 U.S. 32, and Ferguson v. City of Charleston, 532 U.S. 67: purpose remains material in their distinct suspicionless and special-needs settings.
 - Pennsylvania Board of Probation & Parole v. Scott, 524 U.S. 357: exclusion for the institution's unconstitutional supervisory search remains unchanged; this decision finds the bounded search reasonable.
 - Ornelas v. United States, 517 U.S. 690: the division between factual and ultimate legal review is applied unchanged.
+
+### Police searches under a parole condition
+
+#### Samson v. California, 547 U.S. 843
+
+**Docket or dockets:** No. 04-9728.
+**Decided:** June 19, 2006.
+
+##### Whether a compulsory parole condition permits an ordinary police search of a parolee’s person without individualized suspicion
+
+**Holding:** For an ordinary criminal investigation, a lawful parole search condition permits police to search the parolee’s person on particularized reasonable suspicion. Parole status, notice of a compulsory condition and a state-law ban on harassment do not by themselves justify selecting a person for a search. Without individualized grounds the State must establish independent lawful authority.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined by Stone-Zsela, Stevens, Souter and Breyer.
+
+**Material application:** A patrol officer on a public street knew Samson was on parole but identified nothing about him or his conduct warranting investigation. California’s mandatory written condition reduced Samson’s expectation of privacy without supplying voluntary consent.
+
+**Limits and questions not reached:** An inspection under a defined supervisory procedure or an independently justified emergency stands or falls on the authority and safeguards governing it.
+
+**Operative remedy or transition:** Reverse and remand. Suppress the methamphetamine unless the State proves a preserved basis for admission, such as an actual independent source, inevitable lawful discovery by a preponderance, or attenuation. If the evidence must be suppressed, vacate the conviction unless the State proves a preserved claim of harmless error beyond reasonable doubt. Any further proceedings must rest on lawful evidence.
+
+**Treatment of earlier authority:** *United States v. Knights* upheld an investigative search supported by a condition and particularized suspicion. *Griffin v. Wisconsin* concerned a regulated supervisory search. *Rise v. Oregon* and *United States v. Kincade* distinguish a justified supervision measure from ordinary evidence gathering based on status alone. *Pennsylvania Board of Probation & Parole v. Scott* governs the consequences of the unlawful supervisory search in that case. Here the State offered the fruits in a criminal trial.
 
 ### Restricted account information and third-party entrustment
 

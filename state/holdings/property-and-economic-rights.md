@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Property and Economic Rights
 
@@ -1140,6 +1140,23 @@ New Jersey v. New York, decided May 26, 1998, is implemented without changing it
 
 
 
+#### Alaska v. United States, 546 U.S. 413
+
+**Docket or dockets:** No. 128, Original.
+**Decided:** January 23, 2006.
+
+See also [the scope of the Tongass disclaimer](../HOLDINGS.md#which-adverse-claims-the-confirmed-tongass-disclaimer-removes-under-2409ae) and [enforcement of the decree](../HOLDINGS.md#what-authority-the-court-retains-after-entry-of-the-final-archipelago-glacier-bay-and-tongass-decree).
+
+##### Which Archipelago and Glacier Bay submerged lands the final decree awards to the United States
+
+**Holding:** As between Alaska and the United States, the United States owns the marine submerged lands under the adjudicated Alexander Archipelago pockets and enclaves more than three geographical miles from every point on the mainland or any individual island’s coastline. It also owns the marine submerged lands inside Glacier Bay National Monument’s exterior boundaries at admission. Marine submerged lands extend to mean high tide and include lands permanently or periodically covered by tidal waters.
+
+**Proposition-level authority:** Unsigned decree of the Court. The decree discloses neither a tally nor an individual lineup.
+
+**Material application:** On counts I and II, measure from ordinary low water on the open coast and the seaward limit of inland waters. The Archipelago waters do not qualify as historic inland waters, and the designated North Bay, South Bay, Sitka Sound and Cordova Bay do not qualify as juridical bays. Count IV uses the monument boundary at statehood. The decree’s legal descriptions determine title.
+
+**Treatment of earlier authority:** Alaska v. United States, 545 U.S. 75, established the title determinations implemented by this decree. United States v. Alaska supplies the coastline rule and, with Idaho v. United States, requires separate findings of inclusion in a reservation and retention at admission. United States v. Louisiana gives the decree’s own boundary description controlling force.
+
 ### Prospective title to cooperative grazing improvements
 
 #### Public Lands Council v. Babbitt, 529 U.S. 728 (2000)
@@ -1319,6 +1336,27 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 - City of West Covina v. Perkins, No. 97-1230: usable notice and adequate access remain distinct from individualized legal instruction; that decision does not settle this delivery application.
 - Mathews v. Eldridge, 424 U.S. 319: its general procedural calibration does not replace Mullane's notice-specific standard.
 - United States v. James Daniel Good Real Property: its distinct civil real-property pre-seizure protections remain intact.
+
+### Tax-sale notice after return of unclaimed mail
+
+#### Jones v. Flowers, 547 U.S. 220
+
+**Docket or dockets:** No. 04-1477.
+**Decided:** April 26, 2006.
+
+##### What notice an owner is owed when the government learns before a tax sale that direct notice failed
+
+**Holding:** When the government learns that its direct notice failed before it extinguishes an identified person’s property interest, due process requires a further reasonable effort if a practicable method can still give that person a meaningful opportunity to act. The government may choose a method suited to what it knows. It need not secure actual receipt or conduct an open-ended search for a new address.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** The owner’s duty to update his address justified using the recorded address initially. Two certified letters returned unclaimed told Arkansas before the sale that signature-dependent delivery had failed. Publication did not cure that failure when ordinary mail, a letter to the occupant or posting at the house remained practicable. The notice to vacate came too late. A later denial of receipt alone would not establish advance knowledge of failure.
+
+**Limits and questions not reached:** The independent state procedural bar foreclosed the separate challenge to notice of the post-sale redemption period.
+
+**Operative remedy or transition:** Reverse and remand. Suspend enforcement of the transfer and immediate-possession judgment against Jones and restore an effective opportunity to redeem. The state court determines title, possession, lawful taxes, penalties, interest and costs, and any purchaser remedy or refund. Adequate notice must precede a renewed sale.
+
+**Treatment of earlier authority:** *Mullane* measures the chosen means against the circumstances known before deprivation. *Mennonite* requires practicable direct notice to a reasonably identifiable person whose interest a tax sale threatens. *Dusenbery* permitted reliance on a demonstrated delivery route without proof of receipt and expressly distinguished a route known to have failed.
 
 ### Modified North Platte allocation and decree administration
 
@@ -2687,7 +2725,11 @@ For this decision's finality ruling, see Federal Courts: Justiciability — Fina
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Part III: unanimous on decree preparation and the Tongass disclaimer; the seven-Justice Part II coalition controls the Glacier Bay federal-title direction.
 
+**Current-force modification:** The January 23, 2006 final decree, Alaska v. United States, 546 U.S. 413, No. 128, Original, fulfills the submission directive. Its geographic descriptions now govern title on counts I, II and IV. Confirmation of the qualified Tongass disclaimer ends count III for lack of jurisdiction. The Master’s reference has ended, and further proceedings require a concrete need to effectuate or supplement the decree or the parties’ rights.
+
 **Operative remedy or transition:** The established descriptions and disclaimer govern the title decree; genuine implementation disagreements are resolved through the Special Master under the Court’s retained jurisdiction.
+
+**Later-authority backlinks:** Alaska v. United States, 546 U.S. 413, January 23, 2006, [final title descriptions](../HOLDINGS.md#which-archipelago-and-glacier-bay-submerged-lands-the-final-decree-awards-to-the-united-states), [Tongass disclaimer](../HOLDINGS.md#which-adverse-claims-the-confirmed-tongass-disclaimer-removes-under-2409ae) and [retained jurisdiction](../HOLDINGS.md#what-authority-the-court-retains-after-entry-of-the-final-archipelago-glacier-bay-and-tongass-decree).
 
 ### Comprehensive redevelopment and genuine public purpose
 

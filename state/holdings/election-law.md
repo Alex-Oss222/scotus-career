@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Election Law
 
@@ -518,6 +518,37 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 - Holder, June 30, 1994: preserves the obligation to formulate lawful relief for an established wrong; no competing-remedies exception to liability or relief is recognized.
 
 **Operative remedy or transition:** The House liability judgment and dependent Modified De Grandy Plan 268 remedy are reversed in No. 92-519; the Senate judgment is affirmed in Nos. 92-593 and 92-767, each 7–2. Implementation must follow lawful election administration. No new liability trial, extra Senate district, Supreme Court replacement map or special election timetable is ordered. Congressional proceedings, the Escambia settlement, dismissed claims and preclearance determinations remain undisturbed.
+
+### Felony voting disqualifications, unequal opportunity and discriminatory reenactment
+
+#### Johnson v. Governor of Florida, 405 F.3d 1214 (judgment below)
+
+**Docket or dockets:** Eleventh Circuit No. 02-14469.
+**Decided:** May 15, 2006.
+
+##### Whether Voting Rights Act §2 reaches a felony voting qualification and what the challengers must prove
+
+**Holding:** A felony disqualification from an existing election is a voting qualification covered by §2. Under the totality of circumstances the challengers must prove by a preponderance of the evidence an actual racial disparity in disqualification, reliable evidence of relevant discrimination in the criminal process, a material causal connection to the convictions that disqualify voters, and consequent unequal electoral opportunity on account of race. They need not show a discriminatory legislative purpose.
+
+**Proposition-level authority:** Souter’s Part I, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Limits and questions not reached:** General criminal-justice inequality, disparate numbers or a desired racial share of voters cannot establish why the qualification denies equal access. Florida may offer competing causal explanations. Even a lawful reenactment leaves the §2 results question open.
+
+**Operative remedy or transition:** Reverse the categorical exclusion of this class’s §2 claim, vacate summary judgment for Florida and remand for proof under the statutory standard. The class consists of citizens who have completed incarceration, probation and parole but remain ineligible until restoration of civil rights.
+
+**Treatment of earlier authority:** *Holder v. Hall* separates coverage from proof of unequal opportunity and the remedy. Under *Mixon*, the comparison here is access to the same election. The vote-dilution conditions in *Gingles* do not apply to denial of ballot access. *Richardson* permits ordinary felony disqualification, and *Hunter* bars racial discrimination in its adoption. *Georgia v. Ashcroft* recognizes preventive federal voting legislation, while its §5 benchmark and burden do not govern a §2 action.
+
+##### Whether Florida’s 1968 reenactment broke the causal connection to an earlier discriminatory purpose
+
+**Holding:** To establish an equal-protection violation, challengers must prove that racial discrimination was a substantial or motivating purpose and remained causally operative in the felony bar. Once they show that connection, Florida must prove it actually would have adopted the same bar without that purpose. A lawful independent adoption breaks the chain. Neither express repudiation of the former purpose nor a fresh declaration of racial animus at reenactment is required.
+
+**Proposition-level authority:** Souter’s Part II, joined by Stone-Zsela, Stevens, Ginsburg and Breyer. Kennedy joins Part I only.
+
+**Material application:** The court assumed a discriminatory purpose in 1868 for summary judgment. The 1968 revision dropped a separate bar for listed offenses but retained felony disqualification. The revision supplies evidence of independent reconsideration without conclusively establishing why Florida retained the challenged provision.
+
+**Operative remedy or transition:** Vacate summary judgment on the purpose claim. On each claim, permit appropriate factual development and adjudicate under its own burdens. A genuine material dispute may require trial. If a violation is proved, specify the affected voters, responsible officials and steps necessary to cure the barrier. Florida’s qualification remains in force pending adjudication. The separate judgment on inability to pay restitution in the restoration process was outside review.
+
+**Treatment of earlier authority:** *Arlington Heights* and *Hunter* supply the motivating-purpose and actual same-decision inquiry. *Brooks* relied on trial findings about the adoption of its voting rule. Those findings create no presumption here. *Fordice* imposed a dismantling duty after segregation was proved and does not impose that duty on this summary-judgment record.
 
 ### Judicial elections and Section 2
 
@@ -1606,6 +1637,38 @@ For the other questions in National Committee of the Reform Party of the United 
 - Colorado Republican and Clifton preserve genuine independence and require actual candidate connections; a committee label bypasses neither protection.
 - Suster preserves judicial impartiality while distinguishing expenditures from contributions and requiring examination of the actual restraint.
 - Reform Party and Brower reject resource-parity entitlements while leaving practical prohibitory burdens reviewable.
+
+### Campaign expenditures and contributions to candidates
+
+#### Randall v. Sorrell, 548 U.S. 230 — candidate spending and contributions
+
+**Docket or dockets:** Nos. 04-1528, 04-1530 and 04-1697.
+**Decided:** June 26, 2006.
+**Companion or consolidated matters:** Vermont Republican State Committee v. Sorrell (No. 04-1530) and Sorrell v. Randall (No. 04-1697) concern the same judgment as Randall (No. 04-1528).
+
+For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-provisions-the-injunction-must-reach-and-which-can-survive-severance), see the corresponding holdings.
+
+##### Whether Vermont could cap total campaign spending by candidates and their committees
+
+**Holding:** A mandatory cap on the amount a candidate or campaign committee may spend to speak is a direct restraint on advocacy and must satisfy demanding First Amendment review. Lower costs, equalized spending and relief from fundraising cannot justify barring the next communication. To rely on preventing corruption or its appearance, the State must justify the restraint on spending itself.
+
+**Proposition-level authority:** Kennedy’s Part I, unanimous.
+
+**Material application:** The two-year limits covered advocacy even when payment came from funds already raised without risk of undue influence. The office-specific amounts, the lower incumbent limits and the spending caps’ inflation adjustment did not cure that restriction.
+
+**Treatment of earlier authority:** Buckley distinguishes candidate expenditures from incoming gifts. Kruse controls compulsory total spending and rejects the interests asserted here. Suster required fit even for the asserted interest in judicial impartiality.
+
+##### Whether Vermont’s combined limits on gifts to candidates left meaningful room for association and advocacy
+
+**Holding:** A direct contribution limit must closely fit an objectively supported interest in preventing corruption or its appearance and leave real capacity for collective support and effective advocacy in the elections it covers. Vermont failed that requirement by combining low, unindexed primary-and-general limits, a single allowance for affiliated party organizations and charges against volunteers’ allowances for ordinary unreimbursed expenses.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Scalia, Thomas, Breyer and Roberts.
+
+**Material application:** One allowance of $400 for statewide races, $300 for the Senate or $200 for the House covered both elections. A party and its affiliates together had one donor’s allowance. Volunteer time and meet-the-candidate functions costing at most $100 were exempt, and candidates and their families could contribute their own funds. Those exceptions did not answer the burden on challengers who needed organized support to reach voters.
+
+**Limits and questions not reached:** Actual circumvention through parties can be regulated. The Court invalidated the restrictions in combination, set no constitutional dollar floor and did not collapse independent party advocacy into a candidate contribution.
+
+**Treatment of earlier authority:** Russell v. Burris tests the actual capacity of donors, associations and candidates in the office and election cycle at issue. Shrink Missouri upheld the indexed limit its record supported. Day protects pooling through a chosen association. The Colorado Republican decisions distinguish independent expression from coordinated support.
 
 ### Judicial-campaign expenditures and the preliminary protection
 
@@ -3488,6 +3551,125 @@ The comparator establishes factual capacity, impairment and causation within the
 Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-1580, appears under Federal Courts: Justiciability; its operative remedial doctrine appears under Federal Courts: Immunities and Remedies.
 
 
+
+### Mid-decade congressional redistricting and district-specific electoral opportunity
+
+#### League of United Latin American Citizens v. Perry, 548 U.S. 399 — statewide and district challenges
+
+**Docket or dockets:** Nos. 05-204, 05-254, 05-276 and 05-439.
+**Decided:** June 28, 2006.
+**Companion or consolidated matters:** LULAC (No. 05-204), Travis County v. Perry (No. 05-254), Jackson v. Perry (No. 05-276) and GI Forum of Texas v. Perry (No. 05-439) challenge parts of the same congressional map.
+
+For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-must-restore-the-opportunity-lost-in-texas-district-23), see the corresponding holdings.
+
+##### May a legislature replace a judicial congressional map between censuses
+
+**Holding:** Article I, §§2 and 4 permit a State to replace the congressional districts a federal court supplied when the State failed to act, including during the decade. The replacement must meet federal law. Neither partisan motive alone nor a change in a party’s statewide seat share establishes invalidity.
+
+**Proposition-level authority:** Stevens’s Part I, unanimous.
+
+**Treatment of earlier authority:** Growe gives the State the first opportunity to draw districts. Branch permits judicial districts when needed and leaves room for lawful state replacement. Balderas preserved Plan 1151C while remanding only for findings on an additional Latino-opportunity proposal. It did not mandate Plan 1123C or validate future assignments.
+
+##### Whether elapsed time since the census established unconstitutional population inequality
+
+**Holding:** Voters must identify an actual population disparity that a practicable alternative could avoid. Only then must the State justify the specific differences by a legitimate objective consistently pursued. Elapsed time since the enumeration alone does not prove the disparity or establish a better practicable population base.
+
+**Proposition-level authority:** Stevens’s Part I, unanimous.
+
+**Material application:** Both the judicial and legislative maps rested on the 2000 enumeration. The statewide population challenge failed.
+
+**Treatment of earlier authority:** Karcher supplies the avoidable-difference requirement and the State’s resulting obligation to justify departures.
+
+##### How to prove local partisan impairment when the comparison is a former judicial map
+
+**Holding:** A voter with a personal stake and a lawful, independently justified comparison must prove by a preponderance an existing or attainable capacity to organize, nominate, participate or elect, a material impairment under ordinary political conditions, political affiliation or activity as a substantial motivating reason and material causation by the lines. The State then must prove by a preponderance that its actual independent lawful priorities would have produced materially the same decision.
+
+**Proposition-level authority:** Stevens’s Part II on the governing rule, joined by Stone-Zsela, Souter, Ginsburg, Breyer and Roberts.
+
+**Limits and questions not reached:** A predecessor can supply a comparison where geography, population, electoral performance and the consequences for adjoining districts support it. Its judicial origin confers no right to its lines. Protecting an existing representative relationship may be legitimate, but the label does not explain why opponents were moved. A hypothetical lawful explanation does not carry the State’s burden. Statutory racial dilution does not establish separate partisan harm.
+
+**Treatment of earlier authority:** Vieth supplies the injury, motive and causation requirements. Martinez requires an independently justified comparison and proof of actual lawful reasons for the same decision.
+
+##### Whether the District 23 opponents established partisan liability on this record
+
+**Authority of the judgment:** The local rejection was set aside, 5–4. Stevens, Souter, Ginsburg and Breyer required findings on the comparison, political capacity, purpose, cause and, if reached, the State’s actual independent reasons. Stone-Zsela would direct liability on the evidence already developed. Scalia, Kennedy, Thomas and Roberts would affirm. Eight declined to direct liability. The two grounds for setting the judgment aside reach different conclusions on whether liability was established, and neither is a controlling rationale under Marks.
+
+**Limits and questions not reached:** The local claim returns for consideration insofar as it remains live. Neither a local finding of partisan liability nor a rule that further factfinding is essential gained five votes. The six-Justice rule for proving the claim continues to govern.
+
+##### Whether the Webb County split denied District 23 Latino voters an equal electoral opportunity and whether District 25 supplied a substitute
+
+**Holding:** For a districting claim under Voting Rights Act §2, one protected group must demonstrate effective electoral capacity in a lawful, geographically compact comparison district, political cohesion, ordinary defeat by an opposing bloc, and a loss attributable to the challenged configuration producing unequal opportunity under the total circumstances. An opportunity created for a different electorate cannot compensate the voters who lost their local opportunity.
+
+**Proposition-level authority:** Stevens’s Part III, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer. Roberts would seek further findings. Scalia and Thomas would affirm.
+
+**Material application:** Old District 23 had a 57.5% Latino citizen voting-age majority. Registration gains, a narrowing contest and polarized voting showed a developing opportunity despite the incumbent’s reelection. Removing nearly 100,000 Webb County residents and adding predominantly Anglo Republican areas cut the share to 46%. A nominal majority of all voting-age residents did not preserve the opportunity. The projected successes in District 25 joined communities some 300 miles apart with distinct local interests. Political motives did not excuse the statutory injury.
+
+**Limits and questions not reached:** A single group can show capacity by a voting majority or rigorous evidence of dependable crossover support. The six found a numerical-majority case. Electoral preference follows actual voting behavior. Candidate ancestry and statewide opportunity counts cannot settle it.
+
+**Treatment of earlier authority:** Gingles supplies the capacity, cohesion and opposing-bloc prerequisites. Valdespino and Balderas preserve a dependable crossover alternative. De Grandy rejects both a duty to maximize seats and a statewide numerical safe harbor.
+
+##### Whether the statutory ruling settled the distinct claim of intentional racial dilution in District 23
+
+**Holding:** A determination of unequal results under §2 does not establish that race motivated the harm. Where a statutory cure gives the affected voters complete prospective relief, the court should reserve their distinct constitutional intent claim. It must adjudicate any claim that still has an independent consequence.
+
+**Proposition-level authority:** Stevens’s Part IV on District 23, joined by Kennedy, Souter, Ginsburg and Breyer. Stone-Zsela supplied a sixth vote for vacatur only.
+
+**Material judgment:** Vacate the finding against GI Forum on racial intent and remand to determine whether statutory relief is complete. No finding that Texas acted with or without discriminatory intent controls.
+
+##### Whether the District 25 boundaries established an independent constitutional design injury
+
+**Holding:** A resident challenging a race-conscious boundary must show an operative personal racial classification or a separate injury to equal civic participation. The use of a demographic target and a district connecting distant communities did not by themselves establish either injury.
+
+**Proposition-level authority:** Stevens’s Part IV on District 25, joined by Stone-Zsela, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The Jackson appellants acknowledged an effort to provide another effective district somewhere and contested these lines. Neither that acknowledgment nor federal preclearance showed §5 required this particular design. Affirm rejection of the independent design claim. District 25 still failed as a statutory replacement for the District 23 community’s lost opportunity.
+
+**Treatment of earlier authority:** Cano distinguishes a race-conscious design from a personally injurious classification or deprivation of equal participation.
+
+##### What the District 24 affirmance decided about a single group’s ability to elect with crossover support
+
+**Authority of the judgment:** Affirm rejection of the §2 challenge to dismantling former District 24, 5–4. Roberts, Stone-Zsela and Kennedy found the evidence insufficient on this record. Scalia and Thomas rejected the statutory coverage of district-allocation claims. The evidentiary rationale accepts an inquiry the noncoverage rationale would preclude. There is no controlling rationale under Marks on the application.
+
+**Limits and questions not reached:** The judgment establishes no minimum population share and no controlling factual conclusion about crossover capacity. Valdespino and Balderas still permit proof of dependable crossover support for a single group. Brooks requires examination of actual nomination opportunity. The group’s eligible-voter share and the preferred candidate’s race cannot alone resolve that question.
+
+### As-applied review of treasury-financed electioneering communications
+
+#### Wisconsin Right to Life, Inc. v. Federal Election Commission, 546 U.S. 410
+
+**Docket or dockets:** No. 04-1581.
+**Decided:** January 23, 2006.
+
+See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether-expiration-of-the-2004-broadcast-windows-mooted-this-speakers-challenge).
+
+##### Whether statutory coverage of a broadcast forecloses a constitutional challenge to its financing restriction
+
+**Holding:** A broadcast identifying a federal candidate, reaching the relevant electorate of at least 50,000 and airing within the covered pre-election window may meet the primary electioneering definition and still warrant as-applied review of the §203 treasury-financing restriction. The fallback definition takes effect only upon a final judicial decision finding the primary definition constitutionally insufficient to support regulation. No such decision had occurred.
+
+**Proposition-level authority:** O’Connor’s opinion, Part I, unanimous.
+
+**Treatment of earlier authority:** McConnell upheld the primary scheme subject to enforceable protections for independent issue advocacy and qualifying nonprofits. It left particular communications open to adjudication.
+
+##### How the court must determine whether each broadcast supports restriction of the sponsor’s treasury financing
+
+**Holding:** The Government must justify the connection between the actual communication, electoral advocacy and the restriction on financing. Assess the whole message, objective context, the action requested of the audience and its financing. A reasonable nonelectoral reading matters. Electoral advocacy needs no prescribed words, but naming a candidate, criticism, timing or possible electoral effect alone is insufficient.
+
+**Proposition-level authority:** O’Connor’s opinion, Part II, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** Wedding, Loan and Waiting each asked listeners to urge both Wisconsin senators to oppose judicial filibusters. Only one senator faced election. Weigh the current legislative setting, campaign context and what conduct of the affiliated political committee is fairly attributable to the sponsor. The interim findings did not decide the final disputes.
+
+**Operative remedy or transition:** Vacate the dismissal with prejudice and remand for expedited adjudication of each broadcast in the first instance. Deny a blanket grassroots-lobbying exemption. Apply ordinary equitable standards to renewed interim relief. Any injunction must identify the messages or proven recurring applications and the enforcement officials bound.
+
+**Treatment of earlier authority:** McConnell and North Carolina Right to Life v. Bartlett require the whole-message inquiry. Austin addresses treasury financing of actual electoral advocacy. Beaumont addresses direct contributions to candidates.
+
+##### How nonprofit qualification and a proposed individual-donor account bear on the treasury restriction
+
+**Holding:** An association invoking the constitutional nonprofit protection must show that its structure and advocacy funds reflect voluntary political support. Examine economic claims on its assets, material commercial accumulations, and material corporate or union funding or control. Incidental business receipts or an imperfect formal donation policy do not alone defeat protection. Tax status, literal regulatory eligibility and an affiliated political committee do not resolve it.
+
+**Proposition-level authority:** O’Connor’s opinion, Part II, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Section 204 withdrew the statutory nonprofit exception for these targeted communications. A proposed §434(f)(2)(E) account limited to eligible individual donors neither revives that exception nor establishes constitutional qualification. Its terms and practical availability bear separately on the justification for exclusive political-committee financing. Resolve the actual funding alternatives where material.
+
+**Treatment of earlier authority:** Massachusetts Citizens for Life, Day v. Holahan and McConnell preserve a functional protection for voluntary political associations.
 
 ### Financial hardship and ballot access
 

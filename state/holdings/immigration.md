@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Immigration
 
@@ -46,6 +46,27 @@
 - *NLRB v. Columbian Enameling & Stamping Co.*, 306 U.S. 292 — applied for the distinction between evidence permitting a finding and evidence requiring displacement of the agency's finding.
 - *INS v. Abudu*, 485 U.S. 94 — preserved; the Court does not expand this case's nexus review into a universal rule for all reopening determinations.
 - *INS v. Doherty*, simulated January 15, 1992 — its dispositions created no new controlling reopening rationale and supply no contrary rule or merits finding here.
+
+### Kinship as a possible ground for persecution
+
+#### Gonzales v. Thomas, 547 U.S. 183 (2006) — kinship and motive
+
+**Docket or dockets:** No. 05-552.
+**Decided:** April 17, 2006.
+
+For [the agency’s initial decision and the scope of remand](../HOLDINGS.md#when-an-appellate-court-must-return-a-preserved-question-of-refugee-status-to-the-immigration-agency), see Administrative Law.
+
+##### What the Board must determine when relatives claim persecution because of family membership
+
+**Holding:** Kinship may define a particular social group. The Board must identify the family group claimed, decide whether that group qualifies and separately determine whether the attackers selected the applicants because of their membership. The Board must address the family’s evidence in a reasoned decision. Retaliation against a relative can explain the selection of family members, and motive may be proved by circumstances.
+
+**Proposition-level authority:** Unanimous per curiam opinion of the Court.
+
+**Material application:** A threat naming the father-in-law, clothing bearing his employer’s logo and threats against other relatives supported the targeting inference. Some incidents also admitted an ordinary-crime explanation. Even acceptance of the family’s account of the events left motive to be determined.
+
+**Operative remedy or transition:** Under the law governing this 1997 application the Board must also address, as necessary, severity of mistreatment, state protection from private attackers, future risk and entitlement to relief. It may receive evidence through authorized procedures. Asylum remains discretionary for a person who qualifies as a refugee, including by showing a well-founded fear of persecution on a protected ground. Withholding requires protection if a threat to life or freedom on a protected ground is more likely than not and the statutory conditions are met.
+
+**Treatment of earlier authority:** Matter of Acosta recognizes kinship as a possible immutable characteristic. INS v. Elias-Zacarias directs the motive inquiry to why these applicants were selected and permits circumstantial proof. INS v. Cardoza-Fonseca and INS v. Stevic preserve the distinct asylum and withholding standards.
 
 ### Release conditions
 
@@ -512,6 +533,27 @@ For the sex-equality holding in Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-20
 **Treatment of earlier authority:** Goncalves supplies the distinction between requiring consideration under lawful criteria and substituting judicial judgment for agency waiver discretion.
 
 For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 2001, see Federal Courts — Independent immigration habeas and legal eligibility.
+
+### Reinstatement after pre-effective-date reentry
+
+#### Fernandez-Vargas v. Gonzales, 548 U.S. 30
+
+**Docket or dockets:** No. 04-1376.
+**Decided:** June 22, 2006.
+
+##### Whether the reinstatement statute applies to pre-1997 reentry followed by continued unlawful residence and a later adjustment request
+
+**Holding:** Section 1231(a)(5) applies to a person who unlawfully reentered before April 1, 1997, stayed unlawfully after that date and first sought adjustment on a later basis, where application does not take away a legal consequence attached to a protected prechange transaction. Continued unlawful presence and the later adjustment request make this application prospective despite the earlier reentry.
+
+**Proposition-level authority:** Breyer’s opinion, joined by all participating Justices except Stevens.
+
+**Material application:** Fernandez-Vargas reentered in 1982, remained after the effective date, married in 2001, then applied for adjustment. Long residence and his son’s 1989 birth supplied neither a pending application nor a completed exchange carrying eligibility for former-law relief.
+
+**Limits and questions not reached:** The text, effective date and transition provisions do not conclusively resolve every prechange reentry. A materially different earlier filing or completed exchange requires analysis of its objective legal consequences. Neither the date of the agency order alone nor proof that the applicant personally expected the former law to continue determines retroactive effect.
+
+**Operative remedy or transition:** Affirm. On finding illegal reentry after removal or voluntary departure under a removal order, the agency reinstates the order as of its original date. Section 1231(a)(5) bars reopening or reviewing that order, makes the person ineligible to apply for or obtain relief under the chapter, and requires removal under the order, which may be executed at any time after reentry. The bar reaches this adjustment application.
+
+**Treatment of earlier authority:** *Landgraf* tests the particular provision for a congressional temporal command, then asks whether application would impose new legal consequences on a completed event. *Lindh* gives weight to the provision’s particular transition setting. *INS v. St. Cyr* protects eligibility connected to surrender of trial rights under a prechange plea, *Reyes-Hernandez* the surrender of a colorable defense for a former waiver-and-review path, and *Reno v. Goncalves* an actual pending application under former §212(c).
 
 ### Removal-purpose limits on detention after the removal period
 

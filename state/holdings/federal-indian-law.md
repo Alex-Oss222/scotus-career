@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2004
-**Processed through:** June 27, 2005, after all 105 completed OT2004 Court events and the admitted section 703 source effective October 22, 2004.
-**Edition:** November 23, 2026
+**Last completed October Term:** 2005
+**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
+**Edition:** November 29, 2026
 
 ## Federal Indian Law
 
@@ -287,6 +287,49 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 - Department of Taxation v. Milhelm Attea & Bros.: preserves reasonable controls for valid nonmember taxes; supplies no tribal-incidence tax authority.
 
 **Operative remedy or transition:** Affirm the bar on the reviewed tribal-retailer-incidence fuel tax; reverse the exemption for the specified off-country-resident tribal wages and remand for ordinary tax law and residence/source predicates. No tax amount, refund, individual residence finding or replacement-tax approval is entered.
+
+### Off-reservation fuel receipt and tribal retail taxation
+
+#### Wagnon v. Prairie Band Potawatomi Nation, 546 U.S. 95
+
+**Docket or dockets:** No. 04-631.
+**Decided:** December 6, 2005.
+
+##### Who owes the Kansas motor-fuel tax and where liability attaches to fuel later delivered to a tribal station
+
+**Holding:** Under Kan. Stat. §§79-3408 to 79-3410, the non-Indian distributor owes the tax upon first receiving fuel in Kansas, including fuel it keeps in inventory. Here receipt occurred outside the reservation. Passing the cost through in the price of a later delivery neither shifts legal liability to the Nation nor makes the delivery the taxable event.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), joined by Stone-Zsela, Stevens, O’Connor, Scalia, Souter and Breyer. Kennedy and Ginsburg also accepted the distributor’s payment duty upon off-reservation receipt.
+
+**Material application:** The distributor reports and pays on receipts. It may recover the charge in its price and has no duty to collect it from the station. Destination deductions, allowances and refunds for qualifying losses adjust the amount without postponing initial liability.
+
+**Treatment of earlier authority:** *California State Board of Equalization v. Chemehuevi Indian Tribe* identifies legal incidence from the enactment and its administration. *Oklahoma Tax Commission v. Chickasaw Nation* distinguishes legal liability from the economic burden of a tax. *Kaul v. Kansas Department of Revenue* interpreted an earlier statute.
+
+##### Whether the reservation sale triggers federal preemption balancing of the distributor’s completed off-reservation receipt
+
+**Holding:** Absent contrary federal law, a State may impose a nondiscriminatory tax on a non-Indian’s completed off-reservation receipt. An economic burden on a later reservation sale, even one threatening the survival of a tribal business, does not trigger the particularized balancing of interests that applies to state regulation of a nonmember’s reservation transaction with a tribe or member. No federal enactment displaced this tax.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), joined by Stone-Zsela, Stevens, O’Connor, Scalia, Souter and Breyer.
+
+**Material application:** The Nation created the market through its casino, used fuel-tax revenues for its roads and offered unrebutted evidence that full collection of both levies would cost the station virtually all its fuel business. Kansas’s claim against the distributor nevertheless arose before any reservation delivery.
+
+**Treatment of earlier authority:** *Mescalero Apache Tribe v. Jones* permits evenhanded taxation of outside activity. *Chickasaw Nation* and *Oklahoma Tax Commission v. Sac and Fox Nation* retain territorial protections for Indian-country activity, including the bar absent congressional authorization on a tax legally borne by a tribe or member on reservation sales. *White Mountain Apache Tribe v. Bracker*, *Ramah Navajo School Board v. Bureau of Revenue*, *Cotton Petroleum Corp. v. New Mexico*, *Central Machinery Co. v. Arizona State Tax Commission* and *Department of Taxation and Finance v. Milhelm Attea & Bros.* involved the reservation activity itself. *Arizona Department of Revenue v. Blaze Construction Co.* likewise distinguishes an independent contract from an undertaking with the tribe.
+
+##### Whether competition with tribal fuel-tax revenue infringes the Nation’s taxing authority
+
+**Holding:** Economic competition between the Nation’s own levy at its station and Kansas’s lawful tax on a different taxpayer’s off-reservation receipt does not infringe tribal self-government. The Nation may retain its levy, but its use of the proceeds for governmental services gives it no priority over the distributor tax.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), joined by Stone-Zsela, Stevens, O’Connor, Scalia, Souter and Breyer.
+
+**Treatment of earlier authority:** *Washington v. Confederated Tribes of the Colville Indian Reservation* establishes that lost tribal revenue alone does not displace an otherwise lawful state tax.
+
+##### Whether exemptions for exports and United States deliveries discriminate against the Nation
+
+**Holding:** Kansas’s exemptions for exported fuel and deliveries to the United States do not discriminate against the Nation on this record. The comparison turns on like purchasers and services. Kansas finances roads serving the reservation, including the casino access highway, while providing no comparable road services to the exempt sovereigns. Any pass-through within Kansas reaches retailers on and off reservations alike. Dollar-for-dollar equivalence between tax receipts and spending is unnecessary.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), joined by Stone-Zsela, Stevens, O’Connor, Scalia, Souter and Breyer.
+
+**Operative remedy or transition:** The Court reversed the Tenth Circuit’s restraint on collection. Kansas may collect from distributors on the receipts at issue, and the Nation retains its own tax.
 
 ### IGRA negotiation and enforcement
 
@@ -622,14 +665,49 @@ For the separate Arizona I forfeiture, Docket 320 preclusion holdings and Fort Y
 
 **Treatment of earlier authority:** Arizona v. California, June 19, 2000, 530 U.S. 392, is implemented with its approvals, releases, reservations, and separate Fort Yuma holdings intact. The March 9, 1964 decree, 376 U.S. 340, is amended only in the specified general-entitlement provisions; the January 9, 1979 decree, 439 U.S. 419, only in the identified proviso and California entries; and the April 16, 1984 decree, 466 U.S. 144, only to incorporate the specified Fort Mojave adjustment. Nebraska v. Wyoming, April 20, 1993, supplies the distinction between implementing established entitlements and seeking a new allocation requiring an injury showing.
 
+For the later disposition of the separate Fort Yuma claim, see [Arizona v. California, No. 8, Original, March 27, 2006](../HOLDINGS.md#how-much-mainstream-water-the-fort-yuma-settlement-reserves-in-each-state).
+
 ##### Scope of the exception to the 1979 boundary-adjustment proviso
 
 **Holding:** Clause C removes only the western California boundaries of the Fort Mojave and Colorado River reservations from the concluding boundary-adjustment proviso in the first sentence of introductory condition (5). It neither enlarges the settlement releases nor displaces that condition's remaining shortage, acreage-calculation, use, or priority rules.
 
 **Proposition-level authority:** Clauses C and F of the unsigned supplemental decree; no individual joins or tally are published.
 
+**Current-force modification:** The March 27, 2006 consolidated decree in Arizona v. California, 547 U.S. 150, also excepts the Fort Yuma boundaries in Arizona and California from adjustment under condition (5). The two western California boundary exceptions, the other reservations’ adjustment rules and the shortage, use and priority provisions continue on their terms.
+
 **Material application:** If the Secretary determines under Article II(B)(3) that mainstream water cannot satisfy present perfected rights, the specified rights of the Chemehuevi, Cocopah, Fort Yuma, Colorado River, and Fort Mojave reservations must first be satisfied in full, before other nonmiscellaneous present perfected rights. Those other rights retain priority-date order across state lines; miscellaneous rights 7-21 and 29-80 retain their unaffected priority order. Outside clause C's exception, boundary adjustments continue to use the Master's December 5, 1960 methods for net practicably irrigable acreage and diversion factors of 6.37 acre-feet per acre for Cocopah, 6.67 for Colorado River, 5.97 for Chemehuevi, 6.46 for Fort Mojave, and 6.67 for Fort Yuma. Irrigation measures quantity but does not require agricultural use. Other uses cannot exceed the consumptive use attributable to the specified irrigation diversions and equivalent supplements for that acreage and related uses. No priority is established for unspecified Indian claims.
 
+**Later-authority backlinks:** Arizona v. California, No. 8, Original, March 27, 2006, [scope of the consolidated boundary-adjustment exceptions](../HOLDINGS.md#how-beneficial-use-shortage-priorities-and-boundary-adjustments-govern-the-reservation-water-rights).
+
+
+#### Arizona v. California, 547 U.S. 150 (2006) — Fort Yuma reserved water
+
+**Docket or dockets:** No. 8, Original.
+**Decided:** March 27, 2006.
+
+For [the effect of consolidation and the procedure for further relief](../HOLDINGS.md#what-consolidation-changes-in-the-colorado-river-decrees-and-how-further-relief-may-be-obtained), see Federal Courts: Immunities and Remedies.
+
+##### How much mainstream water the Fort Yuma settlement reserves in each State
+
+**Holding:** Fort Yuma may divert the lesser of 77,966 acre-feet annually or the mainstream water needed for consumptive use on 11,694 irrigated acres and related uses. The Arizona and California entries divide that entitlement. Apply the same lesser-of calculation separately to 6,350 acre-feet and 952 net acres in Arizona, and 71,616 acre-feet and 10,742 net acres in California. All three entries carry the January 9, 1884 priority.
+
+**Proposition-level authority:** The Court’s unsigned consolidated decree, Article II(D)(3) and Appendix entries 3a and 23. The Court disclosed no tally or individual joins.
+
+**Limits and questions not reached:** The settlement binds the parties and rights lawfully subject to the decree. It resolves the quantity by agreement without adjudicating the competing title or cession theories or extending a release beyond its terms.
+
+**Treatment of earlier authority:** Arizona v. California, 530 U.S. 392, left the Fort Yuma demand open because the States forfeited one preclusion defense and the compensation judgment and its payment did not bar the distinct water claim. The agreement resolves that demand. Nebraska v. Wyoming, 507 U.S. 584, distinguishes enforcement of an existing allocation from a claim to additional water.
+
+##### How beneficial use, shortage priorities and boundary adjustments govern the reservation water rights
+
+**Holding:** Water must be put to beneficial use. A reservation may devote its irrigation-measured right to another purpose within the consumptive-use allowance for the stated irrigation acreage and related uses. Article I(A) measures consumptive use by subtracting from diversions the return flow available for consumption in the United States or for the Mexican Treaty obligation. When the Secretary finds the mainstream supply insufficient for present perfected rights under Article II(B)(3), fully satisfy the listed Chemehuevi, Cocopah, Fort Yuma, Colorado River and Fort Mojave rights first. Other nonmiscellaneous perfected rights follow priority dates across state lines. Miscellaneous rights 7–21 and 29–80 keep their order.
+
+**Proposition-level authority:** The Court’s unsigned consolidated decree, Article I(A) and the Appendix, including condition (5). No tally or individual joins were published.
+
+**Material application:** Fort Yuma’s boundaries in both States now join the two western California boundaries of Fort Mojave and Colorado River in the exception to boundary adjustment. Elsewhere a final boundary determination can support an adjustment by agreement or decree. Any additional mainstream water is limited to consumptive use for the added practicably irrigable acreage and related uses. Apply the December 5, 1960 Master’s net-acreage method. The scheduled diversion factors, in acre-feet per acre, are 6.37 for Cocopah, 6.67 for Colorado River, 5.97 for Chemehuevi, 6.46 for Fort Mojave and 6.67 for Fort Yuma. The retained factor creates no right to a Fort Yuma boundary adjustment.
+
+**Limits and questions not reached:** The listed priorities do not settle other Indian claims. The Fort Mojave release covers further reserved Colorado River water claims to Hay and Wood Reserve lands by the United States and Tribe. Their agreed boundary preserves competing riverbed title and jurisdiction claims along the last natural course and private land, title and jurisdiction claims. The Colorado River Indian Tribes and the United States released further reserved Colorado River claims for California reservation lands. The shifting-west-bank versus fixed-line boundary and competing riverbed claims remain open.
+
+**Treatment of earlier authority:** Arizona v. California, 531 U.S. 1, implemented the Fort Mojave and Colorado River settlements. The consolidated decree preserves their allocations, releases and reservations and extends the exception in condition (5) to the two Fort Yuma boundaries.
 
 ### Contractual waiver for arbitral confirmation
 
