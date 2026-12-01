@@ -18,7 +18,7 @@
 | January 22, 2007 | Cunningham v. California | Decision on the merits | Upper term set aside. California must resentence Cunningham. |
 | January 22, 2007 | Jones v. Bock, Williams v. Overton and Walton v. Bouchard | Decision on the merits | Three actions remanded for claim-specific consideration of exhaustion. |
 | January 22, 2007 | Osborn v. Haley | Decision on the merits | Federal district court retains the action and must determine the proper defendant. |
-| January 29, 2007 | Kidd v. Cox | Decision on the merits | Equal-protection claim remanded. Independent speech claim resolved for voters with a continuing stake. Enacted assignments remain in force. |
+| January 29, 2007 | Kidd v. Cox | Decision on the merits | Equal-protection claim remanded. For voters with a continuing personal stake, the Court affirmed rejection of the independent First Amendment claim. Enacted assignments remain in force. |
 
 ## Decisions and Dispositions
 

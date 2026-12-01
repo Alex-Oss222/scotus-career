@@ -131,7 +131,7 @@ The first mandate on direct review of this state judgment requires the State to 
 
 Where correction is directed, or becomes necessary after the limited return, the first mandate requires a reasonable period for lawful capital resentencing or a lawful noncapital sentence and a specified lawful noncapital consequence if the period expires without correction. The murder conviction stands.
 
-**Chronology.** The dated current-term law through April 24 includes the April 18 injunction and ACCA decisions. Neither changes Smith I's mandate, Texas preservation law or the State's Chapman burden. Watters remained under submission. No April 25 federal-habeas holding supplies law entering this direct review.
+**Chronology.** The dated current-term law through April 24 includes the April 18 injunction and ACCA decisions. Neither changes Smith I's mandate, Texas preservation law or the State's Chapman burden. On April 17, the equally divided Court affirmed the Sixth Circuit in *Watters* without a controlling holding. No April 25 federal-habeas holding supplies law entering this direct review.
 
 ### Refreshed penalty record: reconciled
 

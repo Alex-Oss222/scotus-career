@@ -117,7 +117,7 @@
 
 ## Docket and baseline notes
 
-The [Holdings](../Holdings/HOLDINGS.md) and [Standards and Tests](../Holdings/STANDARDS_AND_TESTS.md) registers establish the entering law through June 29, 2006, after 106 OT 2005 Court events and four admitted sources. Each brief records approval of its individual judicial position for this revision. No completed OT 2006 Court decision records were available to establish binding same-term precedent. Same-date entries follow the supplied order without presuming an issuance sequence.
+The [Holdings](../../state/HOLDINGS.md) and [Standards and Tests](../../state/STANDARDS_AND_TESTS.md) registers establish the entering law through June 29, 2006, after 106 OT 2005 Court events and four admitted sources. Each brief records approval of its individual judicial position for this revision. No completed OT 2006 Court decision records were available to establish binding same-term precedent. Same-date entries follow the supplied order without presuming an issuance sequence.
 
 The six simulation grants are distributed one per chunk. Historical dismissals and threshold dispositions remain listed MERITS matters; they do not imply adjudication on the merits. The historical June 29, 2007 Notre Dame GVR is confined to the comparator and does not extend the assigned opinion period.
 

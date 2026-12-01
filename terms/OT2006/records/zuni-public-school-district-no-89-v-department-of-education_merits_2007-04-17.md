@@ -106,6 +106,8 @@ No. 05-1508. April 17, 2007. All eight Associates participated. Historical evide
 
 Stevens, Kennedy, Ginsburg and Breyer would affirm. Scalia, Souter, Thomas and Roberts would reverse. Souter's limited join and separate explanation, and Stevens's and Kennedy's distinct qualifications, survive reconsideration. No surviving Associate departure.
 
+**Historical departure:** The eight sitting Associates retain their historical positions. Alito supplied the fifth vote to affirm the Secretary’s use of pupil weighting. Chief Justice Stone-Zsela reads the statute to count each local educational agency once because enrollment already enters the per-pupil figure. His vote with Scalia, Souter, Thomas and Roberts changes the judgment to reversal, 5–4, with a remand to redetermine New Mexico’s certification for 1999–2000 and correct the affected allocations.
+
 ## Sources and status
 
 Research cutoff 2007-04-17. 437 F.3d 1289 (10th Cir. 2006) (en banc). 20 U.S.C. § 7709(a), (b)(1), (b)(2)(A)–(B). Improving America’s Schools Act of 1994, Pub. L. 103-382, title I, § 101. 41 Fed. Reg. 26320, 26324 (1976). 60 Fed. Reg. 50778 (1995). 34 C.F.R. pt. 222, subpt. K, app. (2006). *United States v. Mead Corp.*, 533 U.S. 218. *National Cable & Telecommunications Assn. v. Brand X Internet Services*, 545 U.S. 967.

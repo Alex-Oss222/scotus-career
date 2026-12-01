@@ -122,7 +122,7 @@ The earlier convictions and the diary materially strengthen the State's factual 
 
 For the four Associates directing relief, Texas must have a reasonable opportunity for lawful capital resentencing or a lawful noncapital sentence. Kennedy and Roberts would give that direction if the State fails on return. Neither remedy disturbs the guilt judgment. The qualifying constitutional holdings predate the November 24, 1999 state merits decision. The supplementary facts bear on application and effect; they do not change the §2254(d)(1) cutoff.
 
-**Chronology.** The dated current-term law through April 24 includes the April 18 method-injunction and federal sentencing-classification decisions. Neither changes this capital instruction, the holdings established at the November 1999 cutoff, or the State's burden of proving noncontribution. Watters remained under submission. Neither of the other April 25 judgments supplies law entering this case.
+**Chronology.** The dated current-term law through April 24 includes the April 18 method-injunction and federal sentencing-classification decisions. Neither changes this capital instruction, the holdings established at the November 1999 cutoff, or the State's burden of proving noncontribution. On April 17, the equally divided Court affirmed the Sixth Circuit in *Watters* without a controlling holding. Neither of the other April 25 judgments supplies law entering this case.
 
 ### Refreshed penalty record: reconciled
 

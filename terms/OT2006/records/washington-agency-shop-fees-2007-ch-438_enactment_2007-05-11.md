@@ -1,7 +1,7 @@
 **Case and dockets:** Washington agency shop fees, 2007 Wash. Laws ch. 438, H.B. 2079.
 **Event and date:** State enactment, 2007-05-11.
 **Result:** The amendment to RCW 42.17.760 took immediate effect.
-**Version / lineage:** Original source admission. Inserted by effective date during chunk 5.
+**Version / lineage:** Original source admission.
 
 ## Source, scope and chronology
 

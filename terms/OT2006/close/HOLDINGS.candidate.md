@@ -52644,15 +52644,11 @@ For the continuing controversy over retrospective relief, see [Federal Courts: J
 
 **Proposition-level authority:** Justice Kennedy’s Part I and both remands, unanimous.
 
-**Current-force modification:** 2007 Wash. Laws ch. 438, §§1–2, effective May 11, 2007, retained the authorization condition in subsection (1). Under new subsection (2), a labor organization spending general-treasury funds for the covered contributions or expenditures does not use agency fees if that treasury contains enough revenue from other sources to fund them. The constitutional holding governs the former requirement. The Act does not specify its effect on pre-amendment claims or penalties. The state courts must determine its effect on the teachers’ claims, the State’s penalty and the prospective injunction.
-
 **Material application:** Washington could withhold compulsory collection altogether. It could therefore limit the electoral uses of money collected under that authority while leaving the union free to spend members’ dues and voluntary contributions on the same activity.
 
-**Operative remedy or transition:** Both state judgments were vacated. The teachers’ claims for past spending and the State’s enforcement claims return for determination of authorization, expenditures and relief available under state law.
+**Operative remedy or transition:** Effective May 11, 2007, [2007 Wash. Laws ch. 438, §§1–2](https://lawfilesext.leg.wa.gov/biennium/2007-08/Htm/Bills/Session%20Laws/House/2079.SL.htm) retained the authorization condition in subsection (1). Under new subsection (2), a labor organization spending general-treasury funds for the covered contributions or expenditures does not use agency fees if that treasury contains enough revenue from other sources to fund them. The Court upheld the former consent requirement and vacated both state judgments. The teachers’ claims for past spending and the State’s enforcement claims return for determination of authorization, expenditures and relief available under state law. The Act does not specify its effect on pre-amendment claims or penalties. The state courts must determine its effect on the teachers’ claims, the State’s penalty and the prospective injunction.
 
 **Treatment of earlier authority:** *Abood* distinguished representation expenses from compelled ideological support. *Hudson* established safeguards for objectors. Neither gives a union a constitutional entitlement to spend compulsory fees on elections until an employee objects. *Machinists v. Street* addressed an objector’s remedy under federal union-shop law.
-
-**Later-authority backlinks:** [2007 Wash. Laws ch. 438, §1(2)](https://lawfilesext.leg.wa.gov/biennium/2007-08/Htm/Bills/Session%20Laws/House/2079.SL.htm), effective May 11, 2007 (general-treasury funding of election and political-committee spending).
 
 ##### Whether the former consent condition infringed the union’s right to choose its members or to finance political speech
 
