@@ -1,0 +1,9 @@
+# June 18–28 release calendar and participation
+
+The Court at argument or merits submission and decision consists of Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts, subject to the exception below. Six constitute a quorum. Five votes are needed to carry a judgment of a nine- or eight-member bench. The scheduled full merits matters are before the Court on the terms stated in Section I. An argument date for Notre Dame is unestablished.
+
+Kennedy recused himself in Credit Suisse before argument. The March 19, 2007 order in No. 05-1157 establishes the recusal. Its basis was not stated. The remaining eight participate at argument and decision. See the March 19 entry in the [Court's docket](https://www.supremecourt.gov/docketfiles/05-1157.htm).
+
+Each release takes the law effective strictly before its date. Powerex shares June 18 with Brendlin and Credit Suisse. The later releases are June 21, 25, 27 and 28. Alphabetical order within each date is solely for counting signed lead opinions. A same-day opinion supplies no law for another member of the release group.
+
+The neutral packet supplies the case-specific source map, the facts in dispute and the alternative grounds. The term-opening slice collects the relevant holdings, operative standards and roster. The opening neutral projection covers the earlier effective Records. The dated supplements add published grounds and positions after June 14. For conduct-date fair warning or the content of clearly established law at state adjudication, use only authority available on that earlier date. For an argument before the end of the previous chunk, the dates attached to each authority control. Court decisions between submission and decision enter at decision, and do not change what a participant knew at argument.
