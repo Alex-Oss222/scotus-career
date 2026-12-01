@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Election Law
 
@@ -811,9 +811,13 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Proposition-level authority:** Breyer's Part I: all nine join the effect-benchmark and independent-action rules; O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer supply six direct votes that a proved §2 violation is not an independent clearance bar. Stone-Zsela does not join that last proposition; Stevens and Souter oppose it.
 
+**Current-force modification:** The comparison with the lawful benchmark and the separate §2 action remain available. For a change governed by amended §5, Pub. L. 109-246, §5, requires the covered jurisdiction to show the absence of both prohibited purpose and prohibited effect. The specified electoral harm is a diminution, on account of race or color or in violation of §4(f)(2)’s language-minority guarantees, in United States citizens’ ability to elect their preferred candidates. A §2 violation alone still does not establish that harm.
+
 **Limits and questions not reached:** Stipulated nonretrogression and the feasible two-majority-Black-district alternative establish neither §2 liability nor an entitlement to proportional representation.
 
 **Treatment of earlier authority:** Beer and Lockhart retain the operative retrogression benchmark. De Grandy requires distinct §2 predicates and a totality inquiry and rejects maximization; clearance does not immunize a plan from independent §2 enforcement.
+
+**Later-authority backlinks:** Pub. L. 109-246, §5, effective July 27, 2006 (VRA §5(a), (b) and (d), governing the effects comparison).
 
 ##### Relevant evidence remains relevant to purpose
 
@@ -831,9 +835,13 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Proposition-level authority:** Breyer's Part III, joined by Stone-Zsela, Stevens, Souter and Ginsburg; five direct votes control this instruction. O'Connor, Scalia, Kennedy and Thomas reserve the broader purpose question.
 
+**Current-force modification:** The holding governs the former purpose provision. Under Pub. L. 109-246, §5, discriminatory purpose alone bars clearance even where the change would preserve electoral opportunity. Amended §5(c) expressly reaches any discriminatory purpose under subsections (a) and (b), including a purpose to diminish protected citizens’ ability to elect their preferred candidates. The covered jurisdiction’s burden therefore extends beyond the unconstitutional dilution purpose adjudicated here.
+
 **Operative remedy or transition:** Vacate the ultimate preclearance judgment in both appeals unanimously. Determine actual purpose on the existing record and lawful supplementation under the five-Justice rule, with the jurisdiction's existing burden intact. No actual purpose, §2 violation, replacement plan, additional district or election injunction is found or ordered.
 
 **Treatment of earlier authority:** Beer's effects rule remains intact; Pleasant Grove and Richmond require independent attention to unlawful purpose. Shaw distinguishes purposeful dilution from racial territorial design alone, and De Grandy bars automatic liability from a feasible alternative. Morse and Young preserve separate coverage, benchmark, purpose, effects and review-channel tasks.
+
+**Later-authority backlinks:** Pub. L. 109-246, §5, effective July 27, 2006 (VRA §5(a)–(c), scope of the purpose bar).
 
 #### Foreman v. Dallas County
 
@@ -894,7 +902,11 @@ For the superseding-final-judgment holding in Foreman v. Dallas County, June 27,
 
 **Proposition-level authority:** Breyer's Part II, unanimous at its effects and separate-purpose scope.
 
+**Current-force modification:** The concession resolved the effects objection to the 1992 plan under the former text. For changes governed by amended §5(a)–(d), the effects comparison measures loss of citizens’ ability to elect their preferred candidates on account of race or color or in violation of §4(f)(2)’s language-minority guarantees. Even proof that this ability is preserved leaves the jurisdiction to establish the absence of any discriminatory purpose.
+
 **Limits and questions not reached:** The lawful operative benchmark remains distinct from a feasible more favorable plan. No section 2 liability, maximization requirement or proportional-representation entitlement is determined.
+
+**Later-authority backlinks:** Pub. L. 109-246, §5, effective July 27, 2006 (VRA §5(a)–(d), protected electoral ability and the distinct purpose inquiry). *Purcell v. Gonzalez* and *Arizona v. Gonzalez*, 549 U.S. 1, October 20, 2006 (amended §5 applied prospectively to new covered changes).
 
 ##### Whether the prior mandate permits renewed use of a retrogressive-purpose-only inquiry
 
@@ -902,7 +914,11 @@ For the superseding-final-judgment holding in Foreman v. Dallas County, June 27,
 
 **Proposition-level authority:** Breyer's Part III, joined by all nine at its mandate-enforcement scope. O'Connor, Scalia, Kennedy and Thomas retain their original reservations about the broader statutory rationale; the original five-Justice holding remains that rule's source.
 
+**Current-force modification:** The mandate and denial of clearance for the 1992 plan stand under the former statute. The 2006 Act expressly includes any discriminatory purpose in both amended §5(a) and §5(b). A covered jurisdiction seeking clearance under the amended text must therefore establish the absence of discriminatory purpose even when its change would leave protected voters’ ability to elect intact. Congress’s finding about this decision supplies no new disposition of the plan.
+
 **Limits and questions not reached:** Arlington Heights contextual evidence retains its relevance without any single item becoming presumptive proof. Legitimate administrative reasons do not themselves establish that the identical plan would have been chosen without prohibited purpose.
+
+**Later-authority backlinks:** Pub. L. 109-246, §§2(b)(6), 5, effective July 27, 2006 (finding on Bossier Parish and amended VRA §5(c)).
 
 ##### Whether the developed purpose record requires denial of the 1992 plan
 
@@ -2231,6 +2247,8 @@ For finality, clarification scope, and the operative remedy, see this case, No. 
 
 **Proposition-level authority:** Part V-B of Souter's opinion, joined by Stone-Zsela, O'Connor, Kennedy, and Breyer; five direct joins. Scalia and Thomas choose independent Article II reversal, with equality correction only as a conditional alternative. Stevens and Ginsburg would affirm. The operative judgment is therefore 5-2-2, not seven unconditional votes for the same remand.
 
+**Current-force modification:** *Purcell* extends the feasibility inquiry to interim registration and polling orders. The court must weigh the concrete consequences of acting and waiting for each provision, require reasonably available support for a forecast of disruption and assess what lawful narrower protection can still work. The Florida contest decree remains governed by its own deadlines and state-law limits.
+
 **Operative remedy or transition:** The mandate issues immediately. The state court must reconcile affected earlier inclusions and further examination, resolve Palm Beach's disputed net 215/176 figure before lawful inclusion, distinguish the Miami-Dade partial return from the unexamined undervote pool, and permit meaningful objection and review. Supported claims about comparable excluded legal votes require an answer; neither universal overvote examination nor repetition of a proper examination absent material inconsistency follows. A vote is not discarded merely because relevant physical evidence differs.
 
 **Limits and questions not reached:** The rejected Nassau adjustment and claim to reexamine approximately 3,300 previously examined Palm Beach ballots remain undisturbed limits, without new federal merits adjudication. Neither completed implementation nor present impossibility is established, and absence of impossibility proves no feasible completion. The state judiciary must determine authority, binding timing, and practical feasibility. The Court retains no counting supervision, imposes no separate stay, decides no unpresented stay request, fixes no tally, and awards no candidate Florida's electoral votes.
@@ -2238,6 +2256,8 @@ For finality, clarification scope, and the operative remedy, see this case, No. 
 **Treatment of earlier authority:** Palm Beach supplies bounded correction respectful of lawful state administration, without a recount stay or candidate result. The equality rule requires correction of operative criteria, not a presumed electoral outcome.
 
 For the Article II holding, see this case, No. 00-949, December 12, 2000, under Constitutional Structure, Legislative direction of presidential-elector appointment. For the section 1257 threshold, see Federal Courts, Immediate review of state decrees under Cox.
+
+**Later-authority backlinks:** *Purcell v. Gonzalez* and *Arizona v. Gonzalez*, 549 U.S. 1, October 20, 2006 (feasibility and timing of interim electoral correction).
 
 
 ### Racial predominance and a cognizable districting injury
@@ -2740,6 +2760,8 @@ For Georgia’s enforcement-power holding, June 26, 2003, No. 02-182, see Consti
 
 **Proposition-level authority:** Stone-Zsela's Part II: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer adopt the full rule and application. All nine separately join the lawful benchmark, ordinary burden and rejection of conclusive numerical shortcuts.
 
+**Current-force modification:** The original Senate plan was denied clearance under the former text. Under amended §5(b), a covered voting change that has the purpose or will have the effect of diminishing United States citizens’ ability to elect their preferred candidates, on account of race or color or in violation of §4(f)(2)’s language-minority guarantees, denies or abridges the right to vote. Subsection (d) makes that electoral ability the object of subsection (b). Gains in political influence cannot cure its loss. Amended §5(a) also requires the absence of discriminatory purpose as defined in §5(c).
+
 **Material application:** The 1997 plan supplies the lawful benchmark. A change may replace one opportunity with multiple genuine coalition opportunities if evidence establishes preserved or strengthened effective choice. Georgia’s nominal majorities, statewide crossover estimate and supportive legislators did not establish preserved local capacity or commensurate actual gains; ordinary factual review supports its failure of proof.
 
 **Limits and questions not reached:** No fixed demographic or statistical threshold, guaranteed victory, racial maximization or frozen boundaries is required. Legislative approval is evidence but cannot waive voters’ protection. Effects failure requires no new purpose finding; the independent Bossier unconstitutional-purpose bar remains intact.
@@ -2747,6 +2769,8 @@ For Georgia’s enforcement-power holding, June 26, 2003, No. 02-182, see Consti
 **Operative remedy or transition:** Affirm denial of original-Senate preclearance, 5–4. The revised Senate, House and congressional clearances remain undisturbed; no replacement map or percentage is prescribed.
 
 **Treatment of earlier authority:** Beer protects the effective franchise comparatively. Both Bossier decisions retain the benchmark, applicant burden, distinct Section 2 inquiry and independent broader-purpose rule. Valdespino and Balderas inform dependable-opportunity proof without importing Section 2 elements. De Grandy rejects maximization and conclusive arithmetic.
+
+**Later-authority backlinks:** Pub. L. 109-246, §§2(b)(6), 5, effective July 27, 2006 (finding on Georgia and amended VRA §5(a)–(d), protection of electoral choice). *Purcell v. Gonzalez* and *Arizona v. Gonzalez*, 549 U.S. 1, October 20, 2006 (amended §5 applied prospectively to new covered changes).
 
 ### Corrected Section 2 totality and review of supported findings
 
@@ -3671,6 +3695,29 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 
 **Treatment of earlier authority:** Massachusetts Citizens for Life, Day v. Holahan and McConnell preserve a functional protection for voluntary political associations.
 
+### Treasury financing of legislative appeals during an election
+
+#### Federal Election Commission v. Wisconsin Right to Life, Inc., and McCain v. Wisconsin Right to Life, Inc., 551 U.S. 449 (2007) — financing of legislative broadcasts
+
+**Docket or dockets:** Nos. 06-969 and 06-970.
+**Decided:** June 25, 2007.
+
+For the continued controversy in both direct appeals, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-expiration-of-the-election-windows-barred-the-direct-appeals-over-the-three-broadcasts).
+
+##### Whether Wisconsin Right to Life could use treasury funds for Wedding, Loan and Waiting
+
+**Holding:** Section 203 of the Bipartisan Campaign Reform Act cannot bar corporate treasury financing where the broadcast as a whole, its requested action and the objective circumstances establish a genuine legislative appeal and the Government fails to connect that expenditure to electoral advocacy. Naming a candidate, reaching the statutory electorate and airing in a covered election window establish statutory coverage. Possible influence on voters does not alone justify restricting the source of the funds. Electoral advocacy requires no prescribed voting words.
+
+**Proposition-level authority:** Ginsburg’s Part II, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts. The same seven sustained each broadcast in both appeals.
+
+**Material application:** Each script asked constituents to contact both Wisconsin senators about pending judicial filibusters. Only Feingold faced election. The audience, timing, sponsor’s criticism of Feingold and an affiliate’s election work neither changed what listeners were asked to do nor showed that the affiliate financed or directed the broadcasts. The availability of a political committee could not justify prohibiting these treasury expenditures.
+
+**Limits and questions not reached:** The primary electioneering definition still governs. Only a final judicial holding that it is constitutionally insufficient activates the fallback. The as-applied judgments did not do so. Section 204 withdrew the statutory nonprofit exemption for these communications. Neither qualification for the separate constitutional protection nor the practical availability of the proposed account restricted to eligible individual donations required decision. Such an account by itself establishes neither exemption.
+
+**Operative remedy or transition:** Affirm in both appeals. The decree bars enforcement against the three broadcasts and materially indistinguishable broadcasts by this speaker. Applicable reporting and sponsor-identification duties continue.
+
+**Treatment of earlier authority:** *McConnell* and the earlier *Wisconsin Right to Life* decision require separate examination of coverage, electoral function and financing. *Bartlett* distinguishes issue advocacy from a discernible electoral appeal. *Austin* concerns financing actual electoral advocacy and *Beaumont* direct candidate contributions. *Massachusetts Citizens for Life* continues to protect qualifying associations whose structure and advocacy resources reflect voluntary political support.
+
 ### Financial hardship and ballot access
 
 #### Belitskus v. Pizzingrilli — Financial hardship and ballot access
@@ -3882,3 +3929,107 @@ For this decision’s other questions, see [Prospective relief follows the commo
 **Treatment of earlier authority:** Burdick supplies the actual-burden inquiry; Cartwright gives substantial burden an independent important-objective and substantial-fit requirement. Norman connects support requirements to the specific function, and Timmons requires an actual link to claimed electoral stability. Belitskus retains its distinct inability-to-pay application.
 
 For the interim-protection and common-policy remedy holdings in Green Party, Second Circuit No. 03-7679, decided June 23, 2005, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#interim-political-enrollment-protection-and-the-common-policy-cure).
+
+### Registration, polling requirements and preclearance of a new voting practice
+
+#### Purcell v. Gonzalez and Arizona v. Gonzalez, 549 U.S. 1 (2006) — access and preclearance
+
+**Docket or dockets:** Nos. 06-532 (06A375) and 06-533 (06A379).
+**Decided:** October 20, 2006.
+**Companion or consolidated matters:** The county officials’ and Arizona’s applications sought relief from the same appellate injunction. The Court granted limited review and issued the same judgment on both dockets.
+
+See also [interim election relief, administrative disruption and enforceable correction (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#interim-election-relief-administrative-disruption-and-enforceable-correction), [appellate review and emergency injunctions pending an election appeal (Federal Courts)](../HOLDINGS.md#appellate-review-and-emergency-injunctions-pending-an-election-appeal).
+
+##### How to assess the constitutional burden on registration and in-person voting
+
+**Holding:** Assess the practical burden across all routes the affected citizens can actually use. A severe burden requires narrow tailoring to a compelling interest. A substantial burden requires a demonstrated substantial relationship to an important objective. Important regulatory interests ordinarily justify reasonable nondiscriminatory burdens. Failure to prove severity leaves the substantial-burden inquiry open when the evidence supports it.
+
+**Proposition-level authority:** Per curiam opinion, Part II-A, unanimous.
+
+**Treatment of earlier authority:** *Burdick v. Takushi* requires examination of usable electoral alternatives. *Cartwright v. Barnes* preserves distinct levels of review for severe, substantial and ordinary burdens.
+
+##### Which constitutional and statutory objections to Arizona’s requirements survive preclearance
+
+**Holding:** Preclearance leaves each independent challenge available on its own terms. The federal poll-tax claim turns on an unavoidable payment for voting or a material substitute imposed for declining to pay, as distinct from incidental expense in obtaining proof. A citizenship-discrimination claim turns on unequal requirements or operation affecting naturalized citizens. Under 42 U.S.C. §1971(a)(2)(A), compare qualification standards within the subdivision. Subsection (B) addresses denial for an error or omission on a qualifying paper that is immaterial to eligibility. A Voting Rights Act §2 denial claim requires a causal showing of unequal protected access under the totality of circumstances. Neither discriminatory intent nor the prerequisites for a district-dilution claim are elements.
+
+**Proposition-level authority:** Per curiam opinion, Part II-B, joined by all eight Associate Justices.
+
+**Limits and questions not reached:** For timely federal mail forms, assess the National Voter Registration Act’s accept-and-use requirement, permissible requests for eligibility information and prohibition on formal authentication. A signed form, verification procedures and rejection notices bear on the requested federal-election relief. Neither the sufficiency of every form nor practical access to resubmission was established. No Arizona requirement was finally adjudged valid or invalid.
+
+**Treatment of earlier authority:** *Harman v. Forssenius* governs poll taxes and material substitutes. *Valdespino* and *Martinez v. Bush* require proof of actual opportunity under the claim presented. *Voting Rights Coalition v. Wilson* preserves state qualification rules subject to federal registration procedures.
+
+##### When an interim voting practice requires preclearance
+
+**Holding:** A previously cleared practice may be enforced within its terms. Any new covered state or local choice, including a discretionary implementation decision or a choice embodied in a federal order or consent decree, requires clearance before even temporary use. A necessary temporary measure devised entirely by a federal court under independent authority may operate without submission only while lawful under the Constitution and Voting Rights Act, displacing state choices no further or longer than necessary. It ends when its purpose is served or a lawful precleared replacement takes effect.
+
+**Proposition-level authority:** Per curiam opinion, Part V-C, unanimous.
+
+**Limits and questions not reached:** The July 27 amendments govern new covered changes prospectively. The 2005 nonobjections remain effective only for the practices fairly submitted. Enforcing an approved cure differs from a State’s choice to extend it or accept different documents. Covered government choices in a mixed decree go through preclearance.
+
+**Treatment of earlier authority:** *Upham v. Seamon* protects lawful state policy. *McDaniel v. Sanchez* and *Lopez v. Monterey County* distinguish state choices from judicial safeguards, and *Young v. Fordice* applies clearance to discretionary implementation.
+
+##### What amended Section 5 requires a jurisdiction to prove about a covered voting change
+
+**Holding:** Under amended §5(a), the jurisdiction must establish the absence of both forbidden purpose and forbidden effect. Sections 5(b) and (d) protect citizens’ practical ability to elect their preferred candidates against diminution from the lawful benchmark on account of race or color or in violation of §4(f)(2)’s language-minority guarantees. Dependable coalition or crossover voting can preserve that ability. Increased influence cannot offset its loss. Section 5(c) reaches any discriminatory purpose, including perpetuating dilution without intended worsening. Unequal opportunity may evidence purpose. A §2 violation and benchmark retrogression remain distinct.
+
+**Proposition-level authority:** Per curiam opinion, Part V-C, unanimous.
+
+**Treatment of earlier authority:** *Bossier Parish* (1997 and 2000) separates §2 liability, benchmark effect and discriminatory purpose. *Georgia v. Ashcroft* measures actual electoral choice against the lawful benchmark. *Martinez* continues to govern the separate §2 opportunity inquiry.
+
+##### Who may clear a new covered change and how far an emergency authorization extends
+
+**Holding:** Substantive clearance must come through a declaratory judgment in the District Court for the District of Columbia or submission by an appropriate official to the Attorney General. Sixty days without objection ordinarily permit the fairly identified change on a sufficient, pursued submission. Good cause may support express earlier nonobjection, subject to reexamination on new information during the remaining period and later enforcement challenges. A warranted request for missing information starts a new period upon receipt of the required response, including an authorized explanation of unavailability. Time does not clear an incomplete or abandoned submission.
+
+**Proposition-level authority:** Per curiam opinion, Part V-D, joined by all eight Associate Justices.
+
+**Material application:** Effect is proved by the ordinary preponderance standard. Compare what Arizona submitted in 2005 with the claimed rejection of otherwise complete federal mail forms. A jurisdiction adopting a court-devised practice as its own must seek clearance if that adoption is a new covered change.
+
+**Limits and questions not reached:** Subject to statutory three-judge requirements, an enforcement court may determine coverage, the reach of a submission and prospective nonuse. It cannot itself grant substantive clearance or review the merits of the Attorney General’s nonobjection. Under 28 C.F.R. §51.18(a)–(c), emergency permission reaches only the particular interim use expressly authorized by a court that independently has power to act. It does not extend to later elections. Delay alone cannot authorize an uncleared state choice. For each proposed safeguard, identify its legal source, whether clearance can be obtained in time and what lawful protection can operate meanwhile.
+
+**Treatment of earlier authority:** *Branch v. Smith* governs completeness and renewed response periods. *Morse v. Republican Party of Virginia* preserves reexamination and later enforcement challenges. *Shaw v. Reno*, *Lopez* and *Duckworth* delimit the enforcement court’s powers and tribunal requirements. *Clark v. Roemer* requires prospective nonuse and reserves extreme circumstances. *Georgia v. Ashcroft* supplies the standard of proof.
+
+### Selective county division and personal partisan impairment
+
+#### Kidd v. Cox — partisan impairment
+
+**Docket or dockets:** Direct appeal from N.D. Ga. No. 1:06-cv-0997-BBM, reported below at 2006 WL 1341302.
+**Decided:** January 29, 2007.
+
+See also [personal standing after a challenged legislative district assignment (Federal Courts: Justiciability)](../HOLDINGS.md#personal-standing-after-a-challenged-legislative-district-assignment), [retaliation through legislative district assignments (First Amendment)](../HOLDINGS.md#retaliation-through-legislative-district-assignments), [the state’s opportunity to cure a proved local partisan impairment (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#the-states-opportunity-to-cure-a-proved-local-partisan-impairment).
+
+##### When selective county division impairs identified voters’ political participation in violation of equal protection
+
+**Holding:** Identified voters must prove by a preponderance that they had an existing or demonstrably attainable practical capacity in ordinary elections to organize, participate, nominate or elect, alone or in lawful coalition. They must show a materially significant impairment, a substantial purpose to disadvantage them for their affiliation or activity, and a material causal contribution from the challenged assignments, measured against a feasible, lawful comparison justified independently of partisan gain. The State defeats liability if it proves by a preponderance that independent lawful objectives would have produced materially the same assignments.
+
+**Proposition-level authority:** Roberts’s opinion, Part II, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** The three-judge court heard the partisan claim and had to decide it under *Vieth*. A close election on the prior lines and the Fair Madison alternative warranted testing the claimed loss in districts 46, 47 and 49, including effects of necessary adjacent changes. Population equality did not decide why these precincts were moved or whether those moves caused the loss. The court must test geography, lawful minority opportunity, turnout, candidate strength and the local requests for reunification and representation.
+
+**Limits and questions not reached:** The voters need not show predominant intent, complete exclusion, a prescribed vote share or a statewide alternative map. The county split, the prior vote margin and the timing of the new lines establish no injury by themselves. Population and state constitutional rulings were undisturbed. There was no judgment on a separate Voting Rights Act claim.
+
+**Treatment of earlier authority:** *Vieth v. Jubelirer* supplies the elements and burdens. *Martinez v. Bush* distinguishes local political capacity from a statutory minority-opportunity claim. *Duckworth* requires a feasible lawful comparator, and *League of United Latin American Citizens v. Perry* permits use of a judicial map on evidence of lawful operation, without a presumption in its favor.
+
+### A previous-year qualification deadline and a compulsory presidential-year party primary
+
+#### Blackwell v. Libertarian Party of Ohio, 462 F.3d 579 (judgment below) — Party qualification
+
+**Docket or dockets:** Sixth Circuit No. 04-4215.
+**Decided:** May 7, 2007.
+
+##### Whether Ohio could close access to a new party ticket the November before the presidential election
+
+**Holding:** Requiring a new party to qualify 120 days before Ohio’s compulsory March presidential-year primary severely burdens political association under the First and Fourteenth Amendments because it forecloses a common ticket for parties organizing during virtually the entire election year. Ohio failed to show that closing that route for so long was narrowly tailored to a compelling interest. Individual independent candidacies and write-in votes cannot provide a shared party nomination.
+
+**Proposition-level authority:** Part II of Souter’s opinion, joined by Stone-Zsela, Stevens, Kennedy and Ginsburg.
+
+**Independent alternative holding:** Even treating the restriction as substantial rather than severe, Ohio failed to demonstrate a substantial relationship between the extent of the exclusion and its important interests in checking signatures and preparing a primary. Those interests justify some advance qualification, but do not account for the entire period in which later-forming parties could not show support and nominate a slate.
+
+**Proposition-level authority for alternative holding:** Part III of Souter’s opinion, joined by Stevens, Kennedy, Ginsburg and Breyer.
+
+**Material application:** The party tendered 57,150 signatures on October 30, 2003. To enter the March 2004 primary, it needed 32,290 valid signatures by November 3, 2003. The tender did not establish their validity or provide ballot access for parties that organized later.
+
+**Limits and questions not reached:** The decision concerns the combination in presidential years. It leaves open each requirement standing alone and the separate calendar for nonpresidential years.
+
+**Treatment of earlier authority:** *Burdick v. Takushi* requires an assessment of practical electoral opportunities across the system. *Cartwright v. Barnes* supplies the two levels of scrutiny supporting invalidation here. *Wood v. Meadows* upheld a June Senate deadline on a record with different remaining opportunities.
+
+The claimant-specific mootness ruling appears under [Federal Courts: Justiciability](../HOLDINGS.md#recurring-party-qualification-calendars-and-one-time-petition-defects). The scope of the injunction appears under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#prospective-relief-for-a-party-excluded-by-a-statewide-qualification-calendar).

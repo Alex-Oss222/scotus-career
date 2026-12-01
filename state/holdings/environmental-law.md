@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Environmental Law
 
@@ -347,6 +347,35 @@ The (A) route ordinarily requires sixty days’ written notice to the Secretary 
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, the personal-injury holding appears in Federal Courts, “Standing to challenge a biological consultation constraint”; the §1536 claims’ APA route appears in Administrative Law, “Review of completed biological consultation.”
 
+### Species consultation and mandatory transfers of state permitting programs
+
+#### National Association of Home Builders v. Defenders of Wildlife and Environmental Protection Agency v. Defenders of Wildlife, 551 U.S. 644 (2007) — transfer authority and causation
+
+**Docket or dockets:** Nos. 06-340 and 06-549.
+**Decided:** June 25, 2007.
+
+For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDINGS.md#whether-epas-description-of-consultation-required-another-agency-decision-on-the-arizona-transfer).
+
+##### Whether the Endangered Species Act allows EPA to withhold a qualifying state permitting transfer
+
+**Holding:** Section 7(a)(2) requires consultation and protection against jeopardy to listed species or destruction or adverse modification of designated critical habitat to the extent the agency has lawful discretion to prevent the harm. It supplies no power to refuse an action that another statute makes mandatory upon satisfaction of specified criteria. A criterion that itself leaves a species-protective choice remains subject to §7.
+
+**Proposition-level authority:** Thomas’s Part I, joined by Stone-Zsela, Scalia, Kennedy and Roberts, in both dockets.
+
+**Material application:** Clean Water Act §402(b) required EPA to approve Arizona’s pollutant-discharge permitting program once all nine requirements were met. Expert judgment in assessing the requirements did not authorize EPA to add a tenth or retain the program solely for species protection. The agencies’ regulation, 50 C.F.R. §402.03, gives effect to both statutes by limiting §7 to discretionary federal involvement or control.
+
+**Treatment of earlier authority:** *Brand X* respects the limits Congress places on delegated choice. *TVA v. Hill* enforced §7 where the federal agency could halt the threatening project. *Bennett v. Spear* permits judicial review of final agency action without enlarging the agency’s power.
+
+##### Whether later private development effects are attributable to the mandatory transfer to Arizona
+
+**Holding:** When an agency cannot lawfully withhold a mandatory approval to prevent a later activity, sequencing alone does not attribute that activity’s effects to the approval. Once Arizona qualified for transfer, EPA could not prevent later development by retaining the permitting program. A later discretionary federal permit requires a separate inquiry into the authority over that action and the effects that authority can prevent.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia, Kennedy and Roberts, in both dockets.
+
+**Operative remedy or transition:** Reverse the vacatur in both cases and remand with instructions to deny the challenges to EPA’s approval. Arizona’s program remains effective.
+
+**Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
+
 ### CERCLA parent-corporation responsibility
 
 #### United States v. Bestfoods
@@ -647,7 +676,36 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 
 **Treatment of earlier authority:** Texas Industries and Northwest Airlines require a legal source for contribution, while their different statutes do not determine CERCLA's construction. Key Tronic preserves task-specific response-cost recovery and its litigation-fee and liability-negotiation limits; it establishes no unrestricted contribution action. Bestfoods's rules of direct and derivative responsibility do not supply the missing contribution entitlement.
 
+**Later-authority backlinks:** [United States v. Atlantic Research Corp., No. 06-562, June 11, 2007 — direct recovery under §107(a) of a party’s own voluntary cleanup costs](../HOLDINGS.md#may-a-potentially-responsible-party-recover-the-costs-of-its-own-voluntary-cleanup).
 
+
+
+### Direct cleanup costs and contribution under CERCLA
+
+#### United States v. Atlantic Research Corp., 551 U.S. 128 (2007)
+
+**Docket or dockets:** No. 06-562.
+**Decided:** June 11, 2007.
+
+##### May a potentially responsible party recover the costs of its own voluntary cleanup?
+
+**Holding:** A private party potentially liable for contamination may use CERCLA §107(a)(4)(B) to recover necessary response costs it incurred through its own voluntary cleanup, consistent with the national contingency plan, from a defendant liable under §107(a). Common liability to a third party is unnecessary. The statutory reference to other persons distinguishes these claimants from the United States, States and Indian tribes covered by §107(a)(4)(A).
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Operative remedy or transition:** Atlantic Research may pursue the United States for qualifying work it financed. Reinstatement leaves it to prove covered-person status, actual expenditures, necessity and consistency with the national contingency plan.
+
+**Treatment of earlier authority:** *Key Tronic Corp. v. United States* looks to the work for which the expense was incurred. *Cooper Industries v. Aviall Services* reserved the independent §107 claim resolved here.
+
+##### When contribution governs payment for another party’s costs
+
+**Holding:** A party reimbursing another’s response costs under a judgment or settlement seeks allocation of common liability and must meet the requirements for contribution. The same expense cannot be recovered twice or recharacterized as direct cleanup to change the limitation period. A §107 defendant may seek equitable allocation by a properly raised contribution counterclaim in that action.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Limits and questions not reached:** Section 113(f)(1) requires a civil action under §106 or §107(a). Section 113(f)(3)(B) separately permits contribution after a qualifying settlement of liability with the United States or a State. Section 113(f)(2) protects the settler against contribution concerning matters addressed in the settlement, which may also bear on allocation. The Court reserved the remedy for a party that performs its own cleanup under the compulsion of a consent decree.
+
+**Treatment of earlier authority:** *Aviall* continues to require the specified civil action for §113(f)(1) contribution. The United States may invoke that provision in response to Atlantic Research’s present §107 suit.
 
 ### Federal surface-mining duties after state primacy
 
@@ -925,3 +983,75 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Treatment of earlier authority:** - Marsh v. Oregon Natural Resources Council, 490 U.S. 360: applied to supplementation where relevant major federal action remains; completed plan approval differs from an unfinished project whose EIS has already been prepared.
 - Department of Transportation v. Public Citizen: applied at its requirement to identify the agency action and available choices; BLM's authority over management remains governed by its own statutes.
+
+### Emissions increases from modifications to existing generating units
+
+#### Environmental Defense v. Duke Energy Corp., 549 U.S. 561 (2007)
+
+**Docket or dockets:** No. 05-848.
+**Decided:** April 2, 2007.
+
+##### Does incorporation of the definition of modification require identical measurement periods?
+
+**Holding:** Clean Air Act §§ 111(a)(4) and 169(2)(C) require a physical change or a change in the method of operation that increases emissions of a pollutant or causes the source to emit a pollutant it did not previously emit. The cross-reference carries that definition into the prevention-of-significant-deterioration permit program while leaving the measurement interval open. Performance standards and preconstruction permitting can therefore use different intervals within the same statutory definition.
+
+**Proposition-level authority:** Stone-Zsela, Part I, joined by all Justices except Thomas.
+
+**Treatment of earlier authority:** Atlantic Cleaners, Robinson v. Shell Oil and Cleveland Indians Baseball treat consistency of usage as a presumption informed by statutory context. Rowan required coordinated treatment under linked tax provisions. Brand X requires independent judicial review of the statutory boundary. Unlike the regulation in Gonzales v. Oregon that repeated the statute, the emissions rules specify how to make the comparison.
+
+##### May increased annual emissions from a qualifying project trigger the 1980 permit rules at an unchanged hourly rate?
+
+**Holding:** The 1980 prevention-of-significant-deterioration rules measure actual emissions in tons per year, accounting for operating hours, production and materials processed. A physical or operational change that lets a unit run longer may cause a significant net emissions increase at an unchanged hourly rate. More operating hours alone are excluded as a change unless they would violate a federally enforceable permit condition established after January 6, 1975, under 40 C.F.R. § 52.21 or approved state rules under part 51, subpart I. Routine maintenance, repair and replacement is a separate exclusion.
+
+**Proposition-level authority:** Stone-Zsela, Part II, for a unanimous Court.
+
+**Operative remedy or transition:** The Court vacated the Fourth Circuit’s judgment for Duke. On remand the court must examine each project’s work, exclusions, baseline and resulting annual emissions, including whether replacement or redesign enabled the units to operate longer.
+
+For enforcement-stage review and the fair-notice reservation, see [Federal Courts](../HOLDINGS.md#direct-review-of-clean-air-act-rules-and-defenses-to-enforcement), this case, No. 05-848, April 2, 2007.
+
+### Equipment replacement under Clean Air Act new-source review
+
+#### Environmental Protection Agency v. New York and Utility Air Regulatory Group v. New York, reviewing 443 F.3d 880
+
+**Docket or dockets:** Nos. 06-736 and 06-750.
+**Decided:** June 7, 2007.
+**Companion or consolidated matters:** EPA and the industry petitioners sought reinstatement of the same national Equipment Replacement Provision.
+
+##### May EPA categorically exempt replacements that meet cost and engineering criteria?
+
+**Holding:** Under Clean Air Act §§111(a)(4), 169(2)(C) and 171(4), a modification is a physical or operational change that increases emissions of a covered pollutant or causes emission of a pollutant the source did not previously emit, measured under the applicable program. EPA may exclude genuinely routine maintenance, repair and replacement. It cannot adopt a categorical exemption whose conditions allow a qualifying change with the statutory emissions consequence to escape review.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela in both dockets.
+
+**Material application:** The rule required an identical or functionally equivalent component, cost no greater than 20 percent of the process unit’s replacement value, unchanged basic design parameters and compliance with applicable enforceable emission limits. A substantial project could meet every condition and extend operating hours enough to increase actual emissions, even at the same hourly rate and below the permit ceiling.
+
+**Operative remedy or transition:** The Court affirmed vacatur of the entire national provision in both cases. Permitting authorities must examine individual projects under the otherwise applicable emissions thresholds and routine-work rules in the prevention-of-significant-deterioration and nonattainment programs.
+
+**Treatment of earlier authority:** *Whitman v. American Trucking Associations* permits direct review of a final national implementation rule. *Brand X* requires courts to determine independently the bounds of delegated authority. *Environmental Defense v. Duke Energy Corp.* permits lawful program-specific measurements and explains how longer operation can increase annual emissions at an unchanged hourly rate.
+
+### Greenhouse gases from new motor vehicles
+
+#### Massachusetts v. Environmental Protection Agency, 549 U.S. 497 (2007)
+
+**Docket or dockets:** No. 05-1120.
+**Decided:** April 2, 2007.
+
+##### Which vehicle emissions fall within the Clean Air Act’s pollution and welfare provisions?
+
+**Holding:** Carbon dioxide, methane, nitrous oxide and hydrofluorocarbons emitted from new motor vehicles or engines are air pollutants within §§ 302(g) and 202(a)(1). Section 302(h) includes effects on weather and climate within public welfare. Coverage requires EPA to consider the statutory endangerment and contribution question.
+
+**Proposition-level authority:** Stevens, Part III, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** Brand X requires courts to determine the scope of the delegation. Unlike the conflicting tobacco statutes in FDA v. Brown & Williamson, federal fuel-economy regulation and EPA’s vehicle-emissions responsibilities can both operate.
+
+##### On what grounds may EPA dispose of the new-vehicle rulemaking petition?
+
+**Holding:** Under § 202(a)(1), EPA must decide whether emissions from a class of new motor vehicles or engines cause or contribute to air pollution reasonably anticipated to endanger public health or welfare, or explain on scientific grounds why the evidence prevents that judgment. An affirmative finding requires emission standards for the class. Interagency coordination, voluntary action, international negotiations and a preference for broader policies do not answer the statutory question.
+
+**Proposition-level authority:** Stevens, Part IV, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer.
+
+**Operative remedy or transition:** The Court reversed and directed the D.C. Circuit to set aside the denial and return the petition to EPA for a reviewable decision. The Administrator retains the scientific judgment and the choice of standards after an affirmative finding.
+
+**Treatment of earlier authority:** Whitman requires the agency to use the criterion Congress enacted. Norton v. Southern Utah Wilderness Alliance permits a court to require legally assigned action while leaving the technical determination with the agency.
+
+For proprietary standing and the State’s additional territorial interest, see [Federal Courts: Justiciability](../HOLDINGS.md#standing-to-challenge-federal-inaction-contributing-to-loss-of-coastal-land), this case, No. 05-1120, April 2, 2007.

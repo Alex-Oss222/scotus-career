@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Criminal Procedure
 
@@ -5795,6 +5795,8 @@ For the other questions in this decision, see Constitutional Structure — wheth
 
 **Proposition-level authority:** The same seven-Justice opinion of the Court. Thomas agrees that a reliability finding cannot substitute for confrontation of the formal recorded examination here but joins none of the Court's propositions; O'Connor finds the admission unconstitutional under the received reliability rules.
 
+**Current-force modification:** *Whorton* fixes the temporal reach of this testimonial-evidence rule. It governs convictions open on direct review at its announcement. It supplies no federal collateral relief for a conviction already final then, because the new procedural rule meets neither *Teague* exception. An independently preserved objection under the earlier confrontation law remains subject to the standards governing that claim.
+
 **Material application:** Sylvia Crawford's warned, structured, tape-recorded custodial accounts of the completed stabbing are testimonial under the Court's test and under any formulation confined to formal examinations. Crawford never had an opportunity to cross-examine her. The statement's asserted self-inculpatory character, its claimed agreement with his own account and the marital privilege that kept her from testifying supply neither confrontation nor forfeiture, so the recording is inadmissible for its truth against him.
 
 **Limits and questions not reached:** Forfeiture by wrongdoing remains an independent equitable ground for loss of the confrontation claim. Genuine nontruth use is distinct, and a declarant who appears for constitutionally adequate cross-examination may be questioned about an earlier statement. Hearsay rules continue to apply independently of the constitutional classification. Outside the testimonial category, existing exception-sensitive constitutional law continues at its established scope; the Clause's full relationship to such statements is left for a case that presents it.
@@ -5802,6 +5804,8 @@ For the other questions in this decision, see Constitutional Structure — wheth
 **Operative remedy or transition:** The rule applies on this direct review and under ordinary direct-review principles. The unanimous reversal requires relief from the assault conviction, with lawful retrial available. The State may not obtain admission of the recording through a renewed reliability determination, and its failure to challenge the intermediate nonharmlessness ruling forecloses reopening harmlessness on remand.
 
 **Treatment of earlier authority:** Ohio v. Roberts is overruled insofar as it permits testimonial statements to be admitted for their truth through a hearsay category or a reliability finding without the required confrontation. Mattox supplies unavailability plus a prior opportunity for cross-examination for absent testimony; Pointer and California v. Green continue to apply. White v. Illinois is limited: its accepted spontaneous-declaration and medical-treatment results, and its rejection of an exclusively formal boundary for the whole Clause, keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, but no hearsay category can authorize admission of a testimonial statement. United States v. Hale keeps its admission of search-and-nonentry certificates to the same extent, without reexamination. Lilly v. Virginia keeps its result, and Lilly and Idaho v. Wright keep their intrinsic-guarantee rules for statements outside the testimonial category; testimonial accomplice accusations are governed by the confrontation rule. Inadi keeps its force for nontestimonial statements, and Bourjaily is undisturbed. Reynolds supplies the forfeiture-by-wrongdoing principle. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
+
+**Later-authority backlinks:** *Whorton v. Bockting*, 549 U.S. 406, February 28, 2007 (federal collateral review of convictions final before *Crawford*).
 
 #### Iowa v. Tovar, 541 U.S. 77
 
@@ -6098,3 +6102,28 @@ Bradshaw, No. 04-637, decided June 13, 2005, states the independent death-senten
 **Treatment of earlier authority:** Godinez separates competence from actual waiver. Tovar permits contextual proof without mandatory ritual wording. Stumpf's whole-record inquiry is applied, distinguishing its element-specific counsel explanation from general plea confirmations. Kowalski's third-party standing holding does not decide Halbert's own claim.
 
 For restoration of wholly absent first-review assistance in Halbert, No. 03-10198, decided June 23, 2005, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#restoring-wholly-absent-first-tier-appellate-assistance).
+
+### Charging a substantial step in an attempted reentry indictment
+
+#### United States v. Resendiz-Ponce, 549 U.S. 102 (2007)
+
+**Docket or dockets:** No. 05-998.
+**Decided:** January 9, 2007.
+
+##### Whether charging an intentional attempt to reenter at a specified crossing alleged a substantial step without identifying the particular act
+
+**Holding:** A federal indictment must allege every element, give fair notice and identify the accusation sufficiently to support a defense of former jeopardy. A term with settled legal content can charge its constituent elements. An allegation of intentionally attempting reentry after removal without permission, tied to a particular time and crossing, charges both the intent and conduct beyond mere preparation required by §1326(a). The grand jury need not choose the particular evidentiary act proving the step.
+
+**Proposition-level authority:** Opinion of the Court by Stone-Zsela, eight Justices. Scalia dissented.
+
+**Limits and questions not reached:** The Government must prove a substantial step at trial. A bill of particulars can explain evidence but cannot supply an omitted element. The Court reserved harmlessness of a genuine omission challenged before trial.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was reversed. It must address any other grounds on direct review of the existing conviction.
+
+**Treatment of earlier authority:**
+
+- *Hamling v. United States* supplies the elements, notice and former-jeopardy requirements and permits a definite legal term to carry its constituent meaning. The charge here meets all three requirements.
+- *Russell v. United States* still requires particulars where an omitted fact determines which conduct is criminal. None of the possible acts at this crossing defines a different accusation.
+- *United States v. Shabani* recognizes that agreement completes the conspiracy offense there without an overt act. Its attention to an offense term's legal meaning supports reading “attempt” to include the conduct that term requires.
+- *Whitfield v. United States* likewise reads a conspiracy statute according to the settled meaning of agreement. Attempt has a different content and requires a substantial step.
+- *United States v. Cotton* distinguishes a charging defect from loss of subject-matter jurisdiction and applies Rule 52(b) to forfeiture. It does not determine the effect of a genuine omission challenged before trial.

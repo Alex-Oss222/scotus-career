@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Administrative Law
 
@@ -1412,6 +1412,25 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, “Standing to challenge a biological consultation constraint,” and Environmental Law, “Endangered Species Act citizen-suit channels,” for the separate constitutional and citizen-suit holdings.
 
+### Material contradictions in an agency’s explanation
+
+#### National Association of Home Builders v. Defenders of Wildlife and Environmental Protection Agency v. Defenders of Wildlife, 551 U.S. 644 (2007) — review of EPA’s reasons
+
+**Docket or dockets:** Nos. 06-340 and 06-549.
+**Decided:** June 25, 2007.
+
+For the scope of §7 and responsibility for development effects, see [Environmental Law](../HOLDINGS.md#whether-the-endangered-species-act-allows-epa-to-withhold-a-qualifying-state-permitting-transfer).
+
+##### Whether EPA’s description of consultation required another agency decision on the Arizona transfer
+
+**Holding:** Remand is required if a material contradiction in the agency’s own reasons precludes judicial evaluation of its choice. A mistaken description of consultation as obligatory did not require remand where consultation occurred and EPA’s contemporaneous record explained why it lacked power to reject the qualified transfer.
+
+**Proposition-level authority:** Thomas’s Part III, joined by Stone-Zsela, Scalia, Kennedy and Roberts, in both dockets.
+
+**Material application:** The biological opinion found no jeopardy and explained why denial could not prevent the effects of later private development. The final notice recorded the completed consultation and approved the transfer. Neither claimed authority to deny it on species grounds.
+
+**Treatment of earlier authority:** *State Farm* requires an intelligible connection between findings and the agency’s decision, and *Chenery* limits review to reasons the agency itself supplied. EPA’s own record explained its approval.
+
 ### Privacy Act retention and continuing pertinence
 
 #### J. Roderick MacArthur Foundation and Lance E. Lindblom v. Federal Bureau of Investigation
@@ -1874,6 +1893,31 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 For the compensatory-time use holding in Christensen, May 1, 2000, No. 98-1167, see Labor and Employment — Public compensatory time and compulsory paid use.
 
 
+
+### Rulemaking under an express delegation
+
+#### Long Island Care at Home, Ltd. v. Coke, 551 U.S. 158 (2007) — binding rulemaking and notice
+
+**Docket or dockets:** No. 06-593.
+**Decided:** June 11, 2007.
+
+For coverage of agency-employed companions under the 1975 rule, see [Labor and Employment](../HOLDINGS.md#which-agency-employed-companions-qualify-for-the-minimum-wage-and-overtime-exemption).
+
+##### Why Labor’s third-party companionship regulation has the force of law
+
+**Holding:** Congress authorized the Secretary of Labor, in 29 U.S.C. §213(a)(15), to define and delimit the terms of the companionship exemption. The identity of the employer was a choice Congress left open. Labor reasonably exercised that authority through notice-and-comment rulemaking that prescribed the rights of employers and employees. Placement under a heading for interpretations did not deprive the rule of binding force.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Treatment of earlier authority:** *National Cable & Telecommunications Assn. v. Brand X Internet Services* requires the court to identify the choice Congress delegated, the authorized means of making it and its statutory limits. *EPA v. New York* bars the elimination of a category the statute itself fixes. The FLSA left the employer-identity question to Labor.
+
+##### Whether notice of a proposed distinction between third-party employers permitted Labor to eliminate the distinction
+
+**Holding:** Notice under 5 U.S.C. §553(b)(3) suffices when interested persons can address the substance of the proposal and the final rule is a reasonably foreseeable outcome of the alternatives the proposal put in issue. Labor proposed treating third-party employers differently according to whether they had previously been covered. That proposal gave fair notice of the choice to treat them alike after considering comments.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Material application:** Labor explained its final choice by reference to the statutory focus on the services performed and its administration of analogous exemptions.
 
 ### Mining-permit control, temporal operation and correction
 
@@ -3290,3 +3334,69 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** No forbearance finding is made. The challengers' separate objection that the Commission inadequately explained its different treatment of cable and telephone-company DSL is not decided. Potential Title I ancillary authority does not automatically supply every common-carrier obligation for a service classified outside telecommunications service.
 
 **Treatment of earlier authority:** MCI is applied: a power to modify statutory requirements does not permit removing a covered service from the statutory category. Iowa Utilities Board's national implementing authority is preserved within the statutory category. Smiley's protection of adequately explained change within lawful authority is unaffected.
+
+### Limitations on federal royalty demands and contract suits
+
+#### BP America Production Co. v. Burton, 549 U.S. 84 (2006)
+
+**Docket or dockets:** No. 05-669.
+**Decided:** December 11, 2006.
+
+##### Whether §2415(a) bars an administrative order for payment of older federal lease royalties
+
+**Holding:** Subject to other provision by Congress and to the exclusions in 28 U.S.C. §2416, §2415(a) requires the United States, an officer or an agency to file a judicial complaint for contract money damages by the later of six years after accrual and one year after the final decision in administrative proceedings required by contract or law. Interior’s service of an independently binding royalty order is not commencement of such an action. A lessee’s suit to review that order does not turn the Government into the plaintiff.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court for all seven participating Justices. Breyer and Roberts did not participate.
+
+**Limits and questions not reached:** Section 2415(i) preserves administrative offset under 31 U.S.C. §3716 after the judicial deadline. It does not subject every other administrative remedy to that deadline. The seven-year royalty-specific rule in 30 U.S.C. §1724 reaches the demands and judicial proceedings it covers, but excludes Indian-land leases and production before September 1, 1996. The value and amount payable were outside the question decided.
+
+**Operative remedy or transition:** The D.C. Circuit’s judgment was affirmed. Interior could enforce the older portion of the 1997 orders for royalties on production from January 1989 through December 1996.
+
+**Treatment of earlier authority:**
+
+- *Unexcelled Chemical Corp. v. United States* supplies the ordinary judicial meaning of commencing an action by filing a complaint. Service of Interior's order falls outside that usage.
+- *West v. Gibson* construed the Equal Employment Opportunity Commission's authority to award appropriate relief. Its recognition of an agency's monetary remedial power does not classify an administrative award or order as a judicial action.
+- *Guaranty Trust Co. v. United States* preserves federal claims from limitations that Congress has not made applicable. It confirms the reading supplied by the filing language.
+- *E. I. du Pont de Nemours & Co. v. Davis* requires a time limit asserted against the sovereign to be construed in its favor when the enactment is doubtful. Clear statutory limits on government actions remain enforceable.
+- *Bowers v. New York & Albany Lighterage Co.* applied a revenue law that expressly covered both suits and collection proceedings. Its reading of that additional language does not extend §2415(a).
+- *OXY USA, Inc. v. Babbitt* cannot govern insofar as it applied §2415(a) to administrative royalty orders. The Court sustains the contrary construction in *Amoco Production Co. v. Watson*.
+
+### FCC authority over compensation for completed coinless calls
+
+#### Global Crossing Telecommunications, Inc. v. Metrophones Telecommunications, Inc., 550 U.S. 45 (2007)
+
+**Docket or dockets:** No. 05-705.
+**Decided:** April 17, 2007.
+
+##### May the FCC identify nonpayment for a covered payphone call as an unreasonable carrier practice?
+
+**Holding:** Communications Act §§ 201(b) and 276(b)(1)(A) authorize the FCC to treat a completing carrier’s failure to pay the required compensation for a covered coinless payphone call as an unreasonable practice connected with communications service. Section 276 requires a plan for fair per-call compensation for completed interstate and intrastate calls, with exceptions for emergency calls and telecommunications relay service calls for hearing-disabled persons.
+
+**Proposition-level authority:** Stone-Zsela, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The payphone provider must give callers coinless access to competing carriers. Provider and carrier together deliver the call, for which the carrier can collect payment. Withholding the provider’s share is a practice of that joint service. An ordinary unpaid vendor bill does not establish the statutory connection.
+
+**Limits and questions not reached:** The plan’s coverage under § 276 leaves open the reach of § 201(b) over wholly intrastate calls or calls whose interstate and intrastate character cannot be separated.
+
+**Treatment of earlier authority:** AT&T Corp. v. Iowa Utilities Board recognizes the FCC’s implementing power under § 201(b). Mead and Brand X require the Court to identify congressional authority for the particular agency determination.
+
+For damages and election of forum, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#damages-and-election-of-forum-for-a-carriers-unreasonable-payment-practice), this case, No. 05-705, April 17, 2007.
+
+### Impact Aid equalization and the distribution of district spending
+
+#### Zuni Public School District No. 89 v. Department of Education, 550 U.S. 81 (2007)
+
+**Docket or dockets:** No. 05-1508.
+**Decided:** April 17, 2007.
+
+##### Which observations determine the fifth and ninety-fifth percentiles for an equalized state aid program?
+
+**Holding:** Under 20 U.S.C. § 7709(b)(2)(B)(i), the Secretary ranks local educational agencies by per-pupil spending or revenue, counting each agency once. Agencies above the ninety-fifth percentile or below the fifth are disregarded. Under clause (ii), the Secretary accounts for the extent to which the state program recognizes the additional cost of educating particular pupils, including those with disabilities, or of educating children in particular kinds of districts, including geographically isolated districts. The difference between the highest and lowest retained per-pupil figures, divided by the lowest, may be at most 25 percent.
+
+**Proposition-level authority:** Stone-Zsela, joined by Scalia, Souter, Thomas and Roberts.
+
+**Material application:** The Secretary ranked New Mexico’s 89 districts by spending per pupil but weighted each figure by enrollment to locate the cutoffs. The statute permits no such second use of enrollment. The regulation prescribing it cannot control the calculation.
+
+**Operative remedy or transition:** The Court reversed and remanded for a new certification determination for 1999–2000 using fiscal 1998 figures. If the recalculated disparity exceeds 25 percent, New Mexico cannot offset federal Impact Aid on equalization grounds for that year. The Secretary must address resulting allocations for the plaintiff districts through program procedures.
+
+**Treatment of earlier authority:** Mead and Brand X leave technical administration to the Secretary within the delegation and require courts to enforce Congress’s choice of the unit of comparison.

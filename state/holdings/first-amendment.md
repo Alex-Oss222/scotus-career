@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## First Amendment
 
@@ -174,6 +174,36 @@ For the distinct limited collection judgment, see International Society for Kris
 **Operative remedy or transition:** The rejection of the facial panel-membership challenge is affirmed.
 
 **Treatment of earlier authority:** Hudson's demand for reasonably prompt impartial review is applied; Bar membership alone does not defeat that requirement under this selection arrangement.
+
+### Electoral spending from compulsory public-sector agency fees
+
+#### Davenport v. Washington Education Association and Washington v. Washington Education Association, 551 U.S. 177 (2007) — authorization to spend compulsory fees
+
+**Docket or dockets:** Nos. 05-1589 and 05-1657.
+**Decided:** June 14, 2007.
+**Companion or consolidated matters:** Davenport (No. 05-1589) concerned nonmember teachers’ private claims. Washington (No. 05-1657) concerned the State’s enforcement action.
+
+For the continuing controversy over retrospective relief, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-the-washington-agency-fee-amendment-mooted-the-two-pending-cases).
+
+##### Whether a State may require a nonmember’s affirmative authorization for electoral use of compulsory agency fees
+
+**Holding:** A State may condition a public-sector union’s use of a nonmember’s compulsory agency fees to influence an election or operate a political committee on that individual’s affirmative authorization. Under former Wash. Rev. Code §42.17.760, an employee’s silence after notice and an opportunity to claim a rebate did not furnish the required consent.
+
+**Proposition-level authority:** Justice Kennedy’s Part I and both remands, unanimous.
+
+**Material application:** Washington could withhold compulsory collection altogether. It could therefore limit the electoral uses of money collected under that authority while leaving the union free to spend members’ dues and voluntary contributions on the same activity.
+
+**Operative remedy or transition:** Effective May 11, 2007, [2007 Wash. Laws ch. 438, §§1–2](https://lawfilesext.leg.wa.gov/biennium/2007-08/Htm/Bills/Session%20Laws/House/2079.SL.htm) retained the authorization condition in subsection (1). Under new subsection (2), a labor organization spending general-treasury funds for the covered contributions or expenditures does not use agency fees if that treasury contains enough revenue from other sources to fund them. The Court upheld the former consent requirement and vacated both state judgments. The teachers’ claims for past spending and the State’s enforcement claims return for determination of authorization, expenditures and relief available under state law. The Act does not specify its effect on pre-amendment claims or penalties. The state courts must determine its effect on the teachers’ claims, the State’s penalty and the prospective injunction.
+
+**Treatment of earlier authority:** *Abood* distinguished representation expenses from compelled ideological support. *Hudson* established safeguards for objectors. Neither gives a union a constitutional entitlement to spend compulsory fees on elections until an employee objects. *Machinists v. Street* addressed an objector’s remedy under federal union-shop law.
+
+##### Whether the former consent condition infringed the union’s right to choose its members or to finance political speech
+
+**Holding:** The condition required no change in union membership and thus imposed no compelled association of the kind at issue in *Boy Scouts of America v. Dale*. Under the former statute, Washington could impose the viewpoint-neutral condition on compulsory fees even after their deposit in a mixed account, while leaving the union free to spend voluntary funds on the same messages, including ballot measures.
+
+**Proposition-level authority:** Justice Kennedy’s Part II. All except Chief Justice Stone-Zsela joined the compelled-membership ruling. Kennedy, Stevens, Scalia, Souter, Thomas and Ginsburg joined the campaign-finance and content-based rulings.
+
+**Treatment of earlier authority:** *Bellotti* and *Austin* involved resources obtained independently of the State’s fee-collection power. *Regan* and *Cornelius* distinguish restrictions on access to governmental support from restrictions on expression financed independently.
 
 ### Content-based financial burdens
 
@@ -2215,6 +2245,27 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 - **Mt. Healthy City School District Board of Education v. Doyle, 429 U.S. 274:** Applies the claimant's protected-conduct and substantial-or-motivating-factor burden and defendants' separate preponderance same-decision defense. A possible lawful reason is not sufficient proof, and partial improper motivation does not automatically establish entitlement to relief.
 
 No precedent is overruled.
+
+### Direct athletic recruiting by league member schools
+
+#### Tennessee Secondary School Athletic Association v. Brentwood Academy, 551 U.S. 291 (2007) — recruiting speech
+
+**Docket or dockets:** No. 06-427.
+**Decided:** June 21, 2007.
+
+For the due process defect in selecting the combined sanction, see [Civil Rights](../HOLDINGS.md#what-process-a-state-athletic-association-owes-before-using-posthearing-information-to-fix-a-fine).
+
+##### Whether an interscholastic league may restrict personal invitations to practice before a student transfers
+
+**Holding:** A state-acting athletic association may apply a recruiting condition to a member school’s coach who personally invites identified students still attending other schools to start practice early, when the restriction reasonably protects fair competition and prospective athletes against undue pressure. Signing contracts to enroll next year did not make the students current attendees or remove that pressure.
+
+**Proposition-level authority:** Justice Souter’s Part I, unanimous.
+
+**Limits and questions not reached:** Membership does not surrender the school’s freedom of speech. The ruling concerns the letters inviting students to spring practice and to collect equipment. General publicity, ordinary enrollment correspondence, answers to inquiries and speech unrelated to recruiting remain outside its scope.
+
+**Operative remedy or transition:** The bar on enforcement against the letters was reversed. The substantive due process disposition of the Sixth Circuit stood.
+
+**Treatment of earlier authority:** *Brentwood Academy v. Tennessee Secondary School Athletic Association* established governmental responsibility for the league’s enforcement of its rules and reserved the merits.
 
 ### Religion-specific public-workplace restrictions
 
@@ -5578,6 +5629,27 @@ The partial-vacatur mandate, attribution, immunity and relief conditions appear 
 
 For the continuing adverse-document rule and its fitted correction-or-removal remedy, see LaVine, decided April 7, 2003, Ninth Circuit No. 00-35303, under Federal Courts: Immunities and Remedies.
 
+### Student speech encouraging illegal drug use at a school activity
+
+#### Morse v. Frederick, 551 U.S. 393 (2007) — student speech
+
+**Docket or dockets:** No. 06-278.
+**Decided:** June 25, 2007.
+
+For the principal’s independent defense to personal damages, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-principal-had-fair-warning-in-january-2002-that-disciplining-frederick-was-unlawful).
+
+##### Whether a principal may discipline a student for a banner reasonably understood as encouraging illegal drug use
+
+**Holding:** At a school-supervised event, a principal may stop a student's display and discipline the student when she actually and reasonably understands the message to encourage illegal drug use among the pupils present. The school need not also establish likely disruption or an imminent drug offense. Opposition to a student's views about drug laws or legalization supplies no disciplinary ground.
+
+**Proposition-level authority:** Roberts’s Part I, joined by Scalia, Kennedy, Thomas and Breyer.
+
+**Material application:** Supervision extended across the street from school during the torch relay. Although Frederick’s banner was ambiguous and he sought attention, the principal could reasonably understand its reference to taking bong hits as encouragement addressed to the assembled students.
+
+**Operative remedy or transition:** Reverse and remand. The lawful suspension supplies no constitutional basis to correct the disciplinary record or impose liability on the district for imposing it.
+
+**Treatment of earlier authority:** *Tinker* continues to protect personal student advocacy against official disapproval. *Fraser* concerns lewd expression and *Hazelwood* school-sponsored speech. Neither exception covered Frederick's own banner. *Boroff* requires a lawful ground that actually motivated discipline. *LaVine* requires supporting evidence when danger is the asserted ground. *Vernonia* and *Earls* recognize the school's preventive responsibility for drug use among pupils in its custody.
+
 ### Public speech on a retained municipal pedestrian easement
 
 #### First Unitarian Church of Salt Lake City v. Salt Lake City Corp., 308 F.3d 1114 (judgment below)
@@ -6388,3 +6460,60 @@ For Van Orden's effective-cure rule, No. 03-1500, decided June 27, 2005, see [Fe
 **Treatment of earlier authority:** Agostini's unified function inquiry controls rather than an independent-purpose rule. Marshfield requires examination of continuing presentation and genuine correction. Robinson preserves historical exposition; Stone v. Graham remains bounded by its school-display setting. Doe v. Porter, Cutter and Eulitt retain their distinctions among official devotion, secular work and accommodation.
 
 For McCreary's June 27, 2005 modification and confined-relief directions after repeal, No. 03-1693, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#modification-of-religious-display-relief-after-material-governmental-change).
+
+### Petitioning legislators for a new district map
+
+#### Lance v. Coffman, 549 U.S. 437 (2007) — petition for redistricting
+
+**Docket or dockets:** No. 06-641.
+**Decided:** March 5, 2007.
+
+For the distinct Elections Clause ruling on personal injury from the identity of the mapmaker, see [Federal Courts: Justiciability](../HOLDINGS.md#do-voters-have-standing-to-challenge-a-map-merely-because-the-wrong-state-institution-drew-it).
+
+##### Does a restriction on the legislature’s power to redraw districts abridge the voters’ right to petition?
+
+**Holding:** When voters remain free to ask their representatives for a new map or to advocate amendment of the law, a state restriction on when the legislature may redraw districts does not abridge the right to petition. The First Amendment protects making the request even when officials presently lack power to grant it.
+
+**Proposition-level authority:** Unanimous per curiam opinion on direct appeal.
+
+**Material application:** The voters alleged no restriction on advocacy or penalty for making their request. The dismissal of this count for failure to state a claim under Rule 12(b)(6) was affirmed.
+
+**Treatment of earlier authority:** Smith v. Arkansas State Highway Employees and Minnesota State Board for Community Colleges v. Knight distinguish access to government from a right to compel official consideration, action or a favorable response.
+
+### Retaliation through legislative district assignments
+
+#### Kidd v. Cox — political retaliation
+
+**Docket or dockets:** Direct appeal from N.D. Ga. No. 1:06-cv-0997-BBM, reported below at 2006 WL 1341302.
+**Decided:** January 29, 2007.
+
+See also [personal standing after a challenged legislative district assignment (Federal Courts: Justiciability)](../HOLDINGS.md#personal-standing-after-a-challenged-legislative-district-assignment), [selective county division and personal partisan impairment (Election Law)](../HOLDINGS.md#selective-county-division-and-personal-partisan-impairment), [the state’s opportunity to cure a proved local partisan impairment (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#the-states-opportunity-to-cure-a-proved-local-partisan-impairment).
+
+##### Whether a targeted reassignment independently retaliates against protected political activity
+
+**Holding:** A reassignment can itself constitute retaliation if imposed because of protected political activity and if it would materially burden or deter a person of ordinary firmness in exercising that freedom. The voter need not prove a second official act or actual silence. A change in audience or electoral prospects alone is insufficient. The government can defeat a showing of retaliatory causation by proving by a preponderance that independent lawful reasons would have produced the same action.
+
+**Proposition-level authority:** Roberts’s Part III injury rule and application, unanimous. Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts also adopted the same-decision analysis.
+
+**Material application:** The voters with a continuing stake showed no material penalty on recruitment, canvassing, endorsement, voting or association across district lines. The Court affirmed rejection of this claim even though the equal-protection claim required further factfinding.
+
+**Treatment of earlier authority:** *Bennett v. Hendrix* supplies the ordinary-firmness measure. *Mt. Healthy City School District Board of Education v. Doyle* permits the government to prove an independent lawful reason sufficient to produce the same action.
+
+### Substantial burdens from individualized religious land-use decisions
+
+#### County of Sutter v. Guru Nanak Sikh Society of Yuba City, 456 F.3d 978 (judgment below)
+
+**Docket or dockets:** Ninth Circuit No. 03-17343.
+**Decided:** April 9, 2007.
+
+##### When do successive zoning denials substantially burden a congregation’s exercise of religion?
+
+**Holding:** Under 42 U.S.C. § 2000cc(a)(1), (2)(C), individualized zoning or landmark decisions substantially burden religious exercise when their grounds and practical effect materially foreclose realistic opportunities to establish a place of worship. Use, construction or conversion for worship qualifies without showing that a tenet compels it or that it is central to the faith. The claimant must hold title, a lease, easement, servitude or other property interest in the regulated land, or a contract or option to acquire one. It must make a prima facie showing and carry the burden of persuasion on substantial burden. The government must then establish a compelling interest in imposing that burden on the claimant by the least restrictive means.
+
+**Proposition-level authority:** Stone-Zsela, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** After the County rejected a residential site, the Society moved to agricultural land and accepted conditions addressing the proposed temple’s impacts. The grounds for the second denial reached much of the agricultural land. No one identified a usable alternative parcel that escaped those objections. A further application and the existence of another temple did not establish an actual opportunity for this congregation. The County pursued no compelling-interest defense on appeal.
+
+**Treatment of earlier authority:** Cutter’s distinction between the claimant’s substantial-burden showing and the government’s justification applies by analogy under the land-use provision’s own coverage requirements.
+
+For Congress’s enforcement power and the permit injunction, see [Constitutional Structure](../HOLDINGS.md#congressional-protection-against-religious-discrimination-in-discretionary-zoning) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#injunction-requiring-issuance-of-a-religious-land-use-permit), this case, Ninth Circuit No. 03-17343, April 9, 2007.

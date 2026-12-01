@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Federal Taxation
 
@@ -1516,3 +1516,24 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 **Operative remedy or transition:** Both appellate judgments are reversed. The submitted report must enter the reviewable record; the Tax Court must identify material later changes, allow a meaningful party response and reconsider or explain the affected decision under Rule 183. Demonstrated noncompliance requires correction, while actual compliance may sustain the tax determinations. An unexplained failure to provide the operative report cannot sustain an affected judgment.
 
 **Treatment of earlier authority:** Freytag preserves the distinct hearing/report and final-decision functions; final decisional authority does not eliminate the report's prescribed weight. Service v. Dulles requires compliance with governing procedures. Seminole Rock's general interpretive-deference principle is preserved but does not sustain a construction inconsistent with this report's identity and legal treatment. Section 7460(b)'s different full-court review arrangement does not displace Rule 183.
+
+### Effective dates for review and substantive abatement of tax interest
+
+#### Hinck v. United States, 550 U.S. 501 (2007) — Abatement transition
+
+**Docket or dockets:** No. 06-376.
+**Decided:** May 21, 2007.
+
+##### Which provisions of the 1996 Act apply to a later request for abatement of interest on an earlier tax year
+
+**Holding:** Section 302 of the Taxpayer Bill of Rights 2 makes the date of the abatement request decisive for access to Tax Court review, while §301 makes the taxable year decisive for the substantive amendment. The new review route governs requests made after July 30, 1996. The addition of managerial acts to ministerial acts and the requirement of unreasonable error or delay govern interest on deficiencies or payments for taxable years beginning after that date.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for a unanimous Court.
+
+**Material application:** The Hincks made their request after the review provision took effect. The interest arose from their 1986 taxable year, so the earlier ministerial-act provision governed the merits of the request.
+
+For the exclusive forum, claimant eligibility, filing period and distinction from an independent refund claim, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#exclusive-review-of-a-discretionary-refusal-to-abate-tax-interest).
+
+### Recovery of third-party property taken by tax levy
+
+For the exclusive wrongful-levy remedy, the time to sue or request return of the property, and the distinction between a levy and a payment to discharge a lien, see *EC Term of Years Trust v. United States*, 550 U.S. 429, No. 05-1541, April 30, 2007, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#exclusive-remedy-for-property-wrongfully-taken-by-tax-levy).

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Immigration
 
@@ -759,3 +759,63 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 **Treatment of earlier authority:** Zadvydas's qualified six-month presumption and allocation of removal-prospect burdens apply to the previously reserved statutory category; the presumption remains rebuttable.
 
 For enforceable supervised release and lawful renewed custody in Clark and Benitez, January 12, 2005, Nos. 03-878 and 03-7434, see Federal Courts: Habeas and Collateral Review — Clark v. Martinez.
+
+### Generic theft, accomplice liability and state-law overbreadth
+
+#### Gonzales v. Duenas-Alvarez, 549 U.S. 183 (2007)
+
+**Docket or dockets:** No. 05-1629.
+**Decided:** January 17, 2007.
+
+##### Whether intentional assistance before or during a theft falls within the INA theft offense
+
+**Holding:** Under 8 U.S.C. §1101(a)(43)(G), generic theft includes taking or controlling another’s property without consent and with criminal intent to deprive the owner of ownership rights or benefits, even temporarily. It includes knowingly assisting the theft before or during its commission with the purpose of helping it succeed. The aggravated felony requires a term of imprisonment of at least one year. The accomplice need not personally possess the property.
+
+**Proposition-level authority:** Part I of Breyer’s opinion of the Court, unanimous.
+
+**Material application:** California Vehicle Code §10851(a) did not exceed generic theft merely by including intentional accomplices. The Ninth Circuit’s contrary ground could not sustain its judgment.
+
+**Treatment of earlier authority:**
+
+- Taylor v. United States supplies the uniform comparison of state elements with a generic federal offense, including recognition of overbreadth apparent from the state law itself.
+- Leocal v. Ashcroft supplies the focus on what the offense requires. That approach governs the theft predicate as it governed the crime-of-violence inquiry.
+
+##### What shows that state theft or accomplice liability reaches conduct outside the generic offense
+
+**Holding:** A difference in elements may be established directly by statutory text or authoritative state construction. When the asserted difference instead depends on an unusual application of otherwise corresponding law, there must be a realistic probability of that application, shown by an actual state case, including the noncitizen’s own. The Government retains the burden of proving an admitted noncitizen deportable by clear and convincing evidence.
+
+**Proposition-level authority:** Part II of Breyer’s opinion of the Court, eight Justices. Stevens joined Part I and the judgment only.
+
+**Material application:** The submitted state natural-and-probable-consequences cases did not show a distinctly broader application to theft. No additional prosecution need be produced when the elements themselves establish the difference.
+
+**Operative remedy or transition:** On vacatur the Ninth Circuit must consider any preserved objections concerning assistance only after theft or temporary unauthorized use. Temporary deprivation of ownership rights differs from conduct requiring no intent to deprive the owner of those rights. Permissible conviction records can identify the established alternative, but cannot add a missing element by a new finding about the driving. Any further agency proceedings depend on those determinations.
+
+**Treatment of earlier authority:**
+
+- Shepard v. United States illustrates how permissible conviction records may identify a legally distinct alternative necessarily established by the conviction. They cannot supply a missing element through new findings about the driving.
+
+### State drug offenses and the federal drug-trafficking felony
+
+#### Lopez v. Gonzales, 549 U.S. 47 (2006) — the incorporated drug felony
+
+**Docket or dockets:** No. 05-547.
+**Decided:** December 5, 2006.
+**Companion or consolidated matters:** Toledo-Flores v. United States, No. 05-7664, was joined for argument only and received a separate judgment.
+
+See also [continuing eligibility for cancellation after removal (Federal Courts: Justiciability)](../HOLDINGS.md#continuing-eligibility-for-cancellation-after-removal).
+
+##### Whether the State’s felony classification makes possession an aggravated felony when the federal counterpart is a misdemeanor
+
+**Holding:** A state conviction falls within the incorporated drug-trafficking-crime branch of 8 U.S.C. §1101(a)(43)(B) only if its necessary elements establish a felony punishable by more than one year under a drug statute named in 18 U.S.C. §924(c)(2). Those statutes are the Controlled Substances Act, the Controlled Substances Import and Export Act and the Maritime Drug Law Enforcement Act. State grading neither supplies nor defeats that federal classification. An incorporated federal possession felony requires no separate commercial exchange.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, eight Justices. Thomas dissented.
+
+**Material application:** Helping another possess cocaine in South Dakota established only ordinary possession, for which the corresponding first federal offense carried at most a year. Quantity as evidence of a possible intent to distribute did not establish that element. The then-applicable federal felonies for qualifying recidivist possession, first-offense possession of more than five grams of cocaine base, or possession of flunitrazepam supplied no predicate here.
+
+**Limits and questions not reached:** The Court reserved a disputed recidivist predicate and the full scope of the separate illicit-trafficking category. The INA’s independent controlled-substance ground for removal, which excepts a single offense involving personal possession of 30 grams or less of marijuana, still reaches the conceded cocaine offense.
+
+**Operative remedy or transition:** The agency must consider the remaining requirements for cancellation and, if they are met, decide whether to grant it in its discretion.
+
+**Treatment of earlier authority:**
+
+- *Leocal v. Ashcroft* compared the elements of an offense with the INA's incorporated federal crime-of-violence definition. The Court applies that method to the separate federal drug-felony definition and to the classification on which a statutory review restriction would depend.

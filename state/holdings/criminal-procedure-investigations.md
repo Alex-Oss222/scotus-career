@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -886,6 +886,33 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 **Operative remedy or transition:** Reversed and remanded, 6–3. Removing the categorical individualized-justification requirement does not direct admission of the cocaine, reinstate a conviction or eliminate independent Maryland protections.
 
 **Treatment of earlier authority:** Mimms's safety-and-incremental-intrusion analysis extends to the limited passenger-exit command. Terry, Brignoni-Ponce, Whren and Robinette retain their distinct intrusion, duration and search limits. Long and the Rakas concurrence are not treated as already deciding this issue; Ornelas supplies no universal review standard.
+
+**Later-authority backlinks:** [Brendlin v. California, No. 06-8120, June 18, 2007 — seizure of a passenger who submits at the outset of a traffic stop](../HOLDINGS.md#when-a-traffic-stop-seizes-a-passenger-and-permits-a-personal-fourth-amendment-challenge).
+
+### Passengers seized in traffic stops and evidence derived from detention
+
+#### Brendlin v. California, 551 U.S. 249 (2007)
+
+**Docket or dockets:** No. 06-8120.
+**Decided:** June 18, 2007.
+
+##### When a traffic stop seizes a passenger and permits a personal Fourth Amendment challenge
+
+**Holding:** An officer who intentionally stops an occupied passenger car seizes an ordinary passenger who submits when the car comes to a halt. A seated passenger can submit by remaining in place without a separate command directed to that passenger. The passenger may challenge the detention in his own right regardless of a privacy interest in the car.
+
+**Proposition-level authority:** Unanimous opinion of Justice Scalia.
+
+**Treatment of earlier authority:** *Brower* requires the intentional use of the means that restrain. *Hodari D.* requires submission to a show of authority. *Maryland v. Wilson* explains why an ordinary passenger understands that leaving requires the officer’s permission, though its safety rule presupposes a lawful stop. *Padilla* requires a violation of the challenger’s own Fourth Amendment right.
+
+##### How an unlawful stop of a passenger affects evidence discovered after a warrant check
+
+**Holding:** Where the State concedes that a stop lacked reasonable suspicion, the court must decide for each challenged item whether officers obtained it by exploiting the passenger’s detention and whether a preserved independent ground permits admission. An outstanding warrant discovered during the stop authorizes the ensuing arrest but does not justify the stop or by itself resolve the causal connection to any item.
+
+**Proposition-level authority:** Unanimous opinion of Justice Scalia.
+
+**Operative remedy or transition:** The California judgment was vacated. On remand the state court must determine admissibility of the items found on Brendlin, the driver and in the car, making further findings as necessary.
+
+**Treatment of earlier authority:** *Brown v. Illinois* governs whether intervening circumstances sufficiently broke the connection to the seizure. *Hudson v. Michigan* distinguishes a constitutional violation from the basis for excluding particular evidence.
 
 ### Announcement and warrant execution
 
@@ -3341,11 +3368,15 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Proposition-level authority:** Ginsburg's Part I concerning initial detention and safety measures is unanimous. Part II requiring renewed review of continued force is joined by Stone-Zsela, Stevens, Souter and Breyer, five Justices in all; O'Connor, Scalia, Kennedy and Thomas would resolve this search-period force claim for the officers.
 
+**Current-force modification:** *Los Angeles County v. Rettele* extends the requirement of continuing justification for force during a premises search to enforced bodily exposure. Officers must permit covering once it poses no meaningful safety risk. Further exposure after the immediate risks have been secured requires a fresh, particular justification.
+
 **Material application:** The weapons risk, four detained adults and limited guards must be assessed alongside supported verdict facts concerning compliance, control, discomfort, release requests and the search's progress. A general force verdict does not establish every subsidiary fact, but review must respect the historical facts supported in its favor.
 
 **Limits and questions not reached:** Objective reasonableness requires neither the least intrusive feasible arrangement nor a fixed maximum handcuff duration. An appellate preference for another tactic and blanket approval of search-long cuffs are both insufficient.
 
 **Treatment of earlier authority:** Summers supplies execution-related occupant control; Graham separately governs the force used. Holland applies continuing reasonableness as circumstances change.
+
+**Later-authority backlinks:** [Los Angeles County v. Rettele, No. 06-605, May 21, 2007](../HOLDINGS.md#when-officers-executing-a-premises-warrant-must-permit-an-unclothed-occupant-to-cover-up), continuing justification for enforced exposure.
 
 ##### Ordinary questions and the independent justification for added or post-search custody
 
@@ -3400,3 +3431,43 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Treatment of earlier authority:** Rise v. Oregon directly governs the insufficiency of conviction coverage, reduced privacy, modest extraction and controlled investigative use. Knights supplies only its combined condition-and-suspicion rationale. Edmond and Ferguson require attention to actual program purpose; Griffin’s justified supervisory search remains distinct. Caballes does not remove the bodily-search character of compulsory blood collection and protected examination.
 
 Kincade, review of 379 F.3d 813, decided June 6, 2005, states correction of refusal-dependent consequences and obtained material under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#correction-of-unconstitutional-dna-demands-and-refusal-consequences).
+
+### Forced exposure of occupants during execution of a search warrant
+
+#### Los Angeles County v. Rettele, 550 U.S. 609 (2007)
+
+**Docket or dockets:** No. 06-605.
+**Decided:** May 21, 2007.
+
+##### When officers executing a premises warrant must permit an unclothed occupant to cover up
+
+**Holding:** Officers executing a valid premises warrant may briefly prevent an unclothed occupant from reaching for cover while an objectively reasonable safety need requires it. They must allow available covering as soon as it presents no meaningful safety risk. Forcing continued exposure once the room and immediate dangers are secured requires a new justification specific to those circumstances.
+
+**Proposition-level authority:** The per curiam Fourth Amendment opinion was joined by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts. It controls the claims against both the deputies and the County. Stevens and Ginsburg joined the judgment for the deputies only, on personal immunity. Souter would have denied the petition.
+
+**Material application:** The deputies immediately recognized that the two occupants did not match the named suspects. They still faced possible access to a gun beneath the bedding and had yet to account for other people in the house. Even on the occupants’ account of one to two minutes of exposure at gunpoint, the deputies urged them to dress once the danger passed. Even on that account, a jury could not reasonably infer that the deputies required further exposure after covering became safe. Duration alone does not answer that question.
+
+**Operative remedy or transition:** The Court summarily reversed and directed the Ninth Circuit to reinstate summary judgment for the deputies and County on the manner of executing the warrant.
+
+**Treatment of earlier authority:** *Michigan v. Summers* permits initial control of occupants. *Graham v. Connor* requires objective justification for the force used. [*Muehler v. Mena*](../HOLDINGS.md#initial-occupant-detention-and-continued-handcuffing-during-a-weapons-search) requires justification for continued use of force. That protection extends to compelled bodily exposure. *Saucier v. Katz* permits decision of the constitutional issue on the occupants’ account.
+
+### Potentially lethal intervention in a vehicle pursuit
+
+#### Scott v. Harris, 550 U.S. 372 (2007)
+
+**Docket or dockets:** No. 05-1631.
+**Decided:** April 30, 2007.
+
+For the limits on resolving factual disputes from a recording on interlocutory appeal in No. 05-1631, decided April 30, 2007, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#recordings-on-an-immediate-appeal-from-denial-of-qualified-immunity).
+
+##### When an officer may deliberately strike a fleeing vehicle to stop it
+
+**Holding:** Deliberately striking a vehicle to end its movement is a Fourth Amendment seizure. An officer may use potentially lethal force to stop it when its continued operation presents an objectively reasonable threat of death or serious injury at the time of intervention and the chosen response is reasonable under the circumstances. The assessment includes the car’s course, who is exposed, the danger to the fleeing driver from the intervention, and realistic prospects for a safer end. Flight alone is insufficient. Officers need not exhaust alternatives.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for eight Justices. Stevens dissented.
+
+**Material application:** Even accepting that traffic was light at times and motorists yielded, Harris repeatedly drove at high speed through opposing lanes and intersections near other vehicles. The risk persisted, and Scott had no reliable basis to expect that ending the pursuit would avert injury. In those circumstances the deliberate collision was reasonable despite the grave danger it posed to Harris.
+
+**Operative remedy or transition:** The Court reversed and directed entry of summary judgment for Scott on Harris’s individual excessive-force claim. The constitutional ruling disposed of the claim without a separate decision on whether the law was clearly established.
+
+**Treatment of earlier authority:** *Graham v. Connor* assesses reasonableness from the officer’s position, and *Tennessee v. Garner* requires a serious threat to justify potentially lethal force. *Plakas v. Drinski* allows consideration of practical alternatives without requiring that officers try each one. *Brosseau v. Haugen* addressed a record on which nobody was in the escape path when force was used. *Saucier v. Katz* permits resolution of the constitutional merits here.

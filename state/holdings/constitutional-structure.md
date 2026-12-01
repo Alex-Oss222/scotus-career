@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Constitutional Structure
 
@@ -5246,3 +5246,66 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 **Proposition-level authority:** Ginsburg’s Part II, unanimous.
 
 **Limits and questions not reached:** The United States’ 2005 withdrawal from the Optional Protocol left its substantive Article 36 obligations in force.
+
+### Compulsory routing to a county waste service
+
+#### United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority, 550 U.S. 330 (2007)
+
+**Docket or dockets:** No. 05-1345.
+**Decided:** April 30, 2007.
+
+##### Whether delivery to the counties’ public facilities discriminates against interstate commerce
+
+**Holding:** A government may reserve locally generated waste for its own public service when local and out-of-state private processors are equally excluded. The identity of the actual beneficiary turns on who operates the facility, bears its financial risk and service obligations and receives its revenues. A favored private operator cannot claim this rule on the strength of public title. An ordinance compelling private haulers to use the facility remains subject to Commerce Clause review.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Scalia, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The public authority operated these facilities, provided countywide service and used its fees to sustain that service. Cheaper competing processors and the availability of tax financing did not turn the public service into a preference among private firms.
+
+**Treatment of earlier authority:** *Waste Management, Inc. of Tennessee v. Nashville* distinguishes operation of a genuine public service from nominal public ownership. *C & A Carbone* still requires a locality favoring a private processor to prove that reasonable nondiscriminatory alternatives cannot adequately serve its legitimate purpose. *SSC Corp. v. Town of Smithtown* protects genuine government purchases within the relevant market. These counties regulated private deliveries by ordinance.
+
+##### Whether the incidental interstate burden of this public routing system was clearly excessive
+
+**Holding:** Under *Pike v. Bruce Church*, an evenhanded public routing requirement violates the Commerce Clause if its burden on interstate trade is clearly excessive in relation to the local benefits. A higher price borne largely by local customers and lost access to the waste stream shared equally by local and out-of-state private processors do not by themselves establish such a burden.
+
+**Proposition-level authority:** Part II of the Chief Justice’s opinion, joined by Souter, Ginsburg, Breyer and Roberts. Scalia joined only Part I and the judgment. Thomas joined the judgment alone.
+
+**Material application:** Reliable deliveries supported recycling, safe disposal and stable financing of the integrated county service. Lower prices elsewhere did not prove a clearly excessive burden on interstate commerce. A separate charge discriminating by origin would require its own justification.
+
+**Operative remedy or transition:** The Court affirmed the Second Circuit, 7–2. The ordinances remain enforceable, the Authority may collect its tipping fees, and the haulers receive no relief from compulsory delivery.
+
+### Congressional protection against religious discrimination in discretionary zoning
+
+#### County of Sutter v. Guru Nanak Sikh Society of Yuba City, 456 F.3d 978 (judgment below)
+
+**Docket or dockets:** Ninth Circuit No. 03-17343.
+**Decided:** April 9, 2007.
+
+##### May Congress require justification of substantial religious burdens imposed through individualized land-use assessments?
+
+**Holding:** Section 5 of the Fourteenth Amendment supports applying the Religious Land Use and Institutionalized Persons Act’s individualized-assessment provision to the County’s discretionary permit system and comparable land-use decisions. The risk of concealed religious discrimination, the requirement of an actual substantial burden, the government’s opportunity for an as-applied justification and the availability of site-specific relief establish the fit between the safeguard and the constitutional injury. The claimant need not separately prove intentional discrimination in each application.
+
+**Proposition-level authority:** Stone-Zsela, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** City of Boerne’s congruence-and-proportionality requirement continues to foreclose universal application of RFRA to state and local government. Employment Division v. Smith identifies the distinctive risk posed by individualized exceptions. Lukumi and Tenafly illustrate how selective administration of facially neutral rules can disfavor religious exercise.
+
+For the substantial burden and permit injunction, see [First Amendment](../HOLDINGS.md#substantial-burdens-from-individualized-religious-land-use-decisions) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#injunction-requiring-issuance-of-a-religious-land-use-permit), this case, Ninth Circuit No. 03-17343, April 9, 2007.
+
+### Guam’s statutory limit on public borrowing
+
+#### Limtiaco v. Camacho, 549 U.S. 483 (2007)
+
+**Docket or dockets:** No. 06-116.
+**Decided:** March 27, 2007.
+
+##### Which property valuation sets the federal ceiling on Guam’s public debt?
+
+**Holding:** Under 48 U.S.C. § 1423a, Guam’s covered public debt may reach ten percent of the aggregate property valuation to which Guam actually applies its tax rate when it incurs the debt. Federal law sets the percentage. Territorial law determines the lawful tax base.
+
+**Proposition-level authority:** Stone-Zsela, Part II, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** Guam taxes property assessed at 35 percent of its appraised value. The debt ceiling is therefore 3.5 percent of the aggregate appraised value under the existing assessment system.
+
+**Operative remedy or transition:** The Court reversed the declaration permitting use of full appraised value. Before ordering the Attorney General to approve the proposed bonds, Guam’s courts must apply the ceiling to the debt they would create.
+
+For the timeliness of direct review, see [Federal Courts](../HOLDINGS.md#time-for-review-after-withdrawal-of-territorial-appellate-jurisdiction), this case, No. 06-116, March 27, 2007.

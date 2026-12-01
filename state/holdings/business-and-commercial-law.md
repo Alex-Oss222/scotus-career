@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Business and Commercial Law
 
@@ -2300,6 +2300,50 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 - Urie v. Thompson, 337 U.S. 163 (1949): its latent-disease setting does not govern this express FCRA structure.
 - Rotella v. Wood (February 23, 2000) and Klehr v. A. O. Smith Corp. (June 19, 1997): their distinct RICO accrual, new-injury, unprovable-damage and concealment components remain at their actual scope.
 
+### Consumer credit reports in insurance underwriting
+
+#### Safeco Insurance Co. of America v. Burr and GEICO General Insurance Co. v. Edo, 551 U.S. 47 (2007)
+
+**Docket or dockets:** Nos. 06-84 and 06-100.
+**Decided:** June 4, 2007.
+**Companion or consolidated matters:** No. 06-84 concerns Safeco’s liability for willfulness. No. 06-100 concerns whether GEICO made Edo a worse offer because of his credit report.
+
+##### What degree of fault supports enhanced civil liability under the Fair Credit Reporting Act
+
+**Holding:** Under 15 U.S.C. §1681n a violation is willful if committed knowingly or in reckless disregard of a statutory duty. Recklessness requires an objectively unjustifiable risk of violating the Act, substantially greater than negligence, that was known or so obvious the company should have known it. A claim of good faith cannot excuse an objectively unreasonable risk.
+
+**Proposition-level authority:** Souter’s opinion, Parts I and IV, unanimous.
+
+**Material application:** Safeco read an increase in price to require a previous premium. Ordinary usage supported that reading and no controlling judicial interpretation or authoritative agency guidance then warned against it. An informal staff letter failed to address the disputed reading. Even assuming Safeco owed notice, alleged subjective bad faith could not establish recklessness on that record. Statutory uncertainty alone would not excuse a reading incompatible with clear text or authoritative guidance.
+
+**Limits and questions not reached:** The claims sought enhanced damages. The Court did not decide negligence under §1681o.
+
+**Operative remedy or transition:** Judgment must be entered for Safeco on the willfulness claim.
+
+**Treatment of earlier authority:** *Trans World Airlines v. Thurston* and *McLaughlin v. Richland Shoe Co.* distinguish civil recklessness from negligence. That distinction governs §1681n.
+
+##### Whether the notice requirement applies to an initial premium
+
+**Holding:** Sections 1681a(k)(1)(B)(i) and 1681m(a) reach an adverse insurance offer made on a first application. The consumer need not have previously paid a premium.
+
+**Proposition-level authority:** Part II of Souter’s opinion, joined by every Justice except Thomas.
+
+##### When credit information causes an adverse initial insurance price
+
+**Holding:** Notice is due if credit information causes an insurer to offer the applicant a higher premium than it actually would have offered the same applicant without credit information, with the other underwriting circumstances unchanged. The report may be one of several causes. Neither the best credit score available nor a nominal benchmark inconsistent with actual underwriting establishes the comparison.
+
+**Proposition-level authority:** Souter, Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts joined this statutory ground in Part III.
+
+**Material application:** Without credit information GEICO would have put Edo in the same affiliate and tier at the same price. His application to the group’s representative did not establish a separate application to, and refusal by, its preferred affiliate. Souter, Scalia, Kennedy, Thomas, Breyer and Roberts joined that separate-affiliate determination.
+
+**Operative remedy or transition:** The absence of an adverse price change defeats Edo’s notice claim. Both judgments were reversed unanimously, with judgment for GEICO in No. 06-100.
+
+##### Which price provides the comparison for later dealings
+
+**Holding:** Continued collection of the same previously disclosed premium ordinarily requires no new notice. If credit information causes an increase over the prior charge, notice may be due even if the new premium remains below the original price calculated without credit information.
+
+**Proposition-level authority:** Part III of Souter’s opinion on renewals, joined by Scalia, Kennedy, Thomas, Breyer and Roberts. Scalia relied on the statute alone.
+
 ### Utility patents and the distinct plant-protection regimes
 
 #### J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc., 534 U.S. 124
@@ -2677,6 +2721,25 @@ For removal of the dependent treble damages and nationwide injunction in this de
 **Proposition-level authority:** Scalia's Part III, joined by O'Connor, Kennedy, Souter, Thomas, Ginsburg, and Breyer; seven direct joins. Stone-Zsela supports the disposition on this component without joining its rationale.
 
 **Limits and questions not reached:** The physical-violence instruction omitted the required connection to a robbery or extortion plan. Combined verdict answers on pattern, commerce, causation and damages do not segregate the four incidents into an independently sustainable recovery; the finding of conduct beyond blockades or sit-ins concerned extortion interrogatories.
+
+### Official-right extortion as a civil racketeering predicate
+
+#### Wilkie v. Robbins, 551 U.S. 537 (2007) — civil racketeering
+
+**Docket or dockets:** No. 06-219.
+**Decided:** June 25, 2007.
+
+For the interlocutory appeal and the distinct Fifth Amendment damages claim, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-an-immunity-appeal-permits-a-court-to-decide-if-the-asserted-cause-of-action-exists).
+
+##### Whether seeking an easement solely for the United States is extortion under color of official right
+
+**Holding:** An officer’s effort to obtain an easement exclusively for the United States, with no private beneficiary, does not constitute Hobbs Act extortion under color of official right and cannot supply a civil RICO predicate. An easement is obtainable property, and attempt requires no completed transfer. Wrongful tactics alone do not establish the corrupt exaction for private benefit required for this offense.
+
+**Proposition-level authority:** Souter’s Part III, unanimous.
+
+**Operative remedy or transition:** Dismiss the civil racketeering theory for lack of a predicate. No ruling on personal immunity from RICO liability was necessary.
+
+**Treatment of earlier authority:** *Scheidler* requires obtaining, or attempting to obtain, property. *Green* allows an exaction benefiting a private third party. *Beck v. Prupis* requires an independently actionable racketeering act causing injury for civil conspiracy.
 
 ### Actual dilution of famous marks under the 1995 statute
 
@@ -3102,6 +3165,27 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 
 **Treatment of earlier authority:** Swierkiewicz v. Sorema N.A. separates evidentiary proof from modest notice pleading without excusing a legally adequate account of the substantive claim.
 
+### Pleading the required state of mind in private securities actions
+
+#### Tellabs, Inc. v. Makor Issues & Rights, Ltd., 551 U.S. 308 (2007)
+
+**Docket or dockets:** No. 06-484.
+**Decided:** June 21, 2007.
+
+##### What constitutes a strong inference of fraudulent intent under the Private Securities Litigation Reform Act
+
+**Holding:** For each alleged act or omission requiring a particular state of mind under the Exchange Act, §21D(b)(2) requires particularized facts that, considered together, support a cogent inference of that state of mind at least as compelling as any plausible innocent explanation supported by the materials properly before the court. A tie between genuinely cogent explanations suffices. Two equally speculative accounts do not.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for Stone-Zsela, Kennedy, Souter, Thomas, Breyer, Roberts and herself. Scalia joined only the judgment vacating and remanding.
+
+**Material application:** The court accepts well-pleaded facts as true and considers the entire complaint, incorporated documents and matters subject to judicial notice. It evaluates what sources could know and when, as well as competing explanations for each actor’s conduct. Anonymity, the number of sources or the absence of a motive does not independently decide sufficiency.
+
+**Limits and questions not reached:** The judge tests the allegations before discovery. The jury decides disputed facts at trial. The Court left open the sufficiency of these allegations, the boundary of actionable recklessness, loss causation and liability.
+
+**Operative remedy or transition:** The Seventh Circuit must reassess the pleading under the comparative standard. On motion the court must dismiss a claim that fails under §21D(b)(3).
+
+**Treatment of earlier authority:** *Twombly* governs ordinary Rule 8 pleading. The comparative requirement here derives from the securities statute. *Dura Pharmaceuticals v. Broudo* separately requires allegations of economic loss and a causal connection to the misrepresentation.
+
 ### Utility-patent reproduction restrictions
 
 #### Monsanto Co. v. McFarling — utility-patent reproduction restrictions
@@ -3206,3 +3290,47 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 **Treatment of earlier authority:** Sony is followed. It retains its protection against imputing culpability from distribution alone of a product genuinely capable of substantial noninfringing use, including reasonably supported prospective lawful capability, and whether that protection applies is decided under ordinary adjudicative standards, including Rule 56 on a summary-judgment motion. No established lawful-use protection is eliminated.
 
 For Grokster's current-version evidence and cross-motion ruling, No. 04-480, decided June 27, 2005, see [Federal Courts](../HOLDINGS.md#earlier-promotion-evidence-within-current-version-software-review); for its fitted-relief holding, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#feasible-relief-for-proved-copyright-inducement-and-its-effects).
+
+### Domestic supply of software for combination abroad
+
+#### Microsoft Corp. v. AT&T Corp., 550 U.S. 437 (2007)
+
+**Docket or dockets:** No. 05-1056.
+**Decided:** April 30, 2007.
+
+##### Whether exporting a software master supplies the copies installed in foreign-made computers
+
+**Holding:** Under §271(f)(1), a person who supplies or causes the domestic supply of all or a substantial portion of an invention’s components, still wholly or partly uncombined, is liable if that act actively induces their assembly abroad in a way that would infringe in the United States. For a patent on a functioning computer, instructions must take the form of a usable copy to be a component. A master sent from the United States on a disk or electronically for reproduction abroad does not supply the copies made and installed there, even when the copies are identical and their production was intended.
+
+**Proposition-level authority:** Stone-Zsela’s Part I, joined by Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Roberts did not participate.
+
+**Limits and questions not reached:** Part II, supported by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg, reserves direct installation from an exported disk that is later removed. The Court adopts no requirement that the exported medium remain physically in the machine.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment is reversed. The foreign installations are excluded from recovery. The parties’ settlement of domestic infringement stands.
+
+**Treatment of earlier authority:** *Deepsouth Packing Co. v. Laitram Corp.* identified the territorial limit under the former infringement statute. Section 271(f) reaches the domestic supply Congress specified while preserving that limit for conduct outside its terms.
+
+### Obvious combinations of known mechanical components
+
+#### KSR International Co. v. Teleflex Inc., 550 U.S. 398 (2007)
+
+**Docket or dockets:** No. 04-1350.
+**Decided:** April 30, 2007.
+
+##### What evidence establishes that combining known elements was obvious under former §103(a)
+
+**Holding:** A combination is obvious when the prior art and ordinary skill at the time of invention gave a reason to make the claimed arrangement as a whole and a reasonable expectation that it would work. The reason may come from a reference, ordinary design practice, a problem known in the field or market demand. A finite set of feasible options can make one obvious to try if the evidence explains why a skilled person would pursue it with an expectation of success.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** Identifying each element in separate references or pointing to an opportunity to experiment does not by itself explain the combination. Evidence that the art discouraged the choice, that the result was unexpected or that objective indicia tied to the claim point away from obviousness may defeat the showing.
+
+**Treatment of earlier authority:** *Graham v. John Deere Co.* requires consideration of the prior art, differences from the claim, the level of ordinary skill and pertinent objective evidence in deciding the ultimate legal question. *In re Deuel*’s requirement of evidence connecting the art to the claimed result, without demanding an exact disclosure, applies to mechanical combinations.
+
+##### Whether the fixed-pivot electronic pedal claim was invalid on summary judgment
+
+**Holding:** KSR proved the obviousness of claim 4 by clear and convincing evidence under §282. Demand for electronic throttle controls explained adding a known sensor to Asano’s adjustable pedal. Prior art on wire wear explained mounting it at the stationary pivot, where both components would predictably perform their established functions. Teleflex’s expert identified no technical obstacle, and the objective evidence left no genuine dispute for trial.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion.
+
+**Operative remedy or transition:** The Federal Circuit must restore summary judgment invalidating claim 4. Teleflex cannot recover against KSR for infringement of that claim.

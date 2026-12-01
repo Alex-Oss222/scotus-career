@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Bankruptcy
 
@@ -1277,3 +1277,53 @@ That exception applies only when all three conditions hold: the plan was establi
 **Limits and questions not reached:** Categorical eligibility does not determine the amount reasonably necessary for the debtors’ and dependents’ support or remaining properly preserved account-specific objections. The accounts’ tax qualification, retirement-income function and substantial payment restrictions remain essential.
 
 **Operative remedy or transition:** The categorical exemption denial and turnover disposition are reversed and remanded. The debtors must adequately identify the accounts and exemption; under Rule 4003(c), the objector bears the burden of proving an improperly claimed exemption. Before creditor distribution the bankruptcy court must apply the support ceiling and preserved objections, identify any nonexempt amount and its lawful basis, and limit turnover accordingly.
+
+### Bad faith and conversion from Chapter 7 to Chapter 13
+
+#### Marrama v. Citizens Bank of Massachusetts, 549 U.S. 365 (2007)
+
+**Docket or dockets:** No. 05-996.
+**Decided:** February 21, 2007.
+
+##### When may a bankruptcy court deny a debtor’s first conversion from Chapter 7 to Chapter 13 for bad faith?
+
+**Holding:** Section 706(a) ordinarily permits a debtor whose case has not previously been converted under § 1112, § 1208 or § 1307 to convert and makes an agreement waiving that right unenforceable. Under §§ 706(d) and 1307(c), even a debtor meeting § 109(e)’s income and debt limits may be denied conversion if the court affords a fair opportunity to contest the charge and establishes misconduct serious enough to justify immediate dismissal or reconversion for cause.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+
+**Material application:** Marrama transferred a house to a trust without consideration, retained the beneficial interest, reported its value as zero and omitted the transfer. He sought conversion after the trustee announced recovery efforts. The judge heard his explanation and found bad faith.
+
+**Limits and questions not reached:** An allegation, ordinary scheduling mistake or predicted plan failure does not establish cause for immediate removal. Good faith in proposing a particular plan is a separate confirmation issue under § 1325(a)(3). The Court accepted the misconduct finding and did not resolve disputed numerical eligibility.
+
+**Operative remedy or transition:** Denial of conversion was affirmed. The estate remains under Chapter 7.
+
+##### What authority permits immediate denial instead of conversion followed by removal?
+
+**Holding:** Once statutory cause for immediate removal is established, § 105(a) permits the bankruptcy judge to give §§ 706(d) and 1307(c) effect at the point of conversion. No additional finding that the debtor would misuse property in the interval is required. Section 105(a) supplies no independent eligibility condition or authority to override a Code entitlement.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stevens, Kennedy, Souter and Breyer.
+
+**Limits and questions not reached:** Ordinarily, § 1307(c) calls for a request by a party in interest or the United States trustee, notice and a hearing, and a choice between dismissal and conversion based on the best interests of creditors and the estate.
+
+**Treatment of earlier authority:** Owens Corning and United States v. Noland require a legal basis for bankruptcy relief altering substantive rights. Taylor v. Freeland & Kronz enforces express statutory and rule provisions but reserved the fraud-remedy issue and did not decide conversion for established abuse.
+
+### Contractual fees for litigating federal bankruptcy issues
+
+#### Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co., 549 U.S. 443 (2007)
+
+**Docket or dockets:** No. 05-1429.
+**Decided:** March 20, 2007.
+
+For the reserved objection under § 506(b) and the bounds of the question granted, see [Federal Courts](../HOLDINGS.md#did-review-of-the-bankruptcy-issue-fee-bar-encompass-a-distinct-objection-to-all-unsecured-postpetition-contractual-fees).
+
+##### May an unsecured contractual fee claim be disallowed solely because the creditor’s lawyer litigated federal bankruptcy law?
+
+**Holding:** A creditor’s claim under a prepetition agreement for fees incurred after the petition cannot be disallowed under § 502(b) solely because the work concerned federal bankruptcy issues. Under § 502(a) a filed proof of claim is deemed allowed unless a party in interest objects. Upon objection the court determines the amount enforceable under the agreement and applicable nonbankruptcy law, subject to independent statutory grounds of disallowance.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** Section 502(b)(1) preserves contract and applicable-law defenses but does not disallow a claim merely because it is contingent or unmatured. Section 502(b)(4)’s reasonable-value limit concerns services by an insider or the debtor’s attorney. Travelers sought fees for its own counsel.
+
+**Operative remedy or transition:** The disallowance was vacated. The lower courts must determine coverage of work on the plan and disclosure statement, enforceability, the amount proved and any independent objection properly open on remand. The stipulation preserved a right to seek allowance subject to objection, without guaranteeing payment.
+
+**Treatment of earlier authority:** Butner and Security Mortgage preserve contractual fee rights enforceable under applicable law unless bankruptcy law displaces them. Raleigh preserves the substantive incidents of the underlying claim. The Ninth Circuit’s Fobian rule is rejected to the extent it made the legal subject of counsel’s work dispositive.

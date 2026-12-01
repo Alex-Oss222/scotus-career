@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -467,9 +467,13 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), Part I. All nine join abuse-of-discretion review and correction of legal error and unsupported grounds. The eight Associates join the additional factor-classification, degree, unmentioned-factor and commentary methodology; Stone-Zsela does not join those additional propositions.
 
+**Current-force modification:** For appeals governed by amended 18 U.S.C. §3742(e), the appellate court must independently review the departure determinations Congress designated. *Rita v. United States*, 551 U.S. 338 (2007), preserves *Koon*’s classification of departure factors and its distinction among issues of law, historical findings and discretionary judgments, subject to the review the amended statute requires.
+
 **Limits and questions not reached:** Commission treatment is determined from Guidelines, policy statements and official commentary. Forbidden factors cannot support departure; encouraged factors may when not already accounted for; discouraged factors or encouraged factors already accounted for require exceptional degree or a supported distinguishing feature. When a guideline and adjustments account for a factor, §5K2.0 requires degree substantially exceeding the ordinary. Unmentioned factors require attention to the relevant guideline's structure and theory and the Guidelines as a whole, with unguided departures highly infrequent. Rarity alone does not justify departure. Just punishment, deterrence, public protection, training, medical care and correctional treatment remain relevant without additional categorical bans beyond the Commission's scheme. Legal or calculation errors receive no deference.
 
 **Treatment of earlier authority:** Stinson gives interpretive commentary controlling effect only when it implements a choice the Guideline lawfully leaves open and violates neither the Constitution nor a federal statute; commentary cannot amend contrary text, expand the Guideline or displace a binding judicial construction that left no such choice open. Cooter & Gell and Pierce support task-sensitive deference with legal correction; Ornelas does not prescribe independent review of every sentencing application. Rivera informs the categories without imposing a mandatory sequence or displacing Williams.
+
+**Later-authority backlinks:** [Rita v. United States, No. 06-5754, June 21, 2007 — appellate review of departures under amended §3742(e)](../HOLDINGS.md#what-explanation-and-review-are-required-for-a-supported-request-to-depart-below-a-binding-range).
 
 ##### Did victim misconduct support the separate five-level departure?
 
@@ -1509,6 +1513,25 @@ For the other questions in Greene v. Georgia, No. 96-5369, decided December 16, 
 **Treatment of earlier authority:** Witt's qualification rule is preserved and its statutory deference confined to its source. Morgan, Thompson and Robinette retain their distinct rules; no earlier decision is overruled.
 
 **Operative remedy or transition:** Reversed and remanded, 8-1 as to formal disposition: all eight Associates vote to reverse; Stone-Zsela would vacate and remand. The five exclusions return for reconsideration under the corrected federal source and Georgia's lawful appellate standard, without an order for a new trial or sentencing.
+
+### Excusing a capital juror for a preference for life imprisonment
+
+#### Uttecht v. Brown, 551 U.S. 1 (2007) — capital-juror qualification
+
+**Docket or dockets:** No. 06-413.
+**Decided:** June 4, 2007.
+
+##### When a juror’s views on capital punishment support exclusion for cause
+
+**Holding:** The Sixth and Fourteenth Amendments permit exclusion when those views would prevent or substantially impair the juror’s performance under the instructions and oath. A preference for life is compatible with service if the juror can genuinely consider death. A judge may implicitly resolve a genuine conflict in the juror’s answers after hearing the entire examination.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Operative remedy or transition:** Erroneously excluding a qualified juror for views about death invalidates the death sentence. A court cannot cure the exclusion by estimating the decision another jury would have made. The conviction stands.
+
+**Treatment of earlier authority:** *Wainwright v. Witt* supplies the substantial-impairment standard and permits an implicit finding supported by the examination. *Darden v. Wainwright* involved a commitment incompatible with the capital instruction. *Gray v. Mississippi* requires penalty relief for wrongful exclusion of a qualified juror on this ground.
+
+For the review of Washington’s impairment finding and the conditional writ in *Uttecht*, No. 06-413, June 4, 2007, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#federal-habeas-review-of-a-capital-jurors-qualification).
 
 ### Conditional community release and revocation
 
@@ -3170,6 +3193,27 @@ For the underlying action and the scope of relief, see [Habeas and Collateral Re
 
 **Treatment of earlier authority:** *Nelson v. Campbell* requires an independent equitable decision on interim protection even when a procedure challenge may proceed.
 
+### Present competence for execution
+
+#### Panetti v. Quarterman, 551 U.S. 930 (2007) — competence for execution
+
+**Docket or dockets:** No. 06-6407.
+**Decided:** June 28, 2007.
+
+For the [first ripe federal application](../HOLDINGS.md#whether-a-first-ripe-execution-competence-claim-requires-authorization-after-an-earlier-federal-petition) and [review of the state competence determination](../HOLDINGS.md#what-opportunity-to-challenge-adverse-competence-evidence-is-required-and-when-the-federal-court-may-decide-competence-independently), see Federal Courts: Habeas and Collateral Review.
+
+##### What a prisoner must understand before the State may carry out a death sentence
+
+**Holding:** The Eighth Amendment bars execution while mental disorder prevents the prisoner from rationally understanding that the State intends to put him to death as punishment for his crime. A prisoner may be able to repeat the State’s explanation yet be unable, because of a fixed delusion, to grasp the connection between the crime and the punishment.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Diagnosis, denial of guilt, unconventional religious belief or disagreement with the punishment cannot alone decide competence. The findings that Panetti knew the official reason for execution and believed he was being persecuted for preaching did not resolve his rational understanding.
+
+**Operative remedy or transition:** The Court reversed and remanded for a prompt determination on the existing hearing record, retaining compatible subsidiary findings and taking current evidence as necessary. This timely, supported claim warrants a stay through that determination and sufficient time to seek review. Filing alone does not entitle a prisoner to a stay. Incompetence bars execution while it persists. Texas may seek redetermination on materially changed evidence. If the court finds Panetti competent, it may lift the stay after an effective opportunity for review. The convictions and sentence stand.
+
+**Treatment of earlier authority:** *Ford v. Wainwright* requires inquiry into the prisoner’s actual understanding. *Hill v. McDonough* supplies the equitable timing considerations for the stay.
+
 ### Relevant capital mitigation and intellectual functioning
 
 #### Tennard v. Dretke, 542 U.S. 274
@@ -3309,11 +3353,15 @@ For Beard v. Banks, 542 U.S. 406, 2004-06-24, No. 02-1603, see Federal Courts: H
 
 **Proposition-level authority:** Souter's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Ginsburg and Breyer; seven direct votes.
 
+**Current-force modification:** On the return in *Smith v. Texas*, the Court completed the effect inquiry required by this mandate. The original objections preserved the claim, and Texas failed to show beyond reasonable doubt that the restriction made no contribution to death. The later judgment sets aside the death sentence and requires timely lawful resentencing or a lawful noncapital sentence. The conviction stands.
+
 **Material application:** The factual special-issue answers cannot establish what an unconflicted mitigation determination would have produced.
 
 **Operative remedy or transition:** The reversed state judgment is remanded for genuinely remaining procedural matters and the complete-record effect inquiry. Any required correction must have a reasonable deadline and a specified lawful noncapital consequence if correction does not occur; the guilt judgment remains intact.
 
 **Treatment of earlier authority:** Penry v. Johnson supplies the preserved-error effect rule. This review is directly from the state judgment, rather than federal habeas review.
+
+**Later-authority backlinks:** [Smith v. Texas, No. 05-11304, April 25, 2007](../HOLDINGS.md#whether-the-complete-penalty-record-established-that-the-original-restriction-made-no-contribution-to-death), resolution of harmlessness and the sentence-correction mandate.
 
 ### Proportionality of a punitive reporting forfeiture
 
@@ -3411,6 +3459,45 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Treatment of earlier authority:** Blakely and Gatewood distinguish sentence relief from independent authority for aggravated proceedings. Griffith and Olano retain their respective direct-review and four-part forfeiture functions.
 
+
+### Appellate review of a sentence within a stated Guidelines range
+
+#### Rita v. United States, 551 U.S. 338 (2007)
+
+**Docket or dockets:** No. 06-5754.
+**Decided:** June 21, 2007.
+
+##### Whether an appellate court may presume reasonable a sentence within the range stated in the presentence report
+
+**Holding:** A reviewing court must establish the legally authorized binding Guidelines range, identify the ground for appeal under 18 U.S.C. §3742(a) and apply its governing standard. It may not presume the sentence reasonable because it falls within the range reported. A fact needed to increase a binding floor or ceiling requires applicable federal charging protection and a necessary jury finding beyond a reasonable doubt, a valid element admission, or a judicial finding beyond a reasonable doubt after a valid jury waiver.
+
+**Proposition-level authority:** Unanimous opinion of Justice Stevens.
+
+**Material application:** Under §2J1.3(c)(1), perjury concerning a criminal offense calls for the accessory calculation under §2X3.1 if that calculation is greater. The Fourth Circuit must compare the calculations and determine from the charges, verdict, presentence report and any valid admissions or waiver whether each fact necessary for the increase was established. Rita’s perjury and obstruction verdict did not necessarily decide the importer’s firearms conduct.
+
+**Treatment of earlier authority:** *Angle* and *Booker* govern constitutionally supported binding ranges. Under *Cunningham*, a judge may consider other facts when choosing a term already authorized. *Booker* preserved the statutory scheme of departures and appellate review.
+
+##### How waiver, forfeiture and prejudicial error affect relief for a disputed binding-range increase
+
+**Holding:** A defendant who intentionally relinquishes a known sentencing challenge waives it. Failure to raise an available challenge may instead forfeit it. The reviewing court must identify the precise challenge, test a preserved error for harmlessness, and apply plain-error review to a forfeited objection. Counsel’s qualified acceptance of a revised calculation bears on preservation and prejudice but does not itself admit an element for the defendant or waive jury adjudication.
+
+**Proposition-level authority:** Unanimous opinion of Justice Stevens.
+
+**Operative remedy or transition:** An unauthorized increase that warrants relief requires resentencing without it.
+
+**Treatment of earlier authority:** Under *Olano*, a forfeited error must be plain and affect substantial rights. The court then has discretion to correct it only if it seriously affects the fairness, integrity or public reputation of proceedings. Under *Cotton*, uncontroverted proof can matter to that final inquiry without supplying a missing jury finding.
+
+##### What explanation and review are required for a supported request to depart below a binding range
+
+**Holding:** The sentencing judge must consider §3553(a)’s applicable purposes and state reasons in open court under §3553(c) sufficient to show how the judge treated each material, supported departure ground. Under §3553(b)(1) circumstances inadequately considered by the Commission in kind or degree may justify departure, alone or in a legally relevant combination. A brief explanation can suffice if the whole hearing discloses whether the judge believed departure unavailable or exercised discretion to decline it. The latter choice gives no general right to appeal.
+
+**Proposition-level authority:** Unanimous opinion of Justice Stevens.
+
+**Material application:** The judge heard evidence of Rita’s health, danger in prison and military service. None guaranteed a reduction. The eight-month span from 33 to 41 months did not trigger §3553(c)(1)’s special explanation for selecting a point in a range exceeding 24 months. The reasons given did not by themselves disclose why the judge declined to depart.
+
+**Operative remedy or transition:** The convictions stand. The Fourth Circuit’s affirmance of the 33-month term was vacated. It may affirm after reviewing the full sentencing record under the applicable statutory standards. If the record leaves the decision unreviewable and the error warrants relief under §3742(f), it must remand for resentencing with reasons given in open court.
+
+**Treatment of earlier authority:** *Koon v. United States* directs courts to the Guidelines, policy statements and commentary to distinguish forbidden or discouraged factors, factors already accounted for and circumstances sufficiently unusual to allow departure. The appellate standard is subject to amended §3742(e), which requires independent review of the departure determinations Congress designated.
 
 ### Offense-date age and categorical capital ineligibility
 
@@ -3606,3 +3693,185 @@ Rompilla, No. 04-5462, decided June 20, 2005, states the distinct §2254(d)(1) g
 **Proposition-level authority:** Thomas’s Part III, joined by Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts. Kennedy and Scalia joined the governing rule but would have affirmed the full amount.
 
 **Operative remedy or transition:** Affirm statutory coverage and vacate the amount judgment. Reenter the full amount if Betancourt fails to prove gross disproportionality. If he succeeds, order the constitutionally permissible sum and return or release the excess. The conviction and prison sentence stand.
+
+### A capital jury’s use of evidence of future adjustment to prison
+
+#### Ayers v. Belmontes, 549 U.S. 7 (2006) — the jury’s use of mitigation
+
+**Docket or dockets:** No. 05-493.
+**Decided:** November 13, 2006.
+
+See also [capital mitigation and the governing collateral-review standards (Federal Courts: Habeas and Collateral Review)](../HOLDINGS.md#capital-mitigation-and-the-governing-collateral-review-standards).
+
+##### Whether factor (k) left the jury legally free to choose life on the evidence of future adjustment to prison
+
+**Holding:** A capital jury must be able to give relevant mitigation effect even if the evidence does not extenuate the offense. The Eighth Amendment is violated when the whole penalty proceeding creates a reasonable likelihood that jurors understood themselves legally unable to choose life on that basis. The sentencer determines the evidence’s weight, and no particular instruction is required if the charge gives it an intelligible route to do so.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, joined by Stone-Zsela, Stevens, Souter and Ginsburg.
+
+**Material application:** Belmontes’s conduct in an earlier confinement supported a constructive future in prison. Admission of that testimony, counsel’s argument and the judge’s initial description of the statutory list as illustrative did not overcome the offense-focused catchall, refusal of an instruction allowing other grounds for life, and confirmation of the list when jurors sought guidance. The separate ruling excluding speculation about psychiatric treatment supplied no permission to use the evidence they had heard.
+
+**Treatment of earlier authority:**
+
+- *Lockett v. Ohio* supplies the right to present relevant aspects of character or record for a sentence less than death. The Court applies that right to an offered reason for life independent of the crime.
+- *Eddings v. Oklahoma* leaves evidentiary weight with the sentencer while forbidding legal exclusion of relevant mitigation. That distinction governs the instructions here.
+- *Skipper v. South Carolina* establishes the mitigating relevance of probable adjustment to prison. Its rule governs exclusion of the use of admitted evidence as well as exclusion at the courtroom door.
+- *Boyde v. California* supplies the reasonable-likelihood test for how the jury understood an ambiguous instruction in context. Its treatment of factor (k) permits a different result on this record.
+
+### Federal drug analogues and discretionary supervision conditions
+
+#### Toledo-Flores v. United States, 549 U.S. 69 (2006) — the illegal-entry enhancement and its effect
+
+**Docket or dockets:** No. 05-7664.
+**Decided:** December 5, 2006.
+**Companion or consolidated matters:** Lopez v. Gonzales, No. 05-547, was joined for argument only and received a separate judgment.
+
+See also [continuing supervision restraints in a sentencing appeal (Federal Courts: Justiciability)](../HOLDINGS.md#continuing-supervision-restraints-in-a-sentencing-appeal).
+
+##### Whether the eight-level illegal-entry enhancement extended to Texas felony possession punishable federally as a misdemeanor
+
+**Holding:** The eight-level increase in U.S.S.G. §2L1.2(b)(1)(C) follows the INA’s aggravated-felony definition. For a drug-trafficking crime incorporated through 18 U.S.C. §924(c)(2), the state conviction must necessarily establish a federal drug felony. Texas felony possession of less than a gram of cocaine established only a federal misdemeanor, leaving the separate conceded four-level increase available.
+
+**Proposition-level authority:** Souter’s opinion, joined on this proposition by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Treatment of earlier authority:**
+
+- *Leocal v. Ashcroft* supplies comparison of the established offense with the incorporated federal category. The Court applies its method to the Guideline's drug-felony cross-reference.
+
+##### Whether identical mandatory durations established that the erroneous increase was harmless as to supervision conditions
+
+**Holding:** The party defending a sentencing judgment based on an erroneous calculation must show from the record that the judge would have imposed the same punishment using the lawful calculation. A fixed prison term or supervision period establishes harmlessness for that duration but does not establish that the judge would have chosen the same discretionary conditions.
+
+**Proposition-level authority:** Part III of Souter’s opinion. Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer agreed on the actual-effect rule and both fixed periods. All except Breyer joined the merits vacatur.
+
+**Material application:** The four-level increase produced a binding range of 24 to 30 months capped at 24 months by §1325(a), and a separate Guideline fixed one year of supervision. The record contained no finding that the judge would have selected the same alcohol and association restrictions on the lawful calculation.
+
+**Operative remedy or transition:** By five votes the Court vacated the appellate affirmance and ordered expedited return to the Fifth Circuit while the existing restraints remained effective. Four favored appellate harmless-error review before any district resentencing, and Stone-Zsela favored immediate district resentencing. Neither instruction commanded five votes. The conviction and existing conditions remained in place.
+
+**Treatment of earlier authority:**
+
+- *United States v. Booker* preserves the binding force of Guidelines applied to lawfully established predicates. The four-level range, subject to the statutory maximum, therefore fixes the prison term.
+- *Williams v. United States* requires the party defending a sentencing error to show what sentence the judge would actually have chosen. The Court applies that inquiry to discretionary restrictions in a sentence calculated on the wrong premise.
+- *Salinas v. United States* requires attention to the actual sentencing consequence of a preserved Guideline error. The two fixed periods and the separately chosen conditions must be examined on their own terms.
+
+### Upper-term eligibility and omitted aggravating facts in California
+
+#### Cunningham v. California, 549 U.S. 270 (2007)
+
+**Docket or dockets:** No. 05-6551.
+**Decided:** January 22, 2007.
+
+##### Whether the verdict alone authorized California’s former upper term
+
+**Holding:** A present-offense fact legally necessary to raise the sentencing ceiling must be validly admitted as an element or found beyond a reasonable doubt by a jury, or by a judge acting as the lawful factfinder after a valid jury waiver. Judicial weighing of facts may select a sentence within the range already open. Under former California Penal Code §1170(b), the middle term was the ceiling until an aggravating fact lawfully opened the upper term.
+
+**Proposition-level authority:** Parts I and II of Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Souter, Ginsburg and Roberts.
+
+**Material application:** The six-, twelve- and sixteen-year schedule for continuous sexual abuse of a child under fourteen allowed at most twelve years on this verdict. Under the former rules, the judge’s choice among listed or other legitimate aggravators did not eliminate the requirement of at least one such fact. Six judicial findings by a preponderance could not authorize sixteen years.
+
+**Treatment of earlier authority:**
+
+- Apprendi v. New Jersey supplies the jury and reasonable-doubt protections for a fact that raises the punishment the verdict authorizes.
+- United States v. Angle applies the protections to binding limits within a larger outer range. California's mandatory middle term has that effect.
+- Blakely v. Washington measures the ceiling by the sentence available without another finding, which was twelve years here.
+- United States v. Booker retains binding federal ranges supported by lawful eligibility findings and allows judicial selection within them. The distinction applies to California's scheme.
+- United States v. Gatewood forecloses a categorical exemption for an indispensable disputed recidivist fact. California relied here on other circumstances.
+- People v. Black treated selection of the California upper term as discretionary on the verdict alone. Its construction cannot sustain that sentence under the federal jury guarantee.
+
+##### Whether the omitted aggravator was harmless and what punishment could follow on remand
+
+**Holding:** On direct review of a preserved omission of a sentencing element, the State must have legal authority to seek and submit the aggravator and must prove beyond a reasonable doubt that its omission did not contribute to the actual jury verdict. A necessarily equivalent finding suffices. Even assuming authority to submit a lawful aggravator, this verdict supplied no equivalent finding or other reliable ground to conclude that these jurors resolved a distinct aggravating fact.
+
+**Proposition-level authority:** Thomas’s Part II for Stone-Zsela, Stevens, Scalia, Souter, Thomas, Ginsburg and Roberts. Thomas, Stevens, Souter and Roberts adopted the broader whole-record account in Part III. Only Scalia and Ginsburg would require an equivalent jury finding in every case. Neither position commanded a majority. The seven agreed that the State’s proof failed on this verdict.
+
+**Material application:** Former Rule 4.420(d) barred reuse of an offense element. The age finding did not necessarily establish particular vulnerability beyond the offense, and the jury did not find dangerous violent conduct or another distinct aggravator. The judge’s later lower-burden findings or a prediction of the jury’s likely decision could not cure the omission.
+
+**Operative remedy or transition:** The sixteen-year sentence was set aside, and the conviction stands. California must resentence within the existing lawful range, capped at twelve years, unless independent state law authorizes a new aggravated proceeding consistent with charging, notice and double-jeopardy requirements. The aggravating fact must then be validly admitted, found by a jury beyond a reasonable doubt, or found to that same standard by the lawful factfinder after a valid jury waiver. The sentencing court selects the lawful term.
+
+**Treatment of earlier authority:**
+
+- Washington v. Recuenco governs the order of inquiry and the State's burden on an omitted punishment element. Its qualified inquiry into noncontribution to the actual verdict retains its force.
+
+### Attempted dwelling burglary under the Armed Career Criminal Act
+
+#### James v. United States, 550 U.S. 192 (2007)
+
+**Docket or dockets:** No. 05-9264.
+**Decided:** April 18, 2007.
+
+##### Whether Florida attempted burglary of a dwelling qualifies under the residual provision
+
+**Holding:** Florida’s offense of attempting to burglarize a dwelling presents a serious potential risk of physical injury under 18 U.S.C. §924(e)(2)(B)(ii). Florida requires an overt act directed toward unlawful entry or remaining with intent to commit an offense in the dwelling, and limits covered curtilage to enclosed surroundings. Interruption at that stage characteristically risks a confrontation like the one that makes completed burglary dangerous. The residual provision reaches the offense although entry may be incomplete and attempted force against a person is no element.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined by Kennedy, Souter, Breyer and Roberts.
+
+**Limits and questions not reached:** The Court classified this defined offense under the residual provision in force for James’s prosecution. It did not decide a facial vagueness challenge, the separate drug predicate or the challenges to §922(g) under the Commerce Clause.
+
+**Treatment of earlier authority:** *Taylor v. United States* supplies the categorical comparison with generic burglary. *Jones v. State* requires a directed overt act beyond preparation, and *State v. Hamilton* supplies the enclosed-curtilage limit. Together the elements and the listed analogue resolve the classification without resort to lenity.
+
+##### Whether a sentencing judge may classify the charged and admitted conviction
+
+**Holding:** When the charging instrument identifies a prior conviction and the defendant admits it, the sentencing judge may classify the offense from its legal elements. A genuinely disputed fact indispensable to a higher sentencing range must be charged and proved by verdict or valid admission. The judge cannot reconstruct the earlier conduct from police reports to establish it.
+
+**Proposition-level authority:** The same five Justices joined Chief Justice Stone-Zsela on this question.
+
+**Material application:** James admitted the Florida dwelling offense. Its classification required no finding about his location or the people he encountered.
+
+**Operative remedy or transition:** The Court affirmed the Eleventh Circuit’s vacatur of the 71-month sentence and its direction to resentence under §924(e)(1), which requires at least fifteen years for a §922(g) offender with three violent-felony or serious-drug convictions committed on different occasions.
+
+**Treatment of earlier authority:** *Shepard v. United States* restricts the material a sentencing court may use to establish what a prior plea admitted. *United States v. Gatewood* governs the charging and proof of a disputed fact essential to an enhanced range.
+
+### Effect of the restricted mitigation verdict on Smith’s death sentence
+
+#### Smith v. Texas, 550 U.S. 297 (2007)
+
+**Docket or dockets:** No. 05-11304.
+**Decided:** April 25, 2007.
+
+For jurisdiction over the state collateral judgment and preservation of the original objection in No. 05-11304, decided April 25, 2007, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#review-of-a-state-collateral-judgment-implementing-a-federal-mandate).
+
+##### Whether the complete penalty record established that the original restriction made no contribution to death
+
+**Holding:** Texas failed to prove harmlessness beyond reasonable doubt. The jury could hear and counsel could argue Smith’s intellectual limitations, special education and family evidence, but the verdict required a juror who believed the two factual findings to be true to certify a false factual answer to choose life. Evidence of the murder and of a separate attack two days later could support deliberateness and danger without answering the independent question of diminished blame. The full record established the need for correction without a further determination of harm by the state court.
+
+**Proposition-level authority:** Part III of Chief Justice Stone-Zsela’s opinion, joined by Stevens, Souter, Ginsburg and Breyer. The judgment reversing the Texas court was unanimous. The other four Justices would have remanded for Texas to assess harmlessness.
+
+**Operative remedy or transition:** The death sentence was set aside and execution under it barred. The Texas court must set a definite, reasonable deadline for the State to undertake a constitutionally adequate new punishment proceeding or impose the lawful noncapital sentence, and specify the noncapital sentence that applies if Texas fails to proceed in time. The conviction stands.
+
+### Independent mitigating force of neurological impairment and early neglect
+
+#### Abdul-Kabir v. Quarterman, 550 U.S. 233 (2007)
+
+**Docket or dockets:** No. 05-11284.
+**Decided:** April 25, 2007.
+
+For the federal collateral-review and conditional-writ rulings in No. 05-11284, decided April 25, 2007, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#collateral-relief-for-exclusion-of-coles-independent-mitigation).
+
+##### Whether a jury finding deliberateness and future danger must still be able to spare a defendant on other supported grounds
+
+**Holding:** A capital jury must have a lawful way to choose life on evidence that reduces blame independently of its answers to factual sentencing questions. Evidence of neglect, abandonment or impaired impulse control can support that choice even when the same evidence also suggests future danger. Its mitigating force need not depend on a diagnosis, permanence, exceptional severity or proof that the danger will abate. The jury decides its weight.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** A juror could reject the prediction that the defendant’s violent impulses would diminish with age and still find him less culpable because of impairment or childhood abandonment. The prosecutor limited the jury’s task to answering the two factual questions. The judge refused a further instruction, and two truthful affirmative answers required death. In context, there was a reasonable likelihood the jurors understood that they could not give the evidence its independent mitigating effect.
+
+**Treatment of earlier authority:** *Lockett* and *Eddings* reserve the weight of supported mitigation to the sentencer. *Jurek* permits structured questions, but *Penry v. Lynaugh* requires a lawful means of giving the evidence effect. *Graham v. Collins* already recognized the force of a disturbed upbringing, and *Johnson v. Texas* distinguishes culpability from prediction. *Delo v. Lashley* requires evidentiary support. *Boyde* requires the charge to be read in its trial setting.
+
+### Lay mitigation and truthful answers to capital sentencing questions
+
+#### Brewer v. Quarterman, 550 U.S. 286 (2007)
+
+**Docket or dockets:** No. 05-11287.
+**Decided:** April 25, 2007.
+
+For the federal collateral-review and conditional-writ rulings in No. 05-11287, decided April 25, 2007, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#restoration-of-brewers-conditional-punishment-writ).
+
+##### Whether the jury can be confined to factual answers when lay testimony supports a less culpable judgment
+
+**Holding:** When testimony about abuse, mental distress or susceptibility to another’s influence supports reduced blame, the jury must be able to choose life on that ground while truthfully finding deliberateness and future danger. Lay testimony can supply the evidentiary basis. Its source, duration and severity may affect weight, but a permanent condition, clinical severity and expert confirmation are unnecessary.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The family violence, depression and psychiatric hospitalization, drug use and influence of Brewer’s codefendant supported a judgment of lesser blame. The prosecutor used the abuse as evidence of danger and told the jurors their task ended with the factual findings. The judge refused the proposed mitigation instructions. Read in that setting, the charge created a reasonable likelihood that jurors understood two affirmative answers to require death even if they credited a separate reason for life.
+
+**Treatment of earlier authority:** *Lockett* and *Eddings* allow jurors to discount a supported reason for life. *Delo* requires evidence supporting that reason. *Penry v. Lynaugh*, *Graham v. Collins* and *Johnson v. Texas* require that jurors be able to act on what they credit independently of their prediction of future conduct. *Boyde* governs the meaning of the charge in context.

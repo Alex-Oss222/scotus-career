@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Federal Courts: Justiciability
 
@@ -496,6 +496,22 @@ For municipal attribution, the two Establishment Clause grounds, and relief, see
 **Limits and questions not reached:** The holding accepts the individualized filed account together with the trial findings and established municipal practice, without creating a general rule that an advocate's assertion proves posttrial standing. No unnamed behavioral finding is assigned to Feldman. Because his claim supports shared prospective relief, the Court does not decide the other merits plaintiffs' separate standing or personal remedies, and does not revive Orza's dismissed claim.
 
 **Treatment of earlier authority:** *Lujan* supplies personal injury, causation, redressability, and stage-appropriate proof. *Valley Forge* retains its bar on abstract constitutional objections. *Ingebretsen* creates no automatic standing to challenge a municipal seal.
+
+### Effect of an agency-fee amendment on retrospective claims
+
+#### Davenport v. Washington Education Association and Washington v. Washington Education Association, 551 U.S. 177 (2007) — surviving claims for past expenditures
+
+**Docket or dockets:** Nos. 05-1589 and 05-1657.
+**Decided:** June 14, 2007.
+**Companion or consolidated matters:** Davenport (No. 05-1589) concerned nonmember teachers’ private claims. Washington (No. 05-1657) concerned the State’s enforcement action.
+
+For the constitutionality of requiring affirmative authorization and the scope of the amended Washington statute, see [First Amendment](../HOLDINGS.md#whether-a-state-may-require-a-nonmembers-affirmative-authorization-for-electoral-use-of-compulsory-agency-fees).
+
+##### Whether the Washington agency-fee amendment mooted the two pending cases
+
+**Holding:** The May 11 amendment did not moot either case. The teachers still sought relief for past spending of their agency fees and the State had a concrete interest in the civil penalty for prior conduct. Those disputes persisted although the state-law consequences of the amendment remained for the Washington courts.
+
+**Proposition-level authority:** Justice Kennedy’s Part I and both remands, unanimous.
 
 ### Standing and representation injury
 
@@ -1181,6 +1197,23 @@ For the recruiting-access condition and congressional funding power, see [Consti
 
 **Limits and questions not reached:** The meaning of Article XXVIII and any constitutional challenge in future live litigation remain open. No mandatory certification requirement is adopted.
 
+### Death during review of a term of imprisonment
+
+#### Claiborne v. United States, 551 U.S. 87 (2007)
+
+**Docket or dockets:** No. 06-5618.
+**Decided:** June 4, 2007.
+
+##### Whether the defendant’s death moots review of an appellate judgment ordering resentencing
+
+**Holding:** When the dispute concerns only the length of imprisonment, the defendant’s death during review makes a shorter term and a new sentencing proceeding equally impossible. Article III then bars adjudication of the sentence. Under 28 U.S.C. §2106 it is appropriate to vacate the appellate judgment directing the resentencing that can no longer take place.
+
+**Proposition-level authority:** Per curiam opinion of the Court. All nine participated. No dissent was noted.
+
+**Limits and questions not reached:** Vacatur reached the appellate sentencing judgment alone. The Court passed on neither the conviction nor the justification required for the below-range sentence.
+
+**Treatment of earlier authority:** *United States v. Munsingwear, Inc.* permits vacatur when happenstance prevents review of the outstanding judgment.
+
 ### Standing to challenge a biological consultation constraint
 
 #### Bennett v. Spear
@@ -1220,7 +1253,7 @@ For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Environmental Law,
 
 **Limits and questions not reached:** Whether EPCRA authorizes suit over reporting violations cured before filing remains undecided. Norton and Avrech retain their distinct settings involving already-controlled merits.
 
-**Later-authority backlinks:** Ruhrgas AG v. Marathon Oil Co., No. 98-470, May 17, 1999: resolves the bounded nonmerits sequencing question by permitting straightforward personal-jurisdiction dismissal before a difficult subject-matter inquiry, subject to the stated state-law and statutory limits; the contested-merits prohibition remains unchanged.
+**Later-authority backlinks:** Ruhrgas AG v. Marathon Oil Co., No. 98-470, May 17, 1999: resolves the bounded nonmerits sequencing question by permitting straightforward personal-jurisdiction dismissal before a difficult subject-matter inquiry, subject to the stated state-law and statutory limits; the contested-merits prohibition remains unchanged. *Sinochem International Co. v. Malaysia International Shipping Corp.*, 549 U.S. 422, March 5, 2007 (a supported inconvenient-forum dismissal may precede a difficult jurisdictional inquiry when it decides no disputed merits).
 
 ##### Requested relief cannot redress this completed informational deprivation
 
@@ -2396,6 +2429,23 @@ See also [review of the messages and their financing](../HOLDINGS.md#whether-sta
 
 **Treatment of earlier authority:** Nader v. Connor requires evidence of recurrence for the claimant itself. First National Bank of Boston v. Bellotti permits review of a short restriction likely to reach the same speaker again.
 
+### Recurring broadcasts during short election windows
+
+#### Federal Election Commission v. Wisconsin Right to Life, Inc., and McCain v. Wisconsin Right to Life, Inc., 551 U.S. 449 (2007) — recurring exposure
+
+**Docket or dockets:** Nos. 06-969 and 06-970.
+**Decided:** June 25, 2007.
+
+For application of the financing restriction to the three broadcasts, see [Election Law](../HOLDINGS.md#whether-wisconsin-right-to-life-could-use-treasury-funds-for-wedding-loan-and-waiting).
+
+##### Whether expiration of the election windows barred the direct appeals over the three broadcasts
+
+**Holding:** A challenge remains live after a restriction expires when its duration ordinarily prevents full review and the same speaker reasonably expects to face it again. The 30-day primary and 60-day general-election windows were too short for full review. Wisconsin Right to Life’s airtime purchases, recurring legislative activity and continuing plans for comparable broadcasts established recurrence without a commitment to rerun the same script or address the same nomination.
+
+**Proposition-level authority:** Ginsburg’s Part I, unanimous in both appeals.
+
+**Treatment of earlier authority:** *Wisconsin Right to Life v. FEC*, 546 U.S. 410, established this speaker’s concrete plans. Nothing on remand showed abandonment. BCRA §403 permitted both the Commission and the intervenors to appeal the three-judge court’s as-applied judgment directly.
+
 ### Mootness and equitable vacatur after voluntary abandonment
 
 #### City News & Novelty, Inc. v. City of Waukesha, 531 U.S. 278
@@ -2601,6 +2651,46 @@ For the two expenditures, see [First Amendment](../HOLDINGS.md#whether-an-americ
 **Proposition-level authority:** Thomas’s opinion, all eight participating Justices. Roberts took no part.
 
 **Treatment of earlier authority:** *Flast* requires a connection to congressional spending and to its specific constitutional limitation. *Bowen v. Kendrick* extends review to the administration of that appropriation. *Meek* recognizes the members’ taxpayer status as a basis for representation. *Freedom From Religion Foundation v. McCallum* directs attention to the actual public disbursement.
+
+### Taxpayer standing to challenge executive conference spending
+
+#### Hein v. Freedom From Religion Foundation, Inc., 551 U.S. 587 (2007)
+
+**Docket or dockets:** No. 06-157.
+**Decided:** June 25, 2007.
+
+##### Whether a general appropriation supports a taxpayer challenge to identified executive expenditures on religious activity
+
+**Holding:** A federal taxpayer may challenge a specific expenditure of appropriated tax revenue allegedly supporting religious activity in violation of the Establishment Clause, even when executive officials chose the activity under a general appropriation and paid no outside grantee. The taxpayer must identify the outlay, its connection to the alleged religious support, an official responsible for it and relief that can prevent or end it. Prospective relief requires a continuing or threatened expenditure within reach of the order.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter and Ginsburg.
+
+**Material application:** The complaint identified expenditures for particular conferences and officials who could stop them. These allegations sufficed at dismissal. The taxpayers must substantiate the spending, responsibility and continuing availability of relief as the litigation proceeds.
+
+**Limits and questions not reached:** Ordinary salary expenses associated with an official’s recommendations do not establish the nexus shown by these alleged conference outlays. Whether the conferences in fact gave religion impermissible support remained for decision below.
+
+**Operative remedy or transition:** Affirm reinstatement of the suit and remand for proof of jurisdiction, the merits and any available relief.
+
+**Treatment of earlier authority:** *Flast* reaches the compulsory support alleged through these specific executive expenditures, and *Bowen* permits inquiry into executive administration. *Frothingham* continues to exclude general fiscal objections. *Valley Forge* involved a property disposition outside the spending nexus. *McCallum* concerned actual reimbursements and reserved executive recommendations. *Cuno* requires jurisdiction for each claim and remedy, and *Robinson v. City of Edmond* distinguishes concrete injury from disagreement with an official message.
+
+### Mootness after a one-time education grant has been spent
+
+#### University of Notre Dame v. Laskowski (judgment below, 443 F.3d 930, modified, 456 F.3d 702) — mootness
+
+**Docket or dockets:** No. 06-582.
+**Decided:** June 27, 2007.
+
+For compulsory collection and restoration of property in the grant recipient’s hands, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-taxpayers-can-compel-the-secretary-of-education-to-collect-an-expired-grant).
+
+##### Whether taxpayers can still halt a fully disbursed and expired grant after the funded activities end
+
+**Holding:** Once a one-time appropriation expires, all disbursements have occurred and the funded activity has ended, the claim to prevent further payments is moot. A declaration about past legality affords no relief, and the taxpayers’ general interest in replenishing the Treasury supplies no redressable injury.
+
+**Proposition-level authority:** Stevens’s Part I, unanimous.
+
+**Operative remedy or transition:** Dismiss the prospective claim against the Secretary. Whether relief directed to specific property still held by Notre Dame could redress the challenged support requires a separate inquiry.
+
+**Treatment of earlier authority:** *Flast* supplies the spending nexus for this congressional earmark without conferring ownership on the taxpayers. *Hein* permits prospective relief against identifiable outlays only where a responsible official can still prevent the challenged spending.
 
 ### Taxpayer standing to challenge distinct state and municipal tax incentives
 
@@ -3065,6 +3155,25 @@ The speech and criminal-participation boundaries are under First Amendment, and 
 **Operative remedy or transition:** The facial merits adjudication is vacated. The lower court must determine current injury and relief separately for each plaintiff and claim, using ordinary jurisdictional proceedings as needed. A live preserved facial claim may proceed under governing law; otherwise it must be dismissed as moot, with equitable treatment of remaining judgments determined separately.
 
 **Treatment of earlier authority:** Altman requires a current personal stake rather than presumed continued enrollment or universal mootness. Ingebretsen supplies supported imminent school-event exposure; Tanford requires a concrete continuing expectation of exposure rather than abstract objection.
+
+### Continuing exposure to school assignment rules that use a child’s race
+
+#### Parents Involved in Community Schools v. Seattle School District No. 1 and Meredith v. Jefferson County Board of Education, 551 U.S. 701 (2007) — equal opportunity to compete
+
+**Docket or dockets:** Nos. 05-908 and 05-915.
+**Decided:** June 28, 2007.
+
+For the justification required of each school district, see [Civil Rights](../HOLDINGS.md#how-a-public-school-district-must-justify-using-a-childs-race-to-decide-access-to-a-school).
+
+##### Whether Seattle’s suspension and a later Jefferson County transfer ended challenges to unequal competition
+
+**Holding:** A child who faces a race-based obstacle in competing for a place may challenge the unequal opportunity without proving that the child would otherwise receive it. Seattle’s suspension did not end the dispute where the district defended resuming the rule and families realistically faced renewed competition under it. A later transfer for Meredith’s son did not remove his exposure to the same plan in subsequent grades.
+
+**Proposition-level authority:** Breyer’s Part I, unanimous in both dockets.
+
+**Limits and questions not reached:** This injury permits review of the assignment process. A particular placement requires separate proof.
+
+**Treatment of earlier authority:** *Adarand* recognizes injury from unequal competition. Under *Laidlaw* voluntary abandonment moots the challenge only when it is clear the practice cannot reasonably recur. *Gratz* distinguishes exposure to the same decision process from a general interest in a different one.
 
 ### Repeated exposure to a petition-witness restriction
 
@@ -3740,3 +3849,188 @@ For this decision’s other questions, see [Whether the complete public-topic in
 **Treatment of earlier authority:** Kowalski requires both a qualifying relationship and an independent hindrance. Its hypothetical-client facts are distinguished; the actual relationship here does not cure the absent obstacle.
 
 For Eulitt's June 20, 2005 integrated-tuition equality holding, on review of 386 F.3d 344, see [First Amendment](../HOLDINGS.md#equal-access-and-publicly-purchased-integrated-religious-tuition).
+
+### Associational standing to challenge a barrier to legislation
+
+#### Citizens for Equal Protection v. Bruning, 455 F.3d 859 (judgment below) — associational standing and ripeness
+
+**Docket or dockets:** Eighth Circuit No. 05-2604, reviewing 455 F.3d 859.
+**Decided:** March 12, 2007.
+
+For Nebraska’s unequal restriction on legislation for particular nonmarital protections, see [Civil Rights](../HOLDINGS.md#does-equal-protection-allow-nebraska-to-bar-ordinary-legislation-for-particular-nonmarital-protections-for-same-sex-partners). For the injunction, severability and fees, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-injunction-and-fee-determination-follow-nebraskas-unequal-restriction-on-ordinary-legislation).
+
+##### When may an association challenge an unequal barrier to its members’ pursuit of legislation?
+
+**Holding:** An association may seek prospective relief when its members personally encounter a class-specific legal obstacle to identifiable legislation, their interest is germane to the association’s purpose, and deciding the claim and affording relief require no individual participation. The claim is ripe when officials apply the barrier. An order removing it redresses the denial of equal access even if no court can ensure the measure’s enactment.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, Part I, unanimous.
+
+**Material application:** Members supported LB 671, which would have given domestic partners priority on consent to organ donation and disposition of remains. Nebraska’s Attorney General formally concluded that article I, § 29 barred the bill, which did not advance from committee.
+
+**Treatment of earlier authority:** Northeastern Florida Chapter, Associated General Contractors v. Jacksonville recognizes a personal injury in loss of equal opportunity without proof the claimant would otherwise have prevailed.
+
+### Continuing eligibility for cancellation after removal
+
+#### Lopez v. Gonzales, 549 U.S. 47 (2006) — cancellation after removal
+
+**Docket or dockets:** No. 05-547.
+**Decided:** December 5, 2006.
+**Companion or consolidated matters:** Toledo-Flores v. United States, No. 05-7664, was joined for argument only and received a separate judgment.
+
+See also [state drug offenses and the federal drug-trafficking felony (Immigration)](../HOLDINGS.md#state-drug-offenses-and-the-federal-drug-trafficking-felony).
+
+##### Whether removal ended the controversy over the aggravated-felony bar to cancellation
+
+**Holding:** A removed noncitizen retains a concrete stake in correction of a legal classification that bars the agency from considering cancellation. Restoring the opportunity for a discretionary decision redresses that injury even though removal rests on an independent ground and cancellation itself remains uncertain.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, eight Justices. Thomas dissented.
+
+**Treatment of earlier authority:**
+
+- *INS v. St. Cyr* distinguished an opportunity for discretionary consideration from entitlement to a favorable exercise of discretion. That distinction gives the corrected classification concrete significance after Lopez's removal.
+
+### Continuing supervision restraints in a sentencing appeal
+
+#### Toledo-Flores v. United States, 549 U.S. 69 (2006) — redress during supervised release
+
+**Docket or dockets:** No. 05-7664.
+**Decided:** December 5, 2006.
+**Companion or consolidated matters:** Lopez v. Gonzales, No. 05-547, was joined for argument only and received a separate judgment.
+
+See also [federal drug analogues and discretionary supervision conditions (Criminal Procedure: Sentencing and Capital Punishment)](../HOLDINGS.md#federal-drug-analogues-and-discretionary-supervision-conditions).
+
+##### Whether an enforceable discretionary condition kept the sentencing appeal live after imprisonment and removal
+
+**Holding:** A direct challenge to a sentencing calculation remains live after the defendant finishes prison and is removed if a discretionary condition of the same judgment still legally restrains him and correction of the disputed calculation could change the condition. Redressability requires that opportunity. Whether the error actually affected the condition is a separate merits question.
+
+**Proposition-level authority:** Part I of Souter’s opinion of the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Material application:** The alcohol and association restrictions continued in Mexico despite inactive monitoring. Neither an application for a visa nor reentry was necessary for them to bind Toledo-Flores. After the restraints expire, a concrete surviving consequence is necessary.
+
+**Limits and questions not reached:** Completed prison time is not credited against supervision. Section 3583(e)(1) requires a year of supervision and favorable findings about conduct and the interest of justice, so it cannot shorten this one-year term. The separate power to modify conditions under §3583(e)(2) operates without success on appeal.
+
+**Treatment of earlier authority:**
+
+- *Bird* requires an actually operative and redressable supervision restraint. A corrected direct judgment can reach such a restraint when the disputed characterization of the offender's history helped frame the sentencing choice.
+- *Spencer v. Kemna* requires an actual consequence after a challenged sanction has expired. The Court distinguishes an unexpired discretionary restraint imposed by the same judgment.
+- *United States v. Johnson* bars automatic credit of excess imprisonment against supervision. Its discussion of later modification leaves distinct the power to impose lawful conditions in a corrected judgment on direct appeal.
+
+### Personal injury from the choice of a districting authority
+
+#### Lance v. Coffman, 549 U.S. 437 (2007) — standing to challenge the mapmaker
+
+**Docket or dockets:** No. 06-641.
+**Decided:** March 5, 2007.
+
+For the disposition of the voters’ claim that the redistricting restriction impaired their right to petition, see [First Amendment](../HOLDINGS.md#does-a-restriction-on-the-legislatures-power-to-redraw-districts-abridge-the-voters-right-to-petition).
+
+##### Do voters have standing to challenge a map merely because the wrong state institution drew it?
+
+**Holding:** Voting under a congressional map does not confer standing to assert an institutional violation of the Elections Clause without a concrete personal injury caused by that defect and likely to be redressed by the requested order. Many voters may share a personal injury, but an interest in having the proper institution prescribe the map is common to citizens generally.
+
+**Proposition-level authority:** Unanimous per curiam opinion on direct appeal.
+
+**Material application:** The voters alleged no exclusion of a ballot, diminution of vote weight or other impairment of their own participation.
+
+**Operative remedy or transition:** The Elections Clause ruling was vacated. The district court must dismiss this count without prejudice for lack of standing. It could bind the voters on neither issue preclusion nor state districting authority. The map remains in force.
+
+**Treatment of earlier authority:** Lujan v. Defenders of Wildlife requires concrete, personal and redressable injury. Lance v. Dennis removed the Rooker–Feldman obstacle to an original federal action by these nonparties without deciding standing or preclusion.
+
+### Personal standing after a challenged legislative district assignment
+
+#### Kidd v. Cox — continuing personal injury
+
+**Docket or dockets:** Direct appeal from N.D. Ga. No. 1:06-cv-0997-BBM, reported below at 2006 WL 1341302.
+**Decided:** January 29, 2007.
+
+See also [selective county division and personal partisan impairment (Election Law)](../HOLDINGS.md#selective-county-division-and-personal-partisan-impairment), [retaliation through legislative district assignments (First Amendment)](../HOLDINGS.md#retaliation-through-legislative-district-assignments), [the state’s opportunity to cure a proved local partisan impairment (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#the-states-opportunity-to-cure-a-proved-local-partisan-impairment).
+
+##### Who may challenge a district reassignment after the election and candidacy have ended
+
+**Holding:** A claimant seeking prospective relief must establish personal exposure to the challenged assignment, an actual or imminent injury, and likely redress by an order governing future elections. An ended candidacy or an injury confined to voters in another district cannot support that relief. Determine disputed residence, assignment, injury and redress separately for each claimant and challenged assignment.
+
+**Proposition-level authority:** Roberts’s opinion, Part I, unanimous.
+
+**Material application:** Kidd’s past candidacy alone could not sustain her claim. At least one resident voter remained personally subject to reassignment and could obtain a merits judgment on the claimed associational injury. An expired dispute receives no merits judgment.
+
+**Treatment of earlier authority:** *Sinkfield v. Kelley* and *Bush v. Vera* require a personal connection to the challenged district.
+
+### Protective royalty payments and a present patent controversy
+
+#### MedImmune, Inc. v. Genentech, Inc., 549 U.S. 118 (2007) — the live royalty dispute
+
+**Docket or dockets:** No. 05-608.
+**Decided:** January 9, 2007.
+
+See also [discretion to entertain a paying licensee’s declaratory action (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#discretion-to-entertain-a-paying-licensees-declaratory-action).
+
+##### Whether MedImmune preserved a present dispute over the royalties charged on Synagis
+
+**Holding:** The complaint and arguments preserved a claim that no royalties were due on an existing product. The contract count, the asserted absence of coverage by a valid claim and the challenge to the resulting payment obligation identified the dispute. Assuming coverage for another argument did not concede this claim, and binding circuit law had foreclosed extended argument below about a paying licensee’s ability to sue.
+
+**Proposition-level authority:** Stevens’s opinion of the Court, eight Justices. Thomas dissented.
+
+##### Whether paying royalties under protest eliminated a concrete controversy over an identified product
+
+**Holding:** Article III permits a licensee to challenge coverage, validity or enforceability without breaching or terminating the license when a concrete royalty demand and existing activity give the parties adverse legal interests in a real, substantial and immediate controversy that binding relief can resolve. Protective payments to avert credible liability do not extinguish that dispute. A reasonable apprehension of imminent infringement litigation is unnecessary.
+
+**Proposition-level authority:** Stevens’s opinion of the Court, eight Justices. Thomas dissented.
+
+**Material application:** Genentech demanded royalties under Cabilly II on existing Synagis sales. A declaration would settle the present obligation. Nonpayment threatened termination, damages potentially subject to enhancement and a possible injunction affecting more than 80 percent of sales revenue, even though an injunction would itself require an equitable showing.
+
+**Limits and questions not reached:** A patent and a merely possible future use do not, without more, establish an immediate dispute. Jurisdiction alone settles neither licensee estoppel nor contractual entitlement to relief.
+
+**Treatment of earlier authority:**
+
+- *Aetna Life Insurance Co. v. Haworth* requires a definite dispute between adverse legal interests that a binding declaration can settle. The present demand satisfies that requirement.
+- *Maryland Casualty Co. v. Pacific Coal & Oil Co.* directs courts to examine all the circumstances for sufficient reality and immediacy. A license in force is one circumstance in that inquiry.
+- *Altvater v. Freeman* permits a patent challenge during royalty payment under compulsion. The principle extends to protective payments made in response to the concrete private demand here.
+- *Steffel v. Thompson* recognizes that a party may obtain declaratory review without first inviting threatened enforcement. Its reasoning helps explain why protective compliance can leave a live controversy.
+- *Seegars v. Gonzales* requires a credible restraint attributable to the defendant and effective relief. The party demanding these royalties would be bound by a declaration resolving the obligation.
+- *Cardinal Chemical Co. v. Morton International, Inc.* preserves an independently live patent claim despite removal of the immediate prospect of infringement liability. The same attention to actual adversity governs here.
+- *eBay Inc. v. MercExchange, L.L.C.* requires proof of the equitable conditions for a patent injunction. The possibility of that remedy remains material to the choice confronting this licensee.
+- *Gen-Probe Inc. v. Vysis, Inc.* no longer governs insofar as it makes reasonable apprehension of imminent infringement litigation a necessary condition of jurisdiction.
+
+### Recurring party qualification calendars and one-time petition defects
+
+#### Blackwell v. Libertarian Party of Ohio, 462 F.3d 579 (judgment below) — Recurrence
+
+**Docket or dockets:** Sixth Circuit No. 04-4215.
+**Decided:** May 7, 2007.
+
+##### Whether the party could challenge its rejected petition and Ohio’s qualification calendar after the election
+
+**Holding:** An active party’s prospective challenge to a fixed qualification calendar survives the election when full judicial review cannot occur within the cycle and the party can reasonably expect to face the same restriction again. The separate defect in its last petition does not defeat that continuing interest. Its challenge to the rejection of that petition is moot where the election has ended, the party now knows the required warning, and no evidence indicates that the same form error will recur.
+
+**Proposition-level authority:** Part I of Souter’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Belitskus v. Pizzingrilli* and *Nader* require a reasonable expectation of recurrence for the particular claimant. The party’s continuing organizing activity meets that requirement for the calendar alone.
+
+The constitutional ruling on the combined presidential-year requirements appears under [Election Law](../HOLDINGS.md#a-previous-year-qualification-deadline-and-a-compulsory-presidential-year-party-primary). The injunction appears under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#prospective-relief-for-a-party-excluded-by-a-statewide-qualification-calendar).
+
+### Standing to challenge federal inaction contributing to loss of coastal land
+
+#### Massachusetts v. Environmental Protection Agency, 549 U.S. 497 (2007)
+
+**Docket or dockets:** No. 05-1120.
+**Decided:** April 2, 2007.
+
+##### Can achievable vehicle-emissions reductions redress a State’s loss of its own coastal land?
+
+**Holding:** A State that owns coastal property threatened by rising seas may seek statutory review of EPA’s refusal to consider emissions controls when evidence connects appreciable emissions from domestic vehicles to that risk and shows that achievable reductions could slow the loss. A gradually realized, partial reduction of a cumulative injury can supply redress even when other sources worldwide also contribute.
+
+**Proposition-level authority:** Stevens, Part I, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Massachusetts identified land it owned already affected by rising seas. To secure lawful consideration of the petition it need not establish the ultimate outcome of the agency’s scientific inquiry.
+
+**Treatment of earlier authority:** Lujan requires an interest concretely affected by denial of a statutory procedure. Laidlaw permits relief that offers a meaningful prospect of reducing an ongoing risk.
+
+##### What further weight does the State’s territorial interest receive?
+
+**Holding:** A State protecting its own threatened territory receives special solicitude in the standing inquiry where it has surrendered sovereign means of addressing cross-border pollution and Congress has given it a right to seek judicial review, here under Clean Air Act § 307(b). Those interests reinforce the State’s evidentiary showing. State status alone cannot establish standing.
+
+**Proposition-level authority:** Stevens, Part II, joined by Kennedy, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** Georgia v. Tennessee Copper recognizes the State’s interest in preserving its territory beyond its ownership of particular parcels. Massachusetts v. Mellon bars a different claim, in which a State purports to represent its citizens against the Federal Government.
+
+For the scope of the new-vehicle provision and EPA’s duty on the petition, see [Environmental Law](../HOLDINGS.md#greenhouse-gases-from-new-motor-vehicles), this case, No. 05-1120, April 2, 2007.

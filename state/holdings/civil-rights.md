@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Civil Rights
 
@@ -2038,10 +2038,14 @@ For the present constitutional rule in Ayeni v. Mottola, May 27, 1997, No. 94-12
 
 **Proposition-level authority:** Part III of O'Connor's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg; all nine directly adopt the four invalidation routes and the accrual consequence for the barred claim.
 
+**Current-force modification:** *Wallace* fixes the boundary when prosecution may follow an already completed injury. A damages claim for detention without legal process accrues for limitations purposes upon release or the start of legal process. An anticipated conviction cannot defer that accrual. A court may stay a timely damages action during the prosecution and apply *Heck* if a judgment later in force would necessarily be invalidated by success on the claim. *Randell* continues to govern the former prisoner’s realistic opportunity for custody review.
+
 **Treatment of earlier authority:**
 
 - Carey v. Piphus: applies its common-law-informed approach to the federal remedy without imposing additional constitutional-liability elements.
 - Patsy v. Board of Regents: preserves the distinction between exhaustion and existence of a cognizable damages claim.
+
+**Later-authority backlinks:** *Wallace v. Kato*, 549 U.S. 384, February 21, 2007 (deferred accrual and anticipated convictions).
 
 ##### Independent injuries, claim-specific analysis and this dismissal
 
@@ -5290,11 +5294,19 @@ The existing relief remains confined to the three challenged ranks and classific
 
 **Proposition-level authority:** Part I of Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, Souter and Breyer (five Justices). O'Connor and Kennedy join Parts II, III and IV but not Part I; Scalia and Thomas dissent.
 
+**Current-force modification:** *Bruning* extends this ground to a statewide constitutional barrier that prevents ordinary legislative consideration of particular nonmarital protections for same-sex partners. The State must show a substantial relationship between that barrier and a genuine important objective. Its authority to define marriage did not justify foreclosing legislation on organ donation and disposition of remains. The legislature retains the choice whether to enact particular protections.
+
+**Later-authority backlinks:** *Citizens for Equal Protection v. Bruning*, March 12, 2007 (intermediate scrutiny of statewide legislative foreclosure).
+
 ##### The municipal class-specific foreclosure fails ordinary rational-basis review
 
 **Holding:** Article XII's combined withdrawal of existing sexual-orientation nondiscrimination protection and prospective prohibition of ordinary municipal protection for the named class violates equal protection because its actual breadth bears no rational relationship to the asserted fiscal, associational, regulatory and local-policy interests. Municipal scope, continued general-law remedies and access to higher government do not cure that unexplained selective disability; the rule does not make every repeal unlawful or require the City to enact a particular protection.
 
 **Proposition-level authority:** Part II of Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer (seven Justices), as a ground independent of Part I.
+
+**Current-force modification:** *Bruning* extends this independent ground to a statewide constitutional barrier whose demonstrated reach forecloses ordinary legislation for particular nonmarital protections. Even under ordinary review, insulating that exclusion from legislative change did not rationally advance Nebraska’s asserted family objectives. The holding concerns the demonstrated barrier and does not require recognition of a particular status.
+
+**Later-authority backlinks:** *Citizens for Equal Protection v. Bruning*, March 12, 2007 (independent rational-basis ground for discrete nonmarital protections).
 
 ##### Equitable protection must address the discriminatory barrier without writing municipal law
 
@@ -6524,6 +6536,29 @@ For the commerce and municipal-staffing holdings in Gillespie, April 17, 2000, N
 - American Manufacturers Mutual Insurance Co. v. Sullivan: preserves the requirement of actual governmental responsibility; distinguishes an institution operated by officials in their public capacity from a genuinely private choice merely permitted or reviewed by the State.
 - National Collegiate Athletic Association v. Tarkanian, 488 U.S. 179: distinguishes the national association's relationship to one state university from this common administration by institutions of one State; the earlier decision remains effective and its single-State observation is not treated as an automatic attribution holding.
 
+### Procedural due process in interscholastic athletic discipline
+
+#### Tennessee Secondary School Athletic Association v. Brentwood Academy, 551 U.S. 291 (2007) — procedure for imposing a fine
+
+**Docket or dockets:** No. 06-427.
+**Decided:** June 21, 2007.
+
+For the application of the recruiting restriction to the coach’s invitations, see [First Amendment](../HOLDINGS.md#whether-an-interscholastic-league-may-restrict-personal-invitations-to-practice-before-a-student-transfers).
+
+##### What process a state athletic association owes before using posthearing information to fix a fine
+
+**Holding:** When a state athletic association relies in fixing a penalty that includes a fine on material adverse information received after the school lost a fair opportunity to answer, the penalty must be set aside. If it intends to rely on that material in imposing fresh discipline, the association must disclose its substance and allow the school a reasonable opportunity to reply before setting punishment.
+
+**Proposition-level authority:** Justice Souter’s Part II, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Material application:** The $3,000 fine deprived Brentwood of property. The school knew of an earlier accusation but had been led to understand that it no longer bore on punishment. The credited finding that investigators’ private posthearing account influenced the combined penalty was not clearly erroneous. Admitted recruiting letters established a violation without establishing which penalty the board would otherwise have imposed.
+
+**Limits and questions not reached:** The board may deliberate privately. A trial and cross-examination of every investigator are unnecessary here. The Court did not decide whether expected playoff receipts independently supplied a protected interest.
+
+**Operative remedy or transition:** The judgment setting aside the combined penalty was affirmed to that extent. The association may determine a new penalty for sustainable violations after providing the required process.
+
+**Treatment of earlier authority:** *Mathews v. Eldridge* weighs the property interest, risk of error, value of a timely response and cost of supplying it. The earlier *Brentwood Academy* decision supplies the state-action determination.
+
 ### Voluntary school integration and racial transfer restrictions
 
 #### Brewer v. West Irondequoit Central School District
@@ -6596,6 +6631,45 @@ For the commerce and municipal-staffing holdings in Gillespie, April 17, 2000, N
 **Operative remedy or transition:** Affirm the denial of a policy injunction on this trial record, 5–4. Federal statutory, statewide-law and recusal questions lay outside the grant.
 
 **Treatment of earlier authority:** Gratz requires justification of the actual individual burden of automatic racial weight. Lynn measured the effect of a move on school contact. Hopwood’s individual competition requirement concerned competitive university admission. Grutter requires supported consideration of practicable alternatives and continuing justification, without requiring experiments with every variation.
+
+### Racial classifications in individual public-school assignments and transfers
+
+#### Parents Involved in Community Schools v. Seattle School District No. 1 and Meredith v. Jefferson County Board of Education, 551 U.S. 701 (2007) — assignment and transfer criteria
+
+**Docket or dockets:** Nos. 05-908 and 05-915.
+**Decided:** June 28, 2007.
+
+For each family’s continuing injury, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-seattles-suspension-and-a-later-jefferson-county-transfer-ended-challenges-to-unequal-competition).
+
+##### How a public school district must justify using a child’s race to decide access to a school
+
+**Holding:** The district bears the burden of establishing an important lawful objective, an evidence-supported substantial connection between that objective and its use of race at the point of assignment, and justification for the classification’s reach and the burdens on individual children. It must answer concrete, practicable alternatives offering comparable educational benefits with materially less disadvantage. It need not exhaust hypothetical options. Numerical balance alone supplies neither an educational end nor an entitlement to a seat.
+
+**Proposition-level authority:** Breyer’s Part II, joined throughout by Stone-Zsela, Stevens, Souter, Ginsburg and Roberts. Kennedy joins the governing test and its application of the binding school precedents, reserving broader statements of educational justification.
+
+**Limits and questions not reached:** A district can substantiate educational benefits of integration or avoidance of serious isolation without an outstanding decree. It may use credible local testimony and reliable inference. The burdens of using a child’s race to award a place differ from those of considering demographics in site selection, attendance zones or recruitment.
+
+**Treatment of earlier authority:** *Adarand* supplies the common substantial-justification standard. *Eisenberg* and *Brewer* permit supported voluntary educational integration. *Comfort* upheld Lynn’s distinct plan on its own evidence. *Grutter* and *Gratz* examine how university admissions criteria affect individual competition without requiring K–12 schools to adopt university-style admissions. *Freeman* ended authority under Jefferson County’s dissolved decree but left the history relevant as evidence. Neither district was shown to have a continuing traceable policy requiring dismantling under *Fordice*.
+
+##### What Seattle must show before using its suspended tiebreaker in another assignment cycle
+
+**Holding:** Before Seattle again assigns oversubscribed places by race, it must justify the proposed use in the pending case on current conditions. Identify the entering classes in which the white/nonwhite distinction would change a placement, the resulting individual cost, and the relationship of the trigger and categories to the educational isolation threatened. Assess current demand and magnet programs, operation without the tiebreaker and moving race later in the assignment sequence.
+
+**Proposition-level authority:** Breyer’s Part III, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Roberts.
+
+**Material application:** Changes in the width of the enrollment band, the schools affected and demand during suspension prevented past assignment figures from establishing current effects. Schoolwide enrollment did not establish conditions in particular entering classes. Counsel’s representations were not trial findings. Existing findings on geography, open choice and shortcomings of income, regional and lottery alternatives remain available. Either side may address material gaps without a prescribed study, experiment or numerical measure.
+
+**Operative remedy or transition:** Vacate the Ninth Circuit judgment, 7–2. An announced restart calls for prompt consideration. The vacated judgment cannot authorize resumption, and any interim restraint requires ordinary equitable grounds and findings. The pre-use showing is confined to this case.
+
+##### What Jefferson County must establish about the denial of the transfer from Young to Bloom
+
+**Holding:** When race affects a transfer, the district must establish when the criterion applies, its effect at the sending or receiving school, and why the actual individual burden serves its supported educational end given practicable alternatives. Denial of access to the preferred school burdens the child even if both schools offer equal funding and comparable instruction.
+
+**Proposition-level authority:** Breyer’s Part IV, joined by Stone-Zsela, Stevens, Souter and Ginsburg.
+
+**Material application:** Capacity accounted for the separate Breckinridge-Franklin decision. The county attributed the Bloom denial to the effect of the child’s departure on Young’s composition under its 15–50 percent Black enrollment guideline. The stipulation, kindergarten exclusion and first-grade application materials left a conflict about which rule operated. Lateness was a possible explanation without a finding. Test the actual criterion, applicable exceptions, burdens, alternatives and treatment of comparable requests on existing findings and such further evidence as a material conflict requires.
+
+**Operative remedy or transition:** Vacate the Sixth Circuit judgment as to the general plan, 5–4, without automatically suspending it, reopening the former decree or reaching the traditional-school proceedings. In both dockets, first establish current exposure. Sustain a justified use. Otherwise prohibit the unsupported use wherever it causes the proved injury unless the district demonstrates a narrower complete remedy. Each district may select a lawful alternative. Ordering a seat requires present eligibility and evidence supporting that placement. The past kindergarten denial alone cannot justify displacing another child.
 
 ### Emergency child removal and municipal responsibility
 
@@ -8837,3 +8911,90 @@ Wilkinson, No. 04-495, decided June 13, 2005, states requirements for the confor
 **Operative remedy or transition:** Affirmed and remanded, 5–4. The Tenth Circuit's reinstatement of the municipal procedural-due-process claim stands; on remand the lower courts adjudicate the statutory conditions, actual deprivation, constitutional adequacy of the Town's procedures, municipal attribution, causation and relief. Separate substantive-due-process and individual-officer dispositions remain undisturbed.
 
 **Treatment of earlier authority:** DeShaney is preserved and does not address a state-created entitlement. Pinder and Saenz's affirmative-deprivation rules are preserved, and Saenz's separation of municipal attribution from individual defenses is applied. Doe v. District of Columbia's investigative-procedure holding is preserved and its reservation of independently created entitlements is developed. Sandin is preserved and applied for its sufficient, nonexclusive substantive-constraint principle without transplanting its prison application; Wilkinson v. Austin is applied for safeguards that function meaningfully. Roth, Mathews and Monell are applied; Parratt and Hudson are preserved for random, unauthorized deprivations; Zinermon and Carey are applied. Connecticut DPS v. Doe's materiality requirement is retained. Gonzaga University v. Doe is distinguished: statutory rights under §1983 and constitutional property remain distinct.
+
+### Equal access to legislation for nonmarital civil protections
+
+#### Citizens for Equal Protection v. Bruning, 455 F.3d 859 (judgment below)
+
+**Docket or dockets:** Eighth Circuit No. 05-2604, reviewing 455 F.3d 859.
+**Decided:** March 12, 2007.
+
+For associational standing and ripeness, see [Federal Courts: Justiciability](../HOLDINGS.md#when-may-an-association-challenge-an-unequal-barrier-to-its-members-pursuit-of-legislation). For the scope of the injunction and the fee determination, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-injunction-and-fee-determination-follow-nebraskas-unequal-restriction-on-ordinary-legislation).
+
+##### Does equal protection allow Nebraska to bar ordinary legislation for particular nonmarital protections for same-sex partners?
+
+**Holding:** When others may seek comparable protections through ordinary legislation, a State that forecloses that route because the partners are of the same sex must show that the classification substantially advances a genuine important objective. Nebraska’s application of article I, § 29’s second sentence to individual nonmarital protections fails that standard.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, Part II, joined by Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts.
+
+**Independent alternative holding:** The demonstrated disability independently fails ordinary rational-basis review. Preserving marriage as a separate legal status, predictable obligations and stable parenting supplies no rational basis for forbidding even consideration of individual protections that would create no rival status or change marital obligations. Access to constitutional amendment does not cure the unequal obstacle. No finding about the motives of each voter is necessary.
+
+**Proposition-level authority for alternative holding:** Kennedy’s opinion of the Court, Part III, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** The State did not connect responsible procreation, child welfare or the administrability of marriage to a ban on considering domestic partners’ priority to consent to organ donation or direct disposition of remains. Tradition or private disapproval cannot supply the required fit.
+
+**Limits and questions not reached:** The organizations sought access to ordinary legislation, not marriage licenses or a particular legal status. The independent First Amendment theories were not pressed on appeal, and the independent bill-of-attainder claim would supply no further relief.
+
+**Treatment of earlier authority:** Shahar v. Bowers governs deliberate sexual-orientation classifications expressed through relationships. Lofton applies intermediate scrutiny in family policy. Equality Foundation extends to statewide foreclosure of ordinary legislation for specific protections. Its independent ordinary-review ground, grounded in Romer v. Evans, measures the justification against the actual breadth of the disability.
+
+### Federal abortion-method prohibition and protection of necessary care
+
+#### Gonzales v. Carhart and Gonzales v. Planned Parenthood Federation of America, Inc., 550 U.S. 124 (2007)
+
+**Docket or dockets:** Nos. 05-380 and 05-1382.
+**Decided:** April 18, 2007.
+
+**Companion or consolidated matters:** Separate Nebraska and California actions decided in one opinion. The injunctions and the limits of each remand are set out under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#continuous-injunctions-against-enforcement-of-a-federal-abortion-method-ban).
+
+##### Which conduct the federal prohibition reaches and whether it gives fair notice
+
+**Holding:** A procedure falls within 18 U.S.C. §1531(a) only if, in or affecting interstate or foreign commerce, the person knowingly performs the procedure defined by §1531(b) and thereby causes the death of a human fetus. The person must deliberately and intentionally deliver a living fetus vaginally to the specified landmark, for the purpose of performing a separate overt act known to kill the partially delivered fetus, and then cause death by that act, as distinct from completing delivery. The landmark is the entire head outside the mother’s body in a head-first presentation, or any part of the trunk past the navel outside her body in a breech presentation. These requirements give fair notice. An accidental passage beyond a landmark or a clinical name cannot establish the offense, and ordinary dilation and evacuation (D&E) as a class is outside the ban.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, unanimous.
+
+**Limits and questions not reached:** The prohibition applies to a person authorized by state law to perform abortions and to an unauthorized individual who directly performs the procedure. Section 1531(e) bars prosecution of the woman under the Act, for conspiracy to violate it, and under 18 U.S.C. §§2–4 for an offense based on its violation.
+
+**Operative remedy or transition:** The Court reversed the Ninth Circuit’s rulings that the Act generally covers ordinary D&E and is facially vague. The Eighth Circuit’s judgment had rested only on health grounds.
+
+**Treatment of earlier authority:** *Stenberg v. Carhart* construed Nebraska’s broader substantial-portion definition. *Women’s Medical Professional Corp. v. Taft* requires proof of each element of the statute at issue. *Fargo Women’s Health Organization v. Schafer* distinguishes adequate notice of the prohibited act from the effect of enforcement on care.
+
+##### When a life-only exception fails to protect medically necessary care
+
+**Holding:** The Fifth Amendment bars federal enforcement before or after viability when competent medical judgment specific to the patient establishes that a substitute creates a material risk of death or serious health injury and that timely, safe, suitable care requires a method the Act covers. Serious injury includes physical harm and a grave, medically established danger of severe, lasting and potentially irreversible mental or emotional injury from continuing the pregnancy when safe treatment requires the method. Preference, a marginal advantage and transient distress do not suffice. Neither Congress’s general finding about medical necessity nor professional disagreement forecloses proof of necessity for an individual patient.
+
+**Proposition-level authority:** Part II.A of the Chief Justice’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The statutory exception protects a procedure necessary to save a woman’s life when physical disorder, illness or injury endangers it, including a life-endangering physical condition arising from pregnancy. After charges are brought, the defendant may request a state medical-board hearing on life necessity and introduce its findings. On the defendant’s motion, the court must delay trial for up to 30 days to allow the hearing. Neither provision protects treatment when it is needed to prevent serious nonfatal harm.
+
+**Treatment of earlier authority:** *Casey* protects timely necessary care on either side of viability. *Stenberg* independently protects necessary care even where an objection to the statute’s breadth fails. *Voinovich* and *Taft* require inquiry into clinically usable alternatives and recognize grave mental danger on individualized medical proof.
+
+##### What the Nebraska and California trials established about serious physical harm
+
+**Holding:** Challengers must identify covered conduct, the patients affected and how enforcement would deprive those patients of timely necessary care. Each trial established those elements for identifiable patients at material risk of serious physical injury from compelled substitution. The need to identify the proper reach of an injunction does not reopen an adjudicated violation or require each affected patient to bring a new suit.
+
+**Proposition-level authority:** Part II.B of the Chief Justice’s opinion, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** The Nebraska court credited the physicians’ evidence of serious physical harm from substitution. The California court independently found heightened risks of uterine perforation or cervical laceration in particular circumstances. The Court affirmed each health judgment to the extent proved in that action.
+
+**Limits and questions not reached:** Neither record established a separate class entitled to relief for mental-health injury. *Casey* continues to govern claims of obstructive purpose, substantial obstacles and residual severe or meaningful previability burdens. The general claim that patients lost ordinary D&E failed on statutory coverage, leaving no further residual-burden inquiry on remand.
+
+### Parents’ personal rights in a child’s educational program
+
+#### Winkelman v. Parma City School District, 550 U.S. 516 (2007) — the educational offer
+
+**Docket or dockets:** No. 05-983.
+**Decided:** May 21, 2007.
+
+For the parents’ procedural and tuition claims in *Winkelman*, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-parents-may-personally-seek-procedural-relief-or-tuition-reimbursement-under-idea).
+
+##### Whether parents may personally challenge the adequacy of the education offered to their child
+
+**Holding:** The Individuals with Disabilities Education Act (IDEA) gives parents their own right to have the district offer their child a free appropriate public education. Parents aggrieved by the administrative decision on that offer may bring the civil action under §1415(i)(2)(A) and conduct it themselves under 28 U.S.C. §1654. This right extends to parents who kept the child in public school and to those who received the process the Act requires.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela wrote for Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Scalia and Thomas withheld assent on the independent educational-adequacy claim.
+
+**Limits and questions not reached:** The decision identifies who may enforce the district’s existing educational duty. It leaves open whether a parent may act without counsel in federal court on a claim belonging exclusively to the child.
+
+**Operative remedy or transition:** The Sixth Circuit must lift the counsel requirement and hear the parents’ own challenge to their son’s program. The adequacy of the offer remains for the lower courts.
+
+**Treatment of earlier authority:** *Cavanaugh v. Cardinal Local School District* can no longer support a counsel requirement based on the premise that the child alone may challenge the offer. *Arlington Central School District Board of Education v. Murphy* addressed whether the State had notice of a separate financial obligation to pay expert fees. Parental enforcement here imposes the educational obligation the State undertook.

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Antitrust
 
@@ -199,6 +199,8 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court, Below-cost pricing must carry a prospect of recoupment portion; O’Connor, Scalia, Kennedy, Souter, Thomas (5 Justices). Direct proposition-level majority; no Marks aggregation.
 
+**Current-force modification:** *Weyerhaeuser* extends the sacrifice and recoupment requirements to unilateral predatory bidding under Sherman Act §2. Bidding must make the buyer’s relevant output cost more to produce than it yields in revenue, and there must be a dangerous probability of recovering that loss through subsequent below-competitive input prices. The reasonable-prospect standard continues to govern primary-line price discrimination.
+
 **Treatment of earlier authority:**
 
 - Brown Shoe, 370 U.S. 294 — competition/competitor distinction applied.
@@ -206,6 +208,8 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 - Cargill, 479 U.S. 104 — low prices distinguished from actionable predation.
 - Utah Pie, 386 U.S. 685 — read consistently with competitive injury; not treated as rival-protection liability.
 - Spectrum Sports, January 25, 1993 — intent cannot replace competitive danger; Sherman Act elements not transplanted wholesale.
+
+**Later-authority backlinks:** *Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co.*, 549 U.S. 312, February 20, 2007 (unilateral predatory buying).
 
 ##### This record lacks the necessary recoupment showing
 
@@ -351,6 +355,8 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
+**Current-force modification:** *Leegin Creative Leather Products, Inc. v. PSKS, Inc.*, 551 U.S. 877 (2007), displaces the distinct rule of automatic illegality for genuine vertical minimum-price agreements that *Khan* left in place. Vertical floors and ceilings are now both judged by their competitive effects. Horizontal price fixing remains subject to its separate rule.
+
 **Material application:** The rebate obligation makes State Oil's arrangement a price agreement, not a unilateral suggestion. A ceiling may suppress dealer services or facilitate unlawful restraints, but may also reduce markups and promote competition between brands. That variation defeats Albrecht's categorical premise. Respect for statutory precedent does not cure that defect, and reliance on categorical condemnation has limited weight where antitrust remedies remain available. Lower courts properly obeyed Albrecht until this Court overruled it.
 
 **Limits and questions not reached:** Minimum resale-price restraints and horizontal price fixing retain their distinct rules. Service suppression, exclusion, exploitation of dealer dependence, disguised minimum prices and proved horizontal arrangements remain examinable. The decision finds no market power, competitive injury, damages or ultimate evidentiary significance; lost dealer margin alone is not antitrust injury. It adopts no general stare decisis checklist.
@@ -359,6 +365,35 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Treatment of earlier authority:** Albrecht v. Herald Co., 390 U.S. 145, loses its per se rule for vertical maximum resale prices. Sylvania's vertical-distribution analysis and Business Electronics' distinction concerning genuine price agreements inform classification without deciding every restraint. Atlantic Richfield and Brunswick preserve the independent antitrust-injury requirement. Kodak and Brooke Group retain their own rules about evidence and competitive harm. Hubbard's divided reasoning supplies no general controlling precedent-reconsideration test.
 
+**Later-authority backlinks:** [Leegin Creative Leather Products, Inc. v. PSKS, Inc., No. 06-480, June 28, 2007 — vertical minimum resale prices](../HOLDINGS.md#what-a-plaintiff-must-prove-when-a-supplier-and-a-reseller-agree-on-a-minimum-resale-price).
+
+
+### Agreements to maintain minimum resale prices
+
+#### Leegin Creative Leather Products, Inc. v. PSKS, Inc., 551 U.S. 877 (2007)
+
+**Docket or dockets:** No. 06-480.
+**Decided:** June 28, 2007.
+
+##### What a plaintiff must prove when a supplier and a reseller agree on a minimum resale price
+
+**Holding:** A genuine vertical agreement setting a resale price floor is subject to the rule of reason under Sherman Act §1. The plaintiff must prove harm to competition in the setting in which the agreement operates. The loss of discounting within one brand, by itself, does not establish that harm.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Material application:** A price floor can support dealer services and entry or help competitors coordinate prices or exclude rivals. The inquiry may consider who sought the floor, its use across competing brands, market power and evidence about prices, output, services and entry. Direct proof of competitive harm can suffice without an elaborate market study. The Consumer Goods Pricing Act of 1975 withdrew exemptions for certain state-authorized restraints and left the standard of liability to §1.
+
+**Treatment of earlier authority:** *Dr. Miles Medical Co. v. John D. Park & Sons Co.* is overruled as to genuinely vertical minimum-price agreements. *State Oil Co. v. Khan* applied the rule of reason to maximum resale prices. Its analysis of vertical restraints now extends to price floors. *Continental T.V. v. GTE Sylvania* distinguishes competition among sellers of one brand from competition among brands. *California Dental Association v. FTC* permits the inquiry to be proportionate to the evidence.
+
+##### What constitutes concerted price fixing and when a terminated dealer may recover damages
+
+**Holding:** A supplier’s unilateral announcement of a price or refusal to supply a discounter does not by itself establish the agreement required by §1. An agreement among competing dealers or competing manufacturers remains subject to the rule against horizontal price fixing even when carried out through vertical contracts. A private plaintiff seeking damages under Clayton Act §4 must prove injury to its business or property caused by the feature of the violation that harmed competition.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Operative remedy or transition:** The trial judge excluded Leegin’s evidence about competitive effects and instructed the jury that a price-floor agreement was automatically unlawful. Its finding of agreement therefore did not resolve competitive harm. The Court reversed the Fifth Circuit and set aside the verdict and resulting treble-damages award. On remand both sides may offer effects evidence. Any damages award requires proof of liability under the rule of reason and injury caused by the anticompetitive restraint.
+
+**Treatment of earlier authority:** *Business Electronics Corp. v. Sharp Electronics Corp.* distinguishes termination of a dealer from an agreement fixing what dealers will charge.
 
 ### Common pricing by an integrated joint venture
 
@@ -757,3 +792,57 @@ For judicial review of the Commission’s factual findings, see [Administrative 
 **Material application:** For Upsher, evaluate September 2001 licensed entry and the unconditional $60 million obligation alongside the genuine product rights Schering bought, contemporaneous niacin forecasts, valuation and negotiations. For ESI, distinguish $15 million for licenses, $5 million described as legal expenses and the additional $10 million actually paid upon FDA approval. Test that last contingency against mediation, infringement risk and the evidence concerning the January 2004 entry date.
 
 **Operative remedy or transition:** Vacate and remand on both agreements. Neither the alleged violations nor immediate reinstatement of the order was established by the Court’s judgment.
+
+### Predatory bidding for inputs and recovery through buyer power
+
+#### Weyerhaeuser Co. v. Ross-Simmons Hardwood Lumber Co., 549 U.S. 312 (2007)
+
+**Docket or dockets:** No. 05-381.
+**Decided:** February 20, 2007.
+
+##### What loss must the defendant incur for unilateral predatory bidding to violate Sherman Act § 2?
+
+**Holding:** A rival buyer must prove that the challenged bidding drove the defendant’s cost of producing the relevant output above its revenue from that output. The same requirement applies when the defendant raises its bid per unit and when it bids up the price by buying more units.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Material application:** Higher log prices, an expansion of purchases and the competing mill’s closure did not establish a loss on the defendant’s lumber sales.
+
+**Treatment of earlier authority:** Brooke Group’s requirement of an initial sacrifice in predatory selling extends to predatory bidding, with the cost comparison made on the buyer’s output.
+
+##### What prospect of recovering a predatory bidding loss must the rival prove?
+
+**Holding:** The rival must also establish a dangerous probability that the defendant could use power in the input market to depress suppliers’ prices below competitive levels far enough and long enough to recover its loss. Market conditions and circumstantial evidence may establish that probability without proof of actual recovery or a later increase in the price customers pay for the output.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Treatment of earlier authority:** Spectrum Sports supplies the dangerous-probability requirement for the attempted exercise of buyer power under § 2. Brooke Group’s reasonable-prospect standard continues to govern primary-line price discrimination.
+
+##### Can the verdict rest on buying more logs than necessary or paying more than a fair price?
+
+**Holding:** An instruction permitting liability on either basis fails to require both loss on the defendant’s output and probable recoupment through buyer power. Raising a rival’s costs, even enough to force it out, establishes neither element by itself.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Operative remedy or transition:** Vacated and remanded. Ross-Simmons conceded the submitted bidding theory failed under the two requirements. The Ninth Circuit may consider only an independent ground actually submitted, preserved and left open. The jury’s rejection of downstream monopolization stands.
+
+### Inferring agreement from parallel conduct at the pleading stage
+
+#### Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007) — carrier agreement
+
+**Docket or dockets:** No. 05-1126.
+**Decided:** May 21, 2007.
+
+For the generally applicable pleading rule in *Twombly*, see [Federal Courts](../HOLDINGS.md#what-factual-grounds-rule-8-requires-on-a-motion-to-dismiss-for-failure-to-state-a-claim).
+
+##### When parallel business decisions support an inference of agreement under Sherman Act §1
+
+**Holding:** A complaint under §1 may rely on conscious parallel behavior when the circumstances alleged give a plausible basis to infer that the firms agreed. Alleging an agreement and describing conduct each firm had independent reason to adopt does not suffice without facts connecting that conduct to coordination. Circumstantial allegations may supply the connection without identifying a communication or any prescribed additional fact.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Material application:** Resistance to new entrants protected each incumbent’s own network without depending on other carriers’ cooperation. Established local franchises and entry costs independently explained the absence of expansion into neighboring territories. Opportunities to meet and one executive’s explanation of his company’s reluctance supplied no basis for inferring reciprocity on either theory, considered separately or together.
+
+**Operative remedy or transition:** The Second Circuit’s judgment reinstating the complaint is reversed. Both theories in the present complaint must be dismissed. The ordinary rules govern any request for leave to amend.
+
+**Treatment of earlier authority:** *Theatre Enterprises* permits circumstantial proof and distinguishes parallel choices from an agreement. *Monsanto* and *Matsushita* govern evidentiary records. *Verizon Communications Inc. v. Trinko* preserves an independently supported unilateral monopolization claim, while a single carrier’s breach of an access duty does not establish a §1 agreement.

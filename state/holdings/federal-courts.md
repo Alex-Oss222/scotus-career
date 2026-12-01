@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Federal Courts
 
@@ -148,6 +148,31 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 - City of Chicago preserves the distinction between supplemental power and discretionary retention. Wilson and Richards supply no retroactive notice for the 1993 conduct.
 
 For this case’s other questions, see Civil Rights (A material fabrication dispute cannot be resolved by relying on the warrant it produced; Each defendant must be connected to the asserted constitutional wrong; The timely execution claims fail on their own record and conduct-date grounds).
+
+### Time to appeal under a statutory reopening order
+
+#### Bowles v. Russell, 551 U.S. 205 (2007)
+
+**Docket or dockets:** No. 06-5306.
+**Decided:** June 14, 2007.
+
+##### When a notice of appeal after reopening invokes federal appellate jurisdiction
+
+**Holding:** Under 28 U.S.C. §2107(c), a civil appellant must file notice, or a document that serves as notice, within fourteen days from entry of a valid reopening order. The court of appeals must examine compliance on its own and dismiss if that period expired without timely notice. Consent, waiver and forfeiture cannot confer jurisdiction.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Treatment of earlier authority:** Under *Arbaugh*, the statute’s terms and function attach this interval to the power to hear the appeal. *Curry* and *Browder* recognize statutory limits on late appeals. *Kontrick* and *Eberhart* concerned rule-based deadlines governing claims already before a court.
+
+##### Whether reliance on a reopening order can extend the statutory fourteen-day period
+
+**Holding:** Even reasonable reliance on an express judicial direction naming a later date cannot extend the reopened period. A district court empowered to reopen the time to appeal has no authority to lengthen the interval Congress fixed.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Operative remedy or transition:** The February 10 order named February 27, although the statute allowed only through February 24. No paper served as notice by the statutory date. The February 26 notice did not confer jurisdiction, and the Sixth Circuit’s dismissal was affirmed.
+
+**Treatment of earlier authority:** *Harris Truck Lines v. Cherry Meat Packers* and *Thompson v. INS* cease to authorize an equitable extension insofar as their judicial-assurance rule would enlarge the fourteen days in §2107(c). *Smith v. Barry* permits a timely document satisfying Appellate Rule 3(c) to serve as notice despite its title. *Becker v. Montgomery* permits prompt correction of a missing signature on timely notice.
 
 ### Appellate stays and mandatory agency relief
 
@@ -2417,6 +2442,39 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 **Operative remedy or transition:** Vacate the Seventh Circuit judgment and direct dismissal of the appeals. The Illinois courts may decide the defense, subject to ordinary state review and review of a properly presented federal question after a qualifying final state judgment.
 
 **Treatment of earlier authority:** *Merrill Lynch v. Dabit* permits another person’s covered transaction to supply the connection if the deception operated through or was integral to that transaction. Mere coincidence is insufficient. That substantive rule governs in the proper forum and confers no appellate jurisdiction over these remands.
+
+### Appellate review of jurisdictional remands following removal
+
+#### Powerex Corp. v. Reliant Energy Services, Inc., 551 U.S. 224 (2007)
+
+**Docket or dockets:** No. 05-85.
+**Decided:** June 18, 2007.
+
+##### Whether proper initial removal permits appellate review of a later colorably jurisdictional remand
+
+**Holding:** Under 28 U.S.C. §§1447(c) and (d), an order remanding a case before final judgment on a colorable determination that subject-matter jurisdiction is lacking is unreviewable on appeal, even if the case was properly removed or the jurisdictional conclusion was mistaken. Any inquiry into the court’s description of the ground must end once that jurisdictional ground proves colorable.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for Scalia, Kennedy, Souter, Thomas, Ginsburg, Roberts and himself.
+
+**Material application:** The district judge found that the power agencies and BC Hydro were immune and that Powerex lacked the status on which its federal forum depended. Whether jurisdiction remained was debatable. The possible availability of supplemental jurisdiction did not convert the judge’s express jurisdictional ruling into a discretionary remand.
+
+**Limits and questions not reached:** The Court did not decide what review would be available for a fictitious jurisdictional ground or an actual discretionary remand.
+
+**Treatment of earlier authority:** *Things Remembered* and *Kircher* apply the review bar according to the ground for remand. *Thermtron* involved docket congestion and *Quackenbush* involved abstention.
+
+##### Whether an FSIA forum ruling is separately reviewable when it supplied the basis for remand
+
+**Holding:** A conclusive antecedent ruling may be reviewed separately when an appellate court can grant relief from it while leaving the remand intact. A ruling that Powerex lacked foreign-state status for purposes of a federal nonjury forum did not meet that condition. The FSIA’s removal and forum provisions, §§1441(d) and 1330(a), supply no appellate exception to §1447(d).
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for Scalia, Kennedy, Souter, Thomas, Ginsburg, Roberts and himself.
+
+**Material application:** The status decision selected a forum without dismissing Powerex, resolving a claim of immunity from suit or binding the state court on a defense. Reversing the decision would either undo the remand or furnish an advisory opinion.
+
+**Limits and questions not reached:** The Court lacked power to decide foreign-state organ status on this appeal. Qualification through stock ownership was outside the grant.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment as to Powerex was vacated with instructions to dismiss its appeal. Its separate directions to dismiss claims against the federal power agencies stood.
+
+**Treatment of earlier authority:** *Waco* permitted review of a distinct dismissal conclusive after remand. *Kircher* distinguishes an unreviewable forum determination from a merits ruling. *Osborn* involved a statute making removal certification conclusive. The applicable version of §1447(d) expressly excepted civil-rights removal under §1443.
 
 ### Reasoned grants, vacaturs, and remands
 
@@ -5005,6 +5063,25 @@ For the other questions and complete operative scope in Hunt v. Cromartie, 1999-
 
 For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the dockets stated above, see Federal Taxation. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Taxation.
 
+### Federal-officer removal by a regulated private company
+
+#### Watson v. Philip Morris Cos., Inc., 551 U.S. 142 (2007)
+
+**Docket or dockets:** No. 05-1284.
+**Decided:** June 11, 2007.
+
+##### When a regulated private firm acts under a federal officer for removal purposes
+
+**Holding:** Under 28 U.S.C. §1442(a)(1), a private defendant seeking removal must show that it assisted a federal officer in carrying out a federal task, that the suit concerns conduct connected to acts under color of that office, and that it has a colorable federal defense. Following detailed rules to sell the company’s own product, even with close federal supervision, does not itself establish that the company undertook government work.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Material application:** FTC specifications, submission of cigarette yields and inspection of the industry laboratory did not show that Philip Morris had undertaken testing on the Commission’s behalf, even assuming the Commission had stopped its own testing. A plausible preemption defense could not supply that missing relationship.
+
+**Operative remedy or transition:** The judgment sustaining removal was reversed. On this record the consumers’ advertising action must return to Arkansas court.
+
+**Treatment of earlier authority:** *Willingham v. Morgan* ties removal to federal duties. *Davis v. South Carolina* and *Maryland v. Soper (No. 1)* recognize private assistance in carrying out an officer’s work. *Mesa v. California* requires a colorable federal defense as an additional element.
+
 ### I. Common issues may be tried together only with a meaningful defense
 
 #### John Crane, Inc. v. Abate
@@ -5276,6 +5353,8 @@ The Global mandatory certification and settlement approval must be vacated, with
 
 **Proposition-level authority:** Scalia's unanimous opinion of the Court.
 
+**Current-force modification:** *Sinochem* extends this choice to dismissal for a more convenient forum before resolution of difficult personal or subject-matter jurisdiction. The defendant must establish an available, adequate alternative and a balance strongly favoring it, and the dismissal must decide no disputed merits. A readily determinable lack of jurisdiction ordinarily comes first, and a court that identifies a jurisdictional defect must honor any statutory remand command.
+
 **Limits and questions not reached:** The bounded route applies to removed and originally filed actions, respects statutory remand commands and review bars, and creates no universal sequence or preclusion rule. No contested merits may be decided on assumed jurisdiction.
 
 **Operative remedy or transition:** Reverse and remand for review of the personal-jurisdiction dismissal under the correct sequencing rule. The Court permits the choice of inquiry but does not affirm actual contacts or ultimate personal-jurisdiction conclusions, decide removal grounds or order state-court remand.
@@ -5287,6 +5366,8 @@ The Global mandatory certification and settlement approval must be vacated, with
 - Murphy Brothers, Inc. v. Michetti Pipe Stringing, Inc. is distinguished as removal timing and formal process, which establish no subject-matter jurisdiction or universal sequence.
 - El Paso Natural Gas Co. v. Neztsosie is distinguished as a statute-specific priority over prudential exhaustion, not a general order between jurisdictional grounds.
 - Insurance Corp. of Ireland v. Compagnie des Bauxites de Guinee supplies the distinction between the individual interest protected by personal jurisdiction and institutional subject-matter limits; the distinction does not establish an invariable order.
+
+**Later-authority backlinks:** *Sinochem International Co. v. Malaysia International Shipping Corp.*, 549 U.S. 422, March 5, 2007 (sequencing a nonmerits forum dismissal).
 
 ### I. Refusal to reopen is not a new appealable reimbursement determination
 
@@ -7836,3 +7917,235 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 **Operative remedy or transition:** The distributors' summary judgment is vacated. Both actual motions must be reconsidered separately for each defendant and each liability theory, using the inferences proper to each motion. The uncontested direct-infringement determination remains; vacatur neither grants the owners' motion nor requires trial of every issue. Past-version and other past-activity damages remain outside this judgment.
 
 For Grokster's inducement and independent copyright rules, No. 04-480, decided June 27, 2005, see [Business and Commercial Law](../HOLDINGS.md#copyright-inducement-and-independent-secondary-liability-rules); for fitted relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#feasible-relief-for-proved-copyright-inducement-and-its-effects).
+
+### Appellate review and emergency injunctions pending an election appeal
+
+#### Purcell v. Gonzalez and Arizona v. Gonzalez, 549 U.S. 1 (2006) — appellate review
+
+**Docket or dockets:** Nos. 06-532 (06A375) and 06-533 (06A379).
+**Decided:** October 20, 2006.
+**Companion or consolidated matters:** The county officials’ and Arizona’s applications sought relief from the same appellate injunction. The Court granted limited review and issued the same judgment on both dockets.
+
+See also [interim election relief, administrative disruption and enforceable correction (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#interim-election-relief-administrative-disruption-and-enforceable-correction), [registration, polling requirements and preclearance of a new voting practice (Election Law)](../HOLDINGS.md#registration-polling-requirements-and-preclearance-of-a-new-voting-practice).
+
+##### How an appellate court reviews refusal of an injunction and justifies affirmative relief pending appeal
+
+**Holding:** Review legal issues anew, factual findings for clear error and equitable discretion for abuse. Filing an appeal does not itself suspend an electoral injunction unless applicable law so provides. Staying a denial supplies no affirmative protection. A party seeking a new appellate injunction must establish entitlement to the order the panel would impose. Both courts must give reasons sufficient for meaningful review when granting or denying contested election relief.
+
+**Proposition-level authority:** Per curiam opinion, Part VI-A, unanimous.
+
+**Operative remedy or transition:** On both dockets the Court vacated the entire October 5 suspension of Arizona’s registration and polling requirements and remanded for immediate, provision-specific consideration of any supported renewal. Both requirements became enforceable subject to further lawful order. Rule 45.3 required immediate transmission. The district court’s preliminary denial again governed pending further lawful order. On a properly supported renewal, the panel must use the October 12 findings, take expedited submissions as needed and give reasons for its decision on each provision while protection for November 7 remains possible. Those later findings could not explain the original appellate order. The underlying claims and ordinary appeals remain for decision.
+
+**Treatment of earlier authority:** *Doran v. Salem Inn* requires deference to the trial court’s exercise of discretion. Under *Hilton v. Braunskill*, a stay of an operative command turns on prospects of success, irreparable harm to the movant, injury to others and the public interest.
+
+##### What an expedited application for an appellate election injunction must supply
+
+**Holding:** Appellate Rule 8(a) ordinarily requires a prior request below or a showing of impracticability, the grounds, facts, prior ruling and its reasons, the relevant record, required support for disputed facts and reasonable notice. Urgency permits brief reasons. A genuinely necessary immediate order may precede a prompt explanation only on a supported showing and with a defined endpoint or prompt review.
+
+**Proposition-level authority:** Per curiam opinion, Part VI-B, joined by all eight Associate Justices.
+
+**Limits and questions not reached:** Former Civil Rule 62(c) and (g) preserved district and appellate injunction powers. Civil Rule 52(a) required district findings on grant or refusal of preliminary relief, and Rule 65(d) required an injunction to state its reasons and terms specifically. The panel had to identify the affected provision and explain its own order while relief could still work.
+
+### Federal forum retention after Westfall Act removal
+
+#### Osborn v. Haley, 549 U.S. 225 (2007) — federal retention after removal
+
+**Docket or dockets:** No. 05-593.
+**Decided:** January 22, 2007.
+
+See also [westfall act certification, substitution and employee immunity (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#westfall-act-certification-substitution-and-employee-immunity).
+
+##### Whether rejection of employment scope allows remand after removal under §2679(d)(2) and whether the linked remand order is reviewable
+
+**Holding:** A removal under 28 U.S.C. §2679(d)(2) on the Attorney General’s or delegate’s authorized certification conclusively establishes the federal forum. If the judge rejects scope, the district court must retain the action even without diversity. The substantial federal immunity question at removal supplies Article III power despite its later resolution against the employee. The court of appeals may review the inseparable remand ordered on the legally precluded ground of lack of scope.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Breyer and Roberts.
+
+**Limits and questions not reached:** Section 1447(d) ordinarily bars review of a remand on a §1447(c) ground, even if erroneous. The specific certification statute supplies the exception here. Section 2679(d)(1) concerns suits begun in federal court. Under (d)(3), if the Attorney General refused certification and removed an employee-petition case, a judicial determination against scope expressly requires remand.
+
+**Operative remedy or transition:** Both the order denying substitution and the linked state-court remand remain vacated. The district court retains the action while it determines the proper defendant.
+
+**Treatment of earlier authority:**
+
+- Gutierrez de Martinez v. Lamagno distinguishes forum selection from final substitution. The Court applies judicial review to denial-based certification and extends the forum determination to federal retention even without diversity.
+- Things Remembered, Inc. v. Petrarca preserves the usual bar on appellate review of covered remands under a special removal statute. Section 2679(d)(2) specifically makes the scope certification conclusive for removal.
+- Kircher v. Putnam Funds Trust bars appellate correction of an ordinary jurisdictional remand, however mistaken. Here the special conclusive determination precludes the asserted jurisdictional ground itself.
+- Waco v. United States Fidelity & Guaranty Co. distinguishes an independently operative antecedent ruling from the remand itself. The special forum command here permits correction of the linked remand as well as review of the legal substitution order.
+
+### Scope of certiorari review of a bankruptcy fee objection
+
+#### Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co., 549 U.S. 443 (2007) — scope of review
+
+**Docket or dockets:** No. 05-1429.
+**Decided:** March 20, 2007.
+
+For the disallowance of a fee claim based on the subject counsel litigated and the limited remand, see [Bankruptcy](../HOLDINGS.md#may-an-unsecured-contractual-fee-claim-be-disallowed-solely-because-the-creditors-lawyer-litigated-federal-bankruptcy-law).
+
+##### Did review of the bankruptcy-issue fee bar encompass a distinct objection to all unsecured postpetition contractual fees?
+
+**Holding:** PG&E’s objection that § 506(b), the Code’s distribution scheme and pre-Code practice bar all such unsecured fees was neither raised nor addressed below, omitted from its opposition to certiorari and outside the question granted. The Court found no exceptional circumstance warranting decision. Whether services were necessary or covered by the indemnities likewise lay outside the grant and had not been decided below.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** Section 506(b) expressly allows interest and reasonable contractual fees, costs or charges to the extent an allowed claim is oversecured. Its effect on this unsecured claim remains open. On remand a properly available objection remains subject to governing law in the lower courts.
+
+### Sequence and proof of an inconvenient-forum dismissal
+
+#### Sinochem International Co. v. Malaysia International Shipping Corp., 549 U.S. 422 (2007)
+
+**Docket or dockets:** No. 06-102.
+**Decided:** March 5, 2007.
+
+##### May a federal court dismiss for a more convenient forum before resolving jurisdiction?
+
+**Holding:** A court may decide a properly supported forum non conveniens motion before a difficult inquiry into subject-matter jurisdiction, personal jurisdiction or both, if deciding the motion entails no ruling on contested merits. It should ordinarily decide a readily ascertainable jurisdictional defect first. Once it determines a defect, it must give effect to it, including compliance with any statutory remand command.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Limits and questions not reached:** Locating evidence and assessing trial costs need not settle what the evidence establishes. The court cannot use this sequence if the forum ruling requires deciding contested liability.
+
+**Treatment of earlier authority:** Steel Co. bars deciding disputed merits on assumed federal jurisdiction. Ruhrgas’s discretion to select a genuine threshold ground extends to this nonmerits dismissal. Van Cauwenberghe v. Biard’s recognition of factual overlap in assessing immediate appeal does not make a forum inquiry a merits ruling.
+
+##### What must the defendant show to displace the plaintiff’s chosen forum?
+
+**Holding:** The defendant must demonstrate that the plaintiff can bring the case before an available, adequate alternative tribunal and that the private and public interests strongly favor trial there, with appropriate weight for the plaintiff’s choice. A foreign plaintiff suing away from home receives less deference but retains some. Less favorable law alone does not make a forum inadequate, though a forum offering effectively no remedy is different.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** China had accepted the underlying maritime dispute. The evidence and parties were abroad, and China had a substantial interest in its own judicial arrest of the ship. A Philadelphia bill of lading did not outweigh those considerations. The court could locate the dispute without deciding whether the bill was backdated or the arrest procured by misrepresentation.
+
+**Limits and questions not reached:** An existing foreign action is evidence of availability, not a prerequisite or a sufficient ground by itself. Because China had taken jurisdiction, the Court reserved authority to condition dismissal on waiver of foreign jurisdictional or limitations defenses.
+
+**Operative remedy or transition:** The Third Circuit must reinstate the dismissal in favor of China. The judgment settles neither United States jurisdiction nor liability.
+
+**Treatment of earlier authority:** Gulf Oil v. Gilbert identifies the public and private interests, including access to proof, witnesses, expense, local interest and burdens of trial. Piper Aircraft v. Reyno supplies the availability, adequacy and deference requirements.
+
+### Direct appeals under the Congressional Accountability Act
+
+#### Office of Senator Mark Dayton v. Hanson, 550 U.S. 511 (2007)
+
+**Docket or dockets:** No. 06-618.
+**Decided:** May 21, 2007.
+
+##### Which lower-court rulings qualify for direct appeal under §412 of the Congressional Accountability Act
+
+**Holding:** Section 412(a) authorizes direct review only when the lower court actually decides the constitutionality of a provision of the Act, in a final or interlocutory judgment, decree or order. Section 412(b)’s mandate to accept and expedite a qualifying appeal presenting a previously undecided constitutional question presupposes appellate jurisdiction under §412(a).
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices. Roberts took no part.
+
+**Material application:** The D.C. Circuit rejected blanket legislative immunity while reserving objections to inquiries into particular legislative acts. Section 413 preserves the Speech or Debate privilege, so allowing Hanson’s suit to proceed did not require a ruling upholding any employment provision against a constitutional challenge.
+
+**Treatment of earlier authority:** *Perry Education Association v. Perry Local Educators’ Association* and *Fornaris v. Ridge Tool Co.* confine direct review to the grant Congress made. *Steel Co.* precludes assuming jurisdiction to decide disputed merits.
+
+##### What happens to the papers when the direct appeal was taken improvidently
+
+**Holding:** When a direct appeal was taken improvidently and certiorari is available, 28 U.S.C. §2103 requires the Court to treat the appeal papers as a petition and act on it. Review under §1254(1) remains discretionary.
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices.
+
+**Operative remedy or transition:** The Court dismissed the direct appeal for want of jurisdiction and denied the converted petition. The appellate judgment stands. The Court left any question of mootness, the proper party following the Senator’s departure, and privilege objections to particular discovery or evidence for the lower courts. The disposition settles no merits question on legislative immunity for staff employment decisions.
+
+### Direct review of Clean Air Act rules and defenses to enforcement
+
+#### Environmental Defense v. Duke Energy Corp., 549 U.S. 561 (2007)
+
+**Docket or dockets:** No. 05-848.
+**Decided:** April 2, 2007.
+
+##### May an enforcement court deprive a nationally applicable rule of effect by construing it to avoid a validity question?
+
+**Holding:** An enforcement court may interpret and apply a Clean Air Act rule. Section 307(b)(2) bars it from denying a nationally applicable action legal effect in a civil or criminal enforcement proceeding on a validity ground reviewable under § 307(b)(1), even if presented as interpretation. Direct review lies in the D.C. Circuit within sixty days after publication or, for a petition based solely on later-arising grounds, within sixty days after those grounds arise.
+
+**Proposition-level authority:** Stone-Zsela, Part III, for a unanimous Court.
+
+**Limits and questions not reached:** The rules themselves permitted annual measurement, so the Court left open whether the Fourth Circuit had actually conducted prohibited validity review. The remand permits consideration of EPA’s alleged prior inconsistent interpretation and Duke’s lack-of-fair-notice defense to retrospective enforcement to the extent procedurally available.
+
+**Treatment of earlier authority:** Whitman preserves the direct-review procedure and its corresponding limits on enforcement-stage review.
+
+For the common statutory definition of modification and the 1980 rules governing annual increases, see [Environmental Law](../HOLDINGS.md#emissions-increases-from-modifications-to-existing-generating-units), this case, No. 05-848, April 2, 2007.
+
+### Factual grounds for relief under Rule 8
+
+#### Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007) — federal pleading
+
+**Docket or dockets:** No. 05-1126.
+**Decided:** May 21, 2007.
+
+For the allegations of carrier agreement tested in *Twombly*, see [Antitrust](../HOLDINGS.md#when-parallel-business-decisions-support-an-inference-of-agreement-under-sherman-act-1).
+
+##### What factual grounds Rule 8 requires on a motion to dismiss for failure to state a claim
+
+**Holding:** Under Rule 8(a)(2), facts alleged in the complaint, accepted as true on a Rule 12(b)(6) motion, must give fair notice and permit a reasonable inference that the plaintiff is entitled to relief. Facts consistent with liability accompanied only by a conclusion supplying the missing element are insufficient. A claimant need not show that liability is probable, submit evidence, or rule out every innocent explanation.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** This is the ordinary Rule 8 requirement. Rule 9(b) governs particularity where applicable. The cost of discovery does not supply a separate ground for dismissal or determine whether the allegations support an inference of liability.
+
+**Treatment of earlier authority:** *Conley v. Gibson* continues to protect fair notice and proof consistent with a sufficiently pleaded claim. Its suggestion that a court may save an inadequate complaint by imagining facts the plaintiff never alleged no longer governs. *Leatherman* bars a judge-made particularity requirement, and *Swierkiewicz* bars a demand to plead the prima facie evidentiary case. *Dura Pharmaceuticals* illustrates the need for facts connecting the alleged wrong to the element at issue. *Jones v. Bock* leaves affirmative defenses for defendants to plead.
+
+### Pleading medical harm from interruption of prescribed prison treatment
+
+#### Erickson v. Pardus, 551 U.S. 89 (2007)
+
+**Docket or dockets:** No. 06-7317.
+**Decided:** June 4, 2007.
+
+##### What allegations of medical harm suffice when a prison doctor stops treatment
+
+**Holding:** Under Rules 8(a)(2) and 12(b)(6), a prisoner adequately pleads harm by identifying a serious illness, a course of treatment prescribed for it, the defendant’s interruption of that treatment and the danger the interruption poses. The court accepts the alleged facts as true and reads a self-represented prisoner’s papers liberally. Neither expert evidence nor particulars showing that the illness has already worsened are required.
+
+**Proposition-level authority:** Per curiam opinion joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** Erickson alleged that stopping a prescribed year of hepatitis C treatment shortly after it began endangered his life. A disputed safety explanation for stopping treatment could not defeat that allegation on a motion to dismiss.
+
+**Limits and questions not reached:** Summary vacatur removed the dismissal for inadequate allegations of harm. Medical necessity, the doctor’s knowledge, the safety justification, other preserved defenses and ultimate liability remained open. A disagreement over medical judgment alone does not establish deliberate indifference.
+
+**Treatment of earlier authority:** *Twombly* requires facts supporting a plausible inference, which the identified withdrawal and alleged danger supplied. *Leatherman* rejects heightened civil-rights pleading. *Swierkiewicz* separates notice from proof. Under *Estelle* and *Farmer*, ultimate liability requires knowing disregard of a serious medical risk, and *Helling* recognizes that serious future harm can qualify.
+
+### False Claims Act jurisdiction over publicly disclosed claims at trial
+
+#### Rockwell International Corp. v. United States, 549 U.S. 457 (2007)
+
+**Docket or dockets:** No. 05-1272.
+**Decided:** March 27, 2007.
+
+##### Which claims must satisfy the 1986 Act’s original-source requirement?
+
+**Holding:** Under former 31 U.S.C. § 3730(e)(4), a private relator suing on allegations or transactions publicly disclosed through a statutory channel must establish original-source jurisdiction for each operative claim, even after verdict. The relator must have direct and independent knowledge of the information underlying the allegations actually tried and must voluntarily have provided that information to the Government before filing suit. Jurisdiction cannot rest on a stipulation.
+
+**Proposition-level authority:** Thomas, Parts I–II, joined by Stone-Zsela, Scalia, Kennedy, Souter and Roberts. Breyer took no part.
+
+**Material application:** The amended pleadings and final pretrial order determine which allegations remain. A new detail about the same fraud differs from a substitution of the facts creating liability. The relator predicted a piping failure, but the verdict rested on defective blocks caused by a later change in cement proportions that he did not know about. His earlier disclosure and knowledge of other transactions gave him no share of that verdict.
+
+**Limits and questions not reached:** The grant did not include the constitutionality of private enforcement.
+
+**Treatment of earlier authority:** McKenzie v. BellSouth supplies separate knowledge and prefiling-disclosure requirements. A relator need neither identify the source behind a public report nor disclose to the Government before that report becomes public.
+
+##### May the United States keep its recovery when the relator does not qualify?
+
+**Holding:** When the United States intervenes under § 3730(c)(1) and prosecutes the claims to judgment, the Attorney General’s independent authority under former § 3730(e)(4)(A) sustains the Government’s recovery. Intervention does not qualify a private claimant who fails the original-source requirement.
+
+**Proposition-level authority:** Thomas, Part III, joined by Stone-Zsela, Scalia, Kennedy, Souter and Roberts. Stevens and Ginsburg also agreed that the United States retains the recovery.
+
+**Operative remedy or transition:** The Court reversed the Tenth Circuit’s judgment sustaining the relator’s recovery. Scalia, Kennedy, Souter, Thomas and Roberts entered a simple reversal. The Government keeps its judgment and the relator receives no share on the claims tried.
+
+**Treatment of earlier authority:** Vermont Agency establishes the relator’s Article III standing through a partial assignment of the Government’s claim. The assignment remains subject to statutory limits on recovery.
+
+### Time for review after withdrawal of territorial appellate jurisdiction
+
+#### Limtiaco v. Camacho, 549 U.S. 483 (2007)
+
+**Docket or dockets:** No. 06-116.
+**Decided:** March 27, 2007.
+
+##### When does the ninety-day petition period begin after Congress ends an intermediate court’s jurisdiction?
+
+**Holding:** If a court authorized to review a territorial judgment actually grants review and that proceeding remains pending when Congress transfers jurisdiction, the ninety days allowed by 28 U.S.C. § 2101(c) begin when the reviewing court disposes of that proceeding.
+
+**Proposition-level authority:** Stone-Zsela, Part I, for a unanimous Court.
+
+**Material application:** Neither repeal of the Ninth Circuit’s jurisdiction nor the separate decision in Santos v. Guam applying the repeal disposed of this case. The Attorney General timely petitioned within ninety days of the Ninth Circuit’s March 6, 2006 dismissal.
+
+**Treatment of earlier authority:** Hibbs v. Winn ties finality to actual judicial reconsideration. Applying it to review already granted identifies the final disposition without extending the statutory filing period.
+
+For the ceiling on Guam’s borrowing, see [Constitutional Structure](../HOLDINGS.md#guams-statutory-limit-on-public-borrowing), this case, No. 06-116, March 27, 2007.

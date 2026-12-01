@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2005
-**Processed through:** June 29, 2006, after all 106 completed OT2005 Court events and four admitted sources.
-**Edition:** November 29, 2026
+**Last completed October Term:** 2006
+**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
+**Edition:** November 30, 2026
 
 ## Labor and Employment
 
@@ -380,6 +380,31 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 - Amax, 453 U.S. 322 — fiduciary independence retained; supervisory language does not establish jurisdiction.
 - Robinson, 455 U.S. 562 — reasonableness-review rejection retained; reserved supervisory scope resolved.
 - Mertens, June 1, 1993 — unchanged; its trust-law remedy holding does not resolve these unreviewed ERISA claims.
+
+### Pension-plan mergers and standard termination distributions
+
+#### Beck v. PACE International Union, 551 U.S. 96 (2007)
+
+**Docket or dockets:** No. 05-1448.
+**Decided:** June 11, 2007.
+
+##### Can a transfer to a continuing pension plan complete a standard termination?
+
+**Holding:** ERISA §4041(b)(3)(A) requires final distribution of the terminating plan’s assets, either through irrevocable insurer commitments to pay the benefits or through another authorized method that fully provides for all benefit liabilities under the plan and applicable regulations, such as a permitted lump sum. A merger transferring assets and liabilities to a continuing pension plan does not discharge those liabilities by final distribution.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Material application:** Under PACE’s proposal participants would continue to depend on the receiving plan, with pooled assets, investment risk and federal pension insurance. Section 208 protects participants by comparing what they would receive on termination immediately before and after merger. Termination of the surviving plan would be a distinct transaction.
+
+##### Must fiduciaries implementing a standard termination consider a proposed merger?
+
+**Holding:** The sponsor chooses whether to terminate. Once it elects termination, fiduciaries must exercise loyalty and prudence in selecting an insurer and distributing the assets. A possible reversion to the employer does not oblige them to reconsider that election by evaluating a merger that cannot accomplish termination.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Operative remedy or transition:** The lower courts must set aside the relief concerning residual assets that rested on a duty to consider PACE’s proposal. Entitlement to any reversion depends on the plan terms and the statutory requirements.
+
+**Treatment of earlier authority:** *Lockheed Corp. v. Spink* separates decisions made as plan sponsor from fiduciary administration. *Hughes Aircraft Co. v. Jacobson* preserves that distinction despite the employer’s financial interest and requires statutory termination before a termination-based distribution of residual assets.
 
 ### Employment discrimination and proof of pretext
 
@@ -1627,6 +1652,27 @@ Section 541.5d(a) preserves otherwise qualifying public employees under a pay sy
 **Limits and questions not reached:** Correction does not transform a settled recurring practice into an isolated error. General deductions when work is unavailable indicate absence of salary-basis intent and defeat exemption during that period.
 
 **Operative remedy or transition:** Affirmance is expressly conditioned on actual reimbursement and a future-compliance promise before disposing of the affected salary claim on restored exemption. Neither act is found complete; without both, that ground remains unavailable and lawful compensation consequences must be determined. No timetable, fixed overtime amount, restoration of the earlier $9,284 award or reopening of duties is ordered.
+
+### Wage and hour coverage of companionship services
+
+#### Long Island Care at Home, Ltd. v. Coke, 551 U.S. 158 (2007) — coverage of home companions
+
+**Docket or dockets:** No. 06-593.
+**Decided:** June 11, 2007.
+
+For the delegated choice and notice supporting the 1975 rule, see [Administrative Law](../HOLDINGS.md#why-labors-third-party-companionship-regulation-has-the-force-of-law).
+
+##### Which agency-employed companions qualify for the minimum-wage and overtime exemption
+
+**Holding:** Under the 1975 regulations, workers employed by third parties qualify on the same terms as those employed by the household when they provide eligible companionship services in a private home for someone unable to care for himself or herself because of age or infirmity. Section 552.3 of Title 29 describes the services and setting. Section 552.109(a) governs who may employ the worker, including an agency that assigns the worker to several households.
+
+**Proposition-level authority:** Unanimous opinion of Chief Justice Stone-Zsela.
+
+**Material application:** The agency’s payroll establishes neither eligibility nor ineligibility. The work performed, its recipient and the location determine whether the worker qualifies. The casual-employment condition for babysitters does not apply to companions.
+
+**Operative remedy or transition:** The Second Circuit’s judgment was reversed. On the parties’ premise that Coke’s work otherwise qualified, judgment on the submitted federal wage and overtime theory belongs to the employer for the pay periods governed by this rule.
+
+**Treatment of earlier authority:** Under *Auer v. Robbins*, independent construction of the two regulations resolves their relationship. Under *Christensen v. Harris County*, Labor’s 2005 advisory memorandum supports that reading through its reasons. Its preparation during litigation does not defeat those reasons or make the memorandum a source of the exemption.
 
 ### Religious accommodation and completed mixed-motive proof
 
@@ -4021,3 +4067,57 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 **Operative remedy or transition:** Reverse and remand for selection and application of the appropriate state analogue, accrual and supported tolling. Reversal does not reinstate the district court’s dismissal or approve its three-year selection; the separate fraud claim retains its own limitations rules.
 
 **Treatment of earlier authority:** McKenzie preserves independent retaliation protection without ultimate proof of a completed false claim. North Star Steel supplies ordinary state borrowing; Donnelley retains its enactment-date boundary.
+
+### Comparative causal contribution in railroad employee injury actions
+
+#### Norfolk Southern Railway Co. v. Sorrell, 549 U.S. 158 (2007)
+
+**Docket or dockets:** No. 05-746.
+**Decided:** January 10, 2007.
+
+##### Whether the employee’s claim and the railroad’s contributory-negligence defense require equivalent causal contributions under FELA
+
+**Holding:** Sections 1 and 3 of the Federal Employers’ Liability Act require the same degree of causal contribution from both parties’ negligence. The employee must prove that railroad negligence contributed to the injury. If the railroad also proves that the employee’s negligence contributed under the same standard, damages are reduced in proportion to the negligence attributable to the employee. Section 3 bars that defense when the railroad’s violation of an employee-safety statute contributed to injury or death.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, eight Justices. Ginsburg agreed that the causal standards must be equivalent and joined the judgment only.
+
+**Limits and questions not reached:** A single legal standard may be expressed in different words. The Court did not choose a comprehensive formulation of proximate cause or decide the degree of causal directness sufficient for either party.
+
+**Treatment of earlier authority:**
+
+- *Urie v. Thompson* reads the negligence principles underlying FELA in light of the changes Congress made. That approach preserves the common-law symmetry in causal contribution.
+- *Consolidated Rail Corp. v. Gottshall* takes the common law as the starting point for FELA negligence unless the Act displaces it. Its method applies to the relationship between the liability and comparative-negligence provisions.
+- *Norfolk & Western Railway Co. v. Ayers* distinguishes a railroad's liability for an indivisible injury involving third parties from the deduction authorized for an employee's own negligence. Today's rule governs the latter comparison.
+
+##### Whether Missouri could require a direct contribution only from the employee and what followed from the mismatch
+
+**Holding:** Missouri erred by instructing that railroad negligence need only cause the injury in whole or in part while employee negligence had to contribute directly. That additional requirement on the railroad’s defense could affect damages even if the railroad was properly found liable.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, eight Justices. Ginsburg agreed that the causal standards must be equivalent and joined the judgment only.
+
+**Operative remedy or transition:** The judgment was vacated. Missouri must review prejudice under the applicable error rules without resolving the drivers’ conflicting testimony. Prejudicial error requires a new trial using equivalent causal standards and a separate explanation of proportional reduction. Otherwise state law may permit reinstatement of the award.
+
+**Treatment of earlier authority:**
+
+- *Rogers v. Missouri Pacific Railroad Co.* permits submission when the evidence reasonably supports some contribution by railroad negligence even if other causes operated. The precise causal-directness instruction lies outside this grant.
+
+### Charging present wages set by earlier intentional discrimination
+
+#### Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007) — timely compensation claims
+
+**Docket or dockets:** No. 05-1074.
+**Decided:** May 29, 2007.
+
+For review of the verdict and the limits on monetary relief in *Ledbetter*, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-a-court-reviews-a-timely-paycheck-verdict-and-determines-the-relief-available).
+
+##### When a paycheck at a discriminatory rate begins a new Title VII charge period
+
+**Holding:** Each payment for current work at a rate still depressed by intentional sex discrimination violates Title VII §703(a)(1) and starts its own §706(e)(1) charge period. The employee must trace the depressed rate in the timely payment to the discrimination. The discriminatory choice may have occurred outside the charge period, and the employee need not prove fresh bias by the person issuing the check. An independent lawful redetermination of pay can break the causal connection.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** Percentage raises on a discriminatory base can carry the disparity into current pay. A pay disparity alone, or a later refusal of a raise that simply leaves it in place, does not establish intentional discrimination. The ordinary charge period is 180 days and applied to Ledbetter. Where the employee first institutes proceedings with a state or local agency empowered to grant or seek relief or to institute criminal proceedings on notice of the practice, the deadline is the earlier of 300 days after the practice or 30 days after notice that those proceedings ended.
+
+**Limits and questions not reached:** Older evaluations may prove why current wages are discriminatory without reviving claims on the evaluations themselves. The Court leaves open a general discovery rule. An employer invoking prejudicial delay must establish unreasonable delay and resulting harm.
+
+**Treatment of earlier authority:** *Bazemore v. Friday* reaches current wages determined by discriminatory individual evaluations as well as wages paid under a discriminatory schedule. *National Railroad Passenger Corp. v. Morgan* retains a separate clock for each completed discrete decision. *United Air Lines v. Evans* and *Delaware State College v. Ricks* distinguish a new violation from continuing losses caused by a completed employment decision.
