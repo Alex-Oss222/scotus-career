@@ -1,0 +1,3 @@
+# Allen v. Siebert, No. 06-1680 — petition only
+
+Chief Justice, neutral provisional petition position: Grant, final at the petition stage. The Eleventh Circuit reinstated a statutory tolling claim on the ground that Alabama's enforced filing deadline could have been waived. The judgment presents the federal classification directly, without a need to decide guilt, sentence or an equitable excuse. The distinction affects the recurring administration of the federal one-year period and can be tested against the Court's recent Pace decision on the existing papers. The grant is confined to whether this application was properly filed under §2244(d)(2). This is an internal petition-management position only.

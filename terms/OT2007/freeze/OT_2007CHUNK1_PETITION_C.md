@@ -1,0 +1,3 @@
+## Wright v. Van Patten, No. 07-212 | petition only
+
+Chief Justice — grant, final petition-stage position, neutrally modeled. The federal court of appeals granted a writ on the ground that a lawyer participating by telephone was constructively absent for the plea. The petition cleanly presents the statutory scope of collateral review of that state merits determination, on a record identifying the consultation offered and the client's response. The Court can address that question on the papers without granting plenary review of the constitutional rule for accepting pleas. This position concerns the petition only.
