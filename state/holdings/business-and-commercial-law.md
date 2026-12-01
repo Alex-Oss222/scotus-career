@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Business and Commercial Law
 
@@ -934,9 +934,55 @@ The district court's invocation of §3 does not incorporate §§3–4 wholesale 
 
 **Proposition-level authority:** Opinion of the Court (Breyer), seven Justices. Thomas dissented on §2’s application in state court.
 
+**Current-force modification:** *Preston v. Ferrer*, 552 U.S. 346 (2008), extends the arbitrator’s initial authority over a covered defense to the contract as a whole to cases in which a state statute would send the same private dispute to an administrative officer first. The extension leaves independent public enforcement open.
+
 **Operative remedy or transition:** The Court reversed. The borrowers acknowledged signing and attacked the entire loan transaction as usurious. Florida must order arbitration of that defense and the requested relief unless a preserved challenge to the arbitration agreement itself defeats enforcement. The usury merits remain open.
 
 **Treatment of earlier authority:** *Prima Paint* extends from whole-contract fraud to illegality alleged to invalidate the whole transaction. *Southland* and *Allied-Bruce* make §2 substantive federal law in state court notwithstanding the federal procedures in §§3 and 4. *Casarotto* preserves ordinary contract defenses, and *First Options* and *Specht* preserve judicial determination of assent and valid delegation. See [Federal Courts](../HOLDINGS.md#when-is-a-state-courts-allocation-of-a-contract-defense-to-a-judge-final-for-supreme-court-review) for review of Florida’s allocation decision.
+
+**Later-authority backlinks:** [Preston v. Ferrer, No. 06-1463, February 20, 2008 — prior adjudication by the Labor Commissioner](../HOLDINGS.md#may-a-state-send-a-whole-contract-licensing-defense-to-an-administrative-officer-before-the-agreed-arbitration).
+
+### Arbitration and mandatory first adjudication by a state agency
+
+#### Preston v. Ferrer, 552 U.S. 346 (2008)
+
+**Docket or dockets:** No. 06-1463.
+**Decided:** February 20, 2008.
+
+##### May a State send a whole-contract licensing defense to an administrative officer before the agreed arbitration?
+
+**Holding:** When a valid written arbitration agreement covered by 9 U.S.C. §2 encompasses a private party’s defense that the entire contract is illegal, the arbitrator decides that defense first. The State cannot require prior administrative adjudication, even with later judicial consideration anew. A court determines whether the parties assented to arbitration. It also decides a challenge to the clause itself or a genuine dispute about its scope unless the parties clearly and unmistakably delegated that question.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), eight Justices. Thomas dissented.
+
+**Material application:** Ferrer’s unlicensed-procurement defense would defeat Preston’s fee claim under the entire contract. Their agreement specifically submitted contract validity and legality to arbitration. A general choice of California law adopted its substantive licensing rules without selecting its Labor Commissioner to decide the dispute first.
+
+**Limits and questions not reached:** The Court did not decide an independent enforcement proceeding brought by the Commissioner. No objection under the Act’s §1 employment-contract exclusion was presented.
+
+**Operative remedy or transition:** The California court must dissolve the injunction and enforce the agreement. The arbitrator decides whether a license was required and how the answer affects the fee.
+
+**Treatment of earlier authority:** *Southland* and *Allied-Bruce* give §2 effect in state court. *Buckeye*’s separation of the arbitration promise from the underlying transaction extends to mandatory prior administrative adjudication. *First Options* reserves assent and the existence of delegation for the court. *Mastrobuono* gives effect to the specific arbitration terms alongside the general choice of law. *Volt* permits an agreed state procedure, which these parties did not adopt.
+
+### Contractual review of arbitration awards under the Federal Arbitration Act
+
+#### Hall Street Associates, LLC v. Mattel, Inc., 552 U.S. 576 (2008) — statutory grounds for review
+
+**Docket or dockets:** No. 06-989.
+**Decided:** March 25, 2008.
+
+##### Can parties add grounds for vacating or modifying an award under the Federal Arbitration Act?
+
+**Holding:** On a proper application under 9 U.S.C. §9, a court must confirm the award unless §10 authorizes vacatur or §11 authorizes modification or correction. A contract cannot add review for insufficient evidence or ordinary legal error. Giving a wrong answer to a question the parties submitted does not by itself exceed the arbitrator's powers.
+
+**Proposition-level authority:** Roberts's opinion for Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and himself.
+
+**Material application:** Section 10 covers procurement by fraud, corruption or undue means, evident arbitrator partiality or corruption, prejudicial misconduct, and an arbitrator's exceeding the powers granted or exercising them so imperfectly that no mutual, final and definite award results on the matter submitted. Section 11 reaches evident material miscalculations and misdescriptions, decisions on an unsubmitted matter unless they leave the merits of the submitted matters unaffected, and defects in form that leave the merits intact. The District Court's disagreement with the arbitrator's construction of Oregon law established none of those defects by itself.
+
+**Limits and questions not reached:** The Court left open whether “manifest disregard” describes the statutory grounds collectively or an abuse within §10. Severability was outside the grant of review.
+
+**Treatment of earlier authority:** *Volt* protects the parties' choice of arbitral rules, law and issues. *First Options* governs assent to delegation, *Bazzle* the arbitrator's work within the submission, and *Preston* allocation between arbitrator and state agency. None gives the parties power to expand statutory judicial review. *Wilko*'s discussion of manifest disregard supplies no contractual right to ordinary error correction.
+
+For the order approving this reference in *Hall Street*, No. 06-989, March 25, 2008, see [review outside the statutory procedure](../HOLDINGS.md#did-the-order-referring-a-pending-federal-suit-to-arbitration-independently-authorize-review).
 
 ### Government contracts and regulatory-change risk
 
@@ -1928,11 +1974,15 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 
 **Proposition-level authority:** Part I of Justice Roberts’s opinion, joined by Stevens, Scalia, Kennedy and Souter. Breyer supplied a sixth vote for dismissal on a different ground.
 
+**Current-force modification:** *Bridge v. Phoenix Bond & Indemnity Co.* resolves the reliance question left open in *Anza*. A civil RICO plaintiff alleging mail fraud may prove direct business or property injury through a third party’s reliance. The plaintiff must still prove that the violation itself caused the loss. *Anza* continues to bar recovery for lost sales attributable to intervening pricing and customer choices.
+
 **Limits and questions not reached:** The Court leaves open whether every private plaintiff alleging mail or wire fraud must personally have relied on the misrepresentation.
 
 **Operative remedy or transition:** Reinstatement of the pricing claim is reversed. The complaint itself establishes the intervening decisions that defeat this count as pleaded.
 
 **Treatment of earlier authority:** *Holmes v. Securities Investor Protection Corp.* requires direct injury. The difficulty of attributing lost sales and the State’s ability to pursue its own loss bear on that inquiry even though the two recoveries would not duplicate each other. *Associated General Contractors* informs the assessment of intervening causes and damages. *Sedima* permits an ordinary business loss if the statutory causal connection is established.
+
+**Later-authority backlinks:** [Bridge v. Phoenix Bond & Indemnity Co., June 9, 2008 — reliance by a third party](../HOLDINGS.md#must-a-civil-rico-plaintiff-personally-have-relied-on-the-mail-fraud-that-injured-its-business-or-property).
 
 ##### What injury must follow the investment of racketeering income under §1962(a)
 
@@ -1943,6 +1993,33 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 **Operative remedy or transition:** Reinstatement of this count is vacated. The Second Circuit must determine whether the alleged investment directly injured Ideal. If the count proceeds, Ideal must prove the investment, resulting loss and damages.
 
 **Treatment of earlier authority:** *Holmes* measures the direct relation to the violation charged here, funding the competing outlet with racketeering proceeds.
+
+### Civil RICO injury from mail fraud directed to a third party
+
+#### Bridge v. Phoenix Bond & Indemnity Co., 553 U.S. 639 (2008)
+
+**Docket or dockets:** No. 07-210.
+**Decided:** June 9, 2008.
+
+##### Must a civil RICO plaintiff personally have relied on the mail fraud that injured its business or property?
+
+**Holding:** A person injured directly in business or property by a RICO violation predicated on mail fraud may recover under 18 U.S.C. §1964(c) when the scheme deceived a third party. The plaintiff’s reliance is neither an element of the action nor an indispensable means of proving causation. Recovery for conspiracy also requires injury caused by racketeering or another independently wrongful RICO act.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Treatment of earlier authority:** *Neder* requires a falsehood capable of influencing the targeted decision. The mail-fraud offense requires no successful deception. Under *Schmuck*, a truthful mailing may help execute the scheme, as the required lien notices allegedly did. *Field v. Mans* construed a different bankruptcy provision incorporating common-law reliance. *Salinas* requires a knowing agreement to further the RICO undertaking, and *Beck* identifies the injury necessary for private conspiracy damages.
+
+##### When does admitting fraudulent entries to a rotational auction directly injure competing bidders?
+
+**Holding:** The plaintiff must prove factual causation and a direct relation between the violation and the lost property. Allegations that the county relied on false single-bidder certifications and allocated turns to extra entries at the honest bidders’ expense satisfy that requirement at the pleading stage. The distinct injury to each displaced bidder followed from the allocation itself.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** On the pleaded theory the bidder must prove that the county acted on the certifications and that its allocation caused the bidder’s own loss. The Court leaves open whether causation can be shown where no one relied. A different possible future injury to the county creates no duplicate recovery for these lost liens.
+
+**Operative remedy or transition:** Affirmed. The substantive and conspiracy counts return for proof of the violations, the turns each bidder otherwise would have received and the value of the lost liens.
+
+**Treatment of earlier authority:** *Holmes* requires a direct relation to the violation, taking account of loss attribution, overlapping recovery and better-placed plaintiffs. *Anza* involved independent pricing and customer choices that separated tax fraud from lost sales. This decision answers its reserved personal-reliance question for mail fraud.
 
 ### Acquired distinctiveness of product-design trade dress
 
@@ -3059,6 +3136,43 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 
 
 
+### Patent exhaustion on sale of components embodying an invention
+
+#### Quanta Computer, Inc. v. LG Electronics, Inc., 553 U.S. 617 (2008)
+
+**Docket or dockets:** No. 06-937.
+**Decided:** June 9, 2008.
+
+##### Can an authorized sale exhaust a patent claim drawn to a method?
+
+**Holding:** An authorized sale exhausts the patent owner’s right to control use of the particular articles sold under each apparatus or method claim those articles substantially embody. Claiming the steps of using a product as a method cannot preserve a second patent charge on its ordinary use.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Treatment of earlier authority:** *Adams v. Burke* protects use of the article following an authorized sale. *Ethyl Gasoline* applied exhaustion to patented uses of treated fuel. *United States v. Univis Lens Co.* applied it to articles embodying a method completed after sale.
+
+##### When does a component substantially embody the patented invention?
+
+**Holding:** A component substantially embodies a patent when it supplies the essential inventive features, its only reasonable and intended use practices the invention, and completion requires only conventional steps. The inquiry asks how the relevant features are used. Disabling them supplies no alternative use. A use may practice the invention even if geography or lawful replacement would independently preclude infringement.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Material application:** Intel’s processors and chipsets supplied the inventive features of the memory and bus operations. Installing ordinary parts to Intel’s specifications completed the inventions. A component can embody the asserted patent even if it practices another patent as well.
+
+**Treatment of earlier authority:** *Univis* applies when ordinary assembly puts the invention into use. *Aro Manufacturing* concerned replacement of a part whose combination supplied the invention. Sale of an arbitrary component does not exhaust the combination patent.
+
+##### Did the license and purchaser notice limit Intel’s authority to make the sales to Quanta?
+
+**Holding:** Authorization turns on the scope of the seller’s license. A disclaimer of a downstream license does not preserve patent rights in substantially embodying articles sold within that scope. Intel could make and sell the components. Its separate agreement required notice, but neither that notice nor the customer’s assent to a restriction conditioned Intel’s authority to sell. Breach of the separate agreement would not change or terminate the license.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Limits and questions not reached:** LGE pleaded no independent contract claim. The Court decided neither the existence of an enforceable promise nor a contract remedy.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment is reversed. LGE cannot enforce the asserted patent claims against Quanta for the intended combinations of these components. Ordinary proceedings on return are bound by that ruling.
+
+**Treatment of earlier authority:** *General Talking Pictures* retains its rule for a manufacturer that sells outside an actual field-of-use limit. Intel’s sales were within its grant.
+
 ### Descriptive trademark fair use and the confusion burden
 
 #### KP Permanent Make-Up, Inc. v. Lasting Impression I, Inc., 543 U.S. 111
@@ -3099,6 +3213,33 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 
 **Treatment of earlier authority:** Karaha Bodas, decided March 9, 2004, supplies the distinction between ordinary recognition adjudication and extraordinary foreign anti-suit relief. This decision resolves its reserved annulment-country issue at the scope of the actual clauses and Indonesian order; it does not change the earlier injunction judgment or its necessity rule.
 
+**Later-authority backlinks:** [TermoRio S.A. E.S.P. v. Electrificadora del Atlántico S.A. E.S.P., D.C. Circuit No. 06-7058, June 2, 2008 — effect of annulment by a qualifying authority](../HOLDINGS.md#when-may-a-united-states-court-disregard-a-qualifying-annulment).
+
+
+### Enforcement of an arbitral award annulled by a competent foreign court
+
+#### TermoRio S.A. E.S.P. v. Electrificadora del Atlántico S.A. E.S.P., 487 F.3d 928 (judgment below)
+
+**Docket or dockets:** D.C. Circuit No. 06-7058.
+**Decided:** June 2, 2008.
+
+##### Which foreign annulments ordinarily justify refusing enforcement under the arbitration conventions?
+
+**Holding:** Under 9 U.S.C. §207, a court must confirm a Convention award unless the applicable Convention permits refusal or deferral. The party resisting enforcement under Article V(1)(e) of the New York Convention or Article 5(1)(e) of the Panama Convention must prove an effective annulment by a competent authority of the country where the award was made or whose national arbitral procedural law governed it. The American court independently examines that authority and the judgment’s effect. A qualifying annulment ordinarily warrants refusal. The award creditor then bears the burden of establishing a compelling reason to disregard it.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous on the common rule and its application to the Colombian judgment.
+
+**Treatment of earlier authority:** *Karaha Bodas* determines which country may annul an award, distinguishing arbitral procedure from the law governing the underlying contract. *Sarhank* assigns the defense to the resisting party and requires independent determination of matters entrusted to the enforcing court. *Hall Street* governs domestic review through the Federal Arbitration Act’s expedited procedure.
+
+##### When may a United States court disregard a qualifying annulment?
+
+**Holding:** The creditor must make a compelling showing that recognition of the annulment judgment would itself offend fundamental standards of justice, as through fraud, denial of a fair opportunity to be heard or an equally grave injustice. Disagreement with the seat court over foreign law, the commercial result or arbitration policy does not suffice. A successful showing removes only the annulment defense. All other requirements and defenses still apply. Article V(2)(b) separately addresses public policy objections to enforcing the award itself.
+
+**Proposition-level authority:** Thomas, joined by Stone-Zsela, Scalia, Kennedy, Souter, Ginsburg and Roberts. Stevens and Breyer joined the judgment and its application but withheld assent to this limitation on discretion.
+
+**Material application:** Colombia was the arbitral seat. Electranta preserved its objection, both sides had an opportunity to be heard, and the Colombian court had authority to annul the award. Disagreement over the arbitration rules and allegations of official efforts to avoid payment established no fundamental injustice in recognizing its judgment. Unlike the agreement in *Chromalloy*, this agreement contained no express undertaking to forgo review by the court at the seat. Both Conventions yielded the same result, so the Court did not choose between them.
+
+**Operative remedy or transition:** Dismissal of the action to enforce the $60.3 million award against Electranta is affirmed without a further evidentiary proceeding.
 
 ### Enforcement of a foreign award against a nonsignatory parent
 
@@ -3185,6 +3326,39 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 **Operative remedy or transition:** The Seventh Circuit must reassess the pleading under the comparative standard. On motion the court must dismiss a claim that fails under §21D(b)(3).
 
 **Treatment of earlier authority:** *Twombly* governs ordinary Rule 8 pleading. The comparative requirement here derives from the securities statute. *Dura Pharmaceuticals v. Broudo* separately requires allegations of economic loss and a causal connection to the misrepresentation.
+
+### Private securities-fraud claims against suppliers to an issuer
+
+#### Stoneridge Investment Partners, LLC v. Scientific-Atlanta, Inc., 552 U.S. 148 (2008)
+
+**Docket or dockets:** No. 06-43.
+**Decided:** January 15, 2008.
+
+##### When does a commercial supplier incur private liability for assisting an issuer’s securities fraud?
+
+**Holding:** Under §10(b) and Rule 10b-5, a supplier that gives affirmative, substantial assistance to securities fraud may be liable if it knows or severely recklessly disregards both the fraud and its own role. Severe recklessness requires an extreme departure from ordinary care despite a specific danger of deception known to the supplier or so obvious that the supplier must have appreciated it. Purchasers need not identify the supplier when they trade, receive a communication from it or rely on its concealed assistance. They must establish legally sufficient reliance on the underlying fraud.
+
+**Proposition-level authority:** Parts I and II of Kennedy’s opinion, joined by all eight participants. Breyer did not participate.
+
+**Material application:** Reciprocal purchases and documents allegedly designed to disguise their connection could constitute affirmative assistance. Routine sales, negligence and silence without a duty do not suffice. The Court left open the full scope of primary liability for commercial conduct.
+
+**Treatment of earlier authority:** *Central Bank of Denver* recognizes private liability for culpable affirmative assistance. *Wright v. Ernst & Young* distinguishes concealed assistance from authorship of a public representation. The 1995 grant of express enforcement power to the SEC in §20(e) neither created nor displaced the private claim.
+
+##### What must purchasers plead and prove against each supplier?
+
+**Holding:** Purchasers must allege the underlying fraud, each supplier’s culpable substantial assistance, the connection to a securities transaction, reliance on the underlying fraud, and economic loss proximately caused by it. On a motion to dismiss, the court accepts well-pleaded facts, considers them together with incorporated documents and judicially noticeable matters, and compares the inference of the required mental state for each supplier and act with plausible innocent accounts. A cogent inference at least as compelling as any innocent account suffices. Equally speculative accounts do not. The ordinary civil burden applies at trial.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by all eight participants.
+
+**Treatment of earlier authority:** *Basic* permits rebuttable market reliance where material public deception affected an efficient market price and the investor bought after dissemination and before the truth emerged. Concealment of assistance supplies no separate presumption. *Dura* requires an account of fraud-caused loss beyond purchase-price inflation or a subsequent decline standing alone. *Tellabs* supplies the comparative strong-inference standard under the Private Securities Litigation Reform Act.
+
+##### What disposition follows from dismissal solely for want of a primary public misrepresentation?
+
+**Holding:** The suppliers’ failure to make Charter’s public statements could not sustain categorical dismissal of the assistance claims. An independent pleading defect could still support dismissal as to either supplier.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion, joined by Stevens, Scalia, Souter, Thomas, Ginsburg and Roberts. Stone-Zsela joined both substantive parts and the remand, but voted to reverse the dismissals.
+
+**Operative remedy or transition:** The Court vacated the judgment as to both suppliers, 7–1, and remanded, 8–0, for separate review of the pleadings and preserved independent objections. Liability and pleading sufficiency remain undecided.
 
 ### Utility-patent reproduction restrictions
 

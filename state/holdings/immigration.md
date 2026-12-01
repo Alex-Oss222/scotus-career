@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Immigration
 
@@ -101,6 +101,39 @@ For [the agency’s initial decision and the scope of remand](../HOLDINGS.md#whe
 **Authority of the judgment:** The asylum reopening requirement is reversed, 8-0, by Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter. The per curiam judgment supplies no substantive reopening rationale. White, joined by Blackmun and O'Connor, relies on the new-evidence requirement; Kennedy relies on tactical withdrawal; Stone, joined by Stevens, Scalia and Souter, relies on lawful discretion to deny asylum as distinguished from mandatory withholding. These independent grounds are not logical subsets of one another, and no controlling rationale exists under *Marks v. United States*, 430 U.S. 188. Thomas did not participate.
 
 **Limits and questions not reached:** No substantive reopening proposition commands five of the eight participants. The separate withholding component was affirmed by an equally divided Court and supplies no precedent or adoption of the Second Circuit's reasoning; four Justices sought reversal and four sought vacatur and remand for review of exclusions. Neither disposition decides the statutory exclusions, awards protection, or adjudicates destination selection or detention. The Court did not order the proposed intervening review of exclusions.
+
+### Voluntary departure and the statutory motion to reopen
+
+#### Dada v. Mukasey, 554 U.S. 1 (2008)
+
+**Docket or dockets:** No. 06-1181.
+**Decided:** June 16, 2008.
+
+##### Does a motion to reopen stop the departure period or stay removal?
+
+**Holding:** Filing the ordinary statutory motion to reopen neither tolls voluntary departure nor stays execution of a removal order. Section 1229a(c)(7) of Title 8 generally permits one motion within ninety days of the final administrative order, setting out new facts supported by affidavits or other evidence. The separate, discretionary grant under §1229c(b) requires the recipient to leave at personal expense by the agreed deadline, up to sixty days after proceedings.
+
+**Proposition-level authority:** Souter’s Part I for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Scalia, Thomas and Roberts agree in dissent that filing neither tolls the period nor stays removal.
+
+**Treatment of earlier authority:** *Stone v. INS* distinguishes final removal orders from subsequent reconsideration for purposes of judicial review. It supports enforcing the two periods independently.
+
+##### How can the recipient surrender voluntary departure to pursue reopening?
+
+**Holding:** Under the governing regulations, the recipient may unequivocally withdraw acceptance of voluntary departure before the period expires. The election is effective when filed. It requires neither the Board’s assent nor a preliminary showing on reopening. Surrender immediately exposes the recipient to execution of the alternative removal order and gives up the benefits of voluntary departure, including its readmission advantages.
+
+**Proposition-level authority:** Souter for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Departure itself withdraws a pending motion under 8 C.F.R. §1003.2(d). Voluntarily failing to depart under an outstanding grant entails a civil penalty and ten years’ ineligibility for voluntary departure, cancellation, adjustment or change of status, and registry. Timely surrender avoids those sanctions. The Court did not decide a first request after expiration, the validity of the departure regulation, or the effect of a valid regulation prescribing a different election. The proposal to terminate voluntary departure automatically upon filing the motion had no force here.
+
+##### What must the Board decide after an effective withdrawal?
+
+**Holding:** The Board must give a reasoned decision on the ordinary reopening criteria and separately consider any stay request under the governing stay standards. Denying a stay may abuse discretion where reopening has nonfrivolous grounds. Such a motion alone confers neither a stay nor adjustment.
+
+**Proposition-level authority:** Souter’s opinion for six Justices.
+
+**Operative remedy or transition:** The Fifth Circuit’s judgment is reversed. Dada filed an express withdrawal two days before expiration. The Board must honor it, consider the second visa petition offered in support of reopening without applying the nondeparture bar, and address any requested stay. The alternative order may be executed unless a stay issues.
+
+**Treatment of earlier authority:** *INS v. Ventura* and *Gonzales v. Thomas* reserve the underlying factual and discretionary questions for an initial agency determination.
 
 ### Juvenile custody and facial review
 

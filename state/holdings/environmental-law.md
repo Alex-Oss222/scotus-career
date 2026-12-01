@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Environmental Law
 

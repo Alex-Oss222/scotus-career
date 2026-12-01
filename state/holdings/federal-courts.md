@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Courts
 
@@ -173,6 +173,23 @@ For this case’s other questions, see Civil Rights (A material fabrication disp
 **Operative remedy or transition:** The February 10 order named February 27, although the statute allowed only through February 24. No paper served as notice by the statutory date. The February 26 notice did not confer jurisdiction, and the Sixth Circuit’s dismissal was affirmed.
 
 **Treatment of earlier authority:** *Harris Truck Lines v. Cherry Meat Packers* and *Thompson v. INS* cease to authorize an equitable extension insofar as their judicial-assurance rule would enlarge the fourteen days in §2107(c). *Smith v. Barry* permits a timely document satisfying Appellate Rule 3(c) to serve as notice despite its title. *Becker v. Montgomery* permits prompt correction of a missing signature on timely notice.
+
+### Independent enforcement of the Court of Federal Claims filing period
+
+#### John R. Sand & Gravel Co. v. United States, 552 U.S. 130 (2008)
+
+**Docket or dockets:** No. 06-1164.
+**Decided:** January 8, 2008.
+
+##### Must a court enforce §2501 when the United States concedes that the claim is timely?
+
+**Holding:** A court adjudicating or reviewing a claim subject to 28 U.S.C. §2501 must examine compliance with the six-year period running from first accrual. A claimant under legal disability or beyond the seas at accrual may file within three years after that disability ceases. If the court raises timeliness, it must allow the claimant to respond. Once the court establishes untimeliness, the jurisdictional bar applies even if the Government deliberately relinquished the objection.
+
+**Proposition-level authority:** Opinion of the Court by Stone-Zsela, joined by Scalia, Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Material application:** A fence blocked the company’s access by February 1994. Its May 2002 complaint fell outside the period. The Court affirmed the Federal Circuit’s jurisdictional disposition without deciding whether a taking occurred.
+
+**Treatment of earlier authority:** *Kendall*, *Finn* and *Soriano* settled the jurisdictional character of this particular statute, whose operative language survived recodification. *Irwin* retains its rebuttable presumption of equitable tolling elsewhere. *Franconia* governs accrual of the contract claim it addressed. *Bowles* illustrates the court’s duty to enforce a jurisdictional deadline, and *Arbaugh* distinguishes jurisdictional limits from coverage elements. *Day* concerns deliberate waiver of a nonjurisdictional habeas defense.
 
 ### Appellate stays and mandatory agency relief
 
@@ -1534,6 +1551,23 @@ For the other question-level holdings in Shaw v. Reno, June 28, 1993, No. 92-357
 
 Daubert's flexible foundation, valid-application and preponderance rules are applied and supplemented by today's appellate-review rule; its distinction between admissibility and ultimate causation remains. Koon, Pierce and Cooter & Gell inform the allocation of legal correction and discretionary application. Ornelas is distinguished by its particular ultimate constitutional inquiry, not narrowed into a universal rule about mixed questions. Frye's mandatory general-acceptance prerequisite remains displaced. Rules 403, 703 and 706 and Rule 56 keep their separate functions. No precedent is overruled.
 
+### Appellate review of an ambiguous evidentiary ruling
+
+#### Sprint/United Management Co. v. Mendelsohn, 552 U.S. 379 (2008) — review of evidentiary exclusions
+
+**Docket or dockets:** No. 06-1221.
+**Decided:** February 26, 2008.
+
+##### How should an appellate court review an ambiguous ruling excluding other-supervisor testimony?
+
+**Holding:** Evidentiary rulings receive abuse-of-discretion review. A legally incorrect categorical rule is an abuse, but material uncertainty about whether the judge used such a rule calls for clarification or reconsideration in the trial court. The appellate court cannot settle an ambiguous record by undertaking the initial discretionary weighing itself. A new trial requires preserved error affecting substantial rights.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Operative remedy or transition:** The Court vacated the Tenth Circuit’s new-trial order. The district court must explain its exclusion or reconsider the individual offers. Any order disturbing the verdict must address prejudice.
+
+**Treatment of earlier authority:** *General Electric Co. v. Joiner* governs review of both admission and exclusion. For the treatment of the individual offers, see [Labor and Employment](../HOLDINGS.md#how-does-a-trial-court-assess-testimony-about-discrimination-by-other-supervisors).
+
 ### Adequate and independent state grounds
 
 #### Tennessee v. Middlebrooks
@@ -2374,6 +2408,23 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Treatment of earlier authority:** Miller distinguishes merits injunction judgments from nonmerits dismissals requiring their own review-channel analysis. The merits and dependent-relief holdings for these same dockets appear under Election Law, Territorial racial design and constitutional deprivation.
 
+### Finality on direct appeal from a three-judge voting rights court
+
+#### Riley v. Kennedy, 553 U.S. 406 (2008) — finality on direct appeal
+
+**Docket or dockets:** No. 07-77.
+**Decided:** May 27, 2008.
+
+##### Which order starts the direct-appeal period when a three-judge court defers injunctive relief?
+
+**Holding:** The sixty days under 28 U.S.C. §2101(b) run from the order finally adjudicating the outstanding request for injunctive relief. A declaration that a voting change requires preclearance, leaving submission to the State’s choice and deferring the requested injunction, does not start the period even if labeled a final judgment under Rule 58.
+
+**Proposition-level authority:** All nine Justices accepted the appeal as timely. Ginsburg wrote the controlling explanation, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** The order vacating Chastang’s appointment on May 1, 2007 resolved the request for relief left open in August 2006. The Governor’s May 18 notice was timely.
+
+**Treatment of earlier authority:** *Catlin* requires a final adjudication leaving only execution. *Liberty Mutual v. Wetzel* applies that requirement to outstanding relief, and *Sullivan v. Finkelstein* looks to what the order accomplishes. For the effect of the intervening election and the merits of appointment, see [Federal Courts: Justiciability](../HOLDINGS.md#did-the-later-special-election-moot-the-challenge-to-the-order-vacating-chastangs-appointment) and [Election Law](../HOLDINGS.md#did-one-election-under-a-promptly-challenged-local-law-supplant-appointment-as-the-section-5-benchmark).
+
 ### Removal and interlocutory review
 
 #### Things Remembered, Inc. v. Petrarca, 516 U.S. 124
@@ -2962,6 +3013,27 @@ For the governing law and the landowners’ claimed beneficiary rights in *Smith
 
 **Treatment of earlier authority:** Nixon's executive privilege in criminal process supplies no universal balancing requirement. Daubert and Williamson concern admissibility and reliability rather than Rule 501 relationship protection.
 
+### State-secrets evidence and dismissal before discovery
+
+#### El-Masri v. United States — dismissal after exclusion of state secrets
+
+**Docket or dockets:** Fourth Circuit No. 06-1667. Judgment below, 479 F.3d 296 (4th Cir. 2007).
+**Decided:** February 20, 2008.
+
+##### When may excluding state secrets require dismissal of a civil claim before discovery?
+
+**Holding:** After the responsible department head personally considers the matter and formally claims the privilege, the judge must independently determine whether disclosing identified evidence, by category when necessary, poses a reasonable danger of revealing a state secret. Need informs the depth of the inquiry. An established privilege requires exclusion regardless of need. For each affected defendant and claim, the judge must consider admissible public proof, admissions, stipulations, substitutes and separable issues. The court must dismiss a claim if, despite feasible alternatives, exclusion makes it impossible to prove an essential element or deprives a defendant of a fair opportunity to establish an indispensable defense. It may dismiss before discovery if it can make those findings then.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stone-Zsela, Stevens, Souter and Breyer.
+
+**Material application:** The lower courts examined the classified declaration, but threats to the proof or defenses of individual officers did not establish the same necessity for the contractors. Public reporting could lead to admissible evidence without establishing any participant’s responsibility. Official confirmation could still reveal a secret. A clearance or closed proceeding gives no litigant an entitlement to privileged evidence.
+
+**Operative remedy or transition:** The Fourth Circuit must return all three claims to the district court. The Fifth Amendment count concerns Tenet and the unnamed CIA employees. Both Alien Tort Statute counts, for prolonged arbitrary detention and for cruel, inhuman or degrading treatment, also concern the three companies and their unnamed employees. The judge must obtain a public explanation as security permits, receive sealed submissions when necessary, hear both sides on the nonprivileged basis for decision, and identify how the excluded evidence bears on the element or defense for each affected claim and defendant. The court must give its reasons publicly to the extent security permits and supplement them under seal if needed.
+
+**Limits and questions not reached:** The Court determined neither responsibility for the alleged conduct nor jurisdiction, immunity or the availability of a damages action. The district court may decide properly presented independent threshold grounds.
+
+**Treatment of earlier authority:** *Reynolds* supplies the privilege and exclusion rules. *Sosa* retains the requirement of a basis for a domestic action beyond the Alien Tort Statute’s jurisdictional grant. *Wilkie* retains the separate inquiry into alternative relief and the legal and institutional grounds for extending federal-officer damages liability. For the distinction between the privilege and the bar on enforcing espionage undertakings, see [Federal Courts: Justiciability](../HOLDINGS.md#does-the-bar-on-enforcing-secret-espionage-agreements-foreclose-independent-claims-over-a-rendition).
+
 ### Diversity damages and civil-jury review
 
 #### Gasperini v. Center for Humanities, Inc., 518 U.S. 415 (1996)
@@ -3108,6 +3180,8 @@ For the notice-preemption and contractual-remedy questions in Doctor's Associate
 
 **Proposition-level authority:** Part II of Stone-Zsela's unanimous Opinion of the Court.
 
+**Current-force modification:** *Taylor v. Sturgell* extends this limit to the preclusive force of a federal-question judgment on a later individual FOIA request. A shared objective and vigorous advocacy in the first suit cannot bind the absent requester without a recognized ground for preclusion.
+
 **Material application:** Guardian–ward and trustee–beneficiary relationships illustrate genuine privity; bankruptcy and probate illustrate special arrangements that may lawfully foreclose successive litigation. Each person need not appear individually, but common objectives cannot alone confer representative authority. Section 1738 does not separately command Alabama to bind these strangers to its own earlier judgment.
 
 **Limits and questions not reached:** The Court assumes without deciding that adequate representation might cure absent notice in some class or representative proceedings. Even on that assumption, this representative basis fails. The assumption neither makes representation an automatic cure nor establishes a universal individual-notice requirement. Conversely, notice, objections or opt-out opportunities do not independently cure inadequate representation, and mere notice of another person's suit supplies neither representative authority nor a general intervention duty.
@@ -3115,6 +3189,8 @@ For the notice-preemption and contractual-remedy questions in Doctor's Associate
 Ordinary state preclusion and valid finality remain. Correction of this extreme application supplies no general retrial of ordinary state-law errors and decides none of Matsushita's full collateral-review reservation. Absence of a Rule 23 class is relevant here but does not itself invalidate every source-authorized representative judgment; Bedingfield remains effective among persons properly bound.
 
 **Treatment of earlier authority:** Hansberry v. Lee, 311 U.S. 32, supplies the constitutional requirement of genuine adequate representation while preserving lawful representative adjudication. Martin v. Wilks, 490 U.S. 755, supplies nonparty hearing protection with adequate-representation, control and due-process-consistent special-remedial exceptions; notice alone creates no general intervention duty. Matsushita Electric Industrial Co. v. Epstein, February 27, 1996, distinguishes ordinary recognition from constitutional authority to bind, including representation independent of notice and opt-out protections; its complete collateral-review reservation remains unresolved.
+
+**Later-authority backlinks:** [Taylor v. Sturgell, June 12, 2008 — nonparty preclusion under federal common law](../HOLDINGS.md#when-can-a-federal-judgment-on-a-federal-claim-bind-a-nonparty).
 
 ##### Whether the stated public-interest rationale binds these direct personal tax claims
 
@@ -3143,6 +3219,43 @@ The finance director's participation does not establish that public officials al
 **Operative remedy or transition:** Reversed and remanded, 9–0, as to the dispositive nonparty bar on Richards and Hill's reviewed federal claims. Ordinary legally available defenses, valid preclusion and remedy conditions remain; there is no mandatory discovery, representative-adequacy hearing or opportunity to construct a new preclusion theory. No immediate trial, tax invalidation, refund, damages, injunction or eventual recovery is ordered or guaranteed.
 
 **Treatment of earlier authority:** No Supreme Court precedent is overruled; the constitutional prerequisite to binding these nonparties defeats both proposed forms of preclusion without extending collateral review or reopening otherwise binding judgments.
+
+### Federal judgments and preclusion of an absent claimant
+
+#### Taylor v. Sturgell, 553 U.S. 880 (2008)
+
+**Docket or dockets:** No. 07-371.
+**Decided:** June 12, 2008.
+
+##### When can a federal judgment on a federal claim bind a nonparty?
+
+**Holding:** Federal common law, subject to due process, ordinarily binds only the parties. Recognized grounds for binding an absent person are agreement within its terms, a substantive legal relationship such as succession to the interest adjudicated, adequate representation, actual control of the first action, relitigation by the bound party through its agent or designated proxy, and an express statutory scheme barring successive proceedings with procedures sufficient under due process. The categories permit ordinary development. Similarity, litigation efficiency and an opportunity to intervene do not create a separate ground of virtual representation.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Limits and questions not reached:** Adequate representation requires aligned interests plus an understanding by the representative that it acts for the nonparty or care by the court to protect the nonparty’s interests. Notice must be provided when the nature of the proceeding requires it, and class litigation must meet Rule 23 safeguards.
+
+**Treatment of earlier authority:** *Hansberry* requires adequate representation. *Richards*’s protection against binding absent claimants by alignment of interests applies to federal common-law preclusion here. *Semtek* addresses federal diversity judgments, for which the federal rule ordinarily incorporates state law.
+
+##### Does an individual FOIA action permit one requester to bind another with the same interest in disclosure?
+
+**Holding:** FOIA gives each requester a right to seek records and judicial review. It supplies no collective procedure, designated representative or one-request limit. An earlier requester’s loss therefore cannot bar another’s individual claim merely because the two seek the same records, use the same lawyer or coordinate their efforts. A duly authorized suit solely on behalf of the public presents a different relationship.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** Herrick did not undertake to represent Taylor, and the first court did not protect Taylor as a represented person. Friendship, a shared restoration project and possible tactical coordination do not supply that relationship. The earlier judgment binds Herrick and retains its ordinary precedential effect.
+
+**Treatment of earlier authority:** *Richards*, as applied in *Robertson* and *South Central Bell*, protects the individual hearing of a person who neither litigated nor was lawfully represented. Awareness of the earlier action does not create a duty to intervene.
+
+##### Who must establish that a bound litigant is pursuing a second FOIA case through an agent?
+
+**Holding:** The defendant must plead and prove preclusion as an affirmative defense under Rule 8(c). The second requester acts as the bound party’s agent if that party has the right to control the second action. Circumstantial evidence can establish undisclosed agency. Shared counsel and objectives warrant inquiry without shifting the burden to the requester.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** Herrick’s possible control of Taylor’s suit differs from Taylor’s actual control of the first litigation, for which there was no evidence. No other recognized exception was established.
+
+**Operative remedy or transition:** Vacated and remanded. The lower courts may allow focused discovery on agency. Unless defendants prove the defense, the courts must decide Taylor’s request and the asserted disclosure defenses, including the trade-secret exemption as applicable.
 
 ### Service of process in suits against the United States
 
@@ -4470,6 +4583,21 @@ O'Connor did not participate.
 
 For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, on the filed-tariff and willful-misconduct rules, see Business and Commercial Law, Filed telecommunications tariffs and service preferences.
 
+### Preservation of an alternative state-tax apportionment basis
+
+#### MeadWestvaco Corp. v. Illinois Department of Revenue, 553 U.S. 16 (2008) — alternative assessment
+
+**Docket or dockets:** No. 06-1413.
+**Decided:** April 15, 2008.
+
+##### Could Illinois defend the assessment for the first time on the basis of Lexis's own activities?
+
+**Holding:** The Court declines to sustain this assessment on a ground first offered in Supreme Court merits briefing. Illinois had assessed the Lexis gain using Mead's allocation percentage. It did not preserve a theory based independently on Lexis's own Illinois activities in state court or present it in opposition to certiorari. Mead had no fair opportunity to contest the different allocation. Speculation that it might yield a higher tax could not cure that omission.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Limits and questions not reached:** The Court left the constitutional sufficiency of the alternative basis open. For the unitary-business inquiry required on remand in *MeadWestvaco*, No. 06-1413, April 15, 2008, see [the seller's unitary business](../HOLDINGS.md#when-may-a-state-apportion-gain-from-the-sale-of-an-out-of-state-business-using-the-sellers-in-state-activities).
+
 ### Appeals from Social Security remands
 
 #### Forney v. Apfel, 524 U.S. 266
@@ -5607,6 +5735,23 @@ Section 9's one-year application language, its confirmation command absent the s
 - **City of Naples v. Prepakt Concrete Co.:** Its exclusive reading of domestic FAA postaward venue is rejected; its former Fifth Circuit status explains but cannot sustain the Eleventh Circuit's ruling.
 - **Sutter Corp. v. P&P Industries, Inc.:** Its nonexclusive construction is consistent with the Court's rule; that lower-court decision is not itself the source of Supreme Court authority.
 
+### Court-ordered arbitration in a pending federal action
+
+#### Hall Street Associates, LLC v. Mattel, Inc., 552 U.S. 576 (2008) — court-ordered reference
+
+**Docket or dockets:** No. 06-989.
+**Decided:** March 25, 2008.
+
+##### Did the order referring a pending federal suit to arbitration independently authorize review?
+
+**Holding:** The Federal Arbitration Act limits review through its own expedited procedure. A party seeking a different form of enforcement must establish its independent source and limits. State statute or common law may provide another procedure. In a pending federal action, the parties' consent to a judge-approved reference alone does not establish the court's case-management authority to review the award for legal error.
+
+**Proposition-level authority:** Roberts's opinion, joined by Stone-Zsela, Scalia, Souter, Thomas and Ginsburg.
+
+**Operative remedy or transition:** The Ninth Circuit's judgment is vacated. It must decide whether Hall Street preserved the independent basis for review and, if so, examine Civil Rule 16 alongside the Arbitration Act and the Alternative Dispute Resolution Act of 1998. If the Arbitration Act alone governs and no statutory defect is shown, the first award, for Mattel, must be confirmed. The Court did not direct enforcement of the amended award.
+
+For the statutory grounds in *Hall Street*, No. 06-989, March 25, 2008, see [contractual review of arbitration awards](../HOLDINGS.md#can-parties-add-grounds-for-vacating-or-modifying-an-award-under-the-federal-arbitration-act).
+
 ### Federal jurisdiction to enforce foreign commercial awards
 
 #### Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below) — jurisdiction over a Convention enforcement petition
@@ -5678,6 +5823,21 @@ For the timely-nomination equality holding and confined Childress relief in Refo
 - Peacock retains its independent-action jurisdiction limit and distinction between enforcement and a new obligation; this existing patent action receives no jurisdictional dismissal on that ground.
 - Weisgram retains authority for final judgment after an actual fair opportunity; it does not excuse withholding the first opportunity to defend a personal claim.
 - Kentucky v. Graham retains its relationship between merits liability and a fee award in its own civil-rights setting; it does not itself decide this patent-related personal claim.
+
+### Enforcement of claims transferred for collection
+
+#### Sprint Communications Co. v. APCC Services, Inc., 554 U.S. 269 (2008) — assignees as plaintiffs
+
+**Docket or dockets:** No. 07-552.
+**Decided:** June 23, 2008.
+
+##### Must the original operators sue on payphone claims they assigned for collection?
+
+**Holding:** A collection firm holding the assigned claims may sue in its own name to enforce them. Rule 17 identifies the proper plaintiff and cannot confer constitutional standing. The carriers’ need for evidence from the original operators can be addressed through ordinary discovery and joinder.
+
+**Proposition-level authority:** Ginsburg’s opinion for the Court on the procedural objections, joined by Stevens, Kennedy, Souter and Breyer. Stone-Zsela joined the [Article III holding](../HOLDINGS.md#can-the-owner-of-an-accrued-monetary-claim-sue-when-it-must-remit-the-entire-recovery-to-the-assignor) and the judgment.
+
+**Operative remedy or transition:** The firms must prove the validity and scope of the assignments and the compensation owed on the transferred claims.
 
 ### Judgment as a matter of law
 

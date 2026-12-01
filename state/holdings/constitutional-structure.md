@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Constitutional Structure
 
@@ -689,6 +689,27 @@ For the separate questions concerning Wyoming's Article III injury and exercise 
 - Denman v. Slayton: distinguished to preserve reasonable allocation of expenses associated with excluded income; it does not sustain this receipts-based mechanism.
 - First National Bank of Atlanta v. Bartow County Board of Tax Assessors: distinguished to preserve reasonable allocation of expenses associated with excluded income; it does not sustain this receipts-based mechanism.
 
+### Unitary-business limits on a State's apportionment of capital gain
+
+#### MeadWestvaco Corp. v. Illinois Department of Revenue, 553 U.S. 16 (2008) — unitary business
+
+**Docket or dockets:** No. 06-1413.
+**Decided:** April 15, 2008.
+
+##### When may a State apportion gain from the sale of an out-of-state business using the seller's in-state activities?
+
+**Holding:** Before a nondomiciliary State applies the seller's apportionment percentage, it must identify value attributable to the seller's unitary business. Functional integration, centralized management and economies of scale can establish a common enterprise. An asset may also perform a concrete operational function within that enterprise while the gain accrues, even when the payor conducts a separate business. A business purpose for acquiring or selling the asset, ordinary financial oversight, the scale of the investment and the eventual use of sale proceeds do not by themselves supply the necessary link.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** Mead's Illinois activities supplied an initial connection with the State. The Due Process Clause also requires a rational relation between the income attributed to Illinois and the value connected to it. The Commerce Clause requires fair apportionment and protects against discrimination and multiple taxation. Illinois could include a share of the Lexis gain only if Lexis's operations were part of Mead's unitary business or the asset actually served that business while the value accrued. Mead had to show by clear and cogent evidence that the State reached extraneous value.
+
+**Operative remedy or transition:** The Illinois judgment is vacated. The Appellate Court must review the findings on unity and consider any concrete operational employment of the asset. If either basis is established, Illinois may tax a fairly apportioned share. Otherwise the State must exclude the gain and redetermine the assessment.
+
+**Treatment of earlier authority:** *Mobil* permits taxation of apportioned unitary income, *Exxon* looks to the actual operations, *ASARCO* excludes unrelated investment value, and *Container Corp.* identifies the practical indicators of unity. *Allied-Signal* allows inclusion of a genuinely operational asset without unity between payor and payee. Its stipulated record established exclusion there. Illinois had left the trial court's findings unreviewed.
+
+For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, see [the unpreserved assessment based on Lexis's activities](../HOLDINGS.md#could-illinois-defend-the-assessment-for-the-first-time-on-the-basis-of-lexiss-own-activities).
+
 ### State-tax collection and interstate commerce
 
 #### Quill Corp. v. North Dakota, 504 U.S. 298 (1992)
@@ -1311,6 +1332,31 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 **Limits and questions not reached:** The lower courts must determine the actual agreement, including whether American reserved authority to alter already earned credits, applicable ordinary defenses and any proved remedy. Good-faith and implied-term tools may identify the agreement but may not reintroduce external state rate policy; no particular such theory, punitive award or nonflight-benefit claim is adjudicated. The earlier rejection of injunctive relief remains undisturbed. No final fraud or contract liability, amount or precise retroactive blackout application is decided.
 
 **Operative remedy or transition:** Consumer-fraud survival is reversed, 7–1; denial of dismissal of the confined contract claims is affirmed, 6–2; the case is remanded to identify and enforce the actual bargain. The earlier rejection of injunctive relief remains. No final liability, damages or injunction is ordered.
+
+### Federal preemption of state-mandated carrier delivery and screening services
+
+#### Rowe v. New Hampshire Motor Transport Association, 552 U.S. 364 (2008)
+
+**Docket or dockets:** No. 06-457.
+**Decided:** February 20, 2008.
+
+##### May Maine require tobacco retailers to purchase a carrier service that verifies the recipient?
+
+**Holding:** For covered transportation of property, 49 U.S.C. §§14501(c)(1) and 41713(b)(4)(A) preempt state laws that prescribe the services a carrier must offer, directly or through a mandate to the shipper. Maine’s §1555-C(3)(C) fixes a delivery service by requiring a licensed retailer to buy delivery to the named purchaser with an age check, the addressee’s signature and government photo identification for an addressee under 27. Preventing underage purchases does not exempt the prescribed means.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Limits and questions not reached:** Section 14501(c) covers property transportation by motor carriers, private motor carriers, brokers and freight forwarders, apart from carriers covered by the air-carrier provision. Section 41713(b)(4) reaches an air carrier or a carrier affiliated by common controlling ownership with a direct air carrier, including carriage by motor vehicle without a connected flight. Both provisions preserve motor-vehicle safety regulation, highway controls based on vehicle size or weight or hazardous cargo, and minimum insurance or self-insurance requirements. Section 14501(c) also excepts intrastate household-goods carriage and pricing for nonconsensual for-hire towing. Section 41713(b)(4)(B) separately excepts household-goods carriage. Verifying who receives a package at the door does not regulate vehicle safety. The holding permits restrictions on selling tobacco to minors and valid requirements on sellers and purchasers.
+
+**Treatment of earlier authority:** *Morales* supplies the direct-reference or substantial-connection inquiry under parallel carrier statutes and leaves remote or incidental effects outside it. *Wolens* preserves obligations carriers voluntarily undertake. *Ours Garage* preserves genuine motor-vehicle safety measures, including authorized local measures.
+
+##### May Maine attribute knowledge of tobacco contents through package markings or a list of unlicensed retailers?
+
+**Holding:** The second sentence of Maine’s §1555-D compels carriers to screen packages and shippers by treating them as aware of tobacco whenever a tobacco-marked package bears a Maine retailer’s name and license number or the sender appears on the State’s list of unlicensed retailers distributed to carriers. Federal carrier law preempts that service mandate even for a carrier that already performs some checks voluntarily.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Operative remedy or transition:** The Court affirmed the injunction against both §1555-C(3)(C) and the second sentence of §1555-D. The first sentence’s separate prohibition on actually knowing transportation of tobacco to a person in Maine unless sender or recipient is licensed remains outside the injunction.
 
 ### Commerce power and armed vehicle taking
 
@@ -1958,11 +2004,15 @@ For the individual-standing and APA presentation questions in Wisconsin, March 2
 
 **Proposition-level authority:** Breyer’s Part I, unanimous.
 
+**Current-force modification:** *Riegel v. Medtronic, Inc.*, 552 U.S. 312 (2008), resolves the question reserved for premarket approval. An approved design, manufacturing specification or label can supply a binding federal requirement. The court must compare the state duty with the specification governing that conduct. Substantial-equivalence clearance alone still establishes no federal design approval.
+
 **Material application:** The 1982 marketing letter and §807.97 separate clearance from substantive safety approval. Class III status, grandfathering and manufacturing conformance to the original design do not establish PMA or a substantive FDA design choice.
 
 **Limits and questions not reached:** No design defect, breach, causation, actual PMA case or hypothetical device-specific standard is decided. Regulatory overlap alone supplies no independent actual conflict.
 
 **Operative remedy or transition:** Design restoration affirmed in No. 95-754, 9–0; state-law elements remain necessary.
+
+**Later-authority backlinks:** [Riegel v. Medtronic, Inc., No. 06-179, February 20, 2008 — premarket approval and state tort duties](../HOLDINGS.md#when-does-fda-premarket-approval-displace-a-state-tort-duty-concerning-the-approved-device).
 
 ##### Whether a genuinely parallel state conduct duty becomes additional because it supplies damages
 
@@ -2025,6 +2075,25 @@ For the individual-standing and APA presentation questions in Wisconsin, March 2
 - **MCI Telecommunications Corp. v. AT&T, June 17, 1994:** Requires independent adherence to statutory limits before agency deference. The FDA may not dispense with Congress's comparison or create unlimited preemption authority.
 - **Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837; Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, June 29, 1995:** Preserve reasonable agency interpretation within enacted ambiguity and actual delegated responsibility. Part V applies that bounded principle to the formal FDA construction without adopting every agency view or enlarging the statutory exemption power.
 - **Smiley v. Citibank (South Dakota), N.A., June 3, 1996:** Preserves statutory construction before reasonable delegated interpretation, and distinguishes substantive agency responsibility from free-standing power to preempt. Its specific banking permission and qualified use of interpretation for antecedent transactions do not supply substantive approval or retroactive duties for this device.
+
+### State tort duties for devices with federal premarket approval
+
+#### Riegel v. Medtronic, Inc., 552 U.S. 312 (2008)
+
+**Docket or dockets:** No. 06-179.
+**Decided:** February 20, 2008.
+
+##### When does FDA premarket approval displace a state tort duty concerning the approved device?
+
+**Holding:** Under 21 U.S.C. §360k(a), the court must identify the federal requirement applicable to the device and the conduct the state claim would require. An approved design, manufacturing specification or label displaces a state duty to the extent the duty changes or adds to the approved requirement on safety, effectiveness or another matter it covers. State law may independently impose the same conduct obligation and provide damages for its breach. The claimant must prove breach and causation. Additional causation or injury elements alone do not change the conduct required.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Material application:** The FDA approved the Evergreen catheter’s design, manufacture and inflation-limit warning. Each preserved theory would allow recovery even if Medtronic met the relevant specification. The Court affirmed judgment for Medtronic on those theories. The Riegels did not timely raise their theory that the catheter as manufactured departed from its approved specifications.
+
+**Limits and questions not reached:** Approval alone does not displace every claim. Federal specifications remain subject to authorized changes. On application, §360k(b) permits an FDA exemption for a more stringent state requirement, or one required by compelling local conditions if compliance would not violate the applicable federal requirement. No exemption covered these duties.
+
+**Treatment of earlier authority:** *Medtronic v. Lohr* requires comparison of the particular duties and preserves independently actionable parallel claims. Its substantial-equivalence clearance lacked the binding design requirement present here. *Cipollone* identifies the duty enforced by a damages action, and *Bates* distinguishes a different remedy from different required conduct. *Dowhal* directs courts to the actual scope of the agency’s decision.
 
 ### Military justice and delegated capital-sentencing authority
 
@@ -4399,6 +4468,31 @@ For FAIR’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 
 **Treatment of earlier authority:** New Jersey v. New York requires supported adverse exercise, notice and acceptance. Arizona v. California preserves the need for actual substantive and procedural predicates before an interstate entitlement is barred.
 
+### Wharfing rights and regulatory authority under the Delaware River Compact
+
+#### New Jersey v. Delaware, 552 U.S. 597 (2008)
+
+**Docket or dockets:** No. 134, Original.
+**Decided:** March 31, 2008.
+
+##### May Delaware prevent ordinary riparian improvements extending from the New Jersey shore?
+
+**Holding:** Within the twelve-mile circle, Article VII of the 1905 Compact protects New Jersey's power to grant and govern the construction, maintenance and use of ordinary wharves and other shore improvements appurtenant to its bank. Delaware owns the river and bed beyond low water but cannot use its territorial authority to defeat that access to navigation.
+
+**Proposition-level authority:** Ginsburg's opinion on decree ¶¶1(a)–(b), joined by Stone-Zsela, Kennedy, Souter, Thomas and Roberts. Stevens and Scalia opposed those paragraphs on different grounds. Breyer did not participate.
+
+**Treatment of earlier authority:** The 1934 *New Jersey v. Delaware* judgment and decree fix the boundary at low water. *New Jersey v. New York* distinguishes rights reserved by compact from territorial title. *Virginia v. Maryland* protects a use expressly reserved to Virginia as a sovereign under different instruments. This Compact preserves ordinary riparian access without transferring exclusive jurisdiction over every offshore use.
+
+##### May Delaware prohibit the extraordinary offshore use proposed at Crown Landing?
+
+**Holding:** Article VIII preserves Delaware's territorial jurisdiction except where the Compact expressly qualifies it. Subject to New Jersey's ordinary riparian rights, Delaware may regulate or prohibit construction, maintenance or use extending into its territory to the extent the structure or activity exceeds an ordinary shore improvement. Both States may exercise authority over the same project.
+
+**Proposition-level authority:** The same six adopted this rule and applied it to Crown Landing. Stevens joined ¶1(c) on broader grounds, producing a 7–1 vote to sustain Delaware's prohibition. He also joined ¶¶2–4. Scalia dissented from the decree.
+
+**Material application:** The liquefied-gas terminal required a roughly 2,000-foot pier, continuously operating cryogenic transfer pipes, supertankers and dredging of about 29 acres of Delaware's bed. The physical intrusion and industrial operation together placed it beyond ordinary wharfing. Neither cargo nor pier length alone decides that question. Earlier regulatory inaction did not surrender Delaware's jurisdiction.
+
+**Operative remedy or transition:** New Jersey's authorization cannot override Delaware's prohibition on the offshore terminal. Except for relief granted, the decree denies both summary-judgment motions and dismisses the remaining prayers with prejudice. The States share the Master's and assistants' compensation and the costs incurred by the Master equally. The Court retains jurisdiction to implement the decree.
+
 ### Federal election financing power and state authority
 
 #### McConnell v. Federal Election Commission, 540 U.S. 93 — federal election authority and reserved state powers
@@ -5247,6 +5341,25 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 
 **Limits and questions not reached:** The United States’ 2005 withdrawal from the Optional Protocol left its substantive Article 36 obligations in force.
 
+**Later-authority backlinks:** [Medellín v. Texas, No. 06-984, March 25, 2008 — domestic effect of the Avena judgment in a case it names](../HOLDINGS.md#must-texas-reopen-a-successive-application-because-the-avena-judgment-names-the-prisoner).
+
+### Presidential implementation of an international judgment
+
+#### Medellín v. Texas, 552 U.S. 491 (2008) — presidential memorandum
+
+**Docket or dockets:** No. 06-984.
+**Decided:** March 25, 2008.
+
+##### Could the President independently direct Texas courts to enforce Avena?
+
+**Holding:** The President may ask Texas to comply with *Avena*, but may not independently prescribe a domestic rule that displaces the State's successive-writ statute. Neither the treaties nor Congress delegated that authority. Representing the Nation abroad, conducting diplomacy and taking care to execute existing law do not supply it.
+
+**Proposition-level authority:** Thomas, Scalia, Kennedy and Roberts in the lead opinion, Stevens concurring in the judgment, and Stone-Zsela writing separately in dissent from the judgment agreed on the absence of independent presidential authority. Only the four in the lead placed the memorandum in Justice Jackson's third *Youngstown* category and relied on *Garamendi*'s concrete-conflict analysis.
+
+**Treatment of earlier authority:** *Youngstown* requires constitutional or legislative authority for the domestic act claimed. The executive settlements in *Belmont*, *Pink* and *Dames & Moore* rested on a practice concerning international civil claims. No comparable practice supported displacement of state criminal procedure.
+
+For the treaty's domestic effect and the disposition of the state application in *Medellín*, No. 06-984, March 25, 2008, see [successive applications by nationals named in Avena](../HOLDINGS.md#must-texas-reopen-a-successive-application-because-the-avena-judgment-names-the-prisoner).
+
 ### Compulsory routing to a county waste service
 
 #### United Haulers Association, Inc. v. Oneida-Herkimer Solid Waste Management Authority, 550 U.S. 330 (2007)
@@ -5273,6 +5386,33 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 **Material application:** Reliable deliveries supported recycling, safe disposal and stable financing of the integrated county service. Lower prices elsewhere did not prove a clearly excessive burden on interstate commerce. A separate charge discriminating by origin would require its own justification.
 
 **Operative remedy or transition:** The Court affirmed the Second Circuit, 7–2. The ordinances remain enforceable, the Authority may collect its tipping fees, and the haulers receive no relief from compulsory delivery.
+
+### Dormant Commerce Clause and financing public obligations
+
+#### Department of Revenue of Kentucky v. Davis, 553 U.S. 328 (2008)
+
+**Docket or dockets:** No. 06-666.
+**Decided:** May 19, 2008.
+
+##### May Kentucky favor its own governmental debt in taxing its residents’ bond interest?
+
+**Holding:** A State may exempt resident interest income on debt financing the State’s or its subdivisions’ own public services while taxing interest from municipal obligations of other States. The court must identify the actual beneficiary. Kentucky gave local private issuers no corresponding preference over private issuers elsewhere. A public issuer’s name alone cannot establish that a bond finances governmental work.
+
+**Proposition-level authority:** Part I of Souter’s opinion, joined by Stone-Zsela, Stevens, Scalia, Ginsburg, Breyer and Roberts. Thomas joined the judgment only. Part III’s market-participation rationale drew three votes.
+
+**Limits and questions not reached:** The issue concerned ordinary governmental debt. The treatment of bonds issued through a public entity for a private project was neither preserved nor decided.
+
+**Treatment of earlier authority:** *United Haulers* extends to financing the government’s own operations. *Waste Management v. Nashville* requires attention to who operates and benefits from the service. *General Motors v. Tracy* compares interests in light of their public obligations, and *Bonaparte* recognizes the issuer’s special relationship to its own debt. *Carbone* and *Fulton* continue to govern preferences benefiting local private commerce.
+
+##### Were the taxpayers entitled to a hearing on the interstate burden of the bond exemption?
+
+**Holding:** Even assuming *Pike v. Bruce Church* applies, the taxpayers’ claims of capital diversion and market inefficiency did not warrant a balancing hearing. The record supplied no reliable way to determine how small issuers dependent on pooled single-state funds would replace that financing or at what cost, and thus no sound basis for finding an interstate burden clearly excessive compared with the local fiscal benefits.
+
+**Proposition-level authority:** Part II of Souter’s opinion, joined by Stevens, Ginsburg, Breyer and Roberts.
+
+**Limits and questions not reached:** Whether *Pike* governs this form of public borrowing remains open. The application of *Pike* to public waste-routing requirements in *United Haulers* and *Waste Management v. Nashville* stands.
+
+**Operative remedy or transition:** The Court reversed the Kentucky Court of Appeals and remanded. The governmental-debt preference supplies no ground for the class’s requested refunds or prospective relief.
 
 ### Congressional protection against religious discrimination in discretionary zoning
 

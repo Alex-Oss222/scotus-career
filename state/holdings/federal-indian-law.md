@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Indian Law
 
@@ -759,6 +759,33 @@ For [the effect of consolidation and the procedure for further relief](../HOLDIN
 
 
 
+### Tribal authority over a nonmember lender and outside purchasers
+
+#### Plains Commerce Bank v. Long Family Land & Cattle Co., 554 U.S. 316 (2008) — personal liability and relief affecting fee land
+
+**Docket or dockets:** No. 07-411.
+**Decided:** June 25, 2008.
+
+##### When may a tribe impose personal damages for discrimination in a nonmember bank’s land dealings?
+
+**Holding:** A tribe may enforce a nondiscrimination duty by personal damages against a nonmember lender when the discrimination occurred in the particular reservation commercial relationship the lender voluntarily formed with tribal members. Ownership of the land in fee by the nonmember does not bar personal liability for its own treatment of those members.
+
+**Proposition-level authority:** Stevens’s opinion for the Court, joined by Stone-Zsela, Souter, Ginsburg and Breyer.
+
+**Material application:** The Bank financed the ranch, leased it back and negotiated repurchase with the Longs’ company. The terms it offered outside buyers evidenced intentional discrimination in those same dealings. The first *Montana* exception sufficed.
+
+**Operative remedy or transition:** Affirmed as to the $750,000 personal award. The contract and bad-faith findings stand, and the valid discrimination finding permits enforcement of the common award without apportionment or retrial.
+
+**Treatment of earlier authority:** *Montana* permits regulation of activity arising from a consensual relationship. *Atkinson Trading* requires the party asserting tribal power to show a nexus between that particular relationship and the regulated conduct. Under *Strate*, tribal adjudication depends on substantive regulatory authority.
+
+##### Could the tribal court award an option on property already under contract to outside purchasers?
+
+**Holding:** The lender’s consent to obligations in its commercial dealings did not empower the Tribe to grant a purchase option impairing the separate interests of nonconsenting buyers in nonmember fee land.
+
+**Proposition-level authority:** Stevens’s opinion for the Court, joined by Stone-Zsela, Souter, Ginsburg and Breyer. The judgment withholding effect from the option was unanimous. Scalia, Kennedy, Thomas and Roberts concurred in that result.
+
+**Operative remedy or transition:** Reversed as to the supplemental 960-acre option. On remand the federal court must withhold enforcement of that option while recognizing the personal judgment. For the Bank’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#may-the-bank-challenge-tribal-power-over-one-ground-of-an-unallocated-award-and-over-an-option-on-land-it-promised-to-sell).
+
 ### Prestatehood retention of reservation submerged lands
 
 #### Idaho v. United States, 533 U.S. 262
@@ -871,6 +898,27 @@ For the section 1983 forum question in Nevada v. Hicks, No. 99-1994, decided Jun
 **Operative remedy or transition:** Reverse the Federal Circuit's recognition of this IMLA damages theory and remand to implement its rejection in the preserved proceedings. No damages amount is awarded.
 
 **Treatment of earlier authority:** Mitchell I requires duties traceable to the actual enactment. Mitchell II retains compensation for established fiduciary responsibilities; its beneficial resource-management scheme differs from the approval and royalty terms governing this coal lease.
+
+### Federal trust duties for private mines on ceded tribal lands
+
+#### Gros Ventre Tribe v. United States — protection of reservation water
+
+**Docket or dockets:** Ninth Circuit No. 04-36167. Judgment below, 469 F.3d 801 (9th Cir. 2006).
+**Decided:** March 18, 2008.
+
+##### Did the United States undertake a fiduciary duty to regulate or reclaim the upstream mines for the Tribes?
+
+**Holding:** A Tribe seeking an injunction to enforce a federal trust duty must identify a treaty, statute or management responsibility that entrusts the particular protection to the United States. Ordinary trust principles then define performance, which may require more than compliance with general environmental laws. Federal power to regulate private mines on ceded land does not itself impose a fiduciary duty to reclaim them or protect downstream reservation water.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** Read as the Tribes would have understood them and with genuine ambiguities resolved in their favor, the 1851 and 1855 treaty protections against depredations, the 1888 reservation statute and the Grinnell cession ratified in 1896 did not entrust management of the mines to the United States. The assurance that water would remain sufficient for tribal needs informed the meaning of the cession but supplied no such management undertaking.
+
+**Limits and questions not reached:** The claim fails even assuming 5 U.S.C. §702 waives immunity from suit for this nonmonetary relief. A waiver supplies no substantive trust obligation. Summary judgment for the United States and the agencies is affirmed.
+
+**Treatment of earlier authority:** The two *United States v. Mitchell* decisions and *United States v. Navajo Nation* require an identifiable federal undertaking. A specific management function can suffice without comprehensive control. *United States v. White Mountain Apache Tribe* involved federal occupation and use of the trust property itself. *Chamber of Commerce v. Reich* recognizes nonmonetary relief for action beyond statutory authority, subject to remedial limits, where the underlying legal obligation is established.
+
+For the other holdings in *Gros Ventre Tribe v. United States*, March 18, 2008, Ninth Circuit No. 04-36167, see [redressability after displacement of the challenged decisions (Federal Courts: Justiciability)](../HOLDINGS.md#redressability-after-rescission-or-vacatur-of-a-mining-approval) and [review of completed decisions and compulsory agency action (Administrative Law)](../HOLDINGS.md#review-of-mining-approvals-and-compulsory-relief-for-agency-inaction).
 
 ### Preservation duties arising from federal use of Fort Apache trust property
 

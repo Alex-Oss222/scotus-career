@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## First Amendment
 
@@ -1792,6 +1792,33 @@ For the dean’s personal defense, see [Federal Courts: Immunities and Remedies]
 **Limits and questions not reached:** The Court leaves open whether *Hazelwood* applies to a university publication that is genuinely curricular. The students’ conditional damages concession if that rule applied did not dispose of their independent-publication claim.
 
 **Treatment of earlier authority:** *Rosenberger* distinguishes paying a printer from deciding the viewpoints an independent publication may express. *Southworth* requires viewpoint neutrality in activity-fee support for independent speech. *Boring* permits institutional control of assigned instructional work. *Hazelwood* concerns a school-supervised curricular paper.
+
+### Outside speakers and sponsorship on a university lawn
+
+#### Gilles v. Blanchard
+
+**Docket or dockets:** Seventh Circuit No. 06-1441. Judgment below, 477 F.3d 466 (7th Cir. 2007).
+**Decided:** April 23, 2008.
+
+##### May the university reserve the library lawn for outside speakers invited by the campus community?
+
+**Holding:** Pedestrian access and a practice of inviting speakers do not open an interior campus lawn to unsponsored public addresses. In a space opened selectively, an access restriction must reasonably serve the educational purpose and operate without regard to viewpoint. Vincennes may require an invitation from a student, faculty member, campus group or the university. A religious speaker with a qualifying invitation has the same right of access as other invitees.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, unanimous.
+
+**Material application:** The variety of invited speakers reflected the sponsors’ choices. One appearance by unsponsored speakers, without evidence that officials then knew about it, did not establish open access. Gilles’s peaceful conduct and difficulty attracting an audience at the alternative site gave him no right to the lawn.
+
+**Treatment of earlier authority:** *Perry* and *Cornelius* assess the access sought against the property’s purpose, history and actual use. *Forbes* and *Marcus* distinguish selective invitations from general availability. *Widmar*, *Lamb’s Chapel* and *Rosenberger* protect equal access for religious expression within the class already admitted.
+
+##### Can the invitation practice constrain the dean’s written power to approve solicitation?
+
+**Holding:** An otherwise indefinite approval policy may be sustained as administered where a settled, ascertainable and consistently observed practice actually binds the decisionmaker. On this lawn, an eligible sponsor’s invitation secured access without a second official choice of speaker or message. No evidence showed an official veto or a waiver of sponsorship for a favored outsider.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** Summary judgment for the officials stands on both claims. The licensing ruling extends only to the practice established for this lawn.
+
+**Treatment of earlier authority:** *Lakewood* permits a genuine limiting practice to constrain written discretion. *Thomas v. Chicago Park District* requires real limits even in the administration of shared property. *Hosty* addresses official displacement of independent choices, the authority the record here showed the dean lacked.
 
 ### Clinic access, expression and religious exercise
 
@@ -3611,6 +3638,25 @@ For the maintained-own-injury and alternative-ground holdings in United Reportin
 
 
 
+### Public funding of a religious prison rehabilitation curriculum
+
+#### Americans United for Separation of Church and State v. Prison Fellowship Ministries, Inc. (judgment below, 509 F.3d 406) — financing the curriculum
+
+**Docket or dockets:** No. 06-2741 (8th Cir.).
+**Decided:** June 19, 2008.
+
+##### Could Iowa pay for the integrated InnerChange curriculum under either prison contract?
+
+**Holding:** The Establishment Clause, as applied to Iowa through the Fourteenth Amendment, permits a prison to buy an identifiable secular service from a religious provider if that service can be independently delivered. It forbids public payment for an integrated curriculum in which devotional instruction is inseparable from treatment. Restricting reimbursable expenses did not separate the service. Under the later contract, inmates could decline participation but could direct the public per diem only to InnerChange. Neither voluntary enrollment nor the legitimate purpose of rehabilitation altered what Iowa purchased.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous on both funding arrangements.
+
+**Material application:** Preferred residential quarters reinforced the program’s state support despite the absence of any threatened loss of privileges or promise of earlier parole. The Eighth Circuit’s separate state constitutional ruling stands.
+
+**Treatment of earlier authority:** *Mitchell v. Helms* requires attention to the actual use of public aid. *Zelman v. Simmons-Harris* distinguishes aid controlled by an independent beneficiary. *Freedom From Religion Foundation v. McCallum* applies that inquiry to integrated religious rehabilitation. *Turner v. Safley* accords deference on prison administration and security without authorizing publicly purchased religious instruction. *Cutter v. Wilkinson* preserves accommodation of the inmates’ own religious observance.
+
+For the [scope of the injunction and limits on repayment](../HOLDINGS.md#how-far-may-the-injunction-against-the-innerchange-funding-arrangements-reach), see Federal Courts: Immunities and Remedies.
+
 ### Compulsory fees for independent student expression
 
 #### Board of Regents of the University of Wisconsin System v. Southworth, 529 U.S. 217 (2000)
@@ -4725,6 +4771,33 @@ For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-178
 - **United States v. X-Citement Video, Inc.:** Knowledge of depiction characteristics remains distinct from constitutional authority to suppress those characteristics; this case changes no surviving factual-knowledge requirement.
 - **Broadrick v. Oklahoma, 413 U.S. 601:** Substantial protected reach, rather than a conceivable unusual application, supports facial relief here.
 - **Ginzburg v. United States, 383 U.S. 463:** Pandering may inform an obscenity inquiry; it does not independently make a protected nonobscene work contraband for all possessors.
+
+**Later-authority backlinks:** [United States v. Williams, No. 06-694, May 19, 2008 — a separate offense for offering or soliciting a transfer on unlawful terms](../HOLDINGS.md#what-proposals-does-the-federal-pandering-and-solicitation-statute-reach).
+
+### Offers and requests for unlawful material
+
+#### United States v. Williams, 553 U.S. 285 (2008) — construction and facial overbreadth
+
+**Docket or dockets:** No. 06-694.
+**Decided:** May 19, 2008.
+
+##### What proposals does the federal pandering and solicitation statute reach?
+
+**Holding:** Under 18 U.S.C. §2252A(a)(3)(B), the government must prove a knowing offer to provide, or a request to receive, material or purported material through the mails or in interstate or foreign commerce. The speaker must actually believe and outwardly represent, or intend another person to believe, that the material is or contains either an obscene visual depiction of an actual or virtual minor engaged in sexually explicit conduct as defined in §2256, or a visual depiction of an actual minor engaged in that conduct, regardless of obscenity. The offer can be gratuitous. The intended recipient need neither accept the proposal nor believe the representation.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Miller v. California* supplies the obscenity standard. Under *New York v. Ferber*, an actual child’s exploitation in production supplies a separate basis for prohibiting a depiction, regardless of obscenity.
+
+##### Does the prohibition of those proposals substantially restrict protected speech?
+
+**Holding:** The statute survives facial overbreadth review. An offer or request for illegal material as represented remains a proposal for an unlawful transaction even if the material is nonexistent or fabricated, the speaker knowingly misrepresents it, or the speaker sincerely mistakes the nature of a particular existing image. Advocacy, discussion and promotional exaggeration fall outside the offense unless they propose a transfer on the forbidden terms with the required state of mind.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Virginia v. Hicks* requires substantial protected applications relative to the provision’s lawful reach. *Pittsburgh Press* permits regulation of an offer to transact in contraband, here including a gift. *Ashcroft v. Free Speech Coalition* continues to protect nonobscene virtual works accurately described and their possession. Another speaker’s false marketing cannot make the work itself contraband.
+
+**Operative remedy or transition:** The Court reversed the Eleventh Circuit and restored Williams’s pandering conviction against the facial objections reserved by his plea. His separate possession conviction stands. For fair notice and enforcement, see [Civil Rights](../HOLDINGS.md#does-the-federal-pandering-statute-give-fair-notice-and-constrain-enforcement).
 
 ### Functional software, purposeful links and copyright restraints
 

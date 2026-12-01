@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Taxation
 
@@ -427,6 +427,25 @@ The controlling classification follows the coordinated statutory and regulatory 
 
 **Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded, removing the automatic total-exemption requirement. No tax amount, assessment or new finding of targeted taxation is ordered; an unasserted assessment or rate claim is not reopened.
 
+### Valuation methods in discriminatory railroad property assessments
+
+#### CSX Transportation, Inc. v. Georgia State Board of Equalization, 552 U.S. 9 (2007)
+
+**Docket or dockets:** No. 06-1287.
+**Decided:** December 4, 2007.
+
+##### May a railroad challenge the State’s choice of appraisal method to prove a discriminatory assessment under the 4-R Act?
+
+**Holding:** In a claim under 49 U.S.C. §11501(b)(1), the railroad may offer competent evidence that either the State’s appraisal method or its application produced a discriminatory assessment. The federal court must find true market value and compare the assessed-to-market-value ratio for rail transportation property with the ratio for taxable commercial and industrial property in the same assessment jurisdiction. Section 11501(c) permits relief only if the railroad ratio exceeds the comparison ratio by at least five percent of the comparison ratio. State law governs the burden of proving assessed value and true market value.
+
+**Proposition-level authority:** Unanimous opinion of Justice Roberts.
+
+**Limits and questions not reached:** The State retains its choice of method for its assessors. Examining an individual assessment does not empower the court to prescribe a statewide system.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment is reversed. The district court must weigh the competent appraisals, explain its value and ratio findings and confine any injunction to the discriminatory excess proved.
+
+**Treatment of earlier authority:** *Burlington Northern Railroad Co. v. Oklahoma Tax Commission* permitted federal review of valuation and reserved whether the taxpayer could challenge the method itself. *ACF Industries* excludes ordinarily exempt property from the comparison class. It leaves open how to value property actually taxed.
+
 ### Retroactive estate-tax amendments
 
 #### United States v. Carlton, 512 U.S. 26
@@ -766,6 +785,23 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 **Limits, remedy, transition, or precedent treatment:** Section 6511(b)(2)(A) reaches payments within three years plus a supported return-filing extension; its stamp-tax proviso uses three years. Subparagraph (B) uses two years for other claims, and (C) measures allowances without claims from the allowance date. Return-filing extensions differ from assessment agreements under (c). No qualifying agreement, special-period item or mitigation ground is established. The Court announces no universal jurisdictional classification or ruling on fraud, governmental inducement, separate recoupment or constitutional disability claims. Irwin is assumed applicable and rebutted by this scheme; Dalm, Lundy, Williams, Henderson and O'Gilvie retain their distinct consent, route, window, service and payment-trigger holdings.
 
 **Operative remedy or transition:** Both appellate judgments are reversed and remanded. Scott's $30,096 award and dependent interest cannot stand on tolling, and earlier interest is not reopened. The lawful consequences of Brockamp's preserved deposit alternative remain for appellate consideration under Part III's eight-Associate rationale; Stone-Zsela agrees with that disposition only. No deposit classification, refund amount or unconditional restoration of the district judgment is ordered.
+
+### Refund claims for internal-revenue taxes collected in violation of the Export Clause
+
+#### United States v. Clintwood Elkhorn Mining Co., 553 U.S. 1 (2008) — filing an administrative claim
+
+**Docket or dockets:** No. 07-308.
+**Decided:** April 15, 2008.
+
+##### When must a taxpayer file an administrative refund claim for an unconstitutional internal-revenue tax?
+
+**Holding:** A taxpayer must duly file an administrative refund claim before suing in any court for repayment of an internal-revenue tax, including one collected in violation of the Export Clause. Section 7422(a) of the Internal Revenue Code covers an illegally collected tax and any sum wrongfully collected in any manner. Under §6511(a), a return filer ordinarily has until the later of three years from filing or two years from payment. Without a return the period is two years from payment. Section 6511(b)(1) bars a refund if the claim was late. Separate lookback limits govern how much a timely claim can recover.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), unanimous.
+
+**Treatment of earlier authority:** *Dalm* reads §7422(a)’s presentment requirement together with §6511’s deadline. *Brockamp* treats the filing and recoverable-amount limits as an integrated scheme. *United States Shoe* involved a separate statutory procedure for the Harbor Maintenance Tax.
+
+For the attempted direct recovery and dependent interest in *Clintwood Elkhorn*, No. 07-308, April 15, 2008, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#can-a-direct-constitutional-claim-or-the-tucker-act-support-repayment-of-a-tax-after-the-refund-deadline).
 
 ### Export loading and compensatory service charges
 
@@ -1192,6 +1228,23 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 - Atlantic Mutual Insurance Co. v. Commissioner: preserves deference within actual statutory interpretive room while distinguishing a construction that would contradict the express sequence; no general revenue-protection exception is adopted.
 - Commissioner v. Estate of Hubert: preserves the need to give operative statutory and regulatory qualifications independent work; it supplies no authority to replace this Code sequence with a categorical economic-outlay condition.
 
+### Corporate payments to shareholders and recovery of stock basis
+
+#### Boulware v. United States, 552 U.S. 421 (2008) — taxation of shareholder distributions
+
+**Docket or dockets:** No. 06-1509.
+**Decided:** March 3, 2008.
+
+##### Must the parties intend a return of capital for a corporate payment to reduce the shareholder’s stock basis?
+
+**Holding:** A corporation’s distribution to a shareholder with respect to its stock is a dividend to the extent of current or accumulated earnings and profits. The portion exceeding earnings and profits reduces the shareholder’s adjusted basis dollar for dollar, up to the remaining basis. Any further amount is gain from the sale or exchange of property. Sections 301(a), 301(c) and 316(a) govern in civil and criminal cases without requiring a contemporaneous designation or intention to return capital.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Limits and questions not reached:** An informal payment can be a stock distribution. Personal use of corporate funds by a controlling shareholder alone establishes neither payment in the shareholder’s capacity as such nor the amount of basis. Evidence of intent can distinguish a distribution from compensation, a genuine loan or theft. Once the nature of the payment is established, an intent to conceal it does not change the statutory classification.
+
+**Treatment of earlier authority:** The Court disapproves the Ninth Circuit’s *United States v. Miller* to the extent it conditions this treatment on contemporaneous intent. For proof and review of the charged offenses, see [Criminal Procedure](../HOLDINGS.md#how-does-exclusion-of-return-of-capital-evidence-bear-on-tax-evasion-and-false-return-convictions).
+
 ### State taxation of federal cooperative banks
 
 #### Director of Revenue of Missouri v. CoBank ACB, 531 U.S. 316
@@ -1292,6 +1345,21 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 - Knetsch v. United States, 364 U.S. 361: applied to distinguish substantive indebtedness from formal borrowing that fails to supply the claimed deduction's economic substance; tax motive alone remains insufficient.
 - Gregory v. Helvering, 293 U.S. 465: applied for statutory substance rather than a general prohibition on arranging affairs to reduce tax.
 - Gitlitz v. Commissioner, January 9, 2001: its protection of enacted tax consequences is preserved alongside the independent requirements of the actual deduction; it supplies no immunity for this arrangement.
+
+### Trust administration costs and the floor on miscellaneous itemized deductions
+
+#### Knight v. Commissioner of Internal Revenue, 552 U.S. 181 (2008)
+
+**Docket or dockets:** No. 06-1286.
+**Decided:** January 16, 2008.
+
+##### When may a trust deduct investment-advisory costs in computing adjusted gross income?
+
+**Holding:** For a year governed by 26 U.S.C. §67(a), a cost of administering a trust qualifies under §67(e)(1) if an individual holding the same property with comparable investment objectives would not customarily incur that kind of cost. An ordinary portfolio-advisory fee enters the aggregate of miscellaneous itemized deductions, deductible only to the extent that the aggregate exceeds two percent of adjusted gross income. The trust may separately deduct an additional amount attributable to a distinctive fiduciary service if it proves both the service and the amount.
+
+**Proposition-level authority:** Unanimous opinion of the Court by Thomas.
+
+**Material application:** The inquiry concerns ordinary practice, even if an individual could purchase the same service or the trustee engaged the adviser to fulfill a duty of prudence. Advice tailored to competing beneficiaries’ interests may entail a distinct charge. The Rudkin trustee proved only the ordinary portfolio charge, so the Court affirmed application of the floor to its entire disputed fee for 2000.
 
 ### Federal tax liens and entireties rights
 

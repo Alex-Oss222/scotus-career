@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -1609,6 +1609,25 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 
 **Limits and questions not reached:** Credit calculations, administrative sequence and the validity of underlying convictions remain unadjudicated.
 
+### Government cross-appeals to increase criminal sentences
+
+#### Greenlaw v. United States, 554 U.S. 237 (2008)
+
+**Docket or dockets:** No. 07-330.
+**Decided:** June 23, 2008.
+
+##### May an appellate court increase a sentence on a defendant’s unsuccessful appeal when the Government did not appeal?
+
+**Holding:** When only the defendant appeals and obtains no relief, the court of appeals may sustain the sentence on any available ground but cannot enlarge it for the Government. A timely Government appeal under 18 U.S.C. §3742(b) is necessary to seek an increase for an unlawful sentence. Further prosecution requires the personal approval of the Attorney General, the Solicitor General, or a deputy solicitor general the Solicitor General designates. An objection at sentencing does not substitute for an appeal.
+
+**Proposition-level authority:** Scalia’s opinion for Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Ginsburg and Roberts. Breyer supplied the eighth vote for vacatur on a separate ground.
+
+**Limits and questions not reached:** Neither the general remedial power in 28 U.S.C. §2106 nor plain-error review under Criminal Rule 52(b) supplies the missing appeal. Section 3742(f)(1) directs remand for an illegal sentence when that sentencing issue is properly before the court. The Court did not classify the cross-appeal rule as jurisdictional or decide resentencing after a successful challenge that independently sets aside an interdependent sentencing package.
+
+**Operative remedy or transition:** The mandate increasing Greenlaw’s term from 442 to 622 months is vacated. Despite the fifteen-year shortfall on the second §924(c) conviction, the district court must restore the 442-month term, enter the corrected judgment and send it to the custodial authority for recalculation. The rejection of Greenlaw’s own objections stands.
+
+**Treatment of earlier authority:** *United States v. American Railway Express Co.* distinguishes defending a judgment from improving it without an appeal. *Deal v. United States* required twenty-five years for the second distinct §924(c) conviction in the same prosecution. *United States v. Olano* concerns the limited authority to correct forfeited errors already before the court.
+
 ### Career-offender maximum and sentence reductions
 
 #### United States v. LaBonte
@@ -3090,6 +3109,25 @@ For the independent §2254(d)(1) ruling and conditional sentence writ, see Feder
 **Treatment of earlier authority:** Almendarez-Torres's charge-bound protection extends to the constitutional recidivist elements recognized here. Cotton preserves nonjurisdictional treatment of charging omissions and its separate forfeiture inquiry; this objection was preserved. Neder and Ring retain their qualified actual-verdict inquiries in their own settings. Monge's bounded noncapital renewed-proof rule survives, but supplies no independent authorization for another enhancement proceeding. Sattazahn's completed capital life judgment remains distinct.
 
 
+### Prior felony drug offenses and state misdemeanor classifications
+
+#### Burgess v. United States, 553 U.S. 124 (2008)
+
+**Docket or dockets:** No. 06-11429.
+**Decided:** April 16, 2008.
+
+##### May a state drug misdemeanor trigger the enhanced minimum for a prior felony drug offense?
+
+**Holding:** A prior final conviction qualifies under 21 U.S.C. §841(b)(1)(A) if the offense was punishable by more than one year's imprisonment under a federal, state or foreign law prohibiting or restricting conduct relating to narcotic drugs, marihuana, anabolic steroids, or depressant or stimulant substances. Section 802(44) supplies the complete definition. A one-year maximum does not qualify. The sentencing court applies the authorized maximum regardless of the local offense label or the sentence actually served.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** South Carolina classified cocaine possession as a misdemeanor but authorized imprisonment for two years. Burgess's undisputed prior conviction raised his minimum from ten to twenty years. The Government's substantial-assistance motion under 18 U.S.C. §3553(e) permitted the 156-month sentence, which the Court affirmed.
+
+**Limits and questions not reached:** Section 802(13) still defines the separate word “felony.” Its classification requirement does not carry over to the defined phrase “felony drug offense.”
+
+**Treatment of earlier authority:** *Colautti* gives the enacted definition its ordinary controlling effect. Under *Bifulco*, lenity applies only if substantial doubt survives ordinary interpretation. *James* lets the judge legally classify an established conviction. *Gatewood* retains its charging and proof requirements for disputed facts essential to increasing the range.
+
 ### Capital-eligibility omissions and structural error
 
 #### Mitchell v. Esparza, 540 U.S. 12 — capital-error classification
@@ -3192,6 +3230,25 @@ For the underlying action and the scope of relief, see [Habeas and Collateral Re
 **Operative remedy or transition:** Address any live stay request promptly and give reasons for the equitable ruling.
 
 **Treatment of earlier authority:** *Nelson v. Campbell* requires an independent equitable decision on interim protection even when a procedure challenge may proceed.
+
+### Eighth Amendment challenge to Kentucky's execution procedure
+
+#### Baze v. Rees, 553 U.S. 35 (2008)
+
+**Docket or dockets:** No. 07-5439.
+**Decided:** April 16, 2008.
+
+##### What does the judgment sustaining Kentucky's execution procedure establish about the risk of severe pain?
+
+**Authority of the judgment:** Stevens, Scalia, Kennedy, Thomas, Breyer and Roberts affirmed the denial of relief to Baze and Bowling. No general Eighth Amendment standard controls under *Marks*. Kennedy and Roberts assessed substantial objective risk and the comparative benefit of a feasible, readily implemented alternative. Thomas and Scalia asked whether the method deliberately inflicted gratuitous suffering. Deliberate infliction and objectively avoidable risk ask different questions. A conclusion under one need not satisfy the other. Breyer weighed probability, gravity and available protection together, an inquiry that can support relief below the lead's risk threshold. Of the three who accepted that test only Breyer voted to affirm. Stevens found the proof insufficient under either objective test without choosing one. Stone-Zsela's distinct risk standard supported remand. No logically narrower judgment-supporting ground commanded five votes.
+
+**Independently majority-supported proposition:** The possibility of an error in carrying out a lawful sentence, without further proof of unconstitutional suffering, does not entitle the prisoner to relief.
+
+**Proposition-level authority:** Kennedy's opinion announcing judgment, joined by Roberts, and the judgment concurrences of Stevens, Thomas (joined by Scalia) and Breyer support this limited proposition.
+
+**Operative remedy or transition:** Kentucky may proceed under the judgment rejecting this declaratory challenge on its record. Both convictions and death sentences stand.
+
+**Treatment of earlier authority:** *Marks* permits only a genuinely shared narrower ground. *Nelson* and *Hill* allow a challenge to a severable procedure, with an independent equitable showing required for a stay. *Helling* permits preventive review of sufficiently serious harm. The writings did not agree on how to apply *Farmer*'s distinction between objective risk and individual culpability or *Resweber*'s treatment of an accident. *Gregg* continues to govern the constitutionality of capital punishment itself.
 
 ### Present competence for execution
 
@@ -3499,6 +3556,125 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Treatment of earlier authority:** *Koon v. United States* directs courts to the Guidelines, policy statements and commentary to distinguish forbidden or discouraged factors, factors already accounted for and circumstances sufficiently unusual to allow departure. The appellate standard is subject to amended §3742(e), which requires independent review of the departure determinations Congress designated.
 
+### Departures from the binding Guidelines range and review of probation
+
+#### Gall v. United States, 552 U.S. 38 (2007)
+
+**Docket or dockets:** No. 06-7949.
+**Decided:** December 10, 2007.
+
+##### What authorizes a sentencing court to depart from the binding Guidelines range?
+
+**Holding:** The court must first identify the constitutionally authorized range. A fact needed to raise a binding floor or ceiling requires the applicable federal charge and either a valid admission as an element, a jury finding beyond a reasonable doubt, or a judicial finding to that standard after a lawful jury waiver. The judge may find mitigating facts. Under 18 U.S.C. §3553(b)(1), a circumstance must warrant a different sentence and must be one the Commission inadequately considered in kind or degree. Section 3553(a) guides choices within sentencing authority and supplies no independent power to vary.
+
+**Proposition-level authority:** Justice Stevens’s opinion, unanimous on the sentencing standard.
+
+**Treatment of earlier authority:** *Booker* preserves the binding range and statutory departure authority. Under *Koon*, the Guidelines, policy statements and commentary determine how the Commission treated the ground. A forbidden ground cannot qualify, an encouraged ground may qualify if the guideline has not accounted for it, and a discouraged or already considered ground must distinguish the case to an exceptional degree or in an exceptional way. For an unmentioned factor the judge must examine the Guidelines’ structure and theory. Under *Stinson*, interpretive commentary controls unless unconstitutional, contrary to a statute, inconsistent with the guideline or plainly erroneous in construing it.
+
+##### How must a court of appeals review a departure on the Government’s appeal?
+
+**Holding:** On a Government appeal under §3742(b), the court independently reviews the determinations designated by amended §3742(e), including whether the law permits the departure and whether the ground suffices. It reviews historical facts for clear error and the extent for reasonableness on the sentencing judge’s actual findings and reasons, respecting permissible assessments of the particular case. Section 3553(c)(2) requires specific reasons in open court and in the written judgment. The change from imprisonment to probation matters, but a percentage measure cannot supply an extraordinary-justification requirement.
+
+**Proposition-level authority:** Justice Stevens’s opinion, unanimous on appellate review.
+
+**Treatment of earlier authority:** *Rita* requires the authorized range, the statutory ground of review and consideration of supported departure grounds without a general presumption of reasonableness. *Koon* preserves the judge’s role in assessing case-specific circumstances, subject to the independent review now specified by Congress.
+
+##### What review was required before reinstating probation or ordering Gall resentenced?
+
+**Holding:** Gall’s voluntary withdrawal before apprehension and sustained rehabilitation, alone or together, could distinguish his case beyond ordinary acceptance of responsibility. Education and work may evidence that change without making educational or financial advantage a sentencing preference. Because the judge made specific findings, failure to cite §3553(b)(1) did not settle whether the stated reasons authorized departure or justified replacing imprisonment with probation.
+
+**Proposition-level authority:** Justice Stevens’s opinion for eight Justices on this application and mandate. Justice Thomas joined the two legal standards but dissented from the judgment.
+
+**Operative remedy or transition:** The Eighth Circuit’s judgment is vacated. It must review the grounds actually given and their sufficiency to support three years’ probation in place of the 30–37 months of imprisonment calculated below. If an invalid factor contributed, Gall must show from the whole record that the judge would have imposed the same sentence without it and that the extent was reasonable on the valid reasons given. Probation may stand on that showing or if the departure was lawful and reasonable throughout. An independent variance, findings or reasons inadequate for review, or another failure of statutory review requires return to the district court under §3742(f) for resentencing with specific reasons in open court.
+
+**Treatment of earlier authority:** *Williams* requires actual same-sentence harmlessness and separate review of the departure’s extent. The appellate court cannot supply reasons the sentencing judge omitted.
+
+### Notice, review and lawful grounds for departures from a binding Guidelines range
+
+#### Irizarry v. United States, 553 U.S. 708 (2008)
+
+**Docket or dockets:** No. 06-7517.
+**Decided:** June 12, 2008.
+
+##### When must the sentencing judge give notice of a departure ground under Rule 32(h)?
+
+**Holding:** Before departing in either direction for a reason neither the presentence report nor a party’s prehearing submission identified, the court must specify that ground with reasonable advance notice and allow comment under Rule 32(i)(1)(C). A continuance before pronouncement may provide the necessary time. Repeating a disclosed ground, announcing the exact sentence and giving advance notice of each factor bearing only on a within-range choice are unnecessary.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** The report proposed a §4A1.3 departure for serious understatement of criminal history or recidivism risk. The judge imposed 60 months on public-protection grounds without finding that the criminal-history category understated the danger. Disputing evidence of intent gave no advance notice of that use of public protection to exceed the range. Calling the increase a variance cannot avoid the rule.
+
+**Limits and questions not reached:** The separate due-process notice question was not presented.
+
+**Treatment of earlier authority:** *Burns* requires enough notice of the contemplated ground to allow investigation and response.
+
+##### Did harmless error or an independently lawful departure support the sentence above Irizarry’s range?
+
+**Holding:** An objection at pronouncement preserved the notice error. Under Rule 52(a) the Government must show it did not affect the sentence. Neither the parties’ discussion of danger nor the judge’s preference for the statutory maximum showed that the same nine-month increase would follow after notice. A reviewing court may not supply a ground, findings or exercise of discretion missing from the actual sentence.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Independent alternative holding:** Even assuming adequate notice, the departure independently fails under §3553(b)(1). The judge must identify a circumstance that the Commission inadequately considered in kind or degree and that warrants a different sentence, assessing the Guidelines, official commentary and policy statements. An ascertainable determination suffices without a section citation. Neither the offense maximum nor public protection under §3553(a) supplies departure authority. The court adopted no qualifying ground here.
+
+**Proposition-level authority for alternative holding:** Thomas’s Part III for the unanimous Court.
+
+**Treatment of earlier authority:** *Williams* tests actual harmlessness and the reasons the sentencing judge gave. *Booker* preserves lawful binding ranges and statutory departure requirements. *Rita* directs review under §3742 of the range, authorized ground and reasons used. *Gall* requires an ascertainable departure determination. *Kimbrough* keeps sentencing purposes and policy judgments within statutory authority.
+
+##### What range and departure grounds may the district court use on Irizarry’s resentencing?
+
+**Holding:** Under §3742(g)(1) the court must use the Guidelines and applicable congressional amendments in effect at the original sentencing. A fact that raises a binding floor or ceiling requires the applicable charge and a verdict beyond a reasonable doubt, a valid personal admission of the element, or proof within the charge beyond a reasonable doubt after a valid jury waiver. Judicial findings may guide selection within the authorized bounds.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** The report’s 41–51 month range depended on intent to carry out a threat. The plea admitted communicating the threat and Irizarry disputed that intent. A judicial finding alone cannot establish the enhancement. Its distinct challenges remain subject to waiver, harmless-error and plain-error rules according to preservation.
+
+**Operative remedy or transition:** The conviction stands. The 60-month sentence must be set aside. The mandate grants no authority for new aggravated proceedings. Under §3742(g)(2) a departure ground on remand must appear specifically and affirmatively in the original sentencing court’s written reasons and have been held permissible by the remanding court of appeals. The probation officer’s reference to §4A1.3 satisfies neither condition, and no qualifying ground is established. If such a ground is shown, §3553(b)(1), Rule 32 notice and comment, oral reasons, and specific written reasons under §3553(c) still apply. Otherwise sentence within the lawfully established range and the offense statute.
+
+### Crack sentencing departures and statutory limits on resentencing
+
+#### Kimbrough v. United States, 552 U.S. 85 (2007)
+
+**Docket or dockets:** No. 06-6330.
+**Decided:** December 10, 2007.
+
+##### Does disagreement with the crack-to-powder ratio authorize departure from the binding drug range?
+
+**Holding:** A sentencing court cannot depart under 18 U.S.C. §3553(b)(1) solely because it disagrees with the Commission’s crack-to-powder ratio. It may depart for a circumstance specific to the defendant that warrants a different sentence and that the Commission inadequately considered in kind or degree. The Commission’s criticism may illuminate such a circumstance. It cannot authorize a substitute drug table. The court remains bound by the range based on constitutionally established facts unless departure is authorized, by each applicable statutory floor and by the separate consecutive firearm term.
+
+**Proposition-level authority:** Part I of Justice Scalia’s opinion, unanimous.
+
+**Limits and questions not reached:** Congress set the quantities triggering statutory penalties. The Commission carried the 100-to-1 ratio across the table. Neither the ratio’s constitutionality nor the validity of the statutory minimums was before the Court.
+
+**Treatment of earlier authority:** *Booker* retained §3553(b)(1). Section 3553(a) guides sentencing choices the law permits. Under *Koon*, a prohibited ground cannot qualify, an encouraged ground may qualify if the guideline has not accounted for it, and a discouraged or already accounted-for ground requires exceptional degree or another supported distinction. Where the guideline and adjustments address the factor, its degree must substantially exceed the ordinary case. An unmentioned ground requires support in the guideline’s structure and the scheme as a whole, and such departures should be highly infrequent. Rarity alone does not suffice. *Rita* requires a response to material grounds and an explanation of the sentence.
+
+##### Which facts and adjustments could set Kimbrough’s binding range?
+
+**Holding:** An obstruction finding that increases the binding range requires applicable charging protection and either a valid admission, a jury finding beyond a reasonable doubt, or a judicial finding to that standard after lawful jury waiver. A contested finding by a preponderance cannot support the increase. Counsel’s statement after losing the objection that she had no further objections neither admitted perjury nor waived the issue. A factual objection alone did not preserve the distinct jury-allocation and proof objections. Harmless-error review applies to preserved error and Rule 52(b) to forfeited error on any independent appellate challenge.
+
+**Proposition-level authority:** Part II of Justice Scalia’s opinion, joined by the other seven Associate Justices. Chief Justice Stone-Zsela joined Part I and the judgment only.
+
+**Material application:** The open plea admitted 56 grams of crack and 92.1 grams of powder. The table’s powder equivalent totaled 5,692.1 grams, yielding level 32. Neither that plea nor the verdict at Flowers’s trial established Kimbrough’s later perjury. The two-level binding increase must be removed. The judge separately denied acceptance credit after considering the plea and the material deception. Section 3E1.1 permits credit alongside obstruction in an extraordinary case, and removal of the increase alone does not establish entitlement to credit. With acceptance denied and Category II if verified, the range is 135–168 months for drugs, or 195–228 months with the consecutive 60 months. Both sides’ use of Category II did not amount to personal admission of each fact supporting a binding history increase. Counts one and two carry 120-month floors. The powder count carries no such floor.
+
+**Treatment of earlier authority:** *Booker* governs proof of the disputed range increase. *Rita* requires the court to identify the objection actually made.
+
+##### Could the sentence stand on individual mitigating grounds after the judge relied on the crack disparity?
+
+**Holding:** Once the Government establishes reliance on an impermissible ground, the party defending the sentence must demonstrate from the whole record that the same sentence would have been imposed solely on permissible grounds. Its extent must also be reasonable on grounds the judge actually identified. Legal authorization receives independent review under §3742(e), historical findings receive clear-error review, and application and extent receive their prescribed statutory review.
+
+**Proposition-level authority:** Part III of Justice Scalia’s opinion for all eight Associate Justices.
+
+**Material application:** The judge relied substantially on the disparity in selecting the 180-month combined minimum. The combined explanation for that choice did not establish that Kimbrough’s individual record, service, employment and offense circumstances would have yielded that sentence alone. Vacatur stands.
+
+**Treatment of earlier authority:** *Williams* supplies both the same-sentence and reasonable-extent requirements. *Rita* precludes a presumption of reasonableness from the stated range alone.
+
+##### Which Guidelines and departure grounds may the court use on statutory resentencing?
+
+**Holding:** On remand under §3742(f)(1) or (2), §3742(g)(1) requires the Guidelines and then-effective congressional amendments governing the original sentencing, subject to an independently established constitutional restriction on a harsher retrospective penalty. Under §3742(g)(2) an outside-range ground is eligible only if the original written statement of reasons specifically and affirmatively identified it and the remanding court of appeals holds it permissible. An oral explanation, counsel’s proposal or appellate approval alone cannot qualify a ground.
+
+**Proposition-level authority:** Part IV of Justice Scalia’s opinion for all eight Associate Justices.
+
+**Operative remedy or transition:** The Fourth Circuit must identify permissible grounds in the original sealed written reasons. The district court must use the 2004 Manual applicable to the April 11, 2005 sentencing. Later Commission Amendments 706 and 711 do not enter that calculation. A separate §3582(c)(2) reduction requires a lowered applicable range and consistency with the Commission’s applicable policy statement. The district court must verify the authorized range and determine whether an eligible ground actually warrants departure, address supported requests and explain the sentence in open court under §3553(c). Otherwise the lawful range and statutory limits govern. The four convictions and consecutive firearm term remain in place.
+
 ### Offense-date age and categorical capital ineligibility
 
 #### Roper v. Simmons, 543 U.S. 551
@@ -3527,6 +3703,27 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** Affirm the Missouri collateral judgment. Simmons's conviction and life sentence without eligibility for probation, parole or release except by gubernatorial action remain effective; authority to execute him for this offense must be removed. Other qualifying death judgments receive authorized noncapital correction when lawfully reached.
 
 **Treatment of earlier authority:** Stanford v. Kentucky is overruled at its permission to execute for offenses committed at sixteen or seventeen. That permission has no surviving force. Atkins explains why individual mitigation may not cure a categorical capital-selection defect; the age ruling is made here rather than attributed retroactively to Atkins.
+
+### Capital eligibility for civilian rape of a child
+
+#### Kennedy v. Louisiana, 554 U.S. 407 (2008)
+
+**Docket or dockets:** No. 07-343.
+**Decided:** June 25, 2008.
+
+##### May a State impose death for the civilian rape of a child when the offender neither caused nor intended death?
+
+**Holding:** The Eighth and Fourteenth Amendments exclude death as a punishment for civilian rape of a child if the offense neither caused death nor was intended to cause it. The exclusion applies before the jury weighs aggravation and mitigation. The victim’s age, brutality and injury can bear on noncapital punishment but cannot make the offender eligible for execution.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Six States authorized death for child rape, but its use remained exceptional and executions for rape had long ceased. The Court weighed that practice and the interests in retribution and deterrence against imposing the same ultimate punishment for rape and killing.
+
+**Limits and questions not reached:** The decision concerns a civilian offense against an individual. It leaves open offenses involving an intended or completed killing, military punishment and crimes against the State.
+
+**Operative remedy or transition:** Reversed as to the death sentence. Louisiana must impose an authorized noncapital sentence on Kennedy’s existing conviction.
+
+**Treatment of earlier authority:** *Coker* distinguished rape of an adult from killing, and its proportionality principle extends to this child-rape offense. *Atkins* and *Roper* combine contemporary enactments and actual practice with independent judgment about punishment. *Enmund* and *Tison* concern responsibility for an actual killing.
 
 ### Burglary pleas and recidivist sentencing
 
@@ -3820,6 +4017,77 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 **Operative remedy or transition:** The Court affirmed the Eleventh Circuit’s vacatur of the 71-month sentence and its direction to resentence under §924(e)(1), which requires at least fifteen years for a §922(g) offender with three violent-felony or serious-drug convictions committed on different occasions.
 
 **Treatment of earlier authority:** *Shepard v. United States* restricts the material a sentencing court may use to establish what a prior plea admitted. *United States v. Gatewood* governs the charging and proof of a disputed fact essential to an enhanced range.
+
+### Felony impaired driving under the Armed Career Criminal Act
+
+#### Begay v. United States, 553 U.S. 137 (2008)
+
+**Docket or dockets:** No. 06-11543.
+**Decided:** April 16, 2008.
+
+##### Does repeat-offense felony driving under the influence qualify under the residual clause?
+
+**Holding:** Under the version of 18 U.S.C. §924(e)(2)(B)(ii) governing Begay’s sentence, an unlisted offense qualifies only if the ordinary conduct entailed by its elements presents a serious potential risk of physical injury to another comparable in both kind and degree to burglary, arson, extortion or a crime involving the use of explosives. The examples typically involve purposeful, violent and aggressive conduct. The comparison does not require a specific intent to injure. New Mexico felony DUI creates danger through impaired driving and requires no purpose to engage in the conduct that makes the driving dangerous. Repetition increases the penalty without changing those elements.
+
+**Proposition-level authority:** Justice Stevens’s opinion for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Roberts. Scalia supplied a seventh vote for resentencing on a different ground.
+
+**Operative remedy or transition:** The Tenth Circuit’s judgment is reversed. The sentencing court must recalculate the range without counting the DUI convictions toward the fifteen-year minimum. The firearm conviction stands.
+
+**Treatment of earlier authority:** *Taylor* requires classification by elements. *James* continues to cover Florida attempted dwelling burglary because an overt act directed toward entry creates the characteristic confrontation risk of completed burglary. *Leocal* distinguishes accidental injury from the active use of force under a different statute. *Shepard* limits the records used to identify a conviction on a plea, and *Gatewood* requires a verdict or valid admission for a disputed historical fact essential to an increased range. The established convictions here present a question of law.
+
+### Armed Career Criminal Act and state repeat-offender maximums
+
+#### United States v. Rodriquez, 553 U.S. 377 (2008)
+
+**Docket or dockets:** No. 06-1646.
+**Decided:** May 19, 2008.
+
+##### Which state maximum determines whether a prior drug conviction is a serious drug offense?
+
+**Holding:** Under 18 U.S.C. §924(e)(2)(A)(ii), a state offense involving manufacture, distribution or possession with intent to manufacture or distribute a federally defined controlled substance qualifies if the statutory maximum legally available for that conviction was at least ten years. A state repeat-offender provision counts if each prerequisite imposed by state law, including qualifying history, timing, notice, prosecutorial invocation or adjudication, was met. Discretion to impose less, a lower ordinary sentencing range allowing departures and the actual sentence do not reduce the applicable statutory ceiling.
+
+**Proposition-level authority:** Part I of Scalia’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer and Roberts.
+
+**Treatment of earlier authority:** *LaBonte* reads applicable recidivist provisions together under a different federal directive. *Taylor*’s comparison of elements for generic burglary leaves intact the express penalty measure for drug offenses. *Blakely* and *Cunningham* protect findings required to exceed a binding sentencing range without converting a guideline range into the statutory maximum for this classification.
+
+##### What do the Washington judgments establish about Rodriquez’s exposure?
+
+**Holding:** The ten-year maximum entered in each of three Washington judgments is substantial judicial evidence that the court applied the repeat-offender ceiling. Its entry does not alone resolve whether the legal conditions for doubling the five-year ordinary maximum were satisfied in each cause.
+
+**Proposition-level authority:** Part II of Scalia’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** Only the plea for the December 29, 1994 delivery acknowledged ten years. None of the pleas identified the qualifying prior conviction. The cause-specific inquiry includes whether a contemporaneous conviction could supply a prior and whether any required discretionary enhancement was invoked. A presentence report referring to a California conviction and the concurrent 48-month sentences do not resolve either question.
+
+##### What must the government charge and prove before an enhanced federal minimum may be imposed?
+
+**Holding:** A judge classifies an established conviction as a matter of law. A historical fact indispensable to an increased federal minimum, including the existence, identity, timing or distinct occasions of predicate convictions and any necessary invocation of a state enhancement, requires a proper federal charge and proof beyond a reasonable doubt to a unanimous jury unless lawfully admitted with the requisite waivers. Upon a valid jury waiver the judge may find the charged fact beyond a reasonable doubt. A judgment or conclusive plea record establishes only what the prior court necessarily adjudicated or the defendant admitted.
+
+**Proposition-level authority:** All nine Justices joined Part III of Scalia’s opinion as the rule governing remand. Stevens, Souter and Ginsburg would have affirmed under the ordinary state maximum.
+
+**Material application:** The federal indictment alleged one prior felony punishable by more than a year and cited §924(e). It omitted the three specific predicates, distinct occasions and state recidivist facts. The firearm verdict and counsel’s sentencing concession that the Spokane convictions existed neither established the missing facts nor waived indictment. If the two unchallenged California burglary classifications lawfully count, at least one additional qualifying conviction from a different occasion is necessary.
+
+**Operative remedy or transition:** The federal sentence alone returns for reconsideration. A preserved indispensable omission from the indictment bars enhancement through sentencing findings on that charge absent valid waiver. For a forfeited objection, Rule 52(b) requires a plain error affecting substantial rights, ordinarily with outcome-affecting prejudice shown by the defendant. Discretionary correction also requires a serious effect on the fairness, integrity or public reputation of judicial proceedings. Further enhancement proceedings require independent lawful authority consistent with charging, waiver, proof, finality and double jeopardy. The fifteen-year floor applies only if three qualifying convictions for offenses on distinct occasions are lawfully established. Otherwise the independently authorized range governs.
+
+**Treatment of earlier authority:** *James* assigns legal classification to the judge. *Shepard* permits conclusive judicial records, including charging and plea materials, to identify what the defendant admitted or the court necessarily adjudicated. Police accounts and unadopted reports cannot establish a disputed plea basis. *Gatewood* requires element-level procedures for indispensable recidivist facts. *Cotton* makes a defective indictment nonjurisdictional and subjects a forfeited objection to plain-error review.
+
+### Civil rights retained throughout and armed career criminal predicates
+
+#### Logan v. United States, 552 U.S. 23 (2007)
+
+**Docket or dockets:** No. 06-6911.
+**Decided:** December 4, 2007.
+
+##### Does retaining civil rights after conviction exclude that conviction from the Armed Career Criminal Act as one for which civil rights were restored?
+
+**Holding:** The restoration clause in 18 U.S.C. §921(a)(20) requires the loss and subsequent return of civil rights under the convicting jurisdiction’s law. Return may be automatic. A person who continuously retained the rights to vote, serve on a jury and hold office received no restoration, so this exclusion leaves an otherwise qualifying conviction available as a predicate.
+
+**Proposition-level authority:** Unanimous opinion of Justice Ginsburg.
+
+**Material application:** Each Wisconsin misdemeanor carried an accepted three-year repeat-offender maximum. Wisconsin’s prospective reduction left those maxima in place, so the separate exclusion for a state misdemeanor punishable by no more than two years did not apply. Logan’s fifteen-year sentence stands.
+
+**Limits and questions not reached:** The Court preserved the separate provisions for pardon, expungement and set-aside. It accepted the maxima and the violent-felony classifications for this case without deciding how to calculate a recidivist maximum or independently classifying these crimes. The charging and proof requirements for facts raising a binding floor or ceiling remain in force.
+
+**Treatment of earlier authority:** *Beecham* supplies the choice of the convicting jurisdiction’s law. *Caron* examines a continuing firearms restriction after restoration of civil rights. That inquiry requires a restoration in the first place.
 
 ### Effect of the restricted mitigation verdict on Smith’s death sentence
 

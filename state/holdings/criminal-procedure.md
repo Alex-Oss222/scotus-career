@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Criminal Procedure
 
@@ -244,7 +244,11 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts.
 
+**Current-force modification:** Under *Giles v. California*, procurement requires wrongful causation and a purpose, at least in part, to prevent reporting or testimony. Circumstantial evidence can establish that purpose even before proceedings begin. Domestic abuse or a killing does not establish it by itself.
+
 **Material application:** Hammon had no demonstrated prior adequate opportunity to cross-examine. A domestic-violence charge, an unanswered subpoena and nonappearance do not themselves establish forfeiture.
+
+**Later-authority backlinks:** [Giles v. California, June 25, 2008 — proving purposeful procurement](../HOLDINGS.md#when-does-wrongfully-causing-a-witnesss-absence-forfeit-the-right-to-confront-her-testimonial-accusation).
 
 ##### How Indiana must assess the combined error in admitting the two testimonial accusations
 
@@ -255,6 +259,27 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 **Operative remedy or transition:** Reverse Hammon’s judgment, 8–1, and remand to consider any properly available forfeiture ground and any preserved harmlessness argument. If the State cannot establish harmlessness of the inadmissible evidence, set the conviction aside. Retrial on lawful evidence is permissible.
 
 **Treatment of earlier authority:** *Chapman v. California* places the harmlessness burden on the State for the entire confrontation error.
+
+### Purposeful procurement of a witness’s absence
+
+#### Giles v. California, 554 U.S. 353 (2008)
+
+**Docket or dockets:** No. 07-6053.
+**Decided:** June 25, 2008.
+
+##### When does wrongfully causing a witness’s absence forfeit the right to confront her testimonial accusation?
+
+**Holding:** To use an absent witness’s testimonial accusation for its truth on grounds of forfeiture, the prosecution must prove that the accused wrongfully caused the absence and acted at least in part to prevent the witness from reporting to officials or testifying. No proceeding need be pending. Circumstances may prove that purpose, but an abusive relationship or the killing itself creates no presumption.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Scalia, Souter, Ginsburg and Roberts.
+
+**Material application:** Threats tied to reporting abuse, isolation from officials or violence intended to prevent cooperation can establish a purpose to silence. California sustained admission of the former partner’s account of an earlier assault on wrongful causation alone.
+
+**Limits and questions not reached:** The Court accepted the testimonial character of the account for this decision. It made no finding about Giles’s purpose, fixed no measure of proof for forfeiture and left state hearsay requirements separate.
+
+**Operative remedy or transition:** Vacated and remanded. California may consider purposeful procurement if its procedures permit, or another properly available ground for admission. Otherwise the State must prove beyond a reasonable doubt that admission did not contribute to the verdict. If it fails, the conviction must be set aside and California may retry Giles on admissible evidence.
+
+**Treatment of earlier authority:** *Crawford* preserves the historical forfeiture exception to confrontation. *Reynolds* rests on deliberately keeping a witness away. *Davis* and *Hammon* required supported procurement, and *Giles* specifies the required purpose. *Chapman* governs harmlessness.
 
 ### Double jeopardy
 
@@ -742,6 +767,23 @@ For the State's standing to assert excluded jurors' rights in *Georgia v. McColl
 - Morgan v. Illinois (June 15, 1992) — preserved for meaningful inquiry into disqualifying bias; no new assumption based on race follows.
 - United States v. Zolin, 491 U.S. 554 — used for availability of confidential judicial consideration, not to decide a concrete privilege dispute here.
 
+### Counsel’s consent to magistrate-supervised felony jury selection
+
+#### Gonzalez v. United States, 553 U.S. 242 (2008)
+
+**Docket or dockets:** No. 06-11612.
+**Decided:** May 12, 2008.
+
+##### May defense counsel expressly agree to a magistrate judge’s supervision of felony jury selection for a represented accused?
+
+**Holding:** Under 28 U.S.C. §636(b)(3), the district judge may entrust felony jury selection to a magistrate judge when both sides expressly consent, the district court retains supervision and the defendant raises no contrary objection. Counsel may give the defense’s consent as a trial-management decision. A timely, express objection by the defendant defeats reliance on counsel’s assent. Neither a personal waiver, a colloquy nor a signed form is required.
+
+**Proposition-level authority:** Justice Breyer’s opinion for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Scalia concurred in the judgment on a broader agency ground.
+
+**Limits and questions not reached:** Counsel expressly agreed and the district judge retained the power to correct rulings. Gonzalez’s silence supplied no finding of personal consent. The Court left open whether silence by both counsel and the accused could suffice. The convictions were affirmed.
+
+**Treatment of earlier authority:** *Gomez* bars felony jury selection by a magistrate over objection. *Peretz* permits the limited assignment by consent under district-court control. *New York v. Hill* recognizes counsel’s authority over trial management, while *Florida v. Nixon* distinguishes decisions reserved to the accused, including a guilty plea. *Roell* concerns final civil adjudication by a magistrate. *Nguyen* concerns a statutorily defective appellate tribunal.
+
 ### Speedy trial
 
 #### Doggett v. United States, 505 U.S. 647 (1992)
@@ -1211,6 +1253,44 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 - United States v. Stewart, 779 F.2d 538: facilitation formulation used as a minimum connection, not a universal sufficiency rule.
 - United States v. Long, 905 F.2d 1572: facilitative relationship formulation applied within the proved exchange setting.
 
+### Use of a firearm received in exchange for drugs
+
+#### Watson v. United States, 552 U.S. 74 (2007)
+
+**Docket or dockets:** No. 06-571.
+**Decided:** December 10, 2007.
+
+##### Does a defendant who gives drugs in return for a firearm use the firearm during and in relation to drug trafficking?
+
+**Holding:** Receipt of the firearm in that exchange, without additional conduct actively employing it, does not satisfy the use element of 18 U.S.C. §924(c)(1)(A). The prosecution must establish the defendant’s own active employment as well as the firearm’s relationship to the predicate offense. Giving the gun as payment employs it in the exchange. Giving drugs to acquire it does not.
+
+**Proposition-level authority:** Justice Souter’s opinion for eight Justices. Justice Ginsburg concurred only in the judgment.
+
+**Limits and questions not reached:** Possession in furtherance of trafficking has its own statutory elements. Forfeiture of property used in an offense under §924(d)(1) does not identify which participant used it for purposes of §924(c).
+
+**Operative remedy or transition:** The Court reversed the Fifth Circuit. The firearm conviction and consecutive sentence must be set aside, and Watson must be resentenced within the punishment authorized on the surviving drug count. The indictment charged use only.
+
+**Treatment of earlier authority:** *Smith* remains controlling for the participant who tenders a gun as consideration. *Bailey* requires active employment and excludes possession alone, even when connected to trafficking.
+
+### Carrying an explosive during a federal felony
+
+#### United States v. Ressam, 553 U.S. 272 (2008)
+
+**Docket or dockets:** No. 07-455.
+**Decided:** May 19, 2008.
+
+##### Must the prosecution prove that carrying the explosive facilitated the federal felony or that the felony assisted the carriage?
+
+**Holding:** For the temporal element of 18 U.S.C. §844(h)(2), the prosecution must prove beyond a reasonable doubt that the defendant carried an explosive while committing a felony prosecutable in federal court. Proof of simultaneous carriage and felony commission suffices. No connection of purpose or facilitation in either direction is required.
+
+**Proposition-level authority:** Part I of Justice Stevens’s opinion for eight Justices, all except Breyer. Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Roberts also joined Part II’s confirmation from the statutory amendments. Scalia and Thomas joined Part I alone.
+
+**Material application:** The jury found that Ressam was carrying explosives when he made the felonious false statement on his customs form. His knowledge and the identity of the explosives were undisputed. The ordinary meaning of the timing requirement leaves no ambiguity for lenity to resolve.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment setting aside Count 9 is reversed. The verdict on that count must be reinstated and its ten-year term imposed consecutively to punishment for the predicate felony on resentencing. The §1001 verdict stands.
+
+**Treatment of earlier authority:** The Ninth Circuit’s *Stewart* construed the former firearm provision. Congress subsequently made the use-or-carry branch of the firearm statute, §924(c), expressly depend on a relation to the underlying crime. When it amended the explosives provision four years later, Congress removed the unlawful-carriage requirement but kept the temporal wording. Section 844(h)(1) separately covers using fire or an explosive to commit the felony.
+
 ### New instructional rules on collateral review
 
 #### Gilmore v. Taylor, 508 U.S. 333 (1993)
@@ -1318,6 +1398,8 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 
 **Proposition-level authority:** Thomas’s Opinion of the Court, this proposition; Stone-Zsela, White, O’Connor, Scalia, Kennedy, Souter, Thomas (7 Justices). Direct majority support at the stated level of generality; no Marks aggregation.
 
+**Current-force modification:** *Indiana v. Edwards* answers the reserved question about conducting a trial. A State may insist on counsel when an individual assessment shows that severe mental illness leaves a defendant unable to perform the basic tasks of a defense, even if competent to choose self-representation. The competence and waiver inquiries for the choice itself retain their original scope.
+
 **Limits and questions not reached:** States may provide further safeguards. Execution competence and a distinct standard for actually conducting a trial without counsel remain open. Medication does not itself establish incapacity, and earlier findings are neither ignored nor conclusive after material change; reliable retrospective review and actual waivers remain for consideration.
 
 **Operative remedy or transition:** Reverse the higher-standard basis and remove the associated conditional-writ direction; remand under proper capacity, inquiry, waiver and pre-AEDPA state-finding rules. No automatic validation or restoration of the ex-wife murder death sentence already reduced to life.
@@ -1327,6 +1409,25 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 - Pate v. Robinson, 383 U.S. 375, and Drope v. Missouri, 420 U.S. 162: reasonable doubt concerning present competence triggers inquiry.
 - Medina, June 22, 1992, and Riggins, May 18, 1992: their limited rules are preserved, not enlarged into conclusive findings here.
 - Collins v. Youngblood, 497 U.S. 37: the Court may decline to introduce an unraised Teague defense.
+
+**Later-authority backlinks:** [Indiana v. Edwards, June 19, 2008 — present capacity to conduct a defense](../HOLDINGS.md#when-may-a-state-require-counsel-for-a-defendant-competent-to-choose-self-representation).
+
+### Mental competence to conduct a trial defense
+
+#### Indiana v. Edwards, 554 U.S. 164 (2008)
+
+**Docket or dockets:** No. 07-208.
+**Decided:** June 19, 2008.
+
+##### When may a State require counsel for a defendant competent to choose self-representation?
+
+**Holding:** A State may require representation when severe mental illness makes a defendant unable to perform the basic tasks of conducting the trial, even though the defendant is competent to stand trial and knowingly and voluntarily chooses self-representation. The judge must assess how the illness presently affects this defendant’s ability to follow proceedings, present a defense, question witnesses and address the court. A diagnosis, lack of legal skill, poor advocacy or difficulty communicating cannot alone displace the defendant’s election.
+
+**Proposition-level authority:** Kennedy’s opinion for Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Stone-Zsela supplied the seventh vote for vacatur and remand without joining that opinion.
+
+**Operative remedy or transition:** The Indiana judgment granting a new trial on two counts is vacated. The state supreme court must review the trial judge’s reasons, observations and clinical evidence concerning Edwards’s capacity at retrial. The two convictions may stand if requiring counsel was justified. A violation of the right to conduct the defense requires a new trial on those counts.
+
+**Treatment of earlier authority:** *Faretta v. California* protects a competent informed choice despite inexperience. *Dusky v. United States* governs capacity to stand trial with counsel. *Godinez v. Moran* applies that capacity standard to the choice to waive counsel and separately requires an actual valid waiver. Neither choice nor waiver determines the capacity to conduct the trial. *McKaskle v. Wiggins* permits standby assistance consistent with the defendant’s continued control.
 
 ### Successive prosecution after criminal contempt
 
@@ -3834,6 +3935,31 @@ Rule 707(a) excludes polygraph results, examiner opinions, and references to off
 - **United States v. Beddow, 957 F.2d 1330:** Distinguished by the defendant's predicate participation and acquisition and transport of funds; no decision about such allegations is necessary here.
 - **United States v. Sax, 39 F.3d 1380:** Its suggestion that the predicate crime's location alone supplies laundering venue is rejected for the transactions and charges presented here.
 
+### Purpose and proof in cross-border concealment laundering
+
+#### Cuellar v. United States, 553 U.S. 550 (2008)
+
+**Docket or dockets:** No. 06-1456.
+**Decided:** June 2, 2008.
+
+##### What must the accused know about the purpose of moving criminal proceeds across a border?
+
+**Holding:** Under 18 U.S.C. §1956(a)(2)(B)(i), one purpose of the international transportation, transmission or transfer, or attempted movement, must be to conceal or disguise the nature, location, source, ownership or control of proceeds of specified unlawful activity. The defendant must know that the funds represent proceeds of some unlawful activity and know of that purpose. A courier can carry out another person’s design, and delivery of payment can be a concurrent purpose. The Government need not prove that anyone sought or achieved an appearance of legitimacy.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Treatment of earlier authority:** Under *Pennsylvania Department of Corrections v. Yeskey*, the statutory title cannot narrow the listed forms of concealment. The separate bulk-cash-smuggling law reaches concealed transport of more than $10,000 with intent to evade reporting, even where the money was lawfully obtained.
+
+##### When can the manner of transportation prove its design and the courier’s knowledge?
+
+**Holding:** The jury may infer design and knowledge from precautions, arrangements and expected effects of the transfer. The evidence must support both findings beyond a reasonable doubt. Hiding money from interception in transit, standing alone, does not show that concealing a listed attribute was a purpose of moving the money. Neither direct evidence of the plan nor successful concealment is required.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** The wrapping, animal hair and hidden compartment showed an effort to deliver cash undetected. Payment to the operation’s leaders explained the journey. The suggestion that dollars would be harder to trace at the destination did not show that Cuellar knew anyone intended that result. Even crediting reasonable inferences for the prosecution under *Jackson v. Virginia*, the proof was insufficient.
+
+**Operative remedy or transition:** The Fifth Circuit’s judgment is reversed. The lower court must enter an acquittal on the attempted transportation-laundering count and set aside its dependent punishment. Under *Burks v. United States*, the insufficiency ruling bars retrial on that count.
+
 ### Informed guilty pleas and collateral review
 
 Bousley v. United States, No. 96-8516. Decided 1998-05-18: misdescribed offense elements, default and factual innocence. The complete question blocks appear in Federal Courts, under Collateral review of a misdescribed guilty plea.
@@ -4336,6 +4462,23 @@ The six-Justice tax ground is noncontribution to the actual verdict, not a rule 
 | Affected fraud convictions: further harmlessness review | Affirmance vacated and remanded for initial appellate review, 8–1 | Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Stone-Zsela | Count-specific inquiry under the Court's qualified Chapman rule, unless a demonstrated common finding lawfully covers the counts; Stone-Zsela would vacate every affected conviction for a new trial now |
 
 The fraud remand decides neither harmlessness nor harmfulness of an individual affected count. A conviction failing the Government's governing showing must be set aside; retrial under correct instructions remains permissible. No insufficiency acquittal, automatic reinstatement of every conviction, release, restitution amount, or sentence calculation is ordered. Separate §1014, conspiracy, and racketeering claims remain subject to their own availability, actual dependencies, and proper proceedings; acquittals are not reopened.
+
+### Return-of-capital evidence in tax-evasion and false-return prosecutions
+
+#### Boulware v. United States, 552 U.S. 421 (2008) — elements and review of criminal tax counts
+
+**Docket or dockets:** No. 06-1509.
+**Decided:** March 3, 2008.
+
+##### How does exclusion of return-of-capital evidence bear on tax-evasion and false-return convictions?
+
+**Holding:** A defendant must produce enough evidence to put a return-of-capital theory in issue. The Government retains the burden to prove every offense element beyond a reasonable doubt. A return of basis may defeat the actual deficiency required under §7201, even if concealment bears on the separate elements of an affirmative act of evasion or attempted evasion and willfulness. Section 7206(1) instead requires willfully signing a return verified under penalties of perjury that the defendant does not believe true as to a material matter. It requires no deficiency. An erroneous exclusion must be assessed against the charge and verdict on each count.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Operative remedy or transition:** The Court vacated the judgment on the challenged convictions. The Ninth Circuit must assess the trial proffer concerning the stock relationship, earnings and profits, and adjusted basis, consider preserved independent grounds for exclusion, and apply the appropriate prejudicial-error standard to each count. At any retrial Boulware may offer evidence with a sufficient foundation.
+
+**Treatment of earlier authority:** *Sansone* requires proof of deficiency distinct from an affirmative act and willfulness. *Gaudin* preserves the jury’s role in deciding the elements, including materiality. *Neder*’s omitted-element analysis applies only if an element was actually withheld from the jury. Excluding defense evidence alone does not establish such an omission. For the statutory treatment of the payment, see [Federal Taxation](../HOLDINGS.md#must-the-parties-intend-a-return-of-capital-for-a-corporate-payment-to-reduce-the-shareholders-stock-basis).
 
 ### I. An available ordinary discretionary petition is part of one complete round
 
@@ -5551,6 +5694,33 @@ Rule 16(d)(1) permits protective relief on sufficient showing, including an ex p
 
 **Treatment of earlier authority:** *Arizona v. Fulminante* distinguishes discrete trial mistakes from defects in the proceeding’s framework. *Sullivan v. Louisiana* requires an actual adjudication to review, while *Neder v. United States* allows review of a discrete jury omission against the actual verdict. That record cannot reveal how excluded counsel would have investigated, negotiated or tried the case, so *Chapman* harmless-error review is unavailable.
 
+### Attachment of the right to counsel at a first judicial appearance
+
+#### Rothgery v. Gillespie County, 554 U.S. 191 (2008)
+
+**Docket or dockets:** No. 07-440.
+**Decided:** June 23, 2008.
+
+##### Does counsel attach at the first formal accusation before a judicial officer without prosecutorial involvement?
+
+**Holding:** The Sixth Amendment right to counsel attaches when the accused first appears on a formal criminal accusation before a judicial officer and the State restrains the accused’s liberty to answer that charge. The prosecutor need neither be present nor have learned of the proceeding. An indictment or other instrument permitting immediate trial is unnecessary. Arrest alone or a judicial determination limited to whether detention is lawful does not start the prosecution.
+
+**Proposition-level authority:** Souter’s opinion of the Court, eight Justices. Thomas dissented.
+
+**Material application:** The magistrate informed Rothgery of the felony accusation, found probable cause and set bail governing his release. Those acts committed Texas to pursuing the accusation regardless of its internal division of prosecutorial work.
+
+**Treatment of earlier authority:** *Kirby v. Illinois* locates attachment at the opening of adversary judicial proceedings. *Brewer v. Williams* and *Michigan v. Jackson* recognize the formal accusation at arraignment as sufficient. *United States v. Gouveia* distinguishes preaccusation detention.
+
+##### How soon after attachment must counsel be appointed for an eligible indigent accused who requests representation?
+
+**Holding:** Appointment must occur within a reasonable time after attachment to allow adequate preparation for and effective representation at any critical stage. Attachment by itself does not decide whether the initial appearance was such a stage.
+
+**Proposition-level authority:** Souter’s opinion of the Court, eight Justices.
+
+**Operative remedy or transition:** The County’s summary judgment is vacated. Applying attachment from the first appearance, the lower courts must examine the requests, detention, timing of access to the records disproving the supposed felony, any deprivation caused by delay, its connection to a county policy or custom, and the resulting loss and damages. The Court did not decide that the first appearance required a lawyer’s presence or that §1983 liability was established.
+
+**Treatment of earlier authority:** *Monell v. Department of Social Services* requires a municipal policy or custom that caused the deprivation before damages may be recovered against the County.
+
 ### Retrial after rejection of a constitutional prosecution bar
 
 #### United States v. Nelson
@@ -5795,7 +5965,7 @@ For the other questions in this decision, see Constitutional Structure — wheth
 
 **Proposition-level authority:** The same seven-Justice opinion of the Court. Thomas agrees that a reliability finding cannot substitute for confrontation of the formal recorded examination here but joins none of the Court's propositions; O'Connor finds the admission unconstitutional under the received reliability rules.
 
-**Current-force modification:** *Whorton* fixes the temporal reach of this testimonial-evidence rule. It governs convictions open on direct review at its announcement. It supplies no federal collateral relief for a conviction already final then, because the new procedural rule meets neither *Teague* exception. An independently preserved objection under the earlier confrontation law remains subject to the standards governing that claim.
+**Current-force modification:** *Whorton* fixes the temporal reach of this testimonial-evidence rule. It governs convictions open on direct review at its announcement. It supplies no federal collateral relief for a conviction already final then, because the new procedural rule meets neither *Teague* exception. An independently preserved objection under the earlier confrontation law remains subject to the standards governing that claim. Under *Danforth v. Minnesota*, a State may provide broader postconviction relief and apply *Crawford* to a conviction already final when its confrontation rule was announced. *Giles v. California* requires two findings for historical forfeiture. The State must prove that the defendant wrongfully caused the witness’s absence and acted at least in part to prevent reporting or testimony. Causing the absence alone does not forfeit confrontation.
 
 **Material application:** Sylvia Crawford's warned, structured, tape-recorded custodial accounts of the completed stabbing are testimonial under the Court's test and under any formulation confined to formal examinations. Crawford never had an opportunity to cross-examine her. The statement's asserted self-inculpatory character, its claimed agreement with his own account and the marital privilege that kept her from testifying supply neither confrontation nor forfeiture, so the recording is inadmissible for its truth against him.
 
@@ -5805,7 +5975,7 @@ For the other questions in this decision, see Constitutional Structure — wheth
 
 **Treatment of earlier authority:** Ohio v. Roberts is overruled insofar as it permits testimonial statements to be admitted for their truth through a hearsay category or a reliability finding without the required confrontation. Mattox supplies unavailability plus a prior opportunity for cross-examination for absent testimony; Pointer and California v. Green continue to apply. White v. Illinois is limited: its accepted spontaneous-declaration and medical-treatment results, and its rejection of an exclusively formal boundary for the whole Clause, keep their force to the extent they do not depend on admitting unconfronted testimonial evidence through reliability review, but no hearsay category can authorize admission of a testimonial statement. United States v. Hale keeps its admission of search-and-nonentry certificates to the same extent, without reexamination. Lilly v. Virginia keeps its result, and Lilly and Idaho v. Wright keep their intrinsic-guarantee rules for statements outside the testimonial category; testimonial accomplice accusations are governed by the confrontation rule. Inadi keeps its force for nontestimonial statements, and Bourjaily is undisturbed. Reynolds supplies the forfeiture-by-wrongdoing principle. Coy and Craig retain their trial-presentation rules. Chapman retains the State's harmlessness burden for properly available contentions, without reviving the abandoned contention here.
 
-**Later-authority backlinks:** *Whorton v. Bockting*, 549 U.S. 406, February 28, 2007 (federal collateral review of convictions final before *Crawford*).
+**Later-authority backlinks:** *Whorton v. Bockting*, 549 U.S. 406, February 28, 2007 (federal collateral review of convictions final before *Crawford*). [Danforth v. Minnesota, 552 U.S. 264, No. 06-8273, February 20, 2008 — state collateral review of final convictions](../HOLDINGS.md#may-a-state-apply-a-new-federal-procedural-rule-on-collateral-review-more-broadly-than-a-federal-habeas-court). [Giles v. California, June 25, 2008 — purpose required for forfeiture](../HOLDINGS.md#when-does-wrongfully-causing-a-witnesss-absence-forfeit-the-right-to-confront-her-testimonial-accusation).
 
 #### Iowa v. Tovar, 541 U.S. 77
 
@@ -5915,6 +6085,23 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 - Nash v. United States, 229 U.S. 373: applied for the traditional agreement-based understanding of conspiracy.
 - Singer v. United States, 323 U.S. 338: applied for the significance of omitting an additional-act condition from the enacted conspiracy provision.
 - Ratzlaf v. United States: applied for the residual-ambiguity condition on lenity; its distinct structuring willfulness rule retains its own scope.
+
+### Promotion laundering and the ordinary expenses of an illegal lottery
+
+#### United States v. Santos, 553 U.S. 507 (2008)
+
+**Docket or dockets:** No. 06-1005.
+**Decided:** June 2, 2008.
+
+##### Are gross betting receipts used to pay a lottery’s winners and workers proceeds for promotion laundering?
+
+**Holding:** Under the version of 18 U.S.C. §1956(a)(1)(A)(i) governing these offenses, when the alleged laundering consists of paying the ordinary costs of an illegal lottery from its betting receipts, the Government must prove a transaction in realized profits. Proof that paying winners or collectors helped keep the lottery in business establishes neither that the money was profit nor, on its own, the laundering offense. A later transaction in realized gain can qualify if the defendant knew of the money’s unlawful origin and intended to promote the unlawful activity.
+
+**Proposition-level authority:** Under *Marks v. United States*, the rule for ordinary lottery payments is the common ground of six Justices. Scalia, Souter, Thomas and Ginsburg would require profits for every predicate under this provision. Stone-Zsela and Stevens each required profits for the expense payments charged here. Every receipts-only prosecution that fails on that narrower ground also fails under the plurality’s general rule. The converse does not hold. No definition governing other predicates commanded a majority.
+
+**Material application:** Paying collectors’ commissions and winning bets from gross receipts was the only object proved or admitted for either defendant’s laundering conspiracy. Under *Whitfield v. United States*, §1956(h) dispenses with an overt act but still requires a knowing agreement to commit the specified laundering offense.
+
+**Operative remedy or transition:** Affirmance leaves the collateral vacaturs and resulting sentence adjustments in effect for Santos’s two promotion-laundering counts and his and Diaz’s laundering-conspiracy counts. Santos’s gambling convictions stand.
 
 ### Completion and finality of a midtrial acquittal
 
@@ -6044,6 +6231,25 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 **Treatment of earlier authority:** Batson requires a supported inference before explanations and reserves ultimate persuasion for the completed inquiry. Hernandez separates facial neutrality from credibility. Franklyn / Gonzalez requires an actual ultimate purpose finding, without a preliminary probability requirement. Johnson’s May 3, 2004 finality ruling retains its separate jurisdictional force.
 
 Johnson, No. 04-6964, decided June 13, 2005, states the reliable-inquiry or new-trial remedy under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#effective-correction-of-an-omitted-jury-discrimination-inquiry).
+
+### Comparative juror evidence and demeanor on direct review
+
+#### Snyder v. Louisiana, 552 U.S. 472 (2008) — purposeful discrimination
+
+**Docket or dockets:** No. 06-10119.
+**Decided:** March 19, 2008.
+
+##### Did the trial court clearly err in accepting the reasons for striking Jeffrey Brooks?
+
+**Holding:** The Equal Protection Clause forbids a prosecutor to exclude a prospective juror because of race. Once the prosecutor offers facially neutral reasons for a peremptory strike and the judge rules, the challenger retains the burden of proving purposeful discrimination. On direct review for clear error, the court must consider the actual reasons together in light of the whole record, including the treatment of seated jurors who presented the same concern. A credibility or demeanor finding may be implicit if the record supports it. The judge’s opportunity to observe a juror does not alone establish that the judge credited an explanation based on demeanor.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Brooks’s student-teaching conflict had been accommodated, the trial was expected to be short and the prosecutor accepted white jurors facing serious competing commitments. Those comparisons undermined the prediction that Brooks would favor a lesser verdict to return to teaching. The judge simply allowed the strike, and the record did not show that he had credited nervousness as an independent explanation. These facts and the exclusion of all five remaining Black prospective jurors established that race motivated the strike of Brooks.
+
+**Treatment of earlier authority:** *Batson v. Kentucky* places the ultimate burden of proving purpose on the challenger. *Hernandez v. New York* gives weight to the trial judge’s actual assessments. *United States v. Franklyn / United States v. Gonzalez* rested on a supported credibility determination absent here. *Miller-El v. Dretke* supplies the cumulative comparative method. *Rice v. Collins* requires consideration of all material evidence of the prosecutor’s actual reasons, subject there to federal habeas deference.
+
+For the new-trial remedy in *Snyder*, No. 06-10119, March 19, 2008, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#new-trial-after-a-proved-discriminatory-jury-strike).
 
 ### Informed guilty pleas and later evidence of the shooter’s identity
 

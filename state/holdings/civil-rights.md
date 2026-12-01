@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Civil Rights
 
@@ -3885,6 +3885,35 @@ The Court makes no final finding on purpose, access, population, medical benefit
 
 **Operative remedy or transition:** Reverse the Ninth Circuit, 9–0, and remand with directions to enter judgment for Washington on the asserted due-process entitlement. No patient-specific hearing or prescription authority is ordered.
 
+### Substantive due process and access to investigational drugs
+
+#### Abigail Alliance for Better Access to Developmental Drugs v. von Eschenbach, 495 F.3d 695 (D.C. Cir. 2007) (en banc judgment below)
+
+**Docket or dockets:** D.C. Circuit No. 04-5350.
+**Decided:** June 9, 2008.
+
+##### Do the pleaded conditions for obtaining an investigational drug establish a fundamental liberty under the Fifth Amendment?
+
+**Holding:** Ordinary rational-basis review governs the class claim of competent terminally ill adults who have no satisfactory approved treatment and seek a physician-recommended investigational drug from a willing supplier after Phase I testing. Those circumstances do not establish a fundamental right to obtain the drug before approval.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, joined by Scalia, Thomas, Ginsburg and Roberts.
+
+**Treatment of earlier authority:** *Cruzan* protects refusal of unwanted treatment. It does not govern the transfer of an investigational drug. *Glucksberg* distinguishes an established bodily liberty from a claimed right to a particular intervention and preserves materially different individual claims. *Oakland Cannabis Buyers’ Cooperative* rejected a distributor’s statutory necessity defense while reserving independent constitutional challenges.
+
+##### Do federal premarket and supervised treatment-use requirements survive the Alliance’s challenge?
+
+**Holding:** Federal approval and treatment-use requirements are justified as applied to the class described. Initial testing addresses dosage and toxicity while benefit and serious risks remain uncertain. Supervised access protects patients and preserves the trials needed to answer those questions.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by Scalia, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Material application:** When an emergency leaves insufficient time for an investigational new drug application, FDA may authorize shipment for that use before submission. The sponsor must file as soon as practicable except in extraordinary circumstances. For individual treatment a licensed physician must find no comparable or satisfactory alternative and probable drug risk no greater than the disease risk. The Secretary must find sufficient evidence of safety and efficacy for that use and no interference with starting, conducting or completing approval trials. The sponsor or investigator must submit a protocol.
+
+**Limits and questions not reached:** No identified patient was alleged to have lost a clinically supported opportunity before these avenues could be used. The appropriate review of an individual denial or delay that consumes the treatment window remains open.
+
+**Operative remedy or transition:** Dismissal of the Alliance’s complaint affirmed.
+
+**Treatment of earlier authority:** *Rutherford* applies premarket approval to terminally ill patients and explains why uncertainty about benefit and safety remains material.
+
 ### Personal arms protection and machinegun possession
 
 #### United States v. Rybar
@@ -3919,6 +3948,45 @@ The Court makes no final finding on purpose, access, population, medical benefit
 **Material judgment:** The eight Associates join Kennedy’s Part III vacating the appellate affirmance of Counts I and III; Stone-Zsela dissents from that disposition. Part II’s personal-invocation rule is unanimous.
 
 For the separate commerce holding, see United States v. Rybar, Third Circuit No. 95-3185, decided November 24, 1997, under Constitutional Structure, commerce power and machinegun-market regulation.
+
+### Ordinary handguns and functional firearms for defense in the home
+
+#### District of Columbia v. Heller, 554 U.S. 570 (2008) — protected home possession
+
+**Docket or dockets:** No. 07-290.
+**Decided:** June 26, 2008.
+
+##### Does the Second Amendment require militia affiliation to invoke its protection for private home possession?
+
+**Holding:** The right to keep and bear arms belongs to the individual. The militia clause identifies a public purpose for the protection and imposes no organized-militia membership condition on private possession in the home.
+
+**Proposition-level authority:** Souter’s opinion for the Court on personal coverage, unanimous.
+
+**Treatment of earlier authority:** *Love v. Pepersack* protects the personal right and acquisition necessary to its exercise. *Emerson* recognizes an ordinary pistol as a covered arm. A prohibition’s own effect on ownership cannot determine coverage.
+
+##### May the District deny registration for home defense to an entire class of ordinary handguns?
+
+**Holding:** The District cannot categorically prevent otherwise qualified residents from registering an ordinary handgun for lawful home defense. The availability of other classes of arms does not cure the elimination of this protected class in the home.
+
+**Proposition-level authority:** Souter’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg and Roberts.
+
+**Limits and questions not reached:** Valid, nonarbitrary registration and licensing qualifications remain available. No new uniform tier of scrutiny governs all arms restrictions.
+
+**Operative remedy or transition:** The District must process Heller’s applications under valid objective qualifications and allow registration and the required home license if he qualifies. The judgment required no further evidentiary hearing about the class prohibition. For standing, see [Federal Courts: Justiciability](../HOLDINGS.md#could-heller-challenge-the-districts-home-handgun-restrictions-after-the-district-denied-registration).
+
+**Treatment of earlier authority:** *Wright* and *Nordyke* assess the burden a law actually imposes. *Hale* concerned registration of available arms. *Rybar* addressed completed automatic weapons. *Emerson* and *Fraternal Order of Police* concerned disabilities based on a protective order and a qualifying violent conviction, respectively. Heller faced no such individual disqualification.
+
+##### May a storage requirement keep a lawfully possessed firearm continuously inoperable for home defense?
+
+**Holding:** The District may not require continuous inoperability of a lawful home firearm if that obligation defeats meaningful defensive use. Safety regulation that permits meaningful home possession remains subject to review for its actual burden.
+
+**Proposition-level authority:** Souter’s opinion for the Court on continuous inoperability, unanimous.
+
+**Material application:** The unloading and disassembly or disabling-device duty contained exceptions for a place of business and lawful recreation. Neither permitted functional home defense. A potential necessity defense after an emergency left the duty in force, and the District offered no authoritative construction permitting the use.
+
+**Operative remedy or transition:** The District must cease enforcing the disabling requirement against Heller’s lawful home possession. The remaining severable provisions continue to operate.
+
+**Treatment of earlier authority:** *Wright* protects functional home possession. *Seegars* recognized the present storage burden for standing despite a possible emergency defense. The Court now resolves its constitutionality as applied.
 
 ### Stillbirth, personhood and state tort remedies
 
@@ -5437,6 +5505,23 @@ For the other questions in Fraternal Order of Police v. United States, decided 1
 
 **Treatment of earlier authority:** *Runyon* protects a claimant’s opportunity to enter a proposed private contract. The 1991 amendment displaced *Patterson*’s limit on postformation conduct while retaining the need for an affected contractual right, as *Rivers* explains. *Shaare Tefila* addressed protected groups and *Goodman* addressed a union’s refusal to press grievances. Neither authorizes recovery on corporate rights belonging solely to another.
 
+### Retaliation for protecting equal rights in contracting
+
+#### CBOCS West, Inc. v. Humphries, 553 U.S. 442 (2008)
+
+**Docket or dockets:** No. 06-1431.
+**Decided:** May 27, 2008.
+
+##### May the injured advocate sue under §1981 for retaliation over discrimination in another person’s contract?
+
+**Holding:** Section 1981 prohibits a materially adverse action impairing the claimant’s own contract rights because the claimant opposed racial discrimination in the making or enforcement of a contract. The complaint may concern another person’s contract. The claimant must prove an injury to a contractual right of his own and its causal link to the protected advocacy, but need not first establish that the reported discrimination occurred. Title VII’s separate remedy and charge procedure do not displace this contractual claim.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Roberts.
+
+**Material application:** Humphries alleged that his employer fired him because he challenged a coworker’s racially motivated dismissal. The Seventh Circuit’s remand for trial stands. Liability, injury and relief on that claim remain for proof. Judgment for the employer on direct discrimination and dismissal of the Title VII claims stand.
+
+**Treatment of earlier authority:** *Sullivan v. Little Hunting Park* protects an advocate who personally suffers reprisal for defending another’s equal property rights under §1982. *Runyon* and *Shaare Tefila* support extending that protection to the companion contracting guarantee. *Jackson v. Birmingham Board of Education* recognizes the advocate’s own discriminatory injury. *Domino’s Pizza* requires a contractual interest personal to that advocate. The 1991 amendment displaced *Patterson*’s postformation limit for covered conduct, including termination, as *Jones v. R. R. Donnelley* explains, subject to *Rivers*’ prospective application. *Alexander v. Gardner-Denver* and *Johnson v. Railway Express* preserve independent statutory remedies. *Burlington Northern v. White* gives Title VII broader reach than §1981’s contractual limit.
+
 ### March 1993 law does not defeat immunity on this reviewed media theory
 
 #### Hanlon v. Berger
@@ -5889,6 +5974,21 @@ Subsection (d)(2)(A) permits the person directly harmed by a participating hospi
 
 The facial vagueness/expression theory is rejected 8–1 by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer, with Stone-Zsela dissenting. On the substantive claims, O'Connor, Kennedy and Breyer sustain the judgment on assumed significant interests and case-specific protective fit; Scalia and Thomas sustain it under ordinary review. Stevens, Souter and Ginsburg would grant fitted relief for supported parent-authorized lawful activity. Stone-Zsela does not reach those substantive questions. The affirmed final judgment requires no new injunction, damages award or remedial remand.
 
+### Due process and notice of prohibited transactions
+
+#### United States v. Williams, 553 U.S. 285 (2008) — facial vagueness
+
+**Docket or dockets:** No. 06-694.
+**Decided:** May 19, 2008.
+
+##### Does the federal pandering statute give fair notice and constrain enforcement?
+
+**Holding:** The Fifth Amendment permits enforcement of 18 U.S.C. §2252A(a)(3)(B) because the government must establish a particular proposal for a transfer, the unlawful material as represented and the speaker’s manifested belief or intent to induce that belief in another. These are definite factual questions requiring proof beyond a reasonable doubt in a contested prosecution. A listener’s misunderstanding or an officer’s reaction to an image cannot establish those elements.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer and Roberts.
+
+**Limits and questions not reached:** The plea preserved a facial challenge to the pandering count. For the statutory elements and the separate facial overbreadth ruling, see [First Amendment](../HOLDINGS.md#what-proposals-does-the-federal-pandering-and-solicitation-statute-reach).
+
 ### Holding 1— Beneficial mitigation does not eliminate underlying-impairment coverage
 
 #### Sutton v. United Air Lines, Inc.
@@ -6035,6 +6135,8 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 
 **Proposition-level authority:** Justice Stevens's opinion of the Court is joined in full by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; eight directly adopt this rule and the pleading application. Breyer concurs in the judgment on the additional allegation of vindictive action and does not join the objective rule's independent sufficiency.
 
+**Current-force modification:** *Engquist v. Oregon Department of Agriculture*, 553 U.S. 591 (2008), excludes a public employer’s personnel treatment of its own staff from this class-of-one claim. The objective rule continues to govern intentional differences in the administration of public services, including services provided to a person who also happens to be a public employee.
+
 **Material application:** The complaint's intentional demand for a 33-foot easement, compared with 15 feet for materially similar owners, together with alleged irrationality and arbitrariness, states the claim independently of spite. Alternative reckless-disregard allegations do not replace intent; later acceptance of 15 feet proves neither original irrationality nor liability.
 
 **Limits and questions not reached:** Negligence, ordinary error, discretionary disagreement, material differences and objectively rational distinctions do not suffice. The challenger must negate reasonably conceivable legitimate grounds; no contemporaneous official rationale, heightened scrutiny, reversed burden or evidence-pleading requirement is imposed. The alternative subjective-ill-will theory remains undecided. Intent, comparability, irrationality, liability and damages remain unproved; no general administrative tort or substantive-due-process right is created.
@@ -6049,7 +6151,28 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 - Heller v. Doe: applied for the rational relationship to the actual disadvantage; relevant material differences and ordinary government latitude remain distinct from irrational selection.
 - Romer v. Evans: applied for objective evaluation of the imposed disadvantage without a required finding about every actor's subjective hostility; no heightened tier is added.
 
+**Later-authority backlinks:** [Engquist v. Oregon Department of Agriculture, No. 07-474, June 9, 2008 — individual personnel treatment by a public employer](../HOLDINGS.md#may-a-public-employee-challenge-an-individual-personnel-decision-under-class-of-one-equal-protection).
 
+
+
+### Class-of-one equal protection in public employment
+
+#### Engquist v. Oregon Department of Agriculture, 553 U.S. 591 (2008)
+
+**Docket or dockets:** No. 07-474.
+**Decided:** June 9, 2008.
+
+##### May a public employee challenge an individual personnel decision under class-of-one equal protection?
+
+**Holding:** An employee cannot claim that a public employer violated equal protection merely by intentionally singling the employee out for irrational treatment in hiring, supervision, promotion, pay or dismissal. The exclusion turns on the government’s role as employer. It applies even when the employee identifies a measurable standard, proves vindictiveness or has civil-service tenure. When the same person deals with the government as a member of the public, the rule for that public function governs.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** All three possible grounds of the verdict concerned promotion, termination or the right to displace another employee during a layoff. The jury’s finding of intentionally irrational and malicious treatment could sustain none of them. Affirmance leaves the verdict set aside and the separately rejected class-based claims undisturbed.
+
+**Limits and questions not reached:** Discrimination based on an actual classification and infringement of an independently protected right remain subject to their own constitutional rules. Statutory, civil-service and contractual protections retain their force.
+
+**Treatment of earlier authority:** *Village of Willowbrook v. Olech* continues to reach intentionally irrational differences in ordinary public administration. *Hilton v. City of Wheeling* applies the objective inquiry to discretionary police treatment of the public. *Connick v. Myers* and *Waters v. Churchill* distinguish managing employees from regulating members of the public. *Shahar v. Bowers* governs actual classifications in public employment, and *Garcetti v. Ceballos* preserves protection for qualifying employee reports.
 
 ### Municipal policymaking, training and supervision
 
@@ -6535,6 +6658,23 @@ For the commerce and municipal-staffing holdings in Gillespie, April 17, 2000, N
 - Lebron v. National Railroad Passenger Corp.: extends its governmental-responsibility principle to established collective official operation without requiring its precise special-charter and permanent-appointment combination; preserves that combination as sufficient and preserves the separation of actor status, constitutional merits and relief.
 - American Manufacturers Mutual Insurance Co. v. Sullivan: preserves the requirement of actual governmental responsibility; distinguishes an institution operated by officials in their public capacity from a genuinely private choice merely permitted or reviewed by the State.
 - National Collegiate Athletic Association v. Tarkanian, 488 U.S. 179: distinguishes the national association's relationship to one state university from this common administration by institutions of one State; the earlier decision remains effective and its single-State observation is not treated as an automatic attribution holding.
+
+### State responsibility for privately operated correctional programs
+
+#### Americans United for Separation of Church and State v. Prison Fellowship Ministries, Inc. (judgment below, 509 F.3d 406) — state action
+
+**Docket or dockets:** No. 06-2741 (8th Cir.).
+**Decided:** June 19, 2008.
+
+##### Was InnerChange’s operation of the residential prison unit attributable to Iowa?
+
+**Holding:** Iowa was responsible for the operation of the private providers’ correctional program. It furnished the prison unit, selected and supervised prisoners, paid for the program and administered it with operators who exercised correctional authority, including reporting disciplinary violations. The parties’ actual joint conduct placed the program within constitutional restraints on state action.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous on state responsibility.
+
+**Treatment of earlier authority:** *Brentwood Academy v. Tennessee Secondary School Athletic Assn.* directs courts to examine how the public and private participants actually operate the challenged activity.
+
+For the [constitutional limits on payment for the curriculum](../HOLDINGS.md#could-iowa-pay-for-the-integrated-innerchange-curriculum-under-either-prison-contract), see First Amendment.
 
 ### Procedural due process in interscholastic athletic discipline
 

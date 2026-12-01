@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -2262,6 +2262,33 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 For reviewability and the state court's federal-law duty, see Federal Courts - Review of settled federal issues in pending state prosecutions, Arkansas v. Sullivan, No. 00-262, decided May 29, 2001.
 
+### Custodial arrest for a jailable misdemeanor subject to a state summons rule
+
+#### Virginia v. Moore, 553 U.S. 164 (2008)
+
+**Docket or dockets:** No. 06-1082.
+**Decided:** April 23, 2008.
+
+##### May officers take a person into ordinary custody for a jailable offense despite a state-law duty to issue a summons?
+
+**Holding:** Probable cause to believe a person committed an imprisonable offense in the officer’s presence permits an ordinary custodial arrest under the Fourth Amendment. The officer need not show that a summons would have failed in the particular case. A state summons requirement still binds officers under state law.
+
+**Proposition-level authority:** Justice Souter’s opinion for Scalia, Kennedy, Souter, Thomas and Roberts.
+
+**Material application:** Moore drove with a suspended license in the officers’ presence. Virginia authorized up to a year in jail but required a summons absent a refusal or failure to stop the violation or reasonable grounds to believe Moore would disregard the summons or harm himself or another. No exception applied, and the statutory procedure for prior general district-court approval of arrest had not been invoked at this location.
+
+**Treatment of earlier authority:** *Whren* supplies the objective basis for the stop and leaves added restraint open to review. *Ricci*, *Atwater* and *Sullivan* still require an actual enforcement function for additional station transport and confinement on known fine-only charges. *Di Re* used state law to supply a missing rule for arrest on a federal charge. *Greenwood* allows a State to give greater protection than the Fourth Amendment requires.
+
+##### Does the breach of the summons duty prevent a search of the person incident to the arrest?
+
+**Holding:** Actual custody supported by the Fourth Amendment permits an incident search of the arrested person, even if state law required release on a summons. A citation alone supplies no such authority.
+
+**Proposition-level authority:** The same five Justices joined Justice Souter on the search.
+
+**Operative remedy or transition:** The state court’s Fourth Amendment ground for excluding the drugs found on Moore is reversed. Virginia provided no independent exclusionary remedy for the summons violation. The drug prosecution returns to the Virginia courts.
+
+**Treatment of earlier authority:** *Robinson* authorizes a personal search incident to federally lawful custody. *Knowles* bars a full incident search based only on issuing a citation.
+
 ### Thermal acquisition of concealed domestic information
 
 #### Kyllo v. United States, 533 U.S. 27
@@ -2699,6 +2726,39 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 **Limits and questions not reached:** The rule addresses this operation, not every protective inquiry. Reporting duties or possible police contact do not categorically defeat special needs, and no coordinated prosecution program, child-removal threat or mandatory consent-warning formula is found. Actual consent remains for ordinary proceedings.
 
 **Treatment of earlier authority:** Ferguson requires assessment of actual operation and Chandler requires demonstrated need. Griffin and Vernonia retain their justified protective settings. Good applies the Fourth Amendment to child investigation; Darryl H. retains scope and necessity limits despite a different approach. Schneckloth and Robinette require actual voluntary consent. Conduct-date immunity appears under Federal Courts: Immunities and Remedies, Roe v. Texas Department of Protective and Regulatory Services, Fifth Circuit No. 01-50711, June 2, 2003.
+
+### Home inspections as a condition of subsistence assistance
+
+#### Sanchez v. County of San Diego
+
+**Docket or dockets:** Ninth Circuit No. 04-55122, reviewing 464 F.3d 916 (9th Cir. 2006).
+**Decided:** May 19, 2008.
+
+##### Does a public-benefit investigator’s eligibility walkthrough constitute a search?
+
+**Holding:** An investigator conducts a Fourth Amendment search by entering an applicant’s home and inspecting rooms, possessions or living arrangements for evidence of eligibility. The administrative purpose of the inspection does not take it outside constitutional protection.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Camara v. Municipal Court* applies to administrative inspection of a dwelling. *Wyman v. James* concerned a caseworker’s limited service visit to an existing recipient.
+
+##### Does opening the door under San Diego County’s mandatory condition establish voluntary consent?
+
+**Holding:** The County must prove that an applicant freely agreed to the scope of the search in the actual circumstances. Submission to an announced requirement that refusal of an investigative walkthrough ordinarily results in denial of subsistence assistance does not establish voluntary consent. The opportunity to end the visit or withhold permission to open a closet or cabinet leaves that condition in place.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** *Schneckloth* requires assessment of voluntariness under all the circumstances. *Roe v. Texas Department of Protective and Regulatory Services* distinguishes assent to an interview from permission for a further examination.
+
+##### Does the County’s need to verify eligibility justify this compulsory inspection?
+
+**Holding:** Verifying residence, resources and household membership is a genuine administrative interest. On this record it does not justify requiring applicants under no suspicion to admit a district-attorney investigator at an unannounced time to inspect private rooms and seek access to enclosed spaces as a condition of aid. The duty to report suspected crime does not itself defeat the administrative purpose, but the County must show a need adequate to the intrusion it actually imposes.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Operative remedy or transition:** On reversal of the federal judgment, the district court must declare the common condition unlawful and enjoin its application to current and future applicants in the certified class. The County may use interviews, documentation, genuinely voluntary home visits within the applicant’s consent and inspections independently authorized on a sufficient showing. It may decide applications on the evidence of eligibility. The federal grant did not reach the California-law rulings.
+
+**Treatment of earlier authority:** *Chandler* requires a concrete administrative need adequate for the class subjected to a suspicionless search. *Ferguson* requires attention to the program’s actual design, scope and use. *Camara* allows an administrative warrant on a sufficient showing.
 
 ### Anonymous contemporaneous dangerous-driving reports
 

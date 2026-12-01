@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Labor and Employment
 
@@ -119,13 +119,15 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court, I; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (9 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Current-force modification:** *Kentucky Retirement Systems v. EEOC* resolves the age-triggered eligibility question for a disability credit limited to service lost before ordinary pension eligibility. Even when age helps determine that point, the claimant must show that older age actually motivated the difference in treatment. A claimant may still prove a direct age classification or a deliberate use of pension status to disadvantage older employees.
+
 **Treatment of earlier authority:**
 
 - Aikens, 460 U.S. 711, and Burdine, 450 U.S. 248 — applied: actual motivation may be proved circumstantially; no automatic inference from any unlawful motive.
 - Ingersoll-Rand, 498 U.S. 133 — distinguished: ERISA pension interference and age discrimination remain distinct.
 - McDonnell Douglas, 411 U.S. 792 — preserved; its legitimate-reason terminology does not make every improper motive an ADEA violation.
 
-**Later-authority backlinks:** Smith v. City of Jackson, No. 03-1160, March 30, 2005, resolves the employee disparate-impact reservation under §623(a)(2), subject to §623(f)(1)’s reasonable-factors qualification. Hazen Paper’s intentional-treatment and age-proxy rules and its distinct age-triggered-vesting reservation remain intact.
+**Later-authority backlinks:** Smith v. City of Jackson, No. 03-1160, March 30, 2005, resolves the employee disparate-impact reservation under §623(a)(2), subject to §623(f)(1)’s reasonable-factors qualification. [Kentucky Retirement Systems v. EEOC, June 19, 2008 — disability credit tied to pension eligibility](../HOLDINGS.md#does-a-disability-credit-measured-to-first-pension-eligibility-establish-adverse-treatment-because-of-age).
 
 ##### Thurston governs individual acts as well as formal policies
 
@@ -141,6 +143,33 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 **Limits and questions not reached:** Pension status is no safe harbor when used as an age proxy. Age-based vesting and disparate impact are not decided. A nonreckless good-faith mistake about a statutory defense or exemption can defeat willfulness without defeating ordinary liability. No direct-evidence, outrageousness or predominant-age requirement is added.
 
 **Operative remedy or transition:** Vacate and remand for reconsideration of ADEA sufficiency and, if needed, willfulness. The younger replacement, confidentiality demands and comments are not held sufficient or insufficient here. Independent ERISA and state-law judgments retain their own effect; no liquidated-damages award is made.
+
+### Age-dependent retirement eligibility and disability service credits
+
+#### Kentucky Retirement Systems v. Equal Employment Opportunity Commission, 554 U.S. 135 (2008)
+
+**Docket or dockets:** No. 06-1037.
+**Decided:** June 19, 2008.
+
+##### Does a disability credit measured to first pension eligibility establish adverse treatment because of age?
+
+**Holding:** When a lawful retirement plan uses age in part to define normal eligibility, and disability benefits depend on the resulting pension status, a claimant under the ADEA must show that older age actually motivated the disadvantage. An express disadvantage because of older age ordinarily proves the classification directly. Section 623(l)(1)(A)(i) permits a minimum age for normal or early retirement, without exempting disability benefits generally or protecting deliberate use of pension status as a proxy for older age.
+
+**Proposition-level authority:** Breyer’s opinion for Stevens, Souter, Thomas, Breyer and Roberts.
+
+##### Did Kentucky discriminate by crediting service only up to an employee’s first opportunity to retire?
+
+**Holding:** Kentucky’s formula insures service lost to disability until first eligibility. An older employee’s receiving fewer credited years than a younger employee with the same actual service, even if both were still ineligible, did not on this record establish that age motivated the formula. All entrants received the same protection until eligibility. Kentucky allowed continued work and accrual afterward and made no assumption about how long an employee would work.
+
+**Proposition-level authority:** Breyer for the same five Justices.
+
+**Material application:** Hazardous-duty employees qualified for ordinary retirement before fifty-five after twenty credited years including fifteen of current service, or at fifty-five with five years. Disability generally required sixty months of service including twelve months of current service, subject to a waiver for total and permanent or hazardous disability directly caused in the line of duty. The credit to the earlier eligibility point could not exceed actual service, and actual plus imputed service could not exceed twenty years in this calculation. Lickteig already qualified when his disability occurred.
+
+**Limits and questions not reached:** The EEOC regulation and manual supplied no evidence of discriminatory motivation here. The equal-benefit or equal-cost defense arises only after the claimant establishes a qualifying disadvantage.
+
+**Operative remedy or transition:** The reversal restores summary judgment for Kentucky on the Commission’s disparate-treatment claim.
+
+**Treatment of earlier authority:** *Hazen Paper Co. v. Biggins* distinguishes pension status from age and permits proof that status served as an age proxy. This decision applies that distinction to a disability benefit tied to an age-dependent threshold. *General Dynamics Land Systems v. Cline* requires disadvantage on account of older age. *Trans World Airlines v. Thurston* preserves direct proof of an express age classification. Unlike the compulsory retirement in *EEOC v. Johnson & Higgins*, Kentucky’s rule permits continued employment after eligibility.
 
 ### ERISA preemption of benefit mandates
 
@@ -221,6 +250,33 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 **Operative remedy or transition:** The rejection of the challenged implementation is affirmed; prospective officer relief on remand must address that restriction alone. The review-and-waiver holding appears under Federal Courts, Prospective equitable relief.
 
 **Treatment of earlier authority:** Mackay Radio supplies the protected role of permanent replacements for economic strikers without changing unfair-labor-practice strikers' protection. Insurance Agents and Machinists identify bargaining choices left to the parties. Boston Harbor is distinguished by its supported proprietary bargain; its lawful-project rule survives without a numerical or single-project restriction.
+
+### State funding conditions on organizing speech
+
+#### Chamber of Commerce of the United States v. Brown, 554 U.S. 60 (2008)
+
+**Docket or dockets:** No. 06-939.
+**Decided:** June 19, 2008.
+
+##### May a State use grants and program payments to restrict advocacy about union organizing?
+
+**Holding:** Under the National Labor Relations Act a State may not attach economic restraints to noncoercive organizing advocacy Congress left to employers, employees and unions. Sections 7 and 8 protect employee choice. Section 8(c) bars treating expression as an unfair labor practice or evidence of one if it contains no threat of reprisal or force and no promise of benefit. The Board’s limited power to secure a fair imminent election under §9 gives States no general authority over this debate.
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Roberts.
+
+##### Did California regulate federally governed labor activity in prescribing uses of its grant and program funds?
+
+**Holding:** California Government Code §§16645.2 and 16645.7 are preempted insofar as they prohibit federally covered recipients from using state funds to assist, promote or deter organizing. The Act permits lawful terms tied to performance of a particular public purchase or genuine program. It precludes a general organizing policy enforced through public spending even where the employer can pay for speech privately at modest accounting cost.
+
+**Proposition-level authority:** Kennedy’s opinion for the same seven Justices.
+
+**Material application:** The grant rule required allocation of unassigned money and tracing of earmarked money. The program rule reached private employers receiving over $10,000 in a calendar year, including reimbursement for completed work. Certifications, supervisory-time and expense records, proportional allocation of mixed funds, fees, repayment and a further penalty of twice the misused amount burdened privately financed advocacy. The Attorney General could sue, or a taxpayer after notice if the Attorney General did not bring the same action within sixty days. Exceptions covered grievance handling, bargaining and agreement administration, activities required by law or collective agreement, union access and voluntary recognition. The last two permitted selected organizing activity.
+
+**Limits and questions not reached:** Congress’s own restrictions for Head Start, workforce investment and national community service govern those federal programs. The Court did not decide either a separate First Amendment claim or preemption under the Board’s primary-jurisdiction rule.
+
+**Operative remedy or transition:** The en banc judgment permitting enforcement is reversed, and the Ninth Circuit must give effect to federal preemption of both restrictions within the Act’s coverage.
+
+**Treatment of earlier authority:** *Machinists v. Wisconsin Employment Relations Commission* protects choices Congress left open to the parties. *Wisconsin Department of Industry v. Gould Inc.* subjects public spending sanctions to scrutiny for their regulatory effect. *Boston Harbor* and *Chamber of Commerce v. Reich* preserve terms serving a particular procurement. The congressional authorization present in *New York Telephone Co. v. New York State Department of Labor* supplies no authority for this state policy. The separate doctrine of *San Diego Building Trades Council v. Garmon* was unnecessary to judgment.
 
 ### Scheduled occupational hearing-loss compensation
 
@@ -1975,6 +2031,25 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 **Operative remedy or transition:** Affirm the verdict on both acts. The jury found cause and used a more restrictive employment-terms instruction, so the railroad was not entitled to another trial. The $43,500 compensatory award, including $3,250 for medical expenses, stands. The railroad had already paid the lost wages.
 
+### Retaliation under the federal-sector Age Discrimination in Employment Act
+
+#### Gómez-Pérez v. Potter, 553 U.S. 474 (2008) — retaliation in federal personnel actions
+
+**Docket or dockets:** No. 06-1321.
+**Decided:** May 27, 2008.
+
+##### Does the federal-sector ADEA prohibit retaliation for filing an age-discrimination complaint?
+
+**Holding:** Under 29 U.S.C. §633a(a), a federal employer that takes a materially adverse personnel action against a covered employee because the employee filed an age-discrimination complaint violates the requirement of age-neutral personnel decisions. The section covers federal personnel actions affecting employees or applicants aged forty or older. The complainant need not establish the underlying discrimination to prove reprisal.
+
+**Proposition-level authority:** Souter’s opinion on coverage, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Material application:** A substantial reduction in Gómez-Pérez’s hours because of her age complaint would qualify. On remand she must establish the covered action, its cause and the injury suffered.
+
+**Limits and questions not reached:** Sections 633a and 631(b) govern federal personnel independently of the private-sector retaliation clause. Civil-service procedures are not exclusive. The Court left federal-sector Title VII retaliation outside the decision. For the civil action, waiver and alternative ground, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#does-the-federal-sector-adea-waive-immunity-for-a-retaliation-suit).
+
+**Treatment of earlier authority:** *Sullivan v. Little Hunting Park* and *Jackson v. Birmingham Board of Education* support treating deliberate punishment for reporting prohibited discrimination as discrimination under the equality guarantee. *Lehman v. Nakshian* recognizes the independent structure of the federal-sector ADEA.
+
 ### ERISA interference with prospective welfare benefits
 
 #### Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co.
@@ -2981,6 +3056,23 @@ For the whole-record Rule 50 standard, see Reeves v. Sanderson Plumbing Products
 
 **Treatment of earlier authority:** *Hicks* and *Reeves* permit an inference of discrimination from a prima facie case and disbelief of the employer’s explanation on the whole record. *Burdine* permits a choice among equally qualified applicants. *Patterson*’s recognition of comparative proof survives Congress’s separate expansion of §1981 coverage. Tyson renewed its Rule 50 motion, satisfying the preservation requirement in *Unitherm*.
 
+### Other-supervisor testimony in individual employment discrimination cases
+
+#### Sprint/United Management Co. v. Mendelsohn, 552 U.S. 379 (2008) — testimony about other supervisors
+
+**Docket or dockets:** No. 06-1221.
+**Decided:** February 26, 2008.
+
+##### How does a trial court assess testimony about discrimination by other supervisors?
+
+**Holding:** In an individual discrimination case, a difference in supervisors does not decide admissibility. For each offer, Rules 401 and 402 require the judge to identify the consequential fact and determine whether the testimony tends to make it more or less probable. Rule 403 permits exclusion when unfair prejudice, confusion, misleading the jury, undue delay, wasted time or needless cumulative proof substantially outweighs probative value.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** Each of the five former employees’ accounts required an assessment of its connection to Mendelsohn’s discharge. Common criteria, shared management instructions or communications among supervisors could supply that link, depending on timing, personal knowledge and the challenged decision.
+
+**Treatment of earlier authority:** *Reeves* permits circumstantial proof of discriminatory intent. *Old Chief* requires the judge to weigh the actual offer in the setting of the particular trial. For the review and remedy when the grounds for exclusion are unclear, see [Federal Courts](../HOLDINGS.md#how-should-an-appellate-court-review-an-ambiguous-ruling-excluding-other-supervisor-testimony).
+
 ### Labor arbitration and public policy
 
 #### Eastern Associated Coal Corp. v. United Mine Workers of America, 531 U.S. 57
@@ -3285,6 +3377,31 @@ United States v. Mead Corp. and Christensen v. Harris County retain their distin
 Leatherman v. Tarrant County Narcotics Intelligence and Coordination Unit retains its source-based rejection of invented pleading requirements in its own field. Swierkiewicz v. Sorema N.A. governs the later federal complaint, not what constitutes a timely administrative charge.
 
 EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement authority and the actual prerequisites for relief; it supplies no independent verification-timing rule.
+
+### Administrative charges and conciliation under the Age Discrimination in Employment Act
+
+#### Federal Express Corp. v. Holowecki, 552 U.S. 389 (2008)
+
+**Docket or dockets:** No. 06-1322.
+**Decided:** February 27, 2008.
+
+##### When do an EEOC intake questionnaire and its attachments initiate an age-discrimination charge?
+
+**Holding:** A timely written filing is a charge under 29 U.S.C. §626(d) when it identifies the prospective respondent, generally describes the discrimination and, read as a whole, objectively requests that the Commission act to protect an employee’s rights or settle the dispute. An inquiry seeking only information or confidential advice is insufficient. Neither the form’s title nor the employee’s unexpressed intent decides the question.
+
+**Proposition-level authority:** Opinion of the Court (Kennedy), joined by Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** Patricia Kennedy’s questionnaire and sworn request that the EEOC stop identified practices affecting older couriers met the standard. No separate election of formal proceedings was required.
+
+**Treatment of earlier authority:** Under *Auer*, ordinary interpretation resolved the regulations’ minimum-content requirements. *Skidmore*, *Christensen*, *Mead* and *Gonzales v. Oregon* leave statutory interpretation with the court while permitting persuasive weight for the Commission’s reasons for distinguishing advice from intervention. *Edelman* concerns later verification of an adequate Title VII filing and does not answer whether an original ADEA filing suffices.
+
+##### What follows when the Commission fails to notify the employer or seek conciliation on an ADEA charge?
+
+**Holding:** Receipt of a sufficient charge obliges the EEOC promptly to notify the prospective defendant and seek voluntary resolution. Agency inaction does not invalidate the filing. The employee may sue after sixty days have elapsed from filing.
+
+**Proposition-level authority:** Opinion of the Court (Kennedy), joined by Stone-Zsela, Stevens, Souter, Ginsburg, Breyer and Roberts.
+
+**Operative remedy or transition:** The Court affirmed. The employees could proceed on Kennedy’s timely charge. FedEx must receive an opportunity to conciliate and the district court may stay proceedings for that purpose. The merits of the discrimination claims remain open.
 
 ### OSHA workplace coverage and other-agency displacement
 
@@ -3779,6 +3896,37 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 
 **Treatment of earlier authority:** Firestone supplies the default standard, discretionary condition and conflict factor. Curtiss-Wright and Spink preserve sponsor-design authority without excusing unlawful administration. Rush Prudential's saved coverage condition and compatible federal enforcement do not create a universal treating-source preference. Kentucky Association's insurance-saving method addresses a different regulatory question.
 
+### Financial conflicts in discretionary ERISA benefits decisions
+
+#### Metropolitan Life Insurance Co. v. Glenn, 554 U.S. 105 (2008)
+
+**Docket or dockets:** No. 06-923.
+**Decided:** June 19, 2008.
+
+##### Does an insurer have a conflict when it decides whether to pay benefits from its own assets?
+
+**Holding:** In an action under ERISA §502(a)(1)(B), a court reviews entitlement afresh unless the plan validly delegates the relevant discretion, in which case it reviews for abuse of discretion. An insurer that both decides eligibility and pays benefits from its own assets has a structural financial conflict. Incentives arising from competition, regulation and reputation can temper that interest without eliminating it.
+
+**Proposition-level authority:** Ginsburg’s Parts I and II, joined by Stone-Zsela, Stevens, Kennedy, Souter, Breyer and Roberts. Scalia and Thomas separately agree on the conflict of this outside insurer and the applicable standard.
+
+##### What weight does the insurer’s conflict receive under deferential review?
+
+**Holding:** The reviewing court must weigh the conflict with the rest of the record. It may tip a close case without proof that self-interest actually caused the denial. A history of bias or evidence of financial influence can increase its weight. Effective insulation of claims staff from finance or checks for errors in both directions can reduce its weight nearly to zero. The conflict creates no presumption, fixed adjustment to deference, burden shift or uniform rule for admitting new evidence.
+
+**Proposition-level authority:** Ginsburg’s Part III for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** *Firestone Tire & Rubber Co. v. Bruch* supplies the standard fixed by the plan’s grant of discretion and the trust-law principle requiring consideration of divided loyalties.
+
+##### Was MetLife’s termination of Glenn’s extended disability benefit an abuse of discretion?
+
+**Holding:** The deficient evaluation of Glenn’s disability evidence, taken together with the insurer’s financial interest, supports the finding of abuse. MetLife obtained an offset from the Social Security award it encouraged Glenn to seek, then failed to explain why its assessment differed from the Social Security finding. The offset could serve the plan, and the agency’s determination did not bind MetLife. It favored an earlier report over fuller contrary assessments, withheld material reports from its reviewer and left evidence that stress aggravated Glenn’s condition unanswered.
+
+**Proposition-level authority:** Ginsburg’s Part IV for Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Roberts supplied a sixth judgment vote without joining Part IV.
+
+**Operative remedy or transition:** Extended benefits are reinstated back to termination with arrears subject to applicable plan offsets. No further hearing on possible safeguards was necessary. The district court may resolve any remaining authorized ancillary relief. A later eligibility determination must rest on a current plan and evidentiary basis.
+
+**Treatment of earlier authority:** *Black & Decker Disability Plan v. Nord* permits a reasoned choice between medical opinions without special weight for treating physicians. It leaves the duty to consider material evidence and provide full and fair review under ERISA §503 intact.
+
 ### Hostile-environment verdicts and constructive discharge
 
 #### Duncan v. General Motors Corp., reviewing 300 F.3d 928
@@ -4031,9 +4179,13 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 
 **Proposition-level authority:** Stevens’s opinion: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer join the independent statutory construction; Scalia supports recognition on his agency ground and joins the operative practice-and-causation rule. Six directly support the operative proposition, with five joining its independent judicial rationale.
 
+**Current-force modification:** *Meacham v. Knolls Atomic Power Laboratory* settles who must prove the reasonable-factors defense. Once employees identify the practice and establish its adverse impact, the employer bears both production and persuasion by a preponderance on the nonage factor and the reasonableness of its use. The employees retain their initial burden on causation.
+
 **Limits and questions not reached:** This employee claim under §623(a)(2) concerns effects of an identified practice. The separate intentional-treatment claim and its governing age-motivation and proxy rules remain distinct. No majority allocates the reasonable-factors defense burden; the separate writings’ competing allocations are not controlling.
 
 **Treatment of earlier authority:** Hazen Paper Co. v. Biggins retains its intentional-treatment and age-proxy rules while its disparate-impact reservation is answered. Griggs v. Duke Power Co. supplies the parallel effects-language reading; Wards Cove Packing Co. v. Atonio supplies particular-practice and causal-link requirements. General Dynamics Land Systems, Inc. v. Cline retains the direction of age protection. Christensen v. Harris County and United States v. Mead Corp. retain their source-specific agency-interpretation rules.
+
+**Later-authority backlinks:** [Meacham v. Knolls Atomic Power Laboratory, June 19, 2008 — burden of proof under §623(f)(1)](../HOLDINGS.md#who-bears-the-risk-of-uncertainty-on-the-adeas-reasonable-factors-exception).
 
 ##### Reasonable nonage factors sustain this compensation plan
 
@@ -4048,6 +4200,31 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 **Treatment of earlier authority:** Griggs’s Title VII justification requirement and the 1991 amendments to that statute do not replace the ADEA’s own reasonable-factors qualification. The regulation’s business-necessity language likewise cannot displace §623(f)(1).
 
 
+
+### Employer’s burden on reasonable factors other than age
+
+#### Meacham v. Knolls Atomic Power Laboratory, 554 U.S. 84 (2008)
+
+**Docket or dockets:** No. 06-1505.
+**Decided:** June 19, 2008.
+
+##### Who bears the risk of uncertainty on the ADEA’s reasonable-factors exception?
+
+**Holding:** An employer invoking 29 U.S.C. §623(f)(1) must produce evidence and prove by a preponderance that its actual differentiation rested on reasonable factors other than age. The exception excuses conduct otherwise prohibited. If the evidence of reasonableness is in equipoise, the defense fails.
+
+**Proposition-level authority:** Stevens’s independent statutory construction, joined by Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer and Roberts. Thomas also joins Parts I and II-A on the general defense, confined in his view to disparate treatment. Scalia agrees on the operative burden through the EEOC’s construction.
+
+**Treatment of earlier authority:** *Western Air Lines v. Criswell* allocates the adjacent occupational-qualification defense to the employer. *Corning Glass Works v. Brennan* does the same for a comparable pay exception. Congress’s response to *Public Employees Retirement System v. Betts* expressly allocated the separate benefit-plan defense and supports the structural reading here.
+
+##### What must each side prove in an employee’s disparate-impact challenge to a reduction in force?
+
+**Holding:** Under §623(a)(2), the employees must identify the particular practice and prove it caused the adverse age disparity. The employer must then prove that its actual selection and use of a nonage factor reasonably served its objective. It need not establish business necessity or exclude every less disparate alternative. The need to reduce staffing alone cannot establish that the scoring practices producing the disparity were reasonable, and subjectivity alone cannot establish that they were unreasonable.
+
+**Proposition-level authority:** Stevens’s Part II-B for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer and Roberts. Scalia agrees on the operative answers and vacatur on his separate agency ground. Thomas did not join this part.
+
+**Operative remedy or transition:** The Second Circuit’s direction to enter judgment for Knolls on impact is vacated. It must examine the instructions, preserved objections and evidence to determine whether to reinstate the employees’ verdict, direct judgment as a matter of law, or retry if prejudicial instructional error precludes either judgment. The intentional-discrimination judgment stands. The Court did not decide that delegation of broad scoring discretion was unreasonable as a matter of law.
+
+**Treatment of earlier authority:** *Smith v. City of Jackson* supplies the employee’s causal burden and the employer’s reasonableness standard. This decision resolves its open question of who must prove the defense. The Title VII business-justification rule in *Wards Cove Packing Co. v. Atonio* does not govern this express ADEA exception.
 
 ### Borrowed limitation for independent False Claims Act retaliation
 

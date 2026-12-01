@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Courts: Immunities and Remedies
 
@@ -149,6 +149,27 @@
 - **Franklin v. Gwinnett County Public Schools, 503 U.S. 60 (1992):** Preserves appropriate relief in the established Title IX action and distinguishes that remedial inquiry from federal sovereign consent. Compensation still requires proved intentional discrimination, recipient responsibility, causation and compensable loss; their satisfaction is not decided here.
 - **FDIC v. Meyer, 510 U.S. 471 (1994):** Preserves the separate inquiries into waiver, substantive cause and recovery, including the effect of a genuinely broad sue-and-be-sued clause. No such clause supplies this academy claim's waiver; no agency Bivens question is decided.
 
+### Sovereign immunity and federal-sector ADEA retaliation claims
+
+#### Gómez-Pérez v. Potter, 553 U.S. 474 (2008) — express waiver and alternative ground
+
+**Docket or dockets:** No. 06-1321.
+**Decided:** May 27, 2008.
+
+##### Does the federal-sector ADEA waive immunity for a retaliation suit?
+
+**Holding:** Section 633a(c) of Title 29 expressly permits a person aggrieved by a violation of §633a to sue in federal district court for appropriate legal or equitable relief that effectuates the section. That consent reaches retaliation prohibited by §633a(a) without a second waiver specifically naming retaliation.
+
+**Proposition-level authority:** Souter’s opinion on judicial enforcement, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Independent alternative holding:** Even assuming that §633a(a)’s substantive duty must satisfy the strict clarity required for a federal immunity waiver, the prohibition of discrimination in every covered personnel action clearly reaches punishment for filing an age-discrimination complaint. On that assumption as well, the government’s immunity objection fails.
+
+**Proposition-level authority for alternative holding:** Souter, Stevens, Kennedy, Ginsburg and Breyer. Stone-Zsela joined coverage and the express-waiver ground only.
+
+**Limits and questions not reached:** The Court reversed and remanded for proof of the violation and injury and, if established, appropriate relief within §633a(c). It did not decide the measure of any particular monetary recovery. For the prohibited personnel action, see [Labor and Employment](../HOLDINGS.md#does-the-federal-sector-adea-prohibit-retaliation-for-filing-an-age-discrimination-complaint).
+
+**Treatment of earlier authority:** *Lane v. Peña* confines judicial relief to Congress’s unequivocal consent. *White Mountain Apache Tribe* distinguishes that consent from the statute that supplies the substantive duty.
+
 ### Foreign sovereign immunity
 
 #### Republic of Argentina v. Weltover, Inc., 504 U.S. 607 (1992)
@@ -204,6 +225,49 @@
 **Treatment of earlier authority:**
 
 - International Shoe Co. v. Washington, 326 U.S. 310 (1945): applied on an express assumption of constitutional protection, for purposeful contacts related to this dispute; no holding extends constitutional personhood to foreign states.
+
+### Interpleader without a required sovereign claimant
+
+#### Republic of the Philippines v. Pimentel, 553 U.S. 851 (2008) — sovereign interests and disposition of the fund
+
+**Docket or dockets:** No. 06-1204.
+**Decided:** June 12, 2008.
+
+For review at the request of the parties remaining in the interpleader, see [standing to challenge the award](../HOLDINGS.md#may-parties-whose-interests-an-interpleader-distribution-impairs-appeal-on-nonjoinder-grounds).
+
+##### How must a court assess an absent immune sovereign’s competing claim under Rule 19?
+
+**Holding:** When sovereign immunity prevents joinder of a required claimant under Rule 19(a), the court must assess under Rule 19(b) the practical prejudice of proceeding, possible protective measures, the adequacy of the resulting judgment and the plaintiff’s remedy if the suit is dismissed. It may screen out a frivolous claim of ownership. It cannot adjudicate a substantial defense against an absent sovereign and treat predicted defeat as protection from prejudice.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined on this question by Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Material application:** Paying all Arelma assets to holders of a judgment against the Marcos estate would exhaust the fund while Philippine forfeiture proceedings remained pending. The debt did not establish the estate’s title. The decree could defeat the sovereigns’ claims in practice despite its inability to bind them. The uncertain basis and accrual date of a future American action precluded treating a New York limitations defense as conclusive.
+
+**Treatment of earlier authority:** *Provident Tradesmens* requires a practical assessment of the interests actually at stake, including the public interest in settling the entire dispute.
+
+##### Whose interests matter in assessing the adequacy of an interpleader judgment and alternative remedies on dismissal?
+
+**Holding:** Rule 19(b)(3) asks whether the judgment would serve the public interest in resolving the controversy as a whole. Rule 19(b)(4) addresses the plaintiff’s remedy after dismissal, while other parties’ hardships also weigh in the overall balance. The decree could neither bind the sovereigns nor discharge Merrill Lynch against their later demands.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined on this question by Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Material application:** Dismissal deprives Merrill Lynch of immediate discharge, but it can invoke nonjoinder against later claims. The creditors’ collection difficulty and the plaintiff’s residual exposure do not secure the absent claimants’ interests.
+
+##### Can protective terms or a stay preserve the sovereign claims to the Arelma assets?
+
+**Holding:** A reservation of title cannot protect an immune sovereign when the distribution itself would defeat its substantial claim to the whole stake. No division or partial payout was shown that would avoid prejudice. A stay is unnecessary here because no issue could presently be adjudicated completely, no timetable promised one, and Philippine forfeiture proceedings could continue after dismissal.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined on this question by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+##### When does an absent immune claimant require dismissal of an interpleader without prejudice?
+
+**Holding:** The interpleader must be dismissed without prejudice when the required, immune sovereign asserts a substantial competing claim to the same property and no available terms can prevent substantial prejudice. On this record, neither retaining the suit nor paying out the stake would produce a complete, fair adjudication.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined on this question by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** A Philippine decree, its absence after reasonable time, or later consent could change the balance in a properly venued case. Title, forfeiture, priority and limitations remain undecided. The error required reversal under any applicable standard of review.
+
+**Operative remedy or transition:** All nine Justices set aside the distribution. Seven required the Ninth Circuit to direct dismissal without prejudice. The creditors retain their judgment against the Marcos estate.
 
 ### Foreign sovereign immunity and liens on domestic land
 
@@ -870,6 +934,25 @@ For arrest-force notice and the retained immunity framework and the case-wide ma
 
 **Treatment of earlier authority:** *Kosak* distinguishes failures of mail conveyance from ordinary postal-vehicle negligence and from the broader detention-of-goods exception. *Jarecki* and *Dole v. United Steelworkers* read statutory terms in context. *Yellow Cab*, *Nordic Village* and *Smith* give effect to Congress’s waiver and the particular terms of its exceptions. *Olson* governs the private-person comparison on remand.
 
+### Federal Tort Claims Act exception for detained property
+
+#### Ali v. Federal Bureau of Prisons, 552 U.S. 214 (2008)
+
+**Docket or dockets:** No. 06-9130.
+**Decided:** January 22, 2008.
+
+##### Which detentions of property by federal law-enforcement officers fall within §2680(c)?
+
+**Holding:** Under 28 U.S.C. §2680(c), the United States retains immunity for loss arising from detention of property by customs or excise officers or by other law-enforcement officers performing comparable customs, revenue or border-enforcement functions. The officer’s work at the time determines coverage under the residual clause. Ordinary custody of an inmate’s belongings for transfer between prisons falls outside that clause.
+
+**Proposition-level authority:** Opinion of the Court by Kennedy, joined by Stone-Zsela, Stevens, Souter and Breyer.
+
+**Limits and questions not reached:** For an otherwise covered detention, the statutory waiver is restored when the property was seized for forfeiture under federal law other than forfeiture imposed as a criminal sentence, the claimant’s interest was not forfeited, that interest was not remitted or mitigated if the property was subject to forfeiture, and the claimant was not convicted of a crime for which the property was subject to federal criminal forfeiture. Ali’s bags were held for transport and were never seized for forfeiture.
+
+**Operative remedy or transition:** The Court reversed the dismissal and remanded for determination of the applicable law of the place, the private-person analogue, remaining statutory defenses, the property entrusted and lost, and any resulting compensation.
+
+**Treatment of earlier authority:** *Kosak* includes losses from negligent storage or handling once the detention qualifies. *Dolan* supplies the contextual reading of FTCA exceptions. *United States v. Olson* requires a private-person analogue under the law of the place.
+
 ### Concurrent claims against the United States
 
 #### Keene Corp. v. United States, 508 U.S. 200 (1993)
@@ -1024,6 +1107,29 @@ For arrest-force notice and the retained immunity framework and the case-wide ma
 
 - Sullivan v. Hudson, 490 U.S. 877: retained-jurisdiction rationale limited in light of the statutory distinction; sentence-six coverage preserved.
 - Finkelstein, 496 U.S. 617, and Melkonyan, 501 U.S. 89: sentence-four termination controls; statutory retention is reserved for sentence six.
+
+### Paralegal fees in administrative adjudications against the United States
+
+#### Richlin Security Service Co. v. Chertoff, 553 U.S. 571 (2008)
+
+**Docket or dockets:** No. 06-1717.
+**Decided:** June 2, 2008.
+
+##### How is compensable paralegal work valued under the administrative Equal Access to Justice Act?
+
+**Holding:** Under 5 U.S.C. §504(a)(1), a prevailing party other than the United States in a covered adversary adjudication is entitled to reasonable fees and expenses unless the agency’s position was substantially justified or special circumstances make an award unjust. Section 504(b)(1)(A) values supervised paralegal legal services at the prevailing rate for comparable work of like quality. Where such work is billed separately, the claimant must establish reasonable hours, local practice and rate. An invoice is evidence of value. Work already included in the lawyer’s fee and ordinary clerical overhead yield no separate recovery. Billing at cost is appropriate where customary in the market.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous on the statutory measure and the scope of the waiver.
+
+**Independent alternative holding:** Even if paralegal charges were reimbursable expenses measured by reasonable cost, §504(a)(1) measures the cost the prevailing client reasonably incurred. The law firm’s payroll cannot cap that recovery. The Government’s proposed cost measure necessarily raised whose cost counted, so that subsidiary question was fairly included in the petition under Supreme Court Rule 14.1(a).
+
+**Proposition-level authority for alternative holding:** Roberts and the seven other Associate Justices. Stone-Zsela joined the principal fee rule and did not join this alternative.
+
+**Limits and questions not reached:** The award arises under §504. The Court did not decide application of the parallel judicial fee provision, 28 U.S.C. §2412(d). The cap on attorney or agent fees ($125 per hour, formerly $75, absent an agency regulation allowing more for cost of living or a special factor) does not require valuing paralegal work at wages. The Department had adopted no such regulation. Roberts, Stevens, Scalia, Kennedy, Souter, Ginsburg and Breyer joined this response concerning incentives and the cost of administering a payroll cap. The same seven joined the traditional-fee analysis, and Stone-Zsela also joined the application of *Jenkins*. Roberts, Stevens, Kennedy, Souter, Ginsburg and Breyer further concluded that the report on the vetoed 1984 bill, the cost allowed in *Northcross*, and the administrative model rule established no uniform payroll limit across markets.
+
+**Operative remedy or transition:** The Board must redetermine the award, establish supported compensable hours and the prevailing rate, remove overhead and duplication, and award the resulting difference.
+
+**Treatment of earlier authority:** *Missouri v. Jenkins* recognizes paralegal work as a traditional component of a lawyer’s fee according to local billing practice. *West Virginia University Hospitals v. Casey* distinguishes an expert’s independent charge. *Ardestani v. INS* determines which administrative proceedings the waiver reaches. *Ruckelshaus v. Sierra Club* reads federal fee laws against both customary fee principles and the terms of federal consent.
 
 ### Federal agency immunity and constitutional damages
 
@@ -2821,6 +2927,31 @@ For the separate RFRA rules governing the collected additions in Browne, March 2
 
 **Treatment of earlier authority:** Steel Co. preserves the constitutional boundary against disputed-merits adjudication on assumed necessary power. Ruhrgas permits bounded nonmerits sequencing without disregarding statutory commands or requiring a universal order among thresholds. Izumi preserves the grant boundary; resolving preserved threshold objections does not grant the independent constitutional or Code merits.
 
+### Direct constitutional claims for repayment of federal taxes
+
+#### United States v. Clintwood Elkhorn Mining Co., 553 U.S. 1 (2008) — direct repayment and interest
+
+**Docket or dockets:** No. 07-308.
+**Decided:** April 15, 2008.
+
+##### Can a direct constitutional claim or the Tucker Act support repayment of a tax after the refund deadline?
+
+**Holding:** A taxpayer cannot use the Tucker Act’s six-year period or a direct claim under the Export Clause to recover internal-revenue taxes for which it failed to make timely refund claims. Section 7422(a) governs the demand for repayment even assuming the Constitution supplies a monetary claim. Interest awarded on that principal falls with the barred recovery.
+
+**Proposition-level authority:** Breyer's opinion, unanimous on presentment, timing and interest.
+
+**Independent alternative holding:** Even if the injunction exception in *Williams Packing* could apply to recovery of a tax already paid, the exporters would lose. Equitable jurisdiction would otherwise have to exist, and the Government would have to lack any chance of prevailing even on the most favorable view of the facts and law known at assessment. The scope of the Export Clause was sufficiently uncertain when the taxes were assessed in 1994–1996. The Government's later concession did not establish the contrary.
+
+**Proposition-level authority for alternative holding:** Breyer and the seven other Associate Justices. Stone-Zsela joined the rest of the opinion and the judgment.
+
+**Limits and questions not reached:** The Court assumed for argument that the Export Clause could itself support a monetary claim. The ordinary *Williams Packing* exception concerns an injunction against future collection. All nine rejected the exporters' claim that a plainly unconstitutional exaction falls outside §7422(a). Even if it could not be called a tax, the statute covers demands for repayment of any sum wrongfully collected.
+
+**Operative remedy or transition:** Reverse the Federal Circuit and dismiss the refund claims for 1994–1996, eliminating the related interest. The refunds and interest obtained administratively for 1997–1999 stand.
+
+**Treatment of earlier authority:** *A. S. Kreider* and *EC Term of Years Trust* enforce claim-specific deadlines despite a more general recovery statute. *IBM* and *United States Shoe* helped clarify the Export Clause after the assessments.
+
+For the filing requirement and deadlines in *Clintwood Elkhorn*, No. 07-308, April 15, 2008, see [Federal Taxation](../HOLDINGS.md#when-must-a-taxpayer-file-an-administrative-refund-claim-for-an-unconstitutional-internal-revenue-tax).
+
 ### Assigned government claims and statutory State-defendant coverage
 
 #### Vermont Agency of Natural Resources v. United States ex rel. Stevens, 529 U.S. 765 (2000)
@@ -2834,9 +2965,11 @@ For the separate RFRA rules governing the collected additions in Browne, March 2
 
 **Proposition-level authority:** Part I of Scalia's opinion is joined by all eight other Justices, giving nine direct votes.
 
+**Current-force modification:** *Sprint Communications Co. v. APCC Services, Inc.* extends assigned-claim standing from a statutory partial assignment to a genuine transfer of legal title to an accrued private debt for collection. A contractual duty to remit all proceeds to the assignor leaves the assignee able to enforce and discharge the debt. Litigation authority alone does not transfer it.
+
 **Limits and questions not reached:** Standing leaves defendant coverage, constitutional immunity and Article II control separate. The Court does not settle every assignment, penalty-only suit or private public-interest action. The pleaded federal financial loss remains subject to the proof required at each litigation stage; no fraud is found.
 
-**Later-authority backlinks:** Riley v. St. Luke's Episcopal Hospital, January 9, 2002, resolves the reserved Article II questions for the FCA's bounded assigned-claim mechanism after governmental declination: its actual retained governmental powers satisfy the Take Care Clause, and its case-specific relator occupies no continuing federal office. Vermont Agency's assigned-claim standing and sovereign-State defendant holdings remain unchanged.
+**Later-authority backlinks:** Riley v. St. Luke's Episcopal Hospital, January 9, 2002, resolves the reserved Article II questions for the FCA's bounded assigned-claim mechanism after governmental declination: its actual retained governmental powers satisfy the Take Care Clause, and its case-specific relator occupies no continuing federal office. Vermont Agency's assigned-claim standing and sovereign-State defendant holdings remain unchanged. [Sprint Communications Co. v. APCC Services, Inc., June 23, 2008 — title to a claim assigned for collection](../HOLDINGS.md#can-the-owner-of-an-accrued-monetary-claim-sue-when-it-must-remit-the-entire-recovery-to-the-assignor).
 
 ##### II. This private-relator action is not authorized against a sovereign State
 
@@ -2971,6 +3104,25 @@ For the administrative burden on the party challenging the program, see [Schaffe
 **Treatment of earlier authority:** School Committee of Burlington v. Department of Education and Florence County School District Four v. Carter authorize equitable reimbursement when the public offer was inadequate and the parents’ private placement appropriate. Lack of state approval alone does not disqualify the private placement. Equitable circumstances, including unreasonable cost, may reduce or defeat an award. Carter did not settle the hearing burden.
 
 **Operative remedy or transition:** The Fourth Circuit’s judgment is affirmed. Acceptance of a later placement and graduation left the claim for past tuition live, but the parents’ failure on the public offer ends it.
+
+### Equitable tuition reimbursement for a first private placement
+
+#### Board of Education of the City School District of the City of New York v. Tom F., 552 U.S. 1 (2007)
+
+**Docket or dockets:** No. 06-637.
+**Decided:** October 10, 2007.
+
+##### May a court reimburse a parent who chose a private placement before the child received any public special education?
+
+**Holding:** Under 20 U.S.C. §1415(i)(2)(C)(iii), a court may award reasonable tuition reimbursement when the district failed to offer a timely free appropriate public education and the parent establishes that the private placement was appropriate. Section 1412(a)(10)(C)(ii) expressly protects parents seeking reimbursement for children who previously received public special education. It does not make prior receipt a condition of the court’s equitable power. The parent bears the cost of rejecting an adequate offer. Even after proving eligibility, the parent may receive full, reduced or no reimbursement as the cost and equities warrant.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined by Chief Justice Stone-Zsela and Justices Stevens, Souter and Ginsburg. Justice Kennedy took no part.
+
+**Limits and questions not reached:** The Board did not preserve its Spending Clause objection.
+
+**Operative remedy or transition:** The Second Circuit’s remand stands. In reviewing the 1999–2000 award, the district court must give due weight to the administrative findings on the public offer, the private school’s suitability and the father’s cooperation, explain any disagreement, and determine the reasonable cost and equitable amount if the educational conditions are met.
+
+**Treatment of earlier authority:** *Burlington* permits recovery of educational costs the district should have borne and places the initial financial risk on the parent. *Carter* governs private suitability and reasonable cost even when the private program lacks state approval. *Schaffer* places the risk of evenly balanced evidence on the party seeking relief at the hearing. *Winkelman* recognizes the parent’s own enforceable interest in the educational offer.
 
 ### Federal flood-water immunity
 
@@ -3308,6 +3460,27 @@ For the Hobbs Act predicate in Robbins’s civil racketeering claim, see [Busine
 
 **Operative remedy or transition:** Affirm enforcement against the preserved account. Fix and pay the adjudicated share with the contractual expense deductions and applicable interest. The beneficiaries retain the balance.
 
+### Restoration of a fiduciary loss allocated to one retirement account
+
+#### LaRue v. DeWolff, Boberg & Associates, Inc., 552 U.S. 248 (2008) — Restoration to the plan
+
+**Docket or dockets:** No. 06-856.
+**Decided:** February 20, 2008.
+
+##### Can a participant recover for the plan when a fiduciary breach impaired assets in only one defined-contribution account?
+
+**Holding:** Under ERISA §§409(a) and 502(a)(2), a participant may seek restoration to a defined-contribution plan of an investment loss caused by a fiduciary breach, even if all the missing assets would have been credited to that participant’s account. The claimant must establish the defendant’s fiduciary responsibility for the conduct, a breach of duty and the loss it caused the plan. The plan receives any recovery and allocates it under its terms.
+
+**Proposition-level authority:** Souter wrote for Stone-Zsela, Stevens, Ginsburg, Breyer and himself on the rule and its application. Kennedy and Roberts joined only the rejection of a categorical bar for losses confined to one account. Thomas and Scalia separately agreed that a participant may seek restoration of assets belonging to the plan.
+
+**Limits and questions not reached:** Section 502(a)(1)(B) permits claims for benefits already owed under plan terms. A plan’s terms may define a fiduciary’s duty to carry out investment instructions without converting a claim for missing assets into a claim for benefits already held. The Court did not decide entitlement to individual equitable relief under §502(a)(3).
+
+**Operative remedy or transition:** All nine Justices voted to vacate and remand. The lower courts must determine which directions the plan authorized, who bore and breached the relevant duties, and what assets the plan would have held absent any breach. Any recovery for LaRue’s account goes to the plan, with an adjusted distribution to give effect to his corrected entitlement.
+
+**Treatment of earlier authority:** *Massachusetts Mutual Life Insurance Co. v. Russell* requires that §409 recovery redress the plan’s injury and excludes personal consequential damages for delayed benefits. *Mertens*, *Varity* and *McLeod* govern fiduciary surcharge under §502(a)(3), including the adequacy of other relief. *Great-West* distinguishes restitution of identifiable property from collection of a debt. Those equitable remedies remain distinct from restoration to the plan under §409.
+
+For the effect of withdrawing the credited balance on LaRue’s live claim, see [Federal Courts: Justiciability](../HOLDINGS.md#live-claim-to-retirement-assets-after-distribution-of-the-account-balance), *LaRue*, No. 06-856, February 20, 2008.
+
 ### Collection of federal grants and equitable restoration by the recipient
 
 #### University of Notre Dame v. Laskowski (judgment below, 443 F.3d 930, modified, 456 F.3d 702) — collection and specific restitution
@@ -3334,6 +3507,39 @@ For mootness of the injunction against disbursement, see [Federal Courts: Justic
 **Operative remedy or transition:** Affirm only the limited remand. Dismiss without prejudice if the taxpayers cannot establish the threshold, including where recovery requires a new independent claim, a general refund or property held only by an absent partner. If the showing succeeds, hear Notre Dame on tracing, actual religious use and equitable entitlement. Separate lawful secular uses. Reasonable detrimental reliance in accepting and spending the grant may defeat restitution, and expenditure alone does not establish reliance. Only identifiable property attributable to unlawful use and equitably recoverable from Notre Dame may be returned. The four absent subgrantees cannot be bound.
 
 **Treatment of earlier authority:** *Church of Scientology* permits partial relief by return of specific property, but current possession here requires proof. *Great-West* distinguishes equitable recovery of identified assets from personal liability. *Mitchell v. Helms* and *McCallum* require proof of the religious use actually financed. *Lemon II* and *Roemer* recognize reasonable reliance, while *Cathedral Academy* establishes that an expectation of payment alone need not justify retention.
+
+### Injunction and restitution for unconstitutional prison-program expenditures
+
+#### Americans United for Separation of Church and State v. Prison Fellowship Ministries, Inc. (judgment below, 509 F.3d 406) — injunction and equitable restitution
+
+**Docket or dockets:** No. 06-2741 (8th Cir.).
+**Decided:** June 19, 2008.
+
+##### How far may the injunction against the InnerChange funding arrangements reach?
+
+**Holding:** The injunction binds the responsible officials and operators wherever Iowa would use the unlawful arrangements to fund this program. The defendants must show a narrower remedy would actually end public payment for the integrated curriculum. Separate accounts suffice only for a service that is independently deliverable and verifiable. The operator remains free to do other work. Under 18 U.S.C. §3626(a)(1), prospective prison-conditions relief must be narrowly drawn, extend no further than necessary to correct the violation and use the least intrusive means. The court must give substantial weight to adverse effects on public safety or the operation of the criminal justice system.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous in upholding the injunction and the showing required for narrower relief. All eight Associate Justices joined the statutory prison-conditions analysis.
+
+**Treatment of earlier authority:** *Freedom From Religion Foundation v. McCallum* requires a demonstrably effective narrower remedy for public funding of integrated religious treatment.
+
+##### May Iowa’s payments for services delivered before the June 2, 2006 declaration be recovered?
+
+**Holding:** Equitable restitution was properly denied for services delivered in reasonable reliance on the contracts before the declaration. In reviewing for abuse of discretion, the court must account for good faith, completed performance of continuous residential care and the absence of a request to enjoin payment during that performance. Later invalidation and ability to repay do not themselves justify recovery.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous on pre-declaration services.
+
+**Treatment of earlier authority:** *Lemon v. Kurtzman*, 411 U.S. 192, requires consideration of good-faith reliance and the circumstances of performance.
+
+##### What must be shown to recover payments for services delivered after the declaration?
+
+**Holding:** June 2, 2006 ended reasonable reliance for future services despite the stay pending appeal. Allocate each payment, including a mixed payment, by the date of service. The claimants must identify public money or proceeds traceable into the operators’ hands, establish a traditional equitable entitlement to its restoration, and show that returning it to Iowa would redress part of the challenged support. Notice alone establishes neither enrichment nor retained property. Dissipation cannot support a personal money judgment against general assets.
+
+**Proposition-level authority:** Breyer, joined on the accounting by Stone-Zsela, Stevens, Souter and Ginsburg. All nine agreed to vacate unconditional repayment, but only those five directed an accounting.
+
+**Operative remedy or transition:** Both sides must have access to the pertinent accounts and an opportunity to show what the operators retain. The district court must make findings on tracing, entitlement and redress, order restoration to Iowa only to the extent proved, and deny restitution if the showing fails. The prospective injunction and denial of recovery for earlier services are affirmed.
+
+**Treatment of earlier authority:** *University of Notre Dame v. Laskowski* limits taxpayer restitution to specific equitable relief against retained property. *Great-West Life & Annuity Insurance Co. v. Knudson* distinguishes recovery of particular assets or their proceeds from personal liability for a debt.
 
 ### Exhaustion of prison-life civil actions
 
@@ -4854,6 +5060,31 @@ For the statutory preservation duty in this case, March 4, 2003, No. 01-1067, se
 
 **Treatment of earlier authority:** City of Newport's §1983 punitive-damages rule is distinguished by the FCA's existing corporate defendant class and Congress's prescribed enhanced remedy; that distinct rule remains in force.
 
+### False Claims Act liability for subcontractor certifications and conspiracy
+
+#### Allison Engine Co., Inc. v. United States ex rel. Sanders, 553 U.S. 662 (2008)
+
+**Docket or dockets:** No. 07-214.
+**Decided:** June 9, 2008.
+
+##### What connection to federal payment does former False Claims Act §3729(a)(2) require?
+
+**Holding:** The defendant must knowingly make, use or cause the making or use of a false record or statement to obtain government payment or approval of a false claim. A statement delivered to an intermediary suffices if the defendant meant it to influence the Government’s decision materially. Actual knowledge, deliberate ignorance or reckless disregard establishes knowledge of falsity under §3729(b), without specific intent to defraud. The relator must separately prove the purpose of the use.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** Section 3729(a)(1) expressly requires presentment. Subsection (a)(2) can reach a certification that never goes to the Government. Federal funding or reimbursement may bring a private demand within §3729(c), but that alone does not establish the requisite purpose. Navy specifications and required certificates could support an inference about federal acceptance and payment even without the shipyards’ invoices to the Navy.
+
+##### What must conspirators agree to accomplish under former False Claims Act §3729(a)(3)?
+
+**Holding:** The participants must agree to defraud the Government by securing allowance or payment of a false claim. For a scheme involving certificates, they must share the object that the certificates will materially influence a federal decision on the claim, directly or through a contractor. An agreement to deceive a private purchaser of goods, coupled with knowledge of federal financing, does not suffice.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Operative remedy or transition:** Vacated and remanded on both subsections. The Sixth Circuit must examine the trial record for evidence from which a reasonable jury could find the individual purpose or the common object, respectively, by a preponderance. A claim supported by sufficient evidence proceeds.
+
+**Treatment of earlier authority:** *Tanner* distinguishes agreements directed at a federal agency from fraud directed only at a recipient of federal funds.
+
 ### Preliminary relief after correction of the specialty-plate standing rule
 
 #### Henderson v. Stalder, 287 F.3d 374 (judgment below)
@@ -5106,6 +5337,23 @@ For Peavy’s settlement-mootness holding, decided April 7, 2003, Fifth Circuit 
 **Operative remedy or transition:** Vacatur is denied and the Fifth Circuit judgment remains undisturbed; the Supreme Court review ends without a new litigation remand.
 
 **Treatment of earlier authority:** Bancorp supplies the separate judgment-disposition and equitable inquiries. Munsingwear's happenstance setting is distinguished from review terminated by voluntary settlement.
+
+### Equitable vacatur of a severable habeas judgment
+
+#### Arave v. Hoffman, 552 U.S. 117 (2008) — vacatur of the plea remedy
+
+**Docket or dockets:** No. 07-110.
+**Decided:** January 7, 2008.
+
+##### What disposition is equitable when the prevailing prisoner irrevocably abandons one of two independent habeas remedies?
+
+**Holding:** Under 28 U.S.C. §2106, the Court may vacate the severable part of a judgment made unreviewable by the prevailing party’s final surrender of the relief. Equity requires attention to responsibility for ending review and the consequences of leaving the judgment in force or vacating it. Dismissal with prejudice here rests on the express, permanent abandonment of the claim. Mootness alone does not require that finality.
+
+**Proposition-level authority:** Reasoned per curiam opinion of the Court. Individual votes were not disclosed.
+
+**Operative remedy or transition:** The Court vacated only the Ninth Circuit’s plea ruling and directed dismissal of that claim with prejudice. Idaho no longer had to renew the plea offer or release Hoffman. Its withdrawal of its challenge to the independent sentencing writ left that writ in force. For the distinct live-controversy question in *Arave v. Hoffman*, No. 07-110, January 7, 2008, see [Federal Courts: Justiciability](../HOLDINGS.md#is-a-plea-related-habeas-claim-still-live-after-the-prevailing-prisoner-permanently-surrenders-both-the-claim-and-its-remedy).
+
+**Treatment of earlier authority:** *Munsingwear* authorizes clearing a judgment when review becomes unavailable. *Bancorp* requires equitable assessment and distinguishes surrender by the party that won below from abandonment of review by the party that lost. *Deakins* supports dismissal with prejudice on an express and permanent abandonment.
 
 ### Equitable vacatur of unreviewable federal election judgments
 
@@ -6697,6 +6945,25 @@ For Belitskus v. Pizzingrilli, 2004-06-10, Third Circuit Nos. 01-3747 and 01-382
 
 **Treatment of earlier authority:** - Timmons v. Twin Cities Area New Party is applied to the party's concrete nomination interest and the need for effective protection of it.
 
+### Statewide relief against Indiana’s photo-identification requirement
+
+#### Crawford v. Marion County Election Board, 553 U.S. 181 (2008) — statewide injunction
+
+**Docket or dockets:** Nos. 07-21 and 07-25.
+**Decided:** April 28, 2008.
+
+##### Did either set of plaintiffs establish a right to enjoin Indiana’s identification requirement statewide?
+
+**Authority of the judgment:** Five Justices affirmed both summary judgments denying statewide relief. The lead’s assessment of the particular proof for a decree and the concurrence’s assessment of burdens on the in-person voting class do not stand in a logical subset relationship under *Marks*.
+
+**Independently majority-supported proposition:** On this record neither set of plaintiffs established a right to stop enforcement throughout Indiana, including for voters who could obtain and present the identification in the ordinary course. Both actions conclude. The judgments leave open concrete challenges by voters who can prove a distinct burden or actual exclusion.
+
+**Proposition-level authority:** Justice Roberts with Stevens and Kennedy, and Justice Scalia with Thomas, expressly agreed on the scope of relief in these suits.
+
+**Treatment of earlier authority:** *Blackwell* fits the reach of an injunction to the injury proved. *Washington State Grange* requires a demonstrated or inevitable burden commensurate with the facial relief sought.
+
+For the ordinary voting burden in *Crawford*, April 28, 2008, Nos. 07-21 and 07-25, see [the shared election-law proposition and the limits of the two rationales (Election Law)](../HOLDINGS.md#ordinary-burdens-of-photo-identification-for-in-person-voting).
+
 ### Authority-aided discrimination and avoidable loss
 
 #### Pennsylvania State Police v. Suders, 542 U.S. 129 — Authority-aided discrimination and avoidable loss
@@ -7616,6 +7883,23 @@ Kincade, review of 379 F.3d 813, decided June 6, 2005, states the governing acqu
 
 Johnson, No. 04-6964, decided June 13, 2005, states the first-stage inference rule under [Criminal Procedure](../HOLDINGS.md#inference-sufficient-to-require-explanations-for-racial-jury-strikes).
 
+### New trial after a proved discriminatory jury strike
+
+#### Snyder v. Louisiana, 552 U.S. 472 (2008) — new-trial remedy
+
+**Docket or dockets:** No. 06-10119.
+**Decided:** March 19, 2008.
+
+##### What relief follows from the purposeful exclusion of Brooks?
+
+**Holding:** One purposeful racial strike invalidates the selection of the jury. Snyder’s conviction and the death sentence dependent on it must be set aside. With no independently credited finding that nervousness alone would have caused the strike, and no reliable way to reconstruct that decision years later, any further prosecution requires a new trial before a lawfully selected jury.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** The Court leaves open the treatment of an independently established second motive. The Brooks strike gives Snyder complete relief, so the Court does not decide the challenge concerning a second juror.
+
+For the finding of discriminatory purpose in *Snyder*, No. 06-10119, March 19, 2008, see [Criminal Procedure](../HOLDINGS.md#comparative-juror-evidence-and-demeanor-on-direct-review).
+
 ### Conforming prison decrees to adequate procedures and proved continuing injury
 
 #### Wilkinson v. Austin, 545 U.S. 209
@@ -8242,3 +8526,22 @@ For the Fourth Amendment rule governing the deliberate vehicle seizure in No. 05
 **Material application:** The recording settled the repeated high-speed maneuvers, red lights and encounters with vehicles. Traffic may nevertheless have been sparse and other drivers may have yielded. The lawfulness of the stop was reviewable even on Harris’s reasonable favorable account of those points.
 
 **Treatment of earlier authority:** *Mitchell v. Forsyth* permits immediate review of the legal question. *Johnson v. Jones* excludes an independent appeal over genuine factual disputes. *Anderson v. Liberty Lobby* supplies Rule 56’s reasonable-jury standard for evaluating what the recording establishes.
+
+### Online publisher immunity and state publicity rights
+
+#### Perfect 10, Inc. v. CCBill LLC
+
+**Docket or dockets:** Ninth Circuit Nos. 04-57143 and 04-57207. Judgment below, 488 F.3d 1102 (9th Cir. 2007).
+**Decided:** May 12, 2008.
+
+##### Does the intellectual-property exception to §230 preserve a state-law right to control commercial appropriation of identity?
+
+**Holding:** When 47 U.S.C. §230(c)(1) would otherwise protect a provider or user of an interactive computer service from being treated as publisher or speaker of another’s information, §230(e)(2) preserves state as well as federal intellectual-property law. A publicity claim qualifies when it enforces the holder’s proprietary right to control commercial exploitation of identity. Under the federal classification, the court examines who holds the right, the conduct prohibited, the duty required for liability and the injury redressed. State law supplies the elements, defenses and relief for the preserved right.
+
+**Proposition-level authority:** Unanimous opinion of Justice Ginsburg.
+
+**Material application:** California Civil Code §3344 can protect a model’s right to authorize commercial use of the model’s likeness. A claim for false advertising, injury to reputation or feelings, or failure to monitor others’ statements does not become proprietary by adopting a publicity label. A provider that creates or develops particular information, even in part, is a content provider for that information. A claim based on a duty independent of publishing another’s information requires separate analysis.
+
+**Operative remedy or transition:** Only the federal-only ruling on the California publicity claims is reversed. On remand the lower court must identify any right Perfect 10 owns or is authorized to enforce and address its standing. For each surviving claim it must resolve, as necessary, each respondent’s conduct, consent, preserved defenses including any constitutional defense, and available relief. The Ninth Circuit’s separate rulings on unfair competition, false advertising, copyright, safe harbors, fees and the defendants’ own content remain in effect.
+
+**Treatment of earlier authority:** *ProCD* distinguishes personal promises from exclusive rights enforceable against others. *Dastar* looks to the interest secured by the asserted duty, and *Zacchini* recognizes a performer’s proprietary interest in commercial exploitation. *Riegel* and *Rowe* examine the state duty under the federal statute at issue. *Zeran* governs completed pre-enactment conduct and *Batzel* governs the timing of an appeal from a special-motion denial. Neither resolved the scope of §230(e)(2). *Universal Communication Systems* disposed of the state trademark claim on another ground.

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -929,6 +929,62 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 **Operative remedy or transition:** Affirm Virginia’s procedural denial of the original treaty claim. The conviction and separate judgment on the amended claim stand.
 
 **Treatment of earlier authority:** Coleman and Murray supply the external-cause and actual-prejudice inquiry, applied here subject to Article 36(2)’s full-effect requirement.
+
+### Successive state applications by nationals named in Avena
+
+#### Medellín v. Texas, 552 U.S. 491 (2008) — review under the treaty judgment
+
+**Docket or dockets:** No. 06-984.
+**Decided:** March 25, 2008.
+
+##### Must Texas reopen a successive application because the Avena judgment names the prisoner?
+
+**Holding:** Article 94(1) of the United Nations Charter commits the United States to comply with *Avena* through further political action. Neither that undertaking nor the final judgment naming Medellín itself requires Texas to set aside its successive-writ statute. Congress supplied no implementing command. Texas may afford the review under state law.
+
+**Proposition-level authority:** Thomas, Scalia, Kennedy and Roberts in the opinion announcing the judgment, and Stevens in his concurrence in the judgment, agree on this construction of the particular undertaking. Those five affirmed the dismissal. Only the four in the lead adopted its fuller account of the Security Council remedy and treaty practice.
+
+**Material application:** The shared premise was that the United States owes Mexico effective judicial reconsideration of both conviction and sentence for each national named in *Avena*, to determine actual prejudice from the consular-notification violation. The United States may choose how to perform that duty. Clemency alone cannot discharge it. Withdrawal from the Optional Protocol after judgment left the obligation in force.
+
+**Limits and questions not reached:** The Optional Protocol conferred jurisdiction on the international court, and its Statute makes the judgment final and binding between the States in this case. Neither finality nor identification of the beneficiaries resolves domestic enforceability of other treaties. In affirming the procedural dismissal, the Court made no finding of actual prejudice to Medellín's conviction or sentence.
+
+**Operative remedy or transition:** The Texas court's dismissal under article 11.071, §5 stands. The Court ordered neither reopening nor relief from the conviction or death sentence.
+
+**Treatment of earlier authority:** *Foster v. Neilson* distinguishes a provision that itself furnishes a judicial rule from a promise requiring implementation. *Sanchez-Llamas* preserves individual invocation of Article 36 through a genuinely usable procedure and respectful consideration of ICJ interpretations. Here the international judgment named the prisoner. *Breard* assessed interim relief on a different record. *Medellín v. Dretke* had ended the earlier federal certificate proceeding without deciding the subsequent state application.
+
+For the separate presidential-power question in *Medellín*, No. 06-984, March 25, 2008, see [the memorandum directing state-court compliance](../HOLDINGS.md#could-the-president-independently-direct-texas-courts-to-enforce-avena).
+
+### Execution stays, mandate enforcement and original habeas after the Avena judgment
+
+#### Medellín v. Texas, 554 U.S. 759 (2008) — applications and original habeas petition
+
+**Docket or dockets:** No. 06-984 (08A98), No. 08-5573 (08A99) and *In re Medellín*, No. 08-5574 (also associated with 08A99).
+**Decided:** August 5, 2008.
+
+##### Did enforcement of the March mandate require a stay or recall after the July state judgment?
+
+**Holding:** A court may protect an outstanding direction in its judgment when execution would make compliance impossible. The March judgment affirmed dismissal and imposed no duty on Texas to reopen the case, determine prejudice or report to the Court. Texas’s July 31 dismissal of the successive application under article 11.071, §5(a), left no command to enforce, and Medellín showed no independent exceptional ground for reopening the judgment.
+
+**Proposition-level authority:** Part I of Circuit Justice Scalia’s signed explanation for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts. The same five adopted Part I on all three requests.
+
+**Operative remedy or transition:** The Court denied recall or suspension of its March mandate and the accompanying stay in No. 06-984. Six Justices voted to dispose of that request immediately. For the scope of the mandate, see [the March 25 decision on the domestic effect of Avena](../HOLDINGS.md#must-texas-reopen-a-successive-application-because-the-avena-judgment-names-the-prisoner).
+
+##### Did the international provisional measures or the pending implementation bill warrant a stay pending certiorari?
+
+**Holding:** Imminent execution establishes irreparable harm. A stay pending certiorari also requires a reasonable probability of review, a significant possibility of relief and equities favoring a stay. The July 16 international measures protected Medellín internationally, and the United States still owed Mexico judicial reconsideration of actual prejudice. Neither those measures nor H.R. 6481, an implementation bill Congress had yet to enact, supplied domestic authority to compel Texas to reopen his case. The terms of the mandate and of Texas’s response were known.
+
+**Proposition-level authority:** Scalia’s Part I, joined by Stone-Zsela, Kennedy, Thomas and Roberts. Those five denied the appellate stay in No. 08-5573, 5–4.
+
+**Limits and questions not reached:** The Court decided only interim relief on the certiorari route. It did not dispose of the petition or decide whether timely consular assistance would have affected the conviction or sentence. Texas retained authority to provide prejudice review under its own law.
+
+**Treatment of earlier authority:** *Breard v. Greene* requires consideration of the prospects of review and relief even when execution would foreclose review. *Sanchez-Llamas v. Oregon* permits a national to invoke Article 36 of the Vienna Convention on Consular Relations in an available domestic proceeding. The March *Medellín* judgment governed whether *Avena* compelled another state proceeding here.
+
+##### Did the repeat original habeas petition establish grounds for a writ or an ancillary execution stay?
+
+**Holding:** The Court retains original habeas jurisdiction under 28 U.S.C. §2241. A petitioner must establish exceptional circumstances and the unavailability of adequate relief elsewhere. Medellín showed no independent exceptional circumstance warranting the writ and no required domestic proceeding for a stay to preserve.
+
+**Proposition-level authority:** Scalia’s Part I, joined by Stone-Zsela, Kennedy, Thomas and Roberts, applied *Felker v. Turpin* on the availability of original jurisdiction and the extraordinary showing it requires.
+
+**Operative remedy or transition:** The Court denied the original writ and the associated stay in No. 08-5574. Six Justices voted to dispose of the petition immediately. The denials left the mandate and sentence in force and permitted Texas to proceed subject to any other lawful restraint.
 
 ### Consular and original-habeas interim relief
 
@@ -2375,6 +2431,27 @@ For Henderson's substantive offense-specific sentence holding, May 13, 2002, Eig
 
 **Treatment of earlier authority:** Coleman’s cause-and-prejudice and miscarriage-of-justice exceptions retain independent requirements. Lee’s exceptional adequacy application does not reopen this accepted adequacy determination. Bell preserves genuinely pending issues without mandating inquiry, and Horn confirms that satisfying one habeas condition does not eliminate others.
 
+### Remote assistance of counsel at a plea on federal habeas review
+
+#### Wright v. Van Patten, 552 U.S. 120 (2008)
+
+**Docket or dockets:** No. 07-212.
+**Decided:** January 7, 2008.
+
+##### Whether counsel’s participation by speakerphone at a plea required Wisconsin to presume prejudice
+
+**Holding:** On review under 28 U.S.C. §2254(d)(1), counsel’s physical absence from a plea hearing does not alone establish that a state court acted objectively unreasonably in requiring proof of deficient performance and prejudice. A plea is a critical stage. Prejudice is presumed if counsel was entirely absent or functionally unavailable to assist. A federal court examines what assistance was available and what this Court’s holdings required when the State adjudicated the claim.
+
+**Proposition-level authority:** Per curiam opinion of eight Justices. Stevens concurred in the judgment only.
+
+**Material application:** Counsel and Van Patten had discussed the plea. Counsel could hear and speak throughout the hearing. The judge offered a private consultation, and Van Patten elected to proceed. Wisconsin could reasonably distinguish the loss of the advantages of in-person advice from a complete loss of assistance.
+
+**Limits and questions not reached:** The Court reserved whether the Sixth Amendment requires physical presence on direct review.
+
+**Operative remedy or transition:** The Court reversed the Seventh Circuit’s grant of the writ on presumed prejudice. On remand, an independently preserved claim of actual ineffectiveness, if any, remains subject to §2254 and its limits on factual development. To establish plea prejudice, Van Patten must show a reasonable probability that competent advice would have led him to insist on trial.
+
+**Treatment of earlier authority:** *Cronic* governs a complete denial of assistance, including a functional denial. *Strickland* governs deficient assistance by available counsel, and *Hill* applies its prejudice inquiry to a plea. *Williams v. Taylor* fixes the clearly established law at the state merits decision. *Bell v. Cone* illustrates the distinction between an unavailable function and deficient performance. *Carey v. Musladin* allows an established holding to govern new facts without requiring a decision involving the same technology.
+
 
 ### State-court citation practice and contextual jury-coercion review
 
@@ -3445,7 +3522,7 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 
 **Proposition-level authority:** Kennedy's habeas opinion, joined by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer; seven direct joins.
 
-**Current-force modification:** The Detainee Treatment Act, Pub. L. 109-148, §1005(e)–(h) (effective December 30, 2005), and Pub. L. 109-163, §1405(e)–(h) (effective January 6, 2006), withdraw §2241 jurisdiction over habeas applications filed by or for aliens detained by the Department of Defense at Guantánamo, subject to the review provided in the Acts. Rasul governs the former text. Outside the statutory withdrawal its requirements of federal control, a substantial federal claim and a reachable custodian retain their force. Each subsection (h)(2) expressly reaches pending and future claims governed by (e)(2) or (3). In Hamdan v. Rumsfeld the Court held that the omission of (e)(1) from each (h)(2) preserves jurisdiction over a habeas petition already pending when the Acts took effect. A court that had jurisdiction when Hamdan filed may therefore decide his challenge to the commission’s authority before trial. The D.C. Circuit has exclusive review of a final Combatant Status Review Tribunal decision that an alien is properly detained as an enemy combatant when a tribunal was conducted under the Secretary’s procedures and the alien remains in Department of Defense custody at the base when review is sought. Jurisdiction under (e)(2) ends on release from that custody. The court reviews compliance with the prescribed standards and procedures, including the preponderance requirement and rebuttable presumption favoring government evidence, and the lawfulness of their use under applicable federal law.
+**Current-force modification:** The Detainee Treatment Act, Pub. L. 109-148, §1005(e)–(h) (effective December 30, 2005), and Pub. L. 109-163, §1405(e)–(h) (effective January 6, 2006), withdraw §2241 jurisdiction over habeas applications filed by or for aliens detained by the Department of Defense at Guantánamo, subject to the review provided in the Acts. Rasul governs the former text. Outside the statutory withdrawal its requirements of federal control, a substantial federal claim and a reachable custodian retain their force. Each subsection (h)(2) expressly reaches pending and future claims governed by (e)(2) or (3). In Hamdan v. Rumsfeld the Court held that the omission of (e)(1) from each (h)(2) preserves jurisdiction over a habeas petition already pending when the Acts took effect. A court that had jurisdiction when Hamdan filed may therefore decide his challenge to the commission’s authority before trial. The D.C. Circuit has exclusive review of a final Combatant Status Review Tribunal decision that an alien is properly detained as an enemy combatant when a tribunal was conducted under the Secretary’s procedures and the alien remains in Department of Defense custody at the base when review is sought. Jurisdiction under (e)(2) ends on release from that custody. The court reviews compliance with the prescribed standards and procedures, including the preponderance requirement and rebuttable presumption favoring government evidence, and the lawfulness of their use under applicable federal law. *Munaf v. Geren* extends the statutory custody rule to American citizens physically held abroad by reachable American officers under American command in a multinational force. For the pending Guantánamo petitions in *Boumediene v. Bush*, §7 of the Military Commissions Act of 2006 expressly withdrew statutory habeas jurisdiction. The Suspension Clause nevertheless entitles those prisoners to district-court habeas review because the tribunal and direct-review procedures provide an inadequate substitute.
 
 **Material application:** The United States exercises complete and continuing jurisdiction and control over the enduring base outside an active battlefield. Cuba retains ultimate sovereignty, and these foreign detainees have not received the military convictions present in Eisentrager.
 
@@ -3457,7 +3534,7 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 - **Braden v. 30th Judicial Circuit Court, 410 U.S. 484:** Applied to reject an invariable physical-presence requirement when the proper custodian is reachable.
 - **INS v. St. Cyr; Calcano-Martinez v. INS:** Their effective statutory-review principles inform the actual §2241 channel and preserve its predicates.
 
-**Later-authority backlinks:** Detainee Treatment Act, [§1005(e)–(h), December 30, 2005](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm), and [§1405(e)–(h), January 6, 2006](https://www.govinfo.gov/content/pkg/PLAW-109publ163/html/PLAW-109publ163.htm), changed the statutory route for Guantánamo detention review. [Hamdan v. Rumsfeld](../HOLDINGS.md#whether-the-guantánamo-review-statutes-withdrew-jurisdiction-over-hamdans-pending-petition), No. 05-184, June 29, 2006, construes the transition for a pending habeas petition.
+**Later-authority backlinks:** Detainee Treatment Act, [§1005(e)–(h), December 30, 2005](https://www.govinfo.gov/content/pkg/PLAW-109publ148/html/PLAW-109publ148.htm), and [§1405(e)–(h), January 6, 2006](https://www.govinfo.gov/content/pkg/PLAW-109publ163/html/PLAW-109publ163.htm), changed the statutory route for Guantánamo detention review. [Hamdan v. Rumsfeld](../HOLDINGS.md#whether-the-guantánamo-review-statutes-withdrew-jurisdiction-over-hamdans-pending-petition), No. 05-184, June 29, 2006, construes the transition for a pending habeas petition. [Munaf v. Geren, June 12, 2008 — actual custody in a multinational force](../HOLDINGS.md#does-2241-reach-american-citizens-physically-held-by-american-officers-in-a-multinational-force-abroad) and [Boumediene v. Bush, June 12, 2008 — constitutional limits on replacing habeas at Guantánamo](../HOLDINGS.md#can-direct-review-of-combatant-status-determinations-substitute-for-habeas-on-these-detention-records).
 
 #### Hamdan v. Rumsfeld, 548 U.S. 557 — pending habeas and review before commission trial
 
@@ -3470,11 +3547,15 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 
 **Proposition-level authority:** Stevens’s Part I, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer. Roberts did not participate.
 
+**Current-force modification:** *Boumediene v. Bush* confines the pending-petition rule to the Detainee Treatment Act’s transition provisions. Section 7 of the Military Commissions Act expressly reaches pending detention challenges. Its withdrawal cannot operate against these Guantánamo petitioners, however, because the Suspension Clause protects their access to habeas and the substitute review is inadequate.
+
 **Material application:** When Hamdan filed in April 2004, the United States controlled the base and the responsible custodians were within reach of the writ. Review in the D.C. Circuit of a final combatant-status determination concerns custody. Review of a final commission judgment is mandatory for a death sentence or imprisonment of at least ten years and otherwise discretionary. Neither route answered Hamdan’s objection to being tried before this commission.
 
 **Limits and questions not reached:** The Court did not decide the constitutionality of an actual withdrawal of habeas jurisdiction or the adequacy of substitute review.
 
 **Treatment of earlier authority:** *Rasul v. Bush* establishes jurisdiction under the law in force when Hamdan filed. *Lindh v. Murphy* gives effect to Congress’s different treatment of neighboring provisions. *Fernandez-Vargas v. Gonzales* concerned the consequences of continuing conduct after enactment.
+
+**Later-authority backlinks:** [Boumediene v. Bush, June 12, 2008 — statutory withdrawal for pending cases](../HOLDINGS.md#does-military-commissions-act-7-reach-guantánamo-habeas-petitions-pending-at-enactment) and [adequacy of substitute review under the Suspension Clause](../HOLDINGS.md#can-direct-review-of-combatant-status-determinations-substitute-for-habeas-on-these-detention-records).
 
 ##### Whether a habeas court must await a judgment from the commission whose authority to try the detainee is challenged
 
@@ -3485,6 +3566,100 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 **Limits and questions not reached:** Hamdan filed before charges, and commission proceedings had begun and been stayed before judgment. An anticipated objection to how a lawful tribunal might rule on particular evidence presents a different question.
 
 **Treatment of earlier authority:** *Schlesinger v. Councilman* preserves military courts’ first opportunity to decide charges within the regular service justice system. *Ex parte Quirin* permits pretrial review of a commission’s legal authority. For the grounds barring this trial, see [commission authority and constitution](../HOLDINGS.md#what-authority-is-required-to-try-an-offense-by-law-of-war-commission) and [use of undisclosed evidence](../HOLDINGS.md#whether-commission-order-no-1-secures-an-opportunity-to-answer-evidence-used-for-conviction).
+
+### Habeas custody and transfer to the territorial sovereign
+
+#### Munaf v. Geren and Geren v. Omar, 553 U.S. 674 (2008)
+
+**Docket or dockets:** No. 06-1666 (Munaf) and No. 07-394 (Omar).
+**Decided:** June 12, 2008.
+
+##### Does §2241 reach American citizens physically held by American officers in a multinational force abroad?
+
+**Holding:** Sections 2241(c)(1) and 2243 permit review of an American citizen’s confinement abroad when reachable American officers have physical custody under an American chain of command and can produce the prisoner. The force’s multinational authority and the territorial sovereign’s consent do not defeat that statutory jurisdiction.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Limits and questions not reached:** The petitions challenge American custody. Neither seeks appellate review of an international tribunal’s judgment. The Court leaves the constitutional reach of the writ open.
+
+**Treatment of earlier authority:** *Rasul*’s inquiry into actual custody and the court’s ability to reach the custodian extends to these American-command detentions in Iraq. *Hirota* concerned foreign prisoners challenging international tribunal judgments.
+
+##### May habeas require American troops to shield the petitioners from prosecution in Iraq?
+
+**Holding:** When a person voluntarily enters another country and is held there by American troops with its consent on allegations of local crime, a habeas court cannot order continued American protection or release conditioned on safe passage from local prosecution unless an independent legal restraint on surrender is established. A preliminary injunction cannot rest on serious jurisdictional questions and threatened irreparable harm where the underlying claim fails on its merits.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Material application:** Both men sought release on terms preventing Iraqi apprehension. On interlocutory review the Court could reach the clear defect in Omar’s claim. The injunction barred transfer, disclosure of release arrangements and presentation to the Iraqi court.
+
+**Treatment of earlier authority:** *Wilson* respects the territorial sovereign’s power to prosecute. *Neely* recognizes its authority to use its own criminal procedures. *Valentine* concerned extradition from the United States. *Hamdi*’s review of disputed American wartime classification supplies no American trial of Iraqi charges.
+
+##### Do the mistreatment objections presented in Munaf and Omar supply an independent restraint on delivery?
+
+**Holding:** The objections on these records do not establish an independently unlawful American transfer. Given the stated executive policy against surrender where torture is likely and the State Department’s general assessment of the receiving facilities, prediction of treatment and decisions about diplomatic protection here are for the political branches. The representations do not establish either man’s safety.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
+
+**Limits and questions not reached:** Munaf pleaded a likelihood of torture. Omar first advanced the objection on review. The Court reserves a transfer made despite an executive determination that torture is likely. Neither habeas petition nor either petition for review invoked §2242 of the Foreign Affairs Reform and Restructuring Act. Its application to in-country delivery, enforceability, review channel and possible amendment remain open.
+
+**Operative remedy or transition:** In No. 06-1666, the Court vacated the judgment affirming dismissal for lack of jurisdiction and required dismissal of Munaf’s petition on the merits. In No. 07-394, it vacated Omar’s injunction and the appellate judgment upholding it, and required dismissal of his petition on the merits. Proceedings in Iraq may continue, including further proceedings after Munaf’s Iraqi conviction was set aside. Any independently live challenge to American detention requires its own legal basis.
+
+### Constitutional habeas for prolonged military detention at Guantánamo
+
+#### Boumediene v. Bush and Al Odah v. United States, 553 U.S. 723 (2008)
+
+**Docket or dockets:** Nos. 06-1195 and 06-1196.
+**Decided:** June 12, 2008.
+
+##### Does Military Commissions Act §7 reach Guantánamo habeas petitions pending at enactment?
+
+**Holding:** Section 7(a) withdraws statutory habeas jurisdiction over these detention challenges, and §7(b) applies the withdrawal to pending cases. A habeas petition challenging custody relates to detention within that transition provision. Access to court for these petitioners therefore depends on the Constitution.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer. Scalia, Thomas and Roberts also agreed with the statutory construction.
+
+**Treatment of earlier authority:** *Rasul* construed the earlier §2241. *Hamdan* preserved pending habeas petitions because the Detainee Treatment Act’s transition omitted the withdrawal provision. The Military Commissions Act expressly reaches them.
+
+##### When does the Suspension Clause protect a foreign national detained at Guantánamo?
+
+**Holding:** The privilege of habeas corpus extends to prolonged custody under a disputed executive status determination at Guantánamo, where the United States exercises enduring, exclusive control and a court can reach the custodian. Its practical reach depends on citizenship, asserted status, the adequacy of the process used to determine status, the circumstances and sites of capture and detention, the host sovereign’s actual authority and the practical obstacles to judicial review.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Cuba retained ultimate sovereignty, but the United States controlled the base, outside active combat. The detainees had no military convictions, and no local sovereign sought prosecution. Conditions at an active combat site require separate assessment.
+
+**Treatment of earlier authority:** *Rasul*’s account of control at the base informs the constitutional inquiry. *Eisentrager* concerned adjudged enemy aliens imprisoned after trial in occupied Germany.
+
+##### Can direct review of combatant-status determinations substitute for habeas on these detention records?
+
+**Holding:** Absent a valid suspension, a substitute must give an independent judge an effective means to determine the present legal and factual basis of custody, consider material evidence inadequately developed in the original proceeding, correct material error and order conditional release. The review required depends on the safeguards in the original process. The tribunal and appellate procedures here cannot ensure consideration of later exculpatory evidence. With no suspension invoked, §7 is unconstitutional as applied to these custody challenges.
+
+**Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Material application:** Combatant Status Review Tribunals provided a personal representative, limited access to evidence and witnesses, and a presumption favoring government evidence under a preponderance standard. Direct review of government information reasonably available at the time does not cover genuinely new evidence as of right. Executive reopening is discretionary. Even assuming appellate powers to review legality, correct errors or effect release, the gap remains. Tribunal and direct-review procedures remain otherwise available.
+
+**Treatment of earlier authority:** *Hayman* and *Swain* sustained alternative judicial procedures capable of effective factfinding and relief. *Felker* preserved a judicial habeas avenue. The appellate record recognized in *Bismullah* cannot by itself bring later evidence before a judge.
+
+##### What process must a district court afford these Guantánamo petitioners?
+
+**Holding:** The Government must promptly identify the authority and facts supporting present custody. The judge independently decides the legal basis, ensures meaningful access to counsel, gives notice of the material case and allows effective testing of reliability, including material new evidence when necessary. The court must explain its findings and be able to end unlawful custody on appropriate conditions with only reasonable implementation time.
+
+**Proposition-level authority:** Part IV of Stone-Zsela’s opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Prior findings receive weight according to the process and reliability behind them. Genuine security needs permit protected disclosure or reliable summaries consistent with a meaningful contest. Personal access to every classified item and confrontation of every source are not required. The military ordinarily may take reasonable time for initial screening.
+
+**Operative remedy or transition:** Both judgments reversed. After years of detention without adequate judicial examination, the petitioners may proceed directly in district court without further exhaustion of statutory appellate review. Each prisoner’s status and any conditions for ending custody require individual adjudication.
+
+**Treatment of earlier authority:** *Hamdi*’s independent, counseled opportunity to contest a disputed domestic military classification extends to this prolonged detention at the base.
+
+##### Who bears the ultimate burden for prolonged Guantánamo detention under a disputed AUMF classification?
+
+**Holding:** The Government bears the burden of persuasion throughout and must establish qualifying status and the factual predicates of a continuing combat-related justification by clear and convincing evidence. The judge independently determines the scope of legal authority under the Authorization for Use of Military Force. The proof rule adds no independent requirement of dangerousness.
+
+**Proposition-level authority:** Part V of Stone-Zsela’s opinion, joined by Stevens, Souter, Ginsburg and Breyer. Kennedy joined Part IV’s hearing and remedy requirements but withheld assent from the ultimate standard of proof.
+
+**Limits and questions not reached:** Reliable hearsay and changes in presentation may accommodate genuine impracticability and security needs. The Government must establish the reliability of the evidence on which it relies. No presumption may shift ultimate persuasion to the prisoner.
+
+**Treatment of earlier authority:** *Hamdi*’s heightened government burden for prolonged domestic military detention of a citizen extends to the disputed AUMF detentions here.
 
 ### Meaningful review of disputed domestic military custody
 
@@ -3501,6 +3676,8 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 
 **Proposition-level authority:** Part II of O'Connor's opinion; Stone-Zsela, O'Connor, Kennedy, Souter, Ginsburg and Breyer directly adopt the stated minimum and its remand.
 
+**Current-force modification:** *Boumediene v. Bush* extends these hearing protections to prisoners in prolonged American detention at Guantánamo under a disputed executive designation. The district judge must test the current basis of custody independently, allow an effective counseled contest and have power to end unlawful custody on appropriate conditions. The extension turns on the control and practical circumstances at the base.
+
 **Material application:** The executive declaration records disputed allegations and cannot conclusively establish Hamdi's qualifying status. Supported security accommodations remain permissible only while preserving a meaningful factual contest.
 
 **Limits and questions not reached:** No majority adopts Part IV's permission for an adequate, properly authorized initial military status proceeding: O'Connor, Kennedy and Breyer alone permit it, with effective judicial review remaining, and Souter and Ginsburg expressly withhold assent. The controlling burden and standard of proof are stated in the following proposition; Kennedy alone would permit a credible-evidence presumption rebuttable by more persuasive evidence. The six-Justice minimum remains enforceable independently of Part IV's plurality permission.
@@ -3511,11 +3688,15 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 - **INS v. St. Cyr:** Its effective legal-authority review principle remains applicable with actual channel predicates.
 - **Demore v. Kim:** Its separation of actual classification from custody consequences informs review; its immigration-custody burdens supply no military-status proof rule.
 
+**Later-authority backlinks:** [Boumediene v. Bush, June 12, 2008 — judicial process for prolonged detention at Guantánamo](../HOLDINGS.md#what-process-must-a-district-court-afford-these-guantánamo-petitioners).
+
 ##### Who must prove the factual basis for continued military custody of a citizen, and by what standard
 
 **Holding:** When the Government continues prolonged domestic military detention of a citizen under the AUMF authorization for the defined battlefield category, it must establish the factual predicates for that detention, including the facts supporting the continuing combat-related justification, by clear and convincing evidence and bears the ultimate burden of persuasion throughout. The court independently determines whether statutory authority exists, and the Executive's invocation of national security earns no evidentiary deference on that legal question. Reliable hearsay where ordinary presentation is genuinely impracticable and lawful protective arrangements that preserve meaningful adversarial testing are permitted, and the Government must show the reliability of material evidence supporting the disputed classification; no executive declaration is conclusive, and no irrebuttable status presumption or presumption shifting the ultimate burden to the detainee is permitted.
 
 **Proposition-level authority:** Part V of the opinion of the Court, delivered by Stone-Zsela; Stone-Zsela, O'Connor, Souter, Ginsburg and Breyer directly adopt this proposition. Souter and Ginsburg join expressly on condition that it states the proof required if the detention is sustained, while maintaining their rejection of the statutory authorization. Kennedy concurs in the remand but would permit a credible-evidence presumption rebuttable by more persuasive evidence; Stevens, Scalia and Thomas do not join.
+
+**Current-force modification:** *Boumediene v. Bush* extends the Government’s clear-and-convincing burden to prolonged detention at Guantánamo under a disputed AUMF classification. The Government must establish qualifying status and the facts supporting a continuing combat-related basis for custody. Security accommodations may affect the form of proof, but the Government retains ultimate persuasion.
 
 **Material application:** The Government holds most of the evidence, Hamdi disputes the factual basis, battlefield conditions make ordinary presentation difficult and an erroneous classification may mean years of confinement. Letting credible Government evidence shift the ultimate burden would require the citizen to disprove facts held by his captors, while proof beyond a reasonable doubt would erase the distinction between preventive battlefield detention and criminal punishment; clear and convincing proof places the risk of error on the party that controls the evidence and seeks the confinement.
 
@@ -3528,6 +3709,8 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 - **Santosky v. Kramer, 455 U.S. 745:** Illustrates why ordinary civil proof can be insufficient when the consequences of factual error are grave; used by analogy only.
 - **INS v. St. Cyr:** Supports the habeas court's independent determination of statutory authority.
 - **Zadvydas v. Davis:** Its immigration calendar does not fix the period for ending unlawful military custody.
+
+**Later-authority backlinks:** [Boumediene v. Bush, June 12, 2008 — proof of continued authority to detain at Guantánamo](../HOLDINGS.md#who-bears-the-ultimate-burden-for-prolonged-guantánamo-detention-under-a-disputed-aumf-classification).
 
 
 
@@ -3731,6 +3914,23 @@ For the common detention-duration rule, six-month presumption and removal-prospe
 **Limits and questions not reached:** Reasonable pursuit depends on circumstances, not maximum speed. Earlier years inform diligence without charging pre-enactment time against the federal deadline. Five months is not categorically excessive; the Court does not decide whether the legal uncertainty was extraordinary or the full scope of equitable authority beyond Pliler. No later protective-filing duty is imposed retroactively, and the ruling does not rest on a capital/noncapital distinction.
 
 **Treatment of earlier authority:** Pliler preserves relief for proved court-caused loss arising from omitted required notice in a qualifying dismissal election or materially misleading judicial direction, subject to causation, diligence and an effective lawful remedy. Rhines preserves retention of timely mixed petitions on reasonable explanation, claims not plainly meritless, no abuse or intentional delay, and reasonable definite deadlines; those later procedures do not govern what diligence required when Pace acted.
+
+### Waivable state deadlines and the federal habeas limitation period
+
+#### Allen v. Siebert, 552 U.S. 3 (2007)
+
+**Docket or dockets:** No. 06-1680.
+**Decided:** November 5, 2007.
+
+##### Does a state collateral application toll the federal limitation period when the State invokes a waivable deadline and the court dismisses the whole application as late?
+
+**Holding:** Under 28 U.S.C. §2244(d)(2), the time spent pursuing that application counts toward the federal one-year period. The applicant must establish the relevant dates and qualifying pendency. The federal court must identify whether the state rule governs filing of the application and accept the state court’s ruling that the application missed the deadline. The clerk’s receipt, exceptions to the deadline, or the State’s power to waive or forfeit its defense do not establish proper filing when the deadline was applied. A rule barring relief on a particular claim in a properly filed application leaves its pendency intact.
+
+**Proposition-level authority:** Per curiam summary opinion for seven Justices. Justices Stevens and Ginsburg dissented.
+
+**Operative remedy or transition:** The Eleventh Circuit must recalculate the elapsed time from the applicable statutory trigger, including the Alabama proceeding. Before dismissal Siebert may prove an independently preserved ground for timeliness. Assuming general equitable tolling is available, he must show an extraordinary impediment, the period it actually prevented filing and reasonable diligence. A separate claim under *Pliler* requires proof by a preponderance that an omitted required warning or materially misleading judicial direction caused a particular delay despite reasonable diligence during and after the impediment. The court must resolve genuine disputes of material fact by available procedures and determine whether the proven interval cures the lateness.
+
+**Treatment of earlier authority:** *Artuz* distinguishes filing conditions from claim-specific barriers to relief. *Pace* applies to an enforced application deadline even when the State could have waived it. *Lawrence* supplies the obstacle and diligence requirements for general equitable tolling as assumed. *Pliler* requires a federal court asking an unrepresented prisoner with a timely mixed petition to elect dismissal, when the record shows a substantial risk of late return, to explain that dismissal without prejudice loses the original filing date, warn that refiling may be late and afford a meaningful opportunity to proceed on the exhausted claims alone.
 
 
 
@@ -4107,6 +4307,23 @@ See also [a capital jury’s use of evidence of future adjustment to prison (Cri
 **Limits and questions not reached:** Because Crawford fits neither Teague exception, the Court reserved whether § 2254(d)(1) or (2) incorporates a genuinely qualifying substantive or watershed rule. This was an ordinary, not a successive, application.
 
 **Treatment of earlier authority:** Horn v. Banks requires resolution of a preserved Teague defense. Under Lindh v. Murphy the amended statute governs the 1998 filing. Williams v. Taylor fixes the time for clearly established law, and Carey v. Musladin distinguishes applying established law to new facts from imposing a new obligation.
+
+### State postconviction remedies for new rules of federal criminal procedure
+
+#### Danforth v. Minnesota, 552 U.S. 264 (2008)
+
+**Docket or dockets:** No. 06-8273.
+**Decided:** February 20, 2008.
+
+##### May a State apply a new federal procedural rule on collateral review more broadly than a federal habeas court?
+
+**Holding:** For convictions already final when a new federal rule of criminal procedure was announced, a State may adopt the federal habeas restriction or provide broader relief in its own postconviction proceedings. The State must honor any independently binding federal requirement of retroactive effect. Its choice of which judgments to reopen does not change the substance of the federal right.
+
+**Proposition-level authority:** Opinion of the Court by Stevens, joined by Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and Breyer.
+
+**Operative remedy or transition:** The Court reversed because Minnesota treated the federal habeas restriction as foreclosing its own choice. The state court may retain that limit under state law, choose and apply a broader state rule, or resolve a preserved independent ground. Danforth’s conviction stands pending that determination.
+
+**Treatment of earlier authority:** *Teague* limits federal habeas relief on final convictions. *Whorton* holds that *Crawford* announced a new procedural rule outside the watershed exception to *Teague* and thus unavailable on federal habeas for a conviction final before its announcement. *Crawford* continues to supply the Sixth Amendment standard for testimonial evidence, and *Griffith* requires application of new rules on direct review.
 
 ### Successive challenges to the conviction and sentence in one judgment
 

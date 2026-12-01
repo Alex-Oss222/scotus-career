@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Administrative Law
 
@@ -2229,6 +2229,45 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 - Good Samaritan Hospital v. Shalala: applied to considered administration within statutory commands and to the requirement of actual agency reasons; counsel's litigation assertions receive no substitute status.
 - Wisconsin Department of Health and Family Services v. Blumer: applied to distinguish permission to use a method from the independent circumstances in which the statute commands action; no general exemption from a corrective duty follows.
 
+### Review of negotiated wholesale electricity rates
+
+#### Morgan Stanley Capital Group Inc. v. Public Utility District No. 1 of Snohomish County, 554 U.S. 527 (2008)
+
+**Docket or dockets:** Nos. 06-1457 and 06-1462.
+**Decided:** June 26, 2008.
+
+**Companion or consolidated matters:** American Electric Power Service Corp., the petitioner in No. 06-1462, challenged the same judgment returning FERC’s orders for reconsideration.
+
+##### When is a negotiated wholesale power rate presumed just and reasonable under a market-based tariff?
+
+**Holding:** Under §§205 and 206 of the Federal Power Act, a rate freely negotiated under an authorized market-based tariff is presumptively just and reasonable without advance review of that individual price. If a challenger establishes unlawful conduct or another formation defect that materially impaired the particular bargain, FERC must review the rate under the ordinary statutory standard.
+
+**Proposition-level authority:** Thomas’s Part I, joined by Stone-Zsela, Scalia and Kennedy, a majority of the seven participating Justices. Breyer and Roberts took no part.
+
+**Material application:** A high price or marketwide turmoil alone does not establish an impaired bargain. Manipulation in another market can impair the negotiation if it actually affected the parties’ alternatives.
+
+**Treatment of earlier authority:** *Mobile* protects agreed rates against unilateral change. *Sierra* permits the Commission to rely on a price negotiated between parties with opposing interests. The presumption reaches market-based tariff contracts.
+
+##### What public harm justifies changing a freely negotiated wholesale power rate?
+
+**Holding:** Buyers and sellers alike must establish serious harm to the public interest to obtain relief from a presumptively lawful contract rate. A threat to continued service, excessive costs to consumers or undue discrimination can qualify. A price outside the range FERC could approve on ordinary review does not suffice by itself.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia and Kennedy, four of the seven participants.
+
+**Limits and questions not reached:** A price above marginal production cost alone establishes no excessive burden. A utility’s ability to stay in business does not resolve the burden on its customers.
+
+**Treatment of earlier authority:** *Sierra* preserves the public-interest safeguard over the life of the contract and requires the same showing from a purchasing utility as from a seller.
+
+##### What contract-specific findings must FERC make on manipulation and the burden on customers?
+
+**Holding:** For each contract, FERC must determine whether a contracting party’s unlawful market activity directly and materially distorted negotiations and explain whether the presumption attaches. For a qualifying contract it must evaluate the burden over the entire term, including alternative prices after the crisis, who bore the costs and the protection the forward purchase bought. Neither a comparison confined to the crisis nor a later fall in market prices settles excessive public harm.
+
+**Proposition-level authority:** Thomas’s Part III, joined by Stone-Zsela, Scalia, Kennedy and Ginsburg.
+
+**Operative remedy or transition:** Affirmed on alternative grounds and remanded in both dockets, 5–2. FERC must support and explain its findings. Under §206 the Commission or complainant bears the burden of proving unlawfulness. After the necessary hearing and finding, FERC must order the prospective correction required. The Court prescribed no replacement price or refund.
+
+**Treatment of earlier authority:** *New York v. FERC* governs the §206 burden, hearing, finding and prospective remedy. *Consumers Energy* requires substantial evidentiary support for the Commission’s findings under its chosen standard. Under *California ex rel. Lockyer*, reviewing courts judge the agency’s own reasons and cannot supply missing findings by setting a price themselves.
+
 ### Wholesale electricity tariffs and refunds for misbilling
 
 #### Entergy Services, Inc. v. Federal Energy Regulatory Commission, 400 F.3d 5 (judgment below)
@@ -3151,6 +3190,35 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Treatment of earlier authority:** - Lincoln v. Vigil: applied to distinguish enforceable law from administrative discretion; the present decision specifies the complete discrete-act rule for §706(1).
 - Bennett v. Spear: applied for an identified binding duty and the proper review channel.
+
+### Review of mining approvals and compulsory relief for agency inaction
+
+#### Gros Ventre Tribe v. United States — APA review of mining decisions
+
+**Docket or dockets:** Ninth Circuit No. 04-36167. Judgment below, 469 F.3d 801 (9th Cir. 2006).
+**Decided:** March 18, 2008.
+
+##### Which completed mining approvals could the Tribes challenge under the Administrative Procedure Act?
+
+**Holding:** Absent a statute independently authorizing review, 5 U.S.C. §§704 and 706(2) permit a challenge to a completed decision only if it is final and there is no other adequate judicial remedy. Finality requires the agency to have completed its decisionmaking and determined rights or obligations or otherwise produced legal consequences. The challenge must also be timely and capable of redressing the injury.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** Under the six-year defense the United States raised under 28 U.S.C. §2401(a), the April 2000 complaint came too late to challenge approvals issued before April 12, 1994. The two later approvals attacked in the complaint had been displaced. The validity of the operative 2002 reclamation decision was outside this suit.
+
+**Treatment of earlier authority:** *Bennett v. Spear* supplies both elements of final agency action.
+
+##### Could a court compel a particular reclamation measure or continuing federal protection of reservation water?
+
+**Holding:** Section 706(1) permits a court to compel a discrete act that the agency is legally required to perform. When a decision is mandatory but its content is discretionary, the court may order a decision while leaving the agency to choose among lawful outcomes. A general program standard does not authorize the court to select a means of compliance or supervise the program.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** The Federal Land Policy and Management Act’s command to prevent unnecessary or undue degradation left the choice of reclamation measures to the agency. Neither the National Environmental Policy Act, the National Historic Preservation Act nor the asserted trust obligation identified a discrete act withheld. The Tribes therefore obtained no declaration, injunction or order compelling reclamation.
+
+**Treatment of earlier authority:** *Norton v. Southern Utah Wilderness Alliance* limits compulsory relief to a discrete, legally required act.
+
+For the other holdings in *Gros Ventre Tribe v. United States*, March 18, 2008, Ninth Circuit No. 04-36167, see [the alleged federal trust duty (Federal Indian Law)](../HOLDINGS.md#federal-trust-duties-for-private-mines-on-ceded-tribal-lands) and [redressability after displacement of the challenged decisions (Federal Courts: Justiciability)](../HOLDINGS.md#redressability-after-rescission-or-vacatur-of-a-mining-approval).
 
 ### Functional membership in a federal advisory committee
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Election Law
 
@@ -1032,6 +1032,27 @@ For the enforcement court's authority to determine approval scope, see Federal C
 
 **Treatment of earlier authority:** City of Rome's express plurality charter distinguishes it; its rule against implied approval of local amendments remains. McCain and Clark continue to require specific submission and place responsibility for ambiguity on the submitting authority. Lopez, Young and Foreman are applied, preserving their rejection of clearance through association, long use or state compulsion. Bossier's substantive preclearance rules and independent §2 claims remain distinct.
 
+### Preclearance benchmark after a contested first election
+
+#### Riley v. Kennedy, 553 U.S. 406 (2008) — voting practice in force
+
+**Docket or dockets:** No. 07-77.
+**Decided:** May 27, 2008.
+
+##### Did one election under a promptly challenged local law supplant appointment as the Section 5 benchmark?
+
+**Holding:** Under §5 of the Voting Rights Act, the benchmark is the latest precleared practice actually in force, or the coverage-date practice if none displaced it. A first election under a precleared law did not displace appointment where a voter challenged the law at the first opportunity, the election proceeded during that challenge, the State’s highest court definitively invalidated the law and its ruling restored precisely the former practice. A state-court decision that actually changes the voting practice requires preclearance like any other change.
+
+**Proposition-level authority:** Ginsburg’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** Appointment governed on Alabama’s November 1, 1964 coverage date. The first special election under the 1985 local statute proceeded after a stay was denied, and the winner served about fourteen months. The Alabama Supreme Court invalidated the statute and later held that the precleared 2004 legislation had not revived it. Appointment remained the benchmark.
+
+**Limits and questions not reached:** The enforcement court determines whether a change occurred and whether it was cleared. It cannot grant preclearance or review the merits of the Department of Justice’s objection. The Court reserved whether a return to a coverage-date practice requires clearance once an intervening practice actually became the benchmark.
+
+**Operative remedy or transition:** The Court reversed the order vacating Chastang’s appointment and remanded. The separately precleared 2007 law governs future vacancies. For the appeal deadline and term-specific relief, see [Federal Courts](../HOLDINGS.md#which-order-starts-the-direct-appeal-period-when-a-three-judge-court-defers-injunctive-relief) and [Federal Courts: Justiciability](../HOLDINGS.md#did-the-later-special-election-moot-the-challenge-to-the-order-vacating-chastangs-appointment).
+
+**Treatment of earlier authority:** *Perkins* and *City of Lockhart* measure established practice by actual use despite doubt about state authorization. *Young v. Fordice* distinguishes provisional implementation and applies even though this election was completed. *Mullaney* respects the state court’s interpretation of state law, and *Purcell* explains why permission to proceed during litigation does not settle validity. *Allen* and *Presley* reach changes in how officers are chosen. *Branch* includes changes required by state courts. Under *City of Monroe*, clearance extends only to the practice submitted.
+
 ### Federal election timing
 
 #### Foster v. Love
@@ -1441,6 +1462,8 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 
 **Proposition-level authority:** Kennedy's opinion for the unanimous Court supplies the complete rule, application and limits. Every participating Justice joins it in full.
 
+**Current-force modification:** *Davis v. Federal Election Commission* extends the limit on equalization as a justification to a law that leaves a House candidate free to spend but uses that spending to give the opponent more favorable private contribution and coordinated-spending rules. Its holding concerns that selective private-financing advantage.
+
 **Material application:** The invalid ceiling is three times annual council compensation and governs candidate or candidate-committee election spending. Its exclusions for independent expenditures, uncompensated volunteer services and the described party slate or sample-ballot publications identifying endorsed candidates do not cure the restriction on candidate expression. The Sixth Circuit's invalidation is affirmed; no further evidentiary proceeding or replacement ceiling is ordered.
 
 **Treatment of earlier authority:**
@@ -1458,6 +1481,8 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
 
 The judgment invalidating the challenged ceiling and protecting against its enforcement remains in force. The separate contribution and disclosure provisions, voluntary-financing arrangements and any damages question are not adjudicated. No new ceiling or evidentiary hearing is directed.
+
+**Later-authority backlinks:** [Davis v. Federal Election Commission, June 26, 2008 — differential private financing triggered by personal spending](../HOLDINGS.md#may-congress-give-an-opponent-preferential-private-financing-rules-when-a-house-candidate-spends-personal-funds).
 
 ### Predominance alone cannot support this injunction
 
@@ -1670,9 +1695,13 @@ For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-prov
 
 **Proposition-level authority:** Kennedy’s Part I, unanimous.
 
+**Current-force modification:** *Davis v. Federal Election Commission* requires justification of the burden on a candidate’s own spending even when it takes the form of more favorable private-financing rules for an opponent. The candidate’s continued ability to spend does not defeat that challenge.
+
 **Material application:** The two-year limits covered advocacy even when payment came from funds already raised without risk of undue influence. The office-specific amounts, the lower incumbent limits and the spending caps’ inflation adjustment did not cure that restriction.
 
 **Treatment of earlier authority:** Buckley distinguishes candidate expenditures from incoming gifts. Kruse controls compulsory total spending and rejects the interests asserted here. Suster required fit even for the asserted interest in judicial impartiality.
+
+**Later-authority backlinks:** [Davis v. Federal Election Commission, June 26, 2008 — the indirect burden on personal spending](../HOLDINGS.md#may-congress-give-an-opponent-preferential-private-financing-rules-when-a-house-candidate-spends-personal-funds).
 
 ##### Whether Vermont’s combined limits on gifts to candidates left meaningful room for association and advocacy
 
@@ -1685,6 +1714,37 @@ For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-prov
 **Limits and questions not reached:** Actual circumvention through parties can be regulated. The Court invalidated the restrictions in combination, set no constitutional dollar floor and did not collapse independent party advocacy into a candidate contribution.
 
 **Treatment of earlier authority:** Russell v. Burris tests the actual capacity of donors, associations and candidates in the office and election cycle at issue. Shrink Missouri upheld the indexed limit its record supported. Day protects pooling through a chosen association. The Colorado Republican decisions distinguish independent expression from coordinated support.
+
+### House campaign financing triggered by an opponent’s personal spending
+
+#### Davis v. Federal Election Commission, 554 U.S. 724 (2008) — differential fundraising and associated reports
+
+**Docket or dockets:** No. 07-320.
+**Decided:** June 26, 2008.
+
+##### May Congress give an opponent preferential private financing rules when a House candidate spends personal funds?
+
+**Holding:** The First Amendment forbids FECA §315A(a)’s compulsory choice between spending personal funds for House campaign advocacy and triggering an opponent’s enhanced ability to raise private contributions and receive coordinated party spending. A compelling justification is required despite the absence of a ceiling on the candidate’s own spending. Equalizing resources, encouraging the opponent’s speech and preventing corruption did not justify the selective privilege.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Scalia, Thomas and Roberts.
+
+**Material application:** The calculation compares the highest personal spending by an opponent to the candidate’s own, with a credit for a positive fundraising advantage measured by half the difference in eligible outside receipts on June 30 and December 31 of the preceding year. Once the resulting opposition personal funds amount exceeded $350,000 and notice was received, the eligible opponent could accept contributions at triple the individual limit, without the ordinary donor aggregate limit on qualifying contributions, and state and national party committees could make coordinated expenditures above their usual limits. The combined increase was capped at the opposition amount. Withdrawal ended the authority attributable to that opponent. Candidates had to return unspent excess increased-limit contributions to donors within 50 days after the election.
+
+**Limits and questions not reached:** The ruling concerns differential private financing. *Day v. Holahan* supplies no majority rule against every responsive benefit. *Daggett* permits bounded public grants for candidates who qualify for and accept the restrictions of a voluntary program.
+
+**Treatment of earlier authority:** *Buckley* distinguishes a candidate’s protected personal expenditure from a donor’s contribution. The rejection of resource equalization in *City of Cincinnati v. Kruse* and *Randall* extends to the burden created by selective private fundraising capacity. Relaxing donation safeguards when an opponent spends personal funds does not address a corruption risk created by that spending.
+
+##### Do the special House reporting duties survive invalidation of the differential financing trigger?
+
+**Holding:** Compelled disclosure must substantially relate to a sufficiently important governmental interest. FECA §315A(b)’s advance declaration, accelerated spending notices to competitors and parties, and special accounting of excess receipts operated to implement the unconstitutional financing rule. No independent interest justified their particular content, timing and recipients.
+
+**Proposition-level authority:** Kennedy’s Part III, joined throughout by Scalia, Thomas and Roberts. Chief Justice Stone-Zsela joins Part III except for the explanation for leaving the alternative Fifth Amendment claim undecided.
+
+**Material application:** Within 15 days of becoming a candidate, a person had to declare intended personal spending or obligations above $350,000. Actual or obligated spending over $350,000 and each further aggregate increment exceeding $10,000 required notice within 24 hours to the Commission, rival candidates and their national parties, identifying the candidate, office, dates, amounts and running total. Personal spending included outlays, contributions and loans of personal funds and campaign borrowing secured by them. The next regular postelection report had to identify the sources, amounts and disposition of excess contributions.
+
+**Operative remedy or transition:** Reversed and remanded for declaratory and prospective relief barring the Commission from administering §315A(a) or enforcing §315A(b). Both provisions, added by BCRA §319(a), are facially invalid. Section 401 preserves ordinary reports and other independently operative provisions, including generally applicable contribution and coordinated-spending limits. The Court leaves Davis’s alternative Fifth Amendment equal-protection challenge undecided. Justice Kennedy, joined by Justices Scalia, Thomas and Roberts, explains that the First Amendment supplies complete relief against the House mechanism. For jurisdiction over each claim, see [Federal Courts: Justiciability](../HOLDINGS.md#what-injuries-permit-a-self-financing-house-candidate-to-challenge-special-reporting-duties-and-unequal-financing-rules).
+
+**Treatment of earlier authority:** *Buckley* requires justification for the information actually demanded. *McConnell* sustains ordinary reporting with independent electoral-information or source-tracing purposes. *Day* distinguished notices tied to an invalid trigger from ordinary reports, there under state severability law.
 
 ### Judicial-campaign expenditures and the preliminary protection
 
@@ -2024,6 +2084,53 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 - Reform Party of Allegheny County v. Allegheny County Department of Elections retains its equal-access holding concerning a timely consensual cross-nomination and its limits on the independent association issue. It does not itself decide the present public-primary question.
 - Hurley v. Irish-American Gay, Lesbian and Bisexual Group of Boston supplies protection for the composition of private expression, with its actual limits; this decision neither exempts ordinary services from neutral regulation nor classifies every regulated association as private expression.
 - The white-primary decisions, including Smith v. Allwright and Terry v. Adams, retain their prohibitions on unconstitutional exclusion from electoral processes. Associational protection supplies no exemption from those constitutional commands.
+
+### Access to a party convention for choosing judicial nominees
+
+#### New York State Board of Elections v. Lopez Torres, 552 U.S. 196 (2008)
+
+**Docket or dockets:** No. 06-766.
+**Decided:** January 16, 2008.
+
+##### Does the First Amendment require a competitive chance to secure a party’s judicial nomination at a convention?
+
+**Holding:** A State may let enrolled party members elect delegates who select judicial nominees at a convention. Members and aspirants must have a genuine opportunity to organize, seek delegate positions, vote and advocate for a candidate. The First Amendment does not guarantee a competitive nomination contest. Courts evaluate actual state-imposed burdens across the electoral system and weigh the State’s reasons according to their severity.
+
+**Proposition-level authority:** Opinion of the Court by Souter, joined by seven other Justices. Kennedy concurred in the judgment only.
+
+**Material application:** The demands of organizing delegate slates across districts and the leadership’s repeated success in recruiting and persuading supporters failed to show an undue state-imposed obstacle to participation. Independent nomination by petition remained available, although that route cannot invariably cure an unconstitutional restriction on party access.
+
+**Operative remedy or transition:** The challengers failed to show likely success on the ground advanced for preliminary relief. The Court reversed and remanded for dissolution of the order replacing conventions with direct primaries.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* require examination of the electoral scheme in operation. *Cartwright* and *Blackwell* recognize that a substantial burden short of severe exclusion warrants meaningful review. *California Democratic Party v. Jones* protects a party’s choice against compulsory outsider participation. *Timmons* and *Clingman* protect consensual association against state interference. *Bullock* preserves review of barriers within a party despite an independent route to the general election.
+
+### Party nominations and candidate preferences in a top-two primary
+
+#### Washington State Grange v. Washington State Republican Party, 552 U.S. 442 (2008)
+
+**Docket or dockets:** Nos. 06-713 and 06-730.
+**Decided:** March 18, 2008.
+**Companion or consolidated matters:** The Washington State Grange and the State of Washington separately sought review of the same statewide injunction against Initiative 872.
+
+##### Does advancing a candidate from a top-two primary select a party’s nominee?
+
+**Holding:** A State may allow all voters to select the two finalists for a general election if advancement confers no party nomination and each party retains control over its nominees and endorsements. A candidate’s statement of party preference gives the candidate no authority to represent the party.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** *California Democratic Party v. Jones* bars compelled outsider participation in choosing a party’s official nominee. *Timmons v. Twin Cities Area New Party* protects official recognition of the party’s choice of a consenting nominee. *New York State Board of Elections v. Lopez Torres* protects participation in choosing delegates who nominate for the party. Under Initiative 872, voters decide who advances to the general election and the party makes its own nomination.
+
+##### Does possible confusion over a candidate’s party preference justify a statewide injunction before the ballot is used?
+
+**Holding:** The possibility that voters might mistake a candidate’s preference for the party’s endorsement does not establish a facial associational violation where the law permits the ballot to identify the candidate as the speaker and distinguish the preference from an endorsement. Washington’s interest in accurately informing voters justifies the limited burden of publishing a preference attributed in that way.
+
+**Proposition-level authority:** The same seven Justices join Stevens’s opinion on the facial challenge.
+
+**Limits and questions not reached:** A party may challenge the ballot and instructions actually used. The court must consider the message voters reasonably understand, the resulting burden on the party and whether the State’s interests justify that burden.
+
+**Operative remedy or transition:** The judgment sustaining the facial challenge is reversed in both dockets. The cases are remanded for dissolution of the statewide injunction.
+
+**Treatment of earlier authority:** *Anderson v. Celebrezze* and *Burdick v. Takushi* require a justification proportionate to the burden imposed by the electoral system as a whole. A severe burden requires narrow tailoring to a compelling interest. Under *Cartwright v. Barnes*, a substantial burden requires an important objective and a demonstrated substantial relationship between the restriction and that objective.
 
 ### Contributions and responsive public financing
 
@@ -3987,6 +4094,31 @@ See also [interim election relief, administrative disruption and enforceable cor
 **Limits and questions not reached:** Subject to statutory three-judge requirements, an enforcement court may determine coverage, the reach of a submission and prospective nonuse. It cannot itself grant substantive clearance or review the merits of the Attorney General’s nonobjection. Under 28 C.F.R. §51.18(a)–(c), emergency permission reaches only the particular interim use expressly authorized by a court that independently has power to act. It does not extend to later elections. Delay alone cannot authorize an uncleared state choice. For each proposed safeguard, identify its legal source, whether clearance can be obtained in time and what lawful protection can operate meanwhile.
 
 **Treatment of earlier authority:** *Branch v. Smith* governs completeness and renewed response periods. *Morse v. Republican Party of Virginia* preserves reexamination and later enforcement challenges. *Shaw v. Reno*, *Lopez* and *Duckworth* delimit the enforcement court’s powers and tribunal requirements. *Clark v. Roemer* requires prospective nonuse and reserves extreme circumstances. *Georgia v. Ashcroft* supplies the standard of proof.
+
+### Ordinary burdens of photo identification for in-person voting
+
+#### Crawford v. Marion County Election Board, 553 U.S. 181 (2008) — ordinary voting burden
+
+**Docket or dockets:** Nos. 07-21 and 07-25.
+**Decided:** April 28, 2008.
+
+**Companion or consolidated matters:** Voters, the Indiana Democratic Party and other plaintiffs challenged the same requirement on a common record.
+
+##### What justifies Indiana’s identification requirement for voters who can obtain and present qualifying proof in the ordinary course?
+
+**Authority of the judgment:** The Court affirmed summary judgment for Indiana in each docket, 5–4. Under *Marks*, neither affirming rationale controls an entire facial challenge. The lead opinion examined individual hardships and the plaintiffs’ evidence for a decree. The concurrence assessed the usual, reasonably foreseeable burden on in-person voters as a class. A failure of proof for relief does not establish a slight usual burden, and a slight usual burden does not establish failure of proof for particular voters.
+
+**Independently majority-supported proposition:** Reliable identification, prevention of in-person impersonation and confidence in elections justify Indiana’s ordinary burden on voters who can obtain and show the credential. Indiana may prevent impersonation without a documented instance in the State. Partisan division over enactment does not deprive those interests of their force.
+
+**Proposition-level authority:** Justice Roberts’s opinion announcing the judgments, joined by Stevens and Kennedy, and Justice Scalia’s concurrence in the judgments, joined by Thomas.
+
+**Material application:** An Indiana or federal credential must carry the voter’s photograph, a name conforming to the registration and an expiration date current or later than the last general election. Indiana issues a free card. A voter without qualifying identification may cast a provisional ballot but generally must appear before the circuit clerk or county election board within ten days. The voter must show qualifying identification and attest to having cast the ballot, or attest to indigency and inability to obtain proof without a fee or to religious objection to photographs. Mail voting is available to eligible groups, including voters 65 and older. The care-facility exemption covers residents voting at their own state-licensed facility.
+
+**Limits and questions not reached:** A voter may establish that document costs or a required second trip deprive that voter of a usable means to cast a counted ballot. The Court adopted no broader class-wide or individualized method for all facial challenges.
+
+**Treatment of earlier authority:** *Anderson* and *Burdick* measure the burden in the election system as a whole against the State’s interests. *Cartwright* retains narrow tailoring to a compelling interest for severe burdens, a demonstrated substantial relationship to an important objective for substantial burdens, and ordinarily sufficient important interests for reasonable, nondiscriminatory burdens. *Belitskus* addresses actual financial exclusion. *Purcell* requires attention to alternatives a voter can actually use.
+
+For the statewide remedy in *Crawford*, April 28, 2008, Nos. 07-21 and 07-25, see [relief on the two facial challenges (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#statewide-relief-against-indianas-photo-identification-requirement).
 
 ### Selective county division and personal partisan impairment
 

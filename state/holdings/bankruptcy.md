@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Bankruptcy
 
@@ -843,6 +843,27 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 - **PBGC v. CF&I Fabricators:** Applied to require reconciliation of an external liability rule with federal allowance, not automatic replacement of the former.
 
 
+### Confirmation and the Chapter 11 stamp-tax exemption
+
+#### Florida Department of Revenue v. Piccadilly Cafeterias, Inc., 554 U.S. 33 (2008)
+
+**Docket or dockets:** No. 07-312.
+**Decided:** June 16, 2008.
+
+##### When does a transfer take place under a confirmed plan for purposes of the transfer-tax exemption?
+
+**Holding:** Former 11 U.S.C. §1146(c), now §1146(a), exempts the issuance, transfer or exchange of a security, or the making or delivery of an instrument of transfer, from a stamp or similar tax only when a plan has already been confirmed under §1129 and the transaction is taken under an identifiable provision of that plan. A necessary preconfirmation sale under §363(b) remains outside the exemption even if the confirmed plan implements the settlement or distributes the proceeds.
+
+**Proposition-level authority:** Roberts’s Part I for Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Ginsburg and Roberts.
+
+**Independent alternative holding:** If the timing language leaves genuine doubt, a federal bankruptcy exemption displaces state taxing authority only to the extent Congress made clear. The express exemption does not clearly reach instruments delivered before confirmation. The reorganization’s purposes and the commercial need for a prompt sale cannot extend it to those instruments.
+
+**Proposition-level authority for alternative holding:** Roberts’s Part II for Scalia, Kennedy, Souter, Thomas, Ginsburg and Roberts.
+
+**Operative remedy or transition:** Reversed and remanded for consideration of Florida’s assessment under otherwise applicable law. Neither approval of the sale nor the later confirmation was disturbed.
+
+**Treatment of earlier authority:** *Ardestani v. INS* supports identifying the source of authority for the transfer in its statutory context. *California State Board of Equalization v. Sierra Summit, Inc.* supplies the independent rule of construction preserving state taxes in cases of genuine doubt.
+
 ### Unopposed valuation and distinct confirmation consequences
 
 #### Adair v. Sherman
@@ -1045,6 +1066,25 @@ For the authorized review channel and its limits in this decision, January 27, 2
 - Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A., 530 U.S. 1, is applied for enforcing Congress's actual bankruptcy allocation rather than a policy substitute.
 - Pennsylvania Department of Public Welfare v. Davenport, 495 U.S. 552, and Ohio v. Kovacs, 469 U.S. 274, supply the distinction between an enforceable monetary obligation and a regulatory duty; the FCC's notes establish the former.
 - In re Dow Corning Corp. (November 5, 2002) is distinguished: its rejection of compulsory independent-claim releases through general plan powers leaves §525(a)'s express protection fully effective.
+
+### Bankruptcy discharge and restoration of veterans’ home-loan guaranties
+
+#### Ayes v. Department of Veterans Affairs
+
+**Docket or dockets:** Fourth Circuit No. 05-2263. Judgment below, 473 F.3d 104 (4th Cir. 2006).
+**Decided:** April 28, 2008.
+
+##### Must the Department restore home-loan guaranty capacity used on a discharged loan for which its loss remains unpaid?
+
+**Holding:** The residual category of similar governmental grants in 11 U.S.C. §525(a) covers grants conferring legal permission comparable to a license, permit, charter or franchise. A veterans’ home-loan guaranty shifts the lender’s risk of loss. Withholding new backing leaves the veteran legally free to borrow and buy property even if it makes financing unavailable in practice. When the Department has paid the prior lender and its loss remains unpaid, §525(a) gives the discharged veteran no right to restoration of used guaranty capacity.
+
+**Proposition-level authority:** Unanimous opinion of Justice Thomas.
+
+**Limits and questions not reached:** The judgment rests on coverage and does not decide whether the Department acted solely for a prohibited reason. Section 524(a)(2) continues to prohibit collection of the discharged debt as personal liability. Section 525(c) separately protects specified student assistance.
+
+**Operative remedy or transition:** The dismissal of the six veterans’ §525(a) claim is affirmed. Under 38 U.S.C. §3702(b)(1), the Secretary may disregard previously used entitlement if the veteran disposed of the property or it was destroyed by fire or another natural hazard, and the loan was fully repaid, the Secretary was released from liability, or the Secretary’s loss was paid in full. The Secretary may waive one or more of those conditions in circumstances the Secretary considers appropriate.
+
+**Treatment of earlier authority:** *Perez* concerns the legal permission to drive and *NextWave* the legal permission to use licensed spectrum. Those protections apply once a grant is covered. *Keffeler* directs attention to the common legal operation of the enumerated examples. *Ali* gives effect to the scope Congress specified, here expressly limited by similarity. *Goldrich* distinguished credit support from legal permission before Congress separately covered student guaranties.
 
 ### Fraud character of an enforceable settlement debt
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Maritime Law
 
@@ -216,6 +216,43 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Limits and questions not reached:** The rule supplies proportionate-share protection rather than freestanding immunity for every settler. Independent contractual indemnity, fraud or invalidity, unrelated joint-liability shortfalls, exoneration and limitation remain unadjudicated.
 
 **Operative remedy or transition:** The Eleventh Circuit judgment is vacated and remanded for application of McDermott and reliable allocation. No percentage, damages award, exoneration or limitation judgment is entered; Boca Grande's unpassed alternative factual objection is not independently decided.
+
+### Corporate punitive liability and damages for a maritime oil spill
+
+#### Exxon Shipping Co. v. Baker, 554 U.S. 471 (2008)
+
+**Docket or dockets:** No. 07-219.
+**Decided:** June 25, 2008.
+
+##### When may a shipowner be punished for misconduct involving a vessel’s master?
+
+**Holding:** A vessel owner may owe punitive damages for authorizing or ratifying the wrong, recklessly entrusting command, or delegating authority to set company policy on the matter to a person who recklessly exercised that authority. Command of the vessel and supervision of its crew alone do not attribute a captain’s recklessness to the owner.
+
+**Proposition-level authority:** Roberts’s Part I, joined by Stone-Zsela, Scalia, Kennedy and Thomas.
+
+**Material application:** The jury could have found that Exxon recklessly retained Hazelwood despite knowing of his alcohol problems, or relied solely on his managerial rank. The general verdict did not identify the ground it accepted.
+
+**Operative remedy or transition:** Vacate the punitive verdict and retry punitive liability against Exxon on supported grounds of corporate complicity. Compensation, settlements and relief against Hazelwood are outside the remand.
+
+**Treatment of earlier authority:** *The Amiable Nancy* separates compensation for a crew’s wrong from punishment of the owner. *Lake Shore v. Prentice* requires corporate complicity, which can arise through a delegate with the relevant policymaking authority.
+
+##### Did the Clean Water Act displace private maritime punitive damages for injuries caused by the 1989 oil spill?
+
+**Holding:** Section 311’s public penalties for a discharge coexist with maritime punitive damages otherwise available for culpable conduct causing private injury from this spill. Section 311(o)(1) preserved private property-damage obligations and the Act did not remove punitive relief from an otherwise surviving claim.
+
+**Proposition-level authority:** Roberts’s Part II, unanimous.
+
+**Treatment of earlier authority:** *Silkwood* recognizes that public sanctions and private damages can serve distinct purposes even when both deter misconduct.
+
+##### What ceiling applies to a new punitive award for the reckless maritime conduct at issue in Exxon Shipping?
+
+**Holding:** Where the defendant’s maritime misconduct was reckless, the loss substantial and measurable, and the defendant neither intended injury nor acted for profit, any private punitive award may be no greater than the relevant compensation. The jury may award less.
+
+**Proposition-level authority:** Roberts’s Part III, joined by Scalia, Kennedy, Souter and Thomas.
+
+**Operative remedy or transition:** If the claimants prove attributable punitive fault at retrial, the most they may recover in punitive damages is $507.5 million. The established compensation is not reopened, and neither public fines nor cleanup costs enlarge the denominator.
+
+**Treatment of earlier authority:** The ceiling arises under federal maritime law. *BMW v. Gore* and *State Farm v. Campbell* govern constitutional review of state awards and do not supply the maritime ceiling.
 
 ### State maritime forums
 

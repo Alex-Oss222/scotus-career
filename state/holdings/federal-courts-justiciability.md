@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2006
-**Processed through:** June 28, 2007, after all 81 completed OT2006 Court events and two admitted sources.
-**Edition:** November 30, 2026
+**Last completed October Term:** 2007
+**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
+**Edition:** December 1, 2026
 
 ## Federal Courts: Justiciability
 
@@ -169,6 +169,21 @@ See also [vacatur of the two unreviewable judgments](../HOLDINGS.md#whether-the-
 **Limits and questions not reached:** Article III foreclosed decision of the constitutionality of the different petition routes for independent candidates and minor parties.
 
 **Treatment of earlier authority:** *Hart v. Gwadosky* and *Spencer v. Kemna* require recurrence for the same claimant as well as a dispute too short for full review. *Belitskus v. Pizzingrilli* requires claimant-specific evidence. *Norman v. Reed* and *Marcus v. Iowa Public Television* involved continuing organizational interests, and the candidate in *Chandler v. Miller* had an established intention to run again.
+
+### Relief for the unexpired term of an appointed officer
+
+#### Riley v. Kennedy, 553 U.S. 406 (2008) — reinstatement during the existing term
+
+**Docket or dockets:** No. 07-77.
+**Decided:** May 27, 2008.
+
+##### Did the later special election moot the challenge to the order vacating Chastang’s appointment?
+
+**Holding:** The October 2007 special election and clearance of legislation governing future vacancies left a live controversy. Setting aside the order vacating Chastang’s appointment would allow him to seek reinstatement for the remainder of the term ending in November 2008.
+
+**Proposition-level authority:** Ginsburg’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** The decision permits an application for reinstatement for that term. For finality and the voting-practice benchmark, see [Federal Courts](../HOLDINGS.md#which-order-starts-the-direct-appeal-period-when-a-three-judge-court-defers-injunctive-relief) and [Election Law](../HOLDINGS.md#did-one-election-under-a-promptly-challenged-local-law-supplant-appointment-as-the-section-5-benchmark).
 
 ### Political questions and constitutional review
 
@@ -496,6 +511,23 @@ For municipal attribution, the two Establishment Clause grounds, and relief, see
 **Limits and questions not reached:** The holding accepts the individualized filed account together with the trial findings and established municipal practice, without creating a general rule that an advocate's assertion proves posttrial standing. No unnamed behavioral finding is assigned to Feldman. Because his claim supports shared prospective relief, the Court does not decide the other merits plaintiffs' separate standing or personal remedies, and does not revive Orza's dismissed claim.
 
 **Treatment of earlier authority:** *Lujan* supplies personal injury, causation, redressability, and stage-appropriate proof. *Valley Forge* retains its bar on abstract constitutional objections. *Ingebretsen* creates no automatic standing to challenge a municipal seal.
+
+### Article III standing of collection assignees
+
+#### Sprint Communications Co. v. APCC Services, Inc., 554 U.S. 269 (2008) — title to the monetary claim
+
+**Docket or dockets:** No. 07-552.
+**Decided:** June 23, 2008.
+
+##### Can the owner of an accrued monetary claim sue when it must remit the entire recovery to the assignor?
+
+**Holding:** A genuine assignment of an accrued claim for money carries the assignor’s concrete financial injury to the legal owner. The assignee has standing to recover from the party responsible for nonpayment if a judgment would satisfy the assigned debt, even if a contract requires the assignee to remit every dollar to the assignor. A power of attorney granting only authority to litigate does not transfer the claim.
+
+**Proposition-level authority:** Ginsburg’s opinion for the Court, joined on Article III by Stone-Zsela, Stevens, Kennedy, Souter and Breyer.
+
+**Material application:** The payphone operators transferred title to specific claims for unpaid dial-around calls. Payment to a lawful assignee discharges the carrier’s corresponding obligation. The Court affirmed standing and left proof of title, carrier liability, defenses and amounts for further proceedings. For the operators’ absence as plaintiffs, see [Federal Courts](../HOLDINGS.md#must-the-original-operators-sue-on-payphone-claims-they-assigned-for-collection).
+
+**Treatment of earlier authority:** *Lujan* requires injury, traceability and redress. *Vermont Agency* recognized standing on a statutory partial assignment of an existing loss and distinguished a bounty payable for success in litigation. Its assignment principle extends to a complete private transfer for collection. *Spiller*, *Waite* and *Titus* recognize a collection holder’s authority to enforce the transferred obligation.
 
 ### Effect of an agency-fee amendment on retrospective claims
 
@@ -924,6 +956,21 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 **Limits and questions not reached:** Mootness caused by circumstances beyond the movant’s choice, including unilateral action of the prevailing party, remains distinct. No categorical ban on exceptional settlement relief or universal rule of collateral estoppel is adopted. No Rule 60(b) relief or remand to seek it is ordered.
 
 **Operative remedy or transition:** Vacatur is denied and the Supreme Court proceeding dismissed as moot. The Ninth Circuit judgment remains undisturbed without endorsement of its bankruptcy merits; no other order or underlying Chapter 11 proceeding is vacated or dismissed, and no settlement-enforcement or Rule 60(b) remand is ordered.
+
+### Mootness after abandonment of a separate habeas remedy
+
+#### Arave v. Hoffman, 552 U.S. 117 (2008) — abandonment of the plea claim
+
+**Docket or dockets:** No. 07-110.
+**Decided:** January 7, 2008.
+
+##### Is a plea-related habeas claim still live after the prevailing prisoner permanently surrenders both the claim and its remedy?
+
+**Holding:** Article III requires a live controversy on each severable claim. Once Hoffman irrevocably abandoned his plea claim and his right to a renewed offer, a decision about counsel’s advice or the remedy for deficient advice could give him no relief he sought. His pursuit of resentencing on an independent writ did not preserve the plea controversy. Idaho’s interest in lifting the plea command concerned disposition of the judgment.
+
+**Proposition-level authority:** Reasoned per curiam opinion of the Court. Individual votes were not disclosed.
+
+**Limits and questions not reached:** The Court decided neither the plea-stage assistance question nor the proper remedy for a proven violation. For disposition of the partly moot judgment in *Arave v. Hoffman*, No. 07-110, January 7, 2008, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-disposition-is-equitable-when-the-prevailing-prisoner-irrevocably-abandons-one-of-two-independent-habeas-remedies).
 
 ### Ripeness and vacatur after loss of federal approval
 
@@ -2391,6 +2438,38 @@ For the public-nudity holding in City of Erie v. Pap's A.M., March 29, 2000, No.
 
 **Treatment of earlier authority:** ASARCO supplies injury from a state judgment for the party first invoking federal review, while retaining the case-or-controversy requirement. Arizonans for Official English retains its actual-expiration rule. Laidlaw retains its separate injury, redressability and defendant-cessation predicates; Bancorp supplies no automatic entitlement to erase a state judgment.
 
+### Appellate injury from an interpleader distribution
+
+#### Republic of the Philippines v. Pimentel, 553 U.S. 851 (2008) — standing to raise nonjoinder
+
+**Docket or dockets:** No. 06-1204.
+**Decided:** June 12, 2008.
+
+For the treatment of the absent sovereigns and the disposition of the fund, see [immunity and the Rule 19 inquiry](../HOLDINGS.md#how-must-a-court-assess-an-absent-immune-sovereigns-competing-claim-under-rule-19).
+
+##### May parties whose interests an interpleader distribution impairs appeal on nonjoinder grounds?
+
+**Holding:** Parties that claim interests in the fund and are injured by its distribution may obtain review of nonjoinder when setting aside the award will redress their injury, even though they did not appeal the determination of title. Any party may raise the absence of a required party under Rule 19, and the court may consider it on its own.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion, unanimous.
+
+**Material application:** Arelma and the Philippine National Bank remained parties. Their interests sufficed for review, leaving open whether the dismissed Republic and its Commission could obtain review independently.
+
+### Standing to challenge a tribal damages judgment and purchase option
+
+#### Plains Commerce Bank v. Long Family Land & Cattle Co., 554 U.S. 316 (2008) — injury from tribal relief
+
+**Docket or dockets:** No. 07-411.
+**Decided:** June 25, 2008.
+
+##### May the Bank challenge tribal power over one ground of an unallocated award and over an option on land it promised to sell?
+
+**Holding:** The Bank may seek federal review because the discrimination finding could account for some or all of an unallocated damages award and enforcement of the purchase option would affect its obligations to outside buyers. A ruling against tribal authority could relieve both injuries. The other liability findings did not establish that the jury independently awarded the same sum on those grounds.
+
+**Proposition-level authority:** Stevens’s opinion for the Court on standing, unanimous.
+
+**Material application:** For the personal judgment and the option, see [Federal Indian Law](../HOLDINGS.md#when-may-a-tribe-impose-personal-damages-for-discrimination-in-a-nonmember-banks-land-dealings).
+
 ### Pre-enforcement review of electoral speech restrictions
 
 #### North Carolina Right to Life, Inc. v. Bartlett
@@ -2672,6 +2751,23 @@ For the two expenditures, see [First Amendment](../HOLDINGS.md#whether-an-americ
 **Operative remedy or transition:** Affirm reinstatement of the suit and remand for proof of jurisdiction, the merits and any available relief.
 
 **Treatment of earlier authority:** *Flast* reaches the compulsory support alleged through these specific executive expenditures, and *Bowen* permits inquiry into executive administration. *Frothingham* continues to exclude general fiscal objections. *Valley Forge* involved a property disposition outside the spending nexus. *McCallum* concerned actual reimbursements and reserved executive recommendations. *Cuno* requires jurisdiction for each claim and remedy, and *Robinson v. City of Edmond* distinguishes concrete injury from disagreement with an official message.
+
+### Standing to contest public support for a religious prison program
+
+#### Americans United for Separation of Church and State v. Prison Fellowship Ministries, Inc. (judgment below, 509 F.3d 406) — standing and continuing controversy
+
+**Docket or dockets:** No. 06-2741 (8th Cir.).
+**Decided:** June 19, 2008.
+
+##### Who can challenge Iowa’s financing of InnerChange, and did interruption of payments moot the case?
+
+**Holding:** Inmates directly affected by the residential program have standing to seek an injunction. Pausing payments did not moot that claim while the extended contract permitted payments to resume and officials gave no assurance dispelling the reasonable prospect of recurrence. An existing decree compelling repayment also presents a live dispute. An individual Iowa taxpayer and an association acting through taxpayer members may seek prospective relief against the identified expenditure of legislatively authorized funds. A noninmate’s voluntary payment into another person’s telephone account, alone, creates no cognizable interest. Injury and redress must be established for the particular relief requested.
+
+**Proposition-level authority:** Breyer’s opinion, unanimous on standing of the affected inmates and the continuing controversy. All eight Associate Justices joined the additional taxpayer-standing analysis for prospective relief.
+
+**Treatment of earlier authority:** *DaimlerChrysler Corp. v. Cuno* requires injury and redress specific to the remedy sought. *Hein v. Freedom From Religion Foundation* distinguishes a particular legislatively authorized expenditure from a general objection to executive spending.
+
+The requirements for [restoring funds from the private operators](../HOLDINGS.md#what-must-be-shown-to-recover-payments-for-services-delivered-after-the-declaration) apply separately.
 
 ### Mootness after a one-time education grant has been spent
 
@@ -3135,6 +3231,21 @@ The speech and criminal-participation boundaries are under First Amendment, and 
 
 **Operative remedy or transition:** Reverse both injury rulings and remand for the remaining jurisdictional inquiries, including any eligibility or licensing issue affecting relief. The lower courts may consider a properly requested correction of parties. Dismiss without prejudice any claim lacking attribution or effective relief. Only a claim within jurisdiction may proceed to the constitutionality of the restrictions. The district court’s earlier merits ruling on Hailes’s claim remains subject to ordinary appellate disposition after jurisdiction is resolved.
 
+### Standing after refusal of a home handgun registration
+
+#### District of Columbia v. Heller, 554 U.S. 570 (2008) — actual refusal
+
+**Docket or dockets:** No. 07-290.
+**Decided:** June 26, 2008.
+
+##### Could Heller challenge the District’s home handgun restrictions after the District denied registration?
+
+**Holding:** The actual denial of Heller’s application to register an ordinary handgun for his home gave him a concrete claim against the District’s restrictions. His acceptance of licensing in principle did not defeat his challenge to the operative prohibitions.
+
+**Proposition-level authority:** Souter’s opinion for the Court on standing, unanimous.
+
+**Material application:** For the registration and storage decisions, see [Civil Rights](../HOLDINGS.md#may-the-district-deny-registration-for-home-defense-to-an-entire-class-of-ordinary-handguns).
+
 ### Continuing injury in school-policy litigation
 
 #### Adler v. Duval County School Board, reviewing 250 F.3d 1330
@@ -3431,6 +3542,31 @@ No categorical competitor-standing bar follows.
 
 Ordinary injury and remedial requirements remain applicable to the actual claim and relief.
 
+### Standing and recurrence in challenges to unequal candidate financing rules
+
+#### Davis v. Federal Election Commission, 554 U.S. 724 (2008) — jurisdiction over each campaign-finance claim
+
+**Docket or dockets:** No. 07-320.
+**Decided:** June 26, 2008.
+
+##### What injuries permit a self-financing House candidate to challenge special reporting duties and unequal financing rules?
+
+**Holding:** A candidate subject to a reporting duty may challenge the obligation itself. To challenge a rival’s different contribution and party-spending rules, the candidate must show at filing a realistic prospect that the candidate’s own intended spending will produce unequal terms of competition. Prospective relief removing each injury supplies redress, whether or not a donor or opponent ultimately uses the privilege.
+
+**Proposition-level authority:** Kennedy’s Part I, unanimous.
+
+**Material application:** Davis declared he would spend $1 million of personal funds, faced further notices as he spent it and had been threatened with enforcement for alleged reporting violations in his previous campaign. The planned spending established exposure to unequal financing rules independently of the reporting injury or cause of his electoral loss.
+
+**Treatment of earlier authority:** *McConnell* recognizes injury from obligations imposed directly on a regulated party.
+
+##### Did the end of the House election moot either of Davis’s challenges?
+
+**Holding:** Neither challenge became moot. A House campaign is too short to litigate either set of rules fully, and Davis’s stated intention to run for the same office with his own funds again established a reasonable expectation that he would face both sets of rules again.
+
+**Proposition-level authority:** Kennedy’s Part I, unanimous.
+
+**Treatment of earlier authority:** Both *Wisconsin Right to Life* decisions allow review of short-lived election restrictions when concrete plans establish recurring exposure for the same speaker. Exact repetition of every past act is unnecessary. For the financing and reporting decisions, see [Election Law](../HOLDINGS.md#may-congress-give-an-opponent-preferential-private-financing-rules-when-a-house-candidate-spends-personal-funds).
+
 ### Whether compliance and the absence of a completed cutoff foreclose a live funding-condition challenge
 
 #### West Virginia v. U.S. Department of Health & Human Services - continuing condition and threatened funding consequences
@@ -3671,6 +3807,25 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Operative remedy or transition:** Dismiss only the route-designation completion and initial file-creation requests as moot. The eight Associates join the rationale; Stone-Zsela concurs in those dispositions.
 
+### Redressability after rescission or vacatur of a mining approval
+
+#### Gros Ventre Tribe v. United States — redressability
+
+**Docket or dockets:** Ninth Circuit No. 04-36167. Judgment below, 469 F.3d 801 (9th Cir. 2006).
+**Decided:** March 18, 2008.
+
+##### Can setting aside displaced mining approvals redress the Tribes’ continuing water injury?
+
+**Holding:** Article III requires an injury fairly traceable to the challenged agency decision that relief against that decision is likely to redress. Even continuing pollution at the same mines supplies no basis for canceling an approval whose rescission or vacatur has already removed its legal effect.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
+
+**Material application:** The June 1998 reclamation decision rescinded the 1996 expansion approval and was itself vacated. The complaint did not challenge the 2001 supplemental environmental statement or the May 2002 reclamation decision. A decree against the displaced decisions would change nothing at the mines.
+
+**Treatment of earlier authority:** *Lujan v. Defenders of Wildlife* ties traceability and redressability to the particular challenged government action.
+
+For the other holdings in *Gros Ventre Tribe v. United States*, March 18, 2008, Ninth Circuit No. 04-36167, see [the alleged federal trust duty (Federal Indian Law)](../HOLDINGS.md#federal-trust-duties-for-private-mines-on-ceded-tribal-lands) and [review of completed decisions and compulsory agency action (Administrative Law)](../HOLDINGS.md#review-of-mining-approvals-and-compulsory-relief-for-agency-inaction).
+
 
 
 ### A protected possessor’s own forfeiture challenge
@@ -3750,6 +3905,23 @@ For threshold sequencing before the possible Tucker Act objection in Tenet, Marc
 **Limits and questions not reached:** The Government's mention of an internal opportunity to complain establishes no enforceable benefits substitute.
 
 **Treatment of earlier authority:** Reynolds preserves both the state-secrets evidentiary privilege and Totten's distinct pleading-stage bar. Webster's review of an independent constitutional challenge arising from acknowledged statutory employment remains effective in that different setting.
+
+### Independent duties and the bar on enforcement of secret espionage agreements
+
+#### El-Masri v. United States — claims independent of an espionage agreement
+
+**Docket or dockets:** Fourth Circuit No. 06-1667. Judgment below, 479 F.3d 296 (4th Cir. 2007).
+**Decided:** February 20, 2008.
+
+##### Does the bar on enforcing secret espionage agreements foreclose independent claims over a rendition?
+
+**Holding:** The bar applies when the plaintiff’s right to relief depends on establishing a secret espionage relationship with the Government and enforcing its undertaking. A rendition plaintiff seeking damages for violations of duties owed independently of such an undertaking is subject to ordinary state-secrets evidentiary rules, even if a contract between other parties may bear on proof.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by Stone-Zsela, Stevens, Souter and Breyer.
+
+**Material application:** El-Masri’s claimed rights concerning his detention and treatment did not depend on enforcing the alleged Government agreement with the firms that supplied the plane and crew.
+
+**Treatment of earlier authority:** *Totten* and *Tenet v. Doe* govern claims founded on a secret espionage agreement. *Reynolds* governs objections to evidence needed to prove or defend these independent claims. For the findings required before dismissal, see [Federal Courts](../HOLDINGS.md#when-may-excluding-state-secrets-require-dismissal-of-a-civil-claim-before-discovery).
 
 ### A continuing districting injunction after legislative replacement
 
@@ -3990,6 +4162,21 @@ See also [discretion to entertain a paying licensee’s declaratory action (Fede
 - *Cardinal Chemical Co. v. Morton International, Inc.* preserves an independently live patent claim despite removal of the immediate prospect of infringement liability. The same attention to actual adversity governs here.
 - *eBay Inc. v. MercExchange, L.L.C.* requires proof of the equitable conditions for a patent injunction. The possibility of that remedy remains material to the choice confronting this licensee.
 - *Gen-Probe Inc. v. Vysis, Inc.* no longer governs insofar as it makes reasonable apprehension of imminent infringement litigation a necessary condition of jurisdiction.
+
+### Live claim to retirement assets after distribution of the account balance
+
+#### LaRue v. DeWolff, Boberg & Associates, Inc., 552 U.S. 248 (2008) — Withdrawal of the credited balance
+
+**Docket or dockets:** No. 06-856.
+**Decided:** February 20, 2008.
+
+##### Does withdrawal of the credited account balance end a former employee’s claim to an additional vested payment?
+
+**Holding:** A former employee who has received the balance recorded in his account remains an ERISA participant with a live claim if he has a colorable claim that correcting a fiduciary loss would increase his vested benefit. Restoration of the missing plan assets can produce an additional distribution to him.
+
+**Proposition-level authority:** Opinion of the Court by Souter, joined on this question by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+For the plan’s right to restoration of a loss allocated to one account, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#restoration-of-a-fiduciary-loss-allocated-to-one-retirement-account), *LaRue*, No. 06-856, February 20, 2008.
 
 ### Recurring party qualification calendars and one-time petition defects
 
