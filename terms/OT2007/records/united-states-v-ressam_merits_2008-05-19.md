@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Ressam, No. 07-455; October Term 2007.
 **Event and date:** Merits decision, 2008-05-19.
 **Result:** Reversed and remanded, 8–1. Reinstate Count 9 and account for its consecutive punishment on resentencing.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and governing law
 
@@ -55,7 +55,7 @@ Scalia’s Smith and Holloway positions and Thomas’s Granderson position suppo
 
 The historical result and these Associates’ resulting component positions persist. The eighth vote for temporal sufficiency comes from the Chief’s own approved reasoning. The lead treats historical development as confirmation only, preserving the textual coalition and meeting the substantive points about unrelated carriage and penalty without an additional element. No further circulation change.
 
-Form before assignment: one signed lead, with independently sufficient ordinary text in Part I and separate enacted-history confirmation in Part II. The Chief assigns within the reversal coalition. Kennedy can address Stewart’s earlier firearm construction and the later asymmetry. Souter distinguishes firearm elements in Watson, Ginsburg addresses carriage, Stevens separates conditions of the two offenses, Roberts applies the enacted trigger, and Stone-Zsela connects that trigger to the verdict and mandate. Counted signed plenary leads before this assignment (39): Stone-Zsela 4, Stevens 4, Scalia 4, Kennedy 5, Souter 5, Thomas 4, Ginsburg 5, Breyer 4, Roberts 4. Last counted: Sanchez v. County of San Diego, Ninth Circuit No. 04-55122; October Term 2007. (2008-05-19, Kennedy). Full-lead eligible authors: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Roberts. Balance pool: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Roberts. Stevens can state the complete temporal element and explain the changes Congress made to the two provisions in a distinct part. That formulation preserves the textual ground shared with Scalia and Thomas while answering Breyer?s proposed two-way connection. Stevens delivers the lead.
+Form before assignment: one signed lead, with independently sufficient ordinary text in Part I and separate enacted-history confirmation in Part II. The Chief assigns within the reversal coalition. Kennedy can address Stewart’s earlier firearm construction and the later asymmetry. Souter distinguishes firearm elements in Watson, Ginsburg addresses carriage, Stevens separates conditions of the two offenses, Roberts applies the enacted trigger, and Stone-Zsela connects that trigger to the verdict and mandate. Counted signed plenary leads before this assignment (39): Stone-Zsela 4, Stevens 4, Scalia 4, Kennedy 5, Souter 5, Thomas 4, Ginsburg 5, Breyer 4, Roberts 4. Last counted: Sanchez v. County of San Diego, Ninth Circuit No. 04-55122; October Term 2007. (2008-05-19, Kennedy). Full-lead eligible authors: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Roberts. Balance pool: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Roberts. Stevens can state the complete temporal element and explain the changes Congress made to the two provisions in a distinct part. That formulation preserves the textual ground shared with Scalia and Thomas while answering Breyer’s proposed two-way connection. Stevens delivers the lead.
 
 ## Source and validation record
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Riley v. Kennedy, No. 07-77. October Term 2007.
 **Event and date:** Plenary merits decision, 2008-05-27.
 **Result:** The direct appeal is timely. Reversed and remanded, 6–3. The federal order vacating Juan Chastang’s appointment cannot stand.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 

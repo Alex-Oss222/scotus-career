@@ -1,7 +1,7 @@
 **Case and dockets:** CBOCS West, Inc. v. Humphries, No. 06-1431. October Term 2007.
 **Event and date:** Plenary merits decision, 2008-05-27.
 **Result:** Affirmed, 7–2. The Seventh Circuit’s remand for trial of the § 1981 retaliation claim stands.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -66,7 +66,7 @@ The provisional and reconciled disposition positions agree. The concurrence of t
 
 Form fixed before assignment: one signed majority opinion on contractual retaliation, followed by a two-Justice dissent. Chief Justice Stone-Zsela assigns from the affirming coalition. Stevens’s work with the companion guarantees and the amendments, Breyer’s reconciliation of independent retaliation schemes, Souter’s distinction between a claimant’s injury and another person’s underlying right, and the Chief’s attention to the statutory nexus each bear directly on the common formulation. The controlling draft secures the seven complete joins on settled grounds.
 
-Counted signed plenary leads before this assignment (42): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 5, Thomas 5, Ginsburg 5, Breyer 4, Roberts 4. Last counted: United States v. Williams (2008-05-19, Thomas). Full-lead eligible authors: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts. Balance pool: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts. Breyer?s full agreement on statutory retaliation, personal contract injury and the separate Title VII scheme fits an opinion that must explain why Congress?s explicit treatment of retaliation elsewhere does not displace this contract claim. Breyer delivers the lead.
+Counted signed plenary leads before this assignment (42): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 5, Thomas 5, Ginsburg 5, Breyer 4, Roberts 4. Last counted: United States v. Williams (2008-05-19, Thomas). Full-lead eligible authors: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts. Balance pool: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer, Roberts. Breyer’s full agreement on statutory retaliation, personal contract injury and the separate Title VII scheme fits an opinion that must explain why Congress’s explicit treatment of retaliation elsewhere does not displace this contract claim. Breyer delivers the lead.
 
 ## Sources and status
 

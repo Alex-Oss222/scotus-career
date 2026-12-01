@@ -718,11 +718,11 @@ The Court reverses the judgment sustaining the special House financing and repor
 
 #### Opinions
 
-KENNEDY, J., delivered the opinion of the Court. STEVENS, J., and GINSBURG, J., filed opinions concurring in part and dissenting in part.
+KENNEDY, J., delivered the opinion of the Court on jurisdiction, the First Amendment and relief. STEVENS, J., and GINSBURG, J., filed opinions concurring in part and dissenting in part.
 
 | Writing | Author | Joined by | Relationship to judgment | Scope |
 | --- | --- | --- | --- | --- |
-| Opinion of the Court | Kennedy | Stone-Zsela, Scalia, Thomas and Roberts in full. Stevens, Souter, Ginsburg and Breyer in Part I only. | Reverses and remands | Part I resolves jurisdiction on both claims. Parts II and III invalidate the House trigger and its special reports, prescribe relief and leave the alternative Fifth Amendment challenge undecided |
+| Opinion of the Court in part | Kennedy | Scalia, Thomas and Roberts join throughout. Stone-Zsela joins Parts I, II and III except for the explanation for leaving the alternative Fifth Amendment claim undecided. Stevens, Souter, Ginsburg and Breyer in Part I only. | Reverses and remands | Part I resolves jurisdiction on both claims. Parts II and III invalidate the House trigger and its special reports, prescribe relief and leave the alternative Fifth Amendment challenge undecided |
 | Concurrence in part and dissent in part | Stevens | Souter, Ginsburg and Breyer | Would sustain both provisions and affirm | Joins Part I. Would reject the alternative equal-protection challenge |
 | Separate concurrence in part and dissent in part | Ginsburg | Breyer | Both also join Stevens | Would leave reconsideration of *Buckley* for a case in which it is sought and briefed |
 
@@ -738,7 +738,7 @@ The end of the election raises a separate question. Both *Wisconsin Right to Lif
 
 ##### II. Congress may not make one House candidate’s personal spending the trigger for giving an opponent more favorable private financing rules to equalize electoral resources
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas and Roberts join Parts II and III. Section 315A(a) makes a candidate choose between limiting personal campaign advocacy and conferring a legal fundraising advantage on a competitor. That burden on political expenditure requires a compelling justification. It fails that standard even though the statute sets no ceiling on the candidate’s spending.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas and Roberts agree on the First Amendment holdings and relief in Parts II and III. Section 315A(a) makes a candidate choose between limiting personal campaign advocacy and conferring a legal fundraising advantage on a competitor. That burden on political expenditure requires a compelling justification. It fails that standard even though the statute sets no ceiling on the candidate’s spending.
 
 Under FECA §315A(a), an opposition personal funds amount above $350,000 permits the opponent to take individual contributions at triple the ordinary limit and receive increased party support. The privilege depends on notice and is capped at the statutory opposition amount. The separate reporting commands in §315A(b) administer that privilege.
 
@@ -758,7 +758,7 @@ The advance declaration warns competitors that the trigger may be reached. The s
 
 Voters have a legitimate interest in learning how a campaign is financed. The generally applicable reporting schedule serves that interest. It does not explain compelling a candidate to disclose future spending plans, deliver running totals within a day to rivals and parties, or account separately for excess receipts under a privilege the Commission may no longer recognize. *Buckley* requires justification for the particular information compelled. *McConnell* sustained ordinary reporting with an electoral-information or source-tracing justification. *Day* likewise separated a notice needed for an invalid financing trigger from independent reporting. Here BCRA § 401 preserves provisions and applications that can operate independently. It leaves ordinary reporting in force and supplies no independent basis for enforcing the special commands.
 
-The financing and reporting provisions are invalid on their face. The First Amendment supplies complete relief against the House mechanism. The Court therefore leaves Davis’s alternative Fifth Amendment equal-protection challenge undecided. Chief Justice Stone-Zsela joins that disposition without a separate ground on the alternative claim.
+The financing and reporting provisions are invalid on their face. The Court leaves Davis’s alternative Fifth Amendment equal-protection challenge undecided. Justice Kennedy, joined by Justices Scalia, Thomas and Roberts, explains that the First Amendment supplies complete relief against the House mechanism. Chief Justice Stone-Zsela joins only the disposition of the alternative claim.
 
 #### Precedent Treatment
 

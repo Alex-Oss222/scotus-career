@@ -1,7 +1,7 @@
 **Case and dockets:** TermoRio S.A. E.S.P. v. Electrificadora del Atlántico S.A. E.S.P., D.C. Circuit No. 06-7058.
 **Event and date:** Plenary merits decision, 2008-06-02 (October Term 2007).
 **Result:** Affirmed, 9–0. The action seeking United States enforcement of the annulled $60.3 million award remains dismissed.
-**Version / lineage:** Original decision of its date. No prior Record superseded.
+**Version / lineage:** Original decision.
 
 ## Event, posture and authority
 

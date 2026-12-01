@@ -1,7 +1,7 @@
 **Case and dockets:** Cuellar v. United States, No. 06-1456. October Term 2007.
 **Event and date:** Plenary merits decision, 2008-06-02.
 **Result:** Reversed, 9–0. Enter a judgment of acquittal on the attempted transportation-laundering count and remove the punishment dependent on it. Insufficiency bars retrial on that count.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -60,7 +60,7 @@ The reported concurrence’s absent author supplies no position here. Kennedy an
 
 Form fixed before assignment: a single signed opinion applying the elements and the sufficiency standard, with a full-join evidentiary concurrence. Chief Justice Stone-Zsela assigns from the unanimous coalition. Thomas’s treatment of express mental-state language, Ginsburg’s treatment of knowing unlawfulness, Scalia’s attention to the statutory object, Breyer’s distinction between different evidentiary inferences, and the Chief’s separation of element, proof and acquittal all address tasks of this opinion. Each of the nine can deliver the whole on the settled grounds.
 
-Counted signed plenary leads before this assignment (45): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 6, Thomas 5, Ginsburg 6, Breyer 5, Roberts 4. Last counted: Riley v. Kennedy (2008-05-27, Ginsburg). Full-lead eligible authors: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts. Balance pool: Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Breyer, Roberts. The Chief assigns the opinion to himself. His formulation separates the transportation?s purpose, the courier?s knowledge of that purpose, and the remedy compelled by the missing proof. It carries the complete agreement to acquit while leaving Kennedy and Roberts room to explain when a planner?s purpose may be inferred. Stone-Zsela delivers the lead.
+Counted signed plenary leads before this assignment (45): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 6, Thomas 5, Ginsburg 6, Breyer 5, Roberts 4. Last counted: Riley v. Kennedy (2008-05-27, Ginsburg). Full-lead eligible authors: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer, Roberts. Balance pool: Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Breyer, Roberts. The Chief assigns the opinion to himself. His formulation separates the transportation’s purpose, the courier’s knowledge of that purpose, and the remedy compelled by the missing proof. It carries the complete agreement to acquit while leaving Kennedy and Roberts room to explain when a planner’s purpose may be inferred. Stone-Zsela delivers the lead.
 
 ## Sources and status
 

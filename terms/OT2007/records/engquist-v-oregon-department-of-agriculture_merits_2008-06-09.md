@@ -1,7 +1,7 @@
 **Case and dockets:** Engquist v. Oregon Department of Agriculture, No. 07-474, 553 U.S. 591.
 **Event and date:** Plenary merits decision, 2008-06-09 (October Term 2007).
 **Result:** Affirmed, 5–4. The class-of-one verdict remains set aside. Stone-Zsela, Stevens, Souter and Ginsburg dissent.
-**Version / lineage:** Original decision of its date. No prior Record superseded.
+**Version / lineage:** Original decision.
 
 ## Event, posture and authority
 
@@ -70,7 +70,7 @@ Stevens drew the underlying objective distinction in Olech and Hilton. Souter’
 
 All five majority Justices join an opinion addressed to the employer’s own treatment of its workforce. The established roles of Olech, Hilton and Shahar remain distinct. The separate theories and different proposed handling of the verdict call for a signed lead and two related dissents.
 
-Justice Scalia assigns as the senior member of the tentative affirming coalition, Chief Justice Stone-Zsela having voted to reverse. Scalia, Kennedy, Thomas, Breyer and Roberts are eligible. Scalia’s Waters analysis bears on the cost of constitutionalizing managerial process, Kennedy’s Shahar and Garcetti positions distinguish classification and actual managerial choice, and Breyer’s Olech reservation and Hilton join mark the boundary with public-facing discretion. The Chief’s balance-pool requirement does not govern this assignment. Counted signed plenary leads before this assignment (49): Stone-Zsela 5, Stevens 5, Scalia 6, Kennedy 5, Souter 6, Thomas 6, Ginsburg 6, Breyer 5, Roberts 5. Last counted: United States v. Santos (2008-06-02, Scalia). Full-lead eligible authors: Scalia, Kennedy, Thomas, Breyer, Roberts. Balance pool: Scalia, Kennedy, Thomas, Breyer, Roberts. Scalia selects Breyer. Breyer?s additional opinion in Olech explains the need for comparable treatment in identifying an objectively arbitrary distinction. His position in Hilton distinguishes public-facing discretion, a distinction the majority must preserve in stating the rule for the government as employer. Breyer delivers the lead.
+Justice Scalia assigns as the senior member of the tentative affirming coalition, Chief Justice Stone-Zsela having voted to reverse. Scalia, Kennedy, Thomas, Breyer and Roberts are eligible. Scalia’s Waters analysis bears on the cost of constitutionalizing managerial process, Kennedy’s Shahar and Garcetti positions distinguish classification and actual managerial choice, and Breyer’s Olech reservation and Hilton join mark the boundary with public-facing discretion. The Chief’s balance-pool requirement does not govern this assignment. Counted signed plenary leads before this assignment (49): Stone-Zsela 5, Stevens 5, Scalia 6, Kennedy 5, Souter 6, Thomas 6, Ginsburg 6, Breyer 5, Roberts 5. Last counted: United States v. Santos (2008-06-02, Scalia). Full-lead eligible authors: Scalia, Kennedy, Thomas, Breyer, Roberts. Balance pool: Scalia, Kennedy, Thomas, Breyer, Roberts. Scalia selects Breyer. Breyer’s additional opinion in Olech explains the need for comparable treatment in identifying an objectively arbitrary distinction. His position in Hilton distinguishes public-facing discretion, a distinction the majority must preserve in stating the rule for the government as employer. Breyer delivers the lead.
 
 ## Sources and status
 

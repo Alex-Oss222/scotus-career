@@ -1,7 +1,7 @@
 **Case and dockets:** Department of Revenue of Kentucky v. Davis, No. 06-666. October Term 2007.
 **Event and date:** Plenary merits decision, 2008-05-19.
 **Result:** Kentucky Court of Appeals reversed and case remanded, 8–1. The public-bond differential stands.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -57,7 +57,7 @@ Before reconciliation, Souter and Breyer relied on governmental finance, Ginsbur
 
 The Chief assigns as a member of the reversing coalition. A signed lead addresses (I) genuine public borrowing, (II) the request for balancing and (III) the alternative integrated-participation ground. Parts I and II speak for different majorities. The three supporters of Part III also support every other part. The grounds and separate opinions reflect these differences before balance is considered. The part-wide assent of Stevens, Souter and Breyer permits one lead author.
 
-Counted signed plenary leads before this assignment (37): Stone-Zsela 4, Stevens 4, Scalia 4, Kennedy 4, Souter 4, Thomas 4, Ginsburg 5, Breyer 4, Roberts 4. Last counted: Perfect 10, Inc. v. CCBill LLC (2008-05-12, Ginsburg). Full-lead eligible authors: Stevens, Souter, Breyer. Balance pool: Stevens, Souter, Breyer. Souter?s Carbone dissent and his treatment of the actual public operator in United Haulers equip him to explain why the tax survives while confining the distinct proprietary rationale to its three supporters. Souter delivers the lead.
+Counted signed plenary leads before this assignment (37): Stone-Zsela 4, Stevens 4, Scalia 4, Kennedy 4, Souter 4, Thomas 4, Ginsburg 5, Breyer 4, Roberts 4. Last counted: Perfect 10, Inc. v. CCBill LLC (2008-05-12, Ginsburg). Full-lead eligible authors: Stevens, Souter, Breyer. Balance pool: Stevens, Souter, Breyer. Souter’s Carbone dissent and his treatment of the actual public operator in United Haulers equip him to explain why the tax survives while confining the distinct proprietary rationale to its three supporters. Souter delivers the lead.
 
 ## Sources and status
 

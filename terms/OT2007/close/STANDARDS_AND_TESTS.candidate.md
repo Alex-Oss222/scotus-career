@@ -10269,6 +10269,20 @@ After a substantial showing of present incompetence, the State must provide a fa
 
 **Holdings navigation:** [Cuellar — knowledge of the purpose of the movement](holdings/criminal-procedure.md#what-must-the-accused-know-about-the-purpose-of-moving-criminal-proceeds-across-a-border). [Cuellar — circumstantial proof of design and knowledge](holdings/criminal-procedure.md#when-can-the-manner-of-transportation-prove-its-design-and-the-couriers-knowledge).
 
+### Proof of realized profits for ordinary illegal-lottery expenses
+
+**Governing question:** What must the Government prove when it charges the same payment as both an act of conducting an illegal lottery and a transaction promoting it?
+
+**Current rule:** Under the version of 18 U.S.C. §1956(a)(1)(A)(i) governing these offenses, when the alleged promotion laundering consists of paying the lottery’s ordinary expenses from betting receipts, the Government must prove that the transaction involved realized profits, that the defendant knew the money came from unlawful activity, and that the defendant intended to promote the lottery. Proof that paying winners or collectors kept the lottery operating does not by itself establish that the money was profit. A later payment using realized gain can satisfy the proceeds requirement.
+
+**Authority by component:**
+
+- United States v. Santos, June 2, 2008. Under *Marks v. United States*, six Justices share the rule for ordinary lottery payments. Scalia, Souter, Thomas and Ginsburg would require profits for every predicate under the provision. Stone-Zsela and Stevens each required profits for the expense payments charged here. No definition for other predicates commanded a majority.
+
+**Present operation effective:** Santos, June 2, 2008.
+
+**Holdings navigation:** [Santos — proof of profits for ordinary lottery payments](holdings/criminal-procedure.md#are-gross-betting-receipts-used-to-pay-a-lotterys-winners-and-workers-proceeds-for-promotion-laundering).
+
 ### Notice of the actual ground for a Guidelines departure
 
 **Governing question:** What must a sentencing judge disclose before departing from the binding Guidelines range, and when can a preserved notice error be harmless?

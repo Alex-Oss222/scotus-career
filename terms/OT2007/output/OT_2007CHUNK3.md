@@ -856,7 +856,7 @@ ROBERTS, J., announced the judgments of the Court and delivered an opinion. SCAL
 
 ##### The ordinary identification check and the statewide injunction
 
-Five Justices agree that, for voters who can obtain and present the credential in the ordinary course, Indiana’s interests in reliable identification, preventing in-person impersonation and maintaining public confidence justify the burden. Indiana may act preventively even though the record identifies no instance of the targeted impersonation in Indiana. The legislative division along party lines does not eliminate the independent force of those interests. The same five agree that neither set of plaintiffs established a right to disable the requirement throughout the State. The three Justices joining the lead and the two joining Justice Scalia reach that result on different grounds.
+Five Justices agree that, for voters who can obtain and present the credential in the ordinary course, Indiana’s interests in reliable identification, preventing in-person impersonation and maintaining public confidence justify the burden. Indiana may act preventively even though the record identifies no instance of the targeted impersonation in Indiana. The legislative division along party lines does not eliminate the independent force of those interests. The same five agree that neither set of plaintiffs established a right to disable the requirement throughout the State. Justice Roberts wrote the lead opinion for three Justices, joined by Justices Stevens and Kennedy. Justice Scalia wrote for two on a different ground, joined by Justice Thomas.
 
 ##### The three-Justice opinion on the evidence and the remedy
 

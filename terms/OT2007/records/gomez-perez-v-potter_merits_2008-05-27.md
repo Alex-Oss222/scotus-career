@@ -1,7 +1,7 @@
 **Case and dockets:** Gómez-Pérez v. Potter, No. 06-1321. October Term 2007.
 **Event and date:** Plenary merits decision, 2008-05-27.
 **Result:** Reversed and remanded, 6–3. The postal employee’s federal-sector age-retaliation claim is restored for further proceedings under 29 U.S.C. § 633a.
-**Version / lineage:** Original decision of its date.
+**Version / lineage:** Original decision.
 
 ## Event, participation and entering law
 
@@ -64,7 +64,7 @@ Historical comparison with 553 U.S. 477–506 confirms these Associate commitmen
 
 Form fixed before assignment: one signed opinion resolving coverage and judicial enforcement, with five votes for its alternative immunity analysis, plus two overlapping dissents. Chief Justice Stone-Zsela assigns as a member of the reversing majority. Souter can relate the express action to his work on waiver and remedies, Stevens can relate Jackson’s statutory reasoning to Lane, and Ginsburg can integrate the two lines without importing private-sector remedies. The majority is settled on the full opinion. The Chief’s partial join does not make him eligible to deliver the whole.
 
-Counted signed plenary leads before this assignment (43): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 5, Thomas 5, Ginsburg 5, Breyer 5, Roberts 4. Last counted: CBOCS West, Inc. v. Humphries (2008-05-27, Breyer). Full-lead eligible authors: Stevens, Kennedy, Souter, Ginsburg, Breyer. Balance pool: Stevens, Kennedy, Souter, Ginsburg, Breyer. Souter?s treatment of Lane and West separates the federal duty from the waiver for suit and from the remedy available. His position also carries the independent construction answering the Government even on its proposed stricter standard. Souter delivers the lead.
+Counted signed plenary leads before this assignment (43): Stone-Zsela 4, Stevens 5, Scalia 5, Kennedy 5, Souter 5, Thomas 5, Ginsburg 5, Breyer 5, Roberts 4. Last counted: CBOCS West, Inc. v. Humphries (2008-05-27, Breyer). Full-lead eligible authors: Stevens, Kennedy, Souter, Ginsburg, Breyer. Balance pool: Stevens, Kennedy, Souter, Ginsburg, Breyer. Souter’s treatment of Lane and West separates the federal duty from the waiver for suit and from the remedy available. His position also carries the independent construction answering the Government even on its proposed stricter standard. Souter delivers the lead.
 
 ## Sources and status
 
