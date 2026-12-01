@@ -1,0 +1,3 @@
+# Erickson v. Pardus · No. 06-7317 · internal petition position
+
+June 4, 2007. For assembly alone, if no express petition-stage instruction controls. On the neutral petition, the Chief would grant review confined to the Tenth Circuit's treatment of the alleged medical danger. The unpublished judgment required more about harm from a pro se litigant who identified a serious disease, a prescribed course and its specific interruption. The question decided below can be separated from contested attribution of the syringe and the officials' eventual liability. The case affords a vehicle to clarify how the recent general Rule 8 holding applies at the pleading stage. This final grant vote concerns taking the case only.

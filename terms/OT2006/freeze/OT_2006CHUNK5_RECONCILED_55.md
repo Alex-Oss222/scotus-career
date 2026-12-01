@@ -1,0 +1,18 @@
+# Sole v. Wyner · No. 06-531 · June 4, 2007
+
+## Reconciled associate commitments
+
+All eight associates support reversal of the fee judgment and remand. The historical Court unanimously reached that judgment in an opinion by Ginsburg. 551 U.S. 74, 78–86. Its rule applies where final adjudication rejects the same claim and supersedes the preliminary relief. The opportunity to hold a one-day event was valuable and irrevocable in a practical sense. The order was nevertheless provisional and did not establish an enduring legal entitlement. The injunction permitted Florida to use a barrier. The judge expected a screen to accommodate both interests. The participants staged the display outside it, and the later record led the court to reject that accommodation. The ground is the loss of the claim on the merits, not punishment for disobeying an express injunction against Wyner.
+
+| Associate | Scope of reconciled assent |
+|---|---|
+| Stevens | Reverse. His *Buckhannon* position recognizes real-world benefits, but Wyner obtained neither an enduring concession nor a surviving success on a separate claim. No fee-amount inquiry under *Farrar*. |
+| Scalia | Reverse. His *Buckhannon* dissent would require judicially sanctioned success. This provisional judicial order supplied none that survived the ultimate defeat. A decision where litigation never reaches a final merits loss remains open. |
+| Kennedy | Reverse. *Farrar* separates legally secured relief from an advantage enjoyed during litigation. The final adjudication rejected the basis of this order. A temporary order’s form alone does not exclude eligibility. |
+| Souter | Reverse. His *Buckhannon* opinion under the FHAA and ADA permits enduring voluntary success on conditions particular to those statutes. Florida made no such change, and Wyner lost the very claim on which the court had provisionally acted. |
+| Thomas | Reverse. *Farrar* and his *Fogerty* position separate eligibility from discretion in setting fees. Nothing akin to an enforceable nominal judgment survives. No broader cross-statute rule. |
+| Ginsburg | Reverse. Immediate access to the park under an interim order does not establish the right claimed when the court later sustains the restriction on that same claim. Reserves complete relief followed by mootness and a distinct claim on which a party actually prevails. |
+| Breyer | Reverse. The opportunity could not be repeated on that date, but defendants neither permanently changed their position nor lost on the underlying entitlement. No assessment of a reasonable amount remains. |
+| Roberts | Reverse. Under *Texas State Teachers*, *Farrar* and *Hanrahan*, loss of the same claim at final judgment supersedes the provisional benefit. Joins the reservation concerning cases with no final merits judgment. |
+
+All eight distinguish *Buckhannon* as this Court decided it. Its FHAA and ADA catalyst rule requires enduring relief materially caused by a substantial action and expressly reserves other statutes. The contrary historical description of that decision in 551 U.S. at 82–83 n.3 cannot be imported. The historical Justices themselves recognized that even the catalyst position would deny fees to Wyner. The two approaches agree on this case for the reasons given above. No associate changes judgment or extends the statutory catalyst rule. The intermediate court could not preserve the award by characterizing the performance as a distinct victory: the initial court assumed content-neutral administration, and the later judgment rejected the same as-applied claim. No issue concerning the First Amendment’s protection of nude expressive art is decided. No material historical departure in an associate’s disposition or operative §1988 rule.

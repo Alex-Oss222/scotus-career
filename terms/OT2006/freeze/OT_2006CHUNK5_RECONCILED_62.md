@@ -1,0 +1,18 @@
+# 62. Watson v. Philip Morris Cos., Inc.
+
+No. 05-1284, June 11, 2007. All eight Associates reverse the Eighth Circuit and remand for further proceedings. Its interlocutory affirmance of the District Court's refusal to remand cannot stand. The presented §1442 ground fails, leaving the Arkansas suit for state court absent an independent ground of federal jurisdiction. The unanimous opinion at 551 U.S. 142, 145–157 (historically Breyer), confirms all eight commitments.
+
+Under the governing version of §1442(a)(1), a private defendant must assist a federal officer in carrying out a federal duty or task. That relationship ordinarily involves subordination to the officer in the relevant work. *Willingham* protects federal operations against interference. *Davis v. South Carolina* and *Maryland v. Soper* illustrate actual assistance to an officer. Compliance with detailed rules, however closely supervised, is insufficient. A contract to supply an item government needs may identify governmental assistance. The Court need not define the full reach of removal by contractors or require a written instrument in every case.
+
+Even taking the company's account that the FTC stopped performing its own tests in 1987 and continued to use industry results, the agency's specifications, monitoring and reporting requirements concerned the sale of privately marketed cigarettes. Permission to inspect the industry laboratory evidenced no delegation of authority to work on the FTC's behalf. The record supplied no federal purchase, payment, contract, employment or agency relationship. Section 1442's relationship, connection between the sued-on conduct and federal office, and colorable-defense requirements are distinct. The first disposes of removal. No ruling on the truth of the advertising, preemption or liability.
+
+- **Stevens** joins throughout. As in his *Syngenta* concurrence, jurisdiction depends on Congress's grant. Rules governing an industry's own business do not assign the regulator's work to its members.
+- **Scalia** joins throughout. His *Acker* writing preserves the office nexus even when a defense is colorable. His *Cipollone* view on preemption supplies no evidence that a regulator assigned the challenged work.
+- **Kennedy** joins throughout. His *Empire HealthChoice* dissent join involved a carrier charged by contract to recover funds for the Government. The statute does not prescribe the form of genuine assistance, but this record discloses none.
+- **Souter** joins throughout. His *Acker* position separates the relationship to the conduct from the defense. His separate objection in *Osborn* to recalling a case already remanded is inapplicable on review of a decision upholding removal.
+- **Thomas** joins throughout. His *Acker* and *Beneficial National Bank* positions reject treating a federal defense as a substitute for a statutory condition. He reserves the separate embedded-question and preemption issues.
+- **Ginsburg** joins throughout. Real federal duties supplied the relationship in *Acker*. FTC oversight of testing undertaken in marketing private goods does not put the business in the position of a federal officer's assistant.
+- **Breyer** joins throughout. Private undertakings can help deliver goods or services for government, as in the contract in his *Empire HealthChoice* writing. Intensity of supervision cannot replace that undertaking.
+- **Roberts** joins throughout. Where Congress expressly makes federal certification conclusive as to forum, as in *Osborn*, the statute's terms govern. Here there was neither such a certification nor a federal assignment.
+
+No material departure in judgment, scope or ground.
