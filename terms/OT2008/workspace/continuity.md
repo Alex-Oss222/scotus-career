@@ -76,6 +76,8 @@ The following dates close the Court-event chronology for each earlier term. Case
 
 - [Van de Kamp v. Goldstein, No. 07-854](../records/van-de-kamp-v-goldstein_merits_2009-01-26.md) (2009-01-26). Reversed and remanded for dismissal of the three personal damages theories against the two supervisors, 8–1 on each. The Chief Justice agrees that actual advocacy is immune and would affirm denial of blanket immunity pending a functional remand.
 
+Congress enacted the [Lilly Ledbetter Fair Pay Act of 2009](../records/lilly-ledbetter-fair-pay-act_admitted-statute_2009-01-29.md) on January 29, 2009. Section 6 extends the amendments to covered claims pending on or after May 28, 2007.
+
 - [Carcieri v. Salazar, No. 07-526](../records/carcieri-v-salazar_merits_2009-02-24.md) (2009-02-24). First Circuit reversed outright, 5–4. Eight Justices require federal jurisdiction at enactment on June 18, 1934, and set aside the judgment sustaining the acquisition. The 31-acre approval ends. The contingent 1978 settlement question remains open.
 
 - [United States v. Hayes, No. 07-608](../records/united-states-v-hayes_merits_2009-02-24.md) (2009-02-24). Fourth Circuit reversed and case remanded, 7–2.
@@ -151,8 +153,6 @@ The following dates close the Court-event chronology for each earlier term. Case
 - [Flores-Figueroa v. United States, No. 08-108](../records/flores-figueroa-v-united-states_merits_2009-05-04.md) (2009-05-04). Eighth Circuit judgment reversed on the aggravated identity-theft counts and case remanded, 9–0. The underlying convictions stand.
 
 - [Ashcroft v. Iqbal, No. 07-1015](../records/ashcroft-v-iqbal_merits_2009-05-18.md) (2009-05-18). Second Circuit judgment vacated as to Ashcroft and Mueller and case remanded for dismissal of the current personal-purpose claims, 5–4 as to each. The lower court may consider amendment.
-
-Congress enacted the [Lilly Ledbetter Fair Pay Act of 2009](../records/lilly-ledbetter-fair-pay-act_admitted-statute_2009-01-29.md) on January 29, 2009. Section 6 supplies the pending-claim transition.
 
 - [AT&T Corp. v. Hulteen, No. 07-543](../records/at-and-t-corp-v-hulteen_merits_2009-05-18.md) (2009-05-18). Ninth Circuit reversed, 7–2. Judgment for AT&T on the claim for restoration of pre-PDA service credits.
 

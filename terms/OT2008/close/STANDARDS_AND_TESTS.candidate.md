@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: STANDARDS AND TESTS
 
 **Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after all 93 completed OT2008 Court events and three admitted sources.
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
 **Edition:** December 2, 2026
 
 ## Federal courts and judicial remedies
@@ -1654,7 +1654,7 @@ A prisoner may present a first ripe claim of present incompetence when execution
 
 **Current rule:** The statutory ban on ordinary certiorari review of a circuit’s successive-application authorization decision does not repeal §2241’s distinct Supreme Court original habeas authority. An original petition receives independent consideration rather than appellate review of that authorization judgment. Circuit permission to file in district court is not a prerequisite to filing here. Sections 2244(b)(1)–(2) inform original-writ discretion; whether they bind it directly remains unresolved. Rule 20 separately requires an explanation for not seeking district relief, how and where state remedies were exhausted or §2254(b) otherwise satisfied, exceptional circumstances warranting the Supreme Court’s discretionary exercise and lack of adequate relief in another form or court. Retained jurisdiction alone does not warrant the writ, further proceedings or an execution stay. Section 1651 aids independently held jurisdiction rather than supplying a freestanding new source.
 
-Under 28 U.S.C. §2241(b), the Court may transfer an original petition to an appropriate district court to hear and determine it. Section 2241(d) permits transfer to the district of conviction. The receiving court must identify any state merits adjudication, actual state factual findings and restrictions on developing evidence, and determine the lawful basis of any final relief separately from the need to test disputed evidence.
+Under 28 U.S.C. §2241(b), the Court may transfer an original petition to an appropriate district court to hear and determine it. For a person in custody under the judgment and sentence of a state court in a State with more than one federal judicial district, §2241(d) gives the districts of custody and conviction concurrent jurisdiction. The Southern District of Georgia was a proper recipient because Davis was convicted there. The receiving court must identify any state merits adjudication, actual state factual findings and restrictions on developing evidence, and determine the lawful basis of any final relief separately from the need to test disputed evidence.
 
 **Authority by component:**
 
@@ -4088,13 +4088,17 @@ The Government must promptly state its actual authority and supporting facts. Th
 
 **Governing question:** What must an applicant show to stay enforcement while seeking certiorari?
 
-**Current rule:** Under Supreme Court Rule 23 and 28 U.S.C. §2101(f), the applicant must show a reasonable probability that four Justices would grant review, a fair prospect that a majority would reverse, and likely irreparable injury if the judgment takes effect. In a close case the Court weighs injury to the parties and the public. In a bankruptcy sale, §363(m) generally protects the validity of a sale to a good-faith purchaser if neither the authorization nor the sale was stayed. The risk that consummation will impair review bears on injury and does not dispense with the required prospects of review and reversal.
+**Current rule:** Under Supreme Court Rule 23 and 28 U.S.C. §2101(f), the applicant must show a reasonable probability that four Justices would grant review, a fair prospect that a majority would reverse, and likely irreparable injury if the judgment takes effect. In a close case the Court weighs injury to the parties and the public. The same requirements govern a stay of a bankruptcy sale. Section 363(m) of the Bankruptcy Code generally protects the validity of a sale to a good-faith purchaser if neither the authorization nor the sale was stayed. The risk that consummation will impair review bears on injury and does not dispense with the required prospects of review and reversal.
 
 **Authority by component:**
 
-- Chrysler sale stay applications, June 9, 2009, eight-Justice opinion on the showing for a stay pending review. All nine adopt the narrower conclusion on impaired review, prospects of reversal and loss of going-concern value.
+- *Coleman v. Thompson* applied the three requirements for a stay of execution pending certiorari under *Barefoot v. Estelle*. *Breard v. Greene* reaffirmed that even the irreparable harm of execution does not excuse the required prospects of review and reversal.
 
-**Present operation effective:** June 9, 2009.
+- *Medellín v. Texas* required the competing equities to favor a stay of execution along with the required prospects of review and relief.
+
+- In the *Chrysler* sale applications, eight Justices joined Justice Ginsburg’s full explanation. All nine agreed that the risk of impaired review did not justify a stay given the insufficient prospect of reversal and the threatened loss of going-concern value from delay.
+
+**Present operation effective:** The three required showings applied in *Coleman* on May 20, 1992, and again in *Breard* on April 14, 1998. *Medellín* applied the competing-equities requirement on August 5, 2008. June 9, 2009, marks their application in *Chrysler* to a bankruptcy sale under §363(m).
 
 **Holdings navigation:** [When the threatened loss of effective review warrants a stay of a bankruptcy sale](holdings/federal-courts-immunities-and-remedies.md#when-the-threatened-loss-of-effective-review-warrants-a-stay-of-a-bankruptcy-sale).
 

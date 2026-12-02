@@ -2,7 +2,7 @@
 
 **Opening October Term:** 2009
 **Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after all 93 completed OT2008 Court events and three admitted sources.
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
 **Edition:** December 2, 2026
 **State posture:** Opening of October Term 2009, before its first supplied event.
 **Controlled Justice:** Alex-Lamar Stone-Zsela, Chief Justice, Chief Justice line.

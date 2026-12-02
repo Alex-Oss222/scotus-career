@@ -119,7 +119,7 @@ Review the legal disclosure obligation and the Commission’s actual findings of
 
 # Federal Trade Commission v. Rambus Inc. — reconciled Associate commitments
 
-June 22, 2009. No. 08-694, reviewing the judgment in D.C. Circuit Nos. 07-1086 and 07-1124. The frozen neutral packet and provisional commitments concern plenary review of both Commission orders, on the same record that was before the court of appeals. The historical denial of certiorari on February 23, 2009, 555 U.S. 1171, contained no writing. It furnishes neither a Justice’s position on the petition nor a Supreme Court merits judgment, author or join. The change in posture brings the causation question and the Commission’s requested relief before this Court. The D.C. Circuit’s judgment, 522 F.3d 456, is the object of review.
+**Historical departure:** June 22, 2009. No. 08-694, reviewing the judgment in D.C. Circuit Nos. 07-1086 and 07-1124. The historical denial of certiorari on February 23, 2009, 555 U.S. 1171, contained no writing. The denial discloses no individual merits vote. The D.C. Circuit’s judgment, 522 F.3d 456, is the object of review. On plenary review of both Commission orders, seven Justices vacate and remand because deception during selection of the standard could have defeated a competitive constraint on licensing terms even if the same technology would have won. The court of appeals must examine the whole agency record for proof of that injury in each market and, if the findings sustain liability, determine whether the orders reasonably address the proved injury. Scalia and Thomas would affirm the judgment setting the orders aside because the Commission failed to establish that competition would have constrained Rambus’s power.
 
 ## Judgment and grounds
 

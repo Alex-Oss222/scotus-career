@@ -1,7 +1,7 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
 **Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after all 93 completed OT2008 Court events and three admitted sources.
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
 **Edition:** December 2, 2026
 
 ## Constitutional Structure
@@ -14894,7 +14894,7 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 
 **Holding:** The Court may entertain an original habeas petition under 28 U.S.C. §2241(a) and transfer the petition itself under §2241(b) to the district of conviction identified by §2241(d). Rule 20.4(a) requires exceptional circumstances and the absence of adequate relief elsewhere. The usual restrictions on state-prisoner applications inform that judgment. Section 2244(b)(3)(E) bars appellate review of the circuit’s denial of authorization. It leaves the original jurisdiction available.
 
-**Proposition-level authority:** Per curiam order. Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Roberts supported transfer, 6–2. Sotomayor took no part.
+**Proposition-level authority:** The per curiam order transfers the petition. The Court disclosed individual positions only through the noted writings. Stone-Zsela concurred separately. Stevens concurred, joined by Ginsburg and Breyer. Roberts supported transfer. Scalia, joined by Thomas, would have denied the petition. Sotomayor took no part.
 
 **Material application:** Recanted identifications and evidence implicating another person could, if credited against the whole record, clearly establish innocence. No court had tested the conflicting accounts together. That proffer, the risk of execution and the absence of another adequate forum warranted transfer despite prior consideration of affidavits and proceedings in clemency.
 
@@ -14908,7 +14908,7 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 
 **Holding:** If execution would prevent completion or meaningful judicial consideration of an identified step necessary to hear and determine this petition, and lawful expedition cannot protect that step, the district court must stay execution under §2251 for the time the step requires. It may shorten or end protection if the need changes.
 
-**Proposition-level authority:** Per curiam order. Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer adopted this direction, 5–3. Roberts joined the transfer alone.
+**Proposition-level authority:** The per curiam order directs conditional protection of the proceeding. Roberts dissented from this direction and would have left a stay to a fresh discretionary ruling. Scalia, joined by Thomas, opposed both transfer and protection.
 
 **Limits and questions not reached:** No stay took effect on transfer or automatically runs through judgment. Transfer ends the original proceeding here. Ordinary review of the district court’s decision and any protection needed at that stage follow the applicable review channels.
 
