@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Administrative Law
 
@@ -276,6 +276,26 @@ For the two settlements and their antitrust review, see [Antitrust](../HOLDINGS.
 **Treatment of earlier authority:** *Universal Camera Corp. v. NLRB*, 340 U.S. 474, requires whole-record support for agency findings rather than substitution of merely permissible alternatives. *Motor Vehicle Manufacturers Association v. State Farm Mutual Automobile Insurance Co.*, 463 U.S. 29, applies to the actual governing problem, not a court-created categorical policy.
 
 For *Arkansas v. Oklahoma*, Nos. 90-1262 and 90-1266, decided February 26, 1992, on EPA’s statutory downstream-permit authority and the absence of a categorical bar for already-degraded waters, see Environmental Law, “Interstate water-pollution permits.”
+
+### Judicial construction of overlapping fill and effluent regulations
+
+#### Coeur Alaska, Inc. v. Southeast Alaska Conservation Council, 557 U.S. 261 (2009) — project-specific agency guidance
+
+**Docket or dockets:** Nos. 07-984 and 07-990.
+**Decided:** June 22, 2009.
+**Companion or consolidated matters:** Alaska v. Southeast Alaska Conservation Council, No. 07-990, raised the same permitting dispute.
+
+For the permitting authority and new-source standard, see [Environmental Law](../HOLDINGS.md#which-agency-permits-placement-of-tailings-that-raise-the-bed-of-lower-slate-lake).
+
+##### What weight may a court give EPA’s memorandum on the Kensington deposit?
+
+**Holding:** The court must independently construe the Clean Water Act, the 1982 performance standard and the 2002 joint fill rule. EPA’s 2004 project memorandum has persuasive weight to the extent that its explanation fits the governing text, regulatory history and physical facts. It cannot amend the rules or waive compliance.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Scalia, Kennedy, Thomas and Roberts, in both dockets.
+
+**Material application:** The memorandum explained why the immediate change in lake-bed elevation, separately regulated outlet and continuing site protections fit the joint rule’s treatment of fill while preserving existing effluent limits.
+
+**Treatment of earlier authority:** *Mead* distinguishes binding delegated lawmaking from a project-specific explanation. *Auer* and *Rapanos* require independent judicial interpretation before crediting the agency’s view. *Arkansas v. Oklahoma* respects supported technical findings while requiring compliance with the standards that govern the discharge.
 
 ### Freedom of Information Act
 
@@ -1223,6 +1243,33 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Operative remedy or transition:** The Federal Circuit's compensation direction is reversed and remanded to review the preexisting-injury finding, preserved significant-aggravation and other routes, and the consolidated new-evidence proceeding. No final award, denial, independent Rule 60 decision or mootness holding is entered; rebuttal follows only a qualifying claimant showing.
 
+### Prejudice from deficient notice in veterans’ benefits proceedings
+
+#### Shinseki v. Sanders and Shinseki v. Simmons, 556 U.S. 396 (2009)
+
+**Docket or dockets:** No. 07-1209.
+**Decided:** April 21, 2009.
+
+**Companion or consolidated matters:** The Federal Circuit’s separate judgments on the Sanders and Simmons claims came before the Court in one docket.
+
+##### Who must show that defective notice impaired a veteran’s opportunity to substantiate a claim?
+
+**Holding:** The Department of Veterans Affairs must tell the claimant what evidence is needed and who will obtain it under 38 U.S.C. § 5103(a). What a reasonable recipient would understand bears on the adequacy of notice. If notice was deficient, § 7261(b)(2) requires the Veterans Court to assess harm on the whole record in the individual claim. The challenger ordinarily identifies the lost opportunity. The court may infer it from the record without demanding a separate proffer or proof that an award would have resulted.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+
+**Limits and questions not reached:** The Federal Circuit could not presume prejudice from every defect and place the burden on the Department to rebut it. Actual knowledge, a timely cure and legal ineligibility are among the circumstances that can establish harmlessness. Section 5107(b) governs doubt about facts bearing on entitlement. The Court left open narrower inferences the Veterans Court might develop from experience with particular omissions.
+
+**Treatment of earlier authority:** Palmer v. Hoffman governs who ordinarily explains prejudice. Kotteakos v. United States supplies the whole-record inquiry into what the error affected.
+
+##### How did the notice errors affect Sanders’s service-connection claim and Simmons’s increased-rating claim?
+
+**Holding:** A mistake about responsibility for obtaining evidence caused Sanders no harm. He understood the need to connect his vision loss with service, and the file disclosed no lost means of establishing that connection. In Simmons’s case, the failure to explain how to establish worsening hearing loss could itself explain the absence of additional proof. Her prior examinations alone could not dispose of the Veterans Court’s reasons for finding prejudice.
+
+**Proposition-level authority:** The same six Justices joined Breyer on both claims.
+
+**Operative remedy or transition:** Reversed and remanded as to Sanders, leaving the harmless-error determination in place. Vacated and remanded as to Simmons for review of the reasons supporting the prejudice finding. If the omission cost her a meaningful opportunity to develop the claim, the Department must give proper notice, permit additional evidence and decide the claim on the supplemented record.
+
 ### Veterans benefits and medical causation
 
 #### Brown v. Gardner
@@ -1411,6 +1458,31 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 **Treatment of earlier authority:** Franklin permits review of a completed subordinate-agency determination despite a later governmental step; its reserved presidential-status question is not decided.
 
 For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, “Standing to challenge a biological consultation constraint,” and Environmental Law, “Endangered Species Act citizen-suit channels,” for the separate constitutional and citizen-suit holdings.
+
+### An agency’s explanation for changing policy on isolated broadcast expletives
+
+#### FCC v. Fox Television Stations, Inc., 556 U.S. 502 (2009)
+
+**Docket or dockets:** No. 07-582.
+**Decided:** April 28, 2009.
+
+##### What explanation does the Administrative Procedure Act require for a change in agency policy?
+
+**Holding:** Under 5 U.S.C. § 706(2)(A), an agency changing from one permissible policy to another must acknowledge the change, relate its reasons to its statutory responsibility, and address any materially contrary factual premises, serious reliance interests or practical objections. Ordinary arbitrary-and-capricious review applies. The agency need not prove its new policy objectively better.
+
+**Proposition-level authority:** Souter’s opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** Motor Vehicle Manufacturers Association v. State Farm requires a reasoned connection between the agency record and its choice, including an answer to important evidence bearing on the reasons it gave.
+
+##### Did the FCC justify its indecency findings for unscripted expletives during two live awards broadcasts?
+
+**Holding:** The Commission did not adequately explain its departure under 18 U.S.C. § 1464 from its former treatment of isolated expletives. Its first-exposure rationale left unanswered the comparable exposure in news and artistic programs. Its reliance on broadcast delays failed to address the costs for small stations, loss of local live coverage and reliance on the former policy. Withholding fines did not eliminate the effect of the findings on programming.
+
+**Proposition-level authority:** The same five Justices joined Souter on the application.
+
+**Operative remedy or transition:** Affirmed. Both indecency findings remain set aside. The Commission may reconsider its policy and explain a new determination. The First Amendment challenges were outside the grant.
+
+**Treatment of earlier authority:** FCC v. Pacifica Foundation addressed a sustained daytime monologue and gives context and child exposure significance without resolving an isolated utterance. Action for Children’s Television v. FCC dealt with the invalid blanket sixteen-hour restriction and preserved the uniform nighttime protection. Neither decision supplies the explanation missing here.
 
 ### Material contradictions in an agency’s explanation
 
@@ -2556,6 +2628,27 @@ For [the family-specific group and motive inquiries](../HOLDINGS.md#what-the-boa
 
 **Treatment of earlier authority:** INS v. Ventura applies its remand rule and exception to each issue separately. SEC v. Chenery Corp. confines review to actual agency grounds, and Florida Power & Light Co. v. Lorion calls for remand when a lawful administrative determination remains.
 
+### Initial agency interpretation of coerced assistance under the persecutor bar
+
+#### Negusie v. Holder, 555 U.S. 511 (2009) — agency interpretation
+
+**Docket or dockets:** No. 07-499.
+**Decided:** March 3, 2009.
+
+##### Who must determine how the INA treats coerced assistance when the Board considered itself bound by Fedorenko?
+
+**Holding:** The INA leaves the treatment of compulsion unresolved. When the Board denies relief solely because it believes *Fedorenko* forecloses consideration of duress, a reviewing court must set the denials aside and return both claims for the Board to interpret the INA within its delegated authority, give reasons and apply its construction. The court independently determines statutory limits and reviews the grounds the Board actually gave.
+
+**Proposition-level authority:** Justice Souter, Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Ginsburg and Roberts adopted statutory ambiguity and the agency-first disposition. Justices Stevens and Breyer agreed that both denials must be set aside but did not join the interpretive choice entrusted to the Board.
+
+**Limits and questions not reached:** The validity of a future categorical INA rule and the existence, elements and burden of proving a duress defense remain open. Eligibility for discretionary asylum and entitlement to mandatory withholding remain distinct.
+
+**Operative remedy or transition:** Seven Justices voted to reverse the Fifth Circuit, Chief Justice Stone-Zsela would vacate, and Justice Thomas would affirm. Eight supported returning the asylum and withholding claims to the Board. The existing deferral under the Convention Against Torture remains in effect.
+
+**Treatment of earlier authority:** *Aguirre-Aguirre* and *Eurodif* recognize the agency’s choice within a statutory delegation, while *Carcieri* requires courts to enforce meaning Congress has fixed. *Chenery* forecloses affirmance on a ground first offered in litigation. *Ventura* and *Gonzales v. Thomas* require ordinary remand for unresolved agency work affecting refugee status.
+
+For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, see [Immigration](../HOLDINGS.md#does-fedorenko-require-the-board-to-disregard-coercion-when-applying-the-inas-persecutor-bar).
+
 ### Delegated interstate motor-carrier registration fees
 
 #### Yellow Transportation, Inc. v. Michigan, 537 U.S. 36
@@ -3273,6 +3366,27 @@ For Cheney v. United States District Court for the District of Columbia, 542 U.S
 - Murray v. Charming Betsy: applied as an interpretive aid after considering the asserted international obligation and the report's persuasive reasoning; it supplies no contrary result on these premises.
 
 For §3512(c) and the availability of the domestic statutory challenge in Timken, January 11, 2005, Federal Circuit Nos. 03-1098 and 03-1238, see Federal Courts — Timken Co. v. United States.
+
+### Commerce’s authority to classify enrichment contracts
+
+#### United States v. Eurodif S. A. / USEC Inc. v. Eurodif S. A., 555 U.S. 305 (2009)
+
+**Docket or dockets:** Nos. 07-1059 and 07-1078.
+**Decided:** January 26, 2009.
+
+**Companion or consolidated matters:** The United States and USEC challenge one Federal Circuit judgment.
+
+For the statutory sale requirement in these consolidated cases, see [Federal Taxation](../HOLDINGS.md#whether-the-sale-requirement-can-encompass-delivery-of-enriched-uranium-for-feed-uranium-and-a-processing-charge) — Sales of merchandise under the antidumping statute.
+
+##### Whether Commerce could classify the separative-work transactions as sales of merchandise
+
+**Holding:** When §§1673 and 1677(1) assign Commerce the formal sale determination and leave a mixed goods-and-services exchange open to classification, the reviewing court sustains a permissible construction the agency actually adopted. The court independently identifies the statutory limits and reviews the explanation and its application to the transaction. Commerce could rely on the obligation to deliver enriched uranium and the right of substitution to classify these exchanges as sales.
+
+**Proposition-level authority:** Stevens for the Court, Part II, joined by every other Associate Justice. The Chief Justice joined Part I and both judgments.
+
+**Operative remedy or transition:** Both dockets return to the Federal Circuit after reversal of its judgment requiring service classification. Remaining challenges to the order or calculation are subject to review for substantial evidence and consistency with law under §1516a.
+
+**Treatment of earlier authority:** *Mead* locates authority in Congress’s assignment of this formal determination. *Brand X* preserves independent judicial enforcement of the limits of that assignment. *Timken* upheld a permissible antidumping calculation method, a different delegated choice that did not determine merchandise coverage.
 
 
 ### Contextual misleadingness in drug labeling

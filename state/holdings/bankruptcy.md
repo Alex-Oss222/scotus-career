@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Bankruptcy
 
@@ -815,6 +815,41 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 - **Mertens v. Hewitt Associates:** Applied for attention to the statutorily authorized remedy; its ERISA remedy holding does not itself answer the different bankruptcy text.
 - **Dewsnup v. Timm:** Distinguished as a construction of section 506's lien-avoidance provisions; it creates no general authority to replace a named claimant with another.
 
+### Interim objections to a sale of operating assets
+
+#### Indiana State Police Pension Trust v. Chrysler LLC / Center for Auto Safety v. Chrysler LLC / Pascale v. Chrysler LLC, 556 U.S. 960 (2009) — objections to the sale
+
+**Docket or dockets:** Nos. 08A1096, 08-1513 (08A1099) and 08A1100.
+**Decided:** June 9, 2009.
+
+For the showing common to the three applications and the order ending the temporary stay, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-the-threatened-loss-of-effective-review-warrants-a-stay-of-a-bankruptcy-sale).
+
+##### Did the secured creditors show a sufficient prospect of reversal to stay the Chrysler sale?
+
+**Holding:** The Indiana Funds failed to show a fair prospect of reversal on secured priority, plan-confirmation protections or financing sufficient to justify a stay. Their interest in the collateral was concrete. Their challenge to Treasury spending separately lacked an adequate showing that the expenditure caused an injury the Court could remedy.
+
+**Proposition-level authority:** Justice Ginsburg’s signed explanation for the Court, adopted throughout by Justices Stevens, Scalia, Kennedy, Souter, Thomas, Breyer and Roberts. These eight adopted the application-specific grounds in this and the next two questions. Chief Justice Stone-Zsela joined the common interim assessment identified under Federal Courts: Immunities and Remedies.
+
+**Material application:** The bankruptcy court found that lenders holding 92.5 percent of principal directed the collateral agent to consent under §363(f)(2). It distinguished the $2 billion purchase price from new financing and liabilities the buyer assumed. The Funds supplied little reason to expect greater secured recovery in liquidation.
+
+##### Did the consumer applicants show grounds to stay the sale to preserve product-liability claims?
+
+**Holding:** The consumer applicants did not show a sufficient prospect of relief requiring suspension of the entire sale, or imminent injury commensurate with the harm of delay. The sale order distinguished estate liabilities from warranties and other obligations the buyer agreed to assume. The objections raised under §363(f)(5) did not establish at this interim stage that a stay was necessary to preserve independent successor-liability claims.
+
+**Proposition-level authority:** Justice Ginsburg’s explanation, adopted by the same eight Justices.
+
+**Limits and questions not reached:** The participation of present objectors did not determine the rights of unidentified future claimants, including whether notice and representation were adequate.
+
+##### Did the pending asbestos wrongful-death claim justify staying the sale?
+
+**Holding:** Pascale’s imminent state trial and asserted loss of a source of recovery gave her objection under §524(g) particular urgency. She nevertheless failed to show a fair enough prospect of reversal to stay the sale. The bankruptcy court treated the transaction as a §363 sale, found no general release of third parties and left claims against the estate available.
+
+**Proposition-level authority:** Justice Ginsburg’s explanation, adopted by the same eight Justices.
+
+**Limits and questions not reached:** Each denial rests on the showing made for interim relief. The Court did not finally determine any claimant’s rights against the purchaser or estate.
+
+**Treatment of earlier authority:** *In re Dow Corning Corp.* and *In re Metromedia Fiber Network, Inc.* govern compulsory releases of independent claims under ordinary Chapter 11 plan powers. This order assessed the asserted sale authority only for purposes of a stay.
+
 ### State tax claims and the burden of persuasion
 
 #### Raleigh v. Illinois Department of Revenue, 530 U.S. 15 (2000)
@@ -1010,6 +1045,28 @@ For continued appellate review and the scope of corrective relief, see [Federal 
 **Limits and questions not reached:** The estate may settle claims it owns under §1123(b)(3). A creditor may settle its own claim, and satisfaction may independently dispose of it. Section 524(g) expressly authorizes relief for qualifying asbestos claims. It did not apply to this plan.
 
 **Treatment of earlier authority:** *In re Dow Corning* governs compulsory releases of independent claims even after implementation of the plan. *Celotex v. Edwards* requires obedience to an independently authorized temporary injunction pending review. *In re Trans World Airlines* rests on the separate requirements for a sale free of qualifying interests under §363(f).
+
+### Scope of the Manville asbestos channeling injunction
+
+#### Travelers Indemnity Co. v. Bailey, 557 U.S. 137 (2009) — scope of the injunction
+
+**Docket or dockets:** Nos. 08-295 and 08-307.
+**Decided:** June 18, 2009.
+**Companion or consolidated matters:** Travelers and Common Law Settlement Counsel sought review of the same judgment in separate petitions.
+
+For the effect of finality on challenges to the issuing court’s jurisdiction, see [Federal Courts](../HOLDINGS.md#when-may-a-person-resist-enforcement-of-a-final-bankruptcy-order-on-jurisdictional-grounds).
+
+##### Which direct actions against Travelers fall within the 1986 Manville orders?
+
+**Holding:** The orders channel statutory and common-law claims against Travelers to the trust when the allegations have the connection to its Manville policies required by the written injunction. A suit may meet that condition even if it alleges breach of the insurer’s own duty and seeks payment from its own assets. An incidental connection to the policies is insufficient.
+
+**Proposition-level authority:** Roberts’s opinion for the Court in both dockets, joined by Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Breyer.
+
+**Material application:** The statutory claims concerned defense practices and concealment in handling Manville claims. The common-law claims depended on information Travelers obtained as Manville’s insurer. The bankruptcy court’s findings brought both sets of suits within the order.
+
+**Limits and questions not reached:** The 1986 order excepts already-filed bad-faith or other misconduct claims for handling or disposing of claims that seek damages beyond or other than policy proceeds. Paragraph 9(a) of the 2004 clarification preserves another policyholder’s right to proceeds or performance under its own policies. Paragraph 9(b) preserves claims arising from Travelers’ contractual obligations to other policyholders when the alleged liability or necessary proof is unrelated to knowledge acquired from insuring Manville or to acts, errors, omissions or evidence connected with that relationship. Claims based on wholly independent dealings turn on their own allegations.
+
+**Treatment of earlier authority:** *Celotex v. Edwards* requires identification of what the issuing court actually restrained. That principle applies to final channeling orders as well as interim restraints. *MacArthur* sustained the orders on direct review as applied to derivative interests. Its description of the claims then presented did not narrow the written injunction.
 
 ### Substantive consolidation and separate creditor recourse
 

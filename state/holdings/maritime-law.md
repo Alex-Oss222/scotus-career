@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Maritime Law
 
@@ -253,6 +253,25 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Operative remedy or transition:** If the claimants prove attributable punitive fault at retrial, the most they may recover in punitive damages is $507.5 million. The established compensation is not reopened, and neither public fines nor cleanup costs enlarge the denominator.
 
 **Treatment of earlier authority:** The ceiling arises under federal maritime law. *BMW v. Gore* and *State Farm v. Campbell* govern constitutional review of state awards and do not supply the maritime ceiling.
+
+### Punitive damages for withholding maintenance and cure
+
+#### Atlantic Sounding Co., Inc. v. Townsend, 557 U.S. 404 (2009)
+
+**Docket or dockets:** No. 08-214.
+**Decided:** June 25, 2009.
+
+##### May a seaman recover punitive damages for a willful and wanton refusal to provide maintenance and cure?
+
+**Holding:** General maritime law permits punitive damages for a willful and wanton refusal attributable to the defendant to provide living expenses and medical care owed to a seaman who becomes ill or injured in service to a vessel. The duty arises from service, cannot be bargained away and does not require employer negligence or further bodily injury. In providing a negligence action under the Jones Act, 46 U.S.C. §30104, Congress left this independent duty and its traditional remedy in place. A good-faith dispute over entitlement cannot support punishment.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** If the employer directed the refusal as alleged, that proves its authorization. Where an agent acted, the factfinder must decide whether aggravated fault is attributable to the particular defendant under *Exxon Shipping*.
+
+**Operative remedy or transition:** The Eleventh Circuit’s interlocutory judgment is affirmed. The district court must determine entitlement, breach, aggravated fault and attribution. If the evidence supports relief, the factfinder must be instructed separately on unpaid maintenance and cure, compensatory loss from the default and punitive damages. The court must prevent double compensation and review any punitive award under the applicable maritime limits.
+
+**Treatment of earlier authority:** *The Amiable Nancy* distinguishes punishment of a responsible wrongdoer from compensation for an agent’s acts. *The City of Carlisle* and *The Troop* illustrate remedies for cruel denial of care, while *Vaughan* allows the expense of obtaining payment after an obstinate refusal. *Miles* governs the statutory measure for death and survival claims, and *Garris* confines displacement to the field Congress governed. *Cortes* allows a negligence claim for further injury from withholding care. *Exxon Shipping* retains its attribution rule and its one-to-one ceiling for reckless conduct causing substantial, measurable loss without intent to injure or profit motive. The ceiling does not determine the amount for an intentional refusal here.
 
 ### State maritime forums
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Election Law
 
@@ -642,6 +642,25 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Operative remedy or transition:** Affirm the permanent injunction, existing implementation remand and retained appellate jurisdiction. Implementation must impose no burden unauthorized by the Act impairing retained state-election administration and must respect federalism. No original ten-day plan deadline is restarted; no new plan, process, severance or compliance finding is ordered. Reserved coalition claims and dismissals without prejudice of the FEC and chair remain as entered; appellate costs remain denied to every party.
 
+### Private enforcement of federal voter-registration matching
+
+#### Brunner v. Ohio Republican Party, 555 U.S. 5 (2008)
+
+**Docket or dockets:** No. 08A332.
+**Decided:** October 17, 2008.
+
+For the disposition of the pre-election order in this application, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-urgency-justify-keeping-the-county-access-order-in-force-before-the-election), “Emergency relief compelling county access to voter data.”
+
+##### Did the party and voter show a likely enforceable right to county access to registration discrepancies?
+
+**Holding:** A private claimant seeking emergency enforcement of § 303 of the Help America Vote Act must show likely authority to enforce the specific entitlement claimed. Section 303 requires the State’s chief election and motor vehicle officials to agree to match data as needed to verify registration applications. The practical value of giving county boards the results did not establish a likely individual right under § 1983 to the access these plaintiffs demanded or a legislative basis for an action implied directly from the Act.
+
+**Proposition-level authority:** Justice Stevens’s signed explanation for the Court, expressly adopted by Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts.
+
+**Limits and questions not reached:** The ruling concerns the private claim to county access on the application record. The officials’ verification duty continues. The Court did not decide whether Ohio complied with it.
+
+**Treatment of earlier authority:** *Gonzaga* requires a binding, judicially definite individual right before the defendant must show that Congress expressly excluded § 1983 or created an incompatible remedy. Section 1983 supplies the action for a qualifying right. *Sandoval* separately requires legislative support for a private remedy inferred from the federal statute itself.
+
 ### Party conventions and voting rights
 
 #### Morse v. Republican Party of Virginia, 517 U.S. 186
@@ -940,6 +959,31 @@ For the superseding-final-judgment holding in Foreman v. Dallas County, June 27,
 - Mt. Healthy City School District Board of Education v. Doyle: supplies a causation analogy only; the Court does not hold its defense automatically available in statutory preclearance.
 - Texas v. Lesage (November 29, 1999): preserves the distinction between an equal-process injury and the causation required for particular admissions remedies; its same-decision rule is not transplanted into section 5.
 - Adarand Constructors, Inc. v. Slater (January 12, 2000): applies the distinction between an uncertain future change and an established end to a concrete legal stake; its certification and program questions remain distinct. Friends of the Earth v. Laidlaw likewise supplies the need for a genuinely ended controversy without deciding this statutory benchmark.
+
+### Local electoral subdivisions eligible to seek release from preclearance
+
+#### Northwest Austin Municipal Utility District Number One v. Holder, 557 U.S. 193 (2009) — eligibility for bailout
+
+**Docket or dockets:** No. 08-322.
+**Decided:** June 22, 2009.
+
+For deferral of the constitutional challenge, see [Federal Courts](../HOLDINGS.md#may-the-court-defer-the-constitutional-challenge-when-the-district-can-pursue-statutory-bailout). For the additional reason given for construing §4(a), see [Constitutional Structure](../HOLDINGS.md#how-does-doubt-about-the-2006-preclearance-renewal-bear-on-the-construction-of-bailout).
+
+##### May a covered electoral subdivision seek bailout when its county registers the voters?
+
+**Holding:** Under Voting Rights Act §4(a)(1), as amended in 1982, a political subdivision of a covered State that administers covered elections may seek a declaration ending preclearance in its own territory even if the county keeps its voter rolls. Eligibility extends to a subdivision as it existed when the State was designated. Section 14(c)(2)’s narrower definition governs which units may be separately designated under §4(b). It does not limit §4(a) to those units. The applicant remains covered until it proves the statutory conditions and obtains a declaration.
+
+**Proposition-level authority:** Kennedy’s Part I, joined by Stone-Zsela, Stevens, Scalia, Souter, Ginsburg, Breyer and Roberts. All nine Justices voted to reverse the categorical ruling and remand for a determination of entitlement.
+
+**Material application:** Northwest Austin elects its board and must submit voting changes even though Travis County registers its voters. The three-judge district court must decide the district’s own record of compliance.
+
+**Operative remedy or transition:** The district must account for the ten years before suit and the period while it is pending. During that time no test or device in its territory may have denied or abridged voting by purpose or effect on grounds of race or color or in violation of §4(f)(2)’s language-minority guarantees. A final federal judgment establishing such discrimination disqualifies the district, except for a judgment denying bailout. A consent decree, settlement or agreement abandoning a practice challenged on those grounds also disqualifies it, as does the assignment of federal examiners or observers. An action alleging such a violation filed before the bailout suit bars relief while pending. The district and governmental units within it must have secured clearance before enforcing changes and repealed changes successfully objected to or denied clearance. The Attorney General must have interposed no objection except one overturned by final court judgment. No court may have denied §5 clearance, and no submission or §5 declaratory action may be pending.
+
+The applicant and its governmental units must have eliminated impediments to or dilution of equal access, acted to eliminate intimidation and harassment, and taken other constructive measures, such as expanding access to registration and voting and appointing minority election officials throughout the territory at all stages. Section 4(a)(2) requires evidence on minority registration, voting, trends and participation disparities. Section 4(a)(3) separately looks back ten years from judgment. A violation of federal, state or local law concerning the specified voting discrimination in that period bars release unless the applicant proves it was trivial, promptly corrected and unrepeated.
+
+If the showing fails, the court must deny bailout on its findings. If it succeeds, the court must declare the applicant released and retain jurisdiction for ten years. It must reopen on motion of the Attorney General or an aggrieved person alleging conduct that would have precluded bailout during the statutory periods. It must vacate the declaration if a later final judgment against the applicant or a governmental unit in its territory establishes a covered denial or abridgment there, or a later consent decree, settlement or agreement abandons a voting practice challenged on those grounds.
+
+**Treatment of earlier authority:** *Sheffield* distinguishes subdivisions subject to §5 from those independently designable under §4(b). *City of Rome*’s separate-designation requirement for bailout rested on statutory language Congress changed in 1982. *Lopez v. Monterey County* preserves the distinction between compliance under an existing designation and an affirmative suit for release.
 
 ### Districting consent decrees and preserved claims
 
@@ -3762,6 +3806,33 @@ For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-mu
 **Authority of the judgment:** Affirm rejection of the §2 challenge to dismantling former District 24, 5–4. Roberts, Stone-Zsela and Kennedy found the evidence insufficient on this record. Scalia and Thomas rejected the statutory coverage of district-allocation claims. The evidentiary rationale accepts an inquiry the noncoverage rationale would preclude. There is no controlling rationale under Marks on the application.
 
 **Limits and questions not reached:** The judgment establishes no minimum population share and no controlling factual conclusion about crossover capacity. Valdespino and Balderas still permit proof of dependable crossover support for a single group. Brooks requires examination of actual nomination opportunity. The group’s eligible-voter share and the preferred candidate’s race cannot alone resolve that question.
+
+### Crossover voting and the necessity of dividing a county under the Voting Rights Act
+
+#### Bartlett v. Strickland, 556 U.S. 1 (2009)
+
+**Docket or dockets:** No. 07-689.
+**Decided:** March 9, 2009.
+
+##### Can a cohesive minority group below half of the voting-age population satisfy the first Gingles condition?
+
+**Holding:** For a single protected group, the first condition for district-based vote dilution under § 2 of the Voting Rights Act can be met by a numerical majority in a feasible, compact district or by rigorous local proof that dependable crossover votes in such a district enable the group to elect its candidates of choice. Local returns from contested nominations and general elections, cohesion, turnout and consistent crossover voting can establish that capacity. One unusual victory, the race of a successful incumbent or influence over an official elected by others does not suffice. Section 2 protects equal electoral opportunity without guaranteeing proportional representation.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined by Justices Stevens, Souter, Ginsburg and Roberts. Chief Justice Stone-Zsela joined both statutory holdings and the remand instructions.
+
+##### What must a State prove to override a whole-county requirement to preserve crossover electoral opportunity?
+
+**Holding:** The State must establish a cohesive group’s electoral capacity in a feasible, compact district, opposing bloc voting ordinarily sufficient to defeat its preferred candidates in the relevant alternative, and unequal opportunity under the totality of local circumstances. It must show that keeping the county intact would produce that inequality and that dividing it would cure it. Federal law requires a necessary split. The whole-county requirement governs unless the State proves that the split is necessary, including where both configurations preserve equal opportunity.
+
+**Proposition-level authority:** The same six Justices adopted the comparative inquiry and the State’s burden.
+
+**Material application:** The trial findings and stipulation supported actual electoral opportunity in the divided district and racially polarized voting. The difference between a 39.36% Black voting-age population there and 35.33% with Pender County intact did not establish how preferred candidates would fare with the county whole.
+
+**Limits and questions not reached:** Voluntarily drawing a crossover district remains subject to applicable state and constitutional law.
+
+**Operative remedy or transition:** Five Justices voted to vacate the state judgment. Chief Justice Stone-Zsela would reverse it. All six required the state supreme court to compare the configurations under the correct standard. Justices Scalia, Kennedy and Thomas would affirm.
+
+**Treatment of earlier authority:** *Gingles* supplies compactness, cohesion and opposing bloc voting as preconditions to the totality inquiry. *Valdespino*’s functional route to proving electoral capacity applies when a State asserts federal necessity. *Martinez v. Bush* requires local proof under the actual election rules. *League of United Latin American Citizens v. Perry* distinguishes dependable opportunity from influence and an incumbent’s prospects in the particular district and its feasible alternative.
 
 ### As-applied review of treasury-financed electioneering communications
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Constitutional Structure
 
@@ -2368,6 +2368,25 @@ For RFRA's State and local application and the prospective effect on earlier sta
 
 **Treatment of earlier authority:** South Carolina v. Katzenbach and Katzenbach v. Morgan retain broad preventive enforcement tied to the constitutional injury, not authority to redefine the right. City of Rome remains intact in its Fifteenth Amendment setting.
 
+### Federal defenses to private liability in pending state-law litigation
+
+#### City of New York v. Beretta U.S.A. Corp., 524 F.3d 384 (judgment below) — state authority over nuisance remedies
+
+**Docket or dockets:** Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv and 06-3695-cv (petition No. 08-530).
+**Decided:** May 18, 2009.
+
+For the federal predicate exception and its application to New York’s public-nuisance law, see [Tort Law](../HOLDINGS.md#public-nuisance-and-the-federal-statutory-defense-for-firearm-sellers).
+
+##### May Congress require dismissal of a pending municipal nuisance suit when a federal substantive defense applies?
+
+**Holding:** The Tenth Amendment permits Congress to change the law governing private civil liability and direct dismissal of pending covered actions. Under Article VI, judges apply the federal defense in ordinary adjudication even when a city seeks a state-law remedy. This direction requires no state legislation or executive administration.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, unanimous on the constitutional question under the Court’s construction of the exception.
+
+**Limits and questions not reached:** The separate Commerce Clause ground decided below was outside the questions presented.
+
+**Treatment of earlier authority:** *New York v. United States* bars federal commands to state legislatures. *Printz v. United States* bars compelled state executive administration and recognizes the distinct obligation of judges to apply governing federal law.
+
 ### Federal commands to state executive officers
 
 #### Printz v. United States; Mack v. United States
@@ -3563,6 +3582,25 @@ Section 654(26) continues to require safeguards against unauthorized use or disc
 - Printz v. United States: distinguishes its categorical rule against commanding unwilling state executive officers to administer federal regulation from conditional funded cooperation, which that rule leaves available; its structural holding and absence of any compensation entitlement remain intact.
 
 
+### Spending Clause notice of liability for replacement tuition
+
+#### Forest Grove School District v. T. A., 557 U.S. 230 (2009) — notice to IDEA recipients
+
+**Docket or dockets:** No. 08-305.
+**Decided:** June 22, 2009.
+
+For the award on a first private placement, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-must-a-court-decide-reimbursement-for-a-first-private-placement-under-the-1997-idea).
+
+##### Did the 1997 IDEA give a district fair warning of tuition liability for a child it wrongly found ineligible?
+
+**Holding:** A district accepting funds under the 1997 Individuals with Disabilities Education Act had fair warning that a court could require it to reimburse reasonable private tuition for an eligible child whom it wrongly denied all services. The duty to identify and evaluate eligible children and make a free appropriate public education available, the court’s power to grant appropriate relief, and the existing construction of that power provided notice when the district accepted the funds.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter and Breyer.
+
+**Material application:** Sections 1412(a)(1)(A) and (3)(A) establish the educational obligations. Section 1415(i)(2)(B)(iii) provides the general judicial remedy. Section 1412(a)(10)(C)(ii) expressly authorizes reimbursement by courts and hearing officers for previously served children without extinguishing the judicial remedy for first placements. The Education Department’s 1999 explanation corroborated that reading.
+
+**Treatment of earlier authority:** *Pennhurst* requires fair notice at the time funds are accepted. *Burlington* identified replacement tuition as an expense the district owed for the child’s education, and *Carter* recognized equitable review of an appropriate parental placement. Both preceded the 1997 amendments. *Arlington Central* concerns consultant fees under a separate litigation-costs provision. [*Tom F.*](../HOLDINGS.md#may-a-court-reimburse-a-parent-who-chose-a-private-placement-before-the-child-received-any-public-special-education) established statutory authority for first placements but left the unpreserved funding-notice objection open. The notice here came from the law already in force before the 2003 placement.
+
 ### Commerce authority over protected-wildlife taking
 
 #### Gibbs v. Babbitt
@@ -3697,6 +3735,31 @@ For Hatter's confined review holding concerning the earlier no-quorum affirmance
 **Operative remedy or transition:** The cigarette advertising judgment is reversed for all four manufacturer petitioners, with conforming declaratory and injunctive relief. No substitute scheme, damages or new evidentiary trial is ordered.
 
 **Treatment of earlier authority:** Cipollone’s predicate-duty method extends to direct advertising-location prohibitions while preserving claim-specific statutory conditions. Medtronic and Geier require scheme-specific analysis; neither establishes general industry immunity, and no implied-conflict ground is adopted.
+
+#### Altria Group, Inc. v. Good, 555 U.S. 70 (2008)
+
+**Docket or dockets:** No. 07-562.
+**Decided:** December 15, 2008.
+
+##### Does federal cigarette-labeling law preempt a claim of intentional deception about the smoker’s actual exposure?
+
+**Holding:** For cigarettes in federally labeled packages, 15 U.S.C. § 1334(b) preempts a state advertising or promotional duty based on smoking and health that would require a further warning or impose liability for neutralizing the federal warning. A purchaser may enforce an independent duty against intentional, material deception in a voluntary advertisement. Preemption turns on what the purchaser must prove to recover, even if the advertisement concerns health or a verdict might induce the seller to change it.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for the Court, joined by Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter and Breyer.
+
+**Material application:** An accurate machine yield can convey a materially false impression about what a smoker inhales. A claim that the seller knowingly created that impression does not depend on the inadequacy of the federal warning or require a qualification of every truthful yield comparison.
+
+**Treatment of earlier authority:** *Cipollone* distinguishes the independent duty against intentional material falsehoods from promotional warning duties under the successor labeling law enacted in 1970. The 1965 Act concerned compulsory cautionary statements. *Lorillard* applied the successor law to tobacco-specific advertising-location restrictions. *Bates* distinguishes the legal duty underlying a verdict from a manufacturer’s possible response.
+
+##### Did federal testing practice protect the allegedly deceptive marketing of light cigarettes?
+
+**Holding:** Federal testing practice preempts the state duty only if obeying both is impossible or state liability would defeat an identifiable, operative federal policy. FTC guidance on machine measurements, voluntary yield reporting and particular consent orders did not require “light” descriptors or protect a misleading claim about exposure in use. The seller could measure yields, report them truthfully and refrain from misleading purchasers.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for the Court, joined by Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter and Breyer.
+
+**Operative remedy or transition:** The First Circuit’s reversal of summary judgment stands. The purchasers must prove the deceptive message, materiality, causation and recoverable loss of money or property under Maine law. The Court determined neither liability nor damages.
+
+**Treatment of earlier authority:** *Riegel* compares the duties imposed on the regulated conduct. *Geier* protects a regulator’s deliberate choice among methods where preserving that choice advances federal policy. *Sprietsma* requires evidence that the regulator intended to preserve the challenged practice. *Watson* addressed federal-officer removal and supplied no protection against state liability for deceptive advertising.
 
 ### Interstate water compact damages and prejudgment interest
 
@@ -3944,6 +4007,25 @@ For Georgia’s Section 5 opportunity rule, June 26, 2003, No. 02-182, see Elect
 **Limits and questions not reached:** The holding is as applied to this original plan. Section 5’s preventive effects comparison remains independent of constitutional injury and Section 2 prerequisites. Because preventive enforcement may reach conduct not itself unconstitutional, the Court does not decide whether the Fifteenth Amendment itself reaches vote dilution; because this application rests on the Fifteenth Amendment, it does not decide whether the Fourteenth Amendment would independently sustain it. Denial on effects neither finds nor excuses unlawful purpose: the Bossier decisions’ independent prohibition of unconstitutional racial dilution purpose remains governing law, no purpose finding is made, and the constitutional basis of that purpose rule in a particular application is not presented.
 
 **Treatment of earlier authority:** South Carolina v. Katzenbach and City of Rome sustain preventive preclearance as appropriate legislation under Section 2 of the Fifteenth Amendment, reaching conduct not independently unconstitutional; they illustrate preventive enforcement but do not establish that a measure enforcing a different guarantee is congruent and proportional to the injury it addresses. Boerne preserves those enforcement precedents in their Fifteenth Amendment setting and independently governs any application defended as Fourteenth Amendment enforcement. Voinovich v. Quilter and Brooks v. Barnes retain their reservation of whether the Fifteenth Amendment itself reaches vote dilution.
+
+### Constitutional doubt in construing the bailout provision of the Voting Rights Act
+
+#### Northwest Austin Municipal Utility District Number One v. Holder, 557 U.S. 193 (2009) — constitutional doubt
+
+**Docket or dockets:** No. 08-322.
+**Decided:** June 22, 2009.
+
+For the interpretation supported by this additional ground, see [Election Law](../HOLDINGS.md#may-a-covered-electoral-subdivision-seek-bailout-when-its-county-registers-the-voters).
+
+##### How does doubt about the 2006 preclearance renewal bear on the construction of bailout?
+
+**Holding:** Serious doubt about the continued constitutional justification for geographically selective preclearance provides an additional reason to adopt the permissible construction of §4(a) allowing electoral subdivisions of a covered State to seek their own release. The renewed 25-year obligation retains historic coverage measures despite gains in voter registration, turnout and representation. The adequacy of those measures to identify current need presents a substantial question even accounting for evidence of continuing discrimination and the deterrent effect of preclearance.
+
+**Proposition-level authority:** Kennedy’s Part III, joined by Stevens, Scalia, Souter, Ginsburg, Breyer and Roberts. The additional reasoning has seven joins. Stone-Zsela joined Parts I and II only.
+
+**Limits and questions not reached:** The retained formula combines a test or device in effect on November 1 of 1964, 1968 or 1972 with registration on that date or presidential turnout that year below half the relevant population. The first two measures count voting-age residents and the third voting-age citizens. The Court leaves both the renewal’s validity and the choice of Fifteenth Amendment enforcement standard open. For a new submission, the covered jurisdiction must still show the absence of any discriminatory purpose and of the prohibited effect of diminishing citizens’ ability to elect their preferred candidates on account of race or color or in violation of language-minority guarantees.
+
+**Treatment of earlier authority:** *South Carolina v. Katzenbach* sustained the original preventive measure against documented official evasion. *City of Rome* sustained an earlier extension. *Georgia v. Ashcroft* permits Congress to protect effective electoral choice against regression without proof that each change independently violates the Fifteenth Amendment. Under *City of Boerne*, a measure independently defended under the Fourteenth Amendment must be congruent and proportional to the constitutional injury.
 
 ### Boat-safety preemption and preserved common-law liability
 
@@ -5125,6 +5207,33 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 **Treatment of earlier authority:** Geier is applied to the demonstrated regulatory method, Myrick to the operative federal determination, and Medtronic to the distinction between approval and an actual incompatible obligation.
 
 
+### Federal drug labeling and state duties to warn
+
+#### Wyeth v. Levine, 555 U.S. 555 (2009)
+
+**Docket or dockets:** No. 06-1249.
+**Decided:** March 4, 2009.
+
+##### When does federal labeling approval make compliance with a stronger state warning duty impossible?
+
+**Holding:** If federal law allows a manufacturer to strengthen its label upon filing a supplement, the manufacturer invoking impossibility must show clear evidence that the FDA would have rejected an adequate stronger warning. Approval of the existing label alone cannot carry that burden. Under 21 C.F.R. § 314.70(c)(6)(iii)(A) and (C), qualifying changes include stronger warnings or contraindications and safer administration instructions. Newly acquired safety information can include a new analysis of existing reports that reveals a different kind of risk or greater severity or frequency.
+
+**Proposition-level authority:** Justice Stevens’s opinion for the Court, joined on both holdings by Chief Justice Stone-Zsela and Justices Kennedy, Souter, Ginsburg and Breyer. Justice Thomas joined the judgment only.
+
+**Material application:** The state verdict left Wyeth free to choose the wording and retain IV push. A prior proposal about intra-arterial injection was materially no stronger than the existing language, so the FDA’s direction to retain it did not establish rejection of an adequate warning about IV push. The accumulated reports could support a new risk analysis under either formulation of the federal changes procedure.
+
+##### Did Vermont’s duty to warn defeat an established federal policy governing IV push?
+
+**Holding:** A state warning duty yields when it frustrates a specifically established, operative federal labeling policy. Federal permission to use IV push did not establish a policy against a stronger warning that would leave that route available. The FDA’s general 2006 preamble and the government’s litigation position identified no product-specific federal decision that the verdict would defeat.
+
+**Proposition-level authority:** The same six Justices joined Justice Stevens’s opinion on federal labeling policy.
+
+**Limits and questions not reached:** The effect of a state duty that actually prohibits IV push remains open.
+
+**Operative remedy or transition:** The Court affirmed Vermont’s compensatory award for the injury caused by the inadequate warning.
+
+**Treatment of earlier authority:** *Dowhal* involved the FDA’s definitive rejection of the particular warning a state claim would require. *Geier* involved a federal policy deliberately preserving options the state duty would foreclose. *Altria* requires examination of the duty the state actually imposed.
+
 ### Pesticide duties and clause-specific federal preemption
 
 #### Bates v. Dow Agrosciences LLC, 544 U.S. 431 — FIFRA and state pesticide duties
@@ -5291,6 +5400,37 @@ Section 802 includes planting, cultivation, growing and harvesting in production
 **Operative remedy or transition:** Affirmance leaves §478.2(1) enforceable for covered local hauling.
 
 **Treatment of earlier authority:** Jefferson Lines identifies the charged event; Complete Auto retains independent nexus, apportionment, nondiscrimination and fair-relation requirements. NEMA and Pike require actual burden review without a disparate-impact threshold. Scheiner’s interstate-highway charges and demonstrated discrimination distinguish it, preserving its rule for that burden.
+
+### Port-use charges and general property taxes on vessels
+
+#### Polar Tankers, Inc. v. City of Valdez, 557 U.S. 1 (2009)
+
+**Docket or dockets:** No. 08-310.
+**Decided:** June 15, 2009.
+
+##### When a municipal vessel assessment imposes a duty of tonnage
+
+**Holding:** Without congressional consent, the Tonnage Clause, Art. I, §10, cl. 3, forbids a State or its port municipality from charging vessels for entering, lying in or trading at the port, however the charge is named or calculated. The port may charge reasonable compensation for a service it actually provides the vessels. A local tax situs and a levy measured by vessel value do not save a charge that in practice exacts a price for port use.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, joined by Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts.
+
+**Material application:** Valdez selected large documented ships by size and cargo and exempted commercial fishing vessels and designated dockage-paying users. The levy fell chiefly on oil tankers. Its receipts paid general municipal expenses and bore no demonstrated relation to a particular harbor service. Congress had given no consent.
+
+**Treatment of earlier authority:** *Steamship Co. v. Portwardens* and *Cannon v. New Orleans* apply the prohibition regardless of the measure used. *Clyde Mallory Lines v. Alabama* permits a reasonable charge for an identifiable harbor service, including traffic supervision.
+
+##### How to decide whether a selective vessel levy operates as an ordinary property tax
+
+**Holding:** When a municipality invokes ordinary personal-property taxation to defend a selective general-revenue levy on ships using its port, a court must compare how it taxes those vessels with how it taxes other local personal property. Comparable treatment can support that defense without requiring taxation of every class of property. Valuation by price does not by itself establish comparable treatment.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion, joined by Justices Scalia, Kennedy, Ginsburg and Breyer. Justices Thomas and Roberts joined Part I and the mandate only.
+
+**Material application:** Valdez taxed affixed trailers and mobile homes as realty. State law separately controlled rates and valuation for oil and gas equipment. Neither provided a comparable municipal personal-property levy.
+
+**Limits and questions not reached:** No allocation of the invalid charge could save it. The Court did not decide the separate Commerce Clause or due process objections to allocating time at sea under the port-day formula.
+
+**Operative remedy or transition:** The Court reversed the Alaska Supreme Court and remanded for relief from the challenged assessments under state refund procedures. The state courts determine the amount and implementation.
+
+**Treatment of earlier authority:** The *State Tonnage Tax Cases* and *Transportation Co. v. Wheeling* preserve ordinary taxation of ships as property and supply the comparison with other local property.
 
 ### State carrier charges outside federal registration subjects
 

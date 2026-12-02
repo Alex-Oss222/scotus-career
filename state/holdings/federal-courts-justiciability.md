@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Federal Courts: Justiciability
 
@@ -512,6 +512,25 @@ For municipal attribution, the two Establishment Clause grounds, and relief, see
 
 **Treatment of earlier authority:** *Lujan* supplies personal injury, causation, redressability, and stage-appropriate proof. *Valley Forge* retains its bar on abstract constitutional objections. *Ingebretsen* creates no automatic standing to challenge a municipal seal.
 
+### Associational standing to challenge a procedural exemption
+
+#### Summers v. Earth Island Institute, 555 U.S. 488 (2009)
+
+**Docket or dockets:** No. 07-463.
+**Decided:** March 3, 2009.
+
+##### What proof of a member’s threatened injury can sustain a final judgment after the site-specific dispute settles?
+
+**Holding:** An association challenging an agency’s procedural exemption at final judgment must timely identify at least one member whose concrete interest faces actual or sufficiently imminent harm from use of the exemption and who could benefit from restoration of the procedure. Evidence tying regular use of a defined area to impending exempt activity there may suffice before a particular project is announced. The association need not prove that participation would change the agency’s decision. Loss of a procedure alone, or a systemwide estimate that some member will likely encounter some project, does not establish that member-specific injury.
+
+**Proposition-level authority:** Justice Scalia’s opinion for the Court, joined by Chief Justice Stone-Zsela and Justices Kennedy, Thomas and Roberts.
+
+**Material application:** Settlement ended the identified member’s stake in the Burnt Ridge timber sale. A second member’s timely declaration did not connect his planned visits to an area facing exempt activity. Declarations submitted after judgment and notice of appeal could not support the existing judgment.
+
+**Treatment of earlier authority:** *Lujan v. Defenders of Wildlife* requires stage-appropriate proof of a personal stake even when the asserted right is procedural. *Friends of the Earth v. Laidlaw* permits injury to be shown by actual recreational use and reasonable concern about harm at the place the member uses.
+
+For the disposition of the nationwide injunction and questions left open, see [the dependent injunction in Summers](../HOLDINGS.md#what-becomes-of-a-nationwide-injunction-when-the-association-lacks-standing-on-the-claims-supporting-it) under Federal Courts: Immunities and Remedies.
+
 ### Article III standing of collection assignees
 
 #### Sprint Communications Co. v. APCC Services, Inc., 554 U.S. 269 (2008) — title to the monetary claim
@@ -972,6 +991,23 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Civ
 
 **Limits and questions not reached:** The Court decided neither the plea-stage assistance question nor the proper remedy for a proven violation. For disposition of the partly moot judgment in *Arave v. Hoffman*, No. 07-110, January 7, 2008, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-disposition-is-equitable-when-the-prevailing-prisoner-irrevocably-abandons-one-of-two-independent-habeas-remedies).
 
+### Mootness after replacement of military detention by civilian custody
+
+#### al-Marri v. Spagone, 555 U.S. 1220 (2009) — mootness
+
+**Docket or dockets:** Nos. 08-368 and 08A755.
+**Decided:** March 6, 2009.
+
+##### When does replacement of military custody by civilian process moot the petition for release?
+
+**Holding:** A petition seeking release from military custody becomes moot when the designation and military restraint have ended, independent civilian process alone supports custody and there is no concrete prospect of renewed military detention. A transfer that merely renames the custodian, or a temporary end to the restraint with a realistic prospect of recurrence, leaves effective habeas relief possible.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s explanation on both dockets, adopted in full by the unanimous Court.
+
+**Limits and questions not reached:** Article III foreclosed decision on the Authorization for Use of Military Force’s reach over the domestic arrest. *Hamdi* continues to govern the defined category of fighters captured in the Afghanistan hostilities.
+
+**Operative remedy or transition:** The Fourth Circuit must dismiss the appeal when the transfer ends military custody. For the linked decisions, see [the Rule 36 transfer](../HOLDINGS.md#may-the-court-authorize-transfer-on-a-civilian-indictment-during-review-of-a-military-custody-habeas-challenge) under Federal Courts: Habeas and Collateral Review and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
+
 ### Ripeness and vacatur after loss of federal approval
 
 #### Anderson v. Green, 513 U.S. 557
@@ -1261,6 +1297,23 @@ For the recruiting-access condition and congressional funding power, see [Consti
 
 **Treatment of earlier authority:** *United States v. Munsingwear, Inc.* permits vacatur when happenstance prevents review of the outstanding judgment.
 
+### Death during review of a pretrial suppression ruling
+
+#### Arnold v. United States
+
+**Docket or dockets:** No. 06-50581.
+**Decided:** March 25, 2009.
+
+##### Whether death before trial moots the defendant’s challenge to reversal of a suppression order
+
+**Holding:** When a defendant dies before trial and no prosecution or personal relief survives, Article III precludes review of the adverse pretrial suppression ruling. Other travelers’ interest in the legality of a similar search cannot keep his case alive.
+
+**Proposition-level authority:** Unanimous per curiam opinion.
+
+**Limits and questions not reached:** The Court decides no Fourth Amendment issue about border searches of laptops. That question requires a live controversy.
+
+For the equitable vacatur of the appellate judgment in *Arnold v. United States*, No. 06-50581, March 25, 2009, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-to-vacate-the-governments-appellate-victory-when-death-prevented-the-defendant-from-obtaining-review).
+
 ### Standing to challenge a biological consultation constraint
 
 #### Bennett v. Spear
@@ -1545,6 +1598,22 @@ For the categorical rule that Congress may not command unwilling state executive
 **Limits and questions not reached:** The Government's disavowal of criminal prosecution does not remove the compulsory civil work. Separate criminal-vagueness, unraised civil-vagueness and Thirteenth Amendment matters outside the grant remain undisturbed.
 
 **Treatment of earlier authority:** Raines's unauthorized institutional dilution is distinguished from duties imposed directly on the challengers; no universal bar to official injury or standing for absent parties follows.
+
+### Standing to seek modification of an educational injunction
+
+#### Horne v. Flores, 557 U.S. 433 (2009) — standing to seek review
+
+**Docket or dockets:** Nos. 08-289 and 08-294.
+**Decided:** June 25, 2009.
+**Companion or consolidated matters:** *Speaker of the Arizona House of Representatives v. Flores* was consolidated with *Horne*. Both dockets concern the same orders.
+
+For the statutory duty, see [Civil Rights](../HOLDINGS.md#what-constitutes-appropriate-action-to-overcome-language-barriers-in-public-instruction). For prospective modification, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-officials-show-to-modify-a-contested-educational-injunction-under-rule-60b5).
+
+##### Who may seek review of the orders governing instruction for English learners in Arizona?
+
+**Holding:** Arizona’s superintendent may seek review of the denial of modification because the orders bind him in his official duties and the requested relief would reduce those obligations. The legislative officers seek the same relief. The superintendent’s standing permits decision in both cases without determining those officers’ independent standing.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
 
 ### Standing and controlled merits
 
@@ -2415,6 +2484,21 @@ For the other questions in Peoples Rights Organization, Inc. v. City of Columbus
 - City of Mesquite v. Aladdin's Castle, Inc., 455 U.S. 283 (1982): applies the surviving voluntary-cessation principle; the challenged injury must actually be removed with adequate assurance against recurrence.
 - Lujan v. Defenders of Wildlife (June 12, 1992): retains concrete injury, sufficiently imminent renewed exposure and stage-appropriate proof; cessation analysis does not replace initial standing.
 - Texas v. Lesage (November 29, 1999): applies the distinction between unequal-process injury and entitlement to particular relief; continued jurisdiction does not establish a remedial entitlement.
+
+### Effect of a concession during interlocutory review
+
+#### Pacific Bell Telephone Co. v. linkLine Communications, Inc., 555 U.S. 438 (2009) — continuing controversy
+
+**Docket or dockets:** No. 07-512.
+**Decided:** February 25, 2009.
+
+##### Did the providers’ concession on retail predation end the interlocutory controversy?
+
+**Holding:** The providers’ acceptance of the prerequisites for a retail-predation claim left a live controversy on interlocutory review. The parties still disputed what the district court had to dismiss and whether the providers could pursue their amended allegations.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Justices Scalia, Kennedy, Thomas and Roberts.
+
+For the Sherman Act rule and the scope of remand, see [the wholesale and retail margin question in linkLine](../HOLDINGS.md#can-an-inadequate-wholesale-to-retail-margin-constitute-monopolization-when-the-seller-owes-no-antitrust-duty-to-supply-its-rivals) under Antitrust.
 
 ### Continuing adversity in review of a state judgment
 
@@ -3338,6 +3422,21 @@ For the justification required of each school district, see [Civil Rights](../HO
 **Material application:** Eventual ballot access did not undo lost association or additional campaign costs. The certified candidate class remained exposed to challenges under §7-10; no assumed 2003 candidacy or separately joined circulator was needed to establish these candidates' own injuries and the class controversy.
 
 **Treatment of earlier authority:** Buckley protects the advocates' political conversation, and Lerman applies that protection to candidate petitions. Lerman's individual repeat-exposure basis remains distinct from the class basis here. The substantive rules and injunction are recorded under Election Law and Federal Courts: Immunities and Remedies, Krislov, Seventh Circuit No. 99-3801 below, decided June 2, 2003.
+
+### Live certified class after the named prisoner’s pregnancy ends
+
+#### Crawford v. Roe, 514 F.3d 789 (judgment below)
+
+**Docket or dockets:** Eighth Circuit No. 06-3108.
+**Decided:** January 26, 2009.
+
+For the merits of the transport restriction in this case, see [Civil Rights](../HOLDINGS.md#whether-missouri-may-categorically-refuse-the-only-practical-transport-to-a-private-provider-for-a-nontherapeutic-previability-abortion) — Custodial access to a previability abortion. For the scope of the class injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-prospective-relief-may-correct-the-certified-classs-common-transport-barrier) — Prospective relief against a prison transport restriction.
+
+##### Whether the certified class retains a live claim after the named prisoner receives transport and her pregnancy ends
+
+**Holding:** A certified class continues to present a live controversy over prospective relief when women in the class remain subject to the challenged custodial transport policy, although the named plaintiff obtained her trip and her pregnancy ended.
+
+**Proposition-level authority:** Kennedy for the Court, Part I, unanimous.
 
 ### Causal standing to contest a tobacco settlement
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Antitrust
 
@@ -161,6 +161,25 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Operative remedy or transition:** Reverse as to these petitioners and remand under the correct attempt elements and any preserved independent grounds. The undifferentiated verdict may rest on legal error; neither a universal new trial nor judgment for defendants is commanded.
 
+### Patent disclosure and competition to become an industry standard
+
+#### Federal Trade Commission v. Rambus Inc., 522 F.3d 456 (judgment below)
+
+**Docket or dockets:** No. 08-694, reviewing D.C. Circuit Nos. 07-1086 and 07-1124.
+**Decided:** June 22, 2009.
+
+##### Can deception in selecting an industry standard cause monopolization when the same technology might have won?
+
+**Holding:** On an FTC Act §5 claim predicated on Sherman Act §2 monopolization, the Commission must prove in each relevant market that deliberate, material deception defeated a competitive constraint timely disclosure probably would have preserved and thereby helped the patent holder acquire or maintain monopoly power. The lost constraint may have been competition from a different design or binding license terms secured through competition for selection of the design ultimately chosen. The Commission need not prove which of those outcomes would have occurred if its proof establishes that disclosure probably would have preserved a constraint under either account. It must address any materially plausible outcome in which the patent holder would have held equivalent power after disclosure.
+
+**Proposition-level authority:** Souter’s opinion for the Court, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Roberts.
+
+**Material application:** A viable competing design or a credible decision to forgo the standard could have given JEDEC power to secure a binding commitment before manufacturers invested in the technology. The possibility that disclosure would merely have led to bargaining over price with a supplier already possessing equivalent power requires examination on the evidence. Neither deceit nor a forgone discount alone establishes injury to competition.
+
+**Operative remedy or transition:** The D.C. Circuit’s judgment in both dockets is vacated. It must review the disputed disclosure obligation and the agency’s findings on the whole record, including the examiner’s contrary findings, and determine the realistic alternatives, likely commitment and effect on power in each of the four markets. It may return matters requiring findings to the Commission. Any licensing restriction must restore the competitive constraint actually lost. A court cannot supply its own estimate of a reasonable royalty in place of evidence of the constraint disclosure probably would have secured. Vacatur establishes neither liability nor a royalty cap.
+
+**Treatment of earlier authority:** *Grinnell* requires exclusionary acquisition or maintenance of power. *NYNEX v. Discon* requires injury to competition beyond fraud or overcharging, including in competition for adoption of a standard. *Trinko* and *Pacific Bell v. linkLine* preserve lawful choices about dealing and price. Neither shields deception defeating an independently proved competitive choice. *Schering-Plough* requires review of the Commission’s findings against the entire agency record.
+
 ### Antitrust petitioning immunity
 
 #### Professional Real Estate Investors, Inc. v. Columbia Pictures Industries, Inc., 508 U.S. 49 (1993)
@@ -226,6 +245,25 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 - Matsushita, 475 U.S. 574 — economically plausible mechanism must have evidentiary support.
 - Cargill, 479 U.S. 104 — rival losses do not alone establish competitive harm.
 - Utah Pie, 386 U.S. 685 — circumstantial proof permitted, but necessary recovery inference absent here.
+
+### Wholesale and retail price spreads under the Sherman Act
+
+#### Pacific Bell Telephone Co. v. linkLine Communications, Inc., 555 U.S. 438 (2009)
+
+**Docket or dockets:** No. 07-512.
+**Decided:** February 25, 2009.
+
+##### Can an inadequate wholesale-to-retail margin constitute monopolization when the seller owes no antitrust duty to supply its rivals?
+
+**Holding:** A vertically integrated seller that owes its rivals no antitrust duty to supply an input need not preserve a profitable margin between its wholesale charge and its retail price. Liability for retail predation requires a price below an appropriate measure of the seller’s costs and a dangerous probability that the seller will recoup the loss. A regulatory obligation to grant access, including a merger condition, does not alone impose an antitrust duty to charge a particular price.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Justices Scalia, Kennedy, Thomas and Roberts. The judgment reversing the Ninth Circuit was unanimous.
+
+**Limits and questions not reached:** Independently exclusionary conduct remains actionable. A rival may plead discriminatory degradation of access that maintains monopoly power and causes antitrust injury. The certified order concerned the original complaint and did not determine the sufficiency of the amended complaint.
+
+**Operative remedy or transition:** On remand the district court must assess the amended pleading for plausibility and consider any request for further amendment. For the effect of the providers’ concession during review, see [the interlocutory controversy in linkLine](../HOLDINGS.md#did-the-providers-concession-on-retail-predation-end-the-interlocutory-controversy) under Federal Courts: Justiciability.
+
+**Treatment of earlier authority:** *Brooke Group* supplies the cost and recoupment requirements. *Weyerhaeuser* links the predatory sacrifice to later harm to competition. *Trinko* preserves liability for independently exclusionary degradation of regulated access. *Twombly* governs the allegations in the operative complaint.
 
 ### Purchaser competition and discriminatory concessions in competitive bidding
 

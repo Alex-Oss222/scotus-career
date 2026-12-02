@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Business and Commercial Law
 
@@ -730,6 +730,25 @@ Section 17(a) separately prohibits a scheme to defraud; obtaining money or prope
 
 **Operative remedy or transition:** The Seventh Circuit is reversed and remanded, 5–4, for dismissal of the §12(2) claim based on this agreement and lawful treatment of independently preserved claims. No misrepresentation liability, rescission, damages or contract merits are adjudicated; the District Court's jurisdictional explanation is not automatically reinstated.
 
+### Contract rights of nonsignatories seeking arbitration
+
+#### Arthur Andersen LLP v. Carlisle, 556 U.S. 624 (2009) — enforcement by a nonsignatory
+
+**Docket or dockets:** No. 08-146.
+**Decided:** May 4, 2009.
+
+For the immediate appeal from a refusal to stay trial, see [Federal Courts](../HOLDINGS.md#interlocutory-appeals-from-refusals-to-stay-trial-for-arbitration).
+
+##### When may a nonsignatory enforce a written arbitration agreement through a stay of trial?
+
+**Holding:** A party seeking a stay under FAA § 3 must show that ordinary state contract law entitles it to enforce the written agreement against the particular opposing party and that the agreement covers the issue. If those requirements are met and the applicant is not in default in proceeding with arbitration, the court must stay trial of the covered issues until arbitration has proceeded as agreed.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Scalia, Kennedy, Thomas, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Assumption, agency, incorporation by reference, third-party beneficiary rights or estoppel can supply the enforcement right if the applicable law’s requirements are met. Section 2 preserves generally applicable defenses and forecloses special rules disfavoring arbitration. Related claims, overlapping facts and convenience alone establish no right. The Court made no finding that any adviser could enforce any investor’s agreement.
+
+**Treatment of earlier authority:** *First Options of Chicago, Inc. v. Kaplan* grounds arbitration in consent determined under ordinary contract principles.
+
 ### Arbitration assent, delegation and appellate review
 
 #### First Options of Chicago, Inc. v. Kaplan
@@ -887,6 +906,31 @@ Section 17(a) separately prohibits a scheme to defraud; obtaining money or prope
 **Limits and questions not reached:** Insurance solicitation, sale, premium collection and agency compensation give §92 the requisite subject matter despite its banking purpose and placement. The exception requires neither an express preemption clause nor post-1944 enactment. Florida's regulatory purpose is assumed, not decided; no protectionism, misconduct, least-restrictive-means requirement or legislative-record prerequisite is found. Florida's separate exclusion for unaffiliated independent banks uses fewer than 5,000 inhabitants; Barnett's holding-company affiliation defeats it. Neither the Federal Reserve Board §4(d) exemption nor the separate no-more-than-ten-percent-ownership-and-no-effective-control exclusion is found applicable. Credit life and credit disability remain separately outside the restricted agency activities. The section's unestablished remainder is not invalidated.
 
 **Treatment of earlier authority:** Fabe retains protection of policyholder performance and necessary administration against nonspecific federal legislation; it does not erase the insurance-specific federal exception. John Hancock supports insurance-specific federal duties within broader legislation while preserving compatible state rules. Travelers's statute-specific inquiry supplies no universal meaning of “relates.” No earlier holding is overruled.
+
+### State inspection and judicial enforcement against national banks
+
+#### Cuomo v. Clearing House Association, L.L.C., 557 U.S. 519 (2009)
+
+**Docket or dockets:** No. 08-453.
+**Decided:** June 29, 2009.
+
+##### May a state attorney general compel a national bank to open its books for executive inspection?
+
+**Holding:** Under 12 U.S.C. §484(a), a State exercises visitorial power when it invokes its own supervisory authority to examine a national bank’s operations. National banks are subject to visitation authorized by federal law, to powers vested in courts of justice, and to powers exercised or directed by Congress, either House, or a duly authorized committee of Congress or either House. None authorizes the compulsory executive inspection threatened here. The Comptroller’s regulation, 12 C.F.R. §7.4000, validly bars it.
+
+**Proposition-level authority:** Part I of Chief Justice Stone-Zsela’s opinion, unanimous.
+
+**Material application:** New York sought nonpublic lending records in lieu of subpoenas the attorney general could issue himself. Seeking a judge’s enforcement of those subpoenas would leave the executive office as the source of compulsion. The injunction against them stands.
+
+##### May a State sue a national bank to enforce an otherwise applicable law and seek discovery in that suit?
+
+**Holding:** A state attorney general may ask a court to adjudicate a national bank’s violation of applicable state law. In that suit the judge independently decides the sufficiency of the claim, controls discovery and determines liability and relief. Section 484(a) gives the Comptroller no authority to bar such actions under §7.4000, including actions concerning lending.
+
+**Proposition-level authority:** Part II of Chief Justice Stone-Zsela’s opinion, joined by Stevens, Scalia, Souter, Ginsburg and Breyer.
+
+**Operative remedy or transition:** The injunction must be narrowed to permit suit. Whether a particular state lending duty is preempted and whether a bank violated it remain open.
+
+**Treatment of earlier authority:** *Guthrie v. Harkness* illustrates a court’s independent authority to order production. *First National Bank in St. Louis v. Missouri* recognizes a State’s use of suit to enforce an applicable branching law. *NationsBank*, *Smiley* and *Brand X* give effect to agency choices within delegated discretion. Congress fixed the boundary of the Comptroller’s authority here. *Barnett Bank* governs a bank’s defense that the particular obligation prevents or significantly interferes with its federal power. *Watters* ended in an equal division and established no rule on visitation.
 
 ### Arbitration and generally applicable contract law
 

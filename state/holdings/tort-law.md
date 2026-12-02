@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Tort Law
 
@@ -26,6 +26,25 @@
 **Operative remedy or transition:** The judgment is reversed and the case remanded without directing additional damages.
 
 **Treatment of earlier authority:** Morissette supplies the reading of borrowed legal terms against their established legal meaning. Massachusetts Bonding confirms the distinction between punitive recovery and compensation through the FTCA's special wrongful-death provision. Muniz, Richards, and Sheridan are applied and preserved.
+
+### Public nuisance and the federal statutory defense for firearm sellers
+
+#### City of New York v. Beretta U.S.A. Corp., 524 F.3d 384 (judgment below) — predicate statute for a nuisance action
+
+**Docket or dockets:** Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv and 06-3695-cv (petition No. 08-530).
+**Decided:** May 18, 2009.
+
+For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitutional Structure](../HOLDINGS.md#federal-defenses-to-private-liability-in-pending-state-law-litigation).
+
+##### Does New York’s public-nuisance statute govern firearm transactions within the federal predicate exception?
+
+**Holding:** Under 15 U.S.C. § 7903(5)(A)(iii), an action may proceed if the manufacturer or seller knowingly violated a statute whose text or authoritative construction governs the challenged sale or marketing, and the violation proximately caused the harm for which relief is sought. A generally applicable sales statute can qualify. Alleging that a sale contributed to a downstream public danger does not turn a general public-safety prohibition into a rule governing that transaction.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion for the Court, joined by Stone-Zsela, Scalia, Thomas and Roberts.
+
+**Material application:** New York Penal Law § 240.45(1) reaches the knowing or reckless creation or maintenance of a condition endangering a considerable number of people by independently unlawful conduct or conduct unreasonable under all the circumstances. Neither its terms nor an authoritative construction regulated the sales or marketing alleged here. Even proof of state-law recklessness would not establish the federal requirement of a knowing violation. Certification on whether the conduct constituted a nuisance would not resolve that deficiency.
+
+**Operative remedy or transition:** Section 7902 requires immediate dismissal of a pending covered action against a manufacturer or seller for harm resulting from the claimant’s or a third party’s criminal or unlawful misuse of a qualified product unless an exception applies. The Second Circuit’s order directing dismissal of the City’s abatement action is affirmed in all four appeals.
 
 ### Railroad-safety preemption
 

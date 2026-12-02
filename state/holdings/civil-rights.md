@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Civil Rights
 
@@ -1807,6 +1807,24 @@ For the other questions in Landgraf v. USI Film Products, 1994-04-26, No. 92-757
 **Limits and questions not reached:** Public inadequacy and Trident's appropriateness are settled for this review. The four public-education conditions in §1401(a)(18) are public expense, supervision and direction without charge; state standards; appropriate education at the relevant school level; and conformity with an individualized education program. Their wholesale transfer to the corrective parental remedy is rejected; the rule does not abolish public-placement standards or establish a constitutional funding right.
 
 **Operative remedy or transition:** The Fourth Circuit reimbursement judgment is affirmed. Equitable authority over reasonable amounts remains; no compulsory approval of Trident or new merits remand is ordered.
+
+### Effective instruction for English learners under the Equal Educational Opportunities Act
+
+#### Horne v. Flores, 557 U.S. 433 (2009) — the educational duty
+
+**Docket or dockets:** Nos. 08-289 and 08-294.
+**Decided:** June 25, 2009.
+**Companion or consolidated matters:** *Speaker of the Arizona House of Representatives v. Flores* was consolidated with *Horne*. Both dockets concern the same orders.
+
+For the superintendent’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#who-may-seek-review-of-the-orders-governing-instruction-for-english-learners-in-arizona). For modification and the reach of the injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-officials-show-to-modify-a-contested-educational-injunction-under-rule-60b5).
+
+##### What constitutes appropriate action to overcome language barriers in public instruction?
+
+**Holding:** Under 20 U.S.C. §1703(f), an educational agency must take appropriate action to overcome language barriers impeding pupils’ equal participation in instruction. It may choose among effective methods. A court must consider the educational basis of the program, the people and resources actually delivering it, and the evidence of effectiveness once the program has had a fair opportunity to operate.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
+
+**Material application:** A change in teaching methods may alter the resources needed. Restricted or temporary funds may fail to provide staff or services. Language-proficiency results bear on effectiveness in light of what the tests measure. Neither a particular funding earmark, parity of test scores, nor federal approval of a state accountability plan under the No Child Left Behind Act determines compliance.
 
 ### Disability education and administrative burdens of persuasion
 
@@ -5196,6 +5214,23 @@ For the other questions in Cedar Rapids Community School District v. Garret F., 
 
 The existing relief remains confined to the three challenged ranks and classifications. No new promotion, award, hearing, revised plan or deadline is ordered. The deputy-chief appointment and all other matters outside review remain undisturbed.
 
+### Equal protection and a public employer’s withdrawal of promotion lists
+
+#### Ricci v. DeStefano, 557 U.S. 557 (2009) — equal protection
+
+**Docket or dockets:** Nos. 07-1428 and 08-328.
+**Decided:** June 29, 2009.
+
+For [Title VII’s requirements for withdrawing a completed promotion list](../HOLDINGS.md#when-may-an-employer-withdraw-completed-promotion-results-to-prevent-a-title-vii-disparate-impact-violation) see Labor and Employment. For [relief for an individual candidate](../HOLDINGS.md#what-relief-may-a-candidate-receive-for-an-unlawfully-withdrawn-promotion-opportunity) see Federal Courts: Immunities and Remedies.
+
+##### When does New Haven’s decision to withhold certification require independent equal-protection review?
+
+**Holding:** If the city prevails under Title VII, the district court must independently decide the preserved equal-protection claim. If the candidates prove a statutory violation, it must determine whether distinct constitutional relief remains live. Designing a common test with awareness of racial effects does not alone classify candidates. If the city intentionally withheld opportunity from identifiable candidates because of race, it must justify the treatment and its fit to the objective.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter and Ginsburg, 5–4. The Court required independent review and left classification, actual purpose and fit for determination on the facts.
+
+**Treatment of earlier authority:** *Adarand Constructors v. Peña* and *City of Dallas v. Dallas Fire Fighters Association* require an important lawful objective and a substantial, evidence-supported relationship between that objective and a governmental racial classification. *Engineering Contractors Association v. Metropolitan Dade County* requires attention to concrete, practicable alternatives that would serve the purpose comparably with materially less racial disadvantage. *Parents Involved* distinguishes planning informed by racial effects from assigning individual opportunities by race.
+
 ### 1. Notice of the seizure does not require an individualized guide to published return procedures
 
 #### City of West Covina v. Perkins
@@ -8056,6 +8091,35 @@ For the conditions on prospective prison relief in Gerber, decided March 25, 200
 
 **Treatment of earlier authority:** Turner v. Safley supplies retained marital interests and reasonable-relationship review. Skinner v. Oklahoma establishes the weight of reproductive choice without itself requiring this procedure. Lewis v. Casey supplies actual institutional fit and deference. Washington v. Glucksberg's assisted-suicide holding does not categorically determine this retained marital interest.
 
+### Custodial access to a previability abortion
+
+#### Crawford v. Roe, 514 F.3d 789 (judgment below)
+
+**Docket or dockets:** Eighth Circuit No. 06-3108.
+**Decided:** January 26, 2009.
+
+For the certified class’s live controversy in this case, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-the-certified-class-retains-a-live-claim-after-the-named-prisoner-receives-transport-and-her-pregnancy-ends) — Live certified class after the named prisoner’s pregnancy ends. For the scope of relief, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-prospective-relief-may-correct-the-certified-classs-common-transport-barrier) — Prospective relief against a prison transport restriction.
+
+##### Whether Missouri may categorically refuse the only practical transport to a private provider for a nontherapeutic previability abortion
+
+**Holding:** Where a prison controls the only practical means to reach a provider, a categorical refusal of transport for an otherwise lawful previability abortion violates the Fourteenth Amendment if it lacks a reasonable relationship to legitimate penological interests. Missouri’s policy fails that standard for the certified class, although the State may secure each trip and address particular risks.
+
+**Proposition-level authority:** Kennedy for the Court, Part II, joined by Chief Justice Stone-Zsela and Justices Stevens, Souter, Ginsburg, Breyer and Roberts.
+
+**Material application:** The policy required a physician to find a threat to life or health and the medical director to approve transport in consultation with the regional medical director. The medical-necessity override for other elective care supplied no alternative for these women. Clinic surveillance created a genuine security concern. Delay until release would foreclose the choice, continued pregnancies also required outside trips, officials acknowledged little net saving, and the prison’s earlier secured trips showed that access could be managed at modest cost. Even crediting the State’s risk prediction, the blanket refusal was an exaggerated response.
+
+**Limits and questions not reached:** The right concerns access to a private provider. The State need not pay the provider’s charge, and *Turner* does not require the least restrictive prison policy.
+
+**Treatment of earlier authority:** *Casey* protects the previability choice without a showing of danger to life or health. *Turner*, *Gerber* and *Overton* require assessment of the practical alternatives, burden and legitimate custodial needs with institutional deference. *Beard v. Banks* gives supported security predictions weight at summary judgment. *Harris*, *Webster* and *Rust* concern funding, public provision of abortions or the scope of a public program. The confinement here foreclosed the only route to a private provider.
+
+##### Whether loss of access to a nontherapeutic abortion establishes deliberate indifference for the class
+
+**Holding:** Loss of the opportunity for a nontherapeutic abortion does not by itself establish an Eighth Amendment violation. A prisoner must show an objectively serious medical need and the officials’ actual knowledge and disregard of a substantial risk of serious harm. The class did not establish those elements through the effect of the policy on reproductive choice.
+
+**Proposition-level authority:** Kennedy for the Court, Part III, joined by the seven other Associate Justices. The Chief Justice did not reach this ground.
+
+**Treatment of earlier authority:** *Estelle v. Gamble* requires a serious medical need. *Farmer v. Brennan* requires subjective awareness and disregard of the risk.
+
 ### Intentional irrational unequal police administration
 
 #### Hilton v. City of Wheeling — unequal police administration
@@ -9000,6 +9064,37 @@ Spector, No. 03-1388, decided June 6, 2005, separately states the confined inter
 **Treatment of earlier authority:** Mathews supplies the separate process inquiry. Hewitt and Greenholtz permit procedures fitted to correctional decisions; Wolff’s disciplinary setting is distinguished.
 
 Wilkinson, No. 04-495, decided June 13, 2005, states requirements for the conforming prison injunction under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#conforming-prison-decrees-to-adequate-procedures-and-proved-continuing-injury).
+
+### Procedural due process and postconviction access to biological evidence
+
+#### District Attorney’s Office for the Third Judicial District v. Osborne, 557 U.S. 52 (2009) — state-created innocence remedy
+
+**Docket or dockets:** No. 08-6.
+**Decided:** June 18, 2009.
+
+For the availability of the civil action while the conviction remains in force, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#whether-a-prisoner-may-seek-dna-testing-under-section-1983-while-the-conviction-stands).
+
+##### What process is due when state law offers relief on new evidence of innocence?
+
+**Holding:** When state law allows a prisoner to obtain relief on qualifying new proof of innocence, the Fourteenth Amendment protects a fair opportunity to pursue that state-created liberty interest. A prisoner seeking access to evidence must show that the available procedures are fundamentally inadequate in practice. The State may require diligence, reliable evidence and materiality in administering its remedy. The prosecution’s trial-disclosure duty under *Brady v. Maryland* does not independently require postjudgment access to generate new evidence.
+
+**Proposition-level authority:** Part II of Justice Souter’s opinion, unanimous.
+
+**Material application:** Alaska Stat. §12.72.010(4) authorizes relief on previously unheard material facts requiring the conviction or sentence to be set aside in the interest of justice. Under §12.72.020(b)(2) a court may entertain an otherwise late claim on diligent presentation of admissible evidence unknown within two years of conviction, neither cumulative nor impeaching, that proves innocence by clear and convincing evidence. These are conditions for undoing the conviction. Requiring the prisoner to satisfy that evidentiary burden before obtaining the test could foreclose the means to meet it.
+
+**Treatment of earlier authority:** *Evitts v. Lucey* requires fairness in administering an avenue of relief the State provides. *Medina v. California* preserves state procedural choices that afford a fair opportunity to establish the protected claim. *Brady* governs disclosure for a fair trial.
+
+##### When Alaska must permit controlled testing of evidence in its exclusive custody
+
+**Holding:** A court may order controlled access when the State alone holds identified evidence that could materially establish innocence under state law and its procedures have denied the prisoner a fair opportunity to obtain that proof. Alaska had to permit Osborne’s testing because it misappraised the availability of the later method at trial and required him to overcome existing identification evidence while withholding a potentially decisive means of checking it.
+
+**Proposition-level authority:** Part III of Justice Souter’s opinion, joined by Chief Justice Stone-Zsela and Justices Stevens, Ginsburg and Breyer.
+
+**Material application:** Counsel had forgone an available test at trial to avoid identifying Osborne. His later request identified a different method, short tandem repeat analysis of semen, and also sought mitochondrial DNA analysis of hairs. Alaska’s courts considered exceptional access when eyewitness identification was the principal basis for conviction, identity was demonstrably doubtful and testing would likely settle the issue. They found none of those conditions satisfied. Alaska acknowledged that excluding Osborne as the source of semen and connecting exterior cells to the victim could establish innocence. Alaska may weigh counsel’s trial choice in deciding diligence on a later challenge to the conviction. That choice, other identification evidence, his disputed parole admission and the theoretical availability of a new state application did not supply a fair opportunity to obtain that proof.
+
+**Limits and questions not reached:** No majority decided whether the Constitution itself creates a substantive right to testing independent of state law. The action affords access only. *Herrera v. Collins* left open a freestanding federal habeas claim for release based on innocence, and *House v. Bell* distinguished a showing sufficient to open review of another claim from a ground for the writ itself.
+
+**Operative remedy or transition:** The Court affirmed the order allowing testing at Osborne’s expense. The district court may supervise specimen custody, laboratory choice, preservation and disclosure of results to both sides. The conviction and sentence stand. Alaska’s full requirements govern any later application for relief from the judgment.
 
 ### Protective-order enforcement duties and constitutional property
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -279,6 +279,8 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Ginsburg; all nine adopt this limited statutory explanation. Ginsburg’s concurrence, joined by Blackmun, emphasizes the reservation without changing either Justice’s full join or supplying a separate controlling answer.
 
+**Current-force modification:** *Corley* resolves admissibility outside §3501(c)’s protected interval. For each preappearance confession the judge must determine whether officers obtained it during an unreasonable or unnecessary delay in federal presentment. If so, the judge must exclude it even if it was voluntary. The arrest or detention that triggers federal presentment still starts the clock, and the statutory allowance for transportation and distance still governs any extension.
+
 **Treatment of earlier authority:**
 
 - Withrow v. Williams, 507 U.S. 680 (1993): preserved in its distinction between Miranda and independent coercion; no new collateral-review rule is announced.
@@ -288,6 +290,31 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 **Limits and questions not reached:** The reported district-court no-collusion finding is procedural posture, not an adopted correctness finding. Section 3501's effect on Anderson, the full range of improper arrangements, post-six-hour confessions outside the proviso, and the statute's general relationship to Miranda remain unresolved. A waiver does not settle independent coercion.
 
 **Operative remedy or transition:** The Ninth Circuit is reversed and remanded on the state-detention aggregation error. No admission or suppression of the confession, reinstatement of conviction, retrial, acquittal or release is directed. The Gerstein/McLaughlin alternative, unpresented below, is not adjudicated or affirmatively reopened.
+
+**Later-authority backlinks:** [Corley v. United States](../HOLDINGS.md#what-consequence-follows-if-a-confession-is-obtained-before-presentment-outside-the-protected-period), April 6, 2009, on confessions obtained during unnecessary delay outside the protected interval.
+
+#### Corley v. United States, 556 U.S. 303 (2009)
+
+**Docket or dockets:** No. 07-10441.
+**Decided:** April 6, 2009.
+
+##### When does §3501(c) protect a federal confession against exclusion for delayed presentment?
+
+**Holding:** Delay alone does not require exclusion if the confession was given within six hours after the arrest or detention that engaged the duty of federal presentment, the judge finds it voluntary and the jury determines its weight. A longer interval qualifies if the judge finds it reasonable given the means of transportation and the distance to the nearest available magistrate or other authorized officer. Necessary medical treatment can explain a delay in presentment but does not automatically stop the six-hour clock.
+
+**Proposition-level authority:** Souter’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer, controls both questions.
+
+**Treatment of earlier authority:** *United States v. Alvarez-Sanchez* identifies the event that starts the federal presentment obligation and reserved admissibility outside the protected period.
+
+##### What consequence follows if a confession is obtained before presentment outside the protected period?
+
+**Holding:** The judge must determine whether the confession was obtained during unreasonable or unnecessary delay in presentment under Federal Rule of Criminal Procedure 5(a). If so, the confession is inadmissible even if voluntary. Elapsed time alone does not establish the violation. Postponing an available appearance to interrogate the prisoner is unnecessary delay. Each statement requires a ruling on its own chronology.
+
+**Proposition-level authority:** Souter’s six-Justice opinion.
+
+**Operative remedy or transition:** The Third Circuit’s judgment is vacated. The lower courts must evaluate the oral confession in light of treatment, magistrate availability and the reason for questioning before presentment. Corley’s request to pause that evening did not itself explain postponing presentment before the next morning’s written confession. For any statement wrongly admitted, the court must assess harmlessness and order a new trial if admission prejudiced the convictions.
+
+**Treatment of earlier authority:** Section 3501(c) modifies the *McNabb* and *Mallory* exclusion rule during the protected period. Their rule still excludes a confession obtained through unnecessary presentment delay outside it. *Dickerson v. United States* addressed constitutional interrogation safeguards and left this statutory presentment issue open.
 
 ### Prompt judicial probable-cause review
 
@@ -342,7 +369,11 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Proposition-level authority:** Kennedy's Part II, joined by O'Connor, Scalia, Souter, Thomas and Breyer: six Justices.
 
+**Current-force modification:** *Herring v. United States* resolves the police-record question. If police alone cause a recalled warrant to be reported as active and that report alone produces the unlawful arrest, its direct fruits must be excluded in the criminal prosecution. Isolated negligence and reasonable reliance by the arresting officer do not excuse the police error. The court-employee exception still depends on its own source and reliance requirements. Where responsibility is disputed or mixed, the court must determine who caused the false report and what the officers reasonably knew about its reliability.
+
 **Treatment of earlier authority:** Leon is extended to the bounded court-employee setting while retaining its objective limits; Sheppard supports reasonable reliance despite judicial clerical error. Calandra and Krull preserve the separate remedial inquiry. Whiteley's rule concerning the invalidity of originating information remains; its treatment of violation and suppression as synonymous does not determine this post-Leon remedy. Hensley found no constitutional violation and did not settle the distinct suppression question here.
+
+**Later-authority backlinks:** [Herring v. United States](../HOLDINGS.md#must-the-trial-court-suppress-the-direct-fruits-of-an-arrest-based-solely-on-a-false-police-report-that-a-recalled-warrant-is-active), January 14, 2009, on a police-generated false report of an active warrant.
 
 ##### The rule requires a limited remand, not an admission order
 
@@ -355,6 +386,25 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 **Limits and questions not reached:** Leon retains its exclusions for an affidavit knowingly or recklessly misleading the magistrate, abandonment of the neutral judicial role, an affidavit so lacking in probable-cause indicia that reliance is entirely unreasonable, and a facially deficient warrant on which an officer cannot reasonably rely. Its rule assumes proper execution within the warrant's scope and considers relevant officers who obtain or supply information as well as the executing officer. The present court-employee rule adds no immunity for police recordkeeping, mixed responsibility, deliberate disregard of defects or objectively unreasonable system reliance. The Court decides neither who caused this entry to remain nor any universal error frequency, statewide maintenance standard, guilt, civil damages, renewed state-law ground or general database-safeguards test. Full Arizona statutory text is not construed beyond the categories quoted and treated in the lower opinion.
 
 **Operative remedy or transition:** Six Justices reverse and remand Arizona's suppression judgment; one would affirm and two would dismiss. The source of the error remains unresolved and must be considered under the bounded court-employee/objective-reliance rule. No final admission, conviction, sole-court-fault finding or renewed independent state-law ground is ordered.
+
+### Police warrant-record errors and exclusion
+
+#### Herring v. United States, 555 U.S. 135 (2009)
+
+**Docket or dockets:** No. 07-513.
+**Decided:** January 14, 2009.
+
+##### Must the trial court suppress the direct fruits of an arrest based solely on a false police report that a recalled warrant is active?
+
+**Holding:** When a law-enforcement employee’s mistake causes police to report a recalled warrant as active, and that report alone produces the unlawful arrest, the criminal trial court must exclude the evidence obtained directly through the arrest. A single negligent error suffices. Reasonable reliance by the arresting officer, including an officer in a different department, does not establish a good-faith exception for the police responsible for maintaining and acting on the information.
+
+**Proposition-level authority:** Souter’s opinion of the Court, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Limits and questions not reached:** The parties accepted that the arrest violated the Fourth Amendment. The government bears the burden of establishing an exception to exclusion. If responsibility for a mistaken report is disputed or mixed, the court must determine its source and what officers reasonably knew about its reliability.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment is reversed. On remand the district court must suppress the methamphetamine and pistol and vacate both convictions. The United States may retry Herring with admissible evidence.
+
+**Treatment of earlier authority:** *Arizona v. Evans* protects reasonable reliance on a qualifying court employee’s error and reserved the question answered here about police records. *United States v. Leon* concerns the intervening judgment of a neutral magistrate. *Pennsylvania Board of Probation and Parole v. Scott* ties deterrence to the practices of the institution using the fruits of its own unlawful conduct. Under *Hudson v. Michigan*, communication between two police departments on the basis of the same false entry supplies no independent lawful means of obtaining the evidence.
 
 ### Thermal examination of a closed home
 
@@ -914,6 +964,33 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Treatment of earlier authority:** *Brown v. Illinois* governs whether intervening circumstances sufficiently broke the connection to the seizure. *Hudson v. Michigan* distinguishes a constitutional violation from the basis for excluding particular evidence.
 
+### Passenger detention and protective frisks during traffic stops
+
+#### Arizona v. Johnson, 555 U.S. 323 (2009)
+
+**Docket or dockets:** No. 07-1122.
+**Decided:** January 26, 2009.
+
+##### Whether unrelated questions ended the passenger’s detention during a lawful traffic stop
+
+**Holding:** A passenger who submits to a lawful traffic stop remains detained while the stop lawfully continues unless the circumstances objectively communicate that the passenger may leave. Unrelated questions may accompany the traffic investigation if they do not measurably extend the stop. Continued involuntary detention after the stop’s lawful completion needs an independent justification.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Material application:** The officer’s request that Johnson step out to discuss gangs neither prolonged the traffic inquiry nor conveyed that he could leave the scene.
+
+**Treatment of earlier authority:** *Brendlin* establishes the passenger’s seizure on submission. *Robinette* supplies the objective inquiry into release. *Muehler v. Mena* distinguishes a question from a further restraint, and *Caballes* limits the seizure to a lawful duration.
+
+##### What justifies a protective frisk of a passenger who remains lawfully detained
+
+**Holding:** The traffic detention supplies the lawful stop required by *Terry*. An officer may pat down the passenger’s outer clothing for weapons upon specific, articulable facts supporting reasonable suspicion that this passenger is armed and dangerous at that time. Suspicion of a separate offense is unnecessary. The lawful stop, general concerns about gangs, and the weapon later found cannot themselves supply the individualized justification.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Operative remedy or transition:** The Arizona appellate judgment is reversed. On remand the court may review the trial court’s danger finding, whose sufficiency it had only assumed, and must decide any remaining preserved suppression grounds, including independent state-law grounds, necessary to resolve the conviction.
+
+**Treatment of earlier authority:** *Maryland v. Wilson* permits an exit direction incident to the stop. *Terry* requires specific grounds for the further intrusion and limits the search to protection against weapons.
+
 ### Announcement and warrant execution
 
 #### Richards v. Wisconsin
@@ -1210,6 +1287,25 @@ The directly supported propositions above control their subjects. The two judgme
 **Operative remedy or transition:** The Court affirmed suppression of the straw and the 25 additional items seized under the warrant. The state appellate court found neither probable cause independent of the entry nor proof that lawful discovery would have occurred. Janet’s ability to report or produce the drugs did not overcome those findings. The prosecution resumes subject to suppression.
 
 **Treatment of earlier authority:** *Murray* governs independent sources and *Nix* governs inevitable discovery. The Court did not adopt the state court’s separate active-pursuit formulation as a federal requirement.
+
+### Residential entry after an invited informant’s purchase
+
+#### Pearson v. Callahan, 555 U.S. 223 (2009) — consent to entry
+
+**Docket or dockets:** No. 07-751.
+**Decided:** January 21, 2009.
+
+For the officers’ personal immunity for the March 19, 2002 entry, see *Pearson v. Callahan*, January 21, 2009, No. 07-751, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#was-the-prohibition-on-immediate-police-entry-clearly-established-on-march-19-2002).
+
+##### Did inviting a civilian buyer inside authorize the waiting officers to enter when the buyer signaled a completed sale?
+
+**Holding:** The resident’s invitation to a civilian informant to make a purchase permits that buyer to enter, observe and report the transaction. It gives no consent for additional officers to enter when the buyer signals completion. They need a warrant, consent from someone authorized to give it, or an independent exception to the warrant requirement.
+
+**Proposition-level authority:** Part I of Stevens’s opinion, joined by Stone-Zsela, Souter, Ginsburg and Breyer. Five Justices decided the constitutional question.
+
+**Material application:** The buyer lacked shared control of the home and authority to invite others. On Callahan’s account the signal reported a sale. It sought no aid in making a private arrest, and no danger to the buyer or imminent destruction of evidence justified entry. An actual need for assistance would require its own legal and factual basis.
+
+**Treatment of earlier authority:** *Lewis v. United States* permits an invited buyer to use the access the seller grants. *Payton v. New York* requires legal authority for the officers’ own entry across the threshold. Probable cause from the sale supported an application for a warrant. *Saucier v. Katz* allowed the Court to resolve this recurring constitutional question on an adequately developed record before deciding personal immunity.
 
 ### Additional custody for civil licensing violations
 
@@ -1513,6 +1609,25 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 - Ricci v. Village of Arlington Heights (May 4, 1998): applies the distinction between state enforcement authority and the reasonableness of an added intrusion; no actual-custody or immunity question from that case is decided here.
 - Terry v. Ohio: preserves the limited protective frisk on its own supported danger conditions.
 - Michigan v. Long: preserves a limited protective vehicle search on its distinct danger, weapons-access and scope predicates.
+
+### Search of a recent occupant’s vehicle after arrest
+
+#### Arizona v. Gant, 556 U.S. 332 (2009)
+
+**Docket or dockets:** No. 07-542.
+**Decided:** April 21, 2009.
+
+##### When does a recent occupant’s lawful arrest authorize a passenger-compartment search?
+
+**Holding:** Officers may search the passenger compartment incident to a recent occupant’s lawful arrest if the arrestee could reach into the compartment when the search occurs or the officers have an objectively reasonable basis then to believe it contains evidence of the offense of arrest. Once the arrestee is secured beyond reach, a warrantless search requires the offense-evidence ground or a separate exception to the warrant requirement.
+
+**Proposition-level authority:** Stevens’s opinion, joined by Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and Breyer.
+
+**Material application:** Gant was handcuffed inside a locked patrol car. His arrest for driving with a suspended license gave officers no reason to expect evidence of that offense in his car. The cocaine they found could not justify the search after the fact.
+
+**Operative remedy or transition:** The Arizona judgment is affirmed. The cocaine remains suppressed in any further prosecution.
+
+**Treatment of earlier authority:** *Chimel* supplies the immediate-control ground, measured at the search. *Belton* defines the compartment and containers within the scope of a justified search. It does not authorize a categorical search after a secured occupant’s arrest. The Court adopts directly the offense-evidence ground that controlled the secured-occupant search in [*Thornton*](../HOLDINGS.md#when-offense-evidence-justifies-a-contemporaneous-search-after-the-recent-occupant-is-secured). *Robinson* permits a search of the arrestee’s person and does not extend that authority to an inaccessible car.
 
 ### Probable cause and ready mobility require no additional emergency
 
@@ -1989,6 +2104,8 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Proposition-level authority:** Kennedy for a unanimous Court.
 
+**Current-force modification:** *Hilliard v. United States* resolves the reservation about opening files without particularized grounds. At actual entry an officer may manually inspect locally carried files for prohibited imports without individualized suspicion. The examination must still be reasonable in purpose, manner and scope. *Hilliard* leaves forensic examination, access to remote data and prolonged detention open.
+
 **Material application:** The videotape and photographic albums discovered before digital access connected the suspected import to the media in the van. The files recovered and Ickes’s subsequent statements could not retrospectively justify opening them.
 
 **Limits and questions not reached:** The Court did not decide whether officers could inspect personal files in the absence of comparable grounds.
@@ -1996,6 +2113,25 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 **Operative remedy or transition:** The Court affirmed the denial of suppression and Ickes’s conviction for transporting child pornography.
 
 **Treatment of earlier authority:** *United States v. Flores-Montano* requires reasonable execution of border inspections. Its ruling on a removable fuel tank does not determine the grounds required to read private files. *Kyllo v. United States* requires a warrant or a recognized exception for protected informational access.
+
+**Later-authority backlinks:** [Hilliard v. United States, June 15, 2009 — suspicion in a routine manual border inspection](../HOLDINGS.md#whether-reasonable-suspicion-is-required-to-open-local-files-during-a-routine-manual-border-inspection).
+
+### Manual customs inspections of locally stored computer files
+
+#### Hilliard v. United States, 289 F. App’x 239 (judgment below)
+
+**Docket or dockets:** Ninth Circuit No. 06-50709 (petition No. 08-6892).
+**Decided:** June 15, 2009.
+
+##### Whether reasonable suspicion is required to open local files during a routine manual border inspection
+
+**Holding:** At an actual international border crossing, an officer conducting a routine customs inspection for prohibited imports may manually open files stored on a computer the traveler is bringing into the country without a warrant or individualized suspicion. The manner and extent of inspection must remain reasonable for the customs purpose. The volume and privacy of the information matter to that inquiry even when the officer uses only manual methods.
+
+**Proposition-level authority:** Justice Kennedy’s opinion for the Court, joined by Justices Scalia, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** The rule reaches files carried across the border. It does not decide access to remote accounts, forensic imaging or analysis, wholesale copying, prolonged detention or investigation beyond the import purpose. The ordinary inspection here sustained the suppression ruling and both convictions without a finding of antecedent suspicion.
+
+**Treatment of earlier authority:** *United States v. Ramsey* supplies the authority to identify incoming articles. *United States v. Flores-Montano* and *United States v. Montoya de Hernandez* distinguish routine inspection of property from especially intrusive examinations or detentions of people. *United States v. Ickes* permits inspection of locally carried digital imports, including expressive material, and left the suspicion question open. The vacated appellate judgment in *United States v. Arnold* supplied no ground for this affirmance.
 
 ### Immunized document production and derivative evidence
 
@@ -2135,6 +2271,68 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 **Operative remedy or transition:** Reverse the special-needs affirmance and remand for the preserved challenge to the consent verdict, followed by any live responsibility, municipal attribution, immunity, causation, injury and remedy issues. No patient-specific lack of consent, final liability, damages, universal injunction, automatic new trial or new hearing is established.
 
 **Treatment of earlier authority:** Chandler requires an actual operational need; Edmond prevents additional legitimate functions from automatically validating ordinary narcotics-evidence gathering. Vernonia supplies the urine-search and no-waiver rules but not police-testing power over patients. Griffin retains its mixed supervision/enforcement rule, so police cooperation alone is not disqualifying. Skinner and Von Raab remain confined to their actual protective arrangements.
+
+### Postcharge deliberate elicitation and impeachment of the accused
+
+#### Kansas v. Ventris, 556 U.S. 586 (2009)
+
+**Docket or dockets:** No. 07-1356.
+**Decided:** April 29, 2009.
+
+For the appellate question, see [Federal Courts](../HOLDINGS.md#could-kansas-obtain-supreme-court-review-before-retrying-ventris).
+
+##### When does deliberate elicitation through a state agent violate the attached right to counsel?
+
+**Holding:** After the Sixth Amendment right attaches, a state agent who deliberately elicits a statement about the charged offense outside the presence of counsel and without a valid waiver completes the violation at that encounter. Admissibility of the resulting statement is a separate remedial question.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Treatment of earlier authority:** Massiah v. United States protects the accused at the postcharge encounter. Fellers v. United States applies that protection to deliberate elicitation and separately requires examination of the source of a later confession.
+
+##### May a statement obtained by deliberate postcharge elicitation impeach the accused’s testimony?
+
+**Holding:** A voluntary statement obtained in violation of Massiah may impeach the accused’s own materially inconsistent trial testimony. The jury may consider it only in judging credibility. The exception bars use of coerced statements, affirmative or rebuttal proof of guilt, and impeachment of a different defense witness.
+
+**Proposition-level authority:** The same six Justices joined Scalia on the impeachment rule.
+
+**Material application:** Ventris testified that his accomplice fired the fatal shot. On the showing of voluntariness, the informant who reported Ventris’s contrary admission could contradict that testimony. Ventris remained free to challenge the informant’s account and incentives.
+
+**Operative remedy or transition:** Reversed the Kansas new-trial judgment on the federal exclusion question and remanded as to aggravated robbery and aggravated burglary. The murder acquittal remained final.
+
+**Treatment of earlier authority:** Harris v. New York allows a voluntary unwarned statement to contradict the defendant on the stand. Michigan v. Harvey allowed impeachment after breach of a protective rule and reserved direct violations of the right to counsel. Ventris resolves the reserved question for the accused’s own inconsistent testimony.
+
+### Police questioning after automatic appointment of counsel
+
+#### Montejo v. Louisiana, 556 U.S. 778 (2009)
+
+**Docket or dockets:** No. 07-1529.
+**Decided:** May 26, 2009.
+
+##### When does appointment of counsel establish the accused’s assertion of the attached Sixth Amendment right?
+
+**Holding:** After the right attaches, the accused may assert it by asking for counsel or otherwise communicating by word or conduct a choice to rely on counsel. An accused who knows of and accepts an appointment need not repeat a request in a prescribed form. Automatic appointment establishes representation, but assertion requires evidence that the accused understood the appointment and communicated that choice.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined on the rule by Stevens, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** *Rothgery v. Gillespie County* places attachment at the first judicial appearance to answer a charge under a restriction on liberty. *Lucas v. Johnson* distinguishes a lawyer’s participation from the accused’s personal choice.
+
+##### May police initiate questioning about the protected offense after the accused has asserted the attached right?
+
+**Holding:** Under *Michigan v. Jackson*, after assertion officers must act through counsel or await a genuine reopening by the accused. They cannot obtain an effective waiver during police-initiated interrogation about the protected offense. If the accused reopens the exchange, the State must still prove a knowing, intelligent and voluntary waiver. The rule extends to questioning that necessarily reconstructs the inseparable charged episode, even if the offenses have different statutory elements.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined on the rule by Stevens, Souter, Ginsburg and Breyer.
+
+**Treatment of earlier authority:** *Massiah* governs deliberate governmental elicitation after attachment. *Jackson* remains binding, including outside custody, and *Texas v. Cobb* defines the protected episode. *Edwards* supplies a distinct protection after a custodial request for interrogation counsel. *Patterson* permits an informed waiver after attachment when *Jackson* does not bar questioning.
+
+##### What must Louisiana determine before it may reinstate the judgment obtained using Montejo’s letter?
+
+**Holding:** Louisiana must afford Montejo a fair opportunity to show when he knew he had counsel, what choice he communicated, who initiated the encounter, what the officers told him about representation and how and when they obtained the letter. An asserted Sixth Amendment right followed by police-initiated elicitation requires exclusion from the State’s affirmative case. Otherwise the court must decide whether Montejo invoked custodial interrogation counsel and whether the State proved any legally available waiver knowing, intelligent and voluntary.
+
+**Proposition-level authority:** All nine voted to vacate and remand. Stone-Zsela, Stevens, Souter, Ginsburg and Breyer agreed on the mandate requiring application of *Jackson*. Only Stone-Zsela, Souter and Breyer joined the assessment in Part III that the record left the facts disputed. Stevens and Ginsburg would have excluded the letter on this record.
+
+**Material application:** An unequivocal custodial request for counsel bars police-initiated questioning before counsel is present under *Edwards* and *Minnick*. Under *Maryland v. Blake*, an answer induced by police pressure does not reopen the exchange. Under *Davis*, an objectively reasonable possible request for counsel after waiver calls for a pause and neutral clarification. Warnings and a signed waiver do not resolve the claim that police told Montejo he had no lawyer.
+
+**Operative remedy or transition:** The State used the letter affirmatively. Under *Kansas v. Ventris*, a voluntary statement elicited in violation of the Sixth Amendment may impeach the accused’s own materially inconsistent testimony. The jury may use the statement only to assess credibility. If admission was erroneous, Louisiana must grant a new trial unless the State proves beyond a reasonable doubt under *Chapman* that the letter did not contribute to the verdict. The state court may reinstate its judgment if the letter was admissible or the error harmless.
 
 ### Attached counsel protection for an inseparable criminal episode
 
@@ -3510,6 +3708,25 @@ Kincade, review of 379 F.3d 813, decided June 6, 2005, states correction of refu
 **Operative remedy or transition:** The Court summarily reversed and directed the Ninth Circuit to reinstate summary judgment for the deputies and County on the manner of executing the warrant.
 
 **Treatment of earlier authority:** *Michigan v. Summers* permits initial control of occupants. *Graham v. Connor* requires objective justification for the force used. [*Muehler v. Mena*](../HOLDINGS.md#initial-occupant-detention-and-continued-handcuffing-during-a-weapons-search) requires justification for continued use of force. That protection extends to compelled bodily exposure. *Saucier v. Katz* permits decision of the constitutional issue on the occupants’ account.
+
+### Escalation of a school search to intimate exposure
+
+#### Safford Unified School District No. 1 v. Redding, 557 U.S. 364 (2009) — scope of the search
+
+**Docket or dockets:** No. 08-479.
+**Decided:** June 25, 2009.
+
+For the directing official’s immunity and the district’s responsibility, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#did-wilson-have-fair-warning-in-october-2003-that-this-search-of-redding-was-excessive).
+
+##### When may a school official escalate a search for prohibited medication to intimate exposure?
+
+**Holding:** Before requiring a student to expose intimate areas, a school official must have grounds proportionate to the invasion, taking into account the pupil’s age and sex and the nature of the suspected infraction. Evidence identifying the place of concealment or a sufficiently serious danger can justify escalation. Suspicion of distributing pills alone does not support an underwear search.
+
+**Proposition-level authority:** Stevens’s Part I, joined by every Justice except Thomas.
+
+**Material application:** The accusation justified searching thirteen-year-old Redding’s belongings and outer clothing. No source identified concealment under her clothing, a dangerous quantity or any unusual danger from the ordinary pain medication. The unsuccessful initial search, the size of the pills and use of female staff in private supplied no basis for directing her to expose her breasts and pelvic area.
+
+**Treatment of earlier authority:** *New Jersey v. T.L.O.* requires reasonable grounds at the start of a school search and proportionality between its object and the measures taken. The latter requirement applies separately to escalation.
 
 ### Potentially lethal intervention in a vehicle pursuit
 

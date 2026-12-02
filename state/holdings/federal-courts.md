@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Federal Courts
 
@@ -148,6 +148,33 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 - City of Chicago preserves the distinction between supplemental power and discretionary retention. Wilson and Richards supply no retroactive notice for the 1993 conduct.
 
 For this case’s other questions, see Civil Rights (A material fabrication dispute cannot be resolved by relying on the warrant it produced; Each defendant must be connected to the asserted constitutional wrong; The timely execution claims fail on their own record and conduct-date grounds).
+
+### Civil appeal periods in nonintervened False Claims Act suits
+
+#### United States ex rel. Eisenstein v. City of New York, 556 U.S. 928 (2009)
+
+**Docket or dockets:** No. 08-660.
+**Decided:** June 8, 2009.
+
+##### How long does a relator have to appeal final judgment when the United States declines intervention?
+
+**Holding:** Under 28 U.S.C. §2107(a)–(b) and Appellate Rule 4(a)(1), a private False Claims Act plaintiff has thirty days after entry of final judgment to appeal when the United States neither sued nor intervened. Sixty days are available to all parties when the United States, an agency or an officer is a party. Suing in the government’s name, its financial interest and statutory rights after declination, the binding effect of a judgment and the government’s appearance on appeal as a friend of the court do not give it party status in district court.
+
+**Proposition-level authority:** Part I of Thomas’s opinion for a unanimous Court.
+
+**Material application:** The United States declined intervention and requested service of pleadings. Eisenstein filed on day fifty-four without an extension or reopening.
+
+**Operative remedy or transition:** Affirmed dismissal of the appeal for lack of jurisdiction.
+
+**Treatment of earlier authority:** *Vermont Agency of Natural Resources v. United States ex rel. Stevens* grounds the relator’s standing in partial assignment. *Taylor v. Sturgell* recognizes that adequate representation can bind a nonparty. Neither establishes government party status. *Bowles v. Russell* requires enforcement of the statutory deadline.
+
+##### When may the nonintervening government appeal an order affecting its own rights?
+
+**Holding:** The United States may appeal a denial of its request to intervene or an independently appealable collateral order affecting its own statutory rights, including a qualifying order dismissing the suit over its statutory objection. For that appeal it is a party to the particular order. This limited status does not extend the relator’s time to appeal the final judgment.
+
+**Proposition-level authority:** Part II of Thomas’s opinion for the eight Associate Justices. Chief Justice Stone-Zsela joined Part I and the judgment.
+
+**Treatment of earlier authority:** *Marino v. Ortiz* preserves appellate review of an intervention denial and *Cohen v. Beneficial Industrial Loan Corp.* the limited class of immediately appealable collateral orders. *Devlin v. Scardelletti* permits a timely objecting mandatory-class member to appeal a binding settlement and likewise turns on the specific order and legal relationship.
 
 ### Time to appeal under a statutory reopening order
 
@@ -1377,6 +1404,23 @@ For the other questions in this decision, see Criminal Procedure — False state
 - Burlington, 471 U.S. 359 — reimbursement authority distinguished from an automatic entitlement.
 - Mueller, 463 U.S. 388; Witters, 474 U.S. 481; Meek, 421 U.S. 349; Wolman, 433 U.S. 229; Ball, 473 U.S. 373 — no merits treatment by the Court; competing aid precedents remain available.
 
+### Deferral of a constitutional challenge pending statutory bailout
+
+#### Northwest Austin Municipal Utility District Number One v. Holder, 557 U.S. 193 (2009) — disposition on statutory grounds
+
+**Docket or dockets:** No. 08-322.
+**Decided:** June 22, 2009.
+
+For eligibility and the conditions on release from coverage, see [Election Law](../HOLDINGS.md#may-a-covered-electoral-subdivision-seek-bailout-when-its-county-registers-the-voters).
+
+##### May the Court defer the constitutional challenge when the district can pursue statutory bailout?
+
+**Holding:** The district sought a declaration releasing it from preclearance under the statute and alternatively challenged Congress’s 2006 renewal of preclearance. Restoring the statutory route that the district court had foreclosed disposes of this appeal even though entitlement remains contested. The Court may therefore defer the constitutional question. The district must continue to preclear covered changes until it obtains a declaration releasing it.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Stevens, Scalia, Souter, Ginsburg, Breyer and Roberts. Thomas agreed to the statutory remand only.
+
+**Limits and questions not reached:** The district acknowledged that a favorable eligibility ruling would permit deferral. The Court did not decide whether the district meets the bailout conditions or whether the 2006 renewal is constitutional.
+
 ### Temporal application of federal decisions
 
 #### Harper v. Virginia Department of Taxation, 509 U.S. 86 (1993)
@@ -1887,6 +1931,33 @@ For extraordinary and original relief in In re Maria Luisa Costell Gaydos, No. 9
 
 **Treatment of earlier authority:** *Anderson* and *Sassower*'s distinct extraordinary-writ holding require the category-specific showing. *McDonald*, *Sindram*, and *In re Demos* preserve targeted controls on their supported records; another applicant's findings cannot establish Vey's abuse. *Felker* preserves original habeas authority without supplying entitlement to its exercise.
 
+### Due process and judicial disqualification following election support
+
+#### Caperton v. A. T. Massey Coal Co., Inc., 556 U.S. 868 (2009)
+
+**Docket or dockets:** No. 08-22.
+**Decided:** June 8, 2009.
+
+##### When does election support by a litigant or its principal officer require the judge to withdraw?
+
+**Holding:** The Fourteenth Amendment disqualifies a judge if a litigant or its principal officer wielded extraordinary and disproportionate influence in the judge’s election while substantial litigation was pending or reasonably foreseeable, and that influence would expose an average judge to an intolerable probability of bias. The court assesses the supporter’s stake, source and scale of support relative to other contributions and overall spending, apparent electoral influence and timing. Independent spending counts. The litigant seeking recusal need not prove a bargain, coordination, changed votes or actual bias.
+
+**Proposition-level authority:** Kennedy’s opinion, joined on the party-or-officer rule and its application by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer.
+
+**Material application:** After a roughly $50 million verdict and before a foreseeable appeal, the losing company’s principal officer provided roughly $3 million in direct and independent support, exceeding all other supporters’ contributions combined and amounting to about three times the candidate committee’s spending. The elected justice twice cast a necessary vote to reverse.
+
+**Limits and questions not reached:** Ordinary contributions do not establish a violation by amount alone. The Constitution sets a floor for judicial impartiality and fixes no spending limit. States may demand recusal in additional circumstances.
+
+**Operative remedy or transition:** West Virginia must decide the appeal afresh without Justice Benjamin. The state court retains authority to decide the contract and preclusion issues and the result.
+
+**Treatment of earlier authority:** *Tumey v. Ohio*, *Ward v. Monroeville* and *Aetna Life Insurance Co. v. Lavoie* identify objective risks created by personal or institutional interests. *In re Murchison* applies that safeguard to the judge’s prior accusatory role. *Withrow v. Larkin* supplies the requirement that the risk of bias be constitutionally intolerable.
+
+##### Can election support by a personally interested nonparty require constitutional disqualification?
+
+**Holding:** The same objective constitutional protection reaches a person with a personal stake in pending or imminent litigation whose significant, disproportionate influence in placing the judge on that case would create an intolerable probability of actual bias for an average judge. The supporter need not hold office in the litigant or be a party.
+
+**Proposition-level authority:** Kennedy’s opinion joined at this breadth by Stevens, Souter, Ginsburg and Breyer. Chief Justice Stone-Zsela joined the party-or-officer rule and the judgment.
+
 ### Judicial disqualification
 
 #### Liteky v. United States, 510 U.S. 540
@@ -2267,6 +2338,23 @@ This vacatur is expressly chosen for the reviewed unresolved component. It estab
 
 **Operative remedy or transition:** In all three dockets, reverse the decided commercial-insurance and HMO ERISA rulings and dissolve the associated ERISA relief; vacate reviewed direct-self-funded adjudication and ERISA surcharge protection insofar as they reach the reserved application, and remand that live claim. This removes no independently surviving FEHBA or Actuarial Letter protection and decides no direct-plan merits or right to interim relief. No new payment, escrow, reimbursement or accrued-liability command is entered.
 
+### Defending drug convictions on a preserved ground
+
+#### Abuelhawa v. United States, 556 U.S. 816 (2009) — preserved basis for affirmance
+
+**Docket or dockets:** No. 08-192.
+**Decided:** May 26, 2009.
+
+For the elements of facilitating or causing a felony distribution, see [Criminal Procedure](../HOLDINGS.md#does-phoning-a-seller-to-arrange-a-personal-purchase-facilitate-felony-distribution).
+
+##### Could the Government defend the telephone counts on causation when the court of appeals relied on facilitation?
+
+**Holding:** The Government could defend the six convictions on causation without a cross-petition. It sought the same judgment, raised causation at trial and on appeal, and obtained a jury verdict on an indictment and instructions that submitted both statutory grounds.
+
+**Proposition-level authority:** Part II of Stevens’s opinion for the eight Associate Justices.
+
+**Treatment of earlier authority:** *Northwest Airlines v. County of Kent* permits a respondent to sustain a judgment on a preserved alternative ground when success would leave its relief unchanged.
+
 ### Defending an existing favorable judgment
 
 #### United States v. X-Citement Video, Inc., 513 U.S. 64
@@ -2493,6 +2581,25 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 **Operative remedy or transition:** Vacate the Seventh Circuit judgment and direct dismissal of the appeals. The Illinois courts may decide the defense, subject to ordinary state review and review of a properly presented federal question after a qualifying final state judgment.
 
 **Treatment of earlier authority:** *Merrill Lynch v. Dabit* permits another person’s covered transaction to supply the connection if the deception operated through or was integral to that transaction. Mere coincidence is insufficient. That substantive rule governs in the proper forum and confers no appellate jurisdiction over these remands.
+
+### Appellate review of discretionary supplemental-jurisdiction remands
+
+#### Carlsbad Technology, Inc. v. HIF Bio, Inc., 556 U.S. 635 (2009)
+
+**Docket or dockets:** No. 07-1437.
+**Decided:** May 4, 2009.
+
+##### Is a remand reviewable when a district court declines supplemental jurisdiction after dismissing the federal claim?
+
+**Holding:** When related state claims fall within the court’s supplemental jurisdiction under 28 U.S.C. § 1367(a), dismissal of all claims within its original jurisdiction permits it to relinquish the state claims under § 1367(c)(3). An express discretionary remand on that ground is reviewable for abuse of discretion. Section 1447(d) does not bar the appeal.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion for the Court.
+
+**Material application:** The district court dismissed the federal RICO claim, acknowledged its authority over the related state claims and chose to return them to state court. The Federal Circuit must hear the appeal and review that choice.
+
+**Limits and questions not reached:** The bar still covers remands for a colorable lack of subject-matter jurisdiction or a timely raised defect in removal procedure, subject to the then-applicable exception for removal under § 1443.
+
+**Treatment of earlier authority:** *Thermtron* and *Things Remembered* tie the review bar to the grounds in § 1447(c). *Carnegie-Mellon University v. Cohill* recognizes the discretion to return related claims, and *Quackenbush* permits review of discretionary remands outside § 1447(c). *Powerex* protects a colorably jurisdictional remand even after proper removal and reserved the question answered here.
 
 ### Appellate review of jurisdictional remands following removal
 
@@ -3122,6 +3229,23 @@ For [firearm enhancement](../HOLDINGS.md#whether-omission-of-the-firearm-finding
 **Holding:** Section 1257(a) allows review of a state judgment resting on a federal determination that a sentencing error invariably requires resentencing. An unresolved state-law objection that might later dispose of the case cannot make the existing judgment independent of federal law.
 
 **Proposition-level authority:** Thomas’s Part I, unanimous.
+
+### Review of a state injunction resting on a federal land-trust premise
+
+#### Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163 (2009) — federal review
+
+**Docket or dockets:** No. 07-1372.
+**Decided:** March 31, 2009.
+
+##### Whether an independent state ground barred review of Hawaii’s injunction against ceded-land transfers
+
+**Holding:** Under 28 U.S.C. §1257(a), this Court may review a state judgment that rests on federal law or on state law interwoven with federal law unless an adequate and independent state ground sustains it. Hawaii’s state court made the federal Apology Resolution essential to its injunction. Its discussion of state fiduciary duties did not independently support the same relief.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), unanimous.
+
+**Treatment of earlier authority:** *Michigan v. Long* directs the inquiry to the grounds on which the state court actually relied.
+
+For the effect of the Apology Resolution on sales of ceded lands in *Hawaii v. Office of Hawaiian Affairs*, No. 07-1372, March 31, 2009, see [Federal Indian Law](../HOLDINGS.md#whether-the-apology-resolution-requires-hawaii-to-retain-ceded-lands-until-native-hawaiian-claims-are-resolved).
 
 ### Finality of state judgments rejecting arbitration
 
@@ -5034,6 +5158,21 @@ For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, 
 
 **Operative remedy or transition:** **Affirmed, 5–4.** Supporting: Stone-Zsela, O'Connor, Scalia, Kennedy and Thomas. Opposing: Stevens, Souter, Ginsburg and Breyer. The dismissal leaves the settlement undisturbed because this attempted nonparty appeal cannot proceed; the Court does not approve the settlement's substantive fairness or decide attorney compensation. No intervention application, denial, reopening, tolling or late-intervention entitlement is adjudicated.
 
+### Supreme Court review of relief granted by a military appellate court
+
+#### United States v. Denedo, 556 U.S. 904 (2009) — Supreme Court review
+
+**Docket or dockets:** No. 08-267.
+**Decided:** June 8, 2009.
+
+For the service court’s power over the original conviction, see [military collateral review](../HOLDINGS.md#may-a-discharged-service-member-seek-coram-nobis-in-the-military-court-that-affirmed-the-conviction).
+
+##### Does a binding remand of a denied military claim grant relief reviewable by the Supreme Court?
+
+**Holding:** Under 28 U.S.C. §1259(4), the Court of Appeals for the Armed Forces grants reviewable relief when it sets aside the denial of a claim and orders a new adjudication. The United States may petition for review while the underlying conviction still stands and the ultimate relief sought has yet to be awarded.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg, sustains the Government’s petition. Roberts, Scalia and Thomas agree in a separate writing that the remand granted reviewable relief. All nine agree on Supreme Court jurisdiction.
+
 ### A writ cannot enlarge military appellate jurisdiction
 
 #### Clinton v. Goldsmith
@@ -5752,6 +5891,35 @@ Section 9's one-year application language, its confirmation command absent the s
 
 For the statutory grounds in *Hall Street*, No. 06-989, March 25, 2008, see [contractual review of arbitration awards](../HOLDINGS.md#can-parties-add-grounds-for-vacating-or-modifying-an-award-under-the-federal-arbitration-act).
 
+### Federal-question jurisdiction over a petition to compel arbitration
+
+#### Vaden v. Discover Bank, 556 U.S. 49 (2009)
+
+**Docket or dockets:** No. 07-773.
+**Decided:** March 9, 2009.
+
+##### Which controversy supplies jurisdiction under §4 of the Federal Arbitration Act
+
+**Holding:** To compel arbitration under §4, a federal court must have an independent basis for jurisdiction over a suit on the underlying dispute if the arbitration agreement is put aside. A party may petition before either side has sued on the merits.
+
+**Proposition-level authority:** All nine agree on looking through the petition. Ginsburg wrote for the Court. Roberts, Stevens and Breyer agreed with this inquiry in their separate writing.
+
+**Treatment of earlier authority:** *Moses H. Cone Memorial Hospital v. Mercury Construction Corp.* and *Hall Street Associates, L.L.C. v. Mattel, Inc.* require a jurisdictional basis independent of the FAA.
+
+##### Whether a federal counterclaim can supply jurisdiction when the underlying suit begins with a state-law claim
+
+**Holding:** For federal-question jurisdiction, the court must examine the claim that initiated the whole controversy. A counterclaim cannot supply jurisdiction, even if an exclusive federal cause of action displaces it entirely or the petitioner seeks arbitration of that claim alone. A federal claim in the underlying well-pleaded complaint can supply jurisdiction over a §4 petition concerning an arbitrable part of the dispute.
+
+**Proposition-level authority:** Ginsburg, joined by Stone-Zsela, Scalia, Kennedy, Souter and Thomas. The three other Justices disagreed about which suit to examine.
+
+**Material application:** The bank’s servicing affiliate sued to collect a debt under Maryland law. Even assuming federal banking law displaced the borrower’s counterclaims about the bank’s charges, those claims could not support the bank’s petition.
+
+**Limits and questions not reached:** The look-through rule rests on §4’s wording. The Court does not decide jurisdiction under other FAA provisions.
+
+**Operative remedy or transition:** Reverse and set aside the order compelling arbitration. The federal petition must be dismissed without prejudice. The parties may seek enforcement or raise their defenses in a court with jurisdiction.
+
+**Treatment of earlier authority:** *Louisville & Nashville Railroad Co. v. Mottley* and *Holmes Group, Inc. v. Vornado Air Circulation Systems, Inc.* locate the federal question in the initiating claim, including in the suit examined under §4. *Beneficial National Bank v. Anderson* permits federal law to recharacterize a claim without changing its position as a counterclaim.
+
 ### Federal jurisdiction to enforce foreign commercial awards
 
 #### Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below) — jurisdiction over a Convention enforcement petition
@@ -5794,6 +5962,28 @@ For the findings required to bind Oracle and enforce the award, see *Sarhank Gro
 - Rufo and Agostini retain their Rule 60(b)(5) prospective-modification rules; neither is displaced by the disposition of this (b)(6) motion.
 
 For the timely-nomination equality holding and confined Childress relief in Reform Party, April 10, 2000, Third Circuit Nos. 96-3677 and 97-3359, see Election Law — Equal nomination opportunity and confined relief.
+
+### Finality and enforcement of a bankruptcy court’s orders
+
+#### Travelers Indemnity Co. v. Bailey, 557 U.S. 137 (2009) — finality and notice
+
+**Docket or dockets:** Nos. 08-295 and 08-307.
+**Decided:** June 18, 2009.
+**Companion or consolidated matters:** Common Law Settlement Counsel v. Bailey, No. 08-307, concerns the same Manville orders.
+
+For the claims covered by those orders, see [Bankruptcy](../HOLDINGS.md#which-direct-actions-against-travelers-fall-within-the-1986-manville-orders).
+
+##### When may a person resist enforcement of a final bankruptcy order on jurisdictional grounds?
+
+**Holding:** A bankruptcy court may construe and enforce its own final order. A party who had a fair opportunity to contest the issuing court’s subject-matter jurisdiction on direct review, or a person validly bound through such a party, ordinarily cannot reopen that question at enforcement. A claimant may contest whether it was bound at all because it lacked adequate notice or representation.
+
+**Proposition-level authority:** Roberts’s opinion for the Court in both dockets, joined by Stone-Zsela, Scalia, Kennedy, Souter, Thomas and Breyer.
+
+**Limits and questions not reached:** The Court decides enforcement of existing terms. It does not decide the original power to enter a comparable nondebtor injunction or whether the 1986 orders satisfy the requirements of the asbestos amendments enacted in 1994, 11 U.S.C. §524(g)–(h).
+
+**Operative remedy or transition:** The Second Circuit’s judgment is reversed on both petitions. It must decide Chubb’s preserved notice and representation defense and any remaining preserved objections to settlement approval. Enforcement is available against persons bound on covered claims, and the settlements may be implemented insofar as their conditions are met.
+
+**Treatment of earlier authority:** *Stoll* and *Chicot County* give ordinary preclusive effect to final jurisdictional adjudications against persons bound after an opportunity for review. *Dow Corning* and *Metromedia* retain their restrictions on initial approval and timely review of nonconsensual releases of independent claims under general Chapter 11 plan powers.
 
 ### Opportunity to defend after postjudgment joinder
 
@@ -5931,6 +6121,27 @@ For the distinct section 22 bar and the particular settlement terms, see Arizona
 
 For the settlement that completed the Fort Yuma return, see [Arizona v. California, No. 8, Original, March 27, 2006](../HOLDINGS.md#how-much-mainstream-water-the-fort-yuma-settlement-reserves-in-each-state).
 
+### Interlocutory appeals from refusals to stay trial for arbitration
+
+#### Arthur Andersen LLP v. Carlisle, 556 U.S. 624 (2009) — appeal from a refused stay
+
+**Docket or dockets:** No. 08-146.
+**Decided:** May 4, 2009.
+
+For the state-law requirements for enforcement by a nonsignatory, see [Business and Commercial Law](../HOLDINGS.md#contract-rights-of-nonsignatories-seeking-arbitration).
+
+##### May a nonsignatory appeal the refusal of a stay sought under the Federal Arbitration Act?
+
+**Holding:** Section 16(a)(1)(A) of the Federal Arbitration Act permits an immediate appeal when a litigant applied in the district court for a stay of trial under § 3 and the court denied that relief. Jurisdiction turns on the order entered. The court of appeals can hear the appeal even if the applicant never signed the agreement or ultimately fails to establish a right to enforce it.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Scalia, Kennedy, Thomas, Ginsburg and Breyer.
+
+**Limits and questions not reached:** A request for different relief cannot first be characterized on appeal as an application under § 3.
+
+**Operative remedy or transition:** The Sixth Circuit’s dismissal is reversed. It must hear the appeal and may return unresolved enforcement and coverage questions to the district court.
+
+**Treatment of earlier authority:** *Sarhank Group v. Oracle Corp.* distinguished federal jurisdiction to consider enforcement of a foreign award from proof of a nonsignatory’s obligation. Section 16 supplies the distinct basis for jurisdiction over this domestic stay order.
+
 ### Appellate finality of arbitration dispositions
 
 #### Green Tree Financial Corp.-Alabama v. Randolph, 531 U.S. 79
@@ -6026,6 +6237,23 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 **Limits and questions not reached:** The appellate-authority conclusion supplies neither independent authorization of the indictment nor ratification of other prosecutorial acts.
 
 **Operative remedy or transition:** The notice objection is rejected. The affirmed judgment permits prosecution under the appointment upheld in the Constitutional Structure entry.
+
+### Review of a binding exclusion ruling before a state retrial
+
+#### Kansas v. Ventris, 556 U.S. 586 (2009) — finality for federal review
+
+**Docket or dockets:** No. 07-1356.
+**Decided:** April 29, 2009.
+
+For the effect of deliberate elicitation and the limits on impeachment, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#when-does-deliberate-elicitation-through-a-state-agent-violate-the-attached-right-to-counsel).
+
+##### Could Kansas obtain Supreme Court review before retrying Ventris?
+
+**Holding:** The Kansas Supreme Court’s new-trial judgment was reviewable under 28 U.S.C. § 1257. It conclusively excluded the statement on federal grounds at any retrial, where an acquittal or a conviction obtained without the evidence would leave the State no effective opportunity to challenge that ruling.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Kennedy, Souter, Thomas, Breyer and Roberts, reached the federal question on this ground.
+
+**Treatment of earlier authority:** *Cox Broadcasting Corp. v. Cohn* and *Kansas v. Marsh* permit review of a conclusive state determination of federal law when the remaining proceedings would foreclose effective later review by the State.
 
 ### Immediate review of state decrees under Cox
 
@@ -8223,6 +8451,27 @@ For the disallowance of a fee claim based on the subject counsel litigated and t
 **Treatment of earlier authority:** Whitman preserves the direct-review procedure and its corresponding limits on enforcement-stage review.
 
 For the common statutory definition of modification and the 1980 rules governing annual increases, see [Environmental Law](../HOLDINGS.md#emissions-increases-from-modifications-to-existing-generating-units), this case, No. 05-848, April 2, 2007.
+
+### Pleading discriminatory selection by a named official
+
+#### Ashcroft v. Iqbal, 556 U.S. 662 (2009) — sufficiency of the complaint
+
+**Docket or dockets:** No. 07-1015.
+**Decided:** May 18, 2009.
+
+For the legal immunity appeal and the officer’s personal responsibility, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#personal-federal-officer-damages-claims-on-an-immunity-appeal).
+
+##### What facts must connect Ashcroft and Mueller to discriminatory selection under Rules 8 and 9?
+
+**Holding:** Rule 9(b) permits general allegations of intent, but Rule 8(a)(2) still requires enough facts to give fair notice and support a reasonable inference of the named defendant’s liability. On a motion under Rule 12(b)(6), the court credits well-pleaded facts and reasonable inferences. A conclusion cannot supply a missing factual link. The claimant need neither present evidence nor show that discrimination is the most likely explanation.
+
+**Proposition-level authority:** Part I of Scalia’s opinion for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Material application:** Ashcroft’s alleged approval of restrictive treatment for detainees already classified as high interest did not connect him to the selection of detainees by race, religion or national origin. The pattern of arrests of Arab Muslim men and Mueller’s alleged operational approval likewise failed to connect him to discriminatory selection. Neither official’s title or asserted central role supplied that link.
+
+**Operative remedy or transition:** The judgment as to both officers is vacated. The current claims against them must be dismissed. The lower court may consider leave to amend under Rule 15. An amended claim must satisfy Rule 8 before merits discovery against the officer.
+
+**Treatment of earlier authority:** *Bell Atlantic Corp. v. Twombly* supplies the ordinary civil pleading rule. A lawful explanation can bear on what the facts support, but cannot defeat a reasonable competing inference. Facts about a directive, classification design or differential treatment can support intent without an admission.
 
 ### Factual grounds for relief under Rule 8
 

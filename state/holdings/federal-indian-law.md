@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Federal Indian Law
 
@@ -392,6 +392,27 @@ For Seminole Tribe of Florida v. Florida, 517 U.S. 44, March 27, 1996, No. 94-12
 
 For prospective enforcement of disputed federal tribal property rights against connected state officers, subject to sovereign-title and retrospective-relief limits, see Federal Courts, “Prospective officer suits and disputed tribal property rights,” Idaho v. Coeur d’Alene Tribe of Idaho, No. 94-1474, decided June 23, 1997.
 
+### Native Hawaiian ceded lands and the Apology Resolution
+
+#### Hawaii v. Office of Hawaiian Affairs, 556 U.S. 163 (2009)
+
+**Docket or dockets:** No. 07-1372.
+**Decided:** March 31, 2009.
+
+##### Whether the Apology Resolution requires Hawaii to retain ceded lands until Native Hawaiian claims are resolved
+
+**Holding:** The 1993 Apology Resolution imposes no federal moratorium on disposal of lands conveyed statewide by §5(b) of the Hawaii Admission Act. Section 5(f) permits sale or other disposition and binds the lands, proceeds and income to the authorized public purposes, including the betterment of conditions of native Hawaiians. The acknowledgment, apology and commitment to reconciliation in §1 of the Resolution did not amend that grant. Its §3 disclaimer leaves claims against the United States unsettled and creates no enforceable claim against the State.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), unanimous.
+
+**Limits and questions not reached:** The decision resolves neither title to a particular parcel nor the merits of Native Hawaiian claims. Independent restrictions arising from state constitutional, statutory, trust or property law remain open.
+
+**Operative remedy or transition:** Reverse the state judgment ordering the transfer ban on federal grounds. On remand the Hawaii courts may consider properly presented independent state grounds. The judgment does not authorize the proposed transfer.
+
+**Treatment of earlier authority:** *Arakaki v. Hawaii* preserved trustees’ fiduciary duties in deciding election and standing questions. It supplied no rule for alienating the lands.
+
+For review of the state judgment’s reliance on the federal Resolution in *Hawaii v. Office of Hawaiian Affairs*, No. 07-1372, March 31, 2009, see [Federal Courts](../HOLDINGS.md#whether-an-independent-state-ground-barred-review-of-hawaiis-injunction-against-ceded-land-transfers).
+
 ### Dependent Indian communities
 
 #### Alaska v. Native Village of Venetie Tribal Government
@@ -509,6 +530,33 @@ For prospective enforcement of disputed federal tribal property rights against c
 - Montana v. Blackfeet Tribe supplies the clear-authorization requirement, satisfied here by the particular completed congressional disposal.
 - Oklahoma Tax Commission v. Sac and Fox Nation preserves distinct predicates for member income and vehicle taxation; it supplies no automatic exemption or authorization for this land tax.
 - Hagen v. Utah preserves the distinction between fee ownership and congressional reservation diminishment. No boundary changes follow from today's tax holding.
+
+### Federal jurisdiction at enactment for land acquired in trust
+
+#### Carcieri v. Salazar, 555 U.S. 379 (2009)
+
+**Docket or dockets:** No. 07-526.
+**Decided:** February 24, 2009.
+
+##### Which date controls federal jurisdiction under the Indian Reorganization Act’s tribal-membership definition
+
+**Holding:** For a §5 trust acquisition under the first definition of “Indian” in §19, the beneficiaries must be persons of Indian descent belonging to a recognized tribe that was under federal jurisdiction on June 18, 1934. Formal recognition may come later. Its date alone neither establishes nor defeats jurisdiction at enactment. An existing federal obligation or federal exercise of jurisdiction may show the required relationship despite officials’ misunderstanding of their responsibilities.
+
+**Proposition-level authority:** Thomas for the Court, Part I, joined by Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Limits and questions not reached:** The holding applies equally when the land is to be held for the tribe. Section 2202 makes §5 available to otherwise eligible tribes that declined the Act under former §478, without changing §19. The other routes include a descendant of a first-clause member if the descendant resided within a reservation’s present boundaries on June 1, 1934, and other persons of at least one-half Indian blood. Neither route was invoked.
+
+**Treatment of earlier authority:** *United States v. John* referred to 1934 for tribal membership but decided eligibility on the separate blood-quantum ground. *Mead* and *Brand X* preserve judicial enforcement of the limits Congress fixed on delegated power. *Eurodif* sustained an agency’s choice where legislation left one open. Congress itself fixed the eligibility date here.
+
+##### Whether the Narragansett acquisition required a remand for further inquiry into federal jurisdiction in 1934
+
+**Holding:** This approval cannot stand on the Tribe’s present recognition. Rhode Island expressly grounded its petition on lack of federal jurisdiction in 1934. The opposition did not dispute the premise under Supreme Court Rule 15.2, officials had denied assistance and disclaimed jurisdiction in the relevant period, and respondents identified no contrary federal obligation, undertaking or evidence calling for further inquiry. Together those circumstances justify outright reversal on this record.
+
+**Proposition-level authority:** Thomas for the Court, Part II, joined by Justices Scalia, Kennedy, Breyer and Roberts.
+
+**Limits and questions not reached:** The petition’s premise was neither a stipulation nor an agency finding under the correct standard. The 1983 acknowledgment did not alone answer the historical question. The contingent objection under the 1978 Rhode Island settlement remains open because the acquisition lacks authority under the Reorganization Act. The petition’s constitutional question fell outside the grant.
+
+**Operative remedy or transition:** The First Circuit’s judgment is reversed outright, 5–4. Approval of the 31-acre Charlestown acquisition ends without a remand for new historical evidence.
 
 
 ### The reservation of coal does not include this distinct methane gas
@@ -898,6 +946,53 @@ For the section 1983 forum question in Nevada v. Hicks, No. 99-1994, decided Jun
 **Operative remedy or transition:** Reverse the Federal Circuit's recognition of this IMLA damages theory and remand to implement its rejection in the preserved proceedings. No damages amount is awarded.
 
 **Treatment of earlier authority:** Mitchell I requires duties traceable to the actual enactment. Mitchell II retains compensation for established fiduciary responsibilities; its beneficial resource-management scheme differs from the approval and royalty terms governing this coal lease.
+
+### Federal responsibility for negotiating tribal coal royalties
+
+#### United States v. Navajo Nation, 556 U.S. 287 (2009)
+
+**Docket or dockets:** No. 07-1410.
+**Decided:** April 6, 2009.
+
+For the source-of-duty and compensation inquiries under the Indian Tucker Act, see *United States v. Navajo Nation*, April 6, 2009, No. 07-1410, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-can-a-tribe-recover-damages-for-breach-of-a-federal-duty-under-the-indian-tucker-act).
+
+##### Which grounds for a federal duty remained open after the 2003 decision on Lease 8580?
+
+**Holding:** The earlier [*Navajo Nation*](../HOLDINGS.md#whether-the-governing-coal-lease-approval-provisions-supply-the-asserted-fiduciary-damages-duty) mandate foreclosed the claim that the Indian Mineral Leasing Act of 1938 and the governing royalty regulations imposed a compensable duty in handling this amendment. The mandate allowed consideration of a different enactment that independently assigned the Secretary responsibility for the negotiation.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court controls this question and each of the statutory and supervisory questions below.
+
+##### Did §635(a) of the Navajo-Hopi Rehabilitation Act govern the lease and its royalty amendment?
+
+**Holding:** Section 635(a) preserves authority to issue leases under other laws and permits an initial term of up to 25 years with one renewal of up to 25 years. Lease 8580 was issued under the Indian Mineral Leasing Act for ten years and thereafter for as long as minerals were produced in paying quantities. Section 635(a) did not authorize that potentially indefinite term and imposed no duty concerning the amendment.
+
+**Proposition-level authority:** Thomas’s unanimous opinion.
+
+**Limits and questions not reached:** The Court did not decide whether mining qualifies as a business purpose under §635(a) or what duties attach to a lease issued under that section.
+
+##### Did the Nation’s recommendation of a 20-percent royalty trigger a consultation or implementation duty under §638?
+
+**Holding:** Section 638 requires that affected councils and communities be kept informed and allowed to consider §631 rehabilitation plans from their inception. The Secretary must consider council recommendations and follow those he judges feasible and consistent with program objectives. Section 631’s authorization to study coal resources did not bring negotiations over this independently authorized lease within the rehabilitation program. The Nation’s royalty recommendation triggered no §638 duty here.
+
+**Proposition-level authority:** Thomas’s unanimous opinion.
+
+##### Did amendment of the pre-1977 lease trigger the later tribal-terms requirement?
+
+**Holding:** Section 1300(e) of the Surface Mining Control and Reclamation Act requires inclusion and enforcement of additional terms requested by a tribe for leases issued after August 3, 1977. The 1987 royalty amendment continued the lease issued in 1964 and did not reissue it.
+
+**Proposition-level authority:** Thomas’s unanimous opinion.
+
+**Limits and questions not reached:** The Court did not decide whether a tribe with a qualifying later lease may insist on terms beyond the environmental safeguards in subsections (c) and (d).
+
+##### Did federal oversight of mining impose a duty to protect the Nation’s financial position?
+
+**Holding:** Federal authority to survey coal, regulate operations or influence valuation, even in combination, did not entrust the Secretary with bargaining for this royalty on the Nation’s behalf. Regulations adopted after the negotiations cannot establish a duty at the time of the amendment.
+
+**Proposition-level authority:** Thomas’s unanimous opinion.
+
+**Operative remedy or transition:** Because no applicable source supplied the claimed duty, the Court reversed and required the Federal Circuit to affirm dismissal of the complaint.
+
+**Treatment of earlier authority:** *Gros Ventre Tribe v. United States* distinguished federal power to regulate a resource from responsibility to protect a particular tribal interest. The same distinction governs the asserted duty to obtain better financial terms here.
 
 ### Federal trust duties for private mines on ceded tribal lands
 

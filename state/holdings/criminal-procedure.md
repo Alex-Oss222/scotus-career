@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Criminal Procedure
 
@@ -260,6 +260,33 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Treatment of earlier authority:** *Chapman v. California* places the harmlessness burden on the State for the entire confrontation error.
 
+### Confrontation of analysts certifying facts for trial
+
+#### Melendez-Diaz v. Massachusetts, 557 U.S. 305 (2009)
+
+**Docket or dockets:** No. 07-591.
+**Decided:** June 25, 2009.
+
+##### When does a sworn forensic certificate require confrontation of the analyst?
+
+**Holding:** An analyst gives testimonial evidence by certifying under oath the identity or weight of a substance to prove that fact in a criminal prosecution. To offer the certificate for its truth, the prosecution must produce the analyst for cross-examination or establish both unavailability and a prior adequate opportunity for cross-examination, unless the accused waived confrontation or a historical exception applies. Wrongfully procuring the analyst’s absence with the purpose of preventing testimony forfeits the right.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter, Thomas, Ginsburg and Roberts.
+
+**Limits and questions not reached:** The prosecution must produce the person whose testimonial assertion it offers. Merely handling the sample does not require a witness to appear. Ordinary records made to operate or maintain equipment may serve a different purpose. The defense need not identify a scientific error before it can confront the declarant.
+
+**Treatment of earlier authority:** *Crawford* requires confrontation when a declaration serves as a substitute for testimony, regardless of a court’s assessment of its reliability. *Davis* and *Hammon* direct attention to what the statement was objectively made to accomplish. Neither scientific subject matter nor classification as an official or business record changes the evidentiary purpose of these affidavits. *Giles* supplies the purpose requirement for forfeiture by wrongdoing.
+
+##### Who must produce a forensic analyst after the accused objects to the certificate?
+
+**Holding:** A State may give advance notice of its intention to use a certificate and require the defense to object within a reasonable period. A timely objection leaves the prosecution responsible for producing its witness. The accused’s power to subpoena the analyst does not discharge that responsibility.
+
+**Proposition-level authority:** The same seven Justices joined Scalia’s opinion on production and the direct-review remedy.
+
+**Material application:** Melendez-Diaz objected to the three certificates when they were offered. The Commonwealth presented none of the analysts and established neither waiver nor an earlier opportunity to cross-examine.
+
+**Operative remedy or transition:** The Massachusetts Appeals Court’s judgment is reversed. Under *Chapman*, the Commonwealth must establish beyond a reasonable doubt, for each affected conviction, that admitting the three certificates did not contribute to the verdict. The court must weigh their combined effect against the other admissible proof. One inadmissible certificate cannot corroborate another. The court may sustain a conviction if the Commonwealth meets its burden. Otherwise it must set the conviction aside for retrial or dismissal. Any certificate offered at retrial must satisfy the confrontation rule.
+
 ### Purposeful procurement of a witness’s absence
 
 #### Giles v. California, 554 U.S. 353 (2008)
@@ -322,6 +349,31 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 - Iannelli v. United States, 420 U.S. 770 — applied: conspiracy’s independent character survives overlapping proof.
 - Garrett v. United States, 471 U.S. 773 — applied by analogy to the treatment of multilayered criminal conduct.
 - Grady v. Corbin, 495 U.S. 508 — clarified without overruling: it does not abrogate the established conspiracy/substantive-offense distinction.
+
+### Issue preclusion after a jury acquits on some counts and deadlocks on others
+
+#### Yeager v. United States, 557 U.S. 110 (2009)
+
+**Docket or dockets:** No. 08-67.
+**Decided:** June 18, 2009.
+
+##### Can deadlock on one count diminish the preclusive effect of acquittal on another?
+
+**Holding:** Double jeopardy bars retrial of a charge that would require the government to contradict an ultimate fact the jury necessarily decided for the defendant by acquitting. The defendant must establish necessity from the charges, evidence, arguments, instructions and completed verdicts. A rational alternative ground for acquittal defeats the showing. The absence or pattern of verdicts on deadlocked counts supplies no evidence of the jury’s reasoning.
+
+**Proposition-level authority:** Stevens’s Part I, joined by Stone-Zsela, Kennedy, Souter, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Ashe* applies to a necessarily decided fact even when the deadlocked charge was tried before the same jury. *Schiro* and *Bobby v. Bies* require an actual determination essential to the judgment. *Richardson* permits retrial after deadlock subject to the effect of a completed acquittal. *Dunn* and *Powell* address inconsistency between completed verdicts.
+
+##### Must the Fifth Circuit reconsider its earlier finding about Yeager’s knowledge?
+
+**Holding:** The Fifth Circuit must determine the effect of the acquittals without relying on the deadlock. It may retain its earlier independent finding that the acquittals necessarily decided Yeager lacked the alleged inside information, or reconsider it on the proper trial record. The government prevailed below and could offer its preserved alternative reading of the acquittals to sustain that judgment without a cross-petition.
+
+**Proposition-level authority:** Stevens’s Part II, joined by Stone-Zsela, Souter, Ginsburg, Breyer and Roberts. Kennedy joined the judgment and Part I but would require reconsideration of the earlier finding.
+
+**Operative remedy or transition:** Reversed and remanded. Before retrial the Fifth Circuit must apply its determination separately to the five insider-trading and eight money-laundering charges. The district court must dismiss each count that requires proof contrary to a necessarily decided fact. The government may proceed on counts it can prove consistently with the acquittals.
+
+**Treatment of earlier authority:** *Abney* permits appellate review of the order denying the double-jeopardy motion before the disputed second trial.
 
 ### Entrapment and evidentiary insufficiency
 
@@ -862,6 +914,33 @@ For the conditional-plea holding in *Doggett v. United States*, June 24, 1992, N
 
 **Operative remedy or transition:** The conviction is reversed and the indictment must be dismissed. The district judge must explain whether dismissal permits another prosecution and address custody or release in light of the proceedings that remain.
 
+### Delay by appointed counsel and delay in providing counsel
+
+#### Vermont v. Brillon, 556 U.S. 81 (2009)
+
+**Docket or dockets:** No. 08-88.
+**Decided:** March 9, 2009.
+
+##### Who bears delay caused by an appointed lawyer or by a failure to provide one
+
+**Holding:** Under the Sixth Amendment speedy-trial guarantee, a court attributes each material period of delay by its cause. An appointed lawyer’s preparation, scheduling choices and ordinary neglect generally count against the defense. A failure to furnish a lawyer counts against the State when it caused the delay, whether the failure affected one appointment or the public-defense system as a whole. A defendant’s deliberate obstruction can delay replacement even after counsel withdraws.
+
+**Proposition-level authority:** Kennedy, joined on this rule by Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and Roberts.
+
+**Treatment of earlier authority:** *Barker v. Wingo* balances length, reasons, assertion of the right and prejudice. Deliberate obstruction carries greater weight than negligence, and a justified delay may carry none. *Coleman v. Thompson* and *Polk County v. Dodson* support treating a lawyer acting as advocate as the defendant’s representative even when publicly paid. *New York v. Hill* recognizes counsel’s scheduling authority in its statutory setting.
+
+##### Whether Brillon established a speedy-trial violation even counting the disputed periods against Vermont
+
+**Holding:** Supported findings about events and their effects receive deference. The attribution of delay under the Sixth Amendment and the ultimate balance receive independent review. Even charging Vermont with both gaps in representation and the intervening lawyer’s tenure, Brillon’s federal claim fails.
+
+**Proposition-level authority:** Kennedy, joined by Scalia, Souter, Thomas, Ginsburg and Roberts. Stone-Zsela joined the reversal but would have left the balance to the Vermont court.
+
+**Material application:** Nearly three years of confinement and repeated demands for trial favored Brillon. His discharge of counsel shortly before jury selection and later threat against another lawyer disrupted the trial and subsequent appointments. Vermont found no systemic breakdown and little impairment of the defense. The total elapsed time alone could not establish prejudice caused by prolonged state neglect.
+
+**Operative remedy or transition:** Reverse the dismissal of the charges and remand for proceedings consistent with rejection of the federal claim.
+
+**Treatment of earlier authority:** *Doggett v. United States* allows prejudice to be inferred from extraordinary governmental neglect. Delay caused by defense work and disruption does not support that inference. *Strunk v. United States* requires dismissal upon proof of a constitutional violation.
+
 ### Collateral challenges to prior convictions
 
 #### Parke v. Raley, 506 U.S. 20 (1992)
@@ -1183,6 +1262,27 @@ No precedent is overruled.
 - Smith v. Phillips, 455 U.S. 209: applies rejection of automatic retrial for every compromising contact.
 - Richardson v. Marsh, 481 U.S. 200: applies the ordinary instruction-following presumption, not an irrebuttable cure.
 - Zafiro, January 25, 1993: consistent record-specific instruction analysis; no blanket rule that instructions cure intrusions.
+
+### Forfeited objections to the Government’s breach of a plea agreement
+
+#### Puckett v. United States, 556 U.S. 129 (2009)
+
+**Docket or dockets:** No. 07-9712.
+**Decided:** March 25, 2009.
+
+##### How plain-error review applies to an unpreserved breach of a plea promise
+
+**Holding:** Under Criminal Rules 51(b) and 52(b), a defendant who forfeited a breach claim by failing to tell the trial court that the Government broke its plea promise must show on appeal that the breach was error, was clear or obvious by the time of review, and affected substantial rights. Even then, Rule 52(b) permits correction only if the breach seriously affects the fairness, integrity or public reputation of the proceedings. For a promised sentencing recommendation, the defendant ordinarily must show a reasonable probability of a different sentencing outcome had the prosecutor performed. Loss of the promised advocacy alone does not establish prejudice.
+
+**Proposition-level authority:** Scalia’s opinion for seven Justices. Stevens and Souter dissented.
+
+**Material application:** Puckett disputed denial of the acceptance-of-responsibility adjustment without identifying the plea promise. The Government breached its agreement to support the adjustment and honored its separate low-end recommendation. The judge independently relied on Puckett’s new criminal conduct in denying the reduction. The recommendation would not have bound the judge. Puckett showed no reasonable probability of a different sentence.
+
+**Limits and questions not reached:** A later breach is assessable for its effect in the proceeding concerned and does not itself invalidate a plea that was knowing and voluntary when entered. A promise the prosecutor never intended to keep raises a distinct question of initial validity.
+
+**Operative remedy or transition:** The Court affirmed the conviction and sentence. The forfeited breach supplied no basis here for withdrawal or resentencing.
+
+**Treatment of earlier authority:** *Santobello v. New York* requires performance of material promises and allows specific performance or withdrawal when relief is due. Its timely objection created no exception for forfeited claims. *United States v. Olano* and *Johnson v. United States* distinguish forfeiture from intentional waiver and require separate findings of prejudice and grounds for discretionary correction. *Mabry v. Johnson* remains authority on voluntariness, but the Court disapproves its suggestion that any later breach invalidates the conviction.
 
 ### Reasonable-doubt instructions and structural error
 
@@ -2361,6 +2461,33 @@ For the other questions in this decision, see Federal Courts — Antecedent ques
 - United States v. Rodgers, 466 U.S. 475: its jurisdiction holding does not supply a new entity nexus or an independent basis to affirm these convictions.
 
 **Operative remedy or transition:** The affirmance of Counts V–VII is reversed and remanded for lawful vacatur of those §1001 convictions. Counts I–IV and VIII–X remain undisturbed. No exact sentence, immediate release, general resentencing, retrial or new prosecution is ordered; implementation requires the actual criminal judgment and lawful proceedings.
+
+### Knowledge that identifying information belongs to another person
+
+#### Flores-Figueroa v. United States, 556 U.S. 646 (2009)
+
+**Docket or dockets:** No. 08-108.
+**Decided:** May 4, 2009.
+
+##### What must the prosecution prove the defendant knew to establish aggravated identity theft?
+
+**Holding:** Under 18 U.S.C. § 1028A(a)(1), the Government must prove beyond a reasonable doubt that during and in relation to an enumerated felony the defendant knowingly transferred, possessed or used, without lawful authority, identifying information he knew belonged to another real person. The holder’s name need not be known. Actual assignment of a number, standing alone, does not establish the defendant’s knowledge, which may be proved by circumstantial evidence.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by all nine Justices. Stone-Zsela, Scalia and Thomas join Part I and the judgment only.
+
+**Material application:** The trial judge treated knowledge as immaterial even though Flores-Figueroa contested whether he knew his counterfeit employment documents used real people’s numbers.
+
+**Operative remedy or transition:** The Eighth Circuit must assess the full trial evidence under the correct standard. Insufficiency requires acquittal on the aggravated counts. If further trial proceedings are permissible, knowledge must be proved beyond a reasonable doubt. The separate document and immigration convictions stand, and any added sentence unsupported by a valid § 1028A conviction must be removed.
+
+**Treatment of earlier authority:** *Dean v. United States* construed a discharge provision triggered by an event in an already culpable offense. Its treatment of an unpreserved objection involving an undisputed shot does not resolve a contested element here.
+
+##### How does the statutory context bear on the reach of the knowledge term in the aggravated identity-theft offense?
+
+**Holding:** When a criminal offense begins with a knowledge requirement, courts ordinarily read it to reach material facts that follow, as the statute’s syntax, structure and purpose warrant. The fact that the identification belongs to another actual person distinguishes this aggravated crime from use of fabricated documents. Neither legislative background nor difficulty of proof displaces that reading.
+
+**Proposition-level authority:** Part II of Breyer’s opinion for six Justices, joined by Stevens, Kennedy, Souter, Ginsburg and Roberts.
+
+**Treatment of earlier authority:** *United States v. X-Citement Video* illustrates why statutory context may extend a knowledge requirement to the fact that gives the transaction its distinctive criminal character.
 
 ### Knowledge of regulated sexual depictions
 
@@ -3635,6 +3762,23 @@ Halper remains binding in its exceptional personal-civil-penalty field and is ap
 
 **Treatment of earlier authority:** Shabani supports the distinction between agreement and personal performance within its own statutory scope. Reves remains the substantive enterprise rule and had left conspiracy open; its substantive object is preserved without transferring every performance requirement to each conspirator. Wells and Ratzlaf preserve actual statutory conditions, contextual meaning and residual lenity.
 
+### Jury instructions on an association-in-fact enterprise
+
+#### Boyle v. United States, 556 U.S. 938 (2009)
+
+**Docket or dockets:** No. 07-1309.
+**Decided:** June 8, 2009.
+
+##### What a jury must find beyond a pattern of racketeering to establish an association-in-fact enterprise
+
+**Holding:** Under 18 U.S.C. §§1961(4) and 1962(c), the prosecution must prove beyond a reasonable doubt both a racketeering pattern and a group whose members share a purpose, have relationships enabling them to pursue it together, and remain associated long enough to do so. The same evidence may establish both elements. Repeated crimes alone do not establish those relationships or their duration. The jury need not find a hierarchy, fixed roles, formal decision rules or activity between offenses.
+
+**Proposition-level authority:** Justice Scalia’s opinion for the Court, joined by Chief Justice Stone-Zsela and Justices Kennedy, Souter, Thomas, Ginsburg and Roberts.
+
+**Material application:** The charge required the jury to find an ongoing organization acting as a unit toward a common purpose. A recurring core of participants planned bank thefts, recruited help, coordinated the work and divided the proceeds. Those arrangements supported a finding of enterprise apart from the finding of the crimes themselves. The Court affirmed the RICO convictions.
+
+**Treatment of earlier authority:** *United States v. Turkette* makes the continuing unit and the criminal pattern distinct elements and allows overlapping proof. *Mohawk Industries v. Williams* applies the same distinction to independent actors who coordinate their activities.
+
 ### Habeas procedural default and appellate initiative
 
 #### Trest v. Cain
@@ -4126,6 +4270,25 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 - **Dickerson v. New Banner Institute:** Congress's later state-law selector controls over its former federal conviction-definition rule. A general federal protective purpose cannot create an additional statutory predicate.
 - **Love v. Pepersack:** Its personal-right and incorporation holdings remain governing; the validity of a particular firearms restriction requires its own properly presented constitutional question. Lewis's extant-felony disability remains undisturbed.
 - **Staples v. United States and Bryan v. United States:** Their distinct, offense-specific knowledge rules do not supply an exception to the restoration provision or a newly adjudicated mental-state issue here.
+
+### Domestic-violence misdemeanors as predicates for firearm possession
+
+#### United States v. Hayes, 555 U.S. 415 (2009)
+
+**Docket or dockets:** No. 07-608.
+**Decided:** February 24, 2009.
+
+##### Must the prior misdemeanor define the domestic relationship as an element, and who must prove it?
+
+**Holding:** For a prosecution under 18 U.S.C. § 922(g)(9), § 921(a)(33)(A) requires a federal, state or tribal misdemeanor whose elements include using or attempting physical force, or threatening to use a deadly weapon. A general battery conviction can qualify. When the misdemeanor was committed, the defendant must actually have been the victim’s current or former spouse, parent or guardian, shared a child with the victim, lived with the victim as a spouse, parent or guardian at the time or previously, or been similarly situated to a spouse, parent or guardian. Unless admitted, that relationship must be proved beyond a reasonable doubt in the federal prosecution. The government may offer evidence independent of the record of conviction to prove it.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion for the Court. Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Souter, Thomas and Breyer join the statutory construction, proof requirement and textual rationale.
+
+**Limits and questions not reached:** The Court did not determine how much force the misdemeanor must require.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment is reversed. On remand it must dispose of Hayes’s conditional plea and the issues preserved by it. The absence of a domestic element in West Virginia’s battery statute supplies no ground for setting the conviction aside.
+
+**Treatment of earlier authority:** *Taylor v. United States* and *Shepard v. United States* govern identification of the offense of conviction. Their limits on that inquiry leave the prosecution free to prove a separate element of the current charge. The contextual approach of *Barnhart v. Thomas* connects the domestic relationship to the person committing the misdemeanor. Under *United States v. Shabani*, the rule of lenity plays no role once the text and structure resolve the issue.
 
 ### Sufficiency, counsel, confession and distinct Brady elements
 
@@ -4924,6 +5087,37 @@ For the other questions in United States v. Griffin / United States v. Langley, 
 - Batson v. Kentucky; Georgia v. McCollum; J.E.B. v. Alabama ex rel. T.B.: preserve their distinct jury-selection equality protections; the impartiality of the final jury does not extinguish an independently established discrimination claim.
 - New York v. Hill (January 11, 2000): remains confined to its authorized scheduling agreement and exceptions; counsel's final lack of objection here does not become a Hill-based waiver of the earlier cause objections.
 
+### Denial of a state peremptory challenge in an impartial trial
+
+#### Rivera v. Illinois, 556 U.S. 148 (2009)
+
+**Docket or dockets:** No. 07-9995.
+**Decided:** March 31, 2009.
+
+##### Whether seating the juror whom the defendant lawfully sought to strike violates the Sixth or Fourteenth Amendment
+
+**Holding:** When a judge in good faith mistakenly refuses a valid state-law peremptory challenge, the challenged juror’s service does not itself violate the federal right to an impartial jury or due process if the jury was qualified and impartial and its selection otherwise fair. A defendant has no constitutional entitlement to choose between two impartial jurors.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Material application:** The judge mistakenly required Rivera to justify his strike as nondiscriminatory. Rivera could contest the ruling and seek appellate review. The juror served as foreperson, but Rivera showed neither bias nor the exclusion of any juror on discriminatory grounds.
+
+**Limits and questions not reached:** Actual bias, arbitrary or deliberate manipulation, and purposeful discrimination raise separate constitutional questions. *Batson v. Kentucky* and *Georgia v. McCollum* protect jurors against discriminatory exclusion by prosecution and defense alike.
+
+**Treatment of earlier authority:** *Ross v. Oklahoma* distinguishes statutory strikes from constitutional impartiality. *United States v. Martinez-Salazar* applies to the impartiality question even when the challenged juror actually sits.
+
+##### Whether federal law requires automatic reversal for the good-faith denial of a state-law strike
+
+**Holding:** For that state-law error, the State may require a new trial or permit harmless-error review. The difficulty of reconstructing another jury’s deliberations does not impose automatic reversal as a matter of federal law.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Limits and questions not reached:** The remedy for actual impairment of the federal allotment of strikes remains open.
+
+**Operative remedy or transition:** Illinois could treat the error as harmless. The Court affirmed the judgment upholding Rivera’s conviction.
+
+**Treatment of earlier authority:** *Swain v. Alabama* supplies no federal requirement of automatic reversal for this good-faith state-law error. *United States v. Gonzalez-Lopez* requires reversal for deprivation of the constitutional right to chosen retained counsel. The choice Rivera lost arose under Illinois law.
+
 ### Counsel and the decision whether to appeal
 
 #### Roe v. Flores-Ortega, 528 U.S. 470
@@ -5425,6 +5619,33 @@ For the state-law sufficiency and ineffective-assistance questions on habeas rev
 **Limits and questions not reached:** Section 2254(b)(2) permitted rejection of the objection on its merits without deciding whether Richey exhausted a separate federal notice claim. Later decisions could not themselves supply warning in 1986, and knowledge that arson was unlawful did not establish notice of the murder rule.
 
 **Treatment of earlier authority:** *Bouie v. City of Columbia* forbids retroactive judicial enlargement of liability that was unexpected and indefensible under previously expressed law. *Rogers v. Tennessee* distinguishes a foreseeable application from retrospective removal of a substantive limit. Ohio recognized transferred intent in *Wareham v. State* before the fire. *Sowell*, *Mullins* and *Richey* postdated it.
+
+### Telephone arrangements for misdemeanor drug purchases
+
+#### Abuelhawa v. United States, 556 U.S. 816 (2009)
+
+**Docket or dockets:** No. 08-192.
+**Decided:** May 26, 2009.
+
+For the appellate question, see [Federal Courts](../HOLDINGS.md#could-the-government-defend-the-telephone-counts-on-causation-when-the-court-of-appeals-relied-on-facilitation).
+
+##### Does phoning a seller to arrange a personal purchase facilitate felony distribution?
+
+**Holding:** Section 843(b) of Title 21 punishes each knowing or intentional use of a communication facility to commit, cause or facilitate a drug felony. A buyer who uses a telephone solely to arrange a misdemeanor drug purchase for personal use does not facilitate the seller’s felony distribution. The prosecution must show assistance beyond the buyer’s ordinary part in the transaction. A buyer who independently assists distribution to others can be liable on proof of the statutory elements.
+
+**Proposition-level authority:** Part I of Stevens’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Gebardi v. United States* and *United States v. Farrar* recognize that Congress can assign different penalties to the necessary participants in a sale. The telephone offense requires a felony predicate even though the seller’s distribution and buyer’s misdemeanor possession arise from the same sale.
+
+##### Can the buyer’s own order cause the seller’s felony under the same statute?
+
+**Holding:** The seller’s dependence on having a customer does not establish that a buyer who telephones solely to arrange a personal misdemeanor purchase caused the felony distribution under §843(b). Causation requires some independent act by which the buyer procures the seller’s felony.
+
+**Proposition-level authority:** Part II of Stevens’s opinion for the eight Associate Justices. Chief Justice Stone-Zsela joined Part I and the judgment.
+
+**Material application:** All six calls arranged the buyer’s own two purchases, whether he placed or answered the call.
+
+**Operative remedy or transition:** Reversed and remanded for acquittals on counts 2 through 7 and vacation of the punishment attributable to those counts.
 
 ### Medical necessity and prohibited marijuana distribution
 

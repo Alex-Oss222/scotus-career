@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Federal Taxation
 
@@ -853,6 +853,27 @@ For [the weight due the Customs ruling](../HOLDINGS.md#what-weight-a-court-gives
 **Limits and questions not reached:** Classification turns on the formulation, functions and use of the protested goods. The separate sugary Cool Mint Drops addressed by Customs were outside these entries.
 
 **Operative remedy or transition:** Affirm rejection of the Government’s 6.4% counterclaim under 2106.90.99. Customs must reliquidate the protested entries duty-free and refund the excess shown by the entry accounts.
+
+### Sales of merchandise under the antidumping statute
+
+#### United States v. Eurodif S. A. / USEC Inc. v. Eurodif S. A., 555 U.S. 305 (2009)
+
+**Docket or dockets:** Nos. 07-1059 and 07-1078.
+**Decided:** January 26, 2009.
+
+**Companion or consolidated matters:** The United States and USEC obtained review of the same Federal Circuit judgment on the same enrichment contracts.
+
+For the review of Commerce’s classification in these consolidated cases, see [Administrative Law](../HOLDINGS.md#whether-commerce-could-classify-the-separative-work-transactions-as-sales-of-merchandise) — Commerce’s authority to classify enrichment contracts.
+
+##### Whether the sale requirement can encompass delivery of enriched uranium for feed uranium and a processing charge
+
+**Holding:** Under 19 U.S.C. §1673 the court independently enforces the requirement that foreign merchandise be sold or likely to be sold in the United States. The utility’s feed uranium and payment can be consideration for delivery of a commercially different product, even if the utility retains a contractual interest in the feed and the charge is measured by the work required.
+
+**Proposition-level authority:** Opinion of Stevens, Part I, unanimous.
+
+**Material application:** The utility could demand a specified quantity and concentration of low-enriched uranium. The enricher could supply it from other stocks. That delivery obligation differentiates these contracts from work on an identified article that the processor must return to the customer. Fungibility alone does not establish a sale.
+
+**Limits and questions not reached:** The decision addresses merchandise classification alone. Commerce determines sales below fair value, and the International Trade Commission separately determines material injury, threat of such injury, or material retardation of the establishment of a domestic industry.
 
 ### Reserve-strengthening transition rules
 

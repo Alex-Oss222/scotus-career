@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## First Amendment
 
@@ -204,6 +204,58 @@ For the continuing controversy over retrospective relief, see [Federal Courts: J
 **Proposition-level authority:** Justice Kennedy’s Part II. All except Chief Justice Stone-Zsela joined the compelled-membership ruling. Kennedy, Stevens, Scalia, Souter, Thomas and Ginsburg joined the campaign-finance and content-based rulings.
 
 **Treatment of earlier authority:** *Bellotti* and *Austin* involved resources obtained independently of the State’s fee-collection power. *Regan* and *Cornelius* distinguish restrictions on access to governmental support from restrictions on expression financed independently.
+
+### Compulsory public-sector fees for pooled litigation
+
+#### Locke v. Karass, 555 U.S. 207 (2009)
+
+**Docket or dockets:** No. 07-610.
+**Decided:** January 21, 2009.
+
+##### When may a public-sector union charge an objecting nonmember for its national affiliate’s litigation outside the bargaining unit?
+
+**Holding:** The local may assess a fairly apportioned share only if the litigation would be chargeable were it undertaken for the local’s own unit and the pooling arrangement gives the local a reasonable expectation of comparable help if it needs such litigation. Access to shared legal services can benefit the unit even in a year when it makes no claim. Affiliation or the possibility of favorable precedent alone is insufficient. The union must exclude unrelated political or ideological litigation and justify the allocation of mixed expenses.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** *Abood v. Detroit Board of Education* permits charges for representation and protects objectors against compulsory political advocacy. *Ellis v. Railway Clerks* requires a connection to the unit’s representation, which reciprocal access can supply. *Lehnert v. Ferris Faculty Association* recognizes the value of available affiliate services and established no geographic bar for litigation. *Davenport v. Washington Education Association* concerns affirmative authorization for electoral spending.
+
+##### What must the union substantiate when reciprocal coverage or allocation is disputed?
+
+**Holding:** Under the existing notice, accounting and objection procedures, the union must substantiate both the reasonable expectation of comparable support and the chargeable proportion. Exact financial return, an enforceable payment on demand and a current local lawsuit are unnecessary. The sufficiency of the showing in a dispute over actual access depends on the record.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, unanimous.
+
+**Material application:** Local chargeability of the subject of the litigation was undisputed. The lower courts found the pooled resources available to Maine as well as to the other contributing units. The Court affirmed the assessment of the fairly allocated share without further factfinding.
+
+**Treatment of earlier authority:** *Chicago Teachers Union v. Hudson* requires meaningful notice, protection of disputed funds and a prompt opportunity to challenge an assessment. The union retains the burden of justifying it.
+
+### Voluntary political deductions from local-government payrolls
+
+#### Ysursa v. Pocatello Education Association, 555 U.S. 353 (2009)
+
+**Docket or dockets:** No. 07-869.
+**Decided:** February 24, 2009.
+
+##### Whether Idaho may apply its public-payroll restriction to political subdivisions that run their own payrolls
+
+**Holding:** A county, city or school district processing deductions from public wages acts as a public employer. A State may extend the viewpoint-neutral limit it applies to its own payroll to those public payrolls, even if local officials own the equipment, bear the costs and wish to make the deductions.
+
+**Proposition-level authority:** Kennedy for the Court, Part I, joined by Chief Justice Stone-Zsela and Justices Scalia, Thomas, Ginsburg and Roberts.
+
+##### Whether allowing ordinary union dues deductions requires the public employer to process voluntary political contributions
+
+**Holding:** A State may process ordinary dues while declining to collect voluntary political contributions if its distinction is viewpoint neutral and employees and unions remain free to raise and spend money independently. A payroll established to pay wages and process authorized deductions is not a forum for private political expression.
+
+**Proposition-level authority:** Kennedy for the Court, Part II-A, joined by Chief Justice Stone-Zsela and Justices Scalia, Thomas and Roberts. Part II-B’s rational-basis rationale had only four votes.
+
+**Material application:** Idaho excluded payroll deductions for electoral spending, including independent expenditures, contributions to candidates, parties and political committees, and spending for or against ballot measures. Its law allowed direct contributions unless separately prohibited. The district court found the distinction viewpoint neutral, the State represented that the exclusion reached other organizations too, and the unions had not undertaken to prove discriminatory treatment.
+
+**Limits and questions not reached:** The facial challenge supplies no ruling on a claim of actual selective enforcement.
+
+**Operative remedy or transition:** The restraint on enforcement against local public payrolls must be dissolved. The separate rulings permitting the restriction on Idaho’s own payroll and enjoining its application to private employers stand.
+
+**Treatment of earlier authority:** *Regan v. Taxation With Representation* distinguishes declining assistance from restricting independently financed advocacy. *Rosenberger* protects viewpoints within a program opened for private expression. *Davenport* governs electoral use of compulsory fees, and *Locke v. Karass* addresses pooled representational litigation expenses. Neither controls voluntary political collections.
 
 ### Content-based financial burdens
 
@@ -5552,6 +5604,39 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 **Treatment of earlier authority:** Church of Scientology Flag Service Organization v. City of Clearwater and Swanner v. Anchorage Equal Rights Commission supply separate claimant proof and governmental production and persuasion on a person-specific compelling interest and least restrictive means, within the valid territorial field.
 
+### Federal land management and practical impairment of religious exercise
+
+#### Navajo Nation v. United States Forest Service, 535 F.3d 1058 (9th Cir. 2008) (en banc, judgment below)
+
+**Docket or dockets:** Ninth Circuit Nos. 06-15371, 06-15436 and 06-15455.
+**Decided:** June 29, 2009.
+
+##### When does a physical alteration on federal land substantially burden religious exercise under RFRA?
+
+**Holding:** A claimant can establish a substantial burden under the Religious Freedom Restoration Act by showing that a federally authorized physical alteration at a site integral to a sincere practice materially impairs the practical ability to carry out that practice. Physical access may remain open. Neither a penalty, a condition on benefits nor a command to violate a tenet is required. Diminished spiritual satisfaction alone does not suffice. RFRA reaches generally applicable federal action and protects religious exercise whether or not a belief system requires it or regards it as central.
+
+**Proposition-level authority:** Ginsburg’s opinion for the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter and Breyer.
+
+**Treatment of earlier authority:** *People of Guam v. Guerrero* protects the practical means of exercise even where acquiring them is no prescribed rite. That principle applies to an alteration at the site itself. *Lyng* retains its constitutional rule for government land management. RFRA imposes a separate federal statutory duty. *County of Sutter v. Guru Nanak Sikh Society* illustrates the significance of realistic alternatives. Its statutory property-interest requirement and permit remedy concern individualized land-use regulation.
+
+##### What findings must the district court make about religious use of the Peaks?
+
+**Holding:** The district court must determine the project’s actual effects on each identified practice and whether practical means of carrying it out would remain. It may determine the location and availability of materials used in a rite. It must accept the worshippers’ sincere understanding of the uses those materials can serve.
+
+**Proposition-level authority:** Ginsburg for the same six Justices.
+
+**Material application:** The Forest Service authorized snowmaking with treated wastewater on the San Francisco Peaks. Continued access for gathering and worship did not resolve whether materials gathered there would remain usable for the rites identified at trial. The testimony required findings on that question without judicial judgments of purity or theological importance. It did not itself establish a burden.
+
+##### What must the Forest Service establish if the tribes prove substantial impairment at the Peaks?
+
+**Holding:** Once a claimant proves a substantial burden, the agency bears production and persuasion that imposing that burden on these claimants at this site furthers a compelling governmental interest by the least restrictive means. It must address practicable adjustments or alternative snowmaking methods that would serve the demonstrated interest with less interference. The general importance of managing federal land does not establish that showing.
+
+**Proposition-level authority:** Ginsburg for the same six Justices.
+
+**Operative remedy or transition:** The RFRA judgment is vacated. The district court must retain unaffected findings, use the trial record where sufficient and supplement it as necessary. The Forest Service prevails if the tribes fail at the burden stage or the agency proves its justification. If the agency fails, relief must protect the proved exercise to the extent necessary. The Court issued no interim injunction. The judgment on the other claims stands.
+
+**Treatment of earlier authority:** *Gonzales v. O Centro Espírita Beneficente União do Vegetal* requires claimant-specific proof of compelling interest and least restrictive means after a substantial burden is shown.
+
 ### Claim-specific justification for federal restrictions on religious exercise
 
 #### Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418
@@ -6260,6 +6345,35 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 
 **Limits and questions not reached:** Part II has six direct joins; the judgment’s unanimity does not make every separate adequacy theory controlling. Content censorship retains Freedman’s stronger safeguards.
 
+### Commercial Web publishing, age verification and user-controlled filtering
+
+#### Holder v. American Civil Liberties Union, 534 F.3d 181 (judgment below) — speech protected on the completed trial record
+
+**Docket or dockets:** Third Circuit No. 07-2539. Petition No. 08-565.
+**Decided:** April 29, 2009.
+
+For the reach of the final decree, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-far-does-the-permanent-injunction-against-enforcement-of-copa-extend).
+
+##### Which speakers and communications bear the Child Online Protection Act’s access restrictions?
+
+**Holding:** The Child Online Protection Act (COPA), 47 U.S.C. § 231, reaches originators who knowingly make harmful material available on the Web to persons under seventeen, know its character, and regularly offer such communications in a business with a profit objective. Free access and the absence of actual profit do not place the publisher outside the Act. Besides obscenity, the prohibition reaches material protected for adults if all three minors-specific elements are met.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Roberts.
+
+**Material application:** For material other than obscenity, the work as a whole must be designed to appeal or pander to minors’ prurient interest as judged by an average person under contemporary community standards, depict, describe or represent sexual acts, sexual contacts or lewd exhibitions in a patently offensive manner as to minors, and lack serious literary, artistic, political or scientific value for minors when taken as a whole. Telecommunications carriers, access providers and search providers acting in those capacities are excluded, as are intermediaries conveying, storing or processing another’s communications without selecting or altering the content. Deletion alone does not make an intermediary the publisher.
+
+**Limits and questions not reached:** A publisher may defend by showing good-faith use of a credit card or debit account, adult access code or personal identification number, digital age certificate, or another reasonable measure feasible with available technology. It must safeguard identifying information. Disclosure ordinarily requires prior written or electronic consent by the adult, or by a parent or guardian for someone under seventeen. Disclosure may also be necessary to deliver the communication or conduct legitimate related business, or be authorized by court order. These protections govern information after collection. They do not restore anonymous access for the adult who declines to furnish credentials.
+
+##### Did the Government show that user-controlled filters were less effective than COPA at protecting minors?
+
+**Holding:** Where a criminal content restriction burdens lawful adult Internet speech, the Government must establish that an available, materially less restrictive alternative would work less effectively in practice. On the completed trial record it failed to show that COPA’s publisher restrictions protected minors more effectively than filtering at the receiving end.
+
+**Proposition-level authority:** The same seven Justices joined Thomas on the comparative showing.
+
+**Material application:** Filters can miss or overblock material and depend on parental use. They also reach foreign and noncommercial sources outside the statute, can be adjusted for the child, and can be disabled by an adult without surrendering anonymity. The evidence that many installed filters blocked about 95 percent of tested material measured performance, while the separate estimate of 54 percent measured parental adoption. COPA offered additional protection in some unfiltered homes but covered fewer sources, and credentials did not establish who actually used a device.
+
+**Treatment of earlier authority:** Reno v. ACLU protects lawful adult access when Congress seeks to shield minors. United States v. Playboy Entertainment Group and Ashcroft v. ACLU, 542 U.S. 656, assign the comparative burden to the Government. Ashcroft v. ACLU, 535 U.S. 564, rejected geographic variation in community standards as a sufficient ground by itself for facial invalidity.
+
 ### Adult Internet speech, filtering alternatives and preliminary relief
 
 #### Ashcroft v. American Civil Liberties Union, 542 U.S. 656
@@ -6292,6 +6406,8 @@ Section 231(b) excludes telecommunications carriers, Internet-access providers a
 
 **Proposition-level authority:** Part II of Ginsburg's opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas and Ginsburg, controls by six direct joins.
 
+**Current-force modification:** The preliminary injunction governed while the trial court decided COPA’s validity. In *Holder v. American Civil Liberties Union* (April 29, 2009), the Court affirmed permanent relief against enforcement of the central criminal prohibition on the completed trial record. The earlier standard for preliminary relief continues to govern at that stage.
+
 **Material application:** Receiving-end filters can reach foreign-origin and non-Web material beyond COPA while allowing adults to choose lawful reading. The Government's proof did not adequately justify the broader adult burdens despite COPA's additional protection where household filters are not activated. The comparison assumes neither universal parental participation nor flawless filtering.
 
 **Limits and questions not reached:** Final facial validity and supported particular applications require the merits record. Genuine new evidence or legal error may justify reconsideration of supported findings. Any severance must correspond to an actual statutory division rather than create a new offense.
@@ -6299,6 +6415,8 @@ Section 231(b) excludes telecommunications carriers, Internet-access providers a
 **Operative remedy or transition:** The Attorney General remains bound by the existing injunction without an enforcement gap. It must prevent the demonstrated chilling and access burdens; a narrower order requires a supported showing that it would provide an effective cure. Modification requires a supported legal or factual basis. The preliminary injunction remains continuously effective. The district court must proceed promptly under the complete statutory and comparative inquiry, identify material disputed updated facts and specify the scope and any genuine severance in its final order. A supported change to relief must preserve an effective cure for demonstrated speech burdens.
 
 **Treatment of earlier authority:** - United States v. American Library Association is distinguished at its library-service, funding and effective-access scope. Its distinct statutory disabling provisions retain their own terms.
+
+**Later-authority backlinks:** *Holder v. American Civil Liberties Union*, No. 08-565 (April 29, 2009), on the [scope of the permanent COPA injunction](../HOLDINGS.md#how-far-does-the-permanent-injunction-against-enforcement-of-copa-extend).
 
 
 
@@ -6411,6 +6529,27 @@ For this decision’s other questions, see [The dependent whole-program decree l
 **Treatment of earlier authority:**
 
 - West Virginia State Board of Education v. Barnette and Wooley v. Maynard retain protection against compelled personal expression; the generic funding identification does not establish personal endorsement here.
+
+### Government speech in permanent public monument collections
+
+#### Pleasant Grove City v. Summum, 555 U.S. 460 (2009)
+
+**Docket or dockets:** No. 07-665.
+**Decided:** February 25, 2009.
+
+##### Who speaks when a city selects donated monuments for permanent display in a public park?
+
+**Holding:** A city speaks for itself when it chooses and adopts the monuments, controls their continued display and presents the collection as its own. The Free Speech Clause allows it to decline a proposed addition. Donation by a private speaker does not divest the city of control. If a program instead makes space for independently controlled private installations, the protections of the forum govern. Public ownership or permanence alone does not identify the speaker.
+
+**Proposition-level authority:** Justice Roberts’s opinion for eight Justices. Justice Souter concurred in the judgment only.
+
+**Material application:** Pleasant Grove chose which monuments to acquire and maintained them as a civic collection. Public use of the park for demonstrations or leafleting did not open permanent sites to donors.
+
+**Limits and questions not reached:** Summum raised no Establishment Clause claim.
+
+**Operative remedy or transition:** Because Summum could not show likely success on its free-speech claim, the preliminary order compelling installation of its monument must be dissolved.
+
+**Treatment of earlier authority:** *Johanns* identifies government speech by actual control of the message. Selection, adoption and control of a donated display can establish that control. *Southworth* and *Pinette* continue to govern programs open to independent private expression. *Winter* requires likely success on the claim for which preliminary relief is sought.
 
 ### Institutional religious accommodation and person-specific justification
 

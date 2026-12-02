@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Environmental Law
 
@@ -376,6 +376,41 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 
 **Treatment of earlier authority:** *Department of Transportation v. Public Citizen* connects environmental responsibility to the agency’s preventive authority. The court must first determine from the governing statutes whether the agency has that authority.
 
+### CERCLA liability for pesticide sales and division of cleanup costs
+
+#### Burlington Northern & Santa Fe Railway Co. v. United States and Shell Oil Co. v. United States, 556 U.S. 599 (2009)
+
+**Docket or dockets:** Nos. 07-1601 and 07-1607.
+**Decided:** May 4, 2009.
+
+**Companion or consolidated matters:** No. 07-1601 concerns the owners’ share of cleanup costs. No. 07-1607 concerns Shell’s liability as an arranger.
+
+##### When does a sale of a useful hazardous product arrange for disposal under CERCLA?
+
+**Holding:** A seller arranges for disposal under CERCLA § 107(a)(3) when it intentionally uses the transaction to dispose of a hazardous substance. Disposal may be one purpose of a sale of useful goods. Knowledge that some product spills during delivery is evidence of intent but cannot by itself establish a purpose to dispose.
+
+**Proposition-level authority:** Opinion of the Court (Souter), eight Justices on both dockets. Ginsburg dissented.
+
+**Material application:** The customer bought D-D pesticide for its agricultural use. Shell chose a bulk-delivery system despite known spillage but tried to prevent the losses. That record did not establish that disposal was an object of the bargain.
+
+**Operative remedy or transition:** In No. 07-1607 the Ninth Circuit was reversed. Judgment must be entered for Shell on arranger liability, displacing its six-percent assessment.
+
+**Treatment of earlier authority:** United States v. Bestfoods requires proof of the particular statutory basis for CERCLA liability. A release alone does not establish that the seller arranged for it.
+
+##### What evidence supports dividing the response costs attributable to the railroads’ parcel?
+
+**Holding:** A liable party seeking apportionment must prove distinct harms or a reasonable causal basis for dividing one harm. If the harm is indivisible, the defendant may be held for the whole. The judge may derive a reasonable estimate from the trial evidence even if the party bearing the burden did not propose the calculation. An allowance for uncertainty can adjust a supported estimate but cannot supply missing evidence of causation.
+
+**Proposition-level authority:** The same eight Justices joined Souter on the owners’ share.
+
+**Material application:** The principal contamination sources were outside the leased parcel. Its area (about 19 percent), duration of lease (about 45 percent of operations) and the chemicals contributing from it (about two-thirds of the relevant contamination) bore a demonstrated relation to the harm requiring cleanup. The district court rounded the estimate to six percent, then raised it by half for uncertainty. Those findings survived clear-error review and supported nine percent without precise tracing of every spill.
+
+**Limits and questions not reached:** The allocation concerns causation of the harm requiring response. Section 113(f) separately governs equitable contribution among liable parties.
+
+**Operative remedy or transition:** In No. 07-1601 the Ninth Circuit was reversed and the owners’ nine-percent share of the response costs was restored.
+
+**Treatment of earlier authority:** The Court applied the causal divisibility principle and burden stated in Restatement (Second) of Torts §§ 433A and 433B(2).
+
 ### CERCLA parent-corporation responsibility
 
 #### United States v. Bestfoods
@@ -655,6 +690,36 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 - United States v. Riverside Bayview Homes: its adjacent-wetland coverage remains intact; this case supplies no broader geographic definition.
 - MCI Telecommunications Corp. v. AT&T: preserves the requirement that agency action remain within the statutory grant; purpose or administration cannot manufacture an absent element.
 
+### Mine-tailings fill permits and new-source discharge standards
+
+#### Coeur Alaska, Inc. v. Southeast Alaska Conservation Council, 557 U.S. 261 (2009) — permits and performance standards
+
+**Docket or dockets:** Nos. 07-984 and 07-990.
+**Decided:** June 22, 2009.
+**Companion or consolidated matters:** Alaska v. Southeast Alaska Conservation Council, No. 07-990, was consolidated with the mine operator’s petition.
+
+For the weight given to EPA’s project memorandum, see [Administrative Law](../HOLDINGS.md#what-weight-may-a-court-give-epas-memorandum-on-the-kensington-deposit).
+
+##### Which agency permits placement of tailings that raise the bed of Lower Slate Lake?
+
+**Holding:** Clean Water Act §§402(a) and 404(a) assign to the Army Corps of Engineers the discharge of dredged or fill material at specified sites. Under the agencies’ joint rule, material is fill when its placement replaces water with dry land or changes bottom elevation. The rule includes placement of mining slurry and tailings and excludes trash and garbage. Using water to transport solids does not disqualify a genuine fill placement.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Scalia, Kennedy, Thomas and Roberts, in both dockets.
+
+**Material application:** The slurry was about 55 percent solids and its placement would raise the lake bed about 50 feet. Neither adding solids to process water nor incidental settling downstream establishes that a discharge is fill. EPA separately permitted the treated-water discharge from the lake into a creek under §402.
+
+##### Does the froth-flotation new-source standard bar placement of the Kensington tailings as fill?
+
+**Holding:** Section 306(e) forbids a new source to operate in violation of an applicable performance standard. The process-wastewater restriction in 40 C.F.R. §440.104(b) governs mill effluent. Read together with the permit provisions and the joint fill rule, it does not reach this placement of tailings as fill at the inlet. Section 404 site-selection protections, EPA guidelines, water-quality and toxic-discharge restrictions, and EPA’s authority to prohibit a site upon finding unacceptable adverse effects continue to apply.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Scalia, Kennedy, Thomas and Roberts, in both dockets.
+
+**Limits and questions not reached:** The holding rests on the scope of the performance standard. A favorable environmental comparison or EPA’s decision against a veto cannot dispense with an applicable standard. Neither allowance in §440.104(b)(2) justified this deposit. One permits discharge equal to annual precipitation on the treatment area and contributing drainage in excess of evaporation. The other permits the authority to authorize only the necessary quantity after appropriate treatment is installed and the facility shows contaminated recirculating water significantly impedes ore recovery, appropriate treatment cannot eliminate the interference, and discharge is necessary. Paragraph (a)’s pollutant limits apply to both.
+
+**Operative remedy or transition:** Reversed and remanded in both cases to give effect to the district court’s judgment sustaining the tailings permit, the dependent Cascade Point terminal permit and the Forest Service’s mining-plan decision against this challenge. The outlet remains governed by its separate EPA permit.
+
+**Treatment of earlier authority:** *Arkansas v. Oklahoma* requires compliance with standards applicable to a permitted discharge. There a §402 discharge was subject to downstream water-quality requirements.
+
 ### CERCLA contribution before enforcement litigation
 
 #### Cooper Industries, Inc. v. Aviall Services, Inc., reviewing 312 F.3d 677
@@ -903,6 +968,32 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 
 **Operative remedy or transition:** Affirm the judgment upholding federal jurisdiction over the Carabell site. The modified state permit left the independent federal authorization requirement in force, and the owners acquired no entitlement to the federal permit.
 
+### Cooling-water intake standards and site-specific alternatives
+
+#### Entergy Corp. v. Riverkeeper, Inc., 556 U.S. 208 (2009)
+
+**Docket or dockets:** Nos. 07-588, 07-589 and 07-597.
+**Decided:** April 1, 2009.
+**Companion or consolidated matters:** PSEG Fossil LLC v. Riverkeeper, Inc., No. 07-589, and Utility Water Act Group v. Riverkeeper, Inc., No. 07-597, were decided with Entergy, No. 07-588, under one opinion and mandate.
+
+##### May EPA compare incremental costs and environmental gains in choosing cooling-water intake technology?
+
+**Holding:** In selecting the best technology available to minimize environmental harm under Clean Water Act §316(b), EPA may weigh the cost of an additional reduction in harm against the improvement it would achieve. This authority applies to national standards and site-specific decisions. EPA need not conduct a formal cost-benefit study. It must use any comparison to minimize environmental harm. Maximizing monetized net benefits supplies no independent objective. Harm that cannot readily be priced still counts in choosing technology to minimize harm.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Whitman v. American Trucking Associations* excluded implementation costs from a statutory public-health standard. Section 316(b) instead assigns EPA a technology choice. *Michigan v. EPA* distinguished using costs to implement an environmental objective from changing that objective. *Chevron*, *United States v. Mead Corp.* and *Barnhart v. Walton* give effect to a reasonable choice within the authority actually delegated.
+
+##### What did §316(b) permit in the Phase II national baseline and site-variance rules?
+
+**Holding:** EPA could consider the cost and incremental protection of closed-cycle retrofits when setting the Phase II baseline for existing facilities. A plant may seek a variance by showing its compliance costs would be significantly greater than the environmental benefits at its site under 40 C.F.R. §125.94(a)(5)(ii), or significantly greater than the costs EPA used to set the standard under clause (i). The statute does not restrict the first comparison to wholly disproportionate costs. The second requires no valuation of environmental gains. Neither showing automatically entitles the plant to a variance.
+
+**Proposition-level authority:** Part II and the mandate of Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas and Roberts. Breyer joins Part I’s rejection of a categorical bar at both levels but withholds assent to Part II and its terms of remand.
+
+**Limits and questions not reached:** Under either route the permitting authority must evaluate site costs, biological harm and practicable alternatives, explain its selection and require measures approaching the national standard as closely as practicable. The Court did not independently adjudicate the adequacy of EPA’s explanation for its threshold change.
+
+**Operative remedy or transition:** The categorical restriction is reversed in all three cases. Neither EPA’s comparison nor its change of wording alone warrants another explanatory remand. The Second Circuit may address preserved independent objections. The existing suspension of the Phase II rules remains in effect.
+
 ### Agency authority and environmental causation
 
 #### Department of Transportation v. Public Citizen, 541 U.S. 752
@@ -983,6 +1074,27 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Treatment of earlier authority:** - Marsh v. Oregon Natural Resources Council, 490 U.S. 360: applied to supplementation where relevant major federal action remains; completed plan approval differs from an unfinished project whose EIS has already been prepared.
 - Department of Transportation v. Public Citizen: applied at its requirement to identify the agency action and available choices; BLM's authority over management remains governed by its own statutes.
+
+### Removal of listed electric utilities from hazardous air pollutant regulation
+
+#### Utility Air Regulatory Group v. New Jersey, 517 F.3d 574 (judgment below) — deletion of a source category
+
+**Docket or dockets:** No. 08-352. D.C. Circuit Nos. 05-1097 and 05-1162.
+**Decided:** May 26, 2009.
+
+For severability of the mercury standards, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-existing--and-new-source-standards-of-the-clean-air-mercury-rule-survive-the-unlawful-delisting).
+
+##### What findings permit EPA to remove electric generating units from the hazardous air pollutant list?
+
+**Holding:** Once coal- and oil-fired electric utility steam generating units are listed under Clean Air Act §112, EPA may delete the category only upon the applicable findings under §112(c)(9)(B), whether it acts on petition or on its own initiative. EPA may revise its scientific assessment, but revisiting the original §112(n)(1)(A) determination that regulation was appropriate and necessary does not itself authorize deletion.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Material application:** For a possible human carcinogen, EPA must find that emissions from every source within the category or group of area sources keep the lifetime cancer risk to the most exposed person at or below one in one million. For other health or environmental harms, no source in the category, subcategory or group of area sources may emit above the level that protects public health with an ample safety margin, and the emissions must cause no adverse environmental effect. EPA made none of those findings in 2005.
+
+**Operative remedy or transition:** Affirmance of nationwide vacatur leaves the units subject to §112 unless lawfully delisted.
+
+**Treatment of earlier authority:** *Massachusetts v. EPA* requires EPA to use the statutory criteria for the power it exercises. The criteria for entering this list differ from those governing removal.
 
 ### Emissions increases from modifications to existing generating units
 

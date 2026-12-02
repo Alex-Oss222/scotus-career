@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Labor and Employment
 
@@ -1497,6 +1497,33 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** Anderson and Celotex require a genuine material dispute and favorable reasonable inferences for the nonmovant, without accepting speculation or making credibility findings. McKennon distinguishes correction of a categorical ADEA bar from proof of liability and lawful relief; its after-acquired-evidence remedy is not extended.
 
+### Proof and causation in private-sector age-discrimination cases
+
+#### Gross v. FBL Financial Services, Inc., 557 U.S. 167 (2009)
+
+**Docket or dockets:** No. 08-441.
+**Decided:** June 18, 2009.
+
+##### What evidence may establish that an employer relied on age?
+
+**Holding:** In a disparate-treatment action under 29 U.S.C. §623(a)(1), the employee may prove that the decisionmaker relied on age through direct evidence, circumstantial evidence, or both. A substantial age difference, the reassignment of duties, and grounds for disbelieving the employer’s explanation may support that inference. The jury need not draw it.
+
+**Proposition-level authority:** Thomas’s Part I, unanimous. All nine Justices voted to vacate the judgment requiring direct evidence.
+
+**Treatment of earlier authority:** *Reeves* permits an inference from the employee’s initial showing and the falsity of the employer’s account. Under *O’Connor v. Consolidated Coin Caterers*, the age difference can be probative without requiring a replacement under forty.
+
+##### Who bears the risk of uncertainty about whether age changed a private employer’s decision?
+
+**Holding:** The employee must show by a preponderance of the evidence that the decision would have been different without consideration of age. Other motives may have contributed. Even direct proof that age played a substantial part leaves ultimate persuasion with the employee. Evidence that the employer would have made the same decision bears on whether the employee has proved causation.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
+
+**Limits and questions not reached:** The grant on what proof could shift persuasion fairly included whether §623(a)(1) permits the shift at all. The parties contested that antecedent issue, and it determined the charge governing a new trial.
+
+**Operative remedy or transition:** A new trial is required. The general verdict could have rested on doubt about whether Gross would have lost the duties anyway, which the instruction allowed the jury to resolve against FBL.
+
+**Treatment of earlier authority:** *Hazen Paper* requires age to influence the outcome. Reliance on a correlated trait alone is insufficient unless it serves as a proxy for age or age itself made the difference. *Price Waterhouse* and *Brown v. Polk County* govern original Title VII, including its liability-stage same-decision defense. *Desert Palace* applies amended Title VII, under which a proven same-decision defense limits remedies for a motivating-factor violation. Neither regime supplies the ADEA burden. *Meacham* places persuasion on an employer invoking the express reasonable-factors-other-than-age defense to disparate impact. *Mt. Healthy* concerns a constitutional defense and *Transportation Management* an agency’s permissible allocation under a different statute.
+
 ### Agricultural labor and employee coverage
 
 #### Holly Farms Corp. v. NLRB, 517 U.S. 392
@@ -2879,6 +2906,8 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 
 **Proposition-level authority:** Breyer's unanimous opinion of the Court.
 
+**Current-force modification:** *14 Penn Plaza* resolves the reserved enforceability question for clear collective submission of an ADEA claim. A court may enforce that submission under properly invoked independent authority only if the employee can obtain a neutral decision and statutory relief. The FAA supplies no enforcement authority for the collective employment agreement. The absence of a clear submission in *Wright* remains dispositive there.
+
 **Limits and questions not reached:** The judgment vacates the exhaustion dismissal and returns the ADA claim for ordinary proceedings unless another independently lawful ground disposes of it. Neither instrument supports compelled arbitration. Explicit union-waiver enforceability, general FAA coverage, the ADA merits, qualifications and independent defenses remain undecided.
 
 **Treatment of earlier authority:**
@@ -2890,7 +2919,42 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 - First Options of Chicago v. Kaplan (May 22, 1995): applies antecedent assent and independent judicial determination; its arbitrability-delegation rule is not expanded into an already-decided universal collective-waiver rule.
 - Mastrobuono v. Shearson Lehman Hutton: applies integrated, instrument-specific construction; no contractual presumption supplies missing statutory-forum language.
 
+**Later-authority backlinks:** [14 Penn Plaza LLC v. Pyett](../HOLDINGS.md#may-a-union-agree-that-its-members-must-arbitrate-adea-claims), April 1, 2009, on effective access to arbitration of an expressly submitted ADEA claim.
 
+
+
+### Collective selection of arbitration for statutory age-discrimination claims
+
+#### 14 Penn Plaza LLC v. Pyett, 556 U.S. 247 (2009)
+
+**Docket or dockets:** No. 07-581.
+**Decided:** April 1, 2009.
+
+##### Can an employer use FAA §§3 and 4 to enforce this collective employment agreement?
+
+**Holding:** Section 1 of the Federal Arbitration Act (FAA) excludes a collective employment contract covering workers within the commerce coverage invoked for the Act. Naming the Age Discrimination in Employment Act (ADEA) expressly in the contract does not authorize a stay under §3 or an order compelling arbitration under §4.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, joined by all seven other Associate Justices. Stone-Zsela joins the judgment and Parts II and III.
+
+**Treatment of earlier authority:** *Circuit City Stores v. Adams* extends the employment-contract exclusion beyond transportation workers. *EEOC v. Waffle House* applies it to an arbitration clause in an employment contract. *Gilmer v. Interstate/Johnson Lane Corp.* involved a separate securities registration covered by the FAA.
+
+##### May a union agree that its members must arbitrate ADEA claims?
+
+**Holding:** The employees’ exclusive bargaining representative may choose arbitration for statutory age-discrimination claims by a clear and unmistakable agreement that leaves each employee an effective means to obtain the ADEA’s substantive relief. Expressly naming the ADEA satisfies the requirement of clear submission here. The choice of forum does not waive substantive rights or prospective claims under 29 U.S.C. §626(c) and (f).
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy and Thomas.
+
+**Treatment of earlier authority:** *Wright v. Universal Maritime Service Corp.* requires clear submission of the statutory claim but left explicit agreements’ enforceability open. *Alexander v. Gardner-Denver Co.* preserves a statutory action after arbitration confined to contractual rights. *Harrison v. Eddy Potash* involved an unproved agreement and submission. *Gilmer* distinguishes changing forums from surrendering a claim.
+
+##### What must the employer establish when the union withdraws the statutory grievance?
+
+**Holding:** The employer must show that the employee can invoke arbitration personally or has another contractually enforceable route to a neutral decision on the statutory claim and the relief the ADEA authorizes. If the union can finally veto a hearing and no effective contractual alternative exists, the employee may sue in court. A fair-representation claim against the union does not supply adjudication of the discrimination claim against the employer.
+
+**Proposition-level authority:** Part III of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy and Thomas.
+
+**Material application:** Withdrawal alone does not establish a final union veto. The employer’s offer to arbitrate does not establish an enforceable right of access.
+
+**Operative remedy or transition:** The Second Circuit’s judgment is vacated. The district court must deny the FAA motion and proceed with the ADEA claims unless a distinct legal basis to enforce the agreement was properly presented and preserved. Only if that basis and effective access are established must the court enforce the submission and stay the judicial claims under that authority.
 
 ### Public compensatory time and compulsory paid use
 
@@ -3122,6 +3186,31 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 
 **Treatment of earlier authority:** Travelers, Dillingham and De Buono retain their distinction between ordinary background effects and direct benefit or administrative commands. UNUM's concrete administrative-connection rule applies without preempting every interpretive principle. Boggs supplies attention to the source of entitlement but does not extend pension anti-alienation to insurance. Mackey preserves the distinction between pension restrictions and welfare benefits and leaves ordinary independent recipient obligations intact.
 
+#### Kennedy v. Plan Administrator for DuPont Savings and Investment Plan, 555 U.S. 285 (2009)
+
+**Docket or dockets:** No. 07-636.
+**Decided:** January 26, 2009.
+
+##### Whether a beneficiary’s simple waiver in a divorce decree alienates pension benefits
+
+**Holding:** A beneficiary who renounces pension benefits without giving another person an interest enforceable against the plan makes no assignment or alienation under ERISA §206(d)(1). A qualified domestic relations order can create or recognize an enforceable right in an alternate payee. A waiver that transfers no such right needs no qualifying order. If the plan’s default provisions give an alternate payee a right upon disclaimer, the plan supplies that right.
+
+**Proposition-level authority:** Opinion of the Court (Souter), unanimous.
+
+**Treatment of earlier authority:** *Boggs v. Boggs* bars a succession claim derived from a prohibited transfer of undistributed benefits, including recovery after distribution on that basis. The decree here transferred no interest.
+
+##### Whether the administrator discharged its obligation by paying the designated former spouse despite her waiver
+
+**Holding:** Under 29 U.S.C. §1104(a)(1)(D), the administrator must follow ERISA-compliant plan documents. Where the plan permits a beneficiary change and a disclaimer, the administrator must pay the named beneficiary unless a change or disclaimer effective under the plan, or an overriding statutory directive, requires another payee. An outside waiver alone leaves the designation in force.
+
+**Proposition-level authority:** Opinion of the Court (Souter), unanimous.
+
+**Operative remedy or transition:** The participant left the designation in place, and his former spouse never submitted the plan’s disclaimer. Payment to her satisfied the plan’s obligation. The Fifth Circuit’s judgment rejecting the estate’s claim for a second payment under §1132(a)(1)(B) is affirmed.
+
+**Limits and questions not reached:** The Court does not decide whether an independent obligation arising from the waiver can support recovery from the recipient after distribution.
+
+**Treatment of earlier authority:** *Egelhoff v. Egelhoff* enforces the plan designation against automatic revocation by state law, including a recipient claim based solely on that revocation. A beneficiary’s own undertaking presents a distinct source of obligation.
+
 ### Title VII opposition and retaliation chronology
 
 #### Clark County School District v. Breeden, 532 U.S. 268
@@ -3152,6 +3241,25 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 **Limits and questions not reached:** No universal time cutoff, automatic notice presumption, categorical prior-plan defense or comprehensive causation formula is adopted. The formal administrative and litigation activity is assumed protected.
 
 **Operative remedy or transition:** Summary reversal restores the District's summary judgment on both unsupported retaliation theories. It gives no new opportunity to supply missing evidence and orders neither damages nor trial.
+
+#### Crawford v. Metropolitan Government of Nashville and Davidson County, 555 U.S. 271 (2009)
+
+**Docket or dockets:** No. 06-1595.
+**Decided:** January 26, 2009.
+
+##### Does answering an employer’s questions about harassment constitute protected opposition under Title VII?
+
+**Holding:** An employee engages in protected opposition under §704(a), 42 U.S.C. §2000e-3(a), when her answers in an employer’s internal investigation convey an objection to conduct she reasonably understands to be unlawful employment discrimination. The content and circumstances of the answers control. She need not initiate the complaint, confront the harasser or renew the objection after the interview.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, unanimous.
+
+**Material application:** Viewed in Crawford’s favor on summary judgment, her description of the supervisor’s sexually degrading conduct toward her communicated an objection. Discharge is materially adverse. Crawford must still prove by the ordinary civil standard that Metro acted because of her opposition.
+
+**Limits and questions not reached:** The Court did not decide whether Title VII’s distinct participation clause covers an internal investigation before a charge is filed.
+
+**Operative remedy or transition:** The Sixth Circuit’s judgment is reversed. The opposition claim returns for consideration of remaining defenses and disputed facts, including Metro’s explanation that it discharged Crawford for embezzlement.
+
+**Treatment of earlier authority:** *Burlington Northern & Santa Fe Railway Co. v. White* governs material adversity and causation. *Clark County School District v. Breeden* concerned an isolated exchange that could not reasonably be understood as unlawful. It imposes no requirement that an employee initiate a complaint.
 
 ### Labor arbitral factfinding and the limits of judicial remedies
 
@@ -3520,6 +3628,8 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 
 **Proposition-level authority:** Part I of Thomas's opinion is joined by all eight other Justices. Parts I and III command nine votes; Part II commands six, as specified below.
 
+**Current-force modification:** The Lilly Ledbetter Fair Pay Act of 2009 supplies special occurrence rules for Title VII compensation-discrimination claims pending on or after May 28, 2007. Adoption of an unlawful compensation decision or other practice, becoming subject to it, and being affected by its application each set a charge period. A resulting payment is an occurrence even when earlier discrimination accounts for only part of it. The discrete-act rule continues to govern outside this compensation provision, and the former text governs outside § 6’s transition.
+
 **Limits and questions not reached:** For an intentionally discriminatory seniority system, §706(e)(2) separately identifies adoption, becoming subject to the system, or injury from its application as occurrence triggers. That amendment supersedes Lorance only at its statutory scope. Section 706(g) bars backpay beginning more than two years before the charge; the ceiling does not revive an otherwise stale discrete claim. The record presents known acts and leaves concealed-act discovery timing undecided.
 
 **Treatment of earlier authority:**
@@ -3527,6 +3637,8 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 - Evans; Ricks: current effects do not restart the clock for a completed discriminatory decision.
 - Lorance: the 1991 seniority-system amendment supplies adoption, subjection and injury triggers at its stated scope.
 - TRW: its text-specific discovery construction supplies no general Title VII rule.
+
+**Later-authority backlinks:** Lilly Ledbetter Fair Pay Act of 2009, Pub. L. 111-2, §§ 3, 6 (January 29, 2009), on the compensation exception to the discrete-act timing rule.
 
 ##### Whether timely contributing conduct permits liability for the same continuing hostile environment
 
@@ -3629,6 +3741,25 @@ For the June 20, 2002 holding in No. 00-1021 on enforcement of the saved medical
 **Operative remedy or transition:** Preserved substantive, notice, review and calculation objections remain for adjudication. The agency must establish contested employment and entity predicates; courts independently decide preserved legal objections and return an unperformed factual assignment judgment to the Commissioner unless law compels the result. A separate delay claim requires its own maintained basis.
 
 **Treatment of earlier authority:** Sigmon Coal preserves the enacted liability classes and direct-asset-successor limit; revenue policy adds no class. Ventura governs initially assigned agency factual judgments while preserving independent legal review and the legally compelled-result qualification. The deadline holding appears under Administrative Law, Barnhart v. Peabody Coal Co., Nos. 01-705 and 01-715, January 15, 2003.
+
+### Railroad employees’ fear-of-cancer damages and jury instructions
+
+#### CSX Transportation, Inc. v. Hensley, 556 U.S. 838 (2009) — required jury instruction
+
+**Docket or dockets:** No. 08-1034.
+**Decided:** June 1, 2009.
+
+For the remedy on the general award, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-the-state-court-do-with-the-undivided-damages-award-after-the-instructional-error).
+
+##### What instruction must a railroad receive when an employee with asbestosis claims cancer fear?
+
+**Holding:** Under the Federal Employers’ Liability Act, when an employee with actionable asbestosis seeks damages for present fear of cancer and the railroad fairly requests an instruction, the jury must be told that the worker must prove by a preponderance that the fear is genuine, serious and connected to the compensable disease. The judge may choose the wording. Evidence sufficient to submit the claim and a general instruction on emotional suffering do not convey that burden to the jury.
+
+**Proposition-level authority:** Per curiam opinion joined on this question by Stone-Zsela, Scalia, Kennedy, Souter, Thomas, Breyer and Roberts.
+
+**Limits and questions not reached:** The employee need not prove that future cancer is probable, obtain medical treatment, demonstrate psychiatric symptoms or offer independent corroboration.
+
+**Treatment of earlier authority:** *Norfolk & Western Railway Co. v. Ayers* supplies the substantive burden and reserved the effect of a properly requested instruction. *Consolidated Rail Corp. v. Gottshall* addresses independent emotional injuries, and *Metro-North Commuter Railroad Co. v. Buckley* addresses exposure without manifested disease.
 
 ### Cancer fear and indivisible injury under railroad liability law
 
@@ -3796,6 +3927,41 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 **Operative remedy or transition:** Baxter's disparate-treatment summary judgment and denial of Stout's liability cross-motion are affirmed.
 
 **Treatment of earlier authority:** Reeves permits supported pretext inferences, not discrimination inferred solely from protected status. Swierkiewicz's fair-notice pleading rule leaves Rule 56's evidentiary requirement intact.
+
+### Withholding promotion results to prevent disparate-impact liability
+
+#### Ricci v. DeStefano, 557 U.S. 557 (2009) — promotion examinations
+
+**Docket or dockets:** Nos. 07-1428 and 08-328.
+**Decided:** June 29, 2009.
+
+For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-decision-to-withhold-certification-require-independent-equal-protection-review) see Civil Rights. For [relief for an individual candidate](../HOLDINGS.md#what-relief-may-a-candidate-receive-for-an-unlawfully-withdrawn-promotion-opportunity) see Federal Courts: Immunities and Remedies.
+
+##### When may an employer withdraw completed promotion results to prevent a Title VII disparate-impact violation?
+
+**Holding:** When racial distribution prompts withdrawal of completed results, the employer must identify contemporaneous evidence supporting a genuine risk of disparate-impact liability and show it actually relied on that evidence. It must connect a specific practice to racial exclusion and identify a concrete defect in job relatedness or business necessity, or an available, equally effective alternative with less impact that it would otherwise refuse. Disparity justifies investigation. Disparity, fear of litigation or a desire for racial balance alone cannot justify withholding the opportunity. The employer may prevent a violation before it has been adjudged liable.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter and Ginsburg. Those five adopted the evidentiary and actual-purpose requirements. No more precise threshold for how strongly the evidence must predict liability commanded a majority.
+
+**Treatment of earlier authority:** *Stout v. Baxter Healthcare* supplies the burdens on the underlying impact claim. The claimant proves disproportionate exclusion caused by the practice, treating a process as a whole if its elements cannot be separated. The employer then proves job relatedness for the position and business necessity. The claimant may still establish liability through an equally effective, available and less discriminatory practice the employer refuses. Business necessity provides no general defense to intentional discrimination. *Piscataway Township Board of Education v. Taxman* continues to bar a race-selected discharge for diversity alone.
+
+##### How does Title VII distinguish designing a promotion test, withdrawing the list and changing candidates’ scores?
+
+**Holding:** Before testing, an employer may study the job, validate measures and select a fair common assessment. Once results are known, §703(l) bars changing scores, using different cutoffs or otherwise adjusting results because of race. Cancelling the entire list without changing scores or relative standing does not itself adjust scores, but may withhold employment opportunity because of race under §703(a). Section 708 preserves state merit rules except to the extent they require or permit conduct Title VII forbids.
+
+**Proposition-level authority:** Breyer for the same five Justices.
+
+**Material application:** New Haven may offer evidence about its existing written and oral weights and about a different method for a lawful assessment. It may not use new weights to rerank these candidates because of the racial distribution.
+
+##### Did either side establish statutory liability or a defense as a matter of law on the completed promotion lists?
+
+**Holding:** Each cross-motion requires its own assessment with reasonable inferences drawn for its opponent. Withdrawing both lists for everyone does not establish the city’s defense. Neither the validity and comparative effectiveness evidence nor the evidence of the board’s actual purpose was conclusive for either side.
+
+**Proposition-level authority:** Breyer for the same five Justices. The Court vacated the judgments in both dockets, 5–4.
+
+**Material application:** Job analysis and racially mixed oral panels supported the tests. Showing that new weights would change eligibility did not establish equivalent predictive value, and competing evidence concerned both alternatives and pressure on the board. On the candidates’ motion, the rule of three made the disparities consequential for eligibility. The collective agreement fixed the 60/40 weighting, and the care taken in designing questions did not validate that weighting. Evidence about command skills, oral testing and performance exercises could support the city’s account.
+
+**Operative remedy or transition:** On remand the district court must identify the evidence the city had at noncertification, assess whether it supported a statutory compliance ground and determine what actually motivated the decision. If the material facts are undisputed and the defense fails, enter statutory judgment for the candidates. Otherwise try the disputed issues. Neither party received judgment on liability from this Court.
 
 ### Same-sex harassment and contextual sex causation
 
@@ -4278,6 +4444,37 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 
 - *Rogers v. Missouri Pacific Railroad Co.* permits submission when the evidence reasonably supports some contribution by railroad negligence even if other causes operated. The precise causal-directness instruction lies outside this grant.
 
+### Pre-Pregnancy Discrimination Act service credit in a current pension
+
+#### AT&T Corp. v. Hulteen, 556 U.S. 701 (2009)
+
+**Docket or dockets:** No. 07-543.
+**Decided:** May 18, 2009.
+
+##### May a bona fide seniority system use pregnancy-leave credits that were lawful when earned?
+
+**Holding:** Section 703(h) of Title VII permits a bona fide seniority system to calculate current pensions from service credits accrued under a then-lawful pre-Pregnancy Discrimination Act rule. The protection does not extend to intentional discrimination on a prohibited ground in adopting or maintaining the system, a new discriminatory benefits decision or unequal credit for new leave after compliance became due.
+
+**Proposition-level authority:** Souter’s opinion for the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** The employees kept the service already earned but accrued less additional service during pregnancy leave. Before the Act, the distinction was lawful absent pretext for sex discrimination or an overall plan favoring one sex. Neither was shown. AT&T’s predecessor equalized new accruals on April 29, 1979. Its current formula pays equal benefits for equal credited service, with no separate discriminatory purpose shown.
+
+**Operative remedy or transition:** The Pregnancy Discrimination Act required equal treatment, including fringe benefits, of employees affected by pregnancy, childbirth or related conditions and others similarly able or unable to work. It allowed existing benefit plans 180 days to comply and required no recalculation of lawfully earned earlier balances. Its reference to § 703(h) prevents reliance on the Bennett Amendment’s coordination with the Equal Pay Act to excuse pregnancy discrimination and preserves the bona fide seniority provision.
+
+**Treatment of earlier authority:** *General Electric Co. v. Gilbert* governs the former accrual rule. *Nashville Gas Co. v. Satty* addressed loss of accrued seniority. *Teamsters* protects bona fide seniority systems, including here the effects of a lawful former rule internal to the system. *Bazemore* concerned continued application of an unlawful pay scale.
+
+##### Can a timely challenge to a pension payment establish liability for a lawful historical service credit?
+
+**Holding:** The Lilly Ledbetter Fair Pay Act applies to covered claims pending on or after May 28, 2007. Under § 706(e)(3), adoption of a discriminatory compensation decision or practice, becoming subject to it, or being affected by its application, including through wages, benefits or other compensation resulting in whole or part from it, starts a charge period. A timely payment claim still requires an unlawful underlying practice. Section 706(e)(2) separately reaches adoption, subjection or injury from application of a seniority system adopted with discriminatory intent.
+
+**Proposition-level authority:** The same seven Justices join Souter’s opinion on the filing provisions.
+
+**Limits and questions not reached:** Section 2(4) of the Fair Pay Act preserves existing rules for when pension distributions are paid. Even assuming timeliness, no unlawful practice affected these payments. Up to two years of otherwise available back pay for similar or related unlawful practices requires a related unlawful practice within the charge period.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment is reversed. AT&T is entitled to judgment on the claims for pension recalculation and associated back payments.
+
+**Treatment of earlier authority:** *Ledbetter v. Goodyear Tire & Rubber Co.* allowed a timely claim for pay still depressed by earlier intentional discrimination. The lawful pre-Act credits here supply no corresponding basis for liability.
+
 ### Charging present wages set by earlier intentional discrimination
 
 #### Ledbetter v. Goodyear Tire & Rubber Co., 550 U.S. 618 (2007) — timely compensation claims
@@ -4293,8 +4490,12 @@ For review of the verdict and the limits on monetary relief in *Ledbetter*, see 
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s opinion for the Court, joined by Stevens, Souter, Ginsburg and Breyer.
 
+**Current-force modification:** The Lilly Ledbetter Fair Pay Act of 2009, Pub. L. 111-2, §§ 3–6, governs covered compensation-discrimination claims pending on or after May 28, 2007, as if enacted on that date. Under Title VII a charge period begins when an unlawful discriminatory compensation decision or other practice is adopted, when the person becomes subject to it, or when its application affects the person, including each payment of wages, benefits or other compensation resulting wholly or partly from it. The timely-paycheck holding remains an instance of that last trigger. The statute requires an underlying unlawful practice and preserves existing law on when pension distributions are paid. Sections 4 and 5 provide the corresponding amendments or incorporation for the ADEA, ADA Title I and Rehabilitation Act §§ 501 and 504. The former text governs claims outside the statutory transition.
+
 **Material application:** Percentage raises on a discriminatory base can carry the disparity into current pay. A pay disparity alone, or a later refusal of a raise that simply leaves it in place, does not establish intentional discrimination. The ordinary charge period is 180 days and applied to Ledbetter. Where the employee first institutes proceedings with a state or local agency empowered to grant or seek relief or to institute criminal proceedings on notice of the practice, the deadline is the earlier of 300 days after the practice or 30 days after notice that those proceedings ended.
 
 **Limits and questions not reached:** Older evaluations may prove why current wages are discriminatory without reviving claims on the evaluations themselves. The Court leaves open a general discovery rule. An employer invoking prejudicial delay must establish unreasonable delay and resulting harm.
 
 **Treatment of earlier authority:** *Bazemore v. Friday* reaches current wages determined by discriminatory individual evaluations as well as wages paid under a discriminatory schedule. *National Railroad Passenger Corp. v. Morgan* retains a separate clock for each completed discrete decision. *United Air Lines v. Evans* and *Delaware State College v. Ricks* distinguish a new violation from continuing losses caused by a completed employment decision.
+
+**Later-authority backlinks:** Lilly Ledbetter Fair Pay Act of 2009, Pub. L. 111-2, §§ 2(4), 3–6, 123 Stat. 5–7 (January 29, 2009), on statutory timing for compensation claims.

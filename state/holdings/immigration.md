@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2007
-**Processed through:** October 1, 2008, after all 86 completed OT2007 Court events.
-**Edition:** December 1, 2026
+**Last completed October Term:** 2008
+**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
+**Edition:** December 2, 2026
 
 ## Immigration
 
@@ -47,6 +47,21 @@
 - *INS v. Abudu*, 485 U.S. 94 — preserved; the Court does not expand this case's nexus review into a universal rule for all reopening determinations.
 - *INS v. Doherty*, simulated January 15, 1992 — its dispositions created no new controlling reopening rationale and supply no contrary rule or merits finding here.
 
+### Coerced assistance under the INA’s persecutor bar
+
+#### Negusie v. Holder, 555 U.S. 511 (2009)
+
+**Docket or dockets:** No. 07-499.
+**Decided:** March 3, 2009.
+
+##### Does Fedorenko require the Board to disregard coercion when applying the INA’s persecutor bar?
+
+**Holding:** The Immigration and Nationality Act (INA) bars asylum and statutory withholding for ordering, inciting, assisting or otherwise participating in persecution on account of race, religion, nationality, membership in a particular social group or political opinion. Whether compelled assistance is covered must be decided under the INA. *Fedorenko* construed different provisions of the Displaced Persons Act and does not answer that question. 8 U.S.C. §§ 1101(a)(42), 1158(b)(2)(A)(i), 1231(b)(3)(B)(i).
+
+**Proposition-level authority:** Justice Souter’s distinction from *Fedorenko* had eight votes. Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Ginsburg, Breyer and Roberts joined on that point.
+
+For the Board’s duty to interpret the statute on remand in *Negusie v. Holder*, No. 07-499, March 3, 2009, see [Administrative Law](../HOLDINGS.md#who-must-determine-how-the-ina-treats-coerced-assistance-when-the-board-considered-itself-bound-by-fedorenko).
+
 ### Kinship as a possible ground for persecution
 
 #### Gonzales v. Thomas, 547 U.S. 183 (2006) — kinship and motive
@@ -88,6 +103,23 @@ For [the agency’s initial decision and the scope of remand](../HOLDINGS.md#whe
 **Operative remedy or transition:** The judgment is reversed and the case remanded; constitutional and as-applied claims remain reserved.
 
 **Treatment of earlier authority:** Witkovich requires delegated immigration authority to remain connected to the statutory scheme; Congress's labor-market protections provide that connection here. American Hospital Association permits general rules to structure discretion while preserving legally required individual determinations. Carlson and Seminole Rock are applied and preserved. Ardestani remains confined to the Equal Access to Justice Act's §554 cross-reference.
+
+### Judicial stays of removal during review of a refusal to reopen
+
+#### Nken v. Holder, 556 U.S. 418 (2009) — statutory authority
+
+**Docket or dockets:** No. 08-681. Related application No. 08A413.
+**Decided:** April 22, 2009.
+
+For the showing required for a stay and the disposition of Nken’s application, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-an-applicant-show-to-obtain-a-stay-of-removal-pending-review).
+
+##### Which provision governs suspension of removal during review of an order denying reopening?
+
+**Holding:** Under 8 U.S.C. § 1252(b)(3)(B), filing a petition for review does not suspend removal, but the court of appeals may grant a discretionary stay, including during review of a refusal to reopen. Section 1252(f)(2) requires clear and convincing evidence that the law prohibits entry or execution of an order when the court enjoins removal. A temporary stay that preserves effective appellate relief is governed by traditional stay principles.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), eight Justices. Thomas dissented.
+
+**Treatment of earlier authority:** Scripps-Howard Radio, Inc. v. FCC recognizes the reviewing court’s traditional power to suspend enforcement of an administrative order.
 
 ### Reopening and relief from deportation
 
@@ -826,6 +858,31 @@ For enforceable supervised release and lawful renewed custody in Clark and Benit
 **Treatment of earlier authority:**
 
 - Shepard v. United States illustrates how permissible conviction records may identify a legally distinct alternative necessarily established by the conviction. They cannot supply a missing element through new findings about the driving.
+
+### Actual victim loss from a fraud aggravated felony
+
+#### Nijhawan v. Holder, 557 U.S. 29 (2009)
+
+**Docket or dockets:** No. 08-495.
+**Decided:** June 15, 2009.
+
+##### Must loss above $10,000 be an element of the fraud offense of conviction?
+
+**Holding:** For removal under 8 U.S.C. §1227(a)(2)(A)(iii), the fraud-or-deceit offense defined in §1101(a)(43)(M)(i), including a conspiracy under subparagraph (U) to commit it, requires actual victim losses exceeding $10,000 from the convicted conduct. The conviction must establish a qualifying offense. The amount is a circumstance the immigration court may determine even when the criminal statute has no dollar element.
+
+**Proposition-level authority:** Justice Souter’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Taylor v. United States* governs comparison of offense elements. *Shepard v. United States* limits the records that may identify which of several alternative elements the conviction established. Neither limitation extends to proof of the separate loss circumstance.
+
+##### What proof connects actual victim losses to the convicted scheme in removal proceedings?
+
+**Holding:** Under §1229a(c)(3)(A), the Government must prove by clear and convincing evidence that victims actually lost more than $10,000 from the convicted fraud. Under §1229a(b)(4)(B), the respondent must have a reasonable opportunity to inspect and dispute the evidence and present contrary proof. Reliable sentencing and restitution records may establish the link. A label, intended loss alone, or losses attributable to acquitted, dismissed, uncharged or unrelated conduct outside the convicted scheme cannot supply the required amount.
+
+**Proposition-level authority:** Justice Souter’s opinion for a unanimous Court.
+
+**Material application:** A sentencing-only stipulation exceeding $100 million and a joint-and-several restitution order of $683,632,800.23 together established actual loss on the Count 1 conspiracy. Nijhawan had the opportunity to dispute that connection and offered no contrary evidence. The Board’s fraud-conspiracy determination of removability stood.
+
+**Limits and questions not reached:** The removal court must apply the civil removal burden even when sentencing used another standard. The Court did not decide the proof or punishment required in a later criminal reentry prosecution.
 
 ### State drug offenses and the federal drug-trafficking felony
 
