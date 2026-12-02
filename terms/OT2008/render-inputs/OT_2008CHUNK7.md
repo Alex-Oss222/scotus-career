@@ -1,9 +1,6 @@
 # OT_2008CHUNK7 Render Input
 
-**October Term:** 2008. **Completed events:** 12. **Chronological range:** 2009-06-08 through 2009-06-22.
-
-**Stopped matters:**
-- District Attorney’s Office for the Third Judicial District v. Osborne: No majority supports a mandate on the DNA-access order: immediate testing, final denial of the federal claim, and vacatur for a conditional testing inquiry each lack five votes. The Court also lacks agreement on an open remand. No judgment has issued.
+**October Term:** 2008. **Completed events:** 13. **Chronological range:** 2009-06-08 through 2009-06-22.
 
 <!-- source-record: boyle-v-united-states_merits_2009-06-08.md -->
 ## Event
@@ -356,6 +353,92 @@ The Alaska courts must give Polar relief from the invalid assessments under the 
 ## Source Notes
 
 U.S. Const., art. I, §10, cl. 3. *City of Valdez v. Polar Tankers, Inc.*, 182 P.3d 614 (Alaska 2008). Valdez municipal vessel-tax ordinance and Resolution 00-15; argument of April 1, 2009, No. 08-310.
+
+---
+
+<!-- source-record: district-attorneys-office-for-the-third-judicial-district-v-osborne_merits_2009-06-18.md -->
+## Event
+
+District Attorney’s Office for the Third Judicial District v. Osborne, No. 08-6. Argued March 2, 2009. Decided 2009-06-18. On certiorari to the United States Court of Appeals for the Ninth Circuit. After his 1994 Alaska convictions, William Osborne sought access to biological evidence used against him. The district court initially dismissed his civil action. The Ninth Circuit reversed. On return, the district court ordered access and the Ninth Circuit affirmed, drawing on the prosecution’s duty to disclose favorable evidence at trial. Alaska officials seek reversal. The questions are whether 42 U.S.C. §1983 permits a suit for testing when no challenge to custody is pending and whether the Fourteenth Amendment entitles Osborne to access at his own expense to pursue Alaska’s remedy for newly discovered evidence of innocence.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts participated at argument and decision.
+
+## Public Action
+
+The judgment of the Ninth Circuit is affirmed, 5–4. The district court’s order allowing safeguarded testing at Osborne’s expense remains in force.
+
+## Judgment & Remedy
+
+Affirmed, 5–4. Supporting: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Opposing: Scalia, Kennedy, Thomas and Roberts, who would reverse and remand to remove the access order. Osborne may proceed with testing under the order. His conviction and sentence remain in force.
+
+## Opinion Topology
+
+| Writing or portion | Author | Joined by | Relationship to the judgment |
+|---|---|---|---|
+| Opinion of the Court, Part I (civil action for access) | Souter | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg and Breyer | Eight decide the vehicle. Roberts assumes it. |
+| Part II (fair procedures for the state-created interest and the reach of the trial disclosure duty) | Souter | All eight other Justices | Common legal standard |
+| Part III (operation of Alaska’s procedures and the access order) | Souter | Stone-Zsela, Stevens, Ginsburg and Breyer | Five affirm on this ground. |
+| Concurrence | Stone-Zsela | — | Joins the Court in full and states an additional procedural standard. |
+| Concurrence | Stevens | Ginsburg and Breyer | Joins the Court in full and gives an independent constitutional ground for access. |
+| Dissent from the judgment | Roberts | Scalia, Kennedy and Thomas on the merits | Roberts assumes the civil vehicle. The other three join Part I of the Court’s opinion. All four join Part II and would reverse. |
+| Further dissent | Kennedy | Thomas | Both join Parts I and II and the merits dissent. They give an additional reason for reversal based on trial counsel’s deliberate choice. |
+
+## Holdings
+
+**I. A prisoner may use §1983 to seek access to evidence for testing when the order itself would leave the conviction and sentence intact.** Neither a pending challenge to custody nor prior invalidation of the conviction is a condition of this civil action. Eight Justices join Part I of Justice Souter’s opinion, as shown above.
+
+Section 1983 supplies a civil remedy against state officials for a deprivation of federal rights. *Preiser v. Rodriguez* places a demand for release from custody in habeas corpus. *Heck v. Humphrey* requires prior invalidation when success on the civil claim would necessarily contradict an outstanding conviction or sentence. *Wilkinson v. Dotson* permits prospective relief when obtaining it leaves the legal basis and duration of custody intact. Alaska argues that Osborne seeks testing only to attack his conviction. But a production order gives him a sample. Testing may identify him, exclude him or yield no usable answer. Even the most favorable result would require him to seek a new judgment in a separate proceeding. A claimant’s eventual purpose does not change what a court can award in this one. *Patsy v. Board of Regents* rejected a general requirement to exhaust state administrative remedies. Osborne need not exhaust state judicial remedies to file this civil action. How Alaska handled the request matters to the claimed deprivation. In *Harvey v. Horan*, intervening testing required an inquiry into what relief the court could still give. The requested testing here has yet to occur, and an access order affords immediate relief.
+
+**II. A State that makes qualifying new evidence of innocence a ground for setting aside a conviction must give the prisoner a fair opportunity to pursue that relief.** The Fourteenth Amendment protects the liberty interest defined by the State’s substantive law. On a claim for access to evidence, the prisoner must show that the procedures available to vindicate that interest are fundamentally inadequate in their operation. All nine Justices join Part II.
+
+Alaska Stat. §12.72.010(4) allows a prisoner to seek relief on previously unheard material facts that require setting aside the conviction or sentence in the interest of justice. Under §12.72.020(b)(2), a state court may hear an otherwise untimely conviction claim if the applicant diligently presents it and produces admissible evidence unknown within two years after entry of the conviction, neither cumulative of the trial evidence nor impeachment evidence, that establishes innocence by clear and convincing proof. That burden concerns an application to set the conviction aside. Treating it as the price of obtaining the evidence would assume the very proof that testing is meant to produce.
+
+*Evitts v. Lucey* explains why an avenue of relief a State chooses to provide must be fair in practice. *Medina v. California* permits state procedural choices when the means of presenting the protected claim are adequate. A valid conviction gives the State substantial latitude to insist on diligence, reliability and materiality in administering its remedy. *Brady v. Maryland* protects the fairness of the criminal trial by requiring disclosure of material favorable evidence. It imposes no continuing trial-disclosure duty to make preserved material available after judgment so that a prisoner can generate a new result. The inquiry here concerns the State’s administration of the relief it has made available after conviction.
+
+**III. Alaska must allow Osborne to test the preserved evidence.** When the State alone holds identified evidence that could materially establish innocence under its own law, a court may order controlled access if the prisoner shows that the State’s procedure, as applied to his request, has denied him a fair opportunity to obtain that proof. The five Justices joining Part III sustain the order on that ground.
+
+DQ-alpha testing of the condom semen included roughly one in six or seven Black men. Counsel declined the more discriminating RFLP test available in 1994 for fear it would identify Osborne. He now seeks short tandem repeat (STR) analysis of the semen and mitochondrial DNA analysis of hairs. His state appellate papers expressly described STR. The state court treated the proposed retesting as available at trial. That premise was mistaken as applied to the later method. Alaska disputes whether Osborne pursued the same innocence theory there, particularly the significance of cells on the condom’s exterior. Counsel gained an advantage at trial by leaving identity in doubt. Alaska may weigh that choice in judging diligence on a later application. It does not explain withholding a different, potentially decisive test while the conviction remains in force.
+
+State courts also considered exceptional access where identification by eyewitnesses was the principal basis for conviction, identity was demonstrably doubtful and testing would likely settle it. They found none of those conditions met. Yet Alaska now acknowledges that results excluding Osborne as the source of the semen and identifying the victim as the source of the exterior cells could establish innocence. The other identification evidence and Osborne’s admission in seeking parole carry weight. He later asserted innocence under oath and explained why he made the admission. Neither account establishes what the specimens will show. Requiring him to overcome the existing proof while withholding its most material objective check closes the state remedy in practice. A theoretical opportunity to bring another application does not cure that combination of defects. Testing at Osborne’s expense under preservation safeguards answers the State’s immediate interests. Its courts retain the full statutory standard if he seeks to disturb the conviction.
+
+The asserted substantive right to testing independent of state law commands no majority. Three Justices would recognize it here, four would reject it, and two rest on the state-created interest and withhold judgment on the independent ground. A freestanding federal claim for release upon proof of innocence lies outside this action for evidence.
+
+## Precedent Treatment
+
+- *Preiser v. Rodriguez* continues to govern suits seeking release from custody. Producing evidence gives the prisoner no release.
+- *Heck v. Humphrey* retains its necessary-invalidity rule. A civil judgment for access can coexist with the outstanding conviction.
+- *Wilkinson v. Dotson* governs prospective relief whose legal effect leaves custody intact. That rule extends to a live request for testing.
+- *Patsy v. Board of Regents* rejected general administrative exhaustion under §1983. The Court likewise distinguishes the availability of this action from the significance of state proceedings in establishing a deprivation.
+- *Harvey v. Horan* continues to require inquiry into effectual relief when testing has intervened. The present decision answers the civil-vehicle and access questions *Harvey* could not reach on that record.
+- *Evitts v. Lucey* supplies the principle that the State must administer the remedy it has established fairly. The principle reaches a state-created opportunity to present qualifying proof of innocence.
+- *Medina v. California* preserves state authority to set procedures consistent with a fair opportunity to establish the protected claim. Its holding on the burden of proving incompetence supplies no exclusive method of due process analysis.
+- *Brady v. Maryland* retains its trial-disclosure rule. A claim for postconviction testing under a state innocence remedy has its own procedural due process basis.
+- *Herrera v. Collins* left open federal habeas relief for a freestanding showing of innocence. An order to produce evidence leaves that question open.
+- *House v. Bell* distinguished evidence opening review of another habeas claim from proof warranting a writ for innocence alone. That distinction continues to govern any claim in the habeas channel.
+
+## Law After Decision
+
+A prisoner may bring a §1983 action for access to evidence when production would leave the conviction and sentence intact. A State that offers relief on qualifying new proof of innocence must give the prisoner a fair opportunity to pursue it. A prisoner who identifies potentially decisive preserved evidence in the State’s exclusive control and shows that the State’s procedure has denied a fair opportunity to test it may obtain controlled access. Alaska’s treatment of this later testing request satisfies that standard. Its requirements for setting aside a conviction continue to govern any subsequent state application.
+
+## Separate Writings
+
+**Chief Justice Stone-Zsela, concurring.** The Chief Justice joins the Court and would specify what a State owes when it makes newly discovered proof of innocence a ground for relief and controls the preserved evidence. The prisoner must identify the evidence, a reliable test and the result’s material significance. The State must provide a timely, reviewable way to request controlled testing. If it refuses, the prisoner must be able to contest its reasons before an impartial decisionmaker. Diligence and other means of obtaining the result remain relevant. An offer to pay does not discharge the prisoner’s initial burden. When the State requires proof obtainable only from its sample and cannot show an adequate route to it, the court may order testing under preservation protocols. The Fourteenth Amendment protects the opportunity afforded by Alaska Stat. §12.72.010(4). Treating the later method as available to trial counsel deprived Osborne of that opportunity even though he identified the test and what it could establish. The access order therefore supplies the appropriate relief now.
+
+**Justice Stevens, concurring, joined by Justices Ginsburg and Breyer.** The three also find a sufficient ground in the liberty the Fourteenth Amendment itself protects. A valid conviction leaves the prisoner a residual interest in physical liberty and protection against arbitrary government action. Here the State used this biological evidence against Osborne, controls it exclusively, and recognizes that later science could decide the disputed identification. He offers to pay and to protect the specimens. Finality and counsel’s earlier gamble give the State interests to defend in a proceeding to set the conviction aside. They supply no sufficient reason to refuse this test, which could also confirm guilt. *Brady* illustrates the importance of reliable adjudication. The concurrence draws on that concern without carrying its trial disclosure obligation forward. Its independent ground would entitle Osborne to access even apart from Alaska’s statutory remedy.
+
+**Justice Roberts, dissenting from the judgment, joined on the merits by Justices Scalia, Kennedy and Thomas.** Once a valid judgment has displaced the presumption of innocence, *Pennsylvania v. Finley* leaves the State broad responsibility for collateral review. *Medina* permits it to require a real showing of diligence and probative value. Alaska allows discovery in postconviction proceedings and considered exceptional testing under its constitution. Osborne could have presented the later technique, its potential to connect the condom to the victim, and a claim of innocence together. His references to STR do not establish that the state courts refused that claim as now framed. Trial strategy, the other evidence and the parole admission gave the courts concrete reasons to scrutinize what the testing would add. The applicant has yet to show that the available process is fundamentally inadequate. The four would also reject an independent substantive right to postconviction testing. Recognizing one would transfer choices about materiality, preservation and access to federal courts without a sufficient constitutional foundation. *Herrera* and *House* distinguish a demand to obtain possible proof from the consequences of proof already in hand. The dissenters would reverse and remand to remove the access order. Roberts assumes §1983 is available. The other three join the Court’s ruling on that question.
+
+**Justice Kennedy, further dissenting, joined by Justice Thomas.** These Justices would also deny the federal constitutional demand because competent counsel made a deliberate evidentiary choice, after investigation, to avoid a test that might identify Osborne. The defense used the imprecision of the trial result to argue mistaken identity. Permitting the same defendant to insist on a test as a constitutional right only after conviction would let him take the benefit of the uncertainty at trial and shed its cost when the risk of a worse verdict has passed. Later technological improvement does not undo that earlier tactical choice. *Herrera* distinguishes proof that might call continued punishment into question from a demand for an opportunity to develop such proof. The additional ground concerns this federal demand following deliberate avoidance. Alaska remains free to entertain a later application on its own terms.
+
+## Procedure After Action
+
+The district court’s safeguarded access order remains in effect. Osborne may have the material tested at his expense. The district court may settle custody of the specimens, choice of laboratory, preservation of remaining material and delivery of results to both sides. Any request to set aside the conviction on the strength of a result requires a separate proceeding.
+
+## Source Notes
+
+U.S. Const., amend. XIV, §1. 42 U.S.C. §1983. Alaska Stat. §§12.72.010(4), 12.72.020(b)(2). *Osborne v. State*, 110 P.3d 986, 989–96 (Alaska Ct. App. 2005), 163 P.3d 973, 977–85 (Alaska Ct. App. 2007). *Osborne v. District Attorney’s Office*, 423 F.3d 1050, 1053–56 (9th Cir. 2005), 445 F. Supp. 2d 1079, 1080–82 (D. Alaska 2006), 521 F.3d 1118, 1120–25, 1136–42 (9th Cir. 2008). Joint Appendix 171, 175, 226–27 and Reply Brief for Petitioners 14–16 & n.4, No. 08-6. Oral argument, March 2, 2009, No. 08-6.
 
 ---
 
