@@ -530,16 +530,16 @@ Osborne v. District Attorney’s Office, 521 F.3d 1118 (9th Cir. 2008). Osborne 
 ## A. STATUS
 
 * **Approval Status:** Approved for this revision.
-* **Approval Date or Turn:** December 1, 2026.
+* **Approval Date or Turn:** December 2, 2026.
 * **Current-Through Baseline:** October 1, 2008.
 * **Discretion Envelope:** Nonmaterial wording only.
 
 ## B. JUDGMENT AND REMEDY
 
-* **Stone’s Controlled Judgment or Disposition:** Affirm the availability of § 1983, vacate the unconditional access order and remand.
-* **Stone’s Remedy and Remand Position:** Require preservation of the evidence and a prompt determination whether Alaska offers Osborne a fair, usable means of obtaining material testing. If it does, deny federal relief. If it does not and the threshold showing is made, require controlled testing at Osborne’s expense.
+* **Stone’s Controlled Judgment or Disposition:** Affirm the judgment requiring access, on the procedural ground in Issue 2 and not on a continuing disclosure duty.
+* **Stone’s Remedy and Remand Position:** Leave the safeguarded testing order in force. No remand is required on whether Osborne may test the evidence.
 * **Remedial Reach:** Osborne and the samples material to his state innocence claim. The judgment changes neither his conviction nor his sentence.
-* **Practical Relief:** The district court should hear the parties on sample condition, chain of custody, proposed methods, diligence and materiality. Require written reasons. If testing is ordered, name the custodian and laboratory, protect the remaining sample and provide results to both sides.
+* **Practical Relief:** Testing proceeds at Osborne’s expense under the order’s safeguards. The district court may settle the custodian, the laboratory, preservation of any remaining sample and delivery of the results to both sides.
 
 ## C. ISSUE POSITIONS
 
@@ -563,13 +563,13 @@ Osborne v. District Attorney’s Office, 521 F.3d 1118 (9th Cir. 2008). Osborne 
 * **Question Stone Resolves:** When can withholding an evidence sample make Alaska’s postconviction procedure fundamentally unfair?
 * **Stone’s Legal Position:** Recognize a limited procedural right to pursue a state-law innocence remedy where the State exclusively controls evidence needed to invoke it.
 * **Reach Calibration:** Intermediate. The rule protects a specified legal interest and a material test. General postconviction discovery would exceed that interest. Deferring to the existence of a nominal procedure could demand the very result that officials prevent the applicant from obtaining.
-* **Stone’s Proposed Holding:** Where a State affords relief for newly discovered proof of innocence, it must provide a timely, reviewable way to seek controlled testing of preserved evidence that could materially support that claim. The prisoner must identify the evidence, a reliable test and its significance. A refusal must rest on reasons the prisoner can contest before an impartial decisionmaker.
+* **Stone’s Proposed Holding:** Where a State affords relief for newly discovered proof of innocence, it must provide a timely, reviewable way to seek controlled testing of preserved evidence that could materially support that claim. The prisoner must identify the evidence, a reliable test and its significance. A refusal must rest on reasons the prisoner can contest before an impartial decisionmaker. On this record, Alaska did not give Osborne that opportunity, and the testing order stands.
 * **Reach Within the Question:** The obligation concerns access to material, identified and preserved evidence under government control. Diligence, reliability of the test and alternative avenues for obtaining the result remain relevant.
 * **Next-Case Guidance:** A court may require testing under preservation protocols where the State insists on proof obtainable only from its sample and cannot establish an adequate path to obtain it. The applicant bears the threshold burden even when offering to pay.
 * **Transition:** Not applicable.
-* **Essential Reasoning and Record Application:** Osborne’s prior testing decision, his later confession and the other identification evidence bear on diligence and materiality. They warrant findings, not an assumption that the requested test is either decisive or worthless. Alaska may protect a finite sample and chain of custody. The Ninth Circuit’s extension of trial-stage Brady disclosure omits the inquiry into the procedures actually available.
+* **Essential Reasoning and Record Application:** Osborne has identified the sample, a materially more discriminating test and what an exclusion could show, and he offers to pay. The State holds the specimen. The test he now seeks uses later technology, so his lawyer’s decision to forgo an earlier test does not answer this request, and treating the method as available at trial was error. His later admission and the other identification evidence may be weighed when a result is offered against the conviction. They do not justify withholding a test that could confirm or undercut them. The Ninth Circuit’s extension of trial-stage Brady disclosure is not the basis of this judgment.
 * **Precedent Treatment:** Harvey’s reserved access question is reached. Brady does not govern postconviction access as a continuing trial-disclosure obligation.
-* **Boundary or Reserved Question:** No test result or claim to release is before the Court. The substantive availability of a freestanding federal innocence claim is outside this action.
+* **Boundary or Reserved Question:** No test result or claim to release is before the Court. The substantive availability of a freestanding federal innocence claim is outside this action. The Court neither recognizes nor rejects an independent substantive right to postconviction testing.
 
 # SECTION III: HISTORICAL COMPARATOR SUPPLEMENT
 
