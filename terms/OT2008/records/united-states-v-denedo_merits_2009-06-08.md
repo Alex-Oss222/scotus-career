@@ -1,0 +1,235 @@
+**Case and dockets:** United States v. Denedo, No. 08-267
+**Event and date:** Merits decision, 2009-06-08
+**Result:** The Court has jurisdiction to review the order, 9–0. The judgment of the Court of Appeals for the Armed Forces is affirmed, 6–3, and the case is remanded for further consideration of the petition.
+**Version / lineage:** Original decision.
+
+## Event, participation and entering law
+
+United States v. Denedo, No. 08-267. Argued March 25, 2009. Decided 2009-06-08. On certiorari to the United States Court of Appeals for the Armed Forces. Former Navy enlisted member Denedo pleaded guilty in a special court-martial to conspiracy and larceny in 1998. The Navy–Marine Corps Court of Criminal Appeals affirmed. After he served his sentence and left the service, removal proceedings began. Denedo alleged that his lawyer had assured him the plea would avoid deportation. He sought a writ of coram nobis, an extraordinary order correcting a fundamental error in a conviction after the sentence has been served. The service court denied his petition. The Court of Appeals for the Armed Forces set aside that denial on the ineffective-assistance claim and ordered further proceedings. The United States contests the military courts’ authority to entertain the petition. Denedo contests this Court’s power to hear the Government’s challenge.
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts participated at argument and decision. All nine seats participated. Five votes suffice on each component.
+
+The October 1, 2008 registers and the strictly earlier effective sources in the dated entering-law slice supply governing law. The holdings below identify the issue-specific authorities and their operation.
+
+## Chief Justice’s position and final compatibility
+
+The Chief Justice joins both grounds and the mandate. Section 1259(4) permits review because the reversal placed Denedo in a better legal position. Because his plea challenge attacks the judgment the service appellate court previously affirmed, the court has authority to consider it after discharge. The merits, diligence, practicable alternatives and effect on the plea require examination in the military court. The distinct removal proceeding lies outside that court’s power. No fallback is needed.
+
+### Position on judgment, reasoning and remedy
+
+## B. JUDGMENT AND REMEDY
+
+* **Stone’s Controlled Judgment or Disposition:** Affirm the Court of Appeals for the Armed Forces and remand.
+* **Stone’s Remedy and Remand Position:** The military court may require a response and develop the disputed advice and plea circumstances as necessary to decide timeliness, diligence, lack of a practicable alternative, and fundamental prejudicial error.
+* **Remedial Reach:** Denedo’s petition concerning the conviction previously reviewed by that court.
+* **Practical Relief:** The conviction stands unless Denedo meets the requirements for extraordinary relief, including showing the asserted defect affected the plea. The military court itself has no authority here to stop civil removal.
+
+## C. ISSUE POSITIONS
+
+### Issue 1: Supreme Court jurisdiction
+
+* **Threshold and Merits Reach:** Decide § 1259(4) jurisdiction before determining whether the writ lies within the military court’s existing authority.
+* **Question Stone Resolves:** Whether the military appeals court’s reversal and remand granted relief reviewable under 28 U.S.C. § 1259(4)?
+* **Stone’s Legal Position:** Construe the term “relief” in the governing version of § 1259(4).
+* **Reach Calibration:** Narrow. This is an actual reversal of denial and a remand for consideration of the claim. The case requires no rule covering all procedural orders.
+* **Stone’s Proposed Holding:** An order of the Court of Appeals for the Armed Forces reversing denial of coram nobis and remanding for further adjudication grants relief within § 1259(4).
+* **Reach Within the Question:** CAAF orders reversing an adverse ruling and remanding for adjudication.
+* **Next-Case Guidance:** Identify whether the order changes the litigant’s legal position and grants judicial redress, even if a favorable ultimate remedy remains uncertain.
+* **Transition:** Not applicable.
+* **Essential Reasoning and Record Application:** Denedo obtained the setting aside of an adverse judgment and an opportunity to establish his claim in a competent court. Those concrete benefits permit review without awaiting the ultimate disposition.
+* **Precedent Treatment:** None.
+* **Boundary or Reserved Question:** None.
+
+### Issue 2: Military coram nobis authority
+
+* **Threshold and Merits Reach:** Supreme Court jurisdiction permits review of the statutory authority to entertain the writ.
+* **Question Stone Resolves:** Whether a military appellate court may entertain a discharged service member’s coram nobis petition alleging a fundamental defect in a court-martial conviction it previously affirmed?
+* **Stone’s Legal Position:** Distinguish Goldsmith and recognize ancillary corrective jurisdiction.
+* **Reach Calibration:** Intermediate. The prior judgment supplies the jurisdictional connection and limits the court’s power. A rule ending all corrective authority at discharge would leave fundamental defects in that judgment unexaminable.
+* **Stone’s Proposed Holding:** A military appellate court may entertain an extraordinary petition attacking the fundamental validity of a court-martial judgment previously within its statutory review jurisdiction after the petitioner has left service.
+* **Reach Within the Question:** Extraordinary attacks on judgments previously reviewed by the military tribunal.
+* **Next-Case Guidance:** A petitioner must establish an ongoing consequence, absence of another adequate avenue, and the ordinary extraordinary-writ prerequisites. A new challenge to executive personnel or removal action requires its own jurisdictional basis.
+* **Transition:** Not applicable.
+* **Essential Reasoning and Record Application:** The alleged affirmative assurance concerns the validity of Denedo’s plea to the conviction the Navy court affirmed. Coram nobis continues that proceeding. Discharge forecloses ordinary military control over the person but does not convert review of that existing judgment into general supervision of civilian immigration authorities.
+* **Precedent Treatment:** Distinguish Goldsmith’s separate executive action and apply Morgan’s ancillary-writ principle.
+* **Boundary or Reserved Question:** The record has no finding resolving the contested advice or its effect on the plea.
+
+## Judgment, opinions and remedy
+
+| Question | Disposition | Supporting | Opposing |
+| --- | --- | --- | --- |
+| Review by this Court under 28 U.S.C. §1259(4) | The reversal of the denial and binding remand granted reviewable relief. | All nine: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts | None |
+| Authority of the military courts | Affirm the judgment permitting the petition and remand for further proceedings. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer | Scalia, Thomas and Roberts would reverse and require dismissal of the petition. |
+
+| Writing | Author | Joins and scope |
+| --- | --- | --- |
+| Opinion of the Court | Breyer | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg in full |
+| Concurrence in part and dissent in part | Roberts | Scalia and Thomas in full. These three agree on this Court’s jurisdiction in their own writing and dissent on military jurisdiction and the mandate. |
+
+## Controlling holdings
+
+### The order granted relief reviewable in this Court
+
+All nine agree that an order of the Court of Appeals for the Armed Forces setting aside a denial of relief and requiring further adjudication of a claim grants relief within 28 U.S.C. §1259(4). The six Justices joining the opinion of the Court hold that the United States may seek review of that order. Denedo contends that his conviction still stands and the military court may ultimately deny the writ. But he had lost his ineffective-assistance claim in the service court. The order under review removed that adverse ruling and entitled him to a new determination. The statute asks whether the military appeals court granted relief in the case. It does not require a grant of every remedy the successful party requested.
+
+### A military appellate court may examine a fundamental defect in a conviction it previously reviewed
+
+The six Justices joining the Court hold that a discharged service member may petition the service appellate court to correct a fundamental error in a court-martial conviction that court previously affirmed. Article 66 of the Uniform Code of Military Justice gave the service court jurisdiction over the approved findings and sentence. Article 67 permits the Court of Appeals for the Armed Forces to review questions of law concerning the approved findings and sentence acted upon by the service court. The All Writs Act, 28 U.S.C. §1651(a), permits each to issue writs necessary or appropriate in aid of that existing jurisdiction.
+
+*United States v. Morgan* treats coram nobis as a further step in the original criminal case. Denedo attacks the validity of the guilty findings the Navy appellate court affirmed. The dissolution of the trial court-martial and Denedo’s discharge leave that connection intact. *Clinton v. Goldsmith* excluded an executive personnel action independent of any finding or sentence within military appellate jurisdiction. The prospect of removal gives the conviction a continuing consequence, but these military courts have no authority here to halt civil removal. *Syngenta Crop Protection, Inc. v. Henson* likewise requires an existing source of jurisdiction for an auxiliary writ.
+
+Article 76 gives completed military judgments strong finality. As *Schlesinger v. Councilman* explains, a final military judgment has presumptive force upon collateral review. The specified new-trial, service-secretary and presidential powers do not make a judgment immune from this limited attack on its fundamental validity within the same case. The Government also argues that a military appellate court can correct only an error it committed itself. Whether that restriction governs the traditional scope of the particular writ lies outside the question presented, which concerns statutory jurisdiction. Denedo must still establish his entitlement to extraordinary relief.
+
+## Precedent and resulting law
+
+- *United States v. Morgan* authorizes a narrow corrective proceeding in the original criminal case. Its same-case principle applies to a military appellate court’s earlier affirmance of the conviction under attack.
+- *Clinton v. Goldsmith* bars writs directed at a distinct executive personnel decision outside the military courts’ statutory jurisdiction. It permits the distinction here between review of the guilty findings and supervision of removal proceedings.
+- *Syngenta Crop Protection, Inc. v. Henson* requires an independent grant of jurisdiction. Articles 66 and 67 supply the necessary connection to the original conviction in this case.
+- *Schlesinger v. Councilman* gives final military judgments presumptive force in collateral proceedings. Article 76 preserves that weight in determining whether extraordinary relief is warranted.
+
+An order overturning a denial and giving a claimant a further adjudication can be reviewed under §1259(4) before the writ is granted. The military courts may examine a fundamental defect in the same conviction they reviewed under the Uniform Code. They must distinguish that limited power from entitlement to a writ. An adequate alternative, including an available and adequate habeas remedy, forecloses coram nobis.
+
+## Continuity
+
+The conviction stands. The Court of Appeals for the Armed Forces has directed the service court to determine whether the parties’ submissions suffice or factfinding is necessary. That court identified six prerequisites for the writ: fundamental error, absence of another adequate remedy, valid reasons for delay, information previously undiscoverable through reasonable diligence, a claim that does not merely seek reevaluation of matters already considered, and a completed sentence with consequences that persist. Its threshold determination permitted further proceedings. The service court may require a response and develop the record concerning what counsel said, when Denedo knew or should have known of the alleged defect, and his reasons for seeking relief when he did. It must consider the weight of finality and determine whether professionally deficient advice affected his decision to plead guilty.
+
+Roberts, joined by Scalia and Thomas, agrees that this Court may hear the United States’ petition. The remand gave Denedo judicial relief. On the military question they would reverse and direct dismissal. Articles 66 and 67 authorized review of the findings and sentence on direct appeal. That review has ended. Article 76 declares the judgment final and preserves specified avenues for further action. Under Article 73 a defendant could petition the Judge Advocate General within two years of the convening authority’s approval for a new trial based on newly discovered evidence or fraud on the court. Referral to a military appellate court was required only while the direct appeal was pending. Afterward the Judge Advocate General acted on the petition. Article 76 also preserves the service secretary’s authority and presidential action. The dissent finds no standing military judicial forum beyond those limits.
+
+In its view, *Morgan* explained why a civil rule abolishing the writ did not prevent an Article III criminal trial court from correcting its judgment. It did not extend the jurisdiction Congress granted to specialized military appellate courts. Even assuming residual authority, *Carlisle v. United States* requires it to yield to the express postjudgment limits. And even if jurisdiction existed, the trial court-martial has dissolved. Reassembling evidence through a new convening authority and military personnel would make the necessity and appropriateness of this writ doubtful. Independent civilian jurisdiction presents a different question. The dissent would leave the conviction in force and end this military proceeding.
+
+## Audit annex
+
+### Independent commitments
+
+# United States v. Denedo, No. 08-267
+
+Independent commitments before reconciliation. Argued March 25 and decided June 8, 2009. All nine participated at argument and decision. Five votes control. The Government petitions from the Court of Appeals for the Armed Forces (CAAF). Denedo disputes this Court's own jurisdiction. Cutoff June 8 before decision.
+
+**Supreme Court jurisdiction.** Section 1259(4), in its 2009 form, permits review in other cases in which CAAF granted relief. CAAF displaced the Navy-Marine Corps Court of Criminal Appeals' denial of Denedo's petition as to ineffective assistance and required renewed proceedings on that claim. The order gave him a legal benefit he had sought and previously been denied. No grant of the ultimate writ, vacation of the conviction or favorable factfinding is necessary. Denedo's contrary view would distinguish opening an inquiry from finally correcting a judgment and would leave CAAF's present remand undisturbed. It fails because the statute says relief, not final relief on the underlying claim. Review is of an order changing his legal position. There is no ruling that merely filing a request, granting argument, or declining to disturb a prior denial satisfies §1259(4). Hohn's treatment of a judicial gateway assists by analogy, but the military review statute supplies its own test. The United States may challenge the grant to Denedo.
+
+**Military jurisdiction.** Under 28 U.S.C. §1651(a), courts established by Congress may issue extraordinary writs in aid of their respective jurisdiction and agreeable to legal usages. The Act gives no independent jurisdiction. Article 66 authorized review of this very court-martial's findings and sentence, including Denedo's guilty plea, and the standing service appellate court affirmed them in 2000. Under Article 67 CAAF could review that court's disposition of a petition within its authority. Under Morgan, a petition for coram nobis seeks exceptional correction of fundamental error in the original criminal case after a sentence has been served. The court-martial that tried Denedo dissolved, but the standing court whose Article 66 judgment he seeks to correct remains. The favorable path treats the petition as a further step in the same criminal matter and reads Article 76 finality as compatible with the limited collateral correction recognized by Morgan and the understanding of military finality in Schlesinger v. Councilman. Goldsmith involved an executive personnel action outside findings-and-sentence jurisdiction. Its restriction and Syngenta's prohibition against using an auxiliary writ as a jurisdictional grant remain fully effective. Noyd illustrates the availability of auxiliary writs to a military court exercising statutory jurisdiction; it did not itself decide a post-discharge collateral attack.
+
+**Competing statutory construction.** Articles 66 and 67 confer review of specified findings and sentences and decisions in that review. On the Government's construction completion of direct review and finality under Article 76 exhaust those grants. The express reservations for an Article 73 new-trial petition, Article 74 action by the service Secretary, and presidential authority supply no continuing military judicial jurisdiction over this petition. Civilian collateral review recognized in Councilman differs from a power in the military appellate court to reopen its own completed review. Morgan concerned the sentencing district court, a permanent court of general federal criminal jurisdiction. It did not transplant that authority to a specialized military appellate court years after discharge. The claim's connection to the original conviction is necessary under Goldsmith but, on this view, insufficient to identify a presently authorized military proceeding. Possible difficulty in finding an adequate civilian remedy cannot create subject-matter jurisdiction. The other side accepts every limit except that identification of the old case with an exhausted jurisdiction: the exceptional writ concerns the continuing validity of the judgment the service appellate court actually entered, and Congress's finality language does not expressly eliminate that collateral function. No new jurisdiction over civilians or immigration orders follows.
+
+**Mandate and matters reserved.** The service appellate court affirmed the 1998 conviction for conspiracy and larceny in February 2000. Denedo served his term, received a bad-conduct discharge and later faced removal. He alleges that his lawyer affirmatively misadvised him about deportation in connection with pleading guilty. The proof, validity of any claim of professional error, prejudice, explanations for delay and alternative relief remain for examination. Affirming CAAF leaves its remand operative. It leaves the conviction standing unless lawful proceedings subsequently establish an entitlement to correction. The six conditions identified below for the eventual writ are fundamental error, no other available remedy to rectify its consequences, valid reasons for delay, new information not previously discoverable with reasonable diligence, no reevaluation of issues or evidence previously considered, and completed service of the sentence with continuing consequences. An order recognizing jurisdiction does not find any disputed condition satisfied or convert all six conditions into jurisdictional rules. Reversing on military jurisdiction would require dismissal of the petition and leave the conviction standing. Neither disposition decides removal, orders a new trial or supplies a general holding on counsel's obligation to advise about immigration.
+
+| Associate | This Court's jurisdiction | Military court's authority and ultimate judgment |
+|---|---|---|
+| Stevens | Yes. A ruling overturning the service court's denial is affirmative relief, not the refusal of a gateway. His Hohn alignment and his Syngenta concurrence require identifying the statutory channel actually exercised. | Affirm. His Carlisle dissent preserves corrective authority where Congress has not withdrawn it, and his Calderon dissent recognizes exceptional correction of a court's own process. His Syngenta concurrence gives full weight to the adverse argument: the writ must serve the earlier court's lawfully exercised Article 66 jurisdiction, not create a new case. Would permit inquiry into this plea, not a general supervisory power over the armed forces or relief on the present proof. |
+| Scalia | Yes. His Hohn dissent distinguishes a refusal of the permission needed to begin an appeal from a court's actual affirmative decision in a case. The operative order here set aside the denial and compelled new proceedings. | Reverse and require dismissal. His Carlisle and Syngenta opinions enforce Congress's chosen routes where a proposed residual power would defeat their limits. His Hamdan dissent treats statutory change to a military review channel as controlling present judicial power. The completed Article 66 appeal is no pending review and the All Writs Act cannot turn the relationship between two proceedings into a new statutory grant. His Daniels concurrence distinguishes the possible existence of a remedy in some forum from a grant of authority to this one. |
+| Kennedy | Yes. The favorable judicial disposition meets §1259(4) despite the unfinished merits inquiry. His Abdur'Rahman join on the review of judicial acts distinguishes this Court's review from the inferior court's power to act. | Affirm. His unanimous Goldsmith opinion identifies findings and sentence as the boundary of the military grant. His Carlisle dissent with Stevens recognized corrective power tied to work still lawfully attributable to the court. Morgan makes the fundamental-error petition a further step in the reviewed criminal case. Finality commands restraint and an adequate alternative would defeat extraordinary relief; neither removes subject-matter competence to consider this attack on the reviewed judgment itself. Would not join reopening to supervise administrative punishment. |
+| Souter | Yes. A court-ordered opportunity that the service appellate court had denied constitutes relief. His Abdur'Rahman join recognizes that this Court may examine a judicial gateway without granting the underlying claim. | Affirm. His Custis dissent distinguished authority to hear an attack on a conviction from the demanding rules governing collateral relief. His Beggerly concurrence and Calderon dissent distinguish narrowly corrective proceedings from relitigation of a final award. Here the same judgment, allegedly fundamental defect and persistent consequences identify the potential writ, not an independent action against the Government. No presumption of invalidity, no ruling on removal. |
+| Thomas | Yes. His joint Hohn dissent concerned a refusal that left the statutory gateway closed; here CAAF granted Denedo a judicial remedy against the prior denial. The different statutory texts and orders decide the distinction. | Reverse and require dismissal. His Weiss separate join and Loving separate opinion treat the statutory and historically confined military system on its own terms. His Hamdan join and Abdur'Rahman further dissent with Scalia reject bypassing a concluded or restricted statutory channel by relabeling it. The specified Article 76 exceptions and absence of a separate grant for a discharged member's petition foreclose military adjudication. Would not conclude that Article 76 defeats every form of civilian collateral review. |
+| Ginsburg | Yes. Her Abdur'Rahman opinion distinguishes review of a gateway from a right to substantive relief. CAAF granted a reversal and a binding remand on one claim. | Affirm. Her Abdur'Rahman writing separates a genuinely corrective request serving an existing statutory case from an unauthorized new merits proceeding. Her Calderon dissent join permits protection of an original adjudication under exceptional conditions. Article 66 gave this permanent appellate tribunal actual reviewing authority over these findings and sentence. Morgan and Councilman permit it to consider this collateral petition. Denedo's eligibility and counsel's actual advice remain unresolved. |
+| Breyer | Yes. His Hohn alignment and his join in the review holding of Abdur'Rahman support examination of the concrete judicial remedy given below. Reversal and further examination of the claim gave Denedo more than a refusal to hear it. | Affirm. His unanimous bounded-correction holding in Beggerly distinguishes power to entertain a challenge to the original judgment from entitlement to upset it. His Hamdan concurrence insists that the inquiry begin with the UCMJ. Its Article 66 court is the continuing judicial institution that affirmed this conviction. The loss of ordinary military review does not foreclose the rare collateral remedy; an available adequate alternative would defeat the writ. Would join neither automatic factual relief nor a general post-discharge civil jurisdiction. |
+| Roberts | Yes. As his Carlsbad Technology join illustrates, the operative legal effect of an order controls the review inquiry. CAAF granted real relief when it displaced a conclusive denial in favor of required new proceedings; §1259(4) demands no judgment vacating the guilty plea. | Reverse and require dismissal. His Bowles and Rockwell joins require locating jurisdiction in the statute for the particular stage and claim. Articles 66 and 67 identify a completed review, not continuing jurisdiction to decide a new challenge following discharge. Goldsmith's limitation would have little force if historical participation sufficed indefinitely; §1651 cannot add the missing grant. Civilian collateral examination and Congress's express military exceptions have distinct sources. Would not decide whether any alternative forum will grant relief. |
+
+**Tally.** All eight Associates support this Court's §1259(4) jurisdiction and review of the Government's petition. Stevens, Kennedy, Souter, Ginsburg and Breyer would affirm CAAF's recognition of military jurisdiction and its remand. Scalia, Thomas and Roberts would reverse as to military jurisdiction and require dismissal. No Associate would adjudicate ineffective assistance or grant the writ.
+
+### Reconciliation
+
+# United States v. Denedo, No. 08-267
+
+## Historical comparison
+
+556 U.S. 904, 906–917 (2009). Kennedy's opinion was joined by Stevens, Souter, Ginsburg and Breyer. Roberts concurred in part and dissented in part in an opinion joined by Scalia, Thomas and Alito, id. at 918–927. He expressly agreed that the Supreme Court could hear the Government's petition. The reporter assigns only the five named members to Kennedy's opinion. Agreement on the threshold holding does not establish a formal joinder in Part II or the rest of Kennedy's text. Alito is outside the present roster. All eight present Associates agree with their historical positions on both questions. The judgment was affirmed and the case remanded.
+
+**Threshold.** All eight Associates would exercise this Court's jurisdiction under then-existing 28 U.S.C. §1259(4). CAAF granted Denedo relief by reversing the Navy–Marine Corps Court of Criminal Appeals' denial on the ineffective-assistance claim and requiring new consideration of his petition. Neither a completed merits determination nor an order granting the writ was necessary. The United States may seek review of that favorable order.
+
+**Military appellate jurisdiction.** Stevens, Kennedy, Souter, Ginsburg and Breyer support jurisdiction in both military courts. A narrowly available coram nobis petition alleging fundamental error in a conviction the service appellate court already affirmed is a further step in the same criminal case under Morgan. Article 66(a), (c) supplied original appellate jurisdiction over the approved findings and sentence. An attack on the validity of the guilty findings stays within that grant. Article 67(c) restricts CAAF to questions of law respecting those approved findings and sentence as affirmed or set aside by the service appellate court; the constitutional challenge qualifies. The All Writs Act supplies authority to issue an appropriate writ in aid of existing jurisdiction. Goldsmith and Syngenta forbid enlargement of that jurisdiction, and Goldsmith's separate personnel action illustrates the boundary. Article 76 gives the final judgment presumptive force under Councilman. It does not disable the military court from examining its own earlier affirmance for fundamental error. The Government's objection that an appellate court may correct only its own error, not a trial court's, raises the traditional scope of the remedy. CAAF rejected that objection and its correctness is outside the jurisdictional question presented. An adequate alternative such as available habeas relief prevents issuance of the extraordinary writ.
+
+**Opposing position.** Scalia, Thomas and Roberts would reverse on military jurisdiction and require dismissal of the petition. Articles 66 and 67 confer limited direct review and Article 76 specifies when the military system's judgment is final. Article 73 allowed a petition to the Judge Advocate General within two years of convening-authority approval for newly discovered evidence or fraud on the court. It required referral to the military appellate court only while the direct appeal remained pending. After finality only the Judge Advocate General could act on such a petition. Article 76 also preserves Secretary and presidential action. These precisely limited powers leave no continuing military jurisdiction. Morgan's footnote explained why the civil rule abolishing the writ did not prevent an Article III criminal court from issuing it; it did not extend the jurisdiction of specialized Article I appellate courts. Even assuming a residual corrective power, Carlisle requires the express limits in Articles 73 and 76 to control. The trial court-martial dissolved. A standing appellate court cannot readily reconstruct its factfinding, and a new convening authority and evidentiary hearing would divert military personnel. This latter objection concerns whether the proposed writ could be necessary or appropriate even if a court possessed jurisdiction. Civilian review has independent jurisdictional sources. The three do not adjudicate whether any other forum could afford Denedo effective relief.
+
+## Reconciled Associate positions
+
+| Associate | This Court | Military courts and disposition |
+|---|---|---|
+| Stevens | Yes. Hohn and his Syngenta concurrence support attention to the actual statutory channel and affirmative benefit. | Affirm. His Carlisle and Calderon dissents allow exceptional correction of one's own adjudication within existing jurisdiction. The prior Article 66 affirmance identifies the precise case. Joins the two courts' statutory competence and the limited remand. |
+| Scalia | Yes. Unlike the Hohn gateway refusal he distinguished in dissent, the binding remand reversed an adverse ruling. | Reverse. His Carlisle, Syngenta and Hamdan positions give the enacted remedies and time limits controlling force. The old appeal ended. A writ cannot bring another one into existence, and an available civilian forum is a different issue. Joins the opposition on military jurisdiction and remedial restrictions. |
+| Kennedy | Yes. His Abdur'Rahman join distinguishes review of a judicial act from the merits of the inferior tribunal's power. | Affirm. His Goldsmith opinion excluded a separate executive action. Morgan's continuation of the same criminal case respects that limit. His Carlisle dissent supports a narrowly retained power to correct fundamental defects. Joins jurisdiction, subject to the merits and traditional writ limits. |
+| Souter | Yes. The reversal restored a possibility of success the service court had foreclosed, consistent with his Abdur'Rahman join. | Affirm. Custis, Beggerly and Calderon distinguish reviewing a final conviction from authorizing its routine reopening. Alleged fundamental error infects the precise findings affirmed; no ruling determines relief, deportability or a subsequent retrial. |
+| Thomas | Yes. His Hohn dissent concerned a denied gateway; he can recognize actual relief under this different statute. | Reverse. Weiss, Loving, Hamdan and Abdur'Rahman reinforce limits particular to a statutory military system. The only judicial new-trial role specified by Article 73 was in pending direct review. His objection leaves independent Article III remedies intact. Joins the military dissent. |
+| Ginsburg | Yes. Her Abdur'Rahman opinion distinguishes an affirmative gateway order from ultimate relief. | Affirm. Her Calderon dissent join and her treatment of genuinely corrective proceedings in Abdur'Rahman fit an attack on the same court's disposition of these findings. No proceeding against the immigration authority is within this jurisdiction. Joins the common analysis and remand. |
+| Breyer | Yes. His Hohn and Abdur'Rahman joins support review of a judicial benefit granted through a binding remand. | Affirm. His Beggerly opinion distinguishes competence to hear a challenge from the exceptional requirements for relief, and his Hamdan concurrence starts with the military statutes. The standing Article 66 court may consider fundamental error in its own reviewed judgment. Joins without finding any entitlement to the writ. |
+| Roberts | Yes. As in his Carlsbad Technology join, ascertain what the order actually did. It supplied the opportunity the prior denial had taken away. | Reverse. His Bowles and Rockwell joins locate power in the particular statutory grant. No Article 66/67 proceeding remains open, and even an assumed residual power yields to the express military postjudgment rules. Joins the challenge to adapting an Article III trial court remedy to a dissolved court-martial and standing courts of limited appellate jurisdiction. |
+
+**Mandate and remaining record.** Affirm CAAF and remand. CAAF found its threshold criteria for review satisfied and directed the service court to determine whether submissions suffice or a factfinding hearing is necessary. Those criteria are fundamental error, absence of another remedy, valid reasons for delay, previously undiscoverable information despite reasonable diligence, no reevaluation of matters already considered, and a served sentence whose consequences persist. They are not six Supreme Court jurisdictional holdings. The Supreme Court leaves for consideration on remand actual advice, professional deficiency and prejudice, when Denedo knew or should have known of the alleged deficiency, delay and the weight of finality. It does not vacate the conviction, direct a hearing in all circumstances, grant the writ, prevent removal or resolve counsel's general immigration duties. The dissenting disposition also leaves the conviction standing but terminates this military proceeding. No changed historical premise or Associate departure. Assignment remains for assembly.
+
+### Final joins and assignment
+
+Each Justice accepts the favorable alteration of Denedo’s position as relief under §1259(4). Only the six full joiners sign the Court’s opinion. The other three record agreement on that question in their separate writing. The Court’s same-case ground satisfies the five affirming Associates and the Chief. Article 76 finality and the limited writ requirements remain effective. Roberts, Scalia and Thomas maintain that direct review has ended and that Congress specified exclusive means of further military correction. Nothing in the treatment of the civil removal case or the narrow remand answers that objection to subject-matter jurisdiction. Neither the extended record nor the Chief’s entry changes an Associate’s commitment.
+
+A signed majority opinion resolves both questions. Three Justices agree in a separate opinion that this Court can review the remand, without joining the Court’s text. They dissent from the decision allowing the military courts to entertain the petition.
+
+Preassignment counts: Stone-Zsela 6, Stevens 7, Scalia 6, Kennedy 7, Souter 7, Thomas 7, Ginsburg 8, Breyer 7, Roberts 7. Last counted lead: United States ex rel. Eisenstein v. City of New York, No. 08-660. Eligible authors: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg, Breyer. Balance pool: Stone-Zsela, Stevens, Kennedy, Souter, Breyer. The Chief assigns Breyer. His Beggerly opinion separates jurisdiction to consider a final judgment from the exceptional grounds needed to disturb it. His Hamdan concurrence starts with the military statutes themselves. Those two lines of analysis fit the distinction between Article 66 authority and entitlement to coram nobis.
+
+## Source map and validation
+
+Research cutoff: 2009-06-08. The event date is established by the term inventory. The argument date is confirmed by the official argument transcript. The neutral source and prior-writings addendum, law entering this date, and the published authorities in the source notes identify the record and the controlling legal premises. Historical comparisons enter only the audit. This event is effective with other uncoordinated decisions of its date.
+
+## Public Projection
+
+## Event
+
+United States v. Denedo, No. 08-267. Argued March 25, 2009. Decided 2009-06-08. On certiorari to the United States Court of Appeals for the Armed Forces. Former Navy enlisted member Denedo pleaded guilty in a special court-martial to conspiracy and larceny in 1998. The Navy–Marine Corps Court of Criminal Appeals affirmed. After he served his sentence and left the service, removal proceedings began. Denedo alleged that his lawyer had assured him the plea would avoid deportation. He sought a writ of coram nobis, an extraordinary order correcting a fundamental error in a conviction after the sentence has been served. The service court denied his petition. The Court of Appeals for the Armed Forces set aside that denial on the ineffective-assistance claim and ordered further proceedings. The United States contests the military courts’ authority to entertain the petition. Denedo contests this Court’s power to hear the Government’s challenge.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts participated at argument and decision.
+
+## Public Action
+
+The Court has jurisdiction to review the order, 9–0. The judgment of the Court of Appeals for the Armed Forces is affirmed, 6–3, and the case is remanded for further consideration of the petition.
+
+## Judgment & Remedy
+
+| Question | Disposition | Supporting | Opposing |
+| --- | --- | --- | --- |
+| Review by this Court under 28 U.S.C. §1259(4) | The reversal of the denial and binding remand granted reviewable relief. | All nine: Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer and Roberts | None |
+| Authority of the military courts | Affirm the judgment permitting the petition and remand for further proceedings. | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer | Scalia, Thomas and Roberts would reverse and require dismissal of the petition. |
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+| --- | --- | --- |
+| Opinion of the Court | Breyer | Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg in full |
+| Concurrence in part and dissent in part | Roberts | Scalia and Thomas in full. These three agree on this Court’s jurisdiction in their own writing and dissent on military jurisdiction and the mandate. |
+
+## Holdings
+
+### The order granted relief reviewable in this Court
+
+All nine agree that an order of the Court of Appeals for the Armed Forces setting aside a denial of relief and requiring further adjudication of a claim grants relief within 28 U.S.C. §1259(4). The six Justices joining the opinion of the Court hold that the United States may seek review of that order. Denedo contends that his conviction still stands and the military court may ultimately deny the writ. But he had lost his ineffective-assistance claim in the service court. The order under review removed that adverse ruling and entitled him to a new determination. The statute asks whether the military appeals court granted relief in the case. It does not require a grant of every remedy the successful party requested.
+
+### A military appellate court may examine a fundamental defect in a conviction it previously reviewed
+
+The six Justices joining the Court hold that a discharged service member may petition the service appellate court to correct a fundamental error in a court-martial conviction that court previously affirmed. Article 66 of the Uniform Code of Military Justice gave the service court jurisdiction over the approved findings and sentence. Article 67 permits the Court of Appeals for the Armed Forces to review questions of law concerning the approved findings and sentence acted upon by the service court. The All Writs Act, 28 U.S.C. §1651(a), permits each to issue writs necessary or appropriate in aid of that existing jurisdiction.
+
+*United States v. Morgan* treats coram nobis as a further step in the original criminal case. Denedo attacks the validity of the guilty findings the Navy appellate court affirmed. The dissolution of the trial court-martial and Denedo’s discharge leave that connection intact. *Clinton v. Goldsmith* excluded an executive personnel action independent of any finding or sentence within military appellate jurisdiction. The prospect of removal gives the conviction a continuing consequence, but these military courts have no authority here to halt civil removal. *Syngenta Crop Protection, Inc. v. Henson* likewise requires an existing source of jurisdiction for an auxiliary writ.
+
+Article 76 gives completed military judgments strong finality. As *Schlesinger v. Councilman* explains, a final military judgment has presumptive force upon collateral review. The specified new-trial, service-secretary and presidential powers do not make a judgment immune from this limited attack on its fundamental validity within the same case. The Government also argues that a military appellate court can correct only an error it committed itself. Whether that restriction governs the traditional scope of the particular writ lies outside the question presented, which concerns statutory jurisdiction. Denedo must still establish his entitlement to extraordinary relief.
+
+## Precedent Treatment
+
+- *United States v. Morgan* authorizes a narrow corrective proceeding in the original criminal case. Its same-case principle applies to a military appellate court’s earlier affirmance of the conviction under attack.
+- *Clinton v. Goldsmith* bars writs directed at a distinct executive personnel decision outside the military courts’ statutory jurisdiction. It permits the distinction here between review of the guilty findings and supervision of removal proceedings.
+- *Syngenta Crop Protection, Inc. v. Henson* requires an independent grant of jurisdiction. Articles 66 and 67 supply the necessary connection to the original conviction in this case.
+- *Schlesinger v. Councilman* gives final military judgments presumptive force in collateral proceedings. Article 76 preserves that weight in determining whether extraordinary relief is warranted.
+
+## Law After Decision
+
+An order overturning a denial and giving a claimant a further adjudication can be reviewed under §1259(4) before the writ is granted. The military courts may examine a fundamental defect in the same conviction they reviewed under the Uniform Code. They must distinguish that limited power from entitlement to a writ. An adequate alternative, including an available and adequate habeas remedy, forecloses coram nobis.
+
+## Separate Writings
+
+Roberts, joined by Scalia and Thomas, agrees that this Court may hear the United States’ petition. The remand gave Denedo judicial relief. On the military question they would reverse and direct dismissal. Articles 66 and 67 authorized review of the findings and sentence on direct appeal. That review has ended. Article 76 declares the judgment final and preserves specified avenues for further action. Under Article 73 a defendant could petition the Judge Advocate General within two years of the convening authority’s approval for a new trial based on newly discovered evidence or fraud on the court. Referral to a military appellate court was required only while the direct appeal was pending. Afterward the Judge Advocate General acted on the petition. Article 76 also preserves the service secretary’s authority and presidential action. The dissent finds no standing military judicial forum beyond those limits.
+
+In its view, *Morgan* explained why a civil rule abolishing the writ did not prevent an Article III criminal trial court from correcting its judgment. It did not extend the jurisdiction Congress granted to specialized military appellate courts. Even assuming residual authority, *Carlisle v. United States* requires it to yield to the express postjudgment limits. And even if jurisdiction existed, the trial court-martial has dissolved. Reassembling evidence through a new convening authority and military personnel would make the necessity and appropriateness of this writ doubtful. Independent civilian jurisdiction presents a different question. The dissent would leave the conviction in force and end this military proceeding.
+
+## Procedure After Action
+
+The conviction stands. The Court of Appeals for the Armed Forces has directed the service court to determine whether the parties’ submissions suffice or factfinding is necessary. That court identified six prerequisites for the writ: fundamental error, absence of another adequate remedy, valid reasons for delay, information previously undiscoverable through reasonable diligence, a claim that does not merely seek reevaluation of matters already considered, and a completed sentence with consequences that persist. Its threshold determination permitted further proceedings. The service court may require a response and develop the record concerning what counsel said, when Denedo knew or should have known of the alleged defect, and his reasons for seeking relief when he did. It must consider the weight of finality and determine whether professionally deficient advice affected his decision to plead guilty.
+
+## Source Notes
+
+*Denedo v. United States*, 66 M.J. 114, 125–128 (C.A.A.F. 2008). 28 U.S.C. §§1259(4), 1651(a). Uniform Code of Military Justice, Arts. 66, 67, 73, 74, 76. *United States v. Morgan*, 346 U.S. 502 (1954).

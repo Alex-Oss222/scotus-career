@@ -4,7 +4,7 @@
 
 The opening trackers are the December 1, 2026 editions of Holdings, Standards and Tests, and Standing State. Each is processed through October 1, 2008, after all 86 OT2007 Court events. The last event was the rehearing proceeding in *Kennedy v. Louisiana*, No. 07-343. The divergence point is October 7, 1991, when Alex-Lamar Stone-Zsela took office as Chief Justice in place of Rehnquist. [Holdings index](../../../state/holdings/INDEX.md) · [Continuous Holdings register](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
 
-The cursor is May 18, 2009, after Ashcroft v. Iqbal. Sixty of 93 scheduled matters are complete. The remaining May 18 matters enter on the same earlier law. [Full-Term Event Manifest](manifest.md)
+The cursor is June 8, 2009, after United States v. Denedo. Seventy-two of 93 scheduled matters are complete. The remaining June 8 matters enter on the common pre-June 8 law. [Full-Term Event Manifest](manifest.md)
 
 Each event uses the law effective before its event date, including earlier effective OT2008 Records. Uncoordinated events on one date share the same entering law even when processed in different chunks. Their decisions govern later dates together. Only an established sequence between coordinated actions can change what enters a same-day action. In 2009 the shared dates are January 21 (chunks 1–2), February 24 (2–3), April 21 (4–5), May 18 (5–6), June 8 (6–7) and June 22 (7–8).
 
@@ -152,7 +152,31 @@ The following dates close the Court-event chronology for each earlier term. Case
 
 - [Ashcroft v. Iqbal, No. 07-1015](../records/ashcroft-v-iqbal_merits_2009-05-18.md) (2009-05-18). Second Circuit judgment vacated as to Ashcroft and Mueller and case remanded for dismissal of the current personal-purpose claims, 5–4 as to each. The lower court may consider amendment.
 
-No noncase-law event has been admitted this term.
+Congress enacted the [Lilly Ledbetter Fair Pay Act of 2009](../records/lilly-ledbetter-fair-pay-act_admitted-statute_2009-01-29.md) on January 29, 2009. Section 6 supplies the pending-claim transition.
+
+- [AT&T Corp. v. Hulteen, No. 07-543](../records/at-and-t-corp-v-hulteen_merits_2009-05-18.md) (2009-05-18). Ninth Circuit reversed, 7–2. Judgment for AT&T on the claim for restoration of pre-PDA service credits.
+
+- [City of New York v. Beretta U.S.A. Corp., Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv, 06-3695-cv (petition No. 08-530)](../records/city-of-new-york-v-beretta-u-s-a-corp_merits_2009-05-18.md) (2009-05-18). Second Circuit affirmed in the consolidated appeals, 5–4. All nine reject the City’s Tenth Amendment challenge. The City’s abatement action must be dismissed.
+
+- [Abuelhawa v. United States, No. 08-192](../records/abuelhawa-v-united-states_merits_2009-05-26.md) (2009-05-26). Fourth Circuit reversed, 9–0 on each of six §843(b) convictions. Remanded for judgments of acquittal and removal of the associated punishment.
+
+- [Haywood v. Drown, No. 07-10374](../records/haywood-v-drown_merits_2009-05-26.md) (2009-05-26). New York Court of Appeals reversed, 6–3 in each of Haywood’s two suits. Both personal-capacity §1983 actions are reinstated and remanded.
+
+- [Montejo v. Louisiana, No. 07-1529](../records/montejo-v-louisiana_merits_2009-05-26.md) (2009-05-26). Louisiana judgment vacated and case remanded, 9–0 on vacatur. Five retain Michigan v. Jackson and require the state court to apply it; four would overrule it.
+
+- [Utility Air Regulatory Group v. New Jersey, D.C. Circuit Nos. 05-1097 and 05-1162 (petition No. 08-352)](../records/utility-air-regulatory-group-v-new-jersey_merits_2009-05-26.md) (2009-05-26). D.C. Circuit affirmed, 9–0. The utility delisting and the Clean Air Mercury Rule remain vacated nationwide.
+
+- [Bobby v. Bies, No. 08-598](../records/bobby-v-bies_merits_2009-06-01.md) (2009-06-01). Sixth Circuit reversed and case remanded, 9–0. The federal writ requiring noncapital resentencing is set aside so Ohio may complete its intellectual-disability hearing.
+
+- [CSX Transportation, Inc. v. Hensley, No. 08-1034](../records/csx-transportation-inc-v-hensley_summary-merits_2009-06-01.md) (2009-06-01). Tennessee Court of Appeals reversed as to the $5 million damages award, 7–2. Six leave separation or harmlessness to Tennessee and require a new damages determination if neither is established. Stone-Zsela would direct a new damages determination.
+
+- [Caperton v. A. T. Massey Coal Co., Inc., No. 08-22](../records/caperton-v-a-t-massey-coal-co-inc_merits_2009-06-08.md) (2009-06-08). Judgment of the Supreme Court of Appeals of West Virginia reversed, 6–3. The case is remanded for a fresh appeal without Justice Benjamin.
+
+- [Republic of Iraq v. Beaty / Republic of Iraq v. Simon, Nos. 07-1090 and 08-539](../records/republic-of-iraq-v-beaty-and-simon_merits_2009-06-08.md) (2009-06-08). Both D.C. Circuit judgments reversed, 9–0 on each. Both cases are remanded for dismissal of the claims against Iraq for want of subject-matter jurisdiction.
+
+- [United States ex rel. Eisenstein v. City of New York, No. 08-660](../records/united-states-ex-rel-eisenstein-v-city-of-new-york_merits_2009-06-08.md) (2009-06-08). Second Circuit affirmed, 9–0. The thirty-day appeal period governed the district court’s final judgment. Eisenstein’s notice on day fifty-four was untimely.
+
+- [United States v. Denedo, No. 08-267](../records/united-states-v-denedo_merits_2009-06-08.md) (2009-06-08). The Court has jurisdiction to review the order, 9–0. The judgment of the Court of Appeals for the Armed Forces is affirmed, 6–3, and the case is remanded for further consideration of the petition.
 
 ## Current Law
 
@@ -201,6 +225,9 @@ The term opened on the December 1, 2026 editions of the three trackers, effectiv
 - [United States v. Eurodif S. A. / USEC Inc. v. Eurodif S. A., Nos. 07-1059; 07-1078](../records/united-states-v-eurodif-sa-and-usec-inc-v-eurodif-sa_merits_2009-01-26.md) (2009-01-26). Section 1673 permits Commerce to treat these separative-work contracts as sales of imported low-enriched uranium. The statutory inquiry looks to what the utility can require the enricher to deliver and what it gives in return. An obligation to perform work on an identified customer article and return that same article lacks the substitution feature material here. The Court’s ruling concerns merchandise classification. Commerce determines less-than-fair-value sales, and the International Trade Commission separately determines material injury, threat of material injury, or material retardation of the establishment of a domestic industry.
 
 - [Van de Kamp v. Goldstein, No. 07-854](../records/van-de-kamp-v-goldstein_merits_2009-01-26.md) (2009-01-26). Absolute personal immunity extends to supervision and training concerning protected trial disclosure and to the office-wide design choices alleged here about identifying impeachment information for trial prosecutors. The inquiry turns on what the challenged supervisor had to decide. Routine recordkeeping and independent investigation remain subject to classification according to the actual task.
+
+- [Lilly Ledbetter Fair Pay Act of 2009](../records/lilly-ledbetter-fair-pay-act_admitted-statute_2009-01-29.md) (2009-01-29). The Act treats the adoption, imposition and application of an unlawful discriminatory compensation practice, including a resulting payment, as statutory timing events. Section 6 extends the amendments to covered claims pending on or after May 28, 2007.
+
 
 - [Carcieri v. Salazar, No. 07-526](../records/carcieri-v-salazar_merits_2009-02-24.md) (2009-02-24). For a §5 trust acquisition relying on §19’s tribal-membership clause, eligibility turns on membership in a recognized tribe and federal jurisdiction over that tribe on June 18, 1934. Courts may consider later acknowledgment and evidence of earlier federal responsibilities in deciding whether that historical condition existed. The First Circuit’s rule allowing the Secretary to use present recognition as sufficient authority for the acquisition gives way to the enactment-date rule. Whether the Rhode Island settlement defeats an otherwise authorized acquisition of this later-purchased parcel remains open. The condition on which that question was granted, an acquisition authorized by the Reorganization Act, is absent in this proceeding.
 
@@ -277,6 +304,30 @@ The term opened on the December 1, 2026 editions of the three trackers, effectiv
 - [Flores-Figueroa v. United States, No. 08-108](../records/flores-figueroa-v-united-states_merits_2009-05-04.md) (2009-05-04). Actual assignment to another person and the accused's knowledge of that assignment are distinct matters under §1028A(a)(1). The prosecution must prove both for transfer, possession or use. It may establish knowledge by the circumstances of the transaction.
 
 - [Ashcroft v. Iqbal, No. 07-1015](../records/ashcroft-v-iqbal_merits_2009-05-18.md) (2009-05-18). A plaintiff charging a federal officer with purposeful discriminatory classification must connect that officer’s own decision to the forbidden criterion through facts supporting a reasonable inference of purpose. The sufficiency of a complaint on that ground is a legal question that can be resolved on the officer’s immunity appeal before merits discovery.
+
+- [AT&T Corp. v. Hulteen, No. 07-543](../records/at-and-t-corp-v-hulteen_merits_2009-05-18.md) (2009-05-18). A court hearing a present pension claim must identify the decision affecting the amount paid, determine its legality when made, and test the purpose and current operation of the seniority system. The amended charge period can reach payments affected by unlawful compensation practices. A lawful pre-Act pregnancy credit in a bona fide system may continue to enter the service calculation.
+
+- [City of New York v. Beretta U.S.A. Corp., Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv, 06-3695-cv (petition No. 08-530)](../records/city-of-new-york-v-beretta-u-s-a-corp_merits_2009-05-18.md) (2009-05-18). A court considering the predicate exception examines the legal duty governing the particular sale or marketing, then the knowing violation and proximate causation the exception requires. New York’s general public-endangerment prohibition, on the authority and distribution practices presented here, does not supply that duty. Courts must dismiss pending covered actions outside an exception. The Tenth Amendment permits that judicial application of the federal defense.
+
+- [Abuelhawa v. United States, No. 08-192](../records/abuelhawa-v-united-states_merits_2009-05-26.md) (2009-05-26). The purchaser’s use of a communication facility solely to arrange a personal-use misdemeanor purchase supplies neither the facilitation nor the causation of the seller’s felony required here. Courts must identify the conduct attributed to the defendant and the distinct felony it allegedly assisted or procured before counting separate uses.
+
+- [Haywood v. Drown, No. 07-10374](../records/haywood-v-drown_merits_2009-05-26.md) (2009-05-26). A state court must examine the claims it otherwise hears and the actual operation of a purported forum restriction. New York cannot apply §24 to substitute a state-law claim against the State for these federal claims against correction employees. Its allocation of its own state-law claims and genuine neutral limits on state-court jurisdiction continue to govern on their own terms.
+
+- [Montejo v. Louisiana, No. 07-1529](../records/montejo-v-louisiana_merits_2009-05-26.md) (2009-05-26). After attachment, the governing inquiry is whether the accused communicated a choice to rely on counsel, who reopened or initiated the questioning, and whether any legally available waiver was actually informed and voluntary. Courts must evaluate acceptance under the appointment system the defendant encountered. Jackson continues to protect an asserted counsel relationship independently of the custodial interrogation rules.
+
+- [Utility Air Regulatory Group v. New Jersey, D.C. Circuit Nos. 05-1097 and 05-1162 (petition No. 08-352)](../records/utility-air-regulatory-group-v-new-jersey_merits_2009-05-26.md) (2009-05-26). A listed utility category remains subject to §112 until EPA makes the applicable statutory delisting findings. A change in the agency’s scientific judgment may supply evidence for those findings. It does not reopen the original listing route. For these sources the 2005 trading regime has no operative force.
+
+- [Bobby v. Bies, No. 08-598](../records/bobby-v-bies_merits_2009-06-01.md) (2009-06-01). A pre-Atkins finding must be given its actual evidentiary and preclusive scope. Where the court sustained death despite crediting evidence of intellectual limitations, the State may test categorical eligibility under Atkins in a fair hearing. The federal habeas court must respect the bounds of §2254(d) when reviewing the state adjudication.
+
+- [CSX Transportation, Inc. v. Hensley, No. 08-1034](../records/csx-transportation-inc-v-hensley_summary-merits_2009-06-01.md) (2009-06-01). A properly requested FELA charge must convey the worker’s burden on the genuineness, seriousness and connection of the fear before the jury assesses its value. The court retains discretion over wording and ordinary evidentiary questions.
+
+- [Caperton v. A. T. Massey Coal Co., Inc., No. 08-22](../records/caperton-v-a-t-massey-coal-co-inc_merits_2009-06-08.md) (2009-06-08). A litigant may demand a new hearing when extraordinary electoral influence by a person with a personal stake in a pending or imminent case created an intolerable risk of bias and the judge took part. Six Justices agree on that protection for support by the party or its principal officer in this foreseeable appeal. The inquiry is specific to the judge, the election and the litigation. It sets a constitutional minimum for adjudication and fixes no dollar limit on campaign activity.
+
+- [Republic of Iraq v. Beaty / Republic of Iraq v. Simon, Nos. 07-1090 and 08-539](../records/republic-of-iraq-v-beaty-and-simon_merits_2009-06-08.md) (2009-06-08). Federal courts cannot hear these claims against Iraq under former §1605(a)(7). They must give effect to the determination made while §1503 was in force and to the later waiver of §1083. A terrorism designation at the time of injury cannot supply an exception Congress authorized the President to make inapplicable to the particular sovereign.
+
+- [United States ex rel. Eisenstein v. City of New York, No. 08-660](../records/united-states-ex-rel-eisenstein-v-city-of-new-york_merits_2009-06-08.md) (2009-06-08). For a final judgment in a private False Claims Act suit, litigants can ascertain the applicable period from the government’s election to intervene. If it stayed out, the thirty-day period governs. Specific statutory protections that the government retains may support its own appeal of an independently appealable order affecting those protections.
+
+- [United States v. Denedo, No. 08-267](../records/united-states-v-denedo_merits_2009-06-08.md) (2009-06-08). An order overturning a denial and giving a claimant a further adjudication can be reviewed under §1259(4) before the writ is granted. The military courts may examine a fundamental defect in the same conviction they reviewed under the Uniform Code. They must distinguish that limited power from entitlement to a writ. An adequate alternative, including an available and adequate habeas remedy, forecloses coram nobis.
 
 ## Material Published Noncontrolling Positions
 
@@ -612,6 +663,52 @@ Justice Souter, joined by Justices Stevens, Ginsburg and Breyer, would affirm as
 
 Justice Breyer joins the dissent and emphasizes the district court’s authority under the discovery rules to control sequence and burden. The court may begin with less burdensome sources and use protective orders before requiring participation by the two senior officials. He would use those powers on a complaint he considers sufficient.
 
+### [AT&T Corp. v. Hulteen, No. 07-543](../records/at-and-t-corp-v-hulteen_merits_2009-05-18.md) (2009-05-18)
+
+Stevens joins the Court in full. He adheres to his dissent in Gilbert that drawing lines by pregnancy discriminates because of sex. When the employees took leave, however, Gilbert settled the governing law. Applying the PDA to fringe benefits on its statutory timetable respects the temporal principle he articulated in Landgraf. His disagreement with Gilbert gives the employees no entitlement to additional pre-Act credit.
+
+Ginsburg, joined by Breyer, would affirm and require equal pensions now and going forward. In their view the plan itself still uses a pregnancy-specific subtraction when it pays benefits. The PDA covers every employment-related purpose, expressly including fringe benefits. Unlike a neutral seniority scale preserving disparities produced by assignments elsewhere in the business, this plan carries the classification within its own measure of service. Restoring credit for benefits need displace no coworker. Bazemore and Ledbetter locate a present injury in compensation still determined by discrimination. The dissent seeks relief for today’s pension rather than damages for the original leave. It would expressly overrule Gilbert to prevent its reasoning from justifying the continuing difference after Congress repudiated it.
+
+### [City of New York v. Beretta U.S.A. Corp., Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv, 06-3695-cv (petition No. 08-530)](../records/city-of-new-york-v-beretta-u-s-a-corp_merits_2009-05-18.md) (2009-05-18)
+
+Stevens, joined by Ginsburg, joins Part II but would reverse the dismissal. Section 240.45 is an enacted prohibition, and the City alleges the sellers themselves knowingly created a public danger by the way they distributed their product. Under the duty-focused approach of Bates v. Dow Agrosciences, legal applicability turns on the obligation the plaintiff must establish. A statute can govern commercial conduct without a sales-specific label. Congress retained both the knowing-violation and proximate-cause requirements, which would prevent mere downstream misuse from establishing the claim. The City should have an opportunity to prove each element. Stevens and Ginsburg would accept certification if that were necessary to set aside the dismissal.
+
+Souter, joined by Breyer, joins Part II but would vacate and remand for certification. Federal law supplies the nexus and knowledge requirements. New York’s highest court supplies the authoritative scope of the state criminal statute. As in Engine Manufacturers Association v. South Coast Air Quality Management District, Souter would identify the obligation state law actually imposes before deciding the federal issue. The dissent would ask whether §240.45 actually imposes a duty on the distribution practices alleged. The absence of a prior decision on this industry permits neither a definitive rejection nor an immediate direction to try the claim. The federal court could apply the exception to the State’s answer.
+
+### [Haywood v. Drown, No. 07-10374](../records/haywood-v-drown_merits_2009-05-26.md) (2009-05-26)
+
+Thomas would affirm both dismissals. In the part he writes alone, he reads Article III as authorizing Congress to establish federal tribunals and Article VI as directing state judges’ choice of governing law in cases within their jurisdiction. His account of original state-court jurisdiction does not derive a general affirmative duty from that choice-of-law command. He reads §1983 as containing no express direction to state courts to take jurisdiction and reserves whether Congress could enact such a direction. He would reconsider contrary aspects of the Court’s nondiscrimination doctrine.
+
+Scalia and Roberts join Thomas’s alternative application of existing precedent. They identify the comparators as personal damages suits against these same state employees for on-duty conduct. Section 24 excludes those suits whether the plaintiff alleges state or federal law. On that reading New York has withheld a forum evenhandedly, without purporting to extinguish federal liability in federal court. They read Testa and McKnett as preventing discrimination based on the federal source of the claim, Howlett as addressing an actual substantive immunity, and Fankell as respecting bona fide state jurisdictional arrangements. They would sustain this statute under those decisions.
+
+### [Montejo v. Louisiana, No. 07-1529](../records/montejo-v-louisiana_merits_2009-05-26.md) (2009-05-26)
+
+Stevens, joined by Ginsburg, agrees that Jackson controls and that Louisiana demanded a pointless second request. He would find the appointment was received and accepted in Montejo’s presence. Before counsel could confer with him, the police arranged a trip, provided writing materials and obtained a statement about the charged crime. That is the confrontation Jackson allows an accused to face through counsel. Independently, Wade and Moulton protect meaningful legal assistance at critical encounters with the prosecuting State. Patterson concerned an unrepresented defendant. A generic offer of future counsel did not establish an informed surrender by a person who already had counsel but had never met him. Stevens would exclude the letter and return the case for Chapman review, while accepting the Court’s factfinding mandate.
+
+Scalia, joined by Kennedy, Thomas and Roberts, would overrule Jackson. In their view a request for representation when charges are brought does not disable the accused from making an informed personal choice when police subsequently ask to speak. Systems that routinely appoint counsel and ones that require a request make the supposed presumption turn on local practice. Patterson supplies the Sixth Amendment waiver inquiry and Edwards protects a genuine request for interrogation counsel in custody. These Justices would displace Cobb’s Jackson-dependent waiver rule while preserving its definition of the charged episode. They would examine the initial exchange with police, including any misleading denial of representation and any request requiring clarification under Davis. They therefore agree with vacatur, but oppose instructing Louisiana that Jackson can require exclusion.
+
+### [CSX Transportation, Inc. v. Hensley, No. 08-1034](../records/csx-transportation-inc-v-hensley_summary-merits_2009-06-01.md) (2009-06-01)
+
+Stone-Zsela agrees that the instruction omitted an essential element. The general verdict gives no way to tell what the jury awarded for fear. He would direct a new determination of damages under Ayers, retaining the separable liability findings and permitting both parties to contest the proof of serious present fear.
+
+Stevens would leave the judgment undisturbed. Ayers required a genuine and serious fear but did not command particular instructions. The judge charged the jury to compensate actual suffering, substantial evidence concerned injury independent of any fear of cancer, and CSX did not challenge the amount of the general award as excessive. Stevens would give the state courts latitude under the ordinary rules governing instructions and harmless error. He finds no sufficient basis for summary reversal and a fresh damages determination on this record.
+
+Ginsburg would deny summary relief. She agrees that a railroad can obtain an accurate, simple charge on the substantive Ayers standard. In her view neither proposed instruction fairly tendered such a charge. They added defense-favoring qualifications or directed attention to particular evidence. She would not require the trial judge to redraft advocacy into a neutral instruction and would leave the state judgment in place.
+
+### [Caperton v. A. T. Massey Coal Co., Inc., No. 08-22](../records/caperton-v-a-t-massey-coal-co-inc_merits_2009-06-08.md) (2009-06-08)
+
+Roberts dissents, joined by Scalia and Thomas. They would affirm. *Tumey*, *Ward* and *Aetna* concerned identifiable financial interests. The contempt cases involved judges personally embroiled in the charges they decided. Benjamin had no financial interest in the commercial judgment. Most of the challenged spending was beyond his control and supported the defeat of his opponent, who also benefited from independent advocacy. The voters had reasons of their own, and the record does not isolate the effect of Blankenship’s spending. The dissent asks which expenditures count, against what total they should be measured, how long their effects last and when future litigation becomes sufficiently foreseeable. In its view the Court makes these judgments constitutional questions without supplying a standard judges can apply consistently. The States may require disqualification more broadly through their ethics rules.
+
+Scalia also dissents separately. Disappointed litigants can turn an appeal about the merits into a second dispute over spending in a past election, requiring investigation of campaign activity and challenges to a judge’s good faith. He expects the added litigation and delay to erode confidence in elected courts. He joins the grounds for affirmance in Roberts’s opinion. Thomas joins only the shared dissent.
+
+
+
+### [United States v. Denedo, No. 08-267](../records/united-states-v-denedo_merits_2009-06-08.md) (2009-06-08)
+
+Roberts, joined by Scalia and Thomas, agrees that this Court may hear the United States’ petition. The remand gave Denedo judicial relief. On the military question they would reverse and direct dismissal. Articles 66 and 67 authorized review of the findings and sentence on direct appeal. That review has ended. Article 76 declares the judgment final and preserves specified avenues for further action. Under Article 73 a defendant could petition the Judge Advocate General within two years of the convening authority’s approval for a new trial based on newly discovered evidence or fraud on the court. Referral to a military appellate court was required only while the direct appeal was pending. Afterward the Judge Advocate General acted on the petition. Article 76 also preserves the service secretary’s authority and presidential action. The dissent finds no standing military judicial forum beyond those limits.
+
+In its view, *Morgan* explained why a civil rule abolishing the writ did not prevent an Article III criminal trial court from correcting its judgment. It did not extend the jurisdiction Congress granted to specialized military appellate courts. Even assuming residual authority, *Carlisle v. United States* requires it to yield to the express postjudgment limits. And even if jurisdiction existed, the trial court-martial has dissolved. Reassembling evidence through a new convening authority and military personnel would make the necessity and appropriateness of this writ doubtful. Independent civilian jurisdiction presents a different question. The dissent would leave the conviction in force and end this military proceeding.
+
 ## Current Procedure and Institution
 
 All nine seats are occupied at opening and through the June 2009 events (rows 1–92). Chief Justice Alex-Lamar Stone-Zsela presides. The Associate Justices, in seniority order, are John Paul Stevens, Antonin Scalia, Anthony M. Kennedy, David H. Souter, Clarence Thomas, Ruth Bader Ginsburg, Stephen G. Breyer and John G. Roberts Jr. Roberts took O’Connor’s associate seat on January 31, 2006 and is the most junior Associate Justice.
@@ -770,10 +867,34 @@ Three other OT2007 matters remain open. No OT2008 event date is scheduled for an
 
 - [Ashcroft v. Iqbal, No. 07-1015](../records/ashcroft-v-iqbal_merits_2009-05-18.md) (2009-05-18). The case returns for dismissal of the present purposeful-discrimination claims against Ashcroft and Mueller. The lower court may consider leave to amend under Rule 15. Any amended claim against either officer must satisfy Rule 8 before merits discovery against that officer proceeds. The disposition addresses these two officers alone.
 
+- [AT&T Corp. v. Hulteen, No. 07-543](../records/at-and-t-corp-v-hulteen_merits_2009-05-18.md) (2009-05-18). Judgment for AT&T concludes the pension-credit claim.
+
+- [City of New York v. Beretta U.S.A. Corp., Second Circuit Nos. 05-6942-cv, 05-6964-cv, 06-3692-cv, 06-3695-cv (petition No. 08-530)](../records/city-of-new-york-v-beretta-u-s-a-corp_merits_2009-05-18.md) (2009-05-18). The case returns under the Second Circuit’s mandate for dismissal of the City’s abatement action.
+
+- [Abuelhawa v. United States, No. 08-192](../records/abuelhawa-v-united-states_merits_2009-05-26.md) (2009-05-26). The case returns for acquittals on counts 2, 3 and 4 for July 5 and counts 5, 6 and 7 for July 12, and removal of the associated sentences.
+
+- [Haywood v. Drown, No. 07-10374](../records/haywood-v-drown_merits_2009-05-26.md) (2009-05-26). Both actions return to New York’s courts of general jurisdiction. The individual defendants may raise federal qualified immunity and other compatible defenses and contest liability and damages under ordinary procedures.
+
+- [Montejo v. Louisiana, No. 07-1529](../records/montejo-v-louisiana_merits_2009-05-26.md) (2009-05-26). The case returns to the Louisiana Supreme Court for the factual inquiry, suppression decision and, if necessary, harmless-error review governing the conviction and resulting sentence.
+
+- [Utility Air Regulatory Group v. New Jersey, D.C. Circuit Nos. 05-1097 and 05-1162 (petition No. 08-352)](../records/utility-air-regulatory-group-v-new-jersey_merits_2009-05-26.md) (2009-05-26). The D.C. Circuit’s judgment stands. The category remains listed, and EPA must carry out its applicable §112 responsibilities unless it lawfully deletes the category.
+
+- [Bobby v. Bies, No. 08-598](../records/bobby-v-bies_merits_2009-06-01.md) (2009-06-01). The federal case returns for proceedings permitting completion of Ohio’s hearing and an opportunity for review. Execution must await that determination and review. If disability is established, the death sentence must be set aside and a lawful noncapital sentence imposed. Federal review may resume as appropriate after the state proceedings.
+
+- [CSX Transportation, Inc. v. Hensley, No. 08-1034](../records/csx-transportation-inc-v-hensley_summary-merits_2009-06-01.md) (2009-06-01). The case returns to Tennessee for disposition of the general award under the Court’s instruction and harmless-error ruling. If the error affected inseparable damages, the parties receive a new damages determination. The separable liability findings remain in force.
+
+- [Caperton v. A. T. Massey Coal Co., Inc., No. 08-22](../records/caperton-v-a-t-massey-coal-co-inc_merits_2009-06-08.md) (2009-06-08). The state court must rehear the assignments of error without Benjamin. It must decide the contract and preclusion questions for itself and may reach any result supported by its own consideration of the record.
+
+- [Republic of Iraq v. Beaty / Republic of Iraq v. Simon, Nos. 07-1090 and 08-539](../records/republic-of-iraq-v-beaty-and-simon_merits_2009-06-08.md) (2009-06-08). Both cases return for jurisdictional dismissal. In Simon that ground displaces the district court’s limitations rationale. The Beaty children’s action is distinct from their fathers’ previously collected judgment, which stands.
+
+- [United States ex rel. Eisenstein v. City of New York, No. 08-660](../records/united-states-ex-rel-eisenstein-v-city-of-new-york_merits_2009-06-08.md) (2009-06-08). The district court’s dismissal stands. The untimely appeal is concluded.
+
+- [United States v. Denedo, No. 08-267](../records/united-states-v-denedo_merits_2009-06-08.md) (2009-06-08). The conviction stands. The Court of Appeals for the Armed Forces has directed the service court to determine whether the parties’ submissions suffice or factfinding is necessary. That court identified six prerequisites for the writ: fundamental error, absence of another adequate remedy, valid reasons for delay, information previously undiscoverable through reasonable diligence, a claim that does not merely seek reevaluation of matters already considered, and a completed sentence with consequences that persist. Its threshold determination permitted further proceedings. The service court may require a response and develop the record concerning what counsel said, when Denedo knew or should have known of the alleged defect, and his reasons for seeking relief when he did. It must consider the weight of finality and determine whether professionally deficient advice affected his decision to plead guilty.
+
 ## Blockers and Revalidation Needs
 
-All matters in chunks 1 through 5 are complete. The manifest preserves all three unscheduled carryovers.
+All matters in chunks 1 through 6 are complete. The manifest preserves all three unscheduled carryovers.
 
 ## Source and Research Cutoff
 
-The opening cutoff is October 1, 2008. The sixty dated Records above carry the source maps and decision-specific research cutoffs through May 18, 2009. The remaining manifest dates are prospective.
+The opening cutoff is October 1, 2008. The seventy-two judicial decisions and one statutory source above carry the source maps and decision-specific research cutoffs through June 8, 2009. The remaining manifest dates are prospective.
