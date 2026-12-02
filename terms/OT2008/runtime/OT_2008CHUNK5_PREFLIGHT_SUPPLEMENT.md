@@ -1,0 +1,52 @@
+# Ashcroft v. Iqbal — additional neutral record before decision
+
+# Ashcroft v. Iqbal, No. 07-1015
+
+## Questions and the officials’ position
+
+The reply, at 21, quotes the petition’s second question as asking whether high-ranking officials can be held personally liable for subordinates’ discrimination on the basis of **constructive notice**. That is a question about what a supervisor should have known. The scheduled question also asks whether the facts pleaded reasonably support the inference that Ashcroft and Mueller **each personally adopted** a discriminatory confinement policy and whether knowledge of subordinates’ acts suffices on that claim. The petition’s second question does not exhaust the scheduled inquiry. The Second Circuit sustained the pleading and affirmed the denial of dismissal on qualified-immunity grounds. The officials seek dismissal before discovery.
+
+In the petition, at 29, the officials invoked *Farmer v. Brennan* and *Board of County Commissioners v. Brown*. They argued that deliberate indifference would require actual knowledge of discriminatory selections **or of a significant risk of such selections**. They disputed factual support for either knowledge or causal responsibility. In their merits brief, at 50–51, they called **actual knowledge of the discriminatory nature of the classifications and deliberate indifference to that discrimination** the proper supervisory standard. They also required a causal relationship between the particular supervisor’s own conduct and Iqbal’s designation. The reply, at 21–22, reiterated actual knowledge and deliberate indifference. Treat this as the petitioners’ affirmative legal position. They did not insist in their briefs that personal discriminatory purpose was invariably necessary for every theory of supervisory responsibility. They did not admit that subordinates discriminated, that either official knew it, that either ignored it, or that either caused Iqbal’s classification. Assumptions required for a pleading decision establish no historical fact.
+
+## Two theories of personal responsibility
+
+1. **The official selected or adopted a policy because of a prohibited characteristic.** Iqbal alleges that the FBI arrested many Arab Muslim men, that both officials approved restrictive detention of high-interest detainees until clearance, and that the officials imposed restrictive conditions on prohibited grounds. Approval of what happens *after* designation and selection of *who receives* the designation are analytically distinct. Iqbal relies on the pattern and each official’s role together to infer discriminatory adoption. Petitioners argue that a security investigation and a hold-until-cleared policy explain the pleaded acts without showing that either selected a prohibited criterion. Awareness of a disparate effect alone does not establish adoption because of that effect. Conversely, a lawful objective does not preclude a well-supported inference that a prohibited criterion was also deliberately used. *Nabozny v. Podlesny* supplies the purpose distinction. *Brown v. City of Oneonta* distinguishes deliberate use of race in an investigation from mere impact and addresses justification once such use is shown.
+
+2. **The official knowingly and causally acquiesced in others’ discrimination.** On petitioners’ proposed rule, ask whether there are facts supporting actual awareness of discriminatory classification, deliberate disregard despite the ability to respond, and a causal connection to the designation and resulting restrictive confinement. Knowing that the FBI made designations or that high-interest detainees were held pending clearance does not itself supply knowledge of discrimination in selecting those detainees. Rank, constructive notice, pooled information, or the subordinate’s conduct alone cannot supply personal responsibility. The petition’s significant-risk formulation still requires subjective awareness. *Farmer*, *Doe v. Taylor Independent School District*, and *Camilo-Robles v. Hoyos* illuminate actual awareness, culpable response and causation in their own constitutional settings. Whether that theory independently reaches the intentional discrimination alleged here remains a legal question. The officials’ proposed standard is neither a judicial holding on that question nor a concession that their conduct met it.
+
+## Application on the interlocutory appeal
+
+| Official | Personal adoption | Knowing acquiescence |
+| --- | --- | --- |
+| Attorney General Ashcroft | Assess whether his alleged approval of restrictive confinement, read with the arrest pattern, reasonably connects his own choice to use of a forbidden selection criterion. His department-wide authority cannot by itself establish what he chose or why. | Assess what Ashcroft himself allegedly learned about discriminatory selection and what action or omission within his authority caused Iqbal’s designation or continued exposure to the policy. Petitioners identify no allegation of communication between Ashcroft and the alleged classifiers, Rolince and Maxwell, or of his knowledge of a particular act toward Iqbal. |
+| FBI Director Mueller | Assess whether his own alleged approval and the pattern of arrests by the bureau he directed support deliberate adoption by him. Bureau activity supplies relevant context. A subordinate’s knowledge or purpose cannot simply be attributed to the Director. | Assess what Mueller himself allegedly learned about how the classifiers selected high-interest detainees, his opportunity and response, and their causal effect on Iqbal. Petitioners make the same specific objection about communication with Rolince and Maxwell and knowledge of conduct toward Iqbal. Ashcroft’s information cannot be presumed to be Mueller’s. |
+
+*Twombly* requires crediting factual allegations and drawing reasonable inferences from them together. It requires neither evidence nor a particular communication or personal acquaintance with Iqbal. The missing links petitioners identify bear on what can be inferred. Their absence supplies no finding about what occurred. The legal sufficiency of the complaint is reviewable on this appeal. *Johnson v. Jones* and *Behrens v. Pelletier* reserve disputed factfinding. For each official, a legally available and adequately pleaded theory can sustain the claim against a pleading challenge, subject to the distinct conduct-time fair-warning inquiry. A failure to plead one theory need not dispose of the other. If neither theory is adequately pleaded, possible amendment under Rule 15 remains a separate matter. Survival of the pleading grants no damages and entails no entitlement to unrestricted discovery.
+
+Source basis through May 18, 2009: petition at 29, petitioners’ merits brief at 50–51, petitioners’ November 2008 reply at 21–22, and the neutral account of the complaint and the judgment in *Iqbal v. Hasty*, 490 F.3d 143 (2d Cir. 2007). The complaint facts above are limited to those supplied in the neutral account and the specific pleading objections in the filed excerpts.
+
+# Ashcroft v. Iqbal · No. 07-1015 · Petitioners’ filed text
+
+## Petition for a writ of certiorari, p. 29
+
+https://www.justice.gov/osg/brief/ashcroft-v-iqbal-petition
+
+> As applied to the allegations in this case, the standard articulated in Farmer for "deliberate indifference" would preclude liability unless petitioners had actual knowledge of the discriminatory selection of suspects as "of high interest" (or of a significant risk of discriminatory selections). See Farmer, 511 U.S. at 837-838; Brown, 520 U.S. at 414. But the factual allegations in respondent's complaint could not establish that petitioners knew of any serious risk that subordinates were engaged in unlawful discrimination, much less knew of the alleged unlawful conduct against respondent himself. Furthermore, respondent's factual allegations do not show any causal relationship between petitioners' own conduct and respondent's designation as a suspect "of high interest." Absent such allegations, respondent's right to relief was purely speculative.
+
+## Brief for petitioners, pp. 50–51
+
+https://www.justice.gov/osg/brief/ashcroft-v-iqbal-brief-merits
+
+> As applied to the allegations in this case, the proper standard for supervisory liability would preclude liability unless petitioners had actual knowledge of the assertedly discriminatory nature of the classification of suspects as being "of high interest" and they were deliberately indifferent to that discrimination. See Farmer, 511 U.S. at 837-838; Brown, 520 U.S. at 414. Respondent's allegations plainly could not meet that standard, as the complaint is completely devoid of any non-conclusory factual allegation suggesting that petitioners knew about the allegedly discriminatory acts of lower-level FBI officials.10 Furthermore, respondent's factual allegations do not show any causal relationship between any of petitioners' own conduct and respondent's designation as a detainee "of high interest." As explained above, respondent's allegations do not suggest petitioners' personal involvement in any dis criminatory decision. Respondent likewise makes no factual allegations suggesting petitioners knew about any discriminatory decisions made by subordinates: There is no allegation that either petitioner had any communications with the lower-level officials who allegedly made the classification at issue (Rolince and Maxwell), or that petitioners knew of any particular activities taken by the other defendants as to respondent.
+
+## Reply brief for petitioners, November 2008, pp. 21–22
+
+[Docket filings, microfiche IA40385015, item 0066, reply brief only](https://archive.org/details/micro_IA40385015_0066)
+
+Page 21
+
+> The second question on which this Court granted review is whether a “high-ranking official may be held personally liable for the allegedly unconstitutional acts of subordinate officials on the ground that, as high-level supervisors, they had constructive notice of the discrimination allegedly carried out by such subordinate officials.” Pet. (i).
+
+Page 22 (continuation of sentence from page 21)
+
+> legal standard and that petitioners could not be held liable unless they had actual knowledge of the assertedly discriminatory nature of the classification of suspects as being “of high interest” and they were also deliberately indifferent to that discrimination.
