@@ -1,6 +1,6 @@
 # OT2009 Full-Term Event Manifest
 
-The inventory contains 128 open events in nine chunks. Every listed matter is properly before the Court at its scheduled event. Consolidated companions occupy one row. All rows carry the supplied MERITS category. The event type is the index’s scheduling label. The Court determines the form and result at the event.
+The inventory contains 128 scheduled events in nine chunks, with 15 completed and 113 open. Every listed matter is properly before the Court at its scheduled event. Consolidated companions occupy one row. All rows carry the supplied MERITS category. The event type is the index’s scheduling label. The Court determines the form and result at the event.
 
 The 34 lower-court matters granted for merits review in Standing State appear at their scheduled rows. The entry stage identifies each grant. Each citation or docket cell preserves the index text. [Term case index](../case-list.md) · [Standing State](../../../state/STANDING_STATE.md)
 
@@ -10,21 +10,21 @@ Each event uses the law effective before its event date. All uncoordinated matte
 
 | Event date | Chunk | Case or matter | Citation or docket | Category | Event type | Status | No. | Area of law | Entry stage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2009-10-20 | OT_2009CHUNK1 | Corcoran v. Levenhagen | 558 U.S. 1 | MERITS | Per curiam summary disposition | Open | 1 | Habeas jurisdiction | Review on petition for certiorari. |
-| 2009-11-09 | OT_2009CHUNK1 | Bobby v. Van Hook | 558 U.S. 4 | MERITS | Per curiam summary disposition | Open | 2 | Capital ineffective assistance | Review on petition for certiorari. |
-| 2009-11-16 | OT_2009CHUNK1 | Wong v. Belmontes | 558 U.S. 15 | MERITS | Per curiam summary disposition | Open | 3 | Capital ineffective assistance | Review of a challenge to penalty-phase habeas relief. |
-| 2009-11-30 | OT_2009CHUNK1 | Porter v. McCollum | 558 U.S. 30 | MERITS | Per curiam summary disposition | Open | 4 | Capital ineffective assistance | Review on petition for certiorari. |
-| 2009-12-07 | OT_2009CHUNK1 | Michigan v. Fisher | 558 U.S. 45; 09-91 | MERITS | Per curiam summary disposition | Open | 5 | Fourth Amendment emergency aid | Review on petition for certiorari. |
-| 2009-12-08 | OT_2009CHUNK1 | Beard v. Kindler | 558 U.S. 53 | MERITS | Merits decision (supplied historical date) | Open | 6 | Habeas procedural default | Merits review on certiorari. |
-| 2009-12-08 | OT_2009CHUNK1 | Union Pacific Railroad Co. v. Brotherhood of Locomotive Engineers and Trainmen | 558 U.S. 67 | MERITS | Merits decision (supplied historical date) | Open | 7 | Railway labor arbitration | Merits review on certiorari. |
-| 2009-12-08 | OT_2009CHUNK1 | Alvarez v. Smith | 558 U.S. 87 | MERITS | Merits decision (supplied historical date) | Open | 8 | Civil forfeiture and mootness | Review of a forfeiture-procedure judgment with intervening mootness. |
-| 2009-12-08 | OT_2009CHUNK1 | Mohawk Industries, Inc. v. Carpenter | 558 U.S. 100 | MERITS | Merits decision (supplied historical date) | Open | 9 | Collateral-order jurisdiction | Merits review on certiorari. |
-| 2010-01-04 | OT_2009CHUNK1 | Pottawattamie County v. McGhee | No. 08-1065 | MERITS | Stipulated dismissal | Open | 10 | Prosecutorial immunity | Joint dismissal under Rule 46 before the Court. |
-| 2010-01-11 | OT_2009CHUNK1 | McDaniel v. Brown | 558 U.S. 120 | MERITS | Per curiam merits disposition | Open | 11 | Habeas sufficiency of evidence | Merits review on certiorari. |
-| 2010-01-12 | OT_2009CHUNK1 | Smith v. Spisak | 558 U.S. 139 | MERITS | Merits decision (supplied historical date) | Open | 12 | Capital jury instructions and counsel | Merits review on certiorari. |
-| 2010-01-13 | OT_2009CHUNK1 | NRG Power Marketing, LLC v. Maine Public Utilities Commission | 558 U.S. 165 | MERITS | Merits decision (supplied historical date) | Open | 13 | Wholesale electricity rate review | Merits review on certiorari. |
-| 2010-01-13 | OT_2009CHUNK1 | Hollingsworth v. Perry | 558 U.S. 183; 09A648 | MERITS | Stay application decision | Open | 14 | Emergency stay and trial broadcast | Application for a stay pending review. |
-| 2010-01-19 | OT_2009CHUNK1 | Presley v. Georgia | 558 U.S. 209 | MERITS | Per curiam summary disposition | Open | 15 | Public trial | Review on petition for certiorari. |
+| 2009-10-20 | OT_2009CHUNK1 | Corcoran v. Levenhagen | 558 U.S. 1 | MERITS | Per curiam summary disposition | Completed: corcoran-v-levenhagen_summary-disposition_2009-10-20.md | 1 | Habeas jurisdiction | Review on petition for certiorari. |
+| 2009-11-09 | OT_2009CHUNK1 | Bobby v. Van Hook | 558 U.S. 4 | MERITS | Per curiam summary disposition | Completed: bobby-v-van-hook_summary-disposition_2009-11-09.md | 2 | Capital ineffective assistance | Review on petition for certiorari. |
+| 2009-11-16 | OT_2009CHUNK1 | Wong v. Belmontes | 558 U.S. 15 | MERITS | Per curiam summary disposition | Completed: wong-v-belmontes_summary-disposition_2009-11-16.md | 3 | Capital ineffective assistance | Review of a challenge to penalty-phase habeas relief. |
+| 2009-11-30 | OT_2009CHUNK1 | Porter v. McCollum | 558 U.S. 30 | MERITS | Per curiam summary disposition | Completed: porter-v-mccollum_summary-disposition_2009-11-30.md | 4 | Capital ineffective assistance | Review on petition for certiorari. |
+| 2009-12-07 | OT_2009CHUNK1 | Michigan v. Fisher | 558 U.S. 45; 09-91 | MERITS | Per curiam summary disposition | Completed: michigan-v-fisher_summary-disposition_2009-12-07.md | 5 | Fourth Amendment emergency aid | Review on petition for certiorari. |
+| 2009-12-08 | OT_2009CHUNK1 | Beard v. Kindler | 558 U.S. 53 | MERITS | Merits decision (supplied historical date) | Completed: beard-v-kindler_merits_2009-12-08.md | 6 | Habeas procedural default | Merits review on certiorari. |
+| 2009-12-08 | OT_2009CHUNK1 | Union Pacific Railroad Co. v. Brotherhood of Locomotive Engineers and Trainmen | 558 U.S. 67 | MERITS | Merits decision (supplied historical date) | Completed: union-pacific-railroad-co-v-brotherhood-of-locomotive-engineers-and-trainmen_merits_2009-12-08.md | 7 | Railway labor arbitration | Merits review on certiorari. |
+| 2009-12-08 | OT_2009CHUNK1 | Alvarez v. Smith | 558 U.S. 87 | MERITS | Merits decision (supplied historical date) | Completed: alvarez-v-smith_merits_2009-12-08.md | 8 | Civil forfeiture and mootness | Review of a forfeiture-procedure judgment with intervening mootness. |
+| 2009-12-08 | OT_2009CHUNK1 | Mohawk Industries, Inc. v. Carpenter | 558 U.S. 100 | MERITS | Merits decision (supplied historical date) | Completed: mohawk-industries-inc-v-carpenter_merits_2009-12-08.md | 9 | Collateral-order jurisdiction | Merits review on certiorari. |
+| 2010-01-04 | OT_2009CHUNK1 | Pottawattamie County v. McGhee | No. 08-1065 | MERITS | Stipulated dismissal | Completed: pottawattamie-county-v-mcghee_rule-46-dismissal_2010-01-04.md | 10 | Prosecutorial immunity | Joint dismissal under Rule 46 before the Court. |
+| 2010-01-11 | OT_2009CHUNK1 | McDaniel v. Brown | 558 U.S. 120 | MERITS | Per curiam merits disposition | Completed: mcdaniel-v-brown_merits_2010-01-11.md | 11 | Habeas sufficiency of evidence | Merits review on certiorari. |
+| 2010-01-12 | OT_2009CHUNK1 | Smith v. Spisak | 558 U.S. 139 | MERITS | Merits decision (supplied historical date) | Completed: smith-v-spisak_merits_2010-01-12.md | 12 | Capital jury instructions and counsel | Merits review on certiorari. |
+| 2010-01-13 | OT_2009CHUNK1 | NRG Power Marketing, LLC v. Maine Public Utilities Commission | 558 U.S. 165 | MERITS | Merits decision (supplied historical date) | Completed: nrg-power-marketing-llc-v-maine-public-utilities-commission_merits_2010-01-13.md | 13 | Wholesale electricity rate review | Merits review on certiorari. |
+| 2010-01-13 | OT_2009CHUNK1 | Hollingsworth v. Perry | 558 U.S. 183; 09A648 | MERITS | Stay application decision | Completed: hollingsworth-v-perry_stay-pending-review_2010-01-13.md | 14 | Emergency stay and trial broadcast | Application for a stay pending review. |
+| 2010-01-19 | OT_2009CHUNK1 | Presley v. Georgia | 558 U.S. 209 | MERITS | Per curiam summary disposition | Completed: presley-v-georgia_summary-disposition_2010-01-19.md | 15 | Public trial | Review on petition for certiorari. |
 | 2010-01-19 | OT_2009CHUNK2 | Wellons v. Hall | 558 U.S. 220 | MERITS | Per curiam summary disposition | Open | 16 | Capital habeas discovery | Review on petition for certiorari. |
 | 2010-01-20 | OT_2009CHUNK2 | Kucana v. Holder | 558 U.S. 233 | MERITS | Merits decision (supplied historical date) | Open | 17 | Immigration judicial review | Merits review on certiorari. |
 | 2010-01-20 | OT_2009CHUNK2 | South Carolina v. North Carolina | 558 U.S. 256; No. 138 Original | MERITS | Original proceeding: intervention | Open | 18 | Interstate water allocation and intervention | Original proceeding on exceptions to the special master’s report. |
