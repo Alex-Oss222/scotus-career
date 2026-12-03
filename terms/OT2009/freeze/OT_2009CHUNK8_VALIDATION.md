@@ -1,0 +1,47 @@
+# October Term 2009 · Chunk 8 validation
+
+## Scope, chronology and source separation
+
+The thirteen scheduled merits matters fall on June 17, 21 and 24. Both June 17 matters used the June 7 neutral projection plus all seven June 14 decisions. The six previously released June 17 decisions entered later dates but supplied no law to their two same-day companions. June 21 and June 24 used the dated public-law handoffs in this directory. June 24 matters still scheduled in chunk 9 furnish no authority to this chunk. The opening register and its doctrinal volumes are synchronized. The entering-law selections include entire applicable holdings entries, including controlling text within limits paragraphs, and matching reusable tests. Navigational references use existing unsuffixed authorities. The governing statutory texts applied here do not depend on a displaced Supreme Court decision for their enactment.
+
+All thirteen Section II supplements carry the term's approval field. The five lower-court additions were treated as merits submissions at the scheduled dates. For the eight cases with reported argument dates the submission dates and the two nonparticipations were checked in 561 U.S. Reports. The full Court otherwise participated. The neutral split was regenerated mechanically from the supplied brief. The earlier-writing addendum copies the relevant public passages by script, with case, term, joins, grounds and source references to both available repositories of earlier positions. The three selections cover the thirteen current matters. Current-term portions were checked for the law on the actual decision date.
+
+Fresh modeling contexts received neutral materials, the addendum, issue-specific reading slices and dated current-law projections. Reconciliation used frozen commitments and separately exposed comparator material without the Chief's supplement. Assembly used the reconciled handoff and the approved Section II for the particular case. Lower-court searches displayed incidental current-case result snippets during the operator's research and in the first prior-writing search for Jackson. Those contexts did not model the affected cases. A different neutral reviewer checked the Alaska, Simmons, Holder and Jackson framing; the clarified HLP record received an additional independent neutral review, and the concrete plans were checked at argument. In Granite Rock, the lower court’s description of the clause, jury finding and competing dates went to the fresh model without a merits result. The relevant searches did not determine any Associate vote.
+
+Monsanto required a second independent model. The record of the conditional planting proposal, the judge’s concrete findings, the scope of the judgment, pre-cutoff crops, permit route and request for another hearing materially informed the reach of the two injunctions. The first commitments were withdrawn and preserved separately before any Chief material entered that case. A fresh context worked from the supplemented neutral record and independently modeled the seven participating Associates. A separate reconciliation then tested the operative replacement. The amended source packet and both model products are preserved here. The February 2007 vacatur, which was unchallenged, stays distinct from injunctive relief.
+
+## Assignments
+
+Only signed leads in completed plenary Records counted. The two signed, plenary original decisions and Breyer’s signed lead in Berghuis v. Thompkins are included. Before each assignment the opinion topology was read afresh in effective-date and alphabetical order, including earlier Records of this Run. Later alphabetical releases on the same date were excluded. A prior Record retains its assigned author when an earlier-alphabetical case is added in this chunk. Counts run in seniority order: Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor.
+
+| Date | Matter | Signed lead | Counts before assignment |
+|---|---|---|---|
+| 2010-06-17 | [Office of the Alaska Governor v. EEOC](../records/office-of-the-alaska-governor-v-eeoc_merits_2010-06-17.md) | Stevens | 8, 9, 8, 9, 9, 9, 10, 9, 10 |
+| 2010-06-17 | [Simmons v. Galvin](../records/simmons-v-galvin_merits_2010-06-17.md) | Stone-Zsela | 8, 10, 9, 9, 9, 9, 10, 9, 10 |
+| 2010-06-21 | [American Atheists, Inc. v. City of Detroit Downtown Development Authority](../records/american-atheists-inc-v-city-of-detroit-downtown-development-authority_merits_2010-06-21.md) | Thomas | 9, 10, 9, 9, 9, 10, 10, 9, 10 |
+| 2010-06-21 | [Connecticut Department of Public Utility Control v. FERC](../records/connecticut-department-of-public-utility-control-v-ferc_merits_2010-06-21.md) | Thomas | 9, 10, 9, 9, 10, 10, 10, 9, 10 |
+| 2010-06-21 | [Holder v. Humanitarian Law Project](../records/holder-v-humanitarian-law-project_merits_2010-06-21.md) | Stevens | 9, 10, 9, 9, 11, 10, 10, 9, 10 |
+| 2010-06-21 | [Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp.](../records/kawasaki-kisen-kaisha-ltd-v-regal-beloit-corp_merits_2010-06-21.md) | Scalia | 9, 11, 9, 9, 11, 10, 10, 9, 10 |
+| 2010-06-21 | [Monsanto Co. v. Geertson Seed Farms](../records/monsanto-co-v-geertson-seed-farms_merits_2010-06-21.md) | Roberts | 9, 11, 10, 9, 11, 10, 10, 9, 10 |
+| 2010-06-21 | [Textron Inc. and Subsidiaries v. United States](../records/textron-inc-and-subsidiaries-v-united-states_merits_2010-06-21.md) | Breyer | 9, 11, 10, 9, 11, 10, 10, 10, 10 |
+| 2010-06-24 | [Doe v. Reed](../records/doe-v-reed_merits_2010-06-24.md) | Kennedy | 9, 11, 10, 9, 11, 10, 11, 10, 10 |
+| 2010-06-24 | [Granite Rock Co. v. International Brotherhood of Teamsters](../records/granite-rock-co-v-international-brotherhood-of-teamsters_merits_2010-06-24.md) | Ginsburg | 9, 11, 10, 10, 11, 10, 11, 10, 10 |
+| 2010-06-24 | [Magwood v. Patterson](../records/magwood-v-patterson_merits_2010-06-24.md) | Stone-Zsela | 9, 11, 10, 10, 11, 11, 11, 10, 10 |
+| 2010-06-24 | [Morrison v. National Australia Bank Ltd.](../records/morrison-v-national-australia-bank-ltd_merits_2010-06-24.md) | Kennedy | 10, 11, 10, 10, 11, 11, 11, 10, 10 |
+
+## Judgment, writings and Section 15 review
+
+The final component counts and opposing or supplemental grounds were compared with the frozen commitments, approved Chief positions, and public opinion tables. Simmons has different majorities for coverage, insufficiency, and leave to amend. Its additional circulation review confirms that four Justices would accept amendment as lesser relief after losing on the existing complaint. American Atheists differentiates four unpaid items, spent payments to absent churches, final disposition of the claim against the intervenor, and the derivative fee order. Five end the St. John's claim, for two different reasons. Holder distinguishes notice, the permissibility of restricting the two coordinated courses, and the remedial votes on each docket. Monsanto and Morrison each have eight participants. No historical assignment was imported.
+
+The Section 15 negative-statement check covered Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action, including the matching internal holding text. Statements retained there define an operative limit, answer a party's concrete argument, establish the effect on the judgment below, or identify an actual unresolved issue and why it remains open. In Alaska, potential collection is separate from the administrative proceedings. In Simmons, the ex post facto disposition survives. In Kawasaki, the Tokyo court receives the cargo liability question. In Monsanto, vacatur continues to regulate planting despite reversal of the two additional restraints. In Textron, auditor-created material is distinguished from disclosure of the client's litigation work. In Doe the Referendum 71-specific claim survives; in Granite Rock contract liability and the independent tort remain distinct; in Magwood review of a new sentence does not adjudicate an attack on an unaltered conviction. In Morrison territorial coverage goes to the statutory claim while federal jurisdiction permits its adjudication.
+
+The Records have the four required opening labels and original-decision lineage. Each has eleven ordered projection blocks. Each controlling-holdings section is identical to its published Holdings block. The generated Render Input is an exact projection of the Records, including the Chief's full surname. The ledger and manifest were rebuilt, and the continuity and neutral projections were updated from public law, writings and procedure. Public rendering is a separate task.
+
+## Open matter
+
+Rent-A-Center v. Jackson remains open. Federal Arbitration Act section 1 excludes the arbitration form required for hiring under Circuit City and Waffle House. Chief Justice Stone-Zsela’s direction to compel the delegation lacks a ground for enforcing this excluded agreement or an alternative judgment for that condition. A supplemental choice is required. No Record, lead assignment, judgment, or resulting law is attributed to this matter. The other June 21 decisions and all four June 24 decisions stand on independent grounds. Granite Rock proceeds under LMRA §301.
+
+## Checks executed
+
+Holdings volumes; 9 briefs split-checked; 128 case-list rows; manifest coverage of 128 distinct case-list captions; 8 Render Inputs; 114 Records; 7 outputs; 114 close and Record files for commit references
+OK: OT2009; 0 warning(s)

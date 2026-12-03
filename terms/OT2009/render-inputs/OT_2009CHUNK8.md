@@ -1,0 +1,802 @@
+# OT_2009CHUNK8 Render Input
+
+**October Term:** 2009. **Completed events:** 12. **Chronological range:** 2010-06-17 through 2010-06-24.
+
+**Stopped matters:**
+- Rent-A-Center v. Jackson remains open. Federal Arbitration Act section 1 excludes the arbitration form required for hiring under Circuit City and Waffle House. Chief Justice Stone-Zsela’s direction to compel the delegation lacks a ground for enforcing this excluded agreement or an alternative judgment for that condition. A supplemental choice is required.
+
+<!-- source-record: office-of-the-alaska-governor-v-eeoc_merits_2010-06-17.md -->
+## Event
+
+*Office of the Alaska Governor v. EEOC*. No. 09-384. 564 F.3d 1062 (9th Cir. 2009) (en banc). Submitted on the merits. Decided June 17, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. May the EEOC adjudicate the claims of two gubernatorial appointees under the Government Employee Rights Act, and can a policymaker claim protection for criticism of the governor?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at submission and decision.
+
+## Public Action
+
+Affirmed and remanded to the EEOC on both applications, 9–0.
+
+## Judgment & Remedy
+
+**Affirmed and remanded, 9–0, on both employees' claims. Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. The Ninth Circuit's denial of Alaska's petition stands. The EEOC must hear the two applications, determine what the statute protects, find what happened to each employee and award the relief its findings warrant.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stevens | Ginsburg, Breyer, Roberts and Sotomayor join in full. Stone-Zsela joins I and III and the actual-duty, public-concern and causation portions of II. Scalia, Kennedy and Thomas join II and III. |
+| Concurrence in part and in the judgment | Kennedy | Scalia and Thomas join. Separate basis for the administrative proceedings. |
+| Concurrence in part and in the judgment | Stone-Zsela | Alone. Actual operational impairment when loyalty is invoked. |
+
+## Holdings
+
+**I. The EEOC may adjudicate the two applications.** Six Justices join this part. Congress placed complaints by specified members of an elected state official's staff before the Commission for decision. A State must answer covered claims in that federal administrative proceeding even when the employee files the complaint and seeks relief payable by the employer.
+
+Sections 2000e-16b and 2000e-16c identify the protected appointees, the employment practices subject to complaint and the agency responsible for deciding the dispute and ordering statutory relief. Jones and Ward served as gubernatorial appointees outside the civil service. Giving state employment protections practical effect here requires the Commission to hear what each alleges. In *Federal Maritime Commission v. South Carolina State Ports Authority*, the federal agency remained responsible for administering its own program although a private party invoked it and sought compensation. Alaska emphasizes the burden of defending an adversary proceeding and the possibility of back pay. Both features are real. Neither transfers the Commission's federal responsibility for deciding the claim to the complainant or converts an administrative hearing into judicial collection. The holding extends that forum rule to the procedure Congress prescribed in GERA. Compulsory judicial enforcement of an eventual award would present a separate immunity and jurisdictional question.
+
+**II. An adviser may speak in her own capacity about discrimination in the governor's office.** The eight Associates join this part. Stone-Zsela joins its inquiry into capacity, public concern and causation. Determine whose work the employee was doing, what she communicated, to whom and why. When she speaks for herself on a public concern, weigh her and the public's interest in that speech against impairment of the office's work or a reasonable, factually supported forecast of impairment. The State's need for political confidence depends on the duties it actually entrusted to her.
+
+Under *Garcetti* and *Greenwell*, official responsibilities can give the employer control of its own message. The Commission must distinguish Ward’s workplace interview from her later press conference supporting Jones. Her title alone does not establish whose work she was doing on either occasion. *Pickering* makes disruption and the actual working relationship relevant. *Waters* permits reliance on a genuine and reasonable account of what was said; a poorly conducted inquiry alone does not establish retaliation. The governor may explain why a particular communication compromised advice, confidentiality or execution of policy. Ward may show why a public statement about treatment of state employees lay outside that work. Under *Mt. Healthy*, she must show that protected speech substantially motivated the challenged action. Alaska may establish by a preponderance that it would actually have taken the same action for lawful reasons. Alaska acknowledges that the press conference prompted paid leave and an investigation. The Commission must determine whether either step caused an actionable injury and separately decide what prompted Ward’s discharge.
+
+**III. The Commission must decide the statutory claims on their own terms.** All nine join. It must determine whether the asserted opposition to discrimination falls within GERA, distinguish each employee's protected activity, treatment and injury, and decide any cause and defense on the evidence. Jones alleges race- and sex-based pay discrimination, sexual harassment and discharge for her own complaint. Her discrimination claims may proceed independently of any speech claim. Ward alleges sex-based pay discrimination and discharge after publicly supporting Jones. Ward seeks statutory relief; the capacity in which she spoke matters to the alleged overlap with constitutional protection. On a proved claim the Commission may order the relief the statute authorizes, including supported back pay. Entitlement to a hearing does not establish entitlement to compensation or reinstatement.
+
+## Precedent Treatment
+
+- *Federal Maritime Commission v. South Carolina State Ports Authority* extends to the EEOC's statutory adjudication of covered gubernatorial appointees' complaints. Its distinction between federal adjudication and judicial collection retains force.
+- *Garcetti v. Ceballos* and *Greenwell v. Parsley* require attention to the actual speaker, audience, motive and assigned functions. Those inquiries apply to a governor's policy staff.
+- *Pickering v. Board of Education* supplies the balance between a public employee's speech and the effective operation of the office. *Branti v. Finkel* makes the appropriate need for allegiance depend on the work.
+- *Waters v. Churchill* permits reliance on a genuine, reasonable factual basis for discipline. *Mt. Healthy City School District Board of Education v. Doyle* supplies the motivating-factor and same-decision inquiries.
+
+## Law After Decision
+
+The federal administrative remedy reaches the covered appointees. Where the dispute concerns criticism by a political adviser, the agency must relate loyalty and impairment to particular duties, determine the reason for each challenged act, and connect any monetary relief to a proved violation and loss.
+
+## Separate Writings
+
+**Kennedy, joined by Scalia and Thomas, concurring in part and in the judgment.** In their view the burden on the State is substantial even when an agency hears the case. They would assume immunity attaches. In contrast to a general definition of covered employers, GERA identifies the appointees, the federal procedure and the employer's potential liability. Under *United States v. Georgia* and *Fitzpatrick v. Bitzer*, Congress may authorize a remedy for conduct that itself violates the Fourteenth Amendment. Intentional discrimination and retaliation for constitutionally protected speech supply plausible overlaps here. The agency must test each overlap before imposing liability on that basis. A claim extending beyond a constitutional violation would require independent justification for abrogation. These Justices agree with the functional speech inquiry and the remand.
+
+**Stone-Zsela, concurring in part and in the judgment.** He joins the extension of *Federal Maritime Commission*. In applying *Garcetti*, *Waters* and *Greenwell*, he would require a governor relying on political loyalty to identify the employee's relevant duty and show how her speech actually impaired its performance. Appointment to the governor's staff and the choice of a public forum settle neither question. The State remains free to direct its own official communications and prove an independent lawful basis for the action.
+
+## Procedure After Action
+
+Both matters return to the EEOC for hearings, findings on coverage, liability and defenses, and a determination of statutory relief on the claims proved.
+
+## Source Notes
+
+42 U.S.C. §§2000e-16b, 2000e-16c and 2000e-5(g). *State of Alaska, Office of the Governor v. EEOC*, 564 F.3d 1062, 1065–72 (9th Cir. 2009) (en banc), No. 07-70174; Supreme Court No. 09-384.
+
+---
+
+<!-- source-record: simmons-v-galvin_merits_2010-06-17.md -->
+## Event
+
+*Simmons v. Galvin*. No. 09-920. 575 F.3d 24 (1st Cir. 2009). Submitted on the merits. Decided June 17, 2010. On certiorari to the United States Court of Appeals for the First Circuit. Do the allegations concerning Massachusetts prisoners state a claim under §2 of the Voting Rights Act and Johnson v. Governor of Florida?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at submission and decision.
+
+## Public Action
+
+The categorical §2 dismissal directive is vacated and the case remanded with leave to amend, 5–4 on reopening the count. Five find the present complaint insufficient. The separate ex post facto judgment stands.
+
+## Judgment & Remedy
+
+| Question | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| Whether §2 can reach the incarceration qualification | Yes, 6–3 | Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Sotomayor | Scalia, Thomas, Roberts |
+| Whether the current pleading must be amended to proceed | Yes, 5–4 | Stone-Zsela, Scalia, Kennedy, Thomas, Roberts | Stevens, Ginsburg, Breyer, Sotomayor |
+| Whether to vacate the categorical dismissal directive and return the statutory count with an opportunity to amend | Vacated and remanded, 5–4 | Stone-Zsela, Stevens, Ginsburg, Breyer, Sotomayor | Scalia, Kennedy, Thomas, Roberts |
+
+The four Justices who find the present complaint adequate would allow more relief on remand. The independent judgment against the ex post facto claim stands. Massachusetts's qualification remains effective.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stevens, Kennedy, Ginsburg, Breyer and Sotomayor join I. Scalia, Kennedy, Thomas and Roberts join II as an application of governing law. Stevens, Ginsburg, Breyer and Sotomayor agree with reopening and the availability of amendment in III, while dissenting from the requirement of a new pleading. |
+| Concurrence in part and dissent in part | Sotomayor | Stevens, Ginsburg and Breyer join. They would restore the existing claim. |
+| Concurrence in part and dissent in part | Kennedy | Alone. He would sustain dismissal of the pleading while leaving ordinary amendment discretion to the district court. |
+| Concurrence in part and dissent in part | Thomas | Scalia and Roberts join. They would affirm dismissal and also preserve their separate statutory objection. |
+
+## Holdings
+
+**I. Section 2 covers a disqualification that lasts while a voter is imprisoned for a felony.** Six Justices join. The plaintiff must prove by a preponderance, under the totality of circumstances, a racial disparity in the people disqualified, relevant discrimination in the criminal process, a material causal link from that discrimination to the convictions and incarceration that disqualify voters, and a resulting unequal opportunity, on account of race, to participate in the election. Massachusetts may rebut the claimed link with evidence explaining the disparity on other grounds.
+
+*Johnson v. Governor of Florida* applied the Voting Rights Act's prohibition on a voting qualification producing unequal opportunity to participate in elections. Massachusetts restores eligibility when incarceration ends. For people in custody on election day the exclusion is as effective as Florida's continuing qualification. *Richardson v. Ramirez* recognizes a State's constitutional authority to disqualify convicted felons. It supplies no categorical answer to a claim that racial discrimination materially determines which citizens encounter the qualification. Section 2 does not require proportionality in prison populations or proof that Massachusetts adopted its voting rule with a discriminatory purpose. The prisoners seek access to an existing election.
+
+**II. The existing allegations do not plausibly plead the link to disqualification.** Five Justices join. On judgment on the pleadings under Rules 8 and 12(c), the court accepts well-pleaded facts as true and considers them together. The complaint must give facts permitting a reasonable inference that identified discrimination changes which otherwise eligible people receive the convictions or custodial sentences that cost them their vote. The plaintiff need not produce trial evidence, identify a numerical threshold or eliminate every competing explanation.
+
+The prisoners allege disproportionate imprisonment of Black and Hispanic residents. Their state report identifies barriers for people with limited English, jury pools that underrepresent minority communities, and underrepresentation on the bench and at the bar. Language barriers can impair a person's ability to contest a charge. But neither the disparity nor the description of those barriers gives a factual account of how a challenged practice affected who was convicted and imprisoned in Massachusetts. The report lacked the sentencing information necessary to examine its hypothesis. Its failure to prove the point is not the pleading defect. The defect is the absence, even when the allegations are read together, of facts connecting the identified conditions to the disqualifying outcomes. *Twombly* and *Iqbal* require facts supporting the material inference, while *Swierkiewicz* keeps the ultimate evidentiary burden distinct from pleading.
+
+**III. The prisoners may amend the statutory count.** Five Justices support reopening the count. The court of appeals foreclosed every claim based on racial discrimination in the criminal process, including a claim with sufficiently particular allegations. On remand the district court must permit the prisoners to file one amended §2 count identifying the practice, the affected population and its connection to the convictions or custody causing ballot loss. Before merits discovery it must assess the amended allegations under Rule 8. Voting relief requires proof of each element.
+
+## Precedent Treatment
+
+- *Johnson v. Governor of Florida* governs an exclusion during incarceration as well as one continuing after release. The four elements and the plaintiff's ultimate burden retain their force.
+- *Richardson v. Ramirez* establishes the constitutional permissibility of ordinary felony disqualification. It leaves room for the statutory inquiry into unequal electoral opportunity.
+- *Bell Atlantic Corp. v. Twombly* and *Ashcroft v. Iqbal* supply the ordinary plausibility inquiry for these particular allegations. *Swierkiewicz v. Sorema* distinguishes pleading a claim from establishing a prima facie evidentiary case.
+
+## Law After Decision
+
+A results claim against an incarceration-based voting qualification may proceed upon a plausible factual account connecting criminal-process discrimination to ballot loss. Plaintiffs must ultimately establish that connection and the resulting racial inequality by a preponderance under the totality of the circumstances.
+
+## Separate Writings
+
+**Sotomayor, joined by Stevens, Ginsburg and Breyer.** They agree that the statutory count should return to the district court. They would permit the prisoners to proceed on their current pleading. The state report identifies concrete obstacles within the institutions that produce felony convictions and custodial sentences. A defendant unable to understand or participate meaningfully in proceedings may be less able to contest the charge or the sentence. Read with the claimed disparities in the population whose incarceration suspends the vote, that allegation permits an inference of unequal opportunity. Under *Johnson*, a population comparison alone would be inadequate. Under Rule 8, the prisoners need not prove how much each identified barrier contributed before obtaining factual development.
+
+**Kennedy.** *Johnson* forecloses the First Circuit's categorical construction, but the appellate judgment directing dismissal of this complaint can stand on the ground identified in Part II. The state report does not connect a practice to the incidence of disqualifying custody. He would leave any request to amend to the district court under Rule 15.
+
+**Thomas, joined by Scalia and Roberts.** Their dissent in *Johnson* distinguished discriminatory election administration from the antecedent conduct of a separate criminal justice system. They would not attribute a neutral qualification to a racial disparity produced in criminal proceedings solely because convictions have electoral consequences. They also join the conclusion that the allegations fail under *Johnson* as controlling law. They would sustain dismissal of the present count.
+
+## Procedure After Action
+
+The First Circuit must return the Voting Rights Act count to the district court with directions to permit one amended §2 count. The district court must assess the new pleading under Rule 8 before merits discovery. The separate judgment against the ex post facto claim was outside this review and stands.
+
+## Source Notes
+
+Voting Rights Act of 1965 §2, 42 U.S.C. §1973; U.S. Const. amend. XIV, §2; Fed. R. Civ. P. 8, 12(c), 15. *Simmons v. Galvin*, 575 F.3d 24 (1st Cir. 2009). Supreme Court No. 09-920.
+
+---
+
+<!-- source-record: american-atheists-inc-v-city-of-detroit-downtown-development-authority_merits_2010-06-21.md -->
+## Event
+
+*American Atheists, Inc. v. City of Detroit Downtown Development Authority*. 567 F.3d 278 (6th Cir. 2009); Nos. 07-2398/2400/2445. Submitted on the merits. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the Sixth Circuit. Which exterior improvements may Detroit reimburse at church properties, and what relief remains available after some payments have been made?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at submission and decision.
+
+## Public Action
+
+Affirmed as to release of the three sign grants and the storm-window grant, 9–0. Vacated as to completed payments, 8–1. No repayment or further tracing proceeding, 5–4 as to St. John’s. The fee award based on the injunction falls.
+
+## Judgment & Remedy
+
+| Component | Disposition and support | Opposition |
+|---|---|---|
+| Three unpaid sign grants and St. John's storm-window grant | Release the restraints, 9–0. Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor. | None |
+| Completed payments to Central United and Second Baptist | Vacate the merits ruling and dismiss the claims without prejudice, 8–1. Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor. | Stone-Zsela would affirm and deny repayment. |
+| Completed payments to St. John's | Vacate the merits ruling, 8–1, with the same alignment. Deny a further tracing proceeding, 5–4. Stone-Zsela, Scalia, Kennedy, Thomas and Roberts support final disposition. | Stevens, Ginsburg, Breyer and Sotomayor would permit a limited inquiry before dismissal. |
+| Fee award resting on the dissolved injunction | Set aside, 9–0, all participants. Stone-Zsela agrees in the result alone on fees. | None |
+
+The Court affirms the release of withheld grants, vacates the adjudication of completed expenditures, and remands for entry of the resulting judgment. The taxpayers obtain no repayment.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Thomas | All nine join I and II. All eight Associates join III on the unredressable absent-recipient claims and vacatur of the lower court's merits ruling on past payments. Scalia, Kennedy, Thomas and Roberts favor immediate dismissal as to St. John's. All eight Associates join the fee ground. |
+| Concurrence in part and dissent in part | Stevens | Ginsburg, Breyer and Sotomayor join. They would allow a limited opportunity to identify specific property held by St. John's. |
+| Concurrence in part and in the judgment in part | Stone-Zsela | Alone. He would affirm the completed purchases on their merits to the extent reachable and deny restitution. He agrees only in the result on fees. |
+
+## Holdings
+
+**I. The outstanding city payments present a live dispute.** All nine join. A municipal taxpayer who challenges a particular, identified commitment of local tax revenue has a direct fiscal stake when an order against the city can still prevent its payment. *Steele* and *DaimlerChrysler v. Cuno* distinguish that relationship to the municipal treasury from an abstract objection to governmental policy. *Hein* concerned the much more attenuated claim of a federal taxpayer. Here the grant obligations remain unpaid under an injunction binding the authority that would make payment. The taxpayers and the city continue to dispute whether it can pay each of the four items.
+
+**II. Detroit may reimburse the three signs and the protective glass.** All nine join. A municipality administering a secular exterior-improvement program may reimburse a religious owner for the same eligible work furnished to other owners. Determine what the payment actually finances and whether the government can fairly be understood to have purchased religious activity. Equal eligibility and a legitimate municipal purpose do not authorize the city to purchase a devotional message or a fixture shown to serve an inseparably devotional function.
+
+Under *Agostini*, examine the actual function and attribution of the aid. *Mitchell* requires correction when public funds demonstrably pay for religious activity; mere capacity for diversion is insufficient. *Columbia Union* asks what service public money purchases. Second Baptist's sign identifies its premises. Central United's changeable-letter panel and St. John's programmable sign can carry religious statements, a stronger objection than the religious identity of the owner alone. Detroit requires inspection of completed work and proof of the costs incurred on the same terms as at other buildings. The churches select and pay for their messages. The record identifies no municipal payment for the production of a religious message. The clear storm coverings at St. John's protect two existing stained-glass windows. They neither create nor restore the religious imagery. Their protective function remains distinct even though new glass makes the existing art easier to see.
+
+**III. Completed expenditures require a remedy that can still affect the parties.** Eight Justices join. Under *Laskowski* and *Prison Fellowship*, a taxpayer seeking the return of a completed grant must identify a legally available means for the decree to reach the payment. A claim to specific property in the hands of a recipient before the court differs from a demand on its general treasury. Past receipt alone does not give the payor a collectible interest or impose a duty on the city to sue.
+
+Central United and Second Baptist are absent. A decree against Detroit could prevent their unpaid sign grants, but could neither withhold money already disbursed nor bind those recipients to return it. Vacate the rulings on the constitutionality of those completed grants and dismiss those claims without prejudice. St. John's intervened, so its presence removes the absent-party obstacle. The record nevertheless identifies no retained grant funds or traceable substitute on which a specific restitution decree could operate. An improvement acquired before reimbursement is not a substitute purchased with the grant merely because the project received public funds. Specific restitution requires an equitable basis for returning the identified property and a showing that its return would undo the challenged support. Eight vote to vacate the Sixth Circuit's merits adjudication. Scalia, Kennedy, Thomas and Roberts would end the St. John's claim because the taxpayers failed to show effective relief. Stone-Zsela would end it because the challenged purchases were lawful. Stevens, Ginsburg, Breyer and Sotomayor would permit a limited tracing inquiry. The judgment ends the claim, but neither reason for ending it commands a majority.
+
+**IV. The fee award falls with the injunction that supported it.** All eight Associates join this ground. The taxpayers obtained a fee award based on enforceable restraints against disbursement. Once those restraints dissolve, they supply no prevailing-party basis for that award. Stone-Zsela joins the disposition of the fee award alone.
+
+## Precedent Treatment
+
+- *Steele* and *DaimlerChrysler Corp. v. Cuno* govern a municipal taxpayer's stake in identifiable local expenditures. *Hein v. Freedom From Religion Foundation* concerns federal executive spending.
+- *Agostini v. Felton* supplies the inquiry into function and attribution. *Mitchell v. Helms* requires attention to the religious activity actually financed. *Columbia Union College* applies that inquiry to the specific purchase.
+- *Laskowski v. Spellings* and *Americans United v. Prison Fellowship* distinguish specific, recoverable property from a general judgment to replenish public funds. Those limits govern completed municipal grants.
+
+## Law After Decision
+
+Neutral streetscape grants can pay for church-owned fixtures and protective glazing when the actual purchases serve the eligible secular use. A taxpayer seeking retrospective relief must establish a remedy against a proper party. An order against the public payor can still reach unpaid grants to owners who did not join the suit.
+
+## Separate Writings
+
+**Stevens, joined by Ginsburg, Breyer and Sotomayor.** The four agree that St. John's presence alone does not establish redressability. Under *Laskowski*, however, this particular return claim was already before the court with the recipient joined. They would allow one limited, noticed opportunity to identify retained grant property or a traceable substitute, the legal basis for reaching it, and any recipient defenses. They would permit neither a new claim nor general discovery into the church's finances. If the showing failed, the claim would be dismissed without prejudice.
+
+**Stone-Zsela.** The withheld payments and the intervenor's presence allow adjudication where a decree could supply effective relief. On the invoices and uses shown, the work maintained building exteriors, paid for sign structures and protected existing windows. He would uphold the challenged reimbursements and deny repayment because the expenditures reached on the merits were lawful. Taxpayer standing does not itself entitle a taxpayer to restitution.
+
+## Procedure After Action
+
+Detroit may reimburse all three signs and the two storm coverings. The district court must dissolve the remaining federal restraints, remove the merits adjudications of the past payments, dispose of the return claims without recovery, and set aside the fee award resting on the former injunction.
+
+## Source Notes
+
+U.S. Const. amend. I; 42 U.S.C. §1988. *American Atheists, Inc. v. City of Detroit Downtown Development Authority*, 567 F.3d 278 (6th Cir. 2009), Nos. 07-2398, 07-2400 and 07-2445; 503 F. Supp. 2d 845 (E.D. Mich. 2007).
+
+---
+
+<!-- source-record: connecticut-department-of-public-utility-control-v-ferc_merits_2010-06-21.md -->
+## Event
+
+*Connecticut Department of Public Utility Control v. FERC*. No. 09-277. 569 F.3d 477 (D.C. Cir. 2009). Submitted on the merits. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the District of Columbia Circuit. May FERC review the regional Installed Capacity Requirement as a component of wholesale electricity rates without regulating state generation facilities?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at submission and decision.
+
+## Public Action
+
+Affirmed, 9–0. The D.C. Circuit's denial of the petitions for review stands, and the regional capacity orders remain in effect.
+
+## Judgment & Remedy
+
+**Affirmed, 9–0. Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Both petitions for review remain denied. The New England regional operator may use the approved Installed Capacity Requirement in the wholesale market.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Thomas | All nine Justices join throughout. |
+
+## Holdings
+
+All nine Justices join the opinion of the Court.
+
+**FERC may review the quantity of capacity that the regional wholesale market requires purchasers to secure.** Sections 205 and 206 of the Federal Power Act, 16 U.S.C. §§824d and 824e, reach a practice with a direct role in setting an interstate wholesale rate. When the auction determines what capacity providers receive by matching offers to a specified amount of demand, the quantity requirement performs that role. A reviewing court determines the scope of statutory authority and assesses disputed technical findings on the administrative record.
+
+The Installed Capacity Requirement establishes the quantity load-serving entities must support in the regional market. Changing that quantity changes the demand against which the offered capacity clears. An agency charged with reviewing the resulting rate for justness and reasonableness may examine this input. *New York v. FERC* directs the court to identify the service or transaction Congress placed under federal regulation. Calling this requirement a resource-planning measure describes one of its effects but overlooks what the orders require market participants to buy.
+
+**Review of the auction input preserves state authority over generation facilities.** Section 201(b)(1), 16 U.S.C. §824(b)(1), assigns interstate wholesale service to the federal government while reserving authority over generating facilities except where the Act provides otherwise. Connecticut argues that increasing the regional requirement can force a practical choice to add generating capacity. Higher prices may reward construction; they can also affect existing suppliers and decisions about how to meet a procurement obligation. The orders identify no site, plant, technology or construction project that Connecticut or a generator must approve. Their legal command concerns wholesale procurement. In *Edison Electric Institute*, compulsory federal siting required the conditions Congress specified for that distinct power. The Commission exercises no such power here.
+
+## Precedent Treatment
+
+- *New York v. FERC* supplies the statutory-object inquiry. Its distinction between federally regulated service and reserved local functions applies to the price-setting demand input.
+- *Edison Electric Institute v. Piedmont Environmental Council* retains its separate statutory conditions for federal siting authority. Approval of the regional auction quantity does not displace a permit decision.
+- *NRG Power Marketing v. Maine Public Utilities Commission* governs review of a price established by genuine agreement. The orders here concern jurisdiction over the auction input, a different question from whether the resulting price enjoys a contract-rate presumption.
+
+## Law After Decision
+
+The Commission may review this procurement quantity and comparable wholesale auction terms with a direct rate function. Connecticut retains its authority over the siting, construction and operation of generation facilities within the statute's reservation.
+
+## Separate Writings
+
+No separate writing.
+
+## Procedure After Action
+
+The judgment denying review is affirmed. FERC's orders remain in effect, and the regional operator may continue to apply the approved requirement.
+
+## Source Notes
+
+Federal Power Act §§201(b)(1), 205 and 206, 16 U.S.C. §§824(b)(1), 824d and 824e. *Connecticut Department of Public Utility Control v. FERC*, 569 F.3d 477 (D.C. Cir. 2009). Supreme Court No. 09-277.
+
+---
+
+<!-- source-record: holder-v-humanitarian-law-project_merits_2010-06-21.md -->
+## Event
+
+*Holder v. Humanitarian Law Project*. 561 U.S. 1. Nos. 08-1498 and 09-89. Argued February 23, 2010. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. May 18 U.S.C. §2339B prohibit the proposed training and advice to designated groups, and do the statutory terms give adequate notice as applied?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+No. 08-1498 reversed. All nine reject the vagueness ground for the injunction protecting the two specified PKK courses. Six sustain the prohibition on knowingly delivering those courses as directed organizational assistance. Five would dissolve the injunction on the present record, Chief Justice Stone-Zsela would vacate the broader judgment and remand for a declaration confined to justified applications, and three would preserve a tailored injunction on speech grounds. No. 09-89 affirmed. All nine reject the plaintiffs' claim of broader immunity. Eight affirm the denial of relief as it stands. The Chief Justice would require the lower court to delimit the declaration.
+
+## Judgment & Remedy
+
+| Docket and component | Supporting | Other dispositions |
+|---|---|---|
+| No. 08-1498, Government's petition. Set aside the Ninth Circuit's vagueness ground for protecting the two PKK courses, 9–0. | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | None. |
+| No. 08-1498. Section 2339B may reach the two courses when knowingly delivered as directed organizational assistance, 6–3. | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas and Roberts | Ginsburg, Breyer and Sotomayor would protect both courses on speech grounds on this record. |
+| No. 08-1498. Reverse the judgment sustaining the injunction and dissolve it as to the two specified courses on the existing record. | Stevens, Scalia, Kennedy, Thomas and Roberts (5) | Stone-Zsela (1) would vacate the broader judgment and remand to delimit the declaration. Ginsburg, Breyer and Sotomayor (3) would remand to tailor an injunction protecting both courses. |
+| No. 09-89, plaintiffs' cross-petition. Deny broader immunity. Affirm the judgment as it stands, 8–1 as to that mandate. | Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | Stone-Zsela also rejects broader immunity but would vacate and remand to delimit the declaration. |
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Stevens | Stevens, Scalia, Kennedy, Thomas and Roberts support every part. Part I, on the live projects, statutory notice, independent advocacy and the absence of a universal unlawful-purpose element, has all nine votes. Stone-Zsela also joins Part II on the permissibility of restricting these directed courses. The five join Part III on dissolving the injunction on the present record. Ginsburg, Breyer and Sotomayor join the five in Part IV on affirming the denial of broader relief. |
+| Opinion concurring in part and dissenting in part | Chief Justice Stone-Zsela | Joins Parts I and II. Writes alone on the declaration required for these plaintiffs. |
+| Opinion concurring in part and dissenting in part | Breyer | Ginsburg and Sotomayor join the speech-specific ground and the proposed protection for both courses. All three join Parts I and IV of the Court's opinion. Breyer also explains his preferred limiting construction. |
+
+## Holdings
+
+**I.A. A credible threat of enforcement permits review of two identified courses.** All nine Justices join Part I. Under *Seegars v. Gonzales*, a speaker with definite plans for arguably protected conduct faces a present injury when an operative criminal prohibition credibly threatens those plans. The plaintiffs propose to teach members of the Kurdistan Workers' Party (PKK) to use international law to settle disputes peacefully and to petition bodies such as the United Nations for humanitarian relief. The proposed students, skills and intended relationship make both applications fit for review.
+
+Counsel withdrew the proposal to teach the Liberation Tigers of Tamil Eelam (LTTE) how to present tsunami-relief claims to mediators and international bodies. The end of the LTTE's role in Sri Lanka also removed the proposed legal assistance in peace negotiations with that government. Neither project presents a live application. The remaining plans for political advocacy on behalf of Kurds in Turkey and Tamils in Sri Lanka identify the beneficiaries of the plaintiffs' speech. They do not identify the participants, any request or the work to be supplied to a designated group. Those missing facts preclude a declaration governing a future joint project. The concrete United Nations proposal concerns teaching PKK members how to petition.
+
+**I.B. The statute gives fair notice of the two courses and preserves the plaintiffs' independent advocacy.** Section 2339B(a)(1) covers knowingly providing material support or resources to a designated foreign terrorist organization, attempting to provide them, or conspiring to do so. The provider must know of the designation, know that the group engages or has engaged in terrorist activity, or know that it engages or has engaged in terrorism. The statute does not require every provider to intend to advance violence. It excludes medicine and religious materials from material support. Under §2339B(j), the Secretary of State, with the Attorney General's concurrence, may approve personnel, training or expert advice or assistance. The Secretary may not approve support that may be used to carry out terrorist activity. Service as a separate category is outside that provision. These plaintiffs had no approval.
+
+Training imparts a specific skill, as distinguished from general knowledge. Expert advice or assistance draws on scientific, technical or other specialized knowledge. Teaching an identified group of students how to employ international legal procedures or prepare a petition imparts identifiable skills and draws on specialized legal knowledge. To provide a service is to undertake work for the organization, as when a speaker acts at its direction or in coordination with it. Section 2339B(h) separately covers furnishing one or more individuals, including oneself, to work under the organization's direction or control or to organize, manage, supervise or otherwise direct its operation. Offering a course does not by itself place a teacher in any of those roles.
+
+The stated subjects, recipients and form of instruction give an ordinary person notice and supply objective facts that constrain enforcement. *United States v. Williams* identifies the difference between uncertainty about what happened and a law that supplies no ascertainable boundary. Possible uncertainty at the edges leaves the two courses intelligible. The plaintiffs may advocate the same peaceful ends publicly or petition an international body on their own initiative. Membership, contact and sympathy alone do not furnish a service. *NAACP v. Claiborne Hardware Co.* protects against assigning liability for an organization's violence on the basis of association alone.
+
+**II. The First Amendment permits Congress to prohibit knowingly supplying the two courses as directed assistance to the PKK.** Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas and Roberts join this holding. The prohibition reaches what the plaintiffs would teach, so the Government must justify its restriction on expression under demanding First Amendment review. In *Rumsfeld v. FAIR*, equal access to a facility left a recruiter to deliver the recruiter's message. Here the plaintiffs' own words would teach the skills. Describing their work as a service does not answer the constitutional question.
+
+Preventing terrorism is a compelling interest. Teaching the group's personnel how to present its claims in recognized international forums can give the organization access to outside assistance and strengthen its standing. Teaching methods of international dispute settlement builds skills the group can deploy for itself and can release personnel and resources for its violent operations. Congress could act on those concrete risks before an attack occurred. The plaintiffs reasonably expect their lessons to encourage peaceful conduct. But a peaceful subject does not keep the acquired skills under the teachers' control. Requiring proof that the teachers intended violence or knew that the particular lessons would further unlawful activity would leave the identified organizational benefit untouched. The restriction fits these directed transfers while leaving the plaintiffs free to teach the public, urge peaceful solutions and make humanitarian appeals independently.
+
+**III. The existing descriptions suffice to dissolve the injunction for the PKK courses.** Stevens, Scalia, Kennedy, Thomas and Roberts join this holding. The plaintiffs have identified both the skills they seek to impart and the PKK members they propose to train for the organization's work. This is enough to assess the organizational relationship and the justification for restricting each proposed course. The two projects are subject to §2339B on those terms. A declaration extending to political advocacy described only by its cause would resolve a materially different application without the facts needed to decide it.
+
+**IV. The denial of broader relief on the cross-petition stands.** All nine reject the claimed broader immunity. Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor join Part IV and affirm the judgment as entered. Chief Justice Stone-Zsela would remand for a declaration limited to the justified applications. The lower court upheld the personnel provision and the scientific or technical branch of expert advice, and it rejected a requirement that every provider specifically intend to further terrorism. The statutory definitions and alternative knowledge grounds foreclose the requested general exemption. The facial licensing and vagueness questions and future applications involving the use of service revenues fall outside the as-applied questions before the Court.
+
+## Precedent Treatment
+
+- *Seegars v. Gonzales* supplies the definite-plan and credible-threat rule for pre-enforcement review. It permits adjudication of both proposed PKK courses.
+- *United States v. Williams* supplies the distinction between an ascertainable transaction and abstract advocacy for purposes of notice. The constitutional justification for restricting the instruction itself depends on the service and its consequences here.
+- *City of Chicago v. Morales* requires a meaningful constraint on enforcement. The skill, intended recipient, knowledge and relationship in these applications supply the objective criteria the dispersal ordinance lacked.
+- *Rumsfeld v. Forum for Academic and Institutional Rights, Inc.* permits an equal-access requirement when a recruiter speaks for itself. Restriction of the plaintiffs' own instruction requires the Government to justify the burden on their speech.
+- *NAACP v. Claiborne Hardware Co.* preserves individual responsibility in cases involving political association. Delivery of a service supplies a connection that sympathy and membership alone cannot establish.
+- *Rice v. Paladin Enterprises, Inc.* addressed civil liability on stipulated facts that the defendant intended its detailed instructions to assist a murder and that the instructions helped cause the crime. It left lesser mental states open. Section 2339B addresses knowing transfers to a designated organization before an attack.
+
+## Law After Decision
+
+Section 2339B gives notice that the two planned PKK courses, offered as specialized instruction for the organization, are covered. The Government may enforce the prohibition against those direct transfers even when the instructor seeks peace. The statutory knowledge alternatives govern. The plaintiffs may speak independently about the same subjects and advocate for the same populations.
+
+## Separate Writings
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The Chief Justice would sustain the prohibition on knowingly furnished, directed training or expert services. A requested course can supply a lasting operational resource even if it teaches peaceful means. He would vacate the broader judgment and direct the lower court to delimit the declaration for these plaintiffs. For each concrete project the court should identify what the plaintiffs will deliver, to whom and in what capacity, then decide whether the group directs or coordinates the service and whether its contribution justifies the restriction on this expression. The resulting declaration should identify the protected and prohibited conduct precisely enough for the plaintiffs to act. Advocacy on their own initiative, including an independent appeal to an international body, falls on the protected side. The undefined political plans cannot support more specific relief.
+
+**Justice Breyer, concurring in part and dissenting in part, joined on the speech-specific ground and relief by Justices Ginsburg and Sotomayor.** The statutory language gives fair notice here. The constitutional difficulty arises because the plaintiffs propose to teach peaceful legal remedies. The Government has shown whom the teachers will address, but its suggestions of greater standing or freed resources do not show that either course materially assists an unlawful activity and that the teachers know or intend that result. Successful instruction could instead help resolve a conflict peacefully. The three would require knowledge that the particular expressive assistance materially furthers the organization's unlawful activity or a purpose to bring that result about. Breyer would read the knowing provision of material support to embody that limit for these expressive services. If the text cannot bear that construction, he would hold the prohibition unconstitutional as applied. The three would remand for an injunction protecting the two courses on speech grounds and affirm the denial of broader relief.
+
+## Procedure After Action
+
+In No. 08-1498 the case returns for dissolution of the personal injunction as to the two PKK courses. In No. 09-89 the denial of broader relief stands. Independent political advocacy remains open to the plaintiffs.
+
+## Source Notes
+
+18 U.S.C. §§2339A(b)(1)–(3), 2339B(a)(1), (h), (i), (j). *Humanitarian Law Project v. Mukasey*, 552 F.3d 916, 920–33 (9th Cir. 2009), amended opinion at 9 n.1. Transcript of oral argument, Nos. 08-1498 and 09-89, February 23, 2010, p. 63.
+
+---
+
+<!-- source-record: kawasaki-kisen-kaisha-ltd-v-regal-beloit-corp_merits_2010-06-21.md -->
+## Event
+
+*Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp.*. 561 U.S. 89. Nos. 08-1553 and 08-1554. Argued March 24, 2010. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. Does Carmack govern the inland rail leg of an import shipment undertaken overseas under a single through bill of lading?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+Reverse the Ninth Circuit and remand in Nos. 08-1553 and 08-1554, 6–3. The Tokyo forum clauses govern the cargo owners’ claims against both carriers.
+
+## Judgment & Remedy
+
+**Reversed and remanded in both dockets, 6–3. Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts. **Opposing:** Stevens, Ginsburg and Sotomayor. The Ninth Circuit must give effect to the choice of Tokyo as the forum for the cargo owners’ claims against the ocean and rail carriers.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Scalia | The six Justices supporting the judgment join both holdings in full. |
+| Dissent | Ginsburg | Stevens and Sotomayor join on statutory coverage and venue in both dockets. |
+
+## Holdings
+
+**I. A rail carrier that takes goods for the inland leg of a through shipment begun overseas does not thereby receive a new shipment under the Carmack Amendment.** Section 11706(a) of Title 49 requires the receiving rail carrier to issue a receipt or bill of lading for property it receives for covered transportation. Identify the shipment the shipper tendered and the carrier that received it at the beginning of that undertaking. A carrier that owes the statutory duty cannot avoid liability by failing to issue the required document. All six Justices in the judgment majority join this holding and Part II.
+
+The cargo owners delivered their goods in China to an ocean carrier that promised delivery to inland destinations in the United States. That carrier hired the railroad to complete the journey. Under *Norfolk Southern Railway Co. v. Kirby*, the bill covers the contemplated rail movement even when the goods are damaged on land. A mandatory rail statute can still govern when its own conditions are met. The cargo owners point to the railroad’s physical receipt of the goods and its performance of domestic transportation subject to federal regulation. Those facts establish the service the railroad performed. They do not establish a second tender by or for a shipper beginning a new shipment. Treating each interchange as a fresh statutory receipt would erase the distinction between the carrier responsible for the original bill and another carrier that takes possession to carry out the transportation already promised. Imported goods can be tendered for a new domestic rail shipment once through carriage ends. Independently contracted domestic carriage and export shipments lie beyond the question presented here.
+
+**II. The choice of Tokyo governs these claims against the carriers.** When the overseas through bills govern an import shipment and Carmack does not attach, its venue provisions furnish no ground to set aside the bills’ choice of a foreign court. The bills specified Tokyo and extended their protection to the railroad performing the inland leg for the ocean carrier. The shippers’ claims against each carrier arise from performance of that same undertaking, including the rail movement during which the cargo was damaged. *Vimar Seguros v. M/V Sky Reefer* preserved mandatory cargo protections when it enforced an arbitration agreement. The present cases concern a foreign court. Their resolution turns on whether these shippers had the asserted statutory venue protection in the first place. The through bills govern on the objections presented, without any need to permit waiver of a protection the statute confers.
+
+## Precedent Treatment
+
+- *Norfolk Southern Railway Co. v. Kirby* (May 19, 2003) supplies the maritime treatment of a single through undertaking and preserves independently applicable statutory rules. The Court applies that distinction and interprets §11706 to identify the carrier responsible for the statutory bill.
+- *Vimar Seguros y Reaseguros, S.A. v. M/V Sky Reefer* (June 19, 1995) distinguished an agreement about where a dispute would be heard from surrender of a mandatory cargo protection. Its holding concerned arbitration with the domestic action retained. The present judgment gives effect to a judicial forum clause after determining that Carmack’s asserted venue protection does not attach.
+
+## Law After Decision
+
+For an import that moves under a single overseas bill to an inland destination, a court identifying the receiving rail carrier must determine whether the domestic railroad began a separate shipment. A handoff to perform the carrier’s existing through promise leaves the shipper bound by the applicable forum term against the objections resolved here. The maritime character of the original undertaking and the availability of statutory protection for a genuinely new rail shipment remain distinct questions.
+
+## Separate Writings
+
+**Ginsburg, joined by Stevens and Sotomayor, dissenting.** Section 11706 directs a rail carrier to issue a bill for property it receives for transportation subject to federal rail jurisdiction. The railroad received these goods to transport them within the United States. On this reading, its duty began with that receipt even though the ocean carrier had already promised the owners delivery inland. The statute expressly preserves liability when the responsible carrier fails to issue a bill. *Kirby* leaves room for mandatory rules governing an inland carrier. *Sky Reefer* concerned arbitration with later domestic judicial safeguards. It supplies no basis for displacing a statutory judicial venue once Carmack attaches. The dissenters would affirm the Ninth Circuit in both cases and allow the cargo claims to proceed in the United States.
+
+## Procedure After Action
+
+Both cases return to the Ninth Circuit for proceedings enforcing the Tokyo forum clauses. The owners must pursue their claims for the lost or damaged goods in the agreed forum.
+
+## Source Notes
+
+49 U.S.C. §11706(a), (d). *Regal-Beloit Corp. v. Kawasaki Kisen Kaisha Ltd.*, 557 F.3d 985 (9th Cir. 2009), No. 06-56831. Supreme Court Nos. 08-1553 and 08-1554. *Norfolk Southern Railway Co. v. Kirby* (May 19, 2003). *Vimar Seguros y Reaseguros, S.A. v. M/V Sky Reefer* (June 19, 1995).
+
+---
+
+<!-- source-record: monsanto-co-v-geertson-seed-farms_merits_2010-06-21.md -->
+## Event
+
+*Monsanto Co. v. Geertson Seed Farms*. 561 U.S. 139. No. 09-475. Argued April 27, 2010. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. Do the growers have standing, and did the district court properly prohibit planting and every form of deregulation pending an environmental impact statement?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor participated at argument and decision. Justice Breyer took no part.
+
+## Public Action
+
+The judgment sustaining the prospective injunction is reversed and remanded, 7–1. The unappealed vacatur remains in force. All eight recognize the growers' standing and the companies' standing to appeal. Breyer took no part.
+
+## Judgment & Remedy
+
+| Component | Disposition | Supporting | Opposing |
+|---|---|---|---|
+| Growers' standing and seed companies' standing to appeal | Both established, 8–0 | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor | None |
+| Refusal to enter the submitted conditional planting judgment | Leave refusal intact, 8–0 | Same eight | None |
+| Bar on partial deregulation and nationwide restraint on new planting | Reverse and remand to set both aside, 7–1 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor | Stevens |
+
+Vacatur of unconditional deregulation stands. The alfalfa remains regulated unless and until APHIS lawfully changes its status. Stone-Zsela agrees in the disposition alone on the companies' appellate standing and the particular conditional judgment.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Roberts | Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor join throughout. Stone-Zsela joins the growers' standing, the scope of equitable relief and the mandate. Stevens agrees on standing and refusal of the submitted planting proposal and dissents from reversal of the decree. |
+| Partial dissent | Stevens | Alone. Would uphold the prospective restraints as construed. |
+
+## Holdings
+
+**I. The growers and the companies each have a personal stake.** All eight agree on the growers. A credible threat to particular growers' conventional crops and the present expense of protecting the markets for them establish concrete injury from unconditional deregulation. Regulation can reduce exposure and the need to bear those costs. *Lujan* requires injury, causation and a remedy that can make a difference. *Laidlaw* recognizes precautions reasonably taken in response to a concrete threat. Unlike the unidentified future users in *Summers*, these growers identified their own operations and an immediate economic consequence. They need not first suffer a rejected shipment.
+
+All seven participating Associates also find appellate standing for the intervening companies; Stone-Zsela agrees in the result. The additional restraints foreclose a commercially valuable chance to seek a narrower regulatory decision and benefit from it. The agency's own support for conditional planting makes that chance real. Removing a judicial barrier can redress an injury although a favorable agency decision remains uncertain. The companies' failure to challenge vacatur of *unconditional* deregulation therefore does not end their appeal.
+
+**II. The judge could refuse the particular planting plan submitted for entry as a judgment.** The seven Associates join this ground, and Stone-Zsela agrees in the result. APHIS and the companies proposed conditional commercial planting while environmental review continued. The record showed that comparable safeguards had failed, the agency could not adequately monitor compliance at the proposed scale and lost markets could be difficult to recover. The trial court was entitled to credit that evidence in deciding whether to order the proposed regime itself. That decision concerned a concrete proposal for judicial relief, distinct from review of a subsequent agency determination.
+
+**III. Further injunctive relief must address an injury left by vacatur.** Seven Justices join. Under *eBay*, a permanent injunction requires irreparable injury, inadequacy of legal remedies, a balance of hardships favoring the restraint, and consistency with the public interest. NEPA requires the agency to assess the environmental consequences of its action. Violation of that procedural duty does not by itself establish any particular need for an injunction. Evaluate what the existing relief already prevents and the additional injury the requested prohibition would avert.
+
+Vacatur restored regulated status and barred unrestricted planting. The judgment also forbade granting the pending deregulation petition even in part before completion of an impact statement and barred new planting nationwide after March 30, 2007. It allowed crops already planted when the March 30 cutoff took effect to be grown, harvested and sold subject to the decree's conditions. The ordinary permit route for regulated articles also remained open. Evidence sufficient to reject the particular commercial plan did not show that every materially different partial decision would create a likely irreparable injury. APHIS had made no such decision for a court to assess. Requiring it to obtain judicial modification before taking any lawful narrower step reverses the ordinary sequence of agency action and review. The nationwide restraint on new planting similarly reached beyond the protection supplied by regulated status without an adequate incremental showing on the equities. The companies need no additional hearing to obtain relief from those two overbroad provisions. A future authorization that concretely threatens the growers may be challenged on its own terms.
+
+## Precedent Treatment
+
+- *Lujan v. Defenders of Wildlife* supplies the concrete-injury, causation and redressability requirements. *Friends of the Earth v. Laidlaw* recognizes the practical costs of responding to a credible threat. *Summers v. Earth Island Institute* requires identification of people actually affected.
+- *Bennett v. Spear* supports redress through removal of an operative regulatory obstacle even when another decision remains. That principle permits review at the companies' request.
+- *eBay v. MercExchange* requires proof of the ordinary equitable requirements for a permanent injunction. Those requirements extend to prospective restraints added after vacatur of deregulation.
+- *Winter v. Natural Resources Defense Council* requires attention to likely harm, competing hardships and the public interest in environmental cases. NEPA's procedural purpose does not dispense with those inquiries.
+
+## Law After Decision
+
+Vacatur for deficient environmental review and a continuing injunction have separate justifications. Courts must measure a proposed injunction against the remaining risk under the restored regulatory regime. The evidence may justify rejecting a particular planting plan while leaving APHIS free to evaluate a materially different one.
+
+## Separate Writings
+
+**Stevens, dissenting in part.** He accepts both sides' standing and would affirm the decree as construed. The judge considered evidence of actual failures, limits on monitoring compliance and growers' vulnerability to lasting market loss. APHIS had itself proposed broad conditional planting. In light of that record, *eBay* and *Winter* allowed the court to protect the growers pending environmental review. The permit process remained available, existing crops received distinct treatment, and the agency could seek modification upon a materially different proposal. He would defer to the judge's handling of the evidence and sustain the refusal to reopen the hearing for further cross-examination.
+
+## Procedure After Action
+
+The lower courts must remove the prohibition on partial deregulation and the nationwide new-planting injunction. The original deregulation remains vacated. APHIS may continue environmental review and consider a narrower action through its statutory procedures. Crops already planted when the March 30, 2007 cutoff took effect may still be grown, harvested and sold under the conditions the decree imposed. The ordinary permit process remains available and keeps the alfalfa regulated.
+
+## Source Notes
+
+National Environmental Policy Act, 42 U.S.C. §4332(2)(C); Plant Protection Act, 7 U.S.C. §§7701 et seq. *Geertson Seed Farms v. Johanns*, 2007 WL 518624 (N.D. Cal. Feb. 13, 2007); final judgment and May 3, 2007 memorandum; 570 F.3d 1130 (9th Cir. 2009), No. 09-475.
+
+---
+
+<!-- source-record: textron-inc-and-subsidiaries-v-united-states_merits_2010-06-21.md -->
+## Event
+
+*Textron Inc. and Subsidiaries v. United States*. No. 09-750. 577 F.3d 21 (1st Cir. 2009) (en banc). Submitted on the merits. Decided June 21, 2010. On certiorari to the United States Court of Appeals for the First Circuit. When are lawyers’ assessments of tax exposure prepared for audited financial statements protected work product?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at submission and decision.
+
+## Public Action
+
+Vacate the en banc First Circuit’s judgment and remand, 6–3, for review of the IRS summons by document and, where practicable, by portion of a document. Ordinary financial-reporting material within reach of the summons must be produced.
+
+## Judgment & Remedy
+
+**Vacated and remanded, 6–3. Supporting:** Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. **Opposing:** Scalia, Thomas and Roberts. The First Circuit must return the summons proceeding to the district court. The IRS is entitled to ordinary financial papers. Textron may identify and substantiate the particular portions it seeks to protect as preparation for litigation.
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed lead | Breyer | The six Justices supporting the judgment join the test for mixed-purpose documents and the instructions on production in full. |
+| Dissent | Roberts | Scalia and Thomas join. They would enforce production of the accrual papers on the existing showing. |
+
+## Holdings
+
+**I. An assessment made for both litigation and financial reporting qualifies as work product to the extent a reasonably anticipated dispute caused materially different work.** Textron must identify the dispute it reasonably anticipated and explain what it prepared or altered because of it. Compare each claimed document or separable passage with the work that the same financial-reporting obligations would have required in the absence of that dispute. Material that ordinary business would have required in essentially the same form is producible. The six Justices in the judgment majority adopt both this rule and Part II.
+
+Section 7602 authorizes the IRS to summon relevant records. *Hickman v. Taylor* protects an advocate’s preparation for litigation. Civil Rule 26(b)(3) identifies the occasion for that protection as preparation in anticipation of litigation by or for a party or its representative. A lawyer need not have intended to introduce the paper in court. But neither an attorney’s signature nor the general possibility of an audit establishes the required connection. *United States v. Arthur Young & Co.* permits the IRS to obtain an independent auditor’s accrual work. Its rule gives the IRS access to an auditor’s ordinary calculations even when they identify the company’s tax exposure.
+
+Textron needed figures to support the reserves in its audited accounts. Its worksheets identified vulnerable positions, estimated the chance of losing and calculated amounts to set aside. The dissent would infer from the accounting requirement and Textron’s showing that the summons reaches all this work. That explains why the figures had to exist. It does not establish that each assessment in the supporting correspondence or notes would have existed in the same form. A defense memorandum prompted by a particular controversy may contain protected litigation analysis even when its conclusion supplies a reserve figure. The company must identify that difference for the court. It cannot withhold the whole file because such a memorandum could exist.
+
+**II. Compel segregable business records and adjudicate any claim to the remaining material on its own facts.** Require Textron to account for each document and, when practicable, each portion it seeks to withhold. The district court may examine disputed passages privately as needed. A supported redaction permits production of segregable figures and ordinary accounting material. For any auditor-created papers sought from Textron, first determine which papers are in its possession or within its ability to obtain.
+
+If Textron establishes litigation preparation, determine whether disclosure to an adversary or a disclosure that materially increased an adversary’s access surrendered the protection. Textron showed its spreadsheets to its independent auditor and retained them. The auditor’s independence alone does not establish what access the IRS gained to the analysis in any particular passage. For ordinary work product still protected, the IRS must show substantial need and that it cannot obtain the substantial equivalent without undue hardship. Convenience in locating vulnerable positions does not itself satisfy that showing. In ordering production the court must protect counsel’s litigation impressions, conclusions, opinions and legal theories. Production of the underlying business facts does not depend on entitlement to counsel’s assessment of them.
+
+## Precedent Treatment
+
+- *Hickman v. Taylor*, 329 U.S. 495, supplies protection for counsel’s preparation for litigation. The Court applies that protection to litigation-driven portions of mixed-purpose papers and leaves independently obtainable facts available to the examining authority.
+- *United States v. Arthur Young & Co.*, 465 U.S. 805, permits a summons for an independent auditor’s tax-accrual work. The Court preserves that rule and distinguishes an advocate’s preparation for an identified dispute, even when a conclusion from that work informs a reserve calculation.
+
+## Law After Decision
+
+The accounting purpose of the finished reserve does not settle whether an anticipated controversy materially changed the work that went into it. The taxpayer bears the burden of identifying the difference. Work that meets that test is subject to the ordinary rules for disclosure, need and protection of counsel’s litigation judgments. Remaining questions here concern the creation, content, custody and disclosure of particular papers.
+
+## Separate Writings
+
+**Roberts, joined by Scalia and Thomas, dissenting.** The evidence already explains why Textron prepared the papers at issue. Its financial statements required it to identify uncertain tax positions, estimate possible loss and set its reserves. A lawyer’s ability to estimate the chance of prevailing in a contest does not show that an expected contest caused the lawyer to prepare anything different. Textron has not identified a separable analysis on this record for which litigation supplied that cause. A defense memorandum prepared for a real controversy and later used in an audit could qualify under *Hickman* without having been intended for presentation at trial. The dissenters would affirm enforcement as to these accrual papers under §7602 and *Arthur Young*. Their judgment rests on the failure to establish litigation preparation and requires no finding about waiver or substantial need.
+
+## Procedure After Action
+
+The district court must take Textron’s document-specific showing, determine possession or control where disputed, and order production and supported redactions under the standards above. Any qualifying portion requires a determination of waiver if asserted and of the IRS’s showing for access to unwaived work product if it seeks that access.
+
+## Source Notes
+
+No. 09-750. *United States v. Textron Inc. & Subsidiaries*, 577 F.3d 21, 22–31, 31–44 (1st Cir. 2009) (en banc). 26 U.S.C. §7602. Fed. R. Civ. P. 26(b)(3)(A)–(B). *Hickman v. Taylor*, 329 U.S. 495. *United States v. Arthur Young & Co.*, 465 U.S. 805. Full merits submission. The record supplies no argument date.
+
+---
+
+<!-- source-record: doe-v-reed_merits_2010-06-24.md -->
+## Event
+
+*Doe v. Reed*. 561 U.S. 186. No. 09-559. Argued April 28, 2010. Decided June 24, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. May Washington ordinarily disclose the names of people whose signatures invoke its referendum process?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+Affirmed, 8–1. The preliminary injunction against disclosure of referendum petitions generally remains reversed. The Referendum 71 claim returns to the District Court for consideration on its own evidence.
+
+## Judgment & Remedy
+
+**Affirmed, 8–1. Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. **Opposing:** Thomas. The Ninth Circuit's reversal of the preliminary injunction on Count I stands. Count II remains pending and returns to the District Court. The judgment does not direct release of the Referendum 71 names.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Kennedy | Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor join throughout. Stone-Zsela joins the general disclosure holding and the protection available upon a showing of probable threats, harassment or reprisals. The Chief understands the remand to require a meaningful opportunity to be heard on a supported request for interim relief before disclosure would defeat its purpose. The six other Justices also recognize another concrete disproportionate burden as a ground of protection. |
+| Concurrence in the judgment | Scalia | Writing for himself, he would affirm on the public character of the act of lawmaking. |
+| Dissent | Thomas | Writing for himself, he would reverse and restore preliminary protection on Count I. |
+
+## Holdings
+
+**I. Washington may ordinarily open submitted referendum petitions to public inspection.** Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor join. Signing expresses a political choice. It also gives an official a signature to count toward placing a measure on the ballot. Compelled public identification of the signer therefore receives exacting scrutiny. The State must show a substantial relation between disclosure and a sufficiently important interest. The importance of its justification must match the burden disclosure actually imposes.
+
+Washington must determine whether enough valid signatures support a referendum. A person inspecting a petition may recognize a name entered without permission, a duplicate or a mistake that an election official checking the rolls would miss. Opening the sheets to scrutiny makes the count open to independent verification and helps sustain confidence in its accuracy. The signers argue that officials can examine petitions in confidence. Official review does important work, but it cannot draw on all the knowledge of the people whose names appear. Nor does the State have to show that inspection is the best imaginable method to justify the ordinary burden imposed here.
+
+In *McIntyre v. Ohio Elections Commission*, the writer of a private political leaflet could deliver her message without lending her name any official effect. In *Buckley v. American Constitutional Law Foundation*, a personal-name badge identified a circulator to listeners during face-to-face persuasion. Washington's rule operates on signatures already submitted for counting. Disclosure may still deter an eligible person from signing, but danger alleged for one especially contested petition cannot support an injunction covering referendum petitions generally. The State's verification interest suffices. Whether a general interest in learning who supports a measure could independently sustain disclosure falls outside the ground necessary to the judgment.
+
+**II. A signer may establish grounds for narrower protection before disclosure.** The same seven Justices agree that a claimant may show a reasonable probability that public identification will subject signers to threats, harassment or reprisals. Evidence may concern the petition or similarly situated people. Each signer need not have received a personal threat. Ordinary criticism or disagreement alone does not establish the risk. Six Justices, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor, also recognize another concrete associational burden shown to be disproportionate to the public benefit. Under either ground the court must consider what verification interest remains and confine protection to the people and identifying information for which it is justified.
+
+As *Citizens United v. Federal Election Commission* recognizes for public reporting, ordinary disclosure and protection against a demonstrated injury can coexist. The signers say it would be too late to obtain relief after public release. The District Court should give the signers a meaningful opportunity to present a supported request for interim protection before disclosure would defeat its purpose. The court may safeguard identifying information while it receives evidence. Whether to grant interim relief, and its scope, depend on the showing made. Count II, concerning the dangers to Referendum 71 signers in particular, was outside the preliminary ruling reviewed here.
+
+## Precedent Treatment
+
+- *Buckley v. Valeo* supplies the substantial-relation requirement and recognizes protection against a reasonable probability of threats, harassment or reprisals. The Court applies those principles to inspection of signatures tendered for an official count.
+- *McIntyre v. Ohio Elections Commission* protects the anonymity of the author of an independent political leaflet. Washington's reliance on a signature to qualify a referendum gives that signature an electoral function the leaflet did not have.
+- *Buckley v. American Constitutional Law Foundation* protects a circulator against compelled personal identification during solicitation. Its distinction between live advocacy and verification after submission remains in force.
+- *Citizens United v. Federal Election Commission* requires a demonstrated relation between external disclosure and its justification and recognizes relief for a supported threat or other concrete disproportionate burden. Six Justices apply both grounds of protection here.
+
+## Law After Decision
+
+Washington may ordinarily permit inspection of signatures submitted to qualify a referendum. A court considering a petition-specific claim must assess the evidence of harm, the public value of disclosing the information at issue and the protection needed for the affected people. The ordinary validity of the disclosure law does not resolve that inquiry.
+
+## Separate Writings
+
+**Scalia, concurring in the judgment.** A voter who signs an official referendum petition participates in lawmaking. The long practice of conducting legislative acts in public permits fellow citizens to know who exercised that public power and to hold one another politically accountable. Washington can punish intimidation and protect those threatened. Scalia would affirm the rejection of general secrecy on those grounds. He casts no vote on the facts alleged in Count II.
+
+**Thomas, dissenting.** Delivering a signature to an official for validation discloses a political association to the State. Making that association available on demand to the public imposes a further and potentially lasting burden. Thomas would require the State to meet strict scrutiny. Officials can inspect signatures and investigate irregularities without making everyone's identity available for unrestricted distribution. He finds those more confined means sufficient to protect the count. The possibility of later litigation offers too little protection to ordinary signers who must risk exposure to vindicate their anonymity. He would reverse on Count I and restore preliminary protection.
+
+## Procedure After Action
+
+The general preliminary injunction remains reversed. Count II remains before the District Court. A supported request for interim protection should be heard before disclosure would defeat its purpose. The court may grant such relief to the extent the evidence warrants.
+
+## Source Notes
+
+Washington Public Records Act, ch. 42.56 RCW. *Doe v. Reed*, 586 F.3d 671 (9th Cir. 2009), No. 09-559. *McIntyre v. Ohio Elections Commission*, 514 U.S. 334. *Buckley v. Valeo*, 424 U.S. 1. *Buckley v. American Constitutional Law Foundation, Inc.*, 525 U.S. 182. *Citizens United v. Federal Election Commission*, decided January 21, 2010.
+
+---
+
+<!-- source-record: granite-rock-co-v-international-brotherhood-of-teamsters_merits_2010-06-24.md -->
+## Event
+
+*Granite Rock Co. v. International Brotherhood of Teamsters*. 561 U.S. 287. No. 08-1214. Argued January 19, 2010. Decided June 24, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. Who decides when a collective-bargaining agreement was formed, and does §301 authorize a tort claim against a nonsignatory international union for inducing a breach?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+Reversed in part, 7–2, affirmed in part, 9–0, and remanded. The jury's July 2 ratification finding stands against the objection that the arbitrator should have decided the date. Breach and damages under the Local's agreement remain for arbitration. The dismissal of the independent interference claim against the International stands.
+
+## Judgment & Remedy
+
+| Component | Judgment | Supporting | Opposing | Relief |
+|---|---|---|---|---|
+| Who decides when the Local ratified the agreement? | Reversed, 7–2 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts | Stevens, Sotomayor | Give effect to the jury's finding of July 2 ratification. The July strike dispute proceeds under the agreed grievance procedure with that date settled. |
+| Independent federal interference claim against the International | Affirmed, 9–0 | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor | None | The dismissal of that count stands. |
+
+The case returns to the Ninth Circuit for proceedings consistent with these dispositions.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Ginsburg | Part I draws Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts. All nine agree in Part II that inducement alone identifies no contractual undertaking by the International and that the proposed action fails here. All eight Associates join Part II's decision to assume without deciding the outer limits of the power to fashion a federal remedy. |
+| Concurrence in part and in the judgment | Stone-Zsela | Joins Part I and the common contract ground and disposition in Part II. He would foreclose the independent §301 inducement tort as a matter of statutory authority. |
+| Concurrence in part and dissent in part | Stevens | Joined by Sotomayor. Both join Part II. Both would affirm the referral of the strike dispute, including the date defense, to arbitration. |
+
+## Holdings
+
+**I. A court must determine that the parties agreed to submit the particular dispute before it may compel arbitration.** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts join. When coverage of a strike depends on when the agreement to arbitrate came into existence, the court must resolve the disputed date of assent unless an independently established agreement entrusts that question to the arbitrator. Section 301(a) of the Labor Management Relations Act, 29 U.S.C. §185(a), supplies authority to enforce the parties' collective-bargaining agreement. The Federal Arbitration Act excludes this employment agreement under *Circuit City Stores v. Adams* and *14 Penn Plaza v. Pyett*. The principle of consent identified in *First Options of Chicago v. Kaplan* applies here under §301. A presumption favoring arbitration can help resolve doubts about the reach of a binding promise. It cannot establish when a promise came into existence or which antecedent disputes the parties actually submitted.
+
+Granite Rock sued for breach of the Local's no-strike promise. The employer said the Local ratified the agreement on July 2. The Local said August 22 and contended that it therefore owed no contractual duty during the strike in July. That is a real controversy over an alleged violation, in which the court may determine assent under *Textron Lycoming v. United Automobile Workers*. Both sides accepted judicial determination of whether they had submitted the date issue. Section 20 covers disputes arising under the agreement, requires mediation before arbitration and confines an arbitral decision to the agreement and the matter submitted. Whether the Local broke a binding no-strike promise falls within that procedure. The date on which the agreement itself came into being falls outside the submission made here. Suing to enforce the no-strike clause did not signify that Granite Rock agreed to arbitrate the Local's ratification defense.
+
+The Local points to the instrument executed in December, which makes the agreement effective from May 1. It asks the Court to treat the later bargain as an agreement to arbitrate the July dispute regardless of the ratification date. Even assuming it raised that argument in the District Court, the Local did not pursue it in the Ninth Circuit or in opposing certiorari. The reviewable submission argument turns on §20, which does not entrust its own formation date to the arbitrator. The Court has no occasion to construe the retroactive reach of individual terms on the separate theory presented too late. The jury found July 2. That finding binds the parties on remand against the forum challenge presented here.
+
+**II. Granite Rock cannot recover from the International under §301 merely by alleging that it induced the Local to break its contract.** All nine Justices agree in that disposition and in the distinction between inducing a breach and violating one's own legal undertaking. Section 301 authorizes suits for violation of covered labor contracts. The source of a contractual obligation must be shown. A nonsignatory legally bound through an established agency or other contract relationship is differently situated from a third party sued solely for interference. The International's alleged role in prolonging the strike identifies conduct that might have induced a breach by the Local. It identifies no undertaking of the International that the conduct violated.
+
+Eight Justices reach the common-law question on the following ground. *Textile Workers v. Lincoln Mills* authorizes federal courts to fashion rules needed to enforce collective-bargaining agreements. Even assuming that authority might reach beyond ordinary contract relief in a proper case, Granite Rock has not shown a need for the independent tort it proposes. The no-strike promise can be enforced against the party that made it. The Labor Board has already found a labor-law violation. The record does not establish that administrative relief, a properly grounded contract or agency theory, or any available state remedy is inadequate. A perceived gap between the damages the employer wants and the relief it has obtained does not itself justify imposing a new duty on the International. The employer expressly abandoned its particular undisclosed-principal theory. The Court's decision on the independent count establishes neither a surviving claim nor an entitlement to further relief through any of those routes.
+
+## Precedent Treatment
+
+- *First Options of Chicago v. Kaplan* requires an actual agreement to entrust a threshold issue to arbitration. The Court applies that consent principle to the date on which a labor agreement came into being.
+- *AT&T Technologies v. Communications Workers* applies the contract foundation of labor arbitration. Its presumption on the scope of a valid submission cannot create assent to arbitrate the date of formation.
+- *Howsam v. Dean Witter Reynolds* assigns procedural questions within an accepted submission to the arbitrator. When the agreement first existed presents a different question.
+- *Circuit City Stores v. Adams* and *14 Penn Plaza v. Pyett* establish the employment-contract exclusion from the Federal Arbitration Act and the need for independent enforcement authority. Section 301 supplies that authority for this suit alleging breach of the Local's promise.
+- *Textron Lycoming v. United Automobile Workers* permits a court to decide formation where necessary to resolve an actual contract-violation controversy. Granite Rock's allegation of breach by the Local meets that condition.
+- *Textile Workers v. Lincoln Mills* authorizes federal rules for enforcing labor contracts. Eight Justices assume without deciding that the full reach of that power may extend further. They find no basis on this record for the independent interference action.
+
+## Law After Decision
+
+Under §301, courts must establish whether and when the parties agreed to arbitrate a dispute before enforcing the accepted submission. An arbitrator may decide the merits of a strike grievance while remaining bound by a judicial determination of a formation question the parties did not entrust to arbitration. The Court declines to recognize an independent interference tort on this record. A claim against an organization legally bound to the contract depends on the undertaking attributable to it and the violation alleged.
+
+## Separate Writings
+
+**Stone-Zsela, concurring in part and in the judgment.** Section 301 authorizes enforcement of labor contracts. Inducing another party's breach does not itself make the alleged interferer a party to a labor promise or make the interferer responsible for violating one. The interest in national labor policy cannot supply the missing statutory action. The Chief would therefore hold that §301 supplies no independent employer tort action predicated solely on a third party's inducement of another's breach, whatever the adequacy of other relief. A contractual or agency basis for liability would require proof of the undertaking attributable to the International.
+
+**Stevens, joined by Sotomayor, concurring in part and dissenting in part.** The parties agree that the court decides what they submitted. Stevens and Sotomayor would make that decision from the agreement the parties indisputably executed in December. The parties chose an effective date of May 1 with the July strike controversy already known to them. They expressly excluded other matters from their agreement and left the July strike grievance within its scope. On that reading, the Local's defense that the agreement had yet to be ratified when the employees struck bears on whether the Local breached. The arbitrator may reject the defense or find that the no-strike promise did not bind the Local at the time. The dissenting Justices would consider the later agreement despite the late argument because determining what the parties actually submitted is the very issue on review. They would affirm the arbitration ruling, leaving the arbitrator free of the jury's date finding. They join the Court's rejection of the separate tort.
+
+## Procedure After Action
+
+On remand, the July 2 finding governs the Local's ratification date. The parties' outstanding dispute over breach and strike damages proceeds under the agreement's mediation and arbitration provisions, within the temporal and subject-matter limits of the bargain. The return to work mooted the request to enjoin the strike. The dismissal of the independent count against the International remains in force.
+
+## Source Notes
+
+Labor Management Relations Act §301(a), 29 U.S.C. §185(a). Collective-bargaining agreement §20. *Granite Rock Co. v. International Brotherhood of Teamsters*, 546 F.3d 1169 (9th Cir. 2008). *In re Teamsters Local 287*, 347 N.L.R.B. 339 (2006). Supreme Court No. 08-1214.
+
+---
+
+<!-- source-record: magwood-v-patterson_merits_2010-06-24.md -->
+## Event
+
+*Magwood v. Patterson*. 561 U.S. 320. No. 09-158. Argued March 24, 2010. Decided June 24, 2010. On certiorari to the United States Court of Appeals for the Eleventh Circuit. Is a prisoner’s first federal application challenging a newly imposed death sentence second or successive because he previously obtained relief from the original sentence?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+Reversed and remanded, 6–3. Magwood may pursue the fair-warning challenge to the death sentence imposed at his new sentencing hearing without prior authorization from the court of appeals. The Court neither grants a writ nor restores the District Court's conditional writ.
+
+## Judgment & Remedy
+
+**Reversed and remanded, 6–3. Supporting:** Stone-Zsela, Stevens, Scalia, Thomas, Breyer and Sotomayor. **Opposing:** Kennedy, Ginsburg and Roberts. The Eleventh Circuit must resume review of the grant of relief on the fair-warning claim without treating the application as second or successive. The Court leaves the conviction and the new sentence undisturbed by its own judgment.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Stone-Zsela | Stone-Zsela, Stevens, Scalia, Thomas, Breyer and Sotomayor join throughout. |
+| Concurrence | Thomas | Scalia joins. Both join the Court in full and separately address earlier statutes and abuse-of-the-writ decisions. |
+| Concurrence | Breyer | Stevens and Sotomayor join. All three join the Court in full and separately explain the continuing role of a first fair opportunity to raise a claim against the same judgment. |
+| Dissent | Kennedy | Ginsburg and Roberts join. They would sustain the successive-application ruling on the previously available fair-warning objection. |
+
+## Holdings
+
+**I. The first federal application challenging a sentence imposed after a genuinely new sentencing hearing does not require authorization as a second or successive application.** Stone-Zsela, Stevens, Scalia, Thomas, Breyer and Sotomayor join all three parts. Under 28 U.S.C. §2254(a), the prisoner challenges custody under a state judgment. Section 2244(b) first asks whether the application challenging that judgment is second or successive. Its claim-by-claim restrictions, and the requirement to obtain leave from a court of appeals before filing, apply only after that threshold is crossed. A prisoner challenging a newly imposed sentence for the first time need not show that each objection would have been unavailable against an earlier sentence.
+
+*Burton v. Stewart* required authorization where both applications attacked the same custody judgment and the prisoner could have included his sentencing objection in the first. Magwood's original proceeding ended differently. The first federal court upheld the conviction and conditionally granted relief from the sentence because the state judge had failed to credit two statutory mitigating circumstances related to Magwood's mental condition. The State held a new sentencing hearing at which the judge assessed aggravating and mitigating circumstances anew. The judge again imposed death in 1986. It is this later judgment that now authorizes the punishment. It did not exist when Magwood filed his first federal application.
+
+**II. An objection to an aggravating ground used at both hearings may be raised against the new sentence.** At the time of the offense Alabama's capital statute listed the murder of a sheriff as a capital offense but omitted that circumstance from a separate list of sentencing aggravators. After the offense, *Ex parte Kyzer* permitted a sentencing judge to use the aggravation alleged and proved as part of the offense. Magwood claims he lacked fair warning that this circumstance could qualify him for death. The 1986 judge relied on that ground when choosing punishment anew. Even if Magwood could have contested the same ground after the first hearing, the ruling he now challenges occurred at the second.
+
+The Eleventh Circuit would separate the grounds already available from errors first arising at resentencing, applying the successive-application rules to the former. That approach makes the age of the legal theory decisive before asking which judgment the prisoner has challenged. A judge who imposes a new sentence can commit an error independently even by repeating an earlier ruling. Prior abuse-of-the-writ decisions concerning renewed attacks on a single judgment did not decide this question. *Panetti v. Quarterman* permits an execution-competence claim to be heard when it first ripens, even after a federal challenge to the same judgment. Magwood needs no first-ripeness exception. The sentence itself was imposed anew. His application challenges only the new sentence. The Court reserves a later challenge to the untouched conviction, the effect of a clerical correction or limited modification, and the classification of a later attack on this same new judgment.
+
+**III. The court of appeals must resolve the remaining issues concerning the conditional writ before the sentence may be disturbed on the fair-warning ground.** The District Court rejected Alabama's procedural-default objection and granted conditional relief both for inadequate fair warning and for counsel's failure to raise the federal objection at resentencing. The Eleventh Circuit reversed on separate grounds. It treated the fair-warning challenge as successive and treated the objection to resentencing counsel's performance as new, but rejected it on the merits.
+
+Only the successive classification is before this Court. The court of appeals may consider the State's outstanding default and merits objections to the fair-warning ground. Ordinary exhaustion, timeliness and default rules retain their own requirements. If a state court adjudicated the claim on its merits, §2254(d) permits relief only if that decision was contrary to or unreasonably applied clearly established federal law as determined by this Court, or rested on an unreasonable determination of the facts in light of the evidence before the state court. The Court decides neither fair warning nor default. It does not review the rejection of the ineffective-assistance claim, including whether the court of appeals overlooked the federal nature of counsel's possible objection. No writ, release or new sentencing hearing follows from this threshold ruling.
+
+## Precedent Treatment
+
+- *Burton v. Stewart* continues to require prior authorization for a later federal attack on an available component of the same custody judgment after an initial federal merits decision. Its same-judgment premise is absent after Magwood's actual resentencing.
+- *Panetti v. Quarterman* permits the first ripe claim of present incompetence to be executed against a previously challenged judgment. *Stewart v. Martinez-Villareal* permitted renewal of a prematurely presented execution-competence claim once it could be decided. Neither requires Magwood to prove that his legal theory previously lacked a factual basis.
+- *Felker v. Turpin* preserves the court of appeals' gatekeeping role for second or successive applications. *McCleskey v. Zant* addressed withholding a claim during an earlier challenge to the same judgment. Neither imposes an authorization requirement on a first challenge to a genuinely new sentence.
+- *Ex parte Kyzer* supplies the state court's construction of the aggravating circumstance that the sentencing judge employed. This decision passes no judgment on the constitutionality of applying that construction to Magwood's earlier conduct.
+
+## Law After Decision
+
+A court considering a state prisoner's later federal filing must identify the judgment attacked at each filing. A prisoner who obtained relief from an earlier sentence may bring a first application challenging a sentence imposed anew, including a ground that could have been raised against the displaced sentence. Genuinely later-arising claims against the same judgment and successive attacks on an already-reviewed judgment remain subject to their distinct rules.
+
+## Separate Writings
+
+**Thomas, joined by Scalia.** Both join the Court's entire opinion. They add that successive-petition practice under earlier statutes cannot define the phrase Congress enacted in 1996. Earlier provisions differed in their treatment of repeated applications, previously decided claims and newly asserted grounds withheld from the first petition. The judicial abuse doctrine asked about the opportunity to present an omitted ground. It supplies no warrant to replace the enacted distinction between an application and a claim with a general inquiry into fair opportunity. These Justices identify the judgment from which custody follows and find no need to create an equitable exception to §2244(b).
+
+**Breyer, joined by Stevens and Sotomayor.** All three join the statutory judgment rule without adopting the Thomas concurrence's account of prior practice. A court need not decide here when a prisoner may fairly present a claim against an unchanged judgment. *Panetti* permitted a prisoner to raise present incompetence for the first time when execution became imminent. *Stewart v. Martinez-Villareal* permitted renewal of such a claim after its prior dismissal for prematurity. The opportunity for meaningful review in those cases remains important. The State's decision to impose a new sentence supplies an independent, sufficient reason for review here.
+
+**Kennedy, joined by Ginsburg and Roberts.** The three would ask whether Magwood had a fair opportunity to raise the particular objection in his first federal proceeding. On their reading, §2244(b)(2) preserves the principle against withholding grounds. A new error at resentencing can support a new claim. But the same aggravating basis supported the original death sentence, and the same fair-warning objection could have been raised in the first application. The three distinguish a claim first becoming ripe at the later hearing from a new opportunity to object to an earlier ruling. They would require a prisoner presenting a mixed application containing both an available omitted claim and a genuinely new ground to submit it to the court of appeals for authorization before a district court hears an otherwise eligible ground.
+
+For the omitted claim, §2244(b)(2) permits reliance on a previously unavailable new constitutional rule that this Court has made retroactive on collateral review. Alternatively, the factual predicate must have been undiscoverable earlier with due diligence, and the facts, if proved and considered with all the evidence, must show clearly and convincingly that without constitutional error no reasonable factfinder would have found the prisoner guilty of the underlying offense. Magwood invoked neither route. The dissenters would uphold dismissal of his fair-warning claim without deciding its merits or counsel's effectiveness.
+
+## Procedure After Action
+
+The case returns to the Eleventh Circuit. It must review the remaining objections to the District Court's conditional grant of relief on the fair-warning claim. This Court does not reinstate that writ or disturb the circuit's separate ruling on resentencing counsel. The other grounds rejected on Magwood's cross-appeal are outside the grant of review.
+
+## Source Notes
+
+28 U.S.C. §§2244(b), 2254(a), (b) and (d). *Ex parte Kyzer*, 399 So. 2d 330, 334–38 (Ala. 1981). *Magwood v. Smith*, 608 F. Supp. 218 (M.D. Ala. 1985), aff'd, 791 F.2d 1438 (11th Cir. 1986). *Magwood v. Culliver*, 481 F. Supp. 2d 1262, 1285–86, 1294–95 (M.D. Ala. 2007), and 555 F.3d 968, 975–78 (11th Cir. 2009).
+
+---
+
+<!-- source-record: morrison-v-national-australia-bank-ltd_merits_2010-06-24.md -->
+## Event
+
+*Morrison v. National Australia Bank Ltd.*. 561 U.S. 247. No. 08-1191. Argued March 29, 2010. Decided June 24, 2010. On certiorari to the United States Court of Appeals for the Second Circuit. Does Exchange Act §10(b) govern foreign investors’ purchases of a foreign issuer’s ordinary shares on a foreign exchange because deceptive conduct took place in the United States?
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts participated at argument and decision. Justice Sotomayor took no part.
+
+## Public Action
+
+Affirmed, 8–0. The district court had jurisdiction. The foreign purchasers failed to state a claim under §10(b), and their dependent §20(a) count falls with it. Sotomayor took no part.
+
+## Judgment & Remedy
+
+**Affirmed, 8–0. Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts. The federal courts had power to hear the purchasers' suit. Dismissal stands for failure to state a claim. Five Justices adopt the governing transaction rule. Sotomayor took no part.
+
+## Opinion Topology
+
+| Writing | Author | Agreement |
+|---|---|---|
+| Signed lead | Kennedy | All eight join Part I on jurisdiction. Stone-Zsela, Scalia, Kennedy, Thomas and Roberts join Part II on territorial coverage. All seven participating Associates join Part III on the derivative §20(a) count. The Chief joins its disposition alone. |
+| Concurrence in part and in the judgment | Stevens | Ginsburg joins. Both join Parts I and III. They would retain the conduct-and-effects approach to private damages claims. |
+| Concurrence in part and in the judgment | Breyer | Alone. He joins Parts I and III and agrees with the application in Part II to these purchases. He reserves the test for materially different transactions. |
+
+## Holdings
+
+**I. Section 27 gave the district court power to decide whether these foreign purchases came within §10(b).** All eight participating Justices join. Congress gave the federal courts exclusive jurisdiction over suits to enforce liabilities and duties created by the Exchange Act or its rules. A substantial claim under the Act invokes that power. Section 10(b) specifies which uses of deception violate federal law. Its territorial limit bears on whether a purchaser has stated a claim under Rule 12(b)(6).
+
+Under *Arbaugh v. Y & H Corp.*, Congress must clearly condition a court's power on a coverage requirement to make the requirement jurisdictional. *Reed Elsevier v. Muchnick* applied that distinction even to a mandatory step preceding an infringement suit. Section 27 contains no requirement that the purchaser first establish a domestic transaction. The purchasers alleged deception that began in Florida and reached them through the bank's financial reports. The lower courts could reject the claim only after exercising their power to determine what the Act covers. The defendants moved for dismissal on the merits as well as for lack of jurisdiction. The location and nature of the purchases are undisputed, so the Court can decide the preserved merits ground on this appeal.
+
+**II. Section 10(b) and Rule 10b-5 reach transactions in securities on domestic exchanges and domestic purchases or sales of other securities.** Stone-Zsela, Scalia, Kennedy, Thomas and Roberts join. The same rule governs domestic and foreign issuers and purchasers. A private claim based on a purchase abroad of ordinary shares traded only on foreign exchanges falls outside §10(b), even when the complaint alleges substantial fraudulent conduct in the United States.
+
+Section 10(b) connects a manipulative or deceptive device to the purchase or sale of a security. Its reference to interstate communications identifies means by which a violation can be committed. It does not make every security purchased abroad subject to American law when accounting data travel from this country. *EEOC v. Arabian American Oil Co.* supplies the presumption that Congress legislates for this country unless the statute indicates an overseas reach. Section 30(a) shows the specificity with which Congress dealt with certain brokers' and dealers' transactions on foreign exchanges in securities of issuers with American ties. Section 10(b) contains no comparable direction.
+
+The complaint alleges that HomeSide inflated the value of its mortgage-servicing rights in Florida and that the bank incorporated those values into public accounts in Australia. The purchasers' proposed test would weigh the importance of that misconduct, or its domestic effects, to decide whether foreign trades are covered. The statute directs attention to the trades to which the deception relates. These investors bought the bank's ordinary shares in Australia. The American listing of separate depositary receipts did not list those ordinary shares on an American exchange. The Court has no occasion to locate a disputed off-exchange purchase or decide a case involving the same security listed in two countries. Only private damages claims are before the Court.
+
+**III. The pleaded control-person count falls with the claimed underlying violation.** Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts join this ground. Section 20(a) imposes derivative liability on a person controlling someone liable under the Act or its rules, subject to its good-faith and noninducement defense. These purchasers rely solely on the asserted §10(b) violation. No participant finds a legally sufficient underlying claim, so the derivative count fails without a finding about control or the statutory defense. The Chief Justice joins the disposition of this count and adds no ground.
+
+## Precedent Treatment
+
+- *Arbaugh v. Y & H Corp.* supplies the clear-indication requirement for treating a coverage limit as jurisdictional. *Reed Elsevier v. Muchnick* applies that distinction where Congress separately addresses federal jurisdiction and the claimant's duty. Both govern the relation between §§27 and 10(b).
+- *EEOC v. Arabian American Oil Co.* supplies the presumption of domestic application. *Microsoft Corp. v. AT&T Corp.* illustrates the need to identify the particular act Congress regulated, even when a significant part of the events took place here.
+- *Schoenbaum v. Firstbrook* and *Bersch v. Drexel Firestone, Inc.* developed domestic-effects and domestic-conduct inquiries in the Second Circuit. Those inquiries cannot substitute for a covered transaction in a private §10(b) suit.
+- *Central Bank of Denver v. First Interstate Bank of Denver* permits a private claim for knowing or severely reckless affirmative substantial assistance to an underlying fraud. *Stoneridge Investment Partners v. Scientific-Atlanta* applies that rule to commercial suppliers and requires legally sufficient reliance on the underlying fraud. Those decisions govern who may answer for fraud involving a covered transaction. Neither supplies a domestic transaction here.
+- *Hartford Fire Insurance v. California* and *F. Hoffmann-La Roche v. Empagran* apply the effects and claim-connection rules of the antitrust laws. Their statutory tests do not determine the geographic reach of §10(b).
+
+## Law After Decision
+
+In a private Exchange Act suit, a court with jurisdiction under §27 must identify a covered purchase or sale before permitting recovery for securities deception. A domestic source of false information cannot alone support damages on a purchase of foreign-only ordinary shares abroad. Once the territorial requirement is met, existing requirements for primary and affirmative-assistance liability continue to govern.
+
+## Separate Writings
+
+**Stevens, joined by Ginsburg.** Both join the jurisdictional ruling and the disposition of the dependent count. The private damages action under §10(b) developed in court, and Congress repeatedly legislated against the background of appellate decisions examining domestic conduct and effects. *Central Bank* respected that history in defining the participants a purchaser could sue. These Justices would ask whether substantial American conduct directly caused the foreign purchasers' losses or whether the fraud had a substantial harmful effect on American investors or markets. An American fraud directly inducing purchases abroad could meet that test. HomeSide's valuation figures fed into reports for which the Australian bank was responsible. The heart of the deception reaching these investors lay abroad, and they allege no substantial injury to American markets or investors. The two Justices would dismiss these private claims while preserving the possibility that substantial domestic misconduct could support an enforcement action by the Securities and Exchange Commission even where a foreign purchaser could not show the connection required for damages.
+
+**Breyer.** He concurs in jurisdiction, the dismissal on these facts and the consequence for the dependent count. No exchange listing the ordinary shares was registered here as a national securities exchange. As to other securities, the usual presumption of domestic application suffices for purchases made entirely in Australia by Australian investors. Other federal fraud statutes or state law may reach misconduct in Florida on their own terms. He sees no need to adopt either a universal transaction-location rule or the competing conduct-and-effects test to resolve these purchases.
+
+## Procedure After Action
+
+The Second Circuit's judgment of dismissal stands on Rule 12(b)(6). No further proceedings or damages follow on the two federal counts before the Court. Robert Morrison's own depositary-receipt claim was dismissed below because he alleged no damages, and that ruling was never appealed. Of the Rule 10b-5 theories, only subsection (b), governing false or misleading statements, was preserved. Subsections (a) and (c) and any remedy under foreign law remain beyond this judgment.
+
+## Source Notes
+
+Securities Exchange Act of 1934 §§10(b), 20(a), 27 and 30, 15 U.S.C. §§78j(b), 78t(a), 78aa and 78dd. SEC Rule 10b-5(b), 17 C.F.R. §240.10b-5(b). *Morrison v. National Australia Bank Ltd.*, 547 F.3d 167, 170 n.3, 175–77 & n.7 (2d Cir. 2008).
