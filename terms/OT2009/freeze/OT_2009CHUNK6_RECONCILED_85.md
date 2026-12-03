@@ -1,0 +1,24 @@
+# Krupski v. Costa Crociere S.p.A. · No. 09-337 · June 7, 2010
+
+## Historical alignment and scope
+
+At 560 U.S. 538, 547–557, all eight participating Associates voted to reverse the Eleventh Circuit and remand. Sotomayor wrote the historical opinion. Stevens, Kennedy, Thomas, Ginsburg, Breyer and Roberts joined it throughout. Scalia joined all except the reliance, at 550–551 and 554 n.5, on the Advisory Committee’s Notes to establish the meaning of Rule 15(c)(1)(C). The first passage used the Social Security cases underlying the 1966 amendment to explain mistaken identity. The second used the Notes to support the sufficiency of informal notice. Scalia accepted both legal conclusions, the Court’s discussion of repose, the distinction of Nelson and the application to these parties. He allowed that the Notes can persuade by the quality of their reasoning. He rejected treating their authors’ intentions as governing the meaning of the enacted Rule. See 560 U.S. at 557, citing his separate opinion in Tome v. United States, 513 U.S. 150, 167–168.
+
+## Reconciled grounds
+
+All eight retain the frozen judgment and these grounds. For an amendment changing a defendant under Rule 15(c)(1)(C), the amended claim must concern the same conduct, transaction or occurrence. Within the applicable Rule 4(m) service period, here ordinarily 120 days after filing, the new party must have received notice of the action sufficient to avoid prejudice in defending the merits and have known or had reason to know that the plaintiff would have sued it but for a mistake about the proper party’s identity. The plaintiff need not have moved for leave, filed the amendment or formally served it within those 120 days. Knowing another corporation exists can coexist with a mistake about its role. An informed decision to leave out a party whose role the plaintiff understands supplies no mistake. The plaintiff’s conduct matters insofar as it informs the prospective defendant’s timely understanding of the original omission. Diligence supplies no independent condition. Rule 15(a) permits consideration of undue delay when leave is sought. The district court had already granted leave here. Rule 15(c) requires relation back once its conditions are satisfied.
+
+The original complaint charged the operator with its own acts but named its sales agent. The same accident remained in issue. The carrier accepted the finding of timely constructive notice and did not contest prejudice. Its knowledge of the complaint, the similar corporate names and shared branding, the ticket and the companies’ roles made the misunderstanding apparent. The later correction by the agent and elapsed time did not furnish a reasonable basis for supposing an informed choice to exempt the carrier. This resolves relation back on the record. The carrier may defend the negligence claim on remand.
+
+| Justice | Historical starting point and final position |
+| --- | --- |
+| Stevens | Full historical join. Retains the full rule, both interpretive passages and the application. His Mayle dissent recognizes the distinct work of the amendment provisions. |
+| Scalia | Historical partial join, with the two specific interpretive exceptions above. Retains the operative rule and all other reasons and the judgment. His Tome concurrence supplies the precise limit on the use of committee intent. The frozen preference for a sufficient textual ground does not establish any additional refusal. |
+| Kennedy | Full historical join. Retains it. Nelson v. Adams USA protects the added party’s opportunity to defend and involved a deliberate later attempt to collect a fee judgment. Here the complaint identified the operator’s conduct from the beginning. |
+| Thomas | Full historical join. Retains it, including the Notes as support. His Scarborough dissent requires authority for a cure. The Rule gives it here without altering the notice or mistake requirements. |
+| Ginsburg | Full historical join. Retains it. Repose is protected by the Rule’s own notice and knowledge conditions. The plaintiff’s possession of the ticket does not defeat them. |
+| Breyer | Full historical join. Retains it. Timely opportunity to defend and reasonable understanding of the mistake are independently required and established. |
+| Roberts | Full historical join. Retains it. As in Jones v. Bock, a court may not add another procedural prerequisite to those that govern the claim. |
+| Sotomayor | Historical author supporting the full reasoning. Retains the defendant-focused test, informed-choice qualification, limited evidentiary use of delay, two references to the Notes, application and remand. |
+
+Harjo concerns a statute expressly preserving laches. It supplies no independent diligence defense under Rule 15(c). The record, service period and conditions of amendment remain the same. There is no material departure by an Associate. Authorship in this Court remains for assignment.
