@@ -1,0 +1,13 @@
+# Law entering June 14, 2010
+
+Each of the seven June 14 decisions uses the [June 7 closing neutral projection](OT_2009CHUNK7_OPENING_NEUTRAL_PROJECTION.md) and the opening holdings and standards selected for its questions. All 88 earlier Court events and the March 23 statutory change are effective. No intervening change in the Court's membership or circuit allotments is scheduled.
+
+*Carachuri-Rosendo* concerns the offense of conviction. *Johnson v. United States* distinguishes identifying the alternative actually established from finding conduct that could have supported a conviction. *Padilla v. Kentucky* concerns advice about removal consequences, and *Gomis v. Holder* distinguishes legal application to settled facts from a new finding by a reviewing court. The specific criminal and immigration rules come from *Lopez* and the incorporated drug statutes.
+
+*Ratliff* concerns who owns an Equal Access to Justice Act award and whose debt it can satisfy. *Hardt* construes the materially different ERISA fee provision. *Perdue* concerns valuation of services. Neither earlier decision allocated this award between client and lawyer.
+
+*Dolan* concerns the effect of missing a sentencing deadline. *Reed Elsevier* distinguishes a statutory condition from a limit on judicial power. *Bloate* enforces the specified terms of a different criminal timing statute with its own remedy. *Holland* concerns the equitable treatment of a deadline under AEDPA. *Jefferson* concerns the older statute's rules for accepting state findings. *Berghuis v. Thompkins* is a completed June 1 decision on the admission of a statement and ineffective assistance, with its own habeas relief.
+
+*Edison Electric* concerns the federal transmission-siting trigger. *NRG Power Marketing* addressed a different assignment to the Commission involving challenges to a contract rate. *McCane* concerns a secured driver and a search for evidence of his arrest offense. *Virginia v. Harris* concerns the basis required to make a traffic stop. *Rasul v. Myers* requires distinct decisions on a judicial damages remedy, statutory coverage and individual notice at the time of the alleged acts. *Hui* implements an exclusive remedy for covered Public Health Service functions. *Nelson* addresses an officer's own conduct and notice in a prison setting, and *Samantar* interprets a statutory immunity for foreign states. Those settings and the dates of the alleged misconduct matter.
+
+The earlier opinions and separate positions in the closing projection are available in full for the legal work they actually perform. Same-day results enter only after June 14.
