@@ -1,9 +1,6 @@
 # OT_2009CHUNK6 Render Input
 
-**October Term:** 2009. **Completed events:** 14. **Chronological range:** 2010-05-24 through 2010-06-07.
-
-**Stopped matters:**
-- Berghuis v. Thompkins: The Court divides 4–4–1 on the waiver-based writ: four would affirm conditional relief, four would reverse and direct denial, and only the Chief would vacate for renewed waiver review and, if necessary, apply a substantial-and-injurious-effect test where controlling law requires Michigan to prove beyond a reasonable doubt that admission did not contribute to the actual verdict.
+**October Term:** 2009. **Completed events:** 15. **Chronological range:** 2010-05-24 through 2010-06-07.
 
 <!-- source-record: astellas-pharma-inc-v-lupin-limited_merits_2010-05-24.md -->
 ## Event
@@ -205,6 +202,113 @@ The Court retains its original jurisdiction. The Master will take further submis
 ## Source Notes
 
 U.S. Const., Art. III, §2; 28 U.S.C. §1251(a); Southeast Interstate Low-Level Radioactive Waste Management Compact, Arts. 3, 4(E), 4(K)(1), 5(C), 7(C) and 7(F)–(H), Pub. L. 99-240, Tit. II, 99 Stat. 1871, as amended, 103 Stat. 1289. Preliminary Report and Second Report of the Special Master and exceptions, No. 132, Original. *Texas v. New Mexico*, 462 U.S. 554, 566–570; *Arizona v. California*, 460 U.S. 605, 614.
+
+---
+
+<!-- source-record: berghuis-v-thompkins_merits_2010-06-01.md -->
+## Event
+
+*Berghuis v. Thompkins*, No. 08-1470. Argued March 1, 2010. Decided June 1, 2010. On certiorari to the United States Court of Appeals for the Sixth Circuit under 28 U.S.C. § 1254(1).
+
+A Michigan jury convicted Van Chester Thompkins of murder, assault with intent to murder and firearms offenses. The Michigan Court of Appeals upheld the admission of his answer to a detective and rejected his claim that counsel should have requested a limiting instruction about another participant’s acquittals and weapons convictions. The District Court denied his habeas petition. The Sixth Circuit reversed on those two grounds and directed conditional release. It affirmed denial of a separate prosecutorial-misconduct claim. The identification ruling was outside the certificate of appealability. The warden seeks reversal of both grants. The questions are whether officers could continue questioning after the warnings and whether the State proved waiver, and whether counsel’s omission entitles Thompkins to relief. Each claim under review received a state merits adjudication.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
+
+## Public Action
+
+The judgment of the Sixth Circuit is affirmed in part and reversed in part. Its direction for a conditional writ remains in force on the ground that the prosecution used Thompkins’s jail answer at trial.
+
+## Judgment & Remedy
+
+| Component | Disposition and vote | Supporting Justices | Opposing Justices | Relief |
+|---|---|---|---|---|
+| Admission of the jail answer and the conditional writ | Affirm, 5–4 | Stone-Zsela, Stevens, Ginsburg, Breyer, Sotomayor | Scalia, Kennedy, Thomas, Roberts | The Sixth Circuit’s remand directing conditional release stands. On the present record the prosecution may not introduce the answer in its case in chief at a new trial. |
+| Ineffective assistance for failure to request the limiting instruction | Reverse the independent grant, 5–4 | Scalia, Kennedy, Thomas, Breyer, Roberts | Stone-Zsela, Stevens, Ginsburg, Sotomayor | Reinstate denial of relief on this claim. |
+
+## Opinion Topology
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Signed opinion of the Court | Breyer | Stone-Zsela, Stevens, Ginsburg and Sotomayor join Parts I and II on waiver, collateral review of admission, the effect on the verdict and the conditional writ. Stone-Zsela, Stevens, Kennedy, Ginsburg and Sotomayor join Part III-A on deficient performance. Scalia, Kennedy, Thomas and Roberts join both grounds in Part III-B on prejudice and the reasonableness of the state adjudication. Breyer delivers and joins every part. |
+| Opinion concurring in part and dissenting in part | Stone-Zsela | Stevens, Ginsburg and Sotomayor join throughout. They join Parts I, II and III-A, propose a further rule for questioning before waiver and would affirm the instruction grant as an independent ground for relief. |
+| Opinion concurring in part and dissenting in part | Kennedy | Scalia, Thomas and Roberts join throughout. All four join Part III-B and dissent from Parts I and II. Kennedy also joins Part III-A. Scalia and Thomas assume deficiency for purposes of the instruction claim. Roberts reserves performance. |
+
+## Holdings
+
+**I. Waiver and the state merits decision.** Justice Breyer, joined by Chief Justice Stone-Zsela and Justices Stevens, Ginsburg and Sotomayor. When a warned suspect has remained largely silent about an offense, the prosecution must still prove by a preponderance of the evidence that the suspect knowingly, intelligently and voluntarily chose to relinquish the right to silence. On this record the State failed to prove that choice. In sustaining admission, Michigan objectively unreasonably applied clearly established law within 28 U.S.C. § 2254(d)(1).
+
+The Fifth Amendment privilege applies at a state trial through the Fourteenth Amendment. *Miranda* places the burden on the prosecution when it seeks to use the product of custodial interrogation in its case in chief. Under *Butler*, words or conduct can convey a choice, including when the person speaks. Butler refused to sign but expressed willingness to talk. Neither silence after warnings nor the eventual success of questioning proves relinquishment by itself. *Moran* distinguishes comprehension from free choice, *Connelly* supplies the preponderance standard, and *Dickerson* preserves the waiver safeguard even for voluntary speech.
+
+Thompkins read aloud the warning that he could choose silence or counsel at any time. The judge credited his oral acknowledgment of understanding. The form he declined to sign acknowledged the advice. Officers sought no express waiver. Over roughly two and three-quarter hours, Helgert observed eye contact, nods and brief replies but identified no earlier question about the shooting that they answered. The officers kept urging Thompkins to explain the killing. In the closing part of the interview he answered questions about belief and prayer, then a question about forgiveness for shooting the victim. He declined to write. The warden sees selectivity throughout and a deliberate, uncoerced final answer. But choosing to answer personal questions did not on this evidence indicate a willingness to discuss the shooting. Counting the incriminating answer itself as the missing proof would presume the choice *Miranda* requires the State to establish.
+
+Under *Terry Williams*, the federal court must allow the range of reasonable state applications. Crediting the state findings about understanding and the limited responses leaves the same evidentiary gap. Michigan inferred relinquishment from the very answer that persistence elicited. That falls outside the reasonable range under *Miranda* and *Butler*, both established when Michigan decided the claim. Whether this conduct actually invoked silence, and what restriction a possible prewaiver election of silence places on further substantive questioning, remain open for lack of a majority on either question.
+
+**II. Contribution of the jail answer to the verdict.** The same five Justices join. Where a properly reviewable, preserved error admitted a statement obtained without a valid waiver, the State must prove beyond a reasonable doubt on the whole record that the error did not contribute to the actual verdict. Michigan has not carried that burden. The conditional writ therefore stands, and on this showing the prosecution must exclude the answer from its case in chief at retrial.
+
+*Brecht* applies *Chapman*’s burden on federal habeas review. *O’Neal* assigns the consequence of material doubt to the State. Under *Fry*, the burden applies even when the state court did not use *Chapman*. An independent state harmlessness ruling would first have to be addressed under § 2254(d). Michigan sustained admission on the merits. *Roy* and *Pulido* require an examination of the verdict actually returned, including the evidence the instructions permitted the jury to use.
+
+France saw the shooter’s face twice and promptly identified Thompkins from photographs taken inside the deli. In a later array he tentatively chose someone else and received corrective feedback. Purifoy placed Thompkins in the passenger seat and saw a gun in his hand after the shots. He did not see who fired, and the defense accused him of firing. Omar attributed a separate telephone confession to Thompkins and knew details of the van and the weapon’s caliber. He first reported the confession after his own arrest, and the circumstances of the call were disputed. That evidence and flight made a substantial case. The officer’s account nevertheless supplied apparent confirmation from Thompkins himself on the contested identification. The prosecutor made that use of the answer in closing and returned to it at the end of rebuttal. The judge also instructed on intentional assistance, but the general verdicts identify no independent finding of knowing aid. Evidence sufficient to convict on either theory does not establish beyond reasonable doubt that the jury reached its verdict without relying on the answer.
+
+**III-A. Counsel’s performance.** Justice Breyer, joined by Chief Justice Stone-Zsela and Justices Stevens, Kennedy, Ginsburg and Sotomayor. Counsel defending on the theory that Purifoy fired fell below the objective standard of reasonable professional assistance by failing to request an instruction confining Purifoy’s acquittals, weapons conviction and later guilty pleas to their bearing on his credibility.
+
+The Sixth Amendment, as applied to a state trial, secures the assistance of counsel. *Strickland* gives counsel room to make reasonable tactical choices in light of the defense at the time. Purifoy had been acquitted of murder and assault on the theory that he assisted the shooter by driving. A jury convicted him of carrying a concealed weapon in a vehicle, and he later pleaded guilty to two felony-firearm counts and one felon-in-possession count. The prosecutor had already put the results before this jury repeatedly. A lawyer could use the weapons convictions to challenge Purifoy’s credibility and still ask the judge to direct that none of those outcomes was substantive proof against Thompkins. Avoiding repetition of the acquittals would have left the defense exposed to the inference that an earlier jury had resolved who fired. Neither the prosecutor’s disclaimer of binding effect nor the judge’s direction to weigh an accomplice with special care explained the permissible use. Counsel’s objection to the separate instruction on aiding left that omission untouched.
+
+**III-B(1). Prejudice from the omitted instruction.** Justice Breyer, joined by Justices Scalia, Kennedy, Thomas and Roberts. To obtain relief under *Strickland*, Thompkins had to show a reasonable probability, sufficient to undermine confidence in the verdict, of a different lawful result had counsel obtained the credibility-only instruction. On the evidence this jury heard, including the jail answer, he failed to make that showing.
+
+The proper comparison changes what counsel could have changed. It leaves the prior outcomes available for impeachment and both attributed admissions in evidence. It does not subtract Helgert’s testimony because Thompkins prevails on a different constitutional claim. There was a real risk that a juror would treat the acquittals as an official endorsement of Purifoy’s account. The judge even allowed reliance on his testimony alone if believed and sufficient beyond reasonable doubt. Still, the earlier jury considered Purifoy as an aider by driving. Its acquittals did not determine who shot. The prosecutor both disclaimed binding effect and challenged Purifoy’s account. The weapons results aided the defense, and the judge entrusted identity, reasonable doubt and accomplice credibility to this jury, directing special scrutiny of Purifoy. Those directions reduced the risk even though none supplied the missing limit.
+
+France’s original face identification, the gun in Thompkins’s hand just after the shots and the two distinct admissions all remained. Considered together with the charge and the uses each side made of the prior outcomes, as *Waddington* directs, the risk of misuse falls short of a reasonable probability of a different verdict. A reasonable doubt about what the jail answer contributed under *Chapman* and a reasonable probability that a credibility instruction would have changed the result under *Strickland* concern different changes to the trial and place the burden on different parties.
+
+**III-B(2). Independent statutory ground for denying the instruction claim.** The same five Justices join. Even independently of this Court’s assessment of prejudice, § 2254(d)(1) bars the grant on the instruction claim. Michigan could reasonably apply *Strickland* to conclude that the omission did not undermine confidence in the verdict.
+
+The state trial judge identified the reasonable-probability test, found the omission erroneous and denied a new trial for want of prejudice. The Michigan Court of Appeals accepted the no-prejudice conclusion and observed that the prosecutor had not argued the conviction for an improper purpose. As Thompkins argues, that observation about a conviction does not answer by itself the risk that jurors misused the acquittals. The federal District Court’s reference to fundamental trial fairness likewise does not supply *Strickland*’s measure. But the state result had support in the actual defense use of the weapons evidence, the prosecutor’s disclaimer, the accomplice and identity instructions, and the evidence independent of the prior outcomes. Under *Terry Williams* and *Bell v. Cone*, federal relief requires an objectively unreasonable application by the State. A federal court’s different estimate of the risk does not meet that requirement.
+
+## Precedent Treatment
+
+- *Miranda v. Arizona*, 384 U.S. 436, supplies the prosecution’s burden of establishing relinquishment before it may use a custodial answer in its case in chief.
+- *North Carolina v. Butler*, 441 U.S. 369, permits an implied waiver from words and conduct. Butler’s expressed willingness to talk distinguishes the evidence there from the limited responses here.
+- *Moran v. Burbine*, 475 U.S. 412, distinguishes understanding the right and the consequences of abandoning it from a voluntary decision to give it up.
+- *Colorado v. Connelly*, 479 U.S. 157, fixes the prosecution’s waiver burden at a preponderance of the evidence.
+- *Dickerson v. United States*, 530 U.S. 428, preserves the constitutional warning-and-waiver requirement for case-in-chief use. The voluntary character of the answer addresses only part of the inquiry.
+- *Withrow v. Williams*, 507 U.S. 680, permits federal habeas consideration of a properly presented *Miranda* claim after state litigation.
+- *Williams v. Taylor* (Terry Williams), 529 U.S. 362, supplies the objective-unreasonableness test for state merits adjudications under § 2254(d)(1). The test is met on waiver and independently defeats relief on the instruction claim.
+- *Chapman v. California*, 386 U.S. 18, supplies the State’s burden to prove beyond reasonable doubt that trial error did not contribute to the verdict.
+- *Brecht v. Abrahamson*, 507 U.S. 619, applies that burden to properly reached, preserved constitutional trial error on habeas review.
+- *O’Neal v. McAninch*, 513 U.S. 432, puts the consequence of material uncertainty about contribution to the verdict on the State.
+- *California v. Roy*, 519 U.S. 2, permits a whole-record inference about actual contribution and bars substituting a verdict a hypothetical jury could have returned.
+- *Fry v. Pliler*, 551 U.S. 112, applies the federal harmlessness burden whether or not the state court applied *Chapman*, while preserving review of any independently sufficient state prejudice adjudication.
+- *Hedgpeth v. Pulido*, 555 U.S. 57, requires attention to the actual verdict and the independently sufficient grounds of state adjudication when available theories are at issue.
+- *Strickland v. Washington*, 466 U.S. 668, governs counsel’s performance and the prisoner’s distinct burden to establish a reasonable probability of a different lawful result from competent performance.
+- *Waddington v. Sarausad*, 555 U.S. 179, directs attention to the charge, the arguments and the available paths to the jury’s verdict when assessing how an instruction operates.
+- *Bell v. Cone*, 535 U.S. 685, applies statutory deference to a state merits adjudication of a claim of ineffective assistance.
+
+## Law After Decision
+
+In assessing implied waiver, a court must identify evidence of the suspect’s choice to relinquish the right. A choice can be made in speaking and need not be written or announced in advance. On this record, comprehension, limited contacts during prolonged nonengagement about the crime, and the eventual voluntary answer could not reasonably support the state ruling that the prosecution proved relinquishment. The competing standards for treating ambiguous prewaiver silence as a restriction on continued substantive questioning remain unresolved.
+
+The collateral-review rules retain their separate functions. An objectively unreasonable waiver determination permits review of the error’s effect on the actual verdict, with the State bearing the burden of noncontribution beyond reasonable doubt. An omitted-instruction assistance claim measures the prisoner’s reasonable probability of a different lawful result by changing the instruction in the trial actually held. A deficiency may be established although the prisoner fails to show prejudice and the state no-prejudice adjudication independently forecloses relief.
+
+## Separate Writings
+
+Chief Justice Stone-Zsela, joined by Justices Stevens, Ginsburg and Sotomayor, concurs in part and dissents in part. He joins the Court’s waiver, actual-verdict and performance rulings. He would add a rule for direct adjudication. When conduct reasonably signals a present wish to stop, the interrogator must pause substantive questioning, ask a neutral clarifying question and await a voluntary indication of willingness to continue. The prolonged silence in response to repeated appeals about the shooting, despite occasional gestures and brief replies, called for that pause here. *Davis v. United States* requires clarification of an objectively possible present request for counsel after waiver. The Chief Justice would extend that method to an indication of silence before waiver. The proposed extension supplies no retrospective ground for the writ, which rests on the existing waiver burden.
+
+He would also sustain the writ independently under *Strickland* and § 2254(d)(1). Even with both admissions in evidence, a juror could take the acquittals as an official answer to the defense that Purifoy fired. The judge permitted conviction on Purifoy’s testimony alone if believed and sufficient. Neither the caution to scrutinize him nor the prosecutor’s disclaimer told the jury to use his prior outcomes only to assess credibility. Counsel could have obtained that protection while retaining impeachment. On this contested identification evidence, the omission creates a reasonable probability of a different verdict. Neither the trial judge’s prejudice finding nor the appellate court’s focus on the prosecutor’s use of the weapon conviction reasonably accounts for the acquittals’ possible effect. The Chief Justice would affirm both grounds of the Sixth Circuit’s conditional judgment.
+
+Justice Kennedy, joined by Justices Scalia, Thomas and Roberts, concurs in part and dissents in part. He would require an unambiguous communication, by words or conduct, of a present choice to cut off questioning. When the suspect has received and understood adequate warnings and has not invoked silence, officers may seek cooperation through noncoercive questioning before waiver. They may clarify equivocal conduct. *Davis*’s duty respecting a possible postwaiver request for counsel governs a different right at a different stage. Thompkins’s long silence interspersed with replies did not clearly end the interview.
+
+In Justice Kennedy’s view, a deliberate, uncoerced incriminating answer in those circumstances is sufficient to establish implied waiver when given. *Butler* permits an inference from conduct, and *Moran* requires comprehension and free choice. The refusal to sign the acknowledgment, selective responses, turn toward the detective, sequence of religious answers and later refusal to write indicated that Thompkins controlled what he said. He need not have discussed the offense earlier. The duration, deception and emotional appeal did not establish compulsion. Michigan proved waiver by a preponderance and, independently, its application of the established rule was at least reasonable under *Terry Williams*. The four would reverse the waiver grant as well as the instruction grant and restore denial of the petition.
+
+## Procedure After Action
+
+The Sixth Circuit’s remand directs the District Court to order Thompkins’s release from state custody unless Michigan commences a new trial within 180 days of the final federal-court judgment in this case. Commencement of the trial satisfies the condition. On the present record the prosecution may not use the jail answer in its case in chief. The separate denial of the prosecutorial-misconduct claim stands.
+
+## Source Notes
+
+*People v. Thompkins*, No. 242478 (Mich. Ct. App., Feb. 3, 2004), pp. 1–5. *Thompkins v. Berghuis*, No. 05-70188 (E.D. Mich., Sept. 28, 2006), petition appendix 39a–72a. *Thompkins v. Berghuis*, 547 F.3d 572 (6th Cir. 2008), and judgment in No. 06-2435 (Nov. 19, 2008), appendix to brief in opposition 17a.
+
+Joint Appendix 3a–28a, 144a–155a (warnings, hearing, findings and trial testimony), 52a–117a, 137a–142a, 154a–156a, 162a–193a (identifications, attributed telephone admission and Purifoy’s evidence), 201a–230a (argument, charge and objections), 231a–237a (new-trial decision). The detective’s estimates place the religious exchange near the end of the interview without fixing its precise time. The general verdicts do not identify the theory on which the jury found liability.
 
 ---
 

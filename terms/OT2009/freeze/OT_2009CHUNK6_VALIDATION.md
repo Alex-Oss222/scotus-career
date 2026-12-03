@@ -60,3 +60,7 @@ The [Berghuis receipt](OT_2009CHUNK6_STOPPED_78.md) gives all three mandates and
 
 Examined: Holdings volumes; 9 briefs split-checked; 128 case-list rows; manifest coverage of 128 distinct case-list captions; 6 Render Inputs; 88 Records; 5 outputs; 88 close and Record files for commit references
 OK: OT2009; 0 warning(s)
+
+## Section 15 review — Berghuis v. Thompkins, No. 08-1470
+
+The negative-statement check covered Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action, together with the corresponding source sections of the June 1 Record. The case-in-chief limit defines the consequence of the admission ruling at retrial. The separate misconduct denial remains in force. The limits on drawing a waiver from the answer, or inferring a harmless verdict from sufficient other evidence, answer the warden’s grounds. The performance and prejudice discussions address what the omitted instruction would have changed at this trial. The statements about actual invocation and a restriction on substantive questions before waiver identify the precise questions lacking a majority under §8(d). The competing proposed rules and the four votes for an independent instruction grant appear as separate positions. The operative sections include no inventory of unrequested findings, relief or remand proceedings.
