@@ -90,7 +90,7 @@
 
 #### Union Bank v. Wolas, 502 U.S. 151 (1991)
 
-**Docket or dockets:** No. 90-1491.  
+**Docket or dockets:** No. 90-1491.
 **Decided:** December 11, 1991.
 
 ##### Whether payments on long-term debt are eligible for the contemporaneous section 547(c)(2) ordinary-course exception
@@ -135,7 +135,6 @@
 #### Pioneer Investment Services Co. v. Brunswick Associates Limited Partnership, 507 U.S. 380 (1993)
 
 **Docket or dockets:** No. 91-1695.
-
 **Decided:** March 24, 1993.
 
 ##### Excusable neglect can include carelessness
@@ -166,13 +165,13 @@
 
 **Proposition-level authority:** Stone-Zsela's Court opinion, joined by White, Blackmun, Stevens and Kennedy: five; the Sixth Circuit's judgment is affirmed on the corrected attribution analysis.
 
-**Treatment of earlier authority:**
-
-- Link v. Wabash Railroad Co., 370 U.S. 626 (1962): applies full attorney attribution while permitting the separate excusability inquiry authorized by this rule.
-
 **Limits and questions not reached:** Rule 9006(b)(2) forbids enlargement under Rules 1007(d), 1017(b)(3), 2003(a) and (d), 7052, 9023 and 9024. Rule 9006(b)(3) permits enlargement only on the conditions of Rules 1006(b)(2), 1017(e), 3002(c), 4003(b), 4004(a), 4007(c), 8002 and 9033. Neither Chapter 7 claims nor Taylor’s exemption-objection deadline gains a general equitable exception. No factor is dispositive: good faith or no prejudice alone is insufficient, and ordinary ignorance or inadvertence ordinarily does not excuse a clear deadline.
 
 **Operative remedy or transition:** Affirm permission to file these late Chapter 11 claims with counsel’s conduct fully attributed. The unusual notice and undisturbed equitable findings support relief; claim validity, priority and amount are not established.
+
+**Treatment of earlier authority:**
+
+- Link v. Wabash Railroad Co., 370 U.S. 626 (1962): applies full attorney attribution while permitting the separate excusability inquiry authorized by this rule.
 
 ### Protection of home-mortgage rights
 
@@ -235,8 +234,7 @@
 #### BFP v. Resolution Trust Corp., 511 U.S. 531
 
 **Docket or dockets:** No. 92-1370.
-
-**Decided:** 1994-05-23.
+**Decided:** May 23, 1994.
 
 ##### Regular foreclosure procedure does not conclusively establish federal value
 
@@ -257,16 +255,16 @@
 
 **Proposition-level authority:** Souter's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens and Ginsburg; five Justices directly adopt the proposition and explanation. No fractured-decision synthesis is needed.
 
+**Limits and questions not reached:** The inquiry concerns timely mortgage foreclosure avoidance of real property, not every forced sale. All statutory predicates and transferee protections remain necessary. The allegation of a value above $725,000 against a $433,000 sale price is not a finding. No Durrett percentage or Bundles presumption is adopted.
+
+**Operative remedy or transition:** Both the district-court/private-buyer and Bankruptcy Appellate Panel/Imperial routes are reversed on the categorical value ground and remanded, 5–4. The rejected no-property-interest alternative is not revived. No avoidance, title transfer, refund or fixed recovery is automatic; proved avoidance and recovery requirements and transferee protections remain necessary, without reopening titles outside this timely proceeding.
+
 **Treatment of earlier authority:**
 
 - Gelfert v. National City Bank, 313 U.S. 221 (1941): uses its recognition of forced-sale conditions without converting price into a conclusive federal measure.
 - In re Bundles, 856 F.2d 815 (7th Cir. 1988): supports attention to the transaction's circumstances; no wholesale adoption of a formal presumption or every part of its method.
 - Durrett v. Washington National Insurance Co., 621 F.2d 201 (5th Cir. 1980): does not supply a controlling minimum percentage.
 - In re Madrid, 21 B.R. 424 (BAP9 1982), and In re Winshall Settler's Trust, 758 F.2d 1136 (6th Cir. 1985): their conclusive regular-foreclosure approach cannot govern the federal value issue after this decision.
-
-**Limits and questions not reached:** The inquiry concerns timely mortgage foreclosure avoidance of real property, not every forced sale. All statutory predicates and transferee protections remain necessary. The allegation of a value above $725,000 against a $433,000 sale price is not a finding. No Durrett percentage or Bundles presumption is adopted.
-
-**Operative remedy or transition:** Both the district-court/private-buyer and Bankruptcy Appellate Panel/Imperial routes are reversed on the categorical value ground and remanded, 5–4. The rejected no-property-interest alternative is not revived. No avoidance, title transfer, refund or fixed recovery is automatic; proved avoidance and recovery requirements and transferee protections remain necessary, without reopening titles outside this timely proceeding.
 
 ### Bond execution and bankruptcy restraints
 
@@ -281,12 +279,12 @@
 
 **Proposition-level authority:** Thomas's June-order coverage portion, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Breyer: seven Justices.
 
+**Limits and questions not reached:** Section 105(a) permits orders, process, or judgments necessary or appropriate to carry out title 11. A provision allowing a party in interest to raise an issue does not preclude the court from acting on its own when necessary or appropriate to enforce or implement orders or rules or prevent abuse of process. This is remedial authority, not an independent subject-matter jurisdiction grant or an override of §157. The June order distinguishes bonds during an ongoing appellate process, which that court regarded as estate property subject to §362, from bonds after a creditor succeeds through an authorized completed appeal and bonds whose appeals ended by the petition date. Its latter two categories require relief from the continued §105 restraint. The Court's coverage holding does not adopt every premise of the first category, decide §362's scope, or find that every completed bond remains estate property.
+
 **Treatment of earlier authority:**
 
 - Rule 65.1 retains its motion procedure and surety-jurisdiction function; it does not itself answer the effect of another court's applicable injunction.
 - United States v. United Mine Workers, 330 U.S. 258: preserves the distinction between the operative order and objections to its validity; no sanction or culpability finding is imported.
-
-**Limits and questions not reached:** Section 105(a) permits orders, process, or judgments necessary or appropriate to carry out title 11. A provision allowing a party in interest to raise an issue does not preclude the court from acting on its own when necessary or appropriate to enforce or implement orders or rules or prevent abuse of process. This is remedial authority, not an independent subject-matter jurisdiction grant or an override of §157. The June order distinguishes bonds during an ongoing appellate process, which that court regarded as estate property subject to §362, from bonds after a creditor succeeds through an authorized completed appeal and bonds whose appeals ended by the petition date. Its latter two categories require relief from the continued §105 restraint. The Court's coverage holding does not adopt every premise of the first category, decide §362's scope, or find that every completed bond remains estate property.
 
 ##### Immediate execution on this bond is related to the Chapter 11 case
 
@@ -294,11 +292,11 @@
 
 **Proposition-level authority:** Thomas's actual-relatedness portion, joined by O'Connor, Scalia, Kennedy, Souter and Breyer: six Justices; Stone-Zsela does not join.
 
+**Limits and questions not reached:** Section 1334(b) grants original but nonexclusive district-court jurisdiction over civil proceedings arising under title 11, arising in a title 11 case, or related to one, notwithstanding an Act of Congress conferring exclusive jurisdiction on a court other than the district courts. It differs from §1334(a)'s original and exclusive jurisdiction over cases under title 11 and the then-applicable §1334(d)'s exclusive jurisdiction, in the district where the case begins or is pending, over the debtor's property wherever located as of commencement and property of the estate. The 1994 amendments do not apply to this bankruptcy commenced in 1990; the later property designation (e), new jury provision, and changed appellate-panel/election provisions supply no rule here.
+
 **Treatment of earlier authority:**
 
 - U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership, November 8, 1994: preserves the distinction between procedural power and unpresented underlying merits; its holding does not independently determine bankruptcy relatedness.
-
-**Limits and questions not reached:** Section 1334(b) grants original but nonexclusive district-court jurisdiction over civil proceedings arising under title 11, arising in a title 11 case, or related to one, notwithstanding an Act of Congress conferring exclusive jurisdiction on a court other than the district courts. It differs from §1334(a)'s original and exclusive jurisdiction over cases under title 11 and the then-applicable §1334(d)'s exclusive jurisdiction, in the district where the case begins or is pending, over the debtor's property wherever located as of commencement and property of the estate. The 1994 amendments do not apply to this bankruptcy commenced in 1990; the later property designation (e), new jury provision, and changed appellate-panel/election provisions supply no rule here.
 
 ##### Section 157 permits this interim restraint without a final core determination
 
@@ -306,15 +304,15 @@
 
 **Proposition-level authority:** Thomas's interim-authority portion, joined by O'Connor, Scalia, Kennedy, Souter and Breyer: six Justices; Stone-Zsela does not join.
 
+**Limits and questions not reached:** Section 157(a) permits a district court to refer title 11 cases and proceedings arising under title 11, arising in such a case, or related to one to its bankruptcy judges. Under §157(b)(1), referred core proceedings arising under title 11 or in a title 11 case may be heard and determined, with appropriate orders subject to §158 review. The bankruptcy court called its bond-property determination core under §157(b)(2)(A), (G), and (O); that is its classification, not this Court's final adoption. Those clauses concern estate administration; motions to terminate, annul, or modify the automatic stay; and other proceedings affecting liquidation of estate assets or adjustment of debtor-creditor or equity-security-holder relationships, except personal-injury tort and wrongful-death claims. Section 157(b)(3) places the classification question before the bankruptcy judge on the judge's own motion or timely party motion and forbids a noncore classification solely because state law may affect the outcome. It does not make the classification unreviewable.
+
+For a noncore but related proceeding, §157(c)(1) permits hearing and proposed findings and conclusions submitted to the district court; the final order belongs to the district judge after consideration and de novo review of the matters timely and specifically objected to. De novo review is not automatically required for every unobjected proposition. Section 157(c)(2) separately permits district-court referral for hearing, determination, and orders with all parties' consent, subject to §158 review. The record establishes neither consent nor an affirmative refusal; neither is presumed. Section 157(b)(5) requires the district court to order personal-injury tort and wrongful-death claims tried in the district where the bankruptcy is pending or where the claim arose, as the district court where the bankruptcy is pending determines. Section 157(b)(2)(B) includes allowance or disallowance of claims or estate exemptions and estimation for plan confirmation in its core category, but excludes liquidation or estimation of contingent or unliquidated personal-injury tort or wrongful-death claims for distribution. These distinct limits remain intact. No new tort trial or liquidation is authorized here.
+
 **Treatment of earlier authority:**
 
 - United States v. United Mine Workers, 330 U.S. 258: extends its interim-preservation reasoning to this substantial bankruptcy authority question without treating arguable authority as final legality.
 - Connecticut National Bank v. Germain, 503 U.S. 249: preserves distinct statutory functions and qualifying review routes; it does not independently validate the injunction or decide §157 classification.
 - Swint v. Chambers County Commission, March 1, 1995: preserves attention to the actual authorized judicial act; its appellate holding is not a grant of bankruptcy injunction power.
-
-**Limits and questions not reached:** Section 157(a) permits a district court to refer title 11 cases and proceedings arising under title 11, arising in such a case, or related to one to its bankruptcy judges. Under §157(b)(1), referred core proceedings arising under title 11 or in a title 11 case may be heard and determined, with appropriate orders subject to §158 review. The bankruptcy court called its bond-property determination core under §157(b)(2)(A), (G), and (O); that is its classification, not this Court's final adoption. Those clauses concern estate administration; motions to terminate, annul, or modify the automatic stay; and other proceedings affecting liquidation of estate assets or adjustment of debtor-creditor or equity-security-holder relationships, except personal-injury tort and wrongful-death claims. Section 157(b)(3) places the classification question before the bankruptcy judge on the judge's own motion or timely party motion and forbids a noncore classification solely because state law may affect the outcome. It does not make the classification unreviewable.
-
-For a noncore but related proceeding, §157(c)(1) permits hearing and proposed findings and conclusions submitted to the district court; the final order belongs to the district judge after consideration and de novo review of the matters timely and specifically objected to. De novo review is not automatically required for every unobjected proposition. Section 157(c)(2) separately permits district-court referral for hearing, determination, and orders with all parties' consent, subject to §158 review. The record establishes neither consent nor an affirmative refusal; neither is presumed. Section 157(b)(5) requires the district court to order personal-injury tort and wrongful-death claims tried in the district where the bankruptcy is pending or where the claim arose, as the district court where the bankruptcy is pending determines. Section 157(b)(2)(B) includes allowance or disallowance of claims or estate exemptions and estimation for plan confirmation in its core category, but excludes liquidation or estimation of contingent or unliquidated personal-injury tort or wrongful-death claims for distribution. These distinct limits remain intact. No new tort trial or liquidation is authorized here.
 
 ##### This still-operative restraint must be challenged through orderly relief and review
 
@@ -322,27 +320,21 @@ For a noncore but related proceeding, §157(c)(1) permits hearing and proposed f
 
 **Proposition-level authority:** Thomas's qualified collateral-review portion, joined by O'Connor, Scalia, Kennedy, Souter and Breyer: six Justices; Stone-Zsela does not join.
 
+**Limits and questions not reached:** United Mine Workers permits temporary preservation of a substantial jurisdictional question and expressly excludes a frivolous and insubstantial jurisdictional claim. Its distinct unreversed-order formulation concerns a court with jurisdiction over subject matter and person. Its orders remain operative until expiration or appropriate relief. After invalidation, remedial civil relief falls with an erroneously issued injunction, and still more clearly with an order beyond jurisdiction; criminal punishment may have a different survival rule, subject to independent procedural and remedial objections. Compensation, coercion, and punishment are not interchangeable. This case imposes none of them and finds neither contempt nor knowing personal violation.
+
+Walker preserves its reservation for transparent invalidity or only a frivolous pretense to validity and its different constitutional posture for timely challenge met by delay or frustration. It does not define a universal exception or hold that any objection automatically licenses disregard. No such frustrated timely challenge is established here. Its treatment of Green does not create a general ban on jurisdictional objections. Its clear-notice, announced-defiance, two-day timing, and Alabama expedited-review facts are not imported. The present explicit motion, debtor-burden, and statutory review mechanisms supply the concrete basis for orderly challenge; no unconditional immediate appellate remedy is presumed.
+
 **Treatment of earlier authority:**
 
 - United States v. United Mine Workers, 330 U.S. 258: applies orderly relief and review with substantial-jurisdiction and duration limits; preserves the different consequences for criminal punishment and civil remedies after invalidation.
 - Walker v. City of Birmingham, 388 U.S. 307: applies orderly-challenge reasoning while preserving its transparent-invalidity, frivolous-pretense, and frustrated-timely-review reservations; no announcement of knowing defiance, notice finding, or sanction is imported.
 - Swint v. Chambers County Commission, March 1, 1995: preserves the requirement of an actual authorized review route; ordinary power over one proceeding does not confer appellate power over another court's order.
 
-**Limits and questions not reached:** United Mine Workers permits temporary preservation of a substantial jurisdictional question and expressly excludes a frivolous and insubstantial jurisdictional claim. Its distinct unreversed-order formulation concerns a court with jurisdiction over subject matter and person. Its orders remain operative until expiration or appropriate relief. After invalidation, remedial civil relief falls with an erroneously issued injunction, and still more clearly with an order beyond jurisdiction; criminal punishment may have a different survival rule, subject to independent procedural and remedial objections. Compensation, coercion, and punishment are not interchangeable. This case imposes none of them and finds neither contempt nor knowing personal violation.
-
-Walker preserves its reservation for transparent invalidity or only a frivolous pretense to validity and its different constitutional posture for timely challenge met by delay or frustration. It does not define a universal exception or hold that any objection automatically licenses disregard. No such frustrated timely challenge is established here. Its treatment of Green does not create a general ban on jurisdictional objections. Its clear-notice, announced-defiance, two-day timing, and Alabama expedited-review facts are not imported. The present explicit motion, debtor-burden, and statutory review mechanisms supply the concrete basis for orderly challenge; no unconditional immediate appellate remedy is presumed.
-
 ##### The execution authorization must yield while the creditors retain qualified relief and review routes
 
 **Holding:** The contrary execution authorization must be set aside while the §105 restraint remains effective; the creditors may seek relief in the issuing bankruptcy proceeding, where Celotex bears the burden to justify continuation, and use an authorized review route. Section 158 preserves its finality and leave requirements, Germain preserves a separately qualifying §1292 route, and the decision neither dissolves the injunction nor orders permanent restraint or payment of the bond.
 
 **Proposition-level authority:** Thomas's execution-and-review-remedy portion, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Souter and Breyer: seven Justices.
-
-**Treatment of earlier authority:**
-
-- Connecticut National Bank v. Germain, 503 U.S. 249: applies coexistence of §158(d) and an independently qualifying §1292 route, preserving each route's conditions.
-- United States v. United Mine Workers, 330 U.S. 258: preserves the order's force only while operative and the availability of appropriate appellate or other relief.
-- Walker v. City of Birmingham, 388 U.S. 307: retains the significance of meaningful access to orderly relief; no unconditional immediate-appeal right is inferred.
 
 **Limits and questions not reached:** The issuing bankruptcy court may entertain a request to vacate or modify the restraint; its June order places the burden on Celotex to establish that continuation is warranted. The Court has settled the supplied §1334(b) relation and sufficient interim authority for this collateral posture. Its reservation of direct challenge does not reopen those conclusions as wholly undecided. Remaining lawful coverage questions, final §157 allocation and procedure, ultimate statutory injunction power, particular evidence, and duration remain available through proper proceedings. The lower court's possible avoidance, collateral-contract, and reorganization inquiries are not completed adjudications of avoidance recovery or exact estate loss on this bond.
 
@@ -351,6 +343,12 @@ Under the applicable §158(a), final bankruptcy orders go to the district court 
 Section 157(d) withdrawal of reference is separate. The district court may withdraw for cause on its own motion or timely party motion; withdrawal on timely motion is required when resolution requires the specified consideration of both title 11 and other federal laws regulating organizations or activities affecting interstate commerce. No withdrawal motion or qualifying finding is invented. Ordinary review and withdrawal are not interchangeable.
 
 **Operative remedy or transition:** The bond-execution authorization is reversed and remanded for its removal while the §105 restraint remains effective. The creditors may seek relief in the issuing proceeding, where Celotex must justify continuation, and use qualified review routes. No permanent injunction, dissolution, bond payment, automatic §362 stay for all sureties, estate ownership, contempt or alteration of the tort judgment is ordered.
+
+**Treatment of earlier authority:**
+
+- Connecticut National Bank v. Germain, 503 U.S. 249: applies coexistence of §158(d) and an independently qualifying §1292 route, preserving each route's conditions.
+- United States v. United Mine Workers, 330 U.S. 258: preserves the order's force only while operative and the availability of appropriate appellate or other relief.
+- Walker v. City of Birmingham, 388 U.S. 307: retains the significance of meaningful access to orderly relief; no unconditional immediate-appeal right is inferred.
 
 ### Temporary deposit holds and setoff
 
@@ -387,9 +385,9 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 **Proposition-level authority:** Scalia's Part III, unanimous.
 
-**Operative remedy or transition:** Reverse and remand for consistent proceedings; any otherwise properly remaining issue proceeds only through its ordinary lawful channel. No new evidentiary inquiry, damages trial, turnover or constitutional remedy is directed.
-
 **Limits and questions not reached:** Then-§362(h)'s willful violation and individual injury prerequisites for actual damages, costs and fees, and appropriate-circumstances requirement for punitive damages remain unchanged. Willfulness, injury, punitive entitlement, an excessive hold and a taking are not adjudicated.
+
+**Operative remedy or transition:** Reverse and remand for consistent proceedings; any otherwise properly remaining issue proceeds only through its ordinary lawful channel. No new evidentiary inquiry, damages trial, turnover or constitutional remedy is directed.
 
 **Treatment of earlier authority:** Granfinanciera's preservation principle bars deciding the unpreserved confirmation argument; no general confirmed-plan/setoff priority rule follows.
 
@@ -427,7 +425,6 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 #### In re Cohen
 
 **Docket or dockets:** Third Circuit No. 96-5155; no separate Supreme Court docket number is supplied.
-
 **Decided:** June 30, 1997.
 
 ##### What federal-fraud predicate is necessary before determining debt extent
@@ -570,8 +567,7 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 #### Associates Commercial Corp. v. Rash
 
 **Docket or dockets:** No. 96-454.
-
-**Decided:** 1997-06-16.
+**Decided:** June 16, 1997.
 
 ##### Retained Chapter 13 collateral receives adjusted replacement valuation
 
@@ -595,8 +591,7 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 #### Fidelity Financial Services, Inc. v. Fink
 
 **Docket or dockets:** No. 96-1370.
-
-**Decided:** 1998-01-13.
+**Decided:** January 13, 1998.
 
 ##### The state-required perfection acts must be completed within the federal twenty days
 
@@ -622,9 +617,7 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 **Operative remedy or transition:** The existing lien-avoidance judgment is unanimously affirmed against the §547(c)(3) defense; no new hearing, mailing remand, title command or Chapter 13 plan determination is ordered.
 
-**Treatment of earlier authority:**
-
-Barnhill retains its federal honor-date rule for ordinary-check transfers under §547(b); its reservation of §547(c) is respected and the present enabling-loan issue is decided on its own text. BFP retains the independent federal value inquiry for its foreclosure setting and does not supply a universal property-law displacement rule. Rash retains adjusted replacement valuation for retained-use Chapter 13 collateral, not preference timing. Butner and McKenzie preserve the role of state property interests within the applicable federal bankruptcy rules. No precedent is overruled.
+**Treatment of earlier authority:** Barnhill retains its federal honor-date rule for ordinary-check transfers under §547(b); its reservation of §547(c) is respected and the present enabling-loan issue is decided on its own text. BFP retains the independent federal value inquiry for its foreclosure setting and does not supply a universal property-law displacement rule. Rash retains adjusted replacement valuation for retained-use Chapter 13 collateral, not preference timing. Butner and McKenzie preserve the role of state property interests within the applicable federal bankruptcy rules. No precedent is overruled.
 
 ### Avoidance and recovery of preferential transfers to state creditors
 
@@ -648,8 +641,7 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 #### Kawaauhau v. Geiger
 
 **Docket or dockets:** No. 97-115.
-
-**Decided:** 1998-03-03.
+**Decided:** March 3, 1998.
 
 ##### Deliberate injury is required; a deliberate act causing negligent or reckless harm is insufficient
 
@@ -668,13 +660,12 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 - Davis v. Aetna Acceptance Co., 293 U.S. 328, is applied to preserve the distinction between tort liability and willful and malicious injury.
 - Field v. Mans is applied for the independent federal discharge predicates; its actual-fraud reliance rule is unchanged. In re Cohen’s debt-extent rule remains distinct because a qualifying injury predicate must first exist here.
 
-
 ### Card use communicates an intent to repay, not a warranty of solvency
 
 #### AT&T Universal Card Services v. Rembert
 
 **Docket or dockets:** No. 98-352.
-**Decided:** 1998-12-01.
+**Decided:** December 1, 1998.
 
 ##### Card use communicates an intent to repay, not a warranty of solvency
 
@@ -701,7 +692,7 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 #### Bank of America National Trust & Savings Ass’n v. 203 North LaSalle Street Partnership
 
 **Docket or dockets:** No. 97-1418; judgment below, 126 F.3d 955.
-**Decided:** 1999-05-03.
+**Decided:** May 3, 1999.
 
 ##### Old equity cannot reserve this valuable investment opportunity because of its former ownership
 
@@ -725,7 +716,7 @@ See also [Congress’s authority to subject state creditors to recovery](../HOLD
 #### McClellan Federal Credit Union v. Parker
 
 **Docket or dockets:** No. 98-618.
-**Decided:** 1998-12-09.
+**Decided:** December 9, 1998.
 
 ##### Mandatory notice and performance do not create an exclusive retention election
 
@@ -756,7 +747,7 @@ For the other questions in McClellan Federal Credit Union v. Parker, decided 199
 #### Pension Benefit Guaranty Corporation v. CF&I Fabricators of Utah, Inc.
 
 **Docket or dockets:** No. 98-1440; judgment below, 150 F.3d 1293.
-**Decided:** 1999-05-13.
+**Decided:** May 13, 1999.
 
 ##### The actual tax-treatment connection must be read with its lien conditions
 
@@ -877,7 +868,6 @@ For the showing common to the three applications and the order ending the tempor
 - **United States v. Noland** and **United States v. Reorganized CF&I Fabricators:** Applied against generalized equitable alteration while preserving authorized claim-specific equity; federal priority characterization does not itself determine the burden of proving state tax liability.
 - **PBGC v. CF&I Fabricators:** Applied to require reconciliation of an external liability rule with federal allowance, not automatic replacement of the former.
 
-
 ### Confirmation and the Chapter 11 stamp-tax exemption
 
 #### Florida Department of Revenue v. Piccadilly Cafeterias, Inc., 554 U.S. 33 (2008)
@@ -918,7 +908,6 @@ For the showing common to the three applications and the order ending the tempor
 
 **Treatment of earlier authority:** Montana supplies actual and necessary determination. Dodd’s distinction among determination, opportunity and a separate federal claim is extended to federal bankruptcy without importing its Oregon-law and §1738 source. Heintz rejects categorical litigation-attorney immunity but does not establish collector status, a violation or the bankruptcy-specific displacement question. Randell and New Hampshire do not supply an adjudicated valuation.
 
-
 ##### Whether claim allowance, evidentiary force and plan effects substitute for actual litigation
 
 **Holding:** Section 502(a)'s deemed allowance, Rule 3001(f)'s prima facie evidentiary effect and §1327's binding plan and property consequences retain their separate operation; none, solely through this unopposed process, substitutes for actual litigation of valuation. A damages label does not eliminate those consequences or any independently applicable claim-preclusion defense, which must be established under its own governing rule and supported judgment, parties, claims and procedural record.
@@ -936,7 +925,7 @@ For the showing common to the three applications and the order ending the tempor
 #### In re Cybernetic Services, Inc.
 
 **Docket or dockets:** No Supreme Court docket supplied.
-**Decided:** 2002-01-15.
+**Decided:** January 15, 2002.
 
 ##### Federal recording and the trustee's asserted priority over a nonownership patent lien
 
@@ -978,7 +967,6 @@ For the showing common to the three applications and the order ending the tempor
 #### Young v. United States, 535 U.S. 43
 
 **Docket or dockets:** No. 00-1567.
-
 **Decided:** March 4, 2002.
 
 ##### The three-year tax lookback excludes a prior legally disabling stay
@@ -1000,7 +988,6 @@ For the showing common to the three applications and the order ending the tempor
 - United States v. Noland: applied to preserve Congress's priority categories while allowing lawful equity within the Code; no creditor class receives a new rank.
 - Raleigh v. Illinois Department of Revenue: its preservation of the substantive tax burden remains distinct from this federal dischargeability calculation.
 - TRW Inc. v. Andrews: its rejection of a general discovery extension under the governing FCRA remains; accrual or discovery and a later legal disability to collect are different questions.
-
 
 ### Permanent releases of independent claims against nondebtors
 
@@ -1052,6 +1039,7 @@ For continued appellate review and the scope of corrective relief, see [Federal 
 
 **Docket or dockets:** Nos. 08-295 and 08-307.
 **Decided:** June 18, 2009.
+
 **Companion or consolidated matters:** Travelers and Common Law Settlement Counsel sought review of the same judgment in separate petitions.
 
 For the effect of finality on challenges to the issuing court’s jurisdiction, see [Federal Courts](../HOLDINGS.md#when-may-a-person-resist-enforcement-of-a-final-bankruptcy-order-on-jurisdictional-grounds).
@@ -1148,7 +1136,7 @@ For the authorized review channel and its limits in this decision, January 27, 2
 #### Archer v. Warner, 538 U.S. 314
 
 **Docket or dockets:** No. 01-1418.
-**Decided:** 2003-03-31.
+**Decided:** March 31, 2003.
 
 ##### Whether release and novation foreclose fraud-based discharge characterization
 
@@ -1175,8 +1163,7 @@ For the authorized review channel and its limits in this decision, January 27, 2
 #### In re Trans World Airlines, Inc. (judgment below: 322 F.3d 283)
 
 **Docket or dockets:** Supreme Court docket not supplied.
-
-**Decided:** 2003-12-15.
+**Decided:** December 15, 2003.
 
 For the ancillary stay appeal’s mootness, see Federal Courts: Justiciability, In re Trans World Airlines, Inc., decided December 15, 2003, judgment below 322 F.3d 283.
 
@@ -1207,8 +1194,7 @@ For the ancillary stay appeal’s mootness, see Federal Courts: Justiciability, 
 #### Kontrick v. Ryan, 540 U.S. 443
 
 **Docket or dockets:** No. 02-819.
-
-**Decided:** 2004-01-14.
+**Decided:** January 14, 2004.
 
 ##### Whether Rules 4004 and 9006 impose jurisdictional limits or a forfeitable filing defense — Kontrick v. Ryan, 2004-01-14
 
@@ -1227,8 +1213,7 @@ For the ancillary stay appeal’s mootness, see Federal Courts: Justiciability, 
 #### Lamie v. United States Trustee, 540 U.S. 526
 
 **Docket or dockets:** No. 02-693.
-
-**Decided:** 2004-01-26.
+**Decided:** January 26, 2004.
 
 ##### Whether unretained Chapter 7 debtor’s counsel may receive estate compensation under section 330(a)(1) — Lamie v. United States Trustee, 2004-01-26
 
@@ -1294,8 +1279,6 @@ For Hood, No. 02-1606, decided May 17, 2004, the discharge-jurisdiction and inde
 
 **Treatment of earlier authority:** Lamie preserves the distinct work of the enacted provisions. Rash's valuation requirement and Nobelman's particular mortgage protection retain their separate operation.
 
-
-
 ### Education-loan discharge for undue hardship
 
 #### Educational Credit Management Corp. v. Polleys, 356 F.3d 1302 (judgment below)
@@ -1321,7 +1304,6 @@ For Hood, No. 02-1606, decided May 17, 2004, the discharge-jurisdiction and inde
 - Tennessee Student Assistance Corp. v. Hood: applied for the debtor's obligation to establish the education-debt exception; the present case supplies its substantive hardship standard.
 - Grogan v. Garner, 498 U.S. 279: applied for the ordinary civil proof standard in discharge litigation.
 - Brunner v. New York State Higher Education Services Corp., 831 F.2d 395: its realistic three-part organization is adopted as a new Supreme Court rule; more restrictive certainty and permanent-disability glosses cannot govern this statutory exception.
-
 
 ### Bankruptcy removal and Securities Act nonremoval
 

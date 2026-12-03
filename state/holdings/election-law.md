@@ -52,8 +52,6 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 
 **Proposition-level authority:** Stone's opinion of the Court, joined by Blackmun, Stevens, Kennedy and Souter; five Justices support both the rationale and reversal. White, O'Connor, Scalia and Thomas disagree with this rule and its application and would affirm.
 
-**Current force:** Controls write-in prohibitions that operate after ordinary nomination routes close, as applied to genuine, legally eligible alternative candidates.
-
 **Material application:** New parties need one percent of registered-voter signatures 150 days before the primary; qualifying established parties retain access. Candidates need 15 signatures for legislative or county offices, or 25 for statewide or federal offices, 60 days before the primary. Nonpartisan candidates advance with ten percent of the primary vote or the votes sufficient to nominate a partisan candidate, whichever is lower; voters choose one party or nonpartisan primary ballot for all offices. The small filing requirements favor Hawaii, but every ordinary route closes before the primary, and the all-office ballot choice and advancement conditions govern how an alternative reaches the deciding election. Burdick faced an actual single-candidate contest. Sore-loser prevention cannot explain a primary ban, anti-raiding interests do not justify excluding genuine support for a candidate on the selected primary ticket, and an uncontested-winner rule leaves no general-election ballot to protect.
 
 **Limits and questions not reached:** Both primary and general-election applications within this system are reached. The Court does not independently invalidate any surrounding access rule or prescribe statewide filing, certification or counting machinery or a ballot form. Valid candidate qualifications, narrow anti-raiding and sore-loser restrictions, the design of a qualifying route and other States' materially different systems remain open; no absolute write-in right, guarantee of competitive races or entitlement to every late candidacy is created, and no new scrutiny tier is adopted.
@@ -77,7 +75,7 @@ For the election-mootness holding in Norman v. Reed, decided January 14, 1992, N
 #### Timmons v. Twin Cities Area New Party
 
 **Docket or dockets:** No. 95-1608.
-**Decided:** 1997-04-28.
+**Decided:** April 28, 1997.
 
 For the separate questions in Timmons v. Twin Cities Area New Party, 1997-04-28, see Federal Courts — Mootness and conditional reenactment.
 
@@ -155,7 +153,6 @@ For standing and APA review in Franklin v. Massachusetts, June 26, 1992, No. 91-
 #### Voinovich v. Quilter, 507 U.S. 146 (1993)
 
 **Docket or dockets:** No. 91-1618.
-
 **Decided:** March 2, 1993.
 
 ##### Section 2 does not make a State prove remedial necessity before choosing majority-minority districts
@@ -197,21 +194,20 @@ For standing and APA review in Franklin v. Massachusetts, June 26, 1992, No. 91-
 
 **Proposition-level authority:** O'Connor's Opinion of the Court, Part IV, joined by the other eight Justices. All nine adopt this standard and the population-only remand; neither the State's success nor a particular remedial map receives a controlling vote.
 
+**Limits and questions not reached:** The State remains subject to independent federal constitutional and statutory limits. Influence-claim cognizability and adaptation of the first Gingles prerequisite, Fifteenth Amendment dilution coverage and the distinct unpresented racial-classification claim remain unresolved. Neither political aims nor racial awareness receives categorical immunity.
+
+**Operative remedy or transition:** Reverse and remand only the population-equality claim for substantiated county-preservation justification and independent constitutional limits. The statutory and intent grounds do not return for retrial; no map or election date is ordered.
+
 **Treatment of earlier authority:**
 
 - Brown v. Thomson, 462 U.S. 835 (1983): followed for the prima facie threshold, the required connection to a rational state policy, and the separate constitutional limit; departures below ten percent remain generally minor, not categorically immune.
 - Mahan v. Howell, 410 U.S. 315 (1973): followed in allowing a substantiated political-subdivision policy to justify departures above ten percent; it does not automatically validate Ohio's particular departures.
-
-**Limits and questions not reached:** The State remains subject to independent federal constitutional and statutory limits. Influence-claim cognizability and adaptation of the first Gingles prerequisite, Fifteenth Amendment dilution coverage and the distinct unpresented racial-classification claim remain unresolved. Neither political aims nor racial awareness receives categorical immunity.
-
-**Operative remedy or transition:** Reverse and remand only the population-equality claim for substantiated county-preservation justification and independent constitutional limits. The statutory and intent grounds do not return for retrial; no map or election date is ordered.
 
 ### State redistricting priority and single-member dilution
 
 #### Growe v. Emison, 507 U.S. 25 (1993)
 
 **Docket or dockets:** No. 91-1420.
-
 **Decided:** February 23, 1993.
 
 ##### Timely state redistricting includes the State's courts
@@ -244,13 +240,13 @@ For standing and APA review in Franklin v. Massachusetts, June 26, 1992, No. 91-
 
 **Current-force modification:** Valdespino v. Alamo Heights Independent School District, June 17, 1999, modifies the exclusivity of the district-majority condition for one protected group. The group may instead prove a lawful, geographically compact district in which cohesive voting and dependable crossover support give it actual ability to elect its candidates of choice. The numerical-majority route survives; speculation, isolated electoral success, near-majority arithmetic and influence alone do not establish the alternative. Cohesion, the relevant majority-bloc showing with its special-circumstances qualification, causation, independent totality and constitutional limits remain necessary. The distinct-group coalition and influence-only reservations are not resolved.
 
-**Treatment of earlier authority:**
-
-- Thornburg v. Gingles, 478 U.S. 30 (1986): extended from multimember dilution to the single-member fragmentation claim at issue; its causal prerequisites and totality inquiry remain distinct, and its influence-only reservation remains open.
-
 **Limits and questions not reached:** Gingles prerequisites are necessary, not sufficient; the totality inquiry remains. No proportional representation, mandatory statistical method, filing-date priority or enlarged party-preclusion rule is adopted. Coalition permissibility is assumed; influence claims and population denominator remain open.
 
 **Operative remedy or transition:** Reverse the federal redistricting judgment. Eight Justices—White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter and Thomas—direct dismissal of this action; Stone-Zsela supports reversal but would allow conditional retention. That case-specific mandate does not abolish the unanimous general rule permitting reserve jurisdiction.
+
+**Treatment of earlier authority:**
+
+- Thornburg v. Gingles, 478 U.S. 30 (1986): extended from multimember dilution to the single-member fragmentation claim at issue; its causal prerequisites and totality inquiry remain distinct, and its influence-only reservation remains open.
 
 **Later-authority backlinks:** Valdespino v. Alamo Heights Independent School District, lower docket 98-50227, June 17, 1999: first-condition functional ability-to-elect alternative for a single protected group.
 
@@ -358,17 +354,17 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Limits and questions not reached:** Acceptance of racial predominance does not establish every constitutional element. The conditional statutory-compliance defense discussion, although joined on its hypothesis by all nine, is nonessential to the judgment and supplies no independent alternative holding, scrutiny trigger or invalidation of DOJ action.
 
+**Operative remedy or transition:** Affirm the three-judge district court's judgment for Georgia and denial of injunctive relief in Nos. 94-631, 94-797 and 94-929, without remand. No injunction or redrawing order is unwound and no new injury inquiry, map order, election cancellation or retained supervision is imposed. The judgment does not certify the entire plan or adjudicate separate claims against federal officials.
+
 **Treatment of earlier authority:**
 
 - Anderson v. Bessemer City: applies ordinary clear-error review to the supported factual finding.
 - Shaw v. Reno: controls the distinct legal consequence; changing an assumed predicate into an accepted finding does not itself displace the rule.
 
-**Operative remedy or transition:** Affirm the three-judge district court's judgment for Georgia and denial of injunctive relief in Nos. 94-631, 94-797 and 94-929, without remand. No injunction or redrawing order is unwound and no new injury inquiry, map order, election cancellation or retained supervision is imposed. The judgment does not certify the entire plan or adjudicate separate claims against federal officials.
-
 #### Bush v. Vera; Lawson v. Vera; United States v. Vera
 
-**Docket or dockets:** 94-805, 94-806 and 94-988
-**Decided:** June 13, 1996
+**Docket or dockets:** Nos. 94-805, 94-806 and 94-988.
+**Decided:** June 13, 1996.
 
 ##### Does racial predominance in a shared constituency establish the sole design-only equal-protection claim?
 
@@ -397,8 +393,7 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 #### Holder v. Hall
 
 **Docket or dockets:** No. 91-2012.
-
-**Decided:** 1994-06-30.
+**Decided:** June 30, 1994.
 
 ##### The county's governing-body size is within Section 2's coverage
 
@@ -444,19 +439,18 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 
 **Proposition-level authority:** Blackmun's Opinion of the Court, Part IV, joined by Stone-Zsela, Stevens, Souter and Ginsburg; the five-Justice judgment coalition adopts these remedial limits and the affirmance of the Eleventh Circuit's existing remedy remand.
 
+**Operative remedy or transition:** The Eleventh Circuit's Section 2 liability judgment and existing remand for formulation of a lawful remedy are affirmed, 5–4. Relief must cure the established violation with attention to genuine county-government interests and responsible state institutions. No new liability trial, mandatory board size, map, racial quota or electoral winner is ordered; the constitutional alternative remains unnecessary.
+
 **Treatment of earlier authority:**
 
 - Houston Lawyers' Association, 501 U.S. 419: follows its instruction to consider genuine state structural interests in fitting relief to a proved violation.
 - Growe, February 23, 1993: preserves state responsibility and the lawful federal remedial role; its case-specific dismissal direction is not a universal bar to retaining remedial proceedings.
 - Voinovich, March 2, 1993: applies the distinction between state districting choice and a federal remedy justified by an established violation; no mandate to maximize districts follows.
 
-**Operative remedy or transition:** The Eleventh Circuit's Section 2 liability judgment and existing remand for formulation of a lawful remedy are affirmed, 5–4. Relief must cure the established violation with attention to genuine county-government interests and responsible state institutions. No new liability trial, mandatory board size, map, racial quota or electoral winner is ordered; the constitutional alternative remains unnecessary.
-
 #### Johnson v. De Grandy, 512 U.S. 997
 
 **Docket or dockets:** Nos. 92-519, 92-593 and 92-767.
-
-**Decided:** 1994-06-30.
+**Decided:** June 30, 1994.
 
 **Companion or consolidated matters:** Johnson v. De Grandy, No. 92-519; De Grandy v. Johnson, No. 92-593; United States v. Florida, No. 92-767. Holder v. Hall, decided June 30, 1994, precedes this decision in the expressly coordinated same-day sequence.
 
@@ -510,14 +504,14 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Material application:** The operative July 2 Senate judgment found no violation; the July 17 explanation's competing-remedies account cannot excuse a proved wrong. The seven-district, five-wholly-Dade and broader South Florida frames remain distinct, and cohesion within each group does not establish a combined Hispanic–Black coalition.
 
+**Operative remedy or transition:** The House liability judgment and dependent Modified De Grandy Plan 268 remedy are reversed in No. 92-519; the Senate judgment is affirmed in Nos. 92-593 and 92-767, each 7–2. Implementation must follow lawful election administration. No new liability trial, extra Senate district, Supreme Court replacement map or special election timetable is ordered. Congressional proceedings, the Escambia settlement, dismissed claims and preclearance determinations remain undisturbed.
+
 **Treatment of earlier authority:**
 
 - Gingles, 478 U.S. 30: applies contextual unequal-opportunity proof without inferring liability from separately feasible district increases.
 - Growe, February 23, 1993: preserves the need for proved common cohesion before distinct groups can be treated as one electoral coalition.
 - Voinovich, March 2, 1993: preserves the unresolved influence-claim question and ties compelled relief to an established violation.
 - Holder, June 30, 1994: preserves the obligation to formulate lawful relief for an established wrong; no competing-remedies exception to liability or relief is recognized.
-
-**Operative remedy or transition:** The House liability judgment and dependent Modified De Grandy Plan 268 remedy are reversed in No. 92-519; the Senate judgment is affirmed in Nos. 92-593 and 92-767, each 7–2. Implementation must follow lawful election administration. No new liability trial, extra Senate district, Supreme Court replacement map or special election timetable is ordered. Congressional proceedings, the Escambia settlement, dismissed claims and preclearance determinations remain undisturbed.
 
 ### Felony voting disqualifications, unequal opportunity and discriminatory reenactment
 
@@ -583,9 +577,9 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Proposition-level authority:** The same five-Justice Souter opinion.
 
-**Operative remedy or transition:** Vacate and remand, 5–4, through the Eleventh Circuit, beginning with the independent opportunity ground and arranging properly necessary further proceedings. No liability trial, expert study, electoral change, new office, cumulative-voting arrangement, injunction, map or timetable is ordered.
-
 **Limits and questions not reached:** Review covers circuit-judge elections in Alabama's Fourth, Fifth, Sixth, Seventh, Tenth, Thirteenth, Fifteenth, Twentieth, Twenty-Third and Twenty-Sixth Circuits and district-judge elections in Jefferson, Mobile, Montgomery and Russell Counties. The statewide class does not expand this to all forty circuits or every office. Constitutional-purpose claims are not revived; cumulative voting mentioned only in the lower dissent is no preserved remedy. No population denominator or burden shift is adopted.
+
+**Operative remedy or transition:** Vacate and remand, 5–4, through the Eleventh Circuit, beginning with the independent opportunity ground and arranging properly necessary further proceedings. No liability trial, expert study, electoral change, new office, cumulative-voting arrangement, injunction, map or timetable is ordered.
 
 **Treatment of earlier authority:** Gingles and De Grandy preserve causal and ultimate-totality proof; Holder keeps lawful grounded comparison distinct from violation and remedy. The decision applies those rules without creating a new coverage or proof regime.
 
@@ -594,7 +588,6 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 #### Voting Rights Coalition v. Wilson, judgment below 60 F.3d 1411
 
 **Docket or dockets:** Petition identifier No. 95-673; Ninth Circuit No. 95-15449; no separate Supreme Court docket assigned.
-
 **Decided:** February 26, 1996.
 
 ##### Whether Congress may impose the challenged congressional-election registration duties
@@ -717,7 +710,6 @@ For the disposition of the pre-election order in this application, see [Federal 
 #### Lopez v. Monterey County
 
 **Docket or dockets:** No. 95-1201.
-
 **Decided:** November 6, 1996.
 
 ##### State compulsion does not exempt a covered County's administration
@@ -758,9 +750,9 @@ For the disposition of the pre-election order in this application, see [Federal 
 
 **Limits and questions not reached:** The ordinary six-year at-large elections do not satisfy Clark's reserved extreme-circumstance possibility. The prior precleared four-division arrangement is an option only: neither preclearance nor Johnson's rule against a design-only racial injury resolves state-law linkage, population, municipality or residence objections, or establishes remedial authority. No replacement plan is selected.
 
-**Treatment of earlier authority:** Connor and McDaniel preserve the genuinely judicial/governmental-plan distinction; Clark supplies the nonuse rule and bounded emergency reservation; Morse and Shaw preserve the designated channels; Johnson governs the design-only constitutional objection without approving this particular plan.
-
 **Operative remedy or transition:** Reverse and remand unanimously. Vacate authorization of the at-large election, enjoin prospective use until all operative post-November 1, 1968 changes are precleared, determine the actual 1983 submission and require expeditious submission of remaining changes through the Attorney General or D.D.C. No completed election, judicial office or judicial act is undone.
+
+**Treatment of earlier authority:** Connor and McDaniel preserve the genuinely judicial/governmental-plan distinction; Clark supplies the nonuse rule and bounded emergency reservation; Morse and Shaw preserve the designated channels; Johnson governs the design-only constitutional objection without approving this particular plan.
 
 #### Young v. Fordice
 
@@ -813,16 +805,16 @@ For the disposition of the pre-election order in this application, see [Federal 
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
-**Operative remedy or transition:** Reverse summary judgment and remand to identify the components and submission status and enforce nonuse through fitted prospective relief. A State-selected plan does not become exempt merely by being called court ordered. A necessary temporary plan wholly formulated by a court may operate without separate approval only under independent lawful authority, consistently with the Constitution and Voting Rights Act, displacing state law no further than necessary and yielding to a lawful precleared arrangement.
-
 **Limits and questions not reached:** No particular interim plan, emergency exception, merged rolls, registration cancellation, damages, discrimination or retrogression finding, or completed-election consequence is ordered. No new private-cause ruling is necessary given the United States' parallel suit.
+
+**Operative remedy or transition:** Reverse summary judgment and remand to identify the components and submission status and enforce nonuse through fitted prospective relief. A State-selected plan does not become exempt merely by being called court ordered. A necessary temporary plan wholly formulated by a court may operate without separate approval only under independent lawful authority, consistently with the Constitution and Voting Rights Act, displacing state law no further than necessary and yielding to a lawful precleared arrangement.
 
 **Treatment of earlier authority:** *Clark*, *Morse*, *Shaw*, and *Lopez* preserve nonuse and designated preclearance channels. *Connor* and *McDaniel* distinguish wholly judicial temporary relief from judicial adoption of governmental policy.
 
 #### Reno v. Bossier Parish School Board; Price v. Bossier Parish School Board
 
 **Docket or dockets:** Nos. 95-1455 and 95-1508.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 ##### Distinct statutory inquiries
 
@@ -865,7 +857,6 @@ For the disposition of the pre-election order in this application, see [Federal 
 #### Foreman v. Dallas County
 
 **Docket or dockets:** Nos. 96-987 and 96-1389.
-
 **Decided:** June 27, 1997.
 
 For the superseding-final-judgment holding in Foreman v. Dallas County, June 27, 1997, Nos. 96-987 and 96-1389, see Federal Courts — Direct appeals and superseding final judgments.
@@ -990,8 +981,7 @@ If the showing fails, the court must deny bailout on its findings. If it succeed
 #### Lawyer v. Department of Justice
 
 **Docket or dockets:** No. 95-2024.
-
-**Decided:** 1997-06-25.
+**Decided:** June 25, 1997.
 
 For personal reviewability and general consent-decree authority, see Lawyer v. Department of Justice, No. 95-2024, decided 1997-06-25, Federal Courts — Review and authority of consent decrees.
 
@@ -1026,8 +1016,7 @@ For personal reviewability and general consent-decree authority, see Lawyer v. D
 #### Akins v. FEC
 
 **Docket or dockets:** D.C. Circuit No. 94-5088; no separate Supreme Court docket supplied.
-
-**Decided:** 1997-06-25.
+**Decided:** June 25, 1997.
 
 For informational standing and §437g(a)(8) review, see Akins v. FEC, D.C. Circuit No. 94-5088, decided 1997-06-25, Federal Courts — Electoral informational injury and statutory review.
 
@@ -1116,14 +1105,12 @@ For the enforcement court's authority to determine approval scope, see Federal C
 
 **Treatment of earlier authority:** Voting Rights Coalition confirms Congress's express Article I, §4 power over congressional election administration. Thornton's distinction between administration and added qualifications is preserved. Freightliner's actual-conflict principle supports displacement only of the incompatible final October election.
 
-
 ### Congressional nomination routes and relevant-electorate support
 
 #### Libertarian Party of Illinois v. Rednour
 
-**Docket or dockets:** 97-25.
-
-**Decided:** 1998-09-21.
+**Docket or dockets:** No. 97-25.
+**Decided:** September 21, 1998.
 
 ##### The actual congressional access system survives this limited challenge
 
@@ -1161,9 +1148,8 @@ Related questions in Libertarian Party of Illinois v. Rednour, 1998-09-21, docke
 
 #### Federal Election Commission v. Maine Right to Life Committee, Inc.
 
-**Docket or dockets:** 96-1818.
-
-**Decided:** 1998-09-14.
+**Docket or dockets:** No. 96-1818.
+**Decided:** September 14, 1998.
 
 ##### The rule's cumulative restrictions preserve the statutory express-advocacy boundary
 
@@ -1191,9 +1177,8 @@ Related questions in Federal Election Commission v. Maine Right to Life Committe
 
 #### Kentucky Right to Life, Inc. v. Stengel
 
-**Docket or dockets:** 97-60; Sixth Circuit No. 95-6581.
-
-**Decided:** 1998-09-14.
+**Docket or dockets:** No. 97-60; Sixth Circuit No. 95-6581.
+**Decided:** September 14, 1998.
 
 ##### Nonprofit status does not require a categorical exemption for corporate candidate gifts
 
@@ -1251,9 +1236,8 @@ Related questions in Kentucky Right to Life, Inc. v. Stengel, 1998-09-14, docket
 
 #### Libertarian Party of Florida v. Smith
 
-**Docket or dockets:** 96-1867.
-
-**Decided:** 1998-09-21.
+**Docket or dockets:** No. 96-1867.
+**Decided:** September 21, 1998.
 
 ##### This objective support criterion is constitutional at the demonstrated burden
 
@@ -1292,9 +1276,8 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 
 #### Clifton v. Federal Election Commission
 
-**Docket or dockets:** 97-786.
-
-**Decided:** 1998-09-14.
+**Docket or dockets:** No. 97-786.
+**Decided:** September 14, 1998.
 
 ##### Asking a candidate about public issues does not itself finance the candidate
 
@@ -1326,13 +1309,12 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 
 **Treatment of earlier authority:** Day and MCFL require actual organizational and funding characteristics; Austin's surviving corporate-treasury rule remains available in its materially different setting. No prior decision is overruled.
 
-
 ### A primary barrier must be tested against actual nomination opportunity
 
 #### Brooks v. Barnes
 
 **Docket or dockets:** No. 98-1521; judgment below, Brooks v. Miller, 158 F.3d 1230.
-**Decided:** 1999-04-22.
+**Decided:** April 22, 1999.
 
 ##### A primary barrier must be tested against actual nomination opportunity
 
@@ -1372,7 +1354,7 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 #### Brower v. Washington
 
 **Docket or dockets:** No. 98-1510; judgment below Brower v. State, 137 Wash. 2d 44, 969 P.2d 42.
-**Decided:** 1999-03-25.
+**Decided:** March 25, 1999.
 
 ##### The reimbursement condition does not establish the claimed exclusion or transfer of electoral authority
 
@@ -1411,27 +1393,44 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 #### Buckley v. American Constitutional Law Foundation, Inc.
 
 **Docket or dockets:** No. 97-930; 120 F.3d 1092.
-**Decided:** 1999-01-12.
-
-**Proposition-level authority:** Stevens's Court opinion is joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg throughout. Those six directly support Parts I, III-A and III-B. O'Connor and Breyer additionally join Part II, giving that component eight full rationale votes. Thomas concurs in every invalidity judgment on separate grounds; his judgment votes are not full joins in the Court's methodology. The rule's limits accompany each component.
+**Decided:** January 12, 1999.
 
 ##### I. Registered-voter condition
 
 **Holding:** Colorado may not require otherwise qualified resident-adult initiative circulators to be registered voters on this record. Excluding otherwise qualified speakers because they are unregistered substantially burdens protected petition circulation, while the retained identification and enforcement mechanisms serve traceability more closely.
 
+**Proposition-level authority:** Stevens's Court opinion, Part I, joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg (six); Thomas concurs in the invalidity judgment on separate grounds.
+
 ##### II. Personal name displayed during solicitation
 
 **Holding:** Colorado may not compel every circulator to display a personal name on a badge during protected face-to-face petition advocacy when the retained post-circulation identification and enforcement measures serve the asserted interests with materially less speech burden. The personal-name component is invalid; standalone paid-or-volunteer and employer-information requirements are not adjudicated.
+
+**Proposition-level authority:** Stevens's Court opinion, Part II, joined by Stone-Zsela, Scalia, Kennedy, Souter, Ginsburg, O'Connor and Breyer (eight); Thomas concurs in the invalidity judgment on separate grounds.
 
 ##### III-A. Final individual-circulator reports
 
 **Holding:** The challenged final-report requirements publishing each paid circulator's identity, address and individual compensation fail the required substantial relationship to Colorado's asserted informational and enforcement interests on this record. Disclosure of initiative proponents and aggregate spending remains distinct; the decision creates no categorical exemption from initiative-finance disclosure.
 
+**Proposition-level authority:** Stevens's Court opinion, Part III-A, joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg (six); Thomas concurs in the invalidity judgment on separate grounds.
+
 ##### III-B. Monthly individual-circulator reports
 
 **Holding:** Colorado's challenged monthly requirements publishing each paid circulator's identity, residential and business addresses and individual amounts paid or owed are likewise invalid on this record. The Court decides that individual-information package, not the independent validity of every other monthly-report field.
 
-**Limits and operative remedy:** The reviewed registration, personal-name and individual-disclosure invalidations stand. Age, circulation timing, verification affidavits, fraud and signature-review mechanisms are outside the reviewed invalidations and remain governed by their own terms. This decision does not invalidate standalone paid-status or sponsor attribution, create a replacement initiative code, grant damages, destroy public records, authorize fraud or decide every future disclosure rule. Unreviewed requirements receive no automatic new constitutional endorsement.
+**Proposition-level authority:** Stevens's Court opinion, Part III-B, joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg (six); Thomas concurs in the invalidity judgment on separate grounds.
+
+**Limits and questions not reached:** Registration cannot be used to exclude otherwise qualified resident-adult circulators; personal names cannot be compelled on the challenged solicitation badge; and the reviewed final and monthly individual-disclosure packages cannot be enforced. Governing law preserves distinct authority for lawful administration, verification, fraud controls, sponsor and aggregate disclosures. The independent validity and remedial treatment of unreviewed badge and monthly fields remain outside this judgment. No fractured-opinion or narrowest-ground synthesis is needed: each Court holding has at least six direct joins, and the badge holding has eight.
+
+**Operative remedy or transition:** The reviewed registration, personal-name and individual-disclosure invalidations stand. Age, circulation timing, verification affidavits, fraud and signature-review mechanisms are outside the reviewed invalidations and remain governed by their own terms. This decision does not invalidate standalone paid-status or sponsor attribution, create a replacement initiative code, grant damages, destroy public records, authorize fraud or decide every future disclosure rule. Unreviewed requirements receive no automatic new constitutional endorsement.
+
+| Component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
+|---|---|---|---|---|
+| Registered-voter condition | Affirm invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
+| Personal-name badge | Affirm invalidation, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
+| Final individual-circulator disclosures | Affirm reviewed invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
+| Monthly individual-circulator disclosures | Affirm reviewed invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
+
+The Court neither independently validates nor invalidates unreviewed badge and monthly-report fields. Ordinary implementation respects the actual lower judgment and the precise review scope.
 
 **Treatment of earlier authority:**
 
@@ -1443,31 +1442,26 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 - **Buckley v. Valeo, 424 U.S. 1:** Its disclosure scrutiny and legitimate financial-information interests are applied to each report; no categorical initiative-disclosure immunity is adopted.
 - **Kentucky Right to Life, September 14, 1998:** Its payer and source-identification distinctions remain; identification of the financer does not automatically justify identifying each messenger.
 
-**Limits and questions not reached:** Registration cannot be used to exclude otherwise qualified resident-adult circulators; personal names cannot be compelled on the challenged solicitation badge; and the reviewed final and monthly individual-disclosure packages cannot be enforced. Governing law preserves distinct authority for lawful administration, verification, fraud controls, sponsor and aggregate disclosures. The independent validity and remedial treatment of unreviewed badge and monthly fields remain outside this judgment. No fractured-opinion or narrowest-ground synthesis is needed: each Court holding has at least six direct joins, and the badge holding has eight.
-
-**Operative remedy or transition:**
-
-| Component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
-|---|---|---|---|---|
-| Registered-voter condition | Affirm invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
-| Personal-name badge | Affirm invalidation, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
-| Final individual-circulator disclosures | Affirm reviewed invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
-| Monthly individual-circulator disclosures | Affirm reviewed invalidation, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas and Ginsburg | O'Connor, Breyer | Reviewed invalidation remains in force; scope and reserved fields stated in the holdings. |
-
-The Court neither independently validates nor invalidates unreviewed badge and monthly-report fields. Ordinary implementation respects the actual lower judgment and the precise review scope.
-
 ### II. The record does not establish fundamental unfairness
 
 #### Citizens for a Constitutional Convention v. Yoshina
 
 **Docket or dockets:** No. 98-671; Ninth Circuit Nos. 97-16408, 97-16543, 97-16540 and 97-16596.
-**Decided:** 1999-01-21.
+**Decided:** January 21, 1999.
 
 ##### II. The record does not establish fundamental unfairness
 
 **Holding:** A state court's neutral interpretation of an ambiguous election provision does not violate due process merely because election officials earlier gave a contrary advisory interpretation. Federal relief remains available for fundamentally unfair administration, but the dissemination, reliance and voting circumstances here do not establish the pervasive deprivation needed to overturn the 1996 legal result or certify approval.
 
 **Proposition-level authority:** Part II of Souter's opinion is joined by all eight other Justices; it states the Court's controlling due-process rule and application.
+
+**Limits and questions not reached:** this record supplies no federal right to certify the 1996 convention proposal as approved or require another vote. Due process still reaches fundamentally unfair election administration; lawful state interpretive authority alone does not immunize materially different official inducement. The First Amendment distinguishes neutral approval thresholds from compelled attribution. A subsequent election does not automatically extinguish a concrete maintained claim to the legal effect of an earlier vote. No state constitutional counting rule is rewritten, and no broader rule concerning deliberately misleading directions is established.
+
+**Operative remedy or transition:** Affirmed, 9–0.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The rejection of both federal constitutional claims and the vacatur of the district court's new-election injunction and associated stay stand. Certification of 1996 approval is denied because the asserted federal violation is not established. No third referendum is ordered. The Court does not vacate the merits judgment for mootness, award a new fee amount, or independently decide intervention entitlement.
 
 **Treatment of earlier authority:**
 
@@ -1482,15 +1476,6 @@ The Court neither independently validates nor invalidates unreviewed badge and m
 - *Buckley v. American Constitutional Law Foundation* is distinguished because its personal-attribution burden is absent here.
 - *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* remains undisturbed: the equitable vacatur question premised on subsequent mootness does not arise for this continuing merits controversy.
 
-**Limits and questions not reached:** this record supplies no federal right to certify the 1996 convention proposal as approved or require another vote. Due process still reaches fundamentally unfair election administration; lawful state interpretive authority alone does not immunize materially different official inducement. The First Amendment distinguishes neutral approval thresholds from compelled attribution. A subsequent election does not automatically extinguish a concrete maintained claim to the legal effect of an earlier vote. No state constitutional counting rule is rewritten, and no broader rule concerning deliberately misleading directions is established.
-
-**Operative remedy or transition:** **Affirmed, 9–0.**
-
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The rejection of both federal constitutional claims and the vacatur of the district court's new-election injunction and associated stay stand. Certification of 1996 approval is denied because the asserted federal violation is not established. No third referendum is ordered. The Court does not vacate the merits judgment for mootness, award a new fee amount, or independently decide intervention entitlement. 
-
-
 For the other questions in Citizens for a Constitutional Convention v. Yoshina, decided 1999-01-21, at the dockets stated above, see Federal Courts, First Amendment.
 
 ### Candidate expenditures and the asserted municipal interests
@@ -1498,7 +1483,7 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 #### City of Cincinnati v. Kruse
 
 **Docket or dockets:** No. 98-454; Sixth Circuit Nos. 97-3193, 97-3194 and 97-3210; 142 F.3d 907.
-**Decided:** 1998-12-16.
+**Decided:** December 16, 1998.
 
 ##### Candidate expenditures and the asserted municipal interests
 
@@ -1510,6 +1495,14 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 
 **Material application:** The invalid ceiling is three times annual council compensation and governs candidate or candidate-committee election spending. Its exclusions for independent expenditures, uncompensated volunteer services and the described party slate or sample-ballot publications identifying endorsed candidates do not cure the restriction on candidate expression. The Sixth Circuit's invalidation is affirmed; no further evidentiary proceeding or replacement ceiling is ordered.
 
+**Limits and questions not reached:** The existing distinction between contributions and expenditures governs this municipal ceiling. Cincinnati cannot enforce the challenged limit. No general contribution, disclosure or voluntary-financing rule changes, and the decision creates no compulsory empirical-testing requirement or categorical ruling on every measure addressing officeholder time.
+
+**Operative remedy or transition:** Affirmed, 9–0.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The judgment invalidating the challenged ceiling and protecting against its enforcement remains in force. The separate contribution and disclosure provisions, voluntary-financing arrangements and any damages question are not adjudicated. No new ceiling or evidentiary hearing is directed.
+
 **Treatment of earlier authority:**
 
 - **Buckley v. Valeo, 424 U.S. 1:** Applied to a mandatory candidate-expenditure ceiling; its contribution/expenditure distinction and rejection of cost and equalization grounds remain effective.
@@ -1518,14 +1511,6 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 - **Austin v. Michigan Chamber of Commerce, 494 U.S. 652:** Its distinct corporate-treasury rationale does not authorize this all-candidate ceiling; no broader treatment of Austin is adopted.
 - **NAACP, Los Angeles Branch v. Jones, November 5, 1998:** Its vacatur leaves the lower financing merits unavailable as a completed holding; it decides neither the validity of this ceiling nor a wealth-primary theory.
 
-**Limits and questions not reached:** The existing distinction between contributions and expenditures governs this municipal ceiling. Cincinnati cannot enforce the challenged limit. No general contribution, disclosure or voluntary-financing rule changes, and the decision creates no compulsory empirical-testing requirement or categorical ruling on every measure addressing officeholder time.
-
-**Operative remedy or transition:** **Affirmed, 9–0.**
-
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The judgment invalidating the challenged ceiling and protecting against its enforcement remains in force. The separate contribution and disclosure provisions, voluntary-financing arrangements and any damages question are not adjudicated. No new ceiling or evidentiary hearing is directed.
-
 **Later-authority backlinks:** [Davis v. Federal Election Commission, June 26, 2008 — differential private financing triggered by personal spending](../HOLDINGS.md#may-congress-give-an-opponent-preferential-private-financing-rules-when-a-house-candidate-spends-personal-funds).
 
 ### Predominance alone cannot support this injunction
@@ -1533,7 +1518,7 @@ The judgment invalidating the challenged ceiling and protecting against its enfo
 #### Hunt v. Cromartie
 
 **Docket or dockets:** No. 98-85; judgment below, 34 F. Supp. 2d 1029.
-**Decided:** 1999-05-17.
+**Decided:** May 17, 1999.
 
 ##### Predominance alone cannot support this injunction
 
@@ -1558,29 +1543,47 @@ For the other questions and complete operative scope in Hunt v. Cromartie, 1999-
 #### Lopez v. Monterey County
 
 **Docket or dockets:** No. 97-1396; Northern District of California No. C-91-20559-RMW.
-**Decided:** 1999-01-20.
-
-**Proposition-level authority:** Thomas delivers the opinion of the Court. The eight Associate Justices join Parts I–V. Stone-Zsela joins Parts I, II and IV, and Part III only insofar as it rejects delay as authorization for prospective use and rejects the internal-administration characterization of a direct electorate change. He agrees in rejection of the collateral-designation defense and in the dependent tenure-order disposition without adding grounds to those parts. Each controlling part thus has at least eight direct joins. No separate constitutional justification for Section 5 is adopted.
+**Decided:** January 20, 1999.
 
 ##### I. State compulsion does not exempt covered administration
 
 **Holding:** A covered political subdivision must obtain Section 5 preclearance before administering a postbaseline voting change within that subdivision, even when a noncovered State mandates the change and leaves no local discretion. The duty attaches to the County's administration; it does not require California to submit its laws in the abstract.
 
+**Proposition-level authority:** Thomas's opinion of the Court, Part I, joined by the eight Associate Justices including the author; Stone-Zsela also joins (nine).
+
+**Limits and questions not reached:** No separate constitutional justification for Section 5 is adopted.
+
 ##### II. The actual submission controls the reach of approval
 
 **Holding:** Replacing district electorates with a countywide electorate for judges is a covered change in voting, and a submission does not preclear earlier operative changes it failed to identify. The District Court must determine the actual reach of the 1983 submission as to the final ordinance; its attachment and the Attorney General's nonobjection do not establish blanket approval of the preceding consolidations.
+
+**Proposition-level authority:** Thomas's opinion of the Court, Part II, joined by the eight Associate Justices including the author; Stone-Zsela also joins (nine).
 
 ##### III. Delay and a collateral designation challenge do not authorize prospective use
 
 **Holding:** Delay does not authorize prospective administration of an operative covered change that lacks preclearance, and the effective Section 4(b) coverage determination cannot be collaterally retried in this Section 5 enforcement action. Statutory bailout remains a distinct route; reliance, completed acts and practical timing may bear on legally available retrospective relief or a lawful transition, without supplying clearance.
 
+**Proposition-level authority:** Thomas's opinion of the Court, Part III, joined by the eight Associate Justices including the author. Stone-Zsela joins only the rejection of delay as authorization for prospective use and the rejection of the internal-administration characterization of a direct electorate change; he agrees in rejecting the collateral-designation defense without adding grounds.
+
 ##### IV. Nonuse and the confined judicial-plan alternative
 
 **Holding:** The District Court must prevent prospective use of established operative changes lacking preclearance until approval is obtained through the Attorney General or the District Court for the District of Columbia. A necessary temporary plan wholly formulated by the federal court is distinct only if supported by independent lawful remedial authority, consistent with the Constitution and Voting Rights Act, no more displacing of state law than necessity requires, and limited to the period before a lawful precleared arrangement becomes available.
 
+**Proposition-level authority:** Thomas's opinion of the Court, Part IV, joined by the eight Associate Justices including the author; Stone-Zsela also joins (nine).
+
 ##### V. The dependent tenure order requires lawful reconsideration
 
 **Holding:** The disposition of the judicial-term-extension order must be set aside insofar as it depends on the rejected exemption and reconsidered under the corrected legal premise and actual circumstances. Reversal does not automatically revive an expired arrangement, extend any judge's tenure, install or remove an officeholder, cancel a completed election or invalidate judicial acts.
+
+**Proposition-level authority:** Thomas's opinion of the Court, Part V, joined by the eight Associate Justices including the author; Stone-Zsela agrees in the dependent tenure-order disposition without adding grounds.
+
+**Limits and questions not reached:** The County's obligation to preclear administered changes is unchanged. State compulsion, delay and attachment of a related ordinance do not dispense with it. The actual scope of the 1983 approval remains to be determined. Prospective nonuse must be enforced, with any genuinely judicial temporary plan meeting every stated necessity, authority, legal-compliance and duration limit. The dependent tenure question returns for lawful reconsideration without automatic reinstatement or a selected replacement system.
+
+**Operative remedy or transition:** Reversed and remanded, 9–0, with the dependent tenure-order disposition set aside insofar as based on the rejected exemption, also **9–0**.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The judgment of dismissal is reversed and the case remanded to implement the November 6, 1996 mandate. The dependent disposition of the judicial-term-extension order is set aside insofar as based on the rejected exemption. The District Court must identify the actual reach of the 1983 submission, prevent prospective use of the remaining unprecleared operative changes and apply the confined judicial-remedy rule. No officeholder outcome, completed-election consequence, damages award, new deadline or automatic Supreme Court return is directed.
 
 **Treatment of earlier authority:**
 
@@ -1598,20 +1601,12 @@ For the other questions and complete operative scope in Hunt v. Cromartie, 1999-
 - **Shaw v. Reno:** Applied at the entering law's stated boundary preserving designated substantive-preclearance channels, without a new constitutional merits ruling.
 - **Johnson v. Miller:** Its rule against a design-only racial injury remains distinct from other constitutional, state-law and remedial objections to a proposed judicial-election plan.
 
-**Limits and questions not reached:** The County's obligation to preclear administered changes is unchanged. State compulsion, delay and attachment of a related ordinance do not dispense with it. The actual scope of the 1983 approval remains to be determined. Prospective nonuse must be enforced, with any genuinely judicial temporary plan meeting every stated necessity, authority, legal-compliance and duration limit. The dependent tenure question returns for lawful reconsideration without automatic reinstatement or a selected replacement system.
-
-**Operative remedy or transition:** **Reversed and remanded, 9–0**, with the dependent tenure-order disposition set aside insofar as based on the rejected exemption, also **9–0**.
-
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The judgment of dismissal is reversed and the case remanded to implement the November 6, 1996 mandate. The dependent disposition of the judicial-term-extension order is set aside insofar as based on the rejected exemption. The District Court must identify the actual reach of the 1983 submission, prevent prospective use of the remaining unprecleared operative changes and apply the confined judicial-remedy rule. No officeholder outcome, completed-election consequence, damages award, new deadline or automatic Supreme Court return is directed.
-
 ### The preserved associational claim returns for ordinary examination
 
 #### Maine Green Party v. Maine
 
 **Docket or dockets:** First Circuit No. 98-1309.
-**Decided:** 1999-05-20.
+**Decided:** May 20, 1999.
 
 ##### The preserved associational claim returns for ordinary examination
 
@@ -1641,7 +1636,7 @@ For the other questions and complete operative scope in Maine Green Party v. Mai
 #### National Committee of the Reform Party of the United States of America v. Democratic National Committee
 
 **Docket or dockets:** Ninth Circuit No. 98-15443; 168 F.3d 360.
-**Decided:** 1999-03-17.
+**Decided:** March 17, 1999.
 
 ##### I. Demonstrated electoral support does not create a duty to equalize subsidies
 
@@ -1653,16 +1648,7 @@ For the other questions and complete operative scope in Maine Green Party v. Mai
 
 **Holding:** The alleged inability to close this public-subsidy gap under the $1,000 individual-candidate contribution restriction does not, by itself, state a materially different constitutional impairment from the parity claim Buckley rejected. This holding neither establishes a permanent dollar safe harbor nor resolves a properly supported prohibitory or cumulative contribution burden.
 
-**Treatment of earlier authority:**
-
-- **Buckley v. Valeo, 424 U.S. 1:** Applied to support-sensitive public financing and the actual parity theory; its different-application reservation and contribution/expenditure distinction remain effective.
-- **Libertarian Party of Florida v. Smith:** Applied at its actual-burden scope. Its unrestricted-spending facts are not attributed to this statutory program.
-- **Day v. Holahan:** Its intermediary-contribution rule remains controlling in its recipient class. Its fractured responsive-financing judgment supplies no unified rule deciding this allocation formula.
-- **Colorado Republican Federal Campaign Committee v. FEC:** Its protection of genuine independent expression and preservation of actual candidate channels remain distinct; party identity alone does not decide the constitutional category.
-- **Kentucky Right to Life v. Stengel:** Its direct-limit, aggregate-intermediary and sourcewide-receipt rulings remain separate. Neither its amount nor its litigant's waiver becomes an immutable rule for this as-applied claim.
-- **Lujan; Northeastern Florida; Department of Commerce v. United States House of Representatives and Glavin:** Applied to concrete injury, actual opportunity barriers and likely redress, without requiring certain appointment or success.
-- **FEC v. NRA Political Victory Fund; FEC v. Legi-Tech:** Their statutory-authority and actual-reconsideration holdings remain intact. They do not decide this affiliation cap's merits or validate a particular appointment practice.
-- **California Medical Association v. FEC, 453 U.S. 182:** Applied in Part IV to the threshold distinction; it does not authorize ordinary adjudication of a substantial claim assigned to a special tribunal.
+**Proposition-level authority:** Part II of Thomas's unanimous opinion of the Court.
 
 **Limits and questions not reached:** The support-sensitive formula and the asserted contribution-gap theory survive this challenge. A constitutional right to equal funding does not arise from the reported resource comparison. Different suppressive burdens, viewpoint discrimination and exclusionary administration remain reviewable on their own supported claims. The affiliation cap receives no constitutional merits judgment. Statutory eligibility to sue remains distinct from Article III standing, and the Fund Act and FECA review channels remain separate. No new subsidy amount, contribution ceiling or appointment entitlement is created.
 
@@ -1675,6 +1661,16 @@ For the other questions and complete operative scope in Maine Green Party v. Mai
 
 The separate damages and certification judgments are left unreviewed and undisturbed. No payment, fund recovery, appointment, removal, discovery or new evidentiary hearing is ordered.
 
+**Treatment of earlier authority:**
+
+- **Buckley v. Valeo, 424 U.S. 1:** Applied to support-sensitive public financing and the actual parity theory; its different-application reservation and contribution/expenditure distinction remain effective.
+- **Libertarian Party of Florida v. Smith:** Applied at its actual-burden scope. Its unrestricted-spending facts are not attributed to this statutory program.
+- **Day v. Holahan:** Its intermediary-contribution rule remains controlling in its recipient class. Its fractured responsive-financing judgment supplies no unified rule deciding this allocation formula.
+- **Colorado Republican Federal Campaign Committee v. FEC:** Its protection of genuine independent expression and preservation of actual candidate channels remain distinct; party identity alone does not decide the constitutional category.
+- **Kentucky Right to Life v. Stengel:** Its direct-limit, aggregate-intermediary and sourcewide-receipt rulings remain separate. Neither its amount nor its litigant's waiver becomes an immutable rule for this as-applied claim.
+- **Lujan; Northeastern Florida; Department of Commerce v. United States House of Representatives and Glavin:** Applied to concrete injury, actual opportunity barriers and likely redress, without requiring certain appointment or success.
+- **FEC v. NRA Political Victory Fund; FEC v. Legi-Tech:** Their statutory-authority and actual-reconsideration holdings remain intact. They do not decide this affiliation cap's merits or validate a particular appointment practice.
+- **California Medical Association v. FEC, 453 U.S. 182:** Applied in Part IV to the threshold distinction; it does not authorize ordinary adjudication of a substantial claim assigned to a special tribunal.
 
 For the other questions in National Committee of the Reform Party of the United States of America v. Democratic National Committee, decided 1999-03-17, at the dockets stated above, see Federal Courts.
 
@@ -1683,7 +1679,7 @@ For the other questions in National Committee of the Reform Party of the United 
 #### Russell v. Burris
 
 **Docket or dockets:** Nos. 98-397 and 98-399; companion Citizens for Clean Government v. Russell; judgment below, 146 F.3d 563.
-**Decided:** 1999-04-28.
+**Decided:** April 28, 1999.
 
 ##### Contribution limits require actual anticorruption fit; two candidate categories fail here
 
@@ -1729,6 +1725,7 @@ For the other questions in National Committee of the Reform Party of the United 
 
 **Docket or dockets:** Nos. 04-1528, 04-1530 and 04-1697.
 **Decided:** June 26, 2006.
+
 **Companion or consolidated matters:** Vermont Republican State Committee v. Sorrell (No. 04-1530) and Sorrell v. Randall (No. 04-1697) concern the same judgment as Randall (No. 04-1528).
 
 For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-provisions-the-injunction-must-reach-and-which-can-survive-severance), see the corresponding holdings.
@@ -1795,7 +1792,7 @@ For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-prov
 #### Suster v. Marshall
 
 **Docket or dockets:** No. 98-737; Sixth Circuit Nos. 96-4048, 96-4115, 96-4287, 96-4380 and 97-3174; 149 F.3d 523. The archived petition's caption is Marshall v. Suster.
-**Decided:** 1999-01-28.
+**Decided:** January 28, 1999.
 
 ##### Judicial-campaign expenditures and the preliminary protection
 
@@ -1803,7 +1800,15 @@ For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-prov
 
 **Proposition-level authority:** Breyer's opinion for the unanimous Court supplies the complete rule, application and remedial limits. Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer join every controlling proposition.
 
-**Limits and operative remedy:** Protection continues for the plaintiffs, plaintiff-intervenors and their respective opponents under the October 22, 1996 consent extension, including Maloney's later preliminary protection. It does not extend to every Ohio judicial candidate. The removed $18,750 primary sublimit and its separate consent decree are outside this decision. Ordinary recusal and disqualification, distinct ethics restrictions and lawful donor-contribution controls are undisturbed. The state-law remand is preserved, and no new general preliminary-injunction test is adopted.
+**Limits and questions not reached:** the demanding expenditure rule applies to mandatory judicial-campaign spending ceilings. Judicial impartiality and its appearance receive independent consideration, but do not justify the challenged source-independent $75,000 limit on this record. The existing preliminary injunction stands at its actual scope. The Court makes no final adjudication of the amended canon, no statewide decree, no decision on the nonjudicial-account transfer restriction and no general invalidation of judicial ethics or contribution rules.
+
+**Operative remedy or transition:** Protection continues for the plaintiffs, plaintiff-intervenors and their respective opponents under the October 22, 1996 consent extension, including Maloney's later preliminary protection. It does not extend to every Ohio judicial candidate. The removed $18,750 primary sublimit and its separate consent decree are outside this decision. Ordinary recusal and disqualification, distinct ethics restrictions and lawful donor-contribution controls are undisturbed. The state-law remand is preserved, and no new general preliminary-injunction test is adopted.
+
+Affirmed, 9–0.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The preliminary injunction continues for plaintiffs, plaintiff-intervenors and their respective opponents under the October 22, 1996 consent extension, including Maloney's later protection. It is not a final statewide decree. The amended-canon and state-law remands remain intact. The transfer ruling is left undisturbed outside the grant; its merits are not adjudicated.
 
 **Treatment of earlier authority:**
 
@@ -1811,20 +1816,12 @@ For [scope of the injunction](../HOLDINGS.md#which-vermont-campaign-finance-prov
 - *City of Cincinnati v. Kruse*, December 16, 1998, is applied to this source-independent ceiling after separately examining the judicial-impartiality interest it reserved. Its rule against justifying a total speech cutoff by sufficient remaining speech remains effective, and its reservation of materially different institutional restrictions survives.
 - *Colorado Republican Federal Campaign Committee v. Federal Election Commission*, June 26, 1996, is applied for its distinction between political expression and actual candidate-resource transactions. Its actual-connection requirements and limitations remain intact; neither its party-specific transfer exemption nor its treatment of coordinated activity supplies a ruling on Ohio's unreviewed transfer canon.
 
-**Limits and questions not reached:** the demanding expenditure rule applies to mandatory judicial-campaign spending ceilings. Judicial impartiality and its appearance receive independent consideration, but do not justify the challenged source-independent $75,000 limit on this record. The existing preliminary injunction stands at its actual scope. The Court makes no final adjudication of the amended canon, no statewide decree, no decision on the nonjudicial-account transfer restriction and no general invalidation of judicial ethics or contribution rules.
-
-**Operative remedy or transition:** **Affirmed, 9–0.**
-
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The preliminary injunction continues for plaintiffs, plaintiff-intervenors and their respective opponents under the October 22, 1996 consent extension, including Maloney's later protection. It is not a final statewide decree. The amended-canon and state-law remands remain intact. The transfer ruling is left undisturbed outside the grant; its merits are not adjudicated.
-
 ### The first condition includes a proved functional ability-to-elect route
 
 #### Valdespino v. Alamo Heights Independent School District
 
 **Docket or dockets:** lower docket 98-50227.
-**Decided:** 1999-06-17.
+**Decided:** June 17, 1999.
 
 ##### The first condition includes a proved functional ability-to-elect route
 
@@ -1846,6 +1843,14 @@ The preliminary injunction continues for plaintiffs, plaintiff-intervenors and t
 
 **Proposition-level authority:** Stone-Zsela's Part II is joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven Justices adopt this rule and explanation. Scalia and Thomas do not join it unconditionally.
 
+**Limits and questions not reached:** A single protected group below a numerical majority may prove the first condition through dependable actual ability to elect in a lawful compact district. A majority-population route remains available, but neither route establishes every other condition or liability. Cohesion, relevant bloc-voting causation with applicable special circumstances, totality, independent constitutional limits and ordinary evidence procedures retain their force. Mere influence and speculative near-majority calculations do not create a right to districting. The present record establishes no functional success or completed violation.
+
+**Operative remedy or transition:** Partial vacatur and remand are 5–4. Supporting: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Opposing: O'Connor and Kennedy would affirm under a numerical citizen-voting-age majority requirement; Scalia and Thomas would affirm on statutory noncoverage grounds.
+
+The demographic and disclosure rulings are sustained by seven direct votes: Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer. Scalia and Thomas express only conditional agreement if the dilution framework is applied. Those positions do not supply direct joins in the evidence holding or the numerical rule.
+
+Vacatur concerns the categorical sub-fifty bar. The lower courts must assess the functional route on the preserved admissible record and any supplementation independently permitted under ordinary procedure. They must then consider the remaining statutory conditions and totality if necessary. No liability, district, election system, new trial or automatic survey admission follows. The claim may still fail.
+
 **Treatment of earlier authority:**
 
 - Thornburg v. Gingles: expressly modifies numerical exclusivity in the first condition for the defined single-group functional route; preserves compactness, cohesion, relevant majority-bloc proof, causation and independent totality.
@@ -1854,14 +1859,6 @@ The preliminary injunction continues for plaintiffs, plaintiff-intervenors and t
 - Johnson v. De Grandy: applies the rejection of maximization and conclusive ratios; preserves independent totality and actual opportunity without attributing today's change to that earlier decision.
 - Brooks v. Barnes: applies its insistence that proof address the actual electoral barrier; its nomination holding did not already decide this district-formation question.
 - Department of Commerce v. United States House of Representatives / Clinton v. Glavin: preserves the national enumeration ruling; it neither freezes local demographics at the census date nor validates every projection.
-
-**Limits and questions not reached:** A single protected group below a numerical majority may prove the first condition through dependable actual ability to elect in a lawful compact district. A majority-population route remains available, but neither route establishes every other condition or liability. Cohesion, relevant bloc-voting causation with applicable special circumstances, totality, independent constitutional limits and ordinary evidence procedures retain their force. Mere influence and speculative near-majority calculations do not create a right to districting. The present record establishes no functional success or completed violation.
-
-**Operative remedy or transition:** Partial vacatur and remand are 5–4. Supporting: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Opposing: O'Connor and Kennedy would affirm under a numerical citizen-voting-age majority requirement; Scalia and Thomas would affirm on statutory noncoverage grounds.
-
-The demographic and disclosure rulings are sustained by seven direct votes: Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer. Scalia and Thomas express only conditional agreement if the dilution framework is applied. Those positions do not supply direct joins in the evidence holding or the numerical rule.
-
-Vacatur concerns the categorical sub-fifty bar. The lower courts must assess the functional route on the preserved admissible record and any supplementation independently permitted under ordinary procedure. They must then consider the remaining statutory conditions and totality if necessary. No liability, district, election system, new trial or automatic survey admission follows. The claim may still fail.
 
 ### Territorial legislative representation
 
@@ -1904,9 +1901,7 @@ For direct appellate jurisdiction in Rayphand / Torres, December 13, 1999, No. 9
 
 **Operative remedy or transition:** Reverse the runoff order and remand for recognition of the existing certified slate's statutory majority under the correct denominator. No additional certificate, new election, hearing or independent final-officeholding decree is ordered.
 
-**Treatment of earlier authority:**
-
-Rayphand v. Sablan / Torres v. Sablan (December 13, 1999) remains confined to its territorial constitutional accommodation and does not construe this Guam election provision. No earlier constitutional election rule is changed or a territorial franchise exception created.
+**Treatment of earlier authority:** Rayphand v. Sablan / Torres v. Sablan (December 13, 1999) remains confined to its territorial constitutional accommodation and does not construe this Guam election provision. No earlier constitutional election rule is changed or a territorial franchise exception created.
 
 ### Candidate contribution limits
 
@@ -1937,7 +1932,6 @@ Rayphand v. Sablan / Torres v. Sablan (December 13, 1999) remains confined to it
 #### Rice v. Cayetano, 528 U.S. 495
 
 **Docket or dockets:** No. 98-818.
-
 **Decided:** February 23, 2000.
 
 ##### Racial ancestry cannot define the electorate for public state office
@@ -1963,8 +1957,6 @@ Rayphand v. Sablan / Torres v. Sablan (December 13, 1999) remains confined to it
 - Adarand Constructors v. Peña: its substantial-justification rule in equal protection remains; it does not displace the Fifteenth Amendment's separate prohibition.
 - Hopwood v. Texas: its application of the equal-protection standard remains distinct from eligibility to vote in a public election.
 - Rayphand v. Sablan / Torres v. Sablan: its confined territorial accommodation is distinguished; it supplies no exception for this State's ancestry restriction.
-
-
 
 **Later-authority backlinks:** Arakaki v. Hawaii, decided April 8, 2004 (judgment below: 314 F.3d 1091), resolves the ancestry qualification for elected OHA trustees under equal protection. Rice's public-election voting rule remains intact; Arakaki's distinct appointment challenge is dismissed for lack of standing.
 
@@ -2001,8 +1993,6 @@ Rayphand v. Sablan / Torres v. Sablan (December 13, 1999) remains confined to it
 - Storer, Jenness and Munro retain their allowance for preventive election administration; that allowance does not dispense with a justification for the distinction imposed here.
 
 For the separate Rule 60(b)(6) finality holding in Reform Party, April 10, 2000, Third Circuit Nos. 96-3677 and 97-3359, see Federal Courts — Relief from final judgments.
-
-
 
 ### Political-committee and independent-issue-expenditure coverage
 
@@ -2062,13 +2052,13 @@ For the pre-enforcement review holding in North Carolina Right to Life v. Bartle
 
 **Proposition-level authority:** Part II of Souter's opinion has six direct joins: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer. The five Associates also join Part III's reversal and ordinary remand; Stone-Zsela favors vacatur of the same categorical dismissal.
 
-**Limits and questions not reached:** No section 5 preclearance or private section 1971 ruling is made. No separate purpose claim is created or remanded, and no racial-purpose finding, proportional-election entitlement, new presumption or compulsory electoral remedy follows.
-
 **Material application:** The former lawful election supplies the available institutional comparison; it establishes no perpetual duty to preserve elections or superiority of the old system. Educational reform, the actual appointment structure and the required future referendum remain relevant. Racial inequality, causation and statutory totality must be proved independently.
 
-**Material judgment:** The categorical section 2 dismissal is reversed and remanded by Stevens, O'Connor, Souter, Ginsburg and Breyer. Stone-Zsela joins the controlling coverage rule but would vacate and remand; Scalia, Kennedy and Thomas would affirm. Genuine appointment and the extraterritorial mayoral-vote disposition are preserved unanimously.
+**Limits and questions not reached:** No section 5 preclearance or private section 1971 ruling is made. No separate purpose claim is created or remanded, and no racial-purpose finding, proportional-election entitlement, new presumption or compulsory electoral remedy follows.
 
 **Operative remedy or transition:** The section 2 claim returns for ordinary proceedings under the coverage and comparison rule. The lower courts retain the remaining pleading, proof and independent-ground issues. All other actual dispositions remain undisturbed except consequences necessarily affected by the statutory correction. No separate purpose proceeding, mandatory hearing, particular board structure or immediate election is directed.
+
+**Material judgment:** The categorical section 2 dismissal is reversed and remanded by Stevens, O'Connor, Souter, Ginsburg and Breyer. Stone-Zsela joins the controlling coverage rule but would vacate and remand; Scalia, Kennedy and Thomas would affirm. Genuine appointment and the extraterritorial mayoral-vote disposition are preserved unanimously.
 
 **Treatment of earlier authority:**
 
@@ -2089,7 +2079,6 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 #### California Democratic Party v. Jones, 530 U.S. 567 (2000)
 
 **Docket or dockets:** No. 99-401.
-
 **Decided:** June 26, 2000.
 
 ##### 1. Compulsory outsider selection of an official party nominee imposes a severe burden
@@ -2154,6 +2143,7 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 
 **Docket or dockets:** Nos. 06-713 and 06-730.
 **Decided:** March 18, 2008.
+
 **Companion or consolidated matters:** The Washington State Grange and the State of Washington separately sought review of the same statewide injunction against Initiative 872.
 
 ##### Does advancing a candidate from a top-two primary select a party’s nominee?
@@ -2215,9 +2205,7 @@ The distinct defendant-immunity question is stated in the primary Federal Courts
 
 **Material application:** Contribution capacity, grant limits, participant obligations, and the conditional shortage rule together preserve the private alternative here. Attractive incentives and a better-funded opponent do not alone establish compulsion. No fixed funding percentage, compulsory study, or disappeared candidate is required to show an impermissible application.
 
-**Operative remedy or transition:** Rejection of the presented challenges is affirmed, with a 6-3 contribution judgment, 5-4 judgments on each responsive trigger, and six votes rejecting the additional combination ground. No component is invalidated, so no severability remedy, replacement formula, automatic prior-ceiling revival, repayment, retrospective liability, or reopened election follows.
-
-**Material application:** The following statutory qualifications govern all three holdings. The legislative ceiling is per election; the individual candidate's own and spouse's contributions retain §1015(1)'s exception. That exception does not remove separate restrictions accepted by a certified public participant. A legislative participant must file the declaration, obtain ballot qualification and compliant seed funding, and collect qualifying $5 contributions from at least 150 registered district voters for a Senate race or 50 for a House race. Contributions go to the fund by check or money order during the qualifying period with the candidate's knowledge and approval, an identifying receipt, and no exchanged value. Seed money is limited to $100 per individual, including candidate or family funds, and aggregate legislative amounts of $1,500 for Senate or $500 for House, subject to Commission rule authority. Unspent seed money transfers to the fund at certification. Later private contributions require specific Commission authorization.
+The following statutory qualifications govern all three holdings. The legislative ceiling is per election; the individual candidate's own and spouse's contributions retain §1015(1)'s exception. That exception does not remove separate restrictions accepted by a certified public participant. A legislative participant must file the declaration, obtain ballot qualification and compliant seed funding, and collect qualifying $5 contributions from at least 150 registered district voters for a Senate race or 50 for a House race. Contributions go to the fund by check or money order during the qualifying period with the candidate's knowledge and approval, an identifying receipt, and no exchanged value. Seed money is limited to $100 per individual, including candidate or family funds, and aggregate legislative amounts of $1,500 for Senate or $500 for House, subject to Commission rule authority. Unspent seed money transfers to the fund at certification. Later private contributions require specific Commission authorization.
 
 Contested-election initial grants use the corresponding office's average expenditures in contested races in the prior two applicable elections, with the initial 2000 amount reduced by 25 percent; inadequate data permits use of the most recent applicable elections. An uncontested primary uses the corresponding uncontested average or the contested average if lower. No grant issues for an uncontested general election.
 
@@ -2226,6 +2214,8 @@ The matching measure is the greater of expenditures or obligations and funds rai
 Section 1125(13) forbids spending beyond available fund revenue. If revenue cannot meet the initial or matching distributions, the Commission may authorize certified candidates to accept and spend private contributions up to the applicable funding amounts, reduced by seed money and subject to the legislative $250 per-donor-per-election ceiling and Commission rules. This is conditional permission, not a mandatory release or unlimited financing right. No actual shortage is found.
 
 **Limits and questions not reached:** These qualifications identify the adjudicated mechanism rather than independent constitutional holdings for every administrative detail. The separate section 1019 disclosure claim, gubernatorial ceiling, unsupported party-specific theory, and unpursued primary-allocation and section 1017 claims are outside the grant. Participant terminology commands no governmental stigmatization of nonparticipants.
+
+**Operative remedy or transition:** Rejection of the presented challenges is affirmed, with a 6-3 contribution judgment, 5-4 judgments on each responsive trigger, and six votes rejecting the additional combination ground. No component is invalidated, so no severability remedy, replacement formula, automatic prior-ceiling revival, repayment, retrospective liability, or reopened election follows.
 
 ### Corporate contributions and true-source attribution
 
@@ -2264,12 +2254,6 @@ Section 1125(13) forbids spending beyond available fund revenue. If revenue cann
 
 **Proposition-level authority:** Part IV of O'Connor's opinion, unanimous on this bounded constitutional answer.
 
-**Limits and questions not reached:** Section 441f's first clause lacks an express knowledge word, while its second and third clauses contain one. That textual difference is neither a strict-criminal-liability holding nor construction of the enforcement provision's elements. Innocent-error applications remain unadjudicated. A supported reasonable probability of threats, harassment, or reprisals retains its own disclosure protection and possible nondisclosure remedy, without authorizing false naming; no such showing is established here. No general identification rule for all political association follows.
-
-**Operative remedy or transition:** Both corporate constitutional answers are affirmed 6-3 and the independent false-source answer 9-0. The pending criminal process must independently determine corporate source where relevant, true attribution, applicable knowledge, and every other element and defense. Allegations establish no guilt, completed exchange, count sufficiency, penalty, or charge under every clause. No acquittal, replacement ceiling, refund, damages, severability remedy, or order governing unchallenged party financing follows.
-
-**Treatment of earlier authority:** Buckley supports contribution information and enforcement interests without approving every restriction. McIntyre v. Ohio Elections Commission, April 19, 1995, protects truthful anonymous advocacy while preserving distinct candidate-finance attribution and tailored impersonation controls; supported nondisclosure protection does not authorize a false name.
-
 **Material application:** The presented holdings retain the following statutory scope and qualifications.
 
 The direct-treasury holding concerns the presented business-corporation-to-federal-candidate class. Section 441b(a) covers national-bank and congressionally organized corporate contributions or expenditures in elections for any political office, including candidate-selection primaries, conventions, and caucuses. For corporations generally and labor organizations, it covers elections for presidential and vice-presidential electors, Senators, Representatives, Delegates, and Resident Commissioners, and the corresponding nomination processes. It separately prohibits knowing acceptance or receipt by candidates, political committees, or other persons, and consent to prohibited organizational contributions or expenditures by corporate or bank officers or directors and labor-organization officers. A labor organization includes an organization, agency, employee committee, or plan with employee participation and at least a partial purpose of dealing with employers over grievances, labor disputes, wages, pay rates, hours, or working conditions. These distinct classes receive no new independent holdings merely because they share the section; independent expenditures and press activity remain outside this decision.
@@ -2285,6 +2269,12 @@ Lawful methods of soliciting or facilitating voluntary fund contributions availa
 Section 441f contains no internal blanket exception. The actual contribution definition, true source, attributable reporting, knowledge and enforcement requirements, and supported associational protections retain their separate work. None of the indictment allegations supplies a completed exchange, corrupt intent, knowledge, or actual influence finding.
 
 For section 437h eligibility, substantiality, and the review route, see this case, Third Circuit No. 99-3875, December 12, 2000, under Federal Courts, Certified campaign-finance constitutional questions.
+
+**Limits and questions not reached:** Section 441f's first clause lacks an express knowledge word, while its second and third clauses contain one. That textual difference is neither a strict-criminal-liability holding nor construction of the enforcement provision's elements. Innocent-error applications remain unadjudicated. A supported reasonable probability of threats, harassment, or reprisals retains its own disclosure protection and possible nondisclosure remedy, without authorizing false naming; no such showing is established here. No general identification rule for all political association follows.
+
+**Operative remedy or transition:** Both corporate constitutional answers are affirmed 6-3 and the independent false-source answer 9-0. The pending criminal process must independently determine corporate source where relevant, true attribution, applicable knowledge, and every other element and defense. Allegations establish no guilt, completed exchange, count sufficiency, penalty, or charge under every clause. No acquittal, replacement ceiling, refund, damages, severability remedy, or order governing unchallenged party financing follows.
+
+**Treatment of earlier authority:** Buckley supports contribution information and enforcement interests without approving every restriction. McIntyre v. Ohio Elections Commission, April 19, 1995, protects truthful anonymous advocacy while preserving distinct candidate-finance attribution and tailored impersonation controls; supported nondisclosure protection does not authorize a false name.
 
 ### Official congressional ballot policy penalties
 
@@ -2400,9 +2390,9 @@ For finality, clarification scope, and the operative remedy, see this case, No. 
 
 **Current-force modification:** *Purcell* extends the feasibility inquiry to interim registration and polling orders. The court must weigh the concrete consequences of acting and waiting for each provision, require reasonably available support for a forecast of disruption and assess what lawful narrower protection can still work. The Florida contest decree remains governed by its own deadlines and state-law limits.
 
-**Operative remedy or transition:** The mandate issues immediately. The state court must reconcile affected earlier inclusions and further examination, resolve Palm Beach's disputed net 215/176 figure before lawful inclusion, distinguish the Miami-Dade partial return from the unexamined undervote pool, and permit meaningful objection and review. Supported claims about comparable excluded legal votes require an answer; neither universal overvote examination nor repetition of a proper examination absent material inconsistency follows. A vote is not discarded merely because relevant physical evidence differs.
-
 **Limits and questions not reached:** The rejected Nassau adjustment and claim to reexamine approximately 3,300 previously examined Palm Beach ballots remain undisturbed limits, without new federal merits adjudication. Neither completed implementation nor present impossibility is established, and absence of impossibility proves no feasible completion. The state judiciary must determine authority, binding timing, and practical feasibility. The Court retains no counting supervision, imposes no separate stay, decides no unpresented stay request, fixes no tally, and awards no candidate Florida's electoral votes.
+
+**Operative remedy or transition:** The mandate issues immediately. The state court must reconcile affected earlier inclusions and further examination, resolve Palm Beach's disputed net 215/176 figure before lawful inclusion, distinguish the Miami-Dade partial return from the unexamined undervote pool, and permit meaningful objection and review. Supported claims about comparable excluded legal votes require an answer; neither universal overvote examination nor repetition of a proper examination absent material inconsistency follows. A vote is not discarded merely because relevant physical evidence differs.
 
 **Treatment of earlier authority:** Palm Beach supplies bounded correction respectful of lawful state administration, without a recount stay or candidate result. The equality rule requires correction of operative criteria, not a presumed electoral outcome.
 
@@ -2410,13 +2400,13 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 
 **Later-authority backlinks:** *Purcell v. Gonzalez* and *Arizona v. Gonzalez*, 549 U.S. 1, October 20, 2006 (feasibility and timing of interim electoral correction).
 
-
 ### Racial predominance and a cognizable districting injury
 
 #### Easley v. Cromartie / Smallwood v. Cromartie, 532 U.S. 234
 
 **Docket or dockets:** Nos. 99-1864 and 99-1865.
 **Decided:** April 18, 2001.
+
 **Companion or consolidated matters:** The State and intervenors challenge the same three-judge judgment; both receive the same mandate.
 
 ##### Whether a completed racial-predominance finding establishes a districting injury
@@ -2451,8 +2441,6 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 **Operative remedy or transition:** The Fifth Circuit is affirmed on the accepted population-base claim; no redistricting, demographic hearing or election relief is ordered.
 
 **Treatment of earlier authority:** Reynolds v. Sims and Avery v. Midland County supply districting equality without compelling an eligible-voter denominator. Burns v. Richardson preserves permissible population choices. Voinovich v. Quilter governs deviations within the legally relevant measure, without categorical protection below ten percent. United States Department of Commerce v. Montana preserves review despite legislative choice, without transferring its interstate-allocation holding to intrastate districts. Easley v. Cromartie and Smallwood v. Cromartie remain distinct racial-districting authority.
-
-
 
 ### Actually coordinated political-party expenditures
 
@@ -2521,7 +2509,7 @@ For the continuing-controversy holding in Wood v. Meadows, June 11, 2001, Fourth
 #### Igartua De La Rosa v. United States
 
 **Docket or dockets:** No Supreme Court docket supplied.
-**Decided:** 2002-02-19.
+**Decided:** February 19, 2002.
 
 ##### Whether a federal court may order Puerto Rico to appoint presidential electors
 
@@ -2531,9 +2519,9 @@ For the continuing-controversy holding in Wood v. Meadows, June 11, 2001, Fourth
 
 **Limits and questions not reached:** The rejected treaty and UOCAVA grounds were not appealed and are not revived. Congressional representation, territorial statehood and the local-law validity of Law 403 are outside the question reviewed. Participation through a former State's already allocated electors is a different claim.
 
-**Operative remedy or transition:** The First Circuit's vacatur and direction to dismiss the preserved territorial-elector claim with prejudice are affirmed unanimously. A locally authorized nonbinding vote and a distinct claim for absentee voting through an existing State's electors are not prohibited or adjudicated.
+The constitutional entitlement is rejected on its merits, not through a categorical political-question bar to territorial-rights litigation. No racial or cultural premise, general territorial immunity or reconsideration of unrelated Insular Cases holdings is adopted.
 
-**Limits and questions not reached:** The constitutional entitlement is rejected on its merits, not through a categorical political-question bar to territorial-rights litigation. No racial or cultural premise, general territorial immunity or reconsideration of unrelated Insular Cases holdings is adopted.
+**Operative remedy or transition:** The First Circuit's vacatur and direction to dismiss the preserved territorial-elector claim with prejudice are affirmed unanimously. A locally authorized nonbinding vote and a distinct claim for absentee voting through an existing State's electors are not prohibited or adjudicated.
 
 **Treatment of earlier authority:**
 
@@ -2548,7 +2536,7 @@ For the continuing-controversy holding in Wood v. Meadows, June 11, 2001, Fourth
 #### Romeu v. Cohen
 
 **Docket or dockets:** Lower-court Nos. 00-6287 and 00-6303; no Supreme Court docket supplied.
-**Decided:** 2002-02-19.
+**Decided:** February 19, 2002.
 
 For prospective reviewability in Romeu v. Cohen, February 19, 2002, lower-court Nos. 00-6287 and 00-6303, see Federal Courts: Justiciability — Prospective review of recurring presidential absentee exclusion.
 
@@ -2589,9 +2577,9 @@ The lower court must determine the remaining ordinary former-residence, age, reg
 
 **Proposition-level authority:** Part III of Souter's opinion, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg, controls.
 
-**Operative remedy or transition:** The federal declaration, directed to the responsible federal officer, must state that UOCAVA's overseas-voter definitions in §1973ff-6(5)(B) and (C) may not be applied to deny an otherwise comparably qualified Romeu the presidential absentee eligibility preserved for former residents abroad solely because he resides in Puerto Rico. That direction includes the departure-linked former-domicile condition insofar as it recreates the same exclusion despite his last relevant state domicile in New York before moving to Puerto Rico. The declaration operates as applied; it does not deem Puerto Rico foreign or redefine the United States throughout the Act.
-
 **Limits and questions not reached:** The decision adopts no alternative rational-basis holding or suspect classification for territorial residence. The federal overseas minimum remains operative, with ordinary qualifications preserved.
+
+**Operative remedy or transition:** The federal declaration, directed to the responsible federal officer, must state that UOCAVA's overseas-voter definitions in §1973ff-6(5)(B) and (C) may not be applied to deny an otherwise comparably qualified Romeu the presidential absentee eligibility preserved for former residents abroad solely because he resides in Puerto Rico. That direction includes the departure-linked former-domicile condition insofar as it recreates the same exclusion despite his last relevant state domicile in New York before moving to Puerto Rico. The declaration operates as applied; it does not deem Puerto Rico foreign or redefine the United States throughout the Act.
 
 **Treatment of earlier authority:**
 
@@ -2614,7 +2602,6 @@ The lower court must determine the remaining ordinary former-residence, age, reg
 #### Schrader v. Blackwell
 
 **Docket or dockets:** No Supreme Court docket stated; reviewed judgment: 241 F.3d 783 (6th Cir. 2001).
-
 **Decided:** December 10, 2001.
 
 For Schrader v. Blackwell, December 10, 2001, concerning the continuing controversy, see Federal Courts: Justiciability — Recurring ballot-designation restrictions and election mootness.
@@ -2674,7 +2661,7 @@ For Schrader v. Blackwell, December 10, 2001, concerning the continuing controve
 #### Balderas v. Texas, 536 U.S. 919
 
 **Docket or dockets:** No. 01-1196.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### Capacity and independently sufficient grounds
 
@@ -2699,7 +2686,7 @@ For Schrader v. Blackwell, December 10, 2001, concerning the continuing controve
 #### Utah v. Evans, 536 U.S. 452
 
 **Docket or dockets:** No. 01-714.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 For the June 20, 2002 holding in No. 01-714 on standing and likely redress after census transmission and certification, see Federal Courts: Justiciability.
 
@@ -2730,7 +2717,7 @@ For the June 20, 2002 holding in No. 01-714 on standing and likely redress after
 #### Page v. Bartels, 144 F. Supp. 2d 346 (judgment below)
 
 **Docket or dockets:** District-court No. 01-1733.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 ##### The constitutional inquiry concerns a protected interest and the operation impairing it
 
@@ -2787,7 +2774,7 @@ For the June 20, 2002 holding in No. 01-714 on standing and likely redress after
 #### Robertson v. Bartels, 534 U.S. 1110
 
 **Docket or dockets:** No. 01-721; district-court No. 01-2024.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 For the June 20, 2002 holding in No. 01-721 rejecting the stated nonparty-preclusion ground, see Federal Courts.
 
@@ -2853,7 +2840,6 @@ For the June 20, 2002 holding in No. 01-721 rejecting the stated nonparty-preclu
 **Limits and questions not reached:** Severability requires its proper record. The separate reliance or prior-restraint contention and unpresented discrimination claim are outside review. No replacement dollar amount, blanket invalidation, retrospective liability or mandatory new evidence collection follows.
 
 **Operative remedy or transition:** Vacate and remand, 9–0. The already-established preventive interest is not reopened; the receiving court must justify actual ceilings and give appropriate relief for any that the State cannot sustain, using adequate existing proof where sufficient.
-
 
 ### Legislative population deviations and independent racial-injury proof
 
@@ -2977,7 +2963,7 @@ For the separate Article I classification in Cartwright, February 25, 2003, judg
 #### Branch v. Smith, 538 U.S. 254
 
 **Docket or dockets:** No. 01-1437; consolidated with Smith v. Branch, No. 01-1596.
-**Decided:** 2003-03-31.
+**Decided:** March 31, 2003.
 
 For the vacatur of the Article I alternative and independent prematurity holding in Branch, decided March 31, 2003, Nos. 01-1437 and 01-1596, see Federal Courts: Justiciability.
 
@@ -3017,9 +3003,9 @@ For the vacatur of the Article I alternative and independent prematurity holding
 
 **Proposition-level authority:** Scalia's retained-fallback concurrence, joined by Kennedy and Ginsburg, and O'Connor's partial dissent, joined by Thomas, expressly adopt this same negative proposition. Their five direct votes establish it across writings, without Marks aggregation.
 
-**Current force:** Controlling at the stated nonrepeal level. Neither proposed account of the older provision's full operation commands a majority: three reserve it for unavoidable imminent-election inability to complete lawful redistricting; two apply it until the State completes its prescribed districting process, including preclearance. The seven-Justice feasible-map holding governs the remedy here.
-
 **Limits and questions not reached:** The rival triggers cannot be combined into a controlling fallback exception. The three-Justice wholesale-repeal theory also remains noncontrolling.
+
+Neither proposed account of the older provision's full operation commands a majority: three reserve it for unavoidable imminent-election inability to complete lawful redistricting; two apply it until the State completes its prescribed districting process, including preclearance. The seven-Justice feasible-map holding governs the remedy here.
 
 ### District residence of candidate-petition witnesses
 
@@ -3087,8 +3073,6 @@ For the vacatur of the Article I alternative and independent prematurity holding
 **Operative remedy or transition:** Affirm summary judgment and the county's certification refusal; the requested federal order placing the land-use proposal on the ballot is denied.
 
 **Treatment of earlier authority:** Beach Communications and Nordlinger supply ordinary rational review, without a new empirical-study or optimal-design requirement. Meyer, Buckley and Lerman protect actual petition expression and access within existing procedures, distinct from creation of a lawmaking institution. Mixon's genuine-institutional-design holding applies by analogy; its separate existing-election and racial-opportunity holding retains its own predicate.
-
-
 
 ### Advocacy corporations and direct candidate contributions
 
@@ -3166,13 +3150,12 @@ For the vacatur of the Article I alternative and independent prematurity holding
 
 **Treatment of earlier authority:** Valdespino's dependable-crossover route remains available. Balderas preserves genuinely independent lawful grounds and requires a material numerical-screen error before remand.
 
-
 ### Whether California's one-year primary disaffiliation condition violates protected association
 
 #### Van Susteren v. Jones
 
 **Docket or dockets:** Ninth Circuit No. 01-57210; reviewed judgment, 331 F.3d 1024.
-**Decided:** 2003-12-04.
+**Decided:** December 4, 2003.
 
 ##### Whether California's one-year primary disaffiliation condition violates protected association — Van Susteren v. Jones, 2003-12-04
 
@@ -3208,8 +3191,6 @@ For the vacatur of the Article I alternative and independent prematurity holding
 **Decided:** December 10, 2003.
 
 For the distinct questions in McConnell, December 10, 2003, on these consolidated dockets, see Federal Courts: Justiciability — claimant-specific thresholds and regulated-party standing; First Amendment — press functions and broadcaster records; Constitutional Structure — federal election authority and reserved state powers; Civil Rights — racial-impact challenge to federal solicitation rules.
-
-**Operative remedy or transition:** The mixed judgment requires a provision-specific decree under section 401. The district court must preserve the sustained provisions, categorical sections 213 and 318 injunctions, federally compliant section 323(d) protection, functional nonprofit declaration and payroll fit remand, and dissolve inconsistent injunctions. Ordinary concrete-application review remains available under its governing standards and required showing.
 
 ##### National-party receipt and spending: section 323(a)
 
@@ -3534,6 +3515,8 @@ The other governing financing decisions likewise preserve actual rather than lab
 
 **Operative remedy or transition:** The specified facial vagueness challenges are rejected without approving unspecified regulations or eliminating independent breadth objections.
 
+The mixed judgment requires a provision-specific decree under section 401. The district court must preserve the sustained provisions, categorical sections 213 and 318 injunctions, federally compliant section 323(d) protection, functional nonprofit declaration and payroll fit remand, and dissolve inconsistent injunctions. Ordinary concrete-application review remains available under its governing standards and required showing.
+
 **Treatment of earlier authority:**
 
 - **Bartlett:** Supplies the actual coverage limits.
@@ -3544,8 +3527,7 @@ The other governing financing decisions likewise preserve actual rather than lab
 #### Rubin v. City of Santa Monica (judgment below: 308 F.3d 1008)
 
 **Docket or dockets:** Supreme Court docket not supplied.
-
-**Decided:** 2004-01-15.
+**Decided:** January 15, 2004.
 
 For the recurring prospective controversy after the election, see Federal Courts: Justiciability, Rubin v. City of Santa Monica, decided January 15, 2004, judgment below 308 F.3d 1008.
 
@@ -3566,7 +3548,7 @@ For the recurring prospective controversy after the election, see Federal Courts
 #### Arakaki v. Hawaii
 
 **Docket or dockets:** No Supreme Court docket supplied; review of 314 F.3d 1091 (9th Cir. 2002).
-**Decided:** 2004-04-08.
+**Decided:** April 8, 2004.
 
 ##### The complete ancestry exclusion fails equal protection
 
@@ -3585,7 +3567,7 @@ The distinct appointment-standing holding in Arakaki, April 8, 2004, review of 3
 #### Martinez v. Bush
 
 **Docket or dockets:** Lower-court Nos. 02-20244-CIV-JORDAN and 02-10028-CIV-JORDAN; review of 234 F. Supp. 2d 1275 (S.D. Fla. 2002); no separate Supreme Court docket supplied.
-**Decided:** 2004-04-29.
+**Decided:** April 29, 2004.
 
 ##### The intentional-racial claims fail on supported findings
 
@@ -3593,9 +3575,9 @@ The distinct appointment-standing holding in Arakaki, April 8, 2004, review of 3
 
 **Proposition-level authority:** Part I of Souter's opinion is joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg, Breyer and controls unanimously.
 
-**Limits and questions not reached:** The Title VI claim is the preserved §601 intentional-discrimination action. The bounded direct prospective route for an ongoing violation of a valid applicable §602 effects regulation is not presented; Powell, Sandoval and South Camden preserve that distinction, reject a regulation-created effects right under §1983 and retain agency enforcement. The supported absence of racial purpose does not dispose of partisan injury.
-
 **Material application:** The trial court considered access, notice, hearings, participation and the plan's purposes. Its findings of partisan advantage without a purpose to injure Black or Hispanic opportunity were not clearly erroneous.
+
+**Limits and questions not reached:** The Title VI claim is the preserved §601 intentional-discrimination action. The bounded direct prospective route for an ongoing violation of a valid applicable §602 effects regulation is not presented; Powell, Sandoval and South Camden preserve that distinction, reject a regulation-created effects right under §1983 and retain agency enforcement. The supported absence of racial purpose does not dispose of partisan injury.
 
 ##### Section 2 requires demonstrated local electoral opportunity
 
@@ -3664,7 +3646,7 @@ The complete general partisan rule is stated in Vieth v. Jubelirer, April 28, 20
 #### Vieth v. Jubelirer, 541 U.S. 267
 
 **Docket or dockets:** No. 02-1580.
-**Decided:** 2004-04-28.
+**Decided:** April 28, 2004.
 
 ##### Equal electoral treatment protects practical political capacity
 
@@ -3689,8 +3671,6 @@ Reynolds v. Sims and White v. Regester support equal political participation wit
 
 **Proposition-level authority:** Parts I–III and V of Stone-Zsela's opinion, joined by Stevens, Souter, Ginsburg and Breyer; five votes for the complete framework and its qualifications.
 
-
-
 **Limits and questions not reached:** Materiality measures a demonstrated nontrivial reduction in effective political capacity under ordinary electoral conditions. Strength of proof and severity remain distinct: strong proof of a trivial burden is insufficient, and a potentially substantial burden cannot establish liability while its existence or causation remains speculative. Packing may materially impair electoral capacity even when the concentrated voters still elect a preferred candidate, but the claimant must prove the actual impairment and a feasible arrangement of the affected districts; asking for another favorable seat is insufficient. Organizing, participation and nomination claims must prove the activity actually disrupted, rather than relabel electoral disappointment. Predicted vote-share changes without reliable practical consequences establish no materiality threshold, and a claimed impairment may remain actionable in a competitive district.
 
 ##### Comparison, administration, ordinary proof and the State's defense
@@ -3701,9 +3681,7 @@ A preponderance means more likely true than not. That burden concerns proof of t
 
 **Proposition-level authority:** Parts I–III and V of Stone-Zsela's opinion, joined by Stevens, Souter, Ginsburg and Breyer; five votes for the complete framework and its qualifications.
 
-
-
-**Material application and limits of comparison:**
+**Material application:**
 
 1. **Define the injury and operation.** Identify the affected voters, the political capacity at issue and the assignments alleged to impair it. Personal injury, traceability and likely redress must also satisfy standing. A statewide partisan grievance cannot substitute for those showings.
 2. **Specify the lawful conditions of comparison.** Identify mandatory population, geographic and statutory requirements and the State's genuinely pursued, independently permissible representative priorities. Explain the priorities and any material tradeoffs independently of the desired partisan result. The court must examine whether asserted criteria or their application are discriminatory pretexts. Neither the State nor the claimant may define the comparison simply by selecting a preferred party outcome.
@@ -3725,14 +3703,13 @@ The comparator establishes factual capacity, impairment and causation within the
 
 Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-1580, appears under Federal Courts: Justiciability; its operative remedial doctrine appears under Federal Courts: Immunities and Remedies.
 
-
-
 ### Mid-decade congressional redistricting and district-specific electoral opportunity
 
 #### League of United Latin American Citizens v. Perry, 548 U.S. 399 — statewide and district challenges
 
 **Docket or dockets:** Nos. 05-204, 05-254, 05-276 and 05-439.
 **Decided:** June 28, 2006.
+
 **Companion or consolidated matters:** LULAC (No. 05-204), Travis County v. Perry (No. 05-254), Jackson v. Perry (No. 05-276) and GI Forum of Texas v. Perry (No. 05-439) challenge parts of the same congressional map.
 
 For [statutory redistricting remedy](../HOLDINGS.md#how-the-three-judge-court-must-restore-the-opportunity-lost-in-texas-district-23), see the corresponding holdings.
@@ -3901,7 +3878,7 @@ For the continued controversy in both direct appeals, see [Federal Courts: Justi
 #### Belitskus v. Pizzingrilli — Financial hardship and ballot access
 
 **Docket or dockets:** Third Circuit Nos. 01-3747 and 01-3824; no separate Supreme Court docket number is supplied.
-**Decided:** 2004-06-10
+**Decided:** June 10, 2004.
 
 For Belitskus v. Pizzingrilli, 2004-06-10, Third Circuit Nos. 01-3747 and 01-3824; no separate Supreme Court docket number is supplied, see Federal Courts: Justiciability for [Recurring candidate and party injuries remain justiciable](../HOLDINGS.md#recurring-candidate-and-party-injuries-remain-justiciable).
 
@@ -3915,7 +3892,9 @@ For Belitskus v. Pizzingrilli, 2004-06-10, Third Circuit Nos. 01-3747 and 01-382
 
 **Limits and questions not reached:** Reasonable proof of actual financial hardship may be required; mere inconvenience or a preference not to pay is insufficient. A nonmonetary route must work within its real deadlines and requirements. Reasonable fees for those able to pay and independent lawful qualification or support requirements remain enforceable.
 
-**Treatment of earlier authority:** - Bullock v. Carter and Lubin v. Panish are reaffirmed at their actual inability-to-pay scope: electoral access cannot be conditioned exclusively on an unaffordable fee without a realistic alternative.
+**Treatment of earlier authority:**
+
+- Bullock v. Carter and Lubin v. Panish are reaffirmed at their actual inability-to-pay scope: electoral access cannot be conditioned exclusively on an unaffordable fee without a realistic alternative.
 - Anderson v. Celebrezze, Burdick v. Takushi and Cartwright v. Barnes are applied to the actual burden, justification and fit; the exclusion here falls within their severe-burden rule.
 
 ### Partisan-districting pleading and application of the governing claim
@@ -3923,7 +3902,7 @@ For Belitskus v. Pizzingrilli, 2004-06-10, Third Circuit Nos. 01-3747 and 01-382
 #### Duckworth v. State Administration Board of Election Laws, 332 F.3d 769 (judgment below) — Partisan-districting pleading and application of the governing claim
 
 **Docket or dockets:** No Supreme Court docket number stated.
-**Decided:** 2004-06-23
+**Decided:** June 23, 2004.
 
 For Duckworth v. State Administration Board of Election Laws, 332 F.3d 769 (judgment below), 2004-06-23, No Supreme Court docket number stated, see Federal Courts for [Whether ordinary failure to state a claim permits a single judge to bypass section 2284](../HOLDINGS.md#whether-ordinary-failure-to-state-a-claim-permits-a-single-judge-to-bypass-section-2284).
 
@@ -3938,8 +3917,6 @@ For Duckworth v. State Administration Board of Election Laws, 332 F.3d 769 (judg
 **Operative remedy or transition:** The three-judge court applies the governing claim to pleading, proof and any remedy. Lawful election administration continues subject to a separately justified order from that tribunal.
 
 **Treatment of earlier authority:** Vieth v. Jubelirer supplies the existing rule without changed scope or coalition. Martinez v. Bush requires claim-specific application; Shaw v. Reno does not make unusual shape a substitute for the partisan injury.
-
-
 
 ### Polling-place advocacy and campaign debt financing
 
@@ -3980,7 +3957,6 @@ For construction, severability and the operative injunction in Anderson, Novembe
 
 **Treatment of earlier authority:** Russell v. Burris, April 28, 1999, and Nixon v. Shrink Missouri Government PAC, January 24, 2000, require justified and closely fitted contribution limits. Federal Election Commission v. Beaumont, June 16, 2003, preserves actual source and circumvention analysis.
 
-
 ### Independent proof of local packing
 
 #### Black Political Task Force v. Galvin — electoral opportunity
@@ -4011,7 +3987,6 @@ For construction, severability and the operative injunction in Anderson, Novembe
 **Treatment of earlier authority:** De Grandy bars aggregate opportunity from excusing proved local packing. Voinovich distinguishes unequal opportunity from a district's racial composition alone. Martinez supplies the comparison of actual local operation with the supported lawful alternative. Section 2 districting coverage remains governed by this line of authority.
 
 For the continuing-controversy and seventeen-district-remedy holdings in this case, March 22, 2005, lower-court No. 02-11190, see Federal Courts: Justiciability — A continuing districting injunction after legislative replacement, and Federal Courts: Immunities and Remedies — Relief for the seventeen-district packing violation.
-
 
 ### Organizational electoral-payer identification and statutory reach
 
@@ -4086,9 +4061,6 @@ For this decision’s other questions, see [Prospective relief follows the commo
 
 - Timmons v. Twin Cities Area New Party is extended from meaningful consensual nomination to reciprocal primary invitations, preserving its substantial-but-not-severe analysis.
 
-
-
-
 ### Official political enrollment beyond primary administration
 
 #### Green Party of New York State v. New York State Board of Elections, 389 F.3d 411 (judgment below) — enrollment burden
@@ -4114,6 +4086,7 @@ For the interim-protection and common-policy remedy holdings in Green Party, Sec
 
 **Docket or dockets:** Nos. 06-532 (06A375) and 06-533 (06A379).
 **Decided:** October 20, 2006.
+
 **Companion or consolidated matters:** The county officials’ and Arizona’s applications sought relief from the same appellate injunction. The Court granted limited review and issued the same judgment on both dockets.
 
 See also [interim election relief, administrative disruption and enforceable correction (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#interim-election-relief-administrative-disruption-and-enforceable-correction), [appellate review and emergency injunctions pending an election appeal (Federal Courts)](../HOLDINGS.md#appellate-review-and-emergency-injunctions-pending-an-election-appeal).

@@ -44,7 +44,6 @@
 #### Negonsott v. Samuels, 507 U.S. 99 (1993)
 
 **Docket or dockets:** No. 91-5397.
-
 **Decided:** February 24, 1993.
 
 ##### Kansas-specific concurrent authority over state offenses
@@ -53,14 +52,14 @@
 
 **Proposition-level authority:** White's unanimous opinion, joined by the other eight Justices, controls the grant, the saving clause and the disposition.
 
+**Limits and questions not reached:** Authority rests on this express Kansas enactment, not general state police power. Other States, tribal adjudicatory authority, double jeopardy and successive prosecutions are not decided.
+
+**Operative remedy or transition:** Affirm denial of relief from Kansas’s aggravated-battery conviction; the state prosecution falls within §3243.
+
 **Treatment of earlier authority:**
 
 - County of Yakima v. Confederated Tribes and Bands of the Yakima Indian Nation (January 14, 1992): its requirement of specific congressional authorization is applied at that level; its land-tax holding is neither converted into criminal jurisdiction nor enlarged.
 - No earlier decision is overruled. The ordinary federal allocation under the Indian Major Crimes Act remains subject to this express Kansas-specific enactment.
-
-**Limits and questions not reached:** Authority rests on this express Kansas enactment, not general state police power. Other States, tribal adjudicatory authority, double jeopardy and successive prosecutions are not decided.
-
-**Operative remedy or transition:** Affirm denial of relief from Kansas’s aggravated-battery conviction; the state prosecution falls within §3243.
 
 ### State taxation of resident tribal members
 
@@ -111,13 +110,13 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 
 **Limits and questions not reached:** The treaty construction rests on the surviving territorial promise, not implied repeal at statehood. Article IV's retained council authority is conditioned on consistency with the federal Constitution, treaties and laws, and expressly permits congressional laws within constitutional Indian-affairs authority. Nonmember wages, nontribal-source income and the independent unpressed Williams infringement theory remain outside review.
 
+**Operative remedy or transition:** Affirm the bar on the reviewed tribal-retailer-incidence fuel tax; reverse the exemption for the specified off-country-resident tribal wages and remand for ordinary tax law and residence/source predicates. No tax amount, refund, individual residence finding or replacement-tax approval is entered.
+
 **Treatment of earlier authority:**
 
 - McClanahan v. Arizona State Tax Commission; Oklahoma Tax Commission v. Sac and Fox Nation: retain the residence-and-source protection within Indian country, including statutory Indian country beyond formal reservation labels.
 - Mescalero Apache Tribe v. Jones: applies ordinary off-reservation state authority absent contrary federal law.
 - Graves v. New York ex rel. O’Keefe: distinguishes employee income taxation from taxation of government as employer.
-
-**Operative remedy or transition:** Affirm the bar on the reviewed tribal-retailer-incidence fuel tax; reverse the exemption for the specified off-country-resident tribal wages and remand for ordinary tax law and residence/source predicates. No tax amount, refund, individual residence finding or replacement-tax approval is entered.
 
 ### Treaty exclusion and acquired recreation lands
 
@@ -159,8 +158,7 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 #### Hagen v. Utah, 510 U.S. 399
 
 **Docket or dockets:** No. 92-6281.
-
-**Decided:** 1994-02-23.
+**Decided:** February 23, 1994.
 
 ##### Congressional diminishment and the jurisdiction asserted at Myton
 
@@ -169,6 +167,8 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 **Proposition-level authority:** O'Connor's opinion of the Court, joined by Stevens, Scalia, Kennedy, Thomas and Ginsburg. These six Justices adopt the statutory construction, its clear-intent basis and its application to this prosecution. There is a direct majority rationale; no fractured-opinion inference is necessary.
 
 **Limits and questions not reached:** The collateral-estoppel issue arising from Ute Indian Tribe v. Utah was omitted from the petition and expressly disavowed by Hagen; the Court does not decide its merits. This case does not adjudicate private titles, all remaining trust or allotted lands, every tract of the larger Uintah and Ouray territory, unrelated tribal powers, or every sovereign's jurisdiction over every offense. The $70,064.48 payment is not relied upon as a purchase of the surplus land. Later population and state administration do not independently change boundaries.
+
+**Operative remedy or transition:** The Utah Supreme Court is affirmed, 6–3, leaving its reinstatement of Hagen's conviction intact. No adjudication of private titles or general reallocation of regional jurisdiction is ordered.
 
 **Treatment of earlier authority:**
 
@@ -181,13 +181,10 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 - Negonsott v. Samuels, February 24, 1993: preserves its express Kansas-specific criminal authorization; it supplies no independent Utah authorization within Indian country.
 - Oklahoma Tax Commission v. Sac and Fox Nation, May 17, 1993: preserves the distinct §1151 categories and the need to determine actual Indian-country status.
 
-**Operative remedy or transition:** The Utah Supreme Court is affirmed, 6–3, leaving its reinstatement of Hagen's conviction intact. No adjudication of private titles or general reallocation of regional jurisdiction is ordered.
-
 #### South Dakota v. Yankton Sioux Tribe
 
 **Docket or dockets:** No. 96-1581.
-
-**Decided:** 1998-01-26.
+**Decided:** January 26, 1998.
 
 For the concrete continuing declaration-and-permit controversy, see South Dakota v. Yankton Sioux Tribe, No. 96-1581, decided 1998-01-26, Federal Courts — Mootness and continuing territorial declarations.
 
@@ -224,8 +221,7 @@ For the concrete continuing declaration-and-permit controversy, see South Dakota
 #### Department of Taxation and Finance of New York v. Milhelm Attea & Bros., Inc., 512 U.S. 61
 
 **Docket or dockets:** No. 93-377.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### Federal trader regulation does not displace reasonable collection of valid nonmember taxes
 
@@ -253,6 +249,8 @@ For the concrete continuing declaration-and-permit controversy, see South Dakota
 
 **Material application:** A tribe may enter a regulatory agreement for tribal approval. Without an agreement, the Department calculates probable demand using submitted evidence where the tribe regulates, licenses or controls distribution, and otherwise enrollment and statewide consumption. Trade territory uses consultation with a regulating tribe and otherwise available Department information. Valid orders and quantities reasonably related to exempt demand govern approval through monthly coupons. Withholding approval from past or current violators and canceling noncompliant certificates remain tied to lawful collection, not destruction of the exempt channel. No particular quota is approved and stamped supply has no numerical ceiling.
 
+**Operative remedy or transition:** The New York Court of Appeals is reversed on both grounds supporting its facial judgment and the case remanded. The facial injunction cannot rest on categorical trader preemption or the rejected facial excessive-burden ground. Concrete challenges to inadequate exempt supply, arbitrary approval or allocation, and excessive compliance burdens remain available; no particular quota, recovery from a tribe or treaty claim is adjudicated.
+
 **Treatment of earlier authority:**
 
 - Moe v. Confederated Salish and Kootenai Tribes, 425 U.S. 463: extends reasonable collection assistance to a qualified supply-control mechanism directed to valid taxes.
@@ -260,8 +258,6 @@ For the concrete continuing declaration-and-permit controversy, see South Dakota
 - Oklahoma Tax Commission v. Citizen Band Potawatomi Indian Tribe, 498 U.S. 505: leaves alternative lawful collection methods available while preserving sovereign immunity.
 - Oklahoma Tax Commission v. Sac and Fox Nation, May 17, 1993: preserves its residence, source and incidence distinctions; it supplies no exemption for every wholesale sale to a reservation retailer.
 - County of Yakima v. Confederated Tribes, January 14, 1992: preserves the exact authorization and legal-incidence analysis for its distinct land taxes; collection labels do not authorize prohibited taxes.
-
-**Operative remedy or transition:** The New York Court of Appeals is reversed on both grounds supporting its facial judgment and the case remanded. The facial injunction cannot rest on categorical trader preemption or the rejected facial excessive-burden ground. Concrete challenges to inadequate exempt supply, arbitrary approval or allocation, and excessive compliance burdens remain available; no particular quota, recovery from a tribe or treaty claim is adjudicated.
 
 ### State fuel-tax incidence in Indian country
 
@@ -280,13 +276,13 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 
 **Limits and questions not reached:** Retailer incidence is the supported construction of payment, remittance and credits, not an express statutory declaration. Hayden-Cartwright authorization was not raised below or in the petition and is not decided. A lawfully shifted non-Indian-incidence tax still requires separate preemption and collection analysis; proposed bills do not establish an enacted replacement.
 
+**Operative remedy or transition:** Affirm the bar on the reviewed tribal-retailer-incidence fuel tax; reverse the exemption for the specified off-country-resident tribal wages and remand for ordinary tax law and residence/source predicates. No tax amount, refund, individual residence finding or replacement-tax approval is entered.
+
 **Treatment of earlier authority:**
 
 - Moe v. Confederated Salish and Kootenai Tribes; Oklahoma Tax Commission v. Citizen Band Potawatomi Indian Tribe: distinguish immune tribal incidence from valid nonmember taxation and collection.
 - County of Yakima v. Confederated Tribes: applies tax-specific congressional authorization, without transferring one tax’s permission to another.
 - Department of Taxation v. Milhelm Attea & Bros.: preserves reasonable controls for valid nonmember taxes; supplies no tribal-incidence tax authority.
-
-**Operative remedy or transition:** Affirm the bar on the reviewed tribal-retailer-incidence fuel tax; reverse the exemption for the specified off-country-resident tribal wages and remand for ordinary tax law and residence/source predicates. No tax amount, refund, individual residence finding or replacement-tax approval is entered.
 
 ### Off-reservation fuel receipt and tribal retail taxation
 
@@ -340,7 +336,7 @@ For Seminole Tribe of Florida v. Florida, 517 U.S. 44, March 27, 1996, No. 94-12
 #### Strate v. A-1 Contractors
 
 **Docket or dockets:** No. 95-1872.
-**Decided:** 1997-04-28.
+**Decided:** April 28, 1997.
 
 ##### This authorized public highway falls within Montana's nonmember framework
 
@@ -418,8 +414,7 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 #### Alaska v. Native Village of Venetie Tribal Government
 
 **Docket or dockets:** No. 96-1577.
-
-**Decided:** 1998-02-25.
+**Decided:** February 25, 1998.
 
 ##### Dependent-community status requires a federal land relationship
 
@@ -452,7 +447,7 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 #### Montana v. Crow Tribe of Indians
 
 **Docket or dockets:** No. 96-1829.
-**Decided:** 1998-05-18.
+**Decided:** May 18, 1998.
 
 ##### 1. Invalidity of these taxes does not establish entitlement to every receipt
 
@@ -465,6 +460,8 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 ##### 2. Equitable analysis must use the actual legal and procedural interests
 
 **Holding:** The remand must distinguish lawful tribal tax coverage, actual payment arrangements, independent claims against the State and funds already distributed. None of the approval dispute, taxpayer refund history or Tribe-taxpayer agreement categorically extinguishes a properly supported independent tribal claim on this record; further relief must follow its lawful basis and proven scope.
+
+**Proposition-level authority:** Stone-Zsela's unanimous opinion of the Court; Souter's separate partial-restitution framework is not adopted.
 
 **Limits and questions not reached:** The 1988 ruling established approval coverage and distributed registry funds under the 1982 agreement; it did not determine an earlier taxpayer debt. Practical approval and pass-through difficulties remain facts. Properly supported independent partial restitution remains open without a prescribed amount, compulsory amendment or reopening of proof. Souter and O’Connor’s additional affirmative restitution framework is not a Court holding.
 
@@ -484,7 +481,7 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 #### Kiowa Tribe of Oklahoma v. Manufacturing Technologies, Inc.
 
 **Docket or dockets:** No. 96-1037.
-**Decided:** 1998-05-26.
+**Decided:** May 26, 1998.
 
 ##### Whether off-reservation commercial character permits a direct contract suit against the Tribe
 
@@ -511,8 +508,7 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 #### Cass County v. Leech Lake Band of Chippewa Indians
 
 **Docket or dockets:** No. 97-174.
-
-**Decided:** 1998-06-08.
+**Decided:** June 8, 1998.
 
 ##### Completed Nelson Act disposal and subsequent tribal repurchase
 
@@ -558,13 +554,12 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 
 **Operative remedy or transition:** The First Circuit’s judgment is reversed outright, 5–4. Approval of the 31-acre Charlestown acquisition ends without a remand for new historical evidence.
 
-
 ### The reservation of coal does not include this distinct methane gas
 
 #### Amoco Production Co. v. Southern Ute Indian Tribe
 
 **Docket or dockets:** No. 98-830; Tenth Circuit en banc judgment, 151 F.3d 1251.
-**Decided:** 1999-06-07.
+**Decided:** June 7, 1999.
 
 ##### The reservation of coal does not include this distinct methane gas
 
@@ -576,6 +571,10 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 
 The coal-access provisions continue to operate in their own terms. Under the 1909 Act, entry to prospect for, mine or remove coal requires the patent owner's prior consent or court-determined conditions securing and paying all resulting damage to that owner. The patent owner may mine coal for domestic use on the land before federal disposal of the deposit. Locators, selectors and entrymen retain a hearing on land character; satisfactory final proof of good faith and legal compliance supports an unreserved patent unless the land is then shown chiefly valuable for coal. Under the 1910 Act, a person qualified to acquire federal coal deposits or mining rights may prospect after the Secretary approves security for all resulting crop and improvement damage. One who has acquired the deposit or mining right may occupy the surface as reasonably required for mining and removal upon paying the owner's damage or providing sufficient security in a competent court's damages proceeding. Domestic coal use on the land remains available before federal disposal, and applications challenging a coal classification to obtain an unreserved patent retain prompt consideration. The Court does not convert these provisions into a gas-access code.
 
+The original federal coal reservations, and the Tribe's succession to them, do not by themselves establish title to the distinct coalbed methane at issue. This construction does not reduce the coal estate's independently protected rights or adjudicate a different gas reservation. Ownership, lawful access, extraction injury and compensation remain separate questions. No precedent is overruled, and no general rule governing every mineral or every later-developed use is announced.
+
+**Operative remedy or transition:** Reversed and remanded, 8–1. Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer. Opposing: Ginsburg. The coal reservations themselves did not vest title to the distinct methane at issue in the United States and then the Tribe. Further proceedings must apply that construction without treating it as a blanket license to extract gas or as a disposition of every pleaded claim.
+
 **Treatment of earlier authority:**
 
 - Western Nuclear is distinguished because its reservation covered coal and other minerals. Its sovereign-grant canon remains available for genuine uncertainty within the statutory transaction; it does not add a distinct gas reservation after this term's meaning is resolved.
@@ -583,16 +582,12 @@ The coal-access provisions continue to operate in their own terms. Under the 190
 - Yankton's transaction-specific approach is consistent with preserving the original reservation's limits and questions concerning other interests; it does not itself decide this mineral-title question.
 - Bourland concerns the consequences of a different federal land transaction for regulatory authority. Its distinction between transferred interests and residual rights is preserved, without importing its regulatory result into methane ownership.
 
-**Limits and questions not reached:** The original federal coal reservations, and the Tribe's succession to them, do not by themselves establish title to the distinct coalbed methane at issue. This construction does not reduce the coal estate's independently protected rights or adjudicate a different gas reservation. Ownership, lawful access, extraction injury and compensation remain separate questions. No precedent is overruled, and no general rule governing every mineral or every later-developed use is announced.
-
-**Operative remedy or transition:** Reversed and remanded, 8–1. Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Breyer. Opposing: Ginsburg. The coal reservations themselves did not vest title to the distinct methane at issue in the United States and then the Tribe. Further proceedings must apply that construction without treating it as a blanket license to extract gas or as a disposition of every pleaded claim.
-
 ### Federal courts determine Price-Anderson coverage before imposing tribal exhaustion
 
 #### El Paso Natural Gas Co. v. Neztsosie
 
 **Docket or dockets:** No. 98-6; judgment below, 136 F.3d 610.
-**Decided:** 1999-05-03.
+**Decided:** May 3, 1999.
 
 ##### Federal courts determine Price-Anderson coverage before imposing tribal exhaustion
 
@@ -619,7 +614,7 @@ For the other questions and complete operative scope in El Paso Natural Gas Co. 
 #### Minnesota v. Mille Lacs Band of Chippewa Indians
 
 **Docket or dockets:** No. 97-1337.
-**Decided:** 1999-03-24.
+**Decided:** March 24, 1999.
 
 ##### The combined removal order did not terminate the reserved use rights
 
@@ -684,7 +679,7 @@ For the other questions and complete operative scope in El Paso Natural Gas Co. 
 
 **Material application:** **Fort Mojave terms:** The agreement specifies the reservation boundary near the Hay and Wood Reserve. It permits the lesser of an additional 3,022 acre-feet or enough water for 468 acres. The United States and Tribe may make no further reserved Colorado River water claims for lands within the Hay and Wood Reserve. Competing claims to title and jurisdiction over the bed of the last natural course of the Colorado River within that boundary remain reserved, as do private land claims, title and jurisdiction. Approval does not leave the specified reservation boundary wholly undetermined, but it does not decide those reserved riverbed and private rights.
 
-**Colorado River Reservation terms:** The agreement permits the lesser of an additional 2,100 acre-feet or enough water to irrigate 315 acres. The United States and Tribes may make no further reserved Colorado River water claims for reservation lands in California. The disputed boundary remains unadjudicated in this proceeding, including the competing ambulatory-west-bank and fixed-line theories; competing riverbed-title and jurisdiction claims remain reserved. The agreement requires both the Master's and Court's approval; the Court supplies its approval here on the Master's recommended agreement.
+Colorado River Reservation terms. The agreement permits the lesser of an additional 2,100 acre-feet or enough water to irrigate 315 acres. The United States and Tribes may make no further reserved Colorado River water claims for reservation lands in California. The disputed boundary remains unadjudicated in this proceeding, including the competing ambulatory-west-bank and fixed-line theories; competing riverbed-title and jurisdiction claims remain reserved. The agreement requires both the Master's and Court's approval; the Court supplies its approval here on the Master's recommended agreement.
 
 **Limits and questions not reached:** No new release, additional water number, private-title adjudication, universal settlement framework or present final Fort Yuma decree follows. The Master shall continue the unresolved Fort Yuma proceedings and provide appropriate implementing decree provisions for the approved agreements, subject to the Court's further action. No objection deadline or final supplemental-decree text is entered by this decision.
 
@@ -726,7 +721,6 @@ For the later disposition of the separate Fort Yuma claim, see [Arizona v. Calif
 **Material application:** If the Secretary determines under Article II(B)(3) that mainstream water cannot satisfy present perfected rights, the specified rights of the Chemehuevi, Cocopah, Fort Yuma, Colorado River, and Fort Mojave reservations must first be satisfied in full, before other nonmiscellaneous present perfected rights. Those other rights retain priority-date order across state lines; miscellaneous rights 7-21 and 29-80 retain their unaffected priority order. Outside clause C's exception, boundary adjustments continue to use the Master's December 5, 1960 methods for net practicably irrigable acreage and diversion factors of 6.37 acre-feet per acre for Cocopah, 6.67 for Colorado River, 5.97 for Chemehuevi, 6.46 for Fort Mojave, and 6.67 for Fort Yuma. Irrigation measures quantity but does not require agricultural use. Other uses cannot exceed the consumptive use attributable to the specified irrigation diversions and equivalent supplements for that acreage and related uses. No priority is established for unspecified Indian claims.
 
 **Later-authority backlinks:** Arizona v. California, No. 8, Original, March 27, 2006, [scope of the consolidated boundary-adjustment exceptions](../HOLDINGS.md#how-beneficial-use-shortage-priorities-and-boundary-adjustments-govern-the-reservation-water-rights).
-
 
 #### Arizona v. California, 547 U.S. 150 (2006) — Fort Yuma reserved water
 
@@ -804,8 +798,6 @@ For [the effect of consolidation and the procedure for further relief](../HOLDIN
 **Operative remedy or transition:** The Tenth Circuit is reversed and the case remanded for conforming lawful relief; no automatic refund, unrestricted injunction or new tax arrangement is ordered.
 
 **Treatment of earlier authority:** Strate keeps sovereign governing power distinct from amenability to suit. C & L Enterprises, Inc. v. Citizen Band Potawatomi Indian Tribe of Oklahoma enforces its particular integrated contractual waiver; no comparable undertaking is present here.
-
-
 
 ### Tribal authority over a nonmember lender and outside purchasers
 
@@ -905,7 +897,6 @@ For the section 1983 forum question in Nevada v. Hicks, No. 99-1994, decided Jun
 #### Chickasaw Nation v. United States, 534 U.S. 84
 
 **Docket or dockets:** No. 00-507.
-
 **Decided:** November 27, 2001.
 
 **Companion or consolidated matters:** The same construction and disposition govern the Chickasaw and Choctaw Nations.
@@ -1039,7 +1030,7 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 #### United States v. Lara, 541 U.S. 193
 
 **Docket or dockets:** No. 03-107.
-**Decided:** 2004-04-19.
+**Decided:** April 19, 2004.
 
 ##### Congress may remove this restriction on retained tribal criminal authority
 
@@ -1057,13 +1048,12 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 - **Duro v. Reina:** Its former nonmember-Indian restriction is recognized as altered by Congress within Congress's constitutional authority. Its reasoning does not establish an immutable bar to this restoration.
 - **Strate v. A-1 Contractors; Atkinson Trading Co. v. Shirley; Nevada v. Hicks:** Their source-specific civil-jurisdiction holdings remain intact. They do not constitutionalize the criminal restriction that the express statute changes here.
 
-
 ### Tribal support-cost promises and distinct appropriations qualifications
 
 #### Cherokee Nation of Oklahoma v. Leavitt, 543 U.S. 631
 
 **Docket or dockets:** Nos. 02-1472 and 03-853.
-**Decided:** March 1, 2005
+**Decided:** March 1, 2005.
 
 **Companion or consolidated matters:** No. 02-1472 includes Cherokee FY1997 and Shoshone-Paiute FY1996–1997 claims; No. 03-853 includes Cherokee FY1994–1996 claims. Initial or expanded-program claims and Cherokee's ongoing-program claims retain their own annual terms.
 

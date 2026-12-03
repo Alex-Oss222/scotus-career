@@ -21,8 +21,6 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Proposition-level authority:** Part II-B of Souter's opinion, joined by Stone, White, O'Connor, Scalia, Kennedy and Thomas; seven Justices. Blackmun and Stevens do not join this disposition because they would require correction of the separate jury defect.
 
-**Current force:** Remains controlling at the stated judicial application and record.
-
 **Material application:** Florida's identified narrowing decisions address the fear and conscious suffering of strangulation. The victim's resistance, fear and strangulation support that concrete construction; the judge did not merely repeat the statutory adjectives.
 
 **Limits and questions not reached:** The Court approves neither every Florida heinousness decision nor the bare instruction given to this jury, and it does not decide a different victim's condition.
@@ -37,8 +35,6 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 
 **Proposition-level authority:** Part III-A of Souter's opinion, joined by White, O'Connor, Kennedy and Thomas; five Justices. Stone reserves this independent question, Blackmun and Stevens would include the submission in correction, and Scalia does not join this holding.
 
-**Current force:** Remains controlling at this narrow factual-insufficiency inference and general advisory recommendation.
-
 **Material application:** Cold, calculated and premeditated murder was a lawful aggravator, but proof of its heightened premeditation requirement failed. The jury identified no aggravator findings, so submission alone cannot establish its reliance. The judge's express coldness finding establishes a separate error.
 
 **Limits and questions not reached:** The holding makes no factual jury finding, does not assimilate every capital recommendation to a guilt verdict, does not decide that all instructional errors are harmless, and leaves broader capital-jury doctrine open. Legally invalid alternatives remain distinct.
@@ -50,8 +46,6 @@ For the preservation bar on the jury-heinousness instruction claim in *Sochor v.
 **Holding:** When a Florida capital sentencing judge expressly weighs an aggravator that the state supreme court holds unsupported by the evidence, that invalid factor creates Eighth Amendment error in the weighing decision. Lawful reweighing, constitutional harmless-error review or resentencing is required; other valid aggravators do not themselves cure the error.
 
 **Proposition-level authority:** Part III-B-1 of Souter's opinion, joined by Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Thomas; eight Justices. Scalia rejects the constitutional weighing-error premise.
-
-**Current force:** Remains controlling as stated for documented reliance on an unsupported aggravator.
 
 **Material application:** The judge expressly found and weighed heightened coldness, which Florida held unproved. Proof of ordinary murder premeditation does not establish this additional aggravating requirement. Surviving death eligibility therefore does not eliminate the actual weighing error.
 
@@ -225,8 +219,8 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 #### Gray v. Netherland, 518 U.S. 152
 
-**Docket or dockets:** 95-6510
-**Decided:** June 20, 1996
+**Docket or dockets:** No. 95-6510.
+**Decided:** June 20, 1996.
 
 ##### Did reopening the due-process claim also reopen the independently dismissed Brady ground?
 
@@ -275,7 +269,7 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 #### Lambrix v. Singletary
 
 **Docket or dockets:** No. 96-5658.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 ##### The Court may decide the accepted nonretroactivity issue before the unresolved default defense
 
@@ -313,9 +307,9 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Proposition-level authority:** Stevens's Part III-B, joined by O'Connor, Souter, Ginsburg and Breyer; five direct votes for the complete binding mandate. Stone-Zsela joins common vacatur but not this old-rule instruction.
 
-**Operative remedy or transition:** Teague cannot again bar this claim as new. If default permits review, decide actual defect, transmitted effect and lawful cure. An established violation requires genuine authorized reweighing or Chapman harmlessness beyond a reasonable doubt addressing the recommendation's influence; valid aggravators, proportionality review or an independent-judge label alone do not suffice. If no lawful cure is available and relief is otherwise warranted, a constitutionally adequate new sentencing proceeding is required, but none is now ordered.
-
 **Limits and questions not reached:** Chapter 153 temporal reach, amended §2254(d), chapter 154 qualification and other genuinely applicable statutory conditions remain unresolved. No present writ, hearing, sentence vacatur, guilt retrial, release, stay or execution authorization issues; unrelated claims are untouched.
+
+**Operative remedy or transition:** Teague cannot again bar this claim as new. If default permits review, decide actual defect, transmitted effect and lawful cure. An established violation requires genuine authorized reweighing or Chapman harmlessness beyond a reasonable doubt addressing the recommendation's influence; valid aggravators, proportionality review or an independent-judge label alone do not suffice. If no lawful cure is available and relief is otherwise warranted, a constitutionally adequate new sentencing proceeding is required, but none is now ordered.
 
 **Treatment of earlier authority:** Espinosa and Stringer supply actual-cure requirements; Chapman supplies the State's harmlessness burden. Gray preserves genuinely applicable unresolved statutory gates before an operative writ.
 
@@ -334,13 +328,13 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Proposition-level authority for alternative holding:** Stevens's Part II, joined by Stone-Zsela, Souter, Ginsburg and Breyer: five direct votes. O'Connor does not join; no Marks synthesis supplies either ground.
 
+**Material application:** O’Dell’s statements about sixteen years for a prior parole violation and never leaving prison remain part of the presentation but do not themselves establish accurate fixed-law information. The vileness aggravator and earlier prison murder do not automatically cure sentence-selection error.
+
 **Limits and questions not reached:** Accurate defense presentation or an adequate instruction may suffice; no fixed script or guarantee against clemency is required, and the State may prove danger within prison. Refusal of an instruction alone does not establish the watershed conjunction. The alternative establishes neither that Simmons is new nor that every capital procedure is watershed. It does not make an error structural or dispense with its consequence analysis.
 
 **Operative remedy or transition:** Part III, joined by Stevens, O’Connor, Souter, Ginsburg and Breyer, vacates and remands. The Teague bar is foreclosed, but an operative sentencing writ requires actual legal parole ineligibility, lack of effective corrective opportunity, the applicable error consequence and genuinely applicable unresolved habeas conditions. The prior conditional order is not automatically reinstated. The conviction and unrelated claims remain undisturbed; no hearing, clock, release, stay or execution order follows.
 
 **Material judgment:** Six Justices reject the Teague bar and set aside the adverse disposition; five support the exact vacatur mandate. Stone-Zsela instead favors reversal and restoration of the conditional-relief framework. No Justice grants an unconditional present writ.
-
-**Material application:** O’Dell’s statements about sixteen years for a prior parole violation and never leaving prison remain part of the presentation but do not themselves establish accurate fixed-law information. The vileness aggravator and earlier prison murder do not automatically cure sentence-selection error.
 
 **Treatment of earlier authority:** Gardner and Skipper supply the pre-1988 effective-response protection; Ramos and Caldwell do not authorize withholding the fixed ordinary-parole answer. Simmons retains its triggers and alternative means of informing the jury. Teague and Sawyer preserve distinct old-rule and watershed inquiries; Gideon and Crane supply a confined fair-adversarial-process analogy. Graham, Gray and Lambrix support functional comparison without adding later decisions to the 1988 law. Gilmore and Caspari preserve genuinely new procedural rules and both contemporary exceptions. Allridge’s ordinary-parole release predictions differ. Brecht’s general rule for preserved constitutional trial error properly reached on federal habeas, as O’Neal applied it, supplies the governing harmlessness standard; Gray found the injury there harmful under that rule and under Kotteakos alike. Any necessary effect inquiry here proceeds under that standard; no harm result or universal prisoner-prejudice rule is assumed.
 
@@ -396,14 +390,14 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 **Limits and questions not reached:** Mandatory credit remains for qualifying detention resulting from the offense sentenced or another charge for which arrest occurred after that offense, if not credited against another sentence. BOP initial computation and exhausted judicial review remain. State custody, a universal physical-BOP-control requirement and the unpresented bail-choice notice question are not decided. Administrative practice does not supply an independent deference holding.
 
+**Operative remedy or transition:** Reverse the Third Circuit's conditions-inquiry judgment and remand consistently with exclusion of this federal conditional-release period from section 3585(b) credit. No conditions-based credit inquiry, exact-day award, resentencing, immediate release or equality adjudication follows.
+
 **Treatment of earlier authority:**
 
 - United States v. Wilson, March 24, 1992: applies BOP initial computation, no duplicate credit and subsequent lawful review; Wilson did not itself define official detention.
 - Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
-
-**Operative remedy or transition:** Reverse the Third Circuit's conditions-inquiry judgment and remand consistently with exclusion of this federal conditional-release period from section 3585(b) credit. No conditions-based credit inquiry, exact-day award, resentencing, immediate release or equality adjudication follows.
 
 ### Guidelines departure review
 
@@ -458,8 +452,8 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 
 #### Koon v. United States; Powell v. United States, 518 U.S. 81
 
-**Docket or dockets:** 94-1664 and 94-8842
-**Decided:** June 13, 1996
+**Docket or dockets:** Nos. 94-1664 and 94-8842.
+**Decided:** June 13, 1996.
 
 ##### How are departures under the 1992 Guidelines reviewed and classified?
 
@@ -611,8 +605,8 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 #### Melendez v. United States, 518 U.S. 120
 
-**Docket or dockets:** 95-5661
-**Decided:** June 17, 1996
+**Docket or dockets:** No. 95-5661.
+**Decided:** June 17, 1996.
 
 ##### What Government request authorizes a sentence below a statutory minimum?
 
@@ -643,7 +637,6 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 #### Arave v. Creech, 507 U.S. 463 (1993)
 
 **Docket or dockets:** No. 91-1160.
-
 **Decided:** March 30, 1993.
 
 ##### Facial validity of Idaho’s narrowed aggravator
@@ -664,22 +657,21 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court, II–III; White, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** Pitilessness alone is insufficient; the adopted cold-blooded state-of-mind construction supplies the narrowing. Whether Creech’s violent rage or other killings satisfy the factor remains outside the facial question. No weakening of actual weighing-error cure, mitigation or required state findings follows.
+
+**Operative remedy or transition:** Reverse only the facial-invalidity ground and remand. Independent new-mitigation and missing-findings resentencing grounds remain intact; no death sentence is reinstated.
+
 **Treatment of earlier authority:**
 
 - Jeffers, 497 U.S. 764 — applied: facial validity and rational application are distinct.
 - Sochor, June 8, 1992 — consistent formulation may be examined; actual correction of invalid weighing remains required when that separate problem arises.
 - Stringer, Espinosa and Richmond — preserved within their weighing-error and cure scopes; no substitute cure or harmlessness finding made here.
 
-**Limits and questions not reached:** Pitilessness alone is insufficient; the adopted cold-blooded state-of-mind construction supplies the narrowing. Whether Creech’s violent rage or other killings satisfy the factor remains outside the facial question. No weakening of actual weighing-error cure, mitigation or required state findings follows.
-
-**Operative remedy or transition:** Reverse only the facial-invalidity ground and remand. Independent new-mitigation and missing-findings resentencing grounds remain intact; no death sentence is reinstated.
-
 ### Capital sentencing and correction of weighing error
 
 #### Richmond v. Lewis, 506 U.S. 40 (1992)
 
 **Docket or dockets:** No. 91-7094.
-
 **Decided:** December 1, 1992.
 
 ##### An actual cure is necessary
@@ -696,11 +688,11 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Proposition-level authority:** O’Connor’s opinion for the Court, joined by Stone-Zsela, White, Blackmun, Stevens, Kennedy, Souter and Thomas: eight votes. Thomas also writes separately; Scalia dissents. No rule demanding identical reasoning from every member of a state appellate majority is adopted.
 
-**Treatment of earlier authority:** Walton v. Arizona, 497 U.S. 639 (1990), and Lewis v. Jeffers, 497 U.S. 764 (1990), preserved: narrowing constructions and appropriately reviewed state applications may be valid, but do not supply a curative vote absent here. State v. Gretzler, 135 Ariz.42, 659 P.2d1 (1983), remains the state narrowing source; its proper application by Holohan and Hays is not decided. Clemons and the operative weighing-error decisions require the stated remedy.
-
 **Limits and questions not reached:** Arizona is a weighing State. A general duty of independent review is not actual reweighing; no prescribed verbal formula is required, and a federal habeas court cannot perform the missing state sentencing balance. The validity of the Holohan–Hays narrowing and reweighing is assumed, not decided. The accepted state-majority premise establishes no requirement that every curative vote use identical reasoning.
 
 **Operative remedy or transition:** Reverse the denial of sentence relief and remand for a conditional writ allowing a reasonable period for constitutional correction or vacation of death and imposition of a lawful lesser sentence. The conviction is untouched; no automatic life sentence is imposed.
+
+**Treatment of earlier authority:** Walton v. Arizona, 497 U.S. 639 (1990), and Lewis v. Jeffers, 497 U.S. 764 (1990), preserved: narrowing constructions and appropriately reviewed state applications may be valid, but do not supply a curative vote absent here. State v. Gretzler, 135 Ariz.42, 659 P.2d1 (1983), remains the state narrowing source; its proper application by Holohan and Hays is not decided. Clemons and the operative weighing-error decisions require the stated remedy.
 
 #### Brown v. Sanders, 546 U.S. 212 (2006)
 
@@ -724,7 +716,6 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 #### Graham v. Collins, 506 U.S. 461 (1993)
 
 **Docket or dockets:** No. 91-7580.
-
 **Decided:** January 25, 1993.
 
 ##### The youth and background claims apply law settled before finality
@@ -773,7 +764,7 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 
 **Limits and questions not reached:** No universal rule about positive character evidence or its value apart from the asserted culpability and future-danger uses is decided. The jury remains free to hear constitutionally relevant evidence at the new sentencing proceeding. Neither denial of this independent ground nor the sentencing remedy disturbs the murder conviction.
 
-**Limits and questions not reached:** Mere admission or some future-danger relevance is insufficient when supported culpability mitigation cannot receive effect. The ruling requires neither favorable weight nor a categorical fourth question, finds no psychiatric disability, and imposes no juvenile-execution prohibition or facial invalidity of the scheme. Texas’s later statute is not adjudicated.
+Mere admission or some future-danger relevance is insufficient when supported culpability mitigation cannot receive effect. The ruling requires neither favorable weight nor a categorical fourth question, finds no psychiatric disability, and imposes no juvenile-execution prohibition or facial invalidity of the scheme. Texas’s later statute is not adjudicated.
 
 **Operative remedy or transition:** Reverse sentencing relief denial on youth and background and remand for a conditional writ allowing a reasonable period for constitutionally adequate sentencing or a lawful noncapital replacement. Preserve the conviction; no automatic acquittal or immediate release.
 
@@ -782,7 +773,6 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 #### Delo v. Lashley, 507 U.S. 272 (1993)
 
 **Docket or dockets:** No. 92-409.
-
 **Decided:** March 8, 1993.
 
 ##### An evidentiary predicate for the requested mitigating circumstance
@@ -804,22 +794,21 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 
 **Proposition-level authority for alternative holding:** Part II of the per curiam opinion, joined by White, O'Connor, Scalia, Kennedy and Thomas; five Justices expressly adopt this alternative response. Stone-Zsela and Souter do not join or reach it.
 
+**Limits and questions not reached:** Silence does not prove a no-significant-history mitigating fact. No actual history is found from material the jury did not hear; youth is a different mitigating circumstance. The alternative innocence-instruction holding assumes the protection without deciding its existence or full scope. Strickland merits and the independently rejected defaulted counsel claim are not reopened.
+
+**Operative remedy or transition:** Reverse conditional habeas relief on the instruction ground and remand. No counsel-effectiveness or innocence finding, new stay or execution order issues.
+
 **Treatment of earlier authority:**
 
 - Taylor v. Kentucky, 436 U.S. 478: applied for the danger of a verdict based on extraneous considerations, while preserving its context-sensitive instruction rule.
 - Kentucky v. Whorton, 441 U.S. 786: applied for the totality-of-circumstances inquiry and rejection of an automatic instruction requirement.
 - Herrera v. Collins, January 25, 1993: not extended; its actual record-specific rejection of federal relief supplies no categorical rule extinguishing innocence protections for other purposes.
 
-**Limits and questions not reached:** Silence does not prove a no-significant-history mitigating fact. No actual history is found from material the jury did not hear; youth is a different mitigating circumstance. The alternative innocence-instruction holding assumes the protection without deciding its existence or full scope. Strickland merits and the independently rejected defaulted counsel claim are not reopened.
-
-**Operative remedy or transition:** Reverse conditional habeas relief on the instruction ground and remand. No counsel-effectiveness or innocence finding, new stay or execution order issues.
-
 ### Sentencing for trial perjury
 
 #### United States v. Dunnigan, 507 U.S. 87 (1993)
 
 **Docket or dockets:** No. 91-1300.
-
 **Decided:** February 23, 1993.
 
 ##### Constitutional permission and the Guideline’s consequence
@@ -839,14 +828,14 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 
 **Proposition-level authority:** Kennedy’s opinion, joined in full by the other eight Justices; all nine Justices adopt this proposition, its explanation and its record application, so it controls directly.
 
+**Limits and questions not reached:** No separate perjury prosecution or special verbal formula is required. Neither a guilty verdict nor rejection of a truthful defense establishes perjury. No general proof quantum, universal Guidelines-commentary rule or separate actual-obstruction element from summary-contempt law is adopted.
+
+**Operative remedy or transition:** Reverse the Fourth Circuit’s categorical constitutional prohibition and remand; the district court’s independent finding encompasses the required perjury predicates.
+
 **Treatment of earlier authority:**
 
 - United States v. Grayson, 438 U.S. 41 (1978), applied with its safeguard intact: a sentencing response requires an actual assessment of deliberate false testimony, not an automatic consequence of conviction.
 - Nix v. Whiteside, 475 U.S. 157 (1986), left intact in its factual boundary: absence of a protected right to perjury does not establish that disputed testimony was perjurious.
-
-**Limits and questions not reached:** No separate perjury prosecution or special verbal formula is required. Neither a guilty verdict nor rejection of a truthful defense establishes perjury. No general proof quantum, universal Guidelines-commentary rule or separate actual-obstruction element from summary-contempt law is adopted.
-
-**Operative remedy or transition:** Reverse the Fourth Circuit’s categorical constitutional prohibition and remand; the district court’s independent finding encompasses the required perjury predicates.
 
 ### Sentencing Guidelines commentary
 
@@ -974,8 +963,7 @@ For the habeas burden, available cures and conditional writ in *Brown v. Sanders
 #### Cavanaugh v. Roller
 
 **Docket or dockets:** No. 92-1510.
-
-**Decided:** 1993-11-30.
+**Decided:** November 30, 1993.
 
 For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Federal Courts — A live claim for the outstanding hearing; Civil Rights — Section 1983 permits this opportunity-only claim.
 
@@ -987,6 +975,8 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Limits and questions not reached:** The rule concerns compulsory loss of every alternate ordinary hearing, not every procedural disadvantage. The State's separate medical power requires a condition associated with life expectancy of no more than one year and is no substitute for general intervening consideration; it has no established application here. The ten-consecutive-years report before release is distinct from hearing frequency. Individual postponement supported by findings, meaningful interim-review systems, voting rules, suitability criteria, abolition of parole and the reach of extraordinary clemency remain undecided. Neither a general probability formula nor proof of the omitted hearing's outcome is required. Act No. 184's January 1 transition does not itself establish later mootness or supersession of this federal holding.
 
+**Operative remedy or transition:** The Fourth Circuit's prospective-relief judgment is affirmed, 6–3. Its remand for a declaration restoring annual reconsideration remains in force; the district court may issue an injunction only if necessary to secure consideration. No release, damages, immunity reconsideration, contempt finding or specific hearing date is ordered. The unappealed official- and individual-capacity damages dismissals remain undisturbed.
+
 **Treatment of earlier authority:**
 
 - Weaver v. Graham, 450 U.S. 24 (1981): extends its protection of a legally available avenue to reduced imprisonment to the binding loss of this mandatory consideration opportunity; no vested entitlement to release is required.
@@ -995,8 +985,6 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 - Dobbert v. Florida, 432 U.S. 282 (1977): distinguishes permissible procedural alteration from the binding withdrawal of a meaningful opportunity for earlier release on this record.
 - Griffin v. State, 315 S.C. 285 (1993): treats its adoption of Roller's analysis and overruling of Gunter v. State, 298 S.C. 113 (1989), as confirming state authority, not an independent substitute for this Court's federal analysis.
 
-**Operative remedy or transition:** The Fourth Circuit's prospective-relief judgment is affirmed, 6–3. Its remand for a declaration restoring annual reconsideration remains in force; the district court may issue an injunction only if necessary to secure consideration. No release, damages, immunity reconsideration, contempt finding or specific hearing date is ordered. The unappealed official- and individual-capacity damages dismissals remain undisturbed.
-
 **Later-authority backlinks:** South Carolina Act No. 184, effective January 1, 1994: offense-date classification and savings/transition terms; no later mootness, completed hearing, judgment vacatur or displacement of the federal holding is established. California Department of Corrections v. Morales, April 25, 1995: applies the protected-opportunity rule to the retrospective three-year postponement supported by individualized findings on the present record. It does not decide every possible interim-review system; the original compulsory biennial-review holding remains unchanged. See Criminal Procedure — Retrospective loss of parole consideration.
 
 ### Probation revocation and lenity
@@ -1004,8 +992,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 #### United States v. Granderson, 511 U.S. 39
 
 **Docket or dockets:** No. 92-1662.
-
-**Decided:** 1994-03-22.
+**Decided:** March 22, 1994.
 
 ##### The former proviso requires two to six months’ imprisonment on this record
 
@@ -1023,6 +1010,10 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Proposition-level authority for alternative holding:** Ginsburg's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Souter; the same six Justices adopt this independently sufficient reason to reject the Government's twenty-month construction.
 
+**Limits and questions not reached:** Materially different original ranges and probation following a substantial downward departure remain unresolved, including the denominator and any distinct lenity question. An actual lawful departure is necessary; no later statutory amendment or probation-to-prison exchange rate is applied.
+
+**Operative remedy or transition:** The Eleventh Circuit is affirmed, 8–1. Its vacatur of twenty months' imprisonment and release order remain operative, and revocation remains intact. No new custodial sentencing, renewed probation, substitute fine or separate supervised-release change is ordered; the unrevoked fine's payment status is undecided.
+
 **Treatment of earlier authority:**
 
 - United States v. Bass, 404 U.S. 336 (1971): applied for fair warning and clear legislative authorization of punishment.
@@ -1030,17 +1021,12 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 - Chapman v. United States, 500 U.S. 453 (1991): preserved; interpretive disagreement alone does not activate lenity.
 - Ratzlaf v. United States, January 11, 1994: its residual-lenity principle is applied to this distinct statutory ambiguity, without importing its offense-specific knowledge requirement.
 
-**Limits and questions not reached:** Materially different original ranges and probation following a substantial downward departure remain unresolved, including the denominator and any distinct lenity question. An actual lawful departure is necessary; no later statutory amendment or probation-to-prison exchange rate is applied.
-
-**Operative remedy or transition:** The Eleventh Circuit is affirmed, 8–1. Its vacatur of twenty months' imprisonment and release order remain operative, and revocation remains intact. No new custodial sentencing, renewed probation, substitute fine or separate supervised-release change is ordered; the unrevoked fine's payment status is undecided.
-
 ### Sentencing and collateral attacks
 
 #### Custis v. United States, 511 U.S. 485
 
 **Docket or dockets:** No. 93-5209.
-
-**Decided:** 1994-05-23.
+**Decided:** May 23, 1994.
 
 ##### The ACCA supplies no general collateral-review procedure at sentencing
 
@@ -1061,15 +1047,15 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Current-force modification:** Daniels v. United States, April 25, 2001, resolves part of the expired-custody reservation for section 2255: an expired state conviction that was subject to meaningful original review is not reopened merely because it enhances federal punishment and the prisoner failed to pursue that review or was unsuccessful in obtaining relief, including expired counseled predicates challenged for involuntary pleas or ineffective assistance where no external impediment is identified. Complete unconstitutional deprivation of required counsel remains challengeable subject to applicable procedure and adverse enhancement effect. Lackawanna County District Attorney v. Coss, April 25, 2001, gives the reserved no-meaningful-review category a controlling answer for section 2254 review of current state custody: a state prisoner may challenge a current sentence adversely affected by a constitutionally defective expired predicate when meaningful original review was unavailable or materially frustrated through circumstances not reasonably attributable to the prisoner, the prisoner pursued reasonably available corrective procedures with reasonable diligence, the predicate claim satisfies the applicable habeas adjudication requirements and the predicate materially affected the current sentence. Relief runs against current custody, not the expired conviction. Under section 2255, faultless loss of meaningful review has no controlling resolution; Custis's sentencing rule and its conditional authorized route following independent invalidation remain intact.
 
+**Limits and questions not reached:** Section 921(a)(20)'s business-regulation exclusions and state-misdemeanor exclusion for offenses punishable by two years or less remain distinct from collateral review. A conviction expunged, set aside, pardoned or followed by civil-rights restoration is excluded under the convicting jurisdiction's law unless the pardon, expungement or restoration expressly prohibits shipping, transporting, possessing or receiving firearms. No removal event is established here. Expired-custody and no-meaningful-review cases remain undecided.
+
+**Operative remedy or transition:** The Fourth Circuit is affirmed, 6–3, leaving the 235-month sentence intact against these attacks. Original-conviction review and a possible authorized application after successful invalidation remain available under their own rules. No stay, automatic reopening or fixed sentence reduction is ordered.
+
 **Treatment of earlier authority:**
 
 - Gideon v. Wainwright, 372 U.S. 335 (1963): preserves the constitutional appointed-counsel entitlement and valid-waiver boundary.
 - Burgett v. Texas, 389 U.S. 109 (1967), and United States v. Tucker, 404 U.S. 443 (1972): preserve the exception for unconstitutional complete counsel deprivation; they do not require the broader sentencing forum sought here.
 - Parke v. Raley, December 1, 1992: preserves rebuttable regularity and lawful collateral proof rules without deciding the availability of this forum.
-
-**Limits and questions not reached:** Section 921(a)(20)'s business-regulation exclusions and state-misdemeanor exclusion for offenses punishable by two years or less remain distinct from collateral review. A conviction expunged, set aside, pardoned or followed by civil-rights restoration is excluded under the convicting jurisdiction's law unless the pardon, expungement or restoration expressly prohibits shipping, transporting, possessing or receiving firearms. No removal event is established here. Expired-custody and no-meaningful-review cases remain undecided.
-
-**Operative remedy or transition:** The Fourth Circuit is affirmed, 6–3, leaving the 235-month sentence intact against these attacks. Original-conviction review and a possible authorized application after successful invalidation remain available under their own rules. No stay, automatic reopening or fixed sentence reduction is ordered.
 
 **Later-authority backlinks:** Daniels v. United States, No. 99-9136, April 25, 2001: available-original-review section 2255 restriction and complete-counsel exception, with the section 2255 faultless-review question unresolved. Lackawanna County District Attorney v. Coss, No. 99-1884, April 25, 2001: controlling four-condition rule for section 2254 review of current state custody after faultless loss of meaningful original review.
 
@@ -1078,8 +1064,7 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 #### Nichols v. United States, 511 U.S. 738
 
 **Docket or dockets:** No. 92-8556.
-
-**Decided:** 1994-06-06.
+**Decided:** June 6, 1994.
 
 ##### This Guidelines use of a valid fine-only misdemeanor is permissible
 
@@ -1089,9 +1074,13 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Proposition-level authority:** O'Connor's plurality, joined by Scalia, Kennedy and Thomas, permits this application under a broader valid-conviction rule; Souter's concurrence in the judgment expressly permits this Guidelines application on the narrower reliability-and-opportunity ground. Five Justices support the stated permission at this level; no complete rationale has five joins, and Souter supplies no fifth vote to overrule Baldasar generally.
 
-**Current force:** Controlling only at the precise scope of this express majority agreement; no complete rationale is added by combining the writings.
-
 **Limits and questions not reached:** Under the applicable November 1990 Guidelines, §4A1.1(c) supplies one point per otherwise includable prior sentence outside (a) and (b), capped at four points; (a) gives three for imprisonment over one year and one month, and (b) two for imprisonment of at least sixty days not within (a). A prior sentence follows adjudication of guilt for conduct outside the instant offense. Section 4A1.2(e) counts over-one-year-and-one-month imprisonment imposed within fifteen years of offense commencement or producing incarceration during that period; other sentences count if imposed within ten years; older sentences outside those rules are excluded. Commencement includes relevant conduct; separate juvenile periods are not decided. Note 5 expressly counts DUI rather than minor traffic offenses; no other offense-classification or timing objection is presented. Note 6 excludes already reversed, vacated or constitutionally invalidated convictions without forbidding lawful consideration of underlying conduct. Section 4A1.3 permits departure on reliable information that the category significantly overrepresents seriousness or future-crime likelihood, using a lower category as reference, but not below Category I's lower limit on that ground. A prior arrest record itself cannot support the departure inquiry. Nichols made no such departure request. Point arithmetic is not optional, departure is not mandatory, and no independent proof of the DUI conduct or hypothetical departure is found.
+
+No complete rationale is established by combining the writings.
+
+No complete rationale commands five votes under Marks. Souter's express permission for the defined Guidelines application is within the plurality's broader permission, but the four do not adopt his conditions as universally necessary. Baldasar's judgment and fractured authority remain; four votes do not overrule it or establish the plurality's broad future-enhancement-warning rule. This is not Custis's challenge to constitutional validity, and no waiver or nonindigency finding is made.
+
+**Operative remedy or transition:** The Sixth Circuit is affirmed, 5–4. The 235-month sentence and eight-year supervised-release term remain undisturbed; no DUI-point deduction, vacation of the Georgia fine, new hearing, release or fixed 25-month reduction is ordered. The waiver and indigency alternatives are not decided.
 
 **Treatment of earlier authority:**
 
@@ -1102,17 +1091,12 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 - Custis v. United States, May 23, 1994: distinguishes the ACCA collateral-attack channel from this challenge to a Scott-valid conviction's subsequent use; the counsel-deprivation exception is unchanged.
 - Parke v. Raley, December 1, 1992, and Godinez v. Moran, June 24, 1993: preserve their distinct proof/regularity and actual-waiver rules; neither establishes waiver or nonindigency here.
 
-**Limits and questions not reached:** No complete rationale commands five votes under Marks. Souter's express permission for the defined Guidelines application is within the plurality's broader permission, but the four do not adopt his conditions as universally necessary. Baldasar's judgment and fractured authority remain; four votes do not overrule it or establish the plurality's broad future-enhancement-warning rule. This is not Custis's challenge to constitutional validity, and no waiver or nonindigency finding is made.
-
-**Operative remedy or transition:** The Sixth Circuit is affirmed, 5–4. The 235-month sentence and eight-year supervised-release term remain undisturbed; no DUI-point deduction, vacation of the Georgia fine, new hearing, release or fixed 25-month reduction is ordered. The waiver and indigency alternatives are not decided.
-
 ### Capital selection factors
 
 #### Tuilaepa v. California and Proctor v. California, 512 U.S. 967
 
 **Docket or dockets:** Nos. 93-5131 (Tuilaepa) and 93-5161 (Proctor).
-
-**Decided:** 1994-06-30.
+**Decided:** June 30, 1994.
 
 ##### Relevant individualized selection does not require fixed labels or numerical weights
 
@@ -1164,21 +1148,20 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Limits and questions not reached:** The Court finds no constitutional error on any presented factor challenge and orders no new penalty hearing. It makes no harmlessness finding and adds no alternative cure holding. If an independent properly presented claim establishes a weighing error, Stringer and Espinosa still require genuine state-authorized reweighing or constitutional harmless-error review with the State carrying Chapman's beyond-a-reasonable-doubt burden, and a new sentencing proceeding if no lawful cure exists. Nothing here resolves Romano's distinct further-remedy disagreement or alters Simmons's case-specific mandate. Guilt remains outside these sentencing questions.
 
+**Operative remedy or transition:** Both California judgments are affirmed, 8–1, on no-error grounds for the presented factor challenges: (a) in both cases and (b) and (i) only in Tuilaepa. No new penalty hearing or harmlessness determination follows. Guilt, the unchallenged eligibility premise and independently available properly presented claims of actual error are not adjudicated; no execution or date is ordered.
+
 **Treatment of earlier authority:**
 
 - Zant v. Stephens, 462 U.S. 862 (1983): applied; contextual relevance does not require an exclusive label or numerical weight.
 - Lockett v. Ohio, 438 U.S. 586 (1978), and Eddings v. Oklahoma, 455 U.S. 104 (1982): preserved as protection for meaningful mitigation.
 - Graham v. Collins, January 25, 1993, and Johnson v. Texas, June 24, 1993: their independent-culpability-mitigation rules remain binding; the different California mechanism supports a different no-error application.
 
-**Operative remedy or transition:** Both California judgments are affirmed, 8–1, on no-error grounds for the presented factor challenges: (a) in both cases and (b) and (i) only in Tuilaepa. No new penalty hearing or harmlessness determination follows. Guilt, the unchallenged eligibility premise and independently available properly presented claims of actual error are not adjudicated; no execution or date is ordered.
-
 ### Capital sentencing responsibility and rebuttal
 
 #### Romano v. Oklahoma, 512 U.S. 1
 
 **Docket or dockets:** No. 92-9093.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### Another jury's death decision cannot displace the present jury's responsibility
 
@@ -1203,18 +1186,17 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Limits and questions not reached:** No majority determines whether the existing sentence may be retained following a new constitutional harmlessness determination or whether a new penalty hearing is required whenever the State continues to seek death. No independently sufficient ordinary due-process holding, general constitutional evidence code, or Court-wide ruling on the validity of capital punishment is adopted. No actual juror mental state, inevitable execution, harmlessness finding, automatic life sentence, acquittal or release is found or ordered.
 
+**Operative remedy or transition:** The Oklahoma appellate judgment is vacated only insofar as it sustains the Sarfaty death sentence, and the case is remanded under the responsibility rule. The Court has no controlling choice between a required new penalty hearing and an initial constitutional harmless-error inquiry. It neither separately declares the trial sentence automatically void nor declares it enforceable; guilt and the independent Thompson proceedings remain untouched. No replacement sentence, release or execution order issues.
+
 **Treatment of earlier authority:**
 
 - Caldwell v. Mississippi, 472 U.S. 320 (1985): its independent-responsibility protection identifies an error distinct from an invalid aggravator; earlier reweighing does not automatically answer it.
 - Johnson v. Mississippi, 486 U.S. 578 (1988): the invalid-prior-conviction problem remains distinct from the responsibility error; removing the prior-violent-felony aggravator does not decide the latter.
 
-**Operative remedy or transition:** The Oklahoma appellate judgment is vacated only insofar as it sustains the Sarfaty death sentence, and the case is remanded under the responsibility rule. The Court has no controlling choice between a required new penalty hearing and an initial constitutional harmless-error inquiry. It neither separately declares the trial sentence automatically void nor declares it enforceable; guilt and the independent Thompson proceedings remain untouched. No replacement sentence, release or execution order issues.
-
 #### Simmons v. South Carolina, 512 U.S. 154
 
 **Docket or dockets:** No. 92-9059.
-
-**Decided:** 1994-06-17.
+**Decided:** June 17, 1994.
 
 ##### Parole ineligibility must be available to answer the State's future-danger case
 
@@ -1241,13 +1223,13 @@ For the other questions in Cavanaugh v. Roller, 1993-11-30, No. 92-1510, see Fed
 
 **Limits and questions not reached:** The Court adopts no independently sufficient Eighth Amendment instruction rule. It does not determine an entitlement to parole information where the State has not raised future danger, settle a disputed parole-eligibility question, require a fixed form of words, guarantee against clemency or future legislation, or announce automatic reversal for every omission. The State may pursue a lawful noncapital disposition instead of another capital hearing. No guilt retrial, acquittal, release, invalidation of the separate sentences or general prohibition of capital punishment is ordered.
 
+**Operative remedy or transition:** The death-sustaining judgment is reversed, 7–2, and the case remanded. Five Justices require a constitutionally adequate new penalty proceeding if the State continues to seek death; the State may instead pursue a lawful noncapital disposition. The existing death sentence cannot be retained by a further harmlessness finding on this omission. Guilt and the separate life and thirty-day sentences remain undisturbed.
+
 **Treatment of earlier authority:**
 
 - Chapman v. California, 386 U.S. 18 (1967): applied; the State must establish harmlessness beyond a reasonable doubt, and fails on this record.
 - Romano v. Oklahoma, June 13, 1994: distinguished as an affirmative disclosure of another jury's death decision; this decision neither supplies a missing majority for its further-remedy positions nor changes that case's mandate.
 - Johnson v. Texas, June 24, 1993: preserves the distinction between correcting a capital sentencing defect and disturbing guilt; no automatic noncapital sentence follows.
-
-**Operative remedy or transition:** The death-sustaining judgment is reversed, 7–2, and the case remanded. Five Justices require a constitutionally adequate new penalty proceeding if the State continues to seek death; the State may instead pursue a lawful noncapital disposition. The existing death sentence cannot be retained by a further harmlessness finding on this omission. Guilt and the separate life and thirty-day sentences remain undisturbed.
 
 ### Alibi and impeachment evidence at capital resentencing
 
@@ -1291,9 +1273,9 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](../
 
 **Proposition-level authority:** O'Connor's Part II, joined by Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer: seven Justices.
 
-**Treatment of earlier authority:** Spaziano v. Florida, 468 U.S. 447, is applied to judicial final sentencing; Tedder v. State, 322 So. 2d 908, is not made a federal constitutional command. Espinosa v. Florida, June 29, 1992, retains its rule concerning invalid-factor advice carrying required great weight, without deciding every Alabama advice error. Romano v. Oklahoma, June 13, 1994, retains its contextual protection against an irrelevant separate death decision distorting responsibility. Stringer v. Black, March 9, 1992, continues to require a lawful cure for an invalid aggravator; no such error is found on this question. Tuilaepa/Proctor preserves independent selection-error review.
-
 **Operative remedy or transition:** The Alabama Supreme Court is affirmed, 7–2, on the admitted sentencing challenge. No penalty rehearing is ordered, and the guilt judgment is undisturbed. Unanimity on the absence of a numerical-weight requirement does not establish unanimous approval of the sentence.
+
+**Treatment of earlier authority:** Spaziano v. Florida, 468 U.S. 447, is applied to judicial final sentencing; Tedder v. State, 322 So. 2d 908, is not made a federal constitutional command. Espinosa v. Florida, June 29, 1992, retains its rule concerning invalid-factor advice carrying required great weight, without deciding every Alabama advice error. Romano v. Oklahoma, June 13, 1994, retains its contextual protection against an irrelevant separate death decision distorting responsibility. Stringer v. Black, March 9, 1992, continues to require a lawful cure for an invalid aggravator; no such error is found on this question. Tuilaepa/Proctor preserves independent selection-error review.
 
 ### Retrospective loss of parole consideration
 
@@ -1308,6 +1290,8 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](../
 
 **Proposition-level authority:** O'Connor's Parts II–III, joined by Stone-Zsela, Stevens, Souter and Ginsburg: five Justices.
 
+**Limits and questions not reached:** The 1981 amendment retains annual review as the default. It permits a next hearing no later than three years after denial only for a prisoner convicted, in the same or different proceedings, of more than one offense involving the taking of a life, when the Board finds that parole cannot reasonably be expected at a hearing during the intervening years and states its bases. Jackson requires reasons separately directed to postponement, permits their supporting facts to overlap the present-unsuitability reasons, and establishes review of the initial choice. It establishes no generally available later reopening procedure. The rule concerns Morales's actual maximum deferral, not a proved cohort-wide practice; his eligibility arose during the postponed interval.
+
 **Treatment of earlier authority:**
 
 - Cavanaugh v. Roller, November 30, 1993: applies its opportunity rule to this reserved individualized setting; its original holding and rejection of proof of the omitted hearing’s outcome remain in force.
@@ -1316,25 +1300,23 @@ For review of Oregon’s federal evidentiary direction, see [Federal Courts](../
 - Collins v. Youngblood, 497 U.S. 37 (1990): preserves the punishment boundary; no free-standing rule against every retrospective procedural disadvantage is adopted.
 - In re Jackson, 39 Cal.3d 464 (1985): accepts its separate-reasons construction, permitted factual overlap and initial review; its state-court federal characterization does not displace Cavanaugh or establish ordinary later reopening.
 
-**Limits and questions not reached:** The 1981 amendment retains annual review as the default. It permits a next hearing no later than three years after denial only for a prisoner convicted, in the same or different proceedings, of more than one offense involving the taking of a life, when the Board finds that parole cannot reasonably be expected at a hearing during the intervening years and states its bases. Jackson requires reasons separately directed to postponement, permits their supporting facts to overlap the present-unsuitability reasons, and establishes review of the initial choice. It establishes no generally available later reopening procedure. The rule concerns Morales's actual maximum deferral, not a proved cohort-wide practice; his eligibility arose during the postponed interval.
-
 ##### The claimant proves meaningful loss; the State substantiates a substitute it invokes
 
 **Holding:** A prisoner challenging retrospective withdrawal of a parole-consideration opportunity must show the earlier legal entitlement, its retrospective actual withdrawal, and a concrete connection to a legally available avenue to earlier release; inconvenience alone is insufficient, and proof that the omitted hearing would actually have produced parole is unnecessary. After that showing, the State must substantiate any replacement mechanism it invokes by identifying its legal basis and establishing its practical availability and timely capacity to provide the relevant consideration; the prisoner retains the ultimate burden of establishing an unconstitutional increase in punishment.
 
 **Proposition-level authority:** O'Connor's Parts II–III, joined by Stone-Zsela, Stevens, Souter and Ginsburg: five Justices.
 
-**Treatment of earlier authority:**
-
-- Cavanaugh v. Roller, November 30, 1993: preserves meaningful opportunity loss and the absence of an actual-release prerequisite; this decision expressly clarifies substantiation of an asserted replacement.
-- Weaver v. Graham, 450 U.S. 24 (1981): applies its refusal to assume discretionary alternatives compensate for guaranteed benefits; it did not itself prescribe this parole evidentiary direction.
-- In re Jackson, 39 Cal.3d 464 (1985): confines review and conceivable advancement to what the opinion establishes; initial review does not become later reconsideration.
-
 **Limits and questions not reached:** The holding concerns Morales’s demonstrated meaningful loss under the challenged 1981 provision. It does not invalidate every individualized postponement, require an interim hearing in every possible individualized scheme, or constitutionalize every scheduling detail. Maximum deferral is permission, not a statutory command or a proved near-uniform cohort practice. The Court neither requires wholly different facts for the two decisions nor treats the initial forecast as unreviewable.
 
 No universal probability threshold, general presumption transferring constitutional proof to the State, numerical response deadline, mandatory filing procedure, suitability finding, release date, damages award, or right to favorable parole is adopted. Adequacy of a demonstrated materially different arrangement, later amendments and their transition or mootness effects are not decided. The false-information and sentence claims are not reopened. Unresolved credit and matrix calculations establish neither release entitlement nor legal impossibility of earlier release.
 
 **Operative remedy or transition:** The Ninth Circuit's hearing-frequency judgment is affirmed, 5–4, preserving its remand for offense-date annual consideration. Lawful suitability standards and release discretion remain; no parole, release date or damages are ordered. Rejected false-information and sentence claims remain undisturbed.
+
+**Treatment of earlier authority:**
+
+- Cavanaugh v. Roller, November 30, 1993: preserves meaningful opportunity loss and the absence of an actual-release prerequisite; this decision expressly clarifies substantiation of an asserted replacement.
+- Weaver v. Graham, 450 U.S. 24 (1981): applies its refusal to assume discretionary alternatives compensate for guaranteed benefits; it did not itself prescribe this parole evidentiary direction.
+- In re Jackson, 39 Cal.3d 464 (1985): confines review and conceivable advancement to what the opinion establishes; initial review does not become later reconsideration.
 
 ### Coordination of sentences for related conduct
 
@@ -1353,12 +1335,12 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 **Limits and questions not reached:** Coordination requires an actual conviction, actual undischarged term, relevant-conduct calculation and then-effective Guidelines. Lawful departure authority may address unusual circumstances, including substantial-assistance effects, but permits rather than commands repetition of the earlier departure. Coordination cannot cure a valid successive-prosecution bar.
 
+**Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
+
 **Treatment of earlier authority:**
 
 - Harris — distinguished from successive prosecution; its one-prosecution authorization rule remains unchanged.
 - Felix and Dixon — preserved; statutory sentence coordination cannot cure a valid prior-prosecution bar.
-
-**Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
 
 ### Double jeopardy and relevant-conduct sentencing
 
@@ -1377,6 +1359,8 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 
 **Limits and questions not reached:** The prior judgment imposed 144 months after substantial assistance within the five-to-forty-year statutory range; 292–365 months was the Guidelines calculation. Actual cocaine aggravation does not make that judgment an independent cocaine penalty. No acquitted-conduct rule, statutory-maximum increase rule, complete sentencing-jury test or same-transaction bar is adopted. The plea-agreement contention remains outside review.
 
+**Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
+
 **Treatment of earlier authority:**
 
 - Williams v. Oklahoma, 358 U.S. 576 — applied to consideration of other conduct when fixing lawful offense-of-conviction punishment.
@@ -1387,14 +1371,11 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 - United States v. R.L.C. — preserved: statutory sentencing authority is not replaced by the Guidelines range.
 - United States v. Harris — confined to authorized cumulative punishment in one prosecution; it does not cure a valid successive-prosecution bar.
 
-**Operative remedy or transition:** Affirm the Fifth Circuit reversal of pretrial dismissal, permitting the cocaine indictment to proceed without finding guilt or fixing a sentence. The prior marijuana-attempt judgment remains intact. No 292-month later sentence, time-served finding, credit award, repeated substantial-assistance departure or 144-month aggregate cap is imposed.
-
 **Later-authority backlinks:** United States v. Watts / United States v. Putra, January 6, 1997, No. 95-1906: resolves the reserved acquitted-conduct question within conviction-authorized sentencing, preserving independent sentencing limits and actual successive-prosecution protection. United States v. Angle, June 20, 2002, identifies binding Guidelines ceilings and floors as punishment boundaries requiring element protections for present-offense aggravating facts. Witte's ordinary within-authority sentencing and distinct later-prosecution holdings remain intact; a higher outer statutory ceiling supplies no exemption from that binding-range rule.
 
 #### United States v. Watts / United States v. Putra
 
 **Docket or dockets:** No. 95-1906.
-
 **Decided:** January 6, 1997.
 
 ##### A general acquittal does not categorically bar these ordinary sentencing findings
@@ -1500,7 +1481,6 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 #### Neal v. United States, 516 U.S. 284
 
 **Docket or dockets:** No. 94-9088.
-
 **Decided:** January 22, 1996.
 
 ##### The statute and Guidelines retain their separate LSD measures
@@ -1522,7 +1502,6 @@ For the other questions in Witte v. United States, decided June 14, 1995, No. 94
 #### Greene v. Georgia
 
 **Docket or dockets:** No. 96-5369.
-
 **Decided:** December 16, 1996.
 
 For the other questions in Greene v. Georgia, No. 96-5369, decided December 16, 1996, see Federal Courts - Adequate and independent state grounds (The stated federal premise permits review).
@@ -1535,9 +1514,9 @@ For the other questions in Greene v. Georgia, No. 96-5369, decided December 16, 
 
 **Limits and questions not reached:** No juror's qualification, unconstitutional exclusion, harmlessness, guilt retrial, new sentencing or ultimate capital judgment is decided. Neither Thompson nor AEDPA supplies a universal state direct-review rule.
 
-**Treatment of earlier authority:** Witt's qualification rule is preserved and its statutory deference confined to its source. Morgan, Thompson and Robinette retain their distinct rules; no earlier decision is overruled.
-
 **Operative remedy or transition:** Reversed and remanded, 8-1 as to formal disposition: all eight Associates vote to reverse; Stone-Zsela would vacate and remand. The five exclusions return for reconsideration under the corrected federal source and Georgia's lawful appellate standard, without an order for a new trial or sentencing.
+
+**Treatment of earlier authority:** Witt's qualification rule is preserved and its statutory deference confined to its source. Morgan, Thompson and Robinette retain their distinct rules; no earlier decision is overruled.
 
 ### Excusing a capital juror for a preference for life imprisonment
 
@@ -1658,7 +1637,7 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 #### United States v. LaBonte
 
 **Docket or dockets:** No. 95-1726.
-**Decided:** 1997-05-27.
+**Decided:** May 27, 1997.
 
 **Companion or consolidated matters:** Respondents George LaBonte, Alfred Lawrence Hunnewell and Stephen Dyer have distinct sentencing postures. David Piper is not a respondent and receives no mandate.
 
@@ -1738,7 +1717,7 @@ For the eight-Justice accepted-rehearing holding in Young v. Harper, No. 95-1598
 #### United States v. Ortiz; United States v. Hurtado
 
 **Docket or dockets:** Seventh Circuit Nos. 95-1386 and 95-1869; Supreme Court dockets unassigned.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to arrest, these consolidated cases and dockets, May 12, 1997.
 
@@ -1759,8 +1738,7 @@ For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to
 #### Buchanan v. Angelone
 
 **Docket or dockets:** No. 96-8400.
-
-**Decided:** 1998-01-21.
+**Decided:** January 21, 1998.
 
 ##### Effective consideration of mitigation under this complete charge
 
@@ -1778,7 +1756,7 @@ For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to
 
 **Limits and questions not reached:** Virginia’s nonexclusive factors do not require the requested formulations for criminal history, emotional disturbance, impaired capacity or age. No distinct arbitrary refusal of an established state-law wording entitlement is adjudicated.
 
-**Limits and questions not reached:** No particular favorable weight, universal wording, evidentiary support for every requested factor, mitigation-unanimity ruling, AEDPA temporal holding, new Teague bar or correction standard for an actual error is adopted. No waiver follows from agreement to a pattern charge.
+No particular favorable weight, universal wording, evidentiary support for every requested factor, mitigation-unanimity ruling, AEDPA temporal holding, new Teague bar or correction standard for an actual error is adopted. No waiver follows from agreement to a pattern charge.
 
 **Operative remedy or transition:** The reviewed habeas denial is affirmed, 6–3, on the constitutional claim; rejection of the distinct statutory-factor claim is unanimous in judgment. No writ, new sentencing or remand issues.
 
@@ -1797,8 +1775,7 @@ For Ortiz's separate pager ruling, see Criminal Procedure — Search incident to
 #### Ohio Adult Parole Authority v. Woodard
 
 **Docket or dockets:** No. 96-1769.
-
-**Decided:** 1998-03-25.
+**Decided:** March 25, 1998.
 
 ##### Required clemency procedures do not create an entitlement to mercy or triallike review
 
@@ -1867,8 +1844,7 @@ For appealability of the representation order and the appointment’s reach in l
 #### Edwards v. United States
 
 **Docket or dockets:** No. 96-8732.
-
-**Decided:** 1998-04-28.
+**Decided:** April 28, 1998.
 
 ##### Relevant drug conduct may inform a sentence within the conviction’s authority
 
@@ -1895,8 +1871,7 @@ For appealability of the representation order and the appointment’s reach in l
 #### Hopkins v. Reeves
 
 **Docket or dockets:** No. 96-1693.
-
-**Decided:** 1998-06-08.
+**Decided:** June 8, 1998.
 
 ##### Beck does not require creation of a nonincluded offense
 
@@ -1923,7 +1898,7 @@ For appealability of the representation order and the appointment’s reach in l
 #### Calderon v. Coleman
 
 **Docket or dockets:** No. 98-437; Ninth Circuit Nos. 97-99013 and 97-99014; District Court No. C89-1906 RMW.
-**Decided:** 1998-12-14.
+**Decided:** December 14, 1998.
 
 ##### Chapman governs this available capital-selection misinformation claim
 
@@ -1955,11 +1930,9 @@ For appealability of the representation order and the appointment’s reach in l
 
 **Proposition-level authority:** Part V of the per curiam opinion, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. This is application of Carriger's existing controlling rule; the Chief Justice supplies no additional temporal-law ground.
 
-**Treatment of earlier authority:** Carriger's April 16, 1998 pending-capital holding is applied without change. Lindh's noncapital holding and preserved statutory exceptions remain intact.
-
 **Limits and questions not reached:** The accuracy of the commutation instruction is assumed for the presented effect question, not independently decided; the error is trial error and does not warrant automatic structural relief. Guilt remains undisturbed. No actual harmlessness, automatic writ denial, evidence admission, new hearing, deadline, immediate release, execution or stay is ordered. Other penalty claims retain their actual appellate status, and independent habeas conditions remain effective.
 
-**Treatment of earlier authority:**
+**Treatment of earlier authority:** Carriger's April 16, 1998 pending-capital holding is applied without change. Lindh's noncapital holding and preserved statutory exceptions remain intact.
 
 - Brecht v. Abrahamson, April 21, 1993, supplies the general rule placing the Chapman burden on the State for preserved constitutional trial error properly before a federal habeas court, subject to its exceptions for structural defects and rights carrying their own prejudice element; it is applied here to the defined capital-selection error without a category-specific extension.
 - O'Neal v. McAninch, February 21, 1995, retains its application of Brecht's general rule to personal-intent error and its distinction between corrective review and conditional relief.
@@ -1976,7 +1949,7 @@ For appealability of the representation order and the appointment’s reach in l
 #### Jones v. United States
 
 **Docket or dockets:** No. 97-9361; federal capital sentencing.
-**Decided:** 1999-06-21.
+**Decided:** June 21, 1999.
 
 ##### Actual sentencing deadlock requires a lawful nondeath sentence
 
@@ -1994,7 +1967,13 @@ For appealability of the representation order and the appointment’s reach in l
 
 **Limits and questions not reached:** The instruction disposition removes this death sentence. No majority resolves whether factors 3(B) and 3(C) were independently invalid or harmless: O’Connor, Kennedy and Thomas find contextual validity; Stevens, Souter and Ginsburg find the specific formulations defective; Scalia, Stone-Zsela and Breyer reserve validity. O’Connor, Scalia, Kennedy and Thomas would find narrowly assumed drafting error harmless; Stevens, Souter and Ginsburg reject that cure, while Stone-Zsela and Breyer reserve it.
 
-**Authority of the divided positions:** These accounts identify the limits of the Court's decision, not additional factor holdings. No Marks synthesis supplies a validity or cure rule from the divided positions.
+These accounts identify the limits of the Court's decision, not additional factor holdings. No Marks synthesis supplies a validity or cure rule from the divided positions.
+
+Actual federal sentencing deadlock invokes §3594's lawful nondeath command, with no replacement jury solely to seek death after that deadlock. There is no universal deadlock script. The specific misleading statutory choice in this charge, identified by the preserved corrective request, requires a new penalty proceeding. The conviction remains intact. The separate constitutional, plain-error, factor-validity and factor-cure applications retain only their stated voting support; existing capital-selection and review rules otherwise continue unchanged.
+
+**Operative remedy or transition:** Sentence vacated and remanded, 5–4. Supporting: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Opposing: O’Connor, Scalia, Kennedy and Thomas, who would affirm.
+
+If the Government pursues death, the new penalty proceeding must accurately state the lawful alternatives and employ lawful selection procedures. A lawful nondeath disposition remains available. The Court orders no release, automatic life sentence, new guilt trial or execution timetable. A new hearing after reversible sentencing error is distinct from convening another jury merely because the first deadlocked.
 
 **Treatment of earlier authority:**
 
@@ -2007,18 +1986,12 @@ For appealability of the representation order and the appointment’s reach in l
 - Neder: retains its qualified actual-verdict inquiry; the divided factor applications supply no new universal capital harmlessness rule.
 - Strickler: preserves distinct initial Brady materiality for guilt and selection; its burden and record do not decide this preserved instruction issue.
 
-**Limits and questions not reached:** Actual federal sentencing deadlock invokes §3594's lawful nondeath command, with no replacement jury solely to seek death after that deadlock. There is no universal deadlock script. The specific misleading statutory choice in this charge, identified by the preserved corrective request, requires a new penalty proceeding. The conviction remains intact. The separate constitutional, plain-error, factor-validity and factor-cure applications retain only their stated voting support; existing capital-selection and review rules otherwise continue unchanged.
-
-**Operative remedy or transition:** Sentence vacated and remanded, 5–4. Supporting: Stone-Zsela, Stevens, Souter, Ginsburg and Breyer. Opposing: O’Connor, Scalia, Kennedy and Thomas, who would affirm.
-
-If the Government pursues death, the new penalty proceeding must accurately state the lawful alternatives and employ lawful selection procedures. A lawful nondeath disposition remains available. The Court orders no release, automatic life sentence, new guilt trial or execution timetable. A new hearing after reversible sentencing error is distinct from convening another jury merely because the first deadlocked.
-
 ### I. The particular renewed method election defeats this gas objection
 
 #### Stewart v. LaGrand
 
 **Docket or dockets:** No. 98-1412; distinct State application A-735.
-**Decided:** 1999-03-03.
+**Decided:** March 3, 1999.
 
 ##### I. The particular renewed method election defeats this gas objection
 
@@ -2034,9 +2007,20 @@ If the Government pursues death, the new penalty proceeding must accurately stat
 
 ##### Reserved questions and scope
 
-The Court reviews the distinct appellate judgment and injunction, not an actual authorization decision under §2244(b)(3). *Martinez-Villareal* and *Felker* preserve the distinction between reviewable classification and the statutory bar on ordinary appeal or certiorari from an actual authorization decision. The grant creates no exception to that bar. No final successive-application classification, general extension of the preserved-premature-Ford holding, or final Teague ruling is made. Reasonable availability for cause remains distinct from whether a rule was dictated when direct review ended in 1987.
+**Limits and questions not reached:** The Court reviews the distinct appellate judgment and injunction, not an actual authorization decision under §2244(b)(3). *Martinez-Villareal* and *Felker* preserve the distinction between reviewable classification and the statutory bar on ordinary appeal or certiorari from an actual authorization decision. The grant creates no exception to that bar. No final successive-application classification, general extension of the preserved-premature-Ford holding, or final Teague ruling is made. Reasonable availability for cause remains distinct from whether a rule was dictated when direct review ended in 1987.
 
 The existing certificate is not rescinded. The provision-specific *Lindh*, *Carriger* and *Calderon v. Coleman* temporal rules remain intact; an older initial application supplies no blanket AEDPA exemption for a genuinely new filing. The March 2 procedural ruling is not converted into a state merits adjudication, and no factual-development or hearing entitlement is created. The additional four-Justice equity rationale is noncontrolling; no incompatible votes are aggregated to enlarge either holding.
+
+Effective March 3, 1999, the particular renewed gas election, with an available injection alternative unchallenged in this proceeding, defeats this gas-method objection. The separate majority cause ruling rejects general-unavailability reasoning as support for the injunction without conclusively resolving every state-bar or independent-ineffectiveness predicate. The election holding finally resolves the particular objection; the cause alternative cannot reopen it. No general method-validity, universal waiver, successive-classification or nonretroactivity rule is added. Certificate, statutory-transition and independently justified interim-relief requirements retain their own scopes.
+
+**Operative remedy or transition:**
+
+| Component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
+|---|---|---|---|---|
+| A-735 | Application granted, 7–2 | O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Stone-Zsela, Stevens | Gas-specific injunction vacated. |
+| No. 98-1412 | Limited summary reversal, 7–2 | O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Stone-Zsela, Stevens | Reverse the judgment granting relief on the particular elected gas objection; return for consistent proceedings. |
+
+The five-Justice cause ground independently supports injunction vacatur and lawful reconsideration only. It does not finally reject every cause route or reopen the method objection finally resolved by Part I. No other restraint is removed and no execution is commanded.
 
 **Treatment of earlier authority:**
 
@@ -2053,23 +2037,12 @@ The existing certificate is not rescinded. The provision-specific *Lindh*, *Carr
 - *Hohn v. United States*: judicial certificate review remains distinct from ultimate relief; the existing certificate is not annulled by implication.
 - *Lindh v. Murphy*, *Carriger v. Stewart* and *Calderon v. Coleman*: provision-specific transition rules remain intact; no blanket exemption from AEDPA or new factual-hearing rule follows.
 
-**Limits and questions not reached:** Effective March 3, 1999, the particular renewed gas election, with an available injection alternative unchallenged in this proceeding, defeats this gas-method objection. The separate majority cause ruling rejects general-unavailability reasoning as support for the injunction without conclusively resolving every state-bar or independent-ineffectiveness predicate. The election holding finally resolves the particular objection; the cause alternative cannot reopen it. No general method-validity, universal waiver, successive-classification or nonretroactivity rule is added. Certificate, statutory-transition and independently justified interim-relief requirements retain their own scopes.
-
-**Operative remedy or transition:**
-
-| Component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
-|---|---|---|---|---|
-| A-735 | Application granted, 7–2 | O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Stone-Zsela, Stevens | Gas-specific injunction vacated. |
-| No. 98-1412 | Limited summary reversal, 7–2 | O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | Stone-Zsela, Stevens | Reverse the judgment granting relief on the particular elected gas objection; return for consistent proceedings. |
-
-The five-Justice cause ground independently supports injunction vacatur and lawful reconsideration only. It does not finally reject every cause route or reopen the method objection finally resolved by Part I. No other restraint is removed and no execution is commanded.
-
 ### A reserved legal challenge alone does not defeat acceptance credit
 
 #### United States v. Wright
 
 **Docket or dockets:** Eleventh Circuit No. 95-8397; judgment below, 117 F.3d 1265. No separately established Supreme Court docket.
-**Decided:** 1998-10-05.
+**Decided:** October 5, 1998.
 
 ##### A reserved legal challenge alone does not defeat acceptance credit
 
@@ -2085,7 +2058,7 @@ The five-Justice cause ground independently supports injunction vacatur and lawf
 
 **Limits and questions not reached:** The sentencing court may assess actual remorse, candor, sincerity and conduct on supported lawful grounds, with appropriate deference to genuine factual findings. The Court orders no two- or three-level reduction, prescribed term of imprisonment or conclusive finding of acceptance. It does not resolve credibility anew, and supported contrary conduct may outweigh evidence favoring credit.
 
-**Limits and questions not reached:** Core-Preservation Review governs restrictions on protected activity. The tier and ultimate validity of this machinegun restriction remain undecided; no closed weapons catalogue or categorical exclusion of dangerous arms is adopted. The applicable statutory exceptions and registration limits remain intact. The Court orders no acquittal, release, return of arms, new trial, automatic hearing, acceptance adjustment or particular sentence; the machinegun count and sentence return on their distinct grounds. A reserved legal challenge does not immunize false factual denials or other conduct inconsistent with actual acceptance.
+Core-Preservation Review governs restrictions on protected activity. The tier and ultimate validity of this machinegun restriction remain undecided; no closed weapons catalogue or categorical exclusion of dangerous arms is adopted. The applicable statutory exceptions and registration limits remain intact. The Court orders no acquittal, release, return of arms, new trial, automatic hearing, acceptance adjustment or particular sentence; the machinegun count and sentence return on their distinct grounds. A reserved legal challenge does not immunize false factual denials or other conduct inconsistent with actual acceptance.
 
 For the other questions in United States v. Wright, decided 1998-10-05, Eleventh Circuit No. 95-8397; judgment below, 117 F.3d 1265. No separately established Supreme Court docket., see Constitutional Structure, Civil Rights.
 
@@ -2094,7 +2067,6 @@ For the other questions in United States v. Wright, decided 1998-10-05, Eleventh
 #### United States v. Johnson, 529 U.S. 53
 
 **Docket or dockets:** No. 98-1696.
-
 **Decided:** March 1, 2000.
 
 ##### Actual release begins the supervision term
@@ -2119,16 +2091,13 @@ The other §3583(e) branches are not invoked. Paragraph (3) permits revocation u
 
 **Operative remedy or transition:** The automatic-credit judgment is reversed and remanded. Excess custody may inform a properly presented statutory adjustment request, but the Court requires no motion, hearing, early termination, changed condition or particular result.
 
-**Treatment of earlier authority:**
-
-The decision construes §§3624(e) and 3583(e) directly. No earlier Supreme Court holding is overruled or limited. The prior vacatur of Johnson's firearm convictions is accepted as the procedural history of his case; the Court does not decide the substantive §924(c) question.
+**Treatment of earlier authority:** The decision construes §§3624(e) and 3583(e) directly. No earlier Supreme Court holding is overruled or limited. The prior vacatur of Johnson's firearm convictions is accepted as the procedural history of his case; the Court does not decide the substantive §924(c) question.
 
 ### Retrospective loss of parole consideration and substitute review
 
 #### Garner v. Jones, 529 U.S. 244 (2000)
 
 **Docket or dockets:** No. 99-137.
-
 **Decided:** March 28, 2000.
 
 ##### Whether the actual eight-year deferral establishes loss of a meaningful three-year reconsideration opportunity
@@ -2174,13 +2143,13 @@ The decision construes §§3624(e) and 3583(e) directly. No earlier Supreme Cour
 
 **Proposition-level authority:** Souter's Part II, joined by Stevens, O'Connor, Kennedy, Thomas, Ginsburg and Breyer, supplies a direct seven-Justice majority. Stone-Zsela and Scalia dissent from this construction. Parts III-A and III-B provide the separately joined confirmation described below, not independent alternative sentencing powers.
 
+The seven Justices joining Part II adopt these limits. In Part III-A, Souter, Stevens, O'Connor, Ginsburg and Breyer additionally rely on subsection (a)'s supervision-after-prison structure as context. In Part III-B those five and Kennedy also rely on supervision's transition function as confirmation. Thomas joins neither additional discussion; Kennedy does not join Part III-A. Neither discussion independently authorizes a penalty absent the Part II construction.
+
 **Material application:** The thirty-six-month imposed term supports eighteen months in prison and twelve months of supervision. The independent Class D prison limit is twenty-four months, not the combined-term measure; approximately seven months previously spent on supervision do not reduce the imposed-term measure.
 
 **Limits and questions not reached:** The former statute's required consideration of §3553(a)(1), (a)(2)(B)–(D), (a)(4), (a)(5) and (a)(6) remains. Former (e)(3) requires a violation found by a preponderance of the evidence, the applicable probation-revocation procedures and Sentencing Commission policy statements, and its offense-specific imprisonment limit. The Court supplies no new violation finding, credit rule or authority for repeated revocations.
 
-**Proposition-level authority:** The seven Justices joining Part II adopt these limits. In Part III-A, Souter, Stevens, O'Connor, Ginsburg and Breyer additionally rely on subsection (a)'s supervision-after-prison structure as context. In Part III-B those five and Kennedy also rely on supervision's transition function as confirmation. Thomas joins neither additional discussion; Kennedy does not join Part III-A. Neither discussion independently authorizes a penalty absent the Part II construction.
-
-**Limits and questions not reached:** Former (e)(1) allows termination and discharge only after one year of supervision, under the required procedure and when conduct and the interest of justice warrant it. Former (e)(2) retains its power to extend a term shorter than the authorized maximum and to modify conditions before expiration or termination, under its procedural and initial-setting requirements. The Court does not approve extending a term under (e)(2) and then revoking it to enlarge the measure under (e)(3). It leaves different original terms, felony caps and repeated revocations for their own cases. Subsection (h)'s less-than-maximum-prison trigger and authorized-maximum-minus-prison formula are not silently substituted for the former actual-term rule.
+Former (e)(1) allows termination and discharge only after one year of supervision, under the required procedure and when conduct and the interest of justice warrant it. Former (e)(2) retains its power to extend a term shorter than the authorized maximum and to modify conditions before expiration or termination, under its procedural and initial-setting requirements. The Court does not approve extending a term under (e)(2) and then revoking it to enlarge the measure under (e)(3). It leaves different original terms, felony caps and repeated revocations for their own cases. Subsection (h)'s less-than-maximum-prison trigger and authorized-maximum-minus-prison formula are not silently substituted for the former actual-term rule.
 
 **Operative remedy or transition:** The eighteen-month imprisonment and twelve-month supervision sentence is affirmed under former §3583(e)(3), without a new sentencing hearing. Subsection (h)’s constitutional validity and its equivalence to the former statute are not decided.
 
@@ -2232,6 +2201,8 @@ For state-law classification, the independent federal habeas gateways, and the b
 
 **Proposition-level authority:** Justice Stone-Zsela's Opinion of the Court, joined by Stevens, Scalia, Souter, Thomas, Ginsburg. Six direct rationale votes control the rule, both procedural guarantees, the Count 18 application and the bounded remedy. This is a new constitutional holding; the earlier statutory decisions did not establish it.
 
+**Current-force modification:** United States v. Angle, June 20, 2002, extends the present-offense element rule to facts raising either binding end of a punishment range, including Guidelines ceilings and floors below an outer statutory maximum, and overrules McMillan's contrary unchanged-maximum minimum rule. Ring v. Arizona, June 24, 2002, extends the rule to the statutory aggravator necessary for death eligibility and overrules Walton to that extent. Limon v. Kansas, June 26, 2003, then requires element protections for nonjury juvenile-adjudication facts necessary to raise an adult maximum, including a binding grid ceiling. United States v. Gatewood, June 30, 2003, extends the rule to necessary adult recidivist facts raising a binding maximum or mandatory minimum, with applicable federal charging protection. The covered allocations are therefore no longer reserved. Judicial assessment within independently authorized punishment remains lawful; the distinct state-charging question and the difference between death eligibility and final sentence selection retain their earlier scope. *Oregon v. Ice* extends this rule to a statutory ceiling on aggregate custody. If a present-offense fact is necessary for consecutive service beyond the total the verdicts authorize, the defendant must validly admit it or a jury must find it beyond a reasonable doubt. After a valid jury waiver a judge may make the finding under the same burden.
+
 **Material application:** The plea's express reservation permits this claim; knowledge of possible exposure and admission of an unlawful purpose to frighten or harass do not admit the additional racial purpose. The lower court's view of strong evidence supplies neither an admission nor a jury verdict. The judgment sustaining the enhanced term is reversed and the term vacated, with the limited remand stated below. This application adopts no universal structural-error classification and does not automatically extend Neder's qualified materiality-error inquiry to every sentencing aggravator or plea defect.
 
 **Limits and questions not reached:** Facts of prior conviction are not decided; there is no constitutional prior-conviction exception in this holding. Whether, or in what form, a State must charge a covered fact is not decided, and the Fifth Amendment's grand-jury clause is not applied to the States. The federal charging consequences of the earlier statutory decisions remain intact. Judicial factfinding within punishment already authorized by the conviction remains permissible. Unchanged-maximum mandatory minima, general consecutive-sentence rules, capital eligibility or selection, and materially different sentencing systems, including general Guidelines classifications, remain outside this decision. McMillan and Walton are not overruled. No valid waiver of the reserved claim occurred here; any distinct lawful-waiver question retains its own requirements.
@@ -2257,8 +2228,6 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 - **Monge v. California:** Preserves its bounded noncapital prior-conviction double-jeopardy classification and reservations of independent charging, jury and proof questions; it supplies no rule for this nonrecidivist fact or automatic authority for a further proceeding.
 - **Neder v. United States:** Preserves its qualified actual-verdict inquiry for the materiality errors it decided; strong evidence does not supply an actual admission here, and no universal sentencing-error rule is adopted.
 - **Walton v. Arizona:** Leaves its capital rule undisturbed; the present noncapital decision does not resolve its relation to the broader constitutional theories in separate writings.
-
-**Current-force modification:** United States v. Angle, June 20, 2002, extends the present-offense element rule to facts raising either binding end of a punishment range, including Guidelines ceilings and floors below an outer statutory maximum, and overrules McMillan's contrary unchanged-maximum minimum rule. Ring v. Arizona, June 24, 2002, extends the rule to the statutory aggravator necessary for death eligibility and overrules Walton to that extent. Limon v. Kansas, June 26, 2003, then requires element protections for nonjury juvenile-adjudication facts necessary to raise an adult maximum, including a binding grid ceiling. United States v. Gatewood, June 30, 2003, extends the rule to necessary adult recidivist facts raising a binding maximum or mandatory minimum, with applicable federal charging protection. The covered allocations are therefore no longer reserved. Judicial assessment within independently authorized punishment remains lawful; the distinct state-charging question and the difference between death eligibility and final sentence selection retain their earlier scope. *Oregon v. Ice* extends this rule to a statutory ceiling on aggregate custody. If a present-offense fact is necessary for consecutive service beyond the total the verdicts authorize, the defendant must validly admit it or a jury must find it beyond a reasonable doubt. After a valid jury waiver a judge may make the finding under the same burden.
 
 **Later-authority backlinks:** United States v. Angle, June 20, 2002, binding punishment ranges and federal charging; Harris v. United States, June 24, 2002, mandatory brandishing minimum and its separate plain-error remedy; Ring v. Arizona, June 24, 2002, death-eligibility factfinding and qualified actual-verdict review. Limon v. Kansas, June 26, 2003, maximum-increasing nonjury juvenile predicates; United States v. Gatewood, June 30, 2003, necessary adult recidivist predicates raising a binding maximum or minimum and applicable federal charging. [Oregon v. Ice](../HOLDINGS.md#who-must-find-a-fact-that-state-law-makes-necessary-for-consecutive-service), January 14, 2009, on a statutory prerequisite to consecutive service.
 
@@ -2289,7 +2258,7 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 #### Lopez v. Davis, 531 U.S. 230
 
-**Docket or dockets:** No. 99-7504
+**Docket or dockets:** No. 99-7504.
 **Decided:** January 10, 2001.
 
 ##### Whether the Bureau may exclude the challenged firearm-conduct category from discretionary early release
@@ -2298,9 +2267,9 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by O'Connor, Scalia, Souter, Ginsburg and Breyer; six Justices.
 
-**Limits and questions not reached:** The 1997 rule concerns the separate selection stage and does not relabel a nonviolent conviction as violent or authorize arbitrary application. Successful treatment is not established for Lopez. Misclassification, violation of binding rules and supported arbitrariness remain independently reviewable; the decision validates neither every exclusion nor denial to all eligible prisoners. The unpreserved rulemaking-procedure objection and a constitutional liberty-interest question are not reached.
-
 **Material application:** Independent treatment duties continue: appropriate treatment for prisoners found to have a treatable condition; residential treatment and aftercare for eligible willing prisoners with a substance-abuse problem, subject to appropriations and release-date priority; and appropriate custody conditions after successful residential treatment. When completion produces different conditions, periodic testing is required and recurrence of abuse ends those altered conditions.
+
+**Limits and questions not reached:** The 1997 rule concerns the separate selection stage and does not relabel a nonviolent conviction as violent or authorize arbitrary application. Successful treatment is not established for Lopez. Misclassification, violation of binding rules and supported arbitrariness remain independently reviewable; the decision validates neither every exclusion nor denial to all eligible prisoners. The unpreserved rulemaking-procedure objection and a constitutional liberty-interest question are not reached.
 
 **Operative remedy or transition:** Affirm the Eighth Circuit's judgment sustaining the category. No reconsideration, reduction or release is ordered.
 
@@ -2343,9 +2312,9 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 
 **Material application:** The state court must assess the evidence, its purpose, argument and questions together; a prescribed phrase is unnecessary and qualitative or circumstantial proof cannot be disregarded. The jury's questions alone prove neither the dangerousness predicate nor its absence.
 
-**Operative remedy or transition:** Reversed and remanded for the actual danger determination and, if present, Chapman harmlessness on the existing record. Informational adequacy may not be reopened. The judgment itself neither vacates the death sentence nor orders an immediate new hearing or substituted sentence; guilt and separate sentences remain intact.
-
 **Limits and questions not reached:** The error is not structural. No harmlessness or harmfulness is found; Simmons's own harmfulness finding does not decide this record. Ramdass's collateral-review conditions do not govern direct review.
+
+**Operative remedy or transition:** Reversed and remanded for the actual danger determination and, if present, Chapman harmlessness on the existing record. Informational adequacy may not be reopened. The judgment itself neither vacates the death sentence nor orders an immediate new hearing or substituted sentence; guilt and separate sentences remain intact.
 
 **Treatment of earlier authority:**
 
@@ -2427,7 +2396,7 @@ For reviewability of the certificate denial and the distinction between certific
 #### Kelly v. South Carolina, 534 U.S. 246
 
 **Docket or dockets:** No. 00-9280.
-**Decided:** 2002-01-09.
+**Decided:** January 9, 2002.
 
 ##### When future-danger evidence and the actual sentencing alternatives require a parole explanation
 
@@ -2461,7 +2430,6 @@ For reviewability of the certificate denial and the distinction between certific
 #### Department of Housing and Urban Development v. Rucker / Oakland Housing Authority v. Rucker, 535 U.S. 125
 
 **Docket or dockets:** Nos. 00-1770 and 00-1781.
-
 **Decided:** March 26, 2002.
 
 For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-1781, statutory lease scope, due process and the common remedy appear under Property and Economic Rights — Public-housing lease grounds, protected interests and eviction process.
@@ -2589,7 +2557,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 #### United States v. Mackby
 
 **Docket or dockets:** Ninth Circuit No. 99-15605; review of 261 F.3d 821; no Supreme Court docket is supplied.
-**Decided:** June 3, 2002
+**Decided:** June 3, 2002.
 
 ##### Whether combined fixed FCA penalties and treble damages constitute a covered fine
 
@@ -2630,7 +2598,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 #### Atkins v. Virginia, 536 U.S. 304
 
 **Docket or dockets:** No. 00-8452.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 ##### Execution is unavailable for established intellectual disability
 
@@ -2638,9 +2606,9 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer; seven Justices adopt the complete rule and remand.
 
-**Limits and questions not reached:** The decision establishes no numerical cutoff, proof allocation or universal hearing design. It does not resolve retroactivity in another collateral case or other disability categories. Intellectual functioning, adaptive limitations and developmental onset must be evaluated together; individual mitigation alone does not satisfy the categorical restriction.
-
 **Material application:** Atkins’s defense psychologist reported an IQ of 59 and diagnosed disability, while the State expert disputed that diagnosis. The Court does not resolve this conflict or treat the reported score as conclusive.
+
+**Limits and questions not reached:** The decision establishes no numerical cutoff, proof allocation or universal hearing design. It does not resolve retroactivity in another collateral case or other disability categories. Intellectual functioning, adaptive limitations and developmental onset must be evaluated together; individual mitigation alone does not satisfy the categorical restriction.
 
 **Operative remedy or transition:** Reverse the death-sentence judgment and remand for reliable individualized determination. Established intellectual disability requires a lawful noncapital disposition. The convictions remain intact.
 
@@ -2649,7 +2617,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 #### United States v. Angle, 254 F.3d 514 (judgment below)
 
 **Docket or dockets:** Fourth Circuit Nos. 96-4662, 96-4672 and 99-4187; consolidated appeals of Corey Angle and James Edward Phifer.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 ##### Present-offense facts changing a binding punishment range receive element protections
 
@@ -2704,7 +2672,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 #### Harris v. United States, 536 U.S. 545
 
 **Docket or dockets:** No. 00-10666.
-**Decided:** 2002-06-24.
+**Decided:** June 24, 2002.
 
 ##### The amended statute uses a mandatory sentencing condition
 
@@ -2747,7 +2715,7 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 #### Ring v. Arizona, 536 U.S. 584
 
 **Docket or dockets:** No. 01-488.
-**Decided:** 2002-06-24.
+**Decided:** June 24, 2002.
 
 ##### The jury must determine the fact that first authorizes death
 
@@ -2816,7 +2784,6 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2002, appear under Criminal Procedure.
 
-
 ### Capital finality after a mandatory life judgment on penalty deadlock
 
 #### Sattazahn v. Pennsylvania, 537 U.S. 101
@@ -2853,7 +2820,6 @@ The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2
 #### United States v. Buckland, 289 F.3d 558 (judgment below)
 
 **Docket or dockets:** Ninth Circuit No. 99-30285; district No. CR 94-5073 JET.
-
 **Decided:** March 10, 2003.
 
 ##### Section 841's quantity grades can operate with constitutional element protections
@@ -2960,7 +2926,6 @@ For §2254(d)(1), the 1997 substantive-law cutoff and the conditional sentence-o
 #### Smith v. Doe, 538 U.S. 84
 
 **Docket or dockets:** No. 01-729.
-
 **Decided:** March 5, 2003.
 
 ##### The governing inquiry considers both intended character and actual combined operation
@@ -2994,7 +2959,7 @@ For §2254(d)(1), the 1997 substantive-law cutoff and the conditional sentence-o
 #### United States v. Handakas — structuring units and duplicate punishment
 
 **Docket or dockets:** No Supreme Court docket supplied; 286 F.3d 92 identifies the judgment below.
-**Decided:** 2003-04-23.
+**Decided:** April 23, 2003.
 
 ##### Successive enhancement periods do not multiply one structuring scheme
 
@@ -3044,8 +3009,6 @@ The honest-services and dependent-laundering remand is under Criminal Procedure,
 **Operative remedy or transition:** Reverse the condition and require its removal from the judgment and supervision instructions; it may not remain enforceable during lawful sentence modification. Convictions, valid support duties and independently justified supervision survive.
 
 **Treatment of earlier authority:** Skinner supplies fundamental procreative liberty in the punishment setting. Turner and Gerber reject categorical extinction of family or procreative rights through conviction or incarceration; Gerber's prison-specific Turner inquiry is not converted into a probation test. Bearden distinguishes deliberate refusal from inability despite genuine effort. Griffin's conditional-liberty principle does not itself validate this particular restraint. Zablocki supplies the family-permission analogy while retaining its civil-status setting.
-
-
 
 ### Nonpayment imprisonment and the required means inquiry
 
@@ -3196,7 +3159,6 @@ For the independent §2254(d)(1) ruling and conditional sentence writ, see Feder
 
 **Treatment of earlier authority:** Almendarez-Torres's charge-bound protection extends to the constitutional recidivist elements recognized here. Cotton preserves nonjurisdictional treatment of charging omissions and its separate forfeiture inquiry; this objection was preserved. Neder and Ring retain their qualified actual-verdict inquiries in their own settings. Monge's bounded noncapital renewed-proof rule survives, but supplies no independent authorization for another enhancement proceeding. Sattazahn's completed capital life judgment remains distinct.
 
-
 ### Prior felony drug offenses and state misdemeanor classifications
 
 #### Burgess v. United States, 553 U.S. 124 (2008)
@@ -3238,7 +3200,7 @@ For Mitchell v. Esparza, No. 02-1369, November 3, 2003, on the dated statutory i
 #### Banks v. Dretke, 540 U.S. 668 — Criminal Procedure: Sentencing and Capital Punishment, OT2003
 
 **Docket or dockets:** No. 02-8286.
-**Decided:** 2004-02-24.
+**Decided:** February 24, 2004.
 
 For the other questions in this decision, see Federal Courts: Habeas and Collateral Review — whether concealed factual development of the presented Farr claim is barred under former hearing law; Federal Courts: Habeas and Collateral Review — whether the Cook transcript and implied-consent issues satisfy both certificate requirements.
 
@@ -3259,7 +3221,7 @@ For the other questions in this decision, see Federal Courts: Habeas and Collate
 #### Iowa v. Tovar, 541 U.S. 77 — Criminal Procedure: Sentencing and Capital Punishment, OT2003
 
 **Docket or dockets:** No. 02-1541.
-**Decided:** 2004-03-08.
+**Decided:** March 8, 2004.
 
 For the other questions in this decision, see Criminal Procedure — whether informed guilty-plea waiver always requires the two additional counsel warnings.
 
@@ -3295,8 +3257,6 @@ For the other questions in this decision, see Criminal Procedure — whether inf
 **Treatment of earlier authority:** Gomez supplies the independent equitable-delay principle, which Nelson makes express as a contextual strong presumption against an avoidably necessary stay. Actual timing, serious injury and irreversible consequences remain material to that inquiry.
 
 For Nelson, No. 03-6821, decided May 24, 2004, the §1983/habeas boundary is in Federal Courts: Habeas and Collateral Review and PLRA and injunction conditions are in Federal Courts: Immunities and Remedies.
-
-
 
 ### Execution stays during civil litigation
 
@@ -3405,7 +3365,7 @@ For the independent federal habeas ground, see [review of Ohio’s mitigation fi
 #### Tennard v. Dretke, 542 U.S. 274
 
 **Docket or dockets:** No. 02-10038.
-**Decided:** 2004-06-24
+**Decided:** June 24, 2004.
 
 For Tennard v. Dretke, 542 U.S. 274, 2004-06-24, No. 02-10038, see Federal Courts: Habeas and Collateral Review for [Whether the preserved mitigation claim warrants a certificate of appealability](../HOLDINGS.md#whether-the-preserved-mitigation-claim-warrants-a-certificate-of-appealability).
 
@@ -3424,7 +3384,7 @@ For Tennard v. Dretke, 542 U.S. 274, 2004-06-24, No. 02-10038, see Federal Court
 #### Blakely v. Washington, 542 U.S. 296
 
 **Docket or dockets:** No. 02-1632.
-**Decided:** 2004-06-24
+**Decided:** June 24, 2004.
 
 ##### Whether the outer statutory maximum permits judicial enlargement of a binding sentencing range
 
@@ -3488,7 +3448,7 @@ For [review of a state judgment](../HOLDINGS.md#whether-an-unresolved-state-obje
 #### Beard v. Banks, 542 U.S. 406 — Individual-juror mitigation and capital unanimity instructions
 
 **Docket or dockets:** No. 02-1603.
-**Decided:** 2004-06-24
+**Decided:** June 24, 2004.
 
 For Beard v. Banks, 542 U.S. 406, 2004-06-24, No. 02-1603, see Federal Courts: Habeas and Collateral Review for [Whether forbidding a unanimity veto on individual mitigation use was dictated before 1987 finality](../HOLDINGS.md#whether-forbidding-a-unanimity-veto-on-individual-mitigation-use-was-dictated-before-1987-finality); [Whether the 1995 state adjudication unreasonably applied the mitigation rule under section 2254(d)(1)](../HOLDINGS.md#whether-the-1995-state-adjudication-unreasonably-applied-the-mitigation-rule-under-section-2254d1); [Whether the established violation and statutory gateway permit automatic capital sentence relief](../HOLDINGS.md#whether-the-established-violation-and-statutory-gateway-permit-automatic-capital-sentence-relief).
 
@@ -3503,8 +3463,6 @@ For Beard v. Banks, 542 U.S. 406, 2004-06-24, No. 02-1603, see Federal Courts: H
 **Limits and questions not reached:** The violation turns on reasonable likelihood from the whole mechanism, not merely a possible reading, absence of a particular sentence or lawful unanimity for the ultimate death verdict.
 
 **Treatment of earlier authority:** Mills v. Maryland and McKoy v. North Carolina apply to the unanimity mechanism. Boyde v. California supplies reasonable-likelihood review; Middleton v. McNeil requires the complete charge and context.
-
-
 
 ### Capital mitigation relevance, coherent verdicts and preserved-error relief
 
@@ -3609,6 +3567,7 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Docket or dockets:** Nos. 04-104 and 04-105.
 **Decided:** January 12, 2005.
+
 **Companion or consolidated matters:** Booker, No. 04-104, reviews the Seventh Circuit's sentence vacatur; Fanfan, No. 04-105, is on certiorari before judgment from the refusal to enhance and resulting 78-month sentence.
 
 ##### Which facts increasing a binding federal sentencing ceiling or floor require element protections
@@ -3637,14 +3596,13 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Proposition-level authority:** Stevens's Part II and mandate, joined by Stone-Zsela, Scalia, Souter and Thomas; five direct rationale votes. Ginsburg joins Part I only.
 
-**Operative remedy or transition:** Booker's convictions remain intact. Resentencing must use a lawfully established binding range, with correction of independently established calculation errors. The mandate itself authorizes neither a new enhancement jury nor new charging; additional factfinding requires an independent procedural source and compliance with charging, proof, waiver and finality limits. Fanfan's 78-month sentence stands against the presented enhancement challenge, subject to ordinary disposition of any independently preserved calculation question.
-
 **Limits and questions not reached:** Griffith governs applicable nonfinal cases on direct review. A forfeited claim separately requires error, plainness, the ordinary showing of an effect on substantial rights, and the discretionary determination that the error seriously affects the fairness, integrity or public reputation of judicial proceedings. Assuming the same sentence would be imposed neither replaces these inquiries nor makes an unauthorized binding range lawful. Existing deadlines, retroactivity rules and collateral-review gateways separately govern final judgments.
+
+**Operative remedy or transition:** Booker's convictions remain intact. Resentencing must use a lawfully established binding range, with correction of independently established calculation errors. The mandate itself authorizes neither a new enhancement jury nor new charging; additional factfinding requires an independent procedural source and compliance with charging, proof, waiver and finality limits. Fanfan's 78-month sentence stands against the presented enhancement challenge, subject to ordinary disposition of any independently preserved calculation question.
 
 **Material judgment:** All nine accept Booker's sentence vacatur once the constitutional premise governs; five support the mandatory-framework directions. Fanfan's sentence is affirmed against the presented challenge, 5–4, by Stevens, Stone-Zsela, Scalia, Souter and Thomas.
 
 **Treatment of earlier authority:** Blakely and Gatewood distinguish sentence relief from independent authority for aggravated proceedings. Griffith and Olano retain their respective direct-review and four-part forfeiture functions.
-
 
 ### Appellate review of a sentence within a stated Guidelines range
 
@@ -3888,7 +3846,7 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 #### Roper v. Simmons, 543 U.S. 551
 
 **Docket or dockets:** No. 03-633.
-**Decided:** March 1, 2005
+**Decided:** March 1, 2005.
 
 ##### Whether an offense committed before eighteen permits a death sentence
 
@@ -3962,7 +3920,6 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Treatment of earlier authority:** Gatewood directly governs necessary adult-predicate existence, identity, historical qualification and chronology. Angle and Harris preserve equivalent protection for mandatory floors and ceilings. Almendarez-Torres supplies no constitutional recidivism exception after Gatewood. Booker requires application of the retained binding Guidelines within lawful factfinding and sentencing authority.
 
-
 ### Visible capital-sentencing restraints and individualized necessity
 
 #### Deck v. Missouri, 544 U.S. 622 (2005)
@@ -4010,9 +3967,6 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 - Chapman v. California now governs the preserved visible-restraint error on direct review.
 - Smith v. Texas supplies the existing capital-error allocation and sentence-specific remedy; its mitigation rule remains distinct from the restraint prohibition adopted here.
-
-
-
 
 ### Independent capital review of materially conflicting prosecution accounts
 
@@ -4129,6 +4083,7 @@ See also [capital mitigation and the governing collateral-review standards (Fede
 
 **Docket or dockets:** No. 05-7664.
 **Decided:** December 5, 2006.
+
 **Companion or consolidated matters:** Lopez v. Gonzales, No. 05-547, was joined for argument only and received a separate judgment.
 
 See also [continuing supervision restraints in a sentencing appeal (Federal Courts: Justiciability)](../HOLDINGS.md#continuing-supervision-restraints-in-a-sentencing-appeal).

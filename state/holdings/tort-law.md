@@ -51,7 +51,6 @@ For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitut
 #### CSX Transportation, Inc. v. Easterwood, 507 U.S. 658 (1993)
 
 **Docket or dockets:** No. 91-790; No. 91-1206.
-
 **Decided:** April 21, 1993.
 
 ##### Coverage requires substantial subsumption of the actual duty
@@ -83,17 +82,17 @@ For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitut
 
 **Proposition-level authority:** White’s Opinion of the Court, III–IV; White, Blackmun, Stevens, O'Connor, Scalia, Kennedy (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** The device provisions remain distinct. Under §646.214(b)(3)(i), adequate warning devices for a covered project include automatic gates with flashing lights when there are multiple main-line tracks; multiple nearby tracks allowing a train to obscure another; high speed combined with limited sight distance; high speed combined with moderately high highway and rail traffic; high vehicular or train volume, substantial schoolbus or hazardous-material truck traffic, unusually restricted sight distance, continuing accidents, or a combination; or a diagnostic-team recommendation. Under (b)(3)(ii), when a diagnostic team justifies that gates are inappropriate, FHWA may find those requirements inapplicable; that permission is not a command to omit gates. For covered installations to which (b)(3) does not apply, (b)(4) requires FHWA approval of the device choice. These qualifications do not establish that the Cook Street project predicate was met. Section (b)(2)’s separate provision for crossings within or near the terminus of a federal-aid highway construction or improvement project is not adjudicated because CSX did not invoke that predicate here.
+
+Substantial coverage differs from merely touching the subject; compatibility alone does not save a covered requirement. Warning-device installation predicates and the specific individual-hazard speed issue remain distinct. No blanket crossing-negligence exemption, actual-conflict-only test, negligence finding or gate-installation command follows.
+
+**Operative remedy or transition:** Affirm both reviewed appellate components: warning-device negligence may proceed, while ordinary excessive-speed negligence is preempted. The speed coalition excludes Stone-Zsela, Souter and Thomas; no new individual-hazard claim is adjudicated.
+
 **Treatment of earlier authority:**
 
 - Section 213.9 under FRSA — construed to cover ordinary operating-speed negligence in this setting.
 - Rice, 331 U.S. 218 — applied through the statutory coverage inquiry; does not defeat demonstrated coverage.
 - Cipollone — no extension into a universal preemption rule; actual regulated subject controls.
-
-**Limits and questions not reached:** The device provisions remain distinct. Under §646.214(b)(3)(i), adequate warning devices for a covered project include automatic gates with flashing lights when there are multiple main-line tracks; multiple nearby tracks allowing a train to obscure another; high speed combined with limited sight distance; high speed combined with moderately high highway and rail traffic; high vehicular or train volume, substantial schoolbus or hazardous-material truck traffic, unusually restricted sight distance, continuing accidents, or a combination; or a diagnostic-team recommendation. Under (b)(3)(ii), when a diagnostic team justifies that gates are inappropriate, FHWA may find those requirements inapplicable; that permission is not a command to omit gates. For covered installations to which (b)(3) does not apply, (b)(4) requires FHWA approval of the device choice. These qualifications do not establish that the Cook Street project predicate was met. Section (b)(2)’s separate provision for crossings within or near the terminus of a federal-aid highway construction or improvement project is not adjudicated because CSX did not invoke that predicate here.
-
-**Limits and questions not reached:** Substantial coverage differs from merely touching the subject; compatibility alone does not save a covered requirement. Warning-device installation predicates and the specific individual-hazard speed issue remain distinct. No blanket crossing-negligence exemption, actual-conflict-only test, negligence finding or gate-installation command follows.
-
-**Operative remedy or transition:** Affirm both reviewed appellate components: warning-device negligence may proceed, while ordinary excessive-speed negligence is preempted. The speed coalition excludes Stone-Zsela, Souter and Thomas; no new individual-hazard claim is adjudicated.
 
 ### Punitive damages and due process
 
@@ -126,8 +125,7 @@ For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitut
 #### Honda Motor Co., Ltd. v. Oberg, 512 U.S. 415
 
 **Docket or dockets:** No. 93-644.
-
-**Decided:** 1994-06-24.
+**Decided:** June 24, 1994.
 
 ##### Removing amount review without adequate replacement violates due process
 
@@ -147,14 +145,14 @@ For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitut
 
 **Proposition-level authority:** Justice Blackmun's opinion of the Court, joined by Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; eight Justices adopt the application and limited review remedy.
 
+**Limits and questions not reached:** No permissible ratio, maximum award, precise constitutional review standard, federal checklist, compulsory remittitur, mandatory written opinion, or universal repeated appellate review is prescribed. Corporate status does not remove procedural protection. Neither the amount's substantive validity nor a new punitive-entitlement challenge is decided.
+
+**Operative remedy or transition:** The judgment sustaining the punitive award without adequate amount review is reversed and remanded for meaningful judicial examination, lawful correction and consistent further proceedings. No substantive excessiveness finding, substitute sum, automatic punitive retrial or new challenge to punitive entitlement is decided. The compensatory judgment remains undisturbed.
+
 **Treatment of earlier authority:**
 
 - Pacific Mutual Life Insurance Co. v. Haslip, 499 U.S. 1: applied to assess the function of safeguards together; Oregon's trial improvements do not by themselves replace the missing amount inquiry.
 - TXO Production Corp. v. Alliance Resources Corp., 509 U.S. 443: followed as to the difference between real review without a separate written trial explanation and a bar to review; its procedural holding is not converted into a substantive ceiling.
-
-**Limits and questions not reached:** No permissible ratio, maximum award, precise constitutional review standard, federal checklist, compulsory remittitur, mandatory written opinion, or universal repeated appellate review is prescribed. Corporate status does not remove procedural protection. Neither the amount's substantive validity nor a new punitive-entitlement challenge is decided.
-
-**Operative remedy or transition:** The judgment sustaining the punitive award without adequate amount review is reversed and remanded for meaningful judicial examination, lawful correction and consistent further proceedings. No substantive excessiveness finding, substitute sum, automatic punitive retrial or new challenge to punitive entitlement is decided. The compensatory judgment remains undisturbed.
 
 ### Punitive damages and constitutional limits
 
@@ -205,13 +203,12 @@ For the Tenth Amendment ruling on the dismissal of pending cases, see [Constitut
 
 **Operative remedy or transition:** Reverse only the $2 million punitive disposition, 5–4, and remand. Fuller explanation of the same amount on the same record is insufficient. No replacement sum, mandatory remittitur, new jury requirement, or constitutional ratio is selected. The $4,000 compensation, suppression liability, lawful punitive entitlement, and BMW AG's separate dismissal remain; the discarded $4 million is not restored. Other purchasers' claims, nationwide loss, repeated punishment for the same conduct, and the permissibility of every judicial alteration remain undecided.
 
-
 ### State malicious-prosecution retrial after an erroneous stop instruction
 
 #### Diamondstone v. Macaluso
 
 **Docket or dockets:** Second Circuit No. 97-7216; no separate Supreme Court docket established.
-**Decided:** 1998-06-25.
+**Decided:** June 25, 1998.
 
 For the other questions decided in this same case, docket and date, see Criminal Procedure (questions: These nine initial insurance stops lacked objective justification; The supported civil-insurance inquiry presents no criminal hazard); Civil Rights (questions: Immunity requires each stop's contemporaneous law and information; Supervisory responsibility cannot be inferred from title or another person's knowledge).
 
@@ -223,17 +220,16 @@ For the other questions decided in this same case, docket and date, see Criminal
 
 **Limits and questions not reached:** The new state trial does not establish a federal malicious-prosecution rule or reopen force, defamation, recusal, Vermont dismissal or other surviving dispositions. Initial stop authority and later custody remain distinct; no federal trial or damages award follows.
 
-**Treatment of earlier authority:** Ricci preserves the distinction between initial authority and additional custody without deciding an unreviewed custody claim here; no new federal tort doctrine is adopted.
-
 **Operative remedy or transition:** The case returns through the court of appeals for the preserved district-court proceedings: individualized immunity and responsibility determinations and the specified state malicious-prosecution retrial. No automatic federal trial, damages award, new hearing requirement or categorical immunity disposition is imposed. Other judgments remain undisturbed.
 
+**Treatment of earlier authority:** Ricci preserves the distinction between initial authority and additional custody without deciding an unreviewed custody claim here; no new federal tort doctrine is adopted.
 
 ### Part I — Local law cannot avoid the Convention's conditions within its covered field
 
 #### El Al Israel Airlines, Ltd. v. Tsui Yuan Tseng
 
-**Docket or dockets:** No. 97-475
-**Decided:** 1999-01-12.
+**Docket or dockets:** No. 97-475.
+**Decided:** January 12, 1999.
 
 ##### Part I — Local law cannot avoid the Convention's conditions within its covered field
 
@@ -247,28 +243,28 @@ For the other questions decided in this same case, docket and date, see Criminal
 
 **Proposition-level authority:** Part II has seven direct Associate joins: O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Stone-Zsela does not join it.
 
+**Limits and questions not reached:** Within Article 17's actual personal-injury field, a claimant cannot obtain local damages merely because the Convention's accident or bodily-injury condition is unsatisfied. Domestic law continues to supply losses and beneficiaries where permitted by Zicherman, subject to treaty liability conditions. Outside-field occurrences, baggage questions outside this review, and Article 25's full operation on proved willfulness remain unresolved here.
+
+**Operative remedy or transition:** Reversed and remanded, 8–1.
+
+**Material judgment:** Supporting: Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+Opposing: Justice Stevens.
+
+The New York personal-injury claim must be dismissed. The separate baggage award remains undisturbed; the Court orders no further tort trial or baggage relief.
+
 **Treatment of earlier authority:**
 
 - **Air France v. Saks, 470 U.S. 392:** Applied to distinguish the external event from injury; its flexible accident rule is unchanged and the classification of this search is not decided.
 - **Eastern Airlines, Inc. v. Floyd, 499 U.S. 530:** Applied for Article 17's bodily-injury requirement. Its reserved local-law question is now answered within the treaty's covered personal-injury field.
 - **Zicherman v. Korean Air Lines Co., Ltd.:** Preserved as allowing domestic loss categories and beneficiaries subject to treaty conditions; its reserved general-exclusivity issue is resolved in the stated field. It supplies no domestic liability despite a failed treaty condition.
 
-**Limits and questions not reached:** Within Article 17's actual personal-injury field, a claimant cannot obtain local damages merely because the Convention's accident or bodily-injury condition is unsatisfied. Domestic law continues to supply losses and beneficiaries where permitted by Zicherman, subject to treaty liability conditions. Outside-field occurrences, baggage questions outside this review, and Article 25's full operation on proved willfulness remain unresolved here.
-
-**Operative remedy or transition:** **Reversed and remanded, 8–1.**
-
-**Supporting:** Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-**Opposing:** Justice Stevens.
-
-The New York personal-injury claim must be dismissed. The separate baggage award remains undisturbed; the Court orders no further tort trial or baggage relief.
-
 ### Actual protected policy selection remains outside the FTCA waiver
 
 #### Minns v. United States
 
-**Docket or dockets:** No. 98-903
-**Decided:** 1999-02-25.
+**Docket or dockets:** No. 98-903.
+**Decided:** February 25, 1999.
 
 ##### Actual protected policy selection remains outside the FTCA waiver
 
@@ -282,6 +278,16 @@ The New York personal-injury claim must be dismissed. The separate baggage award
 
 These grounds are not nested rules. A protected policy choice may be unrelated to military service, while Feres may bar a service-incident claim involving conduct that violated a binding direction and therefore fails section 2680(a)'s test. Marks does not yield a five-Justice rule from them. The judgment binds these parties; it creates no general Feres rule for all injuries to military families and no controlling determination that every alleged execution act here is protected policy.
 
+**Limits and questions not reached:** The children's dismissal stands. The Court applies the existing discretionary-function distinction to actual policy selection without adding a categorical military exception. The divided application to the remaining allegations and the proposed Feres extension establish no broader majority rule. Ordinary state-law prerequisites and the FTCA's other exceptions retain their independent force.
+
+**Operative remedy or transition:** Affirmed, 5-4.
+
+**Material judgment:** Supporting: Chief Justice Stone-Zsela and Justices O'Connor, Kennedy, Thomas and Breyer.
+
+Opposing in part: Justices Stevens, Scalia, Souter and Ginsburg. They agree that actual protected policy-selection claims cannot proceed, but would vacate the categorical dismissal of separable storage, administration and warning-execution allegations and remand for the statutory inquiry.
+
+No damages, discovery, new evidentiary hearing or remand is ordered. The wives' claims and Military Claims Act branch remain outside review. The Court does not decide the combatant-activities or foreign-country exceptions, state tort requirements, causation or the unresolved venue question.
+
 **Treatment of earlier authority:**
 
 - **Berkovitz v. United States, 486 U.S. 531:** Applied to distinguish a specifically prescribed course from permitted choice; a possible directive is not a proved directive.
@@ -290,16 +296,6 @@ These grounds are not nested rules. A protected policy choice may be unrelated t
 - **Feres v. United States; Stencel Aero Engineering Corp. v. United States; United States v. Shearer; United States v. Johnson:** Existing holdings remain. The Court adopts no majority extension to all civilian personal injuries traceable to military service.
 - **United States v. Brown, 348 U.S. 110:** Its distinction involving a separate postservice wrong is not displaced or made sufficient to establish such a wrong here.
 - **Marks v. United States, 430 U.S. 188:** Supplies no common rule where the judgment-supporting grounds are not logical subsets.
-
-**Limits and questions not reached:** The children's dismissal stands. The Court applies the existing discretionary-function distinction to actual policy selection without adding a categorical military exception. The divided application to the remaining allegations and the proposed Feres extension establish no broader majority rule. Ordinary state-law prerequisites and the FTCA's other exceptions retain their independent force.
-
-**Operative remedy or transition:** **Affirmed, 5-4.**
-
-**Supporting:** Chief Justice Stone-Zsela and Justices O'Connor, Kennedy, Thomas and Breyer.
-
-**Opposing in part:** Justices Stevens, Scalia, Souter and Ginsburg. They agree that actual protected policy-selection claims cannot proceed, but would vacate the categorical dismissal of separable storage, administration and warning-execution allegations and remand for the statutory inquiry.
-
-No damages, discovery, new evidentiary hearing or remand is ordered. The wives' claims and Military Claims Act branch remain outside review. The Court does not decide the combatant-activities or foreign-country exceptions, state tort requirements, causation or the unresolved venue question.
 
 ### Federal tort claims and military service
 
@@ -336,7 +332,6 @@ No damages, discovery, new evidentiary hearing or remand is ordered. The wives' 
 - United States v. Stanley — retained as foreclosing an additional case-specific disruption requirement once service incidence is established; its Bivens holding concerns an implied constitutional remedy, and its FTCA jurisdictional ruling does not decide Richards's classification.
 - United States v. Shearer — applied to the actual permission and order theories; off-duty character and ordinary-negligence terminology do not remove a direct command challenge.
 - Minns v. United States — its controlling protection of actual policy discretion, subject to binding-direction and protected-choice requirements, remains in force; its fragmented judgment supplies no controlling Feres extension or automatic military-vehicle immunity.
-
 
 ### California child-protection tort liability and immunity
 
@@ -385,7 +380,7 @@ For the emergency-removal, section 1983 and independent-examination questions, s
 #### Illinois ex rel. Madigan v. Telemarketing Associates, Inc., 538 U.S. 600 — fraud proof requirements
 
 **Docket or dockets:** No. 01-1806.
-**Decided:** 2003-05-05.
+**Decided:** May 5, 2003.
 
 ##### Each restored cause retains its own proof and remedial requirements
 
@@ -402,7 +397,7 @@ The First Amendment boundary against fee-based liability is under First Amendmen
 #### Olympic Airways v. Husain, 540 U.S. 644
 
 **Docket or dockets:** No. 02-1348.
-**Decided:** 2004-02-24.
+**Decided:** February 24, 2004.
 
 ##### Whether an unusual carrier refusal to address a known medical need can be an Article 17 accident — Olympic Airways v. Husain, 2004-02-24
 

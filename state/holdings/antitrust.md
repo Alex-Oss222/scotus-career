@@ -81,11 +81,11 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Proposition-level authority:** Blackmun's opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices reject the categorical defense.
 
-**Current force:** Remains controlling as stated; equipment competition remains relevant evidence.
-
 **Material application:** Costly equipment replacement and difficulty predicting lifetime service prices permit a finding that installed customers cannot readily escape adverse terms. Evidence of price and exclusion effects supports further proceedings. Kodak may establish that informed new customers and equipment competition adequately constrain its policies, but the conclusion is not inevitable as a matter of law.
 
 **Limits and questions not reached:** The Court presumes neither market power from imperfect information nor monopoly status for every durable-product seller. Prices, effects and asserted policy changes remain disputed; no universal grandfathering, deception or retroactive-policy-change finding is made.
+
+Equipment competition remains relevant evidence.
 
 **Operative remedy or transition:** The preserved claims survive summary judgment, with actual markets, power and liability remaining to be proved.
 
@@ -113,8 +113,6 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Current-force modification:** CSU, L.L.C. v. Xerox Corporation, June 4, 2001, resolves the previously open patent and copyright defense to a supported monopoly-maintenance claim. Protected exclusion retains substantial justificatory force but supplies no conclusive defense or exhaustive fraud, sham-litigation, tying, unlawful-acquisition or beyond-grant prerequisite. Kodak's distinct power, unlawful-conduct and injury requirements remain; no duty to supply rivals or finding of liability follows.
 
-**Current force:** Remains controlling as stated for evidentiary sufficiency and the distinct power and conduct requirements.
-
 **Material application:** The quality explanation must be tested against self-service exceptions and independent-service evidence; the inventory explanation against evidence that parts needs do not depend on the service provider; and free-riding claims against the restrictions' operation and alternative-supply obstacles. Kodak may prove legitimate reasons and defeat liability.
 
 **Limits and questions not reached:** Attempted monopolization remains distinct, with its own intent and dangerous-probability requirements. Ultimate markets, power, unlawful conduct, pretext, antitrust injury, causation, damages and remedial design remain unresolved. Injury to a competitor alone establishes neither antitrust injury nor damages entitlement.
@@ -130,7 +128,6 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 #### Spectrum Sports v. McQuillan, 506 U.S. 447 (1993)
 
 **Docket or dockets:** No. 91-10.
-
 **Decided:** January 25, 1993.
 
 ##### Conduct and intent cannot replace dangerous probability
@@ -152,14 +149,14 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Proposition-level authority:** White’s unanimous opinion; all nine Justices adopt the remedial holding and explanation.
 
+**Limits and questions not reached:** No market-share floor, small-firm immunity, general supply duty or automatic inference of market power from a proprietary product is adopted. Antitrust injury and other recovery elements remain necessary but are not separately decided. RICO, state claims and other parties’ judgments are not resolved.
+
+**Operative remedy or transition:** Reverse as to these petitioners and remand under the correct attempt elements and any preserved independent grounds. The undifferentiated verdict may rest on legal error; neither a universal new trial nor judgment for defendants is commanded.
+
 **Treatment of earlier authority:**
 
 - Sunkist Growers, Inc. v. Winckler & Smith Citrus Products Co., 370 U.S. 19 — applied: the possibility of reliance on a legally erroneous submitted ground requires reversal here.
 - Griffin v. United States, December 3, 1991 — distinguished at its stated scope: its factual-insufficiency rule does not validate an element-removing instruction or decide the unreviewed civil claims.
-
-**Limits and questions not reached:** No market-share floor, small-firm immunity, general supply duty or automatic inference of market power from a proprietary product is adopted. Antitrust injury and other recovery elements remain necessary but are not separately decided. RICO, state claims and other parties’ judgments are not resolved.
-
-**Operative remedy or transition:** Reverse as to these petitioners and remand under the correct attempt elements and any preserved independent grounds. The undifferentiated verdict may rest on legal error; neither a universal new trial nor judgment for defendants is commanded.
 
 ### Patent disclosure and competition to become an industry standard
 
@@ -405,7 +402,6 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 **Later-authority backlinks:** [Leegin Creative Leather Products, Inc. v. PSKS, Inc., No. 06-480, June 28, 2007 — vertical minimum resale prices](../HOLDINGS.md#what-a-plaintiff-must-prove-when-a-supplier-and-a-reseller-agree-on-a-minimum-resale-price).
 
-
 ### Agreements to maintain minimum resale prices
 
 #### Leegin Creative Leather Products, Inc. v. PSKS, Inc., 551 U.S. 877 (2007)
@@ -473,7 +469,7 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 #### California Dental Association v. Federal Trade Commission
 
 **Docket or dockets:** No. 97-1625.
-**Decided:** 1999-05-24.
+**Decided:** May 24, 1999.
 
 ##### Coverage includes an association serving its members' commercial profit
 
@@ -520,8 +516,8 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 
 #### NYNEX Corp. v. Discon, Inc., 525 U.S. 128
 
-**Docket or dockets:** No. 96-1570
-**Decided:** 1998-12-14.
+**Docket or dockets:** No. 96-1570.
+**Decided:** December 14, 1998.
 
 ##### This vertical supplier substitution is not a per se group boycott
 
@@ -566,7 +562,6 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 **Operative remedy or transition:** Affirm dismissal of the pleaded Clayton Act section 4 claim. No state claim or hypothetical amendment is decided.
 
 **Treatment of earlier authority:** Associated General Contractors supplies the distinct antitrust remoteness inquiry. McCready is distinguished because its reimbursement denial implemented the scheme; these payments arise through illness. Antitrust injury is not imported into RICO.
-
 
 For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third Circuit No. 98-1426, see Business and Commercial Law — Civil RICO directness and property injury.
 
@@ -620,7 +615,7 @@ For the RICO and fund-property holdings in Steamfitters, January 10, 2000, Third
 #### United States v. Microsoft Corp.
 
 **Docket or dockets:** Lower-court Nos. 00-5212 and 00-5213; no Supreme Court docket supplied.
-**Decided:** 2002-01-22.
+**Decided:** January 22, 2002.
 
 For the recusal violation and civil relief in United States v. Microsoft Corp., January 22, 2002, lower-court Nos. 00-5212 and 00-5213, see Federal Courts: Immunities and Remedies — Civil relief after an appearance-of-impartiality violation.
 
@@ -630,9 +625,9 @@ For the recusal violation and civil relief in United States v. Microsoft Corp., 
 
 **Proposition-level authority:** Part I of Stone-Zsela's opinion has eight votes: Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Stevens does not join the uniform category direction.
 
-**Operative remedy or transition:** OEM nonremoval restrictions and omission from the removal utility remain possible tying theories, with any additional relief separately justified. Plaintiffs may test the default-browser override's distinct browser-market effect despite rejection of its section 2 ground on the earlier record. Price bundling requires resolution of a positive browser-attributable price increment, including conflicting competitor-discount evidence, before weighing effects and benefits. Commingled code is not added as an independent trial tying basis. The attempted-monopolization reversal remains: plaintiffs may not renew tying theories dependent on a precise browser-market definition or independent entry barriers they failed to establish for that claim, apart from matters implicit in the tying arrangement itself. That restriction preserves this case's mandate rather than creating a universal antitrust rule.
-
 **Material application:** Benefits must be substantiated for each challenged restriction. Plaintiffs must establish net anticompetitive effect in browser competition; operating-system injury under section 2 does not itself establish section 1 browser injury. Useful application interfaces need not justify compulsory retention of the whole browser.
+
+**Operative remedy or transition:** OEM nonremoval restrictions and omission from the removal utility remain possible tying theories, with any additional relief separately justified. Plaintiffs may test the default-browser override's distinct browser-market effect despite rejection of its section 2 ground on the earlier record. Price bundling requires resolution of a positive browser-attributable price increment, including conflicting competitor-discount evidence, before weighing effects and benefits. Commingled code is not added as an independent trial tying basis. The attempted-monopolization reversal remains: plaintiffs may not renew tying theories dependent on a precise browser-market definition or independent entry barriers they failed to establish for that claim, apart from matters implicit in the tying arrangement itself. That restriction preserves this case's mandate rather than creating a universal antitrust rule.
 
 **Treatment of earlier authority:**
 
@@ -641,7 +636,6 @@ For the recusal violation and civil relief in United States v. Microsoft Corp., 
 - California Dental Association v. FTC (May 24, 1999): applies its proportionate competitive inquiry and requirement to test a material explanation; no universal full-market study is imposed.
 - State Oil Co. v. Khan (November 4, 1997): applies its category-fit principle without extending its separate vertical maximum-price holding.
 - NYNEX Corp. v. Discon (December 14, 1998): applies its requirement to examine the actual competitive mechanism rather than extend a per se category by label.
-
 
 ### Divestiture-related employee hiring restraints
 
@@ -673,11 +667,11 @@ For the recusal violation and civil relief in United States v. Microsoft Corp., 
 **Operative remedy or transition:** Dismissal of the independent-party antitrust claims is affirmed, 8–1.
 
 **Treatment of earlier authority:** California Dental supplies inquiry suited to the actual restraint and commercial explanation. NYNEX requires the actual agreement and competitive harm. Microsoft supports actual justification rather than reliance on an integration label; its platform context does not itself classify this covenant.
+
 #### Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP, 540 U.S. 398
 
 **Docket or dockets:** No. 02-682.
-
-**Decided:** 2004-01-13.
+**Decided:** January 13, 2004.
 
 For the distinct damages-directness and prospective-remedy questions, see Federal Courts: Immunities and Remedies, Verizon Communications Inc. v. Law Offices of Curtis V. Trinko, LLP, decided January 13, 2004, No. 02-682.
 
@@ -698,7 +692,7 @@ For the distinct damages-directness and prospective-remedy questions, see Federa
 #### United States Postal Service v. Flamingo Industries (USA) Ltd., 540 U.S. 736
 
 **Docket or dockets:** No. 02-1290.
-**Decided:** 2004-02-25.
+**Decided:** February 25, 2004.
 
 For the other questions in this decision, see Federal Courts: Immunities and Remedies — whether the postal sue-and-be-sued waiver creates absent substantive antitrust liability.
 
@@ -716,14 +710,12 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 
 **Treatment of earlier authority:** United States v. Cooper Corp. retains the United States/antitrust-person distinction. FDIC v. Meyer requires separate substantive coverage after waiver. Trinko's conduct and remedial rules for covered private defendants do not answer this antecedent entity-status question.
 
-
-
 ### Foreign injury and the domestic-effects exception
 
 #### F. Hoffmann-La Roche Ltd. v. Empagran S.A., 542 U.S. 155
 
 **Docket or dockets:** No. 03-724.
-**Decided:** 2004-06-14
+**Decided:** June 14, 2004.
 
 ##### The qualifying effect must give rise to the claimant's own claim
 
@@ -733,7 +725,9 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 
 **Limits and questions not reached:** The territorial canon construes section 6a; it is not a country-by-country balancing defense or a demand for incompatible foreign commands. The five-Justice Part II explanation supplements Part I’s six direct joins; no Marks synthesis is needed.
 
-**Treatment of earlier authority:** - Hartford Fire Insurance v. California, 509 U.S. 764: distinguished because its substantial American-market effects gave rise to the claims it sustained; its reserved §6a question is now resolved for independent foreign injury, and its retained territorial interpretive canon remains effective.
+**Treatment of earlier authority:**
+
+- Hartford Fire Insurance v. California, 509 U.S. 764: distinguished because its substantial American-market effects gave rise to the claims it sustained; its reserved §6a question is now resolved for independent foreign injury, and its retained territorial interpretive canon remains effective.
 - Murray v. Schooner Charming Betsy, 2 Cranch 64: applied as an interpretive principle favoring a permissible construction consistent with customary territorial restraint. The principle operates in construing §6a, not as an automatic defense based on foreign permission.
 
 ##### The assumed independent injury is excluded; the alternative requires its own procedural and statutory inquiry
@@ -742,9 +736,9 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 
 **Proposition-level authority:** Part III of Breyer's opinion, joined by Stevens, Kennedy, Souter, Ginsburg and Stone-Zsela, has six direct joins; Scalia and Thomas independently support the same mandate.
 
-**Operative remedy or transition:** Vacate unanimously among the eight participants and remand. Dismiss independent-injury theories; determine whether the domestic-price-dependence theory was preserved and, if so, its statutory sufficiency. O’Connor did not participate.
-
 **Limits and questions not reached:** A worldwide-cartel allegation does not establish domestic-effects causation. The reviewed question assumes independent foreign injury; the alternative’s sufficiency remains undecided.
+
+**Operative remedy or transition:** Vacate unanimously among the eight participants and remand. Dismiss independent-injury theories; determine whether the domestic-price-dependence theory was preserved and, if so, its statutory sufficiency. O’Connor did not participate.
 
 ### Patent-based tying claims
 

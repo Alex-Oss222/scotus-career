@@ -12,6 +12,7 @@
 
 **Docket or dockets:** Nos. 90-1262 and 90-1266.
 **Decided:** February 26, 1992.
+
 **Companion or consolidated matters:** *EPA v. Oklahoma*, No. 90-1266, consolidated with *Arkansas*; both concern EPA’s federal discharge permit for Fayetteville.
 
 ##### Whether EPA may condition this upstream federal permit on compliance with downstream state water-quality standards
@@ -49,8 +50,7 @@ For *Arkansas v. Oklahoma*, Nos. 90-1262 and 90-1266, decided February 26, 1992,
 #### City of Chicago v. Environmental Defense Fund, 511 U.S. 328
 
 **Docket or dockets:** No. 92-1639.
-
-**Decided:** 1994-05-02.
+**Decided:** May 2, 1994.
 
 For the other questions in City of Chicago v. Environmental Defense Fund, 1994-05-02, No. 92-1639, see Administrative Law — Agency reconsideration does not authorize an interpretation beyond the statute.
 
@@ -60,21 +60,20 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Blackmun, Kennedy, Souter, Thomas and Ginsburg; seven Justices adopt the statutory rule and its stated limits.
 
-**Treatment of earlier authority:**
-
-- John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, decided December 13, 1993: applied at the statutory boundary; an interpretation cannot erase the limiting terms of a qualified exclusion. Its different contract-specific issue does not decide ash characteristics or facility compliance.
-
 **Limits and questions not reached:** Actual hazardousness, facility compliance, generator and downstream duties, enforcement notice and relief remain separate. The pre-effective-date validity of the household-only regulation and household waste outside resource-recovery facilities remain open. Neither agency reconsideration nor use of a memorandum categorically defeats deference.
 
 **Operative remedy or transition:** The Seventh Circuit judgment is affirmed, 7–2. Exemption-based summary judgment remains unavailable; coverage and any relief require their own predicates. No finding that all ash is hazardous, universal permit duty, disposal technology, injunction, penalty or cleanup allocation is imposed.
+
+**Treatment of earlier authority:**
+
+- John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, decided December 13, 1993: applied at the statutory boundary; an interpretation cannot erase the limiting terms of a qualified exclusion. Its different contract-specific issue does not decide ash characteristics or facility compliance.
 
 ### Water-quality certification
 
 #### PUD No. 1 of Jefferson County v. Washington Department of Ecology, 511 U.S. 700
 
 **Docket or dockets:** No. 92-1911.
-
-**Decided:** 1994-05-31.
+**Decided:** May 31, 1994.
 
 ##### A discharge triggers certification; necessary conditions can govern the activity
 
@@ -147,12 +146,12 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Proposition-level authority:** O'Connor's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, Kennedy, Souter and Ginsburg; seven direct joins to this proposition and its explanation.
 
+**Operative remedy or transition:** The Washington Supreme Court is affirmed, 7–2, sustaining seasonal residual flows of 100–200 cubic feet per second for the bypassed 1.2-mile reach. This preserves the existing fish use without a new optimal-flow calculation. The certificate grants neither the separate water-right permit required before construction nor a federal license; no future conflict with a FERC condition is adjudicated.
+
 **Treatment of earlier authority:**
 
 - First Iowa Hydro-Electric Cooperative v. FPC, 328 U.S. 152, and California v. FERC, 495 U.S. 490: distinguish conflicting independent state licensing demands from the certification role Congress expressly preserves; their federal-licensing principles remain intact.
 - Escondido Mutual Water Co. v. La Jolla Band of Mission Indians, 466 U.S. 765: preserves available judicial review in the federal licensing process; no future license dispute is decided.
-
-**Operative remedy or transition:** The Washington Supreme Court is affirmed, 7–2, sustaining seasonal residual flows of 100–200 cubic feet per second for the bypassed 1.2-mile reach. This preserves the existing fish use without a new optimal-flow calculation. The certificate grants neither the separate water-right permit required before construction nor a federal license; no future conflict with a FERC condition is adjudicated.
 
 #### S. D. Warren Co. v. Maine Board of Environmental Protection, 547 U.S. 370
 
@@ -182,8 +181,7 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 #### Key Tronic Corp. v. United States, 511 U.S. 809
 
 **Docket or dockets:** No. 93-376.
-
-**Decided:** 1994-06-06.
+**Decided:** June 6, 1994.
 
 ##### CERCLA does not authorize these private litigation fees
 
@@ -221,12 +219,12 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Limits and questions not reached:** Section 107(a)(4)(B) requires costs consistent with the national contingency plan; the governmental subsection (A)'s not-inconsistent formulation does not replace it. Section 122(g)(5) protects only matters addressed in the Air Force settlement. The conceded bar to the $4.2 million consent-obligation contribution claim, separately settled response costs and unappealed prejudgment-interest award remain undisturbed. No new cause-of-action restriction, general contribution immunity, federal-facility waiver or government fee entitlement is decided.
 
+**Operative remedy or transition:** Denial of the private litigation fees is affirmed by six Justices; denial of the claimed EPA-negotiation work is affirmed unanimously. The categorical exclusion of independent identification work is reversed unanimously and remanded for task-specific statutory eligibility, allocation and amount, without duplicate recovery or restoration of the undifferentiated $155,500 award. The conceded $4.2 million contribution bar, separately settled response costs and unappealed interest award remain undisturbed.
+
 **Treatment of earlier authority:**
 
 - Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240: preserves the need to identify an authorized expense instead of shifting ordinary legal costs because they are useful.
 - Runyon v. McCrary, 427 U.S. 160: preserves the distinction between enforcing a substantive obligation and every asserted legal-expense incident.
-
-**Operative remedy or transition:** Denial of the private litigation fees is affirmed by six Justices; denial of the claimed EPA-negotiation work is affirmed unanimously. The categorical exclusion of independent identification work is reversed unanimously and remanded for task-specific statutory eligibility, allocation and amount, without duplicate recovery or restoration of the undifferentiated $155,500 award. The conceded $4.2 million contribution bar, separately settled response costs and unappealed interest award remain undisturbed.
 
 ### Endangered wildlife and habitat-caused injury
 
@@ -292,12 +290,12 @@ Section 10(j)'s experimental-population treatment is separate: released populati
 
 Distinct section 11 civil and criminal channels retain their own conditions, including applicable notice and hearing and the civil good-faith protection for action believed necessary to protect a person from bodily harm. This facial decision establishes no new mens rea test or universal knowledge-of-illegality requirement.
 
+**Operative remedy or transition:** Reverse the D.C. Circuit's facial invalidation and remand. The regulation remains valid, but particular enforcement requires applicable injury, causation and enforcement predicates. No logging license, damages, fine, particular injunction, conviction or actual permit application is adjudicated.
+
 **Treatment of earlier authority:**
 
 - Tennessee Valley Authority v. Hill: relied on for the Act's operative protection, subject to the distinct permissions and exemptions Congress enacted.
 - PUD No. 1 v. Washington Department of Ecology: consistent with giving each environmental provision its own statutory trigger.
-
-**Operative remedy or transition:** Reverse the D.C. Circuit's facial invalidation and remand. The regulation remains valid, but particular enforcement requires applicable injury, causation and enforcement predicates. No logging license, damages, fine, particular injunction, conviction or actual permit application is adjudicated.
 
 ### RCRA citizen suits
 
@@ -318,11 +316,11 @@ Distinct section 11 civil and criminal channels retain their own conditions, inc
 
 **Proposition-level authority for alternative holding:** Souter's Part II, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer, supplies eight direct votes for the complete remedial construction. Stone-Zsela additionally joins the independently sufficient narrower holding rejecting this action solely for completed-cleanup costs and the reservation concerning expenses arising during a properly commenced abatement action; he does not join the broader earlier-expense proposition or the separate post-invocation reservation.
 
-**Limits, remedy, transition, or precedent treatment:** The Court reserves whether an injunction may require another party to pay cleanup costs arising after a citizen action properly begins, and, separately, whether cleanup costs paid after invocation of RCRA's statutory process may otherwise be recovered. Invocation is not equated with filing; classification of a notice-stage expense remains open. Neither remaining danger nor an emergency label reserves all earlier expenses. EPA reimbursement under §6973 is undecided. Section 6972(f) preserves existing statutory and common-law rights without creating a cause or guaranteeing recovery; §6972(e)'s appropriate prevailing-or-substantially-prevailing-party litigation costs do not create cleanup-cost entitlement. No universal monetary-equity prohibition, petroleum classification, limitations period, contingency-plan burden, laches rule, or adopted restitution elements follow. Notice compliance, state preclusion and mootness supply no independent dismissal ground.
-
 **Operative remedy or transition:** Reverse and remand for dismissal of the RCRA claim as pleaded. Independently pleaded or otherwise lawful claims retain their own requirements; no payment, discovery or trial is directed.
 
 **Treatment of earlier authority:** Gwaltney's different Clean Water Act ongoing-violation language does not displace RCRA's coverage of past contributors causing present danger. Hallstrom preserves the statutory notice and waiting conditions: ordinarily ninety days after notice to EPA, the affected State and alleged contributors; a subchapter-III violation may be sued on immediately after notification, with no general emergency waiver. Porter, Hecht and Franklin v. Gwinnett County preserve equity within congressional limits; Sea Clammers and Transamerica support respecting the specified enforcement scheme. Mertens preserves traditionally equitable categories without treating all money as damages. No earlier holding is overruled.
+
+**Limits, remedy, transition, or precedent treatment:** The Court reserves whether an injunction may require another party to pay cleanup costs arising after a citizen action properly begins, and, separately, whether cleanup costs paid after invocation of RCRA's statutory process may otherwise be recovered. Invocation is not equated with filing; classification of a notice-stage expense remains open. Neither remaining danger nor an emergency label reserves all earlier expenses. EPA reimbursement under §6973 is undecided. Section 6972(f) preserves existing statutory and common-law rights without creating a cause or guaranteeing recovery; §6972(e)'s appropriate prevailing-or-substantially-prevailing-party litigation costs do not create cleanup-cost entitlement. No universal monetary-equity prohibition, petroleum classification, limitations period, contingency-plan burden, laches rule, or adopted restitution elements follow. Notice compliance, state preclusion and mootness supply no independent dismissal ground.
 
 ### Endangered Species Act citizen-suit channels
 
@@ -416,8 +414,7 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 #### United States v. Bestfoods
 
 **Docket or dockets:** No. 97-454.
-
-**Decided:** 1998-06-08.
+**Decided:** June 8, 1998.
 
 ##### Corporate ownership does not itself impose subsidiary liability
 
@@ -441,8 +438,6 @@ For review of EPA’s contemporaneous reasons, see [Administrative Law](../HOLDI
 
 - **Key Tronic Corp. v. United States, June 6, 1994:** Applied for attention to the actual statutory function; its response-cost and fee rules are not enlarged.
 - **Peacock v. Thomas, February 21, 1996:** Distinguished in its separate judgment-collection jurisdiction setting; its distinction between derivative liability and an independently founded duty informs the two routes here.
-
-
 
 ### Grazing priority, permitted use and applicant qualifications
 
@@ -475,7 +470,7 @@ If substantial authorized use has not occurred for two consecutive grazing fee y
 
 Temporary nonuse requires conformity with the applicable land-use, allotment-management or other activity plan and rangeland-health rules, stated reasons and annual approval; it may continue for no more than three consecutive years. Reasons may include financial circumstances or annual livestock fluctuations. Temporarily available forage may be offered to qualified others under the governing procedure. These provisions neither validate permanent abandonment of grazing nor restore the conservation-use rule outside this case.
 
-**Limits and questions not reached:** The facial statutory ruling depends on meaningful preservation of existing active and suspended-use priority; a later unlawful allocation is not approved. The conservation-use invalidation, unpresented arbitrary-and-capricious challenge and individual permit or compensation claims remain outside the judgment.
+The facial statutory ruling depends on meaningful preservation of existing active and suspended-use priority; a later unlawful allocation is not approved. The conservation-use invalidation, unpresented arbitrary-and-capricious challenge and individual permit or compensation claims remain outside the judgment.
 
 **Operative remedy or transition:** Affirm the two statutory-authority rulings without a new agency proceeding.
 
@@ -493,7 +488,7 @@ For prospective ownership of cooperative improvements in Public Lands Council v.
 
 #### Solid Waste Agency of Northern Cook County v. U.S. Army Corps of Engineers, 531 U.S. 159
 
-**Docket or dockets:** No. 99-1178
+**Docket or dockets:** No. 99-1178.
 **Decided:** January 9, 2001.
 
 ##### Whether migratory-bird use alone authorizes section 404 jurisdiction over these isolated ponds
@@ -569,7 +564,6 @@ For this decision of February 27, 2001, Nos. 99-1257 and 99-1426, Environmental 
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council: preserves lawful agency choice within delegated ambiguity; it supplies no authority to nullify retained specific provisions.
 - Christensen v. Harris County: preserves the distinct inquiry into interpretive force and the limits of interpretation; no statutory command becomes optional merely through agency characterization.
 
-
 ### Constitutional limits on protected-wildlife taking
 
 #### Gibbs v. Babbitt
@@ -620,9 +614,9 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 
 **Proposition-level authority:** Part I of Chief Justice Stone-Zsela's Opinion of the Court is joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer. Those seven directly adopt this statutory rule and its qualifications.
 
-**Limits and questions not reached:** Section 110(a)(2)(D) requires adequate plan provisions consistent with Title I prohibiting emissions that significantly contribute to nonattainment in another State or interfere with maintenance by another State of the applicable national primary or secondary ambient air-quality standard. Significant contribution qualifies the nonattainment branch; the separate maintenance branch requires interference with maintenance. The adjacent significant-deterioration/visibility and §§115/126 compliance duties remain in their own settings and are not newly adjudicated here. Section 110(a)(2)(A) calls for enforceable limits and other means or techniques, including fees, marketable permits and emissions-right auctions, with necessary or appropriate schedules. Those methods do not independently authorize replacement of the statutory air-quality objective. Under §110(k)(5), correction follows substantial inadequacy to attain or maintain the relevant national standard, adequately mitigate the identified interstate transport or otherwise comply with the Act. To the extent EPA considers appropriate the finding subjects the State to requirements applicable when the deficient plan was developed and submitted; EPA may adjust applicable dates, but not an unelapsed Part D attainment date. Section 110(k)(5) requires public findings and notice and permits a reasonable submission deadline no later than eighteen months after notice. The federal-plan, approval and notice rules do not establish that a new statutory trigger has occurred or impose a new judicial deadline.
-
 **Material application:** The agency first identified interstate contribution from magnitude, frequency and relative modeled effects, then used controls estimated at no more than $2,000 per ton. Actual delegated plan-adequacy, correction and rulemaking authority supports a reasonable implementation choice; the categorical holding does not independently validate the precise benchmark or modeling.
+
+**Limits and questions not reached:** Section 110(a)(2)(D) requires adequate plan provisions consistent with Title I prohibiting emissions that significantly contribute to nonattainment in another State or interfere with maintenance by another State of the applicable national primary or secondary ambient air-quality standard. Significant contribution qualifies the nonattainment branch; the separate maintenance branch requires interference with maintenance. The adjacent significant-deterioration/visibility and §§115/126 compliance duties remain in their own settings and are not newly adjudicated here. Section 110(a)(2)(A) calls for enforceable limits and other means or techniques, including fees, marketable permits and emissions-right auctions, with necessary or appropriate schedules. Those methods do not independently authorize replacement of the statutory air-quality objective. Under §110(k)(5), correction follows substantial inadequacy to attain or maintain the relevant national standard, adequately mitigate the identified interstate transport or otherwise comply with the Act. To the extent EPA considers appropriate the finding subjects the State to requirements applicable when the deficient plan was developed and submitted; EPA may adjust applicable dates, but not an unelapsed Part D attainment date. Section 110(k)(5) requires public findings and notice and permits a reasonable submission deadline no later than eighteen months after notice. The federal-plan, approval and notice rules do not establish that a new statutory trigger has occurred or impose a new judicial deadline.
 
 ##### A lawful budget preserves state selection when real means remain
 
@@ -645,7 +639,6 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 - **MCI Telecommunications Corp. v. American Telephone & Telegraph Co.:** Its prohibition on replacing a mandatory statutory task with agency policy remains binding.
 - **AT&T Corp. v. Iowa Utilities Board and New York v. FERC:** Actual federal assignments, constraints on their exercise and preserved state functions remain distinct; neither decision supplies a general presumption of regulatory power.
 - **New York v. United States; Hodel v. Virginia Surface Mining & Reclamation Assn., 452 U.S. 264; FERC v. Mississippi, 456 U.S. 742:** Their distinction between lawful federal regulation with genuine state alternatives and compulsory state administration applies. The constitutional floor does not erase greater statutory means-choice protections.
-
 
 ### Mechanized wetland redeposit, farming recapture and discharge penalties
 
@@ -696,6 +689,7 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 
 **Docket or dockets:** Nos. 07-984 and 07-990.
 **Decided:** June 22, 2009.
+
 **Companion or consolidated matters:** Alaska v. Southeast Alaska Conservation Council, No. 07-990, was consolidated with the mine operator’s petition.
 
 For the weight given to EPA’s project memorandum, see [Administrative Law](../HOLDINGS.md#what-weight-may-a-court-give-epas-memorandum-on-the-kensington-deposit).
@@ -743,8 +737,6 @@ For the weight given to EPA’s project memorandum, see [Administrative Law](../
 
 **Later-authority backlinks:** [United States v. Atlantic Research Corp., No. 06-562, June 11, 2007 — direct recovery under §107(a) of a party’s own voluntary cleanup costs](../HOLDINGS.md#may-a-potentially-responsible-party-recover-the-costs-of-its-own-voluntary-cleanup).
 
-
-
 ### Direct cleanup costs and contribution under CERCLA
 
 #### United States v. Atlantic Research Corp., 551 U.S. 128 (2007)
@@ -785,19 +777,18 @@ For the weight given to EPA’s project memorandum, see [Administrative Law](../
 
 **Proposition-level authority:** Part I of Thomas's opinion, unanimous.
 
-**Limits and questions not reached:** The federal duty may incorporate approved-program content, but approval alone does not make every independent state condition or discretionary judgment a nondiscretionary federal obligation. Statutory eligibility, applicable notice and the actual nondiscretionary duty remain to be established.
-
 **Material application:** The buffer rule restricts disturbance within one hundred feet of an intermittent or perennial stream unless the Director specifically authorizes it and finds no adverse effect on normal flow or gradient, fish migration or related environmental values, no material damage to water quantity or quality, and no causation of or contribution to violation of applicable state or federal water-quality standards. Each condition requires its own analysis; the retained duty does not establish a universal valley-fill prohibition.
 
-**Operative remedy or transition:** The categorical immunity dismissal of Counts 2 and 3 is vacated. The courts must identify the required findings and incorporated compliance content and decide remaining interpretation and compliance issues. Supported undisturbed findings may be used; no automatic new trial is required. For prospective officer relief and the limits on the returned injunction in Bragg, June 30, 2003, historical petition No. 01-619, see Federal Courts: Immunities and Remedies.
+**Limits and questions not reached:** The federal duty may incorporate approved-program content, but approval alone does not make every independent state condition or discretionary judgment a nondiscretionary federal obligation. Statutory eligibility, applicable notice and the actual nondiscretionary duty remain to be established.
 
+**Operative remedy or transition:** The categorical immunity dismissal of Counts 2 and 3 is vacated. The courts must identify the required findings and incorporated compliance content and decide remaining interpretation and compliance issues. Supported undisturbed findings may be used; no automatic new trial is required. For prospective officer relief and the limits on the returned injunction in Bragg, June 30, 2003, historical petition No. 01-619, see Federal Courts: Immunities and Remedies.
 
 ### Whether the Clean Water Act and tributary regulations cover these connected wetlands
 
 #### United States v. Deaton - connected wetlands and delineation
 
 **Docket or dockets:** Review of the Fourth Circuit judgment reported at 332 F.3d 698.
-**Decided:** 2003-12-11.
+**Decided:** December 11, 2003.
 
 For United States v. Deaton, decided December 11, 2003, review of 332 F.3d 698, the distinct channel-protection question is in Constitutional Structure and the restoration question is in Federal Courts: Immunities and Remedies.
 
@@ -846,8 +837,7 @@ For United States v. Deaton, decided December 11, 2003, review of 332 F.3d 698, 
 #### Alaska Department of Environmental Conservation v. EPA, 540 U.S. 461
 
 **Docket or dockets:** No. 02-658.
-
-**Decided:** 2004-01-21.
+**Decided:** January 21, 2004.
 
 For the record-supported APA application and existing conditional permit, see Administrative Law, Alaska Department of Environmental Conservation v. EPA, decided January 21, 2004, No. 02-658.
 
@@ -866,7 +856,7 @@ For the record-supported APA application and existing conditional permit, see Ad
 #### Engine Manufacturers Association v. South Coast Air Quality Management District, 541 U.S. 246
 
 **Docket or dockets:** No. 02-1343.
-**Decided:** 2004-04-28.
+**Decided:** April 28, 2004.
 
 ##### A compulsory purchase criterion can enforce an emissions standard
 
@@ -874,9 +864,7 @@ For the record-supported APA application and existing conditional permit, see Ad
 
 **Proposition-level authority:** Breyer's opinion joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Thomas and Ginsburg; eight rationale votes. Souter concurs in the judgment only.
 
-**Material application and remand limits:**
-
-The prospective rules concern sweepers, public light- and medium-duty fleets, transit vehicles, solid-waste vehicles, airport passenger transport and public heavy-duty fleets. Rules 1191 and 1196 exempt their respective private contractor fleets, while the other four contain private applications. A new purchase or fleet addition is not necessarily a new motor vehicle under the federal statute; Rule 1191 expressly addresses used vehicles.
+**Material application:** The prospective rules concern sweepers, public light- and medium-duty fleets, transit vehicles, solid-waste vehicles, airport passenger transport and public heavy-duty fleets. Rules 1191 and 1196 exempt their respective private contractor fleets, while the other four contain private applications. A new purchase or fleet addition is not necessarily a new motor vehicle under the federal statute; Rule 1191 expressly addresses used vehicles.
 
 **Material commercial-availability qualifications.** These provisions are not a uniform exemption. CARB is the California Air Resources Board; LEV, ULEV, SULEV and ZEV denote low-, ultra-low-, super-ultra-low- and zero-emission vehicles, respectively:
 
@@ -904,15 +892,13 @@ The judgment under review addresses the enacted prospective rules. April 28 prec
 #### South Florida Water Management District v. Miccosukee Tribe of Indians, 541 U.S. 95
 
 **Docket or dockets:** No. 02-626.
-**Decided:** 2004-03-23.
+**Decided:** March 23, 2004.
 
 ##### A point source may convey pollutants generated elsewhere
 
 **Holding:** A pump, pipe, ditch or other point-source conveyance may discharge pollutants that it transports from elsewhere; the Clean Water Act does not require the conveyance itself to generate them. A permit claimant must still establish an addition of a pollutant to covered receiving waters from that point source.
 
 **Proposition-level authority:** Part I of O'Connor's opinion, joined by all nine Justices, controls the conveyance rule and its distinct discharge predicates.
-
-
 
 ##### The addition predicate requires resolution of the actual water-body dispute
 
@@ -926,14 +912,13 @@ The judgment under review addresses the enacted prospective rules. April 28 prec
 
 **Treatment of earlier authority:** Borden Ranch Partnership v. Army Corps of Engineers is applied to the requirement of actual conveyance and addition and to rejection of an origin prerequisite; its § 404 soil-deposit and farming-recapture application retains its distinct setting. Arkansas v. Oklahoma preserves the Act's water-quality and supported-record requirements in its federal permitting context. United States v. Deaton remains controlling on the demonstrated connected-system coverage it decided; coverage does not merge all connected waters for the addition inquiry.
 
-
-
 ### Clean Water Act coverage of wetlands adjacent to tributaries
 
 #### Rapanos v. United States and Carabell v. United States Army Corps of Engineers, 547 U.S. 715 — adjacent wetlands
 
 **Docket or dockets:** Nos. 04-1034 and 04-1384.
 **Decided:** June 19, 2006.
+
 **Companion or consolidated matters:** Rapanos (No. 04-1034) concerns civil enforcement at three sites. Carabell (No. 04-1384) concerns the Corps’ permit jurisdiction.
 
 For the six-Justice ruling on independent regulatory construction, see [Administrative Law](../HOLDINGS.md#how-courts-interpret-the-tributary-and-adjacency-regulations-and-evaluate-technical-proof).
@@ -974,6 +959,7 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 
 **Docket or dockets:** Nos. 07-588, 07-589 and 07-597.
 **Decided:** April 1, 2009.
+
 **Companion or consolidated matters:** PSEG Fossil LLC v. Riverkeeper, Inc., No. 07-589, and Utility Water Act Group v. Riverkeeper, Inc., No. 07-597, were decided with Entergy, No. 07-588, under one opinion and mandate.
 
 ##### May EPA compare incremental costs and environmental gains in choosing cooling-water intake technology?
@@ -999,7 +985,7 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 #### Department of Transportation v. Public Citizen, 541 U.S. 752
 
 **Docket or dockets:** No. 03-358.
-**Decided:** 2004-06-07
+**Decided:** June 7, 2004.
 
 ##### NEPA connects the required analysis to the agency's own action and authority
 
@@ -1011,7 +997,9 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 
 **Limits and questions not reached:** The statutory allocation must substantiate the claimed absence of agency control; foreseeability and a necessary implementation step alone do not establish the required causation.
 
-**Treatment of earlier authority:** - Metropolitan Edison Co. v. People Against Nuclear Energy supplies NEPA's reasonably close causal relationship and defeats attribution based only on a necessary implementation sequence.
+**Treatment of earlier authority:**
+
+- Metropolitan Edison Co. v. People Against Nuclear Energy supplies NEPA's reasonably close causal relationship and defeats attribution based only on a necessary implementation sequence.
 - Robertson v. Methow Valley Citizens Council supplies the procedural duty to make an informed choice within the agency's actual authority; it supplies no additional power to prevent the President's entry decision.
 
 ##### Cumulative-impact analysis and preservation retain their distinct requirements
@@ -1022,7 +1010,9 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 
 **Material application:** No additional regulatory alternative was meaningfully presented, and no supported obvious defect provided notice despite that omission. This forfeiture does not dispose of the separately preserved causation or conformity objections. An environmental-entry veto also exceeds FMCSA’s statutory options.
 
-**Treatment of earlier authority:** - Vermont Yankee Nuclear Power Corp. v. Natural Resources Defense Council supplies meaningful presentation of an alternatives objection, applied here subject to the supported-obvious-defect qualification.
+**Treatment of earlier authority:**
+
+- Vermont Yankee Nuclear Power Corp. v. Natural Resources Defense Council supplies meaningful presentation of an alternatives objection, applied here subject to the supported-obvious-defect qualification.
 
 ##### The conformity regulations separately require direct emissions or practicable continuing control
 
@@ -1039,7 +1029,7 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 #### Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55 — Wilderness management and environmental supplementation
 
 **Docket or dockets:** No. 03-101.
-**Decided:** 2004-06-14
+**Decided:** June 14, 2004.
 
 For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03-101, see Administrative Law for [Section 706(1) requires a discrete act that governing law makes obligatory](../HOLDINGS.md#section-7061-requires-a-discrete-act-that-governing-law-makes-obligatory); [These planning projections do not create the compulsory continuing program alleged](../HOLDINGS.md#these-planning-projections-do-not-create-the-compulsory-continuing-program-alleged).
 
@@ -1051,15 +1041,17 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Proposition-level authority:** Parts I–IV of Thomas’s opinion, joined by all nine Justices; direct unanimous support for this live-claim proposition.
 
-**Material statutory qualifications:** The standard governs during review and until Congress determines otherwise. It permits continued mining, grazing and mineral leasing in the manner and degree existing on October 21, 1976, while separately requiring action against unnecessary or undue degradation or to afford environmental protection. Unless previously withdrawn, the lands remain open to appropriation under mining law during review, subject to withdrawal under §1714 for reasons other than preservation of wilderness character. Following congressional wilderness designation, the Wilderness Act's national-forest wilderness rules govern, including mineral surveys, development, access, land exchange and claimant ingress and egress.
-
-**Limits and questions not reached:** Section 1732(a) separately requires plan-conforming multiple-use and sustained-yield management, with separately dedicated tracts governed by their dedicating law. Section 1732(b)’s unnecessary-or-undue-degradation command retains its distinct operation.
-
 **Material application:** The organizations seek continuing supervision of wilderness management, rather than a discrete act the binding nonimpairment standard requires. The statutory objective remains binding even though it does not supply that missing discrete-act predicate.
+
+**Limits and questions not reached:** The standard governs during review and until Congress determines otherwise. It permits continued mining, grazing and mineral leasing in the manner and degree existing on October 21, 1976, while separately requiring action against unnecessary or undue degradation or to afford environmental protection. Unless previously withdrawn, the lands remain open to appropriation under mining law during review, subject to withdrawal under §1714 for reasons other than preservation of wilderness character. Following congressional wilderness designation, the Wilderness Act's national-forest wilderness rules govern, including mineral surveys, development, access, land exchange and claimant ingress and egress.
+
+Section 1732(a) separately requires plan-conforming multiple-use and sustained-yield management, with separately dedicated tracts governed by their dedicating law. Section 1732(b)’s unnecessary-or-undue-degradation command retains its distinct operation.
 
 **Operative remedy or transition:** Reverse and remand for dismissal of the generalized section 706(1) demand. Review of final action violating a binding boundary remains available through its proper channel.
 
-**Treatment of earlier authority:** - Lujan v. National Wildlife Federation, 497 U.S. 871: applied against wholesale program supervision, while permitting review directed to an identifiable agency act.
+**Treatment of earlier authority:**
+
+- Lujan v. National Wildlife Federation, 497 U.S. 871: applied against wholesale program supervision, while permitting review directed to an identifiable agency act.
 - Lincoln v. Vigil: applied to distinguish enforceable law from administrative discretion; the present decision specifies the complete discrete-act rule for §706(1).
 
 ##### Supplementation requires relevant major action remaining to occur
@@ -1072,7 +1064,9 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Operative remedy or transition:** Dismiss the demand to supplement these completed plan approvals; permissive supplementation is not converted into a mandatory duty.
 
-**Treatment of earlier authority:** - Marsh v. Oregon Natural Resources Council, 490 U.S. 360: applied to supplementation where relevant major federal action remains; completed plan approval differs from an unfinished project whose EIS has already been prepared.
+**Treatment of earlier authority:**
+
+- Marsh v. Oregon Natural Resources Council, 490 U.S. 360: applied to supplementation where relevant major federal action remains; completed plan approval differs from an unfinished project whose EIS has already been prepared.
 - Department of Transportation v. Public Citizen: applied at its requirement to identify the agency action and available choices; BLM's authority over management remains governed by its own statutes.
 
 ### Removal of listed electric utilities from hazardous air pollutant regulation
@@ -1127,6 +1121,7 @@ For enforcement-stage review and the fair-notice reservation, see [Federal Court
 
 **Docket or dockets:** Nos. 06-736 and 06-750.
 **Decided:** June 7, 2007.
+
 **Companion or consolidated matters:** EPA and the industry petitioners sought reinstatement of the same national Equipment Replacement Provision.
 
 ##### May EPA categorically exempt replacements that meet cost and engineering criteria?

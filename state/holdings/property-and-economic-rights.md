@@ -216,7 +216,6 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 #### United States v. A Parcel of Land Known as 92 Buena Vista Avenue, 507 U.S. 111 (1993)
 
 **Docket or dockets:** No. 91-781.
-
 **Decided:** February 24, 1993.
 
 ##### The innocent-owner defense is available to an owner who received a gift
@@ -236,21 +235,20 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Proposition-level authority:** Stevens's opinion, joined by Stone, Blackmun, O’Connor and Souter, controls with five votes. Scalia and Thomas concur in this practical result on their separately stated relation-back analysis; no narrower-ground inference is needed.
 
+**Limits and questions not reached:** The precise knowledge date, general knowledge-versus-consent construction, tracing, actual innocence, unpresented estoppel and a constitutional guarantee remain undecided. Section 881(a)(7)’s separate defense is not construed. Traditional relation back independently preserves the defense opportunity, so no retroactivity holding for §881(h)’s 1984 enactment is necessary.
+
+**Operative remedy or transition:** Affirm defense eligibility and remand for Goodwin’s statutory showing and any properly unresolved forfeiture issues; no title decree or unconditional forfeiture immunity.
+
 **Treatment of earlier authority:**
 
 - United States v. Stowell, 133 U.S. 1 (1890): applied for the requirement of condemnation to perfect forfeiture title and its retrospective effect; relation back survives but does not bypass the statutory defense.
 - Caplin & Drysdale, Chartered v. United States, 491 U.S. 617 (1989): distinguished as a different statutory scheme; no weakening of valid relation back after authorized forfeiture follows.
-
-**Limits and questions not reached:** The precise knowledge date, general knowledge-versus-consent construction, tracing, actual innocence, unpresented estoppel and a constitutional guarantee remain undecided. Section 881(a)(7)’s separate defense is not construed. Traditional relation back independently preserves the defense opportunity, so no retroactivity holding for §881(h)’s 1984 enactment is necessary.
-
-**Operative remedy or transition:** Affirm defense eligibility and remand for Goodwin’s statutory showing and any properly unresolved forfeiture issues; no title decree or unconditional forfeiture immunity.
 
 ### Interstate escheat of securities distributions
 
 #### Delaware v. New York, 507 U.S. 490 (1993)
 
 **Docket or dockets:** No. 111, Original.
-
 **Decided:** March 30, 1993.
 
 ##### Identify the obligation before allocating unclaimed funds
@@ -281,21 +279,20 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Proposition-level authority:** Thomas’s Opinion of the Court, III; Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** State law identifies the actual enforceable debt before federal priority applies. A true paying agent’s return obligation differs from a record-owner intermediary’s debt to its customer. Other proper evidence may establish creditor addresses; rejecting generalized estimates does not prohibit all indirect proof. Claims that particular excess funds already belong to an intermediary remain unresolved.
+
+**Operative remedy or transition:** Sustain exceptions in part and overrule them in part; return to the Special Master to identify obligations and address evidence and recommend a decree. No fixed proportion or amount is awarded.
+
 **Treatment of earlier authority:**
 
 - Pennsylvania v. New York, 407 U.S. 206 — applied: missing address evidence does not authorize a different substantive priority.
 - Texas v. New Jersey, 379 U.S. 674 — applied: actual address proof determines primary entitlement.
-
-**Limits and questions not reached:** State law identifies the actual enforceable debt before federal priority applies. A true paying agent’s return obligation differs from a record-owner intermediary’s debt to its customer. Other proper evidence may establish creditor addresses; rejecting generalized estimates does not prohibit all indirect proof. Claims that particular excess funds already belong to an intermediary remain unresolved.
-
-**Operative remedy or transition:** Sustain exceptions in part and overrule them in part; return to the Special Master to identify obligations and address evidence and recommend a decree. No fixed proportion or amount is awarded.
 
 ### Interstate water decrees and equitable allocation
 
 #### Nebraska v. Wyoming, 507 U.S. 584 (1993)
 
 **Docket or dockets:** No. 108, Original.
-
 **Decided:** April 20, 1993.
 
 ##### Inland Lakes rights were settled in the original allocation
@@ -350,15 +347,15 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court, V; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (9 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
-**Treatment of earlier authority:**
-
-- Nebraska v. Wyoming, 325 U.S. 589 and 665 — construed: allocation calculations, Paragraph IV priority and Paragraph V canal allocation remain distinct.
-
 **Limits and questions not reached:** Enforcement and modification burdens remain distinct; Rule 56 is a guide under Rule 17.2. The Grayrocks settlement binds its parties but incorporation is undecided; no present interference with its minimum releases is shown. Paragraph XIII already permits warranted new protection. The exact scope of Paragraph X, project injury, excessive calls and remaining downstream factual questions are not resolved.
 
 **Operative remedy or transition:** Grant the Inland Lakes and limited no-canal-cap partial judgments; deny the remaining summary-judgment motions and overrule all exceptions. No new final river decree or injunction issues. Necessary temporary delivery storage preserves the recognized quantity without altering other Guernsey or Glendo rights; the acquiescence alternative has eight votes and no Stone join.
 
 For Nebraska v. Wyoming, April 20, 1993, No. 108, Original, concerning enforcement, modification and summary judgment in original actions, see **Federal Courts — Enforcement, modification and summary judgment in original actions**.
+
+**Treatment of earlier authority:**
+
+- Nebraska v. Wyoming, 325 U.S. 589 and 665 — construed: allocation calculations, Paragraph IV priority and Paragraph V canal allocation remain distinct.
 
 **Later-authority backlinks:** Nebraska v. Wyoming, 534 U.S. 40, November 13, 2001, enters the complete Modified North Platte Decree and dismisses all claims, counterclaims and cross-claims brought in the case, including settled claims for which leave to file was or could have been sought, with prejudice. That operative settlement concludes the earlier leave and remand directions; it preserves the enforcement/modification distinction, Inland Lakes entitlement and distinction between canal-priority limits and absolute diversion caps. The replacement instrument is set out under Property and Economic Rights — Modified North Platte allocation and decree administration.
 
@@ -377,13 +374,13 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 
 **Limits and questions not reached:** The decree's geography and priorities remain operative. Its settled allocation cannot be reopened merely to obtain quantified certainty.
 
+**Operative remedy or transition:** Overrule Wyoming's four exceptions unanimously and the United States' and Nebraska's exceptions to the Fourth Cross-Claim 8–1 (Thomas would sustain those two). Allow Nebraska Counts I–III and Wyoming Second–Fourth Counterclaims and Second–Fifth Cross-Claims only within the admitted scope; deny Nebraska Count IV without prejudice. Reject the First Counterclaim and First Cross-Claim only insofar as they seek the mass ceiling, preserving discrete below-Tri-State calls, priority bypasses and relevant waste defenses. Return the Glendo enforcement/modification, Laramie changed-condition and carriage-loss theories for proof before the Master. No injury, breach, new allocation, release quantity, revised formula, seasonal award, damages, priority or operating injunction is adjudicated.
+
 **Treatment of earlier authority:**
 
 - Nebraska v. Wyoming, 325 U.S. 589: preserves allocation, geography and priority terms.
 - Nebraska v. Wyoming, 345 U.S. 981: preserves the decree as modified in 1953.
 - Nebraska v. Wyoming, April 20, 1993: applies distinct enforcement and modification burdens; modification requires clear and convincing real and substantial injury. Its Inland Lakes acquiescence alternative is not generalized here.
-
-**Operative remedy or transition:** Overrule Wyoming's four exceptions unanimously and the United States' and Nebraska's exceptions to the Fourth Cross-Claim 8–1 (Thomas would sustain those two). Allow Nebraska Counts I–III and Wyoming Second–Fourth Counterclaims and Second–Fifth Cross-Claims only within the admitted scope; deny Nebraska Count IV without prejudice. Reject the First Counterclaim and First Cross-Claim only insofar as they seek the mass ceiling, preserving discrete below-Tri-State calls, priority bypasses and relevant waste defenses. Return the Glendo enforcement/modification, Laramie changed-condition and carriage-loss theories for proof before the Master. No injury, breach, new allocation, release quantity, revised formula, seasonal award, damages, priority or operating injunction is adjudicated.
 
 **Later-authority backlinks:** Nebraska v. Wyoming, 534 U.S. 40, November 13, 2001, enters the complete Modified North Platte Decree and dismisses all claims, counterclaims and cross-claims brought in the case, including settled claims for which leave to file was or could have been sought, with prejudice. That operative settlement concludes the earlier leave and remand directions; it preserves the enforcement/modification distinction, Inland Lakes entitlement and distinction between canal-priority limits and absolute diversion caps. The replacement instrument is set out under Property and Economic Rights — Modified North Platte allocation and decree administration.
 
@@ -392,7 +389,6 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 #### Conroy v. Aniskoff, 507 U.S. 511 (1993)
 
 **Docket or dockets:** No. 91-1353.
-
 **Decided:** March 31, 1993.
 
 ##### Service tolls redemption without a separate prejudice showing
@@ -401,22 +397,21 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 
 **Proposition-level authority:** Stevens’s Opinion of the Court, I; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** Other statutory protections retain their express impairment conditions. Career service is included; no adverse-effect showing is added to §525. Remaining title and procedural questions are undecided, and the tax debt survives.
+
+**Operative remedy or transition:** Reverse the Maine judgment and remand for exclusion of qualifying military service from the redemption calculation.
+
 **Treatment of earlier authority:**
 
 - Boone v. Lightner, 319 U.S. 561 — distinguished: discretionary stay provisions retain their own impairment inquiry.
 - Ebert v. Poston, 266 U.S. 548 — distinguished as construing earlier language; later redemption protection governs.
 - King v. St. Vincent’s Hospital, December 16, 1991 — applied by analogy as text-in-context interpretation, not a universal military-service exemption.
 
-**Limits and questions not reached:** Other statutory protections retain their express impairment conditions. Career service is included; no adverse-effect showing is added to §525. Remaining title and procedural questions are undecided, and the tax debt survives.
-
-**Operative remedy or transition:** Reverse the Maine judgment and remand for exclusion of qualifying military service from the redemption calculation.
-
 ### Submerged lands and fixed coastal baselines
 
 #### United States v. Louisiana (Alabama and Mississippi Boundary Case), 507 U.S. 7 (1993)
 
 **Docket or dockets:** No. 9, Original.
-
 **Decided:** February 22, 1993.
 
 ##### Fixed Alabama baseline under the supplemental decree
@@ -425,16 +420,16 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 
 **Proposition-level authority:** The Court's unsigned supplemental decree, paragraphs 1–6, entered in its continuing original action. This is binding decretal relief for the parties; it announces no new general coastal-ownership test or opinion rationale.
 
+**Limits and questions not reached:** The decree implements antecedent inland-water and coastal determinations. It redraws no interstate boundary and creates no general coastal-ownership test or consent-based jurisdiction. The public unsigned instrument discloses no individual vote tally.
+
+**Operative remedy or transition:** The complete paragraph 3(a)–(c) schedule of the United States–Alabama January 1993 joint motion, proposed-decree printed pages 3–19 (PDF pages 10–26), is incorporated: [operative schedule](https://archive.org/download/micro_IA40385013_0325/micro_IA40385013_0325%202.%20Motion.pdf#page=10). Every FROM, THROUGH and TO designation, both plane-coordinate systems and paragraph 3(a)’s Alabama-side limit are controlling; no abbreviated coordinate list substitutes for them. The baseline becomes fixed February 22, 1993. Each party bears its own costs; implementation and supplementation authority is retained.
+
 **Treatment of earlier authority:**
 
 - United States v. Louisiana, 363 U.S. 1 (1960), and decree, 364 U.S. 502 (1960): implemented through the coastline description used to delimit the Submerged Lands Act grant.
 - United States v. Louisiana (Alabama and Mississippi Boundary Case), 470 U.S. 93 (1985): preserved; the whole Sound's historic inland-water status is not reopened.
 - United States v. Louisiana, 485 U.S. 88 (1988): preserved; the Mississippi coastline determination is not relitigated.
 - United States v. Louisiana, 498 U.S. 9 (1990): supplemented under retained jurisdiction; previously fixed baseline portions retain their force, and the remaining specified Alabama baseline becomes fixed.
-
-**Limits and questions not reached:** The decree implements antecedent inland-water and coastal determinations. It redraws no interstate boundary and creates no general coastal-ownership test or consent-based jurisdiction. The public unsigned instrument discloses no individual vote tally.
-
-**Operative remedy or transition:** The complete paragraph 3(a)–(c) schedule of the United States–Alabama January 1993 joint motion, proposed-decree printed pages 3–19 (PDF pages 10–26), is incorporated: [operative schedule](https://archive.org/download/micro_IA40385013_0325/micro_IA40385013_0325%202.%20Motion.pdf#page=10). Every FROM, THROUGH and TO designation, both plane-coordinate systems and paragraph 3(a)’s Alabama-side limit are controlling; no abbreviated coordinate list substitutes for them. The baseline becomes fixed February 22, 1993. Each party bears its own costs; implementation and supplementation authority is retained.
 
 #### United States v. Alaska
 
@@ -479,17 +474,17 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 
 **Proposition-level authority:** O'Connor's Parts III–IV, joined by Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer: seven Justices.
 
+**Current-force modification:** The June 29, 2000 implementing decree completes the earlier direction to propose a decree. Its fixed offshore line, qualified reciprocal injunctions, lease-administration terms and 180-day Section 7 escrow-distribution obligation now govern implementation. The reservation coastlines remain ambulatory, and jurisdiction is retained to effectuate and supplement the decree and the parties' rights. The 1997 title and baseline holdings remain unchanged.
+
 **Material application:** The 1957 application’s extreme-low-water boundary, coastal features and identified aquatic habitat establish inclusion. The regulation immediately barred settlement, location, sale, selection, entry, lease and other disposals, including mining and mineral leasing, only insofar as the proposed reservation would prevent them; administrative jurisdiction remained unchanged. Those conditions nevertheless gave the specific segregation present legal effect.
 
 **Limits and questions not reached:** Section 6(e) supplies title-defeating intent, separately from §6(m)’s incorporation of the Submerged Lands Act. Neither general ownership nor wildlife purpose alone suffices. The 1960 reservation receives no retroactive effect; the 1980 enlargement does not set the original boundary. Scalia and Thomas do not join the geographic determination.
 
 **Operative remedy or transition:** Alaska’s baseline, Dinkum and Petroleum Reserve exceptions are overruled; the United States’ original Range exception is sustained. The parties must propose a conforming implementing decree; jurisdiction is retained and each bears its own costs. No final coordinate schedule, new survey, damages or oil-accounting award is entered.
 
-**Current-force modification:** The June 29, 2000 implementing decree completes the earlier direction to propose a decree. Its fixed offshore line, qualified reciprocal injunctions, lease-administration terms and 180-day Section 7 escrow-distribution obligation now govern implementation. The reservation coastlines remain ambulatory, and jurisdiction is retained to effectuate and supplement the decree and the parties' rights. The 1997 title and baseline holdings remain unchanged.
+**Treatment of earlier authority:** Utah Division and Montana’s distinct inclusion and retention requirements govern. The statutory wildlife exclusion reaches this legally effective temporary segregation without treating every pending application as a completed reservation.
 
 **Later-authority backlinks:** United States v. Alaska, No. 84, Original, June 29, 2000: implementing decree, Paragraphs A-G and original Exhibit A; fixed offshore boundary, qualified resource rights, lease and escrow transitions, and retained jurisdiction.
-
-**Treatment of earlier authority:** Utah Division and Montana’s distinct inclusion and retention requirements govern. The statutory wildlife exclusion reaches this legally effective temporary segregation without treating every pending application as a completed reservation.
 
 ### Housing assistance contract adjustments
 
@@ -543,8 +538,7 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 #### United States v. James Daniel Good Real Property, 510 U.S. 43
 
 **Docket or dockets:** No. 92-1180.
-
-**Decided:** 1993-12-13.
+**Decided:** December 13, 1993.
 
 ##### Notice and a hearing before civil seizure of real property
 
@@ -566,22 +560,21 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Proposition-level authority:** Kennedy's opinion for the Court, Statutory timing portion, joined by Stone, Blackmun, Stevens, O'Connor, Scalia, Souter, Thomas, and Ginsburg. All nine adopt this construction and reversal of the contrary ground below.
 
+**Limits and questions not reached:** The notice holding concerns civil real-property forfeiture, not criminal forfeiture or ultimate forfeiture liability. Statutory promptness remains mandatory; an independently supported constitutional-delay claim or otherwise authorized relief is not extinguished.
+
+**Operative remedy or transition:** The hearing ruling is affirmed, 6–3, and the statutory-dismissal ground reversed, 9–0; the case is remanded. The timely forfeiture action may proceed lawfully. Restoration, accounting or other consequences of the interim seizure require an independently authorized basis; no award, automatic dismissal, return of title or sovereign damages is ordered.
+
 **Treatment of earlier authority:**
 
 - Brock v. Pierce County: applied to distinguish a mandatory timing duty from an unstated loss of governmental authority.
 - United States v. Montalvo-Murillo: applied to reject an automatic substantive remedy that the timing provision does not prescribe; its distinct hearing duty is not diluted.
-
-**Limits and questions not reached:** The notice holding concerns civil real-property forfeiture, not criminal forfeiture or ultimate forfeiture liability. Statutory promptness remains mandatory; an independently supported constitutional-delay claim or otherwise authorized relief is not extinguished.
-
-**Operative remedy or transition:** The hearing ruling is affirmed, 6–3, and the statutory-dismissal ground reversed, 9–0; the case is remanded. The timely forfeiture action may proceed lawfully. Restoration, accounting or other consequences of the interim seizure require an independently authorized basis; no award, automatic dismissal, return of title or sovereign damages is ordered.
 
 ### Development permits and property dedications
 
 #### Dolan v. City of Tigard, 512 U.S. 374
 
 **Docket or dockets:** No. 93-518.
-
-**Decided:** 1994-06-24.
+**Decided:** June 24, 1994.
 
 ##### The City must justify the nature and extent of each demanded dedication
 
@@ -616,14 +609,14 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Proposition-level authority:** Justice O'Connor's opinion of the Court, joined by Chief Justice Stone-Zsela and Justices Scalia, Kennedy and Thomas; five Justices adopt the application and its estimation allowance.
 
+**Limits and questions not reached:** No conveyance occurred and no completed taking or compensation amount is determined. The separate 15-percent open-space rule and the constitutionality and unadjudicated consequences of the variance procedure remain outside decision; failure to propose an alternative is not made a forfeiture rule. Ordinary zoning, monetary exactions and generally applicable legislative conditions remain reserved.
+
+**Operative remedy or transition:** The Oregon Supreme Court's judgment sustaining both challenged dedications is reversed and the case remanded. If the City retains a dedication demand, it must supply the required constitutional relationship. Lawful regulation, alternatives, a justified dedication and compensated acquisition remain available. No unconditional permit, completed-taking finding or compensation is ordered; the separate open-space rule and variance-procedure constitutionality are not adjudicated.
+
 **Treatment of earlier authority:**
 
 - Nollan v. California Coastal Commission, 483 U.S. 825: applied to distinguish the conceded transportation purpose from the insufficient showing supporting this particular dedication.
 - Armstrong v. United States, 364 U.S. 40: applied to the burden imposed for a public improvement; no exact valuation or compensation amount is decided.
-
-**Limits and questions not reached:** No conveyance occurred and no completed taking or compensation amount is determined. The separate 15-percent open-space rule and the constitutionality and unadjudicated consequences of the variance procedure remain outside decision; failure to propose an alternative is not made a forfeiture rule. Ordinary zoning, monetary exactions and generally applicable legislative conditions remain reserved.
-
-**Operative remedy or transition:** The Oregon Supreme Court's judgment sustaining both challenged dedications is reversed and the case remanded. If the City retains a dedication demand, it must supply the required constitutional relationship. Lawful regulation, alternatives, a justified dedication and compensated acquisition remain available. No unconditional permit, completed-taking finding or compensation is ordered; the separate open-space rule and variance-procedure constitutionality are not adjudicated.
 
 ### Existing businesses and prospective land-use regulation
 
@@ -640,12 +633,12 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 **Proposition-level authority:** Opinion of the Court (Stevens), Part III, unanimous.
 
+**Limits and questions not reached:** Section 17-215(a) permits an existing business to continue for three years and permits a reasonable extension when necessary to prevent undue financial hardship. Extension is neither automatic nor forbidden; no application or denial is found. The trial’s assessment concerns a reasonable period in which the businesses could be expected to recoup investment, not a finding of actual full recovery, absence of loss, or payment of compensation. The present takings judgment rejects only the categorical existing-business/relocation contention. It decides no independent developed parcel-specific compensation theory, waiver, state-procedure compliance, preclusion, or guaranteed availability of a later action.
+
 **Treatment of earlier authority:**
 
 - Village of Euclid v. Ambler Realty Co., 272 U.S. 365 — ordinary land-use rules remain subject to the prohibition on arbitrary and unreasonable regulation unrelated to legitimate land-use concerns.
 - Renton — First Amendment requirements are additional, not replaced by ordinary land-use rationality.
-
-**Limits and questions not reached:** Section 17-215(a) permits an existing business to continue for three years and permits a reasonable extension when necessary to prevent undue financial hardship. Extension is neither automatic nor forbidden; no application or denial is found. The trial’s assessment concerns a reasonable period in which the businesses could be expected to recoup investment, not a finding of actual full recovery, absence of loss, or payment of compensation. The present takings judgment rejects only the categorical existing-business/relocation contention. It decides no independent developed parcel-specific compensation theory, waiver, state-procedure compliance, preclusion, or guaranteed availability of a later action.
 
 ##### Relocation alone does not establish the presented categorical taking
 
@@ -653,14 +646,14 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 **Proposition-level authority:** Opinion of the Court (Stevens), Part IV, unanimous.
 
+**Operative remedy or transition:** Dismissal and denial of preliminary relief are affirmed: 7–2 on speech and unanimously on the bounded due-process, categorical-taking and attainder claims. The ordinance remains effective. No parcel-specific compensation, transition extension or valuation is adjudicated; no later action is guaranteed, reopened or exempted from ordinary procedural defenses.
+
 **Treatment of earlier authority:**
 
 - Lucas v. South Carolina Coastal Council (June 29, 1992) — complete deprivation must be established; the State must substantiate any background title or nuisance limitation, and a new harm declaration alone is insufficient.
 - Penn Central Transportation Co. v. New York City, 438 U.S. 104 — partial-deprivation claims retain contextual analysis.
 - Concrete Pipe & Products of California, Inc. v. Construction Laborers Pension Trust (June 14, 1993) — economic impact, reasonable expectations, and governmental character remain interrelated; no numerical-loss safe harbor is created.
 - Dolan v. City of Tigard (June 24, 1994) — an individualized dedication condition is not presented by this locational rule.
-
-**Operative remedy or transition:** Dismissal and denial of preliminary relief are affirmed: 7–2 on speech and unanimously on the bounded due-process, categorical-taking and attainder claims. The ordinance remains effective. No parcel-specific compensation, transition extension or valuation is adjudicated; no later action is guaranteed, reopened or exempted from ordinary procedural defenses.
 
 ### Plant-variety protection and saved seed
 
@@ -675,13 +668,13 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 **Proposition-level authority:** Opinion of the Court (Scalia), joined by O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer: seven Justices, including the application that these sales fail the own-planting condition.
 
-**Treatment of earlier authority:**
-
-- Brown v. Gardner, decided December 12, 1994: follows its respect for the enacted condition in statutory context, without importing the veterans statute's protective construction or inventing a numerical PVPA condition.
+**Current-force modification:** Pub. L. 103-349 §10 deletes the former farmer-to-farmer sales proviso for the amended regime from April 4, 1995. Under §14(a), varieties with certificates issued before that date and applications pending then retain former law except as §14 provides. Section 14(b) permits refiling a pending application under amended eligibility and protection terms while retaining its original date for §42; §14(c) requires notice identifying amended protection and retains §128 sanctions for false or misleading claims or labels. Asgrow's former-law holding and adjudicated transactions remain undisturbed. No refiling or transition exception is found, and no judicial construction of the amended saved-seed text is supplied.
 
 **Limits and questions not reached:** Saved seed must be produced by the person from seed obtained, or descended from seed obtained, with the owner's authority for seeding purposes. Seller and purchaser must each have as their primary farming occupation growing crops for sale for nonreproductive purposes; the sale must comply with applicable state seed-sale laws. The retained §2541(4) restriction on using the variety to produce, rather than develop, a hybrid or different variety remains separate. Bona fide nonreproductive sales in customary nonreproductive channels retain their independent statutory protection; a purchaser who diverts that seed to planting is deemed to have notice under §2567 that the diversion infringes. That diversion provision is distinct from §2541(6)'s notice claim. No general ruling on a buyer's later authorized-source lineage is adopted.
 
-**Current-force modification:** Pub. L. 103-349 §10 deletes the former farmer-to-farmer sales proviso for the amended regime from April 4, 1995. Under §14(a), varieties with certificates issued before that date and applications pending then retain former law except as §14 provides. Section 14(b) permits refiling a pending application under amended eligibility and protection terms while retaining its original date for §42; §14(c) requires notice identifying amended protection and retains §128 sanctions for false or misleading claims or labels. Asgrow's former-law holding and adjudicated transactions remain undisturbed. No refiling or transition exception is found, and no judicial construction of the amended saved-seed text is supplied.
+**Treatment of earlier authority:**
+
+- Brown v. Gardner, decided December 12, 1994: follows its respect for the enacted condition in statutory context, without importing the veterans statute's protective construction or inventing a numerical PVPA condition.
 
 **Later-authority backlinks:** Plant Variety Protection Act Amendments, Pub. L. 103-349, 108 Stat. 3136, effective April 4, 1995: §§10, 14–15, amended farmer-sales provision and former-law preservation. Section 9's separate contract-producer clause covers listed lawn, turf, forage-grass, alfalfa and clover crops, not these soybeans; this source creates no judicial holding.
 
@@ -701,16 +694,16 @@ For the other questions in this decision, see First Amendment — Adult-business
 
 **Proposition-level authority:** Opinion of the Court (Scalia), joined by O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer: seven Justices, including the application that these sales fail the own-planting condition.
 
-**Treatment of earlier authority:**
-
-- Landgraf v. USI Film Products, 511 U.S. 244 (1994): applies Congress's express temporal direction as the starting point; does not convert Scalia, Kennedy, or Thomas into joiners of its broader general framework.
-- Rivers v. Roadway Express, Inc., 511 U.S. 298 (1994): preserves the separation of later legislative change from the law governing completed conduct; the new amendment is not a conclusive interpretation of old text.
-
 **Limits and questions not reached:** Section 14(a), except as otherwise provided in §14, preserves prior law for varieties with certificates issued before April 4, 1995 and applications pending then. Section 14(b) permits refiling a pending application on or after that date under amended eligibility and protection terms, while §42 uses the original filing date. Section 14(c) requires a notice claiming amended protection to identify that protection and applies §128 sanctions to false or misleading claims or labels. No relevant refiling or transition exception is found.
 
 The seven-Justice Court opinion does not decide whether a sale actually authorized by §2543 must nevertheless satisfy §2541(6), because these sales fail the saved-seed condition. It makes no separate notice-infringement finding or damages award. Section 2541 concerns unauthorized acts in the United States or regulated or affected commerce, before protection expires but after certificate issuance or distribution with §2567 notice, subject to the subchapter's exceptions. Section 2541(6) concerns dispensing propagable protected material without the protected-variety notice under which it was received; failure of the saved-seed defense alone does not establish those elements. Former §2567 permits owners to give public notice by associating a label with seed or affixing it to its container or the variety, stating that unauthorized propagation or seed multiplication is prohibited and, after the certificate issues, adding a protected-variety designation. When an owner-authorized distribution reaches the infringer without that marking, the owner cannot recover damages unless the infringer has actual awareness that propagation is prohibited or the variety is protected; damages then extend only to infringement after such notice. For both damages and an injunction, a court may be lenient concerning disposal of material acquired in good faith through acts before such notice. These are reserved remedial conditions, not findings of marking, actual awareness, good faith, or entitlement to leniency in this case. Actual relief and precise lawful injunction implementation remain for the receiving courts. The adjudicated own-planting failure is not reopened by that limited return.
 
 **Operative remedy or transition:** The Federal Circuit is reversed, 8–1. The seven-Justice conclusion that these sales fail the saved-seed condition is not reopened on return; unresolved notice elements, damages and lawful injunction implementation remain. No separate notice-liability finding or monetary award is made.
+
+**Treatment of earlier authority:**
+
+- Landgraf v. USI Film Products, 511 U.S. 244 (1994): applies Congress's express temporal direction as the starting point; does not convert Scalia, Kennedy, or Thomas into joiners of its broader general framework.
+- Rivers v. Roadway Express, Inc., 511 U.S. 298 (1994): preserves the separation of later legislative change from the law governing completed conduct; the new amendment is not a conclusive interpretation of old text.
 
 ### Interstate river boundaries
 
@@ -749,11 +742,11 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 **Proposition-level authority:** Souter's Part I, unanimous.
 
+**Current-force modification:** The December 4, 1995 decree, 516 U.S. 122, No. 121, Original, supplies the authenticated twenty-two-call schedule, including Point 3 at 32°48′47″N, 91°09′37″W, and implements this entitlement with its fixed/live-reach distinction. The October authentication condition is thereby satisfied without changing the merits boundary or declaring a later river movement.
+
 **Material application:** The adopted reasoning distinguishes an earlier borrowed line from the later boundary determination and treats the southern formations by their position relative to the relevant channel before merger and cessation. It does not award every downstream deposit to the island.
 
 **Operative remedy or transition:** Overrule the exceptions and direct a verified decree; the October decision makes no inconsistent coordinate operative. The report's Appendix A and E differed at Point 3 between 32°48′47″N and 32°49′47″N, both at 91°09′37″W. Prescription and acquiescence are unnecessary, and no private-parcel injunction or costs are ordered.
-
-**Current-force modification:** The December 4, 1995 decree, 516 U.S. 122, No. 121, Original, supplies the authenticated twenty-two-call schedule, including Point 3 at 32°48′47″N, 91°09′37″W, and implements this entitlement with its fixed/live-reach distinction. The October authentication condition is thereby satisfied without changing the merits boundary or declaring a later river movement.
 
 **Treatment of earlier authority:** Kansas v. Colorado supplies independent original-action review with appropriate weight for supported technical work. Nebraska v. Wyoming distinguishes established entitlement from the proof required for exact relief.
 
@@ -790,6 +783,8 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 **Proposition-level authority:** The Court's unsigned decree implements Souter's unanimous October 31 Part I. The decree discloses no numerical vote or individual action lineup; the earlier opinion supplies the geographic-entitlement authority.
 
+**Limits and questions not reached:** Point 1 is at the foot of Baleshed Towhead's west bounds and head of Stack Island's west bounds on the abandoned channel fixed about 1954. The description traces that boundary channel southward. Point 21 is the 1975 downstream end of the fixed thalweg and beginning of the 1975 live thalweg; the schedule does not fix that live reach permanently or adjudicate later movement. All twenty-two calls govern notwithstanding the source introduction's twenty-one-point reference. No post-1975 survey, redraw or Louisiana consent is found.
+
 **Operative remedy or transition:** The following calls define the ordered line:
 
 | Point | North latitude | West longitude |
@@ -817,8 +812,6 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 | 21 | 32°44′07″ | 91°09′00″ |
 | 22 | 32°44′00″ | 91°08′44″ |
 
-**Limits and questions not reached:** Point 1 is at the foot of Baleshed Towhead's west bounds and head of Stack Island's west bounds on the abandoned channel fixed about 1954. The description traces that boundary channel southward. Point 21 is the 1975 downstream end of the fixed thalweg and beginning of the 1975 live thalweg; the schedule does not fix that live reach permanently or adjudicate later movement. All twenty-two calls govern notwithstanding the source introduction's twenty-one-point reference. No post-1975 survey, redraw or Louisiana consent is found.
-
 **Treatment of earlier authority:** The October 31 opinion's entitlement and authentication reservation are implemented. Nebraska v. Wyoming's enforcement/modification distinction remains, with no new allocation or theory.
 
 ##### Private-title denial and the limited authority to implement the interstate decree
@@ -836,7 +829,6 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 #### Bennis v. Michigan, 516 U.S. 442
 
 **Docket or dockets:** No. 94-8729.
-
 **Decided:** March 4, 1996.
 
 ##### A qualified owner defense applies to this nuisance forfeiture
@@ -865,9 +857,9 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), Part III, joined by Stevens, Kennedy, Souter and Breyer; five Justices.
 
-**Operative remedy or transition:** Vacate only the judgment sustaining forfeiture of Tina's interest. Existing usable evidence may be used, with further proceedings only as needed; no automatic repeat hearing. If the defense is established, release, division, sale accounting or another lawful property remedy must reflect proved ownership and value. No half share, fixed gross or net payment, mandatory sale or particular expense allocation is directed. John's conviction and lawful forfeiture of his interest remain intact; that interest is not transferred to Tina. State equitable discretion cannot substitute for constitutionally required protection.
-
 **Limits and questions not reached:** No independent Excessive Fines adjudication, state-incorporation holding or new state-law construction is made.
+
+**Operative remedy or transition:** Vacate only the judgment sustaining forfeiture of Tina's interest. Existing usable evidence may be used, with further proceedings only as needed; no automatic repeat hearing. If the defense is established, release, division, sale accounting or another lawful property remedy must reflect proved ownership and value. No half share, fixed gross or net payment, mandatory sale or particular expense allocation is directed. John's conviction and lawful forfeiture of his interest remain intact; that interest is not transferred to Tina. State equitable discretion cannot substitute for constitutionally required protection.
 
 **Treatment of earlier authority:** Buena Vista's distinction between eligibility and factual entitlement informs the confined remand without converting its statutory defense into this constitutional rule. Good's process holding and Libretti's statutory-authority and third-party boundaries remain distinct and effective.
 
@@ -927,8 +919,6 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 **Current-force modification:** Lingle v. Chevron U.S.A. Inc., May 23, 2005, overrules the substantial-advancement alternative as a taking predicate in new cases and properly presented cases still open on direct review. The independent complete-deprivation ground, final $1,450,000 award, municipal compensation and finality rules, and constitutional jury entitlement and task allocation for surviving legal claims remain in force.
 
-**Later-authority backlinks:** Lingle, No. 04-163, May 23, 2005, Part II, expressly withdraws the purpose-relationship alternative while preserving the independent ground and final judgment.
-
 **Material application:** Evidence supported the combined conditions’ elimination of feasible development and the unreasonable relationship of the fixed denial to the specified purposes, including compliance with fifteen conditions and the habitat and access evidence. The later sale for $800,000 above purchase price did not conclusively prove productive use during the earlier period or payment for its loss. Neither denial of the preferred housing proposal alone nor disagreement among experts would suffice.
 
 **Limits and questions not reached:** No substantiated antecedent title limitation independently required the entire deprivation found. Equal-protection objections remained preserved but need not be decided because both taking alternatives support the award; the unappealed substantive-due-process ruling is untouched.
@@ -937,12 +927,14 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 For this case’s finality, statutory-jury and Seventh Amendment holdings, see Federal Courts, “Land-use finality and the civil jury,” decided June 16, 1997, Ninth Circuit Nos. 94-16248 and 94-16313.
 
+**Later-authority backlinks:** Lingle, No. 04-163, May 23, 2005, Part II, expressly withdraws the purpose-relationship alternative while preserving the independent ground and final judgment.
+
 ### Ellis Island sovereignty and Compact implementation
 
 #### New Jersey v. New York
 
 **Docket or dockets:** No. 120, Original.
-**Decided:** 1998-05-26.
+**Decided:** May 26, 1998.
 
 ##### 1. The Compact leaves the later artificial fill in New Jersey
 
@@ -1017,7 +1009,6 @@ For this case’s finality, statutory-jury and Seventh Amendment holdings, see F
 #### Phillips v. Washington Legal Foundation, 524 U.S. 156
 
 **Docket or dockets:** No. 96-1578.
-
 **Decided:** June 15, 1998.
 
 ##### Actually generated interest follows the client’s principal
@@ -1046,7 +1037,7 @@ The Court does not decide whether Texas has taken the interest, whether compensa
 #### Eastern Enterprises v. Apfel
 
 **Docket or dockets:** No. 97-42.
-**Decided:** 1998-06-25.
+**Decided:** June 25, 1998.
 
 ##### The judgment invalidates these assessments without a controlling affirmative rationale
 
@@ -1060,21 +1051,18 @@ The Court does not decide whether Texas has taken the interest, whether compensa
 
 **Proposition-level authority:** Kennedy's property section and Breyer's dissent, joined by Stevens, Souter and Ginsburg, expressly adopt this same proposition. These five direct votes establish the negative Takings rule despite their disagreement about the judgment. Stone-Zsela supplies no additional join; no Marks combination is used.
 
-**Current force:** Controlling as stated; no later controlling modification is recorded.
-
 **Limits and questions not reached:** The negative property proposition supplies no affirmative due-process ground for reversal. No constitutional lookback or dollar limit, automatic former-employer exemption, lifetime-promise requirement, reliance exemption or revenue-purpose safe harbor is adopted; the existing economic-retroactivity and pension-allocation holdings retain their scope.
-
-**Treatment of earlier authority:** Phillips's actual-interest ownership rule is distinguished; Concrete Pipe's contextual rejection of its particular pension claim is preserved; Marks supplies no common affirmative rationale for the present reversal.
 
 **Operative remedy or transition:** The First Circuit judgment is reversed to the stated extent. The case returns through that court for entry of declaratory and injunctive protection against Eastern’s assessed tier-three liability, with other statutory and contractual matters outside this disposition. No compensation proceeding or new factual finding is directed.
 
+**Treatment of earlier authority:** Phillips's actual-interest ownership rule is distinguished; Concrete Pipe's contextual rejection of its particular pension claim is preserved; Marks supplies no common affirmative rationale for the present reversal.
 
 ### Profitable timber use defeats only the complete-deprivation category
 
 #### Dodd v. Hood River County
 
 **Docket or dockets:** No. 98-54; Ninth Circuit No. 97-35124; 136 F.3d 1219.
-**Decided:** 1998-11-19.
+**Decided:** November 19, 1998.
 
 ##### Profitable timber use defeats only the complete-deprivation category
 
@@ -1122,7 +1110,7 @@ For the other questions in Dodd v. Hood River County, decided 1998-11-19, No. 98
 #### New Jersey v. New York, 526 U.S. 589
 
 **Docket or dockets:** No. 120, Original.
-**Decided:** 1999-05-17.
+**Decided:** May 17, 1999.
 
 ##### Geographic implementation of the existing judgment
 
@@ -1134,11 +1122,7 @@ For the other questions in Dodd v. Hood River County, decided 1998-11-19, No. 98
 
 **Operative remedy or transition:** Paragraph I enjoins New York's enforcement of its laws or assertion of sovereignty over the territory assigned to New Jersey within paragraph IV. Paragraph V retains implementation jurisdiction; paragraph VI divides equally the Special Master's and assistants' compensation and the Master's litigation expenses.
 
-**Treatment of earlier authority:**
-
-New Jersey v. New York, decided May 26, 1998, is implemented without changing its Compact construction, territorial entitlement, rejected exchange or reserved questions.
-
-
+**Treatment of earlier authority:** New Jersey v. New York, decided May 26, 1998, is implemented without changing its Compact construction, territorial entitlement, rejected exchange or reserved questions.
 
 #### Alaska v. United States, 546 U.S. 413
 
@@ -1176,7 +1160,7 @@ Nonstructural improvements are federally titled. Under the separate range-improv
 
 Section 4 retains reasonable-value payment before a later permit entitles its holder to use improvements constructed and owned by a prior occupant, and State partition-fence cost and maintenance law remains applicable. Where temporary forage use by another operator is lawfully authorized, the existing operator's reasonable use and maintenance compensation and fair-share procedures remain. The officer may mediate and determine the share after consultation; an unresolved settlement proceeds through a temporary authorization containing the compensation requirement. This supplies no individual award or validation of an excluded conservation-use predicate.
 
-**Limits and questions not reached:** The ruling establishes no particular taking, vested title, valuation, reliance loss or compensation award. Federal ownership of land does not itself extinguish independently existing private property.
+The ruling establishes no particular taking, vested title, valuation, reliance loss or compensation award. Federal ownership of land does not itself extinguish independently existing private property.
 
 **Operative remedy or transition:** Affirm the prospective title rule; no individual property or compensation relief is granted.
 
@@ -1189,7 +1173,6 @@ For the grazing-priority and applicant-qualification holdings in Public Lands Co
 #### United States v. Alaska, 530 U.S. 1021 (2000)
 
 **Docket or dockets:** No. 84, Original.
-
 **Decided:** June 29, 2000.
 
 ##### 1. Entry implements the settled judgment and formally permits the counterclaim
@@ -1250,7 +1233,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 
 - United States v. Alaska, June 19, 1997: implemented through the original schedule, qualified relief and administrative terms. The normal-baseline and Dinkum holdings and the separate Petroleum Reserve and prestatehood Refuge title grounds remain unchanged. No new title determination or new assent to the prior reasoning follows from entry of the decree.
 
-
 ### Finality, successor acquisition and retained use in regulatory takings
 
 #### Palazzolo v. Rhode Island
@@ -1270,7 +1252,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 
 **Treatment of earlier authority:** Suitum separates final use determination from uncertain valuation. Lucas preserves reviewability of an established prohibition without deciding compensation.
 
-
 ##### Whether acquisition after regulation extinguishes the claimant’s own takings challenge
 
 **Holding:** Acquisition after a regulation's enactment does not by itself bar the claimant's own takings challenge or turn that regulation into an antecedent limitation on property rights. Actual regulatory conditions and acquisition circumstances may bear on reasonable investment-backed expectations within the combined Penn Central inquiry, but notice alone does not extinguish the claim or decide that inquiry.
@@ -1280,7 +1261,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 **Limits and questions not reached:** Notice creates neither a presumption against successors nor a price-paid compensation ceiling. The holding does not determine injury timing or transfer a predecessor’s accrued compensation claim with title.
 
 **Treatment of earlier authority:** Lucas requires genuine background property or nuisance limits, not regulation transformed into title law by transfer. Penn Central and Dodd permit actual regulatory and acquisition circumstances to bear on expectations within the combined inquiry, without making acquisition alone dispositive.
-
 
 ##### Whether meaningful whole-parcel upland use defeats the complete-deprivation category
 
@@ -1295,7 +1275,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 **Operative remedy or transition:** The rejection of the whole-parcel complete-deprivation claim is affirmed.
 
 **Treatment of earlier authority:** Lucas requires total economic deprivation; Dodd preserves the distinction between profitable remaining use and a partial-taking claim.
-
 
 ##### What inquiry governs the existing contextual compensation claim
 
@@ -1314,7 +1293,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 #### Dusenbery v. United States, 534 U.S. 161
 
 **Docket or dockets:** No. 00-6567.
-
 **Decided:** January 8, 2002.
 
 ##### Whether an established prison-mail route suffices without proof of personal receipt
@@ -1363,7 +1341,6 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 #### Nebraska v. Wyoming, 534 U.S. 40
 
 **Docket or dockets:** No. 108, Original.
-
 **Decided:** November 13, 2001.
 
 ##### The agreed replacement decree and its legally operative limits
@@ -2158,7 +2135,6 @@ shall control.
 #### Department of Housing and Urban Development v. Rucker / Oakland Housing Authority v. Rucker, 535 U.S. 125
 
 **Docket or dockets:** Nos. 00-1770 and 00-1781.
-
 **Decided:** March 26, 2002.
 
 For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-1781, the distinct expressive-association question appears under First Amendment — Public-housing conditions and expressive association; intimate association appears under Civil Rights — Public-housing conditions and intimate relationships; the fines question appears under Criminal Procedure: Sentencing and Capital Punishment — Punitive extraction from a public tenancy. Breyer does not participate; all eight participating Justices join the statutory, due-process and operative-process holdings here.
@@ -2217,9 +2193,7 @@ The threatening-criminal-activity branch concerns other tenants' health, safety 
 
 **Limits and questions not reached:** No HUD determination, agency election, compliance with notice or request deadlines, or individual predicate is inferred from the drug allegation. ADA and state-law claims are outside this review. Ordinary adjudication does not require a new evidentiary hearing in every case.
 
-**Operative remedy or transition:** Reverse both dockets, 8–0, and remove the preliminary injunction insofar as it rests on a categorical tenant-knowledge requirement or the assertions that absence of that requirement itself establishes an expressive-association, intimate-association or Excessive Fines violation. Any continuing preliminary relief needs an independently supported ground and the ordinary preliminary-relief showing. Actual removability remains for authorized proceedings.
-
-**Operative process and discretion qualifications:** The 1997 regulations preserve these distinct requirements:
+The 1997 regulations preserve these distinct requirements:
 
 - **Discretion:** Section 966.4(l)(5) permits consideration of all circumstances, including seriousness, family participation and effects on uninvolved family members. In appropriate cases remaining members may continue occupancy subject to exclusion of members who engaged in the activity. A member who used illegal drugs may be required to demonstrate successful treatment as a residence condition. These are options, not compulsory mitigation, mandatory severance or a universal prevention defense.
 - **Ordinary grievance coverage:** Sections 966.51(a)(1) and 966.53(a) cover individual tenant disputes about agency action or inaction contrary to the lease or agency regulations that adversely affects rights, duties, welfare or status. Section 966.51(b) separately excludes tenant disputes not involving the agency and class grievances; the procedure is not a forum for initiating or negotiating group policy changes. That agency-procedure limit does not bar this federal suit or adjudicate an individual defense.
@@ -2228,6 +2202,8 @@ The threatening-criminal-activity branch concerns other tenants' health, safety 
 - **1997 notice requirements:** Section 966.4(l)(3) requires written notice of fourteen days for nonpayment, a reasonable period considering seriousness not exceeding thirty days for threats to other residents' or agency employees' health or safety, and thirty days otherwise. It must state specific grounds, reply rights, relevant-document access and any required grievance-request right. A legally required notice to vacate may be combined with or run concurrently with that notice. Where grievance opportunity is required, termination awaits expiration of the request period and, on timely request, completion of the process even if the local notice to vacate has expired. An elected lawful exclusion requires notice of the absence of a grievance entitlement, the chosen qualifying court procedure and HUD determination, and which precise criminal-activity category applies.
 - **Separate statutory notice:** Section 1437d(l)(4) requires adequate written notice no shorter than the applicable period: a reasonable period not exceeding thirty days when other tenants, agency employees or persons in the immediate vicinity face a health or safety threat, or for drug-related or violent criminal activity or a felony conviction; fourteen days for nonpayment; and thirty days otherwise, except a shorter state or local period where that last category permits it. These statutory terms do not silently replace or merge with the 1997 regulatory requirements. Section 1437d(l)(7)'s notice of pre-hearing or pretrial access to directly related documents, records and regulations also remains operative notwithstanding state law.
 - **Administrative route and documents:** Eviction without court action under section 966.4(l)(4) requires local authorization, a due-process administrative hearing and the opportunity for a pre-eviction agency grievance hearing. The judicial exception cannot erase those safeguards. Section 966.4(m) requires a reasonable opportunity, upon the tenant's request before the hearing or trial, to inspect directly relevant documents held by the agency and copy them at the tenant's expense. Failure to provide that required access bars proceeding with eviction.
+
+**Operative remedy or transition:** Reverse both dockets, 8–0, and remove the preliminary injunction insofar as it rests on a categorical tenant-knowledge requirement or the assertions that absence of that requirement itself establishes an expressive-association, intimate-association or Excessive Fines violation. Any continuing preliminary relief needs an independently supported ground and the ordinary preliminary-relief showing. Actual removability remains for authorized proceedings.
 
 ### Temporary development restraints and the property denominator
 
@@ -2282,7 +2258,7 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 #### Franconia Associates v. United States, 536 U.S. 129
 
 **Docket or dockets:** No. 01-455; reviewed Franconia Federal Circuit No. 99-5123.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 For the contract-accrual question in Franconia and the specified Grass Valley claims, June 10, 2002, No. 01-455, see Business and Commercial Law — Accrual after repudiation of federal prepayment promises.
 
@@ -2292,14 +2268,6 @@ For the contract-accrual question in Franconia and the specified Grass Valley cl
 
 **Proposition-level authority:** Part II of Souter's opinion is joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer, supplying eight direct opinion votes. Stone-Zsela agrees with the vacatur and remand only.
 
-**Limits and questions not reached:** A theory alleging completed appropriation of a contractual right requires its own timing analysis; the future-performance contract rule neither postpones every taking nor synchronizes both claims. Definitive application is required where material, without useless acts or materially equivalent applications that cannot change the result; meaningful alternatives and available exceptions remain relevant. No claimant is found eligible for an exception, universally subject to a final permanent burden, or excused by universal futility. The January 2, 2002 Grass Valley taking order is outside review. No taking, compensation amount or aggregate finality dismissal is ordered.
-
-**Treatment of earlier authority:**
-
-- Suitum and Palazzolo: definitive action and genuinely meaningful remaining choices retain their distinct work.
-- Tahoe-Sierra: no categorical taking follows from selecting a regulatory interval.
-- Lujan v. G & G: availability of a contract remedy for due process does not alone defeat a separate taking claim.
-
 **Material application:** ELIHPA's rural preservation regime does not prohibit every prepayment. Section 502(c)(4) requires reasonable efforts before acceptance to negotiate a binding extension of low-income use for at least twenty years from the agreement. Incentives depend on appropriations and findings of necessity, a fair return and the least costly alternative consistent with the statutory purposes; the borrower need not accept them.
 
 If no agreement will be reached after a reasonable period, paragraph (5)(A) generally requires an offer to a qualified nonprofit or public purchaser at fair market value. Each side selects an appraiser; disagreement requires a jointly selected third appraiser whose appraisal binds both. A purchaser must be capable of management and bind itself and successors to useful-life affordability. If the Secretary determines that no qualified local nonprofit organization or public agency exists, the Secretary must require the borrower to offer the property to an existing qualified national or regional nonprofit organization. After 180 days without a bona fide qualified offer, the Secretary may accept prepayment or request refinancing only when transfer funds are available; acceptance is permissive, not mandatory.
@@ -2308,10 +2276,18 @@ Paragraph (5)(G)(i) excludes a borrower entering a binding agreement, covering t
 
 Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-unit transfer ceiling or available-budget limit is reached, subject to (G). Its separate exception applies after fifteen months without available budget authority following the offer or request, or enactment, whichever is later; authority is allocated in request order. Transfer assistance includes assumption of the existing loan and, subject to appropriations, nonprice direct acquisition costs, transfer of rental assistance and a purchase loan. Appropriations also condition assistance keeping low-income rents within the statutory maximum. Except for the national/regional purchaser provision, a later useful-life transfer requires a determination that it furthers low-income housing or that such housing is no longer needed. No petitioner is found to satisfy an exception or to face a futile procedure.
 
+**Limits and questions not reached:** A theory alleging completed appropriation of a contractual right requires its own timing analysis; the future-performance contract rule neither postpones every taking nor synchronizes both claims. Definitive application is required where material, without useless acts or materially equivalent applications that cannot change the result; meaningful alternatives and available exceptions remain relevant. No claimant is found eligible for an exception, universally subject to a final permanent burden, or excused by universal futility. The January 2, 2002 Grass Valley taking order is outside review. No taking, compensation amount or aggregate finality dismissal is ordered.
+
+**Treatment of earlier authority:**
+
+- Suitum and Palazzolo: definitive action and genuinely meaningful remaining choices retain their distinct work.
+- Tahoe-Sierra: no categorical taking follows from selecting a regulatory interval.
+- Lujan v. G & G: availability of a contract remedy for due process does not alone defeat a separate taking claim.
+
 #### United States v. Hooper, judgment below 229 F.3d 818
 
 **Docket or dockets:** Review of 229 F.3d 818 (Ninth Circuit); no Supreme Court docket is established.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### The protected interest must exist at the statutory time
 
@@ -2331,19 +2307,18 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 
 **Proposition-level authority:** The same unanimous opinion of the Court.
 
-**Operative remedy or transition:** Affirm the denial of the challenged proceeds claims. Relief already granted for interests derived from legitimate funds remains intact. The disposition requires no further ancillary hearing.
-
 **Limits and questions not reached:** No purchaser-for-value claim or procedural-due-process challenge was presented, so their application is not adjudicated. Innocence alone does not replace the temporal requirements of (A) or the value and reasonable-notice requirements of (B).
 
-**Treatment of earlier authority:** Buena Vista's civil eligibility and lawful-adjudication requirements are maintained. Bollin and Farmer preserve actual statutory authority and meaningful adjudication without creating a right to retain proved proceeds.
+**Operative remedy or transition:** Affirm the denial of the challenged proceeds claims. Relief already granted for interests derived from legitimate funds remains intact. The disposition requires no further ancillary hearing.
 
+**Treatment of earlier authority:** Buena Vista's civil eligibility and lawful-adjudication requirements are maintained. Bollin and Farmer preserve actual statutory authority and meaningful adjudication without creating a right to retain proved proceeds.
 
 ### Rational review of merchandise-only occupational licensing
 
 #### Craigmiles v. Giles, 312 F.3d 220
 
 **Docket or dockets:** No Supreme Court docket supplied; reported judgment below, 312 F.3d 220.
-**Decided:** 2003-01-14.
+**Decided:** January 14, 2003.
 
 ##### Whether the funeral-director qualification rationally applies to merchandise-only retailers
 
@@ -2364,7 +2339,7 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 #### Newman v. Sathyavaglswaran, 287 F.3d 786
 
 **Docket or dockets:** Ninth Circuit No. 00-55504; no Supreme Court docket supplied.
-**Decided:** 2003-01-15.
+**Decided:** January 15, 2003.
 
 ##### Whether retained California disposition, gift and objection powers are protected property
 
@@ -2393,7 +2368,6 @@ Paragraph (5)(F) bars further acceptances during a fiscal year after the 5,000-u
 #### Cuyahoga Falls v. Buckeye Community Hope Foundation, 538 U.S. 188
 
 **Docket or dockets:** No. 01-1269.
-
 **Decided:** March 25, 2003.
 
 For Cuyahoga Falls v. Buckeye Community Hope Foundation, March 25, 2003, No. 01-1269, governmental discriminatory purpose is addressed under Civil Rights; the two property-related substantive-due-process questions are under Property and Economic Rights; permanent abandonment of the FHA claim is under Federal Courts: Justiciability.
@@ -2429,7 +2403,7 @@ For Cuyahoga Falls v. Buckeye Community Hope Foundation, March 25, 2003, No. 01-
 #### Brown v. Legal Foundation of Washington, 538 U.S. 216
 
 **Docket or dockets:** No. 01-1325.
-**Decided:** 2003-03-26.
+**Decided:** March 26, 2003.
 
 For Brown’s owner-loss compensation rule and independent private-error liability ground, decided March 26, 2003, No. 01-1325, see Federal Courts: Immunities and Remedies.
 
@@ -2505,8 +2479,6 @@ Delayed tobacco claims create a legitimate collectibility concern tied to Virgin
 
 **Treatment of earlier authority:** Concrete Pipe distinguishes preliminary economic demands from final adjudication and permits rational allocation within the actual regulated activity. Eastern Enterprises' fractured ruling on a different retrospective obligation supplies no controlling affirmative due-process rule against this reserve. BMW and State Farm's territorial-punishment and adjudicated-award rules concern different governmental acts. The related classification and Commerce/Compact holdings appear under Civil Rights and Constitutional Structure, Star Scientific, No. 01-1719, June 16, 2003.
 
-
-
 ### Local regulatory connection for historical foreign insurance information
 
 #### American Insurance Association v. Garamendi, 539 U.S. 396 — local insurance connection
@@ -2573,7 +2545,6 @@ For the rejection of federal displacement, the fractured Commerce judgment and t
 
 **Treatment of earlier authority:** Bennis supplies every separate-interest defense predicate and reasonable-prevention limit. Farmer’s claimant preponderance rule remains confined to legitimate funds actually needed for trial counsel and does not govern all vehicle-retention questions.
 
-
 ### Water rights dependent on an ungranted federal route
 
 #### Washoe County v. United States — compensation theories
@@ -2608,7 +2579,7 @@ For this decision's finality ruling, see Federal Courts: Justiciability — Fina
 #### BedRoc Limited, LLC v. United States, 541 U.S. 176
 
 **Docket or dockets:** No. 02-1593.
-**Decided:** 2004-03-31.
+**Decided:** March 31, 2004.
 
 ##### The Pittman mineral reservation and ordinary sand and gravel
 
@@ -2618,9 +2589,9 @@ For this decision's finality ruling, see Federal Courts: Justiciability — Fina
 
 **Proposition-level authority:** Stone-Zsela, O'Connor, Scalia and Kennedy adopt the opinion announcing the judgment; Thomas and Breyer expressly adopt the ordinary-material exclusion through their separate ground. These six directly support the stated statutory result and category, while their distinct explanations do not form a single majority rationale or a controlling logical subset under Marks.
 
-**Current force:** The shared ordinary-material exclusion controls at its stated Pittman Act scope. Neither explanatory rationale controls other mineral reservations.
-
 **Limits and questions not reached:** Special deposits and differently worded reservations require separate construction. The decision does not depend on a finding of the deposits' 1919 market value or establish a general title rule for all newly profitable materials.
+
+Neither explanatory rationale controls other mineral reservations.
 
 **Operative remedy or transition:** Implement the owners' title and reject mineral-trespass liability resting solely on reservation of these deposits; resolve any remaining accounting or independent claim consistently with that title.
 
@@ -2629,7 +2600,6 @@ For this decision's finality ruling, see Federal Courts: Justiciability — Fina
 - **Watt v. Western Nuclear:** Its construction remains effective for the Stock-Raising Homestead Act. The plurality distinguishes Pittman's qualified wording; Thomas and Breyer preserve the earlier statutory-property result but decline to extend its reasoning.
 - **Amoco Production Co. v. Southern Ute Indian Tribe:** The plurality applies its requirement to identify the resource actually reserved, preserving new uses of a resource already within that estate. Its distinct-methane holding remains intact.
 - **Marks v. United States:** The different grounds for reversal do not yield a logical-subset rationale. The expressly shared statutory exclusion has six supporters at its stated scope.
-
 
 ### Withdrawal of regulatory efficacy as a taking predicate
 
@@ -2678,9 +2648,6 @@ For this decision's finality ruling, see Federal Courts: Justiciability — Fina
 - Penn Central Transportation Co. v. New York City retains the contextual property-burden inquiry.
 - Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency retains its continuing-property treatment and rejection of automatic temporal segmentation.
 - Nollan v. California Coastal Commission and Dolan v. City of Tigard retain their distinct nexus and rough-proportionality requirements for demanded property dedications.
-
-
-
 
 ### Historic coastal title, juridical bays and federal reservation at statehood
 

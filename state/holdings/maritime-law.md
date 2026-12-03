@@ -19,8 +19,6 @@
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone, White, Scalia, Souter and Thomas; six Justices adopt vested entitlement, the necessary relationship of approval and notification, and the application. No alternative ground or Marks inquiry supports the ruling.
 
-**Current force:** Remains controlling as stated for vested entitlement and the distinct statutory approval, filing and notification conditions.
-
 **Material application:** Cowart's legal right vested before acknowledgment or adjudication; the informal Labor Department notice was not an award. The estate therefore cannot avoid §33(g) on the theory that the employer was not paying and no award existed. Notification retains an independent role for judgments and sufficiently large settlements.
 
 **Limits and questions not reached:** Not every injured person has a vested compensation right and not every settlement requires prior approval. Employer participation, alternative approval, waiver, gross-versus-net comparison, reopening other final awards, retroactive effect, constitutional challenges and deference to a newly formulated litigation position are undecided. Funding and knowing the settlement are not held incapable of mattering in a properly presented approval or waiver dispute. No new compensation category, equitable exception or general invariant-word canon is created.
@@ -54,7 +52,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 #### Southwest Marine, Inc. v. Gizoni, 502 U.S. 81 (1991)
 
-**Docket or dockets:** No. 90-584.  
+**Docket or dockets:** No. 90-584.
 **Decided:** December 4, 1991.
 
 ##### Whether an LHWCA-listed occupation or voluntary unadjudicated benefits foreclose Jones Act seaman status
@@ -112,18 +110,18 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Limits and questions not reached:** Galileo's major rebuilding could support withdrawal from navigation on a conclusive record, but adequate findings or stipulations did not make that instruction unavoidable here. Evidence of withdrawn-vessel work may show assignment continuity without automatically counting as qualifying navigation time. Rules 51 and 61 still require preservation and prejudice.
 
+**Operative remedy or transition:** Affirm the judgment requiring a new status trial with lawful connection instructions and without excluding the entire drydock period for every purpose on this record. Ultimate status, navigation, negligence, causation and damages remain unresolved. The specific preserved drydock objection suffices; broader unpreserved charge objections are not automatically reopened or the charge ratified.
+
 **Treatment of earlier authority:**
 
 - Senko v. LaCrosse Dredging Corp., 352 U.S. 370 — applied against mechanical repair/immobility exclusions; no finding that every reconstructed vessel remains in navigation follows.
 - Butler v. Whiteman, 356 U.S. 271 — applied to genuine navigation/status fact disputes, not to eliminate conclusive-record rulings.
 - Wilander and Gizoni — applied to distinguish contribution, connection and factual status from the occurrence of an injury aboard.
 
-**Operative remedy or transition:** Affirm the judgment requiring a new status trial with lawful connection instructions and without excluding the entire drydock period for every purpose on this record. Ultimate status, navigation, negligence, causation and damages remain unresolved. The specific preserved drydock objection suffices; broader unpreserved charge objections are not automatically reopened or the charge ratified.
-
 #### Harbor Tug & Barge Co. v. Papai
 
 **Docket or dockets:** No. 95-1621.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 ##### A shared hiring hall does not itself identify a fleet
 
@@ -166,8 +164,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 #### McDermott, Inc. v. AmClyde, 511 U.S. 202
 
 **Docket or dockets:** No. 92-1479.
-
-**Decided:** 1994-04-20.
+**Decided:** April 20, 1994.
 
 ##### Proportionate-share credit for maritime settlements
 
@@ -186,20 +183,19 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Stevens’s unanimous Opinion of the Court; all nine adopt this application and the bounded reversal and remand.
 
+**Limits and questions not reached:** The settlement price is not a fault finding, and it does not divide the combined 30 percent allocation to McDermott and the sling defendants. Reliable allocation and an opportunity to present evidence remain necessary where material. Ordinary settlement-validity challenges and nonsettlement shortfalls remain distinct.
+
+**Operative remedy or transition:** The Fifth Circuit's dollar-credit ruling as to River Don is reversed and the case remanded. Its 38 percent of $2.1 million is $798,000 before any resolution of the unpassed evidentiary alternative; payment is not ordered unconditionally. AmClyde's contractual protection, the settlement and the limit on recovery requested remain intact.
+
 **Treatment of earlier authority:**
 
 - Edmonds v. Compagnie Generale Transatlantique, 443 U.S. 256 — preserved: voluntary settlement risk does not resolve unrelated joint-liability shortfalls.
 - United States v. Reliable Transfer Co., 421 U.S. 397 — applied to the independently found responsibility share without supplying an unmade allocation within the combined 30 percent.
 
-**Limits and questions not reached:** The settlement price is not a fault finding, and it does not divide the combined 30 percent allocation to McDermott and the sling defendants. Reliable allocation and an opportunity to present evidence remain necessary where material. Ordinary settlement-validity challenges and nonsettlement shortfalls remain distinct.
-
-**Operative remedy or transition:** The Fifth Circuit's dollar-credit ruling as to River Don is reversed and the case remanded. Its 38 percent of $2.1 million is $798,000 before any resolution of the unpassed evidentiary alternative; payment is not ordered unconditionally. AmClyde's contractual protection, the settlement and the limit on recovery requested remain intact.
-
 #### Boca Grande Club, Inc. v. Florida Power & Light Co., 511 U.S. 222
 
 **Docket or dockets:** No. 93-180.
-
-**Decided:** 1994-04-20.
+**Decided:** April 20, 1994.
 
 ##### Proportionate-share credit supplies the protection that makes contribution against the settler unavailable
 
@@ -207,15 +203,15 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Stevens’s opinion for the Court, joined in full by Stone-Zsela, Blackmun, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; nine Justices adopt this application of McDermott.
 
+**Limits and questions not reached:** The rule supplies proportionate-share protection rather than freestanding immunity for every settler. Independent contractual indemnity, fraud or invalidity, unrelated joint-liability shortfalls, exoneration and limitation remain unadjudicated.
+
+**Operative remedy or transition:** The Eleventh Circuit judgment is vacated and remanded for application of McDermott and reliable allocation. No percentage, damages award, exoneration or limitation judgment is entered; Boca Grande's unpassed alternative factual objection is not independently decided.
+
 **Treatment of earlier authority:**
 
 - McDermott, Inc. v. AmClyde, decided earlier April 20, 1994: applied; proportionate-share reduction supplies the basis for denying contribution against a settler for a settlement-price shortfall.
 - United States v. Reliable Transfer Co., 421 U.S. 397 (1975): preserved as the comparative-fault foundation requiring reliable allocation.
 - Edmonds v. Compagnie Generale Transatlantique, 443 U.S. 256 (1979): distinguished; its statutory nonsettlement setting does not control this bargain or abolish the settlement-credit rule.
-
-**Limits and questions not reached:** The rule supplies proportionate-share protection rather than freestanding immunity for every settler. Independent contractual indemnity, fraud or invalidity, unrelated joint-liability shortfalls, exoneration and limitation remain unadjudicated.
-
-**Operative remedy or transition:** The Eleventh Circuit judgment is vacated and remanded for application of McDermott and reliable allocation. No percentage, damages award, exoneration or limitation judgment is entered; Boca Grande's unpassed alternative factual objection is not independently decided.
 
 ### Corporate punitive liability and damages for a maritime oil spill
 
@@ -278,8 +274,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 #### American Dredging Co. v. Miller, 510 U.S. 443
 
 **Docket or dockets:** No. 91-1950.
-
-**Decided:** 1994-02-23.
+**Decided:** February 23, 1994.
 
 ##### State forum administration under the saving clause and Jones Act
 
@@ -296,6 +291,10 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority for alternative holding:** The Jensen portion of Scalia's opinion of the Court, joined by Stone-Zsela, Blackmun, O'Connor, Souter, and Ginsburg; six Justices adopt this independently sufficient ground. Stevens does not join it. Souter also supplies a separate close-classification qualification without withdrawing this join.
 
+**Limits and questions not reached:** The holding concerns a competent state court and domestic in personam claims. Maritime liability, remedies, integral burdens, independent discrimination and Commerce Clause objections, and foreign-party controversies are not resolved by treating forum administration as procedural. Jensen remains in force.
+
+**Operative remedy or transition:** The Louisiana Supreme Court is affirmed, preserving its reversal of the convenience dismissal and remand. The injury claims may proceed in state court. No interstate transfer, federal convenience reweighing or liability award is ordered; the unpursued personal-jurisdiction objection is not decided.
+
 **Treatment of earlier authority:**
 
 - Southern Pacific Co. v. Jensen, 244 U.S. 205: applied and left in force; neither characteristic-feature protection nor necessary maritime uniformity requires the dismissal procedure here.
@@ -303,17 +302,12 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 - Miles v. Apex Marine Corp., 498 U.S. 19: its statute-bounded uniformity of substantive maritime recovery is preserved, not converted into a uniform forum-management command.
 - Sun Oil Co. v. Wortman, 486 U.S. 717: its context-sensitive substance/procedure distinction supports attention to legal function; it supplies no categorical maritime exemption for procedural labels.
 
-**Limits and questions not reached:** The holding concerns a competent state court and domestic in personam claims. Maritime liability, remedies, integral burdens, independent discrimination and Commerce Clause objections, and foreign-party controversies are not resolved by treating forum administration as procedural. Jensen remains in force.
-
-**Operative remedy or transition:** The Louisiana Supreme Court is affirmed, preserving its reversal of the convenience dismissal and remand. The injury claims may proceed in state court. No interstate transfer, federal convenience reweighing or liability award is ordered; the unpursued personal-jurisdiction objection is not decided.
-
 ### Vessel turnover warnings
 
 #### Howlett v. Birkdale Shipping Co., S.A., 512 U.S. 92
 
 **Docket or dockets:** No. 93-670.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### The cargo turnover-warning duty is limited by the vessel’s assigned care
 
@@ -336,11 +330,11 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Limits and questions not reached:** The Court does not attribute knowledge to the vessel merely because somebody aboard might have seen material. Actual crew role, awareness and unloading visibility remain questions for proper summary-judgment assessment; renewed summary judgment remains possible.
 
+**Operative remedy or transition:** The Third Circuit's judgment is vacated and the turnover-warning claim remanded for reconsideration on the full summary-judgment record. The lower courts must distinguish vessel knowledge from conditions confronting a competent unloading stevedore and address contrary visibility evidence. Renewed summary judgment remains possible; no trial, negligence, causation or compensation is ordered.
+
 **Treatment of earlier authority:**
 
 - Scindia Steam Navigation Co. v. De Los Santos, 451 U.S. 156: applies the distinct vessel-knowledge and competent-stevedore warning conditions to the actual turnover setting; neither condition is presumed from the accident.
-
-**Operative remedy or transition:** The Third Circuit's judgment is vacated and the turnover-warning claim remanded for reconsideration on the full summary-judgment record. The lower courts must distinguish vessel knowledge from conditions confronting a competent unloading stevedore and address contrary visibility evidence. Renewed summary judgment remains possible; no trial, negligence, causation or compensation is ordered.
 
 ### Vessel-caused land injury and mixed maritime activity
 
@@ -371,9 +365,9 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Souter's opinion, joined by Stone-Zsela, O'Connor, Kennedy and Ginsburg: five of seven participating Justices, a direct majority. Scalia and Thomas concur in the judgments only.
 
-**Treatment of earlier authority:** Sisson's express mixed-activity reservation is resolved only for the causally connected incident described here. American Dredging Co. v. Miller, February 23, 1994, preserves saving-to-suitors and competent-state-forum distinctions without altering admiralty jurisdiction. McDermott, Inc. v. AmClyde and Boca Grande Club v. Florida Power & Light, April 20, 1994, retain their defined settlement/contribution rules, not a general jurisdictional or limitation entitlement.
-
 **Operative remedy or transition:** The Seventh Circuit is affirmed in both dockets, 7–0. The limitation proceeding may continue within the recognized admiralty jurisdiction; liability, statutory limitation, privity, corporate knowledge and personal-contract merits are not decided. The lower reversal of the alternative pleading dismissal remains intact, and independent claims retain ordinary jurisdictional requirements.
+
+**Treatment of earlier authority:** Sisson's express mixed-activity reservation is resolved only for the causally connected incident described here. American Dredging Co. v. Miller, February 23, 1994, preserves saving-to-suitors and competent-state-forum distinctions without altering admiralty jurisdiction. McDermott, Inc. v. AmClyde and Boca Grande Club v. Florida Power & Light, April 20, 1994, retain their defined settlement/contribution rules, not a general jurisdictional or limitation entitlement.
 
 ### Cargo arbitration and nonwaivable carrier obligations
 
@@ -403,12 +397,12 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Limits and questions not reached:** No actual foreign-law rule, stowage-defense validity or diminished carrier liability is found. A demonstrated unambiguous tandem waiver with no lawful later protection cannot be cured merely by postponing review. The present speculative reduction does not establish that premise; final cargo liability and nondelegable duty remain undecided.
 
+**Operative remedy or transition:** Affirm the First Circuit arbitration stay and remand with the domestic action retained during arbitration. A concrete statutory-waiver objection remains available through properly invoked enforcement authority. No action dismissal, agreement rewriting, cargo-liability decision, hypothetical award review or plenary arbitral-merits review is ordered or guaranteed.
+
 **Treatment of earlier authority:**
 
 - Mitsubishi Motors: preserves a concrete prospective-waiver/public-policy objection while distinguishing the presently speculative reduction.
 - First Options: retains the actual bounds on judicial review and agreement; does not guarantee unlimited review of arbitral merits.
-
-**Operative remedy or transition:** Affirm the First Circuit arbitration stay and remand with the domestic action retained during arbitration. A concrete statutory-waiver objection remains available through properly invoked enforcement authority. No action dismissal, agreement rewriting, cargo-liability decision, hypothetical award review or plenary arbitral-merits review is ordered or guaranteed.
 
 ### Prejudgment interest and comparative fault
 
@@ -425,9 +419,9 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Limits and questions not reached:** No nonmaritime interest statute is transplanted. Municipal status, sovereign immunity and a categorical municipal-financing exception are not adjudicated; the municipal-status alternative was not pursued.
 
-**Treatment of earlier authority:** The Scotland, 118 U.S. 507, is applied to compensatory equitable discretion, not unbounded fairness. United States v. Reliable Transfer Co., 421 U.S. 397, is applied to proportional collision fault and the avoidance of a second deduction for that same fault. McDermott and Boca Grande retain their separate maritime settlement/contribution rules; neither creates an interest exception.
-
 **Operative remedy or transition:** Affirm the calculation remand without disturbing the settled $1,677,541.86 principal paid in January 1992 or the two-thirds National Gypsum/one-third City fault allocation. The requested $5,317,807.70 is not an award. Rate, period, compounding, quantum and lawfully open distinct exceptional circumstances require determination.
+
+**Treatment of earlier authority:** The Scotland, 118 U.S. 507, is applied to compensatory equitable discretion, not unbounded fairness. United States v. Reliable Transfer Co., 421 U.S. 397, is applied to proportional collision fault and the avoidance of a second deduction for that same fault. McDermott and Boca Grande retain their separate maritime settlement/contribution rules; neither creates an interest exception.
 
 ### Nonseafarer death in territorial waters
 
@@ -455,7 +449,6 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 #### Zicherman v. Korean Air Lines Co., Ltd.; Korean Air Lines Co., Ltd. v. Zicherman, 516 U.S. 217
 
 **Docket or dockets:** Nos. 94-1361 and 94-1477.
-
 **Decided:** January 16, 1996.
 
 ##### The Convention leaves compensable loss to applicable domestic law
@@ -556,9 +549,9 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer; six direct joins.
 
-**Operative remedy or transition:** Reverse the resale-only exclusion and remand for supported item classification, valuation and corresponding interest adjustment. Preserve the separate hull and installed-replacement exclusions, catch, crew property, currency and rescue treatment except required recalculation. No full-value reinstatement, fixed award, mandatory retrial or new negligence, defect, causation or fault adjudication is ordered.
-
 **Limits and questions not reached:** The lower court rejected an independent negligence adjudication. Modifications and operation supported contributory fault rather than a superseding cause. The skiff's rescue use and reported later scuttling preclude treating every item as burned. Item provenance and value still require support.
+
+**Operative remedy or transition:** Reverse the resale-only exclusion and remand for supported item classification, valuation and corresponding interest adjustment. Preserve the separate hull and installed-replacement exclusions, catch, crew property, currency and rescue treatment except required recalculation. No full-value reinstatement, fixed award, mandatory retrial or new negligence, defect, causation or fault adjudication is ordered.
 
 **Treatment of earlier authority:** Exxon preserves distinct legal causation and comparative allocation, actual contractual duties and restrained review of concurrent findings. Yamaha's territorial nonseafarer-death rule does not alter the commercial product boundary.
 
@@ -567,8 +560,7 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 #### California v. Deep Sea Research, Inc.
 
 **Docket or dockets:** No. 96-1400.
-
-**Decided:** 1998-04-22.
+**Decided:** April 22, 1998.
 
 ##### Abandonment and statutory coverage require an independent inquiry
 
@@ -597,8 +589,7 @@ The public must receive adequate notice of the wreck's location. For the third c
 #### Dooley v. Korean Air Lines Co.
 
 **Docket or dockets:** No. 97-704.
-
-**Decided:** 1998-06-08.
+**Decided:** June 8, 1998.
 
 ##### No additional maritime survival recovery for this high-seas death
 
@@ -646,7 +637,6 @@ The public must receive adequate notice of the wreck's location. For the third c
 - American Dredging: applies the distinction between state-forum administration and impairment of an actual maritime safeguard; no new general uniformity theory is necessary.
 - Yamaha Motor Corp. v. Calhoun: preserves otherwise available state remedies within its nonseafarer field; it supplies no expansion of this seaman's substantive recovery.
 
-
 ### Negligence causing death under general maritime law
 
 #### Norfolk Shipbuilding & Drydock Corp. v. Garris, 532 U.S. 811
@@ -680,7 +670,7 @@ The public must receive adequate notice of the wreck's location. For the third c
 #### Norfolk Southern Railway Co. v. Kirby
 
 **Docket or dockets:** Eleventh Circuit judgment below, 300 F.3d 1300; no separate Supreme Court docket supplied.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### International through-carriage bills receive maritime interpretation despite an inland casualty
 
@@ -757,8 +747,6 @@ The public must receive adequate notice of the wreck's location. For the third c
 
 **Operative remedy or transition:** Affirm restoration of the indictment and remand for actual permission, timing and independent notice adjudication under their applicable rules, followed by ordinary criminal determination of the conspiracy charge.
 
-
-
 ### Practical transport capability of maritime vessels
 
 #### Stewart v. Dutra Construction Co., 543 U.S. 481 (2005)
@@ -781,8 +769,6 @@ For the separate claim-specific mandate in this case, No. 03-814, decided Februa
 **Operative remedy or transition:** The vessel-based Jones Act summary judgment is reversed. The remand and independently adjudicated section 905(b) branch receive the distinct treatment identified in Federal Courts: Immunities and Remedies.
 
 **Treatment of earlier authority:** Southwest Marine, Inc. v. Gizoni preserves the difference between occupational labels and actual Jones Act status. Chandris, Inc. v. Latsis retains its contribution, employment-connection and temporary-repair rules at their existing proposition-level coalitions; Stewart supplies the practical-capability vessel predicate without renewing assent to Chandris's separate duration framework. Harbor Tug & Barge Co. v. Papai retains the distinct vessel-relationship and worker-status inquiries.
-
-
 
 ### Particular interference with the internal affairs of foreign passenger ships
 

@@ -57,9 +57,7 @@
 
 **Operative remedy or transition:** The Ninth Circuit’s judgment is reversed on both asserted SIPC claims and remanded with directions to enter judgment for Holmes on the derivative customer RICO claim and the asserted independent §78eee(d) administration-advance claim. Trustees’ distinct claims remain, and SIPC may share in any estate recovery only under lawful liquidation priorities; no recovery or distribution is predetermined.
 
-**Treatment of earlier authority:**
-
-No earlier decision is independently construed, extended or overruled by this provision-specific holding. Its participation/recovery distinction is consistent with the existing action/remedy distinction; it does not announce a general rule foreclosing implied or subrogated actions under other law.
+**Treatment of earlier authority:** No earlier decision is independently construed, extended or overruled by this provision-specific holding. Its participation/recovery distinction is consistent with the existing action/remedy distinction; it does not announce a general rule foreclosing implied or subrogated actions under other law.
 
 ### Trade dress
 
@@ -94,7 +92,6 @@ No earlier decision is independently construed, extended or overruled by this pr
 #### United States v. Texas, 507 U.S. 529 (1993)
 
 **Docket or dockets:** No. 91-1729.
-
 **Decided:** April 5, 1993.
 
 ##### Compensation for delayed payment of the assumed debt
@@ -116,22 +113,21 @@ No earlier decision is independently construed, extended or overruled by this pr
 
 **Proposition-level authority:** White’s Opinion of the Court, II; Stone-Zsela, White, Blackmun, O'Connor, Scalia, Kennedy, Souter, Thomas (8 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** The rate, accrual period and application of any legally available qualification are left for the common-law inquiry on remand; the Court fixes none of them. The holding does not create common law whenever federal funds are involved or apply §3717’s minimum rate, fees or penalties. Principal liability and refusal to waive reimbursement are outside review.
+
+**Operative remedy or transition:** Reverse and remand for the common-law prejudgment-interest determination on this assumed matured reimbursement debt. No interest amount or generalized balancing permission is supplied.
+
 **Treatment of earlier authority:**
 
 - Isbrandtsen, 343 U.S. 779, and Astoria, 501 U.S. 104 — applied: retain applicable common law absent contrary statutory purpose.
 - Milwaukee, 451 U.S. 304, and Higginbotham, 436 U.S. 618 — distinguished: no statutory resolution extinguishes this obligation.
 - West Virginia, 479 U.S. 305 — its reserved Debt Collection Act question is answered; no false 1982 chronology attributed.
 
-**Limits and questions not reached:** The rate, accrual period and application of any legally available qualification are left for the common-law inquiry on remand; the Court fixes none of them. The holding does not create common law whenever federal funds are involved or apply §3717’s minimum rate, fees or penalties. Principal liability and refusal to waive reimbursement are outside review.
-
-**Operative remedy or transition:** Reverse and remand for the common-law prejudgment-interest determination on this assumed matured reimbursement debt. No interest amount or generalized balancing permission is supplied.
-
 ### RICO enterprise participation
 
 #### Reves v. Ernst & Young, 507 U.S. 170 (1993)
 
 **Docket or dockets:** No. 91-886.
-
 **Decided:** March 3, 1993.
 
 ##### Some role in directing the enterprise is necessary, without an executive-status requirement
@@ -156,15 +152,15 @@ No earlier decision is independently construed, extended or overruled by this pr
 
 **Proposition-level authority:** The application portion of Blackmun's Opinion of the Court, joined by Stevens, O'Connor, Scalia, Kennedy and Thomas, controls by six votes. Stone, White and Souter reject this application; their judgments cannot be counted as joins.
 
+**Limits and questions not reached:** The exact lowest operational level, general aiding-and-abetting or conspiracy liability, predicate acts, injury and causation remain unresolved. No professional immunity, significant-control requirement, lenity alternative holding or displacement of Holmes causation follows. Sections 1962(a), (b) and (d) remain distinct.
+
+**Operative remedy or transition:** Affirm summary judgment for the accountant on the reviewed §1962(c) component. The seven-Justice construction and six-Justice application are distinct; separate securities and other lower-court rulings are not adopted.
+
 **Treatment of earlier authority:**
 
 - Bennett v. Berg, 710 F.2d 1361 (8th Cir.1983): applied as the lower courts' statutory-role formulation, subject to the stated qualifications of the operation-or-management requirement.
 - Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986): remains the governing favorable-evidence and reasonable-inference rule at summary judgment; no alteration of its standard is adopted.
 - Holmes v. Securities Investor Protection Corp., March 24, 1992: its factual/proximate causation requirement is preserved, not decided or replaced by the failure to show statutory direction.
-
-**Limits and questions not reached:** The exact lowest operational level, general aiding-and-abetting or conspiracy liability, predicate acts, injury and causation remain unresolved. No professional immunity, significant-control requirement, lenity alternative holding or displacement of Holmes causation follows. Sections 1962(a), (b) and (d) remain distinct.
-
-**Operative remedy or transition:** Affirm summary judgment for the accountant on the reviewed §1962(c) component. The seven-Justice construction and six-Justice application are distinct; separate securities and other lower-court rulings are not adopted.
 
 ### A corporation and outside recruiters as a RICO enterprise
 
@@ -299,8 +295,7 @@ For the other question-level holdings in United States National Bank of Oregon v
 #### National Organization for Women, Inc. v. Scheidler, 510 U.S. 249
 
 **Docket or dockets:** No. 92-780.
-
-**Decided:** 1994-01-24.
+**Decided:** January 24, 1994.
 
 ##### The clinics' own injuries suffice at the pleading stage
 
@@ -321,6 +316,10 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Blackmun's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; nine Justices adopt the same statutory construction and its limited remedial consequence.
 
+**Limits and questions not reached:** The standing ruling concerns only the two named clinics' own RICO injuries; NOW asserted no RICO count and no class was certified. Reves's directing-enterprise requirement, Holmes's factual and proximate causation, statutory predicates, individual responsibility and particular First Amendment defenses remain independent. No finding that respondents obtained property under the Hobbs Act is made.
+
+**Operative remedy or transition:** The Seventh Circuit is reversed as to the two clinics' §1962(c) and dependent §1962(d) dismissals. Further proceedings must apply the enacted elements without an economic-motive requirement. No liability, pattern, predicate, obtained property, causation, damages, fees or injunction is found or awarded; the antitrust and §1962(a) rulings are not revived.
+
 **Treatment of earlier authority:**
 
 - United States v. Turkette: applied to the breadth of the enterprise definition and the absence of an ambiguity supporting an invented motive limitation.
@@ -330,17 +329,12 @@ For the other question-level holdings in United States National Bank of Oregon v
 - Bray v. Alexandria Women's Health Clinic: distinguished; its §1985(3) requirements do not supply a RICO immunity or an economic-motive element.
 - NAACP v. Claiborne Hardware Co.: its protection of lawful advocacy and limits on association-based liability remain available; no particular First Amendment defense is adjudicated here.
 
-**Limits and questions not reached:** The standing ruling concerns only the two named clinics' own RICO injuries; NOW asserted no RICO count and no class was certified. Reves's directing-enterprise requirement, Holmes's factual and proximate causation, statutory predicates, individual responsibility and particular First Amendment defenses remain independent. No finding that respondents obtained property under the Hobbs Act is made.
-
-**Operative remedy or transition:** The Seventh Circuit is reversed as to the two clinics' §1962(c) and dependent §1962(d) dismissals. Further proceedings must apply the enacted elements without an economic-motive requirement. No liability, pattern, predicate, obtained property, causation, damages, fees or injunction is found or awarded; the antitrust and §1962(a) rulings are not revived.
-
 ### Copyright attorney fees
 
 #### Fogerty v. Fantasy, Inc., 510 U.S. 517
 
 **Docket or dockets:** No. 92-1750.
-
-**Decided:** 1994-03-01.
+**Decided:** March 1, 1994.
 
 ##### Prevailing plaintiffs and defendants receive the same discretionary standard
 
@@ -360,6 +354,10 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Ginsburg; eight Justices adopt this holding and remedy. Thomas independently adopts the same permissive statutory rule and remand in his concurrence in the judgment; no combination of unlike rationales is necessary to establish authority.
 
+**Limits and questions not reached:** Section 505 eligibility creates no automatic recovery or weighted checklist. Findings that the suit was neither frivolous nor in bad faith are preserved. Costs, federal-party issues, independently limiting provisions and a §505 contingency-enhancement rule are not adjudicated.
+
+**Operative remedy or transition:** The Ninth Circuit fee ruling is reversed and the fee application remanded for reasoned, evenhanded discretion. The existing absence-of-frivolousness and bad-faith findings remain; an award, limited amount or reasoned denial remains possible. No fee amount is fixed and the infringement verdict and unrelated rulings are undisturbed.
+
 **Treatment of earlier authority:**
 
 - Alyeska Pipeline Service Co. v. Wilderness Society, 421 U.S. 240: applied as the American Rule background; §505 is the particular authority for discretionary shifting.
@@ -367,17 +365,12 @@ For the other question-level holdings in United States National Bank of Oregon v
 - City of Burlington v. Dague, decided June 24, 1992: the contingency-enhancement prohibition under its two environmental statutes remains bounded to those provisions; this decision adds no §505 enhancement holding.
 - Farrar v. Hobby, decided December 14, 1992: the distinction between §1988 eligibility and an explained amount determination remains intact; its nominal-relief rule does not decide copyright parity or command a fee here.
 
-**Limits and questions not reached:** Section 505 eligibility creates no automatic recovery or weighted checklist. Findings that the suit was neither frivolous nor in bad faith are preserved. Costs, federal-party issues, independently limiting provisions and a §505 contingency-enhancement rule are not adjudicated.
-
-**Operative remedy or transition:** The Ninth Circuit fee ruling is reversed and the fee application remanded for reasoned, evenhanded discretion. The existing absence-of-frivolousness and bad-faith findings remain; an award, limited amount or reasoned denial remains possible. No fee amount is fixed and the infringement verdict and unrelated rulings are undisturbed.
-
 ### Copyright fair use
 
 #### Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569
 
 **Docket or dockets:** No. 92-1292.
-
-**Decided:** 1994-03-07.
+**Decided:** March 7, 1994.
 
 ##### Commercial parody and the integrated statutory inquiry
 
@@ -427,19 +420,18 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Souter's opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas, and Ginsburg; all nine adopt this proposition and its stated limits. Kennedy's separate caution does not withdraw his full join. Direct unanimous authority; no Marks inquiry.
 
-**Treatment of earlier authority:**
-
-- Harper & Row, 471 U.S. 539: applied to preserve the fair-use defense burden and the requirement of sufficient facts for a conclusive judicial determination.
-
 **Limits and questions not reached:** Transformation is neither indispensable to every fair use nor a substitute for the integrated four-factor inquiry. Requesting or being refused permission supplies no veto over otherwise fair use. No first-publication claim, bad faith from the disputed release/request sequence, independent sampling violation or constitutional immunity is decided.
 
 **Operative remedy or transition:** The Sixth Circuit is reversed and the case remanded without reinstating defense summary judgment. The justified extent of musical borrowing and the legitimate nonparody derivative market require further consideration. No final fair-use or infringement judgment, compulsory license, royalty, damages or injunction is directed; unappealed collateral claims remain undisturbed.
 
+**Treatment of earlier authority:**
+
+- Harper & Row, 471 U.S. 539: applied to preserve the fair-use defense burden and the requirement of sufficient facts for a conclusive judicial determination.
+
 #### Princeton University Press v. Michigan Document Services
 
 **Docket or dockets:** Sixth Circuit No. 94-1778; no separate Supreme Court docket assigned.
-
-**Decided:** 1997-06-23.
+**Decided:** June 23, 1997.
 
 ##### I. These six coursepack reproductions do not establish fair use
 
@@ -476,8 +468,7 @@ For the other question-level holdings in United States National Bank of Oregon v
 #### Central Bank of Denver, N.A. v. First Interstate Bank of Denver, N.A., 511 U.S. 164
 
 **Docket or dockets:** No. 92-854.
-
-**Decided:** 1994-04-19.
+**Decided:** April 19, 1994.
 
 ##### The received private action includes culpable substantial assistance
 
@@ -513,16 +504,16 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Stevens’s Opinion of the Court, joined by Stone, Blackmun, Souter and Ginsburg; five Justices adopt the record application, preserved proof requirements and limited affirmance and remand.
 
+**Limits and questions not reached:** The Court does not decide the full rules for duty-based omissions, duty-free inaction, agency attribution, a universal securities recklessness rule, other enforcement or statutory settings, or Stone's additional concurrence formulations. The §20(a) defense for a controller acting in good faith without directly or indirectly inducing the violation remains distinct. Reliance on the underlying fraud is required; investors need not personally rely on concealed assistance, and no reliance presumption is established for these bonds.
+
+**Operative remedy or transition:** Affirm the Tenth Circuit insofar as it reinstated the pleaded bank claim and remand, 5–4. The bank's summary judgment cannot rest on the rejected categorical grounds or the disputed assistance and culpability record. No liability, damages, automatic indemnity, unpleaded primary claim or adjudication of another defendant's claim is supplied.
+
 **Treatment of earlier authority:**
 
 - First Interstate Bank of Denver, N.A. v. Pring, 969 F.2d 891 — affirmed insofar as it reverses summary judgment on the purchasers’ affirmative-assistance claim against Central Bank; triable issues are not findings of fraud or damages.
 - Herman & MacLean v. Huddleston, 459 U.S. 375 — the ordinary preponderance standard is preserved; neither institutional status nor information held by the defendant shifts that burden.
 - Basic Inc. v. Levinson, 485 U.S. 224 — its reliance requirement is preserved. Today’s decision establishes no presumption for these municipal bonds and, as part of the retained accessory action, requires reliance on the underlying fraud rather than on the assistant’s concealed participation.
 - Musick, Peeler & Garrett v. Employers Insurance of Wausau, 508 U.S. 286 — its shared-liability prerequisite and contribution limits remain effective; this remand establishes no entitlement or allocation.
-
-**Limits and questions not reached:** The Court does not decide the full rules for duty-based omissions, duty-free inaction, agency attribution, a universal securities recklessness rule, other enforcement or statutory settings, or Stone's additional concurrence formulations. The §20(a) defense for a controller acting in good faith without directly or indirectly inducing the violation remains distinct. Reliance on the underlying fraud is required; investors need not personally rely on concealed assistance, and no reliance presumption is established for these bonds.
-
-**Operative remedy or transition:** Affirm the Tenth Circuit insofar as it reinstated the pleaded bank claim and remand, 5–4. The bank's summary judgment cannot rest on the rejected categorical grounds or the disputed assistance and culpability record. No liability, damages, automatic indemnity, unpleaded primary claim or adjudication of another defendant's claim is supplied.
 
 ### Arbitration agreements and punitive remedies
 
@@ -537,16 +528,16 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Opinion of the Court (Breyer), eight Justices; Thomas does not join.
 
+**Limits and questions not reached:** FAA §2 makes covered written arbitration agreements valid, irrevocable, and enforceable, subject to generally applicable grounds for revoking any contract. Section 4 requires arbitration in the manner the agreement provides. Section 10(a)(4) permits vacatur when arbitrators exceed their powers or so imperfectly execute them that no mutual, final, and definite award on the submitted subject is made; this case concerns the former ground. The agreement selects New York law and submits controversies arising from the accounts, transactions, agreement, or its breach to arbitration unless federal or state law makes arbitration unenforceable. It selects the then-effective NASD, NYSE, and/or AMEX rules at the customer’s election; if the customer fails to elect by registered mail within five days after demand, Shearson may elect. Future federal-securities disputes are excluded only to the extent the law makes their compelled arbitration impermissible. Award entry requires a court with jurisdiction. No term expressly names a punitive-damages exclusion. NASD Code §41(e) specifies award contents; it does not itself create every remedy. The Arbitrator’s Manual is explanatory context, not automatically incorporated superior law. Rule 21(f)(5) limits (f)(1)–(4) to new agreements signed by existing or new customers after September 7, 1989. No qualifying later agreement is established; Rule 21(f)(4) has no operative application to this 1985 agreement.
+
+**Operative remedy or transition:** The Seventh Circuit's partial vacatur is reversed and remanded. The punitive award is reinstated unless an actually preserved independent ground requires vacatur; no such ground is invented or decided. The paid compensatory award is untouched and no alternative judicial punitive trial is ordered.
+
 **Treatment of earlier authority:**
 
 - Volt Information Sciences, Inc. v. Board of Trustees, 489 U.S. 468 — actual selection of state arbitration rules remains enforceable; its accepted contract construction does not dictate this agreement’s meaning.
 - Allied-Bruce Terminix Cos. v. Dobson (January 18, 1995) — the FAA’s enforcement command continues to respect assent, scope, and genuine contract restrictions.
 - Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc., 473 U.S. 614 — selection of arbitration does not itself surrender substantive rights.
 - Garrity v. Lyle Stuart, Inc., 40 N.Y.2d 354 — its special punitive-forum rule is not incorporated here; its general displacement by federal law is not decided.
-
-**Limits and questions not reached:** FAA §2 makes covered written arbitration agreements valid, irrevocable, and enforceable, subject to generally applicable grounds for revoking any contract. Section 4 requires arbitration in the manner the agreement provides. Section 10(a)(4) permits vacatur when arbitrators exceed their powers or so imperfectly execute them that no mutual, final, and definite award on the submitted subject is made; this case concerns the former ground. The agreement selects New York law and submits controversies arising from the accounts, transactions, agreement, or its breach to arbitration unless federal or state law makes arbitration unenforceable. It selects the then-effective NASD, NYSE, and/or AMEX rules at the customer’s election; if the customer fails to elect by registered mail within five days after demand, Shearson may elect. Future federal-securities disputes are excluded only to the extent the law makes their compelled arbitration impermissible. Award entry requires a court with jurisdiction. No term expressly names a punitive-damages exclusion. NASD Code §41(e) specifies award contents; it does not itself create every remedy. The Arbitrator’s Manual is explanatory context, not automatically incorporated superior law. Rule 21(f)(5) limits (f)(1)–(4) to new agreements signed by existing or new customers after September 7, 1989. No qualifying later agreement is established; Rule 21(f)(4) has no operative application to this 1985 agreement.
-
-**Operative remedy or transition:** The Seventh Circuit's partial vacatur is reversed and remanded. The punitive award is reinstated unless an actually preserved independent ground requires vacatur; no such ground is invented or decided. The paid compensatory award is untouched and no alternative judicial punitive trial is ordered.
 
 ### Arbitration coverage and state courts
 
@@ -573,14 +564,14 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Opinion of the Court (Breyer), joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg: seven Justices.
 
+**Limits and questions not reached:** The Alabama Supreme Court judgment is reversed and the cause remanded under the actual-commerce rule. Formation, consent, fraud, duress, unconscionability, severability and other generally applicable contract defenses remain for ordinary adjudication to the extent properly presented and preserved below, together with party assent, clause scope and appropriate implementing procedure. Coverage is not a final order compelling all parties to arbitrate every claim. Section 1's separate employment exclusion is not presented by this service bond. The Court does not decide the tort merits, damages, a particular fraud-in-the-inducement defense, a contractual choice of state rules not established here, or wholesale state-court incorporation of §§3–4.
+
+**Operative remedy or transition:** The Alabama Supreme Court is reversed and remanded to apply the actual-commerce rule while addressing properly presented assent, clause scope, general contract defenses and implementing procedure. Coverage does not compel every party to arbitrate every claim or decide tort liability.
+
 **Treatment of earlier authority:**
 
 - Bernhardt v. Polygraphic Co. of America, Inc., 350 U.S. 198: distinguishes a record failing to establish the requisite commerce; its transaction predicate survives, without a newly attributed contemplation requirement.
 - Southland, 465 U.S. 1: applies its substantive enforceability rule after identifying the actual covered transaction; general hostility to arbitration does not substitute for the statutory commerce inquiry.
-
-**Limits and questions not reached:** The Alabama Supreme Court judgment is reversed and the cause remanded under the actual-commerce rule. Formation, consent, fraud, duress, unconscionability, severability and other generally applicable contract defenses remain for ordinary adjudication to the extent properly presented and preserved below, together with party assent, clause scope and appropriate implementing procedure. Coverage is not a final order compelling all parties to arbitrate every claim. Section 1's separate employment exclusion is not presented by this service bond. The Court does not decide the tort merits, damages, a particular fraud-in-the-inducement defense, a contractual choice of state rules not established here, or wholesale state-court incorporation of §§3–4.
-
-**Operative remedy or transition:** The Alabama Supreme Court is reversed and remanded to apply the actual-commerce rule while addressing properly presented assent, clause scope, general contract defenses and implementing procedure. Coverage does not compel every party to arbitrate every claim or decide tort liability.
 
 ### Attorney debt collection
 
@@ -595,11 +586,6 @@ For the other question-level holdings in United States National Bank of Oregon v
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
-**Treatment of earlier authority:**
-
-- Brown v. Gardner, December 12, 1994: applies respect for enacted conditions and rejection of an added category restriction; it does not create a new FDCPA proof rule or resolve conduct liability.
-- Green v. Hocking, 9 F.3d 18: rejects the lower-court categorical litigation-exemption approach as inconsistent with the enacted definition and attorney-exemption repeal; it supplies no continuing exemption in this Court's law.
-
 **Limits and questions not reached:** A covered debt is an obligation or alleged obligation of a consumer to pay money arising from a transaction whose money, property, insurance or services are primarily for personal, family or household purposes, whether or not reduced to judgment. The retained §1692a(6)(D) exception concerns a person while serving or attempting to serve legal process on another in connection with judicial enforcement of a debt; it does not create a whole-attorney exemption. No factual statutory exception is established here.
 
 Section 1692e prohibits false, deceptive or misleading representations in debt collection; §1692f(1) addresses collection of an amount not expressly authorized by the agreement creating the debt or permitted by law. The alleged $4,173 charge remains to be tested under those provisions. Section 1692e(5) concerns threatened action that cannot legally be taken or is not intended; failure to prevail alone does not necessarily satisfy it. No authoritative resolution of those conduct applications is made.
@@ -607,6 +593,11 @@ Section 1692e prohibits false, deceptive or misleading representations in debt c
 The communication and defense provisions invoked in the objection retain their exact conditions. Under §1692c(c), a consumer's written refusal to pay or written request to cease communication bars further communications except to advise that collection efforts are terminated, to notify that the collector or creditor may invoke specified remedies ordinarily invoked by that collector or creditor, or, where applicable, to notify that the collector or creditor intends to invoke a specified remedy. A mailed notice is complete on receipt. These are alternative permissions, not mandatory notices. Under §1692k(c), the collector must prove by a preponderance that a violation was unintentional and resulted from bona fide error despite procedures reasonably adapted to avoid it; no general immunity for legal error is decided. Under §1692k(e), good-faith conformity with an FTC advisory opinion protects an act or omission even if the opinion is later amended, rescinded or held invalid; staff commentary is not automatically such an opinion. Section 814(d) denies the FTC and the other agencies assigned enforcement responsibility under §814(b) authority to promulgate trade-regulation rules or other regulations concerning collection of debts by debt collectors as defined in the Act. No defense is established on these allegations, and no comprehensive litigation exception or fee entitlement is adopted.
 
 **Operative remedy or transition:** The Seventh Circuit's reversal of categorical dismissal is affirmed. The complaint proceeds under ordinary coverage, elements and defenses; regularity, letter liability, contractual authorization and defenses remain unadjudicated, with no damages or fee award.
+
+**Treatment of earlier authority:**
+
+- Brown v. Gardner, December 12, 1994: applies respect for enacted conditions and rejection of an added category restriction; it does not create a new FDCPA proof rule or resolve conduct liability.
+- Green v. Hocking, 9 F.3d 18: rejects the lower-court categorical litigation-exemption approach as inconsistent with the enacted definition and attorney-exemption repeal; it supplies no continuing exemption in this Court's law.
 
 ### Color trademarks and functionality
 
@@ -632,12 +623,12 @@ The communication and defense provisions invoked in the objection retain their e
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Operative remedy or transition:** The categorical color-registration bar and cancellation direction are reversed for ordinary further proceedings. The independently sustained §43(a) judgment, damages and injunction remain undisturbed; no new award or double recovery is authorized.
+
 **Treatment of earlier authority:**
 
 - Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844, 850 n.10: applies the essential-use-or-purpose and cost-or-quality functionality boundary to the asserted color feature; functionality remains independent of source significance.
 - Two Pesos, Inc. v. Taco Cabana, Inc., June 26, 1992: preserves the separate nonfunctionality requirement; neither its holding nor this decision confers rights in useful designs or generic subject matter.
-
-**Operative remedy or transition:** The categorical color-registration bar and cancellation direction are reversed for ordinary further proceedings. The independently sustained §43(a) judgment, damages and injunction remain undisturbed; no new award or double recovery is authorized.
 
 ### National bank annuity brokerage
 
@@ -665,16 +656,16 @@ The communication and defense provisions invoked in the objection retain their e
 
 **Proposition-level authority:** Opinion of the Court (Souter), eight Justices; Stone-Zsela concurs in both judgments only.
 
-**Treatment of earlier authority:**
-
-- United States National Bank of Oregon v. Independent Insurance Agents of America, Inc., 508 U.S. 439: applies the statutory-survival holding and respects its reservation of scope and agency-construction questions; no repeal issue is reopened.
-- Chevron, 467 U.S. 837, and Clarke, 479 U.S. 388: apply permissible, reasoned construction to this statutory classification after examining the text and product features.
-
 **Limits and questions not reached:** The Comptroller's approval separately requires advertising, promotional materials and customer descriptions to disclose that the annuities are not bank products and are not FDIC insured, together with a signed purchaser acknowledgment of agency status and lack of federal insurance. Brokerage does not issue, underwrite or guarantee an insurer's undertaking. Applicable banking, securities and insurance requirements otherwise remain.
 
 When §92 applies, it requires the national bank to be located and doing business in a place of no more than 5,000 inhabitants under the last preceding decennial census; the insurer must be authorized by the State where the bank is located; and the agency must operate under Comptroller rules. It permits solicitation and sale of insurance and collection of premiums for agreed fees or commissions, but prohibits the bank from assuming or guaranteeing premium payment and separately prohibits guaranteeing the truth of the insured applicant's statements. Those statutory terms are not the same as this approval's disclosure conditions. Section 24's distinction between without-recourse, customer-order/customer-account securities transactions and own-account activity remains; no own-account investment exception is adjudicated. No individual customer's contract, universal annuity classification or separate state-law preemption dispute is resolved.
 
 **Operative remedy or transition:** The Fifth Circuit is reversed in both consolidated dockets, 9–0, and the conditioned approval reinstated. Advertising, promotional materials and customer descriptions must disclose that these are not bank products and are not FDIC insured, with signed acknowledgment of agency status and lack of federal insurance. Otherwise applicable banking, securities and insurance rules remain; no new agency rationale, underwriting or bank guarantee is authorized.
+
+**Treatment of earlier authority:**
+
+- United States National Bank of Oregon v. Independent Insurance Agents of America, Inc., 508 U.S. 439: applies the statutory-survival holding and respects its reservation of scope and agency-construction questions; no repeal issue is reopened.
+- Chevron, 467 U.S. 837, and Clarke, 479 U.S. 388: apply permissible, reasoned construction to this statutory classification after examining the text and product features.
 
 ### RICO enterprise commerce
 
@@ -689,6 +680,12 @@ When §92 applies, it requires the national bank to be located and doing busines
 
 **Proposition-level authority:** Opinion of the Court (Breyer), unanimous.
 
+**Limits and questions not reached:** The cumulative ground makes an independently sufficient procurement-only holding unnecessary. The Court does not decide whether a purely intrastate enterprise with only remote economic consequences satisfies §1962(a), establish a universal owner-activity attribution rule, or make a jurisdictional phrase substitute for proof. Predicate drug commerce alone is not enterprise commerce. Neither an out-of-state nugget sale, a precise output percentage, productive use of the wrecked Cadillac, mine use of the airplane, nor traced downstream refinery shipment is necessary or found. The Court decides no other RICO appellate claim, Guidelines issue or claim arising under a different RICO subsection.
+
+Section 1962(a)’s separate income, participation and investment conditions remain intact. Its securities qualification continues to exclude an open-market investment purchase made without intent to control or participate in control of the issuer or assist another in doing so, when the purchaser’s, immediate family’s and racketeering or unlawful-debt accomplices’ aggregate holdings after purchase are less than one percent of any outstanding class and confer no power, in law or fact, to elect a director. That qualification is not implicated by ownership and operation of this mine.
+
+**Operative remedy or transition:** The Ninth Circuit's commerce-based reversal of Count Six is reversed and remanded. Reinstatement remains subject to preserved special-verdict, venue, severance, Agent Devetko testimony, Cadillac-owner-location funding and vagueness claims, plus the unresolved post-November-1-1987 Guidelines argument. Counts One–Four convictions and their separate actual-resentencing mandate remain undisturbed, as do the acquittals on Five and Eight and forfeiture dismissal on Seven. No unconditional RICO conviction or sentence reinstatement is directed.
+
 **Treatment of earlier authority:**
 
 - United States v. American Building Maintenance Industries, 422 U.S. 271, 283–286 (1975): applies its distinction between direct interstate goods or services transactions and local purchases after interstate movement has ended; its Clayton Act setting does not erase RICO’s separate affecting-commerce alternative.
@@ -696,12 +693,6 @@ When §92 applies, it requires the national bank to be located and doing busines
 - United States v. Lopez, April 26, 1995: distinguishes the stand-alone school-possession offense and generalized social-cost chain from this proved interstate enterprise connection; its controlling connection-before-magnitude architecture remains intact.
 - Allied-Bruce Terminix Cos. v. Dobson, January 18, 1995: preserves attention to actual multistate commercial operation and its reserved constitutional ceiling; the FAA’s broader involving-commerce wording is not substituted for §1962(a).
 - United States v. Harris, April 27, 1995: preserves protection of an interstate transportation instrumentality against direct forcible taking when the offense requires proof of the particular vehicle’s interstate connection, and refuses to make remote vehicle history alone conclusive; this decision instead concerns the enterprise’s own present interstate operations.
-
-**Limits and questions not reached:** The cumulative ground makes an independently sufficient procurement-only holding unnecessary. The Court does not decide whether a purely intrastate enterprise with only remote economic consequences satisfies §1962(a), establish a universal owner-activity attribution rule, or make a jurisdictional phrase substitute for proof. Predicate drug commerce alone is not enterprise commerce. Neither an out-of-state nugget sale, a precise output percentage, productive use of the wrecked Cadillac, mine use of the airplane, nor traced downstream refinery shipment is necessary or found. The Court decides no other RICO appellate claim, Guidelines issue or claim arising under a different RICO subsection.
-
-Section 1962(a)’s separate income, participation and investment conditions remain intact. Its securities qualification continues to exclude an open-market investment purchase made without intent to control or participate in control of the issuer or assist another in doing so, when the purchaser’s, immediate family’s and racketeering or unlawful-debt accomplices’ aggregate holdings after purchase are less than one percent of any outstanding class and confer no power, in law or fact, to elect a director. That qualification is not implicated by ownership and operation of this mine.
-
-**Operative remedy or transition:** The Ninth Circuit's commerce-based reversal of Count Six is reversed and remanded. Reinstatement remains subject to preserved special-verdict, venue, severance, Agent Devetko testimony, Cadillac-owner-location funding and vagueness claims, plus the unresolved post-November-1-1987 Guidelines argument. Counts One–Four convictions and their separate actual-resentencing mandate remain undisturbed, as do the acquittals on Five and Eight and forfeiture dismissal on Seven. No unconditional RICO conviction or sentence reinstatement is directed.
 
 ### Securities liability for negotiated acquisitions
 
@@ -716,8 +707,6 @@ Section 1962(a)’s separate income, participation and investment conditions rem
 
 **Proposition-level authority:** Opinion of the Court (Souter), joined by Stone-Zsela, Stevens, O'Connor and Kennedy: five Justices on the confined acquisition-agreement rule. No broader public-offering-only rule commands a majority.
 
-**Treatment of earlier authority:** Rowland v. California Men's Colony applies its definition-and-context method; its association-eligibility holding is unchanged, and the different wording of the two contextual provisos is preserved. United States v. Naftalin is distinguished: section 17(a)(1)'s separate fraud prohibition lacks the prospectus limitation and retains its own breadth. Central Bank and Musick, Peeler concern the received section 10(b) action and do not prescribe the scope of this express remedy; their affirmative-assistance and bounded-contribution rules remain intact. Pinter's requirement to construe the express civil provision on its own terms is preserved; no new seller-status question is decided.
-
 **Limits and questions not reached:** Section 2's definitions apply unless context otherwise requires. Section 2(10) includes prospectuses, notices, circulars, advertisements, letters and written, radio or television communications offering or confirming a security sale. Its two communication exceptions remain separate. Under section 2(10)(a), the communication must follow registration effectiveness, must itself be other than a section 10(b) prospectus, and is excluded only upon proof that a written prospectus satisfying section 10(a) at the time was sent or given to the same person before or with it. Under section 2(10)(b), the communication must identify where a section 10 prospectus can be obtained and give no more than the security's identity, price, executing intermediary and information permitted by Commission rules under their terms. Neither exception is a free-standing private-sale exemption.
 
 Section 10(a)'s registration-information command is subject to its own qualifications and subsections (c), (d) and (e). It permits omission of Schedule A documents 28-32 for securities other than foreign-government or foreign-political-subdivision securities, and Schedule B documents 13-14 for those foreign securities. Use more than nine months after effectiveness requires information dated no more than sixteen months before use, so far as known or obtainable without unreasonable effort or expense. Commission rules may designate information that may be omitted; permission is not a duty to omit.
@@ -729,6 +718,8 @@ When section 12(2) applies, its interstate-facilities or mails requirement, mate
 Section 17(a) separately prohibits a scheme to defraud; obtaining money or property through a material falsehood or an omission necessary to avoid misleading statements; and a transaction, practice or course of business operating or that would operate as fraud upon the purchaser. The purchaser language in the third branch is not imported into the first. Section 17(c), unlike section 12's qualified treatment, makes section 3 exemptions inapplicable to section 17. This decision does not restrict section 17, section 10(b), or any independently preserved contract, fraud, warranty, indemnification, price-adjustment or other securities claim whose own requirements are met. It creates no new private action under section 17 and decides none of those claims. The audit adjustment is not a finding that every remedy has already been satisfied.
 
 **Operative remedy or transition:** The Seventh Circuit is reversed and remanded, 5–4, for dismissal of the §12(2) claim based on this agreement and lawful treatment of independently preserved claims. No misrepresentation liability, rescission, damages or contract merits are adjudicated; the District Court's jurisdictional explanation is not automatically reinstated.
+
+**Treatment of earlier authority:** Rowland v. California Men's Colony applies its definition-and-context method; its association-eligibility holding is unchanged, and the different wording of the two contextual provisos is preserved. United States v. Naftalin is distinguished: section 17(a)(1)'s separate fraud prohibition lacks the prospectus limitation and retains its own breadth. Central Bank and Musick, Peeler concern the received section 10(b) action and do not prescribe the scope of this express remedy; their affirmative-assistance and bounded-contribution rules remain intact. Pinter's requirement to construe the express civil provision on its own terms is preserved; no new seller-status question is decided.
 
 ### Contract rights of nonsignatories seeking arbitration
 
@@ -777,19 +768,18 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 
 **Proposition-level authority:** Breyer's Opinion of the Court, Part II; Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer directly join this proposition.
 
+**Operative remedy or transition:** Affirm the Third Circuit on arbitrability and appellate review. Vacatur of the award against the Kaplans personally remains effective; MKI's separate corporate submission remains distinct. No new FAA merits-vacatur ground or rehearing of agreed arbitration merits is authorized.
+
 **Treatment of earlier authority:**
 
 - AT&T Technologies, 475 U.S. 643: preserves decisionmaker/merits distinctions.
 - Volt, 489 U.S. 468: actual agreement explains arbitral deference; it insulates no district-court legal conclusion.
-
-**Operative remedy or transition:** Affirm the Third Circuit on arbitrability and appellate review. Vacatur of the award against the Kaplans personally remains effective; MKI's separate corporate submission remains distinct. No new FAA merits-vacatur ground or rehearing of agreed arbitration merits is authorized.
 
 ### Copyright in command interfaces
 
 #### Lotus Development Corp. v. Borland International, Inc., 516 U.S. 233
 
 **Docket or dockets:** No. 94-2003.
-
 **Decided:** January 16, 1996.
 
 ##### Copyrightability and fair use of the Emulation Interface and Key Reader
@@ -803,7 +793,6 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 #### Bank One Chicago, N.A. v. Midwest Bank & Trust Co., 516 U.S. 264
 
 **Docket or dockets:** No. 94-1175.
-
 **Decided:** January 17, 1996.
 
 ##### Judicial enforcement of the distinct interbank liability regime
@@ -831,7 +820,6 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 #### Hercules, Inc. v. United States, 516 U.S. 417
 
 **Docket or dockets:** No. 94-818.
-
 **Decided:** March 4, 1996.
 
 **Companion or consolidated matters:** Hercules and Thompson's distinct procurement contracts and consolidated appellate claims; both petitioners' specifications-warranty claims are decided, and Thompson alone has the preserved separate contextual-indemnity claim.
@@ -1137,8 +1125,8 @@ No earlier decision is overruled. The additional unmistakability and substantial
 
 #### Smiley v. Citibank (South Dakota), N.A., 517 U.S. 735
 
-**Docket or dockets:** 95-860
-**Decided:** June 3, 1996
+**Docket or dockets:** No. 95-860.
+**Decided:** June 3, 1996.
 
 ##### Who defines interest under section 85, and does the Comptroller have authority to interpret that obligation?
 
@@ -1146,11 +1134,12 @@ No earlier decision is overruled. The additional unmistakability and substantial
 
 **Proposition-level authority:** Opinion of the Court (Souter), Parts I, II, IV and VI, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer; unanimous controlling rationale for all questions in this Business and Commercial Law entry. Parts III-A, III-B and V have only the eight Associate Justices' joins and appear under Administrative Law, Agency interpretation, policy change and antecedent transactions. Every part has a direct majority; no fractured-rationale analysis is required.
 
-**Controlling explanation:** MCI requires identification of enacted boundaries before Chevron deference, and NationsBank applies that sequence within genuine national-banking responsibility. Sections 93, 1818 and 1813(q) assign enforcement responsibilities for national-bank obligations, including section 85. Section 93a authorizes rules carrying out those responsibilities except where authority is expressly and exclusively assigned to another agency, and its grant does not apply to section 36 or national banks' Glass-Steagall securities activities. Section 86's judicial remedy does not render all administration of the substantive section 85 obligation exclusively judicial. South Dakota may permit an agreed rate without a numerical cap, but cannot enlarge the federal category merely by calling a charge interest.
+**Limits and questions not reached:** MCI requires identification of enacted boundaries before Chevron deference, and NationsBank applies that sequence within genuine national-banking responsibility. Sections 93, 1818 and 1813(q) assign enforcement responsibilities for national-bank obligations, including section 85. Section 93a authorizes rules carrying out those responsibilities except where authority is expressly and exclusively assigned to another agency, and its grant does not apply to section 36 or national banks' Glass-Steagall securities activities. Section 86's judicial remedy does not render all administration of the substantive section 85 obligation exclusively judicial. South Dakota may permit an agreed rate without a numerical cap, but cannot enlarge the federal category merely by calling a charge interest.
 
-**Limits and questions not reached:** The Court enters no enforcement order and dispenses with none of the enforcement statutes' institutional scope, predicates, notice, hearing, findings or consent, review and remedy requirements. Agencies remain unable to redefine exclusively judicial remedies outside their actual delegation.
+The Court enters no enforcement order and dispenses with none of the enforcement statutes' institutional scope, predicates, notice, hearing, findings or consent, review and remedy requirements. Agencies remain unable to redefine exclusively judicial remedies outside their actual delegation.
 
 **Treatment of earlier authority:**
+
 - Chevron supplies deference after identifying statutory ambiguity and delegated responsibility.
 - MCI preserves enforcement of enacted boundaries before deference.
 - NationsBank supports reasoned classification within actual banking responsibility, without power to override statutory conditions.
@@ -1161,13 +1150,16 @@ No earlier decision is overruled. The additional unmistakability and substantial
 
 **Holding:** The Comptroller reasonably includes these contractual charges for late repayment of credit within section 85 interest, and that interpretation controls under Chevron's second step. Fixed amount, contingency, an incentive to pay promptly, continuing finance charges, or lack of proportionality to balance, time or administrative loss does not categorically exclude a charge from that category.
 
-**Controlling explanation:** A statutory reference to an interest rate does not demand a periodic percentage for every component. The Federal Reserve percentage alternative does not make that form exclusive, and section 86's twice-paid-interest remedy does not require a charge to be calculable when credit is initially extended. The contractual contingency makes the amount ascertainable when triggered. The Comptroller reasonably distinguishes payment for extending credit, making it available or defaulting on its conditions from reimbursement for unrelated services. Donnell rejects a penalty label as a categorical exclusion, although its percentage-overdraft and compounding rule did not itself decide flat credit-card charges. Meilink applied a statute expressly separating penalties and interest and does not impose that separation here.
+**Proposition-level authority:** Souter's unanimous opinion of the Court controls this question.
 
-**Material application:** Neither card's pleaded late-fee terms defeat the permissible classification. No factual cost study or new reasonableness formula is needed to decide the pleaded categorical objection.
+**Material application:** A statutory reference to an interest rate does not demand a periodic percentage for every component. The Federal Reserve percentage alternative does not make that form exclusive, and section 86's twice-paid-interest remedy does not require a charge to be calculable when credit is initially extended. The contractual contingency makes the amount ascertainable when triggered. The Comptroller reasonably distinguishes payment for extending credit, making it available or defaulting on its conditions from reimbursement for unrelated services. Donnell rejects a penalty label as a categorical exclusion, although its percentage-overdraft and compounding rule did not itself decide flat credit-card charges. Meilink applied a statute expressly separating penalties and interest and does not impose that separation here.
+
+Neither card's pleaded late-fee terms defeat the permissible classification. No factual cost study or new reasonableness formula is needed to decide the pleaded categorical objection.
 
 **Limits and questions not reached:** The Court adopts no independently sufficient judicial best reading and approves no entire nonexclusive regulatory fee list. Attorneys' fees, litigation costs, prepayment charges, unrelated services and other breach charges remain undecided. Federal classification alone does not validate an undisclosed, unconscionable or contractually unauthorized charge. Compatible contract and consumer-protection rules remain.
 
 **Treatment of earlier authority:**
+
 - Donnell defeats a categorical penalty exclusion within its own percentage-overdraft and compounding limits; it does not itself decide flat late fees.
 - Meilink is distinguished by its express statutory separation of penalties from interest.
 
@@ -1175,11 +1167,14 @@ No earlier decision is overruled. The additional unmistakability and substantial
 
 **Holding:** Federal classification as interest and South Dakota's undisputed permission bring these charges within section 85's interstate allowance, so California may not prohibit them by the conflicting application of section 1671. The holding neither invalidates section 1671 generally nor displaces compatible state regulation.
 
-**Controlling explanation:** Marquette permits a national bank to collect home-state-allowed interest from out-of-state borrowers; lending to California customers does not itself relocate this South Dakota bank. California's asserted requirement would withdraw this particular federal permission, and describing it as general contract law does not remove the conflict. Barnett Bank protects the statutory banking option with its actual conditions; empirical proof of burden on the bank's entire business is unnecessary. Cipollone and Gade require attention to statutory scope and do not permit elimination of a federal option merely because the bank could abandon it. The Court assumes without deciding that statutory preemption must always receive independent judicial determination: deference concerns the substantive federal category, not a freestanding agency power to preempt.
+**Proposition-level authority:** Souter's unanimous opinion of the Court controls this question.
+
+**Material application:** Marquette permits a national bank to collect home-state-allowed interest from out-of-state borrowers; lending to California customers does not itself relocate this South Dakota bank. California's asserted requirement would withdraw this particular federal permission, and describing it as general contract law does not remove the conflict. Barnett Bank protects the statutory banking option with its actual conditions; empirical proof of burden on the bank's entire business is unnecessary. Cipollone and Gade require attention to statutory scope and do not permit elimination of a federal option merely because the bank could abandon it. The Court assumes without deciding that statutory preemption must always receive independent judicial determination: deference concerns the substantive federal category, not a freestanding agency power to preempt.
 
 **Limits and questions not reached:** Because federal law defines interest, the Court does not reach the abstract Article I or Article IV objection based on a supposed delegation of that definition to South Dakota. It reaches neither an independent section 24 incidental-powers ground nor compliance with California's 1995 credit-card legislation. Formation, disclosure, unconscionability and other generally applicable defenses remain available insofar as their application does not conflict with section 85.
 
 **Treatment of earlier authority:**
+
 - Marquette supplies interstate application after federal classification, with bank location and home-state permission remaining prerequisites.
 - Barnett Bank protects the specific federal permission while preserving its statutory conditions and compatible state law.
 - Cipollone and Gade retain their statute-specific scope; neither supplies general national-bank field immunity.
@@ -1188,11 +1183,13 @@ No earlier decision is overruled. The additional unmistakability and substantial
 
 **Holding:** Classification of these charges does not enlarge section 85's rate alternatives or section 86's separate remedial predicates, and does not establish blanket validity of every regulatory fee category. The decision adjudicates the challenged California categorical theory without determining an independent excessive-interest claim or remedy.
 
-**Controlling explanation:** Section 85 permits the home-state-allowed rate or one percent above the specified Federal Reserve ninety-day commercial-paper discount rate, whichever is greater and no more, subject to the special state-bank-rate qualification. If no state rate is fixed, the greater of seven percent or that discount-rate alternative applies; advance interest is reckoned by the instrument's days to run. The foreign-branch local-law maximum, the bona fide bill-of-exchange qualification permitting the current sight-draft exchange rate in addition to interest, and savings limited to historical business or agricultural transactions do not expand permission for these accounts. Section 86 retains the knowing excess-rate predicate and interest forfeiture, distinct from twice-paid-interest recovery in an action commenced within two years.
+**Proposition-level authority:** Souter's unanimous opinion of the Court controls this question.
+
+**Limits and questions not reached:** Section 85 permits the home-state-allowed rate or one percent above the specified Federal Reserve ninety-day commercial-paper discount rate, whichever is greater and no more, subject to the special state-bank-rate qualification. If no state rate is fixed, the greater of seven percent or that discount-rate alternative applies; advance interest is reckoned by the instrument's days to run. The foreign-branch local-law maximum, the bona fide bill-of-exchange qualification permitting the current sight-draft exchange rate in addition to interest, and savings limited to historical business or agricultural transactions do not expand permission for these accounts. Section 86 retains the knowing excess-rate predicate and interest forfeiture, distinct from twice-paid-interest recovery in an action commenced within two years.
 
 The regulation retains material home-state loan-class restrictions, including loan-size restrictions without requiring a state license. Solely state-law definitions and calculations remain different from federal classification; the corporate-borrower provision does not govern Smiley. Non-interest-charge rules remain separate. Ordinary exclusions for appraisal, repayment-insurance, finder, document-preparation, notarization and credit-report fees remain ordinary, not absolute. Neither every paragraph (c) application nor every listed category is approved.
 
-**Limits and questions not reached:** Independent procedural challenges and section 43's distinct notice, comment, publication and exception provisions are preserved as stated under Administrative Law, Agency interpretation, policy change and antecedent transactions.
+Independent procedural challenges and section 43's distinct notice, comment, publication and exception provisions are preserved as stated under Administrative Law, Agency interpretation, policy change and antecedent transactions.
 
 **Operative remedy or transition:** The California Supreme Court's judgment sustaining judgment on the pleadings for Citibank is affirmed, 9-0. The Court orders no evidence-taking, agency action, damages, restitution, injunction, class certification or special transition, and resolves no separate compatible-contract defense or related petition.
 
@@ -1231,9 +1228,9 @@ The regulation retains material home-state loan-class restrictions, including lo
 
 **Material application:** General cash/invoice usage, advertising, and technical testimony do not erase this instrument's article requirement. No adverse credibility choice is necessary; subjective intended coverage and legal opinion cannot expand the public grant. At least one scanner and possible batch or transaction processing do not remove the clothing component or require a particular scanning count, permanent item-by-item architecture, or universal tracking technology.
 
-**Operative remedy or transition:** Affirm noninfringement judgment as a matter of law on claims 1 and 10, 9–0. No construction hearing, new trial, restored infringement verdict, or damages award follows. Claim 14's adverse verdict is not reopened; validity, damages, and other unreviewed matters retain their actual status.
-
 **Limits and questions not reached:** No general rule makes any intrinsic evidence defeat any expert account, permits disbelieving a witness on judgment as a matter of law, or presumes noninfringement. No validity, damages, or general §112 paragraph 6 question is decided.
+
+**Operative remedy or transition:** Affirm noninfringement judgment as a matter of law on claims 1 and 10, 9–0. No construction hearing, new trial, restored infringement verdict, or damages award follows. Claim 14's adverse verdict is not reopened; validity, damages, and other unreviewed matters retain their actual status.
 
 #### Vitronics Corp. v. Conceptronic, Inc.
 
@@ -1294,7 +1291,6 @@ The regulation retains material home-state loan-class restrictions, including lo
 #### Atherton v. Federal Deposit Insurance Corporation
 
 **Docket or dockets:** No. 95-928.
-
 **Decided:** January 14, 1997.
 
 For the other questions in Atherton v. Federal Deposit Insurance Corporation, No. 95-928, decided January 14, 1997, see Federal Courts - Preservation and question-presented limits (Review of the source-of-law argument).
@@ -1498,7 +1494,6 @@ For the other questions in Atherton v. Federal Deposit Insurance Corporation, No
 #### Rotella v. Wood, 528 U.S. 549
 
 **Docket or dockets:** No. 98-896.
-
 **Decided:** February 23, 2000.
 
 ##### A complete claim and known injury do not await discovery of the pattern
@@ -1531,8 +1526,7 @@ For the other questions in Atherton v. Federal Deposit Insurance Corporation, No
 #### United States v. O'Hagan
 
 **Docket or dockets:** No. 96-842.
-
-**Decided:** 1997-06-25.
+**Decided:** June 25, 1997.
 
 ##### I. Deceptive use of entrusted information in securities trading can be primary §10(b) fraud
 
@@ -1576,17 +1570,16 @@ For the other questions in Atherton v. Federal Deposit Insurance Corporation, No
 
 **Proposition-level authority:** Part III of the Court opinion is joined by O'Connor, Kennedy, Souter, Ginsburg and Breyer and Stone-Zsela: seven direct votes. Scalia and Thomas join the mail-fraud reversal and remand, making that judgment unanimous, but not this entire rationale; Thomas's independent Carpenter ground is separate.
 
-**Operative remedy or transition:** Mail-fraud reversal and remand are unanimous in judgment, with seven adopting the Court's rationale. Reinstatement of reviewed convictions is appropriate only to the extent they survive preserved instruction, sufficiency, harmless-error and other lawful challenges. No conviction is unconditionally restored; the unreviewed laundering reversal stands.
-
 **Limits and questions not reached:** Thomas's separate Carpenter ground is not a controlling independent alternative holding, and Scalia's agreement in result is not a join of either complete rationale.
+
+**Operative remedy or transition:** Mail-fraud reversal and remand are unanimous in judgment, with seven adopting the Court's rationale. Reinstatement of reviewed convictions is appropriate only to the extent they survive preserved instruction, sufficiency, harmless-error and other lawful challenges. No conviction is unconditionally restored; the unreviewed laundering reversal stands.
 
 ### Credit-union membership
 
 #### National Credit Union Administration v. First National Bank & Trust Co.; AT&T Family Federal Credit Union v. First National Bank & Trust Co.
 
 **Docket or dockets:** Nos. 96-843 and 96-847.
-
-**Decided:** 1998-02-25.
+**Decided:** February 25, 1998.
 
 ##### Unrelated occupational groups cannot replace the common bond
 
@@ -1618,8 +1611,7 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 #### Quality King Distributors, Inc. v. L’anza Research International, Inc.
 
 **Docket or dockets:** No. 96-1470.
-
-**Decided:** 1998-03-09.
+**Decided:** March 9, 1998.
 
 ##### The first-sale limitation governs these domestically made copies
 
@@ -1635,9 +1627,9 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 
 **Proposition-level authority:** Part II of Scalia's opinion, joined by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; all eight Associates adopt that limited remedial direction. Stone-Zsela joins reversal of the legal rule but would direct judgment for Quality King on the copyright-importation theory.
 
-**Operative remedy or transition:** Reversal removes the categorical denial of first sale and returns the case for consistent proceedings. It does not direct final judgment for Quality King or decide an independently preserved theory, damages or fees.
-
 **Limits and questions not reached:** The first purchasing intermediary, exact title-transfer location and actual importer are not newly found.
+
+**Operative remedy or transition:** Reversal removes the categorical denial of first sale and returns the case for consistent proceedings. It does not direct final judgment for Quality King or decide an independently preserved theory, damages or fees.
 
 **Treatment of earlier authority:**
 
@@ -1650,8 +1642,7 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 #### Beach v. Ocwen Federal Bank
 
 **Docket or dockets:** No. 97-5310.
-
-**Decided:** 1998-04-21.
+**Decided:** April 21, 1998.
 
 ##### Expiration of the right defeats a later federal rescission defense
 
@@ -1677,8 +1668,7 @@ The agency extension requires an agency empowered to enforce the subchapter to i
 #### AT&T v. Central Office Telephone, Inc.
 
 **Docket or dockets:** No. 97-679.
-
-**Decided:** 1998-06-15.
+**Decided:** June 15, 1998.
 
 ##### Filed tariffs govern preferential service terms as well as price
 
@@ -1703,14 +1693,12 @@ The agency extension requires an agency empowered to enforce the subchapter to i
 
 For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, on the refusal to direct an independent-tort inquiry, see Federal Courts, Unadvanced alternative grounds and appellate relief.
 
-
 ### Primary and controller fraud, connected gains and prospective prevention
 
 #### Securities and Exchange Commission v. First Jersey Securities, Inc.
 
-**Docket or dockets:** 96-1862.
-
-**Decided:** 1998-09-28.
+**Docket or dockets:** No. 96-1862.
+**Decided:** September 28, 1998.
 
 ##### Proven direct deception supports primary fraud liability
 
@@ -1771,21 +1759,20 @@ For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, o
 
 **Material application:** The governing provisions authorize the SEC to seek restraint of a person engaged or about to engage in covered violations and provide for injunctive relief on a proper showing without bond. The actual findings connect the deliberate course of conduct to continuing means and opportunity for recurrence. The injunction therefore prevents supported future securities violations rather than punishing wealth, corporate office or defense of the suit. FEC v. Williams preserves the separate requirement for a genuine preventive basis and does not classify every governmental equitable remedy as a penalty. Neither an industry-wide ban nor relief against unrelated actors is ordered. The Court sustains this decree on its supported predicates without creating an automatic injunction from a completed fraud judgment.
 
+**Operative remedy or transition:** The proved primary fraud and independent §20(a) ground stand. Disgorgement is $22,288,099 after the $5 million settlement credit against $27,288,099 in calculated six-security gains; the joint and several obligation permits one recovery, not duplicate collection. Prejudgment interest of $52,689,894 stands, with interest on the credited $5 million ending at payment. The supported prospective securities injunction remains. The already-entered Special Agent reversal is undisturbed; no new investigation, uncharged liability or additional recovery is authorized.
+
 **Treatment of earlier authority:**
 
 - FEC v. Williams is applied to independent preventive support, preserving its limits on automatic prospective relief.
 
 Related questions in Securities and Exchange Commission v. First Jersey Securities, Inc., 1998-09-28, dockets 96-1862, appear under Federal Courts — Claim preclusion and later distinct securities transactions.
 
-**Operative remedy or transition:** The proved primary fraud and independent §20(a) ground stand. Disgorgement is $22,288,099 after the $5 million settlement credit against $27,288,099 in calculated six-security gains; the joint and several obligation permits one recovery, not duplicate collection. Prejudgment interest of $52,689,894 stands, with interest on the credited $5 million ending at payment. The supported prospective securities injunction remains. The already-entered Special Agent reversal is undisturbed; no new investigation, uncharged liability or additional recovery is authorized.
-
-
 ### Patent property and unconstitutional deprivation remain distinct
 
 #### Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank
 
 **Docket or dockets:** No. 98-531.
-**Decided:** 1999-06-23.
+**Decided:** June 23, 1999.
 
 ##### Patent property and unconstitutional deprivation remain distinct
 
@@ -1793,16 +1780,14 @@ Related questions in Securities and Exchange Commission v. First Jersey Securiti
 
 **Proposition-level authority:** All nine Justices join this precise distinction in Part I. No additional patent-negligence rule receives majority support; the §5 conclusion is stated in Part II.
 
-
-
 For the other questions in Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank, decided 1999-06-23, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
 ### Compatible federal fraud remedies do not impair the actual state insurance scheme
 
 #### Humana Inc. v. Forsyth
 
-**Docket or dockets:** No. 97-303
-**Decided:** 1999-01-20.
+**Docket or dockets:** No. 97-303.
+**Decided:** January 20, 1999.
 
 ##### Compatible federal fraud remedies do not impair the actual state insurance scheme
 
@@ -1810,25 +1795,25 @@ For the other questions in Florida Prepaid Postsecondary Education Expense Board
 
 **Proposition-level authority:** Ginsburg's Opinion of the Court has all nine Justices' direct joins and controls the rule, application and reservations.
 
+**Limits and questions not reached:** The McCarran-Ferguson inquiry compares the operation of the federal claim with the State's actual protected policy and administration. Neither overlap nor greater federal recovery alone bars the federal claim; actual conflict or frustration can do so even without a literal contradiction. On the relationship established here, the surviving Co-Payor RICO claim complements Nevada's fraud prohibition without displacing an exclusive state mechanism. No retrospective Nevada cause of action or broader RICO entitlement is created.
+
+**Operative remedy or transition:** Affirmed, 9–0, on the reviewed question.
+
+**Material judgment:** Supporting: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The Co-Payor action may proceed subject to proof of every RICO element, causation, injury and authorized remedy, with ordinary defenses intact. The Premium Payor branch is not revived. The actual-overpayment injury limit remains; a lawful statutory multiplier is a separate remedial matter. The related conspiracy-amendment instruction follows the surviving branch without establishing conspiracy or guaranteeing amendment success. The Court awards no liability, premium recovery or treble-damages amount and directs no automatic new trial.
+
 **Treatment of earlier authority:**
 
 - **United States Department of Treasury v. Fabe:** Applied to preserve actual state policy-performance rules and necessary administration against conflicting nonspecific federal law. It does not insulate every insurer-related act or remedy from federal law.
 - **Barnett Bank of Marion County, N.A. v. Nelson:** Preserved. Its insurance-specific federal exception remains separate from the interference question and does not extend to RICO by analogy; the actual relationship between the statutes must still be examined.
-
-**Limits and questions not reached:** The McCarran-Ferguson inquiry compares the operation of the federal claim with the State's actual protected policy and administration. Neither overlap nor greater federal recovery alone bars the federal claim; actual conflict or frustration can do so even without a literal contradiction. On the relationship established here, the surviving Co-Payor RICO claim complements Nevada's fraud prohibition without displacing an exclusive state mechanism. No retrospective Nevada cause of action or broader RICO entitlement is created.
-
-**Operative remedy or transition:** **Affirmed, 9–0, on the reviewed question.**
-
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The Co-Payor action may proceed subject to proof of every RICO element, causation, injury and authorized remedy, with ordinary defenses intact. The Premium Payor branch is not revived. The actual-overpayment injury limit remains; a lawful statutory multiplier is a separate remedial matter. The related conspiracy-amendment instruction follows the surviving branch without establishing conspiracy or guaranteeing amendment success. The Court awards no liability, premium recovery or treble-damages amount and directs no automatic new trial.
 
 ### A knowingly false execution undertaking can be primary securities fraud
 
 #### Merrill Lynch, Pierce, Fenner & Smith, Inc. v. Kravitz
 
 **Docket or dockets:** No. 97-1768.
-**Decided:** 1998-11-12.
+**Decided:** November 12, 1998.
 
 ##### A knowingly false execution undertaking can be primary securities fraud
 
@@ -1858,7 +1843,7 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 #### Pfaff v. Wells Electronics, Inc.
 
 **Docket or dockets:** No. 97-1130.
-**Decided:** 1998-11-10.
+**Decided:** November 10, 1998.
 
 ##### Commercial offer and readiness for patenting
 
@@ -1880,8 +1865,8 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 
 #### State Street Bank & Trust Co. v. Signature Financial Group, Inc.
 
-**Docket or dockets:** Federal Circuit No. 96-1327; no separate Supreme Court docket supplied
-**Decided:** 1999-01-14.
+**Docket or dockets:** Federal Circuit No. 96-1327; no separate Supreme Court docket supplied.
+**Decided:** January 14, 1999.
 
 ##### Part I-A — Business use supplies no separate exclusion
 
@@ -1901,6 +1886,16 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 
 **Proposition-level authority:** Part II has the direct joins of all eight Associate Justices; Stone-Zsela does not join.
 
+**Limits and questions not reached:** Section 101 neither excludes inventions because they serve business nor establishes eligibility because they produce useful financial values. Courts must construe and assess the actual complete combination under the inherited calculation/application distinction. These six issued combinations are ineligible; that result establishes no categorical answer for all software, data structures or commercial inventions. Other patent requirements and the retained judicial/factual allocation continue to operate separately.
+
+**Operative remedy or transition:** Reversed and remanded, 8–1.
+
+**Material judgment:** Supporting: Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+Opposing: Chief Justice Stone-Zsela.
+
+The District Court's invalidity result for issued claims 1–6 is sustained on the mathematical-calculation ground, without adopting its business-method exclusion. The Court does not affirm an unspecified disposition of the separate unenforceability, noninfringement or Massachusetts counterclaims; the lower courts must address their remaining procedural consequences consistently with this decision. No new §101 evidentiary inquiry, finding under §§102, 103 or an independent §112 ground, infringement determination or damages award is directed. Stone-Zsela would vacate the appellate eligibility determination and remand for the corrected claim-specific inquiry.
+
 **Treatment of earlier authority:**
 
 - **Gottschalk v. Benson, 409 U.S. 63:** Applied to reject useful computation as sufficient eligibility; no general software prohibition follows.
@@ -1912,42 +1907,30 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 - **Warner-Jenkinson Co. v. Hilton Davis Chemical Co.:** Applied to preserve every material limitation; its infringement and prosecution-surrender rules are not replaced by this eligibility ruling.
 - **Pfaff v. Wells Electronics, Inc.:** Preserved as governing the separate commercial-offer and readiness conditions of the on-sale bar; it supplies no mathematical-claim eligibility test.
 
-**Limits and questions not reached:** Section 101 neither excludes inventions because they serve business nor establishes eligibility because they produce useful financial values. Courts must construe and assess the actual complete combination under the inherited calculation/application distinction. These six issued combinations are ineligible; that result establishes no categorical answer for all software, data structures or commercial inventions. Other patent requirements and the retained judicial/factual allocation continue to operate separately.
-
-**Operative remedy or transition:** **Reversed and remanded, 8–1.**
-
-**Supporting:** Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-**Opposing:** Chief Justice Stone-Zsela.
-
-The District Court's invalidity result for issued claims 1–6 is sustained on the mathematical-calculation ground, without adopting its business-method exclusion. The Court does not affirm an unspecified disposition of the separate unenforceability, noninfringement or Massachusetts counterclaims; the lower courts must address their remaining procedural consequences consistently with this decision. No new §101 evidentiary inquiry, finding under §§102, 103 or an independent §112 ground, infringement determination or damages award is directed. Stone-Zsela would vacate the appellate eligibility determination and remand for the corrected claim-specific inquiry.
-
 ### I. Private approval does not itself make the auditor the public speaker
 
 #### Wright v. Ernst & Young LLP
 
 **Docket or dockets:** No. 98-783.
-**Decided:** 1999-02-04.
-
-**Proposition-level authority:** Thomas's unanimous opinion of the Court controls all three holdings.
+**Decided:** February 4, 1999.
 
 ##### I. Private approval does not itself make the auditor the public speaker
 
 **Holding:** An auditor's private review and oral approval do not, on these allegations, make an issuer's expressly unaudited release the auditor's own public certification when no auditor representation was communicated or attributed to investors. A general market expectation about an outside auditor's involvement cannot supply that missing representation; the Court does not adopt a universal public-name requirement for every deceptive act, agency relationship, scheme, or indirect communication.
 
+**Proposition-level authority:** Thomas's unanimous opinion of the Court controls all three holdings.
+
 ##### II. The preserved assistance allegations require application of Central Bank
 
 **Holding:** A preserved allegation of knowing or severely reckless affirmative substantial assistance to an underlying securities fraud cannot be dismissed merely because the assistant's conduct was undisclosed or the public statement was not attributed to it. The defendant must know or severely recklessly disregard both the fraud and its assisting role; severe recklessness requires an extreme departure from ordinary care presenting a specific danger of deception known or so obvious that the defendant must have appreciated it, and the plaintiff must establish the underlying fraud, qualifying assistance, legally sufficient reliance on that fraud, causation, and recoverable loss.
+
+**Proposition-level authority:** Thomas's unanimous opinion of the Court controls all three holdings.
 
 ##### III. The separate prospectus branch remains dismissed
 
 **Holding:** Correction of the categorical assistance rule for the pleaded January 1996 conduct does not revive the separately deficient 1995 prospectus theory or insert a later duty-to-correct claim into the amended complaint. That dismissal remains intact, and the remand creates no entitlement to amend.
 
-**Treatment of earlier authority:**
-
-- Central Bank of Denver v. First Interstate Bank of Denver, April 19, 1994: applied without expansion; its affirmative-assistance action, demanding culpability, underlying-fraud reliance, causation, and loss requirements remain controlling and distinct from primary authorship.
-- Securities and Exchange Commission v. First Jersey Securities, September 28, 1998: applied for the distinction between proved direct deceptive conduct and office, ownership, or assistance alone; its preservation of Central Bank remains effective, and its enforcement remedy is not transferred to this private pleading.
-- United States v. O'Hagan, June 25, 1997: preserved in its separate source-deception setting; its duty, deception, and transaction requirements supply no shortcut from professional status to liability here.
+**Proposition-level authority:** Thomas's unanimous opinion of the Court controls all three holdings.
 
 **Limits and questions not reached:** The private securities action continues to distinguish an actor's own deception from culpable affirmative assistance to another's fraud. Unattributed private approval of this unaudited release does not establish the primary-speaker theory, but nonattribution does not defeat the distinct assistance action. The existing complaint must be tested under Central Bank's actual elements. The separate prospectus dismissal remains effective. No new negligence action, universal attribution test, or remedy is created.
 
@@ -1960,6 +1943,12 @@ The District Court's invalidity result for issued claims 1–6 is sustained on t
 | Separate 1995 prospectus and later duty-to-correct theory | Dismissal left intact, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg, Breyer | No new claim, amendment entitlement, or revival follows from the assistance remand. |
 
 No fraud, damages, discovery entitlement, or final pleading sufficiency is adjudged.
+
+**Treatment of earlier authority:**
+
+- Central Bank of Denver v. First Interstate Bank of Denver, April 19, 1994: applied without expansion; its affirmative-assistance action, demanding culpability, underlying-fraud reliance, causation, and loss requirements remain controlling and distinct from primary authorship.
+- Securities and Exchange Commission v. First Jersey Securities, September 28, 1998: applied for the distinction between proved direct deceptive conduct and office, ownership, or assistance alone; its preservation of Central Bank remains effective, and its enforcement remedy is not transferred to this private pleading.
+- United States v. O'Hagan, June 25, 1997: preserved in its separate source-deception setting; its duty, deception, and transaction requirements supply no shortcut from professional status to liability here.
 
 ### Civil RICO directness and property injury
 
@@ -1980,7 +1969,6 @@ No fraud, damages, discovery entitlement, or final pleading sufficiency is adjud
 
 **Treatment of earlier authority:** Holmes supplies the direct-relation rule. McCready is distinguished because reimbursement denial there implemented the scheme. Sedima's rejection of special racketeering injury and prior-conviction conditions remains intact.
 
-
 ##### Whether interference with fund cessation choices supplies a separate direct injury
 
 **Holding:** Describing concealment as interference with the funds' cost-control decisions does not make the claimed medical payments direct when loss still depends on different fund action, changed participant behavior, avoided illness and avoided treatment.
@@ -1990,7 +1978,6 @@ No fraud, damages, discovery entitlement, or final pleading sufficiency is adjud
 **Limits and questions not reached:** No independently pleaded loss avoids the intervening illness chain. The Court determines no program's effectiveness and decides neither a different direct fraud nor hypothetical repleading.
 
 **Operative remedy or transition:** Affirm dismissal of this theory separately from the ordinary-expenditure claim.
-
 
 ##### Whether benefit payments and fund status establish or preclude property injury and recovery
 
@@ -2002,10 +1989,7 @@ No fraud, damages, discovery entitlement, or final pleading sufficiency is adjud
 
 **Operative remedy or transition:** The pleaded RICO dismissals stand for directness. State-law claims and hypothetical amendment are outside adjudication.
 
-
 For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Circuit No. 98-1426, see Antitrust — Directness of healthcare expenditure claims.
-
-
 
 #### Anza v. Ideal Steel Supply Corp., 547 U.S. 451
 
@@ -2070,7 +2054,6 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 #### Wal-Mart Stores, Inc. v. Samara Brothers, Inc., 529 U.S. 205 (2000)
 
 **Docket or dockets:** No. 99-150.
-
 **Decided:** March 22, 2000.
 
 ##### Whether unregistered product design may rely on inherent distinctiveness without acquired source significance
@@ -2089,7 +2072,7 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 
 **Limits and questions not reached:** Remand supplies no presumed preservation of an unasserted theory, automatic reopening of proof or new trial. Earlier narrowing of the injunction and reductions of damages remain; independent copyright treatment is not converted into federal trade-dress relief.
 
-**Limits and questions not reached:** The garments are product design; no particular bottle, container or hybrid requires classification here. The Court does not adjudicate the garments' functionality, reopen the separate confusion presumption or labeling instruction, determine the copyrights' originality, change the state-law preemption disposition or establish a general aesthetic-functionality rule. It prescribes no universal survey or new consumer-proof method. Design remains eligible for protection after acquiring source significance, and not every design necessarily qualifies for copyright or patent protection.
+The garments are product design; no particular bottle, container or hybrid requires classification here. The Court does not adjudicate the garments' functionality, reopen the separate confusion presumption or labeling instruction, determine the copyrights' originality, change the state-law preemption disposition or establish a general aesthetic-functionality rule. It prescribes no universal survey or new consumer-proof method. Design remains eligible for protection after acquiring source significance, and not every design necessarily qualifies for copyright or patent protection.
 
 The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinctiveness rule and no ruling about its temporal application to antecedent conduct or this earlier trial. Section 2(e)'s registration transition is not section 5's transition. The statutory design requirement and ordinary Rule 50 standard are separate; the Court neither retries the jury's historical facts nor supplies an unasserted secondary-meaning claim.
 
@@ -2101,8 +2084,6 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 - **Qualitex Co. v. Jacobson Products Co., March 28, 1995:** Its separation of eligible subject matter from acquired source significance is applied to product design. Its nonfunctional-color rule remains intact and supplies no blanket inherent-distinctiveness route for every aesthetic feature.
 - **Inwood Laboratories, Inc. v. Ives Laboratories, Inc., 456 U.S. 844 (1982):** Its definition of secondary meaning supplies the source-versus-product inquiry, while its essential-use-or-purpose and cost-or-quality functionality boundary remains independent. Its distinct contributory-infringement holding is unchanged.
 - **Weisgram v. Marley Co., February 22, 2000:** Its protection of an actual fair opportunity and genuinely supported new-trial grounds is preserved. It supplies neither an unasserted acquired-meaning theory nor an automatic right to reopen proof in this case.
-
-
 
 ### Private RICO conspiracy injury
 
@@ -2137,7 +2118,6 @@ The 1999 unregistered-trade-dress nonfunctionality provision supplies no distinc
 #### Mobil Oil Exploration & Producing Southeast, Inc. v. United States / Marathon Oil Co. v. United States, 530 U.S. 604 (2000)
 
 **Docket or dockets:** Nos. 99-244 and 99-253.
-
 **Decided:** June 26, 2000.
 
 ##### 1. The leases contain a clear continuing process undertaking that the Government breached
@@ -2239,9 +2219,9 @@ For the decision to retain federal jurisdiction in *Smith*, No. 03-16962, decide
 
 **Material application:** Neither the contract nor the record identified likely fees or Randolph's share. Her assertion of inability to pay and silence in the contract establish no actual obstacle, but the missing information does not establish access. She must substantiate a real barrier in the ordered proceedings under the evidentiary sequence stated below. A legally binding allocation or undertaking can remove it; a nonbinding appellate assurance cannot amend the agreement.
 
-**Operative remedy or transition:** The cost ruling is vacated for focused development, 5-4. If an obstacle is unproved or lawfully removed, this cost objection does not prevent arbitration. If it is established, enforcement must be withheld to the necessary extent, subject to a lawful binding solution. Properly presented independent grounds, including the unresolved class-action alternative, remain for adjudication. The judgment orders neither unconditional arbitration nor lender payment, consumer recovery, or class relief.
-
 **Limits and questions not reached:** The inquiry concerns likely mandatory access costs and the ability to pursue these statutory claims, without a universal right to costless adjudication. No earlier denied or exhausted discovery opportunity is found. TILA and ECOA merits, unrelated clauses, and whether the district court should originally have stayed the action remain undecided.
+
+**Operative remedy or transition:** The cost ruling is vacated for focused development, 5-4. If an obstacle is unproved or lawfully removed, this cost objection does not prevent arbitration. If it is established, enforcement must be withheld to the necessary extent, subject to a lawful binding solution. Properly presented independent grounds, including the unresolved class-action alternative, remain for adjudication. The judgment orders neither unconditional arbitration nor lender payment, consumer recovery, or class relief.
 
 **Treatment of earlier authority:** Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth and Gilmer v. Interstate/Johnson Lane Corp. preserve substantive federal rights in the chosen forum without establishing affordability here. Allied-Bruce Terminix Cos. v. Dobson preserves actual enforceability defenses after coverage. First Options of Chicago, Inc. v. Kaplan preserves the relevant antecedent judicial inquiry within consent and delegation limits, without deciding consent or coverage in this case.
 
@@ -2258,7 +2238,6 @@ For the decision to retain federal jurisdiction in *Smith*, No. 03-16962, decide
 **Treatment of earlier authority:** Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth and Gilmer v. Interstate/Johnson Lane Corp. ground the sequence: their premise of effective statutory vindication in the arbitral forum cannot be tested through a proof requirement that presupposes access to information only the opposing party holds.
 
 For the unanimous finality holding, see this case, No. 99-1235, December 11, 2000, under Federal Courts, Appellate finality of arbitration dispositions.
-
 
 ### Useful product features and trade-dress protection
 
@@ -2320,8 +2299,6 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 **Operative remedy or transition:** The reviewed federal securities judgment is affirmed; the Court orders no share transfer, new trial or damages recalculation and preserves unreviewed state grounds.
 
 **Treatment of earlier authority:** Merrill Lynch, Pierce, Fenner & Smith, Inc. v. Kravitz supplies the knowingly false undertaking/breach distinction, without defining options or compelling every transaction. United States v. O'Hagan supplies transaction-connected deception, leaving its source-deception dispute untouched. Blue Chip Stamps v. Manor Drug Stores is satisfied by the option purchase and adds no writing requirement. Santa Fe Industries, Inc. v. Green preserves deception beyond commercial unfairness. Central Bank of Denver, N.A. v. First Interstate Bank of Denver, N.A. retains its distinct affirmative-assistance action, unnecessary to this primary seller fraud.
-
-
 
 ### Collective-work copyright and electronic article databases
 
@@ -2398,7 +2375,6 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 #### TRW Inc. v. Andrews, 534 U.S. 19
 
 **Docket or dockets:** No. 00-1045.
-
 **Decided:** November 13, 2001.
 
 ##### Whether the governing FCRA permits a general discovery extension
@@ -2427,6 +2403,7 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 
 **Docket or dockets:** Nos. 06-84 and 06-100.
 **Decided:** June 4, 2007.
+
 **Companion or consolidated matters:** No. 06-84 concerns Safeco’s liability for willfulness. No. 06-100 concerns whether GEICO made Edo a worse offer because of his credit report.
 
 ##### What degree of fault supports enhanced civil liability under the Fair Credit Reporting Act
@@ -2470,7 +2447,6 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 #### J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc., 534 U.S. 124
 
 **Docket or dockets:** No. 99-1996.
-
 **Decided:** December 10, 2001.
 
 ##### Whether plant-specific protection excludes utility-patent eligibility
@@ -2515,9 +2491,9 @@ For Corley's expression and fitted-restraint holdings, April 23, 2002, judgment 
 
 **Proposition-level authority:** Part I of Justice Thomas's Opinion of the Court is joined by all eight other Justices. All nine adopt the statutory rule, the application and the precise statutory limits below.
 
-**Limits and questions not reached:** Under (a)(1), the Librarian's periodic rulemaking may identify a class whose users are or are likely during the succeeding three years to be adversely affected in their noninfringing uses by the individual access prohibition. The published class exemption protects those users as to that class for the ensuing three years; (a)(1)(E) prohibits using that exemption or rulemaking determination as a defense to other provisions, including trafficking. The nonprofit library, archives or educational-institution exemption permits access to a commercially exploited copyrighted work solely to determine in good faith whether to acquire a copy solely for conduct permitted by the Copyright Act, and only when an identical copy is not reasonably available in another form; retention must last no longer than necessary and the accessed copy cannot be used for another purpose. For a library or archives, its collections must be open to the public or available both to affiliated researchers and other persons researching a specialized field. It expressly supplies no (a)(2) or (b) trafficking defense. Reverse engineering under (f) concerns a lawfully obtained right to use a program and elements not previously readily available to the person and necessary for interoperability of an independently created program with other programs; identification and analysis must be for that sole purpose and noninfringing. Necessary tools may be developed and employed for that analysis or interoperability, and information or means may be shared solely to enable that interoperability, without infringement or other illegality. Encryption research under (g) identifies and analyzes flaws or vulnerabilities in encryption applied to copyrighted works to advance knowledge or assist development of encryption products. Qualifying good-faith circumvention requires lawful acquisition of the encrypted copy, phonorecord, performance or display of a published work, necessity for that research, a good-faith effort to obtain authorization before circumvention, and no infringement or other applicable-law violation. Tools may be developed and employed solely for the researcher's own qualifying research and provided to a collaborator for qualifying research or verification. Qualification factors include whether dissemination reasonably advances knowledge or technology development rather than facilitating infringement or other illegality; legitimate study, employment, training or experience in encryption; and whether, with what documentation, and when the researcher informs the copyright owner of the findings. Security testing under (j) requires the owner or operator's authorization and the sole purpose of good-faith testing, investigation or correction of a system flaw; the act must not infringe or violate other applicable law. Qualification factors include whether information is used solely to promote the owner's or operator's security or shared directly with the developer, and whether its use or maintenance avoids facilitating infringement or other illegality, including privacy or security violations. Those are statutory factors rather than categorical prerequisites. Developing, producing, distributing or employing tools is permitted solely for qualifying testing, provided the means do not otherwise violate (a)(2). The findings do not establish that these defendants meet one of those distinct permissions. Their existence is not a factual finding that every legitimate scientific use is accommodated, nor a license to decide unpresented constitutional applications.
-
 **Material application:** Effective access control requires authorized information, process or treatment in ordinary operation; circumvention includes unauthorized decryption or bypass. The working DeCSS posting meets the designed-circumvention alternative. Section 1201(c)(2) preserves separate contributory and vicarious infringement law.
+
+**Limits and questions not reached:** Under (a)(1), the Librarian's periodic rulemaking may identify a class whose users are or are likely during the succeeding three years to be adversely affected in their noninfringing uses by the individual access prohibition. The published class exemption protects those users as to that class for the ensuing three years; (a)(1)(E) prohibits using that exemption or rulemaking determination as a defense to other provisions, including trafficking. The nonprofit library, archives or educational-institution exemption permits access to a commercially exploited copyrighted work solely to determine in good faith whether to acquire a copy solely for conduct permitted by the Copyright Act, and only when an identical copy is not reasonably available in another form; retention must last no longer than necessary and the accessed copy cannot be used for another purpose. For a library or archives, its collections must be open to the public or available both to affiliated researchers and other persons researching a specialized field. It expressly supplies no (a)(2) or (b) trafficking defense. Reverse engineering under (f) concerns a lawfully obtained right to use a program and elements not previously readily available to the person and necessary for interoperability of an independently created program with other programs; identification and analysis must be for that sole purpose and noninfringing. Necessary tools may be developed and employed for that analysis or interoperability, and information or means may be shared solely to enable that interoperability, without infringement or other illegality. Encryption research under (g) identifies and analyzes flaws or vulnerabilities in encryption applied to copyrighted works to advance knowledge or assist development of encryption products. Qualifying good-faith circumvention requires lawful acquisition of the encrypted copy, phonorecord, performance or display of a published work, necessity for that research, a good-faith effort to obtain authorization before circumvention, and no infringement or other applicable-law violation. Tools may be developed and employed solely for the researcher's own qualifying research and provided to a collaborator for qualifying research or verification. Qualification factors include whether dissemination reasonably advances knowledge or technology development rather than facilitating infringement or other illegality; legitimate study, employment, training or experience in encryption; and whether, with what documentation, and when the researcher informs the copyright owner of the findings. Security testing under (j) requires the owner or operator's authorization and the sole purpose of good-faith testing, investigation or correction of a system flaw; the act must not infringe or violate other applicable law. Qualification factors include whether information is used solely to promote the owner's or operator's security or shared directly with the developer, and whether its use or maintenance avoids facilitating infringement or other illegality, including privacy or security violations. Those are statutory factors rather than categorical prerequisites. Developing, producing, distributing or employing tools is permitted solely for qualifying testing, provided the means do not otherwise violate (a)(2). The findings do not establish that these defendants meet one of those distinct permissions. Their existence is not a factual finding that every legitimate scientific use is accommodated, nor a license to decide unpresented constitutional applications.
 
 **Operative remedy or transition:** The permanent posting restraint is affirmed at the demonstrated violation's scope.
 
@@ -2665,7 +2641,7 @@ For Napster's separate §512 protections and fitted preliminary relief, April 23
 #### SEC v. Zandford, 535 U.S. 813
 
 **Docket or dockets:** No. 01-147.
-**Decided:** June 3, 2002
+**Decided:** June 3, 2002.
 
 ##### Whether a concealed plan to appropriate customers' assets has the required connection with securities sales
 
@@ -2722,7 +2698,7 @@ For Napster's separate §512 protections and fitted preliminary relief, April 23
 #### Franconia Associates v. United States, 536 U.S. 129
 
 **Docket or dockets:** No. 01-455; related specified Grass Valley petitioners; reviewed Federal Circuit Nos. 99-5123 and 00-5094.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 For the distinct Franconia taking-accrual question, June 10, 2002, No. 01-455, see Property and Economic Rights — Accrual of a taking under the federal rural-housing preservation regime.
 
@@ -2745,7 +2721,7 @@ For the distinct Franconia taking-accrual question, June 10, 2002, No. 01-455, s
 #### Ticknor v. Choice Hotels International, Inc., judgment below 265 F.3d 931
 
 **Docket or dockets:** Ninth Circuit No. 00-35048; no Supreme Court docket is established.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### Montana law governs the challenged clause
 
@@ -2770,7 +2746,6 @@ For the distinct Franconia taking-accrual question, June 10, 2002, No. 01-455, s
 **Operative remedy or transition:** Affirm denial of compulsion under this clause. The underlying contract action may proceed in the proper judicial forum; no contract liability, damages, rewritten arbitration term or invalidation of unrelated obligations follows. Guaranty and other party-specific matters retain their own limits.
 
 **Treatment of earlier authority:** Casarotto is applied to equal treatment and a proved general defense; First Options preserves the antecedent judicial inquiry; Green Tree is distinguished at its particular statutory-access and undeveloped-cost setting.
-
 
 ### Allocation of procedural time limits in agreed arbitration
 
@@ -2891,7 +2866,6 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 #### Johnson & Johnston Associates Inc. v. R.E. Service Co., Inc., 285 F.3d 1046 (judgment below)
 
 **Docket or dockets:** No Supreme Court docket supplied; review of 285 F.3d 1046 (en banc); Patent No. 5,153,050, claims 1 and 2.
-
 **Decided:** March 5, 2003.
 
 ##### An expressly identified but unclaimed substitute cannot be recaptured
@@ -2967,7 +2941,7 @@ For the single-work statutory-damages unit and the injunction, jury and fee cond
 #### Specht v. Netscape Communications Corp.
 
 **Docket or dockets:** Judgment below, 306 F.3d 17; three separate actions with consolidated appeals. No docket number is supplied.
-**Decided:** 2003-03-31.
+**Decided:** March 31, 2003.
 
 For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment below 306 F.3d 17, see Federal Courts.
 
@@ -3057,8 +3031,6 @@ For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment 
 
 **Treatment of earlier authority:** Wal-Mart, Two Pesos and Qualitex protect qualifying source identification under their separate requirements, not every incorporated feature or expressive contribution. Sears, Compco and Bonito Boats distinguish genuine source-deception protection from recreating intellectual-property exclusivity; that reasoning forecloses an unlimited authorship-credit obligation without displacing independent copyright rights.
 
-
-
 ### Mortgage-broker premiums and unlawful referral payments
 
 #### Heimmermann v. First Union Mortgage Corp. — mortgage-broker premiums and unlawful referral payments
@@ -3082,6 +3054,7 @@ For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment 
 
 **Docket or dockets:** No. 02-634.
 **Decided:** June 23, 2003.
+
 **Companion or consolidated matters:** The review includes the Bazzle and Lackey/Buggs class-arbitration proceedings.
 
 ##### Allocation of class-procedure interpretation within an accepted broad arbitration agreement
@@ -3138,8 +3111,7 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 #### SEC v. Edwards, 540 U.S. 389
 
 **Docket or dockets:** No. 02-1196.
-
-**Decided:** 2004-01-13.
+**Decided:** January 13, 2004.
 
 ##### Whether a fixed, contractually enforceable investment return can satisfy Howey — SEC v. Edwards, 2004-01-13
 
@@ -3158,7 +3130,7 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 #### Household Credit Services, Inc. v. Pfennig, 541 U.S. 232
 
 **Docket or dockets:** No. 02-857.
-**Decided:** 2004-04-21.
+**Decided:** April 21, 2004.
 
 ##### The Board may separately classify these over-limit charges
 
@@ -3177,8 +3149,6 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 - **Heimmermann v. First Union Mortgage Corp.:** Applied for actual delegation and preservation of substantive statutory limits; uncertainty alone cannot confer power.
 - **Chevron U.S.A. v. Natural Resources Defense Council:** Applied within those actual authority and statutory limits to the reasonable regulatory choice.
 - **Smiley v. Citibank:** Distinguished as a construction of national-bank interest. That statute's category does not determine the TILA finance-charge category.
-
-
 
 ### Patent exhaustion on sale of components embodying an invention
 
@@ -3259,7 +3229,6 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 
 **Later-authority backlinks:** [TermoRio S.A. E.S.P. v. Electrificadora del Atlántico S.A. E.S.P., D.C. Circuit No. 06-7058, June 2, 2008 — effect of annulment by a qualifying authority](../HOLDINGS.md#when-may-a-united-states-court-disregard-a-qualifying-annulment).
 
-
 ### Enforcement of an arbitral award annulled by a competent foreign court
 
 #### TermoRio S.A. E.S.P. v. Electrificadora del Atlántico S.A. E.S.P., 487 F.3d 928 (judgment below)
@@ -3324,7 +3293,6 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 
 **Docket or dockets:** No. 03-932; judgment below, 339 F.3d 933.
 **Decided:** April 19, 2005.
-
 
 ##### Inflation alone does not establish a loss caused by fraud
 
@@ -3427,8 +3395,6 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Treatment of earlier authority:** J. E. M. Ag Supply, Inc. v. Pioneer Hi-Bred International, Inc. supplies concurrent protection with separate statutory exceptions. Asgrow Seed Co. v. Winterboer’s certificate-based saved-seed construction supplies no utility-patent reproduction immunity.
 
-
-
 ### Regulatory safe harbor for preclinical patented-compound uses
 
 #### Merck KGaA v. Integra Lifesciences I, Ltd., 545 U.S. 193
@@ -3442,9 +3408,9 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
-**Limits and questions not reached:** Coverage is use-specific and prospective; unsuccessful candidates and unsubmitted results may qualify, while a remote pharmaceutical prospect or project sponsorship alone does not. Commercial purpose neither establishes nor defeats the regulatory relationship. Distinct research-tool patents, the separate common-law experimental-use ruling and unchallenged patent coverage fall outside the grant.
-
 **Material application:** The protected acts are making, using, offering to sell, selling within the United States and importing a patented invention for the covered regulatory use. The statutory exception concerns a new animal drug or veterinary biological product primarily manufactured through recombinant DNA, recombinant RNA, hybridoma technology or other site-specific genetic manipulation; these human-drug candidates are outside it.
+
+**Limits and questions not reached:** Coverage is use-specific and prospective; unsuccessful candidates and unsubmitted results may qualify, while a remote pharmaceutical prospect or project sponsorship alone does not. Commercial purpose neither establishes nor defeats the regulatory relationship. Distinct research-tool patents, the separate common-law experimental-use ruling and unchallenged patent coverage fall outside the grant.
 
 **Treatment of earlier authority:** Eli Lilly & Co. v. Medtronic supplies the statutory federal-regulatory function; development of information has force apart from ultimate submission.
 
@@ -3462,9 +3428,9 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 
 **Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
 
-**Operative remedy or transition:** Vacate and remand for review of Merck’s preserved evidentiary challenge; eliminate liability and damages for uses established as exempt while preserving consequences of independently actionable uses. The dependent $6.375 million damages judgment must be addressed through proper proceedings.
-
 **Limits and questions not reached:** The agreed instruction required a preponderant, objectively reasonable prospect of relatively direct contribution to FDA-relevant information, separate consideration of activities and no actual-submission requirement. NCI’s later IND was excluded from trial evidence and cannot replace admissible proof on the verdict challenge.
+
+**Operative remedy or transition:** Vacate and remand for review of Merck’s preserved evidentiary challenge; eliminate liability and damages for uses established as exempt while preserving consequences of independently actionable uses. The dependent $6.375 million damages judgment must be addressed through proper proceedings.
 
 ### Copyright inducement and independent secondary-liability rules
 

@@ -12,6 +12,7 @@
 
 **Docket or dockets:** Nos. 90-1361 and 90-1484.
 **Decided:** February 25, 1992.
+
 **Companion or consolidated matters:** *United States v. Smith*, No. 90-1484, consolidated with *Holywell*; both challenge the declaration of no filing or payment duty.
 
 ##### Whether the assignee of substantially all corporate property must file corporate returns and pay the associated tax
@@ -97,6 +98,8 @@
 
 **Limits and questions not reached:** The return-year provision concerns personal injuries or sickness without the later physical-injury amendment. Backpay here replaces earnings lost through employment deprivation, not inability to work from a demonstrated personal injury; ADEA liquidated damages punish knowing or reckless willfulness. Tort-type status is assumed. No categorical ADEA classification, exclusion of all wage-measured injury damages, general punitive-damages rule, physical/mental-health-only test or other settlement allocation is decided.
 
+**Operative remedy or transition:** Reverse both exclusions and remand for any necessary allocation and lawful tax calculation including the ADEA backpay and liquidated damages. No exact deficiency, refund, withholding amount or new settlement valuation is ordered.
+
 **Treatment of earlier authority:**
 
 - United States v. Burke — its fractured judgment remains; no general remedial-range rule is treated as controlling and no new tort-classification alternative is adopted.
@@ -104,8 +107,6 @@
 - Hazen Paper Co. v. Biggins — applied for knowing or reckless willfulness; it does not itself decide tax treatment.
 - Overnight Motor Transportation Co. v. Missel, 316 U.S. 572 — distinguished because its FLSA compensatory account does not characterize this ADEA multiplier.
 - McKennon v. Nashville Banner Publishing Co. — preserved as distinguishing liability and employment remedy; it supplies no tax-exclusion holding.
-
-**Operative remedy or transition:** Reverse both exclusions and remand for any necessary allocation and lawful tax calculation including the ADEA backpay and liquidated damages. No exact deficiency, refund, withholding amount or new settlement valuation is ordered.
 
 **Later-authority backlinks:** O’Gilvie v. United States, December 10, 1996, Nos. 95-966 and 95-977: extends receipt-specific causation to the noncompensatory punitive award under the former exclusion; both statutory conditions and the prior-§213-deduction exception remain intact.
 
@@ -148,8 +149,6 @@
 
 **Proposition-level authority:** Souter's plurality opinion joined by O'Connor, Scalia's concurrence joined by Thomas, and Stone's concurrence expressly share this case-specific construction and uniform residual lenity. These five form an actual majority at this level of generality; no complete opinion controls and no synthetic *Marks* rationale combines their different accounts of the ambiguity.
 
-**Current force:** Remains controlling for the identified genuine dual-use package and the shared residual-lenity proposition.
-
 **Material application:** Section 5845's rifle definition addresses design, making and intended shoulder firing, while other firearm definitions expressly address combinations of parts. The language and related definitions leave ambiguity for this package's lawful pistol and long-rifle configurations alongside its regulated short-rifle capability.
 
 **Limits and questions not reached:** No complete opinion controls the broader division between permissible and regulated combinations. Actual short-rifle assembly, pure regulated-firearm kits, sham lawful configurations, miscellaneous or incomplete parts, unrelated firearm categories and separate criminal offenses remain unadjudicated. No general intent-to-assemble element, new criminal proof burden, storage protocol or exemption for all parts kits is created. Souter's broader utility taxonomy, Scalia and Thomas's separate shoulder-firing account and Stevens's civil-notice exception remain noncontrolling.
@@ -164,11 +163,11 @@
 
 **Proposition-level authority:** Souter and O'Connor expressly adopt the construction; White's dissent, joined by Blackmun, Stevens and Kennedy, adopts the same predicate; and Stone's concurrence expressly rejects a universal final-assembly requirement while reserving pure-parts and sham liability. These seven directly support the exact proposition across writings. Scalia and Thomas disagree. This is an actual majority proposition, not a *Marks* synthesis or a join in the plurality's broader taxonomy.
 
-**Current force:** Remains controlling as stated, without a categorical rule for the reserved arrangements.
-
 **Material application:** Section 5845(i) separately identifies manufacturing, otherwise producing and putting together. Requiring final assembly for every form of making would deprive the broader production language of work. Production must still meet the enacted definition; regulatory purpose alone does not impose a tax.
 
 **Limits and questions not reached:** No holding classifies every miscellaneous collection, incomplete kit or genuine alternative-use set as a firearm. Liability for pure-parts kits, sham configurations, actual short-rifle assembly and separate offenses remains outside the decision.
+
+No categorical rule is established for the reserved arrangements.
 
 **Operative remedy or transition:** The narrow refund judgment remains affirmed; the Federal Circuit's universal actual-assembly rationale does not survive as the governing construction.
 
@@ -179,7 +178,6 @@
 #### Bufferd v. Commissioner of Internal Revenue, 506 U.S. 523 (1993)
 
 **Docket or dockets:** No. 91-7804.
-
 **Decided:** January 25, 1993.
 
 ##### Which return starts limitations on the shareholder’s individual assessment
@@ -188,6 +186,10 @@
 
 **Proposition-level authority:** White’s opinion for the Court, joined in full by the other eight Justices. All nine Justices adopt this rule and its explanation; it controls by a direct majority.
 
+**Limits and questions not reached:** The ordinary three-year period remains subject to the shareholder’s applicable extensions and statutory exceptions. The corporate return retains its corporate-tax function. Special audit regimes, the unpressed wording objection to the individual extension and any general C corporation rule are not decided; later unified-audit rules do not govern the 1979 liability.
+
+**Operative remedy or transition:** Affirm the Second Circuit: the timely shareholder assessment is not barred by expiration of the corporate-return period.
+
 **Treatment of earlier authority:**
 
 - Automobile Club of Michigan v. Commissioner, 353 U.S. 180, 188 (1957), applied by analogy: a filing insufficient to compute the relevant taxpayer’s liability does not trigger that taxpayer’s assessment period; the holding is not a rule that informational completeness alone transforms one person’s return into another’s.
@@ -195,16 +197,11 @@
 - Holywell Corp. v. Smith, February 25, 1992, left undisturbed: distinct fiduciary and trust filing duties do not decide the limitations question here.
 No Supreme Court precedent is overruled. The contrary corporate-period rule applied in Kelley v. Commissioner, 877 F.2d 756 (9th Cir. 1989), cannot govern this shareholder-assessment question. No broader C corporation rule is decided.
 
-**Limits and questions not reached:** The ordinary three-year period remains subject to the shareholder’s applicable extensions and statutory exceptions. The corporate return retains its corporate-tax function. Special audit regimes, the unpressed wording objection to the individual extension and any general C corporation rule are not decided; later unified-audit rules do not govern the 1979 liability.
-
-**Operative remedy or transition:** Affirm the Second Circuit: the timely shareholder assessment is not barred by expiration of the corporate-return period.
-
 ### Depreciation of acquired intangible assets
 
 #### Newark Morning Ledger Co. v. United States, 507 U.S. 546 (1993)
 
 **Docket or dockets:** No. 91-1135.
-
 **Decided:** April 20, 1993.
 
 ##### Proof controls depreciation of the acquired customer intangible
@@ -226,22 +223,21 @@ No Supreme Court precedent is overruled. The contrary corporate-period rule appl
 
 **Proposition-level authority:** Blackmun’s Opinion of the Court, II; Stone-Zsela, Blackmun, Stevens, O'Connor, Kennedy, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** The finite purchased subscriber cohort excludes later automatic replacement customers; indefinite or self-regenerating goodwill remains nondepreciable. The useful-life and straight-line stipulation is conditional on the proved prerequisites. No universal valuation method, customer-list exemption or duplicate basis allocation is authorized.
+
+**Operative remedy or transition:** Reverse the categorical goodwill judgment and remand consistently with the existing separate-value and finite-life findings and conditional stipulation. No later amortization regime or new tax amount is imposed.
+
 **Treatment of earlier authority:**
 
 - Houston Chronicle, 481 F.2d 1240 — applied through its evidentiary requirements; actual findings matter.
 - Golden State Towel, 373 F.2d 938 — distinguished: the acquired cohort is found not to be a self-regenerating mass.
 - Massey Motors, 364 U.S. 92 — applied to the proved finite-life asset; no universal valuation method adopted.
 
-**Limits and questions not reached:** The finite purchased subscriber cohort excludes later automatic replacement customers; indefinite or self-regenerating goodwill remains nondepreciable. The useful-life and straight-line stipulation is conditional on the proved prerequisites. No universal valuation method, customer-list exemption or duplicate basis allocation is authorized.
-
-**Operative remedy or transition:** Reverse the categorical goodwill judgment and remand consistently with the existing separate-value and finite-life findings and conditional stipulation. No later amortization regime or new tax amount is imposed.
-
 ### Home-office deductions
 
 #### Commissioner v. Soliman, 506 U.S. 168 (1993)
 
 **Docket or dockets:** No. 91-998.
-
 **Decided:** January 12, 1993.
 
 ##### Comparative principal-place-of-business inquiry under former §280A(c)(1)(A)
@@ -250,22 +246,21 @@ No Supreme Court precedent is overruled. The contrary corporate-period rule appl
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court, joined in full by Stone-Zsela, White, Blackmun, O’Connor and Souter: six votes for this formulation and its application. Thomas and Scalia agree only with the judgment on their separately stated approach; Stevens dissents. The Court opinion controls without a fractured-decision inquiry.
 
+**Limits and questions not reached:** Exclusive and regular business use remain prerequisites. Patient or client visits are not indispensable under subsection (A); subsection (B)’s normal-course meetings and subsection (C)’s unattached structures remain separate unadjudicated alternatives. The employer-convenience condition applies to employee use, not this self-employed taxpayer. No fixed arithmetic weighting or default home-office qualification is adopted.
+
+**Operative remedy or transition:** Reverse the Fourth Circuit and disallow the 1983 principal-place home-office deduction on the hospital-service and time facts. Other deductions, including unappealed travel determinations, are untouched.
+
 **Treatment of earlier authority:**
 
 - Malat v. Riddell, 383 U.S. 569 (1966), and Crane v. Commissioner, 331 U.S. 1 (1947): applied for ordinary meaning in revenue statutes; neither is displaced.
 - Welch v. Helvering, 290 U.S. 111 (1933): retained for the fact-sensitive character of deduction questions; it does not prevent articulating consistent statutory considerations.
 - The Fourth Circuit’s necessity/substantial-time/no-other-office test is rejected because it fails to compare locations; no earlier Supreme Court principal-place test is overruled.
 
-**Limits and questions not reached:** Exclusive and regular business use remain prerequisites. Patient or client visits are not indispensable under subsection (A); subsection (B)’s normal-course meetings and subsection (C)’s unattached structures remain separate unadjudicated alternatives. The employer-convenience condition applies to employee use, not this self-employed taxpayer. No fixed arithmetic weighting or default home-office qualification is adopted.
-
-**Operative remedy or transition:** Reverse the Fourth Circuit and disallow the 1983 principal-place home-office deduction on the hospital-service and time facts. Other deductions, including unappealed travel determinations, are untouched.
-
 ### Minimum-tax depletion basis
 
 #### United States v. Hill, 506 U.S. 546 (1993)
 
 **Docket or dockets:** No. 91-1421.
-
 **Decided:** January 25, 1993.
 
 ##### Mineral-interest basis under former §57(a)(8)
@@ -274,25 +269,24 @@ No Supreme Court precedent is overruled. The contrary corporate-period rule appl
 
 **Proposition-level authority:** Souter’s opinion for the Court, joined in full by the other eight Justices. All nine Justices adopt this rule and its explanation; it controls by a direct majority.
 
-**Current force:** Remains controlling for liabilities governed by former §57(a)(8), including the 1981–1982 years adjudicated. The Energy Policy Act of 1992, Pub. L. 102-486 §1915(a), (d), enacted October 24, 1992, removes §613A(c) depletion deductions from amended §57(a)(1) for taxable years beginning after December 31, 1992. Its coordinated §56(g)(4)(F)(ii) exception likewise removes those deductions from clause (i) and subparagraph (C)(i) for those taxable years; clause (i)’s general cost-depletion rule retains its separate condition for property placed in service in a taxable year beginning after December 31, 1989. The holding does not supply a contrary rule for the amended years.
+**Current-force modification:** Remains controlling for liabilities governed by former §57(a)(8), including the 1981–1982 years adjudicated. The Energy Policy Act of 1992, Pub. L. 102-486 §1915(a), (d), enacted October 24, 1992, removes §613A(c) depletion deductions from amended §57(a)(1) for taxable years beginning after December 31, 1992. Its coordinated §56(g)(4)(F)(ii) exception likewise removes those deductions from clause (i) and subparagraph (C)(i) for those taxable years; clause (i)’s general cost-depletion rule retains its separate condition for property placed in service in a taxable year beginning after December 31, 1989. The holding does not supply a contrary rule for the amended years.
 
-**Later-authority backlinks:** Energy Policy Act of 1992, Pub. L. 102-486 §1915(a), (d), 106 Stat. 3023–3024; enacted October 24, 1992; applicable to taxable years beginning after December 31, 1992; prospective depletion-preference and adjusted-current-earnings exceptions. This is noncase-law scope information, not a judicial holding.
+**Limits and questions not reached:** The former-law classification does not combine depreciation and depletion accounts because assets are commercially integrated. Properly capitalized depletable intangible costs remain in mineral basis; no general ban on multiple tax benefits is adopted. Technical Advice Memorandum 8314011 is nonprecedential and its §616 provision has a distinct express basis direction.
+
+**Operative remedy or transition:** Reverse the Federal Circuit and remand for implementation of the mineral-interest basis calculation for the 1981–1982 liabilities. The prospective 1992 amendment does not govern those years; no new factual hearing is directed.
 
 **Treatment of earlier authority:**
 
 - INDOPCO, Inc. v. Commissioner, February 26, 1992, left undisturbed and distinguished by issue: capitalization can be required without creating a separate asset; Hill concerns allocation among already distinct depreciation and depletion accounts. No restrictive separate-asset prerequisite is adopted.
 The controlling classification follows the coordinated statutory and regulatory text. No Supreme Court precedent is overruled or made into a general rule against multiple tax benefits. Technical Advice Memorandum 8314011 supplies no precedent under then-§ 6110(j)(3); its § 616 deferred-development setting also has an express basis direction different from the costs here. The memorandum is not a judicial holding.
 
-**Limits and questions not reached:** The former-law classification does not combine depreciation and depletion accounts because assets are commercially integrated. Properly capitalized depletable intangible costs remain in mineral basis; no general ban on multiple tax benefits is adopted. Technical Advice Memorandum 8314011 is nonprecedential and its §616 provision has a distinct express basis direction.
-
-**Operative remedy or transition:** Reverse the Federal Circuit and remand for implementation of the mineral-interest basis calculation for the 1981–1982 liabilities. The prospective 1992 amendment does not govern those years; no new factual hearing is directed.
+**Later-authority backlinks:** Energy Policy Act of 1992, Pub. L. 102-486 §1915(a), (d), 106 Stat. 3023–3024; enacted October 24, 1992; applicable to taxable years beginning after December 31, 1992; prospective depletion-preference and adjusted-current-earnings exceptions. This is noncase-law scope information, not a judicial holding.
 
 ### Priority of federal tax liens
 
 #### United States v. McDermott, 507 U.S. 447 (1993)
 
 **Docket or dockets:** No. 91-1229.
-
 **Decided:** March 24, 1993.
 
 ##### Federal notice precedes choateness in after-acquired property
@@ -301,15 +295,15 @@ The controlling classification follows the coordinated statutory and regulatory 
 
 **Proposition-level authority:** Scalia’s Opinion of the Court, I; Stone-Zsela, White, Blackmun, Scalia, Kennedy, Souter (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** The priority concerns the September 23 land and substituted proceeds; statutory protections for other creditors and financing interests remain. An asserted earlier contract interest was not preserved within this dispute and is not adjudicated.
+
+**Operative remedy or transition:** Reverse the Tenth Circuit and implement federal-lien priority in the escrowed proceeds; no unrelated lien or property is adjudicated.
+
 **Treatment of earlier authority:**
 
 - New Britain, 347 U.S. 81 — applied: choateness requires established lienor, amount and property.
 - Glass City Bank, 326 U.S. 265 — applied: federal liens reach after-acquired property upon acquisition.
 - Vermont, 377 U.S. 351 — distinguished: no separate levy is required for a lien already fixed in existing property; future acquisition remains different.
-
-**Limits and questions not reached:** The priority concerns the September 23 land and substituted proceeds; statutory protections for other creditors and financing interests remain. An asserted earlier contract interest was not preserved within this dispute and is not adjudicated.
-
-**Operative remedy or transition:** Reverse the Tenth Circuit and implement federal-lien priority in the escrowed proceeds; no unrelated lien or property is adjudicated.
 
 ### Pension property transfers and prohibited exchanges
 
@@ -351,8 +345,7 @@ The controlling classification follows the coordinated statutory and regulatory 
 #### United States v. Irvine, 511 U.S. 224
 
 **Docket or dockets:** No. 92-1546.
-
-**Decided:** 1994-04-20.
+**Decided:** April 20, 1994.
 
 ##### Federal law taxes the later gratuitous transfer, independently of state relation back
 
@@ -381,23 +374,22 @@ The controlling classification follows the coordinated statutory and regulatory 
 
 **Proposition-level authority:** Souter's prospective-application portion, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Thomas and Ginsburg; eight Justices adopt this answer to the independent statutory defense.
 
+**Limits and questions not reached:** This is a tax on the 1979 disposition, not the trust's 1917 creation. Regulatory applicability to the pre-Act inter vivos interest remains open; the Court sets no numerical reasonable-time deadline and requires no pre-enactment disclaimer. A prompt refusal before acceptance or absence of a reasonable post-enactment opportunity presents different facts.
+
+**Operative remedy or transition:** The Eighth Circuit's 1979 refund judgment is reversed, 8–0; Blackmun does not participate. No special valuation remand, fixed payment amount or disposition of the separate 1980 assessment is ordered.
+
 **Treatment of earlier authority:**
 
 - United States v. Jacobs, 306 U.S. 363 (1939): applied to distinguish a tax on a later transfer from retroactive taxation of an earlier event.
 - Jewett v. Commissioner: applied to reject state relation back as the federal tax date.
 - Untermyer v. Anderson, 276 U.S. 440 (1928): distinguished; this case taxes the later disposition and does not adjudicate a retroactive tax on the 1917 transfer.
 
-**Limits and questions not reached:** This is a tax on the 1979 disposition, not the trust's 1917 creation. Regulatory applicability to the pre-Act inter vivos interest remains open; the Court sets no numerical reasonable-time deadline and requires no pre-enactment disclaimer. A prompt refusal before acceptance or absence of a reasonable post-enactment opportunity presents different facts.
-
-**Operative remedy or transition:** The Eighth Circuit's 1979 refund judgment is reversed, 8–0; Blackmun does not participate. No special valuation remand, fixed payment amount or disposition of the separate 1980 assessment is ordered.
-
 ### Railroad property-tax exemptions
 
 #### Department of Revenue of Oregon v. ACF Industries, Inc., 510 U.S. 332
 
 **Docket or dockets:** No. 92-74.
-
-**Decided:** 1994-01-24.
+**Decided:** January 24, 1994.
 
 ##### The ordinary property-tax comparison excludes exempt property
 
@@ -416,16 +408,16 @@ The controlling classification follows the coordinated statutory and regulatory 
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Blackmun, O'Connor, Scalia, Souter, Thomas and Ginsburg; eight Justices adopt this construction and the reversal of the exemption requirement.
 
+**Limits and questions not reached:** No numerical exemption safe harbor, universal property-tax exclusion from paragraph (4), or constitutional validation of exemptions is adopted. Railroad-only or isolated targeted-group taxation remains reserved.
+
+**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded, removing the automatic total-exemption requirement. No tax amount, assessment or new finding of targeted taxation is ordered; an unasserted assessment or rate claim is not reopened.
+
 **Treatment of earlier authority:**
 
 - Mountain States Telephone & Telegraph Co. v. Pueblo of Santa Ana: applied; one provision should not be read to make another inoperative.
 - United Savings Assn. of Texas v. Timbers of Inwood Forest Associates: applied; the statute's coordinated structure resolves the ambiguity of an isolated phrase.
 - Davis v. Michigan Department of Treasury: distinguished; exemptions can discriminate, but its different statute does not displace the 4-R Act's structure.
 - Burlington Northern Railroad Co. v. Oklahoma Tax Commission: preserved for the separate assessment protection; no new intent requirement, exemption percentage or rate rule is created.
-
-**Limits and questions not reached:** No numerical exemption safe harbor, universal property-tax exclusion from paragraph (4), or constitutional validation of exemptions is adopted. Railroad-only or isolated targeted-group taxation remains reserved.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded, removing the automatic total-exemption requirement. No tax amount, assessment or new finding of targeted taxation is ordered; an unasserted assessment or rate claim is not reopened.
 
 ### Valuation methods in discriminatory railroad property assessments
 
@@ -451,8 +443,7 @@ The controlling classification follows the coordinated statutory and regulatory 
 #### United States v. Carlton, 512 U.S. 26
 
 **Docket or dockets:** No. 92-1941.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### The enacted amendment governs the earlier transaction
 
@@ -476,6 +467,8 @@ The controlling classification follows the coordinated statutory and regulatory 
 
 **Limits and questions not reached:** The Court decides neither the abandoned Contract Clause and Takings theories nor a new tax-loss compensation claim. No allocation failure, agency power to amend the original statute, fixed constitutional lookback limit or new dollar assessment is adjudicated.
 
+**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for judgment applying the amended ownership requirement. No refund follows from the rejected due-process theory and no compensation is awarded for the transaction loss. The Court fixes no new assessment, penalty, valuation, allocation failure or refund amount.
+
 **Treatment of earlier authority:**
 
 - Pension Benefit Guaranty Corp. v. R. A. Gray & Co., 467 U.S. 717: applies rational-purpose review to the retroactive operation itself and explains the harsh-and-oppressive formulation.
@@ -486,8 +479,6 @@ The controlling classification follows the coordinated statutory and regulatory 
 - Untermyer v. Anderson, 276 U.S. 440: distinguishes its wholly new gift tax from this amendment to a deduction within an existing estate-tax regime.
 - United States v. Irvine, April 20, 1994: distinguishes its later taxable transfer; the present amendment is genuinely retroactive and receives constitutional review.
 - Morgan Stanley & Co. v. Pacific Mutual Life Insurance Co., May 23, 1994, affirmed by an equally divided Court, establishes no precedent on congressional reinstatement of completed securities limitations dismissals. The present case concerns a substantive amendment to the estate-tax law and its application to an earlier transaction, not the reinstatement of a completed federal judicial judgment. Neither decision establishes unlimited constitutional permission for retrospective legislation.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for judgment applying the amended ownership requirement. No refund follows from the rejected due-process theory and no compensation is awarded for the transaction loss. The Court fixes no new assessment, penalty, valuation, allocation failure or refund amount.
 
 ### Federal obligations and private repurchase income
 
@@ -504,6 +495,8 @@ For the other questions in this decision, see Constitutional Structure — Feder
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
+**Limits and questions not reached:** Subsection (b) sends the tax status of interest on Government or agency obligations, income from evidences of ownership, and disposition gain or loss to the Internal Revenue Code. An obligation that the Federal Housing Administration agreed, under a contract made before March 1, 1941, to issue at a future date retains the tax-exemption privileges provided by the authorizing law at the time of that contract. Subsection (b) does not apply to obligations and evidences of ownership issued by the District of Columbia, a territory or possession, or their departments, agencies, instrumentalities or political subdivisions; it does not erase subsection (a). No separate construction, application or validity ruling concerning a Seller-Borrower's §77-2716(1)(e)(i) add-back is made.
+
 **Treatment of earlier authority:**
 
 - Rockford Life Insurance Co. v. Illinois Department of Revenue, 482 U.S. 182 (1987): applies its distinction between an actual federal obligation and separate private earnings; its GNMA facts are not substituted for these delivered federal securities.
@@ -511,19 +504,17 @@ For the other questions in this decision, see Constitutional Structure — Feder
 - Frank Lyon Co. v. United States, 435 U.S. 561 (1978): distinguishes respect for a genuine transaction's form from identifying the obligation producing income under §3124; no sham or universal form-disregard rule is adopted.
 - American Bank & Trust Co. v. Dallas County, 463 U.S. 855 (1983), and First National Bank of Atlanta v. Bartow County Board of Tax Assessors, 470 U.S. 583 (1985): preserve protection when the tax computation actually reaches protected obligations or their income; neither classifies this private repo return.
 
-**Limits and questions not reached:** Subsection (b) sends the tax status of interest on Government or agency obligations, income from evidences of ownership, and disposition gain or loss to the Internal Revenue Code. An obligation that the Federal Housing Administration agreed, under a contract made before March 1, 1941, to issue at a future date retains the tax-exemption privileges provided by the authorizing law at the time of that contract. Subsection (b) does not apply to obligations and evidences of ownership issued by the District of Columbia, a territory or possession, or their departments, agencies, instrumentalities or political subdivisions; it does not erase subsection (a). No separate construction, application or validity ruling concerning a Seller-Borrower's §77-2716(1)(e)(i) add-back is made.
-
 ##### The asserted discrimination lacks a supported comparator policy
 
 **Holding:** A ruling that expressly addresses federal-obligation repos does not, without an identified favorable policy for comparable state or local repos, establish the discriminatory taxation alleged here. The discrimination objection therefore supplies no ground to invalidate Revenue Ruling 22-85-1 on this record; the Court does not approve actual discriminatory treatment or find every Nebraska practice neutral.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
+**Operative remedy or transition:** The Nebraska Supreme Court is reversed as to Revenue Ruling 22-85-1 and the case remanded to uphold the challenged tax on this repo income and conduct consistent remaining proceedings. No separate Seller-Borrower add-back construction, assessment, refund or recomputation is ordered.
+
 **Treatment of earlier authority:**
 
 - Memphis Bank & Trust Co. v. Garner, 459 U.S. 392 (1983): preserves the prohibition of actual discriminatory taxation favoring state obligations; an unproved comparator policy does not establish its predicate.
-
-**Operative remedy or transition:** The Nebraska Supreme Court is reversed as to Revenue Ruling 22-85-1 and the case remanded to uphold the challenged tax on this repo income and conduct consistent remaining proceedings. No separate Seller-Borrower add-back construction, assessment, refund or recomputation is ordered.
 
 ### Refund suits by nonassessed property owners
 
@@ -538,14 +529,14 @@ For the other questions in this decision, see Constitutional Structure — Feder
 
 **Proposition-level authority:** Ginsburg's express-waiver ground, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter and Breyer: seven Justices.
 
+**Limits and questions not reached:** Section 6511(a) allows, for a tax requiring a return, a claim within three years of filing the return or two years of payment, whichever expires later; if no return was filed, the period is two years from payment. Its separate stamp-tax clause allows three years from payment. No lateness is alleged here. Section 7422(b) permits suit whether or not payment was under protest or duress. The coercive lien and property connection identify the facts and limited plaintiff category decided; they do not create a universal protest or duress prerequisite or decide every other claimant's eligibility.
+
 **Treatment of earlier authority:**
 
 - United States v. Nordic Village, Inc., February 25, 1992: applies its demand for unequivocal monetary consent and distinguishes its text permitting nonmonetary readings; the present refund waiver expressly authorizes monetary recovery.
 - United States v. Dalm, 494 U.S. 596 (1990): applies its connected claim-and-timing requirements, while distinguishing its untimely action from this timely nonassessed claimant.
 - United States v. California, April 26, 1993: preserves its refusal to create a common-law refund remedy; this action rests on the express congressional remedy it left open.
 - Stahmann v. Vidal, 305 U.S. 61 (1938): applies its distinction between collection from one's property and a volunteered payment, while retaining its different statutory incidence and collector-action limits.
-
-**Limits and questions not reached:** Section 6511(a) allows, for a tax requiring a return, a claim within three years of filing the return or two years of payment, whichever expires later; if no return was filed, the period is two years from payment. Its separate stamp-tax clause allows three years from payment. No lateness is alleged here. Section 7422(b) permits suit whether or not payment was under protest or duress. The coercive lien and property connection identify the facts and limited plaintiff category decided; they do not create a universal protest or duress prerequisite or decide every other claimant's eligibility.
 
 **Independent alternative holding:** Independently, a person whose claimed property and own payment are subjected to the lien-backed tax collection presented here is a person subject to an internal-revenue tax within §7701(a)(14) for the connected refund provisions, even though she is not personally liable for the assessment. This construction allows her timely administrative refund claim; it neither makes every payer a taxpayer for all Code purposes nor adjudicates the debt or lien's validity.
 
@@ -562,16 +553,16 @@ For the other questions in this decision, see Constitutional Structure — Feder
 
 **Proposition-level authority:** Ginsburg's third-party-remedies ground, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter and Breyer: seven Justices.
 
-**Treatment of earlier authority:**
-
-- Dalm: preserves the statutory refund-claim requirement without adding an exhaustion duty for quiet-title, levy, or substitute-fund proceedings.
-- United States v. California: preserves the distinction between an express remedy and one newly created by a court; the practical limitations of other remedies corroborate statutory construction but do not create consent.
-
 **Limits and questions not reached:** The holding is jurisdictional. Lien validity and priority, purchaser status and consideration, the effect and scope of any binding Government concession, wrongfulness of collection, payment components, and recoverable amount remain for further proceedings as necessary. No interest, fees, damages, or unrestricted challenge to Rabin's underlying assessment is awarded or authorized by this decision.
 
 Section 2410 permits quiet-title proceedings against a claimed federal lien, without automatically creating a refund action after payment. Section 7426(a)(1) requires a levy; none occurred here. Section 6325(b)(3) permits discharge of sold property upon an agreement holding the proceeds in a substitute fund with the same lien priority; it neither requires an agreement nor establishes that Williams obtained one. Sections 7426(a)(3) and (b)(4) presuppose such a fund. Section 7426(c)'s conclusive presumption that the assessment is valid remains confined to proceedings under that section and is not silently transferred to §1346.
 
 **Operative remedy or transition:** Refund jurisdiction is affirmed, 7–2, leaving the Ninth Circuit's further-proceedings remand in force. Lien validity and priority, purchaser status, any binding concession, wrongfulness, payment components and amount remain as necessary. No refund, interest, fees, damages or unrestricted challenge to Rabin's assessment is awarded.
+
+**Treatment of earlier authority:**
+
+- Dalm: preserves the statutory refund-claim requirement without adding an exhaustion duty for quiet-title, levy, or substitute-fund proceedings.
+- United States v. California: preserves the distinction between an express remedy and one newly created by a court; the practical limitations of other remedies corroborate statutory construction but do not create consent.
 
 ### State-tax refund procedures
 
@@ -586,22 +577,21 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), unanimous.
 
+**Limits and questions not reached:** The substantive tax invalidity is already accepted. The Court neither declares every Georgia prepayment avenue inadequate nor converts discretionary stays into guaranteed stays. It creates no general government-estoppel doctrine, exemption from clearly announced reasonable requirements, fixed refund, interest award, or reopening of final judgments. Prospective procedural changes remain permissible with adequate review and fair notice.
+
+**Operative remedy or transition:** The Georgia Supreme Court's denial of adequate backward-looking relief is reversed and remanded for a clear and certain lawful remedial opportunity. No refund amount, interest award or reopening of final judgments is ordered.
+
 **Treatment of earlier authority:**
 
 - McKesson Corp. v. Division of Alcoholic Beverages and Tobacco, 496 U.S. 18 (1990): applies its clear-and-certain-remedy requirement to withdrawal of an apparently available postpayment route; adequate prepayment systems and lawful remedial choices remain permissible.
 - Harper v. Virginia Department of Taxation, 509 U.S. 86 (1993): applies the distinction between the federal rule governing open direct review and the lawful remedy; no automatic refund or reopening of final judgments follows.
 - Barker v. Kansas, 503 U.S. 594 (1992): preserves its separate reservation of refund questions; substantive pension-tax invalidity does not fix the amount or form of relief.
 
-**Limits and questions not reached:** The substantive tax invalidity is already accepted. The Court neither declares every Georgia prepayment avenue inadequate nor converts discretionary stays into guaranteed stays. It creates no general government-estoppel doctrine, exemption from clearly announced reasonable requirements, fixed refund, interest award, or reopening of final judgments. Prospective procedural changes remain permissible with adequate review and fair notice.
-
-**Operative remedy or transition:** The Georgia Supreme Court's denial of adequate backward-looking relief is reversed and remanded for a clear and certain lawful remedial opportunity. No refund amount, interest award or reopening of final judgments is ordered.
-
 ### Tax Court refund lookback periods
 
 #### Commissioner v. Lundy, 516 U.S. 235
 
 **Docket or dockets:** No. 94-1785.
-
 **Decided:** January 17, 1996.
 
 ##### The notice-date hypothetical selects and measures the payment window
@@ -623,7 +613,6 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 #### United States v. Hale, judgment below 978 F.2d 1016
 
 **Docket or dockets:** Eighth Circuit No. 91-3830; no separate Supreme Court docket supplied.
-
 **Decided:** February 12, 1996.
 
 ##### The registration prohibition has an independent tax-administration basis
@@ -636,16 +625,16 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 
 **Limits and questions not reached:** No unlawful-registration-impossibility predicate, refused application or exemption is established; no remand to construct that different claim is ordered. An additional commerce ground is unnecessary.
 
-**Treatment of earlier authority:** Sonzinsky sustains genuine taxation and supporting registration despite regulatory effects; Miller rejects the presented general police-power objection; Freed explains lawful-transfer registration without deciding later §922(o). Staples's knowledge requirement remains distinct.
-
 **Operative remedy or transition:** The three §5861(d) convictions remain affirmed; no further proceedings follow from the power objection.
+
+**Treatment of earlier authority:** Sonzinsky sustains genuine taxation and supporting registration despite regulatory effects; Miller rejects the presented general police-power objection; Freed explains lawful-transfer registration without deciding later §922(o). Staples's knowledge requirement remains distinct.
 
 ### Export-transit insurance
 
 #### United States v. International Business Machines Corp., 517 U.S. 843
 
-**Docket or dockets:** 95-591
-**Decided:** June 10, 1996
+**Docket or dockets:** No. 95-591.
+**Decided:** June 10, 1996.
 
 ##### May a generally applicable federal insurance tax reach insurance of goods in export transit?
 
@@ -736,7 +725,6 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 #### O'Gilvie v. United States
 
 **Docket or dockets:** Nos. 95-966 and 95-977.
-
 **Decided:** December 10, 1996.
 
 For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, decided December 10, 1996, see Federal Courts - Appellate jurisdiction and notices of appeal (The Government's appeal in the father's action was timely).
@@ -759,9 +747,9 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Limits and questions not reached:** The rule concerns these received checks, not every payment mechanism. No equitable-tolling rule or new deadline exception is adopted.
 
-**Treatment of earlier authority:** Wurts's payment-and-recovery reasoning is applied to the receipt question it did not itself decide; administrative allowance remains distinct from payment.
-
 **Operative remedy or transition:** Affirm both dockets, 6-3: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. All nine find the father's appeal timely; only the six tax-majority Justices reach the children's refund defense. No amount, additional recovery or required recomputation is ordered.
+
+**Treatment of earlier authority:** Wurts's payment-and-recovery reasoning is applied to the receipt question it did not itself decide; administrative allowance remains distinct from payment.
 
 ### Refund limitations and equitable tolling
 
@@ -782,9 +770,9 @@ For the other questions in O'Gilvie v. United States, Nos. 95-966 and 95-977, de
 
 **Proposition-level authority for alternative holding:** Part II of Breyer's opinion, unanimous; the payment-window ground is expressly independently sufficient.
 
-**Limits, remedy, transition, or precedent treatment:** Section 6511(b)(2)(A) reaches payments within three years plus a supported return-filing extension; its stamp-tax proviso uses three years. Subparagraph (B) uses two years for other claims, and (C) measures allowances without claims from the allowance date. Return-filing extensions differ from assessment agreements under (c). No qualifying agreement, special-period item or mitigation ground is established. The Court announces no universal jurisdictional classification or ruling on fraud, governmental inducement, separate recoupment or constitutional disability claims. Irwin is assumed applicable and rebutted by this scheme; Dalm, Lundy, Williams, Henderson and O'Gilvie retain their distinct consent, route, window, service and payment-trigger holdings.
-
 **Operative remedy or transition:** Both appellate judgments are reversed and remanded. Scott's $30,096 award and dependent interest cannot stand on tolling, and earlier interest is not reopened. The lawful consequences of Brockamp's preserved deposit alternative remain for appellate consideration under Part III's eight-Associate rationale; Stone-Zsela agrees with that disposition only. No deposit classification, refund amount or unconditional restoration of the district judgment is ordered.
+
+**Limits, remedy, transition, or precedent treatment:** Section 6511(b)(2)(A) reaches payments within three years plus a supported return-filing extension; its stamp-tax proviso uses three years. Subparagraph (B) uses two years for other claims, and (C) measures allowances without claims from the allowance date. Return-filing extensions differ from assessment agreements under (c). No qualifying agreement, special-period item or mitigation ground is established. The Court announces no universal jurisdictional classification or ruling on fraud, governmental inducement, separate recoupment or constitutional disability claims. Irwin is assumed applicable and rebutted by this scheme; Dalm, Lundy, Williams, Henderson and O'Gilvie retain their distinct consent, route, window, service and payment-trigger holdings.
 
 ### Refund claims for internal-revenue taxes collected in violation of the Export Clause
 
@@ -808,8 +796,7 @@ For the attempted direct recovery and dependent interest in *Clintwood Elkhorn*,
 #### United States v. United States Shoe Corp.
 
 **Docket or dockets:** No. 97-372.
-
-**Decided:** 1998-03-31.
+**Decided:** March 31, 1998.
 
 ##### The value-based charge on export loading is an export tax, not a compensatory service fee
 
@@ -880,8 +867,7 @@ For the review of Commerce’s classification in these consolidated cases, see [
 #### Atlantic Mutual Insurance Co. v. Commissioner of Internal Revenue
 
 **Docket or dockets:** No. 97-147.
-
-**Decided:** 1998-04-21.
+**Decided:** April 21, 1998.
 
 ##### The transition permits Treasury's specified net-addition rule
 
@@ -924,8 +910,7 @@ The regulation measures the specified reserve rather than wrongdoing. It exclude
 #### United States v. Estate of Romani
 
 **Docket or dockets:** No. 96-1613.
-
-**Decided:** 1998-04-29.
+**Decided:** April 29, 1998.
 
 ##### The specific tax-lien protection governs this insolvent-estate conflict
 
@@ -948,19 +933,26 @@ The regulation measures the specified reserve rather than wrongdoing. It exclude
 - **United States v. Key; United States v. Emory:** Distinguished as unsecured-claim settings that do not resolve this protected-property collision.
 - **Holywell Corp. v. Smith; United States v. Hill:** Preserved for their distinct filing/payment and tax-classification rules, without converting tax liability into universal priority. No precedent is overruled.
 
-
 ### Federal contracts on a reservation do not themselves exempt the contractor
 
 #### Arizona Department of Revenue v. Blaze Construction Co.
 
-**Docket or dockets:** No. 97-1536
-**Decided:** 1999-03-02.
+**Docket or dockets:** No. 97-1536.
+**Decided:** March 2, 1999.
 
 ##### Federal contracts on a reservation do not themselves exempt the contractor
 
 **Holding:** A State may impose a nondiscriminatory gross-receipts tax whose legal incidence falls on an independent nonmember contractor performing ordinary federal construction contracts on a reservation, absent applicable constitutional immunity or a controlling federal exemption. Federal payment, supervision, reservation location and benefit to tribes do not themselves supply that exemption or require Bracker/Ramah interest balancing for the federal transaction.
 
 **Proposition-level authority:** Stevens's opinion has all nine Justices' direct joins in this rule, its application and the stated reservations.
+
+**Limits and questions not reached:** Ordinary federal construction contracts do not acquire a tax exemption from reservation location. The legal taxpayer and any actual federal exemption control this transaction. Tribal-incidence immunity and the distinct law governing tribal contracts remain intact. The amount of Blaze's liability awaits resolution of preserved credits.
+
+**Operative remedy or transition:** Reversed and remanded, 9-0.
+
+**Material judgment:** Supporting: Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The State may apply the nondiscriminatory gross-receipts tax to these federal contracts. The state courts must address Blaze's unresolved claims for credits for taxes paid by subcontractors and suppliers. The Court fixes no net assessment and restores no excluded tribal-contract receipts.
 
 **Treatment of earlier authority:**
 
@@ -971,20 +963,12 @@ The regulation measures the specified reserve rather than wrongdoing. It exclude
 - **Ramah Navajo School Board v. Bureau of Revenue, 458 U.S. 832:** Distinguished as a tribally controlled undertaking; its holding is not extended to every federal reservation supplier.
 - **Cotton Petroleum Corp. v. New Mexico, 490 U.S. 163:** Applied to reject indirect economic effect or tax/service equivalence as sufficient grounds for immunity.
 
-**Limits and questions not reached:** Ordinary federal construction contracts do not acquire a tax exemption from reservation location. The legal taxpayer and any actual federal exemption control this transaction. Tribal-incidence immunity and the distinct law governing tribal contracts remain intact. The amount of Blaze's liability awaits resolution of preserved credits.
-
-**Operative remedy or transition:** **Reversed and remanded, 9-0.**
-
-**Supporting:** Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The State may apply the nondiscriminatory gross-receipts tax to these federal contracts. The state courts must address Blaze's unresolved claims for credits for taxes paid by subcontractors and suppliers. The Court fixes no net assessment and restores no excluded tribal-contract receipts.
-
 ### The levy operates as compensation taxation within §111
 
 #### Jefferson County v. Acker
 
 **Docket or dockets:** No. 98-10; October Term 1998.
-**Decided:** 1999-06-21.
+**Decided:** June 21, 1999.
 
 ##### The levy operates as compensation taxation within §111
 
@@ -997,6 +981,18 @@ The State may apply the nondiscriminatory gross-receipts tax to these federal co
 **Holding:** On this ordinance and record, taxing the respondent judges' compensation while exempting occupations subject to other specified state licensing charges does not discriminate because their compensation comes from a federal source. The intergovernmental-immunity judgment must be reversed, with remand consistent with that determination and the reservation of the separate Compensation Clause question.
 
 **Proposition-level authority:** Ginsburg's Part IV, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Souter and Thomas, supplies seven direct votes for the source-discrimination determination and limited remand.
+
+**Limits and questions not reached:** Effective June 21, 1999, these federal judicial officers may defend the County's work-linked collection suits in the federal forum because the office nexus and colorable federal defense are established. Section 1341 does not bar the defensive adjudication in that collector-initiated posture. The particular occupational levy is compensation taxation within §111 and the presented source-discrimination defense fails. No categorical exemption for federal judges or local power to license their duties follows. The independent Compensation Clause question and proper calculation or procedural matters remain for their lawful treatment below. The discrimination issue is resolved, not remanded for reopening. Existing limits on affirmative taxpayer suits, actual federal-function restraints, source discrimination and distinct review questions retain their force; no precedent is overruled.
+
+**Operative remedy or transition:**
+
+| Component | Disposition and vote | Supporting Justices | Opposing Justices or qualification |
+|---|---|---|---|
+| Federal-officer removal | Federal forum sustained, 6–3 | Stone-Zsela, Stevens, O'Connor, Kennedy, Ginsburg, Breyer | Scalia, Souter, Thomas would return the collection actions to state court for lack of the required nexus. |
+| Tax Injunction Act | No bar to adjudication of the County's collection action and defenses, 9–0 | All nine Justices | Scalia, Souter and Thomas join after accepting the Court's resolution of removal as the governing predicate. |
+| Compensation-tax characterization, renewed source-discrimination defense and limited remand | Intergovernmental-immunity judgment reversed and remanded, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg | O'Connor and Breyer would affirm on direct federal-function taxation; Scalia, Souter and Thomas join reversal on the Court's resolution of removal. |
+
+The case returns for proceedings consistent with the compensation-tax and nondiscrimination holdings. The separate Compensation Clause ground remains undecided for proper treatment below. The discrimination defense has been reached and rejected; it is not reopened. The Court directs no unconditional collection, fixes no amount, supplies no new calculation finding and requires no new evidence. Any remaining calculation or procedural issue retains its own lawful scope.
 
 **Treatment of earlier authority:**
 
@@ -1012,19 +1008,6 @@ The State may apply the nondiscriminatory gross-receipts tax to these federal co
 - **AT&T v. Central Office Telephone:** Distinguishes refusal to construct an independent theory that the respondent had not advanced; this defense was adjudicated below and renewed here.
 - **Dandridge v. Williams and West v. Gibson:** Preserve lawful remand for appropriate unresolved alternatives without compelling remand of this already adjudicated, record-supported discrimination question.
 
-**Limits and questions not reached:** Effective June 21, 1999, these federal judicial officers may defend the County's work-linked collection suits in the federal forum because the office nexus and colorable federal defense are established. Section 1341 does not bar the defensive adjudication in that collector-initiated posture. The particular occupational levy is compensation taxation within §111 and the presented source-discrimination defense fails. No categorical exemption for federal judges or local power to license their duties follows. The independent Compensation Clause question and proper calculation or procedural matters remain for their lawful treatment below. The discrimination issue is resolved, not remanded for reopening. Existing limits on affirmative taxpayer suits, actual federal-function restraints, source discrimination and distinct review questions retain their force; no precedent is overruled.
-
-**Operative remedy or transition:**
-
-| Component | Disposition and vote | Supporting Justices | Opposing Justices or qualification |
-|---|---|---|---|
-| Federal-officer removal | Federal forum sustained, 6–3 | Stone-Zsela, Stevens, O'Connor, Kennedy, Ginsburg, Breyer | Scalia, Souter, Thomas would return the collection actions to state court for lack of the required nexus. |
-| Tax Injunction Act | No bar to adjudication of the County's collection action and defenses, 9–0 | All nine Justices | Scalia, Souter and Thomas join after accepting the Court's resolution of removal as the governing predicate. |
-| Compensation-tax characterization, renewed source-discrimination defense and limited remand | Intergovernmental-immunity judgment reversed and remanded, 7–2 | Stone-Zsela, Stevens, Scalia, Kennedy, Souter, Thomas, Ginsburg | O'Connor and Breyer would affirm on direct federal-function taxation; Scalia, Souter and Thomas join reversal on the Court's resolution of removal. |
-
-The case returns for proceedings consistent with the compensation-tax and nondiscrimination holdings. The separate Compensation Clause ground remains undecided for proper treatment below. The discrimination defense has been reached and rejected; it is not reopened. The Court directs no unconditional collection, fixes no amount, supplies no new calculation finding and requires no new evidence. Any remaining calculation or procedural issue retains its own lawful scope.
-
-
 For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the dockets stated above, see Federal Courts.
 
 ### Alabama's franchise-tax bases discriminate against foreign corporations
@@ -1032,7 +1015,7 @@ For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the
 #### South Central Bell Telephone Co. v. Alabama
 
 **Docket or dockets:** No. 97-2045.
-**Decided:** 1999-03-23.
+**Decided:** March 23, 1999.
 
 ##### Alabama's franchise-tax bases discriminate against foreign corporations
 
@@ -1060,15 +1043,13 @@ For the other questions in Jefferson County v. Acker, decided 1999-06-21, at the
 
 **Proposition-level authority:** Chief Justice Stone-Zsela's unanimous opinion of the Court, Parts I–V.
 
-**Treatment of earlier authority:** McKesson's conditional duty of backward-looking correction and Reich's independent no-withdrawal rule govern the remand. Fulton confirms the distinction between invalidating a discriminatory tax and choosing its precise lawful remedy.
-
 **Limits and questions not reached:** No exact refund, replacement assessment, severability ruling or particular taxpayer's satisfaction of payment and preservation conditions is decided. Ordinary valid preclusion and genuinely equivalent compensatory taxes remain possible under their own prerequisites. The Court does not reopen otherwise binding judgments or decide a new federal damages action.
 
-**Limits and questions not reached:** The Court determines no exact refund, replacement assessment, severability result or taxpayer's satisfaction of payment and preservation conditions. It does not reopen binding judgments or decide a new federal damages action.
+The Court determines no exact refund, replacement assessment, severability result or taxpayer's satisfaction of payment and preservation conditions. It does not reopen binding judgments or decide a new federal damages action.
 
 **Operative remedy or transition:** Reverse and remand for constitutionally adequate relief through lawful state mechanisms; the conditional backward-looking duty and independent prohibition on withdrawing a held-out postpayment remedy remain distinct.
 
-**Treatment of earlier authority:**
+**Treatment of earlier authority:** McKesson's conditional duty of backward-looking correction and Reich's independent no-withdrawal rule govern the remand. Fulton confirms the distinction between invalidating a discriminatory tax and choosing its precise lawful remedy.
 
 McKesson supplies authority to review the federal questions in a State's own judgment and the conditional duty of backward-looking relief. Richards defeats the asserted nonparty bar while preserving genuine representative and party preclusion. Oregon Waste, West Lynn Creamery and Fulton govern the practical tax comparison; Oregon Waste and Fulton require all three compensatory predicates and preserve genuinely equivalent taxes. Tracy's regulated-service distinction does not control this classification. Reich supplies the independent prohibition against withdrawing a clearly held-out postpayment remedy. No Supreme Court precedent is overruled.
 
@@ -1098,7 +1079,6 @@ For the other questions and complete operative scope in South Central Bell Telep
 #### Baral v. United States, 528 U.S. 431
 
 **Docket or dockets:** No. 98-1667.
-
 **Decided:** February 22, 2000.
 
 ##### Withholding and estimated income tax have their statutory payment dates
@@ -1127,14 +1107,11 @@ For the other questions and complete operative scope in South Central Bell Telep
 - Commissioner v. Lundy: applied for the distinction between claim timing and payment lookback; its notice-date hypothetical does not govern this actual claim.
 - United States v. Brockamp: applied for the independent recovery-amount ceiling; its reservation of genuine deposits is preserved.
 
-
-
 ### Religious objections to tax collection and additions
 
 #### Adams v. Commissioner of Internal Revenue
 
 **Docket or dockets:** No. 99-798; Third Circuit No. 98-7200.
-
 **Decided:** March 6, 2000.
 
 ##### Whether a conceded collection interest alone disposes of the federal RFRA defense
@@ -1161,7 +1138,7 @@ For the other questions and complete operative scope in South Central Bell Telep
 
 **Limits and questions not reached:** The statutory qualifications remain distinct. Section 6654(e)(3)(A) bars the addition to the extent the Secretary determines that casualty, disaster or other unusual circumstances would make its imposition against equity and good conscience. It is not a general reasonable-cause exception. Section 6654(e)(3)(B), not claimed applicable here, requires retirement after age 62 or becoming disabled in the taxable year at issue or its predecessor, together with underpayment due to reasonable cause and not willful neglect. Neither provision is section 6651's exception. Their existence does not establish comparable treatment or Adams's eligibility.
 
-**Limits and questions not reached:** The Court decides the granted RFRA defenses only. Federal RFRA's constitutional validity was not contested below and remains undecided. The independent Code and Free Exercise determinations are outside the grant and remain undisturbed without adoption as Supreme Court holdings. The Court makes no final substantial-burden finding, tax calculation, finding of selective enforcement or objective incapacity, ruling on an unidentified additional sanction, or finding that any proposed accommodation is operationally feasible. It judges neither the truth of Adams's beliefs nor the wisdom of government expenditure. No general rule allows taxpayers to direct public spending, and no general rule forecloses all tax accommodations.
+The Court decides the granted RFRA defenses only. Federal RFRA's constitutional validity was not contested below and remains undecided. The independent Code and Free Exercise determinations are outside the grant and remain undisturbed without adoption as Supreme Court holdings. The Court makes no final substantial-burden finding, tax calculation, finding of selective enforcement or objective incapacity, ruling on an unidentified additional sanction, or finding that any proposed accommodation is operationally feasible. It judges neither the truth of Adams's beliefs nor the wisdom of government expenditure. No general rule allows taxpayers to direct public spending, and no general rule forecloses all tax accommodations.
 
 **Operative remedy or transition:** Vacate the collection and both specified addition determinations under RFRA and remand for separate application of its burdens. The independent Code and constitutional determinations remain undisturbed without becoming holdings of this Court. No tax cancellation, suspension, refund, exemption, spending direction or hearing is ordered.
 
@@ -1179,7 +1156,6 @@ For the other questions and complete operative scope in South Central Bell Telep
 #### Browne v. United States
 
 **Docket or dockets:** No. 99-632; Second Circuit No. 98-6124.
-
 **Decided:** March 27, 2000.
 
 For the independent interest-refund, abatement-review and prospective-remedy threshold holdings in Browne, March 27, 2000, No. 99-632, see Federal Courts — Tax refund and prospective-remedy thresholds.
@@ -1202,7 +1178,7 @@ For the independent interest-refund, abatement-review and prospective-remedy thr
 
 **Limits and questions not reached:** Section 6654(e)(3)(A) turns on the Secretary's determination that casualty, disaster or other unusual circumstances make imposition contrary to equity and good conscience. Paragraph (B) separately requires retirement after age 62 or disability in the taxable year or its predecessor, with reasonable cause and no willful neglect; 1988 retirement does not establish the timing requirement for 1993–1995. Neither exception is section 6651's exception. Later levy does not restore earlier installment revenue, and alleged avoidable delay does not itself erase already accrued additions.
 
-**Limits and questions not reached:** No final substantial-burden finding, statutory waiver eligibility, computation or religious exemption is established. Independent constitutional and ungranted Code merits retain their existing scope. Federal RFRA's constitutional validity is not decided.
+No final substantial-burden finding, statutory waiver eligibility, computation or religious exemption is established. Independent constitutional and ungranted Code merits retain their existing scope. Federal RFRA's constitutional validity is not decided.
 
 **Operative remedy or transition:** Vacate both collected-addition RFRA determinations, each 5–4, and remand for their separate application-specific inquiries. Adequate existing facts and legal grounds may suffice; there is no automatic hearing, refund, waiver, suspension or compulsory levy.
 
@@ -1221,7 +1197,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 #### Gitlitz v. Commissioner, 531 U.S. 206
 
-**Docket or dockets:** No. 99-1295
+**Docket or dockets:** No. 99-1295.
 **Decided:** January 9, 2001.
 
 ##### Whether excluded debt-discharge income passes through and increases shareholder basis
@@ -1270,7 +1246,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 #### Director of Revenue of Missouri v. CoBank ACB, 531 U.S. 316
 
-**Docket or dockets:** No. 99-1792
+**Docket or dockets:** No. 99-1792.
 **Decided:** February 20, 2001.
 
 ##### Whether the 1985 amendment created immunity for cooperative-bank operating income
@@ -1287,7 +1263,6 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 - Arkansas v. Farm Credit Services of Central Arkansas: preserves its federal-forum holding and express reservation of substantive tax privileges; distinguishes this state-court review of the merits. Instrumentality status, substantive exemption and procedural privilege remain separate.
 - First Agricultural National Bank of Berkshire County v. State Tax Commission, 392 U.S. 339: applies its respect for the particular congressional tax allocation; does not extend one category's immunity to every federal bank or decide the broader constitutional question it left open.
-
 
 ### Payment-year employer taxation of salary backpay
 
@@ -1315,8 +1290,6 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 **Material application:** The earlier 5.7 percent Social Security rates, $42,000 and $43,800 bases and 6.0 percent FUTA rate do not govern. Medicare's unchanged percentage and FUTA's unchanged ceiling do not select an earlier annual account. The prior wage maxima and aggregate tax figures do not establish the exceptional recipient's final account.
 
 **Operative remedy or transition:** Reverse and remand the refund judgment insofar as it depends on attribution to 1986 or 1987. Implement the stated 1994 rules on settled payment facts; no final dollar award, new hearing, employee election or benefit recalculation is directed.
-
-
 
 ### Consolidated product liability loss and carryback calculation
 
@@ -1349,7 +1322,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 #### Winn-Dixie Stores, Inc. v. Commissioner
 
 **Docket or dockets:** Tax Court No. 05382-97; no Supreme Court docket supplied.
-**Decided:** 2002-02-20.
+**Decided:** February 20, 2002.
 
 ##### Effect of section 264's four-of-seven exception on a borrowing arrangement lacking economic substance
 
@@ -1412,7 +1385,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 #### Compaq Computer Corp. v. Commissioner
 
 **Docket or dockets:** Fifth Circuit No. 00-60648; no Supreme Court docket is supplied.
-**Decided:** May 28, 2002
+**Decided:** May 28, 2002.
 
 ##### Whether foreign withholding and the corresponding credit enter consistent profit computation
 
@@ -1453,7 +1426,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 #### United States v. Fior D'Italia, Inc., 536 U.S. 238
 
 **Docket or dockets:** No. 01-463.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### Reasonable aggregate estimation may assess the employer's independent tax
 
@@ -1510,7 +1483,6 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 **Treatment of earlier authority:** United Dominion requires the computation established by the operative regulatory scheme; here that scheme expressly includes the research-allocation rule.
 
-
 ### Genuine tax partnerships and separate adjustment theories
 
 #### Boca Investerings Partnership v. United States
@@ -1541,7 +1513,7 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 #### United States v. Galletti, 541 U.S. 114
 
 **Docket or dockets:** No. 02-1389.
-**Decided:** 2004-03-23.
+**Decided:** March 23, 2004.
 
 ##### The same assessed tax may be collected from independently liable general partners
 
@@ -1554,8 +1526,6 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 **Operative remedy or transition:** Reverse the duplicate-assessment bar and remand the bankruptcy claims for determination of amount, individual liability, remaining defenses and applicable procedure.
 
 **Treatment of earlier authority:** United States v. Updike supplies the distinction between assessment of an obligation and collection from persons legally responsible for it; the current statutory collection period governs this case. United States v. Fior D'Italia, Inc. remains the employer-estimation decision it was: identifying the enacted obligation does not merge distinct liabilities or their assessment rules.
-
-
 
 ### Contingent legal fees and attribution of litigation recoveries
 
@@ -1582,10 +1552,9 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 **Proposition-level authority:** Stevens's unanimous opinion of the Court.
 
-**Operative remedy or transition:** Both fee-exclusion judgments are reversed, each 9–0. Banks and Banaitis return separately for calculation on actual payment and return records, including available deductions and the governing alternative-minimum-tax provisions. Gross-income attribution does not determine entitlement to a deduction.
-
 **Limits and questions not reached:** The two earlier transactions satisfy neither prospective application premise by virtue of this later judicial decision. Section 703's distinct deduction conditions do not change the attribution of the gross recovery.
 
+**Operative remedy or transition:** Both fee-exclusion judgments are reversed, each 9–0. Banks and Banaitis return separately for calculation on actual payment and return records, including available deductions and the governing alternative-minimum-tax provisions. Gross-income attribution does not determine entitlement to a deduction.
 
 ### Reviewable treatment of special trial judge reports
 

@@ -86,7 +86,7 @@
 
 #### Wooddell v. International Brotherhood of Electrical Workers, Local 71, 502 U.S. 93 (1991)
 
-**Docket or dockets:** No. 90-967.  
+**Docket or dockets:** No. 90-967.
 **Decided:** December 4, 1991.
 
 ##### Whether an individual member-beneficiary may enforce a qualifying interunion constitution under section 301
@@ -110,7 +110,6 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 #### Hazen Paper Co. v. Biggins, 507 U.S. 604 (1993)
 
 **Docket or dockets:** No. 91-1600.
-
 **Decided:** April 20, 1993.
 
 ##### Service-based vesting is distinct from age motivation
@@ -135,14 +134,14 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court, II; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (9 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Limits and questions not reached:** Pension status is no safe harbor when used as an age proxy. Age-based vesting and disparate impact are not decided. A nonreckless good-faith mistake about a statutory defense or exemption can defeat willfulness without defeating ordinary liability. No direct-evidence, outrageousness or predominant-age requirement is added.
+
+**Operative remedy or transition:** Vacate and remand for reconsideration of ADEA sufficiency and, if needed, willfulness. The younger replacement, confidentiality demands and comments are not held sufficient or insufficient here. Independent ERISA and state-law judgments retain their own effect; no liquidated-damages award is made.
+
 **Treatment of earlier authority:**
 
 - Thurston, 469 U.S. 111 — reaffirmed and applied to individual disparate-treatment decisions.
 - Richland Shoe, 486 U.S. 128 — applied: negligence and mere awareness of statutory relevance are not willfulness.
-
-**Limits and questions not reached:** Pension status is no safe harbor when used as an age proxy. Age-based vesting and disparate impact are not decided. A nonreckless good-faith mistake about a statutory defense or exemption can defeat willfulness without defeating ordinary liability. No direct-evidence, outrageousness or predominant-age requirement is added.
-
-**Operative remedy or transition:** Vacate and remand for reconsideration of ADEA sufficiency and, if needed, willfulness. The younger replacement, confidentiality demands and comments are not held sufficient or insufficient here. Independent ERISA and state-law judgments retain their own effect; no liquidated-damages award is made.
 
 ### Age-dependent retirement eligibility and disability service credits
 
@@ -176,7 +175,6 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 #### District of Columbia v. Greater Washington Board of Trade, 506 U.S. 125 (1992)
 
 **Docket or dockets:** No. 91-1326.
-
 **Decided:** December 14, 1992.
 
 ##### Covered-plan content as a mandatory legal measure
@@ -184,6 +182,10 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 **Holding:** ERISA §514(a) preempts this continuation obligation insofar as it incorporates an ERISA-covered health plan’s benefit content as the legal measure of mandatory replacement coverage, even when an employer may administer the replacement benefits separately through an exempt workers’ compensation arrangement. No §514(b) savings claim is decided, and this ruling does not preempt requirements measured solely by an ERISA-exempt governmental or church plan.
 
 **Proposition-level authority:** Thomas’s opinion, joined by Stone-Zsela, White, Blackmun, O’Connor, Scalia, Kennedy and Souter; eight Justices adopt the same operative rule.
+
+**Limits and questions not reached:** The obligation's 52-week cap is not a federal safe harbor. A separately maintained workers' compensation, unemployment-compensation or disability-insurance arrangement may remain exempt under §4(b)(3), but that does not exempt the different covered plan used as the mandatory benchmark. Exempt-only governmental or church-plan measures, §514(b) savings claims and ordinary indirect economic effects are outside the holding.
+
+**Operative remedy or transition:** Affirm preemption in the covered-plan-dependent application; the continuation mandate cannot be enforced to that extent.
 
 **Treatment of earlier authority:**
 
@@ -195,16 +197,11 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 - Metropolitan Life Insurance Co. v. Massachusetts, 471 U.S. 724 — preserved; its insurance-saving holding supplies no additional §4(b) escape from a covered-plan reference.
 - Morales v. Trans World Airlines, June 1, 1992 — consistent similar-language analogy only; its aviation holding does not replace ERISA’s own coverage and saving provisions.
 
-**Limits and questions not reached:** The obligation's 52-week cap is not a federal safe harbor. A separately maintained workers' compensation, unemployment-compensation or disability-insurance arrangement may remain exempt under §4(b)(3), but that does not exempt the different covered plan used as the mandatory benchmark. Exempt-only governmental or church-plan measures, §514(b) savings claims and ordinary indirect economic effects are outside the holding.
-
-**Operative remedy or transition:** Affirm preemption in the covered-plan-dependent application; the continuation mandate cannot be enforced to that extent.
-
 ### Proprietary public construction contracts
 
 #### Building & Construction Trades Council v. Associated Builders & Contractors (Boston Harbor), 507 U.S. 218 (1993)
 
 **Docket or dockets:** No. 91-261; No. 91-274.
-
 **Decided:** March 8, 1993.
 
 **Companion or consolidated matters:** Massachusetts Water Resources Authority v. Associated Builders & Contractors, No. 91-274; consolidated with No. 91-261. The same unanimous holding and reversal/remand govern both dockets.
@@ -214,6 +211,10 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 **Holding:** Garmon and Machinists preemption do not prohibit a State's project-specific contracting condition when the State pursues its own proprietary interests as owner and purchaser, the analogous private conduct is lawful, and Congress has not expressly or impliedly displaced that proprietary conduct. MWRA's Bid Specification 13.1 meets those conditions; it governs performance of the Boston Harbor project rather than imposing general labor policy on unrelated conduct.
 
 **Proposition-level authority:** Blackmun's Opinion of the Court, joined by the other eight Justices: unanimous controlling authority in both dockets.
+
+**Limits and questions not reached:** Public ownership and procurement labels alone are insufficient. The lawful private analogy is undisputed here; §8(e)’s construction proviso and §8(f)’s prehire permission remain distinct, including employee elections under §§9(c), (e). The decision does not make MWRA an NLRA employer or adjudicate §8(d), ERISA, equal protection, due process, Sherman Act or state-law alternatives.
+
+**Operative remedy or transition:** Reverse the First Circuit in both dockets and remand. The preliminary injunction cannot rest on the rejected Garmon or Machinists preemption theory; properly remaining independent grounds are not resolved.
 
 **Treatment of earlier authority:**
 
@@ -225,10 +226,6 @@ For the Seventh Amendment jury holding in Wooddell v. International Brotherhood 
 - Woelke & Romero Framing, Inc. v. NLRB, 456 U.S. 645 (1982): applied for the construction-industry subcontracting proviso under § 8(e).
 - NLRB v. Iron Workers, 434 U.S. 335 (1978): preserved concerning the § 8(f) proviso permitting employees to use elections under §§ 9(c), (e) to reject representation or union-security arrangements.
 - Rice v. Santa Fe Elevator Corp., 331 U.S. 218 (1947), and Maryland v. Louisiana, 451 U.S. 725 (1981): applied as caution against inferring congressional displacement not supplied by the federal scheme.
-
-**Limits and questions not reached:** Public ownership and procurement labels alone are insufficient. The lawful private analogy is undisputed here; §8(e)’s construction proviso and §8(f)’s prehire permission remain distinct, including employee elections under §§9(c), (e). The decision does not make MWRA an NLRA employer or adjudicate §8(d), ERISA, equal protection, due process, Sherman Act or state-law alternatives.
-
-**Operative remedy or transition:** Reverse the First Circuit in both dockets and remand. The preliminary injunction cannot rest on the rejected Garmon or Machinists preemption theory; properly remaining independent grounds are not resolved.
 
 #### Chamber of Commerce v. Reich
 
@@ -283,7 +280,6 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 #### Bath Iron Works Corp. v. Director, Office of Workers’ Compensation Programs, 506 U.S. 153 (1993)
 
 **Docket or dockets:** No. 91-871.
-
 **Decided:** January 12, 1993.
 
 ##### Compensation branch and injury date
@@ -300,11 +296,11 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 
 **Proposition-level authority:** Stevens’s unanimous Opinion of the Court, joined by the other eight Justices; nine votes for the rule and application.
 
-**Treatment of earlier authority:** Potomac Electric remains the source of the schedule’s fixed statutory operation. Redick v. Bethlehem Steel Corp., 16 BRBS 155 (1984), cannot justify denying a scheduled claim solely because hearing loss was discovered after voluntary retirement; reference to it in debate does not change either statutory trigger.
-
 **Limits and questions not reached:** The schedule does not require reduced actual earnings and uses two-thirds of the applicable average weekly wage for the prescribed weeks (200 for total bilateral loss, proportionately reduced for partial loss). The special delayed-disease retiree wage formula cannot be combined with the schedule. Retirement audiograms may identify compensable loss but are not mandatory testing duties; no new aging-apportionment dispute is decided.
 
 **Operative remedy or transition:** Affirm Brown’s award. Its 82.4 percent impairment finding is unchallenged; use of the 1985 national wage remains because the recalculation objection was waived, not because that wage is the governing scheduled-loss rule.
+
+**Treatment of earlier authority:** Potomac Electric remains the source of the schedule’s fixed statutory operation. Redick v. Bethlehem Steel Corp., 16 BRBS 155 (1984), cannot justify denying a scheduled claim solely because hearing loss was discovered after voluntary retirement; reference to it in debate does not change either statutory trigger.
 
 ### Public employee compensatory time
 
@@ -319,9 +315,7 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 
 **Proposition-level authority:** Stevens’s unanimous opinion of the Court, joined by the other eight Justices; all nine support this proposition.
 
-**Treatment of earlier authority:**
-
-No prior Supreme Court holding addressed this transition provision; the Court applies its text without displacing any earlier authority.
+**Treatment of earlier authority:** No prior Supreme Court holding addressed this transition provision; the Court applies its text without displacing any earlier authority.
 
 ##### The later-hire component: individual agreements where no representative could bind
 
@@ -333,9 +327,7 @@ No prior Supreme Court holding addressed this transition provision; the Court ap
 
 **Operative remedy or transition:** Affirm on both cohorts: the regular April 15, 1986 practice supplies the earlier-hire agreement; actual individual agreements remain available for later hires lacking a legally capable representative.
 
-**Treatment of earlier authority:**
-
-No Supreme Court precedent is overruled, limited, or extended beyond its own terms; the Court decides only the two routes actually presented on this record.
+**Treatment of earlier authority:** No Supreme Court precedent is overruled, limited, or extended beyond its own terms; the Court decides only the two routes actually presented on this record.
 
 ### ERISA equitable relief against nonfiduciaries
 
@@ -491,8 +483,7 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 #### Harris v. Forklift Systems, Inc., 510 U.S. 17
 
 **Docket or dockets:** No. 92-1168.
-
-**Decided:** 1993-11-09.
+**Decided:** November 9, 1993.
 
 ##### Hostile employment conditions do not require psychological injury
 
@@ -500,13 +491,13 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 
 **Proposition-level authority:** O'Connor's opinion of the Court, joined in full by Stone-Zsela, Blackmun, Stevens, Scalia, Kennedy, Souter, Thomas, and Ginsburg; O'Connor and those eight Justices supply nine votes for the complete rule and reversal with remand. Direct unanimous authority; no fractured-opinion inference.
 
-**Treatment of earlier authority:**
-
-- *Meritor Savings Bank, FSB v. Vinson*, 477 U.S. 57 (1986): applies and clarifies its severe-or-pervasive alteration-of-conditions rule; its extreme examples do not impose a psychological-injury element. Its employer-responsibility questions are not enlarged here.
-
 **Limits and questions not reached:** Mere offense remains insufficient. Meritor's employer-responsibility issues and Hicks's persuasion rules are not altered; proposed EEOC regulations and a sex-specific reasonable-person formulation are not decided.
 
 **Operative remedy or transition:** The Sixth Circuit is reversed and the case remanded for application of the objective and subjective standard without an injury prerequisite; liability, constructive discharge and damages are not decided.
+
+**Treatment of earlier authority:**
+
+- *Meritor Savings Bank, FSB v. Vinson*, 477 U.S. 57 (1986): applies and clarifies its severe-or-pervasive alteration-of-conditions rule; its extreme examples do not impose a psychological-injury element. Its employer-responsibility questions are not enlarged here.
 
 #### Oncale v. Sundowner Offshore Services, Inc.
 
@@ -562,8 +553,7 @@ No Supreme Court precedent is overruled, limited, or extended beyond its own ter
 #### John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 510 U.S. 86
 
 **Docket or dockets:** No. 92-1074.
-
-**Decided:** 1993-12-13.
+**Decided:** December 13, 1993.
 
 For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 1993-12-13, No. 92-1074, see Administrative Law — An agency interpretation cannot erase the qualified exclusion.
 
@@ -584,6 +574,10 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. This six-Justice ground rejects the asserted state-insurance obstacle to affirmance.
 
+**Limits and questions not reached:** The contract contains guarantees and a residual floor; those do not guarantee the disputed free-funds benefits. A guaranteed reasonable return and fixed conversion protection are indicators, not an exhaustive mandatory formula. No breach, loss or remedy follows from status alone, and no categorical anti-deference rule for inconsistency or litigation positions is adopted.
+
+**Operative remedy or transition:** The Second Circuit's relevant judgment is affirmed, 6–3. Asset status and applicable fiduciary functions remain distinct from breach, causation, loss and relief, which must be addressed in further proceedings; no monetary or equitable award is made.
+
 **Treatment of earlier authority:**
 
 - Metropolitan Life Insurance Co. v. Massachusetts: applied to the coexistence of ERISA and state insurance regulation; no blanket withdrawal of federal obligations follows.
@@ -591,17 +585,12 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 - Silkwood v. Kerr-McGee Corp.: applied for the distinction between compatible state regulation and a conflicting obstacle to federal law.
 - United States Department of Treasury v. Fabe: distinguished because its federal-priority and policyholder-protection issue is different; its holding remains intact.
 
-**Limits and questions not reached:** The contract contains guarantees and a residual floor; those do not guarantee the disputed free-funds benefits. A guaranteed reasonable return and fixed conversion protection are indicators, not an exhaustive mandatory formula. No breach, loss or remedy follows from status alone, and no categorical anti-deference rule for inconsistency or litigation positions is adopted.
-
-**Operative remedy or transition:** The Second Circuit's relevant judgment is affirmed, 6–3. Asset status and applicable fiduciary functions remain distinct from breach, causation, loss and relief, which must be addressed in further proceedings; no monetary or equitable award is made.
-
 ### Labor remedies and hearing misconduct
 
 #### ABF Freight System, Inc. v. NLRB, 510 U.S. 317
 
 **Docket or dockets:** No. 92-1550.
-
-**Decided:** 1994-01-24.
+**Decided:** January 24, 1994.
 
 ##### Hearing falsehood and the statutory remedy
 
@@ -622,29 +611,32 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Proposition-level authority:** Stevens's opinion of the Court, joined by Stone-Zsela, Blackmun, Kennedy, Souter, Thomas and Ginsburg; seven Justices. Scalia and O'Connor find the action lawful on their narrower statutory-discretion ground, without endorsing the Court's public-remedy assessment.
 
+**Limits and questions not reached:** The Court does not impose automatic employee entitlement, excuse falsehood, presume a separate Board perjury-sanction inquiry, or require express forfeiture discussion in every case. Independently authorized sanctions remain distinct.
+
+**Operative remedy or transition:** The Tenth Circuit enforcement judgment is affirmed. Reinstatement and backpay remain enforceable; no explanatory remand, new sanction or recalculation is ordered. The established unfair-labor-practice finding is outside this limited review.
+
 **Treatment of earlier authority:**
 
 - Phelps Dodge Corp. v. NLRB: applied to review the remedy's statutory connection without replacing agency discretion with judicial policy.
 - Virginia Electric & Power Co. v. NLRB: applied to preserve meaningful review of the actual remedial explanation and statutory purpose.
 - Lechmere, Inc. v. NLRB: distinguished on the issue decided; enforcing a statutory limit and reviewing an expressly delegated remedy are different inquiries.
 
-**Limits and questions not reached:** The Court does not impose automatic employee entitlement, excuse falsehood, presume a separate Board perjury-sanction inquiry, or require express forfeiture discussion in every case. Independently authorized sanctions remain distinct.
-
-**Operative remedy or transition:** The Tenth Circuit enforcement judgment is affirmed. Reinstatement and backpay remain enforceable; no explanatory remand, new sanction or recalculation is ordered. The established unfair-labor-practice finding is outside this limited review.
-
 ### Skilled employees and supervisory status
 
 #### NLRB v. Health Care & Retirement Corp. of America, 511 U.S. 571
 
 **Docket or dockets:** No. 92-1964.
-
-**Decided:** 1994-05-23.
+**Decided:** May 23, 1994.
 
 ##### The Board may distinguish skilled direction from genuine supervisory authority
 
 **Holding:** The Board permissibly interprets NLRA §2(11), in the context of the Act's protection of skilled and professional employees, to distinguish direction incidental to skilled patient care from genuine supervisory authority exercised for the employer. On this record, its functional construction and supported determination that the four licensed practical nurses are employees must be sustained; no occupational exemption or independent judicial substitute for the agency's rationale is adopted.
 
 **Proposition-level authority:** Ginsburg's Opinion of the Court is joined by Stone-Zsela, Blackmun, Stevens and Souter. All five directly adopt the permissible-construction ground; Stone-Zsela's proposed mandatory construction appears only in his concurrence.
+
+**Limits and questions not reached:** Section 2(11)'s alternative authorities are hiring, transfer, suspension, layoff, recall, promotion, discharge, assignment, reward, discipline, responsible direction, grievance adjustment and effective recommendation of such action. Any one may suffice, even if rarely exercised, but exercise must serve the employer and require independent judgment beyond routine or clerical action. Hiring or firing is not indispensable. Professional judgment can be independent judgment exercised through genuine supervisory authority; it does not itself establish that authority. The sustained construction is permissible, not compulsory for all future Boards.
+
+**Operative remedy or transition:** The Sixth Circuit's supervisory-status ruling is reversed and remanded, 5–4. Give effect to the supported Board employee-status determination and decide independently preserved remaining issues. No backpay award or finding of every unfair-labor-practice element is supplied.
 
 **Treatment of earlier authority:**
 
@@ -655,17 +647,12 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 - Packard Motor Car Co. v. NLRB, 330 U.S. 485 (1947): distinguishes its pre-amendment employer-interest discussion from the later statutory definition.
 - ABF Freight System, Inc. v. NLRB, January 24, 1994: preserves Board judgment within an enacted delegation, without authorizing disregard of statutory text.
 
-**Limits and questions not reached:** Section 2(11)'s alternative authorities are hiring, transfer, suspension, layoff, recall, promotion, discharge, assignment, reward, discipline, responsible direction, grievance adjustment and effective recommendation of such action. Any one may suffice, even if rarely exercised, but exercise must serve the employer and require independent judgment beyond routine or clerical action. Hiring or firing is not indispensable. Professional judgment can be independent judgment exercised through genuine supervisory authority; it does not itself establish that authority. The sustained construction is permissible, not compulsory for all future Boards.
-
-**Operative remedy or transition:** The Sixth Circuit's supervisory-status ruling is reversed and remanded, 5–4. Give effect to the supported Board employee-status determination and decide independently preserved remaining issues. No backpay award or finding of every unfair-labor-practice element is supplied.
-
 ### Independent state rights and railway-labor preemption
 
 #### Hawaiian Airlines, Inc. v. Norris, 512 U.S. 246
 
 **Docket or dockets:** No. 92-2058, including the related Finazzo judgment under Rule 12.2.
-
-**Decided:** 1994-06-20.
+**Decided:** June 20, 1994.
 
 **Companion or consolidated matters:** The related Finazzo judgment is included under Rule 12.2; the airline and officers actions retain their distinct surviving counts.
 
@@ -677,6 +664,8 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Limits and questions not reached:** A statutory or nonnegotiable label does not by itself establish independence. Courts examine the claim's actual elements; a state claim using disputed contractual just cause as its substantive standard differs from the factual retaliatory-motive inquiry here. Overlapping facts, parallel remedies, unfinished grievance steps, or an asserted contract defense do not alone defeat an independent right. The separate federal dismissal of the CBA claim remains intact. State elements, defenses, ordinary limits against duplicate recovery, and genuine arbitration duties remain applicable. Affirmance establishes no unsafe-aircraft finding, wrongful discharge, damages amount, reinstatement, or new FAA cause of action.
 
+**Operative remedy or transition:** Both reviewed Hawaii judgments are affirmed: the airline action's public-policy preemption disposition and the officers action's public-policy and whistleblower dispositions. Their existing remands remain effective for adjudication of surviving state claims, defenses and relief, subject to ordinary limits on duplicate recovery. The separate federal dismissal of the airline contract claim remains intact. No extra airline-count judgment, liability, damages, reinstatement or renewed grievance is ordered.
+
 **Treatment of earlier authority:**
 
 - Lingle v. Norge Division of Magic Chef, Inc., 486 U.S. 399 (1988): extends its independent-right and necessary-interpretation distinction from the Labor Management Relations Act context to RLA preemption, without equating the two statutes in every respect.
@@ -686,15 +675,12 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 - Elgin, Joliet & Eastern Railway Co. v. Burley, 325 U.S. 711 (1945): disavows its broader suggestion that an omitted contractual case necessarily includes an independent state-law claim within minor disputes; that dictum does not control. Its contractual and representation holdings are not overruled.
 - Livadas v. Bradshaw, June 13, 1994: applies the distinction between factual consultation and necessary interpretation, preserving genuinely contract-dependent claims; its separate bargaining-policy and §1983 holdings are not extended here.
 
-**Operative remedy or transition:** Both reviewed Hawaii judgments are affirmed: the airline action's public-policy preemption disposition and the officers action's public-policy and whistleblower dispositions. Their existing remands remain effective for adjudication of surviving state claims, defenses and relief, subject to ordinary limits on duplicate recovery. The separate federal dismissal of the airline contract claim remains intact. No extra airline-count judgment, liability, damages, reinstatement or renewed grievance is ordered.
-
 ### Independent wage rights and collective bargaining
 
 #### Livadas v. Bradshaw, 512 U.S. 107
 
 **Docket or dockets:** No. 92-1920.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civil Rights — Section 1983 supplies a channel for this identified federal labor right.
 
@@ -720,13 +706,13 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Material application:** The holding does not guarantee identical access through every enforcement route. Proceedings under §§98 and 98.1 differ from representation under §98.3(a), which depends on the Commissioner's assessment of financial inability to employ counsel and a valid, enforceable claim. The employee's own §218 suit and §218.5 fee provision remain distinct.
 
+**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for source-authorized relief against the official-capacity policy. Monetary-relief and Eleventh Amendment constraints remain distinct. No employer wage penalty, personal damages or automatic reinstatement of a money award is ordered; willfulness, the effect of backpay and other penalty defenses remain unresolved.
+
 **Treatment of earlier authority:**
 
 - Nash v. Florida Industrial Commission, 389 U.S. 235: applies the prohibition on state benefit conditions burdening federally protected labor activity.
 - Golden State Transit Corp. v. Los Angeles, 493 U.S. 103: applies protection of the federally secured bargaining process against governmental interference.
 - Fort Halifax Packing Co. v. Coyne, 482 U.S. 1: preserves independent minimum labor standards and does not authorize this penalty for protected bargaining.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for source-authorized relief against the official-capacity policy. Monetary-relief and Eleventh Amendment constraints remain distinct. No employer wage penalty, personal damages or automatic reinstatement of a money award is ordered; willfulness, the effect of backpay and other penalty defenses remain unresolved.
 
 ### Protective gear and the continuous workday
 
@@ -734,6 +720,7 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Docket or dockets:** Nos. 03-1238 and 04-66.
 **Decided:** November 8, 2005.
+
 **Companion or consolidated matters:** Tum v. Barber Foods, Inc., No. 04-66, was consolidated with Alvarez, No. 03-1238. One opinion resolves both dockets.
 
 ##### Whether walks between an integral gear change and the production floor fall within the compensable workday
@@ -742,9 +729,9 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Proposition-level authority:** Stevens’s opinion for a unanimous Court on both dockets.
 
-**Treatment of earlier authority:** Steiner v. Mitchell establishes that integral and indispensable work is a principal activity. Mitchell v. King Packing Co. applies that principle to knife sharpening for production. Congress limited Anderson v. Mt. Clemens Pottery Co. as to travel before work, while preserving continuous-workday coverage between principal activities.
-
 **Operative remedy or transition:** The Ninth Circuit’s judgment compensating the Alvarez employees for their walking time is affirmed. The First Circuit’s exclusion of those walks at Barber Foods is reversed.
+
+**Treatment of earlier authority:** Steiner v. Mitchell establishes that integral and indispensable work is a principal activity. Mitchell v. King Packing Co. applies that principle to knife sharpening for production. Congress limited Anderson v. Mt. Clemens Pottery Co. as to travel before work, while preserving continuous-workday coverage between principal activities.
 
 ##### Whether waiting to obtain the first piece of gear or to remove gear at day’s end is compensable in Tum
 
@@ -761,8 +748,7 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 #### Consolidated Rail Corp. v. Gottshall, 512 U.S. 532
 
 **Docket or dockets:** No. 92-1956, including Carlisle under Rule 12.2.
-
-**Decided:** 1994-06-24.
+**Decided:** June 24, 1994.
 
 **Companion or consolidated matters:** Carlisle is included under Rule 12.2. The two reviewed judgments receive different mandatory remand instructions.
 
@@ -801,19 +787,18 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Proposition-level authority:** Justice Thomas's Opinion of the Court, joined in full by Justices O'Connor, Scalia, Kennedy and Souter. Five Justices adopt both the legal exclusion and mandatory defendant-judgment remedy.
 
+**Operative remedy or transition:** Both Third Circuit judgments are reversed, 5–4. Gottshall is remanded for first-instance application of the zone-of-danger rule, without automatic reinstatement of summary judgment, a trial entitlement or a damages award. Carlisle is remanded with instructions to enter judgment for Conrail, with no new trial of the excluded work-stress claim.
+
 **Treatment of earlier authority:**
 
 - Ellis, 329 U.S. 649: applies the distinction between fault-based liability and workplace insurance without discounting the evidence actually offered.
 - Monessen, 486 U.S. 330: applies common-law guidance to the compensable-injury boundary, not to reweigh a jury's supported factual findings.
 - Rogers, 352 U.S. 500: preserves relaxed causal contribution but does not let causation evidence replace the required injury category.
 
-**Operative remedy or transition:** Both Third Circuit judgments are reversed, 5–4. Gottshall is remanded for first-instance application of the zone-of-danger rule, without automatic reinstatement of summary judgment, a trial entitlement or a damages award. Carlisle is remanded with instructions to enter judgment for Conrail, with no new trial of the excluded work-stress claim.
-
 #### Metro-North Commuter Railroad Co. v. Buckley
 
 **Docket or dockets:** No. 96-320.
-
-**Decided:** 1997-06-23.
+**Decided:** June 23, 1997.
 
 ##### I. Symptomless asbestos exposure does not satisfy the physical-danger boundary for this distress claim
 
@@ -860,11 +845,11 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), unanimous.
 
-**Treatment of earlier authority:** Hazen Paper’s knowledge-or-recklessness standard continues to govern any claim of willfulness; this remedial ruling does not lower it. Mt. Healthy and Price Waterhouse supply no complete forfeiture rule for a reason discovered after the challenged discharge.
-
 **Limits and questions not reached:** Genuine protected opposition or participation cannot supply a lawful discharge ground; this case announces no general ban on obtaining evidence of discrimination. No final discrimination, willfulness, compensation, liquidated-damages, fee, or reinstatement finding is made. Section 626(c)(1)’s termination of the individual right to bring an action when the EEOC commences an action to enforce that employee’s right remains distinct; no such agency action is established here. The 1991 Title VII amendments supply no new rule for this ADEA discharge.
 
 **Operative remedy or transition:** The Sixth Circuit is reversed and remanded for liability adjudication without treating unknown misconduct as a discharge reason and for relief under the employer's actual-would-discharge showing. No final discrimination or damages determination is entered.
+
+**Treatment of earlier authority:** Hazen Paper’s knowledge-or-recklessness standard continues to govern any claim of willfulness; this remedial ruling does not lower it. Mt. Healthy and Price Waterhouse supply no complete forfeiture rule for a reason discovered after the challenged discharge.
 
 ### ERISA plan amendment and corporate authority
 
@@ -890,19 +875,19 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** ERISA §402(b)(3), 29 U.S.C. §1102(b)(3), requires every plan to provide a procedure for amending it and for identifying the persons with amendment authority. Section 3(9), §1002(9), includes a corporation among persons, as well as an individual, partnership, joint venture, mutual company, joint-stock company, trust, estate, unincorporated organization, association, and employee organization. The plan Constitution reserves to the Company the right at any time and from time to time to modify or amend any or all provisions, in whole or in part, and separately reserves termination. Delaware §141(a) places corporate business and affairs under the board’s management or direction except as otherwise provided by that chapter or the certificate of incorporation. No charter, bylaw, delegation, or approval is established as a fact here. Section 402(a)(1)’s written-instrument and named-fiduciary requirements remain distinct from sponsor amendment authority. Sections 1022 and 1024 retain actual summary, disclosure, and instrument-access duties; an SPD is not proof of authorized amendment. Section 502(a)(1)(B) benefits enforcement is distinct from §502(a)(3)’s appropriate-equitable-relief category.
+
+**Operative remedy or transition:** The Third Circuit is reversed and the case remanded to identify authorized corporate actors, determine actual approval and legally effective ratification, including timing and consequences, and enter a conforming benefits judgment. Actual termination and amounts are not decided; rejected lifetime vesting is not automatically reopened.
+
 **Treatment of earlier authority:**
 
 - Mertens v. Hewitt Associates, 508 U.S. 248 — its trust-law limits on §502(a)(3) equitable relief remain; they do not bar benefits due under §502(a)(1)(B).
 - John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank — the distinction between legal status and ultimate liability is preserved; no new breach or remedy follows merely from identifying amendment power.
 
-**Limits and questions not reached:** ERISA §402(b)(3), 29 U.S.C. §1102(b)(3), requires every plan to provide a procedure for amending it and for identifying the persons with amendment authority. Section 3(9), §1002(9), includes a corporation among persons, as well as an individual, partnership, joint venture, mutual company, joint-stock company, trust, estate, unincorporated organization, association, and employee organization. The plan Constitution reserves to the Company the right at any time and from time to time to modify or amend any or all provisions, in whole or in part, and separately reserves termination. Delaware §141(a) places corporate business and affairs under the board’s management or direction except as otherwise provided by that chapter or the certificate of incorporation. No charter, bylaw, delegation, or approval is established as a fact here. Section 402(a)(1)’s written-instrument and named-fiduciary requirements remain distinct from sponsor amendment authority. Sections 1022 and 1024 retain actual summary, disclosure, and instrument-access duties; an SPD is not proof of authorized amendment. Section 502(a)(1)(B) benefits enforcement is distinct from §502(a)(3)’s appropriate-equitable-relief category.
-
-**Operative remedy or transition:** The Third Circuit is reversed and the case remanded to identify authorized corporate actors, determine actual approval and legally effective ratification, including timing and consequences, and enter a conforming benefits judgment. Actual termination and amounts are not decided; rejected lifetime vesting is not automatically reopened.
-
 #### Lockheed Corp. v. Spink, 517 U.S. 882
 
-**Docket or dockets:** 95-809
-**Decided:** June 10, 1996
+**Docket or dockets:** No. 95-809.
+**Decided:** June 10, 1996.
 
 ##### Does sponsor adoption of pension amendments create fiduciary prohibited-transaction liability?
 
@@ -955,6 +940,12 @@ For the other questions in this decision, see Federal Courts — Component-speci
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** Section 2807-c(1) excludes Medicare payments and permits alternative reimbursement methodologies authorized under subdivision four, paragraphs (e)–(i). Paragraph (a) covers state governmental agencies, article 43 insurance corporations’ expense-incurred policies, the described payments by those corporations for foreign-corporation subscribers under subdivision 12(d), and article 44 HMO subscribers. The diagnosis-related-group case payment includes reimbursable operating costs, capital expenses, bad-debt and charity-care allowances, the primary-care allowance, the allowance for financially distressed hospitals, the rate-year trend factor and the subdivision four (a)–(d) case-payment adjustments. Paragraph (a-1) gives local-government payments for local correctional inmates the state-agency rates.
+
+Paragraph (b) covers expense-incurred payments under workers’ compensation, volunteer firefighters’, volunteer ambulance workers’ and no-fault laws; self-insured funds paying hospitals directly, except enrollees covered by a rate-method agreement under paragraph (a) of subdivision two; licensed commercial accident-and-health insurers whose policies cover inpatient services on that basis; and out-of-plan benefits authorized under §4406, except those offered by a not-for-profit corporation or an organization qualifying under Internal Revenue Code §501(c). The payment equals the article 43 case-payment basis, adjusted for uncovered services, increased by 13%, and adjusted under subdivision 11(i) where applicable. A hospital may not refuse a qualifying direct-payment arrangement without due cause. Paragraphs (a) and (b) payors may not choose the lower of charges and the case payment or apportion the case payment by excluding a preexisting or acquired condition that must be treated along with the reason for admission. These are statutory payment rules; they are not findings that an ERISA plan changed its benefits.
+
+Paragraph (c) uses hospital charges for patients without an authorized case-payment arrangement under paragraphs (a) or (b), or coverage under subdivision two (a). The subdivision four (d) short-stay definition applies, with that paragraph’s developed payment increased by 13%. For a charge-paying patient the ceiling is 120% of the paragraph (b) diagnosis-related-group case payment, without the subdivision 11(i) adjustment. A hospital must apply its charge schedule uniformly. This is not another application of the full 24% differential.
+
 **Treatment of earlier authority:**
 
 - Shaw v. Delta Air Lines, Inc., 463 U.S. 85: applies the connection-or-reference inquiry and its remote-effects boundary without making every cost consequence preemptive.
@@ -962,17 +953,13 @@ For the other questions in this decision, see Federal Courts — Component-speci
 - District of Columbia v. Greater Washington Board of Trade, December 14, 1992: distinguishes its mandatory covered-plan benefit benchmark, which these reviewed payment categories do not contain; that holding remains intact.
 - FMC Corp. v. Holliday, 498 U.S. 52: distinguishes its alteration of plan subrogation and benefit calculation; its separate saving/deemer architecture remains undisturbed.
 
-**Limits and questions not reached:** Section 2807-c(1) excludes Medicare payments and permits alternative reimbursement methodologies authorized under subdivision four, paragraphs (e)–(i). Paragraph (a) covers state governmental agencies, article 43 insurance corporations’ expense-incurred policies, the described payments by those corporations for foreign-corporation subscribers under subdivision 12(d), and article 44 HMO subscribers. The diagnosis-related-group case payment includes reimbursable operating costs, capital expenses, bad-debt and charity-care allowances, the primary-care allowance, the allowance for financially distressed hospitals, the rate-year trend factor and the subdivision four (a)–(d) case-payment adjustments. Paragraph (a-1) gives local-government payments for local correctional inmates the state-agency rates.
-
-Paragraph (b) covers expense-incurred payments under workers’ compensation, volunteer firefighters’, volunteer ambulance workers’ and no-fault laws; self-insured funds paying hospitals directly, except enrollees covered by a rate-method agreement under paragraph (a) of subdivision two; licensed commercial accident-and-health insurers whose policies cover inpatient services on that basis; and out-of-plan benefits authorized under §4406, except those offered by a not-for-profit corporation or an organization qualifying under Internal Revenue Code §501(c). The payment equals the article 43 case-payment basis, adjusted for uncovered services, increased by 13%, and adjusted under subdivision 11(i) where applicable. A hospital may not refuse a qualifying direct-payment arrangement without due cause. Paragraphs (a) and (b) payors may not choose the lower of charges and the case payment or apportion the case payment by excluding a preexisting or acquired condition that must be treated along with the reason for admission. These are statutory payment rules; they are not findings that an ERISA plan changed its benefits.
-
-Paragraph (c) uses hospital charges for patients without an authorized case-payment arrangement under paragraphs (a) or (b), or coverage under subdivision two (a). The subdivision four (d) short-stay definition applies, with that paragraph’s developed payment increased by 13%. For a charge-paying patient the ceiling is 120% of the paragraph (b) diagnosis-related-group case payment, without the subdivision 11(i) adjustment. A hospital must apply its charge schedule uniformly. This is not another application of the full 24% differential.
-
 ##### The additional commercial-insurer 11% charge is not preempted
 
 **Holding:** The reviewed additional 11% commercial-insurer charge likewise is not preempted under §514(a): its revenue destination and additional price differential do not establish a required plan benefit, insurer choice or administrative arrangement on this record. This application adopts neither a numerical safe harbor for combined charges nor immunity for financial pressure that actually operates as a substantive coverage command or effectively restricts insurer choice.
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
+
+**Limits and questions not reached:** The reproduced subdivision 11(i) applies the additional 11%, totaling 24% with the existing 13%, to the identified commercial-insurer expense-incurred discharges from April 1, 1992 through March 31, 1993. The appendix contains an ellipsis after that provision’s total-24% statement. Subdivision 14-e creates the statewide supplementary pool: hospitals submit the additional component, and the commissioner deposits it and investment income into the general fund. The complete extension text and resulting current rate liability are not decided here.
 
 **Treatment of earlier authority:**
 
@@ -980,19 +967,11 @@ Paragraph (c) uses hospital charges for patients without an authorized case-paym
 - Mackey: applies the distinction between ordinary added economic costs and the relation ERISA preempts; it supplies no quantitative exemption.
 - Board of Trade: preserves its covered-plan-content benchmark and distinguishes this additional payor charge, whose amount does not use plan benefits as the legal measure.
 
-**Limits and questions not reached:** The reproduced subdivision 11(i) applies the additional 11%, totaling 24% with the existing 13%, to the identified commercial-insurer expense-incurred discharges from April 1, 1992 through March 31, 1993. The appendix contains an ellipsis after that provision’s total-24% statement. Subdivision 14-e creates the statewide supplementary pool: hospitals submit the additional component, and the commissioner deposits it and investment income into the general fund. The complete extension text and resulting current rate liability are not decided here.
-
 ##### The conditional HMO assessment is not preempted
 
 **Holding:** The reviewed HMO assessment of up to 9%, subject to its actual Medicaid participation, enrollment, exemption, reduction and payment conditions, is not preempted by §514(a) on this record. It affects HMO prices and participation choices without a demonstrated command to an ERISA plan’s benefit structure, eligibility, insurer choice or uniform administration; its conditions receive no categorical immunity from preemption if a different application establishes such a connection or effective compulsion.
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
-
-**Treatment of earlier authority:**
-
-- Shaw: applies connection-or-reference analysis separately to the HMO measure and preserves the possibility that more acute indirect effects could suffice.
-- Mackey: applies the distinction between actual administrative commands and economic consequences without dismissing duties merely because imposed through generally applicable law.
-- FMC: distinguishes compulsory changes to plan reimbursement rights from the HMO participation and payment conditions shown here, retaining the insured/self-funded distinction where saving and deemer issues must be reached.
 
 **Limits and questions not reached:** No direct self-funded merits ruling, new insurance-saving test, numerical safe harbor, uniform-cost guarantee, FEHBA ruling, stop-loss-letter ruling, Tax Injunction Act holding, or amended-law rate command is adopted. These are record-specific applications of the relation boundary, not categorical immunity for health regulation, price regulation, generally applicable statutes or indirect burdens.
 
@@ -1011,6 +990,12 @@ Subdivision 2-a(d) extends the adjusted factor to point-of-service inpatient bus
 ERISA §514(a), subject to subsection (b), supersedes state laws insofar as they relate to a §4(a) plan not exempt under §4(b); its effective date is January 1, 1975, and §514(b)(1) excludes earlier causes of action, acts and omissions. Section 514(b)(2)(A), subject to (B), preserves state insurance, banking and securities regulation. Subparagraph (B) prevents a covered nonexempt plan or its trust from being deemed an insurer, bank, trust company or investment company, or engaged in insurance or banking, for the stated state-regulatory purposes; its express exception is a plan established primarily to provide death benefits. A separate exempt workers’ compensation, unemployment or disability plan does not exempt a different covered health plan. Relation, saving and deeming are distinct questions. The direct self-funded application remains for remand; the separate insurance-saving theory for the up-to-9% assessment is not established as preserved. No new ruling on the Tax Injunction Act, laches, FEHBA, or the stop-loss letter is made.
 
 **Operative remedy or transition:** In all three dockets, reverse the decided commercial-insurance and HMO ERISA rulings and dissolve the associated ERISA relief; vacate reviewed direct-self-funded adjudication and ERISA surcharge protection insofar as they reach the reserved application, and remand that live claim. This removes no independently surviving FEHBA or Actuarial Letter protection and decides no direct-plan merits or right to interim relief. No new payment, escrow, reimbursement or accrued-liability command is entered.
+
+**Treatment of earlier authority:**
+
+- Shaw: applies connection-or-reference analysis separately to the HMO measure and preserves the possibility that more acute indirect effects could suffice.
+- Mackey: applies the distinction between actual administrative commands and economic consequences without dismissing duties merely because imposed through generally applicable law.
+- FMC: distinguishes compulsory changes to plan reimbursement rights from the HMO participation and payment conditions shown here, retaining the insured/self-funded distinction where saving and deemer issues must be reached.
 
 #### De Buono v. NYSA-ILA Medical and Clinical Services Fund
 
@@ -1062,11 +1047,11 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Proposition-level authority:** Opinion of the Court (Breyer), unanimous.
 
-**Treatment of earlier authority:** Concrete Pipe and Products of California, Inc. v. Construction Laborers Pension Trust retains its independent arbitration, factual-review, and actuarial-review rules; this legal date question changes none of their burdens. Brown v. Gardner’s attention to statutory text and context is applied without creating a broader agency-deference rule.
-
 **Limits and questions not reached:** When the calculated payment period exceeds twenty years, ordinary liability is limited to the first twenty annual payments. That cap does not apply when the plan terminates through withdrawal of every employer or withdrawal of substantially all employers pursuant to an agreement or arrangement to withdraw. Actual payments begin no later than sixty days after demand notwithstanding review or appeal; the assumed date permits no delay. Payments are quarterly unless the plan specifies other intervals, and overdue-payment interest runs from the due date to payment. Prepayment of outstanding annual payments and accrued interest is allowed without penalty, subject to redetermination if the withdrawal later qualifies under the mass-withdrawal rule. After statutory default, acceleration may include interest from the first untimely payment’s due date; nonpayment must remain uncured sixty days after written notice, while other events defined in adopted plan rules must indicate a substantial likelihood that the employer will be unable to pay its withdrawal liability. The prevailing-market-rate rule is distinct from the amortization assumptions. No mass-withdrawal, cap, default, independent partial-year-demand, or agency-litigation-deference question is decided here.
 
 **Operative remedy or transition:** The Seventh Circuit is affirmed and enforcement of the arbitral award preserved. Added withdrawal-year interest and prejudgment interest on that addition do not survive. No amount is recalculated and the separate allocation-method ruling is not reopened.
+
+**Treatment of earlier authority:** Concrete Pipe and Products of California, Inc. v. Construction Laborers Pension Trust retains its independent arbitration, factual-review, and actuarial-review rules; this legal date question changes none of their burdens. Brown v. Gardner’s attention to statutory text and context is applied without creating a broader agency-deference rule.
 
 ### Nonscheduled compensation and earning-capacity modification
 
@@ -1099,12 +1084,12 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Limits and questions not reached:** Actual earnings are not an automatic recovery presumption or burden shift. The existing findings considered training, several years of crane work, physical demands, work availability, inflation, occupation-specific wage increases and risk of losing the job. Future recurrence and nominal-award doctrine remain undecided.
 
+**Operative remedy or transition:** Reverse the Ninth Circuit's physical-change-only rule and remand for unresolved preserved arguments and lawful review of the existing administrative findings. No immediate termination, unconditional new hearing, new dollar award or finding of complete recovery is ordered.
+
 **Treatment of earlier authority:**
 
 - Director, OWCP v. Greenwich Collieries (June 20, 1994): applies persuasion on the modification proponent without a wage-created burden shift.
 - Bath Iron Works and Potomac Electric: retain scheduled compensation as a different branch; this capacity inquiry governs the presented nonscheduled award.
-
-**Operative remedy or transition:** Reverse the Ninth Circuit's physical-change-only rule and remand for unresolved preserved arguments and lawful review of the existing administrative findings. No immediate termination, unconditional new hearing, new dollar award or finding of complete recovery is ordered.
 
 #### Metropolitan Stevedore Co. v. Rambo
 
@@ -1170,13 +1155,13 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Limits and questions not reached:** Federal borrowing requires both a clearly closer federal analogy and significantly greater suitability from federal policy and litigation practicalities. Section 1658 supplies no period for this 1988 cause. Arbitration, exhaustion, statutory deferral and associated tolling are outside review; the earlier union action does not dispose of the separate employees' claims.
 
+**Operative remedy or transition:** Affirm both Third Circuit judgments: in No. 94-834, preserve reversal of the employees' limitations dismissal; in No. 94-835, preserve rejection of the six-month defense. Both claims are timely under the state candidates presented; no exact period, liability, damages, accrual, tolling or WARN merits exception is decided.
+
 **Treatment of earlier authority:**
 
 - DelCostello v. Teamsters, 462 U.S. 151: preserves the ordinary state-borrowing rule and confines its federal exception to a genuinely closer analogy and significantly greater federal suitability; its hybrid labor-settlement application is distinguished.
 - Reed v. United Transportation Union, 488 U.S. 319: applies its restrictive account of the exception; a labor setting alone remains insufficient.
 - Fort Halifax Packing Co. v. Coyne, 482 U.S. 1: applies its separation of independent substantive employment protections from bargaining mechanisms; no arbitration question is decided.
-
-**Operative remedy or transition:** Affirm both Third Circuit judgments: in No. 94-834, preserve reversal of the employees' limitations dismissal; in No. 94-835, preserve rejection of the six-month defense. Both claims are timely under the state candidates presented; no exact period, liability, damages, accrual, tolling or WARN merits exception is decided.
 
 ### Paid union organizers and employee status
 
@@ -1223,7 +1208,6 @@ The diagnostic-center administrative instructions separately exclude investment 
 #### Beadle v. City of Tampa, judgment below 42 F.3d 633
 
 **Docket or dockets:** Eleventh Circuit No. 93-3271; no separate Supreme Court docket assigned.
-
 **Decided:** February 5, 1996.
 
 ##### Neutral scheduling does not alone discharge the accommodation duty
@@ -1297,9 +1281,9 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
 
-**Operative remedy or transition:** Determine lawful employment and equitable relief, backpay and mitigation, the present basis for prospective relief, and fees and costs. Current staffing and hiring conditions may affect relief without reopening liability for the 1982 refusal. The 1991 Act's new compensatory and punitive damages and dependent jury entitlement do not apply retrospectively to that conduct.
-
 **Limits and questions not reached:** No Free Exercise, individual constitutional-liability, or mixed-motive issue is decided; no general preferred-shift right follows.
+
+**Operative remedy or transition:** Determine lawful employment and equitable relief, backpay and mitigation, the present basis for prospective relief, and fees and costs. Current staffing and hiring conditions may affect relief without reopening liability for the 1982 refusal. The 1991 Act's new compensatory and punitive damages and dependent jury entitlement do not apply retrospectively to that conduct.
 
 **Treatment of earlier authority:** *Brown* preserves the conduct-time remedial boundary; its constitutional and mixed-motive holdings do not enlarge this grant.
 
@@ -1308,7 +1292,6 @@ The diagnostic-center administrative instructions separately exclude investment 
 #### Norfolk & Western Railway Co. v. Hiles, 516 U.S. 400
 
 **Docket or dockets:** No. 95-6.
-
 **Decided:** February 27, 1996.
 
 ##### Whether ordinary drawbar preparation itself violates the automatic-coupling duty
@@ -1672,7 +1655,6 @@ The diagnostic-center administrative instructions separately exclude investment 
 #### DeAngelis v. El Paso Municipal Police Officers' Association
 
 **Docket or dockets:** Fifth Circuit No. 93-8700.
-
 **Decided:** January 6, 1997.
 
 ##### The credited course of publication does not meet Title VII's objective threshold
@@ -1693,9 +1675,9 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Limits and questions not reached:** The decision does not confine retaliation to ultimate employment decisions or categorically exclude threats, harassment or public shaming on stronger facts. No comprehensive retaliation standard is adopted.
 
-**Treatment of earlier authority:** Harris's distinction between offensive treatment and legally sufficient discrimination is preserved at its hostile-environment scope; its injury rule is not converted into a comprehensive retaliation test.
-
 **Operative remedy or transition:** Affirm judgment for the Association: hostile environment 7-2, retaliation unanimously. No liability or damages are restored.
+
+**Treatment of earlier authority:** Harris's distinction between offensive treatment and legally sufficient discrimination is preserved at its hostile-environment scope; its injury rule is not converted into a comprehensive retaliation test.
 
 ### Public-employee salary-basis exemptions
 
@@ -1712,11 +1694,11 @@ For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1
 
 **Proposition-level authority:** Part II of the Opinion of the Court (Kennedy), unanimous.
 
+**Material application:** Residency discipline is not a major-safety penalty: that exception concerns serious danger to the plant or other employees. Salary amount and the appellate duties determination are uncontested, and no rulemaking petition or refusal to amend is found.
+
 **Limits and questions not reached:** Under then-effective §541.118(a), the employee generally receives the full predetermined salary for any week with work; a week without work need not be paid. Employer- or business-caused lack of work permits no deduction when the employee is ready, willing and able to work. A day or more of personal absence other than sickness or accident may be deducted. Day-or-more sickness or disability deductions must follow a bona fide plan, policy or practice compensating salary loss from both sickness and disability; salary need not be paid before qualification, after leave exhaustion or for compensated days. Alternatively, deductions for a working day or more are permitted under a state sickness-and-disability insurance law or private sickness-and-disability insurance plan when benefits follow that law or plan. Industrial-accident compensation must comply with the applicable compensation law or plan, and the employer must also provide a plan for other sickness and disability. Jury service, witness attendance and temporary military leave permit no salary deductions, but the specified fees or military pay for that week may be offset. Good-faith penalties for major-safety infractions are permitted where the rule prevents serious danger to the plant or other employees.
 
 Section 541.5d(a) preserves otherwise qualifying public employees under a pay system established by statute, ordinance, regulation or a policy or practice based on public accountability, which accrues both personal and sick leave and requires reduced pay or unpaid leave for absences shorter than a workday for personal reasons, illness or injury when accrued leave is unused because permission was not sought or was denied, leave was exhausted, or the employee chose unpaid leave. Under §541.5d(b), a budget-required furlough disqualifies salary status only in the workweek in which it occurs and pay is reduced. These exceptions remain distinct from correction of an improper deduction.
-
-**Material application:** Residency discipline is not a major-safety penalty: that exception concerns serious danger to the plant or other employees. Salary amount and the appellate duties determination are uncontested, and no rulemaking petition or refusal to amend is found.
 
 ##### Practical exposure requires an actual practice or an effective particular policy
 
@@ -1836,7 +1818,6 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 #### Faragher v. City of Boca Raton
 
 **Docket or dockets:** Eleventh Circuit No. 94-4878; no separate Supreme Court docket number is supplied.
-
 **Decided:** September 8, 1997.
 
 ##### Whether actual delegated authority establishes attribution without higher-management notice
@@ -1867,11 +1848,11 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 
 **Proposition-level authority:** Breyer's Parts II–IV, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; eight votes. Stone-Zsela joins Part I only and opposes this conclusive application and restoration mandate.
 
+**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves this entry's complete-defense reservation. Preventive care and employee nonuse do not extinguish an actionable violation proved to have been materially aided by delegated supervisory authority. An otherwise available reduction under ordinary remedial law requires the employer to prove actual, legally cognizable, causally avoidable loss after compensable injury is established; the reduction reaches only that loss, preserving the statutory wrong and unavoidable injury. Faragher's original attribution, ineffective-policy application and restoration mandate remain unchanged.
+
 **Limits and questions not reached:** No general complete defense, categorical rejection of every defense, burden-shifting formula, tangible-action exception, universal complaint duty or freestanding dissemination duty is adopted. Effective measures, negligence, apparent authority and avoidable-loss issues retain significance when their predicates exist; dissemination failure alone is not negligence per se.
 
 **Treatment of earlier authority:** Meritor does not make paper policy and noncomplaint conclusive. Andrade's reserved defense question remains open; later correction does not retroactively erase earlier attributable misconduct.
-
-**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves this entry's complete-defense reservation. Preventive care and employee nonuse do not extinguish an actionable violation proved to have been materially aided by delegated supervisory authority. An otherwise available reduction under ordinary remedial law requires the employer to prove actual, legally cognizable, causally avoidable loss after compensable injury is established; the reduction reaches only that loss, preserving the statutory wrong and unavoidable injury. Faragher's original attribution, ineffective-policy application and restoration mandate remain unchanged.
 
 **Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — complete-defense reservation and the separate loss-specific remedial inquiry.
 
@@ -1888,7 +1869,6 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 #### Harrison v. Eddy Potash, Inc.
 
 **Docket or dockets:** Tenth Circuit Nos. 96-2045 and 96-2065; no separate Supreme Court docket number is supplied.
-
 **Decided:** September 15, 1997.
 
 ##### Whether material aid requires alter-ego or hire-and-fire authority
@@ -1921,13 +1901,13 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), Parts I–V, unanimous.
 
+**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves the complete-defense reservation preserved here: preventive care and employee nonuse do not erase proved authority-aided discrimination. Any otherwise available avoidability reduction follows ordinary remedial law, requires employer proof of actual legally cognizable loss and causation, and reaches only that proved loss after compensable injury is established. The original actual-authority instruction, policy application and trial mandate retain their force.
+
 **Material application:** The posted policy discovered after some incidents, its omission from new-hire materials, and the later investigation, discipline, crew change and contact restrictions may matter to their proper inquiries; they do not themselves remove earlier actual aid.
 
 **Limits and questions not reached:** No complete defense is supplied to Potash. Universal policy ignorance, unavailable reporting routes, unreasonable nonuse and inadequate response are not found. No policy-publication duty, general reporting duty or new burden-shifting formula follows; dissemination failure is not negligence per se.
 
 **Treatment of earlier authority:** Faragher's general-defense reservation remains unchanged. Meritor distinguishes unwelcome conduct from apparently voluntary participation; the investigator's account is no judicial finding that the conduct was welcome.
-
-**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves the complete-defense reservation preserved here: preventive care and employee nonuse do not erase proved authority-aided discrimination. Any otherwise available avoidability reduction follows ordinary remedial law, requires employer proof of actual legally cognizable loss and causation, and reaches only that proved loss after compensable injury is established. The original actual-authority instruction, policy application and trial mandate retain their force.
 
 **Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — resolution of the preserved complete-defense question and distinct remedial burden.
 
@@ -1960,7 +1940,6 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 #### Walters v. Metropolitan Educational Enterprises, Inc. / Equal Employment Opportunity Commission v. Metropolitan Educational Enterprises, Inc.
 
 **Docket or dockets:** Nos. 95-259 and 95-779.
-
 **Decided:** January 14, 1997.
 
 For the other questions in Walters v. Metropolitan Educational Enterprises, Inc. / Equal Employment Opportunity Commission v. Metropolitan Educational Enterprises, Inc., Nos. 95-259 and 95-779, decided January 14, 1997, see Federal Courts - Preservation and question-presented limits (The unpresented promotion-year issue receives no relief).
@@ -2082,7 +2061,7 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 #### Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co.
 
 **Docket or dockets:** No. 96-491.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 ##### Section 510 includes prospective welfare-plan rights
 
@@ -2121,9 +2100,9 @@ For the federal benefits route in Boggs v. Boggs, June 2, 1997, No. 96-79, see F
 
 **Material application:** The sons actually demand Sandra's annuity share, including its equivalent capital value; §1055 protects that entitlement against a change in collection form. The statutory qualified joint-and-survivor benefit pays the survivor for life at least 50% and no more than 100% of the joint-life annuity, with required actuarial equivalence; that range does not authorize outsiders to take part of Sandra's benefit.
 
-**Treatment of earlier authority:** Travelers and Dillingham are applied to an actual conflict with a protected benefit rather than mere economic effects or a categorical family-property exception.
-
 **Limits and questions not reached:** This holding concerns Sandra's protected survivor annuity, not the coverage of every other asset under §1055. The waiver rule requires written spousal consent acknowledging the election's effect, witnessed by a plan representative or notary, with the statutory protection against changing the beneficiary designation without further consent unless the consent permits that change. The consent exception requires establishment to the plan representative's satisfaction that there is no spouse, the spouse cannot be located, or another Treasury-prescribed circumstance prevents obtaining consent; consent or its excusal is effective only for that spouse. No such relinquishment is established here. The optional one-year marriage condition does not exclude Sandra on the stipulated chronology. The Court applies the protection governing this annuity without applying later consent amendments backward or deciding any other asset's coverage or waiver.
+
+**Treatment of earlier authority:** Travelers and Dillingham are applied to an actual conflict with a protected benefit rather than mere economic effects or a categorical family-property exception.
 
 ##### The distributed-property claims depend on an impermissible antecedent transfer
 
@@ -2133,10 +2112,6 @@ For the federal benefits route in Boggs v. Boggs, June 2, 1997, No. 96-79, see F
 
 **Material application:** Each claim derives from Dorothy's asserted interest in undistributed benefits passing at her death, rather than an independent later bargain, tort, loan or gift. Changing custody or property form does not cure that source. The Court need not hold that the IRA remains an ERISA plan or immunize all pension-traceable assets.
 
-**Treatment of earlier authority:** Guidry preserves the pension prohibition without an equitable exception; Mackey preserves the pension/welfare distinction. Travelers and Dillingham retain concrete-conflict analysis and their remote-effects boundary. Board of Trade shows that separate administration alone cannot save an obligation intruding on protected benefits. Inter-Modal preserves independent statutory commands without becoming a succession rule.
-
-**Operative remedy or transition:** Reverse rejection of preemption for each of the three claims, 5–4, and remand to implement that rule. No accounting fraction, valuation, compensation or new administrator proceeding is ordered.
-
 **Limits and questions not reached:** Section 1056(d)(2) excepts a voluntary, revocable assignment of no more than ten percent of a benefit payment and an irrevocable assignment or alienation executed before September 2, 1974, but not an assignment made to defray plan administration costs. A loan to a participant or beneficiary secured by the participant's accrued nonforfeitable benefit is not an assignment if exempt from the prohibited-transaction tax under 26 U.S.C. §4975(d)(1). None describes the transfer asserted here.
 
 A qualified domestic relations order under §1056(d)(3) can create or recognize an alternate payee's right to support, alimony or marital property for a spouse, former spouse, child or other dependent through state domestic-relations law, including community-property law. It must give the participant's name and last known mailing address, if any; each alternate payee's name and mailing address; the amount or percentage or means of determining it; the number of payments or period; and each plan affected. It may not require an unprovided benefit type, form or option, increased actuarial benefits, or payment already required to another alternate payee under a previously qualified order. A qualifying alternate payee is a beneficiary, and §1144(b)(7) preserves the linked preemption exception. The Court does not hold that the label probate by itself disqualifies every order.
@@ -2144,6 +2119,10 @@ A qualified domestic relations order under §1056(d)(3) can create or recognize 
 The distinct REA §303(d) transition requires treatment of a pre-January 1, 1985 domestic relations order as qualified when the administrator was paying benefits pursuant to it on that date. The administrator may treat another earlier order as qualified even without compliance with the amendments' requirements. The 1980 succession order's date alone establishes neither the required payment predicate nor exercise of the permissive authority; permission is not a command. The Court does not direct qualification or a new administrator proceeding, and the ordinary qualification, segregation and determination provisions do not themselves establish that this order was recognized or paid.
 
 The operative succession claim arose with Dorothy's 1979 death and the 1980 order; earlier employment alone does not establish an independent pre-1975 cause of action or act preserved from ERISA. Section 408(g) governs application of the IRA tax section without regard to community-property law; §408(d)(6) separately governs tax treatment of a transfer incident to divorce. Neither supplies the Court's property rule here. The Court decides no taking, preservation of a takings claim, compensation, precise vesting date, separate life-insurance claim, asset valuation or final state-law accounting fraction. No administrator recognition or payment is established beyond the record described above.
+
+**Operative remedy or transition:** Reverse rejection of preemption for each of the three claims, 5–4, and remand to implement that rule. No accounting fraction, valuation, compensation or new administrator proceeding is ordered.
+
+**Treatment of earlier authority:** Guidry preserves the pension prohibition without an equitable exception; Mackey preserves the pension/welfare distinction. Travelers and Dillingham retain concrete-conflict analysis and their remote-effects boundary. Board of Trade shows that separate administration alone cannot save an obligation intruding on protected benefits. Inter-Modal preserves independent statutory commands without becoming a succession rule.
 
 ##### The changed merits premise permits discretionary fee reconsideration
 
@@ -2158,8 +2137,7 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 #### Chalmers v. Tulon Co. of Richmond
 
 **Docket or dockets:** Fourth Circuit No. 95-2594; review of 101 F.3d 1012.
-
-**Decided:** 1997-06-12.
+**Decided:** June 12, 1997.
 
 ##### Assess notice against the actual religious conflict and remaining prospective response
 
@@ -2179,9 +2157,9 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 
 **Limits and questions not reached:** Both grounds sustaining the existing summary judgment require correction; neither is an independently sufficient ground for the Court’s result. No every-alternative, negotiation, experimental-accommodation or least-severe-sanction duty arises. No liability, right to send further letters, compulsory warning, reinstatement, award, constitutional or state-law ruling follows; the abandoned disparate-treatment theory stays abandoned.
 
-**Material judgment:** Five set aside summary judgment and return the accommodation claim. Stone-Zsela would reverse and require trial; Stevens, Souter, Ginsburg and Breyer would vacate for ordinary further proceedings; O’Connor, Scalia, Kennedy and Thomas would affirm. Neither formal vacatur nor a mandatory trial has five votes.
-
 **Operative remedy or transition:** Remand under the controlling notice and hardship rules without compelling trial despite another lawful disposition.
+
+**Material judgment:** Five set aside summary judgment and return the accommodation claim. Stone-Zsela would reverse and require trial; Stevens, Souter, Ginsburg and Breyer would vacate for ordinary further proceedings; O’Connor, Scalia, Kennedy and Thomas would affirm. Neither formal vacatur nor a mandatory trial has five votes.
 
 **Treatment of earlier authority:**
 
@@ -2231,8 +2209,7 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 #### Allentown Mack Sales & Service, Inc. v. NLRB
 
 **Docket or dockets:** No. 96-795.
-
-**Decided:** 1998-01-26.
+**Decided:** January 26, 1998.
 
 ##### The announced reasonable-doubt polling threshold is permissible
 
@@ -2286,8 +2263,7 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 #### Bay Area Laundry and Dry Cleaning Pension Trust Fund v. Ferbar Corp. of California
 
 **Docket or dockets:** No. 96-370.
-
-**Decided:** 1997-12-15.
+**Decided:** December 15, 1997.
 
 ##### Collection accrual requires a payment violation
 
@@ -2315,17 +2291,14 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 
 **Operative remedy or transition:** Reversed and remanded for installment-specific timeliness and remaining assessment, acceleration and remedy questions, excluding the first $345.50 installment. No award, full-debt payment or automatic prospective injunction is ordered.
 
-**Treatment of earlier authority:**
-
-Milwaukee is applied for the distinction between computational assumptions and actual payment, default and acceleration; its installment-calculation rule remains unchanged. Concrete Pipe's neutral adjudication and lawful factual and actuarial rebuttal burdens remain intact; the assessment is not conclusively validated here. North Star's borrowing rule is distinguished because Congress enacted the relevant limitation. Inter-Modal's distinction between substantive plan rights and enforcement predicates is consistent with this decision but supplies no preexisting withdrawal-accrual rule. No Supreme Court precedent is overruled.
+**Treatment of earlier authority:** Milwaukee is applied for the distinction between computational assumptions and actual payment, default and acceleration; its installment-calculation rule remains unchanged. Concrete Pipe's neutral adjudication and lawful factual and actuarial rebuttal burdens remain intact; the assessment is not conclusively validated here. North Star's borrowing rule is distinguished because Congress enacted the relevant limitation. Inter-Modal's distinction between substantive plan rights and enforcement predicates is consistent with this decision but supplies no preexisting withdrawal-accrual rule. No Supreme Court precedent is overruled.
 
 ### False denials in federal employment discipline
 
 #### LaChance v. Erickson; LaChance v. McManus
 
 **Docket or dockets:** No. 96-1395, including the Rule 12.4 McManus companion.
-
-**Decided:** 1998-01-21.
+**Decided:** January 21, 1998.
 
 ##### Due process protects a meaningful answer, not proved knowing falsity
 
@@ -2373,8 +2346,7 @@ Milwaukee is applied for the distinction between computational assumptions and a
 #### Oubre v. Entergy Operations, Inc.
 
 **Docket or dockets:** No. 96-1291.
-
-**Decided:** 1998-01-26.
+**Decided:** January 26, 1998.
 
 ##### A deficient ADEA waiver cannot be enforced through retention or prior tender
 
@@ -2399,7 +2371,7 @@ Milwaukee is applied for the distinction between computational assumptions and a
 #### Air Line Pilots Association v. Miller
 
 **Docket or dockets:** No. 97-428.
-**Decided:** 1998-05-26.
+**Decided:** May 26, 1998.
 
 ##### Whether nonconsenting fee objectors must exhaust the union’s private arbitration procedure
 
@@ -2431,8 +2403,7 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 #### Geissal v. Moore Medical Corp.
 
 **Docket or dockets:** No. 97-689.
-
-**Decided:** 1998-06-08.
+**Decided:** June 8, 1998.
 
 ##### Existing other coverage is not a post-election event
 
@@ -2449,14 +2420,12 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 - Inter-Modal Rail Employees Association v. Atchison, Topeka & Santa Fe Railway Co. is applied for enforcing actual statutory protection rather than substituting an assumption about nonvested benefits; it does not create permanent continuation rights.
 - Varity Corp. v. Howe preserves its distinct fiduciary-function, loyalty and equitable-relief requirements. This timing decision supplies no new fiduciary violation or equitable award.
 
-
 ### ADEA enforcement, working owners and compulsory retirement
 
 #### Equal Employment Opportunity Commission v. Johnson & Higgins, Inc.
 
-**Docket or dockets:** 96-1743; Second Circuit No. 95-6216.
-
-**Decided:** 1998-09-21.
+**Docket or dockets:** No. 96-1743; Second Circuit No. 95-6216.
+**Decided:** September 21, 1998.
 
 ##### Private opposition does not disable the Commission's public enforcement action
 
@@ -2537,9 +2506,8 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 
 #### United States ex rel. McKenzie v. BellSouth Telecommunications, Inc.
 
-**Docket or dockets:** 97-850.
-
-**Decided:** 1998-09-28.
+**Docket or dockets:** No. 97-850.
+**Decided:** September 28, 1998.
 
 ##### The employee's retaliation claim has independent statutory conditions
 
@@ -2560,7 +2528,7 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 #### Burlington Industries, Inc. v. Ellerth
 
 **Docket or dockets:** No. 97-569.
-**Decided:** 1998-06-26.
+**Decided:** June 26, 1998.
 
 ##### Unfulfilled threats may support a hostile-environment claim under the existing actual-authority rule
 
@@ -2578,11 +2546,11 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 
 **Proposition-level authority:** Part II of Stone-Zsela's opinion, joined by all eight Associate Justices; nine direct joins. The three-Justice concurrence's additional recoverability proposal is not part of this holding.
 
+**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves this entry's complete-defense reservation against extinguishing proved authority-aided discrimination through preventive care and employee nonuse. Ordinary remedial law may permit a reduction only for actual, legally cognizable loss the employer proves was causally avoidable after the employee establishes compensable injury; the underlying violation and unavoidable injury remain. Ellerth's plaintiff-proved attribution rule, rejection of policy knowledge and nonreporting as conclusive, and original remand remain intact.
+
 **Limits and questions not reached:** The Court finds neither policy effectiveness nor employee reasonableness. No burden shift, universal reporting or publication duty, tangible-action exception, negligence safe harbor or automatic erasure of incurred harm is adopted. The three-Justice concurrence's avoidable-loss proposal creates no governing recovery limitation.
 
 **Treatment of earlier authority:** Faragher's complete-defense reservation and Harrison's preservation of it remain unchanged; Meritor does not make a policy and noncomplaint conclusive.
-
-**Current-force modification:** Pennsylvania State Police v. Suders, decided June 14, 2004, resolves this entry's complete-defense reservation against extinguishing proved authority-aided discrimination through preventive care and employee nonuse. Ordinary remedial law may permit a reduction only for actual, legally cognizable loss the employer proves was causally avoidable after the employee establishes compensable injury; the underlying violation and unavoidable injury remain. Ellerth's plaintiff-proved attribution rule, rejection of policy knowledge and nonreporting as conclusive, and original remand remain intact.
 
 **Later-authority backlinks:** Pennsylvania State Police v. Suders, No. 03-95, June 14, 2004, Part II — complete-defense reservation and employer-proved avoidable loss.
 
@@ -2594,17 +2562,16 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 
 **Limits and questions not reached:** The categorical attribution error alone establishes no final claim element. The 1993–94 conduct does not trigger Landgraf's pre-1991 temporal bar, but statutory damages, punitive predicates, fees and jury entitlement remain unadjudicated. No compulsory trial, second agency hearing, amendment, new discovery or revived constructive-discharge appeal is ordered.
 
-**Treatment of earlier authority:** Andrade's bounded correction and Faragher's distinct findings-based remedy are applied at their actual scope; Harrison's procedural distinctions and Landgraf's temporal limit remain intact.
-
 **Operative remedy or transition:** The case returns through the Seventh Circuit for ordinary proceedings on the appealed Title VII claim. Ellerth must establish the required predicates under the governing rules; Burlington may present genuinely preserved independent grounds. No factual issue, defense, damages, fee award, jury entitlement or constructive-discharge claim is resolved by the mandate.
 
+**Treatment of earlier authority:** Andrade's bounded correction and Faragher's distinct findings-based remedy are applied at their actual scope; Harrison's procedural distinctions and Landgraf's temporal limit remain intact.
 
 ### Congress expressly authorized this state-court FLSA action
 
 #### Alden v. Maine
 
 **Docket or dockets:** No. 98-436; 527 U.S. 706.
-**Decided:** 1999-06-23.
+**Decided:** June 23, 1999.
 
 ##### Congress expressly authorized this state-court FLSA action
 
@@ -2612,9 +2579,7 @@ Related questions in United States ex rel. McKenzie v. BellSouth Telecommunicati
 
 **Proposition-level authority:** Souter’s Part I, joined by all eight other Justices.
 
-**Precedent treatment:** Seminole’s distinction between unmistakable statutory authorization and constitutional amenability is applied without resolving federal-court amenability. Garcia remains effective on the substantive regulation of state employment.
-
-
+**Treatment of earlier authority:** Seminole’s distinction between unmistakable statutory authorization and constitutional amenability is applied without resolving federal-court amenability. Garcia remains effective on the substantive regulation of state employment.
 
 For the other questions in Alden v. Maine, decided 1999-06-23, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
@@ -2623,15 +2588,13 @@ For the other questions in Alden v. Maine, decided 1999-06-23, at the dockets st
 #### American Airlines, Inc. v. Tice
 
 **Docket or dockets:** No. 98-1704.
-**Decided:** 1999-06-10.
+**Decided:** June 10, 1999.
 
 ##### ADEA collective-action participation
 
 **Holding:** Section 626(b)'s incorporation of §216(b) requires an employee's written consent before that employee becomes a party plaintiff to an ADEA collective action. An ordinary opt-out class analogy cannot treat these pilots as earlier party plaintiffs without that consent.
 
 **Proposition-level authority:** Ginsburg's opinion of the Court on the statutory question, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; Stone-Zsela does not join this distinct ground.
-
-
 
 For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
@@ -2640,7 +2603,7 @@ For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, 
 #### Cleveland v. Policy Management Systems Corp.
 
 **Docket or dockets:** No. 97-1008.
-**Decided:** 1999-05-24.
+**Decided:** May 24, 1999.
 
 ##### SSDI does not create an automatic bar or special adverse presumption under the ADA
 
@@ -2658,16 +2621,14 @@ For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, 
 
 **Operative remedy or transition:** Vacate and remand, allowing an adequate explanation that the employer may contest. No compulsory trial, liability, award, benefits revision or automatic Texas-claim revival follows.
 
-**Treatment of earlier authority:**
-
-Bragdon v. Abbott is applied at the shared level of individual statutory elements and founded objective proof. Its disability-definition and direct-threat holdings remain distinct and unchanged. Ordinary summary-judgment requirements remain; the Court does not adopt every lower-court rule concerning a later affidavit that contradicts earlier factual testimony.
+**Treatment of earlier authority:** Bragdon v. Abbott is applied at the shared level of individual statutory elements and founded objective proof. Its disability-definition and direct-threat holdings remain distinct and unchanged. Ordinary summary-judgment requirements remain; the Court does not adopt every lower-court rule concerning a later affidavit that contradicts earlier factual testimony.
 
 ### I. Genuine payments within the continuing plan do not inure to the employer
 
 #### Hughes Aircraft Co. v. Jacobson
 
 **Docket or dockets:** No. 97-1287; Ninth Circuit judgment, 105 F.3d 1288.
-**Decided:** 1999-01-25.
+**Decided:** January 25, 1999.
 
 ##### I. Genuine payments within the continuing plan do not inure to the employer
 
@@ -2705,6 +2666,14 @@ Bragdon v. Abbott is applied at the shared level of individual statutory element
 
 **Proposition-level authority:** All eight Associates join Part VI and its distinct statutory and plan grounds. Stone-Zsela agrees only in dismissal of this separate plan-enforcement component.
 
+**Limits and questions not reached:** employee contributions do not convert amendment design into a fiduciary act or establish individual ownership of an ongoing defined-benefit plan's surplus. Plan-property restrictions, employee-derived accrued benefits, functional fiduciary obligations, genuine termination requirements and contractual benefit promises remain independently enforceable. These six original theories fail after those distinct predicates are examined. No blanket immunity for implementation, new distribution entitlement or general rule disposing of a later merger claim is established.
+
+**Operative remedy or transition:** Reversed and remanded, 9–0.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+The Ninth Circuit's revival of the six original claims is reversed. On remand those theories shall be dismissed on the independent grounds stated in the opinion. No surplus distribution, neutral trustee, asset restoration, benefit recalculation or new fee award is ordered. A genuinely independent administration, misrepresentation, asset-diversion or nonpayment claim remains governed by its own elements; later amended-complaint merger allegations are outside this judgment.
+
 **Treatment of earlier authority:**
 
 - *Lockheed Corp. v. Spink* is applied to sponsor design and genuine benefit payments while its independent-claims directions are enforced. The present dismissal rests on separate statutory and plan answers, not categorical sponsor immunity.
@@ -2713,20 +2682,12 @@ Bragdon v. Abbott is applied at the shared level of individual statutory element
 - *Curtiss-Wright Corp. v. Schoonejongen* retains its distinction between a sufficient amendment procedure and actual authorized adoption; no separate adoption defect is decided here.
 - *Mertens v. Hewitt Associates* retains its §502(a)(3) equitable-category limitation. It is distinguished from the §502(a)(1)(B) claim, which fails for lack of a promised due benefit rather than a categorical bar on benefits enforcement.
 
-**Limits and questions not reached:** employee contributions do not convert amendment design into a fiduciary act or establish individual ownership of an ongoing defined-benefit plan's surplus. Plan-property restrictions, employee-derived accrued benefits, functional fiduciary obligations, genuine termination requirements and contractual benefit promises remain independently enforceable. These six original theories fail after those distinct predicates are examined. No blanket immunity for implementation, new distribution entitlement or general rule disposing of a later merger claim is established.
-
-**Operative remedy or transition:** **Reversed and remanded, 9–0.**
-
-**Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer.
-
-The Ninth Circuit's revival of the six original claims is reversed. On remand those theories shall be dismissed on the independent grounds stated in the opinion. No surplus distribution, neutral trustee, asset restoration, benefit recalculation or new fee award is ordered. A genuinely independent administration, misrepresentation, asset-diversion or nonpayment claim remains governed by its own elements; later amended-complaint merger allegations are outside this judgment.
-
 ### Statutory membership wording does not alone breach fair representation
 
 #### Marquez v. Screen Actors Guild, Inc.
 
 **Docket or dockets:** No. 97-1056.
-**Decided:** 1998-11-03.
+**Decided:** November 3, 1998.
 
 ##### Statutory membership wording does not alone breach fair representation
 
@@ -2757,7 +2718,7 @@ No precedent is overruled.
 #### National Aeronautics and Space Administration v. Federal Labor Relations Authority
 
 **Docket or dockets:** No. 98-369.
-**Decided:** 1999-06-17.
+**Decided:** June 17, 1999.
 
 ##### This OIG examination is covered by the statutory representation right
 
@@ -2773,6 +2734,12 @@ No precedent is overruled.
 
 **Proposition-level authority:** Breyer's Part II is joined by Stevens, Kennedy, Souter and Ginsburg, supplying five direct votes for the complete rationale. Stone-Zsela's additional vote supports the judgment only.
 
+**Limits and questions not reached:** OIG independence does not remove this agency-related, discipline-capable examination from §7114(a)(2)(B). Request and reasonable fear remain necessary, and representation remains assistance within legitimate investigative limits. A separately justified Headquarters instruction to observe that statutory protection is permissible under retained general supervision. Neither holding confers control over investigative results or resolves every outside-agency, criminal or negotiated-right setting.
+
+**Operative remedy or transition:** Both components are affirmed 6–3. Supporting: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Opposing: O'Connor, Scalia and Thomas. Coverage and the Headquarters compliance duty rest on distinct grounds. Stone-Zsela joins coverage in full and agrees only with the Headquarters component's judgment, adding no ground on that duty.
+
+The compliance, notices and limited Headquarters direction remain enforceable. No damages, discipline, reinvestigation, universal interview protocol or new deadline is ordered. The Headquarters instruction requires statutory compliance and authorizes no control of investigative subjects, evidence, conclusions or termination.
+
 **Treatment of earlier authority:**
 
 - NLRB v. J. Weingarten, Inc.: applies the limited assistance function of representation, preserving orderly questioning, the employee's own account and the prohibition on obstruction or required bargaining.
@@ -2781,18 +2748,12 @@ No precedent is overruled.
 - INS v. Aguirre-Aguirre: applies review of the actual permissible agency explanation without importing an automatic new-hearing requirement.
 - Dickinson v. Zurko: preserves its separate factual-review holding; it does not resolve this statutory interpretation or turn it into deferential factfinding.
 
-**Limits and questions not reached:** OIG independence does not remove this agency-related, discipline-capable examination from §7114(a)(2)(B). Request and reasonable fear remain necessary, and representation remains assistance within legitimate investigative limits. A separately justified Headquarters instruction to observe that statutory protection is permissible under retained general supervision. Neither holding confers control over investigative results or resolves every outside-agency, criminal or negotiated-right setting.
-
-**Operative remedy or transition:** Both components are affirmed 6–3. Supporting: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Opposing: O'Connor, Scalia and Thomas. Coverage and the Headquarters compliance duty rest on distinct grounds. Stone-Zsela joins coverage in full and agrees only with the Headquarters component's judgment, adding no ground on that duty.
-
-The compliance, notices and limited Headquarters direction remain enforceable. No damages, discipline, reinvestigation, universal interview protocol or new deadline is ordered. The Headquarters instruction requires statutory compliance and authorizes no control of investigative subjects, evidence, conclusions or termination.
-
 ### 1. The statute leaves the extent of midterm bargaining to bounded Authority construction
 
 #### National Federation of Federal Employees, Local 1309 v. Department of the Interior / Federal Labor Relations Authority v. Department of the Interior
 
 **Docket or dockets:** Nos. 97-1184 and 97-1243.
-**Decided:** 1999-03-03.
+**Decided:** March 3, 1999.
 
 ##### 1. The statute leaves the extent of midterm bargaining to bounded Authority construction
 
@@ -2803,6 +2764,20 @@ The compliance, notices and limited Headquarters direction remain enforceable. N
 ##### 2. Contractual negotiability requires reconsideration under the corrected legal framework
 
 **Holding:** The absence of an independently compelled statutory entitlement does not itself make bargaining over a contractual midterm obligation unlawful. The Authority must reconsider the actual advance clause under the permissible statutory framework; its existing alternative rationale does not warrant an immediate direction to enforce this order because it remains tied to the premise that the general midterm regime was statutorily required.
+
+**Proposition-level authority:** Stone-Zsela's opinion of the Court, joined by Stevens, Kennedy, Souter, Ginsburg and Breyer (six Justices).
+
+**Limits and questions not reached:** Federal labor law now rejects a judicial categorical prohibition on all union-initiated midterm bargaining and all advance contractual clauses requiring it. The Authority retains responsibility for a reasoned choice within Congress's actual limits. The Court establishes neither a universal duty to entertain every midterm proposal nor final mandatory negotiability of this particular clause.
+
+The distinction between statutory entitlement and contractual negotiability remains legally meaningful, but the existing Survey order is returned for reconsideration rather than ordered enforced. Management rights, statutory consistency, lawful waiver and the agreement's actual coverage retain their independent force. The Authority's descriptions of express coverage, subjects inseparably bound up with covered subjects and matters fully explored during term negotiations are not findings about an unidentified proposal. No rule about compulsory negotiation or imposition of a comprehensive waiver clause is settled.
+
+**Operative remedy or transition:** Vacated and remanded in both petitions, 6–3.
+
+**Material judgment:** Supporting: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
+
+Opposing: O'Connor, Scalia and Thomas.
+
+The cases return through the Fourth Circuit to the Authority for reconsideration under a framework that permits a reasoned agency choice within the statute's limits. The Court does not direct present enforcement of the existing Survey order or decide what the Authority must ultimately require. The dismissal of the allegations against Interior remains outside the relief, as does its uncharged disapproval of the parties' reservation agreement.
 
 **Treatment of earlier authority:**
 
@@ -2815,23 +2790,12 @@ The compliance, notices and limited Headquarters direction remain enforceable. N
 - *Your Home Visiting Nurse Services, Inc. v. Shalala* preserves statutory construction as distinct from additional regulatory construction; an administrative label cannot settle statutory power.
 - *Lebron v. National Railroad Passenger Corp.* permits consideration of a fairly included legal argument within a presented claim. The general-duty question here is expressly presented and supplies an actual agency premise; no new question or relief is added.
 
-**Limits and questions not reached:** Federal labor law now rejects a judicial categorical prohibition on all union-initiated midterm bargaining and all advance contractual clauses requiring it. The Authority retains responsibility for a reasoned choice within Congress's actual limits. The Court establishes neither a universal duty to entertain every midterm proposal nor final mandatory negotiability of this particular clause.
-
-The distinction between statutory entitlement and contractual negotiability remains legally meaningful, but the existing Survey order is returned for reconsideration rather than ordered enforced. Management rights, statutory consistency, lawful waiver and the agreement's actual coverage retain their independent force. The Authority's descriptions of express coverage, subjects inseparably bound up with covered subjects and matters fully explored during term negotiations are not findings about an unidentified proposal. No rule about compulsory negotiation or imposition of a comprehensive waiver clause is settled.
-
-**Operative remedy or transition:** **Vacated and remanded in both petitions, 6–3.**
-
-**Supporting:** Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer.
-**Opposing:** O'Connor, Scalia and Thomas.
-
-The cases return through the Fourth Circuit to the Authority for reconsideration under a framework that permits a reasoned agency choice within the statute's limits. The Court does not direct present enforcement of the existing Survey order or decide what the Authority must ultimately require. The dismissal of the allegations against Interior remains outside the relief, as does its uncharged disapproval of the parties' reservation agreement.
-
 ### Notice-prejudice is saved insurance regulation
 
 #### UNUM Life Insurance Co. of America v. Ward
 
 **Docket or dockets:** No. 97-1868; judgment below, 135 F.3d 1276.
-**Decided:** 1999-04-20.
+**Decided:** April 20, 1999.
 
 ##### Notice-prejudice is saved insurance regulation
 
@@ -2851,8 +2815,6 @@ The cases return through the Fourth Circuit to the Authority for reconsideration
 
 **Limits and questions not reached:** The insurance considerations are guideposts, not three indispensable conjunctive elements; independent risk transfer is not decided. Self-funded plans, deemer-clause protection and other timing rules remain open. The agency holding supplies no general federal agency code or automatic ineffectiveness of employer notice; Ward did not press insurance saving for that distinct agency theory.
 
-For the present force of the insurance-guidepost reservation above, see the Current-force modification under 'Notice-prejudice is saved insurance regulation' in this entry; the separate agency holding is unchanged.
-
 **Operative remedy or transition:** Affirm the notice-prejudice ruling and reversal of insurer summary judgment; UNUM must prove actual prejudice. Reverse the no-relation agency premise and reconsider any material properly presented actual-agency theory under the corrected rule and policy's written-authorization provision. No benefits or actual-agency finding follows.
 
 **Treatment of earlier authority:**
@@ -2863,24 +2825,32 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 - John Hancock Mutual Life Insurance Co. v. Harris Trust preserves compatible insurance obligations while requiring attention to actual federal conflict.
 - Hughes Aircraft Co. v. Jacobson distinguishes entitlement, administrative function and remedy; it supplies neither automatic benefits nor an additional state cause of action.
 
+For the present force of the insurance-guidepost reservation above, see the Current-force modification under 'Notice-prejudice is saved insurance regulation' in this entry; the separate agency holding is unchanged.
+
 ### The EEOC may administer the compensation Congress expressly authorized
 
 #### West v. Gibson
 
 **Docket or dockets:** No. 98-238; review of 137 F.3d 992 (7th Cir. 1998).
-**Decided:** 1999-06-14.
-
-**Proposition-level authority:** Both holdings are adopted directly by Souter's opinion for Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer; six Justices join the complete rules and explanations.
+**Decided:** June 14, 1999.
 
 ##### The EEOC may administer the compensation Congress expressly authorized
 
 **Holding:** When federal-sector Title VII intentional discrimination falls within 42 U.S.C. §1981a's damages authorization, §2000e-16(b) permits the EEOC to award that compensation as an appropriate remedy. The agency must preserve §1981a's substantive conditions and monetary limits; its power does not depend on an administrative jury, and a proper court action retains the statutory jury election.
+
+**Proposition-level authority:** Both holdings are adopted directly by Souter's opinion for Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer; six Justices join the complete rules and explanations.
 
 **Limits and questions not reached:** The compensation category applies to unlawful intentional discrimination, not disparate impact, and requires that the complaining party cannot recover under §1981. It excludes backpay, interest on backpay and other relief authorized by §706(g). The statutory caps remain applicable, and punitive damages are unavailable against governments, government agencies and political subdivisions. When available §102 damages are sought in court, any party may demand a jury; the court must not tell that jury the statutory caps. No damages under another statute or free-standing appropriations authority follow.
 
 ##### Statutory authority does not decide Gibson's preserved procedural alternatives
 
 **Holding:** The Seventh Circuit's no-power premise cannot sustain its judgment, but identifying an available administrative remedy does not establish whether Gibson exhausted it or has a properly preserved alternative answer to the exhaustion defense. The reviewed judgment must be vacated and remanded for consideration of proper presentation and, if appropriate, resolution of those alternatives.
+
+**Proposition-level authority:** Both holdings are adopted directly by Souter's opinion for Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer; six Justices join the complete rules and explanations.
+
+**Limits and questions not reached:** Federal-sector Title VII compensation expressly authorized by §1981a may be administered by the EEOC under §717(b). The statutory damages conditions and court-stage jury rights remain distinct from the agency's remedial authority. Whether an employee exhausted the process, preserved an alternative ground or proved a compensable injury remains a separate inquiry.
+
+**Operative remedy or transition:** The judgment is 6–3. Supporting: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer. Opposing: Scalia, Kennedy and Thomas, who would affirm the reviewed component. The Seventh Circuit must consider whether Gibson properly raised his remaining arguments and, if so, resolve them under the correct rule of EEOC authority. The Court does not reinstate the district court's nonexhaustion dismissal, award damages or decide actual exhaustion or estoppel. Completed promotion/backpay enforcement, rejected frontpay and transfer claims, and the retained fee matter are outside the reviewed component.
 
 **Treatment of earlier authority:**
 
@@ -2889,16 +2859,12 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 - Department of the Army v. Blue Fox: applies its demand for an actual statutory entitlement; the coordinated Title VII enactments supply authority that an equitable label alone could not create.
 - McCarthy v. Madigan: preserves statutory primacy and the inquiry into the actual administrative scheme; its damages-only BOP result supplies no general Title VII exhaustion exception.
 
-**Limits and questions not reached:** Federal-sector Title VII compensation expressly authorized by §1981a may be administered by the EEOC under §717(b). The statutory damages conditions and court-stage jury rights remain distinct from the agency's remedial authority. Whether an employee exhausted the process, preserved an alternative ground or proved a compensable injury remains a separate inquiry.
-
-**Operative remedy or transition:** The judgment is 6–3. Supporting: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer. Opposing: Scalia, Kennedy and Thomas, who would affirm the reviewed component. The Seventh Circuit must consider whether Gibson properly raised his remaining arguments and, if so, resolve them under the correct rule of EEOC authority. The Court does not reinstate the district court's nonexhaustion dismissal, award damages or decide actual exhaustion or estoppel. Completed promotion/backpay enforcement, rejected frontpay and transfer claims, and the retained fee matter are outside the reviewed component.
-
 ### Neither instrument clearly waives the statutory judicial forum
 
 #### Wright v. Universal Maritime Service Corp., 525 U.S. 70
 
-**Docket or dockets:** No. 97-889; Fourth Circuit No. 96-2850
-**Decided:** 1998-11-16.
+**Docket or dockets:** No. 97-889; Fourth Circuit No. 96-2850.
+**Decided:** November 16, 1998.
 
 ##### Neither instrument clearly waives the statutory judicial forum
 
@@ -2920,8 +2886,6 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 - Mastrobuono v. Shearson Lehman Hutton: applies integrated, instrument-specific construction; no contractual presumption supplies missing statutory-forum language.
 
 **Later-authority backlinks:** [14 Penn Plaza LLC v. Pyett](../HOLDINGS.md#may-a-union-agree-that-its-members-must-arbitrate-adea-claims), April 1, 2009, on effective access to arbitration of an expressly submitted ADEA claim.
-
-
 
 ### Collective selection of arbitration for statutory age-discrimination claims
 
@@ -2975,7 +2939,7 @@ The cap is 480 hours for the specified public-safety, emergency-response or seas
 
 For employee requests, customary schedules, peak demands, emergency staffing, substitutes and compatible agreement terms inform a reasonable period. An employer must reasonably and in good faith anticipate an unreasonable burden on acceptable public service to establish undue disruption; inconvenience alone is insufficient, and the statute does not guarantee the employee's exact chosen date. Section 553.25 forbids using time to evade overtime or coercing acceptance beyond what can realistically and in good faith be made available within a reasonable request period. Its request provisions exclude separately defined other compensatory time, including pre-April 15, 1986 accruals. The separate court-reporter transcript provision is not presented in this Sheriff's Department case. No violation of these distinct protections is found.
 
-**Limits and questions not reached:** No constitutional property question or blanket employer power is decided. The absence of a demonstrated agreement term defeating the categorical claim is not a finding that every employee consented or that no agreement exists.
+No constitutional property question or blanket employer power is decided. The absence of a demonstrated agreement term defeating the categorical claim is not a finding that every employee consented or that no agreement exists.
 
 **Operative remedy or transition:** Judgment for the County and other defendants is affirmed against the categorical claim. The employees' declaration and dependent fee award remain displaced, without new agreement proceedings or revival of abandoned wrongful-refusal and retaliation claims.
 
@@ -3152,12 +3116,11 @@ For the whole-record Rule 50 standard, see Reeves v. Sanderson Plumbing Products
 
 **Material application:** The arbitrator's delegated just-cause authority is unchallenged. The first award imposed a thirty-day unpaid suspension, substance-abuse-program participation, and discretionary testing by the employer or approved professional over five years. After four negative intervening tests and the second positive result, the second award imposed slightly more than three months' unpaid suspension, reimbursement to both employer and union for both arbitrations, continued program participation and random testing, and an undated signed resignation triggered by another positive test in the next five years. The trigger is not found to have occurred.
 
-**Operative remedy or transition:** Enforcement of the actual conditional award is affirmed. Safety-sensitive return separately requires professional evaluation of treatment need, professional certification of compliance with prescribed rehabilitation, a passed return-to-duty test, and at least six random tests during the first year after return. Treatment follows the assessment and prescription; the award's program-participation duty remains independently binding. Reinstatement proves neither completed compliance nor present entitlement to drive.
-
 **Limits and questions not reached:** There is no universal reinstatement entitlement or judicial permanent-discharge mandate. An award requiring performance contrary to governing legal policy remains reviewable. The Court does not decide whether every public-policy objection requires conduct directly forbidden by positive law. A positive drug test is not a finding of driving under the influence; the arbitrator's credibility and employment-history assessments are not retried.
 
-**Treatment of earlier authority:** Misco and W. R. Grace supply the law-grounded policy and actual-conflict inquiry rather than judicial substitution of preferred discipline. Enterprise Wheel preserves the arbitrator's entrusted contract and remedial function. First Options of Chicago, Inc. v. Kaplan preserves the distinction between contractual delegation and legal restraints; commercial-arbitration review does not replace section 301 labor law.
+**Operative remedy or transition:** Enforcement of the actual conditional award is affirmed. Safety-sensitive return separately requires professional evaluation of treatment need, professional certification of compliance with prescribed rehabilitation, a passed return-to-duty test, and at least six random tests during the first year after return. Treatment follows the assessment and prescription; the award's program-participation duty remains independently binding. Reinstatement proves neither completed compliance nor present entitlement to drive.
 
+**Treatment of earlier authority:** Misco and W. R. Grace supply the law-grounded policy and actual-conflict inquiry rather than judicial substitution of preferred discipline. Enterprise Wheel preserves the arbitrator's entrusted contract and remedial function. First Options of Chicago, Inc. v. Kaplan preserves the distinction between contractual delegation and legal restraints; commercial-arbitration review does not replace section 301 labor law.
 
 ### Employment arbitration and federal statutory coverage
 
@@ -3205,9 +3168,9 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
-**Operative remedy or transition:** The participant left the designation in place, and his former spouse never submitted the plan’s disclaimer. Payment to her satisfied the plan’s obligation. The Fifth Circuit’s judgment rejecting the estate’s claim for a second payment under §1132(a)(1)(B) is affirmed.
-
 **Limits and questions not reached:** The Court does not decide whether an independent obligation arising from the waiver can support recovery from the recipient after distribution.
+
+**Operative remedy or transition:** The participant left the designation in place, and his former spouse never submitted the plan’s disclaimer. Payment to her satisfied the plan’s obligation. The Fifth Circuit’s judgment rejecting the estate’s claim for a second payment under §1132(a)(1)(B) is affirmed.
 
 **Treatment of earlier authority:** *Egelhoff v. Egelhoff* enforces the plan designation against automatic revocation by state law, including a recipient claim based solely on that revocation. A beneficiary’s own undertaking presents a distinct source of obligation.
 
@@ -3332,7 +3295,6 @@ For Garvey's timely review of the necessary antecedent ruling, see Federal Court
 #### Hoffman Plastic Compounds, Inc. v. NLRB, 535 U.S. 137
 
 **Docket or dockets:** No. 00-1595.
-
 **Decided:** March 27, 2002.
 
 ##### Limited monetary relief under the two statutes
@@ -3343,13 +3305,13 @@ For Garvey's timely review of the necessary antecedent ruling, see Federal Court
 
 **Limits and questions not reached:** The order remains restorative within section 10(c), not a punitive power or automatic entitlement for every unauthorized worker. Original verification fraud and evidence supporting continued use do not authorize future fraud through mitigation or the award. A preserved calculation, mitigation or explanation defect remains reviewable on its actual basis, but no such defect is established merely by rejecting the statutory accommodation. The labor violation is settled; neither each interim job's legality nor a new document tender at a named employer is adjudicated.
 
-**Operative remedy or transition:** Affirm enforcement, 5–4. The $66,951, interest required by the enforced order and required federal and state withholding cover through the final quarter of 1992; January 1–June 14, 1993 remains separately calculable under the existing order. No new total, additional explanation or evidentiary remand is ordered. Reinstatement is denied, no ordinary lost-work backpay accrues after June 14, 1993 based on continued unauthorized work, and independent sanctions remain available.
-
-**Operative statutory qualifications:** Section 10(c)'s affirmative remedial authority remains bounded by the NLRA and other applicable enactments. Its separate bar for an actual discharge for cause is not established by a reason discovered only after an antiunion discharge. Section 1324a separately prohibits covered knowing hiring or fee-based recruitment/referral, requires employment verification, and prohibits knowing continued employment of an unauthorized worker. Authorization is employment- and time-specific, turning on permanent-resident status or statutory or Attorney General authorization. Good-faith verification can defend the knowing-hire charge; it does not permit knowing continuation after discovery. No earlier immigration-law violation by Hoffman is adjudicated here.
+Section 10(c)'s affirmative remedial authority remains bounded by the NLRA and other applicable enactments. Its separate bar for an actual discharge for cause is not established by a reason discovered only after an antiunion discharge. Section 1324a separately prohibits covered knowing hiring or fee-based recruitment/referral, requires employment verification, and prohibits knowing continued employment of an unauthorized worker. Authorization is employment- and time-specific, turning on permanent-resident status or statutory or Attorney General authorization. Good-faith verification can defend the knowing-hire charge; it does not permit knowing continuation after discovery. No earlier immigration-law violation by Hoffman is adjudicated here.
 
 Section 1546(b) prohibits use, for employment verification, of identification known or reasonably understood not to have been lawfully issued for its possessor, false identification with that knowledge standard, or a false attestation. Its operative prohibition predates the 1988 hiring; the later five-year penalty does not govern the original act. Section 1324c applies only to violations on or after November 29, 1990, not the original tender; a later violation requires its own applicable act, knowledge, purpose and time predicates. Later benefit/application amendments and the 1996 deletion of the birth-certificate document category do not apply retroactively.
 
 Both document statutes retain exceptions for lawfully authorized investigative, protective or intelligence activity of federal, state or state-subdivision law-enforcement agencies or federal intelligence agencies. Section 1324c(b) separately preserves activity authorized by 18 U.S.C. chapter 224; section 1546(c) separately preserves activity authorized by title V of the Organized Crime Control Act of 1970. The latter provision's State definition includes the District of Columbia, commonwealths, territories and possessions. No such activity is implicated here. Neither statute generally criminalizes the worker's mere performance of work.
+
+**Operative remedy or transition:** Affirm enforcement, 5–4. The $66,951, interest required by the enforced order and required federal and state withholding cover through the final quarter of 1992; January 1–June 14, 1993 remains separately calculable under the existing order. No new total, additional explanation or evidentiary remand is ordered. Reinstatement is denied, no ordinary lost-work backpay accrues after June 14, 1993 based on continued unauthorized work, and independent sanctions remain available.
 
 **Treatment of earlier authority:**
 
@@ -3364,7 +3326,7 @@ Both document statutes retain exceptions for lawfully authorized investigative, 
 #### Barnhart v. Sigmon Coal Co., 534 U.S. 438
 
 **Docket or dockets:** No. 00-1307.
-**Decided:** 2002-02-19.
+**Decided:** February 19, 2002.
 
 ##### Whether direct asset succession authorizes assignment of a signatory's beneficiaries
 
@@ -3372,7 +3334,7 @@ Both document statutes retain exceptions for lawfully authorized investigative, 
 
 **Proposition-level authority:** Thomas's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Souter and Ginsburg, controls the complete statutory rule, its limits and the affirmance.
 
-**Material statutory qualifications:** Section 9701(c)(2)(A) identifies the signatory's section 52(a) controlled-group members, including the signatory; a section 52(b) commonly controlled trade or business; and a coal-industry partnership or joint-venture interest with a signatory employing eligible beneficiaries, except an interest held solely as a limited partner. The successor sentence refers to these enumerated classes. Section 9701(c)(2)(B) measures the relationship on July 20, 1992, or immediately before an earlier cessation of business. Section 9706(a)'s priorities do not enlarge those classes. Section 9706(b)(2) separately permits post-enactment assignment transfer under its conditions, retaining transferor and related-person guarantees and requiring trustee notice; it does not automatically reach this earlier purchase.
+**Limits and questions not reached:** Section 9701(c)(2)(A) identifies the signatory's section 52(a) controlled-group members, including the signatory; a section 52(b) commonly controlled trade or business; and a coal-industry partnership or joint-venture interest with a signatory employing eligible beneficiaries, except an interest held solely as a limited partner. The successor sentence refers to these enumerated classes. Section 9701(c)(2)(B) measures the relationship on July 20, 1992, or immediately before an earlier cessation of business. Section 9706(a)'s priorities do not enlarge those classes. Section 9706(b)(2) separately permits post-enactment assignment transfer under its conditions, retaining transferor and related-person guarantees and requiring trustee notice; it does not automatically reach this earlier purchase.
 
 **Treatment of earlier authority:**
 
@@ -3398,7 +3360,7 @@ Both document statutes retain exceptions for lawfully authorized investigative, 
 #### EEOC v. Waffle House, Inc., 534 U.S. 279
 
 **Docket or dockets:** No. 99-1823.
-**Decided:** 2002-01-15.
+**Decided:** January 15, 2002.
 
 For the independent EEOC action and its conditional individual remedies in EEOC v. Waffle House, Inc., January 15, 2002, No. 99-1823, see Federal Courts: Immunities and Remedies — Individual relief in independent EEOC enforcement actions.
 
@@ -3419,7 +3381,6 @@ For the independent EEOC action and its conditional individual remedies in EEOC 
 #### Ragsdale v. Wolverine World Wide, Inc., 535 U.S. 81
 
 **Docket or dockets:** No. 00-6029.
-
 **Decided:** March 19, 2002.
 
 ##### Missing designation cannot automatically create a new twelve-week allotment without impairment of protected leave rights
@@ -3432,15 +3393,13 @@ For the independent EEOC action and its conditional individual remedies in EEOC 
 
 **Limits and questions not reached:** Other notice duties retain their own validity and scope. The Court does not invalidate all prophylactic regulation, make all company and statutory leave invariably concurrent, or condition every equitable remedy on monetary loss. Posted-notice penalties under section 2619 are distinct from individual designation.
 
+The Act grants an eligible employee a total of twelve workweeks in a twelve-month period for qualifying family or medical leave. Greater contractual or company rights remain protected. Section 2617 requires a section 2615 violation affecting the employee. Recoverable lost compensation must result from that violation; absent compensation loss, actual monetary loss must directly result and is capped at twelve weeks' wages or salary. Interest is added to the compensation or monetary-loss amount, and liquidated damages equal that amount plus interest. The court may reduce liquidated liability when the employer proves both good faith and reasonable grounds. Appropriate equitable relief, including employment, reinstatement or promotion, is separately available; monetary loss is not an invariable prerequisite to every equitable remedy. These conditions cannot be replaced by the automatic additional-leave rule.
+
+Former section 825.208 ordinarily required designation within two business days after the employer obtained qualifying information, absent extenuating circumstances. The employee need not name the Act but must give a qualifying reason, and inadequate information can require inquiry. Oral notice requires written confirmation by the next payday, or the following payday if the first is less than a week away. An employer with qualifying information that misses timely designation generally may designate only prospectively. Later-acquired information can permit retrospective counting of the qualifying period. Designation after return is barred except for two circumstances. When the employer first learns the reason upon return, retrospective designation with appropriate notice is permitted within two business days of return. An employee seeking retrospective protection from an unaware employer must also give the reason within two business days of return; without timely notice, the employee may not later assert protection for that absence. When the reason is known but qualification or certification, including a second or third opinion, is pending, the employer should provisionally designate and notify at the start of leave or when the reason becomes known. Confirmation makes the designation final; medical certifications failing to confirm a qualifying reason require withdrawal with written notice. Intermittent or reduced-schedule leave ordinarily requires one notice unless circumstances change. No retrospective exception is established on this record.
+
 **Operative remedy or transition:** Affirm, 5–4, rejection of the automatic extra-allotment theory without reopening an unsupported alternative claim.
 
-**Operative entitlement and remedy limits:** The Act grants an eligible employee a total of twelve workweeks in a twelve-month period for qualifying family or medical leave. Greater contractual or company rights remain protected. Section 2617 requires a section 2615 violation affecting the employee. Recoverable lost compensation must result from that violation; absent compensation loss, actual monetary loss must directly result and is capped at twelve weeks' wages or salary. Interest is added to the compensation or monetary-loss amount, and liquidated damages equal that amount plus interest. The court may reduce liquidated liability when the employer proves both good faith and reasonable grounds. Appropriate equitable relief, including employment, reinstatement or promotion, is separately available; monetary loss is not an invariable prerequisite to every equitable remedy. These conditions cannot be replaced by the automatic additional-leave rule.
-
-**Material timing qualifications:** Former section 825.208 ordinarily required designation within two business days after the employer obtained qualifying information, absent extenuating circumstances. The employee need not name the Act but must give a qualifying reason, and inadequate information can require inquiry. Oral notice requires written confirmation by the next payday, or the following payday if the first is less than a week away. An employer with qualifying information that misses timely designation generally may designate only prospectively. Later-acquired information can permit retrospective counting of the qualifying period. Designation after return is barred except for two circumstances. When the employer first learns the reason upon return, retrospective designation with appropriate notice is permitted within two business days of return. An employee seeking retrospective protection from an unaware employer must also give the reason within two business days of return; without timely notice, the employee may not later assert protection for that absence. When the reason is known but qualification or certification, including a second or third opinion, is pending, the employer should provisionally designate and notify at the start of leave or when the reason becomes known. Confirmation makes the designation final; medical certifications failing to confirm a qualifying reason require withdrawal with written notice. Intermittent or reduced-schedule leave ordinarily requires one notice unless circumstances change. No retrospective exception is established on this record.
-
-**Treatment of earlier authority:**
-
-MCI Telecommunications Corp. v. American Telephone & Telegraph Co. is applied to require an implementing rule to preserve the enacted statutory scheme; no general hostility to prophylactic regulation is adopted.
+**Treatment of earlier authority:** MCI Telecommunications Corp. v. American Telephone & Telegraph Co. is applied to require an implementing rule to preserve the enacted statutory scheme; no general hostility to prophylactic regulation is adopted.
 
 United States v. Mead Corp. and Christensen v. Harris County retain the distinction between delegated binding rules, advisory interpretations and statutory validity. A formal rulemaking grant does not authorize contradiction of the statute.
 
@@ -3459,7 +3418,6 @@ Raygor v. Regents of University of Minnesota and Young v. United States retain t
 #### Edelman v. Lynchburg College, 535 U.S. 106
 
 **Docket or dockets:** No. 00-1072.
-
 **Decided:** March 19, 2002.
 
 ##### A timely charge may receive later verification
@@ -3472,9 +3430,7 @@ Raygor v. Regents of University of Minnesota and Young v. United States retain t
 
 **Operative remedy or transition:** Reverse unanimously. Whether the timely November letter actually was a charge, the significance of later correspondence and the EEOC's ten-day notice failure, and other preserved defenses require the appropriate lower-court analysis.
 
-**Treatment of earlier authority:**
-
-Becker v. Montgomery is applied by analogy to distinguish completion of an existing timely filing from initiation of a late proceeding; its express cure rule is not transplanted into Title VII as independent authority.
+**Treatment of earlier authority:** Becker v. Montgomery is applied by analogy to distinguish completion of an existing timely filing from initiation of a late proceeding; its express cure rule is not transplanted into Title VII as independent authority.
 
 Zipes v. Trans World Airlines, Inc. supplies the distinction between the timely-charge condition and subject-matter jurisdiction, without deciding every processing requirement's classification.
 
@@ -3516,7 +3472,6 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 #### Chao v. Mallard Bay Drilling, Inc., 534 U.S. 235
 
 **Docket or dockets:** No. 00-927.
-
 **Decided:** January 9, 2002.
 
 ##### Actual regulatory exercise as the condition of OSHA displacement
@@ -3579,7 +3534,7 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 #### Chevron U.S.A. Inc. v. Echazabal, 536 U.S. 73
 
 **Docket or dockets:** No. 00-1406.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 ##### Whether the general ADA qualification defense authorizes the EEOC own-health regulation
 
@@ -3620,7 +3575,7 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 #### National Railroad Passenger Corp. v. Morgan, 536 U.S. 101
 
 **Docket or dockets:** No. 00-1614.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 ##### Whether related timely acts revive known completed discriminatory or retaliatory acts
 
@@ -3671,7 +3626,7 @@ EEOC v. Waffle House, Inc. retains the distinction between statutory enforcement
 #### Rush Prudential HMO, Inc. v. Moran, 536 U.S. 355
 
 **Docket or dockets:** No. 00-1021.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 For the June 20, 2002 holding in No. 00-1021 on enforcement of the saved medical determination through ERISA benefits relief, see Federal Courts: Immunities and Remedies.
 
@@ -3692,7 +3647,7 @@ For the June 20, 2002 holding in No. 00-1021 on enforcement of the saved medical
 #### BE&K Construction Co. v. NLRB, 536 U.S. 516
 
 **Docket or dockets:** No. 01-518.
-**Decided:** 2002-06-24.
+**Decided:** June 24, 2002.
 
 ##### The Board's unsuccessful-suit and broad retaliation standard is invalid
 
@@ -3722,13 +3677,12 @@ For the June 20, 2002 holding in No. 00-1021 on enforcement of the saved medical
 
 **Limits and questions not reached:** The general question of Board authority to award attorney's fees after a valid unfair-labor-practice finding is outside the question granted. The earlier lawsuit's adverse results and independent valid court sanctions remain undisturbed.
 
-
 ### Coal Act eligibility after late initial assignment
 
 #### Barnhart v. Peabody Coal Co., 537 U.S. 149
 
 **Docket or dockets:** Nos. 01-705 and 01-715; consolidated Peabody, Bellaire and trustees' matters.
-**Decided:** 2003-01-15.
+**Decided:** January 15, 2003.
 
 ##### What substantive and decisionmaking limits remain on late Coal Act assignments
 
@@ -3766,7 +3720,6 @@ For the remedy on the general award, see [Federal Courts: Immunities and Remedie
 #### Norfolk & Western Railway Co. v. Ayers, 538 U.S. 135
 
 **Docket or dockets:** No. 01-963.
-
 **Decided:** March 10, 2003.
 
 ##### I. Genuine and serious present fear may accompany manifested disease
@@ -3798,7 +3751,7 @@ For the remedy on the general award, see [Federal Courts: Immunities and Remedie
 #### Kentucky Association of Health Plans, Inc. v. Miller, 538 U.S. 329
 
 **Docket or dockets:** No. 00-1471.
-**Decided:** 2003-04-02.
+**Decided:** April 2, 2003.
 
 For Miller’s independent deemer and federal-enforcement boundaries, decided April 2, 2003, No. 00-1471, see Federal Courts: Immunities and Remedies.
 
@@ -3890,7 +3843,7 @@ For Miller’s independent deemer and federal-enforcement boundaries, decided Ap
 #### Stout v. Baxter Healthcare Corp.
 
 **Docket or dockets:** Fifth Circuit No. 00-60542; judgment below, 282 F.3d 856. No Supreme Court docket is supplied.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### Whether uniform probationary attendance rules remain subject to pregnancy-related impact review
 
@@ -3968,7 +3921,7 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 #### Rene v. MGM Grand Hotel, Inc.
 
 **Docket or dockets:** No separate Supreme Court docket supplied; judgment below, 305 F.3d 1061 (en banc).
-**Decided:** 2003-05-05.
+**Decided:** May 5, 2003.
 
 ##### Same-sex harassment requires a supported inference of discrimination because of sex
 
@@ -4157,8 +4110,6 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 
 **Treatment of earlier authority:** Hicks and Reeves preserve circumstantial proof while requiring sufficient evidence of discrimination. Brown and Price Waterhouse concern the former liability-and-burden regime; their threshold is not imported into the amended text.
 
-
-
 ### Pension-bridging restrictions and interference purpose
 
 #### Eichorn v. AT&T Corp., 248 F.3d 131 — pension interference
@@ -4180,13 +4131,12 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 
 For Eichorn's class-discovery and certification holding, June 30, 2003, No. 99-5791 below, see Federal Courts; for its separate §502 remedial limits, see Federal Courts: Immunities and Remedies.
 
-
 ### Whether a neutral no-rehire policy satisfies production in an ADA intentional-discrimination action
 
 #### Raytheon Co. v. Hernandez, 540 U.S. 44
 
 **Docket or dockets:** No. 02-749.
-**Decided:** 2003-12-02.
+**Decided:** December 2, 2003.
 
 ##### Whether a neutral no-rehire policy satisfies production in an ADA intentional-discrimination action — Raytheon Co. v. Hernandez, 2003-12-02
 
@@ -4217,7 +4167,7 @@ For Eichorn's class-discovery and certification holding, June 30, 2003, No. 99-5
 #### General Dynamics Land Systems, Inc. v. Cline, 540 U.S. 581
 
 **Docket or dockets:** No. 02-1080.
-**Decided:** 2004-02-24.
+**Decided:** February 24, 2004.
 
 ##### Whether the ADEA forbids favoring older workers over younger workers who are also at least forty — General Dynamics Land Systems, Inc. v. Cline, 2004-02-24
 
@@ -4236,7 +4186,7 @@ For Eichorn's class-discovery and certification holding, June 30, 2003, No. 99-5
 #### Raymond B. Yates, M.D., P.C. Profit Sharing Plan v. Hendon, 541 U.S. 1
 
 **Docket or dockets:** No. 02-458.
-**Decided:** 2004-03-02.
+**Decided:** March 2, 2004.
 
 ##### Whether a working owner can participate in an ERISA plan covering genuine other employees — Raymond B. Yates, M.D., P.C. Profit Sharing Plan v. Hendon, 2004-03-02
 
@@ -4271,14 +4221,12 @@ For Eichorn's class-discovery and certification holding, June 30, 2003, No. 99-5
 
 For Lipscomb, decided May 13, 2004, no separate Supreme Court docket supplied, the anti-commandeering question is in Constitutional Structure and the immunity question is in Federal Courts: Immunities and Remedies.
 
-
-
 ### Accrued early-retirement conditions
 
 #### Central Laborers’ Pension Fund v. Heinz, 541 U.S. 739
 
 **Docket or dockets:** No. 02-891.
-**Decided:** 2004-06-07
+**Decided:** June 7, 2004.
 
 ##### Adding a payment restriction reduces the accrued benefit
 
@@ -4290,7 +4238,9 @@ For Lipscomb, decided May 13, 2004, no separate Supreme Court docket supplied, t
 
 **Limits and questions not reached:** The formal regulation distinguishes original objective conditions and future accruals from added restrictions on an accrued benefit; inconsistent informal approval or an unreasoned manual cannot displace it.
 
-**Treatment of earlier authority:** - Lockheed Corp. v. Spink is applied to preserve sponsor design power subject to independent statutory limits; sponsor status supplies no answer to the accrued-benefit violation.
+**Treatment of earlier authority:**
+
+- Lockheed Corp. v. Spink is applied to preserve sponsor design power subject to independent statutory limits; sponsor status supplies no answer to the accrued-benefit violation.
 - Hughes Aircraft Co. v. Jacobson is applied for enforceable accrued payment rights, distinct from ownership of plan surplus; its rejection of the surplus claim remains intact.
 
 ##### Permission for original suspension terms does not authorize this cutback
@@ -4310,7 +4260,7 @@ For Lipscomb, decided May 13, 2004, no separate Supreme Court docket supplied, t
 #### Pennsylvania State Police v. Suders, 542 U.S. 129
 
 **Docket or dockets:** No. 03-95.
-**Decided:** 2004-06-14
+**Decided:** June 14, 2004.
 
 For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, see Federal Courts: Immunities and Remedies for [Preventive care and nonuse do not erase proved authority-aided discrimination](../HOLDINGS.md#preventive-care-and-nonuse-do-not-erase-proved-authority-aided-discrimination); [The supported claims return for ordinary factfinding and lawful relief](../HOLDINGS.md#the-supported-claims-return-for-ordinary-factfinding-and-lawful-relief).
 
@@ -4320,17 +4270,18 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 
 **Proposition-level authority:** All nine Justices join Part I of Stone-Zsela's opinion, including these requirements and the plaintiff-favorable application.
 
-**Limits and questions not reached:** A completed personnel decision, economic injury, higher-management notice or express discharge threat is not invariably necessary. Apparent authority requires employer manifestations and reasonable reliance; negligence remains a separate route. Corrective opportunities matter without imposing exhaustion or requiring danger, futility or indefinite delay; announced investigation alone supplies no safe harbor.
-
 **Material application:** The supported account raises genuine issues concerning hostility, objective compulsion, practical protection, delegated aid and resignation causation. Resignation and police rank do not themselves establish the required predicates.
 
-**Treatment of earlier authority:** - Harris v. Forklift Systems: applied for objectively and subjectively severe-or-pervasive hostility without a separate psychological-injury prerequisite.
+**Limits and questions not reached:** A completed personnel decision, economic injury, higher-management notice or express discharge threat is not invariably necessary. Apparent authority requires employer manifestations and reasonable reliance; negligence remains a separate route. Corrective opportunities matter without imposing exhaustion or requiring danger, futility or indefinite delay; announced investigation alone supplies no safe harbor.
+
+**Treatment of earlier authority:**
+
+- Harris v. Forklift Systems: applied for objectively and subjectively severe-or-pervasive hostility without a separate psychological-injury prerequisite.
 - Oncale v. Sundowner Offshore Services: applied for the distinct requirement that the discrimination occur because of sex.
 - Duncan v. General Motors Corp.: applied for objective compulsion and real corrective opportunities without exhaustion, and for separate attribution and claim-specific relief.
 - Faragher v. City of Boca Raton: its actual-power attribution and ineffective-protection rules remain; the previously reserved complete-defense issue is now resolved.
 - Burlington Industries, Inc. v. Ellerth: its plaintiff-proved material-aid rule and distinction between policy knowledge and effective protection remain. Its complete-defense reservation is replaced by the present five-Justice rule.
 - Meritor Savings Bank v. Vinson: its requirement of an agency analysis remains, rather than automatic liability from supervisory rank or a universal management-notice prerequisite.
-
 
 ### Age-discrimination effects and reasonable nonage factors
 
@@ -4364,8 +4315,6 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 **Operative remedy or transition:** Summary judgment on disparate impact is affirmed, 9–0, with the six-Justice statutory rationale controlling; O’Connor, Kennedy and Thomas agree with the judgment on their categorical no-impact ground. The independently surviving intentional-treatment discovery remand is preserved.
 
 **Treatment of earlier authority:** Griggs’s Title VII justification requirement and the 1991 amendments to that statute do not replace the ADEA’s own reasonable-factors qualification. The regulation’s business-necessity language likewise cannot displace §623(f)(1).
-
-
 
 ### Employer’s burden on reasonable factors other than age
 

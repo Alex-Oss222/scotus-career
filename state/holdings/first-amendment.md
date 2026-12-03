@@ -144,7 +144,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 #### Gibson v. Florida Bar, 502 U.S. 104 (1991)
 
-**Docket or dockets:** No. 90-1102.  
+**Docket or dockets:** No. 90-1102.
 **Decided:** December 4, 1991.
 
 ##### When a continuing general objector's disputed compulsory bar dues must be protected
@@ -181,6 +181,7 @@ For the distinct limited collection judgment, see International Society for Kris
 
 **Docket or dockets:** Nos. 05-1589 and 05-1657.
 **Decided:** June 14, 2007.
+
 **Companion or consolidated matters:** Davenport (No. 05-1589) concerned nonmember teachers’ private claims. Washington (No. 05-1657) concerned the State’s enforcement action.
 
 For the continuing controversy over retrospective relief, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-the-washington-agency-fee-amendment-mooted-the-two-pending-cases).
@@ -261,7 +262,7 @@ For the continuing controversy over retrospective relief, see [Federal Courts: J
 
 #### Simon & Schuster, Inc. v. Members of the New York State Crime Victims Board, 502 U.S. 105 (1991)
 
-**Docket or dockets:** No. 90-1059.  
+**Docket or dockets:** No. 90-1059.
 **Decided:** December 10, 1991.
 
 ##### Whether New York's crime-related-expression escrow survives scrutiny of a content-based financial burden
@@ -381,8 +382,6 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Proposition-level authority:** Part II of Blackmun's opinion, joined by Stone, Stevens, O'Connor and Souter; five Justices adopt this independently sufficient sponsorship ground. Kennedy does not join Part II.
 
-**Current force:** Remains controlling for the identified school-organized graduation worship, independently of a separate coercion showing.
-
 **Material application:** The principal selected the rabbi, requested prayer, supplied civic-prayer guidance and placed the exercise in the program. A desire for solemnity does not authorize the State to undertake religious presentation; the record does not establish that officials wrote or edited a complete prayer script.
 
 **Limits and questions not reached:** The holding does not prohibit genuinely private prayer or private forum speech, replace the general Establishment Clause framework, or resolve adult legislative prayer, funding, denominational aid or universal accommodation questions. Lemon's purpose and entanglement prongs are not separately decided; broader views in Souter's concurrence are not additional Court holdings.
@@ -395,13 +394,11 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Proposition-level authority for alternative holding:** Kennedy's concurrence in part and in the judgment, joined by Blackmun, Stevens, O'Connor and Souter; five Justices expressly adopt this independently sufficient ground. It controls through direct majority support, not Marks. Stone does not join this writing.
 
-**Current force of alternative holding:** Remains independently controlling for the stated school-directed secondary-school graduation practice and substantial participation pressure.
-
-**Limits, remedy, transition, or precedent treatment:** The absence of a disciplinary penalty does not eliminate the injury; a student need not protest publicly or miss the singular educational ceremony to avoid apparent participation. The ground does not equate disagreement or ordinary courtesy with coercion and leaves mature adult audiences and other accommodations open. It independently sustains the same limited prospective injunction. Engel and Schempp apply to this indirect religious pressure; Marsh is distinguished by the adult legislative setting and different freedom to leave. Lynch v. Donnelly, 465 U.S. 668, supplies the minimum prohibition on coerced religious support or participation without extending its display holding. County of Allegheny v. ACLU, 492 U.S. 573, is not reopened as to displays or every accommodation dispute.
-
 **Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
+
+**Limits, remedy, transition, or precedent treatment:** The absence of a disciplinary penalty does not eliminate the injury; a student need not protest publicly or miss the singular educational ceremony to avoid apparent participation. The ground does not equate disagreement or ordinary courtesy with coercion and leaves mature adult audiences and other accommodations open. It independently sustains the same limited prospective injunction. Engel and Schempp apply to this indirect religious pressure; Marsh is distinguished by the adult legislative setting and different freedom to leave. Lynch v. Donnelly, 465 U.S. 668, supplies the minimum prohibition on coerced religious support or participation without extending its display holding. County of Allegheny v. ACLU, 492 U.S. 573, is not reopened as to displays or every accommodation dispute.
 
 ### Substantial overbreadth and fighting words
 
@@ -416,11 +413,11 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Proposition-level authority:** Stone's opinion of the Court, joined by White, Blackmun, Stevens and O'Connor; five Justices adopt this rule and application. Scalia, Kennedy, Souter and Thomas support the same judgment on a distinct content-discrimination ground. Those paths are not combined into a broader nine-Justice rule, and no Marks synthesis enlarges the actual majority holding.
 
-**Current force:** Remains controlling as stated; the decision creates no general rule governing distinctions wholly within unprotected speech categories.
-
 **Material application:** Religious criticism and hostile debate about race or gender can cause resentment without personally provoking immediate violence. The authoritative state construction binds on state law, but its repeated injury branch still reaches protected speech; calling it fighting words, or adding an incitement branch, does not cure that coverage. The serious cross-burning allegation does not validate the ordinance's ordinary unconstitutional applications.
 
 **Limits and questions not reached:** The broader content-discrimination question within genuinely unprotected categories, vagueness, guilt on count one, threat mental state, sentencing enhancements and antidiscrimination laws not before the Court remain undecided. Independently punishable conduct is not immunized. The separate writings' proposed content-selection rule and exceptions remain noncontrolling.
+
+The decision creates no general rule governing distinctions wholly within unprotected speech categories.
 
 **Operative remedy or transition:** Reverse the Minnesota Supreme Court and remand for dismissal of count two under the facially invalid ordinance. Count one under the separate racially motivated assault provision remains unadjudicated; independently valid charges remain available. The remand creates no new offense through construction or severance.
 
@@ -431,7 +428,6 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 #### Cincinnati v. Discovery Network, 507 U.S. 410 (1993)
 
 **Docket or dockets:** No. 91-1200.
-
 **Decided:** March 24, 1993.
 
 ##### The selected commercial category lacks the required fit
@@ -452,15 +448,15 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 **Proposition-level authority:** Stevens's Court opinion, joined by Stone-Zsela, Blackmun, O'Connor, Scalia, Kennedy and Souter: seven. This rejects the City's independent time, place and manner defense.
 
+**Limits and questions not reached:** Central Hudson and Fox remain governing. Incremental regulation remains possible; alternatives inform fit but do not impose least restrictive means. No strict-scrutiny rule for all truthful commercial speech, all-sources-at-once duty or commercial/noncommercial equality rule is adopted. Other lawful neutral rack controls remain available.
+
+**Operative remedy or transition:** Affirm the Sixth Circuit and the injunction against the selective commercial-handbill newsrack prohibition.
+
 **Treatment of earlier authority:**
 
 - Ward v. Rock Against Racism, 491 U.S. 781 (1989): applies justification without reference to content; a benign objective alone does not validate the selective line.
 - Clark v. Community for Creative Non-Violence, 468 U.S. 288 (1984): preserves valid content-neutral time, place and manner regulation.
 - Renton v. Playtime Theatres, Inc., 475 U.S. 41 (1986): distinguishes different secondary effects; no such difference justifies this rack classification.
-
-**Limits and questions not reached:** Central Hudson and Fox remain governing. Incremental regulation remains possible; alternatives inform fit but do not impose least restrictive means. No strict-scrutiny rule for all truthful commercial speech, all-sources-at-once duty or commercial/noncommercial equality rule is adopted. Other lawful neutral rack controls remain available.
-
-**Operative remedy or transition:** Affirm the Sixth Circuit and the injunction against the selective commercial-handbill newsrack prohibition.
 
 ### Commercial solicitation
 
@@ -502,6 +498,8 @@ For the live-controversy holding in *Lee v. Weisman*, June 24, 1992, No. 90-1014
 
 The Court does not invalidate supported rules against in-person coercion, false or misleading content, repeated contact after an opt-out, known inability to exercise reasonable hiring judgment, represented recipients, confidential-record misuse or narrowly fitted disclosure requirements. Those separate restrictions are not exceptions authorizing premature mail under the challenged waiting-period text. The Bar’s abandoned undue-influence rationale supplies no independent holding.
 
+**Operative remedy or transition:** Affirm the Eleventh Circuit judgment and injunction against Rule 4-7.4(b)(1)(A)'s targeted-mail waiting period, and disable Rule 4-7.8(a)(1) only insofar as it incorporates that restriction. Independent referral, advertising, disclosure and misconduct rules remain. No damages or fee award is decided.
+
 **Treatment of earlier authority:**
 
 - Central Hudson Gas & Electric Corp. v. Public Service Commission: applies material advancement and reasonable fit to protected lawful, truthful commercial speech.
@@ -509,8 +507,6 @@ The Court does not invalidate supported rules against in-person coercion, false 
 - Shapero v. Kentucky Bar Association: applies the difference between discardable mail and in-person pressure.
 - Bates v. State Bar of Arizona: preserves protection for truthful lawyer advertising.
 - Lanphere & Urbaniak v. Colorado; Rubin v. Coors Brewing Co.: apply the current actual-harm, material-advancement and reasonable-fit requirements; supported prediction is permitted, professional distaste alone is insufficient.
-
-**Operative remedy or transition:** Affirm the Eleventh Circuit judgment and injunction against Rule 4-7.4(b)(1)(A)'s targeted-mail waiting period, and disable Rule 4-7.8(a)(1) only insofar as it incorporates that restriction. Independent referral, advertising, disclosure and misconduct rules remain. No damages or fee award is decided.
 
 ### Access to preliminary criminal hearings
 
@@ -560,6 +556,8 @@ The Court does not invalidate supported rules against in-person coercion, false 
 
 **Proposition-level authority:** White’s establishment portion; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Souter (6 Justices). Direct majority support at this level of generality; no Marks synthesis.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+
 **Limits and questions not reached:** The separate Sunday-worship application and the facial validity of every religious-use restriction are outside review. No unlimited public forum, school sponsorship, compulsory worship or public devotional financing is required.
 
 **Operative remedy or transition:** Reverse and remand for nondiscriminatory treatment and declaratory or injunctive relief as necessary; genuinely neutral scheduling, safety and subject limits remain available.
@@ -569,8 +567,6 @@ The Court does not invalidate supported rules against in-person coercion, false 
 - Widmar, 454 U.S. 263: neutral access and private attribution applied.
 - Lemon v. Kurtzman, 403 U.S. 602: purpose, primary effect and entanglement applied, not replaced.
 - Lee v. Weisman, June 24, 1992: the official-worship and pressure holdings distinguished and preserved.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -597,6 +593,8 @@ The Court does not invalidate supported rules against in-person coercion, false 
 
 **Proposition-level authority:** Souter's Part II, joined by Stone-Zsela, O'Connor, Ginsburg and Breyer; five direct votes for the contextual explanation. Scalia, Kennedy and Thomas join Part I's concrete rejection of the establishment defense but not Part II's complete rationale.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+
 **Material application:** Parent leadership, voluntary attendance with parental permission and notices of private sponsorship establish actual separation. The 11–15-year-old audience, ongoing extracurricular day and available late bus do not on this record convert the private program into school speech; earlier involvement of a former board member establishes no current control.
 
 **Limits and questions not reached:** No new constitutional checklist, fixed disclaimer, universal monitoring duty, official prayer, compelled participation or public-funding entitlement is created. Independent religion-clause claims are unnecessary. No Equal Access Act holding is made.
@@ -604,8 +602,6 @@ The Court does not invalidate supported rules against in-person coercion, false 
 **Operative remedy or transition:** Affirm the Eighth Circuit's reversal and remedial remand, 8–1; lower courts determine nondiscriminatory declaratory or injunctive relief while lawful neutral forum management remains. No damages, deadline or new hearing is ordered.
 
 **Treatment of earlier authority:** Lemon supplies purpose, effect and entanglement; Lamb's Chapel applies equal access to private school-forum expression. Chabad demands actual attribution inquiry without a universal sign rule. Pinette supplies no comprehensive forum exemption; Rosenberger's printing benefit establishes no devotional-funding entitlement. Mergens distinguishes private expression from school sponsorship within its own statutory setting.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -791,8 +787,7 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 #### Waters v. Churchill, 511 U.S. 661
 
 **Docket or dockets:** No. 92-1450.
-
-**Decided:** 1994-05-31.
+**Decided:** May 31, 1994.
 
 ##### A genuine, reasonable account of disciplinable speech supplies a limited safe harbor
 
@@ -802,7 +797,7 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Proposition-level authority:** O'Connor's plurality opinion, joined by Stone-Zsela, Souter and Ginsburg, adopts this sufficient condition; Scalia's concurrence in the judgment, joined by Kennedy and Thomas, expressly accepts it under their broader genuine-ground rule. Seven Justices agree at this precise level; only four adopt the full objective-inquiry framework.
 
-**Current force:** Controlling only at the precise scope of this express majority agreement; no complete rationale is added by combining the writings.
+**Limits and questions not reached:** No complete rationale is established by combining the writings.
 
 **Treatment of earlier authority:**
 
@@ -817,7 +812,7 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Proposition-level authority:** O'Connor, Stone-Zsela, Souter and Ginsburg accept this proposition under objective factual care; Stevens's dissent, joined by Blackmun, expressly accepts it under their broader actual-speech rule. Six Justices agree on this proposition, but the two dissenters do not join the reasonable-error safe harbor or the judgment vacating the appellate rule.
 
-**Current force:** Controlling only at the precise scope of this express majority agreement; no complete rationale is added by combining the writings.
+**Limits and questions not reached:** No complete rationale is established by combining the writings.
 
 **Treatment of earlier authority:**
 
@@ -831,7 +826,11 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Proposition-level authority:** O'Connor's four-Justice plurality and Scalia's three-Justice concurrence in the judgment support this common vacatur and limited remand. Blackmun and Stevens would affirm the appellate reversal under their different actual-speech rule; their votes are not counted as support for vacatur.
 
-**Current force:** Controlling only at the precise scope of this express majority agreement; no complete rationale is added by combining the writings.
+**Limits and questions not reached:** No complete factual-investigation theory commands five votes. The seven-Justice reasonable-and-genuine safe harbor and six-Justice unreasonable-false-actually-protected proposition are express agreements, not a unified Marks framework; the latter includes two judgment dissenters and is not selected as a judgment-supporting narrowest rationale. No universal freestanding investigation duty or rule for unreasonable investigation of actually unprotected speech is established. Personal immunity remains tied to law giving notice at the 1987 conduct, not the 1994 decision itself.
+
+No complete rationale is established by combining the writings.
+
+**Operative remedy or transition:** Vacate and remand, 7–2, without restoring defendants' summary judgment. Determine genuine reliance, actual motivation and the protection of causally relevant other speech under ordinary summary-judgment and Mt. Healthy rules. The completed investigation's conditional objective adequacy and the reported account's conditional permissibility are not reopened as wholly unresolved issues. Personal immunity is considered if necessary; no damages, reinstatement, municipal-liability finding or revived association claim is ordered.
 
 **Treatment of earlier authority:**
 
@@ -840,17 +839,12 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 - Elder v. Holloway, February 23, 1994: requires considering relevant authority on the preserved immunity issue, without expanding the claim or supplying notice from later law.
 - Rankin v. McPherson, June 24, 1987, and Anderson v. Creighton, June 25, 1987: may inform later doctrine but cannot themselves establish notice for the January and February 1987 actions.
 
-**Limits and questions not reached:** No complete factual-investigation theory commands five votes. The seven-Justice reasonable-and-genuine safe harbor and six-Justice unreasonable-false-actually-protected proposition are express agreements, not a unified Marks framework; the latter includes two judgment dissenters and is not selected as a judgment-supporting narrowest rationale. No universal freestanding investigation duty or rule for unreasonable investigation of actually unprotected speech is established. Personal immunity remains tied to law giving notice at the 1987 conduct, not the 1994 decision itself.
-
-**Operative remedy or transition:** Vacate and remand, 7–2, without restoring defendants' summary judgment. Determine genuine reliance, actual motivation and the protection of causally relevant other speech under ordinary summary-judgment and Mt. Healthy rules. The completed investigation's conditional objective adequacy and the reported account's conditional permissibility are not reopened as wholly unresolved issues. Personal immunity is considered if necessary; no damages, reinstatement, municipal-liability finding or revived association claim is ordered.
-
 ### Cable carriage and editorial expression
 
 #### Turner Broadcasting System, Inc. v. FCC, 512 U.S. 622
 
 **Docket or dockets:** No. 93-44.
-
-**Decided:** 1994-06-27.
+**Decided:** June 27, 1994.
 
 ##### Cable editorial expression receives ordinary First Amendment protection
 
@@ -921,7 +915,7 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Proposition-level authority:** Kennedy's Part III-B, supported by Stone-Zsela, Blackmun and Souter, together with Stevens's express agreement in his concurrence at this limited level of generality: five Justices. Stevens does not join Part III-B, its real-harm formulation as a complete passage, or its record-insufficiency application. This is direct agreement on the stated proposition across writings, not a Marks inference or a fifth join in the plurality portion.
 
-**Current force:** Controlling at this express five-Justice level of agreement only; no majority adopts Part III-B's present-record insufficiency application.
+**Limits and questions not reached:** No majority adopts Part III-B's present-record insufficiency application.
 
 **Treatment of earlier authority:**
 
@@ -941,8 +935,7 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 #### Ibanez v. Florida Department of Business and Professional Regulation, Board of Accountancy, 512 U.S. 136
 
 **Docket or dockets:** No. 93-639.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### An active CPA credential is not false because its holder disputed regulation
 
@@ -979,6 +972,8 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Limits and questions not reached:** Paragraph (g) addresses stated or implied recognition as a public-accountancy specialist unless the recognizing agency is Board-approved; paragraph (i) independently prohibits recognition by another entity using certified; paragraph (j) separately imposes the actual disclosure just analyzed. Compliance with (j) is not an exception to (i). The Court resolves the sanction on this record, not all applications of those provisions, the withdrawn unlicensed-firm charge, future advertising, licensing jurisdiction, or the validity of a differently justified shorter disclosure. An expired credential, fictitious certifier or express false claim of state endorsement presents a different case.
 
+**Operative remedy or transition:** The CPA basis for the reprimand is reversed unanimously, and the CFP basis and actual disclosure justification are rejected by eight Justices. The case is remanded to set aside the reprimand on both challenged grounds. Licensing jurisdiction remains intact; no new disclaimer, damages, credential revocation or finding on the withdrawn unlicensed-firm charge is ordered.
+
 **Treatment of earlier authority:**
 
 - Zauderer v. Office of Disciplinary Counsel, 471 U.S. 626: applies the distinction between reasonably related factual clarification and unjustified or unduly burdensome disclosure.
@@ -986,15 +981,12 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 - Peel v. Attorney Registration and Disciplinary Commission, 496 U.S. 91: preserves the separate concurrence's limited-disclosure rationale without converting its permission into a duty to supply exhaustive standards.
 - Edenfield v. Fane, April 26, 1993: applies record-sensitive justification without requiring empirical studies in every professional-regulation case.
 
-**Operative remedy or transition:** The CPA basis for the reprimand is reversed unanimously, and the CFP basis and actual disclosure justification are rejected by eight Justices. The case is remanded to set aside the reprimand on both challenged grounds. Licensing jurisdiction remains intact; no new disclaimer, damages, credential revocation or finding on the withdrawn unlicensed-firm charge is ordered.
-
 ### Religious neutrality in public school government
 
 #### Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687
 
 **Docket or dockets:** Nos. 93-517, 93-527 and 93-539.
-
-**Decided:** 1994-06-27.
+**Decided:** June 27, 1994.
 
 ##### The State may not select a denomination as the recipient of general governmental authority
 
@@ -1025,6 +1017,14 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 
 **Proposition-level authority:** Souter's opinion, Part II-C and the implementing limits in Part III, joined by Stone-Zsela, Blackmun, Stevens, O'Connor and Ginsburg: six Justices. This holding rejects the accommodation defense and defines the remedy's limits; Kennedy reaches the judgment on his separate ground.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+
+Aguilar no longer supplies a categorical constitutional bar to the separately administered, safeguarded public Title I service described in Agostini v. Felton, Holding II, and Ball's corresponding Shared Time rationale has no contrary force at that scope. Ball's completed judgment, Community Education and unaddressed holdings remain undisturbed. Independent prohibitions on governmental worship, devotional financing and improper institutional control remain; public employment and neutral eligibility do not immunize supported devotional conduct. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering Agostini, not a bar to that decision's express overruling.
+
+**Limits and questions not reached:** No controlling rationale is synthesized under Marks from Kennedy's different religious-boundary theory or other separate writings. The Court does not replace Lemon, overrule Aguilar or Ball, create an aid-merits holding in Zobrest, revise Shaw, decide the state constitutional issue, or find religious voter qualifications, religious instruction, mandatory assimilation, a denied request by another faith, permanent religious demographics or a free-exercise entitlement to a separate district. It neither selects individual placements nor requires elimination of culturally responsive secular instruction.
+
+**Operative remedy or transition:** Federal invalidation of Chapter 748 is affirmed, 7–2, in all three dockets. Implementation must preserve statutory educational duties and lawful neutral services. The Court prescribes no replacement district, individual placement, transfer date, damages or repayment, and does not invalidate the village, close private schools, restore the discontinued annex program or resolve the reserved state constitutional question.
+
 **Treatment of earlier authority:**
 
 - Corporation of Presiding Bishop v. Amos: preserves permissible accommodation beyond free-exercise compulsion, with its denominational-neutrality and application limits.
@@ -1034,14 +1034,6 @@ For the distinct Excessive Fines question in *Alexander v. United States*, June 
 - Aguilar v. Felton, 473 U.S. 402, and School District of Grand Rapids v. Ball, 473 U.S. 373: neither is overruled, modified or used to order restoration of the terminated annex program.
 - Lemon v. Kurtzman, 403 U.S. 602: remains governing law; this bounded neutrality decision neither replaces its framework nor imposes a new universal analytical sequence.
 
-**Limits and questions not reached:** No controlling rationale is synthesized under Marks from Kennedy's different religious-boundary theory or other separate writings. The Court does not replace Lemon, overrule Aguilar or Ball, create an aid-merits holding in Zobrest, revise Shaw, decide the state constitutional issue, or find religious voter qualifications, religious instruction, mandatory assimilation, a denied request by another faith, permanent religious demographics or a free-exercise entitlement to a separate district. It neither selects individual placements nor requires elimination of culturally responsive secular instruction.
-
-**Operative remedy or transition:** Federal invalidation of Chapter 748 is affirmed, 7–2, in all three dockets. Implementation must preserve statutory educational duties and lawful neutral services. The Court prescribes no replacement district, individual placement, transfer date, damages or repayment, and does not invalidate the village, close private schools, restore the discontinued annex program or resolve the reserved state constitutional question.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
-
-Aguilar no longer supplies a categorical constitutional bar to the separately administered, safeguarded public Title I service described in Agostini v. Felton, Holding II, and Ball's corresponding Shared Time rationale has no contrary force at that scope. Ball's completed judgment, Community Education and unaddressed holdings remain undisturbed. Independent prohibitions on governmental worship, devotional financing and improper institutional control remain; public employment and neutral eligibility do not immunize supported devotional conduct. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering Agostini, not a bar to that decision's express overruling.
-
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
 ### Residential signs
@@ -1049,8 +1041,7 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 #### City of Ladue v. Gilleo, 512 U.S. 43
 
 **Docket or dockets:** No. 92-1856.
-
-**Decided:** 1994-06-13.
+**Decided:** June 13, 1994.
 
 ##### The replacement prohibition leaves no adequate residential channel
 
@@ -1060,6 +1051,8 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 
 **Limits and questions not reached:** The Court assumes, without deciding, that the exemptions are content neutral. It does not decide their independent validity, a formal severability determination concerning the exemptions, the unpreserved six-square-foot substitute, or any new ordinance. The old variance procedure is not restored. The separate fee adjustment is outside this merits review. No absolute right to any size, number, illumination or placement of sign is recognized.
 
+**Operative remedy or transition:** The Eighth Circuit's judgment and the injunction protecting Gilleo's residential expression are affirmed. No exemption is deleted, old variance procedure restored, replacement ordinance imposed or separate fee ruling altered.
+
 **Treatment of earlier authority:**
 
 - Linmark Associates v. Willingboro, 431 U.S. 85: applies its inquiry into whether costlier or less effective alternatives adequately replace signs; its reservation concerning genuinely neutral regulation remains.
@@ -1068,15 +1061,12 @@ Aguilar no longer supplies a categorical constitutional bar to the separately ad
 - Cincinnati v. Discovery Network, March 24, 1993: preserves attention to actual burden and fit without importing a rule against incremental regulation; the present holding does not resolve every exemption's content classification.
 - Metromedia v. San Diego, 453 U.S. 490: preserves its fractured billboard decision and the distinction between regulating a medium's physical effects and suppressing protected expression; no unified rationale is attributed to all its writers.
 
-**Operative remedy or transition:** The Eighth Circuit's judgment and the injunction protecting Gilleo's residential expression are affirmed. No exemption is deleted, old variance procedure restored, replacement ordinance imposed or separate fee ruling altered.
-
 ### Speech injunctions and remedial scope
 
 #### Madsen v. Women’s Health Center, Inc., 512 U.S. 753
 
 **Docket or dockets:** No. 93-880.
-
-**Decided:** 1994-06-30.
+**Decided:** June 30, 1994.
 
 For the other questions in Madsen v. Women’s Health Center, Inc., 1994-06-30, No. 93-880, see Federal Courts — The limited scope of geographic and paragraph (4) review; Federal Courts — An injunction binds responsible parties and actual concert, not a viewpoint; Federal Courts — The independent conduct-language claims remain undecided; Federal Courts — Relief removes invalidated predicates; Federal Courts — Remand permits lawful relief without requiring a personal zone.
 
@@ -1181,12 +1171,12 @@ For the other questions in Madsen v. Women’s Health Center, Inc., 1994-06-30, 
 
 **Material application:** Paragraph (6)'s separate bans on blocking entrances, exits or driveways and impeding a street providing sole access to the residences' street are distinct from the territorial ban. The separate invited-contact provision allows willing contact outside the clinic buffer, with residential invitation communicated from a distance before contact, not obtained by an uninvited knock or doorbell. Invitation may be revoked, requiring immediate termination and departure. Retained language must conform to reversal and cannot recreate the invalid territorial exclusion.
 
+**Operative remedy or transition:** The Florida judgment is affirmed in part, reversed in part and remanded for a conforming decree. The qualified public-access arrangement and medical-noise restriction remain; the private extension, images prohibition, initial-invitation requirement and residential territorial ban must be removed, including dependent use under paragraph (9). The predecessor and independently lawful unreviewed terms are not automatically dissolved. The court may consider precisely fitted lawful conduct relief, but no replacement injunction, personal distance, new sound threshold, damages or contempt judgment is commanded.
+
 **Treatment of earlier authority:**
 
 - *Frisby v. Schultz*, 487 U.S. 474: applies its distinction between focused home picketing and general neighborhood expression; its narrow residential protection remains.
 - *City of Ladue v. Gilleo*: applies practical attention to lost channels while preserving the distinction between one's own home and intrusion on another's.
-
-**Operative remedy or transition:** The Florida judgment is affirmed in part, reversed in part and remanded for a conforming decree. The qualified public-access arrangement and medical-noise restriction remain; the private extension, images prohibition, initial-invitation requirement and residential territorial ban must be removed, including dependent use under paragraph (9). The predecessor and independently lawful unreviewed terms are not automatically dissolved. The court may consider precisely fitted lawful conduct relief, but no replacement injunction, personal distance, new sound threshold, damages or contempt judgment is commanded.
 
 #### Schenck v. Pro-Choice Network of Western New York
 
@@ -1258,13 +1248,13 @@ For the other questions in this decision, see Property and Economic Rights — E
 
 **Proposition-level authority:** Stevens's Part I, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas and Breyer: seven Justices.
 
+**Limits and questions not reached:** Section 17-214 excludes covered businesses within 750 feet of religious facilities; public or private elementary, secondary, or postsecondary schools; residential-zone boundaries or single- or multiple-family uses; public parks; medical facilities; National Register properties or local historic districts; and another sexually oriented business. Section 17-212(9) covers adult arcades, bookstores, video stores, cabarets, motion-picture theaters, and theaters. Detailed definitional thresholds are not reproduced in the lower report; these plaintiffs’ inclusion is established, and no new challenge to unquoted definitions is decided. Section 17-211 states health, safety, welfare, and concentration-related land-use purposes while disavowing restrictions on communicative content or adult market access except as otherwise restricted by law; that statement remains evidence, not immunity from review.
+
 **Treatment of earlier authority:**
 
 - City of Renton v. Playtime Theatres, Inc., 475 U.S. 41 — applies the secondary-effects zoning framework and permits reliance on relevant evidence from other cities.
 - Turner Broadcasting System, Inc. v. FCC (June 27, 1994) — classification and justification remain distinct inquiries; benign motive alone is insufficient, and its cable-specific fractured application is not a new local-study requirement.
 - United States v. O’Brien, 391 U.S. 367 — an improper motive attributed to an individual participant does not alone settle the validity of the enactment.
-
-**Limits and questions not reached:** Section 17-214 excludes covered businesses within 750 feet of religious facilities; public or private elementary, secondary, or postsecondary schools; residential-zone boundaries or single- or multiple-family uses; public parks; medical facilities; National Register properties or local historic districts; and another sexually oriented business. Section 17-212(9) covers adult arcades, bookstores, video stores, cabarets, motion-picture theaters, and theaters. Detailed definitional thresholds are not reproduced in the lower report; these plaintiffs’ inclusion is established, and no new challenge to unquoted definitions is decided. Section 17-211 states health, safety, welfare, and concentration-related land-use purposes while disavowing restrictions on communicative content or adult market access except as otherwise restricted by law; that statement remains evidence, not immunity from review.
 
 ##### The established relocation opportunities defeat the cost-only alternatives objection
 
@@ -1272,12 +1262,12 @@ For the other questions in this decision, see Property and Economic Rights — E
 
 **Proposition-level authority:** Opinion of the Court (Stevens), Part II, unanimous.
 
+**Operative remedy or transition:** Dismissal and denial of preliminary relief are affirmed: 7–2 on speech and unanimously on the bounded due-process, categorical-taking and attainder claims. The ordinance remains effective. No parcel-specific compensation, transition extension or valuation is adjudicated; no later action is guaranteed, reopened or exempted from ordinary procedural defenses.
+
 **Treatment of earlier authority:**
 
 - Renton — reasonable opportunities remain required, but commercially preferred or inexpensive premises are not guaranteed.
 - City of Ladue v. Gilleo (June 13, 1994) — preservation of meaningful expression remains essential; the near-elimination of residential signs differs from this supported relocation record.
-
-**Operative remedy or transition:** Dismissal and denial of preliminary relief are affirmed: 7–2 on speech and unanimously on the bounded due-process, categorical-taking and attainder claims. The ordinance remains effective. No parcel-specific compensation, transition extension or valuation is adjudicated; no later action is guaranteed, reopened or exempted from ordinary procedural defenses.
 
 ### Anonymous individual political leaflets
 
@@ -1316,13 +1306,13 @@ For the other questions in this decision, see Property and Economic Rights — E
 
 **Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, O'Connor, Kennedy, Souter, Ginsburg and Breyer: seven Justices; Thomas concurs in the judgment only.
 
+**Operative remedy or transition:** Ohio's judgment is reversed, 8–1, and the enforcement order and $100 fine must be set aside. No damages or invalidation of every disclosure provision is ordered; candidate, committee, organizational and other materially different disclosure settings remain outside this application.
+
 **Treatment of earlier authority:**
 
 - Talley v. California, 362 U.S. 60: applies anonymous-publication protection while distinguishing measures directed at fraud.
 - Buckley v. Valeo, 424 U.S. 1: leaves candidate-finance disclosure and corruption-related interests intact rather than treating them as dispositive of this ordinary leaflet.
 - First National Bank of Boston v. Bellotti, 435 U.S. 765: leaves materially different corporate source-disclosure questions outside the individual sanction decided here.
-
-**Operative remedy or transition:** Ohio's judgment is reversed, 8–1, and the enforcement order and $100 fine must be set aside. No damages or invalidation of every disclosure provision is ordered; candidate, committee, organizational and other materially different disclosure settings remain outside this application.
 
 ### Commercial solicitation and records access
 
@@ -1363,14 +1353,14 @@ For the other questions in this decision, see Property and Economic Rights — E
 
 **Proposition-level authority for alternative holding:** Opinion of the Court (Kennedy), joined by Stone-Zsela, Stevens, Souter, Thomas, Ginsburg and Breyer: seven Justices.
 
+**Operative remedy or transition:** Summary judgment is reversed and remanded for relief against applying the categorical solicitation restriction to these plaintiffs' truthful, lawful direct mail using otherwise available records. Independently justified neutral protections remain. No damages, general criminal-file disclosure, records-list creation or protection of false, coercive or harassing solicitation is ordered.
+
 **Treatment of earlier authority:**
 
 - Board of Trustees of State University of New York v. Fox, 492 U.S. 469: applies reasonable fit and preserves rejection of a least-restrictive-means requirement.
 - Cincinnati v. Discovery Network, March 24, 1993: applies the relationship between the selected commercial category and the harm; alternatives are relevant without requiring regulation of all sources simultaneously.
 - Shapero v. Kentucky Bar Association, 486 U.S. 466: preserves appropriately directed safeguards against misleading or abusive mail instead of an unsupported blanket barrier.
 - Edenfield v. Fane, April 26, 1993: retains protection for materially different professional settings and supported regulation of deception or coercion.
-
-**Operative remedy or transition:** Summary judgment is reversed and remanded for relief against applying the categorical solicitation restriction to these plaintiffs' truthful, lawful direct mail using otherwise available records. Independently justified neutral protections remain. No damages, general criminal-file disclosure, records-list creation or protection of false, coercive or harassing solicitation is ordered.
 
 ### Facial challenges to child-pornography definitions
 
@@ -1387,11 +1377,11 @@ For the other questions in this decision, see Criminal Procedure — Knowledge o
 
 **Proposition-level authority:** Ginsburg's Part III, joined by Stevens, O'Connor, Kennedy, Souter and Breyer: six Justices; Stone-Zsela agrees in the disposition only.
 
+**Limits and questions not reached:** No general constitutional age-of-majority rule is announced, and no as-applied challenge is foreclosed merely by this facial disposition.
+
 **Treatment of earlier authority:**
 
 - *New York v. Ferber*, 458 U.S. 747 (1982), applies the requirement of substantial overbreadth for facial invalidation and its protection of children from sexual exploitation. Its approval of a statute protecting children under sixteen does not establish sixteen as the highest permissible protective age.
-
-**Limits and questions not reached:** No general constitutional age-of-majority rule is announced, and no as-applied challenge is foreclosed merely by this facial disposition.
 
 ##### The complete lascivious-exhibition category defeats the word-substitution facial attack
 
@@ -1399,14 +1389,14 @@ For the other questions in this decision, see Criminal Procedure — Knowledge o
 
 **Proposition-level authority:** Ginsburg's Part IV, joined by Stevens, O'Connor, Kennedy, Souter and Breyer: six Justices; Stone-Zsela agrees in the disposition only.
 
+**Limits and questions not reached:** The other objection concerning actual or simulated bestiality and sadistic or masochistic abuse is not reached. No unofficial-code punctuation is adopted and no definition of every possible application is supplied.
+
+**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded, 7–2. The facial-scienter invalidation and the two renewed facial-definition defenses do not sustain the appellate judgment. The existing minority-knowledge finding is recognized; the indictment-scienter, actual-tape-content and implementation issues remain. No count is unconditionally reinstated or invalidated, and no acquittal, automatic retrial or harmlessness finding is ordered.
+
 **Treatment of earlier authority:**
 
 - *New York v. Ferber*, 458 U.S. 747 (1982), applies the meaningful limit supplied by lewd exhibition of the genitals and the substantial-overbreadth standard; it does not equate ordinary nudity with the prohibited sexual conduct.
 - *Miller v. California*, 413 U.S. 15 (1973), supplies the ordinary lewd-exhibition terminology considered in this comparison; the Court does not add Miller’s complete obscenity test as a requirement for the child-pornography category.
-
-**Limits and questions not reached:** The other objection concerning actual or simulated bestiality and sadistic or masochistic abuse is not reached. No unofficial-code punctuation is adopted and no definition of every possible application is supplied.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded, 7–2. The facial-scienter invalidation and the two renewed facial-definition defenses do not sustain the appellate judgment. The existing minority-knowledge finding is recognized; the indictment-scienter, actual-tape-content and implementation issues remain. No count is unconditionally reinstated or invalidated, and no acquittal, automatic retrial or harmlessness finding is ordered.
 
 ### Government-created corporations
 
@@ -1423,6 +1413,10 @@ For the other questions in this decision, see Federal Courts — Preserved claim
 
 **Proposition-level authority:** Scalia's constitutional-status portion, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas, Ginsburg and Breyer: eight Justices.
 
+**Limits and questions not reached:** Federal charter, subsidy, regulation, governmental property, public benefit, a single appointment, temporary investment, or merely the current ownership of shares is not independently sufficient under this rule. Permanent authority to appoint the governing majority, governmental objectives, and special governmental creation must be present together. The Court decides no universal agency status, sovereign immunity, Treasury obligation, federal tort-liability rule, or charter jurisdiction. The 1994 recodification from former 45 U.S.C. §541 to 49 U.S.C. §24301(a) does not itself adjudicate constitutional status. The statutory board includes the Secretary of Transportation; Amtrak's president; three Presidentially appointed, Senate-confirmed directors representing the statutory labor, state-executive, and business categories; two Presidential selections from commuter-authority nominees under the statute; and two preferred-shareholder selections. The governmental preferred shareholder supplies those last two selections on this record. Neither the entire board's consideration of this particular refusal nor a new direct federal order to reject it is found.
+
+**Operative remedy or transition:** The Second Circuit is reversed and remanded, 8–1, to adjudicate the unreviewed First Amendment and forum questions with Amtrak treated as governmental and reconsider associated state-law dispositions under their own rules. The display injunction is not automatically reinstated; no final display, damages, contract or TDI termination relief is awarded.
+
 **Treatment of earlier authority:**
 
 - San Francisco Arts & Athletics, Inc. v. United States Olympic Committee, 483 U.S. 522 (1987): distinguishes federal charter and assistance to a private institution from special creation coupled with permanent governmental majority-appointment authority.
@@ -1430,10 +1424,6 @@ For the other questions in this decision, see Federal Courts — Preserved claim
 - Jackson v. Metropolitan Edison Co., 419 U.S. 345 (1974), and Blum v. Yaretsky, 457 U.S. 991 (1982): distinguish attribution of a private entity's particular act from identifying an institution that is itself governmental under the combined rule.
 - Hess v. Port Authority Trans-Hudson Corp., decided November 14, 1994: keeps the distinct inquiry into an entity's state sovereign immunity separate; absence of immunity does not imply constitutional privacy.
 - American National Red Cross v. S. G., 505 U.S. 247 (1992): preserves its express charter-jurisdiction rule, which supplies no constitutional actor classification.
-
-**Limits and questions not reached:** Federal charter, subsidy, regulation, governmental property, public benefit, a single appointment, temporary investment, or merely the current ownership of shares is not independently sufficient under this rule. Permanent authority to appoint the governing majority, governmental objectives, and special governmental creation must be present together. The Court decides no universal agency status, sovereign immunity, Treasury obligation, federal tort-liability rule, or charter jurisdiction. The 1994 recodification from former 45 U.S.C. §541 to 49 U.S.C. §24301(a) does not itself adjudicate constitutional status. The statutory board includes the Secretary of Transportation; Amtrak's president; three Presidentially appointed, Senate-confirmed directors representing the statutory labor, state-executive, and business categories; two Presidential selections from commuter-authority nominees under the statute; and two preferred-shareholder selections. The governmental preferred shareholder supplies those last two selections on this record. Neither the entire board's consideration of this particular refusal nor a new direct federal order to reject it is found.
-
-**Operative remedy or transition:** The Second Circuit is reversed and remanded, 8–1, to adjudicate the unreviewed First Amendment and forum questions with Amtrak treated as governmental and reconsider associated state-law dispositions under their own rules. The display injunction is not automatically reinstated; no final display, damages, contract or TDI termination relief is awarded.
 
 ### Ministerial selection and civil liability
 
@@ -1450,16 +1440,16 @@ For the other questions in this decision, see Federal Courts — Federal merits 
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous on both propositions.
 
+**Limits and questions not reached:** The defense rests on Young's undisputed ministerial role, not a comprehensive definition of minister. No fraud or collusion exception, RFRA application or new ecclesiastical-exhaustion rule is decided. A genuinely severable secular claim remains outside only if independently pleaded and resolvable without doctrine, ministerial fitness or leadership-selection adjudication; none is found here.
+
+**Operative remedy or transition:** The jurisdictional characterization is vacated and merits dismissal of the selection-dependent Title VII claims is required. Eight Justices vacate the jurisdictional judgment and remand for substantive dismissal; Stone-Zsela would additionally affirm the dismissal on the corrected merits basis. The controlling mandate orders no discrimination trial, reinstatement, compelled reconsideration or financial relief.
+
 **Treatment of earlier authority:**
 
 - Kedroff v. St. Nicholas Cathedral, 344 U.S. 94 (1952): applies its protection of church government and selection of ecclesiastical authorities to this ministerial-employment claim.
 - Serbian Eastern Orthodox Diocese v. Milivojevich, 426 U.S. 696 (1976): applies its bar on reviewing internal ecclesiastical decisions for arbitrariness or compliance with church procedures; its unresolved fraud-or-collusion possibility remains unresolved.
 - Jones v. Wolf, 443 U.S. 595 (1979): distinguishes neutral property adjudication from review of ministerial selection and preserves the former within its own limits.
 - Employment Division v. Smith, 494 U.S. 872 (1990): distinguishes regulation of ordinary conduct by neutral general law from civil control of the choice of religious leaders; its rule is not replaced.
-
-**Limits and questions not reached:** The defense rests on Young's undisputed ministerial role, not a comprehensive definition of minister. No fraud or collusion exception, RFRA application or new ecclesiastical-exhaustion rule is decided. A genuinely severable secular claim remains outside only if independently pleaded and resolvable without doctrine, ministerial fitness or leadership-selection adjudication; none is found here.
-
-**Operative remedy or transition:** The jurisdictional characterization is vacated and merits dismissal of the selection-dependent Title VII claims is required. Eight Justices vacate the jurisdictional judgment and remand for substantive dismissal; Stone-Zsela would additionally affirm the dismissal on the corrected merits basis. The controlling mandate orders no discrimination trial, reinstatement, compelled reconsideration or financial relief.
 
 ### Public-employee honoraria restrictions
 
@@ -1476,13 +1466,13 @@ For the other questions in this decision, see Federal Courts — Scope of public
 
 **Proposition-level authority:** Stevens's Part I, joined by Stone-Zsela, Kennedy, Souter, Ginsburg and Breyer: six Justices.
 
-**Treatment of earlier authority:** Pickering v. Board of Education, 391 U.S. 563, supplies the employment balance, applied to the breadth of a prospective restriction. Connick v. Myers, 461 U.S. 138, supplies public-concern principles without limiting protected subjects to politics or workplace criticism. Waters v. Churchill, May 31, 1994, retains its distinct particular-speech and reasonable-account rules. Simon & Schuster v. Members of the New York State Crime Victims Board, December 10, 1991, supplies the relevance of financial burdens. Turner Broadcasting System v. FCC, June 27, 1994, preserves substantial but reviewable legislative predictive judgments; it does not decide this employment case.
-
 **Limits and questions not reached:** Section 501(b) prohibits receipt of an honorarium by a Member, officer or employee; §505(2) excludes special Government employees as defined in 18 U.S.C. §202. Section 505(3) covers money or anything of value for an appearance, speech or article; a series falls within the definition if its subject directly relates to official duties or payment is because of governmental status. That parenthesis does not already restrict every single honorarium. Actual and necessary travel expenses for the individual and one relative are excluded to the extent another person pays or reimburses them, and otherwise deducted to the extent they are not paid or reimbursed. Travel expenses mean transportation, lodging and meals away from residence or principal employment.
 
 Section 501(c) treats a payment on the individual's behalf to a §170(c) charitable organization as not received, subject to a $2,000 ceiling on each payment and no financial benefit to the individual, parent, sibling, spouse, child or dependent relative. Section 504(a) permits an Attorney General civil action and a civil penalty up to the greater of $10,000 or compensation received. Under §504(b), a written opinion from an entity identified by §503 protects its recipient and another covered person whose facts are materially indistinguishable from subsection (a)'s sanction only for conduct after issuance, in good faith and in accordance with the opinion's provisions and findings. These are qualified provisions, not general exemptions. The separate §501(a) high-level outside-income ceiling is not adjudicated.
 
 **Operative remedy or transition:** The judgment is affirmed in part, reversed in part and remanded. Nonenforcement of the existing ban throughout the certified below-GS–16 class is preserved by five votes; Crane retains individual relief by six; relief for unrepresented senior employees is removed. Congressional and judicial coverage, §501(a)'s outside-income ceiling and valid independent ethics restrictions are not invalidated. No penalty or compensation award is entered.
+
+**Treatment of earlier authority:** Pickering v. Board of Education, 391 U.S. 563, supplies the employment balance, applied to the breadth of a prospective restriction. Connick v. Myers, 461 U.S. 138, supplies public-concern principles without limiting protected subjects to politics or workplace criticism. Waters v. Churchill, May 31, 1994, retains its distinct particular-speech and reasonable-account rules. Simon & Schuster v. Members of the New York State Crime Victims Board, December 10, 1991, supplies the relevance of financial burdens. Turner Broadcasting System v. FCC, June 27, 1994, preserves substantial but reviewable legislative predictive judgments; it does not decide this employment case.
 
 ### Religious exercise and statutory protection
 
@@ -1499,17 +1489,17 @@ Section 501(c) treats a payment on the individual's behalf to a §170(c) charita
 
 **Current-force modification:** City of Boerne v. Flores, decided June 25, 1997, prevents this prospective statutory application from governing future State or local RFRA claims resting only on Congress's Fourteenth Amendment §5 power. The completed judgment remains final; independent grounds and the statutory reasoning retain force within a valid field of operation. Boerne neither reopens the judgment nor decides federal RFRA or separate preserved claims.
 
-**Treatment of earlier authority:**
-
-- Landgraf v. USI Film Products, 511 U.S. 244 (1994): applies the distinction between future enforcement and new legal consequences for completed conduct, consistently with RFRA's express temporal direction; neither Landgraf's general framework nor its distinct relevant-activity rationale is enlarged.
-- Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993): preserves its objective religious-targeting, substantial secular-underinclusion, and strict-scrutiny holdings; the statutory remand neither supplies a purpose finding nor converts the enactment-history discussion into a controlling test.
-- Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687 (1994): preserves the distinct denominational-allocation and unequal particular-grant rules; accommodation does not cure an establishment violation, and RFRA does not decide that constitutional question.
-
 **Limits and questions not reached:** No final substantial-burden or justification finding is made for the surviving identifying or written-policy requirements. The Court does not decide RFRA's constitutionality, retrospective monetary liability, a general exemption from civil fraud law, the disputed sectarian purpose, the precise Florida severability boundary, the unreviewed general anti-fraud clause, or unpreserved hardship-discretion and procedural objections. Section 7 leaves the Establishment Clause unaffected; section 6(c) supplies no authority to burden religious belief.
 
 Section 100.05(1)(g) requires written refund terms and conditions when a refund representation is made, but does not prohibit a statement made in good faith at that time. It prescribes no substantive refund policy and does not incorporate §100.05(1)(f)'s separate written-request and willful sixty-day nonpayment conditions. No promise to offer refunds is required.
 
 **Operative remedy or transition:** The adverse prospective identifying-disclosure and written-refund-policy determinations are vacated for RFRA adjudication. Existing relief favorable to the Church and the purpose/severability remand remain undisturbed, without adoption of the lower constitutional rationales or renewed enforcement of provisions set aside below. The written-policy inquiry retains the contemporaneous good-faith proviso.
+
+**Treatment of earlier authority:**
+
+- Landgraf v. USI Film Products, 511 U.S. 244 (1994): applies the distinction between future enforcement and new legal consequences for completed conduct, consistently with RFRA's express temporal direction; neither Landgraf's general framework nor its distinct relevant-activity rationale is enlarged.
+- Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, 508 U.S. 520 (1993): preserves its objective religious-targeting, substantial secular-underinclusion, and strict-scrutiny holdings; the statutory remand neither supplies a purpose finding nor converts the enactment-history discussion into a controlling test.
+- Board of Education of Kiryas Joel Village School District v. Grumet, 512 U.S. 687 (1994): preserves the distinct denominational-allocation and unequal particular-grant rules; accommodation does not cure an establishment violation, and RFRA does not decide that constitutional question.
 
 **Later-authority backlinks:** City of Boerne v. Flores, June 25, 1997, resolves the reserved §5 power question and limits future State and local applications at that scope.
 
@@ -1526,6 +1516,10 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 
 **Current-force modification:** City of Boerne v. Flores, decided June 25, 1997, prevents this prospective statutory application from governing future State or local RFRA claims resting only on Congress's Fourteenth Amendment §5 power. The completed judgment remains final; independent grounds and the statutory reasoning retain force within a valid field of operation. The reserved federal constitutional claim and the distinct state-law and due-process grounds are not extinguished; no retrospective reopening or recovery is ordered.
 
+**Limits and questions not reached:** No final substantial-burden or justification finding is made. The Anchorage ordinance's distinct individual-home exception applies when the renter would share common living areas with the owner, lessor, manager, agent, or other person; no finding places Swanner within it, and its legal comparability cannot be assumed either way. The Court neither invalidates the housing provisions nor ranks all marital-status protections. It does not decide religious teaching or advocacy, religious-mission housing, intimate owner-occupied arrangements, RFRA's constitutionality, or retrospective monetary liability. Alaska statutory construction, the state constitutional ruling, and separate notice/delegation due-process rulings are outside reconsideration. The federal constitutional exemption claim is reserved.
+
+**Operative remedy or transition:** The adverse federal prospective-enforcement determination is vacated and remanded for RFRA's separate burden and justification inquiries. No final exemption or constitutional free-exercise ruling is made. Alaska statutory, state-constitutional and separate notice/delegation rulings are not reconsidered; no retrospective monetary or penalty relief is adjudicated.
+
 **Treatment of earlier authority:**
 
 - Church of Scientology Flag Service Organization, Inc. v. City of Clearwater, December 5, 1994: applies its prospective, claimant-specific RFRA inquiry and distinct burdens to the present housing enforcement; its reservations concerning RFRA's constitutionality and retrospective monetary liability remain.
@@ -1533,10 +1527,6 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 - Roberts v. United States Jaycees, 468 U.S. 609: recognizes the weight of protected access and injury from exclusion; it does not automatically decide justification under every antidiscrimination law.
 - Employment Division v. Smith, 494 U.S. 872: its constitutional neutral-law rule does not replace the enacted RFRA inquiry; its constitutional holding remains unchanged.
 - Church of the Lukumi Babalu Aye, Inc. v. City of Hialeah, June 11, 1993: preserves objective neutrality, comparable secular harm, and strict-scrutiny rules without deciding the constitutional claim here.
-
-**Limits and questions not reached:** No final substantial-burden or justification finding is made. The Anchorage ordinance's distinct individual-home exception applies when the renter would share common living areas with the owner, lessor, manager, agent, or other person; no finding places Swanner within it, and its legal comparability cannot be assumed either way. The Court neither invalidates the housing provisions nor ranks all marital-status protections. It does not decide religious teaching or advocacy, religious-mission housing, intimate owner-occupied arrangements, RFRA's constitutionality, or retrospective monetary liability. Alaska statutory construction, the state constitutional ruling, and separate notice/delegation due-process rulings are outside reconsideration. The federal constitutional exemption claim is reserved.
-
-**Operative remedy or transition:** The adverse federal prospective-enforcement determination is vacated and remanded for RFRA's separate burden and justification inquiries. No final exemption or constitutional free-exercise ruling is made. Alaska statutory, state-constitutional and separate notice/delegation rulings are not reconsidered; no retrospective monetary or penalty relief is adjudicated.
 
 **Later-authority backlinks:** City of Boerne v. Flores, June 25, 1997, resolves the reserved §5 power question and limits future State and local applications at that scope.
 
@@ -1576,12 +1566,12 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), eight Justices; Stevens concurs in the judgment only.
 
+**Operative remedy or transition:** The judgment sustaining the injunction against the challenged numerical label ban is affirmed, 9–0. The unappealed advertising judgment and separate state, descriptive-strength and design provisions remain undisturbed. No national format, alcohol ceiling, tax or replacement regulation is prescribed.
+
 **Treatment of earlier authority:**
 
 - Edge Broadcasting: preserves the legitimacy of supported state-policy accommodation while distinguishing the missing demonstrated mechanism here.
 - Central Hudson: requires the asserted justification to support the actual speech restriction rather than stand as an unexamined label.
-
-**Operative remedy or transition:** The judgment sustaining the injunction against the challenged numerical label ban is affirmed, 9–0. The unappealed advertising judgment and separate state, descriptive-strength and design provisions remain undisturbed. No national format, alcohol ceiling, tax or replacement regulation is prescribed.
 
 ### Campaign financing, intermediary contributions and nonprofit advocacy
 
@@ -1633,12 +1623,12 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 
 **Limits and questions not reached:** The section 211B.15(15) safe harbor requires no business activity, no economic shareholders or claimants, no establishment by a business corporation or union, and a policy against significant contributions from them. Protection rests on MCCL's actual minimal business income and undisputed insignificant corporate funding. That checklist cannot foreclose this as-applied protection; materially changed operations or corporate or union financing may require reassessment. Direct corporate candidate contributions and ordinary business-corporation treasury restrictions are not decided.
 
+**Operative remedy or transition:** Affirm the Eighth Circuit on all four components. Maintain the permanent restraints on section 10A.25(13)'s responsive financing, section 10A.20(6b)'s linked special notice and section 10A.27(12)'s $100 annual ceiling, and MCCL's bounded as-applied protection under section 211B.15(15). Ordinary reports and otherwise lawful corporate and contribution regulation remain; no damages, general public-financing prohibition or facial excision of corporate restrictions follows.
+
 **Treatment of earlier authority:**
 
 - MCFL, 479 U.S. 238: applies protection to actual political-resource, structure and funding characteristics; descriptive facts do not foreclose this narrow as-applied claim.
 - Austin, 494 U.S. 652: distinguishes materially different commercially accumulated corporate wealth; its surviving corporate-treasury rule is not overruled.
-
-**Operative remedy or transition:** Affirm the Eighth Circuit on all four components. Maintain the permanent restraints on section 10A.25(13)'s responsive financing, section 10A.20(6b)'s linked special notice and section 10A.27(12)'s $100 annual ceiling, and MCCL's bounded as-applied protection under section 211B.15(15). Ordinary reports and otherwise lawful corporate and contribution regulation remain; no damages, general public-financing prohibition or facial excision of corporate restrictions follows.
 
 ### Official confidential access and obstructive speech
 
@@ -1657,12 +1647,12 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Limits and questions not reached:** Accepted confidential official access and the enacted obstructive-purpose requirements define the as-applied holding. Ordinary public reporting, unrelated criticism and speech lacking the actual-application or obstructive-purpose predicates are not decided. No source-of-knowledge instruction or independent confidentiality crime is added.
 
+**Operative remedy or transition:** Affirm reversal of section 1503 Count 8 for insufficient charged judicial nexus. Reject the automatic expiration ground for section 2232(c) Count 6 and remand for preserved knowledge-instruction, harmlessness and other unresolved claims. Reinstatement remains conditional on those determinations and ordinary sentencing; no present reinstatement or commanded retrial follows. Acquitted or dismissed counts and the Government's sentencing appeal are not adjudicated.
+
 **Treatment of earlier authority:**
 
 - Smith v. Daily Mail Publishing Co.: distinguishes ordinary public dissemination from accepted official confidential access.
 - Seattle Times Co. v. Rhinehart; Snepp v. United States: apply the accepted-access/confidentiality distinction at this as-applied level; create no independent offense here.
-
-**Operative remedy or transition:** Affirm reversal of section 1503 Count 8 for insufficient charged judicial nexus. Reject the automatic expiration ground for section 2232(c) Count 6 and remand for preserved knowledge-instruction, harmlessness and other unresolved claims. Reinstatement remains conditional on those determinations and ordinary sentencing; no present reinstatement or commanded retrial follows. Acquitted or dismissed counts and the Government's sentencing appeal are not adjudicated.
 
 ### Private expressive composition and compelled inclusion
 
@@ -1679,6 +1669,8 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Limits and questions not reached:** Public-street use under a neutral permit does not convert this private parade into a governmental forum. The dismissed and unappealed state-action/public-forum theory against the City is not revived. Independent review of intertwined expression characterizations retains credibility deference. Message misattribution in other settings remains open; no general antidiscrimination exemption or premise that ordinary customer identity is itself a message is adopted.
 
+**Operative remedy or transition:** Reverse and remand with the injunction compelling GLIB's inclusion dissolved. The public-accommodations law remains enforceable where its application does not compel private expression; no fee amount, fine or sanction is decided.
+
 **Treatment of earlier authority:**
 
 - West Virginia State Board of Education v. Barnette: applies protection against compelled expression.
@@ -1686,8 +1678,6 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 - Turner Broadcasting System, Inc. v. FCC: applies existing medium-specific editorial protection, without importing unrelated cable results.
 - Roberts v. United States Jaycees; PruneYard Shopping Center v. Robins: distinguish access not materially altering the private expressive composition.
 - Bose Corp. v. Consumers Union; Fiske v. Kansas: apply independent review of intertwined First Amendment characterizations while retaining credibility deference.
-
-**Operative remedy or transition:** Reverse and remand with the injunction compelling GLIB's inclusion dissolved. The public-accommodations law remains enforceable where its application does not compel private expression; no fee amount, fine or sanction is decided.
 
 ### Private religious displays in public forums
 
@@ -1704,17 +1694,17 @@ For the other questions in Capitol Square Review and Advisory Board v. Pinette, 
 
 **Proposition-level authority:** Stone, Parts II–III, joined by O’Connor, Scalia, Kennedy, Souter, Thomas and Breyer: seven votes for this bounded speech and access holding. Those seven do not adopt one comprehensive Establishment Clause test.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location.
+
 **Limits and questions not reached:** The offered readable clarification of private sponsorship had negotiable wording; it is distinct from the later actual sign and the injunction's terms. No finding establishes approved final wording or the sign's adequacy. Government-sponsored displays, actual religious favoritism and future rules remain open. Parts II–III have seven direct joins; Part IV's four-vote contextual explanation and the three-vote private-access rationale supply no controlling comprehensive test or Marks subset. No categorical forum immunity or universal disclaimer requirement is adopted.
+
+**Operative remedy or transition:** Affirm the Sixth Circuit at the original scope of the Count One merits judgment: the December 21–24, 1993 permit period remains expired. No new permit, extension, sign condition, removal order, damages or remand is entered. Unappealed rally, damages and other matters remain outside review.
 
 **Treatment of earlier authority:**
 
 - Widmar v. Vincent: applies protection of religious expression in a genuinely open forum, while preserving examination of an actual establishment defense.
 - Lamb’s Chapel v. Center Moriches Union Free School District: applies its controlling protection against exclusion of a religious perspective from comparable private access; its contextual reasoning is not converted into categorical forum immunity.
 - Lemon v. Kurtzman and County of Allegheny v. ACLU: not overruled; the Court does not replace existing establishment law with a comprehensive test in this case.
-
-**Operative remedy or transition:** Affirm the Sixth Circuit at the original scope of the Count One merits judgment: the December 21–24, 1993 permit period remains expired. No new permit, extension, sign condition, removal order, damages or remand is entered. Unappealed rally, damages and other matters remain outside review.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -1745,17 +1735,17 @@ For the other questions in Chabad-Lubavitch of Georgia v. Miller, decided June 2
 
 **Proposition-level authority:** Souter, Part III, joined by Stone, O’Connor, Ginsburg and Breyer: five votes for this contextual rule. The additional decree-specific inquiry proposed in Part IV has only O’Connor, Souter, Ginsburg and Breyer; it is not a five-Justice mandate.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship.
+
 **Limits and questions not reached:** The identifying greeting names Chabad but does not expressly disclaim state sponsorship; an offered disclaimer is not a finding of an effective completed safeguard. The four-Justice additional decree-specific attribution inquiry is not part of the mandate. Neither a universal sign duty, preferential religious access nor a duty to keep the forum open is imposed.
+
+**Operative remedy or transition:** Affirm the Eleventh Circuit reversal of State summary judgment on Count II for further proceedings and lawful relief on neutral terms. No Supreme Court permit, retrospective 1991 display, fixed sign, permanent seasonal entitlement, damages amount or compulsory forum closure is ordered. Count I remains undisturbed; lawful physical, safety, scheduling and identification rules and genuinely prospective viewpoint-neutral forum closure or redefinition remain possible.
 
 **Treatment of earlier authority:**
 
 - County of Allegheny v. ACLU: preserves contextual examination of apparent governmental affiliation, rather than title alone.
 - Capitol Square Review and Advisory Board v. Pinette: preserves its shared access holding and distinct attribution rationales; no categorical immunity is drawn from its separate opinions.
 - Lemon v. Kurtzman: remains in force; no comprehensive replacement establishment test is adopted.
-
-**Operative remedy or transition:** Affirm the Eleventh Circuit reversal of State summary judgment on Count II for further proceedings and lawful relief on neutral terms. No Supreme Court permit, retrospective 1991 display, fixed sign, permanent seasonal entitlement, damages amount or compulsory forum closure is ordered. Count I remains undisturbed; lawful physical, safety, scheduling and identification rules and genuinely prospective viewpoint-neutral forum closure or redefinition remain possible.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -1805,9 +1795,13 @@ For the [effect of removal on each form of relief](../HOLDINGS.md#whether-ordina
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court; Stone-Zsela, O’Connor, Scalia and Thomas join this concrete program conclusion. Lemon remains governing law; no new universal framework is adopted.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms. It concerns financing, not merely facility access; it neither decided Agostini's public-teaching case nor authorized every devotional expenditure.
+
 **Limits and questions not reached:** The actual purpose, effect and entanglement inquiry remains; neutral availability alone neither authorizes unrestricted devotional financing nor governmental worship. Compelled-fee challenges, unrestricted religious aid and particular awards are outside review.
 
 The denial concerned religious activity, defined by the Guidelines as primarily promoting or manifesting belief in or about deity or ultimate reality, rather than an established finding of religious-organization ineligibility. The organization rule separately concerns devotion as organizational purpose. Political restrictions separately exclude principal-purpose lobbying and candidate electioneering while permitting incidental or insubstantial advocacy, nonpartisan study/research and ideological views; those permissions are not exceptions to the religious-activity rule. Permitted ability-to-perform membership limits likewise remain distinct. Abandoned free-exercise/state individual-rights claims and unchallenged equal-protection intent findings are not reopened.
+
+**Operative remedy or transition:** Reverse and remand for removal of the religious-viewpoint exclusion under otherwise lawful eligibility, payment and administrative terms. Examine any properly available independent Virginia funding defense consistently with the federal viewpoint holding, without declaring applicability, validity or revival of forfeited defenses. No full payment, damages, immunity, fee or compelled-fee refund is determined.
 
 **Treatment of earlier authority:**
 
@@ -1817,10 +1811,6 @@ The denial concerned religious activity, defined by the Guidelines as primarily 
 - Zobrest v. Catalina Foothills: preserves the actual antecedent-law remand; supplies no religious-aid merits holding here.
 - Lee v. Weisman: preserves limits on governmental religious participation and coercion; this private printing benefit compels no student worship.
 - Church of Scientology v. Clearwater: distinguishes RFRA burdens and exemptions from constitutional financing authority.
-
-**Operative remedy or transition:** Reverse and remand for removal of the religious-viewpoint exclusion under otherwise lawful eligibility, payment and administrative terms. Examine any properly available independent Virginia funding defense consistently with the federal viewpoint holding, without declaring applicability, validity or revival of forfeited defenses. No full payment, damages, immunity, fee or compelled-fee refund is determined.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms. It concerns financing, not merely facility access; it neither decided Agostini's public-teaching case nor authorized every devotional expenditure.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -1974,7 +1964,6 @@ The commerce and federalism holding is under Constitutional Structure, American 
 #### Sherman v. Community Consolidated School District 21 of Wheeling Township, judgment below 980 F.2d 437
 
 **Docket or dockets:** Seventh Circuit No. 91-1684; no separate Supreme Court docket supplied.
-
 **Decided:** February 12, 1996.
 
 ##### This voluntary civic Pledge is distinct from an official worship program
@@ -1993,11 +1982,11 @@ The commerce and federalism holding is under Constitutional Structure, American 
 
 **Proposition-level authority:** O'Connor's Part II, joined by Stevens, Souter, Ginsburg and Breyer; five Justices. Kennedy, Scalia and Thomas withhold this comprehensive methodology while joining the concrete civic ground.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+
 **Limits and questions not reached:** Possible disagreement or exclusion alone does not establish primary religious advancement; absence of supported hazing proof does not establish that every child feels no pressure. The decision reaches no universal historical exemption, other public motto, adult legislative prayer, historical-instruction or teacher-employment question.
 
 **Treatment of earlier authority:** Lemon's purpose, effect and entanglement inquiry is applied, informed by Lynch. Lee remains intact.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -2007,16 +1996,15 @@ The commerce and federalism holding is under Constitutional Structure, American 
 
 **Proposition-level authority:** O'Connor's Part I, joined by all seven other Associate Justices; eight direct opinion joins. Stone-Zsela independently accepts the compelled-personal-recitation conclusion but does not join the establishment rationale.
 
-**Treatment of earlier authority:** Barnette's protection against compelled words and gestures is applied and preserved.
-
 **Operative remedy or transition:** School-program judgment affirmed, 8–1; no injunction or damages. The separate Attorney General dismissal remains undisturbed, unanimously, without a new holding on its grounds; the unappealed Society claim remains outside review.
+
+**Treatment of earlier authority:** Barnette's protection against compelled words and gestures is applied and preserved.
 
 ### Indecent broadcasting and adult access
 
 #### Action for Children's Television v. FCC; Pacifica Foundation v. FCC, judgment below 58 F.3d 654
 
 **Docket or dockets:** D.C. Circuit Nos. 93-1092 and 93-1100; no separate Supreme Court docket assigned.
-
 **Decided:** March 4, 1996.
 
 ##### The controlling review of protected nonobscene indecent broadcasting
@@ -2446,7 +2434,7 @@ No blanket exemption of legislative facts from summary-judgment rules follows. M
 #### United States v. Thomas
 
 **Docket or dockets:** Sixth Circuit Nos. 94-6648 and 94-6649; no separate Supreme Court docket assigned.
-**Decided:** 1997-05-19.
+**Decided:** May 19, 1997.
 
 For offense-date statutory coverage and continuing-offense venue, see Criminal Procedure — Electronic obscenity transportation and venue, United States v. Thomas, May 19, 1997, these dockets.
 
@@ -2465,8 +2453,7 @@ For offense-date statutory coverage and continuing-offense venue, see Criminal P
 #### Thomasson v. Perry
 
 **Docket or dockets:** Fourth Circuit No. 95-2185; review of 80 F.3d 915 (en banc).
-
-**Decided:** 1997-06-09.
+**Decided:** June 9, 1997.
 
 For the equal-protection question and statutory qualifications in Thomasson v. Perry, Fourth Circuit No. 95-2185, decided June 9, 1997, see Civil Rights — Military personnel and equal protection.
 
@@ -2511,15 +2498,15 @@ For recurring-contact standing, see *Robinson*, March 31, 1997, Nos. 94-6237 and
 
 **Proposition-level authority for alternative holding:** Part IV, unanimous. The Court directly adopts the bounded distinction from Kennedy's *Allegheny* separate writing; nine direct votes, rather than a combination of incompatible rationales, establish its authority here.
 
-**Limits, remedy, transition, or precedent treatment:** The alternative requires the actual institutional-use combination, not merely governmental ownership or religious subject matter. It requires no proven evangelical motive, church control, added proselytizing inscription, compelled profession, denied benefit, or visual dominance. Religious place names, historical buildings, inherited coats of arms, holiday acknowledgments, exhibits, and private symbols retain their separate contexts; none is categorically approved or invalidated.
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Limits and questions not reached:** The effects ground demands neither an offense poll nor coercion and creates no context-free graphic prohibition. Purpose and entanglement need not be independently decided. No new credibility finding or universal constitutional-fact review rule is adopted.
 
 **Treatment of earlier authority:** *Lemon* supplies the independent effects inquiry without being replaced. *Allegheny* supplies contextual affiliation analysis and the distinction adopted in the alternative holding. *Lee*'s school grounds remain distinct; coercion is not the exclusive municipal-seal inquiry. *Kiryas Joel*'s denominational civil-authority rule is not enlarged into a universal display prohibition.
 
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
-
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
+
+**Limits, remedy, transition, or precedent treatment:** The alternative requires the actual institutional-use combination, not merely governmental ownership or religious subject matter. It requires no proven evangelical motive, church control, added proselytizing inscription, compelled profession, denied benefit, or visual dominance. Religious place names, historical buildings, inherited coats of arms, holiday acknowledgments, exhibits, and private symbols retain their separate contexts; none is categorically approved or invalidated.
 
 ##### What prospective relief follows from unconstitutional present official use
 
@@ -2527,9 +2514,9 @@ For recurring-contact standing, see *Robinson*, March 31, 1997, Nos. 94-6237 and
 
 **Proposition-level authority:** Part V, unanimous.
 
-**Operative remedy or transition:** The granted Establishment Clause judgment is affirmed. The Court prescribes no replacement design, destruction of artifacts, suppression of private speech, or fixed deadline. Longevity does not justify indefinite continuing official use.
-
 **Limits and questions not reached:** Personal liability, immunity, nominal damages, unappealed Free Exercise and state-law claims, attorney-client production, and independent fees or costs are outside this merits determination. Existing proper relief and fee proceedings are not displaced, but no new fee award is made.
+
+**Operative remedy or transition:** The granted Establishment Clause judgment is affirmed. The Court prescribes no replacement design, destruction of artifacts, suppression of private speech, or fixed deadline. Longevity does not justify indefinite continuing official use.
 
 ### Official school worship and private student expression
 
@@ -2552,9 +2539,9 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Proposition-level authority for alternative holding:** Part III, joined by Ginsburg, Stevens, O'Connor, Kennedy, Souter, and Breyer; six direct votes independently support this ground, without a *Marks* synthesis.
 
-**Limits, remedy, transition, or precedent treatment:** *Lee* supplies the separate sponsorship and school-pressure rules. Pressure requires no quantified measurement or legal penalty, but is not presumed from hearing private religious speech or attending any voluntary gathering. The hearing-supported threat justifies bounded interim protection, not final invalidation of every statutory application.
-
 **Treatment of earlier authority:** *Pinette* and *Chabad of Southern Ohio* require contextual attribution; a disclaimer or forum label is not conclusive. *Rosenberger* preserves neutral aid to independently edited private speech. *Lamb's Chapel*, *Good News Club*, and *Brown v. Polk County* preserve independent expression without making every school event a private forum or importing employment burdens.
+
+**Limits, remedy, transition, or precedent treatment:** *Lee* supplies the separate sponsorship and school-pressure rules. Pressure requires no quantified measurement or legal penalty, but is not presumed from hearing private religious speech or attending any voluntary gathering. The hearing-supported threat justifies bounded interim protection, not final invalidation of every statutory application.
 
 ##### Whether the preliminary injunction may exempt graduation categorically or suppress independently lawful expression
 
@@ -2562,9 +2549,9 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Proposition-level authority:** Part IV's private-expression and lawful-provision limit has all nine joins. Continued restraint, removal of the graduation exemption, and remand are adopted by Ginsburg, Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, and Breyer; Scalia and Thomas would also vacate the retained restraint.
 
-**Operative remedy or transition:** Affirm the supported restraint, vacate the graduation safe harbor and overbroad reach, and remand for a severed, provision- and event-sensitive interim order. Give effect separately to §1(3)'s other voluntary expression, §2's voluntary-prayer provision and prohibition on prescribing content, and §1(5)'s severability direction.
-
 **Limits and questions not reached:** No new forum or wider access entitlement is created by judicial deletion of the religious filters. State-law construction and precise decree terms remain below; no final damages claim or universal statutory invalidity is decided.
+
+**Operative remedy or transition:** Affirm the supported restraint, vacate the graduation safe harbor and overbroad reach, and remand for a severed, provision- and event-sensitive interim order. Give effect separately to §1(3)'s other voluntary expression, §2's voluntary-prayer provision and prohibition on prescribing content, and §1(5)'s severability direction.
 
 **Treatment of earlier authority:** *Lee* forecloses the lower-court *Jones II* criteria as a categorical graduation safe harbor while leaving genuine private graduation speech protected.
 
@@ -2573,7 +2560,7 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 #### Church on the Rock v. City of Albuquerque
 
 **Docket or dockets:** Tenth Circuit No. 95-2009; no separate Supreme Court docket assigned.
-**Decided:** 1997-05-27.
+**Decided:** May 27, 1997.
 
 ##### Religious advocacy is a viewpoint within this admitted program
 
@@ -2601,11 +2588,11 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Proposition-level authority:** Stone-Zsela's Part III, joined by Stevens, O'Connor, Souter, Ginsburg and Breyer; six direct joins. Scalia, Kennedy and Thomas do not join the complete methodology.
 
+**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
+
 **Limits and questions not reached:** A neutral identification notice is available but is no condition of the injunction. No universal disclaimer, devotional-monitoring duty or compulsory financing right follows.
 
 **Treatment of earlier authority:** Lemon retains purpose, primary effect and entanglement. Good News and Chabad require real private-attribution examination; Pinette supplies no universal forum immunity. Rosenberger's bounded printing benefit creates no general devotional-funding entitlement.
-
-**Current-force modification:** Effective June 23, 1997, Lemon remains the governing Establishment Clause test as modified in Agostini v. Felton, Holding I. Purpose, effects and entanglement inform a single inquiry with three routes: controlling specific prohibition or distinct doctrine, established permissible relationship, and residual attribution and function. Clear cases apply that test; its former independent prongs do not remain a separate or fallback method.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
 
@@ -2615,9 +2602,9 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Proposition-level authority:** Stone-Zsela's opinion, unanimous in Parts I, II and IV.
 
-**Operative remedy or transition:** Affirm reversal of City summary judgment, the as-applied film/literature injunction and appellate fee entitlement, leaving reasonable fee amount below. Neutral scheduling, eligibility, safety, capacity, identification and genuine prospective viewpoint-neutral forum definitions remain available.
-
 **Limits and questions not reached:** No facial Older Americans Act ruling, general grant-administration ruling, damages, fixed fees, withdrawal of funds or relief against the United States is entered.
+
+**Operative remedy or transition:** Affirm reversal of City summary judgment, the as-applied film/literature injunction and appellate fee entitlement, leaving reasonable fee amount below. Neutral scheduling, eligibility, safety, capacity, identification and genuine prospective viewpoint-neutral forum definitions remain available.
 
 ### Public instruction on religious-school premises
 
@@ -2626,21 +2613,17 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 **Docket or dockets:** Nos. 96-552 and 96-553.
 **Decided:** June 23, 1997.
 
-**Material judgment:** Both judgments vacated and remanded, 5–4, for tailored prospective Rule 60(b)(5) relief; Lemon modified as the governing test; Aguilar's categorical rule overruled and Ball's corresponding Shared Time rationale displaced at the stated scope.
-
-**Proposition-level authority:** All four holdings are delivered by Chief Justice Stone-Zsela in the Opinion of the Court, joined in full by Justices O'Connor, Scalia, Kennedy and Thomas. Each has five direct joins at its stated level of generality, including the modification of Lemon in Holding I. No aggregation of separate opinions supplies controlling authority.
-
 ##### I. Lemon governs through one inquiry into governmental religious authority and function
 
 **Holding:** Lemon remains the governing Establishment Clause test, modified so that purpose, effects and entanglement are evidence within one inquiry: a specific prohibition or distinct doctrine controls when it resolves the conduct; an established permissible relationship defeats the claim on that ground; otherwise a legally sufficient unresolved allegation is decided through attribution and function under ordinary procedure. These are three routes within the updated Lemon test, not freestanding prongs, exemptions from review or an alternative test for uncertain cases.
 
 **Proposition-level authority:** Part I of the Opinion of the Court; Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy and Thomas join this modification in full, supplying five direct joins at this level of generality.
 
-**Operative qualifications:** The court identifies the governmental act—an official message, organized event, exercise of supervisory power or expenditure—and the function it performs. For financing, the question is what government purchases or performs; all religious conduct of the recipient need not become government speech. Private-access authorization, religious identity and physical location are relevant in context but are not individually decisive.
+**Limits and questions not reached:** The court identifies the governmental act—an official message, organized event, exercise of supervisory power or expenditure—and the function it performs. For financing, the question is what government purchases or performs; all religious conduct of the recipient need not become government speech. Private-access authorization, religious identity and physical location are relevant in context but are not individually decisive.
 
 Government may not organize worship as its own activity, prescribe religious profession or observance, adopt doctrine as governmental truth, solicit religious adherence through public authority, govern theology or confer civil authority on a religious basis. Denominational classifications retain their distinct strict-scrutiny rule. Independently identifiable secular work in a religious setting may be purchased with enforceable controls against devotional use and diversion. Restoration of private exercise restricted by custody or comparable governmental control remains subject to the applicable accommodation inquiry, not an automatic financing prohibition. Those distinct doctrines retain their own sources and burdens.
 
-**Controlling explanation:** Lemon addresses governmental sponsorship of religion, financing of religious functions and the improper union of civil and religious authority. Its method must identify those acts rather than condemn an independently secular service because officials supervise it to remain secular. Aguilar exposes that defect: location and repeated contact become substitutes for examining what the public program actually does. The Court therefore modifies Lemon's operation while retaining its constitutional concerns.
+Lemon addresses governmental sponsorship of religion, financing of religious functions and the improper union of civil and religious authority. Its method must identify those acts rather than condemn an independently secular service because officials supervise it to remain secular. Aguilar exposes that defect: location and repeated contact become substitutes for examining what the public program actually does. The Court therefore modifies Lemon's operation while retaining its constitutional concerns.
 
 Purpose and effects help identify the governmental function; institutional relationships show who directs it. Once prohibited conduct is established, actual conversion, religious success or a completed penalty is unnecessary. A secular objective cannot justify prohibited religious means. Conversely, a provider's religious motivation does not make its secular work devotional. Ordinary monitoring of secular performance is not itself establishment, even when repeated; civil control of doctrine and religious control of public authority remain forbidden.
 
@@ -2648,7 +2631,7 @@ This method requires real operational separation and reliable accountability for
 
 The dissent's institutional-support objection warrants scrutiny of the service, not a presumption that its secular and religious functions are inseparable. Existing specific holdings continue to govern their established relationships: Kiryas Joel restricts denominational allocation of civil power; Rosenberger permits its controlled publication benefit; Pinette and Chabad distinguish private expression and governmental attribution. The Court does not decide absent voucher, monument, legislative-prayer or accommodation programs, or declare every future application compatible with every preserved precedent.
 
-**Limits and questions not reached:** The Court decides no tuition-voucher or provider-redemption scheme, monument, legislative-prayer program, general accommodation rule or all forms of direct aid. Parental selection does not itself answer what a particular expenditure purchases; no conclusion about an absent program displaces Witters or Mueller. Religious editorial viewpoint in Rosenberger is not automatically purchased devotional instruction. Private speech, free exercise, institutional religious autonomy, denominational scrutiny and accommodation retain their distinct sources and burdens. No controlling rationale is drawn from separate opinions under Marks.
+The Court decides no tuition-voucher or provider-redemption scheme, monument, legislative-prayer program, general accommodation rule or all forms of direct aid. Parental selection does not itself answer what a particular expenditure purchases; no conclusion about an absent program displaces Witters or Mueller. Religious editorial viewpoint in Rosenberger is not automatically purchased devotional instruction. Private speech, free exercise, institutional religious autonomy, denominational scrutiny and accommodation retain their distinct sources and burdens. No controlling rationale is drawn from separate opinions under Marks.
 
 **Treatment of earlier authority:** Lemon v. Kurtzman remains governing, with its independent purpose, primary-effect and excessive-entanglement prongs modified into the three routes of this single inquiry. The actual holdings of Kiryas Joel, Rosenberger, Pinette, Chabad, Witters and Mueller remain in force; Zobrest supplies no Establishment Clause merits holding. Kiryas Joel's denominational-allocation and accommodation holdings remain intact; its preservation of Aguilar and Ball established the rule entering this decision, not a bar to the Court's express overruling. Zobrest's antecedent-law remand remains; it supplied no Establishment Clause merits holding and did not already undermine Aguilar by such a holding. Rosenberger's actual controlled vendor-funded printing benefit remains permissible on its program terms; it concerns financing, not merely facility access, and neither decided this public-teaching case nor authorized every devotional expenditure. Pinette's bounded private-expression and access holding remains; it supplies no universal forum immunity or automatic attribution from location. Chabad's contextual-attribution and access holding remains; location alone does not establish governmental sponsorship. Witters's actual benefit holding remains in force; no absent tuition-voucher or provider-redemption scheme is decided. Mueller's actual tax-benefit holding remains in force; the Court does not decide an absent funding program or silently enlarge or displace that holding.
 
@@ -2656,15 +2639,17 @@ The dissent's institutional-support objection warrants scrutiny of the service, 
 
 **Holding:** The Establishment Clause permits the described supplementary Title I service for children independently selected under neutral public eligibility criteria, delivered by public employees under public supervision with public secular materials, without religious instruction, team teaching or other cooperative instructional activity with religious-school teachers, or participation in worship, and with effective controls against diversion. Religious-school location, presumed inculcation arising from that location, incidental benefit to the school, and ordinary monitoring of that separately administered public service do not by themselves establish unconstitutional sponsorship, devotional financing or institutional control; Aguilar's categorical prohibition and Ball's corresponding Shared Time rationale are displaced at that scope.
 
-**Proposition-level authority:** Part II of the Court's opinion; the five-Justice coalition stated above directly joins the rule, its secular-control qualifications and its precise treatment of precedent.
+**Proposition-level authority:** Part II of the Court's opinion; Chief Justice Stone-Zsela and Justices O'Connor, Scalia, Kennedy and Thomas directly joins the rule, its secular-control qualifications and its precise treatment of precedent.
 
-**Controlling explanation:** The Court holds that the constitutional inquiry must distinguish the public remedial service from the religious school's own instruction. Lemon, as updated in Part I, identifies the governmental act and its religious or secular function, using purpose, effects and institutional relationships as evidence within that inquiry. Here the remedial purpose, independent selection of eligible children, public staffing and supervision, secular materials and restrictions on religious participation identify a supplementary public service. Those safeguards establish this program's severable secular operation; operational separation and reliable accountability do not invariably require wholly distinct personnel or separate institutional governance. Ordinary consultation about a child's secular educational needs is distinct from joint teaching. Neutral eligibility or public employment alone would not excuse devotional instruction or diversion.
+**Material application:** The Court holds that the constitutional inquiry must distinguish the public remedial service from the religious school's own instruction. Lemon, as updated in Part I, identifies the governmental act and its religious or secular function, using purpose, effects and institutional relationships as evidence within that inquiry. Here the remedial purpose, independent selection of eligible children, public staffing and supervision, secular materials and restrictions on religious participation identify a supplementary public service. Those safeguards establish this program's severable secular operation; operational separation and reliable accountability do not invariably require wholly distinct personnel or separate institutional governance. Ordinary consultation about a child's secular educational needs is distinct from joint teaching. Neutral eligibility or public employment alone would not excuse devotional instruction or diversion.
 
 Aguilar treated the supervision needed to preserve secular instruction as a reason to prohibit the instruction on religious premises. That categorical inference is unsound: supervising public teachers' secular work is not, without more, governing the school's religious affairs. The absence of a finding of indoctrination does not prove every possible defect absent, but location cannot substitute for the connection between the challenged public service and an actual constitutional objection. Nor does an incidental institutional benefit alone turn this separately controlled service into religious teaching.
 
 These safeguards existed when Aguilar was decided. The legal defect is the categorical inference that confuses secular supervision with religious sponsorship and control, not a newly discovered factual transformation. Continuing expense and impaired access make the consequence substantial; they are not the constitutional rule. Property, contractual, completed-transaction and educational-service interests receive their actual weight. No identified concrete property or completed-transaction entitlement requires retaining the categorical ban; established obligations and service continuity remain protected in implementation. Ball's Shared Time program implicated the corresponding inference about supplementary public teaching. Its distinct Community Education program predominantly used religious-school teachers and principals, and today's holding neither approves that arrangement nor reopens its judgment. The onsite rule applies Lemon as modified in Part I; the Court does not approve every program considered in Ball or reopen its completed judgment.
 
 **Limits and questions not reached:** Independent prohibitions on governmental worship, devotional financing and improper institutional control remain; public employment and neutral eligibility do not immunize supported devotional conduct.
+
+**Material judgment:** Both judgments vacated and remanded, 5–4, for tailored prospective Rule 60(b)(5) relief; Lemon modified as the governing test; Aguilar's categorical rule overruled and Ball's corresponding Shared Time rationale displaced at the stated scope.
 
 **Treatment of earlier authority:** Aguilar v. Felton is overruled as authority for categorically excluding this safeguarded public Title I service from religious-school premises; no reopening of completed claims or authorization of religious instruction follows. School District of Grand Rapids v. Ball loses its contrary Shared Time rationale at the same scope, insofar as religious location, presumed inculcation, incidental school benefit or ordinary secular monitoring categorically condemns the separately administered public service; its Community Education judgment and unaddressed grounds remain undisturbed. Lemon v. Kurtzman governs through the updated inquiry stated in Holding I.
 
@@ -2675,8 +2660,7 @@ For the significant-change inquiry and injunction remedy in Holdings III–IV, s
 #### City of Boerne v. Flores
 
 **Docket or dockets:** No. 95-2074.
-
-**Decided:** 1997-06-25.
+**Decided:** June 25, 1997.
 
 For Congress's congruent-and-proportional enforcement authority and its limits, see City of Boerne v. Flores, No. 95-2074, decided 1997-06-25, Constitutional Structure — Fourteenth Amendment enforcement power.
 
@@ -2707,8 +2691,7 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 #### Glickman v. Wileman Brothers & Elliott, Inc.
 
 **Docket or dockets:** No. 95-1184.
-
-**Decided:** 1997-06-25.
+**Decided:** June 25, 1997.
 
 ##### Germane generic promotion may be funded as part of this collective marketing program
 
@@ -2733,7 +2716,6 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 #### Reno v. American Civil Liberties Union
 
 **Docket or dockets:** No. 96-511.
-
 **Decided:** June 26, 1997.
 
 ##### Whether the CDA's indecency and patently-offensive restrictions satisfy the First Amendment
@@ -2797,9 +2779,9 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 
 **Proposition-level authority:** Part III of Souter's opinion, joined by Stevens, Kennedy, Ginsburg and Breyer; five direct joins. Each part has its own majority, without a Marks synthesis.
 
-**Material judgment:** Six Justices support vacatur—Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer—but only the five joining Part III adopt this bounded mandate. The sixth vacatur vote does not establish compulsory retrial.
-
 **Operative remedy or transition:** The appellate judgment is vacated without reinstating the two-year chair injunction or punitive awards. Trial, retrial or judgment without trial depends on the actual procedural record and governing law. No discontinued claim is revived and no March 1992 claim created. Prospective relief requires its own live remedy; elapsed time establishes neither mootness nor continuing chair eligibility.
+
+**Material judgment:** Six Justices support vacatur—Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer—but only the five joining Part III adopt this bounded mandate. The sixth vacatur vote does not establish compulsory retrial.
 
 **Treatment of earlier authority:** Harlow and Anderson v. Creighton preserve particularized conduct-date immunity; later merits decisions do not give retrospective notice.
 
@@ -2808,8 +2790,7 @@ For Congress's congruent-and-proportional enforcement authority and its limits, 
 #### Johnson v. Rodriguez
 
 **Docket or dockets:** Fifth Circuit Nos. 95-50879 and 96-50382; no separate Supreme Court docket assigned.
-
-**Decided:** 1998-02-17.
+**Decided:** February 17, 1998.
 
 ##### Retaliation for protected litigation
 
@@ -2846,8 +2827,7 @@ For this case’s other questions, see Civil Rights (Initial parole and confiden
 #### Shahar v. Bowers
 
 **Docket or dockets:** Eleventh Circuit No. 93-9345; no separate Supreme Court docket assigned.
-
-**Decided:** 1998-03-02.
+**Decided:** March 2, 1998.
 
 ##### Private association requires its own protection and employment inquiry
 
@@ -2882,8 +2862,7 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 #### Tanford v. Brand
 
 **Docket or dockets:** Seventh Circuit No. 96-3053; no separate Supreme Court docket stated.
-
-**Decided:** 1997-12-22.
+**Decided:** December 22, 1997.
 
 ##### The live controversy concerns the University's own devotional program
 
@@ -2911,17 +2890,14 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 **Operative remedy or transition:** Reversed and remanded, 6–3, for prospective relief limited to the supported official prayer practice, subject to continuing standing and ordinary injunction requirements. No damages, fee ruling or automatic hearing is ordered.
 
-**Treatment of earlier authority:**
-
-Lee and Ingebretsen's official-worship prohibition is applied to the actual university commencement program; their separate substantial-pressure rules remain unchanged and need not be applied to find a violation here. Engel and Schempp retain their official-worship protections despite nonsectarian wording and permission to abstain. Lemon remains the governing test as Agostini modified it: the specific-prohibition route resolves this governmental organization of worship, and primary religious effect is evidence rather than an independent prong. Agostini's onsite secular-service holding does not authorize governmental worship. Marsh is distinguished by its legislative context, and Sherman by its civic exercise. Pinette, Rosenberger, Good News and Mergens preserve genuinely private religious expression; their neutral-access holdings do not authorize governmental worship. No precedent is overruled.
+**Treatment of earlier authority:** Lee and Ingebretsen's official-worship prohibition is applied to the actual university commencement program; their separate substantial-pressure rules remain unchanged and need not be applied to find a violation here. Engel and Schempp retain their official-worship protections despite nonsectarian wording and permission to abstain. Lemon remains the governing test as Agostini modified it: the specific-prohibition route resolves this governmental organization of worship, and primary religious effect is evidence rather than an independent prong. Agostini's onsite secular-service holding does not authorize governmental worship. Marsh is distinguished by its legislative context, and Sherman by its civic exercise. Pinette, Rosenberger, Good News and Mergens preserve genuinely private religious expression; their neutral-access holdings do not authorize governmental worship. No precedent is overruled.
 
 ### Public-employee petitions for benefits
 
 #### Valot v. Southeast Local School District Board of Education
 
 **Docket or dockets:** Sixth Circuit No. 95-3390; no separate Supreme Court docket stated.
-
-**Decided:** 1998-01-05.
+**Decided:** January 5, 1998.
 
 For the independent equality and substantive-due-process claims, see Valot v. Southeast Local School District Board of Education, Sixth Circuit No. 95-3390; no separate Supreme Court docket stated, decided 1998-01-05, Civil Rights — Public employment, fiscal classifications and substantive due process.
 
@@ -2953,17 +2929,14 @@ For the related state claim’s retention after revival of federal claims, see V
 
 **Operative remedy or transition:** Count 1’s categorical denial is reversed and its defense judgment vacated; count 2 and the protected-right branch of count 3 return; independent economic equality and substantive due process remain rejected. Count 5 nonretention is vacated for reconsideration. No immediate partial liability, reinstatement, backpay, damages or compulsory proceedings are ordered.
 
-**Treatment of earlier authority:**
-
-Perry and Mt. Healthy retain the entitlement/protection distinction and actual causation defense. California Motor Transport and Smith supply the petition/access principles applied to this established benefits mechanism. Pickering, Connick and Rankin retain their employee-speech rules; the Court distinguishes the present petition rather than finding public-concern speech. Umbehr and O'Hare retain their distinct contractor and affiliation holdings and causal limits. Beach, Heller and Romer remain the ordinary equality authorities within their actual scopes. Collins supplies the limited substantive-due-process analysis; Albright remains fractured. Crawford-El, Harlow, Anderson and Elder preserve ordinary proof and personal defenses. Chicago governs supplemental discretion. No precedent is overruled.
+**Treatment of earlier authority:** Perry and Mt. Healthy retain the entitlement/protection distinction and actual causation defense. California Motor Transport and Smith supply the petition/access principles applied to this established benefits mechanism. Pickering, Connick and Rankin retain their employee-speech rules; the Court distinguishes the present petition rather than finding public-concern speech. Umbehr and O'Hare retain their distinct contractor and affiliation holdings and causal limits. Beach, Heller and Romer remain the ordinary equality authorities within their actual scopes. Collins supplies the limited substantive-due-process analysis; Albright remains fractured. Crawford-El, Harlow, Anderson and Elder preserve ordinary proof and personal defenses. Chicago governs supplemental discretion. No precedent is overruled.
 
 ### University prayer and genuine moments of silence
 
 #### Chaudhuri v. Tennessee
 
 **Docket or dockets:** Sixth Circuit No. 96-5538; no separate Supreme Court docket supplied.
-
-**Decided:** 1998-04-27.
+**Decided:** April 27, 1998.
 
 ##### Genuine silence leaves religious thought to the participant
 
@@ -2998,8 +2971,7 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 #### Perry v. Los Angeles Police Department
 
 **Docket or dockets:** Ninth Circuit No. 96-55545; no separate Supreme Court docket supplied.
-
-**Decided:** 1998-05-04.
+**Decided:** May 4, 1998.
 
 ##### Nonprofit status does not justify this difference in protected expression
 
@@ -3026,7 +2998,7 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 #### Bronx Household of Faith v. Community School District No. 10
 
 **Docket or dockets:** Second Circuit No. 96-9633; no separate Supreme Court docket supplied.
-**Decided:** 1998-05-11.
+**Decided:** May 11, 1998.
 
 ##### 1. Private worship is not government worship merely because it uses school space
 
@@ -3070,7 +3042,7 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 #### Rice v. Paladin Enterprises, Inc.
 
 **Docket or dockets:** Fourth Circuit No. 96-2412; no separate Supreme Court docket supplied.
-**Decided:** 1998-05-14.
+**Decided:** May 14, 1998.
 
 ##### Purposeful, materially effective assistance to murder has no categorical publisher immunity
 
@@ -3096,7 +3068,7 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 #### Arkansas Educational Television Commission v. Forbes
 
 **Docket or dockets:** No. 96-779.
-**Decided:** 1998-05-18.
+**Decided:** May 18, 1998.
 
 ##### 1. This selectively composed candidate debate is a nonpublic forum
 
@@ -3110,6 +3082,8 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 
 **Holding:** A genuine assessment of public support and journalistic significance may justify exclusion from this selective debate when it reasonably serves the program's purpose and is not a pretext for viewpoint discrimination. The established criteria and application satisfy that rule here; the Constitution imposes no additional prerequisite that future criteria be published.
 
+**Proposition-level authority:** O'Connor's opinion of the Court, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Breyer (six Justices).
+
 **Limits and questions not reached:** The supported public-support and journalistic criteria bear on the program, and the verdict rejects political pressure and viewpoint disagreement. Ballot qualification alone does not require admission. Sham criteria, incumbent favoritism, viewpoint pretext and inconsistent denial under actual open-access terms remain prohibited; no numerical formula or universal written policy is required.
 
 **Operative remedy or transition:** Reversed, 6–3, with directions to enter judgment for the Commission on the reviewed forum claim. No future criteria-publication condition, damages, immunity ruling or compulsory broadcast is ordered; the abandoned statutory-access claim is not revived.
@@ -3121,13 +3095,12 @@ Perry and Mt. Healthy retain the entitlement/protection distinction and actual c
 - **Good News/Good Sports and Bronx Household:** Preserve actual comparators and genuine forum boundaries; the planned selective debate differs from broad rental access.
 - **Denver Area:** No universal public-broadcast classification or government editorial immunity is drawn from its separate components or incompatible rationales.
 
-
 ### Academic sacred music, official devotion and compelled singing
 
 #### Bauchman v. West High School
 
 **Docket or dockets:** Tenth Circuit Nos. 95-4084 and 96-4101; no separate Supreme Court docket supplied.
-**Decided:** 1998-06-26.
+**Decided:** June 26, 1998.
 
 For the other questions decided in this same case, docket and date, see Federal Courts (questions: Graduation ends the student-specific prospective controversy, but legally available damages remain distinct; A categorical exclusion of earlier concrete conduct cannot support the amendment's futility denial; The dependent state-claim direction must be reconsidered with the federal disposition).
 
@@ -3149,17 +3122,16 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 **Limits and questions not reached:** The conclusion is confined to the actual option and unchanged theories. Abstention is no defense to school-organized worship, and the Court neither decides all practical consequences voluntary nor adds a formal-penalty requirement to the school-prayer precedents.
 
-**Treatment of earlier authority:** Barnette and Sherman's compelled-affirmation rule are applied, without converting abstention into a general Establishment Clause defense or adding a formal-penalty requirement to Lee or Ingebretsen.
-
 **Operative remedy or transition:** The case returns through the Tenth Circuit for reconsideration of the Establishment Clause amendment under the correct legal and evidentiary framework and for reconsideration of the dependent state-claim direction. The unaddressed timeliness ground, other independent lawful grounds, defendant-specific capacities, responsibility, immunity, damages and ordinary discretionary supplemental-jurisdiction decisions remain below. There is no compelled amendment, discovery plan, trial, liability judgment, damages award, injunction, grade change or secular-only repertoire.
+
+**Treatment of earlier authority:** Barnette and Sherman's compelled-affirmation rule are applied, without converting abstention into a general Establishment Clause defense or adding a formal-penalty requirement to Lee or Ingebretsen.
 
 ### Cabaret operational rules, narrowed overbreadth and visible images
 
 #### Ino Ino, Inc. v. City of Bellevue
 
-**Docket or dockets:** 97-858; Washington Nos. 62941-2, 62939-1 and 62940-4.
-
-**Decided:** 1998-09-28.
+**Docket or dockets:** No. 97-858; Washington Nos. 62941-2, 62939-1 and 62940-4.
+**Decided:** September 28, 1998.
 
 ##### The supported operational rules regulate conduct while preserving expression
 
@@ -3167,13 +3139,13 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 **Proposition-level authority:** Opinion of the Court (Kennedy). Kennedy's Part II; Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; nine direct rationale votes.
 
-**Limits and questions not reached:** Bellevue City Code §5.08.070(A)(6), as authoritatively construed, requires four feet between a nonstage performer and that performer's customer, measured between bodies rather than outstretched arms; it does not require separation from every person in the room. Section (A)(1) permits exposure of the female breast below the top of the areola, or the pubic region, anus, buttocks, vulva or genitals only on a stage at least eighteen inches above the immediate floor and at least eight feet from the nearest public patron. Section (D)(2) requires sufficient, equally distributed lighting throughout public areas so objects remain plainly visible, with thirty lux measured horizontally thirty inches above the floor on ten-foot centers, not at every possible point. Section (E) closes the cabaret to public operation from 2 a.m. to 10 a.m., leaving sixteen daily hours.
-
 **Material application:** United States v. O'Brien requires governmental authority, an important or substantial interest, a purpose unrelated to expressive suppression, and an incidental burden no greater than essential to that interest. Ward v. Rock Against Racism requires genuine fit and sufficient remaining channels without a universal least-restrictive-means test. Barnes v. Glen Theatre recognizes the expressive interest through distinct opinions; no single Barnes rationale authorizes dispensing with scrutiny of every cabaret-specific restriction. City of Renton v. Playtime Theatres permits attention to actual secondary effects, not hostility to the communication itself.
 
 The supported contact incidents and visibility difficulties justify the actual body-to-body four-foot rule and elevated stage eight feet from patrons. A six-foot stage separation allowed a tall patron to reach a dancer. The specified lighting measurements constrain enforcement discretion while aiding observation. The hours rule addresses the late-night movement of patrons from closing bars and retains sixteen daily hours of performance. These provisions regulate the physical setting; the Court rejects the lower court's rational-basis-only account of stage dancing.
 
 The record does not establish that these bounded rules eliminate practical expression. A business has no guaranteed profit margin, but proof that regulation destroys meaningful channels would matter; inevitable closure is not the exclusive measure of speech injury. The rejected forecast cannot be assessed as though the law required eight or nine feet between table-dance bodies. Madsen and Schenck require attention to each burden but address injunctions; their heightened remedial standard is not silently imposed on all legislation. No categorical immunity, morality-only justification or national distance safe harbor follows.
+
+**Limits and questions not reached:** Bellevue City Code §5.08.070(A)(6), as authoritatively construed, requires four feet between a nonstage performer and that performer's customer, measured between bodies rather than outstretched arms; it does not require separation from every person in the room. Section (A)(1) permits exposure of the female breast below the top of the areola, or the pubic region, anus, buttocks, vulva or genitals only on a stage at least eighteen inches above the immediate floor and at least eight feet from the nearest public patron. Section (D)(2) requires sufficient, equally distributed lighting throughout public areas so objects remain plainly visible, with thirty lux measured horizontally thirty inches above the floor on ten-foot centers, not at every possible point. Section (E) closes the cabaret to public operation from 2 a.m. to 10 a.m., leaving sixteen daily hours.
 
 **Treatment of earlier authority:**
 
@@ -3190,9 +3162,9 @@ The record does not establish that these bounded rules eliminate practical expre
 
 **Proposition-level authority:** Opinion of the Court (Kennedy). Kennedy's Part III; Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight direct rationale votes. Stone-Zsela concurs in the judgment on this component.
 
-**Limits and questions not reached:** The adult-entertainment definition, §5.08.010(B), covers performances with specified anatomical exposure, predominant emphasis on sexual activities, or intended sexual stimulation conducted regularly or as a substantial part of the premises' activity. The regular-or-substantial condition belongs to the third branch, not all three. Section .070(F) preserves nonobscene plays, operas, musicals and other dramatic works; nonobscene classes, seminars and lectures held for serious scientific or educational purposes; and nonobscene exhibitions, performances, expressions and dances. Its stated exception concerns the sexual conduct described in RCW 7.48A.010(2)(b)(ii)–(iii): masturbation, oral-genital acts, bestiality, excretory functions, lewd genital exhibition, and violent or destructive sexual acts including mutilation, dismemberment, rape or torture. The Washington court construes the interaction with (A)(5) to prohibit only obscene conduct, not those subjects irrespective of obscenity. The incorporated obscenity criteria require prurient appeal under contemporary community standards, the specified patently offensive depiction or description, and absence of serious literary, artistic, political or scientific value when the work and its context are considered as a whole.
-
 **Material application:** Broadrick v. Oklahoma requires real and substantial overbreadth compared with a conduct regulation's legitimate sweep; New York v. Ferber preserves the protected-expression inquiry. The definition's hypothetical occasional or revue applications do not establish substantial overbreadth on the presented record of the live activity studied. The four-foot rule applies to the performer's customer rather than every member of the public. Section (F) protects the three stated nonobscene categories, and the Washington court reads its sexual-conduct exclusion with the statutory obscenity criteria rather than as an exception for all nonobscene depictions of the listed acts. That controlling state construction defeats the asserted nonobscene reach of (A)(5). The Court does not strike the defined live-entertainment category merely because every conceivable venue has not been separately studied. It equally does not endorse a categorical rule that every adult-entertainment definition is valid. The independent outdoor prohibition has a different actual scope and receives its own analysis.
+
+**Limits and questions not reached:** The adult-entertainment definition, §5.08.010(B), covers performances with specified anatomical exposure, predominant emphasis on sexual activities, or intended sexual stimulation conducted regularly or as a substantial part of the premises' activity. The regular-or-substantial condition belongs to the third branch, not all three. Section .070(F) preserves nonobscene plays, operas, musicals and other dramatic works; nonobscene classes, seminars and lectures held for serious scientific or educational purposes; and nonobscene exhibitions, performances, expressions and dances. Its stated exception concerns the sexual conduct described in RCW 7.48A.010(2)(b)(ii)–(iii): masturbation, oral-genital acts, bestiality, excretory functions, lewd genital exhibition, and violent or destructive sexual acts including mutilation, dismemberment, rape or torture. The Washington court construes the interaction with (A)(5) to prohibit only obscene conduct, not those subjects irrespective of obscenity. The incorporated obscenity criteria require prurient appeal under contemporary community standards, the specified patently offensive depiction or description, and absence of serious literary, artistic, political or scientific value when the work and its context are considered as a whole.
 
 **Treatment of earlier authority:**
 
@@ -3205,9 +3177,9 @@ The record does not establish that these bounded rules eliminate practical expre
 
 **Proposition-level authority:** Opinion of the Court (Kennedy). Kennedy's Part IV, joined by all seven other Associates; eight direct rationale votes. Stone-Zsela does not join.
 
-**Limits and questions not reached:** Section .070(B)(2) separately prohibits a performance, photograph, drawing, sketch or other pictorial representation displaying breasts below the top of the areola, pubic hair, buttocks, genitals or anus from being visible outside the cabaret. Its state construction limits it to adult-cabaret performances and their images; it does not add an obscenity or material-obscene-as-to-minors condition. The (A)(5) construction is not transferred to (B)(2).
-
 **Material application:** Erznoznik v. City of Jacksonville protects public displays from broad suppression merely because unwilling viewers can see them. Madsen preserves that principle even in its distinct injunction setting: distress at a visible image is not itself a sufficient ground for banning it. The City invokes children and other passersby, but (B)(2) contains no material-obscene-as-to-minors definition and no captive-home predicate. A picture of protected performance is representation, not the sexual contact addressed by the operational rules. Limiting the ban to cabaret performances does not cure that defect. The state construction of (A)(5) cannot be silently inserted into a different provision. Independent lawful public-nudity, obscenity, trespass and neutral-sign restrictions retain their own operation. State courts must determine severability and conforming relief; the Court writes no replacement display code and authorizes no violation of independently valid rules.
+
+**Limits and questions not reached:** Section .070(B)(2) separately prohibits a performance, photograph, drawing, sketch or other pictorial representation displaying breasts below the top of the areola, pubic hair, buttocks, genitals or anus from being visible outside the cabaret. Its state construction limits it to adult-cabaret performances and their images; it does not add an obscenity or material-obscene-as-to-minors condition. The (A)(5) construction is not transferred to (B)(2).
 
 **Treatment of earlier authority:**
 
@@ -3222,7 +3194,6 @@ Related questions in Ino Ino, Inc. v. City of Bellevue, 1998-09-28, dockets 97-8
 #### Pearson v. Hines
 
 **Docket or dockets:** Ninth Circuit Nos. 95-17259 and 95-17260; no separate Supreme Court docket supplied.
-
 **Decided:** June 22, 1998.
 
 ##### A false retaliatory charge causing concrete discipline violates the protected grievance right
@@ -3303,7 +3274,7 @@ For the officers’ defense, see [conduct-date fair warning](../HOLDINGS.md#whet
 #### National Endowment for the Arts v. Finley
 
 **Docket or dockets:** No. 97-371.
-**Decided:** 1998-06-25.
+**Decided:** June 25, 1998.
 
 ##### The consideration requirement is not facially invalid under the First Amendment
 
@@ -3323,16 +3294,16 @@ For the officers’ defense, see [conduct-date fair warning](../HOLDINGS.md#whet
 
 **Limits and questions not reached:** Actual discriminatory applications remain reviewable. The decision awards no grant and supplies no immunity for coercive licensing or criminal speech restrictions.
 
-**Treatment of earlier authority:** The speech-protective concern with uncontrolled coercive discretion is preserved; its demands are applied in light of this program's actual grant function rather than transferred unchanged from criminal or licensing rules.
-
 **Operative remedy or transition:** The Ninth Circuit judgment and the facial injunction are reversed. The case returns for implementation of that disposition. No application-specific judgment or new grant decision is commanded, and the settled claims remain settled.
+
+**Treatment of earlier authority:** The speech-protective concern with uncontrolled coercive discretion is preserved; its demands are applied in light of this program's actual grant function rather than transferred unchanged from criminal or licensing rules.
 
 ### Teacher attendance-report speech and the asserted operational impairment
 
 #### Brewster v. Board of Education
 
 **Docket or dockets:** Ninth Circuit No. 97-55203; no separate Supreme Court docket established.
-**Decided:** 1998-08-17.
+**Decided:** August 17, 1998.
 
 For the other questions decided in this same case, docket and date, see Federal Courts (questions: The separable legal immunity grounds are reviewable on the proper assumptions); Civil Rights (questions: Contextual balancing neither grants nor defeats immunity automatically; The actual salary process supports personal immunity for reduction and reported recovery; Personal proof, claim boundaries and ordinary proceedings remain distinct).
 
@@ -3344,6 +3315,12 @@ For the other questions decided in this same case, docket and date, see Federal 
 
 **Limits and questions not reached:** No realized operational damage is universally necessary; manner, timing, genuine working relationships and reasonable forecasts remain relevant. The holding does not protect every internal financial complaint. Later audit disproof proves neither knowing/reckless falsity nor prior lawful motive; Clarke's separate fraud allegation is not imputed to Furuno. The five reversal votes exclude Stone-Zsela's distinct vacatur vote.
 
+**Operative remedy or transition:** The case returns through the Ninth Circuit for proceedings consistent with the component judgment. Furuno's immunity award on the particular attendance-speech legal ground is reversed, leaving denial of that defense effective on the assumed account. The common speech-immunity disposition for Jenkins, Clarke and each named individual Board member is vacated; proper individual legal defenses and ordinary factual treatment remain available. The Court does not decide their unaddressed personal-evidence fallback or assign Furuno's role to them.
+
+The circuit's personal salary-immunity disposition remains in effect for every individual on the common ground, covering both prospective reduction and reported retrospective recovery. Jenkins's actual process role does not establish the participation of Furuno, Clarke or any member. No wage calculation, withholding date, repayment or entitlement ruling follows. Actual surviving entity, official-capacity or equitable matters retain their own scope; none is created by this decision, and the excluded union-speech, state and failure-to-train matters are not revived.
+
+No ultimate liability, damages, reinstatement, restoration of salary, costs, compulsory trial, discovery or hearing is ordered. Ordinary proceedings and genuinely supported independent defenses remain, subject to the settled mandate and rules for authorized review.
+
 **Treatment of earlier authority:**
 
 - Pickering is applied with its close-relationship limits.
@@ -3353,13 +3330,6 @@ For the other questions decided in this same case, docket and date, see Federal 
 - Waters preserves genuine lawful grounds at its limited majority scope.
 - Jeffries informs present application without earlier notice.
 - Mt. Healthy preserves actual cause and the distinct same-decision defense.
-
-**Operative remedy or transition:** The case returns through the Ninth Circuit for proceedings consistent with the component judgment. Furuno's immunity award on the particular attendance-speech legal ground is reversed, leaving denial of that defense effective on the assumed account. The common speech-immunity disposition for Jenkins, Clarke and each named individual Board member is vacated; proper individual legal defenses and ordinary factual treatment remain available. The Court does not decide their unaddressed personal-evidence fallback or assign Furuno's role to them.
-
-The circuit's personal salary-immunity disposition remains in effect for every individual on the common ground, covering both prospective reduction and reported retrospective recovery. Jenkins's actual process role does not establish the participation of Furuno, Clarke or any member. No wage calculation, withholding date, repayment or entitlement ruling follows. Actual surviving entity, official-capacity or equitable matters retain their own scope; none is created by this decision, and the excluded union-speech, state and failure-to-train matters are not revived.
-
-No ultimate liability, damages, reinstatement, restoration of salary, costs, compulsory trial, discovery or hearing is ordered. Ordinary proceedings and genuinely supported independent defenses remain, subject to the settled mandate and rules for authorized review.
-
 
 ### Assigned reporting of suspected government wrongdoing
 
@@ -3405,13 +3375,23 @@ No ultimate liability, damages, reinstatement, restoration of salary, costs, com
 #### Boring v. Buncombe County Board of Education
 
 **Docket or dockets:** No. 97-1835.
-**Decided:** 1999-02-17.
+**Decided:** February 17, 1999.
 
 ##### Assigned instructional production and the asserted personal speech right
 
 **Holding:** A public-school teacher's selection, production, and direction of material as part of the assigned school instructional program constitute institutional curricular expression subject to the school system's lawful control; the artistic discretion entrusted to the teacher does not, on this claim, create a personal First Amendment right against curricular and related employment control. This rule concerns the assigned school production, and does not authorize punishment of separate citizen speech or an independently unconstitutional classification or exclusion.
 
 **Proposition-level authority:** Stone-Zsela's complete opinion of the Court, joined by Stone-Zsela, O'Connor, Scalia, Kennedy, and Thomas, supplies five direct rationale votes.
+
+**Limits and questions not reached:** The teacher's delegated selection and direction of this school instructional production do not supply the personal speech entitlement claimed against curricular and related employment control. That limited institutional-content rule leaves student expression, separate citizen speech, independent constitutional prohibitions, and other sources of employment protection in place. The decision adopts no universal rule for government employees' assigned speech and no constitutional safe harbor based on any conceivable pedagogical reason.
+
+**Operative remedy or transition:** Affirmed, 5–4.
+
+**Material judgment:** Supporting: Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas.
+
+Opposing: Stevens, Souter, Ginsburg, Breyer.
+
+The dismissal of the granted First Amendment claim remains in force. The Court orders no further remedy and does not reopen claims outside the grant.
 
 **Treatment of earlier authority:**
 
@@ -3426,29 +3406,18 @@ No ultimate liability, damages, reinstatement, restoration of salary, costs, com
 
 No precedent is overruled.
 
-**Limits and questions not reached:** The teacher's delegated selection and direction of this school instructional production do not supply the personal speech entitlement claimed against curricular and related employment control. That limited institutional-content rule leaves student expression, separate citizen speech, independent constitutional prohibitions, and other sources of employment protection in place. The decision adopts no universal rule for government employees' assigned speech and no constitutional safe harbor based on any conceivable pedagogical reason.
-
-**Operative remedy or transition:** **Affirmed, 5–4.**
-
-**Supporting:** Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas.
-**Opposing:** Stevens, Souter, Ginsburg, Breyer.
-
-The dismissal of the granted First Amendment claim remains in force. The Court orders no further remedy and does not reopen claims outside the grant.
-
 ### III. A denominator rule does not compel political speech
 
 #### Citizens for a Constitutional Convention v. Yoshina
 
 **Docket or dockets:** No. 98-671; Ninth Circuit Nos. 97-16408, 97-16543, 97-16540 and 97-16596.
-**Decided:** 1999-01-21.
+**Decided:** January 21, 1999.
 
 ##### III. A denominator rule does not compel political speech
 
 **Holding:** A neutral referendum-approval threshold may include blank ballots in the denominator without compelling voters to espouse opposition when blanks remain accurately counted and reported as blanks and the rule does not discriminate among identifiable voters. The legal consequence of abstention does not itself supply the asserted First Amendment violation.
 
 **Proposition-level authority:** Part III of Souter's opinion is joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer. Those eight Justices supply a controlling majority. Stone-Zsela agrees only with rejection of this claim and adds no ground.
-
-
 
 For the other questions in Citizens for a Constitutional Convention v. Yoshina, decided 1999-01-21, at the dockets stated above, see Federal Courts, Election Law. The complete event-wide precedent treatment and operative mandate appear with this case in Election Law.
 
@@ -3457,7 +3426,7 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 #### Greater New Orleans Broadcasting Association, Inc. v. United States
 
 **Docket or dockets:** No. 98-387.
-**Decided:** 1999-06-14.
+**Decided:** June 14, 1999.
 
 ##### Direct and material advancement
 
@@ -3471,6 +3440,10 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 
 **Proposition-level authority for alternative holding:** The same eight-Justice Court-opinion coalition directly joins this independently sufficient ground, with the same stated reservations.
 
+**Limits and questions not reached:** The described lawful private-casino advertising is protected against this federal prohibition because each of two ordinary commercial-speech requirements fails independently. False or misleading advertisements, promotion of unlawful transactions, targeting minors and materially narrower evidence-supported restrictions remain outside the holding. Direct regulation of gambling survives. Other asserted applications require their own justification; neither §1304 nor the FCC restriction is erased in all settings.
+
+**Operative remedy or transition:** Reversed and remanded, 9–0. **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. The Government may not enforce §1304 against these truthful, nonmisleading advertisements for lawful private-casino gambling. Relief concerning the companion FCC restriction conforms to that same as-applied prohibition. Section 1304 and the rule are not facially invalidated; no damages or replacement gambling policy is ordered.
+
 **Treatment of earlier authority:**
 
 - Central Hudson supplies ordinary lawful/nonmisleading commercial-speech review, substantial interest, material advancement and reasonable fit.
@@ -3482,16 +3455,12 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 - Edge retains its record-specific meaningful-reduction and state-accommodation holding; the different statutory permissions and mechanism here do not reproduce it.
 - Posadas is not overruled through this as-applied decision, and no categorical constitutional rule against all vice regulation is adopted.
 
-**Limits and questions not reached:** The described lawful private-casino advertising is protected against this federal prohibition because each of two ordinary commercial-speech requirements fails independently. False or misleading advertisements, promotion of unlawful transactions, targeting minors and materially narrower evidence-supported restrictions remain outside the holding. Direct regulation of gambling survives. Other asserted applications require their own justification; neither §1304 nor the FCC restriction is erased in all settings.
-
-**Operative remedy or transition:** **Reversed and remanded, 9–0.** **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. The Government may not enforce §1304 against these truthful, nonmisleading advertisements for lawful private-casino gambling. Relief concerning the companion FCC restriction conforms to that same as-applied prohibition. Section 1304 and the rule are not facially invalidated; no damages or replacement gambling policy is ordered.
-
 ### Parental choice does not alter the constitutional character of what government purchases
 
 #### Jackson v. Benson
 
-**Docket or dockets:** No. 98-376
-**Decided:** 1999-03-16.
+**Docket or dockets:** No. 98-376.
+**Decided:** March 16, 1999.
 
 ##### Parental choice does not alter the constitutional character of what government purchases
 
@@ -3504,6 +3473,16 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 **Holding:** The federal approval and its dependent blanket injunction-dissolution direction are vacated, and the lower courts must determine appropriate provider/payment relief and state-law severability under the funded-function holding. Relief must prevent the established federal conflict while preserving lawful severable applications; the judgment neither rewrites state law nor commands an immediate ban on every payment or religious provider.
 
 **Proposition-level authority:** O'Connor's Part II is joined by Stevens, Souter, Ginsburg and Breyer. Those five directly support this disposition and remedy. Stone-Zsela seeks the different reversal and mandatory direction stated separately; the three affirming dissenters' conditional acceptance of remedial limits supplies no extra vacatur vote.
+
+**Limits and questions not reached:** Courts examine the actual expenditure and the function it finances; labels such as "voucher," "parental choice" and "secular grant" are evidence of a program's structure, not answers. A religious institution may provide an independently identifiable secular service where the funded work is genuinely secular and enforceable conditions prevent public payment for devotional activity. Genuinely private benefits and private forum access remain distinct. Religious affiliation alone neither proves a violation nor establishes an entitlement to funding. The rule does not prohibit every benefit involving a religious institution or create a right to public subsidy, and the judgment commands no immediate ban on every payment or religious provider. Provider/payment relief and state-law severability are remand work under that rule.
+
+**Operative remedy or transition:** Vacated and remanded, 5-4 on that disposition.
+
+**Material judgment:** Supporting: Justices Stevens, O'Connor, Souter, Ginsburg and Breyer.
+
+Opposing the Court's disposition: Chief Justice Stone-Zsela would reverse the federal approval and remand with the payment-preventing direction described in his separate opinion. Justices Scalia, Kennedy and Thomas would affirm the federal approval. Stone-Zsela joins the Court's substantive financing rule but not its vacatur or remedial disposition.
+
+The lower courts must apply the actual funded-function holding to provider/payment scope, appropriate relief and state-law severability. They may use the existing record where sufficient; no new trial or submissions are automatically required. Lawful secular applications and the actual enrollment-status qualification remain protected. No blanket statewide funding cutoff, school closure, pupil transfer, recoupment or damages award follows from this judgment.
 
 **Treatment of earlier authority:**
 
@@ -3518,22 +3497,12 @@ For the other questions in Citizens for a Constitutional Convention v. Yoshina, 
 - **Dalton v. Little Rock Family Planning Services; Leavitt v. Jane L.:** Applied to conflict-specific relief and preservation of independently supported protection while state-law severability is resolved.
 - **American Manufacturers v. Sullivan:** Preserves review of government's own conduct despite private-carrier nonattribution. It supplies no Establishment Clause financing exemption.
 
-**Limits and questions not reached:** Courts examine the actual expenditure and the function it finances; labels such as "voucher," "parental choice" and "secular grant" are evidence of a program's structure, not answers. A religious institution may provide an independently identifiable secular service where the funded work is genuinely secular and enforceable conditions prevent public payment for devotional activity. Genuinely private benefits and private forum access remain distinct. Religious affiliation alone neither proves a violation nor establishes an entitlement to funding. The rule does not prohibit every benefit involving a religious institution or create a right to public subsidy, and the judgment commands no immediate ban on every payment or religious provider. Provider/payment relief and state-law severability are remand work under that rule.
-
-**Operative remedy or transition:** **Vacated and remanded, 5-4 on that disposition.**
-
-**Supporting:** Justices Stevens, O'Connor, Souter, Ginsburg and Breyer.
-
-**Opposing the Court's disposition:** Chief Justice Stone-Zsela would reverse the federal approval and remand with the payment-preventing direction described in his separate opinion. Justices Scalia, Kennedy and Thomas would affirm the federal approval. Stone-Zsela joins the Court's substantive financing rule but not its vacatur or remedial disposition.
-
-The lower courts must apply the actual funded-function holding to provider/payment scope, appropriate relief and state-law severability. They may use the existing record where sufficient; no new trial or submissions are automatically required. Lawful secular applications and the actual enrollment-status qualification remain protected. No blanket statewide funding cutoff, school closure, pupil transfer, recoupment or damages award follows from this judgment.
-
 ### 2. The actually selective debate is a nonpublic forum
 
 #### Marcus v. Iowa Public Television
 
 **Docket or dockets:** No. 98-710.
-**Decided:** 1999-01-13.
+**Decided:** January 13, 1999.
 
 ##### 2. The actually selective debate is a nonpublic forum
 
@@ -3549,7 +3518,11 @@ The lower courts must apply the actual funded-function holding to provider/payme
 
 **Proposition-level authority:** Part III of O'Connor's opinion is joined by Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas and Breyer: six Justices. Stevens, Souter and Ginsburg dissent from the sufficiency of Iowa's standards and would vacate the rejection of the common policy claim and remand.
 
-**Limits and operative remedy:** The Court does not approve categorical exclusion of idea-centered campaigns, manipulation favoring incumbent parties, or rejection of a genuinely viable minor-party candidate simply because of party status. Offering another program does not cure viewpoint discrimination. The program-guide correction request fails only as derivative relief for the rejected forum claim; no independent cause of action, current guide dissemination, reputational injury or correction entitlement is decided. The judgment orders no new broadcast, future inclusion, damages or statutory access remedy.
+**Limits and questions not reached:** Forbes continues to govern genuinely selective public-broadcast debates. Iowa's supported contextual editorial judgment satisfies that rule without a new universal formula or procedural prerequisite, while viewpoint, pretext, actual-comparator and forum-boundary review remain required. The committee-specific Article III holding permits review of this common policy challenge; it does not keep all former candidates' individual demands alive. The affirmed denial of the common forum claim defeats its derivative equitable relief, including the guide-correction request only in that capacity.
+
+**Operative remedy or transition:** The Court does not approve categorical exclusion of idea-centered campaigns, manipulation favoring incumbent parties, or rejection of a genuinely viable minor-party candidate simply because of party status. Offering another program does not cure viewpoint discrimination. The program-guide correction request fails only as derivative relief for the rejected forum claim; no independent cause of action, current guide dissemination, reputational injury or correction entitlement is decided. The judgment orders no new broadcast, future inclusion, damages or statutory access remedy.
+
+Affirmed, 6–3. Supporting: Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas and Breyer. Opposing: Stevens, Souter and Ginsburg. The affirmance denies declaratory, injunctive and program-guide correction relief insofar as it depends on the rejected forum violation. It decides no independent guide claim, establishes no continuing guide injury, and orders no replacement broadcast, future admission or damages.
 
 **Treatment of earlier authority:**
 
@@ -3561,11 +3534,6 @@ The lower courts must apply the actual funded-function holding to provider/payme
 - **Norman v. Reed (January 14, 1992):** Its continuing-party-interest analysis informs the recurrence inquiry. Its actual party-qualification consequences are not imported into this record.
 - **Chandler v. Miller (April 15, 1997):** Its reliance on the candidate's stated future candidacy is distinguished from this continuing committee's established electoral activity; that individual proof is not made an exclusive method of demonstrating recurrence.
 - **Honig v. Doe, 484 U.S. 305:** Applied for a supported likelihood assessment rather than certainty of repetition. No general post-grant relaxation of Article III is adopted.
-
-**Limits and questions not reached:** Forbes continues to govern genuinely selective public-broadcast debates. Iowa's supported contextual editorial judgment satisfies that rule without a new universal formula or procedural prerequisite, while viewpoint, pretext, actual-comparator and forum-boundary review remain required. The committee-specific Article III holding permits review of this common policy challenge; it does not keep all former candidates' individual demands alive. The affirmed denial of the common forum claim defeats its derivative equitable relief, including the guide-correction request only in that capacity.
-
-**Operative remedy or transition:** **Affirmed, 6–3.** Supporting: Stone-Zsela, O'Connor, Scalia, Kennedy, Thomas and Breyer. Opposing: Stevens, Souter and Ginsburg. The affirmance denies declaratory, injunctive and program-guide correction relief insofar as it depends on the rejected forum violation. It decides no independent guide claim, establishes no continuing guide injury, and orders no replacement broadcast, future admission or damages. 
-
 
 For the other questions in Marcus v. Iowa Public Television, decided 1999-01-13, at the dockets stated above, see Federal Courts.
 
@@ -3588,15 +3556,13 @@ The statute's distinct restrictions remain distinct. Paragraph (3) addresses cur
 
 **Treatment of earlier authority:** Lanphere & Urbaniak supplies scrutiny of speech-selected access/use conditions; Houchins supplies no general records entitlement. Central Hudson governs lawful nonmisleading commercial speech, Discovery Network requires a relation between category and harm, Edenfield requires real harm and material advancement, and Fox requires reasonable fit without least-restrictive-means review. Paul P. supplies a limited residential-privacy interest without determining this classification.
 
-
 ##### What controlling authority supports the commercial-application remand
+
+**Authority of the judgment:** The Ninth Circuit judgment is set aside 7–2 (Stone-Zsela, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer); the commercial application remains open 5–4 (Stone-Zsela, Souter, Thomas, Ginsburg and Breyer). Breyer's Part III has only Souter, Thomas and Ginsburg as joins. No Marks rationale controls this remand: Stone-Zsela's facial and remedial ground is not a logical subset of the plurality's analysis; the other judgment supporters would resolve the commercial merits rather than leave them open.
 
 **Limits and questions not reached:** No holding declares the commercial-use classification valid or invalid. The independently unanimous scrutiny rule controls, while the plurality privacy comparison and proposed decree treatment do not.
 
 **Operative remedy or transition:** No five-Justice instruction dissolves or continues the existing declaratory or injunctive relief. The Ninth Circuit addresses the actual decree and proper parties; LAPD's appeal does not dissolve the separate restraint on the nonappealing Attorney General.
-
-**Authority of the judgment:** The Ninth Circuit judgment is set aside 7–2 (Stone-Zsela, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer); the commercial application remains open 5–4 (Stone-Zsela, Souter, Thomas, Ginsburg and Breyer). Breyer's Part III has only Souter, Thomas and Ginsburg as joins. No Marks rationale controls this remand: Stone-Zsela's facial and remedial ground is not a logical subset of the plurality's analysis; the other judgment supporters would resolve the commercial merits rather than leave them open.
-
 
 For the maintained-own-injury and alternative-ground holdings in United Reporting, December 7, 1999, No. 98-678, see Federal Courts — Own-injury claims and appellate scope.
 
@@ -3635,16 +3601,15 @@ For the maintained-own-injury and alternative-ground holdings in United Reportin
 
 **Limits and questions not reached:** Approval can be oral, written or electronic and lasts until revoked or limited. The carrier must prove compliant oral approval and keep notice and approval records at least one year. Prior intelligible, nonmisleading notice identifies information, recipients, purposes, confidentiality rights and duty, precise approval/denial steps, revocation or limitation, and that refusal leaves subscribed service unaffected. Written notice must be legible and readily apparent, and any partial translation requires translation of the whole. Solicitation must be proximate to notice; it may describe tailored-offering benefits and possible disclosure on affirmative written request, but may not encourage freezing third-party access. The removed same-document rule is distinct. Mixed response evidence and expense remain real burdens; silence, nonresponse and the outbound hang-up/no-further-call category do not establish informed refusal or consent. Other marketing channels mitigate rather than erase the burden.
 
-**Treatment of earlier authority:** Fox supplies proportional fit without least restrictive means. Edenfield, Lanphere and Went For It retain the burden of a supported application; Greater New Orleans does not transform every less burdensome alternative into a constitutional command.
-
 **Operative remedy or transition:** Reverse the First Amendment ground for vacatur of the challenged approval application. The separate statutory question and bounded implementation remedy appear under Administrative Law — Telecommunications customer approval, U.S. West, February 7, 2000, Tenth Circuit No. 98-9518.
+
+**Treatment of earlier authority:** Fox supplies proportional fit without least restrictive means. Edenfield, Lanphere and Went For It retain the burden of a supported application; Greater New Orleans does not transform every less burdensome alternative into a constitutional command.
 
 ### Public financing of integrated devotional instruction
 
 #### Strout v. Albanese
 
 **Docket or dockets:** No Supreme Court docket supplied; review of First Circuit No. 98-1986, 178 F.3d 57.
-
 **Decided:** February 28, 2000.
 
 ##### Maine may refuse the integrated devotional tuition presented here
@@ -3688,8 +3653,6 @@ For the maintained-own-injury and alternative-ground holdings in United Reportin
 - **Zobrest v. Catalina Foothills School District:** Its antecedent-law remand supplies no Establishment Clause merits holding or general tuition entitlement.
 - **Bronx Household of Faith v. Community School District No. 10:** Its bounded private-expression and worship-access protection remains intact; forum access differs from purchasing integrated instruction.
 
-
-
 ### Public funding of a religious prison rehabilitation curriculum
 
 #### Americans United for Separation of Church and State v. Prison Fellowship Ministries, Inc. (judgment below, 509 F.3d 406) — financing the curriculum
@@ -3714,7 +3677,6 @@ For the [scope of the injunction and limits on repayment](../HOLDINGS.md#how-far
 #### Board of Regents of the University of Wisconsin System v. Southworth, 529 U.S. 217 (2000)
 
 **Docket or dockets:** No. 98-1189; Seventh Circuit Nos. 97-3510 and 97-3548.
-
 **Decided:** March 22, 2000.
 
 ##### Whether a broad independent student-expression program may use a general compulsory fee without ideological refunds
@@ -3757,14 +3719,11 @@ No Establishment, free-exercise, RFRA or state claim is revived or decided. Reli
 - **Air Line Pilots Association v. Miller, May 26, 1998:** Its distinction between offering impartial arbitration and requiring nonconsenting objectors to exhaust it remains unchanged. No new mandatory arbitration mechanism is created.
 - **Agostini v. Felton, June 23, 1997; Jackson v. Benson, March 16, 1999; Strout v. Albanese, February 28, 2000:** Their distinct rules concerning the actual governmental religious function remain effective. This private-expression decision does not replace Agostini's unified Lemon inquiry, authorize a devotional purchase or treat religious identity alone as governmental religious work.
 
-
-
 ### Communicative targeting in public-nudity regulation
 
 #### City of Erie v. Pap's A.M., 529 U.S. 277 (2000)
 
 **Docket or dockets:** No. 98-1161.
-
 **Decided:** March 29, 2000.
 
 For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 2000, No. 98-1161, see Federal Courts — Continuing adversity in review of a state judgment.
@@ -3780,8 +3739,6 @@ For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 
 **Operative remedy or transition:** Affirm the Pennsylvania judgment 5–4, leaving its existing severance of sections 1(c) and 2 intact and the other conduct prohibitions undisturbed. The common as-applied rationale neither narrows the existing decree nor restores severed applications; no new evidentiary or remedial proceeding is ordered.
 
 **Treatment of earlier authority:** O'Brien's requirement of a justification unrelated to suppressing expression is applied rather than displaced. Existing content-neutrality doctrine continues to examine operation and justification. The separate advancement-and-fit inquiry remains available for genuinely incidental regulation; no majority adopts Part III's present-record insufficiency ground. No precedent is overruled.
-
-
 
 ### Content-selected cable restrictions and household blocking
 
@@ -3816,7 +3773,7 @@ For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 
 
 **Limits and questions not reached:** Section 504, codified at §560, requires a cable operator, upon a subscriber's request and without charge to that subscriber, to fully scramble or block each channel's audio and video so that a nonsubscriber does not receive it. It has no independent indecency or sexually oriented channel trigger. Subsection (b) supplies the same scrambling definition. This command took effect February 8, 1996. Subscriber-selected blocking and §505's default/time restriction are distinct; compliance with one does not automatically satisfy the other. Free service to the subscriber does not mean zero operator equipment or installation cost. Section 504 itself contains no notice program.
 
-**Limits and questions not reached:** The adjudication concerns protected nonobscene adult programming. Equal protection, vagueness, obscenity enforcement and evidence-supported narrower measures are not decided. The lower court’s announced contractual-notice direction is neither a proved implementation event nor a new Supreme Court notice-power holding; inadequate notice does not automatically restore §505.
+The adjudication concerns protected nonobscene adult programming. Equal protection, vagueness, obscenity enforcement and evidence-supported narrower measures are not decided. The lower court’s announced contractual-notice direction is neither a proved implementation event nor a new Supreme Court notice-power holding; inadequate notice does not automatically restore §505.
 
 **Operative remedy or transition:** Affirm the declaration and enforcement injunction at their adjudicated scope. Section 504 survives separately. No proof-repair remand, technical program, mandatory device, new hours, publicity order or nonparty obligation is directed.
 
@@ -3834,7 +3791,6 @@ For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 
 #### Hill v. Colorado, 530 U.S. 703 (2000)
 
 **Docket or dockets:** No. 98-1856.
-
 **Decided:** June 28, 2000.
 
 ##### 1. The law regulates a specified knowing approach, not all speech near a facility
@@ -3902,7 +3858,6 @@ For the continuing-controversy holding in City of Erie v. Pap's A.M., March 29, 
 #### Boy Scouts of America v. Dale, 530 U.S. 640 (2000)
 
 **Docket or dockets:** No. 99-699.
-
 **Decided:** June 28, 2000.
 
 ##### 1. An access-law defense requires an actual message, a relevant role and material expressive impairment
@@ -4016,7 +3971,6 @@ The backup's religious-content limits retain the same official mechanism and do 
 #### Mitchell v. Helms, 530 U.S. 793 (2000)
 
 **Docket or dockets:** No. 98-1648.
-
 **Decided:** June 28, 2000.
 
 ##### 1. Neutral allocation does not cure the actual publicly financed religious function
@@ -4049,9 +4003,9 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Proposition-level authority:** Breyer's opinion of the Court, Part IV, joined by Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; eight direct joins. Stone-Zsela joins the substantive holdings but favors limited affirmance.
 
-**Operative remedy or transition:** The federal Chapter 2 declaration returns through the Fifth Circuit for effective relief against the established actual financed religious use, limited by provider, item, application and lawful severability as the record supports. The actual-use determination is not reopened. Existing materials may suffice; no new hearing is mandatory merely because some remedial extent remains to be determined. Any state-program consequence requires demonstrated legal dependence on the reviewed federal disposition. No unrelated program, separate docket, damages award or recoupment is decided.
-
 **Limits and questions not reached:** The established actual use supplies neither quantitative prevalence nor a finding of inseverability. No automatic new trial, school closure, categorical exclusion, statewide or nationwide invalidity, damages or recoupment is ordered.
+
+**Operative remedy or transition:** The federal Chapter 2 declaration returns through the Fifth Circuit for effective relief against the established actual financed religious use, limited by provider, item, application and lawful severability as the record supports. The actual-use determination is not reopened. Existing materials may suffice; no new hearing is mandatory merely because some remedial extent remains to be determined. Any state-program consequence requires demonstrated legal dependence on the reviewed federal disposition. No unrelated program, separate docket, damages award or recoupment is decided.
 
 **Treatment of earlier authority:**
 
@@ -4070,7 +4024,6 @@ The backup's religious-content limits retain the same official mechanism and do 
 #### Henerey v. City of St. Charles, School District
 
 **Docket or dockets:** Eighth Circuit No. 98-3439; no Supreme Court docket number supplied.
-
 **Decided:** June 26, 2000.
 
 ##### 1. This supervised campaign is governed by the school-sponsored-expression standard
@@ -4153,7 +4106,7 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 #### Denius v. Dunlap
 
-**Docket or dockets:** Seventh Circuit No. 99-1402; no separate Supreme Court docket supplied; judgment below, 209 F.3d 944
+**Docket or dockets:** Seventh Circuit No. 99-1402; no separate Supreme Court docket supplied; judgment below, 209 F.3d 944.
 **Decided:** January 17, 2001.
 
 ##### Whether employment may require unjustified access to independent legal confidences
@@ -4200,9 +4153,9 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Stevens, O'Connor, Souter, Ginsburg and Breyer; six direct votes for both questions.
 
-**Operative remedy or transition:** The corrective remand is affirmed. Clarification or boundary measures on municipal land, or an equally effective lawful measure, must end the actual City presentation. A disclaimer succeeds only if the operational arrangement supports it. The lower court must respect private ownership and may not assume authority to change a sign or message on Fund property.
-
 **Limits and questions not reached:** The Court prescribes no particular fence, covenant cancellation, destruction, relocation or removal and no universal conditions for every monument transfer. Implementation details remain below without reopening the stipulated private maintenance and lighting.
+
+**Operative remedy or transition:** The corrective remand is affirmed. Clarification or boundary measures on municipal land, or an equally effective lawful measure, must end the actual City presentation. A disclaimer succeeds only if the operational arrangement supports it. The lower court must respect private ownership and may not assume authority to change a sign or message on Fund property.
 
 **Treatment of earlier authority:**
 
@@ -4217,7 +4170,7 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 #### Urofsky v. Gilmore
 
-**Docket or dockets:** Fourth Circuit No. 98-1481; no separate Supreme Court docket supplied; judgment below, 216 F.3d 401
+**Docket or dockets:** Fourth Circuit No. 98-1481; no separate Supreme Court docket supplied; judgment below, 216 F.3d 401.
 **Decided:** February 20, 2001.
 
 ##### Whether protected material or professional discretion creates a general equipment-use entitlement
@@ -4244,9 +4197,7 @@ The backup's religious-content limits retain the same official mechanism and do 
 
 **Material application:** The existing submissions contain concrete scholarly burdens and supported preventive concerns. Reported misuse incidents are not adjudicated harassment or criminal guilt. Prompt and blanket approvals are relevant examples, not statutory deadlines, promises of universal approval or substitutes for required use in an approved undertaking.
 
-**Operative remedy or transition:** The wholesale district decree remains reversed, unanimously. Vacate the academic disposition and remand by five direct votes for actual covered activity, protection, burden, justification and confined relief under ordinary procedure. No present approval, injunction, damages, special hearing or discovery entitlement is directed. Neither victory for plaintiffs nor categorical invalidity of approval systems is presumed. The separate threshold rule appears in Federal Courts — Review of a mandatory approval condition, Urofsky v. Gilmore, February 20, 2001, Fourth Circuit No. 98-1481.
-
-**Statutory limits of the application:** The operative amended provisions and incorporated definitions are set out below. Their content limitations, separate approval branches, required-use restriction, written and public approval, and State Police exclusion all govern the inquiry; an administrative practice is not a substitute for any enacted qualification.
+**Limits and questions not reached:** The operative amended provisions and incorporated definitions are set out below. Their content limitations, separate approval branches, required-use restriction, written and public approval, and State Police exclusion all govern the inquiry; an administrative practice is not a substitute for any enacted qualification.
 
 Section 2.1-805:
 
@@ -4304,6 +4255,8 @@ Incorporated section 18.2-390 definitions:
 > tion of being fettered, bound or otherwise physically restrained
 > on the part of one so clothed.
 
+**Operative remedy or transition:** The wholesale district decree remains reversed, unanimously. Vacate the academic disposition and remand by five direct votes for actual covered activity, protection, burden, justification and confined relief under ordinary procedure. No present approval, injunction, damages, special hearing or discovery entitlement is directed. Neither victory for plaintiffs nor categorical invalidity of approval systems is presumed. The separate threshold rule appears in Federal Courts — Review of a mandatory approval condition, Urofsky v. Gilmore, February 20, 2001, Fourth Circuit No. 98-1481.
+
 **Treatment of earlier authority:**
 
 - Boring v. Buncombe County Board of Education: applies its antecedent-personal-interest requirement and lawful institutional-output rule; resolves part of the university question it reserved without converting it into a universal duty-speech rule or overruling its assigned-production holding.
@@ -4315,7 +4268,6 @@ Incorporated section 18.2-390 definitions:
 - Keyishian v. Board of Regents, 385 U.S. 589: applies its protection of individuals against the challenged orthodoxy, speech-vagueness and membership restrictions as support for personal scholarly freedom; distinguishes its specific defects from a complete entitlement to public resources.
 - Sweezy v. New Hampshire, 354 U.S. 234: preserves the plurality's authorization/due-process ground and Frankfurter and Harlan's distinct justification ground; draws support for scholarly freedom without combining them into a new majority test.
 - Wasson v. Sonoma County Junior College: preserves its particular damages-immunity holding and reservation of the underlying constitutional extension; it supplies no adverse merits rule for this prospective academic claim. No precedent is overruled.
-
 
 ### Inmate legal advice and ordinary prison speech review
 
@@ -4418,6 +4370,7 @@ Incorporated section 18.2-390 definitions:
 
 **Docket or dockets:** Nos. 99-1687 and 99-1728.
 **Decided:** May 21, 2001.
+
 **Companion or consolidated matters:** Both petitions review the same Third Circuit judgment; the United States intervenes to defend the federal statute, not to bring a separate damages claim.
 
 ##### Whether the disclosure provisions reach noninterceptors and require constitutional review
@@ -4441,8 +4394,6 @@ Incorporated section 18.2-390 definitions:
 **Operative remedy or transition:** Affirm in both dockets, 7-2, leaving effective the direction to enter summary judgment for the challenged disclosure defendants. No inquiry may reopen accepted nonparticipation by inventing procurement. Genuinely distinct preserved claims retain only their actual elements and posture; the decision does not establish that such a claim remains.
 
 **Treatment of earlier authority:** Daily Mail, Florida Star and Landmark extend to this bounded unlawful-source application without erasing privacy law. Both Turner decisions retain their actual fit and predictive-judgment limits. Rice's purposeful, materially effective assistance remains distinct from awareness of completed wrongdoing and is not the exclusive measure of all valid publication restrictions. Sheets, Denius and Sterling preserve confined official-conduct protections without supplying private-publication damages liability. New York Times v. United States's prior-restraint rule is not mechanically transferred to later civil damages.
-
-
 
 ### Compelled advertising in an independent market
 
@@ -4484,7 +4435,6 @@ Incorporated section 18.2-390 definitions:
 
 **Treatment of earlier authority:** Lukumi supplies compelling justification and narrow tailoring for the express religious disability; Smith remains effective for genuinely neutral rules. Good News Club informs the legal-comparator distinction without converting public teaching into a private-expression forum.
 
-
 ##### Whether religious premises make a separate publicly controlled secular service unconstitutional
 
 **Holding:** Religious-school location alone does not make an independently controlled, operationally separate public vision service unconstitutional. The State may enforce actual safeguards against religious teaching and diversion, but it cannot justify this categorical exclusion by presuming that the religious premises turn the secular service into devotion; constitutional permission does not itself create a general duty to furnish onsite services.
@@ -4494,7 +4444,6 @@ Incorporated section 18.2-390 definitions:
 **Limits and questions not reached:** Public control and secular performance must be effective in operation. Neither neutral eligibility nor public employment excuses actual religious teaching. Inseparably devotional services and reimbursement of religious tuition are outside the decision.
 
 **Treatment of earlier authority:** Agostini supplies the unified actual-function inquiry and permission for operationally separate, publicly controlled instruction. Mitchell distinguishes actual financed religious use from identity, location or possible-diversion presumptions. Freiler’s selected religious instructional function is distinguished; official attribution alone does not establish devotion. Children’s Healthcare remains a program-specific accommodation. Zobrest supplies no establishment merits ruling or independent service entitlement.
-
 
 ##### What constitutional relief preserves the service program’s independent rules
 
@@ -4579,7 +4528,6 @@ Incorporated section 18.2-390 definitions:
 
 **Treatment of earlier authority:** Central Hudson keeps advancement separate from fit; Edenfield requires responsive evidence without mandating one experimental form.
 
-
 ##### Whether the categorical outdoor restrictions reasonably fit their child-protection objective
 
 **Holding:** The challenged 1,000-foot smokeless and cigar advertising prohibitions suppress substantially more protected adult communication than the State has adequately justified in relation to its child-protection objective. Their protected-advertising applications must be reversed for conforming relief, without a new trial to justify this categorical scheme or a judicially prescribed replacement radius.
@@ -4593,7 +4541,6 @@ Incorporated section 18.2-390 definitions:
 **Operative remedy or transition:** Reverse the protected smokeless and cigar advertising applications for conforming relief; no new tailoring trial, replacement radius, mandatory substitute program or damages award follows.
 
 **Treatment of earlier authority:** Central Hudson and Fox require proportional fit rather than the least conceivable restriction. Edenfield, Rubin and Greater New Orleans require justification of the actual means. 44 Liquormart and Reno preserve lawful adult communication despite the interest in protecting minors; no common stronger-protection theory is inferred.
-
 
 ##### Whether the indoor five-foot rule satisfies advancement and reasonable fit
 
@@ -4612,7 +4559,6 @@ Incorporated section 18.2-390 definitions:
 **Operative remedy or transition:** The smokeless and cigar height-rule applications are reversed, 6–3, on the stated distinct sufficient grounds.
 
 **Treatment of earlier authority:** Central Hudson and Edenfield require demonstrated material alleviation responsive to this restraint; Fox independently requires a reasonable means-end relationship. Calling direct message regulation a sales adjunct does not answer either requirement.
-
 
 ##### Whether staff-mediated product access survives the presented speech challenge
 
@@ -4633,7 +4579,6 @@ Incorporated section 18.2-390 definitions:
 #### Church of Scientology International v. Behar
 
 **Docket or dockets:** No Supreme Court docket stated; reviewed judgment: 238 F.3d 168 (2d Cir. 2001).
-
 **Decided:** November 27, 2001.
 
 ##### Whether protected accusations immunize a materially distinct subsidiary accusation
@@ -4659,7 +4604,7 @@ Incorporated section 18.2-390 definitions:
 #### Thomas v. Chicago Park District, 534 U.S. 316
 
 **Docket or dockets:** No. 00-1249.
-**Decided:** 2002-01-15.
+**Decided:** January 15, 2002.
 
 ##### Whether neutral park coordination requires the complete censorship procedure
 
@@ -4684,7 +4629,7 @@ Incorporated section 18.2-390 definitions:
 
 **Proposition-level authority:** The unanimous Court opinion adopts this standards determination and its limits.
 
-**Material statutory qualifications:**
+**Limits and questions not reached:**
 
 | Ordinance basis | Permitted ground, with its condition |
 |---|---|
@@ -4701,7 +4646,7 @@ Incorporated section 18.2-390 definitions:
 | 10 | The applicant has not complied or cannot comply with applicable licensing requirements, District ordinances or regulations governing sales or offers of goods or services. |
 | 11 | Law, District code or ordinances, or the General Superintendent's regulations prohibit the intended activity. |
 
-**Limits and questions not reached:** The criteria permit no audience-hostility charge, invented denial ground or viewpoint favoritism. This facial judgment approves no particular fee amount or every financial condition in application; proving discrimination requires no new numerical-pattern prerequisite.
+The criteria permit no audience-hostility charge, invented denial ground or viewpoint favoritism. This facial judgment approves no particular fee amount or every financial condition in application; proving discrimination requires no new numerical-pattern prerequisite.
 
 **Treatment of earlier authority:**
 
@@ -4722,7 +4667,6 @@ Incorporated section 18.2-390 definitions:
 #### Department of Housing and Urban Development v. Rucker / Oakland Housing Authority v. Rucker, 535 U.S. 125
 
 **Docket or dockets:** Nos. 00-1770 and 00-1781.
-
 **Decided:** March 26, 2002.
 
 For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-1781, statutory lease scope, due process and the common remedy appear under Property and Economic Rights — Public-housing lease grounds, protected interests and eviction process.
@@ -4847,9 +4791,9 @@ For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-178
 
 **Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer and Roberts.
 
-**Treatment of earlier authority:** *Virginia v. Hicks* requires substantial protected applications relative to the provision’s lawful reach. *Pittsburgh Press* permits regulation of an offer to transact in contraband, here including a gift. *Ashcroft v. Free Speech Coalition* continues to protect nonobscene virtual works accurately described and their possession. Another speaker’s false marketing cannot make the work itself contraband.
-
 **Operative remedy or transition:** The Court reversed the Eleventh Circuit and restored Williams’s pandering conviction against the facial objections reserved by his plea. His separate possession conviction stands. For fair notice and enforcement, see [Civil Rights](../HOLDINGS.md#does-the-federal-pandering-statute-give-fair-notice-and-constrain-enforcement).
+
+**Treatment of earlier authority:** *Virginia v. Hicks* requires substantial protected applications relative to the provision’s lawful reach. *Pittsburgh Press* permits regulation of an offer to transact in contraband, here including a gift. *Ashcroft v. Free Speech Coalition* continues to protect nonobscene virtual works accurately described and their possession. Another speaker’s false marketing cannot make the work itself contraband.
 
 ### Functional software, purposeful links and copyright restraints
 
@@ -4950,9 +4894,9 @@ The interstate alternatives are compounding in a State that has entered a memora
 
 **Proposition-level authority:** The same five Justices join Part II of the Court's opinion, adopting this remand rule and its nonvalidating consequence. It applies the directly controlling Erie targeting boundary without adopting Erie's separate nonmajority strict-scrutiny account or its independent evidence analysis as a whole.
 
-**Operative remedy or transition:** The reviewed evidentiary summary-judgment ruling is vacated and remanded for the preserved targeting, advancement, fit and expressive-access grounds. The injunction must be promptly reconsidered under that inquiry; the merits vacatur alone authorizes no immediate enforcement. No mandatory new local study or new hearing is ordered, and the ordinance is not finally validated.
-
 **Limits and questions not reached:** Erie's directly controlling targeting boundary is applied without adopting its fuller nonmajority strict-scrutiny or evidence rationales. Kennedy's distinct speech-preservation formula is not part of the shared Court rule.
+
+**Operative remedy or transition:** The reviewed evidentiary summary-judgment ruling is vacated and remanded for the preserved targeting, advancement, fit and expressive-access grounds. The injunction must be promptly reconsidered under that inquiry; the merits vacatur alone authorizes no immediate enforcement. No mandatory new local study or new hearing is ordered, and the ordinance is not finally validated.
 
 **Treatment of earlier authority:**
 
@@ -4981,7 +4925,7 @@ The interstate alternatives are compounding in a State that has entered a memora
 
 **Limits and questions not reached:** No final constitutional approval of COPA, categorical validation of varying local standards or national-standard construction follows. After construction and examination of the full statutory operation, geographic variation may still be material to the complete challenge. Concrete, plausibly effective, less restrictive alternatives remain subject to the governmental justification burden; courts may interpret but not add missing offense restrictions.
 
-**Material statutory scope:** COPA, 47 U.S.C. §231, reaches knowing commercial World Wide Web communications, made with knowledge of the material's character in interstate or foreign commerce, available to any person under seventeen and containing material harmful to minors. Commercial purpose requires a regular business course with a profit objective and knowing posting or solicitation of the material; actual profit and a sole or principal business are unnecessary. This statutory category does not make protected expression commercial advertising. Harmful material includes obscenity or material satisfying all three requirements: taken as a whole and with respect to minors, prurient appeal or pandering judged by the average person applying contemporary community standards; patently offensive depictions, descriptions or representations of sexual acts or contacts, actual or simulated and including normal or perverted acts, or lewd displays of genitals or post-pubescent female breasts, with respect to minors; and, taken as a whole, lack of serious literary, artistic, political or scientific value for minors. The community-standards phrase appears expressly in the prurience clause.
+COPA, 47 U.S.C. §231, reaches knowing commercial World Wide Web communications, made with knowledge of the material's character in interstate or foreign commerce, available to any person under seventeen and containing material harmful to minors. Commercial purpose requires a regular business course with a profit objective and knowing posting or solicitation of the material; actual profit and a sole or principal business are unnecessary. This statutory category does not make protected expression commercial advertising. Harmful material includes obscenity or material satisfying all three requirements: taken as a whole and with respect to minors, prurient appeal or pandering judged by the average person applying contemporary community standards; patently offensive depictions, descriptions or representations of sexual acts or contacts, actual or simulated and including normal or perverted acts, or lewd displays of genitals or post-pubescent female breasts, with respect to minors; and, taken as a whole, lack of serious literary, artistic, political or scientific value for minors. The community-standards phrase appears expressly in the prurience clause.
 
 Subsection (a) permits a fine up to $50,000, imprisonment up to six months, or both; intentional violations carry an additional fine up to $50,000 per violation, and the separate civil penalty is also up to $50,000 per violation. For the latter two, each day is a separate violation. Subsection (b)(1)–(3) excludes a telecommunications carrier to the extent it provides telecommunications service, an Internet-access-service provider in that capacity, and an information-location service in that capacity. Subsection (b)(4) separately protects intermediaries transmitting, storing, retrieving, hosting, formatting or translating another's communication without selecting or altering its content; deletion consistent with subsection (c) or §230 does not defeat that paragraph's protection. Subsection (c)(1) supplies a good-faith access-restriction defense through a credit card, debit account, adult access code or adult personal identification number, an age-verifying digital certificate, or other reasonable measures feasible with available technology. Subsection (c)(2) separately protects good-faith implementation or restriction activity against a cause of action only when that activity violates no law carrying a criminal or civil penalty. Subsection (d) separately requires protection against unauthorized access to collected information and prior written or electronic consent for disclosure, from the adult concerned or the parent or guardian of a person under seventeen. Disclosure is permitted when necessary to communicate, to conduct a legitimate related business activity, or under an authorizing court order.
 
@@ -5015,7 +4959,7 @@ Subsection (a) permits a fine up to $50,000, imprisonment up to six months, or b
 #### Watchtower Bible & Tract Society of New York, Inc. v. Village of Stratton, 536 U.S. 150
 
 **Docket or dockets:** No. 00-1737.
-**Decided:** June 17, 2002
+**Decided:** June 17, 2002.
 
 ##### Whether broad advance identification and permission fit the asserted interests in household canvassing
 
@@ -5088,6 +5032,7 @@ These are the statute's permissions and duties, not findings that any consumer, 
 
 **Docket or dockets:** Nos. 00-1751, 00-1777 and 00-1779.
 **Decided:** June 27, 2002.
+
 **Companion or consolidated matters:** Hanna Perkins School v. Simmons-Harris and Taylor v. Simmons-Harris receive the same disposition under the common opinion.
 
 ##### Restricted tuition payments remain subject to the financed-function rule
@@ -5132,7 +5077,6 @@ The confined-relief and Ohio-severability holdings in these consolidated cases, 
 **Treatment of earlier authority:** Suster’s rejection of a judicial-office exemption extends to direct content restrictions without enlarging its own preliminary remedy. Kruse rejects remaining available speech as sufficient justification. Eu supplies demanding political-expression scrutiny. Laird distinguishes prior views from disqualifying bias. Liteky’s informed-observer federal recusal rule remains independent; it creates no categorical campaign-view prohibition.
 
 The prospective-controversy holding in Republican Party of Minnesota v. White, No. 01-521, decided June 27, 2002, appears under Federal Courts: Justiciability.
-
 
 ### Public project bonds and actual financed function
 
@@ -5244,7 +5188,7 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 #### Eldred v. Ashcroft, 537 U.S. 186
 
 **Docket or dockets:** No. 01-618.
-**Decided:** 2003-01-15.
+**Decided:** January 15, 2003.
 
 ##### Whether copyright safeguards create categorical immunity from First Amendment review
 
@@ -5273,7 +5217,7 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 #### Norton v. Ashcroft, 298 F.3d 547
 
 **Docket or dockets:** Sixth Circuit No. 00-2487; no Supreme Court docket supplied.
-**Decided:** 2003-01-15.
+**Decided:** January 15, 2003.
 
 ##### Whether the challenged reproductive-service restrictions facially suppress speech
 
@@ -5281,9 +5225,9 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 
 **Proposition-level authority:** Kennedy's opinion of the Court, unanimous. Part II controls; application of the existing civil-threat rule does not change its earlier proposition-level coalition.
 
-**Limits and questions not reached:** Section 248(a)(1) requires force, threat of force or physical obstruction; intentional injury, intimidation, interference or attempt; and action because of obtaining or providing reproductive services, or to intimidate the person, another person or a class from doing so. Interference restricts movement; intimidation concerns reasonable apprehension of bodily harm to oneself or another; obstruction renders access impassable or unreasonably difficult or hazardous. Section 248(a)(3) separately reaches intentional facility-property damage, destruction or attempt because the facility provides services. Protected advocacy, political offense and a listener's voluntary stop do not themselves establish obstruction. Section 248(d)(1) preserves expression; (d)(2) separately creates no new outside-facility speech or religion remedy and preserves existing remedies. All FACE penalties and civil remedies exclude a parent or guardian's activity directed exclusively at that person's own minor, without immunity under other law.
-
 **Material application:** Each defendant's violation must be legally attributable rather than inferred from belief, membership or persuasive success. Criminal liability elements require proof beyond a reasonable doubt; civil elements require a preponderance. The reviewed civil-threat category additionally requires purpose or knowledge of threatening meaning; context cannot replace culpability, and no universal criminal-threat mental-state rule is established.
+
+**Limits and questions not reached:** Section 248(a)(1) requires force, threat of force or physical obstruction; intentional injury, intimidation, interference or attempt; and action because of obtaining or providing reproductive services, or to intimidate the person, another person or a class from doing so. Interference restricts movement; intimidation concerns reasonable apprehension of bodily harm to oneself or another; obstruction renders access impassable or unreasonably difficult or hazardous. Section 248(a)(3) separately reaches intentional facility-property damage, destruction or attempt because the facility provides services. Protected advocacy, political offense and a listener's voluntary stop do not themselves establish obstruction. Section 248(d)(1) preserves expression; (d)(2) separately creates no new outside-facility speech or religion remedy and preserves existing remedies. All FACE penalties and civil remedies exclude a parent or guardian's activity directed exclusively at that person's own minor, without immunity under other law.
 
 **Operative remedy or transition:** Deny facial relief on the granted speech ground. The judgment neither endorses each warning-letter direction nor finds an individual violation. Congressional authority appears under Constitutional Structure, Norton v. Ashcroft, Sixth Circuit No. 00-2487, January 15, 2003.
 
@@ -5333,7 +5277,6 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 #### Center for Reproductive Law and Policy v. Bush, 304 F.3d 183
 
 **Docket or dockets:** Second Circuit No. 01-6168.
-
 **Decided:** June 16, 2003.
 
 For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circuit No. 01-6168, jurisdiction, own injuries and the borrowed-notice claim are under Federal Courts: Justiciability; independent collaboration is under First Amendment; equal treatment is under Civil Rights; the derivative international-law remand is under Federal Courts.
@@ -5343,12 +5286,6 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 **Holding:** Government may define the use of its family-planning assistance, including the Helms fund-use limitation, but may not disqualify a willing foreign organizational partner for using independent resources in otherwise lawful expressive collaboration with these domestic plaintiffs concerning abortion-law reform when that disqualification burdens the plaintiffs' own speech, receipt of information and association. The accepted allegations describe that unconstitutional outside-program burden; final relief requires proof of the relationships, actual clause coverage, causal injury and prospective need, and must be confined to the offending condition and protected collaboration.
 
 **Proposition-level authority:** Kennedy's opinion, joined by Stevens, Souter, Ginsburg and Breyer: five direct joins to the merits rule and mandate. Stone-Zsela supports setting aside dismissal on a different rule and remedy, without joining this holding.
-
-**Limits and questions not reached:** The claim concerns the domestic plaintiffs’ own collaboration, not an entitlement to foreign grants or constitutional rights of every foreign organization. The possibility of an affiliate does not establish an actual feasible alternative. The controlling five resolve the legal outside-program restriction; remand supplies no further opportunity to justify that outside-program restriction under strict scrutiny.
-
-**Operative remedy or transition:** Reverse the speech dismissal and remand for proof of relationships, actual clause coverage, causal injury and prospective need, followed by fitted declaratory or prospective relief against responsible implementing officials under ordinary remedial requirements. Helms’s fund-use limit and independently lawful conditions remain; no personal order against the President is required.
-
-**Treatment of earlier authority:** Rust and Regan retain lawful funded-program definition and subsidy choice. Velazquez is extended to the actual independent privately financed collaboration. Rosenberger and Southworth separate private expression from government speech. Finley's selective, nonconclusive arts criteria do not authorize this categorical viewpoint disability. Planned Parenthood Federation v. USAID is disapproved insofar as categorical subsidy reasoning forecloses this claim.
 
 **Material application:** These terms govern the condition whose application must be proved on remand:
 
@@ -5360,6 +5297,12 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 - The integrated-health exclusion requires a foreign organization primarily providing health services, assistance financing integrated maternal and child health, and child spacing among several services in a larger infant- and child-mortality effort. Section III separately permits omission of the paragraphs in its described settings: in mixed activities only the family-planning component is covered; a qualifying integrated-health agreement providing child spacing only in that manner need not contain the paragraphs; and a domestic-organization agreement need not contain them if implementation gives no assistance to foreign organizations. Permission to omit remains permission.
 - Direct and downstream recipients must provide the applicable written certification and undertakings before covered assistance; downstream certification is renewed for each new agreement. At reasonable times USAID and the authorized recipient may inspect ordinary program documents, observe activities, consult personnel and obtain an existing audited financial report. Reasonable cause to suspect breach triggers program review and access to reasonably requested records. False certification requires refund of the whole family-planning assistance; breach of an undertaking requires termination and refund of assistance used for prohibited activity.
 - A pass-through recipient incurs refund liability for subrecipient misconduct only when it knowingly furnishes assistance to an organization performing or promoting covered abortion, fails reasonably to verify a false certification before furnishing assistance, or knows or has reason to know through required monitoring of a breach and fails to terminate assistance or require termination for a violating further subrecipient. Frequent passive-referral requests require verification of compliance with that referral exception and explanation to USAID. Written USAID approval of the recipient's reasonable verification efforts protects against refund for a false certification unless the recipient knew it was false or misrepresented those efforts. These incentives are the alleged causal pressure, not findings of an actual violation or sanction.
+
+**Limits and questions not reached:** The claim concerns the domestic plaintiffs’ own collaboration, not an entitlement to foreign grants or constitutional rights of every foreign organization. The possibility of an affiliate does not establish an actual feasible alternative. The controlling five resolve the legal outside-program restriction; remand supplies no further opportunity to justify that outside-program restriction under strict scrutiny.
+
+**Operative remedy or transition:** Reverse the speech dismissal and remand for proof of relationships, actual clause coverage, causal injury and prospective need, followed by fitted declaratory or prospective relief against responsible implementing officials under ordinary remedial requirements. Helms’s fund-use limit and independently lawful conditions remain; no personal order against the President is required.
+
+**Treatment of earlier authority:** Rust and Regan retain lawful funded-program definition and subsidy choice. Velazquez is extended to the actual independent privately financed collaboration. Rosenberger and Southworth separate private expression from government speech. Finley's selective, nonconclusive arts criteria do not authorize this categorical viewpoint disability. Planned Parenthood Federation v. USAID is disapproved insofar as categorical subsidy reasoning forecloses this claim.
 
 ### Graduate thesis certification and actual unconstitutional causation
 
@@ -5437,9 +5380,9 @@ For preliminary relief and decree scope in this case, March 4, 2003, review of 3
 
 **Proposition-level authority:** Kennedy's opinion of the Court, joined by Stone-Zsela, Stevens, Souter, Ginsburg and Breyer; six Justices adopt all three holdings.
 
-**Limits and questions not reached:** National security, including cumulative investigative risk, may justify closure of an entire hearing. The process permits sealed initial submissions, protected findings and justified temporary restrictions pending prompt review. Common investigative evidence may support several applications, but an adjudicator must assess its connection to the hearing or withheld portions. Reasonable alternatives—including identity protection, partial closure, redaction and delayed disclosure—must be considered and may be rejected on supported ineffectiveness grounds. Findings must permit meaningful review without exposing protected intelligence; predictive expertise receives substantial weight but is not conclusive.
-
 **Material application:** The directive's label and generalized explanation do not establish necessity and fit for each protected proceeding. The Court neither requires public disclosure of classified closure reasons nor treats proof of completed harm as necessary.
+
+**Limits and questions not reached:** National security, including cumulative investigative risk, may justify closure of an entire hearing. The process permits sealed initial submissions, protected findings and justified temporary restrictions pending prompt review. Common investigative evidence may support several applications, but an adjudicator must assess its connection to the hearing or withheld portions. Reasonable alternatives—including identity protection, partial closure, redaction and delayed disclosure—must be considered and may be rejected on supported ineffectiveness grounds. Findings must permit meaningful review without exposing protected intelligence; predictive expertise receives substantial weight but is not conclusive.
 
 **Treatment of earlier authority:** El Vocero supplies particularized justification and fitted closure. The protected security procedure implements that rule without substituting the prison-specific Turner standard.
 
@@ -5502,7 +5445,6 @@ For standing and fitness for preinstallation review in this case, March 4, 2003,
 #### American Amusement Machine Association v. Kendrick, 244 F.3d 572
 
 **Docket or dockets:** Seventh Circuit No. 00-3643.
-
 **Decided:** March 25, 2003.
 
 For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh Circuit No. 00-3643, expressive status and justification are under First Amendment; the separate preliminary-relief holding is under Federal Courts: Immunities and Remedies.
@@ -5534,7 +5476,7 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 #### United States v. Miami University — access to disciplinary files
 
 **Docket or dockets:** No separate Supreme Court docket supplied; judgment below, 294 F.3d 797.
-**Decided:** 2003-04-29.
+**Decided:** April 29, 2003.
 
 ##### The claimed constitutional access right does not reach these substantially unredacted internal files
 
@@ -5553,7 +5495,7 @@ FERPA coverage and disclosure permissions are under Civil Rights, this case, dec
 #### Illinois ex rel. Madigan v. Telemarketing Associates, Inc., 538 U.S. 600 — charitable solicitation and deception
 
 **Docket or dockets:** No. 01-1806.
-**Decided:** 2003-05-05.
+**Decided:** May 5, 2003.
 
 ##### Deliberate factual deception may be proved without regulating fundraising percentages
 
@@ -5576,7 +5518,7 @@ The causes’ proof requirements are under Tort Law, this case, No. 01-1806, dec
 #### People of Guam v. Guerrero
 
 **Docket or dockets:** Ninth Circuit No. 00-71247; Guam Supreme Court CRA-99-025; Superior Court CF0001-91; judgment below, 290 F.3d 1210. No Supreme Court docket is supplied.
-**Decided:** 2003-03-26.
+**Decided:** March 26, 2003.
 
 For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, decided March 26, 2003, Ninth Circuit No. 00-71247, see Constitutional Structure.
 
@@ -5667,7 +5609,7 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 #### Virginia v. Black, 538 U.S. 343
 
 **Docket or dockets:** No. 01-1107.
-**Decided:** 2003-04-07.
+**Decided:** April 7, 2003.
 
 ##### Viewpoint-independent cross burning intended as threatening intimidation
 
@@ -5863,7 +5805,7 @@ For ripeness and the scope of equitable relief, see this case, decided April 7, 
 #### Conant v. Walters — independent advice and unlawful participation
 
 **Docket or dockets:** Ninth Circuit judgment below, 309 F.3d 629; no separate Supreme Court docket supplied.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### Independent medical-marijuana advice cannot alone justify the registration penalty
 
@@ -5890,7 +5832,7 @@ The injury holding is under Federal Courts: Justiciability, and the bounded decr
 #### Hilton v. City of Wheeling — requested police assistance
 
 **Docket or dockets:** Seventh Circuit judgment below, 209 F.3d 1005; no separate Supreme Court docket supplied.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### Protected petitioning creates no affirmative entitlement to the requested police response
 
@@ -5924,8 +5866,6 @@ The unequal-treatment holding is under Civil Rights, and the correct-rule remand
 **Operative remedy or transition:** Affirm rejection of the facial challenge; the eligible-requesting-station condition remains enforceable in markets where the carrier elects the license.
 
 **Treatment of earlier authority:** Turner's 1994 and 1997 holdings extend protected editorial choice, content-neutral intermediate scrutiny and independent review of predictive fit to this distinct satellite mechanism. O'Brien supplies the nonsuppressive substantial interest; Ward supplies nonexcessive burden without strict least-restrictive-means review. Eldred's rejection of automatic copyright immunity remains intact.
-
-
 
 ### Direct restricted higher-education grants and religious character
 
@@ -5962,9 +5902,9 @@ The unequal-treatment holding is under Civil Rights, and the correct-rule remand
 
 **Proposition-level authority:** Opinion of the Court (Thomas), unanimous.
 
-**Operative remedy or transition:** The prospective declaratory and injunctive eligibility judgment is affirmed. Maryland must process and administer the identified application on equal terms under lawful eligibility, allocation, expenditure, accounting and audit requirements. Ordinary computation, compliance review and enforcement implement that judgment.
-
 **Limits and questions not reached:** Equal treatment is not an unconditional subsidy entitlement or relaxation of lawful use restrictions. The free-exercise ground supplies complete relief; additional speech and equal-protection holdings are unnecessary.
+
+**Operative remedy or transition:** The prospective declaratory and injunctive eligibility judgment is affirmed. Maryland must process and administer the identified application on equal terms under lawful eligibility, allocation, expenditure, accounting and audit requirements. Ordinary computation, compliance review and enforcement implement that judgment.
 
 **Treatment of earlier authority:** K.D.M. v. Reedsport School District is extended from controlled secular service and site eligibility to the defined direct grant while preserving neutral conditions. Church of the Lukumi Babalu Aye v. City of Hialeah supplies compelling justification and narrow tailoring. Tenafly Eruv Association v. Borough of Tenafly requires scrutiny of actual unequal treatment and its establishment justification, while retaining its distinct private-attachment setting.
 
@@ -6085,15 +6025,15 @@ For taxpayer standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 
 **Proposition-level authority:** Souter's Part I, unanimous.
 
-**Limits and questions not reached:** Statutory permission is not a mandatory grant of every request or a finding of effective access at every library. The two program exceptions and compliance consequences remain separate.
-
-**Treatment of earlier authority:** Free Speech Coalition continues to protect nonobscene material made without actual-child exploitation; incorporation of child-pornography definitions does not restore invalidated protected coverage.
-
 **Material application:** LSTA's identified computer-purchase and direct Internet-cost restriction applies to a covered library that does not receive the specified discounted services. E-rate's condition excludes libraries receiving discounted services solely for purposes other than Internet access, Internet service, or internal connections. The required technology covers Internet-access computers; obscenity and child pornography are the adult categories, with the additional harmful-to-minors category for users under seventeen. Harmful-to-minors material must satisfy all three statutory elements: taken as a whole and with respect to minors, prurient appeal in nudity, sex, or excretion; a patently offensive depiction, description, or representation, with respect to suitability for minors, of actual or simulated sexual acts or contact, normal or perverted sexual acts, or lewd exhibition of genitals; and, taken as a whole, lack of serious literary, artistic, political, or scientific value as to minors. The child-pornography cross-reference operates subject to Free Speech Coalition's existing protection of nonobscene material made without actual-child exploitation; incorporation does not restore its invalidated protected coverage.
+
+**Limits and questions not reached:** Statutory permission is not a mandatory grant of every request or a finding of effective access at every library. The two program exceptions and compliance consequences remain separate.
 
 **Operative remedy or transition:** Under §9134(f)(5), when the Director has reason to believe a recipient is substantially failing to comply with the Internet-safety subsection, the Director may withhold further payments, seek compliance through a cease-and-desist complaint, or enter a compliance agreement. Those remedies are exclusive for that failure; the Director may not recover funds and must end withholding upon determining, by certification or other appropriate evidence, that the failure is cured. Under §9134(f)(6), invalidity of a provision leaves the remainder of that subsection unaffected.
 
-**Operative remedy or transition:** Under §254(h)(6)(F), knowing failure to comply with annual certification-submission guidelines makes a library ineligible for discounted services or funding in their place; submission of the missing certification restores discounted-service eligibility. Knowing failure to ensure that computer use complies with the certification requires reimbursement of all funds and discounts received under §254(h) for the certification's covered period. A library may cure that operational failure by bringing computer use into compliance; submission to the Commission of a certification or other appropriate evidence of cure restores discounted-service eligibility.
+Under §254(h)(6)(F), knowing failure to comply with annual certification-submission guidelines makes a library ineligible for discounted services or funding in their place; submission of the missing certification restores discounted-service eligibility. Knowing failure to ensure that computer use complies with the certification requires reimbursement of all funds and discounts received under §254(h) for the certification's covered period. A library may cure that operational failure by bringing computer use into compliance; submission to the Commission of a certification or other appropriate evidence of cure restores discounted-service eligibility.
+
+**Treatment of earlier authority:** Free Speech Coalition continues to protect nonobscene material made without actual-child exploitation; incorporation of child-pornography definitions does not restore invalidated protected coverage.
 
 ##### Effective adult access and the facial speech challenge
 
@@ -6108,7 +6048,6 @@ For taxpayer standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 **Operative remedy or transition:** Reverse facial invalidation and remove its injunction under both E-rate and LSTA, 8–1. An adult denied effective access through an actual library policy may seek prospective declaratory and injunctive relief against a legally responsible governmental defendant under an available enforcement cause of action; a proved violation requires prompt, effective access by lawful means rather than an automatic prohibition of all filtering or termination of the library's Internet service. Funding authorities may not treat lawful adult disabling as noncompliance; that funding holding appears under Constitutional Structure, United States v. American Library Association, No. 02-361, June 23, 2003.
 
 **Treatment of earlier authority:** Broadrick and Hicks supply the relative substantiality inquiry, distinct from an every-application requirement. Reno is applied to protect lawful adult Internet expression within the general-purpose service a library has opened. Denver is applied to distinguish genuine, effective adult access from a mechanism imposing substantial or unjustified burdens, and retains its distinction between compulsory delayed-access machinery and ordinary voluntary requests. Forbes and Finley are preserved for ordinary selective programming and funding decisions; they do not confer immunity for every government-imposed restriction on access to protected expression already available through an opened service. Rosenberger, Velazquez and Center for Reproductive Law preserve independent expression within their actual program settings.
-
 
 ### Religious arrangements in facility licensing
 
@@ -6183,8 +6122,7 @@ These distinctions supply no institutional press supremacy.
 #### Environmental Defense Center, Inc. v. United States Environmental Protection Agency - operational pollution-information duties
 
 **Docket or dockets:** Review of the judgment reported at 344 F.3d 832 (Ninth Circuit, September 15, 2003), replacing the vacated 319 F.3d 398 opinion.
-
-**Decided:** March 25, 2004
+**Decided:** March 25, 2004.
 
 ##### Whether factual runoff and disposal information can serve the municipal pollution-control function — Environmental Defense Center, Inc. v. United States Environmental Protection Agency, March 25, 2004
 
@@ -6205,8 +6143,7 @@ For Environmental Defense Center, March 25, 2004, reviewing 344 F.3d 832, see Co
 #### Center for National Security Studies v. U.S. Department of Justice (judgment below: 331 F.3d 918) — First Amendment, OT2003
 
 **Docket or dockets:** Supreme Court docket not supplied.
-
-**Decided:** 2004-01-06.
+**Decided:** January 6, 2004.
 
 ##### Whether the First Amendment requires disclosure of this executive investigative list — Center for National Security Studies v. U.S. Department of Justice, 2004-01-06
 
@@ -6223,7 +6160,7 @@ For Environmental Defense Center, March 25, 2004, reviewing 344 F.3d 832, see Co
 #### Leebaert v. Harrington (judgment below: 332 F.3d 134) — First Amendment, OT2003
 
 **Docket or dockets:** No Supreme Court docket supplied.
-**Decided:** 2004-02-17.
+**Decided:** February 17, 2004.
 
 For the other questions in this decision, see Civil Rights — whether parental educational liberty requires an exemption from neutral compulsory instruction.
 
@@ -6244,7 +6181,7 @@ For the other questions in this decision, see Civil Rights — whether parental 
 #### Locke v. Davey, 540 U.S. 712
 
 **Docket or dockets:** No. 02-1315.
-**Decided:** 2004-02-25.
+**Decided:** February 25, 2004.
 
 ##### Whether Washington may exclude the devotional ministry degree from its individual scholarship — Locke v. Davey, 2004-02-25
 
@@ -6263,7 +6200,7 @@ For the other questions in this decision, see Civil Rights — whether parental 
 #### Freedom From Religion Foundation, Inc. v. McCallum (judgment below: 324 F.3d 880) — First Amendment, OT2003
 
 **Docket or dockets:** No Supreme Court docket supplied; Seventh Circuit No. 02-3102.
-**Decided:** 2004-02-26.
+**Decided:** February 26, 2004.
 
 For the other questions in this decision, see Federal Courts: Justiciability — whether the identified correctional-contract expenditure supports taxpayer standing; Federal Courts: Immunities and Remedies — whether prospective relief must stop each proved devotional payment while preserving separated secular services.
 
@@ -6281,14 +6218,12 @@ For the other questions in this decision, see Federal Courts: Justiciability —
 
 **Treatment of earlier authority:** Agostini supplies unified governmental-function analysis; Mitchell requires actual-use proof. Strout and Zelman extend to analogous restricted correctional-service purchases. Columbia Union and K.D.M. preserve reliably separated secular eligibility. Locke and Witters retain their distinct individual-assistance relationships. Lee v. Weisman retains its coercion inquiry, which does not exhaust the financing issue.
 
-
-
 ### Prison religious diets
 
 #### Williams v. Morton
 
 **Docket or dockets:** No separate Supreme Court docket number is supplied.
-**Decided:** 2004-06-02
+**Decided:** June 2, 2004.
 
 For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is supplied, see Civil Rights for [The asserted meat-based comparator lacks its factual predicate](../HOLDINGS.md#the-asserted-meat-based-comparator-lacks-its-factual-predicate).
 
@@ -6319,7 +6254,7 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 #### City of Littleton v. Z. J. Gifts D-4, L.L.C., 541 U.S. 774
 
 **Docket or dockets:** No. 02-1609.
-**Decided:** 2004-06-07
+**Decided:** June 7, 2004.
 
 ##### Judicial review must protect against suppression through delay
 
@@ -6329,7 +6264,9 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 
 **Limits and questions not reached:** The seven-Justice prompt-determination rule does not impose Freedman’s entire direct-censorship procedure on objective licensing.
 
-**Treatment of earlier authority:** - FW/PBS, Inc. v. Dallas is clarified: the core protection against licensing delay extends to judicial determination, while ordinary procedures can supply effective protection in this objective scheme.
+**Treatment of earlier authority:**
+
+- FW/PBS, Inc. v. Dallas is clarified: the core protection against licensing delay extends to judicial determination, while ordinary procedures can supply effective protection in this objective scheme.
 - Thomas v. Chicago Park District is extended to the judicial-timing issue it reserved. Its distinction between objective administration and the complete censorship procedure remains effective.
 - Freedman v. Maryland is distinguished as direct censorship; its stronger procedural safeguards continue to govern that setting.
 
@@ -6341,9 +6278,9 @@ For Williams v. Morton, 2004-06-02, No separate Supreme Court docket number is s
 
 **Material application:** Objective qualifications permit relatively prompt resolution, and Colorado supplies expedition and interim-relief procedures. The bookstore never applied for a license and presents no actual delayed appeal.
 
-**Operative remedy or transition:** The facial judicial-timing ruling is reversed unanimously and remanded. The ordinance survives this objection, but courts must employ expedition or interim protection where concrete delay threatens protected expression.
-
 **Limits and questions not reached:** Part II has six direct joins; the judgment’s unanimity does not make every separate adequacy theory controlling. Content censorship retains Freedman’s stronger safeguards.
+
+**Operative remedy or transition:** The facial judicial-timing ruling is reversed unanimously and remanded. The ordinance survives this objection, but courts must employ expedition or interim protection where concrete delay threatens protected expression.
 
 ### Commercial Web publishing, age verification and user-controlled filtering
 
@@ -6387,15 +6324,17 @@ For the reach of the final decree, see [Federal Courts: Immunities and Remedies]
 
 **Proposition-level authority:** Part I of Ginsburg's opinion, joined by all nine Justices, supplies the common framework.
 
-**Material statutory scope:** The earlier Ashcroft decision requires the statute to be considered as a whole. COPA reaches knowing World Wide Web communications in interstate or foreign commerce, made for commercial purposes with knowledge of their character, available to persons under seventeen and harmful to minors. Its commercial category concerns a regular business course and profit objective, with knowing posting or solicitation; it requires neither actual profit nor a sole or principal business. That category does not turn protected literature into commercial advertising.
+**Limits and questions not reached:** The earlier Ashcroft decision requires the statute to be considered as a whole. COPA reaches knowing World Wide Web communications in interstate or foreign commerce, made for commercial purposes with knowledge of their character, available to persons under seventeen and harmful to minors. Its commercial category concerns a regular business course and profit objective, with knowing posting or solicitation; it requires neither actual profit nor a sole or principal business. That category does not turn protected literature into commercial advertising.
 
 Harmful material is obscenity or material satisfying all three additional elements: taken as a whole, prurient appeal or pandering with respect to minors under contemporary community standards; specified patently offensive sexual depictions, descriptions or representations with respect to minors; and, taken as a whole, lack of serious literary, artistic, political or scientific value for minors. The content element includes actual or simulated sexual acts or contacts and lewd displays of genitals or post-pubescent female breasts. The community-standards language expressly appears in the prurience element; serious value remains objective under Pope v. Illinois.
 
 Section 231(b) excludes telecommunications carriers, Internet-access providers and information-location services to the extent they act in those capacities. It separately protects intermediaries transmitting, storing, retrieving, hosting, formatting or translating another's communication without selecting or altering its content; deletion consistent with §231(c) or §230 does not defeat that protection. Section 231(c)(1)'s alternative good-faith access defenses are credit card or debit account use, adult access code or adult personal identification number, an age-verifying digital certificate, or other reasonable measures feasible with available technology. Section 231(c)(2) separately protects good-faith implementation or restriction activity against a cause of action only if the activity violates no law carrying a criminal or civil penalty. Section 231(d) requires protection against unauthorized access to collected information and prior written or electronic consent for disclosure from the adult concerned or the parent or guardian of a person under seventeen; disclosure is permitted when necessary to communicate, to conduct legitimate related business activity, or under an authorizing court order. These provisions protect information without guaranteeing absolute anonymity.
 
-**Limits and questions not reached:** The commercial category does not convert protected literature into commercial advertising, and lack of serious value for minors does not remove adult protection. Defenses and privacy provisions reduce coverage and potential liability without establishing affordable, anonymous and effective access for every adult. Legislative predictions receive serious consideration; neither an imagined alternative nor a demand for perfect filtering resolves the comparison.
+The commercial category does not convert protected literature into commercial advertising, and lack of serious value for minors does not remove adult protection. Defenses and privacy provisions reduce coverage and potential liability without establishing affordable, anonymous and effective access for every adult. Legislative predictions receive serious consideration; neither an imagined alternative nor a demand for perfect filtering resolves the comparison.
 
-**Treatment of earlier authority:** - Ashcroft v. American Civil Liberties Union, 535 U.S. 564, is applied: rejection of community standards as an automatic ground of invalidity requires integrated review and preserves consideration of actual adult burdens.
+**Treatment of earlier authority:**
+
+- Ashcroft v. American Civil Liberties Union, 535 U.S. 564, is applied: rejection of community standards as an automatic ground of invalidity requires integrated review and preserves consideration of actual adult burdens.
 - Reno v. American Civil Liberties Union is applied to protected adult Internet access, workable safeguards and genuine textual severance; COPA's different elements receive their own examination.
 - United States v. Playboy Entertainment Group is applied to the Government's comparative justification burden and the need for concrete alternatives rather than perfect protection.
 - Pope v. Illinois is applied to the objective serious-value inquiry; community approval does not supply that element.
@@ -6414,11 +6353,11 @@ Section 231(b) excludes telecommunications carriers, Internet-access providers a
 
 **Operative remedy or transition:** The Attorney General remains bound by the existing injunction without an enforcement gap. It must prevent the demonstrated chilling and access burdens; a narrower order requires a supported showing that it would provide an effective cure. Modification requires a supported legal or factual basis. The preliminary injunction remains continuously effective. The district court must proceed promptly under the complete statutory and comparative inquiry, identify material disputed updated facts and specify the scope and any genuine severance in its final order. A supported change to relief must preserve an effective cure for demonstrated speech burdens.
 
-**Treatment of earlier authority:** - United States v. American Library Association is distinguished at its library-service, funding and effective-access scope. Its distinct statutory disabling provisions retain their own terms.
+**Treatment of earlier authority:**
+
+- United States v. American Library Association is distinguished at its library-service, funding and effective-access scope. Its distinct statutory disabling provisions retain their own terms.
 
 **Later-authority backlinks:** *Holder v. American Civil Liberties Union*, No. 08-565 (April 29, 2009), on the [scope of the permanent COPA injunction](../HOLDINGS.md#how-far-does-the-permanent-injunction-against-enforcement-of-copa-extend).
-
-
 
 ### Public-employee speech marketed through police association
 
@@ -6459,7 +6398,6 @@ Section 231(b) excludes telecommunications carriers, Internet-access providers a
 **Treatment of earlier authority:** Hurley protects genuine expression without transforming ordinary goods into speech. Texas v. Johnson and Spence require communication to be assessed in context. O'Brien permits justified incidental regulation, while City of Erie withholds that treatment where justification and operation principally target communication; general statutory wording alone does not prove neutrality.
 
 For the separate arms and conditional-remedy questions in Nordyke, January 12, 2005, district-court No. CV-99-04389-MJJ, see Civil Rights and Federal Courts: Immunities and Remedies — Nordyke v. King.
-
 
 ### Public-school adoption of privately delivered devotional instruction
 
@@ -6603,12 +6541,9 @@ For this decision’s other questions, see [Whether the injunction beneficiary�
 
 **Limits and questions not reached:** The Court’s ground depends on the present circumstances after death. The Chief Justice’s independent-of-death ground is noncontrolling. A different order confined to adjudicated false statements requires its own order and remedial record.
 
-**Treatment of earlier authority:** Near, Keefe and Nebraska Press require sufficient justification for advance suppression. Madsen and Schenck require provision-specific remedial fit; their content-neutral formula does not validate a topic-based restraint. Alexander is distinguished because this injunction directly prohibits future expression rather than merely punishing past conduct.
-
 **Operative remedy or transition:** Vacatur removes the unsupported public-topic prohibition; the dependent-enforcement and future-remedy holding is filed under Federal Courts: Immunities and Remedies.
 
-
-
+**Treatment of earlier authority:** Near, Keefe and Nebraska Press require sufficient justification for advance suppression. Madsen and Schenck require provision-specific remedial fit; their content-neutral formula does not validate a topic-based restraint. Alexander is distinguished because this injunction directly prohibits future expression rather than merely punishing past conduct.
 
 ### Equal access and publicly purchased integrated religious tuition
 

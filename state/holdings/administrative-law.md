@@ -10,7 +10,7 @@
 
 #### Ardestani v. INS, 502 U.S. 129 (1991)
 
-**Docket or dockets:** No. 90-1141.  
+**Docket or dockets:** No. 90-1141.
 **Decided:** December 10, 1991.
 
 ##### Whether an INA deportation hearing is an adjudication under section 554 for administrative EAJA fees
@@ -31,7 +31,7 @@
 
 #### Board of Governors of the Federal Reserve System v. MCorp Financial, Inc., 502 U.S. 32 (1991)
 
-**Docket or dockets:** Nos. 90-913 and 90-914.  
+**Docket or dockets:** Nos. 90-913 and 90-914.
 **Decided:** December 3, 1991.
 
 ##### Whether bankruptcy jurisdiction or Leedom v. Kyne permits an injunction against ongoing Board proceedings despite section 1818(i)(1)
@@ -136,11 +136,9 @@ For the other questions in *United States v. Alaska*, April 21, 1992, No. 118, O
 
 **Proposition-level authority for alternative holding:** White's opinion, Part IV-B, joined by Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, and Thomas; eight Justices adopt this independently sufficient alternative holding. Stone agrees with its disposition only.
 
-**Material application of alternative holding:** The July 1, 1983 communication supplied the condition and ground, followed by approximately ten months for consideration and negotiation before Alaska executed the disclaimer on May 9, 1984.
+**Limits, remedy, transition, or precedent treatment:** The July 1, 1983 communication supplied the condition and ground, followed by approximately ten months for consideration and negotiation before Alaska executed the disclaimer on May 9, 1984.
 
-**Limits of alternative holding:** Notice of this condition is not notice of every general policy and does not itself cure §553 or another mandatory-procedure violation.
-
-**Treatment of earlier authority for alternative holding:**
+Notice of this condition is not notice of every general policy and does not itself cure §553 or another mandatory-procedure violation.
 
 - Morton v. Ruiz, 415 U.S. 199 (1974) — applied with the statutory actual-notice qualification intact; its protection against undisclosed restrictions is not converted into invalidation regardless of timely knowledge.
 
@@ -245,6 +243,7 @@ For the two settlements and their antitrust review, see [Antitrust](../HOLDINGS.
 
 **Docket or dockets:** Nos. 90-1262 and 90-1266.
 **Decided:** February 26, 1992.
+
 **Companion or consolidated matters:** *EPA v. Oklahoma*, No. 90-1266, consolidated with *Arkansas*; both concern the same federal permit.
 
 ##### How EPA’s incorporated downstream standards govern this federal permit
@@ -283,6 +282,7 @@ For *Arkansas v. Oklahoma*, Nos. 90-1262 and 90-1266, decided February 26, 1992,
 
 **Docket or dockets:** Nos. 07-984 and 07-990.
 **Decided:** June 22, 2009.
+
 **Companion or consolidated matters:** Alaska v. Southeast Alaska Conservation Council, No. 07-990, raised the same permitting dispute.
 
 For the permitting authority and new-source standard, see [Environmental Law](../HOLDINGS.md#which-agency-permits-placement-of-tailings-that-raise-the-bed-of-lower-slate-lake).
@@ -424,7 +424,6 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 #### Reiter v. Cooper, 507 U.S. 258 (1993)
 
 **Docket or dockets:** No. 91-1496.
-
 **Decided:** March 8, 1993.
 
 ##### The statutory claim may be asserted before payment
@@ -472,16 +471,16 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Proposition-level authority:** Scalia's opinion, joined by Stone-Zsela, White, Stevens, O'Connor, Kennedy, Souter and Thomas; eight Justices support the rule and remand rather than deciding discretion initially.
 
+**Limits and questions not reached:** Referral means allowing a party time to seek an ICC determination, not commanding the agency to answer. Negotiated rates do not supplant filed tariffs. Same-transaction recoupment fixes the estate’s proper claim rather than paying an unrelated preference. No rate, affirmative excess damages or separate-judgment outcome is decided.
+
+**Operative remedy or transition:** Reverse and remand for the statutory counterclaims, an appropriate opportunity to obtain the ICC rate ruling and an express Rule 54(b) determination. No automatic carrier priority or insolvency bar applies.
+
 **Treatment of earlier authority:**
 
 - Sears, Roebuck & Co. v. Mackey, 351 U.S. 427, and Cold Metal Process Co. v. United Engineering & Foundry Co., 351 U.S. 445: applied for Rule 54(b)'s separate-judgment authority and safeguards.
 - Curtiss-Wright Corp. v. General Electric Co., 446 U.S. 1: applied; actual or threatened insolvency is relevant, not an absolute bar, and protective conditions may address competing risks.
 - Crancer v. Lowden, 315 U.S. 631: distinguished; it sustained discretionary collection without an available judicial reparations counterclaim after the shippers chose the separate rail-agency route, rather than requiring collection in every case.
 - Keogh v. Chicago & Northwestern Railway, 260 U.S. 156; Arizona Grocery Co. v. Atchison, Topeka & Santa Fe Railway, 284 U.S. 370; Lowden v. Simonds-Shields-Lonsdale Grain Co., 306 U.S. 516: applied for the continuing force of filed rates not disapproved by the ICC.
-
-**Limits and questions not reached:** Referral means allowing a party time to seek an ICC determination, not commanding the agency to answer. Negotiated rates do not supplant filed tariffs. Same-transaction recoupment fixes the estate’s proper claim rather than paying an unrelated preference. No rate, affirmative excess damages or separate-judgment outcome is decided.
-
-**Operative remedy or transition:** Reverse and remand for the statutory counterclaims, an appropriate opportunity to obtain the ICC rate ruling and an express Rule 54(b) determination. No automatic carrier priority or insolvency bar applies.
 
 ### Freedom of Information Act source confidentiality
 
@@ -616,14 +615,17 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 #### Security Services, Inc. v. Kmart Corp., 511 U.S. 431
 
 **Docket or dockets:** No. 93-284.
-
-**Decided:** 1994-05-16.
+**Decided:** May 16, 1994.
 
 ##### Published cancellation of essential mileage participation defeats these undercharges
 
 **Holding:** A carrier whose filed monetary tariff incorporates another filed tariff for essential mileage information cannot recover undercharges for shipments after its participation has been effectively canceled through the required public tariff filing, absent an effective replacement filing: the asserted rate then lacks a legally operative essential component under 49 CFR §§1312.4(d), 1312.27(e), and 1312.30. Private revocation or nonpayment alone is insufficient—§1312.10(a) leaves existing rates applicable until lawfully revised—and this rule neither erases charges for earlier shipments nor creates a negotiated-rate or bankruptcy exception to an otherwise effective filed rate.
 
 **Proposition-level authority:** Souter's Opinion of the Court, joined in full by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, and Kennedy; seven Justices adopt the rule and affirmance. Thomas and Ginsburg separately dissent from the statutory-authority and remedy conclusions.
+
+**Limits and questions not reached:** Physical ascertainability of the monetary and mileage numbers does not replace legally effective incorporation. No general tariff-nullification power, negotiated-rate exception or special bankruptcy exception is adopted; contract carriage, rate reasonableness and unpresented statutory relief remain separate.
+
+**Operative remedy or transition:** The Third Circuit and Kmart's summary judgment are affirmed, 7–2. No tariff replacement, undercharge award, calculation, agency referral or bankruptcy distribution is ordered. Unpresented defenses and Negotiated Rates Act relief are not adjudicated; waived or unpreserved theories are not revived.
 
 **Treatment of earlier authority:**
 
@@ -634,17 +636,12 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 - Kansas City Southern Ry. v. Carl, 227 U.S. 639 (1913): applied; constructive notice includes the relevant tariff filings and cancellation, not only selected rate pages.
 - Reiter v. Cooper, 507 U.S. 258 (1993): preserved for statutory counterclaims, recoupment, and appropriate agency referral; it supplies no holding that this asserted tariff was effective.
 
-**Limits and questions not reached:** Physical ascertainability of the monetary and mileage numbers does not replace legally effective incorporation. No general tariff-nullification power, negotiated-rate exception or special bankruptcy exception is adopted; contract carriage, rate reasonableness and unpresented statutory relief remain separate.
-
-**Operative remedy or transition:** The Third Circuit and Kmart's summary judgment are affirmed, 7–2. No tariff replacement, undercharge award, calculation, agency referral or bankruptcy distribution is ordered. Unpresented defenses and Negotiated Rates Act relief are not adjudicated; waived or unpreserved theories are not revived.
-
 ### Freedom of information and employee privacy
 
 #### Department of Defense v. Federal Labor Relations Authority, 510 U.S. 487
 
 **Docket or dockets:** No. 92-1223.
-
-**Decided:** 1994-02-23.
+**Decided:** February 23, 1994.
 
 ##### The labor duty incorporates the Privacy Act's FOIA exception without alteration
 
@@ -668,21 +665,20 @@ For this case’s other questions, see *National Railroad Passenger Corp. v. Bos
 
 **Limits and questions not reached:** Exemption 6 applies to personnel, medical and similar files whose disclosure would constitute a clearly unwarranted invasion of personal privacy; the requested employee-address records fall within that category. Exemption 7(C) instead concerns information compiled for law-enforcement purposes and disclosures that could reasonably be expected to constitute an unwarranted invasion; that different standard is not used here.
 
+**Operative remedy or transition:** Enforcement of both the Gulfport and Lowry disclosure orders is reversed on the asserted §552a(b)(2) ground. No new necessity determination, constitutional privacy remedy or approval of a routine use is ordered; other disclosure routes must meet their own requirements.
+
 **Treatment of earlier authority:**
 
 - Department of State v. Ray: applied for concrete privacy injury and demonstrated incremental public understanding; its confidentiality assurance is not a prerequisite or automatic exemption, and no general bar to derivative benefits or prior-wrongdoing requirement is added.
 - Department of the Air Force v. Rose: applied; disclosure remains the general rule, with the enacted Exemption 6 privacy balance preserved.
 - Department of Justice v. Reporters Committee for Freedom of the Press: applied to the relevant public interest and continued control over officially disseminated personal information despite scattered public availability; its rap-sheet sensitivity and Exemption 7(C) threshold do not replace the different record or Exemption 6 standard here.
 
-**Operative remedy or transition:** Enforcement of both the Gulfport and Lowry disclosure orders is reversed on the asserted §552a(b)(2) ground. No new necessity determination, constitutional privacy remedy or approval of a routine use is ordered; other disclosure routes must meet their own requirements.
-
 ### Insured employee-benefit assets
 
 #### John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 510 U.S. 86
 
 **Docket or dockets:** No. 92-1074.
-
-**Decided:** 1993-12-13.
+**Decided:** December 13, 1993.
 
 For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank, 1993-12-13, No. 92-1074, see Labor and Employment — The guaranteed-benefit exclusion operates by component; Labor and Employment — Insurance regulation does not displace ERISA's express direction.
 
@@ -692,21 +688,20 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 
 **Proposition-level authority:** Ginsburg's opinion for the Court, joined by Stone, Blackmun, Stevens, Scalia, and Souter. These six adopt the statutory-limit ground; the dissenters separately reject the categorical agency position without adopting the Court's entire investment-risk analysis.
 
-**Treatment of earlier authority:**
-
-- Chevron U.S.A. Inc. v. NRDC: applied at the limit imposed by the statute; no categorical exception for inconsistent interpretations or litigation positions is adopted.
-
 **Limits and questions not reached:** The contract contains guarantees and a residual floor; those do not guarantee the disputed free-funds benefits. A guaranteed reasonable return and fixed conversion protection are indicators, not an exhaustive mandatory formula. No breach, loss or remedy follows from status alone, and no categorical anti-deference rule for inconsistency or litigation positions is adopted.
 
 **Operative remedy or transition:** The Second Circuit's relevant judgment is affirmed, 6–3. Asset status and applicable fiduciary functions remain distinct from breach, causation, loss and relief, which must be addressed in further proceedings; no monetary or equitable award is made.
+
+**Treatment of earlier authority:**
+
+- Chevron U.S.A. Inc. v. NRDC: applied at the limit imposed by the statute; no categorical exception for inconsistent interpretations or litigation positions is adopted.
 
 ### Resource-recovery ash and statutory exclusions
 
 #### City of Chicago v. Environmental Defense Fund, 511 U.S. 328
 
 **Docket or dockets:** No. 92-1639.
-
-**Decided:** 1994-05-02.
+**Decided:** May 2, 1994.
 
 For the other questions in City of Chicago v. Environmental Defense Fund, 1994-05-02, No. 92-1639, see Environmental Law — The facility exclusion does not exempt generated hazardous ash.
 
@@ -716,23 +711,22 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Proposition-level authority:** The same seven-Justice opinion: Scalia, joined by Stone-Zsela, Blackmun, Kennedy, Souter, Thomas and Ginsburg. Stevens and O’Connor disagree about the statutory range, not the existence of Congress’s limiting authority.
 
+**Limits and questions not reached:** Actual hazardousness, facility compliance, generator and downstream duties, enforcement notice and relief remain separate. The pre-effective-date validity of the household-only regulation and household waste outside resource-recovery facilities remain open. Neither agency reconsideration nor use of a memorandum categorically defeats deference.
+
+**Operative remedy or transition:** The Seventh Circuit judgment is affirmed, 7–2. Exemption-based summary judgment remains unavailable; coverage and any relief require their own predicates. No finding that all ash is hazardous, universal permit duty, disposal technology, injunction, penalty or cleanup allocation is imposed.
+
 **Treatment of earlier authority:**
 
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837 (1984): applied; Congress’s resolved limit precedes the permissible-agency-construction inquiry.
 - Pauley v. BethEnergy Mines, Inc., 501 U.S. 680 (1991): preserved for lawful agency choices in technical statutory context, not read to eliminate statutory boundaries.
 - John Hancock: applied consistently with its reservation of general deference questions and rejection of a categorical exemption beyond the enacted terms.
 
-**Limits and questions not reached:** Actual hazardousness, facility compliance, generator and downstream duties, enforcement notice and relief remain separate. The pre-effective-date validity of the household-only regulation and household waste outside resource-recovery facilities remain open. Neither agency reconsideration nor use of a memorandum categorically defeats deference.
-
-**Operative remedy or transition:** The Seventh Circuit judgment is affirmed, 7–2. Exemption-based summary judgment remains unavailable; coverage and any relief require their own predicates. No finding that all ash is hazardous, universal permit duty, disposal technology, injunction, penalty or cleanup allocation is imposed.
-
 ### Statutory review channels
 
 #### Thunder Basin Coal Co. v. Reich, 510 U.S. 200
 
 **Docket or dockets:** No. 92-896.
-
-**Decided:** 1994-01-19.
+**Decided:** January 19, 1994.
 
 ##### This Mine Act dispute must follow the statutory review channel
 
@@ -756,26 +750,29 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 
 **Limits and questions not reached:** Temporary relief is discretionary, not automatic. Under §815(b)(2), Commission relief from covered orders requires a hearing with an opportunity for every party to be heard, a substantial likelihood of favorable Commission findings, and no adverse effect on miners' health and safety; relief is forbidden for citations under §814(a) or (f). Section 816(a)(2) permits appellate temporary relief only after notice and an opportunity to be heard, a substantial likelihood of success, and protection of miners' health and safety; it excludes orders concerning §817(a) imminent-danger withdrawals and §814(a) or (f) citations. Section 816(c) makes clear that commencing review does not itself stay an order. Thus this decision promises no stay of a posting citation and no suspension of every accruing penalty. The separate availability of contest, expedition, review before collection, and the unproved irreparable-compliance injury supports the present result.
 
+Final agency action, cause of action, ripeness and exhaustion are unnecessary to the preclusion disposition. Commission inability finally to decide a constitutional question does not eliminate appellate review. The representation, posting and labor-law merits remain undecided.
+
+**Operative remedy or transition:** The Tenth Circuit's jurisdictional judgment is affirmed; the district-court injunction remains unavailable. The representation/posting challenge must use the authorized Commission and appellate process. No labor-law merits determination, penalty assessment, guaranteed stay or new administrative outcome is ordered.
+
 **Treatment of earlier authority:**
 
 - Ex parte Young, 209 U.S. 123 (1908): distinguished on practical access; its protection against a penalty structure effectively foreclosing judicial review remains intact.
 - McNary v. Haitian Refugee Center, Inc., 498 U.S. 479 (1991): its requirement of meaningful practical review is preserved and satisfied on this record.
 
-**Limits and questions not reached:** Final agency action, cause of action, ripeness and exhaustion are unnecessary to the preclusion disposition. Commission inability finally to decide a constitutional question does not eliminate appellate review. The representation, posting and labor-law merits remain undecided.
-
-**Operative remedy or transition:** The Tenth Circuit's jurisdictional judgment is affirmed; the district-court injunction remains unavailable. The representation/posting challenge must use the authorized Commission and appellate process. No labor-law merits determination, penalty assessment, guaranteed stay or new administrative outcome is ordered.
-
 #### Dalton v. Specter, 511 U.S. 462
 
 **Docket or dockets:** No. 93-289.
-
-**Decided:** 1994-05-23.
+**Decided:** May 23, 1994.
 
 ##### The approved closure selection cannot be reopened through this implementation challenge
 
 **Holding:** The 1990 Base Closure Act precludes the present APA challenge seeking to stop implementation of an approved indivisible closure selection because of alleged antecedent selection-process defects. Its combined package-approval structure, strict deadlines, temporary Commission, mandatory implementation, congressional review and expressly confined implementation review overcome the presumption of review for this relief; they do not erase every earlier procedural duty or decide distinct constitutional or unauthorized-action claims.
 
 **Proposition-level authority:** Souter's Opinion of the Court is joined by all nine Justices. The statutory-preclusion ground alone commands the Court; a four-Justice concurrence on recommendation finality is not controlling.
+
+**Limits and questions not reached:** Presidential APA status, the four-Justice recommendation-finality theory, genuine constitutional claims, distinct timely hearing or publication claims and unauthorized additions remain undecided. Section 2905(c) excludes NEPA from presidential and Commission actions and Defense Department actions except property disposal and relocation after selection of the receiving installation but before functions move. In covered processes, the Secretaries may omit the need for selected closure or realignment, the need to transfer to the selected installation, and alternative military installations; omission is permitted, not compelled. Review of a covered NEPA act or failure must be sought within 60 days of that act or failure, not presidential approval or congressional receipt. No such claim is adjudicated.
+
+**Operative remedy or transition:** Reverse the Third Circuit and remand for dismissal of the claim seeking to stop implementation because of alleged selection defects. No finding that all procedures were followed, advisory injunction or remedy for reserved claims is entered.
 
 **Treatment of earlier authority:**
 
@@ -785,10 +782,6 @@ For the other questions in City of Chicago v. Environmental Defense Fund, 1994-0
 - Thunder Basin Coal Co. v. Reich, January 19, 1994: uses scheme-specific channel analysis, distinguishing its meaningful later-review route.
 - Lincoln v. Vigil, May 24, 1993: preserves the limits of its particular discretionary allocation; it creates no general military or executive immunity.
 - Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952): preserves actual constitutional limits without converting every alleged statutory mistake into a constitutional cause of action.
-
-**Limits and questions not reached:** Presidential APA status, the four-Justice recommendation-finality theory, genuine constitutional claims, distinct timely hearing or publication claims and unauthorized additions remain undecided. Section 2905(c) excludes NEPA from presidential and Commission actions and Defense Department actions except property disposal and relocation after selection of the receiving installation but before functions move. In covered processes, the Secretaries may omit the need for selected closure or realignment, the need to transfer to the selected installation, and alternative military installations; omission is permitted, not compelled. Review of a covered NEPA act or failure must be sought within 60 days of that act or failure, not presidential approval or congressional receipt. No such claim is adjudicated.
-
-**Operative remedy or transition:** Reverse the Third Circuit and remand for dismissal of the claim seeking to stop implementation because of alleged selection defects. No finding that all procedures were followed, advisory injunction or remedy for reserved claims is entered.
 
 ### Federal personnel grievances and exhaustion of administrative review
 
@@ -828,8 +821,7 @@ For the §1331 basis for hearing these claims in *Whitman*, No. 04-1131, decided
 #### Director, Office of Workers’ Compensation Programs v. Greenwich Collieries, 512 U.S. 267
 
 **Docket or dockets:** No. 93-744, including Maher Terminals under Rule 12.2.
-
-**Decided:** 1994-06-20.
+**Decided:** June 20, 1994.
 
 **Companion or consolidated matters:** Maher Terminals is included under Rule 12.2, covering lifetime-disability and death-benefit claims; Greenwich concerns black-lung benefits.
 
@@ -869,20 +861,19 @@ Section 718.3(c) expresses the policy of giving claimants the benefit of all rea
 
 **Limits and questions not reached:** The Court determines no final entitlement, medical fact, benefit amount or award of relief to either employer. It preserves statutory exceptions and presumptions according to their own triggers and effects, does not settle the full regulatory-exception power under §932(a), and does not decide the independent §718.403/Mullins ground. There is no separate alternative holding and no fractured rationale requiring a Marks inquiry.
 
+**Operative remedy or transition:** Both Third Circuit judgments are affirmed: the Greenwich award and Maher lifetime-disability and death-benefit orders remain vacated for administrative reconsideration. The ALJs must complete weighing under the persuasion rule, operative presumptions and lawful defense burdens. No final medical finding, unconditional denial or restoration of benefits, employer entitlement or dollar amount is ordered.
+
 **Treatment of earlier authority:**
 
 - Mullins Coal Co. v. Director, OWCP, 484 U.S. 135 (1987): preserves its requirement of actual weighing under its interim-presumption regulation and its reservation of the APA question; the Court does not adopt the Third Circuit's separate use of Mullins and §718.403 as an independent bar.
 - Steadman v. SEC, 450 U.S. 91 (1981): preserves the preponderance standard while the incorporated APA allocation determines the consequence of genuine equipoise.
-
-**Operative remedy or transition:** Both Third Circuit judgments are affirmed: the Greenwich award and Maher lifetime-disability and death-benefit orders remain vacated for administrative reconsideration. The ALJs must complete weighing under the persuasion rule, operative presumptions and lawful defense burdens. No final medical finding, unconditional denial or restoration of benefits, employer entitlement or dollar amount is ordered.
 
 ### Medicare educational-cost redistribution
 
 #### Thomas Jefferson University v. Shalala, 512 U.S. 504
 
 **Docket or dockets:** No. 93-120.
-
-**Decided:** 1994-06-24.
+**Decided:** June 24, 1994.
 
 ##### The redistribution provision limits newly shifted educational costs
 
@@ -917,6 +908,8 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 
 **Limits and questions not reached:** The Court affirms on redistribution alone. It neither endorses nor rejects the separate construction treating all non-Medicare funding as community support; decides no merits of the Administrator's additional university general-and-administrative-cost ruling under §§413.9, 413.85 and Letter 78-7; and orders no reimbursement, penalty, recoupment, reopening of the settled faculty-compensation amounts, or relief on the unadjudicated alternative enforcement claim. The original $2,861,247 disputed difference is not adjudicated as an amount remaining after settlement. Materially different retrospective applications, later §413.86 calculations and entitlement under §413.17(d) remain unresolved. The Court does not decide the general scope of the controlling weight Seminole Rock and Tallman give an administering agency's reading of its own regulation. No independently sufficient alternative holding is adopted, and no fractured-rationale synthesis is needed.
 
+**Operative remedy or transition:** The challenged reimbursement denial is affirmed, 5–4, on redistribution alone. No additional reimbursement or remand is ordered. The separate community-support construction and general-and-administrative-cost ruling are neither independently sustained nor rejected; settled faculty amounts and the unadjudicated alternative enforcement claim remain untouched.
+
 **Treatment of earlier authority:**
 
 - Good Samaritan Hospital v. Shalala, June 7, 1993: applies its rule that considered interpretive change is not automatically disqualifying while preserving scrutiny of text, delegation and reasons; unsupported litigation positions receive no automatic controlling weight.
@@ -925,8 +918,6 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 - Motor Vehicle Manufacturers Assn. v. State Farm Mutual Automobile Insurance Co., 463 U.S. 29 (1983): preserves required reasoned agency decisionmaking and the prohibition on appellate rationalizations supplying missing findings.
 - Bowen v. Georgetown University Hospital, 488 U.S. 204 (1988): preserves the rejection of unsupported litigation rationalizations; this decision rests on the Administrator's stated rationale and decides no new retroactive-rulemaking question.
 
-**Operative remedy or transition:** The challenged reimbursement denial is affirmed, 5–4, on redistribution alone. No additional reimbursement or remand is ordered. The separate community-support construction and general-and-administrative-cost ruling are neither independently sustained nor rejected; settled faculty amounts and the unadjudicated alternative enforcement claim remain untouched.
-
 **Later-authority backlinks:** Auer v. Robbins, No. 95-897, February 19, 1997, Part III, resolves the question reserved here of when an administering agency's reading of its own regulation controls: only when independent judicial examination establishes genuine uncertainty after ordinary construction, a choice within actually delegated authority, the agency's authoritative position, consistency with the regulation, statute and binding judicial constructions, and fair and considered judgment without unfair surprise; otherwise the reading receives Skidmore weight. This entry's redistribution construction and judgment are unaffected.
 
 ### Tariff-filing modification authority
@@ -934,8 +925,7 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 #### MCI Telecommunications Corp. v. American Telephone & Telegraph Co., 512 U.S. 218
 
 **Docket or dockets:** Nos. 93-356 and 93-521.
-
-**Decided:** 1994-06-17.
+**Decided:** June 17, 1994.
 
 **Companion or consolidated matters:** United States et al. v. American Telephone & Telegraph Co. et al., No. 93-521, is consolidated with No. 93-356; the same rule invalidation applies to both.
 
@@ -949,6 +939,8 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 
 **Limits and questions not reached:** The Court does not decide whether the challenged order independently fails the special-circumstances-or-conditions requirement; no separate alternative ground commands a majority. It prescribes no tariff rates or replacement program, decides no damages or retrospective nonfiling consequences, resolves no general rule for individual nonenforcement decisions, and adopts no independently sufficient ratification or prohibition theory from §§226 or 332.
 
+**Operative remedy or transition:** The D.C. Circuit's judgment setting aside the permissive-detariffing rule is affirmed in Nos. 93-356 and 93-521. No tariff rate, replacement program, damages or retrospective monetary consequence of earlier nonfiling is decided, and no new direction is given in the distinct complaint proceeding.
+
 **Treatment of earlier authority:**
 
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837 (1984): applies the inquiry into statutory meaning before deference; no new exception based on economic importance and no replacement of Chevron is adopted.
@@ -957,8 +949,6 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 - Lechmere, Inc. v. NLRB, January 27, 1992: preserves the principle that agency expertise operates within binding statutory limits; its distinct nonemployee-access rule is not imported into tariff regulation.
 - NLRB v. Health Care & Retirement Corp. of America, May 23, 1994: distinguishes a permissible functional construction preserving the statute's operative distinctions from removal of the filing obligation here; its supervisory-status holding remains intact.
 - PUD No. 1 of Jefferson County v. Washington Department of Ecology, May 31, 1994: distinguishes broad conditioning authority grounded in that Act's operative compliance language; no general rule against consequential agency action follows.
-
-**Operative remedy or transition:** The D.C. Circuit's judgment setting aside the permissive-detariffing rule is affirmed in Nos. 93-356 and 93-521. No tariff rate, replacement program, damages or retrospective monetary consequence of earlier nonfiling is decided, and no new direction is given in the distinct complaint proceeding.
 
 ### AFDC assistance units and income attribution
 
@@ -973,6 +963,12 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** Section 233.90(a)(1) determines deprivation through death, continued absence, incapacity, or a covered State-plan unemployment case by reference to a natural/adoptive parent or the qualifying married stepparent with the generally applicable equal support duty. Its second sentence independently forbids using a substitute parent's, man-in-the-house's, or other undescribed person's presence to find ineligibility or assume income. The Court does not reduce that regulation to parental deprivation alone.
+
+Section 233.20(a)(2)(viii) forbids reducing a need item solely because a non-legally-responsible individual is present and forbids assumed contributions, subject separately to §233.20(a)(3)(xiv)'s stepparent-income provision, §233.20(a)(5)'s authorized proration, and §233.51's sponsored-alien regime. These are distinct qualified provisions, not permission to presume every resident's contribution. For a co-resident married stepparent without the generally applicable equal support duty, paragraph (a)(3)(xiv) counts income after deducting the first $90 of gross earnings; the State need-standard allowance for the stepparent and qualifying co-resident tax dependents whose needs are not otherwise included, excluding sanctioned or required-but-noncooperating persons; amounts actually paid to qualifying dependents outside the home; and outside-household alimony or child support. If the stepparent is in the unit, paragraph (a)(11)(i)–(ii)'s disregards apply instead. Sponsored-alien deemed income does not count toward unsponsored family members' need unless actually available. No individual stepparent or sponsorship calculation is made.
+
+Section 233.20(a)(3)(ii)(D) considers income after applicable disregards, subject to paragraph (a)(3)(xiii), and resources available for current use. Consistently with other provisions of the chapter, actual availability suffices; the alternative requires both a legal interest in a liquidated sum and legal ability to make it available for support and maintenance. No sum unavailable to every unit member becomes available merely through grouping. The separate gross-income limit denies aid for a month when non-assistance income exceeds 185 percent of the State need standard, including special needs, for the same family composition, without the specified paragraph (a)(11)(i), (ii), and (viii) earned-income and tax-credit disregards except as paragraph (a)(3)(xix) permits. That permission allows a State-plan full-time-dependent-student earned-income disregard for no more than six months per calendar year; JTPA income disregarded under that paragraph, paragraph (a)(3)(xvii), or both has a combined six-month limit. The Court recalculates no family's eligibility.
+
 **Treatment of earlier authority:**
 
 - King v. Smith, 392 U.S. 309: distinguishes the invalid substitute-parent assumption while preserving its protection against fictitious support.
@@ -980,17 +976,17 @@ Section 413.17(a), subject to the separate exception in paragraph (d), includes 
 - Van Lare v. Hurley, 421 U.S. 338: distinguishes reduction attributed to an unaided nonresponsible person's presence from measurement of this lawful aided unit; its outside-support protection remains.
 - Dandridge v. Williams, 397 U.S. 471: applies bounded state discretion over benefit levels without dispensing with federal statutory or regulatory conditions.
 
-**Limits and questions not reached:** Section 233.90(a)(1) determines deprivation through death, continued absence, incapacity, or a covered State-plan unemployment case by reference to a natural/adoptive parent or the qualifying married stepparent with the generally applicable equal support duty. Its second sentence independently forbids using a substitute parent's, man-in-the-house's, or other undescribed person's presence to find ineligibility or assume income. The Court does not reduce that regulation to parental deprivation alone.
-
-Section 233.20(a)(2)(viii) forbids reducing a need item solely because a non-legally-responsible individual is present and forbids assumed contributions, subject separately to §233.20(a)(3)(xiv)'s stepparent-income provision, §233.20(a)(5)'s authorized proration, and §233.51's sponsored-alien regime. These are distinct qualified provisions, not permission to presume every resident's contribution. For a co-resident married stepparent without the generally applicable equal support duty, paragraph (a)(3)(xiv) counts income after deducting the first $90 of gross earnings; the State need-standard allowance for the stepparent and qualifying co-resident tax dependents whose needs are not otherwise included, excluding sanctioned or required-but-noncooperating persons; amounts actually paid to qualifying dependents outside the home; and outside-household alimony or child support. If the stepparent is in the unit, paragraph (a)(11)(i)–(ii)'s disregards apply instead. Sponsored-alien deemed income does not count toward unsponsored family members' need unless actually available. No individual stepparent or sponsorship calculation is made.
-
-Section 233.20(a)(3)(ii)(D) considers income after applicable disregards, subject to paragraph (a)(3)(xiii), and resources available for current use. Consistently with other provisions of the chapter, actual availability suffices; the alternative requires both a legal interest in a liquidated sum and legal ability to make it available for support and maintenance. No sum unavailable to every unit member becomes available merely through grouping. The separate gross-income limit denies aid for a month when non-assistance income exceeds 185 percent of the State need standard, including special needs, for the same family composition, without the specified paragraph (a)(11)(i), (ii), and (viii) earned-income and tax-credit disregards except as paragraph (a)(3)(xix) permits. That permission allows a State-plan full-time-dependent-student earned-income disregard for no more than six months per calendar year; JTPA income disregarded under that paragraph, paragraph (a)(3)(xvii), or both has a combined six-month limit. The Court recalculates no family's eligibility.
-
 ##### Mandatory family inclusion does not exhaust lawful unit composition
 
 **Holding:** Section 602(a)(38)'s qualified mandatory inclusion of co-resident parents and qualifying siblings does not make those relationships the exclusive permissible assistance unit. Optional nonparent caretakers or nonsiblings may decline aid only when mandatory inclusion does not require membership, and §605 creates no duty to transfer non-AFDC income between nonsiblings or other unit members.
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
+
+**Limits and questions not reached:** Section 602(a)(38), except as otherwise provided in the same part, requires inclusion of a dependent child's parent and a brother or sister satisfying §606(a)(1)–(2) or §607(a) when living in the same home. Their income or available income enters the determination under paragraphs (7) and (8), notwithstanding §405(j) for Title II benefits. The reproduced 1986 instructions cover otherwise eligible natural/adoptive parents, dependent blood or adoptive siblings within the State's age limit, and a married stepparent subject to a generally applicable state duty equal to a natural parent's support duty. A stepbrother or stepsister is not automatically included merely because the stepparent is. In incapacity cases, and under a State's unemployment-of-the-principal-earner program, both parents are included if otherwise eligible.
+
+Those instructions retain exclusions for SSI recipients, persons failing citizenship/alienage requirements, aliens ineligible because of sponsor income/resources or agency or organizational sponsorship, and lump-sum-income ineligibility. Required overlapping co-resident memberships consolidate. A family need not apply for a grandchild in the minor-mother example, but applying triggers the linked mandatory grouping. A nonparent caretaker or nonsibling can decline aid only when not mandatorily included; a required sibling cannot withdraw alone while leaving the required sibling grouping intact, and the supplied example may require both siblings to decline. The reproduced instructions distinguish Title II payments to a representative payee in the household from payments to an outside payee, with the latter counted only to the extent made available for the beneficiary. No hypothetical restricted award or payee dispute is adjudicated as a named family's fact.
+
+Section 605 concerns proper use of the AFDC grant for its beneficiaries. It creates no duty to transfer a child's or caretaker's non-AFDC income and changes no general state-law support obligation. Counseling and guidance, advice about protective payments or guardianship, and authorized penalties remain qualified permitted responses rather than mandatory cumulative remedies. No caretaker misuse is found. The disposition rests on lawful membership and actual income rules, not an assumed transfer duty.
 
 **Treatment of earlier authority:**
 
@@ -1000,17 +996,15 @@ Section 233.20(a)(3)(ii)(D) considers income after applicable disregards, subjec
 - Van Lare v. Hurley, 421 U.S. 338: retains its unavailable-outside-support protection notwithstanding lawful membership and grant computation.
 - Brown v. Gardner, December 12, 1994: applies fidelity to enacted conditions without inserting an additional exclusivity command.
 
-**Limits and questions not reached:** Section 602(a)(38), except as otherwise provided in the same part, requires inclusion of a dependent child's parent and a brother or sister satisfying §606(a)(1)–(2) or §607(a) when living in the same home. Their income or available income enters the determination under paragraphs (7) and (8), notwithstanding §405(j) for Title II benefits. The reproduced 1986 instructions cover otherwise eligible natural/adoptive parents, dependent blood or adoptive siblings within the State's age limit, and a married stepparent subject to a generally applicable state duty equal to a natural parent's support duty. A stepbrother or stepsister is not automatically included merely because the stepparent is. In incapacity cases, and under a State's unemployment-of-the-principal-earner program, both parents are included if otherwise eligible.
-
-Those instructions retain exclusions for SSI recipients, persons failing citizenship/alienage requirements, aliens ineligible because of sponsor income/resources or agency or organizational sponsorship, and lump-sum-income ineligibility. Required overlapping co-resident memberships consolidate. A family need not apply for a grandchild in the minor-mother example, but applying triggers the linked mandatory grouping. A nonparent caretaker or nonsibling can decline aid only when not mandatorily included; a required sibling cannot withdraw alone while leaving the required sibling grouping intact, and the supplied example may require both siblings to decline. The reproduced instructions distinguish Title II payments to a representative payee in the household from payments to an outside payee, with the latter counted only to the extent made available for the beneficiary. No hypothetical restricted award or payee dispute is adjudicated as a named family's fact.
-
-Section 605 concerns proper use of the AFDC grant for its beneficiaries. It creates no duty to transfer a child's or caretaker's non-AFDC income and changes no general state-law support obligation. Counseling and guidance, advice about protective payments or guardianship, and authorized penalties remain qualified permitted responses rather than mandatory cumulative remedies. No caretaker misuse is found. The disposition rests on lawful membership and actual income rules, not an assumed transfer duty.
-
 ##### The classwide equitable-treatment objection fails on its merits
 
 **Holding:** Applying the same unit-size schedule to eligible applicants lawfully grouped under the common-caretaker rule does not violate §§233.10(a)(1) and 233.20(a)(1)(i) merely because consolidation reduces aggregate aid or an unaided caretaker's needs are absent from a grant. Classifications must remain reasonable, statewide, objective, equitable in light of the Act, and consistent with eligibility requirements; the Court assumes without deciding that the cited provisions are enforceable under §1983.
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
+
+**Limits and questions not reached:** Section 233.10(a)(1) requires reasonable program classifications and stated eligibility conditions, prohibits arbitrary or unreasonable exclusions and inequitable treatment in light of the Act's provisions and purposes, and requires every statutory eligibility condition. Narrower coverage is permitted only where the Act or its legislative history authorizes it. Administrative-efficiency or independent state-welfare conditions remain permissible only when consistent with the Act's provisions and purposes. The plan must distinguish groups inside and outside federal financial participation, apply conditions consistently and equitably statewide, preserve the opportunity to apply and obtain an eligibility determination, and use methods consistent with assisting eligible persons to qualify. Its separate title XVI uniformity condition is not converted into an additional AFDC holding.
+
+Section 233.20(a)(1)(i) independently requires objective and equitable determination of need and assistance and consideration of all types of income in the same way except where federal statute specifically authorizes otherwise. The income-uniformity exception does not erase the separate equity requirement or decide whose income belongs to a unit. These two equity provisions are applied on their merits, without a ruling whether they confer an enforceable §1983 right.
 
 **Treatment of earlier authority:**
 
@@ -1020,22 +1014,18 @@ Section 605 concerns proper use of the AFDC grant for its beneficiaries. It crea
 - Van Lare v. Hurley, 421 U.S. 338: preserves its substantive availability limits within the equitable scheme.
 - Suter v. Artist M.: its enforcement-channel treatment does not decide this substantive AFDC construction; enforceability of the cited provisions is assumed without decision here.
 
-**Limits and questions not reached:** Section 233.10(a)(1) requires reasonable program classifications and stated eligibility conditions, prohibits arbitrary or unreasonable exclusions and inequitable treatment in light of the Act's provisions and purposes, and requires every statutory eligibility condition. Narrower coverage is permitted only where the Act or its legislative history authorizes it. Administrative-efficiency or independent state-welfare conditions remain permissible only when consistent with the Act's provisions and purposes. The plan must distinguish groups inside and outside federal financial participation, apply conditions consistently and equitably statewide, preserve the opportunity to apply and obtain an eligibility determination, and use methods consistent with assisting eligible persons to qualify. Its separate title XVI uniformity condition is not converted into an additional AFDC holding.
-
-Section 233.20(a)(1)(i) independently requires objective and equitable determination of need and assistance and consideration of all types of income in the same way except where federal statute specifically authorizes otherwise. The income-uniformity exception does not erase the separate equity requirement or decide whose income belongs to a unit. These two equity provisions are applied on their merits, without a ruling whether they confer an enforceable §1983 right.
-
 ##### The outsider-proration option does not require fragmentation of this lawful unit
 
 **Holding:** Section 612's optional reasonable proration of shelter, utilities, and similar needs when household members are not claiming aid together does not require dividing this otherwise lawful assistance unit. A unit-size schedule is not itself an election of that option; when a State elects proration, the statutory SSI qualification and §233.20(a)(5)'s separate SSI, landlord-tenant, both-standards, and plan requirements remain binding.
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** Section 612 permits reasonable proration of shelter, utilities, and similar needs when individuals share a household without claiming aid together; an SSI recipient subject to the statutory one-third reduction is excluded from that calculation. Section 233.20(a)(5) separately prohibits proration with respect to such an SSI recipient and where a bona fide landlord-tenant relationship exists. If a State elects this option, it must prorate both need and payment standards reasonably; the plan must identify allowances, procedure, and circumstances, including which other persons count as sharing the household. Election is permitted, not compelled. None of these conditions authorizes a new proration percentage here.
+
 **Treatment of earlier authority:**
 
 - Bowen v. Gilliard, 483 U.S. 587: retains the mandatory-family-grouping rule without making a household of nonclaimants identical to an aided unit.
 - Dandridge v. Williams, 397 U.S. 471: preserves lawful benefit-level choices, subject to the independently operative proration conditions.
-
-**Limits and questions not reached:** Section 612 permits reasonable proration of shelter, utilities, and similar needs when individuals share a household without claiming aid together; an SSI recipient subject to the statutory one-third reduction is excluded from that calculation. Section 233.20(a)(5) separately prohibits proration with respect to such an SSI recipient and where a bona fide landlord-tenant relationship exists. If a State elects this option, it must prorate both need and payment standards reasonably; the plan must identify allowances, procedure, and circumstances, including which other persons count as sharing the household. Election is permitted, not compelled. None of these conditions authorizes a new proration percentage here.
 
 ##### Independent construction supplies the result without a binding-guidance holding
 
@@ -1043,15 +1033,15 @@ Section 233.20(a)(1)(i) independently requires objective and equitable determina
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** The 1994 transmittal permits statewide unit policies within these limits. Its consolidated-grandmother-and-five-children example excludes a surviving male friend's unavailable funds; its separate-unit example forbids presumed sharing across those separate units. The instrument discusses §233.20 equity but does not separately decide §233.10's Act-purpose language. The Court supplies that analysis independently. The 1986 transmittal is known here only through its reproduced excerpt.
+
+**Operative remedy or transition:** The categorical invalidation is reversed and remanded. The injunction, implementation directions and corrective-payment provisions must conform to rejection of all preserved classwide grounds, including equitable treatment on its merits. Individual membership, availability, opt-out and inequitable-administration claims retain their own requirements. No new amount, recoupment or fee award is ordered.
+
 **Treatment of earlier authority:**
 
 - Brown v. Gardner, December 12, 1994: applies independent fidelity to the enacted conditions.
 - NationsBank of North Carolina, N.A. v. Variable Annuity Life Insurance Co., January 18, 1995: distinguishes its particular delegation and agency choice; no general guidance deference rule is imported.
 - Shalala v. Guernsey Memorial Hospital, March 6, 1995: applies separation of distinct regulatory questions and the actual instrument's function; no AFDC regulation is displaced.
-
-**Limits and questions not reached:** The 1994 transmittal permits statewide unit policies within these limits. Its consolidated-grandmother-and-five-children example excludes a surviving male friend's unavailable funds; its separate-unit example forbids presumed sharing across those separate units. The instrument discusses §233.20 equity but does not separately decide §233.10's Act-purpose language. The Court supplies that analysis independently. The 1986 transmittal is known here only through its reproduced excerpt.
-
-**Operative remedy or transition:** The categorical invalidation is reversed and remanded. The injunction, implementation directions and corrective-payment provisions must conform to rejection of all preserved classwide grounds, including equitable treatment on its merits. Individual membership, availability, opt-out and inequitable-administration claims retain their own requirements. No new amount, recoupment or fee award is ordered.
 
 ### Emergency hospital treatment and transfer
 
@@ -1066,12 +1056,12 @@ Section 233.20(a)(1)(i) independently requires objective and equitable determina
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
 
+**Limits and questions not reached:** Screening under subsection (a) is requested examination of an individual coming to the emergency department within that department's capability, including routinely available ancillary services. The diagnosed-emergency duty under subsection (b) is distinct. Transfer includes hospital-directed movement and discharge, but excludes movement after declaration of death or departure without hospital-affiliated permission. The separate labor provisions are not decided; Congress remains free to enact a defined futility exception.
+
 **Treatment of earlier authority:**
 
 - King v. St. Vincent's Hospital, 502 U.S. 215 (1991): applies contextual reading and respect for expressed statutory coverage and limits; its military-leave rule does not decide a medical question.
 - Suter v. Artist M., 503 U.S. 347 (1992): preserves separate inquiries into enacted duty, cause of action and remedy; its rejection of particular child-welfare claims supplies no categorical exemption from express hospital duties.
-
-**Limits and questions not reached:** Screening under subsection (a) is requested examination of an individual coming to the emergency department within that department's capability, including routinely available ancillary services. The diagnosed-emergency duty under subsection (b) is distinct. Transfer includes hospital-directed movement and discharge, but excludes movement after declaration of death or departure without hospital-affiliated permission. The separate labor provisions are not decided; Congress remains free to enact a defined futility exception.
 
 ##### Unstabilized transfer remains a fully conditional alternative
 
@@ -1110,11 +1100,11 @@ Section 233.20(a)(1)(i) independently requires objective and equitable determina
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
 
+**Operative remedy or transition:** The Fourth Circuit is affirmed. The declaration remains effective for the identified acute respiratory emergencies, with available-capacity, appropriate-transfer, informed-refusal and receiving-hospital predicates retained. No present transfer certification or accepting facility is established, and no indefinite post-stabilization care obligation is imposed.
+
 **Treatment of earlier authority:**
 
 - King v. St. Vincent's Hospital, 502 U.S. 215 (1991): applies the whole-enactment approach; the limited preemption clause and affirmative duty both retain effect.
-
-**Operative remedy or transition:** The Fourth Circuit is affirmed. The declaration remains effective for the identified acute respiratory emergencies, with available-capacity, appropriate-transfer, informed-refusal and receiving-hospital predicates retained. No present transfer certification or accepting facility is established, and no indefinite post-stabilization care obligation is imposed.
 
 ### Filed rates and public credit-rule enforcement
 
@@ -1144,14 +1134,14 @@ Section 233.20(a)(1)(i) independently requires objective and equitable determina
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
 
+**Limits and questions not reached:** All operative credit qualifications remain. Authorized credit begins the day after bill presentation; absent a published alternative the period is fifteen days including weekends and holidays, and permitted combined credit cannot exceed thirty days. Service charges within the standard period are prohibited. Published additional-period charges and published post-expiration charges are distinct; post-expiration charges neither authorize delay nor remove the carrier's good-faith reassessment obligation before another credit extension. The tariff's ninety calendar days after shipment for discount eligibility is separate from the revised-billing deadline measured from authorized-credit expiration.
+
+Section 1320.2(g)(1) permits reasonable, certain collection-expense liquidated damages through an identified dollar or percentage charge or loss of an identified discount after a stated payment date no earlier than authorized-credit expiration. Section (g)(2) requires clear terms and conditions, prohibits unlawful prejudice or unjust discrimination, permits only original separate independent bills rather than aggregate past-shipment balance-due demands, excludes clear clerical or ministerial errors such as nonreceipt, a lost payment check or misaddressing, and prohibits duplicate collection fees already provided by the bill of lading for the same transportation. Damages arise only after authorized credit expires, with a revised bill or notice issued within ninety days after that expiration. Section (g)(3)'s separate contractual bill-of-lading collection-charge route outside the tariff is not an entitlement established here. Section 1320.3(c)'s original-bill or accompanying-notice requirements concerning penalties, time limits, service and collection charges, and discount terms remain distinct from revised billing. No unreported exception, account inclusion or amount is inferred.
+
 **Treatment of earlier authority:**
 
 - Commercial Metals, 456 U.S. 336: preserves its private-defense rule and distinction between lawful freight principal and enforcement of particular credit obligations; it does not immunize the admitted liquidated-damages class.
 - Security Services, Inc. v. Kmart Corp., 511 U.S. 431 (1994): distinguishes an effectively canceled essential tariff component from this violation of credit conditions; no absent tariff component or wholesale tariff cancellation is found here.
-
-**Limits and questions not reached:** All operative credit qualifications remain. Authorized credit begins the day after bill presentation; absent a published alternative the period is fifteen days including weekends and holidays, and permitted combined credit cannot exceed thirty days. Service charges within the standard period are prohibited. Published additional-period charges and published post-expiration charges are distinct; post-expiration charges neither authorize delay nor remove the carrier's good-faith reassessment obligation before another credit extension. The tariff's ninety calendar days after shipment for discount eligibility is separate from the revised-billing deadline measured from authorized-credit expiration.
-
-Section 1320.2(g)(1) permits reasonable, certain collection-expense liquidated damages through an identified dollar or percentage charge or loss of an identified discount after a stated payment date no earlier than authorized-credit expiration. Section (g)(2) requires clear terms and conditions, prohibits unlawful prejudice or unjust discrimination, permits only original separate independent bills rather than aggregate past-shipment balance-due demands, excludes clear clerical or ministerial errors such as nonreceipt, a lost payment check or misaddressing, and prohibits duplicate collection fees already provided by the bill of lading for the same transportation. Damages arise only after authorized credit expires, with a revised bill or notice issued within ninety days after that expiration. Section (g)(3)'s separate contractual bill-of-lading collection-charge route outside the tariff is not an entitlement established here. Section 1320.3(c)'s original-bill or accompanying-notice requirements concerning penalties, time limits, service and collection charges, and discount terms remain distinct from revised billing. No unreported exception, account inclusion or amount is inferred.
 
 ##### A confined injunction is appropriate and must be implemented on remand
 
@@ -1159,15 +1149,15 @@ Section 1320.2(g)(1) permits reasonable, certain collection-expense liquidated d
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
 
+**Limits and questions not reached:** The court independently examines authority, established violation, the restraint's legal character and its fit. Review remains available for an unsupported premise, insufficient explanation, arbitrariness, excessive scope or inconsistency with the statute. No automatic Chevron deference to litigation demands, universal agency-remedy standard or broader limitation on Chevron is adopted. The prior distinct coded-rate component, individual private defenses, other statutory claims, estate distribution, exact dollar relief and unpresented reform-statute relief remain outside the disposition. A distinct contractual route requires its own presentation and proof; nothing here accepts its availability for these claims.
+
+**Operative remedy or transition:** The Ninth Circuit is reversed and remanded to implement an injunction against the admitted-unlawful loss-of-discount liquidated-damages class. The original-notice failure, years-late revised billing, prohibited aggregation and liquidated-damages character may not be reopened. Genuine scope, inclusion and amount issues beyond the concessions and a properly presented distinct lawful collection basis remain; ordinary freight principal and other estate receivables are excluded. The separate coded-rate component remains undisturbed. No exact award, estate-distribution order or general discharge is entered.
+
 **Treatment of earlier authority:**
 
 - Commercial Metals, 456 U.S. 336: applies its recognition of public enforcement to a confined injunction protecting the intended beneficiaries of the violated credit rules; no new automatic private defense follows.
 - ABF Freight System, Inc. v. NLRB, 510 U.S. 317 (1994): applies by analogy its respect for explained statutory remedial discretion and meaningful review; its review of a Board remedy neither transfers that power to the ICC nor binds a court to every injunction request.
 - Maislin, 497 U.S. 116: preserves the ban on a general nonstatutory negotiated-rate exception; the filed-rate objection cannot be recast as an equitable balance that defeats these expressly authorized credit conditions.
-
-**Limits and questions not reached:** The court independently examines authority, established violation, the restraint's legal character and its fit. Review remains available for an unsupported premise, insufficient explanation, arbitrariness, excessive scope or inconsistency with the statute. No automatic Chevron deference to litigation demands, universal agency-remedy standard or broader limitation on Chevron is adopted. The prior distinct coded-rate component, individual private defenses, other statutory claims, estate distribution, exact dollar relief and unpresented reform-statute relief remain outside the disposition. A distinct contractual route requires its own presentation and proof; nothing here accepts its availability for these claims.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and remanded to implement an injunction against the admitted-unlawful loss-of-discount liquidated-damages class. The original-notice failure, years-late revised billing, prohibited aggregation and liquidated-damages character may not be reopened. Genuine scope, inclusion and amount issues beyond the concessions and a properly presented distinct lawful collection basis remain; ordinary freight principal and other estate receivables are excluded. The separate coded-rate component remains undisturbed. No exact award, estate-distribution order or general discharge is entered.
 
 ### Medicare refinancing costs and interpretive rules
 
@@ -1194,12 +1184,6 @@ Section 1320.2(g)(1) permits reasonable, certain collection-expense liquidated d
 
 **Proposition-level authority:** Kennedy's Parts I–III, joined by Stone-Zsela, Stevens, Ginsburg and Breyer: five Justices.
 
-**Treatment of earlier authority:**
-
-- Lincoln v. Vigil, 508 U.S. 182 — interpretive or policy material is distinguished from a new binding substantive rule; form does not authorize evasion of statutory procedure.
-- SEC v. Chenery Corp., 332 U.S. 194 — lawful adjudication and the agency’s actual stated ground matter; a court cannot supply a different administrative decision.
-- Good Samaritan Hospital v. Shalala — reasoned implementation remains subject to governing methods and legal limits.
-
 **Limits and questions not reached:** Section 1395x(v)(1)(A) defines reasonable cost by actual incurred cost, excluding unnecessary cost in efficient delivery of needed services, under regulations specifying methods and included items. The Secretary must consider accepted accounting principles, not necessarily adopt them. Methods may differ with circumstances and employ estimates, limits, per-unit measures, or charges where reasonable. Direct and indirect costs must be allocated so Medicare does not bear non-Medicare costs and the converse; suitable corrective adjustments operate within lawful methods. Section 413.20(a) requires sufficient standardized financial records and statistical data, says accepted accounting and reporting practices are followed, says changes to those systems will not be required to determine payable costs, and uses basic accounts as the starting point for equitable and proper payment. Section 413.24 requires adequate verifiable data, approved cost finding, and accrual accounting: revenue when earned and expense when incurred, regardless of collection or payment. Accrual accounting alone does not compel GAAP reimbursement timing. Sections 413.9 and 413.153 retain reasonable patient-care cost and necessary-and-proper-interest limits.
 
 PRM §233.1 covers advance refunding through new debt initiated on or after July 1, 1983; recall without new debt is excluded and referred to §215. Initiation is provider or official issuer action clearly intending refunding; board authorization, hiring an underwriter, or applying to the issuer are examples, not cumulative requirements. Under §233.2, legal defeasance need not mean the old holders have received principal. For necessary patient-care debt defeased or repurchased through advance refunding, §233.3 treats expense elements separately: new debt issue costs amortize from incurrence to scheduled maturity of the new debt; old unamortized discounts, premiums, and issue costs amortize from new issuance until old holders receive principal, with proportionate treatment for serial bonds; call premiums or penalties are allowed when old holders receive principal, prorated by principal payments for serial bonds. Redemption and miscellaneous expenses and annual authority/trustee fees are allowed as paid or accrued subject to the separate §2305 qualification. Interest on both debts is allowed annually as paid or accrued; new discount/premium amortization adjusts interest, and income from investment of new proceeds offsets interest whether earned directly or through a trust. Individual expense elements, rather than the accounting loss as an undifferentiated sum, determine reimbursement.
@@ -1209,6 +1193,12 @@ Section 233.4 retains necessary-and-proper and reasonable-cost requirements. Ava
 The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exemption is distinct from the benefits exemption, on which the decision does not rely. The later §1395hh rulemaking provision does not govern this preexisting manual dispute. No agency may use interpretive form or adjudication to contradict binding statutes or regulations.
 
 **Operative remedy or transition:** The Sixth Circuit's advance-refunding timing judgment is reversed and remanded consistently with sustaining the Secretary's determination, subject to existing allowance and calculation rules. The separate interest-offset affirmance is undisturbed. No dollar award or expense-specific entitlement is fixed.
+
+**Treatment of earlier authority:**
+
+- Lincoln v. Vigil, 508 U.S. 182 — interpretive or policy material is distinguished from a new binding substantive rule; form does not authorize evasion of statutory procedure.
+- SEC v. Chenery Corp., 332 U.S. 194 — lawful adjudication and the agency’s actual stated ground matter; a court cannot supply a different administrative decision.
+- Good Samaritan Hospital v. Shalala — reasoned implementation remains subject to governing methods and legal limits.
 
 ### Vaccine Table onset and compensation burdens
 
@@ -1234,14 +1224,14 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), unanimous.
 
+**Limits and questions not reached:** Section 13(a)(2)(A) excludes any idiopathic, unexplained, unknown, hypothetical, or undocumentable cause, factor, injury, illness, or condition from unrelated factors. That provision is distinct from §14(b)(3)(B), which excludes an encephalopathy from the Table when a preponderance establishes that its cause is infection, toxins, trauma, or metabolic disturbances; those specified Table causes were not asserted by the Secretary in this appeal. No application of either provision is decided. The August 2, 1990 petition uses §2114(a) and (b) as in effect February 8, 1995: the March 10, 1995 revision applies only to petitions filed on or after March 10. The earlier Table and its qualifications both remain applicable. No new definition of significant aggravation, final preexisting-injury finding, actual-causation determination, or new-evidence merits ruling is adopted.
+
+**Operative remedy or transition:** The Federal Circuit's compensation direction is reversed and remanded to review the preexisting-injury finding, preserved significant-aggravation and other routes, and the consolidated new-evidence proceeding. No final award, denial, independent Rule 60 decision or mootness holding is entered; rebuttal follows only a qualifying claimant showing.
+
 **Treatment of earlier authority:**
 
 - Director, OWCP v. Greenwich Collieries, June 20, 1994: applies only the distinction among persuasion, presumptions, and separately allocated defenses; the Vaccine Act's own burdens govern.
 - Brown v. Gardner, December 12, 1994: preserves the distinction between an eligibility condition and additional grounds not supplied by the statute; no compensation follows automatically from removing a legal error.
-
-**Limits and questions not reached:** Section 13(a)(2)(A) excludes any idiopathic, unexplained, unknown, hypothetical, or undocumentable cause, factor, injury, illness, or condition from unrelated factors. That provision is distinct from §14(b)(3)(B), which excludes an encephalopathy from the Table when a preponderance establishes that its cause is infection, toxins, trauma, or metabolic disturbances; those specified Table causes were not asserted by the Secretary in this appeal. No application of either provision is decided. The August 2, 1990 petition uses §2114(a) and (b) as in effect February 8, 1995: the March 10, 1995 revision applies only to petitions filed on or after March 10. The earlier Table and its qualifications both remain applicable. No new definition of significant aggravation, final preexisting-injury finding, actual-causation determination, or new-evidence merits ruling is adopted.
-
-**Operative remedy or transition:** The Federal Circuit's compensation direction is reversed and remanded to review the preexisting-injury finding, preserved significant-aggravation and other routes, and the consolidated new-evidence proceeding. No final award, denial, independent Rule 60 decision or mootness holding is entered; rebuttal follows only a qualifying claimant showing.
 
 ### Prejudice from deficient notice in veterans’ benefits proceedings
 
@@ -1283,22 +1273,22 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Limits and questions not reached:** The natural-progress provision is left undisturbed. No complete rule governing consent or necessary consequences is adopted. The separate FTCA coordination sentence remains: for a qualifying judgment under 28 U.S.C. §1346(b), or settlement or compromise under §§2672 or 2677, on or after December 1, 1962, for a disability, aggravation, or death treated as service connected under §1151, benefits for months after finality are withheld until the aggregate otherwise payable equals the total recovery. That is a coordination rule, not a provider-fault requirement; no qualifying recovery is found here.
+
+**Operative remedy or transition:** The Federal Circuit is affirmed. Administrative redetermination must proceed without the invalid fault-or-accident prerequisite, with causation, additional disability and the remaining statutory conditions preserved; benefits are not automatically awarded.
+
 **Treatment of earlier authority:**
 
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837 (1984): applies the statutory-meaning inquiry before deference; the clear causal standard leaves no authority to add provider fault, without abolishing deference in genuine interpretive gaps.
 - King v. St. Vincent's Hospital, 502 U.S. 215 (1991): applies contextual reading of protective veterans legislation and respect for express rather than invented limits; the veterans-protective canon confirms the text instead of replacing it.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., 512 U.S. 218 (1994): applies the limit that administrative expertise cannot supply statutory power Congress did not grant; the distinct tariff-modification rule is not extended into a general rejection of agency discretion.
 
-**Limits and questions not reached:** The natural-progress provision is left undisturbed. No complete rule governing consent or necessary consequences is adopted. The separate FTCA coordination sentence remains: for a qualifying judgment under 28 U.S.C. §1346(b), or settlement or compromise under §§2672 or 2677, on or after December 1, 1962, for a disability, aggravation, or death treated as service connected under §1151, benefits for months after finality are withheld until the aggregate otherwise payable equals the total recovery. That is a coordination rule, not a provider-fault requirement; no qualifying recovery is found here.
-
-**Operative remedy or transition:** The Federal Circuit is affirmed. Administrative redetermination must proceed without the invalid fault-or-accident prerequisite, with causation, additional disability and the remaining statutory conditions preserved; benefits are not automatically awarded.
-
 ### Agency interpretation, policy change and antecedent transactions
 
 #### Smiley v. Citibank (South Dakota), N.A., 517 U.S. 735
 
-**Docket or dockets:** 95-860
-**Decided:** June 3, 1996
+**Docket or dockets:** No. 95-860.
+**Decided:** June 3, 1996.
 
 ##### Does interpretive change or a rule's development during litigation categorically defeat deference?
 
@@ -1306,9 +1296,9 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (Souter), Part III-A, joined by Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg and Breyer; eight-Justice controlling majority. Stone-Zsela joins the judgment and Parts I, II, IV and VI but does not join Parts III-A, III-B or V. Parts III-A and III-B are independently sufficient answers to the asserted prior-policy barrier; they are not combined into a narrower rationale.
 
-**Controlling explanation:** Good Samaritan permits reasoned change within lawful authority while requiring statutory fit, adequate explanation and attention to legitimate reliance. Neither statutory age nor litigation impetus supplies a categorical exclusion. The OCC formally proposed its interpretation on March 3, 1995, received 112 comment letters, and explained its response and grounds in the final rule published February 9, 1996. That process differs from a position invented by litigation counsel. The Court relies on the agency's stated clarification of uncertainty, not a judicially invented economic or reliance finding.
+**Limits and questions not reached:** Good Samaritan permits reasoned change within lawful authority while requiring statutory fit, adequate explanation and attention to legitimate reliance. Neither statutory age nor litigation impetus supplies a categorical exclusion. The OCC formally proposed its interpretation on March 3, 1995, received 112 comment letters, and explained its response and grounds in the final rule published February 9, 1996. That process differs from a position invented by litigation counsel. The Court relies on the agency's stated clarification of uncertainty, not a judicially invented economic or reliance finding.
 
-**Limits and questions not reached:** Those procedural facts do not certify compliance with every rulemaking statute. Permission to change an interpretation does not itself authorize retrospective alteration of completed conduct's legal consequences.
+Those procedural facts do not certify compliance with every rulemaking statute. Permission to change an interpretation does not itself authorize retrospective alteration of completed conduct's legal consequences.
 
 **Treatment of earlier authority:** Good Samaritan permits explained interpretive change while retaining authority, statutory-fit and reliance limits. Bowen continues to reject automatic weight for unsupported litigation rationales.
 
@@ -1318,7 +1308,7 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (Souter), Part III-B, joined by the same seven other Associate Justices; eight-Justice majority. Stone-Zsela does not join this part.
 
-**Controlling explanation:** The 1964 informal automobile-financing statement listed late charges as noninterest items, while the 1988 deputy-counsel response used a home-state-definition approach. Their authority and context differ, and they conflict on whether federal or state law defines the category. They therefore do not establish the clear prior interpretation asserted. The formal rule's explanation that it resolves uncertainty supplies its own reason for a federal definition. Good Samaritan requires attention to agency reasons without treating every informal formulation as binding; Bowen's rejection of unsupported litigation positions does not erase the separately published rule's own explanation.
+**Material application:** The 1964 informal automobile-financing statement listed late charges as noninterest items, while the 1988 deputy-counsel response used a home-state-definition approach. Their authority and context differ, and they conflict on whether federal or state law defines the category. They therefore do not establish the clear prior interpretation asserted. The formal rule's explanation that it resolves uncertainty supplies its own reason for a federal definition. Good Samaritan requires attention to agency reasons without treating every informal formulation as binding; Bowen's rejection of unsupported litigation positions does not erase the separately published rule's own explanation.
 
 **Limits and questions not reached:** This conclusion concerns these documents' legal force, not a factual finding about any borrower's actual reliance or a general rule that informal agency materials never matter.
 
@@ -1330,9 +1320,9 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (Souter), Part V, joined by the same seven other Associate Justices; eight-Justice majority. Stone-Zsela does not join this part.
 
-**Controlling explanation:** The issue is what section 85 means for these transactions. Part III-B establishes that the cited letters supplied no clear contrary guidance; Part III-A's general allowance for reasoned change would not alone establish retrospective permissibility. Bowen bars unauthorized retroactive legislative rulemaking but does not require a court to disregard current authoritative statutory interpretation in these circumstances. An objection based on displacement of a clear prior interpretation could have substance and is not decided.
+**Limits and questions not reached:** The issue is what section 85 means for these transactions. Part III-B establishes that the cited letters supplied no clear contrary guidance; Part III-A's general allowance for reasoned change would not alone establish retrospective permissibility. Bowen bars unauthorized retroactive legislative rulemaking but does not require a court to disregard current authoritative statutory interpretation in these circumstances. An objection based on displacement of a clear prior interpretation could have substance and is not decided.
 
-**Limits and questions not reached:** The April 1, 1996 effective date remains unchanged. The rule has no special transition or retroactivity clause; no settled judgment is reopened, no actual-reliance finding is made, and no waiver or preservation ruling resolves the objection. The Court gives no universal permission to alter completed conduct's legal consequences.
+The April 1, 1996 effective date remains unchanged. The rule has no special transition or retroactivity clause; no settled judgment is reopened, no actual-reliance finding is made, and no waiver or preservation ruling resolves the objection. The Court gives no universal permission to alter completed conduct's legal consequences.
 
 **Treatment of earlier authority:** Bowen's prohibition of unauthorized retroactive legislative rulemaking remains; qualified judicial use of current statutory interpretation without clear prior guidance is distinguished.
 
@@ -1342,13 +1332,13 @@ The Manual lacks regulatory force. APA §553(b)(A)’s interpretive-rule exempti
 
 **Proposition-level authority:** Opinion of the Court (Souter), Part VI, joined by all eight other Justices; unanimous controlling qualification.
 
-**Controlling explanation:** Section 43 covers agency opinion letters or interpretive rules, issued on request or on the agency's initiative, concluding that federal law preempts application to a national bank of state community-reinvestment, consumer-protection, fair-lending or intrastate-branch law, and the specified section 36(f)(1)(A)(ii) determinations. Subsection (a) requires advance Federal Register notice describing the issues and each state law, at least thirty days for written comment, and consideration of comments received. Subsection (b) separately requires publication of the specified final action.
+**Limits and questions not reached:** Section 43 covers agency opinion letters or interpretive rules, issued on request or on the agency's initiative, concluding that federal law preempts application to a national bank of state community-reinvestment, consumer-protection, fair-lending or intrastate-branch law, and the specified section 36(f)(1)(A)(ii) determinations. Subsection (a) requires advance Federal Register notice describing the issues and each state law, at least thirty days for written comment, and consideration of comments received. Subsection (b) separately requires publication of the specified final action.
 
 Subsection (c)(1) exempts the entire section where essentially identical preemption issues were previously resolved by courts or addressed in an agency opinion or interpretive rule, or where a response concerns a request with no significant legal basis for a preemption determination. Subsection (c)(2) exempts the entire section for materials prepared for judicial proceedings, submission to Congress or a Member, or intragovernmental use. Subsection (c)(3) exempts only advance subsection (a) procedure: it requires a written necessity determination to avoid a serious and imminent threat to a national bank's safety and soundness, or concerns an opinion or rule connected to acquisition of banks in statutory default or danger of default, or an acquisition receiving FDIC assistance under section 1823(c). Final publication remains required under that exception.
 
 Institutional default requires official custodial appointment. Danger of default requires the specified agency advice or determination of inability to meet demands or obligations, or depletion of substantially all capital, with no reasonable prospect of recovery without federal assistance. Borrower delinquency supplies none of these institutional conditions. Published proposals and received comments do not prove every statutory requirement; interpretive form, later use in litigation, section 93a authority and lack of clear prior guidance prove neither exemption nor compliance. Distinguishing substantive classification from its preemptive consequence does not categorically remove section 43.
 
-**Limits and questions not reached:** No independently dispositive procedural defect is established; missing documentary proof creates no presumption for either party or alternative disposition. The Court does not decide every paragraph of the rule or every potential procedural challenge.
+No independently dispositive procedural defect is established; missing documentary proof creates no presumption for either party or alternative disposition. The Court does not decide every paragraph of the rule or every potential procedural challenge.
 
 **Operative remedy or transition:** The California judgment is affirmed, 9-0, without agency or evidentiary remand, a special transition rule or newly ordered agency action. The confined section 85 classification and state-law displacement appear under Business and Commercial Law, National-bank interest classification and interstate permission.
 
@@ -1375,6 +1365,7 @@ For the separate questions in Auer v. Robbins, No. 95-897 decided February 19, 1
 
 **Docket or dockets:** Nos. 04-1034 and 04-1384.
 **Decided:** June 19, 2006.
+
 **Companion or consolidated matters:** Rapanos (No. 04-1034) concerns civil enforcement at three sites. Carabell (No. 04-1384) concerns the Corps’ permit jurisdiction.
 
 For geographic coverage, civil enforcement and review of the permit denial, see [Environmental Law](../HOLDINGS.md#which-wetlands-next-to-tributary-channels-qualify-for-federal-dredge-and-fill-regulation).
@@ -1508,8 +1499,7 @@ For the scope of §7 and responsibility for development effects, see [Environmen
 #### J. Roderick MacArthur Foundation and Lance E. Lindblom v. Federal Bureau of Investigation
 
 **Docket or dockets:** D.C. Circuit No. 95-5386; no separate Supreme Court docket stated.
-
-**Decided:** 1998-02-13.
+**Decided:** February 13, 1998.
 
 For statutory Article III standing, the authorized agency action and sovereign consent, and constitutional standing and dismissal form, see J. Roderick MacArthur Foundation and Lance E. Lindblom v. Federal Bureau of Investigation, D.C. Circuit No. 95-5386; no separate Supreme Court docket stated, decided 1998-02-13, Federal Courts — Privacy Act standing and jurisdictional dismissal.
 
@@ -1594,8 +1584,7 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 #### Regions Hospital v. Shalala
 
 **Docket or dockets:** No. 96-1375.
-
-**Decided:** 1998-02-24.
+**Decided:** February 24, 1998.
 
 ##### Authority to determine the lawful base
 
@@ -1603,9 +1592,9 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 
 **Proposition-level authority:** Opinion of the Court (Breyer), Part I-A: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer. Part I-B’s construction and permissible-deference rationale independently controls with Stevens, Kennedy, Souter, Ginsburg and Breyer.
 
-**Limits and questions not reached:** Authority to correct the historical input is distinct from reopening the annual payment. The Secretary must apply the cost rules governing the base year, not a newly invented allowability standard.
-
 **Material application:** The reasonable-cost context and the new enduring reimbursement formula mean that the statutory recognition language does not unambiguously freeze every expense previously reimbursed. The five-Justice construction permits excluding costs unallowable under existing principles while preserving the closed annual payment.
+
+**Limits and questions not reached:** Authority to correct the historical input is distinct from reopening the annual payment. The Secretary must apply the cost rules governing the base year, not a newly invented allowability standard.
 
 ##### Antecedent facts, later payments and finality
 
@@ -1613,9 +1602,9 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 
 **Proposition-level authority:** Opinion of the Court (Breyer), Part II: Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer, on the specific later-payment analysis.
 
-**Operative remedy or transition:** Affirmance permits a corrected base for future calculations and later determinations independently open under their own reopening rules. It permits no recoupment or revision of a closed payment, including the 1984 award.
-
 **Limits and questions not reached:** This later-payment application recognizes neither general retroactive-rulemaking authority nor general power to revise final agency decisions.
+
+**Operative remedy or transition:** Affirmance permits a corrected base for future calculations and later determinations independently open under their own reopening rules. It permits no recoupment or revision of a closed payment, including the 1984 award.
 
 ##### Reasonableness and the asserted reliance burden
 
@@ -1646,14 +1635,12 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 - Chenery preserves review on the agency's actual rationale.
 - Allentown requires use of the actual announced standard and the whole record; no substituted base-year cost standard is approved.
 
-
 ### APA review of Forest Service sale authorizations under the MBTA
 
 #### Newton County Wildlife Association v. Rogers
 
-**Docket or dockets:** 97-774; Eighth Circuit Nos. 96-1994 and 96-3463.
-
-**Decided:** 1998-09-28.
+**Docket or dockets:** No. 97-774; Eighth Circuit Nos. 96-1994 and 96-3463.
+**Decided:** September 28, 1998.
 
 ##### The APA authorization challenge requires its own statutory inquiry
 
@@ -1673,13 +1660,12 @@ APA review retains injury and redressability, the provision-specific protected-i
 
 Related questions in Newton County Wildlife Association v. Rogers, 1998-09-28, dockets 97-774; Eighth Circuit Nos. 96-1994 and 96-3463, appear under Federal Courts — Expired preliminary relief and necessary review of an entered dismissal.
 
-
 ### I. National implementing rules coexist with state determinations
 
 #### AT&T Corp. v. Iowa Utilities Board
 
 **Docket or dockets:** Nos. 97-826, 97-829, 97-830, 97-831, 97-1075, 97-1087, 97-1099 and 97-1141; including California respondents in the AT&T, MCI and FCC petitions.
-**Decided:** 1999-01-25.
+**Decided:** January 25, 1999.
 
 ##### I. National implementing rules coexist with state determinations
 
@@ -1749,19 +1735,6 @@ Related questions in Newton County Wildlife Association v. Rogers, 1998-09-28, d
 
 **Proposition-level authority:** Scalia's Part XI is joined by Stevens, O'Connor, Kennedy, Souter, Ginsburg and Breyer. Breyer's agreement is a remand under the governing authority framework, not a Part I join. Seven Justices control this remand; Stone-Zsela agrees only in its disposition, and Thomas dissents on his independent task-allocation ground.
 
-**Treatment of earlier authority:**
-
-- *MCI Telecommunications Corp. v. AT&T* is applied to identify actual delegation and preserve enacted limiting conditions; it is distinguished from a categorical ban on consequential implementing rules. Its tariff-filing holding is not changed.
-- *Louisiana Public Service Commission v. FCC* retains its protection of matters Congress left wholly intrastate; the Court distinguishes the newly enacted federal local-competition obligations from those matters.
-- *Chevron U.S.A. Inc. v. NRDC* supplies review within actual delegation and statutory limits, not authority to remove necessity or impairment from the selection inquiry.
-- *Allentown Mack Sales & Service v. NLRB* remains authority for administering the actual announced lawful standard; no judicial substitution of an economic rule is authorized.
-- *Ohio Forestry Association v. Sierra Club* and *Toilet Goods Association v. Gardner* are applied to the difference between settled policy and presently consequential application, and the fitness/hardship inquiry.
-- *Abbott Laboratories v. Gardner* retains its fitness-and-hardship framework; a presently burdensome rule remains distinct from this forum announcement.
-- *Lee v. Harcleroad* is distinguished because present civil duties can create hardship without criminal penalties; the announcement here itself imposes no such duty.
-- *Pic-A-State PA, Inc. v. Reno* is distinguished because its claimant's existing business was actually stopped by the challenged law and real enforcement risk.
-- *Franklin v. Massachusetts* and *Bennett v. Spear* are distinguished as completed determinations carrying concrete legal consequences; finality alone supplies no section 208 ripeness holding.
-- *NAACP, Los Angeles Branch v. Jones* and *Wisconsin Right to Life v. Paradise* require attention to the actual jurisdictional claim and remedy; neither commands another factual inquiry after this instrument's threshold status is ascertainable.
-
 **Limits and questions not reached:** the FCC may issue national implementing rules for §§251–252 while respecting specifically assigned state functions. Required-element selection must give necessity and impairment independent effect and consider realistic alternatives; the existing Rule 51.319 list and identified feasibility presumption cannot supply the defective standard. Functional network elements and requests by carriers without their own facilities remain eligible subject to lawful access criteria. Existing combinations and qualifying individual agreement arrangements receive the protections and limits stated here. Superior-quality and affirmative new-combination requirements return for review without final merits approval. General rulemaking authority decides no particular rate or section 208 enforcement power. The general section 208 announcement and contingent California numbering-cost challenge receive their distinct unripe dispositions; no carrier proceeding, penalty or state order is decided.
 
 **Operative remedy or transition:** The two reviewed judgments are affirmed in part, reversed in part, and vacated in part, and the cases are remanded for the following distinct dispositions.
@@ -1780,23 +1753,39 @@ Related questions in Newton County Wildlife Association v. Rogers, 1998-09-28, d
 | Rules 51.305(a)(4) and 51.311(c), superior quality | Invalidation vacated and remanded, 9–0 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer | — | Corrected-standard review; no final merits approval or unconditional reinstatement. |
 | Rule 51.315(c)–(f), affirmative new combinations | Invalidation vacated and remanded, 8–1 | Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Ginsburg and Breyer | Thomas | Review actual duties, conditions and burdens under proper implementing authority; no compelled particular combination. |
 
+**Treatment of earlier authority:**
 
-For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-25, at the dockets stated above, see Federal Courts.
+- *MCI Telecommunications Corp. v. AT&T* is applied to identify actual delegation and preserve enacted limiting conditions; it is distinguished from a categorical ban on consequential implementing rules. Its tariff-filing holding is not changed.
+- *Louisiana Public Service Commission v. FCC* retains its protection of matters Congress left wholly intrastate; the Court distinguishes the newly enacted federal local-competition obligations from those matters.
+- *Chevron U.S.A. Inc. v. NRDC* supplies review within actual delegation and statutory limits, not authority to remove necessity or impairment from the selection inquiry.
+- *Allentown Mack Sales & Service v. NLRB* remains authority for administering the actual announced lawful standard; no judicial substitution of an economic rule is authorized.
+- *Ohio Forestry Association v. Sierra Club* and *Toilet Goods Association v. Gardner* are applied to the difference between settled policy and presently consequential application, and the fitness/hardship inquiry.
+- *Abbott Laboratories v. Gardner* retains its fitness-and-hardship framework; a presently burdensome rule remains distinct from this forum announcement.
+- *Lee v. Harcleroad* is distinguished because present civil duties can create hardship without criminal penalties; the announcement here itself imposes no such duty.
+- *Pic-A-State PA, Inc. v. Reno* is distinguished because its claimant's existing business was actually stopped by the challenged law and real enforcement risk.
+- *Franklin v. Massachusetts* and *Bennett v. Spear* are distinguished as completed determinations carrying concrete legal consequences; finality alone supplies no section 208 ripeness holding.
+- *NAACP, Los Angeles Branch v. Jones* and *Wisconsin Right to Life v. Paradise* require attention to the actual jurisdictional claim and remedy; neither commands another factual inquiry after this instrument's threshold status is ascertainable.
 
 **Later-authority backlinks:** Verizon Communications Inc. v. FCC, May 13, 2002, sustains Rule 51.315(c)–(f) at its enacted conditions and supported scope, resolving the affirmative-combination question left open here. The earlier existing-combination protection and independent necessity-and-impairment requirements remain intact.
+
+For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-25, at the dockets stated above, see Federal Courts.
 
 ### APA review of PTO factual findings
 
 #### Dickinson v. Zurko
 
 **Docket or dockets:** No. 98-377.
-**Decided:** 1999-06-10.
+**Decided:** June 10, 1999.
 
 ##### APA review of PTO factual findings
 
 **Holding:** Direct Federal Circuit review of PTO factual findings is governed by the applicable APA court-agency standard, not the clearly-erroneous standard used to review district-court findings. Section 559 preserves additional requirements imposed by statute or otherwise recognized by law, but the asserted pre-APA direct-review requirement has not been sufficiently established; the Federal Circuit must identify and apply the proper §706 category on the whole record.
 
 **Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer.
+
+**Limits and questions not reached:** The Federal Circuit must use the APA framework in this direct PTO appeal. Section 559 continues to preserve additional requirements actually established by prior law; the asserted general patent-review exception fails. Section 706(2)(E) applies on its statutory hearing-record predicates, while (A) and authorized trial-de-novo review under (F) retain their separate terms. The Court does not collapse those categories or govern district-court findings on a new evidentiary record.
+
+**Operative remedy or transition:** Reversed and remanded, 7–2. **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer. **Opposing:** Kennedy and Ginsburg. The Federal Circuit must identify and apply the proper APA §706 category to the PTO's factual findings on the whole record. The Court chooses neither §706(2)(A) nor (E) and decides no patentability question.
 
 **Treatment of earlier authority:**
 
@@ -1806,16 +1795,12 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 - Greenwich Collieries requires identification of the statutory departure actually invoked; its persuasion-burden holding is not itself an appellate-review standard.
 - Haggar preserves its distinction between lawful delegated legal interpretation and factual adjudication; it does not select the standard for direct PTO factual review.
 
-**Limits and questions not reached:** The Federal Circuit must use the APA framework in this direct PTO appeal. Section 559 continues to preserve additional requirements actually established by prior law; the asserted general patent-review exception fails. Section 706(2)(E) applies on its statutory hearing-record predicates, while (A) and authorized trial-de-novo review under (F) retain their separate terms. The Court does not collapse those categories or govern district-court findings on a new evidentiary record.
-
-**Operative remedy or transition:** **Reversed and remanded, 7–2.** **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer. **Opposing:** Kennedy and Ginsburg. The Federal Circuit must identify and apply the proper APA §706 category to the PTO's factual findings on the whole record. The Court chooses neither §706(2)(A) nor (E) and decides no patentability question.
-
 ### Trade-court factfinding does not eliminate lawful delegated interpretation
 
 #### United States v. Haggar Apparel Co.
 
 **Docket or dockets:** No. 97-2044; judgment below, 127 F.3d 1460.
-**Decided:** 1999-04-21.
+**Decided:** April 21, 1999.
 
 ##### Trade-court factfinding does not eliminate lawful delegated interpretation
 
@@ -1860,10 +1845,6 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 
 **Limits and questions not reached:** The construction concerns general section 222(c)(1), not every CPNI category. Constitutional validity receives independent review before ordinary statutory deference. Takings and other arbitrary-and-capricious objections, every collateral restriction, final ownership and compensation, and the later emergency-information cross-reference remain undecided.
 
-**Treatment of earlier authority:** Chevron is applied to the general approval gap after independent constitutional review. AT&T preserves statutory limits and separate review of unresolved objections. No avoidance principle permits assumed speech invalidity to replace the analysis required by the governing cases.
-
-For the independent commercial-speech holdings in U.S. West, February 7, 2000, Tenth Circuit No. 98-9518, see First Amendment — Confidential telecommunications information and marketing.
-
 **Operative remedy or transition:** Reverse the general approval-construction ground as well as the speech ground and remand for unreached takings and arbitrary-and-capricious claims and relief conforming to intervening instruments. Reversal does not reinstate every former rule, prescribe a new consent system, or establish ownership, compensation, violation or sanctions.
 
 Public Law 106-81 section 5 took effect October 26, 1999 without a section 5 delay. Section 222(f) separately requires express prior authorization for wireless call-location information except the specified section 222(d)(4) emergency uses, and for automatic-crash-notification information except use in operating an automatic-crash-notification system. The location exceptions permit provision to a public safety answering point, emergency medical or dispatch provider, public safety, fire-service or law-enforcement official, or hospital emergency or trauma-care facility to respond to the user's emergency-services call; informing the legal guardian or immediate family of the user's location in an emergency risking death or serious physical harm; and provision to information- or database-management providers solely to assist delivery of emergency services in response to an emergency. Those exceptions do not permit ordinary marketing; the crash-notification exception remains separate.
@@ -1872,14 +1853,15 @@ The amendment adds location to CPNI, moves definitions to subsection (h), and im
 
 FCC 99-223, adopted August 16, released September 3 and published October 1, 1999, retains affirmative approval in paragraph 95. Paragraphs 185 and 190 condition amended information-collection rules on OMB approval and a later effective-date publication; no such publication is established in this record. Paragraphs 187 and 188 separately remove the winback and same-document notice restrictions. Paragraph 189 postpones enforcement of amended section 64.2009(a) and (c) safeguards until eight months after release. Equipment/information-service and safeguard amendments are not all treated as effective on publication, and reversal does not resurrect removed provisions. No compliance, default, sanction exposure or expired transition is determined.
 
+**Treatment of earlier authority:** Chevron is applied to the general approval gap after independent constitutional review. AT&T preserves statutory limits and separate review of unresolved objections. No avoidance principle permits assumed speech invalidity to replace the analysis required by the governing cases.
 
+For the independent commercial-speech holdings in U.S. West, February 7, 2000, Tenth Circuit No. 98-9518, see First Amendment — Confidential telecommunications information and marketing.
 
 ### Statutory limits on customary-tobacco regulation
 
 #### FDA v. Brown & Williamson Tobacco Corp., 529 U.S. 120 (2000)
 
 **Docket or dockets:** No. 98-1152.
-
 **Decided:** March 21, 2000.
 
 ##### Which FDCA version governs any tobacco authority after the 1997 Act
@@ -1926,8 +1908,6 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 - **Medtronic, Inc. v. Lohr:** Preserves the actual federal/state counterpart and subject conditions for device preemption; federal coverage does not automatically eliminate every State rule.
 - **United States v. Locke:** Its particular national-vessel and local-waterway allocation remains distinct; overlap alone supplies no general preemption rule here.
 
-
-
 ### Advisory statutory interpretations and regulatory textual fit
 
 #### Christensen v. Harris County, 529 U.S. 576 (2000)
@@ -1963,8 +1943,6 @@ The Court decides no advertising merits, constitutional objection, therapeutic-c
 - FDA and U.S. West retain distinct inquiries into statutory authority, permissible interpretation and independent legal constraints; neither eliminates this statute's implementing grant or makes it unlimited.
 
 For the compensatory-time use holding in Christensen, May 1, 2000, No. 98-1167, see Labor and Employment — Public compensatory time and compulsory paid use.
-
-
 
 ### Rulemaking under an express delegation
 
@@ -2022,7 +2000,7 @@ For coverage of agency-employed companions under the 1975 rule, see [Labor and E
 
 **Limits and questions not reached:** The state-primacy requirements retain their independent force. For ordinary non-imminent violations, the applicable sequence includes notice, an abatement opportunity, an opportunity for public hearing, a written finding after the abatement period that the violation remains unabated, and a cessation order stating the steps necessary for expeditious abatement. The separate imminent-danger provisions remain distinct. General correction authority cannot bypass the required state-program procedures.
 
-**Limits and questions not reached:** The Court does not newly decide the officer/director, equity, asset-control, general-partner, operating or coal-right presumptions; additional schedule-information demands; section 2462 or whether permit blocking is punitive or remedial; the separate due-process or APA persuasion-burden challenge; a particular permit's factual or procedural validity; or a new replacement rule. Their separate existing dispositions or unresolved status are preserved.
+The Court does not newly decide the officer/director, equity, asset-control, general-partner, operating or coal-right presumptions; additional schedule-information demands; section 2462 or whether permit blocking is punitive or remedial; the separate due-process or APA persuasion-burden challenge; a particular permit's factual or procedural validity; or a new replacement rule. Their separate existing dispositions or unresolved status are preserved.
 
 **Operative remedy or transition:** Affirm the ordinary former-control limit and express correction authority; reverse the categorical two-pre-rule-date bar only for actual current control and a current violation. The existing rule-correction remand must reflect these limits. No particular permit is denied, withdrawn or reopened, and no new liability or evidentiary program is ordered.
 
@@ -2050,7 +2028,7 @@ For coverage of agency-employed companions under the 1975 rule, see [Labor and E
 
 **Limits and questions not reached:** ALJ-stage preservation, failure to request Council review, intentional waiver or deliberate sandbagging, materially new evidence and a valid future regulation remain open. No sandbagging is found. This is neither a jurisdictional defect nor a universal exemption for every nonadversarial agency.
 
-**Limits and questions not reached:** Representation by counsel does not alter the actual scheme or its notice. The broader agency-responsibility rationale has four supporters and supplies no separate controlling exemption.
+Representation by counsel does not alter the actual scheme or its notice. The broader agency-responsibility rationale has four supporters and supplies no separate controlling exemption.
 
 **Operative remedy or transition:** The case returns for ordinary judicial review of the vocational-hypothetical and consultative-examination objections. Any subsequent relief depends on their merits and governing review law. The Court orders neither benefits nor a new administrative hearing, and the separate selective-record decision remains undisturbed.
 
@@ -2125,7 +2103,6 @@ For this decision of February 27, 2001, Nos. 99-1257 and 99-1426, Environmental 
 - Bennett v. Spear: applies completed decisionmaking and legal consequences to the binding implementation-framework choice; no universal sanction prerequisite is added.
 - Ohio Forestry Association v. Sierra Club: distinguishes the deferred, fact-dependent logging-plan challenge; its limited ripeness holding does not bar this completed legal determination.
 
-
 ### Interpretation of payroll-tax regulations
 
 #### United States v. Cleveland Indians Baseball Co., 532 U.S. 200
@@ -2150,8 +2127,6 @@ For the independent construction of the separate employer-tax rate and annual-ba
 **Treatment of earlier authority:** Bennett v. Spear supplies the separate completion and legal-consequence requirements. Whitman v. American Trucking Associations, Inc. applies those requirements to a settled Clean Air Act implementation framework before an individual sanction or plan decision.
 
 For Appalachian Power Co. v. EPA, decided May 29, 2001, D.C. Circuit Nos. 98-1512, 98-1536, 98-1537, 98-1538, 98-1540 and 98-1542, on the monitoring regulation's limits and whole-guidance vacatur, see Environmental Law - Periodic monitoring and substantive amendment by guidance.
-
-
 
 ### Customs classification letters and judicial interpretive authority
 
@@ -2224,7 +2199,7 @@ For [the scope of the tariff headings and classification of the protested entrie
 #### National Cable & Telecommunications Assn., Inc. v. Gulf Power Co., 534 U.S. 327
 
 **Docket or dockets:** Nos. 00-832 and 00-843.
-**Decided:** 2002-01-16.
+**Decided:** January 16, 2002.
 
 ##### Mixed cable-Internet attachments within section 224's general coverage
 
@@ -2256,7 +2231,6 @@ For [the scope of the tariff headings and classification of the protested entrie
 #### New York v. FERC / Enron Power Marketing, Inc. v. FERC, 535 U.S. 1
 
 **Docket or dockets:** Nos. 00-568 and 00-809.
-
 **Decided:** March 4, 2002.
 
 ##### I. The transmission grant includes unbundled interstate service for retail purchasers
@@ -2267,11 +2241,11 @@ For [the scope of the tariff headings and classification of the protested entrie
 
 **Limits and questions not reached:** Independent interstate transmission already supplied voluntarily or under state direction is distinct from compelled retail wheeling. State siting, local reliability and retail-service functions remain. No particular tariff or facility classification is adjudicated, and no general deference rule is adopted.
 
-**Operative remedy or transition:** Affirm No. 00-568 unanimously; the reviewed transmission requirements remain effective within their statutory boundaries.
-
-**Limits and statutory qualifications:** Section 201(b)(1) retains state retail-sale authority and, except as the Act specifically provides otherwise, excludes facilities used for generation, local distribution, intrastate-only transmission or transmission of energy consumed wholly by the transmitter. Its preservation of lawful state authority over hydroelectric exports remains. Section 201(b)(2) applies sections 210, 211 and 212 and their enforcement to the entities those provisions cover; compliance with a section 210 or 211 order does not otherwise subject an entity to general FPA jurisdiction. Section 201(f)'s exclusion of federal, state and local governments, their agencies, authorities and instrumentalities, corporations wholly owned directly or indirectly by one or more of them, and their officials acting in duty remains unless a provision specifically refers to them.
+Section 201(b)(1) retains state retail-sale authority and, except as the Act specifically provides otherwise, excludes facilities used for generation, local distribution, intrastate-only transmission or transmission of energy consumed wholly by the transmitter. Its preservation of lawful state authority over hydroelectric exports remains. Section 201(b)(2) applies sections 210, 211 and 212 and their enforcement to the entities those provisions cover; compliance with a section 210 or 211 order does not otherwise subject an entity to general FPA jurisdiction. Section 201(f)'s exclusion of federal, state and local governments, their agencies, authorities and instrumentalities, corporations wholly owned directly or indirectly by one or more of them, and their officials acting in duty remains unless a provision specifically refers to them.
 
 Section 212(g) prohibits orders inconsistent with state retail-marketing-area law. Section 212(h) prohibits an order conditioned on, or requiring, direct transmission to an ultimate consumer. Its separate rule for transmission to or for a resale entity permits the covered exception only when both conditions hold: the entity is a federal power marketing agency, TVA, a State or political subdivision or its agency, a corporation or association that has ever received a Rural Electrification Administration loan to provide electric service under the Rural Electrification Act of 1936, a person with a state- or local-law public electric-service obligation arising independently of contract alone, or a corporation or association wholly owned directly or indirectly by one or more of those listed entities; and it either served that consumer on October 24, 1992 or would deliver all the energy through transmission or distribution facilities it owns or controls. State and local authority over direct-to-consumer transmission remains preserved. Section 212(e) makes use of sections 210, 211, 213 or 212 unnecessary as a substitute for other lawful authority and, except as those sections provide, prevents them from limiting other Commission authority; it does not eliminate the retail-wheeling restrictions.
+
+**Operative remedy or transition:** Affirm No. 00-568 unanimously; the reviewed transmission requirements remain effective within their statutory boundaries.
 
 **Treatment of earlier authority:**
 
@@ -2372,7 +2346,7 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 #### Wisconsin Department of Health and Family Services v. Blumer, 534 U.S. 473
 
 **Docket or dockets:** No. 00-952.
-**Decided:** 2002-02-20.
+**Decided:** February 20, 2002.
 
 ##### Permissible income-first calculation at the community-spouse resource hearing
 
@@ -2380,9 +2354,9 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by Kennedy, Souter, Thomas and Breyer, supplies five direct votes for this construction, its statutory qualifications and the reversal.
 
-**Material statutory qualifications:** For the separate posteligibility attribution under (b)(2), a governing nontrust instrument may specify the allocation; otherwise income solely payable to one spouse is available to that spouse, jointly payable income is divided equally, and income shared with others follows the spouse's interest or half of the spouses' unspecified joint interest. Trust income follows the governing Medicaid trust provisions and the trust's allocation, or the parallel payment rules when no specific allocation appears. Nontrust income without an ownership instrument is divided equally. The institutionalized spouse may rebut the nontrust payment and no-instrument presumptions by a preponderance of evidence of different ownership. These rules do not turn a forecast into payment. Under (e)(2)(B), if either spouse establishes that exceptional circumstances causing significant financial duress require community-spouse income above the ordinary minimum monthly maintenance needs allowance, an amount sufficient to supply the necessary additional income must replace that allowance. Under (d)(5), when a court orders the institutionalized spouse to provide monthly income for the community spouse's support, the community spouse monthly income allowance must be at least the ordered amount. Those income-allowance adjustments remain distinct from (e)(2)(C)'s resource-increase command; none substitutes another provision's trigger or establishes that its conditions are met here.
+**Limits and questions not reached:** For the separate posteligibility attribution under (b)(2), a governing nontrust instrument may specify the allocation; otherwise income solely payable to one spouse is available to that spouse, jointly payable income is divided equally, and income shared with others follows the spouse's interest or half of the spouses' unspecified joint interest. Trust income follows the governing Medicaid trust provisions and the trust's allocation, or the parallel payment rules when no specific allocation appears. Nontrust income without an ownership instrument is divided equally. The institutionalized spouse may rebut the nontrust payment and no-instrument presumptions by a preponderance of evidence of different ownership. These rules do not turn a forecast into payment. Under (e)(2)(B), if either spouse establishes that exceptional circumstances causing significant financial duress require community-spouse income above the ordinary minimum monthly maintenance needs allowance, an amount sufficient to supply the necessary additional income must replace that allowance. Under (d)(5), when a court orders the institutionalized spouse to provide monthly income for the community spouse's support, the community spouse monthly income allowance must be at least the ordered amount. Those income-allowance adjustments remain distinct from (e)(2)(C)'s resource-increase command; none substitutes another provision's trigger or establishes that its conditions are met here.
 
-**Limits and questions not reached:** A forecast neither transfers income nor commands a transfer. Section 1396r-5(d)(1)(B) permits a posteligibility deduction only to the extent income is actually made available to or for the community spouse. Once inadequacy is shown under the lawful calculation, the resource increase is required. No extra consent, escrow or guarantee condition is imposed; no later payment, eligibility date or benefit amount is found.
+A forecast neither transfers income nor commands a transfer. Section 1396r-5(d)(1)(B) permits a posteligibility deduction only to the extent income is actually made available to or for the community spouse. Once inadequacy is shown under the lawful calculation, the resource increase is required. No extra consent, escrow or guarantee condition is imposed; no later payment, eligibility date or benefit amount is found.
 
 **Operative remedy or transition:** The judgment mandating resources first is reversed 5–4. Remaining calculations must use supported income and resources and respect the distinct attribution and actual-payment requirements.
 
@@ -2441,7 +2415,6 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 #### United States Postal Service v. Gregory, 534 U.S. 1
 
 **Docket or dockets:** No. 00-758.
-
 **Decided:** November 13, 2001.
 
 ##### Whether a pending grievance excludes earlier discipline from adverse-action review
@@ -2489,11 +2462,11 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Proposition-level authority:** Part III of Souter's opinion is joined by all eight other Justices. All nine directly adopt the permissible timing construction, the qualifications below, and the disposition of Walton's two legal theories.
 
+**Material application:** Walton's established substantial gainful activity resumed in October 1995 before a favorable finding notice. The later closed-period award was superseded on administrative review; the established work finding is not reopened.
+
 **Limits and questions not reached:** A claimant returning to work more than twelve months after onset but before adjudication may qualify for trial-work protection if actual duration and the other entitlement conditions are satisfied; passage of twelve months alone does not cure disabling inability that ended earlier. A claimant returning within twelve months after onset, but after notice finding disability, may qualify even when that notice precedes the benefit-award notice. A disability finding, its notice, an award, payment and statutory entitlement are distinct; neither qualification requires prior payment. The separate exclusion for work during a required waiting period remains separate, and the pre-application exclusion concerns months before application, not permanent disqualification for every earlier work episode.
 
 Trial-work services are distinct from substantial gainful activity. The operative nine service months occur within sixty consecutive months and need not themselves be consecutive. New medical or other evidence independent of protected trial work may establish cessation under the governing rules before nine months; a repeated trial-work period is not created within the same period of disability or entitlement. Ordinary Title II insured status, application, age and the five-month waiting condition, including the qualifying prior-entitlement or cessation route within the statutory sixty-month window, remain separate conditions. The Title II trial-work scheme is not transferred to SSI. Statutory blindness, the separate child definition, genuinely unsuccessful work attempts and distinct reopening or reliance questions concerning a claimant with an existing favorable determination are outside the presented adult eligibility dispute.
-
-**Material application:** Walton's established substantial gainful activity resumed in October 1995 before a favorable finding notice. The later closed-period award was superseded on administrative review; the established work finding is not reopened.
 
 **Operative remedy or transition:** The challenged legal rulings are reversed and remanded to implement denial on the reviewed duration and trial-work eligibility grounds.
 
@@ -2569,7 +2542,7 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 #### City of Columbus v. Ours Garage & Wrecker Service, Inc., 536 U.S. 424
 
 **Docket or dockets:** No. 01-419.
-**Decided:** 2002-06-20.
+**Decided:** June 20, 2002.
 
 ##### A State may delegate its preserved motor-vehicle safety authority
 
@@ -2582,7 +2555,6 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 **Operative remedy or transition:** The categorical exclusion of local regulation is reversed and remanded for examination of Ohio's delegation and the actual safety character of each challenged rule, with remaining preemption grounds preserved. The ordinances are not collectively sustained.
 
 **Treatment of earlier authority:** Wisconsin Public Intervenor v. Mortier supplies ordinary state use of authorized subdivisions. Medtronic v. Lohr preserves clause-specific preemption analysis; Geier v. American Honda preserves independently established actual conflict.
-
 
 ### Initial agency determination of unresolved country conditions
 
@@ -2603,7 +2575,9 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 
 **Operative remedy or transition:** Vacate only the appellate changed-conditions determination and remand through the Ninth Circuit to the Board. The unrelated political-opinion-nexus ruling survives.
 
-**Treatment of earlier authority:** - SEC v. Chenery Corp., 318 U.S. 80: applies the allocation of the initial administrative judgment to the agency entrusted with it.
+**Treatment of earlier authority:**
+
+- SEC v. Chenery Corp., 318 U.S. 80: applies the allocation of the initial administrative judgment to the agency entrusted with it.
 - Florida Power & Light Co. v. Lorion, 470 U.S. 729: applies ordinary remand where lawful administrative work remains, preserving the exceptional case in which remand could serve no lawful purpose.
 - INS v. Elias-Zacarias, 502 U.S. 478: preserves the distinct discipline for reviewing agency factual determinations; the present correction does not reopen the unrelated nexus ruling.
 
@@ -2680,7 +2654,7 @@ For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, 
 #### Barnhart v. Peabody Coal Co., 537 U.S. 149
 
 **Docket or dockets:** Nos. 01-705 and 01-715; consolidated Peabody, Bellaire and trustees' matters.
-**Decided:** 2003-01-15.
+**Decided:** January 15, 2003.
 
 ##### Whether the Coal Act completion date extinguishes late initial-assignment authority
 
@@ -2745,7 +2719,7 @@ For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, 
 #### Harry v. Marchant — EMTALA stabilization duty
 
 **Docket or dockets:** Eleventh Circuit No. 99-13205; judgment below, 291 F.3d 767 (en banc); no separate Supreme Court docket supplied.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### The stabilization duty does not depend on actual transfer or discharge
 
@@ -2769,13 +2743,13 @@ Section (b)(2) separately deems treatment compliance when the hospital offers th
 
 **Limits and questions not reached:** The legal endpoint of an unperformed duty after bona fide admission remains open because the actual admission and alleged later breach have not been adjudicated. Distinguish injury attributed to emergency care before admission from a claim based solely on genuine inpatient care.
 
-**Later-authority backlinks:** Bryant v. Adventist Health System/West, decided June 9, 2003, resolves the genuine-inpatient endpoint reserved here: good-faith admission alone does not terminate an already-triggered, unperformed stabilization duty. See the Bryant stabilization-endpoint holding under Administrative Law. Harry's accrued-violation holding remains unchanged.
-
 **Operative remedy or transition:** Reverse the stabilization dismissal and remand for phase-specific adjudication. The separate screening dismissal and section 1981 remand remain effective.
 
 **Treatment of earlier authority:** In re Baby K supplies the duty tied to the detected emergency and medically defined stabilization. Roberts supplies the distinct direct-harm, hospital-action, remedial and limitations requirements. The automatic actual-transfer premise of the judgment below is rejected.
 
 The hospital civil-action predicates and relief are under Federal Courts: Immunities and Remedies, this case, decided May 19, 2003, Eleventh Circuit No. 99-13205.
+
+**Later-authority backlinks:** Bryant v. Adventist Health System/West, decided June 9, 2003, resolves the genuine-inpatient endpoint reserved here: good-faith admission alone does not terminate an already-triggered, unperformed stabilization duty. See the Bryant stabilization-endpoint holding under Administrative Law. Harry's accrued-violation holding remains unchanged.
 
 ### Financial privacy rules and lawful information routes
 
@@ -2798,9 +2772,9 @@ The hospital civil-action predicates and relief are under Federal Courts: Immuni
 
 **Proposition-level authority:** Breyer's opinion of the Court, unanimous.
 
-**Limits and questions not reached:** The exclusions preserve persons or entities with respect to activities subject to Commodity Futures Trading Commission jurisdiction under the Commodity Exchange Act; the Federal Agricultural Mortgage Corporation and entities chartered and operating under the Farm Credit Act; and the identified congressionally chartered secondary-market institutions. For the last category, section 509(3)(D) requires that the institution not sell or transfer nonpublic personal information to a nonaffiliated third party; rule 313.3(k)(3)(iii) preserves the exclusion when such transfers occur only as permitted by rules 313.14 and 313.15. The category consists of institutions chartered specifically for securitizations, secondary-market sales, including sales of servicing rights, or similar transactions related to a consumer transaction. The rule also excludes entities not significantly engaged in financial activities.
-
 **Material application:** The incorporated Regulation Y category concerns maintaining consumer credit histories and providing them to a credit grantor considering an application or one that already extended credit. Significant engagement in that business supplies coverage even if the information company does not itself lend.
+
+**Limits and questions not reached:** The exclusions preserve persons or entities with respect to activities subject to Commodity Futures Trading Commission jurisdiction under the Commodity Exchange Act; the Federal Agricultural Mortgage Corporation and entities chartered and operating under the Farm Credit Act; and the identified congressionally chartered secondary-market institutions. For the last category, section 509(3)(D) requires that the institution not sell or transfer nonpublic personal information to a nonaffiliated third party; rule 313.3(k)(3)(iii) preserves the exclusion when such transfers occur only as permitted by rules 313.14 and 313.15. The category consists of institutions chartered specifically for securitizations, secondary-market sales, including sales of servicing rights, or similar transactions related to a consumer transaction. The rule also excludes entities not significantly engaged in financial activities.
 
 ##### Financial context and source-derived selection can protect identifying information
 
@@ -2808,21 +2782,21 @@ The hospital civil-action predicates and relief are under Federal Courts: Immuni
 
 **Proposition-level authority:** Breyer's opinion of the Court, unanimous.
 
-**Limits and questions not reached:** Publicly available information is information reasonably believed lawfully available to the general public from government records, widely distributed media, or legally required public disclosures. The institution must take steps to determine that the information is of a publicly available type and, where an individual may direct that it remain unpublished, that the consumer has not exercised that choice. A grouping derived without nonpublic personally identifiable financial information and containing only public information is outside the protected category when its disclosure does not identify the listed individuals as financial-institution consumers. Lists of names and addresses of customers of an entity that is not a financial institution, and information that does not identify a consumer, including aggregate or blind data without names, account numbers or other personal identifiers, are excluded from personally identifiable financial information.
-
 **Material application:** Financial context or selection using nonpublic traits may communicate a protected relationship even if isolated identifiers are public. Neither every paid identifier nor every public identifier receives the same categorical treatment.
 
-**Operative statutory and regulatory conditions:** The following conditions govern the receipt and onward-transfer holdings in this entry. They state permissions and duties; actual compliance remains an application question.
+**Limits and questions not reached:** Publicly available information is information reasonably believed lawfully available to the general public from government records, widely distributed media, or legally required public disclosures. The institution must take steps to determine that the information is of a publicly available type and, where an individual may direct that it remain unpublished, that the consumer has not exercised that choice. A grouping derived without nonpublic personally identifiable financial information and containing only public information is outside the protected category when its disclosure does not identify the listed individuals as financial-institution consumers. Lists of names and addresses of customers of an entity that is not a financial institution, and information that does not identify a consumer, including aggregate or blind data without names, account numbers or other personal identifiers, are excluded from personally identifiable financial information.
 
-**Ordinary notice and opt-out:** Under section 502(a)–(b) and rule 313.10, disclosure of nonpublic personal information to a nonaffiliated third party generally requires the applicable initial privacy notice, an opt-out notice explaining the choice, a reasonable opportunity to exercise it before disclosure, and no consumer opt-out. The notices must satisfy the applicable clear-and-conspicuous requirements. The rule's mail example allows thirty days after mailing the notices, with response by mailed form, toll-free call or another reasonable means. Its electronic example allows thirty days after acknowledgment of electronic notices in connection with opening an online account where the customer agreed to electronic receipt. Its isolated-transaction example allows contemporaneous notice and a choice required before completing that transaction. Those are examples of a reasonable opportunity, not one universal thirty-day deadline. The requirements apply even without an established customer relationship and to collected information whether obtained before or after the consumer's direction. An institution may offer a partial opt-out by information or recipient; the permission does not require such an offering.
+The following conditions govern the receipt and onward-transfer holdings in this entry. They state permissions and duties; actual compliance remains an application question.
 
-**Service providers and joint marketing:** Section 502(b)(2) and rule 313.13 allow disclosure for services to, or functions on behalf of, the originating institution, including marketing its own products or services and qualifying joint financial marketing. The initial notice remains required. A contract must prohibit use and disclosure beyond the disclosed purposes, including any permitted use under rules 313.14 or 313.15 in the ordinary course of carrying out those purposes. Joint marketing requires a written contract under which the participating financial institutions jointly offer, endorse or sponsor a financial product or service. This is a distinct route from receipt under rules 313.14 and 313.15.
+Ordinary notice and opt-out. Under section 502(a)–(b) and rule 313.10, disclosure of nonpublic personal information to a nonaffiliated third party generally requires the applicable initial privacy notice, an opt-out notice explaining the choice, a reasonable opportunity to exercise it before disclosure, and no consumer opt-out. The notices must satisfy the applicable clear-and-conspicuous requirements. The rule's mail example allows thirty days after mailing the notices, with response by mailed form, toll-free call or another reasonable means. Its electronic example allows thirty days after acknowledgment of electronic notices in connection with opening an online account where the customer agreed to electronic receipt. Its isolated-transaction example allows contemporaneous notice and a choice required before completing that transaction. Those are examples of a reasonable opportunity, not one universal thirty-day deadline. The requirements apply even without an established customer relationship and to collected information whether obtained before or after the consumer's direction. An institution may offer a partial opt-out by information or recipient; the permission does not require such an offering.
 
-**Processing and servicing:** Section 502(e)(1) and rule 313.14 permit disclosure as necessary to effect, administer or enforce a consumer-requested or authorized transaction; in connection with servicing or processing a requested or authorized financial product or service; maintaining or servicing the account with the institution, or with another entity through a private-label credit-card arrangement or another extension of credit on its behalf; or a proposed or actual securitization, secondary-market sale, including servicing-right sales, or similar transaction related to the consumer's transaction. Necessary disclosure includes a required, lawful or appropriate method of enforcing the rights of those carrying out the transaction or providing the product or service. It also includes required, usual, appropriate or acceptable methods of ordinary transaction and account recordkeeping and servicing; benefits or claims administration; confirmations, transaction records and status or value information for the consumer or the consumer's agent or broker; and accrual or recognition of associated incentives or bonuses. The insurance functions include underwriting at the consumer's request, reinsurance, account administration, reporting, fraud or material-misrepresentation investigation or prevention, premium and claim processing, benefits administration including utilization review, research projects, and purposes required or specifically permitted by federal or state law. Payment functions include authorization, settlement, billing, processing, clearing, transfer, reconciliation or collection of payments; receivable or account transfers; and payment-information audits. Necessity here is not confined to physical indispensability.
+Service providers and joint marketing. Section 502(b)(2) and rule 313.13 allow disclosure for services to, or functions on behalf of, the originating institution, including marketing its own products or services and qualifying joint financial marketing. The initial notice remains required. A contract must prohibit use and disclosure beyond the disclosed purposes, including any permitted use under rules 313.14 or 313.15 in the ordinary course of carrying out those purposes. Joint marketing requires a written contract under which the participating financial institutions jointly offer, endorse or sponsor a financial product or service. This is a distinct route from receipt under rules 313.14 and 313.15.
 
-**Other exceptions:** Section 502(e) and rule 313.15 preserve disclosure with the consumer's unrevoked consent or direction; to protect relevant record confidentiality or security; to prevent actual or potential fraud, unauthorized transactions, claims or other liability; for required institutional risk control or resolution of consumer disputes or inquiries; to persons with a legal or beneficial interest relating to the consumer, or acting as the consumer's fiduciary or representative; and to insurance-rate advisory organizations, guaranty funds or agencies, institutions' rating agencies, industry-compliance assessors, and the institution's attorneys, accountants and auditors. They also preserve specifically authorized or required law-enforcement, self-regulatory and public-safety-investigation disclosures consistent with the Right to Financial Privacy Act; disclosure to a consumer reporting agency in accordance with the FCRA or from a consumer report reported by such an agency; a proposed or actual sale, merger, transfer or exchange of a business or operating unit when the disclosure concerns solely that business's consumers; compliance with applicable law; properly authorized investigations, subpoenas or summonses; and judicial process or regulators acting within their jurisdiction as authorized by law.
+Processing and servicing. Section 502(e)(1) and rule 313.14 permit disclosure as necessary to effect, administer or enforce a consumer-requested or authorized transaction; in connection with servicing or processing a requested or authorized financial product or service; maintaining or servicing the account with the institution, or with another entity through a private-label credit-card arrangement or another extension of credit on its behalf; or a proposed or actual securitization, secondary-market sale, including servicing-right sales, or similar transaction related to the consumer's transaction. Necessary disclosure includes a required, lawful or appropriate method of enforcing the rights of those carrying out the transaction or providing the product or service. It also includes required, usual, appropriate or acceptable methods of ordinary transaction and account recordkeeping and servicing; benefits or claims administration; confirmations, transaction records and status or value information for the consumer or the consumer's agent or broker; and accrual or recognition of associated incentives or bonuses. The insurance functions include underwriting at the consumer's request, reinsurance, account administration, reporting, fraud or material-misrepresentation investigation or prevention, premium and claim processing, benefits administration including utilization review, research projects, and purposes required or specifically permitted by federal or state law. Payment functions include authorization, settlement, billing, processing, clearing, transfer, reconciliation or collection of payments; receivable or account transfers; and payment-information audits. Necessity here is not confined to physical indispensability.
 
-**Which requirements are excepted:** Rules 313.14 and 313.15 excuse the initial-notice requirement in rule 313.4(a)(2), the opt-out requirements in rules 313.7 and 313.10, and the service-provider/joint-marketing requirements in rule 313.13 on the stated terms. They do not erase the distinct customer-relationship notice duties. Section 503 requires the applicable privacy-policy disclosure when a customer relationship is established and at least annually while it continues. The separate section 502(d) account-number marketing restriction and rule 313.12 qualifications stated in the account-number question below retain their own operation.
+Other exceptions. Section 502(e) and rule 313.15 preserve disclosure with the consumer's unrevoked consent or direction; to protect relevant record confidentiality or security; to prevent actual or potential fraud, unauthorized transactions, claims or other liability; for required institutional risk control or resolution of consumer disputes or inquiries; to persons with a legal or beneficial interest relating to the consumer, or acting as the consumer's fiduciary or representative; and to insurance-rate advisory organizations, guaranty funds or agencies, institutions' rating agencies, industry-compliance assessors, and the institution's attorneys, accountants and auditors. They also preserve specifically authorized or required law-enforcement, self-regulatory and public-safety-investigation disclosures consistent with the Right to Financial Privacy Act; disclosure to a consumer reporting agency in accordance with the FCRA or from a consumer report reported by such an agency; a proposed or actual sale, merger, transfer or exchange of a business or operating unit when the disclosure concerns solely that business's consumers; compliance with applicable law; properly authorized investigations, subpoenas or summonses; and judicial process or regulators acting within their jurisdiction as authorized by law.
+
+Which requirements are excepted. Rules 313.14 and 313.15 excuse the initial-notice requirement in rule 313.4(a)(2), the opt-out requirements in rules 313.7 and 313.10, and the service-provider/joint-marketing requirements in rule 313.13 on the stated terms. They do not erase the distinct customer-relationship notice duties. Section 503 requires the applicable privacy-policy disclosure when a customer relationship is established and at least annually while it continues. The separate section 502(d) account-number marketing restriction and rule 313.12 qualifications stated in the account-number question below retain their own operation.
 
 ##### Exception-based receipt carries its purpose limits into reuse and redisclosure
 
@@ -2859,13 +2833,15 @@ The independent commercial-speech holding and the unripe aggregate-use questions
 #### Pharmaceutical Research and Manufacturers of America v. Walsh, 538 U.S. 644 — Medicaid authorization
 
 **Docket or dockets:** No. 01-188.
-**Decided:** 2003-05-19.
+**Decided:** May 19, 2003.
 
 ##### Medicaid prior authorization remains subject to its own safeguards and the distinct statutory mechanisms
 
 **Holding:** Section 1396r-8(d)(1)(A) permits prior authorization of any covered outpatient drug subject to paragraph (5). For covered drugs eligible for federal financial participation and dispensed on or after July 1, 1991 for a medically accepted indication, the system must provide a telephone or other telecommunications response within twenty-four hours and at least a seventy-two-hour emergency supply, with emergency defined by the Secretary and the paragraph (2) exceptions below; a timely response does not necessarily require approval.
 
 **Proposition-level authority:** Souter's opinion of the Court, supported at this scope by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer.
+
+**Material application:** Prior authorization is not automatically a formulary exclusion. Each mechanism retains its own conditions; satisfying authorization safeguards is not a determination that every implementation complies with Medicaid. The common statutory reading does not decide an additional purpose restriction.
 
 **Limits and questions not reached:** The emergency-supply exception covers agents used for anorexia, weight loss or weight gain; fertility; cosmetic purposes or hair growth; symptomatic relief of coughs and colds; smoking cessation; prescription vitamins and minerals other than prenatal vitamins and fluoride preparations; nonprescription drugs; covered drugs whose manufacturer conditions sale on exclusive purchase of associated tests or monitoring from it or its designee; barbiturates; and benzodiazepines.
 
@@ -2874,8 +2850,6 @@ Section (d)(1)(B) separately permits exclusion or restriction for a non-medicall
 A paragraph (4) formulary requires a committee of physicians, pharmacists and other appropriate persons appointed by the Governor, or the State's drug-use-review board. Except for paragraph (2) restrictions and qualifying paragraph (4)(C) exclusions, it must cover drugs of manufacturers entering and complying with subsection (a) agreements. A disease- or condition-specific exclusion for an identified population, if any, requires a finding that the drug lacks a significant, clinically meaningful therapeutic advantage in safety, effectiveness or clinical outcome over included drugs, based on labeling or, for an unapproved but medically accepted indication, the appropriate compendia, and a publicly available written explanation. Coverage of a formulary-excluded drug must remain available through compliant prior authorization, except for paragraph (2) drugs. The formulary must also meet lawful Secretary requirements for savings consistent with beneficiary health.
 
 Paragraph (6) separately permits therapeutic-class quantity or refill limits necessary to discourage waste and measures against individual fraud or abuse authorized under the Act. Sections 1396a(a)(19), (30)(A) and (54) retain their requirements: necessary safeguards for simple administration and recipients' best interests; methods preventing unnecessary utilization and securing payments consistent with efficiency, economy and quality, sufficient to enlist providers so covered care is available at least as extensively as to the area's general population; and compliance with applicable outpatient-drug requirements when the State offers that coverage.
-
-**Material application:** Prior authorization is not automatically a formulary exclusion. Each mechanism retains its own conditions; satisfying authorization safeguards is not a determination that every implementation complies with Medicaid. The common statutory reading does not decide an additional purpose restriction.
 
 ##### Authorization must comply with the substantive Medicaid duties
 
@@ -2906,7 +2880,7 @@ For the prospective judicial route, see Federal Courts: Immunities and Remedies;
 #### Bryant v. Adventist Health System/West — EMTALA stabilization
 
 **Docket or dockets:** Ninth Circuit No. 00-16399; judgment below, 289 F.3d 1162; no separate Supreme Court docket supplied.
-**Decided:** 2003-06-09.
+**Decided:** June 9, 2003.
 
 ##### A missed emergency diagnosis does not trigger the statutory stabilization duty
 
@@ -2944,8 +2918,6 @@ Section (b)(2) separately deems treatment compliance when the hospital offers th
 
 The hospital civil-action and causal-harm requirements are under Federal Courts: Immunities and Remedies, and the supplemental-jurisdiction disposition is under Federal Courts, Bryant, June 9, 2003, Ninth Circuit No. 00-16399.
 
-
-
 ### Official HUD interpretations of mortgage-broker compensation
 
 #### Heimmermann v. First Union Mortgage Corp. — official HUD interpretations of mortgage-broker compensation
@@ -2972,7 +2944,6 @@ The hospital civil-action and causal-harm requirements are under Federal Courts:
 **Limits and questions not reached:** The 1999 official account already required actual services and reasonable aggregate compensation. The record establishes no contrary official assurance or newly imposed legislative duty. A clarification label or disagreement with circuit reasoning alone would not establish permissible earlier application.
 
 **Treatment of earlier authority:** Smiley permits judicial use of a current authoritative interpretation without clear contrary earlier guidance; Lechmere preserves binding judicial statutory construction. Landgraf and Bowen continue to govern genuinely new retrospective legislative obligations.
-
 
 ### Ascertainable medical-facility duties and residual sanctions
 
@@ -3037,8 +3008,7 @@ For this case's medical and patient-information questions, see Civil Rights — 
 #### ACLU of New Jersey v. County of Hudson - custody-record delegation and interim APA procedure
 
 **Docket or dockets:** Appellate Division No. A-4100-01; judgment below, 352 N.J. Super. 44, 799 A.2d 629.
-
-**Decided:** April 13, 2004
+**Decided:** April 13, 2004.
 
 ##### Whether the custody-and-records statutes delegate authority for this detainee-confidentiality rule — ACLU of New Jersey v. County of Hudson, April 13, 2004
 
@@ -3067,8 +3037,7 @@ For ACLU of New Jersey v. County of Hudson, No. A-4100-01, April 13, 2004, on vo
 #### Center for National Security Studies v. U.S. Department of Justice (judgment below: 331 F.3d 918)
 
 **Docket or dockets:** Supreme Court docket not supplied.
-
-**Decided:** 2004-01-06.
+**Decided:** January 6, 2004.
 
 For the independent constitutional compilation-access claim, see First Amendment, Center for National Security Studies v. U.S. Department of Justice, decided January 6, 2004, judgment below 331 F.3d 918.
 
@@ -3118,8 +3087,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 #### Nebraska v. Environmental Protection Agency (judgment below: 331 F.3d 995) — Administrative Law, OT2003
 
 **Docket or dockets:** Supreme Court docket not supplied; D.C. Circuit No. 01-1101.
-
-**Decided:** 2004-01-08.
+**Decided:** January 8, 2004.
 
 ##### Whether statutory facial review excuses failure to present objections to agency implementation — Nebraska v. Environmental Protection Agency, 2004-01-08
 
@@ -3134,8 +3102,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 #### Alaska Department of Environmental Conservation v. EPA, 540 U.S. 461 — Administrative Law, OT2003
 
 **Docket or dockets:** No. 02-658.
-
-**Decided:** 2004-01-21.
+**Decided:** January 21, 2004.
 
 ##### Whether EPA’s actual explanation sustains the modified Red Dog construction orders — Alaska Department of Environmental Conservation v. EPA, 2004-01-21
 
@@ -3154,7 +3121,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 #### California ex rel. Lockyer v. FERC
 
 **Docket or dockets:** No Supreme Court docket supplied; FERC proceedings EC01-49-002 and EC01-41-002; review of 329 F.3d 700 (9th Cir. 2003).
-**Decided:** 2004-03-29.
+**Decided:** March 29, 2004.
 
 ##### Statutory notice and opportunity for hearing
 
@@ -3189,7 +3156,7 @@ For the independent constitutional compilation-access claim, see First Amendment
 #### National Archives and Records Administration v. Favish, 541 U.S. 157
 
 **Docket or dockets:** No. 02-954.
-**Decided:** 2004-03-30.
+**Decided:** March 30, 2004.
 
 ##### Living-family privacy and the asserted public interest
 
@@ -3242,18 +3209,16 @@ For the independent constitutional compilation-access claim, see First Amendment
 
 **Proposition-level authority:** The same unanimous opinion adopts all these statutory qualifications.
 
-**Limits and questions not reached:** Under §1677m(c)(1), prompt explanation of inability to meet the requested form or manner, with proposed alternatives, requires consideration of actual ability and permits modifications needed to avoid unreasonable burden. Subsection (c)(2) requires attention to difficulties, especially those of small companies, and practicable assistance. Subsection (d) requires prompt notice of deficiency and, as practicable within investigation limits, an opportunity to explain or correct; disregard of an unsatisfactory or late further response is permissive and remains subject to subsection (e). Subsection (e) requires consideration of necessary information despite unmet requirements when all five conditions hold: timely submission, verifiability, sufficient completeness for a reliable basis, demonstrated best ability in providing the information and satisfying its requirements, and usability without undue difficulty. Subsection (f) separately requires a written explanation of refusal insofar as practicable.
-
 **Material application:** A general opportunity for preverification submissions does not override questionnaire deadlines. Entirely missing conversion data are not merely a minor correction, and submission before verification alone does not compel acceptance under subsection (e). The repeated requests and supported available-record findings sustain the determination with these safeguards preserved.
 
-
+**Limits and questions not reached:** Under §1677m(c)(1), prompt explanation of inability to meet the requested form or manner, with proposed alternatives, requires consideration of actual ability and permits modifications needed to avoid unreasonable burden. Subsection (c)(2) requires attention to difficulties, especially those of small companies, and practicable assistance. Subsection (d) requires prompt notice of deficiency and, as practicable within investigation limits, an opportunity to explain or correct; disregard of an unsatisfactory or late further response is permissive and remains subject to subsection (e). Subsection (e) requires consideration of necessary information despite unmet requirements when all five conditions hold: timely submission, verifiability, sufficient completeness for a reliable basis, demonstrated best ability in providing the information and satisfying its requirements, and usability without undue difficulty. Subsection (f) separately requires a written explanation of refusal insofar as practicable.
 
 ### Discrete legally required agency acts
 
 #### Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55
 
 **Docket or dockets:** No. 03-101.
-**Decided:** 2004-06-14
+**Decided:** June 14, 2004.
 
 For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03-101, see Environmental Law for [The wilderness standard does not specify the act demanded by this program-wide claim](../HOLDINGS.md#the-wilderness-standard-does-not-specify-the-act-demanded-by-this-program-wide-claim); [Supplementation requires relevant major action remaining to occur](../HOLDINGS.md#supplementation-requires-relevant-major-action-remaining-to-occur).
 
@@ -3267,7 +3232,9 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Limits and questions not reached:** A specific statutory deadline is not indispensable to every unreasonable-delay claim. Required decisionmaking can be compelled without dictating permissible substantive choices; nominal agency choice of means does not authorize continuing judicial supervision of a program.
 
-**Treatment of earlier authority:** - Lujan v. National Wildlife Federation, 497 U.S. 871: applied against wholesale program supervision, while permitting review directed to an identifiable agency act.
+**Treatment of earlier authority:**
+
+- Lujan v. National Wildlife Federation, 497 U.S. 871: applied against wholesale program supervision, while permitting review directed to an identifiable agency act.
 - Lincoln v. Vigil: applied to distinguish enforceable law from administrative discretion; the present decision specifies the complete discrete-act rule for §706(1).
 - Bennett v. Spear: applied for an identified binding duty and the proper review channel.
 
@@ -3281,7 +3248,9 @@ For Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55, 2004-06-14, No. 03
 
 **Operative remedy or transition:** Dismiss the continuing program demand for lack of the asserted obligatory command. Plan conformity still constrains inconsistent agency action through the proper section 706(2) review channel.
 
-**Treatment of earlier authority:** - Lincoln v. Vigil: applied to distinguish enforceable law from administrative discretion; the present decision specifies the complete discrete-act rule for §706(1).
+**Treatment of earlier authority:**
+
+- Lincoln v. Vigil: applied to distinguish enforceable law from administrative discretion; the present decision specifies the complete discrete-act rule for §706(1).
 - Bennett v. Spear: applied for an identified binding duty and the proper review channel.
 
 ### Review of mining approvals and compulsory relief for agency inaction
@@ -3318,7 +3287,7 @@ For the other holdings in *Gros Ventre Tribe v. United States*, March 18, 2008, 
 #### Cheney v. United States District Court for the District of Columbia, 542 U.S. 367 — Functional membership in a federal advisory committee
 
 **Docket or dockets:** No. 03-475.
-**Decided:** 2004-06-24
+**Decided:** June 24, 2004.
 
 For Cheney v. United States District Court for the District of Columbia, 542 U.S. 367, 2004-06-24, No. 03-475, see Federal Courts: Immunities and Remedies for [Which requirements govern appellate mandamus and the distinct underlying enforcement routes](../HOLDINGS.md#which-requirements-govern-appellate-mandamus-and-the-distinct-underlying-enforcement-routes); [Whether the appellate court must reconsider the petition or issue the writ immediately](../HOLDINGS.md#whether-the-appellate-court-must-reconsider-the-petition-or-issue-the-writ-immediately).
 
@@ -3335,8 +3304,6 @@ For Cheney v. United States District Court for the District of Columbia, 542 U.S
 **Limits and questions not reached:** The inquiry concerns an established organized advisory body. Private integration here remains disputed; actual coverage and final enforcement require factual and claim-specific adjudication through an available legal route.
 
 **Treatment of earlier authority:** Public Citizen v. Department of Justice supplies contextual statutory caution without a blanket presidential-advice exemption. The functional reasoning of Association of American Physicians & Surgeons v. Clinton is adopted to distinguish integrated members from outside consultants. The statutory inquiry must preserve the independent requirements of the asserted enforcement channel.
-
-
 
 ### Zeroing in administrative antidumping reviews
 
@@ -3388,13 +3355,12 @@ For the statutory sale requirement in these consolidated cases, see [Federal Tax
 
 **Treatment of earlier authority:** *Mead* locates authority in Congress’s assignment of this formal determination. *Brand X* preserves independent judicial enforcement of the limits of that assignment. *Timken* upheld a permissible antidumping calculation method, a different delegated choice that did not determine merchandise coverage.
 
-
 ### Contextual misleadingness in drug labeling
 
 #### Dowhal v. SmithKline Beecham Consumer Healthcare — contextual drug labeling
 
 **Docket or dockets:** California Supreme Court No. S109306; review of 32 Cal. 4th 910.
-**Decided:** February 23, 2005
+**Decided:** February 23, 2005.
 
 For the saved-initiative and actual-conflict questions in Dowhal, February 23, 2005, California Supreme Court No. S109306, see Constitutional Structure — Dowhal, saved initiative and warning preemption.
 
@@ -3441,7 +3407,6 @@ For the saved-initiative and actual-conflict questions in Dowhal, February 23, 2
 
 **Limits and questions not reached:** The separate additional-evidence procedure under §825l(b) requires materiality and reasonable grounds for failing to present the evidence to FERC. It does not automatically excuse omission of a legal objection on rehearing.
 
-
 ### Ascertainable clinical duties and independent licensing sanctions
 
 #### Tucson Woman's Clinic v. Eden, 379 F.3d 531 (judgment below) — notice and enforcement standards
@@ -3462,9 +3427,6 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** The confined ruling leaves voluntary aspirations and independently ascertainable clinical and professional obligations intact.
 
 **Treatment of earlier authority:** Greenville distinguishes recognizable professional standards from independently punishable undefined duties chosen through subjective administration.
-
-
-
 
 ### Binding prior judicial construction and offered cable transmission
 

@@ -172,7 +172,6 @@ For the showing required for a stay and the disposition of Nken’s application,
 #### Reno v. Flores, 507 U.S. 292 (1993)
 
 **Docket or dockets:** No. 91-905.
-
 **Decided:** March 23, 1993.
 
 ##### Statutory authority for the juvenile release regulation
@@ -217,15 +216,15 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Proposition-level authority:** Scalia's Court opinion, joined by White, O'Connor, Kennedy, Souter and Thomas: six. Stone-Zsela concurs in the judgment on this component and adds no ground.
 
+**Limits and questions not reached:** Subsection (b)(1) requires release in order of preference to a nondetained parent, legal guardian, or adult brother, sister, aunt, uncle or grandparent unless detention is required to secure timely appearance before the Service or immigration court, or ensure the juvenile's safety or that of others. If the only listed custodian is detained, (b)(2) provides discretionary case-by-case consideration of simultaneous release. Under (b)(3), a parent or guardian detained or outside the United States may designate another capable and willing person by sworn affidavit before an immigration or consular officer; that person must agree to care for the child and ensure presence at all future proceedings. Subsection (b)(4) permits other agreeing adult custodians only in unusual and compelling circumstances, at the district director's or chief patrol agent's discretion. These are distinct release avenues, not one undifferentiated exception.
+
+The 1987 conditions agreement remains enforceable and is not a finding that each facility complies. Custody review under §1252(a)(1) permits habeas upon a conclusive showing of failure to proceed with reasonable dispatch warranted by the particular facts. For a juvenile not seeking voluntary departure, the described 24-hour process uses a different examiner unless no qualified alternative is available; English/Spanish notice allows review on request and withdrawal of waiver. No universal ruling on voluntary-departure safeguards, 30-day custody cap or approval of defective notice, ineffective assistance, delayed review or unconstitutional individual/systemic implementation follows.
+
+**Operative remedy or transition:** Reverse the facial juvenile-release and automatic-hearing injunctions, 7–2 in judgment, and remand consistently with the six-Justice rationale. No particular child’s release is ordered; conditions enforcement and properly supported implementation challenges remain.
+
 **Treatment of earlier authority:**
 
 - Schall v. Martin, 467 U.S. 253 (1984): applies the legitimate relevance of protective care in juvenile custody; no general exemption from equal protection follows.
-
-**Limits and questions not reached:** Subsection (b)(1) requires release in order of preference to a nondetained parent, legal guardian, or adult brother, sister, aunt, uncle or grandparent unless detention is required to secure timely appearance before the Service or immigration court, or ensure the juvenile's safety or that of others. If the only listed custodian is detained, (b)(2) provides discretionary case-by-case consideration of simultaneous release. Under (b)(3), a parent or guardian detained or outside the United States may designate another capable and willing person by sworn affidavit before an immigration or consular officer; that person must agree to care for the child and ensure presence at all future proceedings. Subsection (b)(4) permits other agreeing adult custodians only in unusual and compelling circumstances, at the district director's or chief patrol agent's discretion. These are distinct release avenues, not one undifferentiated exception.
-
-**Limits and questions not reached:** The 1987 conditions agreement remains enforceable and is not a finding that each facility complies. Custody review under §1252(a)(1) permits habeas upon a conclusive showing of failure to proceed with reasonable dispatch warranted by the particular facts. For a juvenile not seeking voluntary departure, the described 24-hour process uses a different examiner unless no qualified alternative is available; English/Spanish notice allows review on request and withdrawal of waiver. No universal ruling on voluntary-departure safeguards, 30-day custody cap or approval of defective notice, ineffective assistance, delayed review or unconstitutional individual/systemic implementation follows.
-
-**Operative remedy or transition:** Reverse the facial juvenile-release and automatic-hearing injunctions, 7–2 in judgment, and remand consistently with the six-Justice rationale. No particular child’s release is ordered; conditions enforcement and properly supported implementation challenges remain.
 
 ### Offshore interdiction and return
 
@@ -275,22 +274,21 @@ For the showing required for a stay and the disposition of Nken’s application,
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), joined by Stevens, Scalia, Thomas and Ginsburg: five Justices.
 
+**Limits and questions not reached:** The original deportation order and a separately reviewable reconsideration disposition carry independent filing periods under former §1105a. Optional reconsideration is not a prerequisite to judicial review. Finality for filing, agency enforceability, exhaustion, and a judicial or administrative stay remain distinct. No general equitable-tolling rule, blanket bar to reconsideration review, or immigration merits rule is decided.
+
+**Operative remedy or transition:** Dismissal of the original deportation-order challenge as untimely is affirmed. The separate denial of review of reconsideration remains undisturbed and outside the question decided. No merits remand, suspension of deportation, deportability ruling or new stay is ordered.
+
 **Treatment of earlier authority:**
 
 - ICC v. Brotherhood of Locomotive Engineers, 482 U.S. 270: distinguishes its ordinary administrative finality rule because the amended INA supplies a specific review modification; its separate treatment of original orders and reopening refusals remains intact.
 - United States v. Ibarra, October 15, 1991: preserves its timely criminal-reconsideration rule and distinguishes this particular statutory review arrangement.
 - Darby v. Cisneros, June 21, 1993: preserves its limits on extra APA exhaustion requirements; it does not decide the filing finality of an INA order.
 
-**Limits and questions not reached:** The original deportation order and a separately reviewable reconsideration disposition carry independent filing periods under former §1105a. Optional reconsideration is not a prerequisite to judicial review. Finality for filing, agency enforceability, exhaustion, and a judicial or administrative stay remain distinct. No general equitable-tolling rule, blanket bar to reconsideration review, or immigration merits rule is decided.
-
-**Operative remedy or transition:** Dismissal of the original deportation-order challenge as untimely is affirmed. The separate denial of review of reconsideration remains undisturbed and outside the question decided. No merits remand, suspension of deportation, deportability ruling or new stay is ordered.
-
 ### Discretionary relief from entry fraud
 
 #### INS v. Yueh-Shaio Yang
 
 **Docket or dockets:** No. 95-938.
-
 **Decided:** November 13, 1996.
 
 For the other questions in INS v. Yueh-Shaio Yang, No. 95-938, decided November 13, 1996, see Federal Courts - Immigration review transition (Review under the corrected 1996 transition provisions).
@@ -315,16 +313,16 @@ The statute makes eligibility and favorable discretion distinct. It reaches cove
 
 **Limits and questions not reached:** A genuinely settled policy may be changed openly with adequate reasons, subject to binding law and reliance; litigation explanations cannot repair an unexplained departure. No policy reversal is established here and no new Board balancing is ordered.
 
-**Treatment of earlier authority:** Good Samaritan and Smiley preserve reasoned administration, explained policy change and attention to legitimate reliance. Doherty's fractured disposition supplies no controlling reopening rationale for this waiver question.
-
 **Operative remedy or transition:** Reverse the Ninth Circuit's categorical factor exclusion and remand. No waiver, removal, reopening, new hearing or new Board balance is ordered.
+
+**Treatment of earlier authority:** Good Samaritan and Smiley preserve reasoned administration, explained policy change and attention to legitimate reliance. Doherty's fractured disposition supplies no controlling reopening rationale for this waiver question.
 
 ### Waiver discretion and supplementary evidence
 
 #### Reyes-Hernandez v. INS
 
 **Docket or dockets:** Seventh Circuit No. 95-3677; Supreme Court docket unassigned.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 For §242(g) and the separate AEDPA eligibility/review restrictions, see Federal Courts — Immigration review transition, Reyes-Hernandez, May 12, 1997, this docket.
 
@@ -353,8 +351,7 @@ For §242(g) and the separate AEDPA eligibility/review restrictions, see Federal
 #### Miller v. Albright
 
 **Docket or dockets:** No. 96-1060.
-
-**Decided:** 1998-04-22.
+**Decided:** April 22, 1998.
 
 ##### The affirmance supplies no controlling merits or remedial rule
 
@@ -373,13 +370,12 @@ Stevens relies on the recognition condition's constitutional fit; O'Connor and K
 - Pangilinan, Wong Kim Ark and Bellei receive no majority extension into the remedial rule proposed by Scalia and Thomas.
 - Mathews and Westcott receive no controlling new application requiring either extension or withdrawal of this citizenship benefit. The separate constitutional-remedy proposals remain noncontrolling.
 
-
 ### Courts must respect the Board's permissible construction within actual delegated authority
 
 #### INS v. Aguirre-Aguirre
 
 **Docket or dockets:** No. 97-1754; judgment below, 121 F.3d 521.
-**Decided:** 1999-05-03.
+**Decided:** May 3, 1999.
 
 ##### Courts must respect the Board's permissible construction within actual delegated authority
 
@@ -424,7 +420,7 @@ Stevens relies on the recognition condition's constitutional fit; O'Connor and K
 #### Reno v. American-Arab Anti-Discrimination Committee
 
 **Docket or dockets:** No. 97-1252; Ninth Circuit judgment, 119 F.3d 1367.
-**Decided:** 1999-02-24.
+**Decided:** February 24, 1999.
 
 ##### I-A. The withdrawal reaches the named acts in these pending proceedings
 
@@ -462,6 +458,19 @@ Stevens relies on the recognition condition's constitutional fit; O'Connor and K
 
 **Proposition-level authority:** Souter's Part IV; the five-Justice coalition stated in Part III-B.
 
+**Limits and questions not reached:** Effective February 24, 1999, the named-action withdrawal and old-proceeding transitions remain in force. They now operate with the confined section 1331 construction for a concrete, substantial constitutional selection claim whose necessary factual adjudication is unavailable in the actual statutory channel. Agency inability alone, a constitutional label and a preference for immediate review remain insufficient. The proposed section 2347 route cannot supply this missing factual review under the applicable hearing and record provisions; the separate availability of constitutional legal arguments on a proper agency record is left intact.
+
+Neither subsection (g)'s constitutionality nor the selection merits is decided. The two existing injunctions survive only provisionally and without enlargement while the lower courts address their distinct procedural and individual requirements. No habeas rule is added, no immigration status is granted, and no valid substantive deportation ground is immunized. The competing limited constitutional-exclusion inquiry and dismissal position are noncontrolling; neither enlarges the Court's construction.
+
+**Operative remedy or transition:**
+
+| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
+|---|---|---|---|---|
+| Original jurisdiction over the defined substantial constitutional selection claim | Jurisdictional result affirmed on the confined ground in Part III-B, 5–4 | Stevens, O'Connor, Souter, Ginsburg, Breyer | Stone-Zsela, Scalia, Kennedy, Thomas | Subsection (f) is rejected as a jurisdictional grant; return for the individual continuing-controversy inquiry. |
+| Preliminary relief for the Six and the Two | Appellate judgment's unqualified preservation of relief set aside for confined reconsideration; existing district orders provisionally preserved without enlargement, 5–4 | Stevens, O'Connor, Souter, Ginsburg, Breyer | Stone-Zsela, Scalia, Kennedy, Thomas | Remand through the Ninth Circuit for distinct treatment of the Six's dissolution posture, the Two's initial injunction and each affected individual's surviving interest and relief. |
+
+Scalia, Kennedy and Thomas would instead vacate the appellate judgment and both injunctions while preserving limited present consideration of the constitutional challenge to exclusion itself. Stone-Zsela would dissolve the injunctions and dismiss the entire collateral action. These opposing remedies are distinct. No Justice's jurisdictional vote adjudicates discrimination or orders removal.
+
 **Treatment of earlier authority:**
 
 - *INS v. Yueh-Shaio Yang*, November 13, 1996 — applied: April 1, 1997 commencement is distinct from cross-temporal reach.
@@ -484,25 +493,12 @@ Stevens relies on the recognition condition's constitutional fit; O'Connor and K
 - *AT&T Corp. v. Iowa Utilities Board*, January 25, 1999 — distinguished: an announcement imposing no present conduct constraint and leaving concrete statutory review differs from these instituted proceedings and identified record barrier; mere finality still does not establish ripeness.
 - *Your Home Visiting Nurse Services v. Shalala*, February 23, 1999 — its route-specific jurisdiction principle is preserved; that missed statutory reimbursement appeal presented no distinct colorable constitutional claim and does not resolve this one.
 
-**Limits and questions not reached:** Effective February 24, 1999, the named-action withdrawal and old-proceeding transitions remain in force. They now operate with the confined section 1331 construction for a concrete, substantial constitutional selection claim whose necessary factual adjudication is unavailable in the actual statutory channel. Agency inability alone, a constitutional label and a preference for immediate review remain insufficient. The proposed section 2347 route cannot supply this missing factual review under the applicable hearing and record provisions; the separate availability of constitutional legal arguments on a proper agency record is left intact.
-
-Neither subsection (g)'s constitutionality nor the selection merits is decided. The two existing injunctions survive only provisionally and without enlargement while the lower courts address their distinct procedural and individual requirements. No habeas rule is added, no immigration status is granted, and no valid substantive deportation ground is immunized. The competing limited constitutional-exclusion inquiry and dismissal position are noncontrolling; neither enlarges the Court's construction.
-
-**Operative remedy or transition:**
-
-| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy |
-|---|---|---|---|---|
-| Original jurisdiction over the defined substantial constitutional selection claim | Jurisdictional result affirmed on the confined ground in Part III-B, 5–4 | Stevens, O'Connor, Souter, Ginsburg, Breyer | Stone-Zsela, Scalia, Kennedy, Thomas | Subsection (f) is rejected as a jurisdictional grant; return for the individual continuing-controversy inquiry. |
-| Preliminary relief for the Six and the Two | Appellate judgment's unqualified preservation of relief set aside for confined reconsideration; existing district orders provisionally preserved without enlargement, 5–4 | Stevens, O'Connor, Souter, Ginsburg, Breyer | Stone-Zsela, Scalia, Kennedy, Thomas | Remand through the Ninth Circuit for distinct treatment of the Six's dissolution posture, the Two's initial injunction and each affected individual's surviving interest and relief. |
-
-Scalia, Kennedy and Thomas would instead vacate the appellate judgment and both injunctions while preserving limited present consideration of the constitutional challenge to exclusion itself. Stone-Zsela would dissolve the injunctions and dismiss the entire collateral action. These opposing remedies are distinct. No Justice's jurisdictional vote adjudicates discrimination or orders removal.
-
 ### II. Section 440(d) does not govern this pending application
 
 #### Reno v. Goncalves
 
 **Docket or dockets:** No. 98-835; First Circuit judgment, 144 F.3d 110.
-**Decided:** 1999-06-03.
+**Decided:** June 3, 1999.
 
 ##### II. Section 440(d) does not govern this pending application
 
@@ -519,6 +515,10 @@ Scalia, Kennedy and Thomas would instead vacate the appellate judgment and both 
 **Holding:** Matter of Soriano receives no controlling weight on section 440(d)'s temporal application because ordinary interpretation resolves that question against the agency's construction; its reasoning is not persuasive enough to overcome the enacted distinctions. The Attorney General likewise cannot conclusively determine the district court's section 2241 jurisdiction, and the Board must decide the pending request without applying section 440(d) as an eligibility bar.
 
 **Proposition-level authority:** Part III of the opinion of the Court; the same six-Justice coalition directly adopts this rule and its administrative remedy.
+
+**Limits and questions not reached:** The surviving section 2241 route can decide this covered criminal alien's substantial legal eligibility challenge when its actual predicates are satisfied. Applications for former section 212(c) relief already pending on April 24, 1996 remain outside section 440(d)'s new eligibility bar. Eligibility permits the agency to exercise its lawful discretion; it does not predetermine the result. Ordinary-review restrictions, later-filed applications and IIRIRA's distinct repeal remain governed by their own provisions. No precedent is overruled and no general right to review discretionary immigration decisions is created.
+
+**Operative remedy or transition:** Affirmed, 6–3. Supporting: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer. Opposing the eligibility disposition: Scalia, Kennedy and Thomas. All nine sustain district-court jurisdiction over the actual section 2241 petition. The Board shall consider Goncalves's former section 212(c) application under the eligibility law applicable to the pending application when AEDPA took effect and exercise the discretion that law supplies. The immigration judge's earlier discretionary denial does not replace the Board's decision on the timely appeal. No favorable exercise of discretion, waiver, release or termination of deportation proceedings is awarded; equal protection is not adjudicated.
 
 **Treatment of earlier authority:**
 
@@ -537,13 +537,7 @@ Scalia, Kennedy and Thomas would instead vacate the appellate judgment and both 
 - **NationsBank of North Carolina, N.A. v. Variable Annuity Life Insurance Co.:** Preserves agency interpretation only within permissible statutory meaning and delegated authority.
 - **INS v. Aguirre-Aguirre:** Retains appropriate immigration deference for authorized unresolved choices; it does not authorize a contrary temporal rule after ordinary construction resolves Congress's choice.
 
-**Limits and questions not reached:** The surviving section 2241 route can decide this covered criminal alien's substantial legal eligibility challenge when its actual predicates are satisfied. Applications for former section 212(c) relief already pending on April 24, 1996 remain outside section 440(d)'s new eligibility bar. Eligibility permits the agency to exercise its lawful discretion; it does not predetermine the result. Ordinary-review restrictions, later-filed applications and IIRIRA's distinct repeal remain governed by their own provisions. No precedent is overruled and no general right to review discretionary immigration decisions is created.
-
-**Operative remedy or transition:** Affirmed, 6–3. Supporting: Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg and Breyer. Opposing the eligibility disposition: Scalia, Kennedy and Thomas. All nine sustain district-court jurisdiction over the actual section 2241 petition. The Board shall consider Goncalves's former section 212(c) application under the eligibility law applicable to the pending application when AEDPA took effect and exercise the discretion that law supplies. The immigration judge's earlier discretionary denial does not replace the Board's decision on the timely appeal. No favorable exercise of discretion, waiver, release or termination of deportation proceedings is awarded; equal protection is not adjudicated.
-
-
 For the other questions in Reno v. Goncalves, decided 1999-06-03, at the dockets stated above, see Federal Courts.
-
 
 ### Citizenship after severance of a recognition deadline
 
@@ -641,7 +635,6 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Later-authority backlinks:** Clark v. Martinez, consolidated with Benitez v. Rozos, January 12, 2005, Nos. 03-878 and 03-7434, resolves the previously unadmitted-category reservation by applying the same removal-purpose duration limit and qualified six-month presumption to that category, with effective supervised-release relief when lawful custody authority is absent.
 
-
 ##### How the rebuttable six-month presumption and removal-prospect burdens operate
 
 **Holding:** Six months is a presumptively reasonable period of removal detention, within the removal process rather than added after the ordinary ninety days. After that interval, a detainee who provides good reason to believe there is no significant likelihood of removal in the reasonably foreseeable future requires the government to furnish evidence sufficient to rebut that showing; six months alone neither compels release nor forecloses other properly supported unlawful-custody claims during the interval.
@@ -654,27 +647,24 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 **Operative remedy or transition:** Paragraph (1)(C) separately extends the period and permits detention for failure or refusal to apply timely and in good faith for necessary documents, or conspiracy or action preventing removal. Foreign refusal alone establishes none of those predicates. The provision requires its actual facts rather than presumed obstruction.
 
-
 ##### What relief follows when the proper removal-prospect inquiry no longer supports detention
 
 **Holding:** Both appellate judgments must be vacated so the two records receive the required reasonably-foreseeable-removal inquiry, instead of permanent-impossibility or agreement-only proxies. When paragraph (6) no longer authorizes custody and no independent lawful basis applies, effective relief is supervised release; release preserves the removal order and supplies no new admission, immigration status, waiver or immunity from removal.
 
 **Proposition-level authority:** Breyer's Parts II and IV, joined by Stone-Zsela, Stevens, O'Connor, Souter and Ginsburg; six direct joins.
 
-**Operative remedy or transition:** Both appellate judgments are vacated, each 6–3. Zadvydas’s effective district release and the stayed appellate mandate remain distinct from any proposed resumed custody; time at liberty is not detention and there is no fictional new first day or automatic six-month allowance. No universal restart, aggregation or tolling rule is decided. Ma’s actual elapsed confinement, negotiations and current removal prospects receive the same inquiry. Vacatur orders neither rearrest nor unconditional release regardless of that inquiry.
-
 **Limits and questions not reached:** Supervision requires periodic identification, necessary medical or psychiatric examinations at government expense, sworn information and reasonable written conduct restrictions. A violation or regulatory revocation ground supports renewed custody only with actual lawful authority and process; regulation cannot revive unlimited custody. No stay or release condition changes by implication, and terrorism or other special circumstances possibly supporting distinct preventive authority or heightened deference are not decided.
 
-**Treatment of earlier authority:** The purpose-bound construction rejects both permanent-impossibility and agreement-only proxies. Calcano-Martinez and St. Cyr retain an effective independent review channel; their removal-merits and discretionary limits remain intact.
+**Operative remedy or transition:** Both appellate judgments are vacated, each 6–3. Zadvydas’s effective district release and the stayed appellate mandate remain distinct from any proposed resumed custody; time at liberty is not detention and there is no fictional new first day or automatic six-month allowance. No universal restart, aggregation or tolling rule is decided. Ma’s actual elapsed confinement, negotiations and current removal prospects receive the same inquiry. Vacatur orders neither rearrest nor unconditional release regardless of that inquiry.
 
+**Treatment of earlier authority:** The purpose-bound construction rejects both permanent-impossibility and agreement-only proxies. Calcano-Martinez and St. Cyr retain an effective independent review channel; their removal-merits and discretionary limits remain intact.
 
 ### Mandatory pre-order detention: coverage, category disputes, duration and burdens
 
 #### Demore v. Kim - pre-order coverage and individual custody review
 
 **Docket or dockets:** No. 01-1491; judgment below, 276 F.3d 523.
-
-**Decided:** October 14, 2003
+**Decided:** October 14, 2003.
 
 ##### Whether mandatory detention can apply before a final removal order — Demore v. Kim, October 14, 2003
 
@@ -738,8 +728,6 @@ For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 20
 
 For Demore v. Kim, No. 01-1491, October 14, 2003, on independent legal-authority habeas jurisdiction, see Federal Courts: Habeas and Collateral Review - Demore v. Kim.
 
-
-
 ### Accidental or negligent injury and the crime-of-violence definition
 
 #### Leocal v. Ashcroft, 543 U.S. 1
@@ -786,9 +774,9 @@ For review of the disputed criminal predicate in Leocal, November 9, 2004, No. 0
 
 **Proposition-level authority:** Thomas's opinion, joined by Stone-Zsela, O'Connor, Scalia and Kennedy; five direct rationale votes.
 
-**Limits and questions not reached:** Subparagraph (A) ordinarily requires the designated destination, subject to (B)'s limitation permitting contiguous territory, an adjacent island or an island adjacent to contiguous territory only for a native, citizen, subject, national or former resident. Under (C), officials may disregard a designation for failure to designate promptly, failure to answer finally within thirty days of inquiry, unwillingness to accept, or prejudice to the United States. Under (D), the nationality destination is required unless its government fails to answer within thirty days or another period reasonably allowed, or is unwilling to accept. Clause (E)(vii) is available only when removal to every preceding listed country is impracticable, inadvisable or impossible, and expressly requires acceptance. Whether (D)'s exceptions leave residual discretion is unnecessary to the birthplace question and remains open. Independent withholding, torture-protection and custody claims require their own records; a lawful destination choice does not establish actual foreseeable removal.
-
 **Material application:** Jama's birthplace in Somalia supplies the required connection. The absence of an accepting government does not establish the claimed statutory bar under clause (iv).
+
+**Limits and questions not reached:** Subparagraph (A) ordinarily requires the designated destination, subject to (B)'s limitation permitting contiguous territory, an adjacent island or an island adjacent to contiguous territory only for a native, citizen, subject, national or former resident. Under (C), officials may disregard a designation for failure to designate promptly, failure to answer finally within thirty days of inquiry, unwillingness to accept, or prejudice to the United States. Under (D), the nationality destination is required unless its government fails to answer within thirty days or another period reasonably allowed, or is unwilling to accept. Clause (E)(vii) is available only when removal to every preceding listed country is impracticable, inadvisable or impossible, and expressly requires acceptance. Whether (D)'s exceptions leave residual discretion is unnecessary to the birthplace question and remains open. Independent withholding, torture-protection and custody claims require their own records; a lawful destination choice does not establish actual foreseeable removal.
 
 **Operative remedy or transition:** The Eighth Circuit is affirmed on the advance-acceptance issue. Implementation remains subject to the destination sequence and independently operative protections or stays.
 
@@ -890,6 +878,7 @@ For enforceable supervised release and lawful renewed custody in Clark and Benit
 
 **Docket or dockets:** No. 05-547.
 **Decided:** December 5, 2006.
+
 **Companion or consolidated matters:** Toledo-Flores v. United States, No. 05-7664, was joined for argument only and received a separate judgment.
 
 See also [continuing eligibility for cancellation after removal (Federal Courts: Justiciability)](../HOLDINGS.md#continuing-eligibility-for-cancellation-after-removal).

@@ -11,7 +11,6 @@
 #### Soldal v. Cook County, 506 U.S. 56 (1992)
 
 **Docket or dockets:** No. 91-6516.
-
 **Decided:** December 8, 1992.
 
 ##### A seizure of a home protects possession independently of privacy
@@ -35,15 +34,15 @@
 
 **Proposition-level authority:** White’s opinion, joined by the other eight Justices; unanimous holding.
 
+**Limits and questions not reached:** Private action alone is insufficient. Ultimate reasonableness, municipal policy, causation, immunity, damages and the separate substantive-due-process claim remain undecided. The holding addresses a home, without deciding coverage of every property category.
+
+**Operative remedy or transition:** Reverse adverse summary judgment and remand the seizure claim; no final finding of unreasonableness or award of damages.
+
 **Treatment of earlier authority:**
 
 - Graham v. Connor, 490 U.S. 386 — applied; the specific Fourth Amendment source governs its covered conduct and is not displaced by a dominant-character theory.
 - Parratt v. Taylor, 451 U.S. 527 — distinguished; postdeprivation procedural remedies do not answer the distinct seizure claim.
 - Hudson v. Palmer, 468 U.S. 517 — confined to its prison setting for the relevant coverage proposition; no rule excluding possession of a home follows.
-
-**Limits and questions not reached:** Private action alone is insufficient. Ultimate reasonableness, municipal policy, causation, immunity, damages and the separate substantive-due-process claim remain undecided. The holding addresses a home, without deciding coverage of every property category.
-
-**Operative remedy or transition:** Reverse adverse summary judgment and remand the seizure claim; no final finding of unreasonableness or award of damages.
 
 ### Personal Fourth Amendment rights
 
@@ -112,12 +111,12 @@
 
 **Limits and questions not reached:** The company's request is not itself lawful impoundment or consent to search every personal bag. A dog alert does not establish legality of the preceding detention or sniff or unlimited probable-cause scope.
 
+**Operative remedy or transition:** Vacate the conviction affirmance and remand for the claimant's legitimate vehicle possession and personal closed-luggage interests, including permission, theft, fraud, comparable wrongful possession or effective repossession. Determine lawful impoundment; detention and dog-sniff legality and consequences; probable cause and container scope; lawful consent and scope; standardized noninvestigatory inventory; or another preserved warrant exception. Suppression depends on supported findings and law, with ordinary harmlessness if applicable. No acquittal, automatic exclusion, new exclusionary exception or resentencing is ordered.
+
 **Treatment of earlier authority:**
 
 - California v. Acevedo, 500 U.S. 565: applies the distinction between an interest and a lawful probable-cause search reaching a container; no automatic suppression follows recognition of privacy.
 - United States v. Padilla, May 3, 1993: applies its individual-interest remand discipline without deciding unproved exception predicates.
-
-**Operative remedy or transition:** Vacate the conviction affirmance and remand for the claimant's legitimate vehicle possession and personal closed-luggage interests, including permission, theft, fraud, comparable wrongful possession or effective repossession. Determine lawful impoundment; detention and dog-sniff legality and consequences; probable cause and container scope; lawful consent and scope; standardized noninvestigatory inventory; or another preserved warrant exception. Suppression depends on supported findings and law, with ordinary harmlessness if applicable. No acquittal, automatic exclusion, new exclusionary exception or resentencing is ordered.
 
 ### Tactile recognition during a protective frisk
 
@@ -162,14 +161,17 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 #### Stansbury v. California, 511 U.S. 318
 
 **Docket or dockets:** No. 93-5770.
-
-**Decided:** 1994-04-26.
+**Decided:** April 26, 1994.
 
 ##### Custody turns on the circumstances communicated to the person questioned
 
 **Holding:** Miranda custody exists upon formal arrest or restraint on freedom of movement of the degree associated with formal arrest, assessed from all objective circumstances as a reasonable person in the interviewee’s position would understand them; an officer’s uncommunicated view that the person is or is not a suspect, and the interviewee’s undisclosed subjective belief, have no independent role. An officer’s words or conduct conveying suspicion matter only to the extent they affect that objective understanding: communicated suspicion is not automatically custody, and undisclosed beliefs bearing on a witness’s credibility do not thereby become independent custody factors.
 
 **Proposition-level authority:** The per curiam opinion, joined in full by Stone-Zsela, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; all nine adopt the rule and reversal with remand.
+
+**Limits and questions not reached:** Actual custody, independent coercion, admissibility, harmlessness and capital punishment are not decided. An undisclosed belief bearing on witness credibility does not become an independent custody factor. Withrow and Powell's different review and remedy rules remain unchanged.
+
+**Operative remedy or transition:** The California Supreme Court judgment is reversed and remanded to reconsider custody without the private investigative-focus criterion. No suppression, new trial, acquittal, release or resentencing is ordered; ultimate custody and any properly reached consequences remain for the state court.
 
 **Treatment of earlier authority:**
 
@@ -178,15 +180,10 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 - Berkemer v. McCarty, 468 U.S. 420 (1984): applied to exclude uncommunicated intentions from the objective custody inquiry.
 - Beckwith v. United States, 425 U.S. 341 (1976): applied to distinguish investigative focus from custody.
 
-**Limits and questions not reached:** Actual custody, independent coercion, admissibility, harmlessness and capital punishment are not decided. An undisclosed belief bearing on witness credibility does not become an independent custody factor. Withrow and Powell's different review and remedy rules remain unchanged.
-
-**Operative remedy or transition:** The California Supreme Court judgment is reversed and remanded to reconsider custody without the private investigative-focus criterion. No suppression, new trial, acquittal, release or resentencing is ordered; ultimate custody and any properly reached consequences remain for the state court.
-
 #### Davis v. United States, 512 U.S. 452
 
 **Docket or dockets:** No. 92-1949.
-
-**Decided:** 1994-06-24.
+**Decided:** June 24, 1994.
 
 ##### A reasonable possible present request requires neutral clarification
 
@@ -219,14 +216,14 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Proposition-level authority:** Part III of Souter's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas and Ginsburg. All nine directly join this preservation and application of the clear-invocation rule.
 
+**Limits and questions not reached:** The Court decides postwaiver invocation in the Miranda/Edwards framework accepted by the parties and applied through the military rules. It does not independently resolve direct Fifth Amendment operation in military proceedings, Sixth Amendment attachment, prewaiver conduct, initial-warning adequacy, invalid initial waiver or the separate October 20 interview and evidence dispute. Section 3501 was not the Government's merits ground and supplies no alternative holding on construction, applicability or constitutionality. Withrow's collateral and coercion rules and Stansbury's objective custody inquiry remain distinct.
+
+**Operative remedy or transition:** The Court of Military Appeals is affirmed unanimously on the postwaiver invocation issue. No exclusion, new trial or remand follows; the separate October 20 dispute and any §3501 ground remain undecided.
+
 **Treatment of earlier authority:**
 
 - Edwards v. Arizona: applies and preserves cessation, counsel-presence and suspect-initiation/valid-waiver requirements.
 - Smith v. Illinois: applies and preserves the ban on undoing a clear initial invocation through later answers elicited in violation of counsel protection.
-
-**Limits and questions not reached:** The Court decides postwaiver invocation in the Miranda/Edwards framework accepted by the parties and applied through the military rules. It does not independently resolve direct Fifth Amendment operation in military proceedings, Sixth Amendment attachment, prewaiver conduct, initial-warning adequacy, invalid initial waiver or the separate October 20 interview and evidence dispute. Section 3501 was not the Government's merits ground and supplies no alternative holding on construction, applicability or constitutionality. Withrow's collateral and coercion rules and Stansbury's objective custody inquiry remain distinct.
-
-**Operative remedy or transition:** The Court of Military Appeals is affirmed unanimously on the postwaiver invocation issue. No exclusion, new trial or remand follows; the separate October 20 dispute and any §3501 ground remain undecided.
 
 #### Maryland v. Blake, 381 Md. 218, 849 A.2d 410 (judgment below)
 
@@ -258,8 +255,7 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 #### United States v. Alvarez-Sanchez, 511 U.S. 350
 
 **Docket or dockets:** No. 92-1812.
-
-**Decided:** 1994-05-02.
+**Decided:** May 2, 1994.
 
 ##### The relevant presentment duty precedes the measurement of delay
 
@@ -281,15 +277,15 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Current-force modification:** *Corley* resolves admissibility outside §3501(c)’s protected interval. For each preappearance confession the judge must determine whether officers obtained it during an unreasonable or unnecessary delay in federal presentment. If so, the judge must exclude it even if it was voluntary. The arrest or detention that triggers federal presentment still starts the clock, and the statutory allowance for transportation and distance still governs any extension.
 
+**Limits and questions not reached:** The reported district-court no-collusion finding is procedural posture, not an adopted correctness finding. Section 3501's effect on Anderson, the full range of improper arrangements, post-six-hour confessions outside the proviso, and the statute's general relationship to Miranda remain unresolved. A waiver does not settle independent coercion.
+
+**Operative remedy or transition:** The Ninth Circuit is reversed and remanded on the state-detention aggregation error. No admission or suppression of the confession, reinstatement of conviction, retrial, acquittal or release is directed. The Gerstein/McLaughlin alternative, unpresented below, is not adjudicated or affirmatively reopened.
+
 **Treatment of earlier authority:**
 
 - Withrow v. Williams, 507 U.S. 680 (1993): preserved in its distinction between Miranda and independent coercion; no new collateral-review rule is announced.
 - Gerstein v. Pugh, 420 U.S. 103 (1975), and County of Riverside v. McLaughlin, 500 U.S. 44 (1991): their constitutional rules remain unchanged; the unpreserved alternative is not adjudicated here.
 - Powell v. Nevada, decided March 30, 1994: preserved with its separate timing and remedy questions; it does not excuse the missing presentation of this alternative below.
-
-**Limits and questions not reached:** The reported district-court no-collusion finding is procedural posture, not an adopted correctness finding. Section 3501's effect on Anderson, the full range of improper arrangements, post-six-hour confessions outside the proviso, and the statute's general relationship to Miranda remain unresolved. A waiver does not settle independent coercion.
-
-**Operative remedy or transition:** The Ninth Circuit is reversed and remanded on the state-detention aggregation error. No admission or suppression of the confession, reinstatement of conviction, retrial, acquittal or release is directed. The Gerstein/McLaughlin alternative, unpresented below, is not adjudicated or affirmatively reopened.
 
 **Later-authority backlinks:** [Corley v. United States](../HOLDINGS.md#what-consequence-follows-if-a-confession-is-obtained-before-presentment-outside-the-protected-period), April 6, 2009, on confessions obtained during unnecessary delay outside the protected interval.
 
@@ -321,8 +317,7 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 #### Powell v. Nevada, 511 U.S. 79
 
 **Docket or dockets:** No. 92-8841.
-
-**Decided:** 1994-03-30.
+**Decided:** March 30, 1994.
 
 ##### McLaughlin applies to a case still pending on direct review
 
@@ -342,6 +337,10 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Proposition-level authority:** Ginsburg's timing-and-remand portion, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter; eight Justices adopt this bounded disposition and reservation of remedy.
 
+**Limits and questions not reached:** A police declaration does not perform neutral judicial review or restart the clock. Personal appearance is separate. A state-law arraignment waiver does not itself waive federal prompt-review rights; a prearrest statement alone does not establish federal harmlessness. Suppression, causal product, attenuation, properly available preservation, good-faith reliance and harmlessness remain separate.
+
+**Operative remedy or transition:** The Nevada Supreme Court judgment is vacated and the case remanded, 8–1. Timing and lawful justification must be addressed before any necessary remaining remedial issues. No suppression, new trial, acquittal, release, damages or capital resentencing is ordered by this disposition.
+
 **Treatment of earlier authority:**
 
 - Gerstein v. Pugh, 420 U.S. 103 (1975): applied to neutral judicial review, while preserving that unlawful detention alone does not void a conviction.
@@ -349,10 +348,6 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 - New York v. Harris, 495 U.S. 14 (1990): retained as a distinct protected-interest and remedial analogy; its home-entry facts do not settle this statement's causal source.
 - Segura v. United States, 468 U.S. 796 (1984), and United States v. Crews, 445 U.S. 463 (1980): causal-product principles remain available without a new application finding here.
 - Illinois v. Krull, 480 U.S. 340 (1987): its separate statutory-reliance defense remains available for lawful consideration, without a merits ruling on its predicates.
-
-**Limits and questions not reached:** A police declaration does not perform neutral judicial review or restart the clock. Personal appearance is separate. A state-law arraignment waiver does not itself waive federal prompt-review rights; a prearrest statement alone does not establish federal harmlessness. Suppression, causal product, attenuation, properly available preservation, good-faith reliance and harmlessness remain separate.
-
-**Operative remedy or transition:** The Nevada Supreme Court judgment is vacated and the case remanded, 8–1. Timing and lawful justification must be addressed before any necessary remaining remedial issues. No suppression, new trial, acquittal, release, damages or capital resentencing is ordered by this disposition.
 
 ### Court-employee warrant-record errors
 
@@ -381,11 +376,11 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Proposition-level authority:** Kennedy's Part III, joined by O'Connor, Scalia, Souter, Thomas and Breyer: six Justices.
 
-**Treatment of earlier authority:** Leon's distinction between rule and application governs. Dickerson preserves the importance of supported findings under the governing search rule; it does not supply a computer-error exception or authorize an appellate finding on a question the trial judge left unresolved.
-
 **Limits and questions not reached:** Leon retains its exclusions for an affidavit knowingly or recklessly misleading the magistrate, abandonment of the neutral judicial role, an affidavit so lacking in probable-cause indicia that reliance is entirely unreasonable, and a facially deficient warrant on which an officer cannot reasonably rely. Its rule assumes proper execution within the warrant's scope and considers relevant officers who obtain or supply information as well as the executing officer. The present court-employee rule adds no immunity for police recordkeeping, mixed responsibility, deliberate disregard of defects or objectively unreasonable system reliance. The Court decides neither who caused this entry to remain nor any universal error frequency, statewide maintenance standard, guilt, civil damages, renewed state-law ground or general database-safeguards test. Full Arizona statutory text is not construed beyond the categories quoted and treated in the lower opinion.
 
 **Operative remedy or transition:** Six Justices reverse and remand Arizona's suppression judgment; one would affirm and two would dismiss. The source of the error remains unresolved and must be considered under the bounded court-employee/objective-reliance rule. No final admission, conviction, sole-court-fault finding or renewed independent state-law ground is ordered.
+
+**Treatment of earlier authority:** Leon's distinction between rule and application governs. Dickerson preserves the importance of supported findings under the governing search rule; it does not supply a computer-error exception or authorize an appellate finding on a question the trial judge left unresolved.
 
 ### Police warrant-record errors and exclusion
 
@@ -447,6 +442,8 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Proposition-level authority:** Scalia's Part III, joined by Stone-Zsela, Stevens, O'Connor, Souter, Thomas and Ginsburg: seven Justices.
 
+**Operative remedy or transition:** Vacate the challenged suppression ruling and conviction affirmance only insofar as they rest on the no-search ground, and remand for lawful disposition of the preserved claim. The appellate failure to challenge affidavit sufficiency remains operative. No new excision hearing, automatic suppression, acquittal, release, trial or replacement sentence is ordered; the separately affirmed lesser-harms sentencing ruling receives no vacatur.
+
 **Treatment of earlier authority:**
 
 - United States v. Karo, 468 U.S. 705, Part IV: retained as the distinct possibility of sufficient untainted warrant information; no determination of Pinson's affidavit or entitlement to a new hearing follows.
@@ -454,12 +451,10 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 - United States v. Leon, 468 U.S. 897: left available only if procedurally open and factually supported. Objective reliance affords no protection for knowing or reckless deception of the magistrate, abandonment of judicial neutrality, an affidavit so lacking probable-cause indicia that reliance is wholly unreasonable, or facial warrant deficiency precluding reasonable reliance. The inquiry includes information-obtaining and supplying officers and assumes execution within the warrant's scope; no final reliance finding is made.
 - Arizona v. Evans, decided March 1, 1995: confined to qualifying non-law-enforcement court-employee clerical error plus objectively reasonable reliance. Reserved police or mixed institutional errors supply no technology exception for this deliberate scan, and no final exclusion ruling follows here.
 
-**Operative remedy or transition:** Vacate the challenged suppression ruling and conviction affirmance only insofar as they rest on the no-search ground, and remand for lawful disposition of the preserved claim. The appellate failure to challenge affidavit sufficiency remains operative. No new excision hearing, automatic suppression, acquittal, release, trial or replacement sentence is ordered; the separately affirmed lesser-harms sentencing ruling receives no vacatur.
-
 #### United States v. Myers
 
-**Docket or dockets:** Seventh Circuit 94-1912; no separate Supreme Court docket supplied
-**Decided:** June 11, 1996
+**Docket or dockets:** Seventh Circuit 94-1912; no separate Supreme Court docket supplied.
+**Decided:** June 11, 1996.
 
 ##### Is targeted thermal acquisition of concealed domestic operation a search?
 
@@ -512,13 +507,13 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 
 **Limits and questions not reached:** The exact quantum of suspicion required for each exception and whether every violation requires suppression remain undecided. The federal entry statutes' every detail is not constitutionalized.
 
+**Operative remedy or transition:** Reverse and remand for the state court to evaluate the actual entry, record-supported excuses and remedy. No violation, automatic suppression or final vacation of the conviction is established.
+
 **Treatment of earlier authority:**
 
 - Miller v. United States, 357 U.S. 301: supplies common-law announcement background; federal statutory particulars are not all constitutionalized.
 - Sabbath v. United States, 391 U.S. 585: supplies federal statutory entry analysis without deciding this constitutional application.
 - Ker v. California, 374 U.S. 23: applies state-entry reasonableness with circumstance-dependent excuses.
-
-**Operative remedy or transition:** Reverse and remand for the state court to evaluate the actual entry, record-supported excuses and remedy. No violation, automatic suppression or final vacation of the conviction is established.
 
 **Later-authority backlinks:** Richards v. Wisconsin, April 28, 1997, resolves the reserved quantum for the identified warrant-execution exceptions as particularized reasonable suspicion and rejects the categorical felony-drug exception. [Hudson v. Michigan](../HOLDINGS.md#when-evidence-obtained-through-a-knock-and-announce-violation-must-be-suppressed), No. 04-1360, June 15, 2006, resolves the reserved suppression question.
 
@@ -577,13 +572,13 @@ For the other questions in Vernonia School District 47J v. Acton, decided June 2
 
 **Proposition-level authority:** Part II of Scalia's Opinion of the Court, joined by Kennedy, Thomas, Ginsburg and Breyer; five Justices adopt the rule and application.
 
-**Limits and questions not reached:** The actual policy qualifications below bound this interscholastic-athlete holding. All-student programs, other extracurricular populations, materially more intrusive practices and other uses remain undecided. No universal exhaustion of less intrusive alternatives, confirmed drug catastrophe or quantified efficacy showing is required. Stone-Zsela's necessity/proportionality proposal and the suspicion-centered dissent are not law.
-
 **Material application:** The challenged policy concerns interscholastic athletes, not all extracurricular participants or the separate voluntary all-student program. Testing occurs initially each season and by weekly random selection of about 10 percent of competing athletes. A student draw with adult witnesses conceals selected identities and leaves no individualized official selection discretion. Boys remain clothed with backs toward a monitor, whose presence permits hearing and sometimes observing production but not viewing genitals. Girls produce in enclosed stalls with a monitor outside who can hear. These are actual privacy intrusions. Initial refusal excludes the athlete for the current season.
 
 The basic laboratory targets are amphetamines, marijuana and cocaine; occasional District-requested LSD testing also occurs. Alcohol and steroids are not tested. Anonymous laboratory numbers, restricted school-result access, one-year retention and no police transmission or suspension, expulsion or general discipline confine the use. Prescription verification permits a prescription copy OR doctor's authorization. Failure to verify combined with a positive result triggers positive-test procedures, not automatic exclusion merely for missing verification. The written policy permits a second test and directs no action if it is negative; testified operation supplies confirmation of positive results. The Court does not rewrite written permission into a mandatory statutory retest rule. Parents are notified and a hearing follows confirmed positives. First offense permits counseling with six weekly tests OR current-and-next-season athletic suspension. Written second-offense consequences are current-and-next-season suspension, while testimony describes a counseling/weekly-testing alternative in practice. Third offense excludes the current and next two seasons. Retesting occurs before the next eligible season.
 
 The trial findings establish increased drug use and discipline difficulties, athletes leading drug groups, observed impaired safety performance and previously attempted educational and deterrent responses. A suspected drug-related wrestling injury is not a toxicologically established causal finding. No finding establishes that Acton uses drugs, that every athlete caused the problem, or that the program has a quantified efficacy.
+
+**Limits and questions not reached:** The actual policy qualifications below bound this interscholastic-athlete holding. All-student programs, other extracurricular populations, materially more intrusive practices and other uses remain undecided. No universal exhaustion of less intrusive alternatives, confirmed drug catastrophe or quantified efficacy showing is required. Stone-Zsela's necessity/proportionality proposal and the suspicion-centered dissent are not law.
 
 **Treatment of earlier authority:**
 
@@ -601,11 +596,11 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 **Limits and questions not reached:** A confidential method, including sealed laboratory delivery, is textually possible, not found to have been used. Confidentiality does not erase the information-privacy intrusion. The complete specimen form is not established and actual more intrusive implementation remains undecided; no separate surviving disclosure claim is created.
 
+**Operative remedy or transition:** Vacate the Ninth Circuit judgment and remand for independent reconsideration of the Oregon constitutional question after correction of its federal premise. No unconditional reinstatement of final dismissal, athletic-eligibility remedy, damages, refund, drug finding, program redesign or reopening of the rejected school-authority issue follows.
+
 **Treatment of earlier authority:**
 
 - Skinner v. Railway Labor Executives' Association, 489 U.S. 602: applied at the narrow medication-information context; no general approval of unrelated medical disclosure follows.
-
-**Operative remedy or transition:** Vacate the Ninth Circuit judgment and remand for independent reconsideration of the Oregon constitutional question after correction of its federal premise. No unconditional reinstatement of final dismissal, athletic-eligibility remedy, damages, refund, drug finding, program redesign or reopening of the rejected school-authority issue follows.
 
 ### Federal habeas review of Miranda custody
 
@@ -622,9 +617,9 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 **Current-force modification:** The original statutory factual-presumption and independent-legal-review analysis remains controlling for proceedings governed by former §2254. AEDPA §104 replaces that scheme: new §2254(e)(1) presumes a state factual determination correct and places on the applicant the burden of rebuttal by clear and convincing evidence. New §2254(d) separately forbids granting relief on a claim adjudicated on the merits in state court unless the decision was contrary to or unreasonably applied clearly established federal law determined by this Court, or rested on an unreasonable factual determination in light of the state-court evidence. These new conditions are not the former eight exceptions; enactment supplies no judicial construction of their terms and does not reclassify the underlying constitutional question as a historical fact. The April 24 source admission does not decide this amendment's temporal application to a particular pending proceeding; the original adjudication is unchanged.
 
-**Limits and questions not reached:** The historical-fact presumption requires a competent state court's factual determination after a merits hearing involving the applicant and State or its officer or agent, with a written finding, opinion or other reliable adequate written indicia. It yields when the applicant establishes, it otherwise appears or the respondent admits: unresolved factual-dispute merits; an inadequate full-and-fair factfinding procedure; inadequate development of material facts; lack of subject-matter or applicant jurisdiction; unconstitutional denial of appointed counsel to an indigent; absence of a full, fair and adequate hearing; or other denial of due process. The eighth exception requires production of the pertinent state record as the statute provides and lack of fair support for the finding in the record as a whole. At a federal evidentiary hearing, after due proof of the state determination, the applicant must prove error by convincing evidence unless one of the first seven circumstances is shown, appears or is admitted, or the federal court finds the eighth. No exception is established here; a paper ruling alone establishes none.
-
 **Material application:** The federal courts incorrectly presumed the ultimate noncustody conclusion correct. Voluntary arrival, accusations, duration, setting, communicated freedom to leave and actual departure require consideration together; undisclosed intentions or unsupported later-surveillance allegations do not become communicated custody circumstances.
+
+**Limits and questions not reached:** The historical-fact presumption requires a competent state court's factual determination after a merits hearing involving the applicant and State or its officer or agent, with a written finding, opinion or other reliable adequate written indicia. It yields when the applicant establishes, it otherwise appears or the respondent admits: unresolved factual-dispute merits; an inadequate full-and-fair factfinding procedure; inadequate development of material facts; lack of subject-matter or applicant jurisdiction; unconstitutional denial of appointed counsel to an indigent; absence of a full, fair and adequate hearing; or other denial of due process. The eighth exception requires production of the pertinent state record as the statute provides and lack of fair support for the finding in the record as a whole. At a federal evidentiary hearing, after due proof of the state determination, the applicant must prove error by convincing evidence unless one of the first seven circumstances is shown, appears or is admitted, or the federal court finds the eighth. No exception is established here; a paper ruling alone establishes none.
 
 **Operative remedy or transition:** Vacate and remand, 8–1, for independent ultimate custody review. No finding of custody, suppression, harmlessness, coercion, retroactivity, entitlement to a writ or need for a new evidentiary hearing follows; no abandoned default revives.
 
@@ -636,8 +631,8 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 #### Ornelas v. United States, 517 U.S. 690
 
-**Docket or dockets:** 95-5257; Seventh Circuit Nos. 94-3349 and 94-3350
-**Decided:** May 28, 1996
+**Docket or dockets:** No. 95-5257; Seventh Circuit Nos. 94-3349 and 94-3350.
+**Decided:** May 28, 1996.
 
 ##### Which suppression questions remain preserved for appellate review through these conditional pleas?
 
@@ -645,7 +640,7 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), Part I, joined by all eight other Justices; unanimous controlling rationale.
 
-**Controlling explanation:** Rule 11(a)(2) permits a written reservation of specified adverse pretrial determinations with the court's approval and the Government's consent. The selected orders establish preservation of both thresholds here; incompleteness of other documents does not establish litigant default. The Court reviews the allocation of appellate responsibility, not a newly presented database-discovery question or the ultimate suppression outcome.
+**Material application:** Rule 11(a)(2) permits a written reservation of specified adverse pretrial determinations with the court's approval and the Government's consent. The selected orders establish preservation of both thresholds here; incompleteness of other documents does not establish litigant default. The Court reviews the allocation of appellate responsibility, not a newly presented database-discovery question or the ultimate suppression outcome.
 
 **Limits and questions not reached:** Success in obtaining the proper review standard does not itself establish a right to withdraw the pleas. The ordinary requirement of prevailing on the reserved issue remains.
 
@@ -655,11 +650,12 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), Parts II-III, joined by Stone-Zsela, Stevens, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight-Justice majority. Scalia dissents.
 
-**Controlling explanation:** Independent review develops workable constitutional standards and permits comparison of recurring circumstances. The reviewing court must nevertheless respect what occurred, the trial court's credibility role, local context and grounded police experience. Miller v. Fenton and Thompson v. Keohane support allocating mixed questions by function rather than a single label; First Options preserves separate legal and factual review. Brinegar, Gates, Sokolow and White supply the substantive totality inquiry but do not decide who finally applies it on appeal. Gates's substantial-basis review of a magistrate's warrant decision concerns a different institutional task. Mere acknowledgment of an officer's inference is insufficient due weight, but experience cannot manufacture an unproved fact or entitle the officer's ultimate conclusion to a presumption of correctness.
+**Limits and questions not reached:** Independent review develops workable constitutional standards and permits comparison of recurring circumstances. The reviewing court must nevertheless respect what occurred, the trial court's credibility role, local context and grounded police experience. Miller v. Fenton and Thompson v. Keohane support allocating mixed questions by function rather than a single label; First Options preserves separate legal and factual review. Brinegar, Gates, Sokolow and White supply the substantive totality inquiry but do not decide who finally applies it on appeal. Gates's substantial-basis review of a magistrate's warrant decision concerns a different institutional task. Mere acknowledgment of an officer's inference is insufficient due weight, but experience cannot manufacture an unproved fact or entitle the officer's ultimate conclusion to a presumption of correctness.
 
-**Limits and questions not reached:** There is no numerical weighting formula, intermediate standard, new evidentiary fact or police-correctness presumption. Pierce and Cooter & Gell retain deference for their task-specific discretionary determinations; Salve Regina's treatment of legal review remains. The Court imports neither habeas burdens from Thompson nor a general solution to every mixed question; Markman's reserved appellate issue remains open.
+There is no numerical weighting formula, intermediate standard, new evidentiary fact or police-correctness presumption. Pierce and Cooter & Gell retain deference for their task-specific discretionary determinations; Salve Regina's treatment of legal review remains. The Court imports neither habeas burdens from Thompson nor a general solution to every mixed question; Markman's reserved appellate issue remains open.
 
 **Treatment of earlier authority:**
+
 - Miller v. Fenton and Thompson v. Keohane supply functional allocation of legal and factual review; Thompson's habeas setting does not transfer its burdens here.
 - First Options preserves independent legal review and protection of historical findings.
 - Brinegar, Gates, Sokolow and White retain objective totality-of-circumstances substantive standards.
@@ -673,7 +669,7 @@ The trial findings establish increased drug use and discipline difficulties, ath
 
 **Proposition-level authority:** Opinion of the Court (O'Connor), Part III, joined by the same eight-Justice majority.
 
-**Controlling explanation:** The district court accepted the credited loose-panel finding; rust was rejected, scratches were inconclusive, and actual NADDIS identification was unproved. Independent legal review cannot improve those facts by invoking experience. Raddatz permits the district judge's specified independent determination without an invariably repeated hearing; its concern about rejecting credibility findings is not triggered by the acceptance here. Section 636(b)(1)(A) does not set the ultimate suppression standard or the appellate allocation.
+**Material application:** The district court accepted the credited loose-panel finding; rust was rejected, scratches were inconclusive, and actual NADDIS identification was unproved. Independent legal review cannot improve those facts by invoking experience. Raddatz permits the district judge's specified independent determination without an invariably repeated hearing; its concern about rejecting credibility findings is not triggered by the acceptance here. Section 636(b)(1)(A) does not set the ultimate suppression standard or the appellate allocation.
 
 **Limits and questions not reached:** The Court assumes the circuit's limited-consent premise: consent did not authorize dismantling the panel. It adopts no general consent rule and does not revive waived inevitable discovery. The allocation also governs authorized Government suppression appeals, but section 3731's actual conditions remain: the statutory restriction after jeopardy attaches and before verdict, required certification of no delay and substantial material proof, the thirty-day and diligence requirements, and double-jeopardy limits. No independent Government appeal is authorized here.
 
@@ -740,8 +736,8 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 
 #### Rise v. Oregon
 
-**Docket or dockets:** Ninth Circuit 93-35521; no separate Supreme Court docket supplied
-**Decided:** June 14, 1996
+**Docket or dockets:** Ninth Circuit 93-35521; no separate Supreme Court docket supplied.
+**Decided:** June 14, 1996.
 
 ##### Do conviction and ordinary future-crime identification justify this suspicionless blood program?
 
@@ -819,7 +815,6 @@ No prior decision is overruled. The Court applies the inherited automobile excep
 #### Ohio v. Robinette
 
 **Docket or dockets:** No. 95-891.
-
 **Decided:** November 18, 1996.
 
 For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1996, see Federal Courts - Adequate and independent state grounds (Review of the interwoven federal and state grounds).
@@ -852,16 +847,15 @@ For the other questions in Ohio v. Robinette, No. 95-891, decided November 18, 1
 
 **Limits and questions not reached:** The mandate orders neither admission of evidence, reinstatement of conviction nor a new hearing as such.
 
-**Treatment of earlier authority:** The rule/application distinction retained in Evans and the separate consent and causation inquiries in Schneckloth, Royer and Brown govern the scope of remand without enlargement.
-
 **Operative remedy or transition:** Reverse and remand, seven votes: O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer. Stone-Zsela would vacate; Stevens would affirm. The state courts must decide actual detention, voluntariness and necessary attenuation under corrected federal standards and any genuinely independent state law.
+
+**Treatment of earlier authority:** The rule/application distinction retained in Evans and the separate consent and causation inquiries in Schneckloth, Royer and Brown govern the scope of remand without enlargement.
 
 ### Cordless interception and testimonial just cause
 
 #### In re Askin
 
 **Docket or dockets:** Fourth Circuit No. 94-5428.
-
 **Decided:** December 9, 1996.
 
 For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided December 9, 1996, see Federal Courts - Mootness and effectual relief (The contempt adjudication remains reviewable).
@@ -914,9 +908,9 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Limits and questions not reached:** The criminal-trial setting is not Calandra's grand jury. Immunity does not remove section 2515's protection; electronic classification alone does not obtain that remedy. The Government's admitted monitoring answers occurrence under section 3504, not illegality or derivation. No automatic Leon or Krull good-faith rule applies; actual authorization, independent source, attenuation and other exceptions require their own predicates.
 
-**Treatment of earlier authority:** Gelbard supplies the conditional statutory just-cause defense. Calandra's grand-jury exclusion ruling neither compels nor forecloses the reserved criminal-trial constitutional defense. Leon and Krull require their actual reliance predicates; no automatic good-faith result follows.
-
 **Operative remedy or transition:** Vacate the civil-contempt affirmance and remand, unanimously in judgment. The eight-Justice implementing rationale requires separate statutory coverage, personal-interest, prohibition, remedy and question-specific derivation inquiries, and constitutional inquiry only if necessary. Civil contempt may be lawfully reinstated or set aside; no automatic suppression, blanket privilege, criminal-contempt disposition, new confinement or new hearing is ordered.
+
+**Treatment of earlier authority:** Gelbard supplies the conditional statutory just-cause defense. Calandra's grand-jury exclusion ruling neither compels nor forecloses the reserved criminal-trial constitutional defense. Leon and Krull require their actual reliance predicates; no automatic good-faith result follows.
 
 ### Traffic stops and passenger-exit directions
 
@@ -996,7 +990,7 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 #### Richards v. Wisconsin
 
 **Docket or dockets:** No. 96-5955.
-**Decided:** 1997-04-28.
+**Decided:** April 28, 1997.
 
 ##### The felony-drug category cannot replace the required execution inquiry
 
@@ -1037,8 +1031,7 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 #### United States v. Ramirez
 
 **Docket or dockets:** No. 96-1469.
-
-**Decided:** 1998-03-04.
+**Decided:** March 4, 1998.
 
 ##### Property damage does not raise the announcement threshold
 
@@ -1083,7 +1076,7 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 #### United States v. Ortiz; United States v. Hurtado
 
 **Docket or dockets:** Seventh Circuit Nos. 95-1386 and 95-1869; Supreme Court dockets unassigned.
-**Decided:** 1997-05-12.
+**Decided:** May 12, 1997.
 
 For Hurtado's distinct sentence and guideline holding, see Criminal Procedure — Contempt sentencing, these consolidated cases and dockets, May 12, 1997.
 
@@ -1156,8 +1149,7 @@ For the separate immunity and conduct-date holdings in Ayeni v. Mottola, May 27,
 #### United States v. Fields / Crawley
 
 **Docket or dockets:** Second Circuit Nos. 96-1168 and 96-1257; no separate Supreme Court docket stated.
-
-**Decided:** 1998-02-09.
+**Decided:** February 9, 1998.
 
 ##### Each defendant has his own protected relationship to the room
 
@@ -1312,8 +1304,7 @@ For the officers’ personal immunity for the March 19, 2002 entry, see *Pearson
 #### Ricci v. Village of Arlington Heights
 
 **Docket or dockets:** No. 97-501.
-
-**Decided:** 1998-05-04.
+**Decided:** May 4, 1998.
 
 ##### Probable cause does not automatically justify additional station-house custody
 
@@ -1351,7 +1342,7 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 #### United States v. Lacy
 
 **Docket or dockets:** Ninth Circuit No. 95-30370; no separate Supreme Court docket supplied.
-**Decided:** 1998-05-28.
+**Decided:** May 28, 1998.
 
 ##### 1. Actual acquisition and supported retention sustain probable cause over this interval
 
@@ -1422,7 +1413,6 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 #### Pennsylvania Board of Probation & Parole v. Scott, 524 U.S. 357
 
 **Docket or dockets:** No. 97-581.
-
 **Decided:** June 22, 1998.
 
 ##### The parole authority may not use the fruits of its officers’ unconstitutional supervisory search to revoke parole
@@ -1450,7 +1440,7 @@ Part I’s rule controls by direct majority agreement. Part II’s application r
 #### Diamondstone v. Macaluso
 
 **Docket or dockets:** Second Circuit No. 97-7216; no separate Supreme Court docket established.
-**Decided:** 1998-06-25.
+**Decided:** June 25, 1998.
 
 For the other questions decided in this same case, docket and date, see Civil Rights (questions: Immunity requires each stop's contemporaneous law and information; Supervisory responsibility cannot be inferred from title or another person's knowledge); Tort Law (questions: The state retrial remedy preserves distinct tort elements).
 
@@ -1479,7 +1469,7 @@ For the other questions decided in this same case, docket and date, see Civil Ri
 #### United States v. Balsys
 
 **Docket or dockets:** No. 97-873.
-**Decided:** 1998-06-25.
+**Decided:** June 25, 1998.
 
 ##### Independent foreign prosecution risk alone does not supply the privilege
 
@@ -1499,16 +1489,16 @@ For the other questions decided in this same case, docket and date, see Civil Ri
 
 **Limits and questions not reached:** The four-Justice policy illustrations supply no controlling proxy-prosecution test. The decision commands neither discovery of a hypothetical arrangement nor unconditional disclosure, contempt, conviction, deportation or immunity.
 
-**Treatment of earlier authority:** Murphy's protection against domestic evasion remains; no new extension to a cooperative foreign prosecution is established.
-
 **Operative remedy or transition:** The Second Circuit judgment is reversed. The case returns for lawful subpoena-enforcement proceedings consistent with the independent-foreign-risk holding and preservation of distinct objections. No new collateral proceeding or remedy is ordered.
+
+**Treatment of earlier authority:** Murphy's protection against domestic evasion remains; no new extension to a cooperative foreign prosecution is established.
 
 ### Seizure of a forfeitable automobile in a public place
 
 #### Florida v. White
 
 **Docket or dockets:** No. 98-223; judgment below, 710 So. 2d 949.
-**Decided:** 1999-05-17.
+**Decided:** May 17, 1999.
 
 ##### Seizure of a forfeitable automobile in a public place
 
@@ -1533,7 +1523,7 @@ For the other questions decided in this same case, docket and date, see Civil Ri
 #### Hanlon v. Berger
 
 **Docket or dockets:** No. 97-1927.
-**Decided:** 1999-05-24.
+**Decided:** May 24, 1999.
 
 ##### A search warrant supplies no unrelated media access to protected space
 
@@ -1582,7 +1572,7 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 #### Knowles v. Iowa, 525 U.S. 113
 
 **Docket or dockets:** No. 97-7597; 569 N.W.2d 601 (Iowa 1997)
-**Decided:** 1998-12-08.
+**Decided:** December 8, 1998.
 
 ##### A citation does not trigger the full custodial-arrest search exception
 
@@ -1634,7 +1624,7 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 #### Maryland v. Dyson
 
 **Docket or dockets:** No. 98-1062.
-**Decided:** 1999-06-21.
+**Decided:** June 21, 1999.
 
 ##### Probable cause and ready mobility require no additional emergency
 
@@ -1654,6 +1644,12 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 
 **Proposition-level authority:** Part IV is joined by the seven Justices supporting reversal.
 
+**Limits and questions not reached:** The established automobile exception applies without a separate case-specific exigency or lack-of-time requirement. The actual federal suppression ground cannot stand; probable cause, ready mobility and object-based limits retain their force. No precedent is overruled or new search exception created. Ordinary state procedures govern genuinely remaining issues within the Court's mandate.
+
+**Operative remedy or transition:** Reversed and remanded, 7–2. Supporting: Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg. Opposing: Stevens and Breyer, who would obtain qualified opposing presentation before deciding the merits. Their agreement with the federal automobile rule is not a vote for this immediate merits judgment.
+
+The federal added-exigency ground is rejected. The Court orders no unconditional evidence admission, restoration of the conviction, acquittal, new trial or hearing. Any genuinely remaining issue must be properly available under state procedure and consistent with the federal holding; no independent state ground is presumed or adjudicated.
+
 **Treatment of earlier authority:**
 
 - Labron/Kilgore: applies its settled automobile rule, Cox/Long framework and bounded remand; no additional federal exigency is introduced.
@@ -1664,13 +1660,6 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 - Knowles v. Iowa: distinguishes citation-only authority from independent automobile probable cause.
 - Wyoming v. Houghton: preserves its specific detached passenger-effect rule; no new passenger-search issue is decided here.
 
-**Limits and questions not reached:** The established automobile exception applies without a separate case-specific exigency or lack-of-time requirement. The actual federal suppression ground cannot stand; probable cause, ready mobility and object-based limits retain their force. No precedent is overruled or new search exception created. Ordinary state procedures govern genuinely remaining issues within the Court's mandate.
-
-**Operative remedy or transition:** Reversed and remanded, 7–2. Supporting: Stone-Zsela, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg. Opposing: Stevens and Breyer, who would obtain qualified opposing presentation before deciding the merits. Their agreement with the federal automobile rule is not a vote for this immediate merits judgment.
-
-The federal added-exigency ground is rejected. The Court orders no unconditional evidence admission, restoration of the conviction, acquittal, new trial or hearing. Any genuinely remaining issue must be properly available under state procedure and consistent with the federal holding; no independent state ground is presumed or adjudicated.
-
-
 For the other questions in Maryland v. Dyson, decided 1999-06-21, at the dockets stated above, see Federal Courts.
 
 ### Each respondent has a personal interest in the shared domestic privacy
@@ -1678,7 +1667,7 @@ For the other questions in Maryland v. Dyson, decided 1999-06-21, at the dockets
 #### Minnesota v. Carter and Minnesota v. Johns
 
 **Docket or dockets:** No. 97-1147.
-**Decided:** 1998-12-01.
+**Decided:** December 1, 1998.
 
 ##### Each respondent has a personal interest in the shared domestic privacy
 
@@ -1725,7 +1714,7 @@ The mandate removes the adverse federal suppression judgments and permits ordina
 #### Mitchell v. United States
 
 **Docket or dockets:** No. 97-7541.
-**Decided:** 1999-04-05.
+**Decided:** April 5, 1999.
 
 ##### The plea did not waive privilege concerning reserved quantity
 
@@ -1749,13 +1738,11 @@ The mandate removes the adverse federal suppression judgments and permits ordina
 
 **Proposition-level authority:** Breyer's Part III, joined by Stone-Zsela, Stevens, Kennedy, Souter and Ginsburg (six Justices).
 
-**Treatment of earlier authority:** Chapman supplies the contribution-based constitutional harmlessness standard. Wright's existing lawful-basis requirement is preserved and applied at its actual sentencing scope.
-
 **Limits and questions not reached:** The privilege exists while testimony presents a genuine risk of additional criminal punishment; no permanent privilege or ban on lawful voluntary-statement use follows. No quantity-element classification, universal jury rule, mandatory-minimum rule or entitlement to acceptance credit is adopted.
 
 **Operative remedy or transition:** Vacate the sentence and remand for quantity determination from lawful affirmative evidence without the adverse silence inference. No fixed term, automatic minimum, plea withdrawal, acquittal or jury hearing is ordered; consequential components follow their own governing law.
 
-**Treatment of earlier authority:**
+**Treatment of earlier authority:** Chapman supplies the contribution-based constitutional harmlessness standard. Wright's existing lawful-basis requirement is preserved and applied at its actual sentencing scope.
 
 Estelle and Brown govern continuing privilege and actual waiver. Griffin now forbids adverse use of protected silence to determine crime facts at sentencing; its established trial operation remains. Baxter and Woodard do not authorize the present criminal inference. Witte, Watts and Dunnigan preserve lawful sentencing findings and consequences without removing independent constitutional safeguards. Chapman governs harmlessness; Wright retains its separate sentencing-basis requirement. Jones and Monge supply no quantity classification or universal mandatory-minimum rule here. No precedent is overruled.
 
@@ -1764,7 +1751,7 @@ Estelle and Brown govern continuing privilege and actual waiver. Griffin now for
 #### Redmon v. United States
 
 **Docket or dockets:** No. 98-243; judgment below, United States v. Redmon, 138 F.3d 1109.
-**Decided:** 1999-05-10.
+**Decided:** May 10, 1999.
 
 ##### Future discard and ordinary approach access do not themselves authorize inspection in protected residential space
 
@@ -1774,7 +1761,7 @@ Estelle and Brown govern continuing privilege and actual waiver. Griffin now for
 
 **Limits and questions not reached:** The decision creates no general privacy right in curbside garbage and does not decide a collector's private inspection, a private search later reported to police, or containers outside protected residential space freely accessible from a public route. It orders no new facts, automatic hearing or sentence and does not treat limited private access as general police permission.
 
-**Limits and questions not reached:** No general right in curbside garbage, rule for a collector's private inspection, private-search reporting rule or protection for publicly accessible containers outside protected residential space is decided. Limited private approach access is not itself general police permission.
+No general right in curbside garbage, rule for a collector's private inspection, private-search reporting rule or protection for publicly accessible containers outside protected residential space is decided. Limited private approach access is not itself general police permission.
 
 **Operative remedy or transition:** Vacate and remand for the actual protected-space, exposure and intrusion inquiry without deciding the ultimate search application. No automatic exclusion, acquittal, release, plea withdrawal, sentence or evidentiary hearing is ordered.
 
@@ -1791,7 +1778,7 @@ Estelle and Brown govern continuing privilege and actual waiver. Griffin now for
 #### Wilson v. Layne
 
 **Docket or dockets:** No. 98-83.
-**Decided:** 1999-05-24.
+**Decided:** May 24, 1999.
 
 ##### A home warrant does not authorize unrelated media visitors
 
@@ -1829,7 +1816,7 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 #### Wyoming v. Houghton
 
 **Docket or dockets:** No. 98-184.
-**Decided:** 1999-04-05.
+**Decided:** April 5, 1999.
 
 ##### Vehicle probable cause reaches this detached passenger-owned purse
 
@@ -1867,7 +1854,6 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 
 **Treatment of earlier authority:** Mincey v. Arizona and Thompson v. Louisiana foreclose the categorical homicide-scene exception. Minnesota v. Dickerson confines an intrusion to its lawful authorization.
 
-
 ##### Whether visibility of a closed briefcase authorizes inspection of its contents
 
 **Holding:** Seeing an unlocked but closed briefcase does not expose the photographs and negatives concealed within it. Opening it requires a warrant or a separately established exception.
@@ -1897,7 +1883,6 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 
 **Treatment of earlier authority:** Terry supplies the totality inquiry; Brown rejects location alone. Ornelas supplies independent review of ultimate sufficiency, respect for historical findings and due weight to supported local inferences, without supplementing testimony.
 
-
 ##### Whether the supported look-and-flight record establishes reasonable suspicion
 
 **Holding:** Wardlow's observed departure and route, considered with the credited narcotics setting and a permissible police-recognition inference, do not supply a sufficiently particularized basis for suspecting him of wrongdoing on this record. The initial stop was therefore unlawful, and the Illinois judgment sustaining suppression is affirmed.
@@ -1917,7 +1902,6 @@ For the other questions and complete operative scope in Wilson v. Layne, 1999-05
 #### Florida v. J. L., 529 U.S. 266 (2000)
 
 **Docket or dockets:** No. 98-1993.
-
 **Decided:** March 28, 2000.
 
 ##### Whether corroborated public identity and location make this anonymous gun accusation reliable
@@ -2065,6 +2049,7 @@ No automatic civil liability, general fruit-of-the-statement rule, mandatory war
 
 **Docket or dockets:** Nos. 04-10566 and 05-51.
 **Decided:** June 28, 2006.
+
 **Companion or consolidated matters:** Bustillo v. Johnson (No. 05-51) presents the Virginia collateral claim. Sanchez-Llamas (No. 04-10566) presents the Oregon suppression claim.
 
 For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-detained-foreign-national-may-invoke-article-36-in-an-existing-domestic-proceeding) and [the Virginia collateral claim](../HOLDINGS.md#whether-virginia-could-enforce-timely-presentation-against-bustillos-direct-treaty-claim-in-state-habeas), see the corresponding holdings.
@@ -2148,7 +2133,7 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 **Limits and questions not reached:** This protection is not immunity for every transaction described in a paper. Genuine foregone conclusions, third-party production, collective-entity doctrine and genuinely independent evidence retain their distinct operation; Balsys leaves domestic immunity intact. Section 6002 also retains its express exception for prosecution for perjury, giving a false statement or otherwise failing to comply with the order. None supplies the prosecution here.
 
-**Limits and questions not reached:** No general privilege for voluntary contents, transaction-wide immunity, new source hearing, disposition of other defendants or revival of the Independent Counsel authority issue follows.
+No general privilege for voluntary contents, transaction-wide immunity, new source hearing, disposition of other defendants or revival of the Independent Counsel authority issue follows.
 
 **Operative remedy or transition:** The mandate requires implementation of dismissal of this indictment under the immunity ruling and the conditional agreement. No new source inquiry is ordered. Other defendants' charges and the excluded Independent Counsel authority ruling remain outside the judgment; independent evidence retains its ordinary legal availability without any finding that such evidence exists here.
 
@@ -2188,7 +2173,7 @@ For [personal invocation and treaty interpretation](../HOLDINGS.md#whether-a-det
 
 #### Illinois v. McArthur, 531 U.S. 326
 
-**Docket or dockets:** No. 99-1132
+**Docket or dockets:** No. 99-1132.
 **Decided:** February 20, 2001.
 
 ##### Whether the combined evidence-preservation need and execution justified this restriction on home access
@@ -2533,7 +2518,7 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 #### United States v. Arvizu, 534 U.S. 266
 
 **Docket or dockets:** No. 00-1519.
-**Decided:** 2002-01-15.
+**Decided:** January 15, 2002.
 
 ##### Contextual force of observations that have innocent explanations
 
@@ -2583,7 +2568,6 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 #### United States v. Knights, 534 U.S. 112
 
 **Docket or dockets:** No. 00-1260.
-
 **Decided:** December 10, 2001.
 
 ##### A probation condition and particularized suspicion despite investigative purpose
@@ -2630,7 +2614,6 @@ For reviewability and the state court's federal-law duty, see Federal Courts - R
 #### Guest v. Leis
 
 **Docket or dockets:** Consolidated Sixth Circuit subscriber appeals, 255 F.3d 325; no Supreme Court docket supplied.
-
 **Decided:** February 27, 2002.
 
 For *Guest v. Leis*, February 27, 2002, consolidated subscriber appeals reported at 255 F.3d 325, the separate conduct-date personal-immunity holding appears under Federal Courts: Immunities and Remedies — Qualified immunity for subscriber-information searches.
@@ -2645,9 +2628,7 @@ For *Guest v. Leis*, February 27, 2002, consolidated subscriber appeals reported
 
 **Operative remedy or transition:** Vacate the categorical institutional or official-capacity privacy dismissal for credentials, 6–3, and other covered identifying records, 5–4. Apply the account-specific privacy and warrant inquiry together with the actual defendant, source-of-liability, attribution, causation and preserved-defense requirements. The separate statutory, equipment, particularity and unsupported private-message dispositions remain undisturbed; no institutional defendant or cause of action is created.
 
-**Treatment of earlier authority:**
-
-Katz v. United States supplies the personal reasonable-confidentiality inquiry, now applied to the specified restricted subscriber records.
+**Treatment of earlier authority:** Katz v. United States supplies the personal reasonable-confidentiality inquiry, now applied to the specified restricted subscriber records.
 
 United States v. Miller and Smith v. Maryland retain their holdings for conveyed bank business records and dialed numbers. Their third-party rationale is limited against an automatic extension to all confidential credentials and identifying records of a restricted bulletin-board account; confidentiality alone remains insufficient.
 
@@ -2660,7 +2641,7 @@ Zurcher v. Stanford Daily is applied to preserve lawful evidence searches withou
 #### McKune v. Lile, 536 U.S. 24
 
 **Docket or dockets:** No. 00-1187.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 ##### Whether prison-treatment disclosures create protected further criminal exposure
 
@@ -2697,7 +2678,7 @@ Zurcher v. Stanford Daily is applied to preserve lawful evidence searches withou
 #### United States v. Bollin (Gormley asset-restraint component)
 
 **Docket or dockets:** Review of 264 F.3d 391 (Fourth Circuit); no Supreme Court docket is supplied.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 ##### Whether §853(e) reaches untainted assets solely as potential substitute property
 
@@ -2727,7 +2708,7 @@ Zurcher v. Stanford Daily is applied to preserve lawful evidence searches withou
 #### United States v. Farmer
 
 **Docket or dockets:** Review of 274 F.3d 800 (Fourth Circuit); no Supreme Court docket is supplied.
-**Decided:** June 10, 2002
+**Decided:** June 10, 2002.
 
 For immediate appellate review of the hearing denial in United States v. Farmer, June 10, 2002, review of 274 F.3d 800, see Federal Courts — Collateral-order review of a seized-assets counsel claim.
 
@@ -2768,7 +2749,7 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### Leventhal v. Knapek, judgment below 266 F.3d 64
 
 **Docket or dockets:** Second Circuit No. 00-9306; no Supreme Court docket is established.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### Limited administrative access does not erase workplace privacy
 
@@ -2807,7 +2788,7 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### United States v. Drayton, 536 U.S. 194
 
 **Docket or dockets:** No. 01-631.
-**Decided:** 2002-06-17.
+**Decided:** June 17, 2002.
 
 ##### Objective freedom to decline governs the bus encounter
 
@@ -2825,9 +2806,9 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Proposition-level authority:** O'Connor's Part II, joined by Scalia, Kennedy, Thomas and Breyer; five direct votes. Stone-Zsela, Stevens, Souter and Ginsburg dissent from this application.
 
-**Operative remedy or transition:** Reverse the seizure-based suppression judgment for both respondents and remand. Brown's conditional plea and Drayton's trial conviction retain their distinct procedural consequences; neither conviction is automatically reinstated by this judgment.
-
 **Limits and questions not reached:** Independent consent voluntariness and an unpresented Terry justification are not decided. Otherwise preserved and available issues retain their own requirements; discovered drugs supply no justification for earlier conduct.
+
+**Operative remedy or transition:** Reverse the seizure-based suppression judgment for both respondents and remand. Brown's conditional plea and Drayton's trial conviction retain their distinct procedural consequences; neither conviction is automatically reinstated by this judgment.
 
 **Treatment of earlier authority:** Bostick's contextual rule is applied to each respondent; Arvizu preserves the separate consent inquiry. Knights supplies no advance passenger authorization or suspicion for this encounter.
 
@@ -2895,13 +2876,12 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Treatment of earlier authority:** Vernonia’s textually possible confidential prescription method was not a finding of actual practice. Its facial/actual distinction and ordinary summary-judgment treatment of supported implementation evidence remain. Knights, Arvizu, Drayton and Leventhal supply no general school-search exception or extracurricular waiver.
 
-
 ### Scope of interview consent and intimate child-protection searches
 
 #### Roe v. Texas Department of Protective and Regulatory Services, 299 F.3d 395
 
 **Docket or dockets:** Fifth Circuit No. 01-50711; no Supreme Court docket supplied.
-**Decided:** 2003-06-02.
+**Decided:** June 2, 2003.
 
 ##### Whether a voluntarily arranged home interview authorizes the agreed entry
 
@@ -2963,7 +2943,6 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### United States v. Wheat, 278 F.3d 722 (judgment below)
 
 **Docket or dockets:** No Supreme Court docket supplied; review of 278 F.3d 722.
-
 **Decided:** March 5, 2003.
 
 ##### The accusation must be reliable under the whole pre-stop circumstances
@@ -2997,7 +2976,6 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### United States v. Bach, 310 F.3d 1063 (judgment below)
 
 **Docket or dockets:** No Supreme Court docket supplied; review of 310 F.3d 1063.
-
 **Decided:** March 5, 2003.
 
 ##### Technically necessary provider retrieval under a particular warrant
@@ -3017,7 +2995,7 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### Kaupp v. Texas, 538 U.S. 626
 
 **Docket or dockets:** No. 02-5636; Texas appellate No. 14-00-00128-CR.
-**Decided:** 2003-05-05.
+**Decided:** May 5, 2003.
 
 ##### The nighttime compelled removal was an arrest
 
@@ -3046,7 +3024,7 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 #### Nassau County v. Shain
 
 **Docket or dockets:** Judgment below, Shain v. Ellison, 273 F.3d 56. No Supreme Court docket is supplied.
-**Decided:** 2003-03-31.
+**Decided:** March 31, 2003.
 
 For Shain’s conduct-date immunity holdings and reviewed relief, decided March 31, 2003, judgment below 273 F.3d 56, see Federal Courts: Immunities and Remedies.
 
@@ -3067,7 +3045,7 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 #### United States v. Hambrick
 
 **Docket or dockets:** Judgment below, 225 F.3d 656 (table). No docket number is supplied.
-**Decided:** 2003-03-31.
+**Decided:** March 31, 2003.
 
 ##### Restricted-account identifying records obtained through invalid process
 
@@ -3122,8 +3100,6 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 
 **Treatment of earlier authority:** County of Sacramento v. Lewis supplies a setting-dependent culpability inquiry; its rapid-pursuit purpose-to-harm requirement is not made universal. Rochin supplies the investigative-abuse boundary. Mincey supplies the hospital-statement exclusion rule without converting every involuntary statement into damages liability.
 
-
-
 ### Weekend detention and prompt probable-cause review
 
 #### Alkire v. Irving, 330 F.3d 802 — warrantless delay
@@ -3176,13 +3152,12 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 
 For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, individual damages proof and the separate deployment and continued-restraint immunity dispositions, see Federal Courts: Immunities and Remedies — Holland ex rel. Overdorff v. Harrington — individual immunity and appellate scope.
 
-
 ### Whether the announced cocaine-warrant entry required a longer wait or a higher threshold for property damage
 
 #### United States v. Banks, 540 U.S. 31
 
 **Docket or dockets:** No. 02-473.
-**Decided:** 2003-12-02.
+**Decided:** December 2, 2003.
 
 ##### Whether the announced cocaine-warrant entry required a longer wait or a higher threshold for property damage — United States v. Banks, 2003-12-02
 
@@ -3217,7 +3192,7 @@ For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, 
 #### Maryland v. Pringle, 540 U.S. 366
 
 **Docket or dockets:** No. 02-809.
-**Decided:** 2003-12-15.
+**Decided:** December 15, 2003.
 
 ##### Whether a factually supported common-possession inference supplies personal arrest probable cause — Maryland v. Pringle, 2003-12-15
 
@@ -3244,8 +3219,7 @@ For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, 
 #### Illinois v. Lidster, 540 U.S. 419
 
 **Docket or dockets:** No. 02-1060.
-
-**Decided:** 2004-01-13.
+**Decided:** January 13, 2004.
 
 ##### Whether a genuine witness checkpoint has an independent operational justification — Illinois v. Lidster, 2004-01-13
 
@@ -3272,8 +3246,7 @@ For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, 
 #### Fellers v. United States, 540 U.S. 519
 
 **Docket or dockets:** No. 02-6320.
-
-**Decided:** 2004-01-26.
+**Decided:** January 26, 2004.
 
 ##### Whether directed discussion of the indicted crime violates the attached right to counsel — Fellers v. United States, 2004-01-26
 
@@ -3304,8 +3277,7 @@ For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, 
 #### In re Application of the United States for an Order Authorizing the Roving Interception of Oral Communications (judgment below: 349 F.3d 1132) — Criminal Procedure: Search, Seizure and Interrogation, OT2003
 
 **Docket or dockets:** Supreme Court docket not supplied; Ninth Circuit No. 02-15635.
-
-**Decided:** 2004-01-27.
+**Decided:** January 27, 2004.
 
 ##### Whether necessary interception assistance may materially disable contracted customer service — In re Application of the United States for an Order Authorizing the Roving Interception of Oral Communications, 2004-01-27
 
@@ -3324,7 +3296,7 @@ For Holland, June 30, 2003, Tenth Circuit No. 99-1373, on interlocutory review, 
 #### Groh v. Ramirez, 540 U.S. 551
 
 **Docket or dockets:** No. 02-811.
-**Decided:** 2004-02-24.
+**Decided:** February 24, 2004.
 
 For the other questions in this decision, see Federal Courts: Immunities and Remedies — whether the preparing officer has immunity for executing an obviously incomplete warrant.
 
@@ -3372,7 +3344,7 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 #### United States v. Flores-Montano, 541 U.S. 149
 
 **Docket or dockets:** No. 02-1794.
-**Decided:** 2004-03-30.
+**Decided:** March 30, 2004.
 
 ##### Reversible fuel-tank inspection at the international border
 
@@ -3405,14 +3377,12 @@ For the other questions in this decision, see Federal Courts: Immunities and Rem
 
 For Yarborough, No. 02-1684, decided June 1, 2004, the independent §2254(d)(1) framework and case-specific denial are in Federal Courts: Habeas and Collateral Review.
 
-
-
 ### Continued restraint and respiratory distress
 
 #### Drummond ex rel. Drummond v. City of Anaheim
 
 **Docket or dockets:** No separate Supreme Court docket number is supplied.
-**Decided:** 2004-06-17
+**Decided:** June 17, 2004.
 
 For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Supreme Court docket number is supplied, see Federal Courts: Immunities and Remedies for [Preconduct law gave sufficiently clear warning](../HOLDINGS.md#preconduct-law-gave-sufficiently-clear-warning); [Dependent judgments return for their independent requirements](../HOLDINGS.md#dependent-judgments-return-for-their-independent-requirements).
 
@@ -3426,7 +3396,9 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Operative remedy or transition:** Affirm reversal of officers’ summary judgment on the supported nonmovant account; disputed actual force, medical causation and attributable injury remain for ordinary proceedings.
 
-**Treatment of earlier authority:** - Graham v. Connor: applied to continued force as the actual need changes; the complete objective on-scene inquiry retains its force.
+**Treatment of earlier authority:**
+
+- Graham v. Connor: applied to continued force as the actual need changes; the complete objective on-scene inquiry retains its force.
 - Plakas v. Drinski: distinguished because its supported immediate armed attack supplied a continuing need absent from the assumed account here.
 
 ### Name demands during investigative stops
@@ -3434,7 +3406,7 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 #### Hiibel v. Sixth Judicial District Court of Nevada, 542 U.S. 177
 
 **Docket or dockets:** No. 03-5554.
-**Decided:** 2004-06-21
+**Decided:** June 21, 2004.
 
 ##### A relevant name duty can operate within a lawful investigative stop
 
@@ -3448,7 +3420,9 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Operative remedy or transition:** The conviction is affirmed, 5–4.
 
-**Treatment of earlier authority:** - Terry v. Ohio: applied to independent suspicion and the continuing scope and duration limits; its framework now permits the defined relevant name duty.
+**Treatment of earlier authority:**
+
+- Terry v. Ohio: applied to independent suspicion and the continuing scope and duration limits; its framework now permits the defined relevant name duty.
 - Brown v. Texas: distinguished because this review accepts an independently justified stop; its suspicion requirement remains binding.
 - Kolender v. Lawson: distinguished because Nevada requires a name rather than undefined reliable identification.
 - Berkemer v. McCarty: confined to its Miranda-custody question; its general discussion of voluntary answers does not settle the enacted name duty.
@@ -3462,7 +3436,9 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Limits and questions not reached:** Names have no categorical identity exception from the privilege. Investigative usefulness alone does not prove incrimination; silence is not waiver. Custodial-interrogation safeguards retain their distinct operation.
 
-**Treatment of earlier authority:** - Hoffman v. United States and Ohio v. Reiner: applied to real contextual exposure, including an evidentiary link and despite asserted innocence.
+**Treatment of earlier authority:**
+
+- Hoffman v. United States and Ohio v. Reiner: applied to real contextual exposure, including an evidentiary link and despite asserted innocence.
 - United States v. Hubbell: preserved at its compelled-testimony and derivative-use scope without eliminating the actual incrimination requirement.
 - Dickerson v. United States: preserved at its distinct custodial-interrogation scope.
 
@@ -3481,7 +3457,9 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Limits and questions not reached:** The listed circumstances are considerations rather than a numerical test. No fixed waiting period, additional sentence or signed form establishes a categorical cure; conversely, an earlier unwarned statement does not permanently bar a genuinely separated interview with effective warnings and waiver.
 
-**Treatment of earlier authority:** - **Miranda v. Arizona, 384 U.S. 436:** Applied to effective warnings and knowing, voluntary waiver in the whole custodial sequence.
+**Treatment of earlier authority:**
+
+- **Miranda v. Arizona, 384 U.S. 436:** Applied to effective warnings and knowing, voluntary waiver in the whole custodial sequence.
 - **Dickerson v. United States, 530 U.S. 428:** Its constitutional safeguard governs; voluntariness alone cannot substitute for effective warnings and waiver.
 - **Oregon v. Elstad, 470 U.S. 298:** Distinguished on the actual continuity and lack of effective separation; its rule for a genuinely effective subsequent warning and waiver remains.
 - **Colorado v. Connelly, 479 U.S. 157:** The ordinary prosecution burden to establish waiver remains distinct from proving actual coercion.
@@ -3511,7 +3489,9 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Operative remedy or transition:** The automatic Miranda-fruits bar to the pistol is removed. The lower court must apply any genuinely preserved independent admission ground; the appellate rejection of the probable-cause rationale remains part of the posture. The pistol may be admitted if otherwise lawful, while case-in-chief use of the unwarned answer remains governed by the separate statement rule.
 
-**Treatment of earlier authority:** - **Miranda v. Arizona; Dickerson v. United States, 530 U.S. 428:** Their constitutional case-in-chief warning-and-waiver core is preserved; Dickerson's open physical-fruits question is resolved at the voluntary, nontestimonial scope here.
+**Treatment of earlier authority:**
+
+- **Miranda v. Arizona; Dickerson v. United States, 530 U.S. 428:** Their constitutional case-in-chief warning-and-waiver core is preserved; Dickerson's open physical-fruits question is resolved at the voluntary, nontestimonial scope here.
 - **Michigan v. Tucker, 417 U.S. 433; Oregon v. Elstad, 470 U.S. 298:** Their differentiated consequences support this physical-remedy distinction without replacing the original statement's warning requirement.
 - **Chavez v. Martinez, 538 U.S. 760:** Its confined no-use damages rule leaves criminal admissibility and actual coercion to their independent constitutional standards; its separate interrogation-abuse inquiry survives at its actual scope.
 
@@ -3568,8 +3548,6 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Operative remedy or transition:** Affirmed, 9–0. Barlow's convictions and sentence stand against this challenge; no discovery, hearing, suppression, dismissal or new trial is ordered.
 
-
-
 ### Contemporaneously supported alternative grounds for arrest
 
 #### Devenpeck v. Alford, 543 U.S. 146
@@ -3612,7 +3590,6 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 **Treatment of earlier authority:** Place and Jacobsen supply the contraband-only informational distinction while retaining independent detention and physical-search limits. The rule requires an independently lawful initial detention; Whren's unrebutted presumption makes the unchallenged traffic stop reasonable and supplies that initial traffic authority; Robinette governs continued restraint after that authority ends; Knowles requires separate authority for a physical search. Edmond is distinguished by the actual traffic justification and its canine-classification reservation is answered for this setting. Kyllo's protection of concealed lawful domestic information and its separate warrant rule remain intact.
 
-
 ### Changing detention and force during a premises search
 
 #### Muehler v. Mena, 544 U.S. 93 — detention, force and questioning
@@ -3648,7 +3625,6 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 
 For Muehler's verdict-sensitive damages mandate and the scope of the unreviewed immunity defense, No. 03-1423, March 22, 2005, see Federal Courts: Immunities and Remedies — Damages review after correction of search-detention theories.
 
-
 ### Immediate clinic entry and actual inspection authority
 
 #### Tucson Woman's Clinic v. Eden, 379 F.3d 531 (judgment below) — compulsory entry
@@ -3669,9 +3645,6 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Operative remedy or transition:** The confined invalidation is affirmed against compulsory entry lacking adequate authority and its dependent applications and sanctions. Genuine consent, a lawful warrant and a genuine exigency remain available.
 
 **Treatment of earlier authority:** Burger supplies the actual closely-regulated-industry predicates and discretion limits while protecting commercial premises. Ferguson corroborates operation-specific analysis and rejects medical attendance as general consent; its coordinated-prosecution facts remain distinct.
-
-
-
 
 ### Investigative DNA acquisition during supervised release
 
