@@ -1,0 +1,22 @@
+# American Needle, Inc. v. National Football League · No. 08-661 · May 24, 2010
+
+## Historical comparison
+
+The historical Court reversed 538 F.3d 736 and remanded. Stevens wrote the sole opinion, joined throughout by all historical participants. *American Needle*, 560 U.S. 183, 189–204. The opinion reached both the teams’ own authorization and NFL Properties’ implementation of the exclusive headwear license. It expressly reserved the Government’s proposed rule for enterprises that have effectively merged an aspect of their operations. It did not adjudicate the reasonableness of the actual agreement.
+
+## Reconciled judgments and scope of assent
+
+Each Associate originally voted to reverse the Seventh Circuit and remand on the §1 claim. Each confirms that judgment, the activity-specific inquiry into separate economic decisionmakers, the finding of concerted action by the clubs acting directly and through NFL Properties, and review of the license under the rule of reason. The projections entering May 24 supply no intervening Sherman Act decision. Shared interests in the league, shared receipts and a single licensing agent are consistent with the clubs retaining potentially competing interests in their own marks. No proof of past head-to-head licensing is necessary. The league can show on remand that a particular restraint promotes competition or competitive balance. The inquiry may be brief if its competitive effects and justification are plain. No Associate would find liability, award damages, or invalidate the exclusive license on this record.
+
+| Associate | Original and reconciled judgment | Grounds and precise join |
+|---|---|---|
+| Stevens | Reverse and remand, confirmed | Joins throughout. His *Brown* dissent and *Microsoft* writing distinguish genuine cooperation from restraints on separately controlled activity. Both the choice of one licensee and the common vehicle for implementing it replaced decisions the clubs could otherwise make. |
+| Scalia | Reverse and remand, confirmed | Joins throughout. His *Leegin* and *Dagher* positions direct attention to the underlying agreement and ownership of the output. Exclusivity does not establish harm to competition. |
+| Kennedy | Reverse and remand, confirmed | Joins throughout. His *Dagher* and *California Dental* joins permit efficiencies to be tested on the actual record. The teams own the marks, while *Dagher* involved pricing the venture’s own pooled output. |
+| Thomas | Reverse and remand, confirmed | Joins throughout. His *Eichorn* and *Dagher* joins turn on actual control in the activity and period at issue. NFL Properties administers independent owners’ rights. The remand imposes no universal requirement of proving indispensability. |
+| Ginsburg | Reverse and remand, confirmed | Joins throughout. *Dagher* and her *California Dental* position distinguish the creation of one product from removing independent choices buyers otherwise could have. The loss of American Needle’s license does not itself establish competitive injury. |
+| Breyer | Reverse and remand, confirmed | Joins throughout. *Brown* protects defined labor bargaining and *California Dental* examines competitive mechanisms. League cooperation may serve competitive ends without extinguishing the separate interests of these licensors. |
+| Roberts | Reverse and remand, confirmed | Joins throughout. His *Leegin* join permits examining integration and actual competition. Centralized sales efficiencies go to the competitive justification of the agreement the owners made. |
+| Sotomayor | Reverse and remand, confirmed | Joins throughout. Her concurrence in the judgment in *Major League Baseball Properties v. Salvino*, 542 F.3d 290, 335–336, specifically explains why common marketing through a joint venture need not eliminate the contractual combination of competing suppliers. This confirms the independent assessment under *Copperweld*. |
+
+*Copperweld* supplies the economic-unity inquiry. *Sealy* illustrates that a competitor-controlled licensing organization may implement the owners’ agreements. The in-world *Dagher* left blanket §1 immunity open, *Eichorn* applied common ownership to a defined period, and *Brown* supplied a labor exemption. None changes a premise of the historical judgment or warrants a separate writing. *NCAA v. Board of Regents* and *California Dental* support the rule-of-reason remand without prescribing its factual outcome. No material historical departure.

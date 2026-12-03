@@ -1,0 +1,20 @@
+# Hardt v. Reliance Standard Life Insurance Co. · No. 09-448 · May 24, 2010
+
+## Reconciliation on the corrected fee judgment and preservation record
+
+The fee judgment is $39,149 in attorney fees and costs. The district judge exercised discretion after considering the circuit’s factors. The Fourth Circuit vacated solely for want of prevailing-party status, and Reliance preserved no independent objection to the amount. The refreshed independent commitments resolve the former conditional allowance for further appellate review. All eight vote to reverse and remand for reinstatement of the existing $39,149 judgment. The insurer has already paid the disability benefits. Neither their payment nor the judicial valuation of the fee is reopened.
+
+The historical Court approved the district court’s exercise of discretion, identified the absence of a preserved objection to the amount, and reversed and remanded for proceedings consistent with its opinion. *Hardt*, 560 U.S. 242, 255–256 & n.9. Express reinstatement specifies what that disposition entails on this record. Historically Stevens joined Parts I and II of Thomas’s opinion and the judgment. He separately endorsed the actual award while withholding assent from the cross-statute rationale in Part III. The other historical participants joined throughout. The original reconciliation states the statutory, *Buckhannon* and *Ruckelshaus* grounds. The remedy here implements discretion exercised by the district court in this case and supplies no general presumption in favor of paying an eligible claimant.
+
+| Associate | Original and refreshed judgment, remedy and rationale |
+|---|---|
+| Stevens | Confirms reversal and remand, now expressly for reinstatement. Joins the ERISA textual ruling and independently endorses the judge’s actual exercise of discretion. In his separate writing he would assess each statute’s own text, structure and history, as his dissent in *Ruckelshaus* explains. Withholds assent to the general extension of that case’s merits-success requirement. |
+| Scalia | Confirms reversal and remand for reinstatement. Full join. His demand for judicial assessment of a reasonable fee in *Gisbrecht* is satisfied by the existing decision. No amount challenge survives. |
+| Kennedy | Confirms reversal and remand for reinstatement. Full join. Hardt succeeded on the underlying claim and the court separately exercised discretion over amount. *Farrar* offers no reason to revalue a fee absent a preserved challenge. |
+| Thomas | Confirms reversal and remand for reinstatement. Full join. The wording of paragraph (1) permits the judge’s award. The modest *Ruckelshaus* threshold does not make an award mandatory in future cases. |
+| Ginsburg | Confirms reversal and remand for reinstatement. Full join. The exhausting of the challenge to the legal ground for vacatur leaves the district judge’s valuation operative, consistently with her *Perdue* position. |
+| Breyer | Confirms reversal and remand for reinstatement. Full join. The substantive relief and the fee judge’s reasoned valuation satisfy the pertinent inquiries. His *Perdue* position supports respecting that completed valuation. |
+| Roberts | Confirms reversal and remand for reinstatement. Full join. The merits-based correction and payment resolve success. A separate evidentiary dispute over an enhancement, as in *Perdue*, is absent here. |
+| Sotomayor | Confirms reversal and remand for reinstatement. Full join. The trial judge had exercised discretion after Hardt secured the benefits, and the sole basis for vacating the award has failed. |
+
+Seven Associates join the merits-success floor drawn from *Ruckelshaus*, its application and the discretionary status of the circuit’s factors. Stevens joins the no-prevailing-party rule and concurs separately on the award. All eight concur in reinstatement. Only the earlier conditional remand language changes. There is no material departure in result, operative remedy or division of rationale from the historical Court.

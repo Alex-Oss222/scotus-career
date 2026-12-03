@@ -1,0 +1,3 @@
+# Hardt · fee judgment and issues on appellate review
+
+The district court awarded Hardt $39,149 in attorney fees and costs and entered judgment. The district judge had considered the circuit's discretionary factors. The Fourth Circuit vacated on the threshold question. There is no separately preserved objection to the reasonableness of the amount. The distinction matters to whether a ruling for Hardt on eligibility entails another discretionary valuation. Sources: the district court's fee order, appendix to the petition in No. 09-448, 25a–30a; Fourth Circuit judgment, 336 F. App'x 332; preservation recitation for the existing fee award.
