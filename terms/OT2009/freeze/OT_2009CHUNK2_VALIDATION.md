@@ -1,0 +1,53 @@
+# OT2009 chunk 2 validation
+
+All fifteen scheduled events are complete through March 1, 2010. No matter was stopped. The term has 30 completed inventory rows and 98 scheduled rows still open. The original water-apportionment action continues before the Special Master. The next scheduled event is Johnson v. United States on March 2.
+
+## Sources, chronology and staged review
+
+The fifteen approval fields were affirmative. The neutral split, date-specific extracts, prior-writing addendum and source-separation receipt are preserved in this folder. Both independent and reconciled handoffs have a numbered file for each matter as well as a combined copy in freeze and runtime. Independent modeling used the neutral materials and published prior positions. Reconciliation introduced only the comparator and the historical writings. Assembly used the reconciled individual positions and the approved supplement. The original retrieval exposure and its independent fresh neutral replacement for matters 21–25, and the competing accounts of collateral writings in two prior cases, are documented in OT_2009CHUNK2_PREFLIGHT_RECEIPT.md. No disputed attribution determined a vote.
+
+The January 19 Wellons baseline omits Presley. The January 20 Wood packet was checked against the earlier Wellons return and the effective mitigation decisions. Briscoe was validated on the post-Citizens United baseline: the intervening campaign-finance rules do not change production of a testimonial analyst. Thaler was checked against the final Wood rule under § 2254(d)(2), distinct from a statutory challenge premised on a supposed clearly established legal rule. The February 24 Shatzer model received the completed Powell holding on warnings, the dated Maryland evidence for both March interviews, and the earlier writings before its independent commitment. Pollitt shared the same pre-February 24 law. Each event uses the anterior effective law without importing an uncoordinated decision of its own day. The corresponding dated ENTERING files identify the Records eligible for use. The scheduled Capital One merits submission has no supplied oral-argument date and no historical Supreme Court merits comparator.
+
+## Dispositions, participation and opinion authority
+
+| Date | Case | Validated disposition |
+| --- | --- | --- |
+| 2010-01-19 | Wellons v. Hall, No. 09-5731 | Eleventh Circuit judgment vacated and case remanded for reconsideration of factual development, 6–3. |
+| 2010-01-20 | Kucana v. Holder, No. 08-911 | Seventh Circuit judgment reversed and case remanded for review of the Board's denial of reopening, 9–0. |
+| 2010-01-20 | South Carolina v. North Carolina, No. 138, Original. | Exception sustained as to Charlotte, 9–0. Exceptions overruled as to the Catawba River Water Supply Project and Duke Energy, each 5–4. Original action continues before the Special Master. |
+| 2010-01-20 | Wood v. Allen, No. 08-9156. | Eleventh Circuit affirmed, 7–2. Wood receives no federal sentencing writ on the challenge to Alabama's finding of a deliberate choice. |
+| 2010-01-21 | Citizens United v. Federal Election Commission, No. 08-205. | Film treasury financing judgment vacated and remanded for findings, 5–4. Denial of relief from external reporting affirmed for the film and all three ads, 9–0. Denial of relief from on-message identification affirmed for the film, 9–0, and for each of the three ads, 8–1. |
+| 2010-01-25 | Briscoe v. Virginia, No. 07-11191 | Virginia judgments concerning Briscoe and Cypress vacated and remanded in light of Melendez-Diaz, 9–0. |
+| 2010-01-25 | Hemi Group, LLC v. City of New York, No. 08-969 | Second Circuit judgment reversed and case remanded to dismiss the reporting-based RICO damages theory against Hemi, 5–3. Sotomayor took no part. |
+| 2010-02-22 | Thaler v. Haynes, No. 09-273 | Respondent’s motion to proceed in forma pauperis and the petition granted. Fifth Circuit reversed and case remanded, 9–0. |
+| 2010-02-22 | Wilkins v. Gaddy, No. 08-10914 | Leave to proceed in forma pauperis and certiorari granted. Fourth Circuit reversed and case remanded to reinstate the complaint, 9–0. Seven Justices join the Court’s opinion. Thomas and Scalia concur in the judgment. |
+| 2010-02-23 | Capital One Bank (USA), N.A. v. Commissioner of Revenue of Massachusetts, SJC-10105. | Massachusetts Supreme Judicial Court affirmed, 9–0 as to Capital One Bank for 1995–1998 and 9–0 as to Capital One, F.S.B., for 1996–1998. Seven adopt the substantial-nexus rule. Both requests for abatement on that ground are denied. |
+| 2010-02-23 | Florida v. Powell, No. 08-1175 | Federal jurisdiction sustained, 8–1. Florida Supreme Court reversed and case remanded, 6–3. Stevens would dismiss and, alternatively, affirm. Stone-Zsela and Breyer would exercise jurisdiction and affirm. |
+| 2010-02-23 | Hertz Corp. v. Friend, No. 08-1107. | Ninth Circuit judgment vacated and case remanded, 9–0. This Court has jurisdiction to review that judgment. The corporation's actual center of direction controls its principal-place-of-business citizenship. |
+| 2010-02-24 | Health Care Service Corp. v. Pollitt, No. 09-38. | Clerk enters dismissal before oral argument. Writ proceeding terminated by agreement, without a judicial vote, vacatur or new mandate. |
+| 2010-02-24 | Maryland v. Shatzer, No. 08-680. | Reversed and remanded, 9–0. The 2003 request for interrogation counsel does not require exclusion of either March 2006 statement. |
+| 2010-03-01 | Kiyemba v. Obama, No. 08-1234. | D.C. Circuit judgment vacated and case remanded for prompt reconsideration, 9–0. Eight leave the choice of further proceedings to the D.C. Circuit. The Chief would require individualized judicial findings and authorize conditional domestic placement if indispensable. |
+
+Sotomayor took no part in Hemi. The five judgment votes there include Ginsburg on the common application but not the broader directness rationale. In Citizens United the financing remand, reporting on four communications, sponsor identification on the film and identification on the three advertisements have distinct coalitions. In Powell, the jurisdiction majority and the majority reversing on the warnings have different memberships and assignment bases. In Kiyemba, all nine support the disposition and eight choose the circuit-led remand. The Chief's additional directions and conditional domestic-placement theory are separate. The two fee motions in the February summary dispositions have separate, identified fallback joins. Pollitt is a Clerk's entry on agreement and has no judicial tally.
+
+## Signed leads and counts
+
+Order of columns within each count vector: Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor. For each dated assignment the counted authors were extracted anew from earlier opinion tables, including the earlier alphabetical cases on the same day. The signed, argued South Carolina adjudication of the merits of the three intervention claims counts once. The underlying interstate allocation remains pending. The two component assignments in Powell produce one signed lead. The unsigned returns, summary dispositions and Clerk's dismissal contribute zero. A second mechanical recount matched the vectors in all nine new signed-lead Records.
+
+| Opinion | Counts before assignment | Last counted lead | Author |
+| --- | --- | --- | --- |
+| Kucana v. Holder, No. 08-911 | 1, 0, 1, 1, 1, 1, 1, 0, 0 | NRG Power Marketing, LLC v. Maine Public Utilities Commission, No. 08-674. | Stevens |
+| South Carolina v. North Carolina, No. 138, Original. | 1, 1, 1, 1, 1, 1, 1, 0, 0 | Kucana v. Holder, No. 08-911 | Breyer |
+| Wood v. Allen, No. 08-9156. | 1, 1, 1, 1, 1, 1, 2, 0, 0 | South Carolina v. North Carolina, No. 138, Original. | Sotomayor |
+| Citizens United v. Federal Election Commission, No. 08-205. | 1, 1, 1, 1, 1, 1, 2, 0, 1 | Wood v. Allen, No. 08-9156. | Ginsburg |
+| Hemi Group, LLC v. City of New York, No. 08-969 | 1, 1, 1, 1, 1, 2, 2, 0, 1 | Citizens United v. Federal Election Commission, No. 08-205. | Roberts |
+| Capital One Bank (USA), N.A. v. Commissioner of Revenue of Massachusetts, SJC-10105. | 1, 1, 1, 1, 1, 2, 2, 1, 1 | Hemi Group, LLC v. City of New York, No. 08-969 | Kennedy |
+| Florida v. Powell, No. 08-1175 | 1, 1, 1, 2, 1, 2, 2, 1, 1 | Capital One Bank (USA), N.A. v. Commissioner of Revenue of Massachusetts, SJC-10105. | Ginsburg |
+| Hertz Corp. v. Friend, No. 08-1107. | 1, 1, 1, 2, 1, 3, 2, 1, 1 | Florida v. Powell, No. 08-1175 | Stone-Zsela |
+| Maryland v. Shatzer, No. 08-680. | 2, 1, 1, 2, 1, 3, 2, 1, 1 | Hertz Corp. v. Friend, No. 08-1107. | Scalia |
+
+## Section 15 negative-statement and integrity checks
+
+Reviewed Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action in every public projection, the internal holding it copies and the resulting Render Input. The review removed redundant statements about untried elements in Wood and the effect of an intervening-authority order in Briscoe. Pollitt's dismissal mechanics appear in its procedural blocks. Negative formulations retained in the five blocks mark a legally operative limit, a genuine unresolved question with its reason, requested relief, or the continuing status of a judgment or proceeding. The Court's remands state the work to be done. The majority's reasons answer the separate writings without attributing their proposed rules to the Court. The Chief's conditional Wellons directions, the limited property analysis in the Hemi dissent, the duties and exemptions in Citizens United, the appellate deadline in Hertz and the split over the Kiyemba remand were checked in final form. Section 15 negative-statement check passed.
+
+Rebuilt the ledger without history and refreshed the manifest. The projection builder copied the fifteen eleven-block Public Projections, in date and case-name order. Checks confirmed Public Projection identity, equality of each Record's internal controlling Holdings and its public Holdings, participation and component counts, named opinion joins, the public spelling Stone-Zsela, every paired handoff, and the three unchanged term-opening tracker sources. The repository checker examined Holdings synchronization, all term briefs for split validity/freshness as applicable, the full inventory and manifest, both Render Inputs, all thirty Records, existing output and the internal reference scan. It returned zero errors and zero warnings. No commit references in the checked files required repository-history access. This Run produces the Render Input; public presentation remains a separate task.

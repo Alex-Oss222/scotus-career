@@ -1,0 +1,18 @@
+# 29. Health Care Service Corp. v. Pollitt, No. 09-38
+
+**Neutral determination, February 24, 2010.** Before argument all parties submitted a qualifying joint dismissal agreement. Under Rule 46.1 the parties file their agreement in writing, specify payment of costs and pay any fees due to the Clerk. The Clerk then enters dismissal without referring the agreement to the Court. *Pottawattamie County v. McGhee* supplies the same current-term procedure. *Medical Board v. Hason* involved a party's motion, which permits a limited response under the different procedure in Rule 46.2. That procedure has no application here.
+
+**Effect of entry.** Review in this Court ends. The Seventh Circuit's judgment vacating the District Court's judgment and remanding for findings concerning federal direction stands. A mandate or other process on dismissal would require a Court order under Rule 46.3. The record supplies none. There is no request for exceptional equitable vacatur and no ground for treating the parties' agreement as vacating the judgment below under *Bancorp*.
+
+The original complete-preemption issue would have required determining whether a federal cause of action displaced Pollitt's state claim. A federal defense by itself would not suffice. *Watson* distinguishes assisting a federal officer to perform a delegated task from mere compliance with regulation. Federal-officer removal would have required a statutory connection to the acts at issue and a colorable federal defense. The agreement forecloses any ruling on either question, including whether the agency in fact directed termination or recoupment. The Clerk's act decides no coverage, reimbursement or jurisdictional issue. There is no judicial vote to infer, separate statement or opinion to join.
+
+| Justice | Action, scope and applicable authority |
+| --- | --- |
+| Stevens | No vote, merits commitment or writing. Rule 46.1 controls. His *Izumi* dissent concerned intervention and a specific request to set aside a judgment, neither of which is before the Clerk. |
+| Scalia | No vote, merits commitment or writing. Rule 46.1 controls. His objection to treating preemption as removal authority in *Beneficial National Bank* creates no adjudication on a stipulated dismissal. |
+| Kennedy | No vote, merits commitment or writing. Rule 46.1 controls. His join in the *McVeigh* dissent on federal health-benefit contracts cannot dispose of a jurisdictional question that is no longer before the Court. |
+| Thomas | No vote, merits commitment or writing. Rule 46.1 controls. His *Acker* join distinguishing a colorable defense from connection to official acts does not decide whether this contractor acted under federal direction. |
+| Ginsburg | No vote, merits commitment or writing. Rule 46.1 controls. Her *Davila* concurrence explained the remedial consequences of exclusive federal enforcement under a different statute. No such determination accompanies the entry here. |
+| Breyer | No vote, merits commitment or writing. Rule 46.1 controls. His *McVeigh* dissent addressed the federal character of a claim grounded in the Government's contract. The Clerk does not decide that ground. |
+| Roberts | No vote, merits commitment or writing. Rule 46.1 controls. His *Vaden* writing concerned the federal question underlying a particular arbitration dispute. There is no live reference to decide either original removal theory here. |
+| Sotomayor | No vote, merits commitment or writing. Rule 46.1 assigns entry to the Clerk, as in this term's *Pottawattamie County*. Neither an individual procedural join nor a view on the carrier's federal defenses follows. |
