@@ -1,0 +1,7 @@
+# Confirmation of independent commitments for entries 43 and 44
+
+The complete prior published-position extracts in the supplemental neutral preflight support the existing commitments in both matters.
+
+**Padilla.** Flores-Ortega preserves the distinction between consultation duties and proof of the lost choice. The St. Cyr continuity entry confirms Kennedy's specific rationale about consequences attached to a completed plea and the distinct present-relief theory of Scalia and Thomas. The complete Ruiz lineup confirms the bounds of Kennedy's and Scalia's partial joins, Thomas's agreement with propositions without joining the Court, and Stevens's broader view. Wiggins and Rompilla rested on federal habeas limits. Halbert distinguished entitlement from waiver and Van Patten distinguished complete absence from deficient assistance. None changes the frozen advice, prejudice or remand commitments on direct review.
+
+**Shady Grove.** O'Melveny preserves state authority over the underlying right. Gasperini preserves the division over whether a Federal Rule reaches a point and whether the state rule measures recovery. Amchem and Ortiz confirm Breyer's and Stevens's distinct applications of mandatory certification requirements. Cooper Industries distinguishes substantive limits from the allocation of valuation between courts. Devlin distinguishes the status of absent parties from their substantive rights. These writings support the recorded differences over Rule 23's scope and the Enabling Act without changing a vote or expanding any Justice's stated join.

@@ -1,0 +1,175 @@
+# Supplemental neutral validation and prior published positions
+
+## 43. Padilla v. Kentucky
+
+Padilla alleged his lawyer assured him his residence would protect him against removal. Kentucky treated advice and silence alike. The trafficking plea involved significantly more than the single personal-use marijuana offense of 30 grams or less excepted by 8 U.S.C. § 1227(a)(2)(B)(i). His allegation about the advice and what he would have done is a pleading, not a trial finding. In Kentucky's courts the intermediate court would have held a hearing, while the state supreme court reinstated denial. At the October 13, 2009 argument the United States distinguished affirmative material misinformation from a general duty to volunteer advice and urged affirmance. The petitioner offered misadvice as a narrower path while pressing a duty to advise on immigration. Verify which reasoning is sufficient for which disposition. Sources: 253 S.W.3d 482, 483–85; argument in No. 08-651, especially pp. 3–5, 20–34; plea statute and Hill v. Lockhart. All nine seated Justices may participate. Distinguish direct state collateral review from federal habeas deference. Earlier term law on historically prevailing practice, as carried forward by Van Hook, bears on the defense standard.
+
+### OT1992 · Godinez v. Moran, No. 92-725
+
+Public render · OT_1992CHUNK10.md
+
+| Kennedy | Scalia | Concurrence in part and in the judgment: one competence standard through the criminal proceeding, grounded in historical practice; does not join the comparative-demand explanation. | Reverse and remand |
+
+| Blackmun | Stevens | Dissent: capacity to act without counsel requires its own inquiry; this record warrants conditional relief. | Affirm |
+
+Kennedy, joined by Scalia, accepts the common standard and separate waiver requirements but relies on the longstanding application of one competence standard throughout the proceeding rather than comparisons of decisional difficulty. That historical rationale is noncontrolling. Thomas, joined by White, O’Connor and Souter, additionally regards the choices involved in a plea as no more demanding than the combined decisions during a trial; four votes do not make that additional rationale controlling. Stone-Zsela emphasizes that prior reports and express findings do not automatically resolve a later informed-choice or renewed-inquiry claim; he would assess reliable retrospective review and pre-AEDPA treatment of findings before selecting further relief. Blackmun, joined by Stevens, would sustain conditional relief: capacity to assist a lawyer does not adequately test capacity to proceed alone, and Westbrook, Massey and Rees require a context-specific inquiry. The recent suicide attempt, depression, medication and answers at the colloquy make reliance on the earlier reports insufficient in their view.
+
+### OT1992 · Lockhart v. Fretwell, No. 91-1393
+
+Public render · OT_1992CHUNK3.md
+
+| Concurrence | Thomas | No other Justice | Joins the Court in full | Adds a clarification about the authority of lower federal courts over state courts |
+
+| Dissent | Stevens | Blackmun | Would sustain habeas relief | Does not join the conditional-remand disposition |
+
+Justice Thomas concurs separately and joins the Court in full. A state court is not bound by a lower federal court's constitutional interpretation merely because that court sits in the same circuit. He rejects the Eighth Circuit's contrary premise about judicial authority. This clarification is an additional observation, not a separate holding joined by five Justices.
+
+Justice Stevens dissents, joined by Justice Blackmun. They would sustain relief because counsel's deficient failure to invoke a professionally available argument had a reasonable probability of changing the original sentence. Strickland supplies that inquiry; Kimmelman treats adequate advocacy as an independent Sixth Amendment protection, and Nix's refusal to count perjured evidence does not equate lawful advocacy with wrongdoing. Later rejection of Collins does not repair the original adversarial failure. They object to allowing the State a retrospective advantage while Teague ordinarily denies a prisoner new favorable rules. Their position supports the judgment granting relief and does not join Chief Justice Stone-Zsela's conditional-remand disposition. Justice Stevens also considers, without making it necessary to his dissent, whether such profound failure on the central sentencing question can resemble the presumptively prejudicial breakdowns addressed by Cronic and Holloway.
+
+Chief Justice Stone-Zsela dissents separately. He would vacate and remand for ordinary Strickland prejudice under the correct understanding of judicial authority. Collins was persuasive, not binding on Arkansas. The lower court must identify the professionally supportable objection, test it against then-controlling state and Supreme Court law, and reconsider whether the existing probability finding remains supported without assuming obedience to circuit precedent. He rejects a free-standing entitlement screen that automatically erases a lawful advocacy opportunity because its reasoning is later rejected. He equally excludes nullification, fabricated evidence, rulings forbidden by controlling authority and a bare numerical probability test. If prejudice is established, conditional relief must permit lawful resentencing under then-applicable law, subject to any independent restriction on renewed aggravating findings or punishment. He neither awards life without parole automatically nor revives Collins, authorizes a rejected aggravator without inquiry, supplies findings, or treats remand as permission to execute before the claim is resolved. No other Justice joins his writing.
+
+### OT1999 · Roe v. Flores-Ortega, No. 98-1441
+
+Public render · OT_1999CHUNK3.md
+
+| Concurrence | Breyer | No other Justice | Joins the Court and remand | Entire Court opinion; plea/trial distinction and realistic proof emphasis |
+
+| Concurrence in part and dissent in part | Souter | Stevens, Ginsburg | Would affirm conditional restoration | Joins Court Parts I and III; refuses II-A, II-B and IV |
+
+| Concurrence in part and dissent in part | Ginsburg | No other Justice | Would affirm conditional restoration; also joins Souter | Joins Court Parts I and III; clearer duty and application explanation |
+
+**Justice Breyer, concurring.** He joins the Court's opinion and remand. This case concerns a guilty plea. In his view, a defendant who has just undergone trial will almost always be entitled to consultation about appeal, while the established terms and effects of a plea can materially affect the contextual inquiry. He emphasizes the Court's practical proof rule: a prisoner unfamiliar with appeal need not identify a particular nonfrivolous issue or prove a sophisticated timely demand. The defendant must still establish a reasonable probability that adequate help would have produced a timely appeal. Smith's missing assistance function differs from the unresolved contents of the conversation here, so his agreement with Smith does not require immediate restoration on this record.
+
+**Justice Souter, joined by Justices Stevens and Ginsburg, concurring in Parts I and III and dissenting from Parts II-A, II-B and IV.** They accept the defendant's control of the appeal choice and the entire causal-loss rule, including the reasonable-probability showing and the rejection of an appellate-success prerequisite. Their disagreement concerns consultation duty and the application to these circumstances. Jones reserves an important decision to the client; Strickland requires meaningful assistance with it; Cronic and Rodriquez protect against deprivation of the necessary assistance and appeal. Counsel ordinarily must provide advice enabling an informed choice before time expires, unless an obvious relinquishment of all relevant appellate claims or an extraordinarily informed defendant makes the function unnecessary. Those conditions are not established here. Asking an uninformed client to signal an informed interest can withhold the very assistance needed to exercise the choice. The findings of little or no understanding and no informed nonappeal, together with the lost appeal and later effort to pursue it, satisfy causal loss in their application. They would affirm the conditional restoration order, without finding a promise, particular advice, appellate merit or a right to a new trial. Their ground applies the preexisting assistance principles, not Smith as newly created prefinality law.
+
+**Justice Ginsburg, concurring in Parts I and III and dissenting from Parts II-A, II-B and IV.** She also joins Souter's writing. She favors a clear obligation to provide meaningful appeal advice to a defendant who has not knowingly relinquished the choice and concludes that the duty was not satisfied on these findings. The trial judge's warning cannot substitute for the understanding the factfinder found lacking. She accepts the shared causal-loss requirement and finds it met in this setting; her disagreement does not eliminate causation or require proof of success on appeal. She would preserve conditional appellate restoration.
+
+### OT2000 · INS v. St. Cyr, No. 00-767
+
+Public render · OT_2000CHUNK8.md
+
+| Concurrence | Kennedy | — | Joins the opinion and judgment | Additional relevant-activity explanation and continued objection to Calcano's original construction |
+
+| Concurrence in part and dissent in part | Scalia | Thomas | Accepts jurisdiction; would reverse eligibility relief | Joins Part I; rejects Parts II and III on the present-relief temporal ground |
+
+Justice Kennedy concurs and joins the opinion in full. He continues to disagree with Calcano's original construction of the permanent review text but accepts that controlling decision in this actual action. On temporal reach, the relevant completed activity is the eligible guilty plea and surrender of trial rights. The statute's general commencement does not unmistakably attach the new disability to that transaction. His relevant-activity approach therefore supports the same operative eligible-plea rule, without an open-ended fairness test or individualized promise. Goncalves's absence of a surrendered legal option does not describe this record. He does not join the temporal dissent or treat a guaranteed waiver as necessary.
+
+Justice Scalia, joined by Justice Thomas, concurs in Part I and dissents from Parts II and III. They accept the forum under controlling Calcano while retaining their disagreement with its original statutory construction. They would reverse the eligibility relief because, in their view, the challenged statutes regulate the Attorney General's present authority to grant a future waiver. Their actual Goncalves position and relevant-activity approach treat the current relief decision as the operative statutory event.
+
+They acknowledge that this plea occurred before enactment while St. Cyr was eligible and surrendered trial rights. Their disagreement is not a finding that no exchange occurred or that legal eligibility is indistinguishable from discretionary weighing. A state plea, in their view, does not make future federal waiver authority an enforceable plea term, and these provisions do not revise the criminal conviction or punishment. They reject the majority's choice of the plea as the controlling activity for this statutory relief change, rather than announcing that every discretionary-benefit amendment is necessarily prospective. They require no subjective-reliance trial and would sustain the new legal ineligibility conclusion, without ordering removal, release, a new hearing or a change in any stay. Their temporal construction and remedy are noncontrolling.
+
+### OT2001 · United States v. Ruiz, No. 01-595
+
+Public render · OT_2001CHUNK8.md
+
+| Concurrence | Stone-Zsela | Stevens | Joins the opinion in full | Would also require timely disclosure of known information materially assisting investigation, advice or the plea decision, including materially significant impeachment and affirmative-defense evidence |
+
+| Dissent | O'Connor | Scalia, Kennedy, Thomas | Would reverse the sentence vacatur | Dissents from Parts III–VI and the judgment; informed choice and the trial function of disclosure supply no pre-plea floor, the affirmative-defense term is valid with the innocence promise retained, and no condition-based remand follows |
+
+| Dissent | Thomas |  | Would reverse; joins O'Connor's dissent | Agrees with the propositions of Parts I and II without joining; Brady's trial guarantee creates no bargaining-stage duty however useful the information |
+
+**Chief Justice Stone-Zsela, concurring, joined by Justice Stevens.** He joins the Court's opinion, which states the minimum the Constitution secures against waiver, and would go further. He would hold that, before obtaining a binding plea, the prosecution must make timely disclosure of favorable information known to its case team after reasonable inquiry that can materially assist investigation, counsel's advice or the plea decision, including materially significant impeachment and affirmative-defense evidence, and a blanket prospective waiver cannot excuse that duty. A witness's known inability to support the accusation can matter before trial precisely because it changes whether counsel should recommend surrendering trial; calling it impeachment does not make its significance disappear. The obligation is not complete discovery, a guarantee of perfect knowledge or a duty to create evidence or finish trial preparation, and genuine privilege and safety concerns call for protective arrangements, sequencing and judicial review compatible with meaningful decision-making.
+
+Prospective disclosure is measured by practical usefulness, while relief from a completed plea or sentence requires its own causal and materiality showing. Mezzanatto remains intact because the defendant there knowingly accepted a defined use of his own inconsistent account; a blanket surrender of unknown information needed to assess the very plea demanded is different. He rejects neither all limited informed waivers nor bargaining pressure categorically. On remand the sentencing court must address the lost fast-track recommendation without treating refusal of the invalid waiver as a lawful reason to deny consideration; no automatic two-level reduction, compelled agreement, plea withdrawal or damages follows. He finds no particular suppressed item or involuntary plea and would leave the conviction undisturbed.
+
+**Justice O'Connor, dissenting, joined by Justice Scalia, Justice Kennedy and Justice Thomas.** O'Connor, Scalia and Kennedy join Parts I and II, and Thomas agrees with those propositions in his separate dissent; all four would reverse the sentence vacatur. A constitutionally valid plea requires a competent defendant's actual understanding of the right relinquished, the charge and the relevant consequences, and a voluntary choice; Brady v. United States permits that choice despite uncertainty about the prosecution's proof. The disclosure guarantee of Brady v. Maryland protects the fairness of trial. Neither guarantee supplies a pre-plea floor defined by whether information gives a substantial evidentiary basis concerning an element, the conduct or a defense, a measure of evidentiary weight the plea guarantee has not required. The presented agreement preserved a continuing promise to disclose information establishing factual innocence, and concealment of such information, affirmative misrepresentation about a known defense, defective advice and an actually uninformed plea remain remediable on their own requirements; the dissent does not immunize them. Mezzanatto confirms that a knowing, voluntary and limited waiver may be part of a bargain. Because the affirmative-defense term was valid in this agreement's context, withdrawing the recommendation after Ruiz refused it imposed no unconstitutional condition; that conclusion rests on the term's validity, not on Ruiz's lack of an entitlement to the recommendation. Vonn's distinction between an obligation and its actual effect also counsels against a remand on a record that identifies no withheld item before a judge who understood departure discretion. They would leave the sentence and conviction undisturbed and would not direct a remand that risks placing a value on an offer Ruiz declined.
+
+**Justice Thomas, dissenting.** He joins Justice O'Connor's dissent. He agrees that the asserted statutory basis may be determined and that no universal duty of advance impeachment disclosure exists, without joining the Court's opinion, whose Part II relies in part on predicted degree of assistance and practical balancing. Brady protects against an unfair trial; that guarantee does not itself create a bargaining-stage disclosure duty, regardless of how useful the information might be to a defendant. The Court's floor still defines the duty by the predicted significance of information to a plea decision, but usefulness supplies neither the source nor the boundary of this fair-trial guarantee. His objection is not that such information is unimportant. He also rejects any enforceable promise from the unaccepted offer. His position does not endorse every waiver.
+
+### OT2002 · Wiggins v. Smith, No. 02-311
+
+Public render · OT_2002CHUNK14.md
+
+**Justice Scalia, joined by Justice Thomas, dissenting.** They would affirm denial of relief because Maryland's assessment remained within the range permitted by §2254(d)(1). Strickland allows reasonable limits on investigation, and the state court could reasonably view counsel's existing records and their principalship strategy as an adequately informed choice in the actual context, even if additional investigation would have been better. The statutory inquiry is not a fresh selection of the preferred professional judgment. Their disagreement concerns whether Wiggins has established objective unreasonableness; they do not endorse an automatic defense whenever counsel invokes strategy, demand a factually identical precedent, treat Williams as the source of a new earlier duty, or presume that a complete investigation occurred. Because this statutory ground is sufficient for denial, they do not independently decide actual deficiency or prejudice. Their votes therefore supply neither a no-deficiency nor a no-prejudice holding.
+
+### OT2004 · Halbert v. Michigan, No. 03-10198
+
+Public render · OT_2004CHUNK10.md
+
+**Justice Thomas, dissenting, joined by Justice Scalia.** The dissent would sustain the judgment on two independently sufficient grounds. First, Douglas governs an appeal as of right, while Ross permits a State to limit counsel at a genuinely selective stage. Michigan affords a leave application after a plea has narrowed the possible issues and supplies appointment in defined circumstances, including after leave is granted. The absence of an earlier counseled appellate presentation is significant, but the dissent does not regard it as sufficient to extend Douglas to this different procedure. Robbins governs the required assistance once that entitlement exists; it does not itself settle this classification.
+
+Second, assuming an entitlement, the dissent finds an actual waiver from the reported record. Halbert repeatedly confirmed the changed appellate rights and finite appointment categories. Counsel's compliance response and the trial court's understanding-and-voluntariness finding reinforce the inference that he understood and accepted the ordinary absence of appointed assistance. The statutory duty supplies the legal context, rather than proof of unreported advice.
+
+The dissent recognizes that surrender of an appeal as of right differs from surrender of help preparing an available application. It nevertheless reads the cumulative advice and confirmations as sufficiently conveying that residual consequence. Under Tovar and Stumpf, demonstrated understanding may be inferred without an express residual exclusion or a prescribed waiver formula. The subsequent requests do not negate the knowing choice the dissent finds. It would affirm on either ground.
+
+### OT2004 · Rompilla v. Beard, No. 04-5462
+
+Public render · OT_2004CHUNK9.md
+
+**Kennedy, joined by Scalia and Thomas, dissenting.** The dissent would affirm because §2254(d)(1) does not authorize disturbing Pennsylvania’s performance adjudication. Strickland leaves room for informed professional judgments about how to allocate limited investigative effort, and Visciotti requires more than disagreement with a state court’s application. Counsel conducted client and family interviews, obtained three examinations, and acquired the aggravating testimony. Those efforts and the limited information they produced permit a reasonable state appraisal even if additional file review would have been preferable.
+
+The prosecution’s announced source is a substantial reason for further work, but the dissent does not regard it as establishing that every reasonable application of Strickland had to condemn counsel’s stopping point. Wiggins involved serious mitigation leads already exposed by the materials counsel possessed; the dissent distinguishes this investigation and warns that reliance on later discoveries can obscure the contemporaneous inquiry. The opinion does not assume that counsel examined the entire file. Its sufficient ground is the statutory limitation, so it does not independently resolve actual deficiency or cumulative prejudice. On that route it would leave the conviction and sentence intact.
+
+### OT2007 · Wright v. Van Patten, No. 07-212
+
+Public render · OT_2007CHUNK1.md
+
+| Concurrence in the judgment | Stevens | — | Agrees to reversal and remand | Judgment only |
+
+Justice Stevens concurs in the judgment. He reads Cronic to require a lawyer's presence beside an accused entering a plea in open court. Counsel can notice confusion, initiate advice in confidence and intervene before the accused surrenders trial rights. Making the accused ask the judge to interrupt places that responsibility on the person who needs the advice. Hill governs deficient representation at a plea but does not settle what counts as the absence of counsel there. Cronic's description of a complete denial allowed Wisconsin reasonably to read it more narrowly than Stevens would on direct review. He therefore agrees that §2254(d)(1) requires reversal.
+
+## 44. Shady Grove Orthopedic Associates, P.A. v. Allstate Insurance Co.
+
+Shady Grove treated an insured for an accident, took an assignment of benefits, and alleged Allstate paid the principal late without New York Insurance Law § 5106(a)'s two-percent-per-month interest. The named provider sought approximately $500. The proposed statewide class supplied its theory for exceeding the $5 million jurisdictional threshold. Rule 23(a) and (b) regulate representative proceedings; § 901(b) restricts class recovery of a statutory penalty or minimum recovery unless the statute creating or imposing it specifically authorizes class recovery. Determine Rule 23's scope first, then validity under the Rules Enabling Act and any actual remaining room for state law under Erie and Hanna. Distinguish a rule's effect on settlement pressure from a change to the legal entitlement. Respondent's proposed harmonious reading and petitioner's procedure-based test present distinct grounds. Judgment below: 549 F.3d 137, 139–46. Argued November 2, 2009, No. 08-1008. All nine seated Justices may participate.
+
+### OT1993 · O’Melveny & Myers v. FDIC, No. 93-489
+
+Public render · OT_1993CHUNK6.md
+
+| Concurrence | Stevens | Blackmun, O'Connor, Souter | Joins the Court and judgment | Explains the distinct authority of state courts to develop state common law without dictating California's answer |
+
+Stevens concurs, joined by Blackmun, O'Connor and Souter, while all four join the entire Court opinion. Federal judicial restraint does not require California's common law to remain fixed or dictate imputation against the receiver. Erie distinguishes a federal court's creation of a new national rule from legitimate state common-law development. State courts may adapt their own rules to the displacement of fraudulent insiders and protection of innocent creditors within their lawmaking authority; a federal court adjudicating these claims must ascertain California law rather than invent a federal substitute. The availability and content of any California receiver-protective rule remain unresolved. This explanation does not establish a new federal exception, direct California to excuse imputation, or find malpractice proved. Its state-law-development emphasis is a noncontrolling concurrence, not an alternative Court holding.
+
+### OT1995 · Gasperini v. Center for Humanities, Inc., No. 95-719
+
+Public render · OT_1995CHUNK9.md
+
+| Concurrence in Part I and dissent from Part II and the judgment | Stevens |  | Would affirm the conditional new-trial/$100,000 order | State measure accepted; existing appellate order would be affirmed on legal-boundary review |
+
+| Dissent | Scalia | Thomas | Would reverse the appellate order and restore the district judgment | Rule 59 and historical reexamination barriers; reversal and restoration of district judgment |
+
+Justice Stevens joins Part I but dissents from Part II and the judgment. He agrees that the New York compensation constraint applies and that Rule 59 does not displace it. He would affirm the Second Circuit's existing order because, in his view, it enforced a legal outer boundary while drawing reasonable factual inferences for Gasperini. A court can correct compensation beyond the legal limit without impermissibly retrying a fact.
+
+Stevens rejects a Seventh Amendment requirement of the Court's particular appellate deference. His common-law account preserves the essentials of jury protection without fixing every historical institutional form; practical respect for the district judge does not create a constitutional bar to this legal correction. The district court already had an opportunity to review the award, and he identifies no permissible different result requiring another pass. His affirmance would retain Gasperini's choice between a new trial and accepting $100,000, not impose an unconditional replacement judgment. He does not convert Markman into a general appellate-review holding or BMW into compensatory-damages law.
+
+Justice Scalia dissents, joined by Justice Thomas. Their first independent objection is that Rule 59 governs the federal degree of judicial excessiveness review through its reference to historical federal practice. Under Hanna, Erie policies cannot displace a Federal Rule that governs the point. They acknowledge the State's trial-court application of section 5501(c), but classify that measure as judicial reassessment rather than a substantive cap. Genuine state damages elements, categories and actual statutory ceilings remain binding; the dissent does not insist upon a single verbal federal excessiveness formula.
+
+Their second independent objection is historical: appellate correction of legal error differs from reassessing compensation facts or evidentiary weight. Neither an abuse-of-discretion label nor a conditional new-trial option makes prohibited appellate factual reexamination permissible. Browning-Ferris expressly reserved that constitutional issue; Honda's punitive procedure and the other modern allocations do not decide it.
+
+Scalia and Thomas retain traditional trial-court new-trial power and conditional remittitur, distinguish additur, and preserve ordinary correction of genuine legal insufficiency. They would reverse the appellate conditional-remittitur order and restore the district judgment against this excessiveness challenge, without computing a different award. No independent reversible industry-evidence error is established.
+
+### OT1996 · Amchem Products, Inc. v. Windsor, No. 96-270
+
+Public render · OT_1996CHUNK12.md
+
+| Concurrence in part and dissent in part | Breyer | Stevens | Would vacate and remand for appellate review | Settlement's real operation and proper review of the district court's findings; no approval of the settlement |
+
+Breyer, joined by Stevens, concurs in the nonmerits order of decision and the mandatory Rule 23 requirements but dissents from affirmance. Settlement's actual consequences matter to more than the absence of trial, and the appellate court must assess the bargain and the district court's findings with that setting in view. The differences between present and future claimants, including inflation and future-payment tradeoffs, warrant careful adequacy review. They do not warrant the Supreme Court's first resolution of the large record in place of proper appellate examination. Matsushita and Richards demand lawful representation without deciding this settlement's actual adequacy; Castano likewise does not adjudicate these findings. Breyer and Stevens would vacate and remand for settlement-sensitive Rule 23 review. They would neither restore the certification automatically nor direct approval, and leave notice and ultimate fairness unresolved.
+
+### OT1998 · Ortiz v. Fibreboard Corp., No. 97-1704
+
+Public render · OT_1998CHUNK11.md
+
+| Dissent | Breyer | Stevens | Opposes reversal on the challenged certification grounds | Would sustain the limited-fund and representation determinations; expressly reserves definitive resolution of additional objections not reached by the Court. |
+
+**Breyer, joined by Stevens, dissenting.** The dissent would sustain the challenged limited-fund and adequate-representation determinations. Rule 23's practical-impairment language permits attention to the actual risk of exhaustion, uncertain insurance coverage, defense costs and limited noninsurance assets. The distinct Fibreboard-insurer negotiation supplied an adequate benchmark because the Trilateral agreement did not release Fibreboard's tort liability, leaving it an incentive to obtain the largest available payment. Perfect valuation is neither possible nor required. Substantial transaction savings can satisfy the whole-fund purpose without demanding literal surrender that produces a smaller real recovery.
+
+The dissent also credits the lower findings on experienced counsel, phased negotiation, later-secured inventory payments, preservation of insurance and individualized awards. It finds no sufficient reason to overturn that circumstance-specific appraisal, given the practical negotiating opportunity. It accepts Amchem's requirement of actual Rule compliance, rather than treating aggregate benefit as a universal cure for conflicts or ruling out the need for subclasses elsewhere. It opposes reversal on the certification grounds decided by the Court. Although it considers the proponents likely to prevail on additional commonality and typicality, notice, Article III, Enabling Act, bankruptcy, jury and due-process objections, it reserves their definitive resolution because the Court has not reached them.
+
+**Stone-Zsela, concurring in part and concurring in the judgment.** The concurrence agrees that the Global certification and settlement approval must be vacated. Mandatory aggregation removes individual control and the opportunity to opt out; it therefore requires an independently established maximum practical fund, aggregate insufficiency, substantially whole commitment, equitable distribution and conflict-free representation. The present agreement fails the independent-value and representation requirements. Stone-Zsela joins Parts I, II-A, III, IV and V, including those failures and the confined remedy, while retaining the stated minimum and withholding assent to Part II-B's departure qualification. It does not make retention of every corporate asset independently fatal or bar a lawful mass-tort settlement, bankruptcy trust, opt-out class or genuine limited-fund proceeding.
+
+### OT2000 · Cooper Industries, Inc. v. Leatherman Tool Group, Inc., No. 99-2035
+
+Public render · OT_2000CHUNK5.md
+
+Scalia, joined by Thomas, concurs in the complete opinion and judgment on the premise that BMW supplies the binding substantive limit for this limited grant. Their agreement concerns the division between legal constitutional review and historical factfinding. They retain their opposition to BMW's substantive due-process foundation and willingness to reconsider it in a case properly presenting that issue. The Court's bounded reasoning does not require them to endorse that foundation or a universal rule of independent review for every mixed question.
+
+Ginsburg, joined by Stone-Zsela, would affirm on the standard-of-review question. Appellate courts independently determine the governing law, correct impermissible premises and unsupported factual assumptions, and require actual review of amount. They may nevertheless review the trial judge's supported punitive assessment for abuse of discretion. The jury's appraisal of culpability, deterrence and the course of misconduct depends on the record heard by it and the trial judge. Gasperini's institutional respect for supported valuation informs this allocation despite its compensatory setting. Bajakajian's governmental forfeiture and Ornelas's search determination concern distinct tasks and do not command a second independent civil punitive valuation.
+
+The dissent preserves BMW's substantive boundary despite disagreement with its foundation and Oberg's demand for meaningful amount review. An award is not immune merely because a judge sustained it. Disregarding guideposts, punishing lawful copying, inventing threatened losses or substituting wealth for a connection to the wrong remains correctable. But the limited grant establishes none of those supposed errors as facts and does not authorize selection of a preferred punitive figure. The ninety-to-one ratio alone does not decide whether this supported assessment must be replaced. The dissent would leave the reviewed judgment operative without deciding a new dollar ceiling or Oregon's share of the award.
+
+### OT2001 · Devlin v. Scardelletti, No. 01-417
+
+Public render · OT_2001CHUNK6.md
+
+Thomas, joined by Scalia and Kennedy, dissents. A mandatory class may bind its members through a representative without making each member an independent litigant. Felzen distinguishes participation in settlement supervision from authority to continue litigation, and Marino and Rule 24 supply the ordinary route to personal party status. Devlin's own pension interest and inability to opt out establish the force of the judgment, but in their view do not eliminate that procedural requirement. The right to challenge an actual intervention denial supplies a separate avenue; it does not undo the denial already affirmed here. They would affirm the status dismissal, without deciding settlement fairness, adequate representation or the pension merits, and without adopting a universal prohibition on every nonparty appeal.
