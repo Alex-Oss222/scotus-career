@@ -45,3 +45,7 @@ Rent-A-Center v. Jackson remains open. Federal Arbitration Act section 1 exclude
 
 Holdings volumes; 9 briefs split-checked; 128 case-list rows; manifest coverage of 128 distinct case-list captions; 8 Render Inputs; 114 Records; 7 outputs; 114 close and Record files for commit references
 OK: OT2009; 0 warning(s)
+
+## Matter 105 · Rent-A-Center, West, Inc. v. Jackson
+
+Section 15 negative-statement review completed for the internal controlling holdings and the five public blocks: Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action. The order setting aside FAA compulsion survives. Section 1 withholds the statutory remedies at issue. The hearing directed below is unnecessary, and the remand preserves only an independent ground that was available, properly invoked and preserved. The record identifies none. The question of who decides unconscionability under a covered delegation lies outside this excluded agreement. The Chief Justice’s answer on that assumption appears as a concurrence. The five blocks contain no additional negative finding or disclaimer. The judgment, complete joins and mandate agree with the [assembly review](OT_2009CHUNK8_105_ASSEMBLY.md).

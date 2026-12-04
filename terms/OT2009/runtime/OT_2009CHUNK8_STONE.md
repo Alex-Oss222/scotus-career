@@ -137,26 +137,26 @@
 
 ## B. JUDGMENT AND REMEDY
 
-* **Stone's Controlled Judgment or Disposition:** Reverse and remand with directions to enforce the delegation.
-* **Stone's Remedy and Remand Position:** Refer the general unconscionability defense to the arbitrator. The arbitrator must resolve that defense before reaching the employment claim.
-* **Remedial Reach:** The order determines the forum for Jackson’s defense and claim. It resolves neither discrimination nor damages.
-* **Practical Relief:** The district court must compel the delegated determination and refrain from adjudicating unconscionability of the agreement as a whole.
+* **Stone's Controlled Judgment or Disposition:** Affirm the judgment of the Court of Appeals and remand with directions to deny Rent-A-Center’s motion under the Federal Arbitration Act.
+* **Stone's Remedy and Remand Position:** Deny referral of the general unconscionability defense to the arbitrator under the Act. The district court need not resolve that defense before reaching the employment claim.
+* **Remedial Reach:** The order determines the forum for Jackson’s claim. It resolves neither discrimination nor damages.
+* **Practical Relief:** The district court must proceed with Jackson’s claim unless an independent source of authority to enforce the agreement was available, properly invoked and preserved. The record identifies none.
 
 ## C. ISSUE POSITIONS
 
 ### Issue 1: Arbitration delegation
 
 * **Threshold and Merits Reach:** Assent to a delegation and an attack on its validity are separable from a challenge to the agreement it delegates.
-* **Question Stone Resolves:** Who decides an employee’s unconscionability challenge when a signed arbitration agreement separately delegates enforceability questions?
-* **Stone's Legal Position:** Apply First Options and the statute’s severability principle.
-* **Stone's Proposed Holding:** A court must enforce a clearly agreed delegation of arbitrability unless a party puts the formation or enforceability of the delegation itself in issue.
+* **Question Stone Resolves:** Does §1 of the Federal Arbitration Act exclude this required hiring agreement? The Court reserves the question of who decides an employee’s unconscionability challenge when a signed arbitration agreement separately delegates enforceability questions.
+* **Stone's Legal Position:** Apply §1 to this motion. The views on delegation, severability and who decides unconscionability throughout this section are the Chief’s own and assume an agreement covered by the Act. On that assumption, apply First Options and the statute’s severability principle.
+* **Stone's Proposed Holding:** Section 1 excludes employment contracts of workers within the commerce reach asserted for the Act, including workers outside transportation occupations. Jackson signed the separate arbitration agreement as a condition of taking the job, so the Act authorizes neither a stay under §3 nor an order compelling arbitration under §4. If the Act applied, my view would be that a court must enforce a delegation of arbitrability to which the parties clearly and unmistakably agreed unless a party puts the formation or enforceability of the delegation itself in issue.
 * **Essential Reasoning and Record Application:** First Options places consent before compulsion. Jackson signed an express assignment of enforceability disputes. A cost or procedure could disable adjudication of the gateway question itself, but an objection aimed only at arbitration of the merits gives the court no ground to disregard that separate promise.
 * **Reach Calibration:** Intermediate.
 * **Reach Within the Question:** A specific defect in the delegation, including a prohibitive cost attached to the gateway hearing, is for the court.
 * **Next-Case Guidance:** A challenger need not use special words if the facts alleged show that the delegation itself is invalid. A genuine dispute over whether the party ever assented remains judicial.
 * **Transition:** Not applicable.
-* **Precedent Treatment:** Apply First Options to an express delegation challenged only through the arbitration agreement as a whole.
-* **Boundary or Reserved Question:** The unconscionability of the agreement’s remaining provisions belongs to the arbitrator under this delegation.
+* **Precedent Treatment:** In a covered case, apply First Options to an express delegation challenged only through the arbitration agreement as a whole. Apply the employment-contract exclusion of Circuit City Stores v. Adams as EEOC v. Waffle House applied it to an employment arbitration agreement.
+* **Boundary or Reserved Question:** If the Act applied, the unconscionability of the agreement’s remaining provisions would, in my view, belong to the arbitrator under this delegation.
 
 # 106. Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp.
 

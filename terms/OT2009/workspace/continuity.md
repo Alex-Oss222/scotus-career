@@ -8,7 +8,7 @@ Holdings supplies the controlling propositions from completed terms. Standards a
 
 The prior term admitted the Lilly Ledbetter Fair Pay Act on January 29, 2009. Its effective-date provision applies to covered compensation-discrimination claims pending on or after May 28, 2007. Justice Souter retired when the Court rose on June 29, 2009. Justice Sotomayor took the oaths on August 8, 2009, when the current allotments took effect.
 
-Through June 29, 2010, the Court has completed 127 of 128 scheduled events. One scheduled matter remains stopped: Rent-A-Center, West, Inc. v. Jackson. One statutory source has been admitted. [Current manifest](manifest.md)
+Through June 29, 2010, the Court has completed all 128 scheduled events. One statutory source has been admitted. [Current manifest](manifest.md)
 
 The final Court-event dates of earlier terms appear below. Matters sharing a final date remain grouped.
 
@@ -151,6 +151,7 @@ The final Court-event dates of earlier terms appear below. Matters sharing a fin
 - 2010-06-21 · [Holder v. Humanitarian Law Project](../records/holder-v-humanitarian-law-project_merits_2010-06-21.md) — No. 08-1498 reversed. All nine reject the vagueness ground for the injunction protecting the two specified PKK courses. Five sustain the prohibition on knowingly delivering those courses as directed organizational assistance. Five would dissolve the injunction on the present record, Chief Justice Stone-Zsela would vacate the broader judgment and remand for a declaration confined to justified applications, and three would preserve a tailored injunction on speech grounds. No. 09-89 affirmed. All nine reject the plaintiffs' claim of broader immunity. Eight affirm the denial of relief as it stands. The Chief Justice would require the lower court to delimit the declaration.
 - 2010-06-21 · [Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp.](../records/kawasaki-kisen-kaisha-ltd-v-regal-beloit-corp_merits_2010-06-21.md) — Reverse the Ninth Circuit and remand in Nos. 08-1553 and 08-1554, 6–3. The Tokyo forum clauses govern the cargo owners’ claims against both carriers.
 - 2010-06-21 · [Monsanto Co. v. Geertson Seed Farms](../records/monsanto-co-v-geertson-seed-farms_merits_2010-06-21.md) — The judgment sustaining the prospective injunction is reversed and remanded, 7–1. The unappealed vacatur remains in force. All eight recognize the growers' standing and the companies' standing to appeal. Breyer took no part.
+- 2010-06-21 · [Rent-A-Center, West, Inc. v. Jackson](../records/rent-a-center-west-inc-v-jackson_merits_2010-06-21.md) — Affirmed and remanded, 9–0, with directions to deny Rent-A-Center’s motion to dismiss and compel arbitration under the Federal Arbitration Act.
 - 2010-06-21 · [Textron Inc. and Subsidiaries v. United States](../records/textron-inc-and-subsidiaries-v-united-states_merits_2010-06-21.md) — Vacate the en banc First Circuit’s judgment and remand, 6–3, for review of the IRS summons by document and, where practicable, by portion of a document. Ordinary financial-reporting material within reach of the summons must be produced.
 - 2010-06-24 · [Doe v. Reed](../records/doe-v-reed_merits_2010-06-24.md) — Affirmed, 8–1. The preliminary injunction against disclosure of referendum petitions generally remains reversed. The Referendum 71 claim returns to the District Court for consideration on its own evidence.
 - 2010-06-24 · [Granite Rock Co. v. International Brotherhood of Teamsters](../records/granite-rock-co-v-international-brotherhood-of-teamsters_merits_2010-06-24.md) — Reversed in part, 7–2, affirmed in part, 9–0, and remanded. The jury's July 2 ratification finding stands against the objection that the arbitrator should have decided the date. Breach and damages under the Local's agreement remain for arbitration. The dismissal of the independent interference claim against the International stands.
@@ -1850,6 +1851,27 @@ Vacatur restored regulated status and barred unrestricted planting. The judgment
 - *eBay v. MercExchange* requires proof of the ordinary equitable requirements for a permanent injunction. Those requirements extend to prospective restraints added after vacatur of deregulation.
 - *Winter v. Natural Resources Defense Council* requires attention to likely harm, competing hardships and the public interest in environmental cases. NEPA's procedural purpose does not dispense with those inquiries.
 
+**Rent-A-Center, West, Inc. v. Jackson (2010-06-21).**
+
+**An employer cannot use the Federal Arbitration Act to enforce a separate arbitration agreement that an employee had to sign to take the job.** Section 1 excludes contracts of employment of workers within the reach of the commerce power invoked for the Act, including workers outside transportation. The exclusion extends to a term assigning disputes about the agreement’s enforceability to an arbitrator. Section 2 enforces written arbitration promises in transactions the Act covers, subject to ordinary contract defenses. For an excluded agreement, §3 supplies no stay and §4 supplies no order to compel performance of that term. All nine Justices join Justice Roberts’s opinion on this rule and its application.
+
+*Circuit City Stores, Inc. v. Adams* construed §1 to reach a retail worker’s employment contract. *EEOC v. Waffle House, Inc.* applied that rule to an employee’s arbitration promise. Although Jackson signed the form himself and sues for his own injury, the employment exclusion in *Waffle House* rested on the character of the promise. The Commission’s independent right to sue was a separate ground there. Rent-A-Center required Jackson’s signature as a condition of hiring him. Printing the promise on its own sheet did not give it a purpose independent of obtaining that job. In *Gilmer v. Interstate/Johnson Lane Corp.*, the promise arose from registration with a securities exchange.
+
+Rent-A-Center relies on the express assignment of enforceability questions and on Jackson’s failure in the District Court to identify a defect specific to that assignment. Those facts address what the parties submitted and the defense he raised. Neither supplies the statutory authority the employer invoked. *First Options of Chicago, Inc. v. Kaplan* concerns consent to have an arbitrator decide whether a dispute must be arbitrated. *Buckeye Check Cashing, Inc. v. Cardegna* separates a covered arbitration promise from a challenge to the larger contract. Both presuppose an agreement within the Act when federal compulsion is sought. The Court leaves open who would decide an employee’s unconscionability challenge under such a delegation in a covered agreement. Section 1 disposes of the only federal motion before the Court, so that question does not arise here.
+
+**The District Court must deny the federal motion and proceed with Jackson’s §1981 action.** An order enforcing this excluded agreement would require an independent source of authority that was available, properly invoked and preserved. The record identifies none. All nine Justices join this direction.
+
+The employer asked for a federal order on the strength of its own hiring form. The hiring condition is established, and Jackson may defend the judgment setting the order aside on that ground without seeking greater relief. The District Court retains jurisdiction over his federal claims. As *14 Penn Plaza LLC v. Pyett* illustrates, a collective agreement may present a separate basis for arbitration under labor law after §1 excludes the FAA remedy. Jackson signed an individual hiring agreement. Section 1981 supplies his claims, and the employer identified no independent enforcement ground in its motion. Deciding whether the terms were unconscionable under Nevada law could not give the District Court the federal enforcement power the employer sought. The further examination of unconscionability directed below is therefore unnecessary.
+
+- *Circuit City Stores, Inc. v. Adams*, 532 U.S. 105, supplies the employment exclusion for transportation and nontransportation workers within the relevant reach of commerce. It governs an arbitration form required as a condition of hiring.
+- *EEOC v. Waffle House, Inc.*, 534 U.S. 279, applied that exclusion to an employment arbitration promise. Its coverage holding governs a private signatory’s suit as well. Its separate ground protecting the Commission’s own enforcement action depended on the Commission’s status as a nonparty.
+- *Gilmer v. Interstate/Johnson Lane Corp.*, 500 U.S. 20, involved a securities-registration undertaking. A separate signature on a mandatory hiring form does not establish that kind of distinct transaction.
+- *14 Penn Plaza LLC v. Pyett*, 556 U.S. 247, distinguishes the exclusion of an employment contract under the Act from the authority to enforce a collective agreement under independent law. Its collective-bargaining route requires a source of enforcement distinct from the Act.
+- *First Options of Chicago, Inc. v. Kaplan*, 514 U.S. 938, supplies the assent rule for submitting arbitrability to an arbitrator. The clarity of an assignment does not enlarge the Act’s coverage.
+- *Buckeye Check Cashing, Inc. v. Cardegna*, 546 U.S. 440, preserves the separate force of an arbitration promise in a covered transaction when the larger contract’s validity is challenged. Separability supplies no federal remedy for an excluded hiring agreement.
+
+Federal Arbitration Act section 1 excludes the arbitration form required for hiring under Circuit City and Waffle House.
+
 **Textron Inc. and Subsidiaries v. United States (2010-06-21).**
 
 **I. An assessment made for both litigation and financial reporting qualifies as work product to the extent a reasonably anticipated dispute caused materially different work.** Textron must identify the dispute it reasonably anticipated and explain what it prepared or altered because of it. Compare each claimed document or separable passage with the work that the same financial-reporting obligations would have required in the absence of that dispute. Material that ordinary business would have required in essentially the same form is producible. The six Justices in the judgment majority adopt both this rule and Part II.
@@ -2702,6 +2724,10 @@ Justice Breyer concurs, joined by Justice Ginsburg. They assume the owners' fede
 
 **Stevens, dissenting in part.** He accepts both sides' standing and would affirm the decree as construed. The judge considered evidence of actual failures, limits on monitoring compliance and growers' vulnerability to lasting market loss. APHIS had itself proposed broad conditional planting. In light of that record, *eBay* and *Winter* allowed the court to protect the growers pending environmental review. The permit process remained available, existing crops received distinct treatment, and the agency could seek modification upon a materially different proposal. He would defer to the judge's handling of the evidence and sustain the refusal to reopen the hearing for further cross-examination.
 
+**Rent-A-Center, West, Inc. v. Jackson (2010-06-21).**
+
+**Chief Justice Stone-Zsela, concurring alone.** He joins the Court’s opinion. Assuming the Act applied, he would enforce a clear and unmistakable agreement to let the arbitrator decide enforceability unless the formation or enforceability of that delegation itself was put in issue. *First Options* requires actual assent to the assignment. The Act’s severability principle gives the assignment effect apart from the remaining terms. A judge would decide a genuine dispute over assent and hear an objection whose alleged facts show that a cost or procedure could prevent the party from obtaining a decision on enforceability itself. The challenger needs no special words if the facts identify that defect. An objection confined to the cost or conduct of arbitration on the merits would go to the arbitrator. Jackson signed an express assignment and attacked the arbitration agreement as a whole in the District Court. On the Chief Justice’s assumption, the arbitrator would decide that general defense.
+
 **Textron Inc. and Subsidiaries v. United States (2010-06-21).**
 
 **Roberts, joined by Scalia and Thomas, dissenting.** The evidence already explains why Textron prepared the papers at issue. Its financial statements required it to identify uncertain tax positions, estimate possible loss and set its reserves. A lawyer’s ability to estimate the chance of prevailing in a contest does not show that an expected contest caused the lawyer to prepare anything different. Textron has not identified a separable analysis on this record for which litigation supplied that cause. A defense memorandum prepared for a real controversy and later used in an audit could qualify under *Hickman* without having been intended for presentation at trial. The dissenters would affirm enforcement as to these accrual papers under §7602 and *Arthur Young*. Their judgment rests on the failure to establish litigation preparation and requires no finding about waiver or substantial need.
@@ -3295,6 +3321,10 @@ Both cases return to the Ninth Circuit for proceedings enforcing the Tokyo forum
 
 The lower courts must remove the prohibition on partial deregulation and the nationwide new-planting injunction. The original deregulation remains vacated. APHIS may continue environmental review and consider a narrower action through its statutory procedures. Crops already planted when the March 30, 2007 cutoff took effect may still be grown, harvested and sold under the conditions the decree imposed. The ordinary permit process remains available and keeps the alfalfa regulated.
 
+**Rent-A-Center, West, Inc. v. Jackson (2010-06-21).**
+
+The Ninth Circuit must return the case to the District Court for the District of Nevada with directions to deny the FAA motion. Jackson’s §1981 claims proceed in the ordinary course unless an independent basis for enforcing the agreement was available, properly invoked and preserved. The record identifies none.
+
 **Textron Inc. and Subsidiaries v. United States (2010-06-21).**
 
 The district court must take Textron’s document-specific showing, determine possession or control where disputed, and order production and supported redactions under the standards above. Any qualifying portion requires a determination of waiver if asserted and of the IRS’s showing for access to unwaived work product if it seeks that access.
@@ -3374,8 +3404,6 @@ The Eleventh Circuit's judgment in No. 09-182 is affirmed. The district court mu
 ## Blockers and Revalidation Needs
 
 Consult the unsuffixed doctrinal volume when following opening-register navigation. Same-day uncoordinated decisions do not supply law to each other.
-
-Rent-A-Center v. Jackson remains open. Federal Arbitration Act section 1 excludes the arbitration form required for hiring under Circuit City and Waffle House. Chief Justice Stone-Zsela’s direction to compel the delegation lacks a ground for enforcing this excluded agreement or an alternative judgment for that condition. A supplemental choice is required.
 
 ## Source and Research Cutoff
 
