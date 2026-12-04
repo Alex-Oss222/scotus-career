@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Antitrust
 
@@ -463,6 +463,35 @@ Equipment competition remains relevant evidence.
 **Operative remedy or transition:** The Ninth Circuit’s judgments are reversed in both dockets. Summary judgment for Texaco and Shell stands on the per se and quick-look theories.
 
 **Treatment of earlier authority:** *California Dental* requires fuller competitive evidence when harm cannot reliably be inferred from the nature and circumstances of the restraint.
+
+### Collective licensing of separately owned trademarks
+
+#### American Needle, Inc. v. National Football League, 560 U.S. 183 (2010)
+
+**Docket or dockets:** No. 08-661.
+**Decided:** May 24, 2010.
+
+##### When does a league licensing agent combine independent decisions under Sherman Act §1?
+
+**Holding:** Clubs act in concert when each retains the right to license its own marks and their common agent replaces those independent choices with collective terms. The inquiry turns on economic control of the rights involved in the challenged activity. Separate incorporation, shared revenues, a long history of cooperation and a common interest in producing league football do not establish economic unity in licensing. The claimant need not show that the clubs previously bid against one another.
+
+**Proposition-level authority:** Opinion of the Court (Sotomayor), unanimous.
+
+**Material application:** The clubs could each have licensed their names and logos to apparel makers. Both their authorization of exclusive licensing and NFL Properties’ grant of the exclusive headwear license to Reebok combined those separate interests.
+
+**Limits and questions not reached:** The Court reserved how §1 applies to an activity whose owners have effectively merged it. The individual clubs retained their licensing interests here.
+
+**Treatment of earlier authority:** *Copperweld* asks whether the decision joins independent economic interests. *Sealy* applies that inquiry to action taken through a jointly controlled company. *Dagher* concerned a venture selling its own pooled output, and *Eichorn* concerned common ownership during the challenged period. The clubs retained ownership of their individual marks.
+
+##### How must a court assess the exclusive headwear license?
+
+**Holding:** The rule of reason governs. The court must assess the competitive effect of the particular license and any supported benefits, including benefits from cooperation necessary to produce league football, competitive balance, coordinated promotion or a single source for a package of licenses. The inquiry may be brief when the benefits are evident.
+
+**Proposition-level authority:** Opinion of the Court (Sotomayor), unanimous.
+
+**Operative remedy or transition:** The Seventh Circuit’s single-enterprise judgment is reversed. American Needle’s loss of its license identifies a change of supplier. The competitive effects of the agreement remain for decision on remand.
+
+**Treatment of earlier authority:** *NCAA v. Board of Regents* places the need for team cooperation in the reasonableness inquiry. *California Dental Association* makes the depth of that inquiry depend on how readily the effects and justifications can be assessed.
 
 ### Coverage includes an association serving its members' commercial profit
 

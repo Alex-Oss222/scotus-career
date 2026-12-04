@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Tort Law
 

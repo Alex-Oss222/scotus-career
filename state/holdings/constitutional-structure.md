@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Constitutional Structure
 
@@ -727,6 +727,8 @@ For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, s
 
 **Proposition-level authority:** Part II of Stevens’s opinion for the Court, joined by Stone-Zsela, White, Blackmun and Souter; five direct joins. O’Connor, Scalia, Kennedy and Thomas dissent.
 
+**Current-force modification:** *Capital One Bank* extends the substantial-market-connection rule to an out-of-state bank’s own income-based excise. The bank’s deliberate, regular and economically substantial service of the State’s credit market must generate the income in question. The extension addresses nexus alone. The distinct requirements governing the tax base and other Commerce Clause objections continue to apply.
+
 **Material application:** Quill’s continuous catalog, advertising and telephone solicitation and its approximately $1 million in annual sales to about 3,000 North Dakota customers are deliberate, regular and economically substantial, so substantial nexus exists without physical presence. Its licensed ordering software is not assessed.
 
 **Limits and questions not reached:** Consumer use-tax liability, other taxes, a numerical transaction threshold, a general software-nexus rule, the general validity of North Dakota’s three-advertisement definition and the result under future legislation are not decided. Because Quill’s solicitation and sales establish substantial nexus, its licensed ordering software is not assessed. Accrued liability, retroactive penalties and the other retrospective consequences of overruling were excluded from the grant and are not decided. Congress may adjust collection obligations by valid legislation but cannot authorize a due-process violation.
@@ -740,6 +742,8 @@ For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, s
 - National Geographic Society v. California Board of Equalization, 430 U.S. 551; D.H. Holmes Co. v. McNamara, 486 U.S. 24; and Tyler Pipe Industries v. Washington Department of Revenue, 483 U.S. 232 — their local offices, employees, representatives and market-maintaining activity remain sufficient evidence of nexus; they are not read to make physical presence necessary.
 - Patterson v. McLean Credit Union, 491 U.S. 164, and Payne v. Tennessee, 501 U.S. 808 — applied: adherence to precedent does not require retaining a constitutional rule whose underpinnings later doctrine has removed, and the reliance it created is protected through independent remedial and temporal requirements.
 - Prudential Insurance Co. v. Benjamin, 328 U.S. 408 — Congress retains power to authorize or limit state collection duties; that power supports but does not compel adherence to the overruled rule, and Congress cannot authorize a due-process violation.
+
+**Later-authority backlinks:** [Capital One Bank, February 23, 2010 — substantial nexus for a bank’s own income](../HOLDINGS.md#when-does-an-out-of-state-banks-credit-business-supply-substantial-nexus-for-an-excise-on-its-own-income).
 
 ##### Whether a seller with substantial nexus may challenge excessive collection burdens
 
@@ -778,6 +782,33 @@ For Illinois's separate ground in *MeadWestvaco*, No. 06-1413, April 15, 2008, s
 - Chevron Oil Co. v. Huson, 404 U.S. 97 — its prospectivity analysis is not used to withhold the rule from this case or from other pending cases; reliance is protected only through independent remedial and temporal requirements.
 - McKesson Corp. v. Division of Alcoholic Beverages and Tobacco, 496 U.S. 18 — its recognition of lawful state remedial choices and procedural limits is preserved.
 - Payne v. Tennessee, 501 U.S. 808 — reliance interests are weighed in deciding whether and how to depart from precedent; here they are protected remedially.
+
+### Substantial nexus for state taxes on interstate business
+
+#### Capital One Bank (USA), N.A. v. Commissioner of Revenue of Massachusetts, 453 Mass. 1 (2009) (judgment below)
+
+**Docket or dockets:** SJC-10105.
+**Decided:** February 23, 2010.
+
+##### Does the Massachusetts financial-institution excise tax the bank’s own business or require collection from its customers?
+
+**Holding:** Under Mass. Gen. Laws ch. 63, §§1, 2 and 2A, the bank owes an excise on its own income attributable to Massachusetts business. A seller’s obligation to collect a customer’s use tax is a different obligation.
+
+**Proposition-level authority:** Kennedy’s opinion, joined on this question by Stone-Zsela, Stevens, Scalia, Ginsburg, Breyer, Roberts and Sotomayor. Thomas joined only the judgments.
+
+##### When does an out-of-state bank’s credit business supply substantial nexus for an excise on its own income?
+
+**Holding:** A bank establishes substantial nexus under the Commerce Clause when it deliberately and regularly serves the State’s credit market on an economically substantial scale and earns the taxed income through those relationships. A local office or employees are unnecessary. Each taxpayer must have the required connection in its own right during the assessment period. A borrower’s address alone, isolated or accidental contacts, and an affiliate’s business cannot supply it.
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Stevens, Ginsburg, Breyer, Roberts, Sotomayor and himself. Scalia and Thomas joined both judgments without adopting this nexus rule.
+
+**Material application:** Each bank repeatedly solicited Massachusetts residents, extended and serviced credit and earned income on continuing accounts. Access to Massachusetts remedies for collection reinforced the connection. Actual resort to those remedies is unnecessary.
+
+**Limits and questions not reached:** There is no fixed account or receipts threshold. The inclusion and apportionment of particular income, discrimination and the relation of the tax to state services require separate inquiries.
+
+**Operative remedy or transition:** Denial of both abatements was affirmed unanimously, for Capital One Bank’s 1995–1998 assessments and Capital One, F.S.B.’s 1996–1998 assessments.
+
+**Treatment of earlier authority:** *Quill Corp. v. North Dakota* rejected a categorical physical-presence requirement for use-tax collection and reserved other taxes. Its substantial-market-connection reasoning extends to an excise on the bank’s own credit income. *Complete Auto Transit v. Brady* and *Oklahoma Tax Commission v. Jefferson Lines* distinguish nexus from the other conditions on state taxation. *MeadWestvaco Corp. v. Illinois Department of Revenue* preserves the separate inquiry into attribution of income.
 
 ### Foreign commerce and state taxation
 
@@ -1396,6 +1427,31 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 - United States v. X-Citement Video, Inc., November 29, 1994: distinguishes interpretation of an enacted knowledge term from adding a new jurisdictional condition; its separate rules for defending a favorable judgment remain intact.
 - Stirone v. United States, 361 U.S. 212: supplies the grand-jury allegation boundary invoked against substituting trial proof for a necessary indictment allegation; the renewed objection remains conditional and is not decided after affirmance on another sufficient ground.
 - Russell v. United States, 369 U.S. 749: supplies the grand-jury allegation boundary invoked against curing omission of a necessary offense allegation through later proof; that conditional indictment objection is left unresolved because the commerce ground is sufficient.
+
+### Federal power to provide for civil commitment at the end of lawful criminal custody
+
+#### United States v. Comstock, 560 U.S. 126 (2010)
+
+**Docket or dockets:** No. 08-1224.
+**Decided:** May 17, 2010.
+
+##### May Congress authorize separate civil proceedings for a sexually dangerous person already lawfully in federal custody?
+
+**Holding:** The Necessary and Proper Clause permits Congress to address discharge from lawful federal criminal custody by authorizing civil commitment under 18 U.S.C. § 4248. The power covers both a prisoner completing a federal sentence and a person held on a federal charge because of incompetence to stand trial. Officials must initiate proceedings while custody is lawful. Any subsequent confinement must rest on independently proved, continuing civil grounds and remains subject to state assumption of responsibility, review and release. The feared misconduct need not itself be a federal crime.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela’s opinion, joined throughout by Stevens, Ginsburg, Breyer, Roberts and Sotomayor. Kennedy concurred in the judgment only as to both groups.
+
+**Limits and questions not reached:** Existing federal custodial responsibility supplies the connection to enumerated power. Dangerousness in the community alone supplies no such authority. The decision leaves for consideration as preserved the constitutional adequacy of clear and convincing proof instead of proof beyond a reasonable doubt, substantive due process and equal protection.
+
+**Treatment of earlier authority:** *McCulloch v. Maryland* permits means adapted to executing an enumerated power. *Jinks v. Richland County* allows a measure incident to federal responsibility to operate after the original proceeding ends. *Sabri v. United States* and *Gonzales v. Raich* require a practical connection to the authorized federal undertaking. *United States v. Sahhar* distinguished terminated criminal restraint from independently justified, reviewable civil custody under § 4246. The Court extended that distinction to this Article I challenge under § 4248. *Kansas v. Hendricks* addressed retrospective punishment on the Kansas record, and *Kansas v. Crane* addressed impaired control as a due process requirement. Neither decided federal legislative power.
+
+##### What findings, placement duties and release conditions limit § 4248 commitment?
+
+**Holding:** Certification during lawful custody stays release for a hearing. The Government must prove by clear and convincing evidence prior sexually violent conduct or child molestation, completed or attempted, and a current serious mental illness, abnormality or disorder that would cause serious difficulty refraining from such conduct on release. Neither a past conviction nor a State’s refusal to take the person substitutes for those findings.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela, joined by Stevens, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Operative remedy or transition:** The Court reversed the enumerated-powers judgment for the four prisoners serving sentences and the respondent held for incompetence. It ordered no individual commitment. Any commitment hearing requires notice, counsel, access to the supporting evidence, the opportunity to present and test evidence, and reasoned findings. Upon the required findings the court commits the person to the Attorney General. The Attorney General must make all reasonable efforts to obtain assumption of responsibility by the State of domicile or of trial and transfer the person if either accepts. Otherwise the Attorney General must hospitalize the person in a suitable facility and periodically renew placement efforts. Federal hospitalization ends when a qualifying State assumes responsibility or the condition permits safe release, outright or under a prescribed treatment regimen. Continuing review of those civil grounds governs duration.
 
 ### Federal borrowing and state taxation
 
@@ -3453,6 +3509,37 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 - Morrison and Ex parte Siebold support Congress's court-appointment option within their scope; Morrison and Mistretta also require the distinct judicial-integrity inquiry applied here.
 - Ryder retains meaningful relief for a qualifying timely substantial appointment defect. It supplies neither a long-service cure nor automatic dismissal of a prosecutor's indictment; no defect requiring its remedy is established.
 
+### Removal and appointment of accounting oversight board members
+
+#### Free Enterprise Fund v. Public Company Accounting Oversight Board, 561 U.S. 477 (2010) — executive supervision and appointments
+
+**Docket or dockets:** No. 08-861.
+**Decided:** June 28, 2010.
+
+##### Do the Board’s statutory removal protections leave the President sufficient authority over execution of the laws?
+
+**Holding:** Successive protections against removal without cause are consistent with Article II where the powers retained by an accountable executive superior together suffice to direct policy, control binding decisions and secure lawful performance. The SEC retains that authority over the Board.
+
+**Proposition-level authority:** Breyer’s Part II, joined by Stone-Zsela, Stevens, Ginsburg and Sotomayor.
+
+**Material application:** The SEC appoints Board members, must approve their rules before they bind, oversees operations, and may review, alter or set aside disciplinary decisions. After notice and an opportunity to be heard, the Commission may remove a member upon a finding on the record of a willful violation of the Act, Board rules or securities laws, a willful abuse of authority, or an unjustified failure to enforce applicable requirements or professional standards against a registered firm or associated person.
+
+**Limits and questions not reached:** The Court assumed for this decision that the President could remove SEC Commissioners only for cause. It left the Commissioners’ statutory tenure undecided because the SEC’s actual authority over this Board sufficed even on that assumption.
+
+**Operative remedy or transition:** The Court affirms the D.C. Circuit and denies the requested injunction. The Board continues to operate under the enacted tenure protections.
+
+**Treatment of earlier authority:** *Myers v. United States* identifies removal as a means of supervising execution. *Humphrey’s Executor v. United States* permits tenure protection for an independent commission. *Morrison v. Olson* asks whether the restrictions impair the President’s ability to perform constitutional duties. *Metropolitan Washington Airports Authority v. Hechinger* concerned control retained by legislative agents. Here the body controlling the Board lies within the executive branch.
+
+##### May Congress vest appointment of the Board’s members in the SEC Commissioners acting collectively?
+
+**Holding:** The SEC is a freestanding executive Department under the Appointments Clause, and the Commissioners together constitute its Head. Congress may vest appointment of Board members there. Those members exercise continuing federal authority as inferior officers because the SEC directs their work, controls the policies and disciplinary decisions that bind others, and can enforce performance of their duties.
+
+**Proposition-level authority:** Breyer, joined by Stone-Zsela, Stevens, Ginsburg and Sotomayor, sustains inferior-officer status and the appointments under the statute as enacted. All nine agree that the SEC is a Department headed by the Commissioners collectively. Scalia, Kennedy, Thomas and Roberts support the appointment result on the premise that the Board’s removal protection would be severed.
+
+**Treatment of earlier authority:** *Edmond v. United States* and *United States v. Hilario* require examining the powers of direction, review and removal together in the office at issue.
+
+For the firm’s right to bring the structural objection directly in district court, see [Administrative Law, judicial review of a structural challenge to the accounting oversight board](../HOLDINGS.md#judicial-review-of-a-structural-challenge-to-the-accounting-oversight-board).
+
 ### Legislative direction of presidential-elector appointment
 
 #### Bush v. Gore
@@ -4492,6 +4579,49 @@ For FAIR’s standing, see [Federal Courts: Justiciability](../HOLDINGS.md#wheth
 
 **Operative remedy or transition:** New Jersey's authorization cannot override Delaware's prohibition on the offshore terminal. Except for relief granted, the decree denies both summary-judgment motions and dismisses the remaining prayers with prejudice. The States share the Master's and assistants' compensation and the costs incurred by the Master equally. The Court retains jurisdiction to implement the decree.
 
+### Sanctions, host-state obligations and withdrawal under an interstate waste compact
+
+#### Alabama v. North Carolina, 560 U.S. 330 (2010) — terms of the Compact
+
+**Docket or dockets:** No. 132, Original.
+**Decided:** June 1, 2010.
+
+##### Could the Southeast Interstate Low-Level Radioactive Waste Management Commission impose the monetary sanctions at issue?
+
+**Holding:** Articles 4(E) and 7(F) authorize sanctions concerning a member’s future participation, including suspension of rights and revocation of membership. They do not authorize the Commission to order repayment of licensing assistance, compensation for lost surcharge and access-fee revenue, or payment of attorney fees as sanctions. A judicial claim for compensation requires a legal basis of its own.
+
+**Proposition-level authority:** Part B of Stevens’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** The Court denied enforcement of the sanctions and dismissed Count I.
+
+##### Did the timing of withdrawal or North Carolina’s absence from the sanctions hearing permit enforcement?
+
+**Holding:** Because the Commission lacked the asserted power even over a member, the timing of withdrawal could not affect these sanctions. The plaintiffs had not preserved their claim that nonattendance forfeited North Carolina’s objection to the Commission’s authority.
+
+**Proposition-level authority:** Part C of Stevens’s opinion, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stone-Zsela joined the disposition only on these objections.
+
+**Independent alternative holding:** The forfeiture argument also fails on its merits. North Carolina communicated its objection to the Commission’s jurisdiction and did not surrender it by staying away from the hearing.
+
+**Proposition-level authority for alternative holding:** The same eight Justices in Part C.
+
+**Limits and questions not reached:** Whether a sanctions proceeding begun before withdrawal could otherwise continue afterward was moot as to these unauthorized monetary sanctions.
+
+##### Did North Carolina breach or repudiate its licensing undertaking when Commission funding stopped?
+
+**Holding:** Article 5(C) requires a host State to take the steps appropriate in the circumstances to file and pursue a license application. The host did not guarantee a license and, on this record, did not undertake to finance completion alone. Article 4(K)(1) relieves the Commission of any duty to finance the work without assigning the whole shortfall to the host. In light of the parties’ course of performance and the absence of replacement financing, suspending work until funding returned neither breached the licensing duty nor repudiated a future obligation.
+
+**Proposition-level authority:** Part E of Stevens’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg and Sotomayor.
+
+**Operative remedy or transition:** The Court granted North Carolina summary judgment on Count II and denied the plaintiffs’ cross-motion.
+
+##### Was North Carolina’s legislative withdrawal effective without a separate showing of good faith?
+
+**Holding:** Article 7(G) allows withdrawal by legislative repeal. A State with an operating regional facility must keep it available for four years after the Commission receives the Governor’s written verification of repeal. Under Article 7(H), unilateral withdrawal ends thirty days after the second host facility begins operating. Withdrawal after that point requires unanimous Commission approval and congressional consent. North Carolina had no operating facility and the second facility had not opened. The Compact’s reservation of sovereign authority and its express withdrawal terms leave no additional judicial good-faith condition on the July 1999 repeal.
+
+**Proposition-level authority:** Part F of Stevens’s opinion, joined by Scalia, Thomas, Ginsburg and Roberts. All nine Justices sustained the withdrawal.
+
+For judicial review of the Commission’s breach finding and the disposition of the equitable counts in this original action, see [Federal Courts](../HOLDINGS.md#what-weight-must-the-court-give-the-compact-commissions-own-finding-of-breach). For the Commission’s participation over North Carolina’s immunity objection, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#may-the-commission-participate-against-a-state-when-its-claim-and-requested-relief-coincide-with-those-of-the-plaintiff-states).
+
 ### Federal election financing power and state authority
 
 #### McConnell v. Federal Election Commission, 540 U.S. 93 — federal election authority and reserved state powers
@@ -5388,6 +5518,31 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 **Limits and questions not reached:** The United States’ 2005 withdrawal from the Optional Protocol left its substantive Article 36 obligations in force.
 
 **Later-authority backlinks:** [Medellín v. Texas, No. 06-984, March 25, 2008 — domestic effect of the Avena judgment in a case it names](../HOLDINGS.md#must-texas-reopen-a-successive-application-because-the-avena-judgment-names-the-prisoner).
+
+### Joint authority over international relocation under the Hague Child Abduction Convention
+
+#### Abbott v. Abbott, 560 U.S. 1 (2010) — rights of custody and treaty interpretation
+
+**Docket or dockets:** No. 08-645.
+**Decided:** May 17, 2010.
+
+##### Is a parent’s legally required consent to international relocation a right of custody?
+
+**Holding:** The child’s habitual-residence law determines what authority a parent has. Articles 3 and 5(a) of the Hague Convention classify a joint right to decide whether the child may leave that country as a right of custody. Unilateral removal without the legally required assent breaches that right even if the other parent alone controls daily care. Visitation, information or authority to take a child elsewhere for a limited period, standing alone, confers access for which article 21 provides assistance.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg and Roberts.
+
+**Material application:** Article 49 of Chilean Minors Law 16,618 entitled the father to grant, condition or refuse permission. A court could authorize a move if consent could not be given or was withheld without good reason. Neither the father nor a court authorized this move. His right arose by law and did not depend on an order separately barring departure.
+
+**Treatment of earlier authority:** The Court rejected *Croll v. Croll*’s distinction between directing relocation and withholding consent that the law requires for it.
+
+##### What weight do the Executive’s interpretation and foreign decisions carry in construing the shared residence right?
+
+**Holding:** The Executive’s considered interpretation and the weight of contracting States’ decisions confirm the reading of articles 3 and 5 supplied by their text. The weight of a foreign decision depends on the authority held under that country’s law. This construction requires neither unanimity among treaty partners nor acceptance of the Executive’s interpretation as conclusive.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Scalia, Kennedy, Ginsburg and Roberts.
+
+For the conditions and proof required for an order of return, see *Abbott v. Abbott*, No. 08-645, May 17, 2010, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-must-the-requested-court-order-return-and-who-must-establish-a-ground-for-refusal).
 
 ### Presidential implementation of an international judgment
 

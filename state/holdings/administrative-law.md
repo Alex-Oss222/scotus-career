@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Administrative Law
 
@@ -782,6 +782,27 @@ Final agency action, cause of action, ripeness and exhaustion are unnecessary to
 - Thunder Basin Coal Co. v. Reich, January 19, 1994: uses scheme-specific channel analysis, distinguishing its meaningful later-review route.
 - Lincoln v. Vigil, May 24, 1993: preserves the limits of its particular discretionary allocation; it creates no general military or executive immunity.
 - Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952): preserves actual constitutional limits without converting every alleged statutory mistake into a constitutional cause of action.
+
+### Judicial review of a structural challenge to the accounting oversight board
+
+#### Free Enterprise Fund v. Public Company Accounting Oversight Board, 561 U.S. 477 (2010) — pre-enforcement review
+
+**Docket or dockets:** No. 08-861.
+**Decided:** June 28, 2010.
+
+##### Must an inspected firm incur a sanction before seeking review of the Board’s constitutional authority?
+
+**Holding:** An inspected accounting firm may bring its structural challenge to the Board in district court under 28 U.S.C. §1331. The securities laws’ provision for review of final SEC orders in a court of appeals does not displace that jurisdiction where no such order affords meaningful review, the challenge is collateral to enforcement, and its resolution calls for no special accounting expertise.
+
+**Proposition-level authority:** Breyer’s Part I, unanimous.
+
+**Material application:** The firm could challenge the authority of the regulator already inspecting it without defying a requirement or contesting an unrelated Board rule in the hope of raising the constitutional issue.
+
+**Limits and questions not reached:** A challenge to a particular sanction follows the statutory route through the SEC and the court of appeals.
+
+**Treatment of earlier authority:** *Thunder Basin Coal Co. v. Reich* requires attention to the review actually available. The Mine Act provided an effective channel for the specific claim in that case.
+
+For the tenure and appointment of Board members, see [Constitutional Structure, removal and appointment of accounting oversight board members](../HOLDINGS.md#removal-and-appointment-of-accounting-oversight-board-members).
 
 ### Federal personnel grievances and exhaustion of administrative review
 
@@ -1969,6 +1990,25 @@ For coverage of agency-employed companions under the 1975 rule, see [Labor and E
 
 **Material application:** Labor explained its final choice by reference to the statutory focus on the services performed and its administration of analogous exemptions.
 
+### Continuing membership in a group exercising delegated Board authority
+
+#### New Process Steel, L.P. v. National Labor Relations Board, 560 U.S. 674 (2010) — Board delegation and quorum
+
+**Docket or dockets:** No. 08-1457.
+**Decided:** June 17, 2010.
+
+See also [direct-review remedy](../HOLDINGS.md#what-relief-follows-a-timely-direct-challenge-to-orders-issued-by-the-undersized-board-group) in Federal Courts: Immunities and Remedies.
+
+##### Can two members continue exercising delegated NLRB authority after the third member leaves office?
+
+**Holding:** Under §3(b) of the National Labor Relations Act, a group must continuously have at least three members to exercise the Board’s delegated powers. Two may form a quorum to conduct business while a third remains a member but is absent or recused from the case. Once a departure reduces the group itself to two, it loses adjudicatory authority. The full Board must have three to act, including to designate another group.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia and Roberts.
+
+**Material application:** The December 2007 delegation to three then-serving Board members was valid, but a member’s appointment expired before the other two decided the company’s two cases. The statutory vacancy protection did not preserve a group of the required size.
+
+**Treatment of earlier authority:** *Nguyen* distinguishes lawful tribunal membership from a quorum of participating members. Assignment of particular cases to an appellate panel does not establish continuing authority for this standing delegation over future cases.
+
 ### Mining-permit control, temporal operation and correction
 
 #### National Mining Association v. United States Department of the Interior
@@ -2275,6 +2315,25 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 - Good Samaritan Hospital v. Shalala: applied to considered administration within statutory commands and to the requirement of actual agency reasons; counsel's litigation assertions receive no substitute status.
 - Wisconsin Department of Health and Family Services v. Blumer: applied to distinguish permission to use a method from the independent circumstances in which the statute commands action; no general exemption from a corrective duty follows.
 
+### State denials and backstop transmission permits
+
+#### Edison Electric Institute v. Piedmont Environmental Council, 558 F.3d 304 (4th Cir. 2009) (judgment below)
+
+**Docket or dockets:** No. 09-343.
+**Decided:** June 14, 2010.
+
+##### Does a timely, definitive state denial open federal transmission-siting jurisdiction under the one-year clause?
+
+**Holding:** Under the 2005 version of Federal Power Act §216(b)(1)(C)(i), the Federal Energy Regulatory Commission may invoke the one-year ground only if the state application remains undecided more than one year after the later of its filing or designation of the national interest corridor. A final state denial within that year ends the period of inaction. The subsequent passage of time confers no authority under that clause to review the denial.
+
+**Proposition-level authority:** Justice Scalia’s opinion of the Court, joined by Stone-Zsela, Kennedy, Thomas, Roberts and Sotomayor.
+
+**Limits and questions not reached:** Independent grounds remain available where the State lacks siting authority or authority to consider interstate benefits, a transmitting utility cannot apply because it serves no end-use customers in the State, or conditions on state approval would defeat significant congestion reduction or make construction economically infeasible. Even with a corridor designation and a qualifying ground, a permit requires notice, an opportunity for hearing and statutory findings on interstate transmission, the public interest, congestion relief and consumer protection or benefit, national energy policy and energy independence. A modification must also maximize use of existing tower or structure capacity as far as reasonably and economically possible.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment setting aside Order No. 689 and the rehearing order insofar as they authorized permitting after a timely final denial was affirmed. The Fourth Circuit’s separate environmental-review rulings lay outside the grant.
+
+**Treatment of earlier authority:** *United States v. Mead Corp.* asks whether Congress entrusted the asserted interpretive choice to the agency. *National Cable & Telecommunications Assn. v. Brand X Internet Services* requires courts to enforce the boundaries of that delegation. Formal rulemaking did not authorize the Commission to enlarge the statutory threshold.
+
 ### Review of negotiated wholesale electricity rates
 
 #### Morgan Stanley Capital Group Inc. v. Public Utility District No. 1 of Snohomish County, 554 U.S. 527 (2008)
@@ -2290,9 +2349,13 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Proposition-level authority:** Thomas’s Part I, joined by Stone-Zsela, Scalia and Kennedy, a majority of the seven participating Justices. Breyer and Roberts took no part.
 
+**Current-force modification:** *NRG Power Marketing* extends the presumption for a freely negotiated rate to a proceeding brought by a nonparty, including a state commission, and to FERC’s own review. A nonparty may challenge the bargain’s formation. Ordinary rate review applies if a defect directly and materially impaired that bargain.
+
 **Material application:** A high price or marketwide turmoil alone does not establish an impaired bargain. Manipulation in another market can impair the negotiation if it actually affected the parties’ alternatives.
 
 **Treatment of earlier authority:** *Mobile* protects agreed rates against unilateral change. *Sierra* permits the Commission to rely on a price negotiated between parties with opposing interests. The presumption reaches market-based tariff contracts.
+
+**Later-authority backlinks:** [NRG Power Marketing, January 13, 2010 — review of a nonparty’s challenge to a contract rate](../HOLDINGS.md#whether-a-nonpartys-challenge-to-a-negotiated-wholesale-power-rate-changes-fercs-standard-of-review).
 
 ##### What public harm justifies changing a freely negotiated wholesale power rate?
 
@@ -2300,9 +2363,13 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia and Kennedy, four of the seven participants.
 
+**Current-force modification:** *NRG Power Marketing* extends the serious-public-harm requirement to a nonparty seeking a change in a freely negotiated rate. The nonparty retains its statutory right to complain, and changing the complainant does not lower the showing needed to displace the rate.
+
 **Limits and questions not reached:** A price above marginal production cost alone establishes no excessive burden. A utility’s ability to stay in business does not resolve the burden on its customers.
 
 **Treatment of earlier authority:** *Sierra* preserves the public-interest safeguard over the life of the contract and requires the same showing from a purchasing utility as from a seller.
+
+**Later-authority backlinks:** [NRG Power Marketing, January 13, 2010 — review of a nonparty’s challenge to a contract rate](../HOLDINGS.md#whether-a-nonpartys-challenge-to-a-negotiated-wholesale-power-rate-changes-fercs-standard-of-review).
 
 ##### What contract-specific findings must FERC make on manipulation and the burden on customers?
 
@@ -2313,6 +2380,50 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 **Operative remedy or transition:** Affirmed on alternative grounds and remanded in both dockets, 5–2. FERC must support and explain its findings. Under §206 the Commission or complainant bears the burden of proving unlawfulness. After the necessary hearing and finding, FERC must order the prospective correction required. The Court prescribed no replacement price or refund.
 
 **Treatment of earlier authority:** *New York v. FERC* governs the §206 burden, hearing, finding and prospective remedy. *Consumers Energy* requires substantial evidentiary support for the Commission’s findings under its chosen standard. Under *California ex rel. Lockyer*, reviewing courts judge the agency’s own reasons and cannot supply missing findings by setting a price themselves.
+
+#### NRG Power Marketing, LLC v. Maine Public Utilities Commission, 558 U.S. 165 (2010)
+
+**Docket or dockets:** No. 08-674.
+**Decided:** January 13, 2010.
+
+##### Whether a nonparty’s challenge to a negotiated wholesale power rate changes FERC’s standard of review
+
+**Holding:** Under §§205 and 206 of the Federal Power Act, the presumption that a freely negotiated wholesale rate is just and reasonable applies regardless of who initiates review. FERC must use it on its own initiative or on the complaint of a contracting party, a nonparty consumer, a State or a state commission. A nonparty retains its statutory right to complain.
+
+**Proposition-level authority:** Thomas’s opinion of the Court, joined by every Justice except Stevens.
+
+**Material application:** Ordinary rate review applies if unlawful conduct or another defect directly and materially impaired the particular negotiation. High prices or general market disruption alone do not show such a defect. A valid bargain may be displaced for serious public harm, including a threat to continued service, excessive burdens on consumers or undue discrimination. Private loss does not suffice. In assessing consumer burdens FERC must consider the full term, alternatives, who paid and the price protection the contract provided. A later fall in market prices alone does not settle the issue.
+
+**Limits and questions not reached:** Including payments or a pricing mechanism in a settlement does not establish that a bargain set each price. The Court did not classify the transition payments or future auction-clearing prices, or decide whether FERC could independently select a comparable standard for a rate outside the presumption.
+
+**Operative remedy or transition:** The Court reversed the D.C. Circuit insofar as it exempted nonparty complaints from the contract-rate presumption. On remand it must classify each disputed rate and address the independent-authority question for any rate outside the rule. In a §206 proceeding FERC or the complainant bears the burden of proving unlawfulness. After the required hearing and finding, FERC must prescribe and explain a lawful prospective rate.
+
+**Treatment of earlier authority:** *Mobile* protects against unilateral displacement of the agreed price. *Sierra* preserves relief against serious public harm. The Court extends *Morgan Stanley*’s rule for contract rates to outside complainants. *New York v. FERC* governs the §206 burden and prospective correction.
+
+### Wholesale capacity auction requirements and state generation authority
+
+#### Connecticut Department of Public Utility Control v. FERC (judgment below, 569 F.3d 477)
+
+**Docket or dockets:** No. 09-277.
+**Decided:** June 21, 2010.
+
+##### May FERC review the capacity quantity used to set a regional wholesale auction price?
+
+**Holding:** Sections 205 and 206 of the Federal Power Act authorize FERC to review a practice that directly sets the interstate wholesale rate. A capacity auction's demand quantity serves this function when the amount that purchasers must procure determines how offers clear and what capacity providers receive. The court independently determines the limits of statutory authority and reviews contested technical findings on the agency record.
+
+**Proposition-level authority:** Unanimous opinion of the Court by Thomas.
+
+**Treatment of earlier authority:** *New York v. FERC* requires identification of the transaction or service subject to regulation. *NRG Power Marketing v. Maine Public Utilities Commission* addresses the presumption applicable to a genuinely negotiated rate, a question distinct from jurisdiction over an auction input.
+
+##### Did federal approval of the New England capacity requirement displace state authority over generating facilities?
+
+**Holding:** A procurement requirement governing the wholesale market remains within federal authority under §201(b)(1) even if the resulting price encourages new capacity. The orders compel no decision about siting, construction, technology or operation of an identified generating facility. Connecticut retains the authority the Act reserves over those facilities.
+
+**Proposition-level authority:** Unanimous opinion of the Court by Thomas.
+
+**Operative remedy or transition:** The denial of both petitions for review was affirmed. The regional operator may continue to apply the approved Installed Capacity Requirement.
+
+**Treatment of earlier authority:** *Edison Electric Institute v. Piedmont Environmental Council* governs the statutory conditions for compulsory federal siting. Approval of the auction quantity did not exercise that power.
 
 ### Wholesale electricity tariffs and refunds for misbilling
 

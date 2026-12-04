@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Federal Courts
 
@@ -969,6 +969,37 @@ For the other questions in Nebraska v. Wyoming, decided May 30, 1995, No. 108, O
 
 - Durfee v. Duke, 375 U.S. 106 — applied; adjudication between private parties does not bind the states on their boundary.
 - California v. Arizona, 440 U.S. 59 — applied to the actual interstate controversy; it does not withdraw otherwise lawful private-title jurisdiction.
+
+### Joinder and original jurisdiction over an unallocated interstate water supply
+
+#### Mississippi v. City of Memphis, 570 F.3d 625 (5th Cir. 2009) (judgment below)
+
+**Docket or dockets:** No. 09-289.
+**Decided:** June 28, 2010.
+
+##### Does Rule 19(a) require joinder of a State when a damages award against municipal users would determine that State’s share of a common aquifer?
+
+**Holding:** A State is a required party when an award for water drawn by municipal users would necessarily establish that the plaintiff State had an exclusive entitlement to the disputed quantity, impairing the absent State’s ability to protect its share. Proof that pumping moved water across the state line cannot by itself establish that legal entitlement.
+
+**Proposition-level authority:** Roberts’s opinion for a unanimous Court.
+
+**Material application:** No decree, compact or federal statute fixed the share Mississippi claimed. Memphis and its utility could defend their pumping but could not represent Tennessee’s interest in water for its other users.
+
+**Limits and questions not reached:** A claim to enforce an already fixed share might leave the interstate allocation untouched. Evidence of cross-border flow may bear on injury if both sovereigns are properly before the court.
+
+**Treatment of earlier authority:** *Nebraska v. Wyoming* allowed evidence that groundwater development threatened a decree allocation. The practical hydraulic connection also identifies which sovereign interests a damages judgment over an unallocated aquifer would affect.
+
+##### May the district court proceed against the city and utility when the necessary decision between States falls within this Court’s exclusive original jurisdiction?
+
+**Holding:** Joining Tennessee would require the district court to decide an interstate controversy reserved to this Court by 28 U.S.C. §1251(a). Rule 19(b) requires dismissal without prejudice because an award among the present parties would impair Tennessee’s interest and could not adequately resolve the controversy. Reducing the damages, reserving Tennessee’s formal rights or staying the suit in the absence of a proceeding to fix the allocation would not cure the defect.
+
+**Proposition-level authority:** Roberts’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The Court decides no general rule of groundwater ownership, entitlement, compensable injury, quantity or method of allocation. It does not decide whether to grant leave to bring an original action.
+
+**Operative remedy or transition:** The Court affirms dismissal without prejudice. Mississippi may seek leave to sue Tennessee in an original action.
+
+**Treatment of earlier authority:** *Mississippi v. Louisiana* reserves actual controversies between States to this Court while allowing independently adjudicable claims involving other parties to proceed in district court. *Republic of the Philippines v. Pimentel* looks to practical prejudice, possible protections, the adequacy of a judgment among the parties present and the remedy available after dismissal.
 
 ### Federal merits failure and pendent jurisdiction
 
@@ -2382,6 +2413,62 @@ For Title VII’s workforce element and the effect of raising it after judgment 
 
 **Treatment of earlier authority:** *Steel Co.* requires actual jurisdiction and gives no controlling weight to casual jurisdictional labels. *Kontrick*’s distinction between adjudicatory power and mandatory court rules extends to statutory coverage limits. *Eberhart* illustrates forfeiture of a nonjurisdictional defense.
 
+### Copyright registration, federal jurisdiction and class settlements
+
+#### Reed Elsevier, Inc. v. Muchnick, 559 U.S. 154 (2010)
+
+**Docket or dockets:** No. 08-103.
+**Decided:** March 2, 2010.
+
+##### Does copyright registration limit federal subject-matter jurisdiction over claims included in a proposed class settlement?
+
+**Holding:** For covered suits alleging infringement of a United States work, preregistration or registration under 17 U.S.C. § 411(a) is a mandatory filing prerequisite. Federal-question and copyright jurisdiction under 28 U.S.C. §§ 1331 and 1338(a) extends to claims concerning unregistered works, and the district court may consider a settlement covering them.
+
+**Proposition-level authority:** Thomas on the statutory classification, unanimous among the eight participants. Sotomayor took no part. Only Thomas, Scalia, Kennedy and Roberts joined the lead opinion’s further explanation of *Bowles*.
+
+**Limits and questions not reached:** The statute excepts § 106A(a) attribution and integrity actions. An applicant refused registration after properly submitting the deposit, application and fee may sue by serving notice and a copy of the complaint on the Register. The Register has sixty days to appear on registrability, and the court may decide the issue without that appearance. To use the separate route for a work first fixed during its transmission, the owner must notify the alleged infringer at least forty-eight hours before fixation, identifying the work, the specific time and source of its first transmission, and the intent to secure copyright. If § 411(a) requires registration, the owner must register within three months after first transmission.
+
+**Treatment of earlier authority:** *Arbaugh v. Y & H Corp.* requires a clear indication that the condition limits jurisdiction. *Zipes*, *Kontrick* and *Eberhart* distinguish enforcement of a mandatory rule from subject-matter jurisdiction. *Bowles* retains its construction of the deadline for a reopened appeal, and *John R. Sand & Gravel* retains the Court’s settled construction of the Court of Federal Claims deadline. Lower-court descriptions of registration do not settle its status.
+
+##### Did judicial estoppel prevent the publishers from defending jurisdiction?
+
+**Holding:** Judicial estoppel does not bar a party that obtained no judicial success on a clearly inconsistent position. Reliance on adverse circuit law in valuing claims before a mediator did not establish that the District Court accepted a jurisdictional bar. The publishers asserted jurisdiction and lost in the Second Circuit.
+
+**Proposition-level authority:** Thomas, Stevens, Scalia, Kennedy, Ginsburg, Breyer and Roberts joined this ground. Stone-Zsela agreed in the disposition alone.
+
+**Treatment of earlier authority:** *New Hampshire v. Maine* asks whether a court accepted the earlier position and a change would confer an unfair advantage or impose an unfair detriment.
+
+##### Did any party invoke § 411(a) to oppose settlement approval?
+
+**Holding:** Defending a settlement allocation by pointing to the lower value of unregistered claims did not invoke the filing requirement against approval. The objectors challenged allocation and representation, and the appointed amicus could not supply a party objection below.
+
+**Proposition-level authority:** Thomas and the same six colleagues joined the ground. Stone-Zsela agreed in the disposition alone.
+
+**Limits and questions not reached:** The Court left open timely assertion of the defense, waiver, forfeiture, enforcement on the judge’s initiative, and possible grounds for settlement approval if registration had been jurisdictional.
+
+**Operative remedy or transition:** The Second Circuit’s judgment was reversed. It must address the outstanding certification and fairness objections, including representation and treatment of unregistered claims.
+
+**Treatment of earlier authority:** *Hallstrom v. Tillamook County* required enforcement of a presuit notice requirement that a party had actually invoked.
+
+### Exchange Act jurisdiction and the territorial coverage of securities claims
+
+#### Morrison v. National Australia Bank Ltd., 561 U.S. 247 (2010) — jurisdiction over an Exchange Act claim
+
+**Docket or dockets:** No. 08-1191.
+**Decided:** June 24, 2010.
+
+For the transaction requirement and the dependent control-person count, see [Business and Commercial Law](../HOLDINGS.md#which-transactions-may-support-a-private-damages-claim-under-exchange-act-10b).
+
+##### Does a foreign purchase deprive a federal court of jurisdiction over a substantial Exchange Act claim?
+
+**Holding:** A substantial claim to enforce an Exchange Act duty or liability invokes exclusive federal jurisdiction under §27. Section 10(b)’s territorial reach is a question of statutory coverage decided on the merits under Rule 12(b)(6). The court has power to decide that question even if the pleaded transaction falls outside the Act.
+
+**Proposition-level authority:** Kennedy’s opinion, Part I, unanimous among the eight participants. Sotomayor took no part.
+
+**Material application:** The defendants also sought dismissal on the merits, and the location and nature of the purchases were undisputed. The Court could affirm the dismissal on that preserved ground.
+
+**Treatment of earlier authority:** *Arbaugh v. Y & H Corp.* requires a clear indication from Congress to treat a coverage condition as jurisdictional. *Reed Elsevier v. Muchnick* applies that distinction when Congress separately addresses federal jurisdiction and what the claimant must establish.
+
 ### Preserved claims and disavowed legal arguments
 
 #### Lebron v. National Railroad Passenger Corp.
@@ -2595,6 +2682,31 @@ For the other questions in Johnson v. Miller (Miller v. Johnson / Abrams v. John
 **Operative remedy or transition:** The Ninth Circuit’s judgment as to Powerex was vacated with instructions to dismiss its appeal. Its separate directions to dismiss claims against the federal power agencies stood.
 
 **Treatment of earlier authority:** *Waco* permitted review of a distinct dismissal conclusive after remand. *Kircher* distinguishes an unreviewable forum determination from a merits ruling. *Osborn* involved a statute making removal certification conclusive. The applicable version of §1447(d) expressly excepted civil-rights removal under §1443.
+
+### Class-action remands and corporate diversity citizenship
+
+#### Hertz Corp. v. Friend, 559 U.S. 77 (2010)
+
+**Docket or dockets:** No. 08-1107.
+**Decided:** February 23, 2010.
+
+##### May the Supreme Court review a court of appeals’ decision on a class-action remand?
+
+**Holding:** When a court of appeals accepts an appeal from a class-action remand under 28 U.S.C. §1453(c), the Supreme Court may review the appellate judgment on certiorari under §1254(1). Section 1453(c)’s deadline governs the court of appeals. The appeal is deemed denied if that court has entered no final judgment within 60 days of filing the appeal or within a valid extension. All parties may agree to an extension of any length, or the court may extend the time by up to ten days for good cause and in the interests of justice.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Treatment of earlier authority:** Under *Felker v. Turpin*, a limit on one avenue of review does not silently repeal a separate jurisdictional grant. *Powerex Corp. v. Reliant Energy Services* applies the ordinary bar of §1447(d) to colorably jurisdictional remands. Section 1453(c) expressly opens appellate review of this class of orders.
+
+##### Where is a corporation’s principal place of business for diversity citizenship?
+
+**Holding:** In addition to its citizenship in its State of incorporation, §1332(c)(1) makes a corporation a citizen of the State containing the single place where its senior officers actually direct and coordinate the enterprise as a whole. A genuine headquarters ordinarily answers that description. The party invoking federal jurisdiction must establish disputed jurisdictional facts by competent proof.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** Large statewide totals of employees, facilities or sales do not locate the place of actual direction. A nominal office, mailing address, occasional board meeting or declaration on a form does not suffice.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was vacated. The employees may challenge Hertz’s evidence of direction from New Jersey on remand. Hertz bears the burden of establishing jurisdiction.
 
 ### Reasoned grants, vacaturs, and remands
 
@@ -3145,6 +3257,33 @@ For the governing law and the landowners’ claimed beneficiary rights in *Smith
 
 No precedent is overruled.
 
+### Federal class procedure and state limitations on aggregation
+
+#### Shady Grove Orthopedic Associates, P.A. v. Allstate Insurance Co., 559 U.S. 393 (2010)
+
+**Docket or dockets:** No. 08-1008.
+**Decided:** March 31, 2010.
+
+##### Whether Rule 23 and New York’s penalty-class restriction govern the same procedural question
+
+**Holding:** Federal Rule of Civil Procedure 23 governs whether claimants who individually may seek the same state remedy may proceed together in a federal class action. New York CPLR § 901(b) bars class recovery of a penalty or statutory minimum unless the law creating the remedy specifically permits class recovery. Applied to the interest claims here, that restriction conflicts with Rule 23 because it bars the procedure even when the federal requirements are met.
+
+**Proposition-level authority:** Parts I and II of Sotomayor’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Thomas and Roberts.
+
+**Treatment of earlier authority:** Hanna v. Plumer directs courts first to determine whether the Federal Rule covers the dispute, then whether it validly governs. Erie Railroad Co. v. Tompkins preserves state substantive law in diversity cases without displacing a valid Federal Rule on point.
+
+##### Whether applying Rule 23 to New York’s overdue-insurance-interest claims modifies a substantive right
+
+**Holding:** The Rules Enabling Act, 28 U.S.C. § 2072(b), permits aggregation of these claims because liability, proof and the amount recoverable by each claimant remain the same. A greater aggregate payment caused by bringing more valid claims does not enlarge anyone’s right to the statutory two-percent monthly interest.
+
+**Proposition-level authority:** Parts I and II of Sotomayor’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Thomas and Roberts.
+
+**Limits and questions not reached:** Six Justices decide the validity of applying Rule 23 to this restriction. No majority adopts a general test for a state limit on aggregation integral to the underlying right. Four would look to what the Federal Rule regulates and two would also examine the state restriction’s substantive operation. Their agreement here supplies no additional controlling rationale under Marks. A state limit on each claimant’s compensation still governs.
+
+**Operative remedy or transition:** The dismissal under § 901(b) is reversed. On remand the courts must resolve any remaining jurisdictional questions, make Rule 23(a) and (b) findings, and adjudicate any claims that proceed. The judgment neither certifies a class nor awards interest.
+
+**Treatment of earlier authority:** Sibbach v. Wilson & Co. recognizes federal rulemaking authority over the manner of adjudication. Gasperini v. Center for Humanities preserves an applicable state measure of individual compensation. Amchem Products v. Windsor requires independent findings on the certification criteria for the proposed class.
+
 ### Finality and adequate independent state grounds
 
 #### Pennsylvania v. Labron; Pennsylvania v. Kilgore, 518 U.S. 938 (1996)
@@ -3190,6 +3329,21 @@ For [firearm enhancement](../HOLDINGS.md#whether-omission-of-the-firearm-finding
 **Holding:** Section 1257(a) allows review of a state judgment resting on a federal determination that a sentencing error invariably requires resentencing. An unresolved state-law objection that might later dispose of the case cannot make the existing judgment independent of federal law.
 
 **Proposition-level authority:** Thomas’s Part I, unanimous.
+
+#### Florida v. Powell, 559 U.S. 50 (2010) — federal jurisdiction
+
+**Docket or dockets:** No. 08-1175.
+**Decided:** February 23, 2010.
+
+For the adequacy of Tampa’s warning, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#whether-tampas-warning-communicated-the-right-to-have-counsel-present-during-questioning).
+
+##### Whether Florida rested suppression of Powell’s statement on an adequate and independent state ground
+
+**Holding:** The Court may review a state judgment that fairly appears to rest primarily on federal law or on interwoven state and federal law when the adequacy and independence of a state ground are unclear on the face of the decision and the state court does not plainly identify a sufficient state basis. Florida’s court assessed the warning under its understanding of *Miranda*. Its references to the state constitution and *Traylor v. State* did not say that state law independently required suppression.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part II, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Stevens alone would dismiss for want of jurisdiction.
+
+**Treatment of earlier authority:** *Michigan v. Long* and *Arizona v. Evans* permit review of a federal suppression premise where the state court has not clearly identified an independently sufficient state ground.
 
 ### Review of a state injunction resting on a federal land-trust premise
 
@@ -4259,6 +4413,21 @@ For the application to the statewide majority-vote default and the limited injun
 
 **Treatment of earlier authority:** Cox's four practical-finality routes are preserved. Ritchie, including note 7, is distinguished because these remaining proceedings have substantive work and later review can effectively correct the restriction; merely identifying a possible later appeal would not suffice. Richards involved a conclusively terminated or preordained controversy, Sullivan an issue surviving further outcomes, Labron/Kilgore the State's lack of effective later review whichever side prevailed, and Casarotto threatened loss of the arbitration forum through continued litigation. None supplies the missing predicate here. Robertson's §1988 principles and Newport's municipal punitive-damages bar receive no new application.
 
+#### Reust v. Alaska — finality of the state judgment
+
+**Docket or dockets:** No. 09-195.
+**Decided:** April 27, 2010.
+
+See Property and Economic Rights on [ownership of the punitive award and due process in enforcing Alaska’s share](../HOLDINGS.md#did-alaska-take-the-claimants-property-by-enforcing-its-statutory-share-of-punitive-damages).
+
+##### Is an ownership judgment final under §1257(a) when the remaining state accounting cannot change the entitlement?
+
+**Holding:** A state high court’s conclusive determination of ownership is final for Supreme Court review when the remand only implements fixed directions on costs and interest. The fact that the accounting can change the net dollars payable does not make the adjudicated entitlement contingent.
+
+**Proposition-level authority:** Stevens and the seven other Associate Justices join the finality rationale. Stone-Zsela joined the exercise of jurisdiction without adopting a ground.
+
+**Treatment of earlier authority:** Cox Broadcasting Corp. v. Cohn permits review where only implementation remains. Jefferson v. City of Tarrant and Florida v. Thomas applied ordinary finality where further proceedings could still affect the entitlement or the ultimate disposition.
+
 ### Multidistrict transfer and statutory remand
 
 #### Lexecon Inc. v. Milberg Weiss Bershad Hynes & Lerach
@@ -4601,6 +4770,31 @@ DeCarlo v. Fry, Second Circuit Nos. 97-7702, 97-7704 and 97-7754; no separate Su
 
 For Ringuette v. City of Fall River, decided June 11, 1998, lower No. 96-1107, on personal immunity on the July 1992 protective-custody record, see Civil Rights, Protective-custody detention and qualified immunity.
 
+### Relation back after naming the wrong defendant
+
+#### Krupski v. Costa Crociere S.p.A., 560 U.S. 538 (2010)
+
+**Docket or dockets:** No. 09-337.
+**Decided:** June 7, 2010.
+
+##### Whose understanding and what notice determine whether an amendment naming a new defendant relates back?
+
+**Holding:** Under Rule 15(c)(1)(C), the amended claim must arise from the conduct, transaction or occurrence pleaded or attempted in the timely complaint. Within the Rule 4(m) service period, the added defendant must have received notice sufficient to defend the merits without prejudice and known or had reason to know it would have been sued except for a mistake about the proper party’s identity. Notice may be informal. Knowing both parties’ names can coexist with a mistake about their roles. An informed choice to sue only one is different.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion, unanimous on the rule and its application. Stone-Zsela and Scalia withheld assent only from two passages relying on the Advisory Committee’s Notes about naming government defendants and informal notice.
+
+**Material application:** The complaint described the carrier’s acts in the same shipboard accident. Costa Crociere knew its sales agent had been named, shared the agent’s counsel and had timely notice sufficient to defend. Although the ticket listed the carrier, the common branding and agent’s handling of the claim gave the carrier reason to recognize the mistake.
+
+**Treatment of earlier authority:** *Mayle v. Felix* requires a common core of operative facts in the timely and amended pleadings. *Nelson v. Adams USA, Inc.* distinguished a deliberate later effort to charge a new defendant and preserves that defendant’s opportunity to answer and defend.
+
+##### Can the plaintiff’s delay independently defeat relation back once the rule’s conditions are satisfied?
+
+**Holding:** A qualifying amendment must receive the original filing date. The time under Rule 4(m), ordinarily 120 days in this action, governs the defendant’s notice and knowledge. Leave, amendment and service of the amendment may follow. Undue delay may affect leave under Rule 15(a). Once leave is granted, the plaintiff’s conduct bears on the mistake inquiry only insofar as it informs what the added defendant reasonably understood within the service period.
+
+**Proposition-level authority:** Justice Sotomayor’s opinion, unanimous on this rule.
+
+**Operative remedy or transition:** The Eleventh Circuit’s limitations judgment was reversed. The amendment naming the carrier related back, and the carrier could defend the negligence claim and damages on remand.
+
 ### Presented questions and distinct instruction objections
 
 #### Bryan v. United States
@@ -4796,6 +4990,8 @@ Related questions in Securities and Exchange Commission v. First Jersey Securiti
 
 **Proposition-level authority:** Opinion of the Court (Thomas). All nine Justices adopt Thomas's Part I; nine direct rationale votes.
 
+**Current-force modification:** The former definition governs claims subject to the 1986 text. For matters governed by Pub. L. 111-148, § 10104(j)(2), effective March 23, 2010, an individual qualifies as an original source in either of two ways. The individual may voluntarily give the Government the information underlying the claim’s allegations or transactions before the public disclosure. Alternatively, the individual may have knowledge independent of the public disclosure that materially adds to the disclosed allegations or transactions and voluntarily provide that information to the Government before filing. Congress gave no direction to apply the new conditions to earlier events.
+
 **Material application:** Section 3730(e)(4)(A) bars an action based upon public disclosure of allegations or transactions in a criminal, civil or administrative hearing; in a congressional, administrative or Government Accounting Office report, hearing, audit or investigation; or from the news media, unless the action is brought by the Attorney General or the person bringing it is an original source. This decision applies the original-source definition without adopting a comprehensive construction of based upon.
 
 Congress supplied both knowledge conditions and a specific prefiling disclosure condition. The aim of preventing derivative bounty litigation cannot substitute an earlier publication clock. Direct knowledge and independent knowledge remain distinct requirements; neither employment nor a claim to insider status proves both. Lexecon supports applying the enacted conditions without inserting an additional procedural barrier. Brogan preserves written statutory limits rather than a free-standing policy exception. Oubre likewise requires performance of statutory protections rather than replacing them with an unprovided prerequisite; none of those decisions decides original-source facts here. The Sixth Circuit reasoned that the first person to sound the alarm alone deserves the reward, but its added chronology condition excludes persons who may satisfy Congress's definition. The Court does not reward copied allegations: genuine knowledge and voluntary disclosure remain to be proved.
@@ -4806,17 +5002,23 @@ Congress supplied both knowledge conditions and a specific prefiling disclosure 
 - Brogan preserves the enacted boundary without importing its separate criminal holding.
 - Oubre is applied to statutory conditions without importing its separate waiver rules.
 
+**Later-authority backlinks:** [False Claims Act public-disclosure amendment](https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm), Pub. L. 111-148, § 10104(j)(2), 124 Stat. 901–902 (effective March 23, 2010), replacing the original-source definition in § 3730(e)(4)(B).
+
 ##### Correcting the deadline does not establish jurisdiction or fraud
 
 **Holding:** The qui tam claim returns for application of the actual public-disclosure and original-source conditions; this judgment does not declare McKenzie an original source or establish jurisdiction. Even assuming the identified public disclosures trigger §3730(e)(4)(A), the exception requires the prescribed knowledge and voluntary governmental disclosure before filing, and dismissal remains available if those conditions fail.
 
 **Proposition-level authority:** Opinion of the Court (Thomas). The eight Associate Justices adopt Thomas's Part II: Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight direct rationale votes. Stone-Zsela agrees with vacatur and factual remand but supplies his different additional construction in a separate writing.
 
+**Current-force modification:** The jurisdictional inquiry on remand remains governed by the former text. For matters governed by Pub. L. 111-148, § 10104(j)(2), effective March 23, 2010, § 3730(e)(4)(A) directs dismissal of an action or claim, unless the Government opposes, when substantially the same allegations or transactions were publicly disclosed through one of three channels. These are a federal criminal, civil or administrative hearing to which the Government or its agent was a party, a congressional, Government Accountability Office or other federal report, hearing, audit or investigation, or the news media. The Attorney General may bring the action, and a private action may proceed under either route in the [amended original-source definition](../HOLDINGS.md#original-source-status-has-a-prefiling-condition-not-a-prepublication-condition). Congress gave no direction to apply this replacement to earlier events.
+
 **Material application:** The assumed public predicates are the reported Dorris state-court suit concerning South Central Bell's practices, the Falsetti federal qui tam suit involving a different BellSouth subsidiary, and their news coverage. The earlier workplace knowledge, substantially overlapping complaint passages, and timing and content of government communication require their own record treatment. Similar language is relevant evidence; it does not automatically decide the origin of every factual allegation. Conversely, dispatcher experience does not establish every original-source fact. Sealed filing and government service under §3730(b)(2) cannot simply be assumed to satisfy voluntary disclosure before filing, and government declination proves neither original-source status nor fraud. The extra prepublication deadline is sufficient to require vacatur, so the Court does not select a comprehensive construction of based upon. Steel Co. preserves jurisdictional inquiry distinct from substantive merits without repealing the provision's express jurisdictional form. Separately, §3730(b)(5) prohibits a person other than the Government from intervening or bringing a related action based on facts underlying a pending private FCA action. Section 3730(e)(3) bars a private action based on allegations or transactions that are the subject of a civil suit or administrative civil money penalty proceeding in which the Government is already a party. Neither distinct bar is adjudged applicable merely from similar allegations.
 
 **Treatment of earlier authority:**
 
 - Steel Co. retains the distinction between jurisdiction and substantive liability without displacing this express statutory jurisdictional condition.
+
+**Later-authority backlinks:** [False Claims Act public-disclosure amendment](https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm), Pub. L. 111-148, § 10104(j)(2), 124 Stat. 901–902 (effective March 23, 2010), changing the disclosure channels and the direction to dismiss in § 3730(e)(4)(A).
 
 Related questions in United States ex rel. McKenzie v. BellSouth Telecommunications, Inc., 1998-09-28, dockets 97-850, appear under Labor and Employment — False Claims Act retaliation and independent protected activity.
 
@@ -5891,6 +6093,27 @@ For the findings required to bind Oracle and enforce the award, see *Sarhank Gro
 
 For the timely-nomination equality holding and confined Childress relief in Reform Party, April 10, 2000, Third Circuit Nos. 96-3677 and 97-3359, see Election Law — Equal nomination opportunity and confined relief.
 
+### Collateral attacks on final bankruptcy confirmation orders
+
+#### United Student Aid Funds, Inc. v. Espinosa, 559 U.S. 260 (2010) — finality and notice
+
+**Docket or dockets:** No. 08-1134.
+**Decided:** March 23, 2010.
+
+See Bankruptcy on [the judge’s duty to find undue hardship before confirmation](../HOLDINGS.md#what-finding-must-the-bankruptcy-judge-make-before-confirming-a-plan-that-would-discharge-covered-student-debt).
+
+##### Is a final confirmation order void for omitting an adversary proceeding and an undue-hardship finding despite timely notice to the creditor?
+
+**Holding:** An unappealed confirmation order discharging student-loan interest binds a creditor under § 1327(a) when the bankruptcy court had adjudicatory power and the creditor received timely, specific notice and a meaningful opportunity to object. Failure to make the hardship finding or to serve the summons and complaint in an adversary proceeding was error correctable on direct review. Neither made the order void under Civil Rule 60(b)(4), which reaches exceptional jurisdictional defects or deprivation of constitutionally adequate notice or opportunity to be heard.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** United received the plan specifying payment of principal and discharge of interest, filed a proof of claim and had the opportunity to contest confirmation or appeal. Sections 1334 and 157 authorized the court to confirm the plan and determine dischargeability.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment enforcing the order was affirmed. United must cease collecting the discharged interest.
+
+**Treatment of earlier authority:** *Mullane* requires notice that communicates the proposed action in time to respond. *Adair* and *Travelers Indemnity Co. v. Bailey* give effect to a final bankruptcy order against a person bound by it who could have sought timely review.
+
 ### Finality and enforcement of a bankruptcy court’s orders
 
 #### Travelers Indemnity Co. v. Bailey, 557 U.S. 137 (2009) — finality and notice
@@ -5942,6 +6165,27 @@ For the claims covered by those orders, see [Bankruptcy](../HOLDINGS.md#which-di
 - Peacock retains its independent-action jurisdiction limit and distinction between enforcement and a new obligation; this existing patent action receives no jurisdictional dismissal on that ground.
 - Weisgram retains authority for final judgment after an actual fair opportunity; it does not excuse withholding the first opportunity to defend a personal claim.
 - Kentucky v. Graham retains its relationship between merits liability and a fee award in its own civil-rights setting; it does not itself decide this patent-related personal claim.
+
+### Opportunity to defend before a liability sanction
+
+#### HCA Health Services of Oklahoma, Inc. v. Shinn
+
+**Docket or dockets:** No. 09-311 (Oklahoma Court of Civil Appeals No. 104,093).
+**Decided:** April 21, 2010.
+
+##### What notice and opportunity to answer does due process require before a discovery sanction determines liability?
+
+**Holding:** The party must receive notice reasonably identifying the alleged misconduct and the proposed loss of its right to contest liability, with a meaningful chance to answer before decision. An opponent’s express request followed by a contested hearing can suffice without an advance announcement of the judge’s likely ruling.
+
+**Proposition-level authority:** Kennedy for a unanimous Court in Part II.
+
+**Material application:** The Shinns identified the discovery order, requested default on liability in writing and renewed the request at a hearing where HCA could contest the alleged violation and the sanction. A directed verdict had the same consequence as the requested default. A generic warning of penalties or a later damages hearing alone would not have afforded that opportunity.
+
+**Limits and questions not reached:** State law governs the choice among sanctions that satisfy the federal notice requirement.
+
+**Operative remedy or transition:** The Court affirmed the judgment on notice. The liability determination and the ensuing damages judgment stand.
+
+**Treatment of earlier authority:** Mullane requires timely notice conveying the action threatened. Nelson v. Adams USA, Inc. requires an opportunity to answer before liability attaches. United Student Aid Funds, Inc. v. Espinosa gives effect to actual notice of the particular proposal and a chance to object.
 
 ### Enforcement of claims transferred for collection
 
@@ -6183,6 +6427,23 @@ For the effect of deliberate elicitation and the limits on impeachment, see [Cri
 **Proposition-level authority:** Scalia’s opinion for the Court, joined by Kennedy, Souter, Thomas, Breyer and Roberts, reached the federal question on this ground.
 
 **Treatment of earlier authority:** *Cox Broadcasting Corp. v. Cohn* and *Kansas v. Marsh* permit review of a conclusive state determination of federal law when the remaining proceedings would foreclose effective later review by the State.
+
+### Federal finality of a state order granting a new trial
+
+#### Delaware v. Cooke — review before retrial, judgment below 977 A.2d 803 (Del. 2009)
+
+**Docket or dockets:** No. 09-570.
+**Decided:** June 29, 2010.
+
+##### May the Court review Delaware’s binding Sixth Amendment ruling before Cooke is retried?
+
+**Holding:** The order granting Cooke a new trial was final for review under 28 U.S.C. §1257(a). Delaware’s highest court conclusively decided the federal right to counsel, the ruling would bind the trial court on retrial, an acquittal could foreclose effective review at the State’s request, and no independent state ground supported the new-trial judgment.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Treatment of earlier authority:** *Cox Broadcasting Corp. v. Cohn*, *Kansas v. Marsh* and *Kansas v. Ventris* permit review of a conclusive federal ruling before further state proceedings when the ruling will bind those proceedings and the State may lose its opportunity for effective review.
+
+The accused’s choice to maintain innocence, the trial judge’s duty on notice of a conflict, and the remedy for counsel’s contrary concession are set out under Criminal Procedure in [*Delaware v. Cooke*](../HOLDINGS.md#who-chooses-whether-to-maintain-factual-innocence-when-counsel-proposes-a-concession-of-guilt), No. 09-570, decided June 29, 2010.
 
 ### Immediate review of state decrees under Cox
 
@@ -7441,6 +7702,31 @@ The EMTALA duty is under Administrative Law, and the hospital civil-action requi
 
 **Treatment of earlier authority:** Cohen and Coopers & Lybrand supply the cumulative collateral-order requirements; Digital Equipment requires category-based importance and effective unreviewability rather than personal hardship.
 
+### Collateral-order review of attorney-client privilege disclosures
+
+#### Mohawk Industries, Inc. v. Carpenter, 558 U.S. 100 (2009)
+
+**Docket or dockets:** No. 08-678.
+**Decided:** December 8, 2009.
+
+##### Whether an order compelling disclosure over an attorney-client privilege objection is immediately appealable under § 1291
+
+**Holding:** An order compelling disclosure over an attorney-client privilege objection does not qualify as a collateral order under 28 U.S.C. § 1291. Effective unreviewability is assessed across the category. Although disclosure itself cannot be undone, a new trial excluding the communication and its fruits, together with other available protections, sufficiently safeguards the public interest in candid legal advice to require ordinary final-judgment review.
+
+**Proposition-level authority:** Breyer’s opinion on collateral-order review joined by Stone-Zsela, Stevens, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor.
+
+**Limits and questions not reached:** Protective orders can restrict use and disclosure. Section 1292(b) allows written certification of a controlling legal question presenting substantial ground for disagreement when immediate appeal may materially advance the litigation’s ultimate termination. The court of appeals may permit review on application within ten days after entry. Mandamus requires inadequate ordinary means, a clear and indisputable right and circumstances making issuance appropriate. Refusal to disclose can permit review of Rule 37 sanctions after final judgment, or earlier review of an independently appealable contempt adjudication, at least for criminal punishment. An ordinary discovery sanction alone does not permit immediate appeal.
+
+**Operative remedy or transition:** All nine Justices affirmed dismissal of the collateral-order appeal. The asserted waiver did not create appellate jurisdiction. The underlying privilege and waiver issues and the separate denial of mandamus were outside the decision.
+
+**Treatment of earlier authority:** *Cohen v. Beneficial Industrial Loan Corp.* supplies cumulative requirements for immediate appeal. Failure of effective unreviewability suffices here. *Digital Equipment Corp. v. Desktop Direct, Inc.* and *Will v. Hallock* require a category-wide assessment of the public interest at risk. *Upjohn Co. v. United States* and *Swidler & Berlin v. United States* identify the interest in predictable confidentiality for legal advice. *Sell v. United States* involved irreversible interference with bodily integrity. *Cunningham v. Hamilton County* preserves final-judgment review of ordinary discovery sanctions.
+
+##### How a new class-wide right of immediate appeal for privilege disclosure orders should be considered
+
+**Holding:** A new route to interlocutory appeal for this class of orders should be considered through the rulemaking process Congress authorized. Section 2072(c) permits rules defining finality under § 1291, and § 1292(e) permits rules authorizing additional interlocutory appeals. The grants of rulemaking power do not themselves authorize an appeal.
+
+**Proposition-level authority:** Breyer’s opinion on rulemaking joined by Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor.
+
 ### Practical finality of state speech-pleading judgments
 
 #### Nike, Inc. v. Kasky, 539 U.S. 654
@@ -7831,6 +8117,60 @@ For compact measurement and compensation in Kansas, December 7, 2004, No. 105, O
 **Limits and questions not reached:** The deferred matters concern calibration and future compliance. The accepted 1997–1999 period ruling does not dispose of distinct calibration, acreage, credit or monitoring objections; a developed dispute remains returnable when it can affect compliance or relief.
 
 **Operative remedy or transition:** The fifteen identified questions may await decision-material information through the existing reference. The conforming decree must preserve either State’s ability to return a concrete dispute to the Special Master and the Supreme Court’s ultimate independent review and correction of demonstrated noncompliance.
+
+### Intervention in interstate water-apportionment actions
+
+#### South Carolina v. North Carolina, 558 U.S. 256 (2010)
+
+**Docket or dockets:** No. 138, Original.
+**Decided:** January 20, 2010.
+
+##### When a nonstate applicant may intervene in an original interstate apportionment action
+
+**Holding:** An applicant whose State is already a party must establish both a compelling interest of its own, distinct from its State’s constituents’ ordinary interests, and the State’s inability to represent that interest properly. Naming a nonstate defendant in another original action does not give a nonstate entity the right to intervene on its own motion.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia and Kennedy on the rule and all three applications.
+
+**Treatment of earlier authority:** *New Jersey v. New York* presumes that a State represents its residents’ common interests in the water supply and puts both showings on the applicant.
+
+##### Whether Charlotte’s interbasin transfer permit qualified the city to intervene
+
+**Holding:** Charlotte’s permit for a large interbasin transfer served its residents’ demand for water, an interest North Carolina represented. South Carolina sought a division between States and no decree directed against Charlotte. The size of its transfer did not establish the distinct interest required for intervention.
+
+**Proposition-level authority:** Breyer’s five-Justice opinion supplies the controlling grounds. All nine joined the judgment sustaining the exception and excluding Charlotte.
+
+##### Whether the Catawba River Water Supply Project could represent the counties’ shared undertaking
+
+**Holding:** The Project could intervene because its continued operation as a single supply for counties in both States was a compelling interest neither State could adequately represent. Each State could pursue its own residents’ needs while impairing their shared undertaking.
+
+**Proposition-level authority:** Breyer’s five-Justice opinion sustained the Project’s admission.
+
+##### Whether Duke Energy’s interstate operating obligations justified intervention
+
+**Holding:** Duke could intervene to protect its obligations as operator of an integrated federally licensed reservoir and generation system and as a participant in interstate minimum-flow and drought arrangements. Neither State represented Duke’s responsibility to operate the whole system for both States. Offering technical evidence as a nonparty could not represent that interest.
+
+**Proposition-level authority:** Breyer’s five-Justice opinion sustained Duke’s admission.
+
+**Operative remedy or transition:** The Special Master’s reference continued with the Project and Duke as parties. The Court left the allocation of water and the terms of any decree for decision on the merits.
+
+### Judicial determination of breach in an original compact action
+
+#### Alabama v. North Carolina, 560 U.S. 330 (2010) — judicial review on exceptions
+
+**Docket or dockets:** No. 132, Original.
+**Decided:** June 1, 2010.
+
+##### What weight must the Court give the Compact Commission’s own finding of breach?
+
+**Holding:** In an interstate compact action the Court decides disputed facts and law concerning breach independently unless the compact clearly gives the commission’s determinations binding or deferential force. Article 7(C) makes this Commission the judge of admission and membership qualifications. Neither that provision nor the Commission’s authority to interpret the Compact in administering sanctions gives its breach determination special weight in the States’ suit.
+
+**Proposition-level authority:** Part D of Stevens’s opinion, joined by Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela agreed with the disposition only on this question.
+
+**Treatment of earlier authority:** *Texas v. New Mexico*, 462 U.S. 554, requires clear compact authority before a commission’s decision can control judicial determination of an interstate dispute.
+
+**Operative remedy or transition:** The rulings on Counts I and II did not decide unjust enrichment, promissory estoppel, or money had and received. In Part G all nine Justices denied North Carolina summary judgment on Counts III–V without prejudice. The Master must identify the claimant, legal basis and relief on each count and may take evidence as needed. The Court retained original jurisdiction without deciding entitlement to equitable recovery.
+
+The Compact’s sanctions, licensing and withdrawal terms are under [Constitutional Structure](../HOLDINGS.md#could-the-southeast-interstate-low-level-radioactive-waste-management-commission-impose-the-monetary-sanctions-at-issue). The scope of the Commission’s participation is under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#may-the-commission-participate-against-a-state-when-its-claim-and-requested-relief-coincide-with-those-of-the-plaintiff-states).
 
 ### Domestic antidumping review and international-law arguments
 
@@ -8377,6 +8717,27 @@ For the disallowance of a fee claim based on the subject counsel litigated and t
 
 For the common statutory definition of modification and the 1980 rules governing annual increases, see [Environmental Law](../HOLDINGS.md#emissions-increases-from-modifications-to-existing-generating-units), this case, No. 05-848, April 2, 2007.
 
+### Later-arising grounds for direct review of a Clean Air Act exemption
+
+#### American Chemistry Council v. Sierra Club, reviewing *Sierra Club v. EPA*, 551 F.3d 1019 (D.C. Cir. 2008)
+
+**Docket or dockets:** No. 09-495.
+**Decided:** June 24, 2010.
+
+##### When does withdrawal of a binding safeguard start a new period for review of an older Clean Air Act exemption?
+
+**Holding:** Under Clean Air Act §307(b)(1), a petition challenging an older rule after the original review period must rest solely on a ground that arose later and must be filed within sixty days after that ground arose. An amendment removing an enforceable duty attached to an exemption can supply a new ground for challenging the exemption as it operates without that duty. The petitioner must identify the change in legal obligations and when it took effect.
+
+**Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Sotomayor.
+
+**Material application:** The 1994 exemption required sources to carry out a plan during startup, shutdown and malfunction. The 2002 and 2003 amendments changed permit incorporation and public access. Only in 2006 did EPA eliminate the duty to follow the plan. Sierra Club filed within sixty days of that change and challenged the resulting absence of enforceable plan adherence. An unsolicited comment and EPA’s later refusal to reconsider did not independently renew the period. A challenge to an unrelated standard requires its own timely ground.
+
+**Limits and questions not reached:** The validity of the general exemption and the standards EPA could adopt in its place were outside the question presented. The Court left the D.C. Circuit’s ruling on those issues undisturbed.
+
+**Operative remedy or transition:** The Court affirmed. The D.C. Circuit’s vacatur of the general exemption in 40 C.F.R. §63.6(f)(1) and (h)(1) remains effective for covered sources during startup, shutdown and malfunction.
+
+**Treatment of earlier authority:** *Whitman v. American Trucking Associations* supports review of the legal duties EPA put into effect. *Environmental Defense v. Duke Energy Corp.* requires use of the statutory direct-review channel. Sierra Club used that channel within the period for its new ground.
+
 ### Pleading discriminatory selection by a named official
 
 #### Ashcroft v. Iqbal, 556 U.S. 662 (2009) — sufficiency of the complaint
@@ -8397,6 +8758,31 @@ For the legal immunity appeal and the officer’s personal responsibility, see [
 **Operative remedy or transition:** The judgment as to both officers is vacated. The current claims against them must be dismissed. The lower court may consider leave to amend under Rule 15. An amended claim must satisfy Rule 8 before merits discovery against the officer.
 
 **Treatment of earlier authority:** *Bell Atlantic Corp. v. Twombly* supplies the ordinary civil pleading rule. A lawful explanation can bear on what the facts support, but cannot defeat a reasonable competing inference. Facts about a directive, classification design or differential treatment can support intent without an admission.
+
+### Pleading and amendment of an incarceration-based voting claim
+
+#### Simmons v. Galvin, 575 F.3d 24 (1st Cir. 2009) (judgment below) — pleading and amending the voting claim
+
+**Docket or dockets:** No. 09-920.
+**Decided:** June 17, 2010.
+
+See also [incarcerated voters](../HOLDINGS.md#when-does-felony-disqualification-during-incarceration-violate-2-of-the-voting-rights-act) in Election Law.
+
+##### What allegations plausibly connect criminal-process discrimination to a Massachusetts prisoner’s ballot loss?
+
+**Holding:** Under Rules 8 and 12(c), the well-pleaded facts, accepted as true and read together, must support a reasonable inference that an identified discriminatory practice affects who incurs the conviction or custody causing disqualification. Neither trial evidence, a numerical threshold nor exclusion of every alternative explanation is required. Here allegations of racial disparities in imprisonment, language barriers, unrepresentative jury pools and minority underrepresentation at the bench and bar did not explain how those conditions affected disqualifying outcomes in Massachusetts.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, joined by Scalia, Kennedy, Thomas and Roberts on the sufficiency of this pleading under governing law.
+
+**Treatment of earlier authority:** *Twombly* and *Iqbal* require facts supporting the causal inference. *Swierkiewicz* distinguishes pleading a claim from proving an evidentiary case.
+
+##### What opportunity to amend follows vacatur of the categorical §2 dismissal directive?
+
+**Holding:** Because the court of appeals had foreclosed even a sufficiently pleaded §2 claim, the prisoners must be allowed to file one amended count identifying the challenged practice, the affected population and the connection to convictions or custody producing ballot loss. The district court must test that pleading under Rule 8 before merits discovery. Voting relief requires proof of the statutory elements.
+
+**Proposition-level authority:** Stone-Zsela’s Part III on reopening and the opportunity to amend is supported by Stevens, Ginsburg, Breyer and Sotomayor. Those four would also have sustained the existing pleading. A different five held the existing complaint insufficient under Rule 8.
+
+**Operative remedy or transition:** Vacate the categorical directive and remand the statutory count for the permitted amendment without disturbing the independent ex post facto judgment.
 
 ### Factual grounds for relief under Rule 8
 
@@ -8449,11 +8835,15 @@ For the allegations of carrier agreement tested in *Twombly*, see [Antitrust](..
 
 **Proposition-level authority:** Thomas, Parts I–II, joined by Stone-Zsela, Scalia, Kennedy, Souter and Roberts. Breyer took no part.
 
+**Current-force modification:** Rockwell’s claim-by-claim jurisdictional rule and direct-knowledge requirement govern the former text. For claims governed by Pub. L. 111-148, § 10104(j)(2), effective March 23, 2010, the court must dismiss an action or claim when substantially the same allegations or transactions have been made public through an [amended statutory channel](../HOLDINGS.md#correcting-the-deadline-does-not-establish-jurisdiction-or-fraud), unless the Government opposes dismissal, the Attorney General brings the action or the relator qualifies under the amended definition. A relator may voluntarily give the Government the underlying information before the public disclosure, or have independent knowledge materially adding to the public allegations or transactions and voluntarily give it to the Government before suit. Congress gave no direction to apply these changes to earlier events. The United States retains its independent authority to sue.
+
 **Material application:** The amended pleadings and final pretrial order determine which allegations remain. A new detail about the same fraud differs from a substitution of the facts creating liability. The relator predicted a piping failure, but the verdict rested on defective blocks caused by a later change in cement proportions that he did not know about. His earlier disclosure and knowledge of other transactions gave him no share of that verdict.
 
 **Limits and questions not reached:** The grant did not include the constitutionality of private enforcement.
 
 **Treatment of earlier authority:** McKenzie v. BellSouth supplies separate knowledge and prefiling-disclosure requirements. A relator need neither identify the source behind a public report nor disclose to the Government before that report becomes public.
+
+**Later-authority backlinks:** [False Claims Act public-disclosure amendment](https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm), Pub. L. 111-148, § 10104(j)(2), 124 Stat. 901–902 (effective March 23, 2010), replacing the former jurisdictional bar and private original-source conditions.
 
 ##### May the United States keep its recovery when the relator does not qualify?
 
@@ -8464,6 +8854,43 @@ For the allegations of carrier agreement tested in *Twombly*, see [Antitrust](..
 **Operative remedy or transition:** The Court reversed the Tenth Circuit’s judgment sustaining the relator’s recovery. Scalia, Kennedy, Souter, Thomas and Roberts entered a simple reversal. The Government keeps its judgment and the relator receives no share on the claims tried.
 
 **Treatment of earlier authority:** Vermont Agency establishes the relator’s Article III standing through a partial assignment of the Government’s claim. The assignment remains subject to statutory limits on recovery.
+
+### The False Claims Act’s former public-disclosure bar
+
+#### Graham County Soil and Water Conservation District v. United States ex rel. Wilson, 559 U.S. 280 (2010)
+
+**Docket or dockets:** No. 08-304.
+**Decided:** March 30, 2010.
+
+##### Which version of § 3730(e)(4) governs Wilson’s pending 2001 action?
+
+**Holding:** The former False Claims Act governs Wilson’s claims. The March 23, 2010 amendment changed the permissible disclosure channels, the required relationship to the allegations, the original-source exception and the Government’s power to oppose dismissal. Applying those changes could alter exposure to a private suit for completed conduct, and Congress gave no instruction to apply them retrospectively to Wilson’s pending action.
+
+**Proposition-level authority:** Scalia, joined by Stone-Zsela, Stevens, Kennedy, Thomas, Ginsburg and Roberts, for all three questions.
+
+**Treatment of earlier authority:** *Landgraf* requires attention to congressional direction and changed legal consequences for completed events. *Hughes Aircraft* applies that inquiry to statutory changes affecting exposure to private False Claims Act litigation.
+
+##### Can state or local administrative materials trigger the former jurisdictional bar?
+
+**Holding:** A state or local administrative report, hearing, audit or investigation may qualify as a public-disclosure source under former § 3730(e)(4)(A). A source’s state or local origin is no ground to exclude it. The information must actually have become public and disclosed allegations of fraud or transactions revealing fraud.
+
+**Proposition-level authority:** Scalia for the same seven Justices.
+
+**Limits and questions not reached:** Delivery to a government employee does not itself establish publicity. An irregularity in procurement need not disclose a kickback or false certification. Actual federal awareness cannot replace the statutory conditions.
+
+**Material application:** The Fourth Circuit had excluded the county-commissioned audit and state report solely because of their governmental origin.
+
+##### When does a qualifying public disclosure bar an operative claim under the former statute?
+
+**Holding:** For each claim based upon allegations or transactions publicly disclosed through a statutory channel, the court lacks jurisdiction unless the Attorney General brings the action or the relator is an original source. Under the former law, the relator needs direct and independent knowledge underlying the operative allegations, including amendments, and must voluntarily have supplied the information to the Government before suit. She need not have supplied it first, before public disclosure, or to the source of the disclosure.
+
+**Proposition-level authority:** Scalia for the same seven Justices.
+
+**Limits and questions not reached:** The Court did not settle the full meaning of “based upon.” The Government had not intervened.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment was reversed for findings on actual publicity and content, the relation to each claim, and Wilson’s own knowledge and prefiling disclosures. Only a claim satisfying the bar without an applicable exception must be dismissed. Fraud liability and prevailing-defendant fees were left unresolved.
+
+**Treatment of earlier authority:** *Rockwell* requires a claim-specific inquiry and recognizes the Government’s independent authority. *McKenzie* requires voluntary prefiling disclosure without a first-in-time or prepublication condition. The earlier *Graham County* ruling, 545 U.S. 409, concerned the limitations period for retaliation alone.
 
 ### Time for review after withdrawal of territorial appellate jurisdiction
 

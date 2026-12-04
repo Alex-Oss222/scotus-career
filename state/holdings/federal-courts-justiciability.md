@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Federal Courts: Justiciability
 
@@ -69,6 +69,65 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 - Heck and Edwards retain their bounded invalidation prerequisite and express former-prisoner/realistic-opportunity reservations; no affirmative section 1983 exception or universal bar is added.
 
 **Later-authority backlinks:** Randell v. Johnson, judgment below 227 F.3d 300, April 25, 2001: partial resolution of the expressly reserved civil invalidation question.
+
+### Mootness of a challenge to early-release eligibility during supervised release
+
+#### Burkey v. Marberry
+
+**Docket or dockets:** No. 08-1428.
+**Decided:** May 3, 2010.
+
+##### Can a ruling on eligibility for discretionary early release redress a restraint after imprisonment has ended?
+
+**Holding:** A prisoner serving the challenged sentence satisfies the custody requirement of 28 U.S.C. § 2241 when he files. After release from prison, Article III requires a concrete prospect that a favorable decision could alleviate a continuing restraint. Indirect relief through the sentencing court can suffice if the record connects the habeas ruling to a likely occasion for that court to change supervision. The bare possibility that a favorable opinion might persuade another court to exercise its discretion is insufficient.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** Setting aside the Bureau of Prisons’ once-only treatment policy could establish Burkey’s eligibility for consideration under § 3621(e)(2)(B). For a prisoner convicted of a nonviolent offense who successfully completes treatment, the Bureau may still deny a reduction or grant up to one year. Supervision began on actual release. The Pennsylvania habeas court could neither shorten a completed prison term nor change the Ohio judgment. The record identified no reason a ruling on eligibility would affect the Ohio court’s supervision decision.
+
+**Operative remedy or transition:** Dismissal for mootness was affirmed without deciding the policy’s validity. The Ohio sentencing court may already consider Burkey’s confinement history. After consideration of the applicable § 3553(a) factors, it may change conditions before supervision ends under § 3583(e)(2), or end supervision after one year under § 3583(e)(1) if his conduct and the interest of justice warrant it.
+
+**Treatment of earlier authority:** *Spencer v. Kemna* separates custody at filing from the continuing need for redress. *Lopez v. Davis* preserves the Bureau’s discretion after a prisoner becomes eligible. *United States v. Johnson* forecloses automatic credit against supervision and leaves adjustment to the sentencing court. *Toledo-Flores v. United States* allowed relief on direct appeal of the very judgment imposing the continuing condition.
+
+### State registration after a federal juvenile-supervision condition expires
+
+#### United States v. Juvenile Male, 560 U.S. 558 (2010)
+
+**Docket or dockets:** No. 09-940.
+**Decided:** June 7, 2010.
+
+##### When can continued state registration sustain a challenge to an expired federal supervision condition?
+
+**Holding:** After federal juvenile supervision expires, the respondent must identify a concrete continuing consequence of the challenged condition that a favorable federal judgment would be sufficiently likely to redress. Continued inclusion on Montana’s registry could meet that requirement if registration depends on the validity of the federal condition and invalidating it could support removal. If Montana imposes the duty independently, that registration alone cannot sustain the controversy. Any other concrete consequence requires its own assessment.
+
+**Proposition-level authority:** Per curiam certification order. The Court disclosed no tally or individual positions.
+
+**Limits and questions not reached:** The Court did not decide the source of the Montana obligation, whether the controversy was moot, whether federal law independently required registration, or the ex post facto question concerning the pre-enactment juvenile adjudication.
+
+**Operative remedy or transition:** The Court certified to the Supreme Court of Montana whether continued registration depends on the validity of the expired federal condition or rests on an independent state duty. Montana may reformulate the question under its Rule 15. The Court retained the petition and left the Ninth Circuit’s judgment in place.
+
+**Treatment of earlier authority:** *Spencer v. Kemna* requires a continuing, redressable consequence after the challenged restraint expires. *Carr v. United States* addresses the sequence of elements in a federal failure-to-register prosecution and does not determine the source of a Montana duty.
+
+### A return on present custody and available relief in an extradition challenge
+
+#### Noriega v. Pastrana, 564 F.3d 1290 (11th Cir. 2009) (judgment below)
+
+**Docket or dockets:** No. 09-35.
+**Decided:** June 29, 2010.
+
+##### How may the Court determine whether an American respondent can still afford relief from extradition when present custody and control are uncertain?
+
+**Holding:** Article III requires a judicially enforceable form of relief at the time of decision. Preventive relief may still be effective if an American respondent controls the surrender. A completed surrender would foreclose prevention, but continuing authority over the restraint could support other effective relief, even if partial. On this record the Court retained jurisdiction and deferred judgment to determine those facts.
+
+**Proposition-level authority:** Per curiam interlocutory order. All nine Justices agreed to retain the case and defer judgment pending current jurisdictional facts. Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor adopted the procedure requiring a return in this Court first.
+
+**Material application:** Certification of extraditability, earlier United States custody and French assurances did not establish who held Noriega or what an American respondent could do. A request for repatriation and the possibility of diplomatic persuasion alone did not show that an enforceable order could afford relief.
+
+**Limits and questions not reached:** The Court made no finding whether surrender had occurred or American control continued. It reserved mootness, the ultimate treatment of the Eleventh Circuit’s judgment, the scope of §5(a) of the Military Commissions Act of 2006 and the questions under the Third Geneva Convention. It did not decide the merits of extradition or repatriation.
+
+**Operative remedy or transition:** The respondent must identify the custodian, place and legal basis of detention, the date and authority for any transfer, any stay or authorization under Supreme Court Rule 36, and any continuing American restraint, joint control, undertaking or other concrete power to afford relief. The return must identify an effective order and explain how it would work. Noriega may respond. If a material fact is disputed, the Court may order a limited remand for findings after hearing both parties and require a report back. The order left the judgment below in place and issued no stay.
+
+**Treatment of earlier authority:** *Church of Scientology of California v. United States* recognizes effective partial relief as sufficient. *Al-Marri v. Spagone* distinguishes a change of custodian during the same restraint from custody under independent process. *United States v. Juvenile Male* permits retention while the Court obtains facts needed to determine redressability.
 
 ### Mootness and decree scope
 
@@ -742,6 +801,40 @@ For the other questions in In re Askin, Fourth Circuit No. 94-5428, decided Dece
 
 **Treatment of earlier authority:** Church of Scientology and Calderon v. Moore preserve review when some concrete effective relief remains despite completion of underlying events.
 
+#### Wong v. Belmontes, 558 U.S. 15 (2009)
+
+**Docket or dockets:** No. 08-1263.
+**Decided:** November 16, 2009.
+
+##### Whether another challenge to a sentence presents a live controversy after a binding writ has already supplied the full remedy
+
+**Holding:** An additional constitutional attack on a sentence presents a live Article III dispute only if deciding it could change the parties’ legal position, even in part. When an independently binding writ already requires the same correction and the additional claim could remove no separate consequence, an appellate court lacks jurisdiction to decide it. A merits adjudication entered after that defect arose must be vacated and the claim dismissed.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous.
+
+**Limits and questions not reached:** Neither performance, penalty prejudice nor the force of rebuttal evidence concerning an earlier killing could affect the remedy. The Court reached none of those issues.
+
+**Operative remedy or transition:** The Ninth Circuit’s 2008 judgment was vacated only as to assistance at the original penalty proceeding, with directions to dismiss that claim. The conviction stands. The District Court continues to supervise the *Ayers* writ, which bars execution under the original sentence if California fails, within the time allowed, to begin a lawful penalty proceeding or impose a lawful noncapital sentence.
+
+**Treatment of earlier authority:** *Ayers v. Belmontes*, 549 U.S. 7, independently binds California. *Church of Scientology of California v. United States* permits adjudication when even partial relief remains. In *Calderon v. Moore*, a successful appeal could lift the obligation to retry. *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* addresses loss of a controversy after judgment, whereas the defect here preceded the additional merits ruling.
+
+#### Federal Express Corp. v. EEOC — enforcement after production on another charge
+
+**Docket or dockets:** No. 08-1500 (Ninth Circuit No. 06-16864, 558 F.3d 842 (2009)).
+**Decided:** April 21, 2010.
+
+See Labor and Employment on [continued EEOC investigation after the employee receives a right-to-sue notice](../HOLDINGS.md#may-the-eeoc-investigate-after-a-right-to-sue-notice-and-the-employees-participation-in-a-private-class-action).
+
+##### Does production on a different charge moot enforcement of an EEOC subpoena?
+
+**Holding:** An enforcement dispute remains live if the employer has delivered the information on another charge but contests the Commission’s right to retain and use it on the charge under investigation. A private class’s access to the information does not give the agency that right. If equivalent access and use have already been secured, the party seeking further enforcement must identify the relief still available.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Operative remedy or transition:** The order secures use of the personnel-file information for Merritt’s investigation subject to applicable confidentiality protections. FedEx receives credit for equivalent compliance and need not produce identical material twice.
+
+**Treatment of earlier authority:** Church of Scientology of California v. United States makes the availability of effective judicial relief decisive even after disclosure.
+
 ### Review of a continuing nondebtor release in a consummated plan
 
 #### In re Metromedia Fiber Network, Inc., 416 F.3d 136 (judgment below) — review after plan implementation
@@ -1201,6 +1294,23 @@ For the recruiting-access condition and congressional funding power, see [Consti
 
 **Proposition-level authority:** Ginsburg’s Part I, joined by all eight participating Justices.
 
+### Beachfront owners’ injury and objections to review
+
+#### Stop the Beach Renourishment, Inc. v. Florida Department of Environmental Protection, 560 U.S. 702 (2010) — association’s injury and scope of review
+
+**Docket or dockets:** No. 08-1151 (Florida Supreme Court Nos. SC06-1447 and SC06-1449).
+**Decided:** June 17, 2010.
+
+See also [preexisting title, accretion and access](../HOLDINGS.md#what-property-must-a-claimant-establish-when-challenging-a-state-judgment-as-a-taking) in Property and Economic Rights.
+
+##### Could the association obtain review of the alleged loss of its members’ beachfront property rights?
+
+**Holding:** The association alleged concrete injury to its members’ adjoining parcels. The local governments waived their nonjurisdictional objections based on the association’s lack of title in its own name and the owners’ failure first to seek compensation by omitting them from their briefs opposing certiorari. The Court could reach the claims concerning the two asserted property interests.
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices. Stevens took no part.
+
+**Limits and questions not reached:** The distinct due-process attack on the Act was omitted below and only obliquely raised in the petition. The Court did not review it or decide how the waived objections would fare if properly presented.
+
 ### Mootness and educational placement
 
 #### Tyler Murray v. Montrose County School District RE-1J
@@ -1268,6 +1378,25 @@ For the recruiting-access condition and congressional funding power, see [Consti
 **Proposition-level authority:** Opinion of the Court (Stevens), unanimous.
 
 **Limits and questions not reached:** The meaning of Article XXVIII and any constitutional challenge in future live litigation remain open. No mandatory certification requirement is adopted.
+
+#### Alvarez v. Smith, 558 U.S. 87 (2009) — mootness
+
+**Docket or dockets:** No. 08-351.
+**Decided:** December 8, 2009.
+
+For the equitable disposition in this case, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-end-of-the-separate-state-forfeiture-proceedings-warranted-vacatur-of-the-federal-appellate-judgment).
+
+##### Whether named claimants may seek prospective forfeiture hearings after all their property disputes have ended
+
+**Holding:** An action seeking only prospective hearings under state forfeiture law becomes moot once no hearing can alter any named claimant’s possession, no certified class retains a stake and no named claimant shows a reasonable expectation of suffering the same deprivation again. A possible repetition involving other owners supplies no individual stake.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous on mootness.
+
+**Material application:** All three vehicles had been returned. Two cash claimants defaulted and another settled for a partial return. A pending certification motion mentioning damages and restitution did not change the operative complaint or establish a class.
+
+**Limits and questions not reached:** The Court did not decide what process Illinois owed for retaining cash or vehicles. Dismissal of these prospective claims creates no independent bar to a later damages action.
+
+**Treatment of earlier authority:** *Arizonans for Official English v. Arizona* requires a continuing claim for effective relief. *Krimstock v. Kelly* continues to govern a live challenge to prolonged retention of an instrumentality vehicle without equivalent prompt neutral review.
 
 ### Death during review of a term of imprisonment
 
@@ -1461,6 +1590,43 @@ For the separate questions in Pic-A-State Pennsylvania, Inc. v. Reno, 1997-04-28
 - Vacco and Glucksberg remain decisions permitting their specified prohibitions. Neither requires prohibition, validates Oregon's safeguards or supplies opponents' standing.
 - Tanford's actual continuing exposure, Jeffries's live-relief boundary, Chicago's distinction between jurisdiction and merits, and Rouse's supported-threat requirement remain intact; none decides this statute's duties.
 
+### Pre-enforcement review of instruction for a designated organization
+
+#### Holder v. Humanitarian Law Project, 561 U.S. 1 (2010) — pre-enforcement review of proposed instruction
+
+**Docket or dockets:** Nos. 08-1498 and 09-89.
+**Decided:** June 21, 2010.
+**Companion or consolidated matters:** The Government's petition (No. 08-1498) and the plaintiffs' cross-petition (No. 09-89) concerned the same as-applied challenge.
+
+##### Which proposed courses or advocacy projects presented a live pre-enforcement challenge to §2339B?
+
+**Holding:** Definite plans for arguably protected expression, coupled with a credible threat of enforcement under an operative criminal statute, permit pre-enforcement review. The students, intended skills and organizational relationship specified for two proposed courses for the Kurdistan Workers' Party (PKK) made both applications concrete. A description limited to the political cause or population to be served cannot support a declaration about future work with a designated organization.
+
+**Proposition-level authority:** Stevens for a unanimous Court, Part I.A.
+
+**Material application:** The two courses would teach PKK members peaceful dispute resolution under international law and petitioning international bodies for humanitarian relief. The proposal to help the Liberation Tigers of Tamil Eelam present tsunami-relief claims was withdrawn, and the proposed peace-negotiation assistance lost its object when the group's role ended. The remaining Kurdish and Tamil advocacy proposals identified no participants, request or work for a designated group.
+
+**Treatment of earlier authority:** *Seegars v. Gonzales* supplies the definite-plan and credible-threat requirements.
+
+For statutory coverage and fair notice, see [Civil Rights](../HOLDINGS.md#did-the-material-support-statute-give-fair-notice-of-its-application-to-the-two-proposed-pkk-courses). For the First Amendment ruling and relief on the two petitions, see [First Amendment](../HOLDINGS.md#could-congress-prohibit-the-proposed-peaceful-instruction-as-a-service-knowingly-delivered-to-the-pkk).
+
+### Review of a conclusive class-arbitration award
+
+#### Stolt-Nielsen S.A. v. AnimalFeeds International Corp., 559 U.S. 662 (2010) — present review of the partial award
+
+**Docket or dockets:** No. 08-1198.
+**Decided:** April 27, 2010.
+
+See Business and Commercial Law on [contractual authority for class proceedings and review for excess of arbitral power](../HOLDINGS.md#does-delegating-the-class-procedure-question-authorize-class-proceedings).
+
+##### May the carriers challenge a partial award authorizing class procedure before certification or liability is decided?
+
+**Holding:** A conclusive answer to a separately submitted question of class procedure is reviewable under the Federal Arbitration Act when it determines the procedure the objecting parties must face once a stay lifts. That present burden satisfies Article III even before certification or a merits award. The conclusive determination of the distinct submission is an award open to statutory review for excess of power.
+
+**Proposition-level authority:** Scalia for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts. Sotomayor did not participate.
+
+**Limits and questions not reached:** The parties’ submission and the panel’s stay for review confirmed completion of this assignment. Private agreement cannot confer jurisdiction. A preliminary order leaving the submitted question undecided stands differently.
+
 ### Standing and intervention in school-religion litigation
 
 #### Ingebretsen v. Jackson Public School District
@@ -1599,6 +1765,25 @@ For the statutory duty, see [Civil Rights](../HOLDINGS.md#what-constitutes-appro
 **Holding:** Arizona’s superintendent may seek review of the denial of modification because the orders bind him in his official duties and the requested relief would reduce those obligations. The legislative officers seek the same relief. The superintendent’s standing permits decision in both cases without determining those officers’ independent standing.
 
 **Proposition-level authority:** Roberts’s Part I, unanimous.
+
+### Standing to enforce a final injunction
+
+#### Salazar v. Buono, 559 U.S. 700 (2010) — standing to enforce the decree
+
+**Docket or dockets:** No. 08-472.
+**Decided:** April 28, 2010.
+
+See First Amendment on [whether federal divestiture ends governmental presentation of a religious display](../HOLDINGS.md#when-does-transferring-a-monument-to-private-ownership-cure-the-governments-religious-presentation) and Federal Courts: Immunities and Remedies on [modification of the injunction and the fractured judgment vacating the transfer order](../HOLDINGS.md#how-must-a-court-account-for-transfer-legislation-when-deciding-whether-to-modify-prospective-relief).
+
+##### Does a decree beneficiary have standing to challenge a transfer threatening the protection the decree secured?
+
+**Holding:** The initial standing judgment is final, but the beneficiary must show a present personal stake in enforcement. A definite later act threatening the same concrete protection supplies injury when an order can prevent its loss. The court cannot resolve a disputed question about the transfer’s effect against the beneficiary as a premise for denying standing.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion for the Court, joined by Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Buono’s decree protected him against the Government’s presentation of the cross. The designated exchange and retained use condition threatened to continue that presentation. His willingness to accept a genuinely private display did not deprive him of standing. Disagreement with public policy or concern for other speakers would not alone suffice.
+
+**Treatment of earlier authority:** Lujan and Valley Forge distinguish redressable personal injury from disagreement. Robinson v. City of Edmond and Adland v. Russ recognize the personal interest in avoiding a concrete or sufficiently definite recurring encounter with official religious identification. Alvarez v. Smith requires that stake to persist. Frew v. Hawkins recognizes judicial authority to enforce the obligation in a final decree.
 
 ### Standing and controlled merits
 
@@ -2420,6 +2605,31 @@ For the other questions in Peoples Rights Organization, Inc. v. City of Columbus
 
 **Treatment of earlier authority:** The established voluntary-cessation burden remains distinct from entitlement to prospective equitable relief.
 
+### Grower and seed-company standing in review of deregulation
+
+#### Monsanto Co. v. Geertson Seed Farms, 561 U.S. 139 (2010) — grower and intervenor standing
+
+**Docket or dockets:** No. 09-475.
+**Decided:** June 21, 2010.
+
+##### Did particular conventional alfalfa growers have standing to challenge unconditional deregulation?
+
+**Holding:** A credible threat to identified growers' conventional crops and present costs reasonably incurred to protect their markets establish concrete injury. Restoring regulation could reduce their exposure and expenses. The growers need not experience a rejected shipment before bringing suit.
+
+**Proposition-level authority:** Roberts for all eight participating Justices. Breyer took no part.
+
+**Treatment of earlier authority:** *Lujan v. Defenders of Wildlife* supplies injury, causation and redressability. *Friends of the Earth v. Laidlaw* recognizes the cost of precautions against a concrete threat. Unlike the unidentified future users in *Summers v. Earth Island Institute*, these growers showed how their own operations were affected.
+
+##### Could the intervening seed companies appeal restraints beyond the unchallenged vacatur of deregulation?
+
+**Holding:** The injunction itself deprived the companies of a commercially valuable chance to obtain and benefit from a narrower agency authorization. The agency's support for conditional planting made the opportunity real. Removing the restraint could redress that injury even though the agency might ultimately decline authorization and the companies accepted vacatur of unconditional deregulation.
+
+**Proposition-level authority:** Roberts for all seven participating Associate Justices. Stone-Zsela concurred in the disposition alone on appellate standing. Breyer took no part.
+
+**Treatment of earlier authority:** *Bennett v. Spear* recognizes redressability when relief removes a practical obstacle even though another decision remains.
+
+For the proposed planting plan and the relief warranted beyond vacatur, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-district-court-refuse-to-enter-the-conditional-commercial-planting-plan-as-its-own-judgment).
+
 ### Mootness and continuing competitive injury
 
 #### Adarand Constructors, Inc. v. Slater, 528 U.S. 216 (2000)
@@ -2856,6 +3066,27 @@ For return of the removed claim, see [Federal Courts](../HOLDINGS.md#whether-a-r
 **Proposition-level authority:** Ginsburg’s opinion, unanimous.
 
 **Limits and questions not reached:** The federal courts may not decide whether the credit discriminates against interstate commerce. The judgment sustaining the municipal exemption stands.
+
+### Municipal taxpayer challenges before and after grant payment
+
+#### American Atheists, Inc. v. City of Detroit Downtown Development Authority (judgment below, 567 F.3d 278) — municipal taxpayer standing and redressability
+
+**Docket or dockets:** Sixth Circuit Nos. 07-2398, 07-2400 and 07-2445.
+**Decided:** June 21, 2010.
+
+##### Could Detroit taxpayers challenge the unpaid grants or obtain relief against the city for grants it had already paid?
+
+**Holding:** A municipal taxpayer may contest an identified commitment of local tax revenue while an order against the payor can still prevent disbursement. After the money is paid, a court must identify an available remedy against a party before it. A decree against the city cannot compel an absent recipient to return money. The grant itself gives the city neither a right to collect nor a duty to sue.
+
+**Proposition-level authority:** Thomas for a unanimous Court on the unpaid grants (Part I). All eight Associate Justices joined Part III on the absent recipients and vacatur of the completed-payment rulings. Stone-Zsela would have affirmed those rulings.
+
+**Material application:** The injunction still kept Detroit from paying for three signs and storm coverings at St. John's. By contrast, Detroit had already paid other grants to Central United and Second Baptist, neither of which had appeared as a party. Intervention by St. John's removed the absent-recipient obstacle for the grants it had received.
+
+**Operative remedy or transition:** The merits rulings on the completed payments were vacated. The claims concerning payments to Central United and Second Baptist were dismissed without prejudice.
+
+**Treatment of earlier authority:** *Steele* and *DaimlerChrysler Corp. v. Cuno* distinguish a particular municipal outlay from a generalized objection to government spending. *Hein v. Freedom From Religion Foundation* addressed federal taxpayers challenging federal executive expenditures. *University of Notre Dame v. Laskowski* and *Americans United v. Prison Fellowship* require a remedy capable of reaching a completed payment.
+
+For the lawfulness of the withheld reimbursements, see [First Amendment](../HOLDINGS.md#could-detroit-reimburse-church-signs-and-protective-glazing-under-its-exterior-improvement-program). For recovery against St. John's and the fee award, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-taxpayers-obtain-repayment-or-another-tracing-proceeding-against-st-johns).
 
 ### Continued legal demand for an original preclearance plan
 
@@ -4097,6 +4328,21 @@ See also [state drug offenses and the federal drug-trafficking felony (Immigrati
 **Treatment of earlier authority:**
 
 - *INS v. St. Cyr* distinguished an opportunity for discretionary consideration from entitlement to a favorable exercise of discretion. That distinction gives the corrected classification concrete significance after Lopez's removal.
+
+#### Carachuri-Rosendo v. Holder, 560 U.S. 563 (2010) — review after removal
+
+**Docket or dockets:** No. 09-60.
+**Decided:** June 14, 2010.
+
+See [Immigration](../HOLDINGS.md#can-an-uncharged-prior-conviction-turn-a-later-state-simple-possession-conviction-into-a-federal-aggravated-felony) for the aggravated-felony classification of the unenhanced possession conviction.
+
+##### May a court review an aggravated-felony classification after the applicant’s removal when it bars consideration of cancellation?
+
+**Holding:** Section 1252(a)(2)(D) permits review of the preserved legal classification of an established conviction. Removal does not moot the controversy when the classification alone prevented the agency from considering cancellation and correcting it restores a real opportunity for discretionary relief.
+
+**Proposition-level authority:** Justice Stevens’s opinion for seven Justices. Scalia and Thomas separately concurred in the judgment.
+
+**Treatment of earlier authority:** *Lopez v. Gonzales* recognizes a continuing interest in eligibility for cancellation even when the applicant has been removed on an independent ground and the agency retains discretion to deny relief.
 
 ### Continuing supervision restraints in a sentencing appeal
 

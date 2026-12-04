@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Labor and Employment
 
@@ -478,6 +478,25 @@ For the separate questions in Chamber of Commerce v. Reich, D.C. Circuit No. 95-
 - Postal Service Board of Governors v. Aikens, 460 U.S. 711: actual discrimination and circumstantial evidence remain central.
 - Hazen, April 20, 1993: prohibited motive remains distinct from general unfairness; no added evidence category follows.
 
+### Employment discrimination claims of covered gubernatorial appointees
+
+#### Office of the Alaska Governor v. EEOC, 564 F.3d 1062 (9th Cir. 2009) (en banc, judgment below) — statutory employment claims and relief
+
+**Docket or dockets:** No. 09-384 (Ninth Circuit No. 07-70174).
+**Decided:** June 17, 2010.
+
+See also [immunity in the administrative forum](../HOLDINGS.md#can-state-immunity-prevent-the-eeoc-from-adjudicating-these-gubernatorial-appointees-gera-complaints) in Federal Courts: Immunities and Remedies and [gubernatorial adviser’s speech](../HOLDINGS.md#when-can-a-gubernatorial-adviser-claim-protection-for-speaking-about-discrimination-in-the-governors-office) in First Amendment.
+
+##### What must the EEOC decide before granting GERA relief to either appointee?
+
+**Holding:** The EEOC must determine statutory coverage, the protected activity or discrimination alleged, injury, causation and defenses for each claimant and challenged act. It may award the relief GERA authorizes, including supported back pay, for a proved statutory violation without requiring a separate constitutional violation.
+
+**Proposition-level authority:** Stevens’s Part III, joined without condition by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. Scalia, Kennedy and Thomas join only subject to an additional constitutional-overlap or abrogation inquiry. That condition does not limit the six-Justice holding.
+
+**Material application:** Jones’s race- and sex-based pay and harassment claims can proceed independently of speech. Her retaliation claim concerns her own complaint. Ward challenges sex-based pay and her discharge after supporting Jones. The Commission must determine statutory protection for the alleged opposition to discrimination, the injury attributable to each act, and any overlap with protected speech.
+
+**Operative remedy or transition:** Both matters return to the Commission for hearings, findings and any statutory relief supported by those findings.
+
 ### Hostile work environments
 
 #### Harris v. Forklift Systems, Inc., 510 U.S. 17
@@ -674,6 +693,33 @@ For the other questions in John Hancock Mutual Life Insurance Co. v. Harris Trus
 - Andrews v. Louisville & Nashville Railroad Co., 406 U.S. 320 (1972): distinguishes its agreement-founded entitlement while preserving compulsory adjustment for that category.
 - Elgin, Joliet & Eastern Railway Co. v. Burley, 325 U.S. 711 (1945): disavows its broader suggestion that an omitted contractual case necessarily includes an independent state-law claim within minor disputes; that dictum does not control. Its contractual and representation holdings are not overruled.
 - Livadas v. Bradshaw, June 13, 1994: applies the distinction between factual consultation and necessary interpretation, preserving genuinely contract-dependent claims; its separate bargaining-policy and §1983 holdings are not extended here.
+
+### Railway grievance conferences and Adjustment Board review
+
+#### Union Pacific Railroad Co. v. Brotherhood of Locomotive Engineers and Trainmen, 558 U.S. 67 (2009)
+
+**Docket or dockets:** No. 08-604.
+**Decided:** December 8, 2009.
+
+##### Whether the parties’ conference or initial proof of it limits the Adjustment Board’s jurisdiction over a minor dispute
+
+**Holding:** Sections 152 Second and Sixth of the Railway Labor Act require both parties to attempt settlement in conference. The parties may agree on the procedure, and a conference may occur by telephone. The duty is distinct from exhaustion of the agreement’s grievance process. Once ordinary handling on the railroad fails to resolve a covered minor dispute, neither the conference nor documentary proof in the initial submission is a jurisdictional condition under 45 U.S.C. § 153 First (i). Under § 153 First (v), the Board may make reasonable rules about presenting evidence. Circular One cannot change the scope of the Board’s statutory power.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous on both questions and all five grievances.
+
+**Treatment of earlier authority:** *Arbaugh v. Y & H Corp.* requires a congressional basis for a jurisdictional limit. *Kontrick v. Ryan* and *Eberhart v. United States* distinguish a forfeitable procedural objection from a jurisdictional defect while preserving enforcement of mandatory rules timely invoked.
+
+##### Whether statutory judicial review permits correction of the Board’s refusal to act for want of initial conference documentation
+
+**Holding:** Under § 153 First (q), a court may set aside a Board order refusing to exercise jurisdiction that Congress conferred. Treating the initial omission of documentary proof as a jurisdictional bar fell within that ground of review. The union could defend the judgment on this preserved statutory ground without a cross-petition.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Limits and questions not reached:** The Court did not decide whether due process permits judicial review outside § 153 First (q).
+
+**Operative remedy or transition:** The Court affirmed the setting aside of all five dismissals. The Board must consider the evidence proffered with the referee’s permission. It may resolve disputed facts, determine forfeiture of the railroad’s late objection, adjourn for a necessary conference and adjudicate qualifying grievances under valid procedures.
+
+**Treatment of earlier authority:** *Union Pacific Railroad Co. v. Sheehan* limits review when the Board decides an issue within its statutory authority. It does not insulate a refusal to exercise that authority.
 
 ### Independent wage rights and collective bargaining
 
@@ -1442,6 +1488,53 @@ The diagnostic-center administrative instructions separately exclude investment 
 **Limits and questions not reached:** A participant who claims that the plan promised a benefit and that the administrator wrongly withheld it has an adequate remedy under §502(a)(1)(B), and duplicative surcharge for the same loss does not lie.
 
 **Treatment of earlier authority:** Varity Corp. v. Howe's adequacy principle is applied, with adequacy measured against the actual violation. Massachusetts Mutual Life Insurance Co. v. Russell remains confined to the plan-directed remedy of §409.
+
+### Selection, retention and disclosure of expenses in participant-directed retirement plans
+
+#### Hecker v. Deere & Co. — fiduciary duties and pleading
+
+**Docket or dockets:** No. 09-447.
+**Decided:** June 1, 2010.
+
+See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-loss-caused-by-imprudent-designation-or-retention-of-plan-investments) for this decision’s holding on restoration to the affected plan.
+
+##### What duties govern the plan fiduciary’s designation and continued retention of investments?
+
+**Holding:** Under ERISA §404(a), a fiduciary with discretion over the menu must select and monitor the designated investments loyally and prudently. The inquiry compares costs with the investment objectives and services purchased. A price difference between materially different funds does not itself establish imprudence.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, unanimous.
+
+**Limits and questions not reached:** Section 404(c) protects against loss resulting from the participant’s own exercise of control when its statutory conditions are met. A wide range of alternatives, including a brokerage window, may bear on causation but does not by itself excuse the fiduciary’s antecedent choice.
+
+##### Do the pleaded facts permit an inference that Deere imprudently selected or retained the designated investments?
+
+**Holding:** The participants stated a claim by alleging that Deere had final control of the menu, concentrated its designated offerings in the provider’s retail funds and financed plan administration from those fund expenses. Taken together, these facts support an inference that the choices imposed costs beyond the value received. Participants need not prove that inference at the pleading stage.
+
+**Proposition-level authority:** Part II of Justice Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Operative remedy or transition:** Dismissal of this claim was vacated, 5–4. The remand requires examination of the costs and services, any breach, the resulting loss to each plan and, if Deere establishes that the participant-control defense applies, any loss attributable to that control.
+
+**Treatment of earlier authority:** *Bell Atlantic Corp. v. Twombly* requires a plausible inference from facts taken together. *Ashcroft v. Iqbal* requires a link to the named defendant’s own conduct. The complaint identified Deere’s power of designation and how its exercise could have cost the plans money.
+
+##### Did either Fidelity company exercise fiduciary authority over the challenged plan decisions?
+
+**Holding:** ERISA §3(21)(A) attaches responsibility to the particular function the defendant controlled. Fidelity Management Trust Company’s directed trusteeship, recordkeeping, management of two investments and receipt of payment did not plausibly show control over menu selection or its own compensation. Fidelity Management & Research Company’s advice to its mutual funds and sharing of revenue with the trustee did not show discretionary authority over the challenged plan decisions either.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion, joined by the other seven Associate Justices. Stone-Zsela joined the judgment only.
+
+**Operative remedy or transition:** Dismissal was affirmed as to each Fidelity defendant.
+
+**Treatment of earlier authority:** *Pegram v. Herdrich* requires identifying the act undertaken as fiduciary. *John Hancock Mutual Life Insurance Co. v. Harris Trust & Savings Bank* looks to the discretion actually reserved or exercised over the function or assets at issue.
+
+##### Did disclosure of total fund expenses without a breakdown of payments state an independent claim?
+
+**Holding:** On these allegations the prospectuses disclosed the total fund expenses and no applicable provision required a separate accounting of how the Fidelity companies divided the receipts. In light of those disclosures, the alleged impression that Deere paid for administration did not identify a material misrepresentation causing the claimed plan loss.
+
+**Proposition-level authority:** The same eight Associate Justices in Part III. Stone-Zsela joined the judgment only.
+
+**Operative remedy or transition:** Dismissal of the independent disclosure claim was affirmed. The prudence of paying the disclosed charges remained open on remand.
+
+**Treatment of earlier authority:** *Varity Corp. v. Howe* governs material deception by a fiduciary communicating as a plan administrator.
 
 ### Age discrimination
 
@@ -2394,6 +2487,29 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 
 Textron Lycoming Reciprocating Engine Division v. United Automobile Workers, No. 97-463. Decided 1998-05-18: the §301(a) gateway for standalone formation-fraud litigation. The complete question blocks appear in Federal Courts, under Labor-contract violation jurisdiction.
 
+### Ratification and arbitration of a no-strike dispute
+
+#### Granite Rock Co. v. International Brotherhood of Teamsters, 561 U.S. 287 (2010) — ratification and arbitration
+
+**Docket or dockets:** No. 08-1214.
+**Decided:** June 24, 2010.
+
+For the employer’s independent interference claim against the International, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#does-inducing-a-locals-breach-support-an-independent-federal-interference-action-against-the-international).
+
+##### Who decides when the Local agreed to arbitrate a strike grievance that depends on the ratification date?
+
+**Holding:** In a suit alleging violation of a collective-bargaining agreement under Labor Management Relations Act §301(a), the court determines whether and when the parties agreed to arbitrate the dispute. An arbitrator can decide a disputed formation date if an independently established agreement submits that question. The presumption favoring arbitration helps construe the scope of an existing undertaking. It cannot establish assent or submit an antecedent dispute.
+
+**Proposition-level authority:** Ginsburg’s Part I, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** Section 20 sent disputes arising under the agreement to mediation and arbitration. It submitted breach of the no-strike promise but did not submit the date the promise first bound the Local. The employer’s suit to enforce the promise did not itself submit that threshold defense.
+
+**Limits and questions not reached:** The Local did not preserve its separate argument that a later instrument’s May 1 effective date independently submitted the July dispute. The Court did not construe the retroactive scope of particular terms.
+
+**Operative remedy or transition:** The forum ruling was reversed. The jury’s July 2 ratification finding binds the parties against this challenge. The strike’s end mooted the requested injunction. Breach and damages proceed through the agreed grievance process subject to the finding on formation.
+
+**Treatment of earlier authority:** *First Options* and *AT&T Technologies* require consent to arbitrate the particular issue. *Howsam* assigns procedural questions within an accepted submission to the arbitrator. *Textron Lycoming* permits a court to decide formation in a genuine controversy over a contract violation. Under *Circuit City* and *14 Penn Plaza*, this employment agreement is excluded from the Federal Arbitration Act. Section 301 provides independent enforcement authority.
+
 ### Judicial employment and discrimination procedure
 
 Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket supplied. Decided 1998-06-03: the individual action, administrative hiring immunity and Rule 56(f) treatment. The complete question blocks appear in Federal Courts, under Individual judicial-employment actions and ordinary procedure.
@@ -2859,6 +2975,27 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 - Department of the Army v. Blue Fox: applies its demand for an actual statutory entitlement; the coordinated Title VII enactments supply authority that an equitable label alone could not create.
 - McCarthy v. Madigan: preserves statutory primacy and the inquiry into the actual administrative scheme; its damages-only BOP result supplies no general Title VII exhaustion exception.
 
+### EEOC investigation after a right-to-sue notice
+
+#### Federal Express Corp. v. EEOC — continued investigation of an employee charge
+
+**Docket or dockets:** No. 08-1500 (Ninth Circuit No. 06-16864, 558 F.3d 842 (2009)).
+**Decided:** April 21, 2010.
+
+See Federal Courts: Justiciability on [the relief still available after production on another charge](../HOLDINGS.md#does-production-on-a-different-charge-moot-enforcement-of-an-eeoc-subpoena).
+
+##### May the EEOC investigate after a right-to-sue notice and the employee’s participation in a private class action?
+
+**Holding:** A right-to-sue notice ordinarily ends processing of an employee charge. Under 29 C.F.R. §1601.28(a)(3), an authorized official may determine at issuance or later that further processing would effectuate Title VII. Notice leaves a Commissioner charge in process. On a validly continued employee charge, the Commission retains its investigative duty and may subpoena evidence relevant to the allegations even after the employee enters a private suit.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** Merritt’s notice expressly continued his charge of regional employment discrimination. Title VII §§706(b), 709(a) and 710 authorized the investigation and demand for descriptions of relevant personnel files. Section 706(f)(1) gives an employee 90 days to sue and permits agency intervention with a certification of general public importance and leave of court. Those intervention conditions govern participation in the litigation.
+
+**Limits and questions not reached:** The specific findings on relevance and overbreadth were outside the petition. The Court leaves open authority for a later overlapping enforcement suit. Objections to particular irrelevant, duplicative or unduly burdensome demands remain available.
+
+**Treatment of earlier authority:** General Telephone Co. of Northwest v. EEOC and EEOC v. Waffle House, Inc. recognize the Commission’s independent public responsibility. EEOC v. Shell Oil Co. ties the reach of a subpoena to evidence that could illuminate the filed charge.
+
 ### Neither instrument clearly waives the statutory judicial forum
 
 #### Wright v. Universal Maritime Service Corp., 525 U.S. 70
@@ -2919,6 +3056,33 @@ For the present force of the insurance-guidepost reservation above, see the Curr
 **Material application:** Withdrawal alone does not establish a final union veto. The employer’s offer to arbitrate does not establish an enforceable right of access.
 
 **Operative remedy or transition:** The Second Circuit’s judgment is vacated. The district court must deny the FAA motion and proceed with the ADEA claims unless a distinct legal basis to enforce the agreement was properly presented and preserved. Only if that basis and effective access are established must the court enforce the submission and stay the judicial claims under that authority.
+
+### Federal enforcement of arbitration forms required for hiring
+
+#### Rent-A-Center, West, Inc. v. Jackson, 561 U.S. 63 (2010)
+
+**Docket or dockets:** No. 09-497.
+**Decided:** June 21, 2010.
+
+##### Does the FAA cover a separate arbitration and delegation form that an employee had to sign to obtain the job?
+
+**Holding:** Section 1 of the Federal Arbitration Act excludes employment contracts of workers within the reach of Congress's commerce power, including nontransportation workers. When the employer requires the arbitration promise as a condition of hiring, the exclusion reaches the separately signed form and its express delegation of enforceability disputes. Section 2 applies to covered transactions. Neither a clear delegation nor failure to challenge it separately supplies the power to stay litigation under §3 or compel arbitration under §4 of an excluded agreement.
+
+**Proposition-level authority:** Unanimous opinion of the Court by Roberts.
+
+**Limits and questions not reached:** The Court left open who would decide an unconscionability challenge under an express delegation in an agreement within the Act.
+
+**Treatment of earlier authority:** *Circuit City Stores v. Adams* supplies the exclusion for nontransportation employment. The employment-contract holding of *EEOC v. Waffle House* applies to an employee suing on his own behalf independently of the Commission's nonparty enforcement right in that case. *Gilmer v. Interstate/Johnson Lane Corp.* concerned a distinct exchange-registration undertaking. The delegation rule in *First Options of Chicago v. Kaplan* and the separability rule in *Buckeye Check Cashing v. Cardegna* presuppose FAA coverage when a party invokes the Act to compel arbitration.
+
+##### What must the district court do with the employer's motion and Jackson's §1981 action?
+
+**Holding:** Once the hiring condition was established by the employer's own showing, Jackson could defend the judgment setting aside compulsion on that ground without seeking greater relief. An order enforcing the excluded promise would require an independent source of authority that was available, invoked and preserved. The employer identified none.
+
+**Proposition-level authority:** Unanimous opinion of the Court by Roberts.
+
+**Operative remedy or transition:** The Ninth Circuit's judgment was affirmed. The district court must deny the FAA motion to dismiss and compel arbitration and proceed with the federal discrimination and retaliation claims. It need not decide whether the claim-coverage or discovery provisions were unconscionable under Nevada law.
+
+**Treatment of earlier authority:** *14 Penn Plaza v. Pyett* illustrates the independent basis labor law may supply for enforcing a collective agreement. Jackson's individual hiring agreement supplied no such ground.
 
 ### Public compensatory time and compulsory paid use
 
@@ -3916,6 +4080,37 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 
 **Operative remedy or transition:** On remand the district court must identify the evidence the city had at noncertification, assess whether it supported a statutory compliance ground and determine what actually motivated the decision. If the material facts are undisputed and the defense fails, enter statutory judgment for the candidates. Otherwise try the disputed issues. Neither party received judgment on liability from this Court.
 
+### Disparate impact in successive hiring rounds
+
+#### Lewis v. City of Chicago, 560 U.S. 205 (2010)
+
+**Docket or dockets:** No. 08-974.
+**Decided:** May 24, 2010.
+
+##### When does reuse of a hiring cutoff start a new Title VII charge period?
+
+**Holding:** Under §§703(k)(1)(A)(i) and 706(e)(1), each use of a particular selection practice that causes a disparate impact on a protected basis starts its own charge-filing period. Mechanically applying an unchanged cutoff to fill new vacancies can be a new use even if the period for challenging its adoption has expired. Neither discriminatory intent at adoption nor a new discriminatory purpose at selection is required.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** Applicants in Chicago’s lower score band remained eligible, and the City reapplied the cutoff when it chose whom to advance in each later round. The March 31, 1997 charge permitted the class to challenge uses within Illinois’s 300-day period. Adoption of the cutoff and the May 1996 first selection fell outside that period.
+
+**Limits and questions not reached:** Continuing harm from a completed act does not start a new period. The Court leaves open whether adoption alone would have supported an earlier claim.
+
+**Treatment of earlier authority:** *Griggs* distinguishes discriminatory operation from intent. *Morgan* gives each discrete use its own period and permits earlier events as background evidence. *Ricks* and *Evans* involved later effects of completed decisions. *Ledbetter* and the subsequent statutory occurrence rules concern compensation.
+
+##### What proof and relief may rest on the timely uses?
+
+**Holding:** The applicants must identify the practice and prove by a preponderance that its actual use caused a disparate impact on a protected basis. The employer may establish by a preponderance that the practice was job related for the position and consistent with business necessity. Even then, the applicants may prevail by showing an available, less discriminatory alternative that would serve the employer’s legitimate needs and that the employer refused to adopt. A timely selection permits recovery for losses caused by that use.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** The last round included candidates from both bands. Hiring some lower-band applicants left the effect of giving the top band priority a matter of comparative proof.
+
+**Operative remedy or transition:** The Seventh Circuit’s untimeliness ruling is reversed. That court must determine separately whether Chicago preserved its challenge to proof of the timely uses’ impact and its objection to hiring and backpay relief for the stale first selection. It must decide preserved objections on the trial record, considering the scope of the City’s stipulation if properly at issue and excluding losses solely attributable to the stale selection if the remedial objection was preserved.
+
+**Treatment of earlier authority:** *Stout v. Baxter Healthcare Corp.* supplies the burdens of proving causal impact, job-related business necessity and a refused less discriminatory alternative.
+
 ### Same-sex harassment and contextual sex causation
 
 #### Rene v. MGM Grand Hotel, Inc.
@@ -4045,6 +4240,25 @@ For [independent equal-protection review](../HOLDINGS.md#when-does-new-havens-de
 **Operative remedy or transition:** Extended benefits are reinstated back to termination with arrears subject to applicable plan offsets. No further hearing on possible safeguards was necessary. The district court may resolve any remaining authorized ancillary relief. A later eligibility determination must rest on a current plan and evidentiary basis.
 
 **Treatment of earlier authority:** *Black & Decker Disability Plan v. Nord* permits a reasoned choice between medical opinions without special weight for treating physicians. It leaves the duty to consider material evidence and provide full and fair review under ERISA §503 intact.
+
+### ERISA plan discretion after an unlawful interpretation
+
+#### Conkright v. Frommert, 559 U.S. 506 (2010)
+
+**Docket or dockets:** No. 08-810.
+**Decided:** April 21, 2010.
+
+##### Who interprets an unresolved pension-plan term after the first interpretation has been set aside
+
+**Holding:** A single error does not withdraw an ERISA plan’s valid delegation of interpretive discretion. The court must enforce what the prior mandate settled and review the administrator’s exercise of remaining discretion for abuse. An unambiguous term or legal command binds the administrator. Courts decide a question independently when the plan grants no relevant discretion.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Scalia, Kennedy, Thomas and Roberts. Sotomayor took no part.
+
+**Material application:** The first judgment foreclosed hypothetical investment gains on earlier lump sums but left open how to account lawfully for those distributions. Review of a new method considers the plan, ERISA, the mandate, the explanation, the earlier mistake and evidence of conflict. Repeating a forbidden method, bad faith, failure to exercise discretion or demonstrated inability to act fairly may warrant intervention.
+
+**Operative remedy or transition:** Five Justices set aside the ruling sustaining the court’s nominal-dollar method and direct review of the administrator’s time-value proposal for reasonableness within the actual delegation. Four voted to reverse and Stone-Zsela to vacate. The courts must explain the lawful calculation and award each participant what it yields. The earlier invalidation and the separate releases ruling stand.
+
+**Treatment of earlier authority:** Firestone Tire & Rubber Co. v. Bruch makes the grant of discretion determine the standard, including on an issue left open on remand. Metropolitan Life Insurance Co. v. Glenn weighs a structural conflict on the evidence without automatically changing the standard. Kennedy v. Plan Administrator requires adherence to lawful written plan terms.
 
 ### Hostile-environment verdicts and constructive discharge
 

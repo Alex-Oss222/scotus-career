@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Immigration
 
@@ -133,6 +133,97 @@ For the showing required for a stay and the disposition of Nken’s application,
 **Authority of the judgment:** The asylum reopening requirement is reversed, 8-0, by Stone, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy and Souter. The per curiam judgment supplies no substantive reopening rationale. White, joined by Blackmun and O'Connor, relies on the new-evidence requirement; Kennedy relies on tactical withdrawal; Stone, joined by Stevens, Scalia and Souter, relies on lawful discretion to deny asylum as distinguished from mandatory withholding. These independent grounds are not logical subsets of one another, and no controlling rationale exists under *Marks v. United States*, 430 U.S. 188. Thomas did not participate.
 
 **Limits and questions not reached:** No substantive reopening proposition commands five of the eight participants. The separate withholding component was affirmed by an equally divided Court and supplies no precedent or adoption of the Second Circuit's reasoning; four Justices sought reversal and four sought vacatur and remand for review of exclusions. Neither disposition decides the statutory exclusions, awards protection, or adjudicates destination selection or detention. The Court did not order the proposed intervening review of exclusions.
+
+#### Kucana v. Holder, 558 U.S. 233 (2010)
+
+**Docket or dockets:** No. 08-911.
+**Decided:** January 20, 2010.
+
+##### Whether regulatory discretion to deny a party’s motion to reopen withdraws judicial review
+
+**Holding:** Section 1252(a)(2)(B)(ii) withdraws review only where the immigration subchapter itself specifies that the authority for the decision or action is discretionary. It excepts the granting of asylum under §1158(a). Section 1229a(c)(7) provides for a party’s motion to reopen. Where only a regulation, 8 C.F.R. §1003.2(a), makes its denial discretionary, a court of appeals retains jurisdiction to review the denial for abuse of discretion.
+
+**Proposition-level authority:** Stevens’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** The Court did not address a refusal to reopen on the Board’s own initiative or a party’s motion concerning an independently unreviewable form of underlying relief. It did not decide whether changed conditions warranted reopening Kucana’s proceedings.
+
+**Operative remedy or transition:** The Seventh Circuit’s jurisdictional dismissal was reversed for review of the Board’s denial on Kucana’s claim of changed conditions in Albania.
+
+**Treatment of earlier authority:** *Dada v. Mukasey* recognizes a statutory opportunity to offer material new facts. The Court reads *INS v. Doherty* as preserving the Board’s discretion and deferential review of its exercise.
+
+### Review of the statutory exceptions to the one-year asylum filing deadline
+
+#### Gomis v. Holder and Khan v. Holder
+
+**Docket or dockets:** Nos. 09-194 and 09-229.
+**Decided:** June 7, 2010.
+
+**Companion or consolidated matters:** One opinion decides review of both late applications. The Fourth and Seventh Circuit judgments receive separate dispositions.
+
+##### May a court review the application of an asylum filing exception to established facts?
+
+**Holding:** Under 8 U.S.C. §1252(a)(2)(D), a court of appeals may review a preserved contention that the Board misapplied the changed- or extraordinary-circumstances exception in §1158(a)(2)(D) to facts the agency found or the applicant accepts. The court must identify those facts and the disputed legal proposition. Section 1158(a)(3) forecloses revisiting findings or credibility, reweighing evidence or substituting judicial discretion for the Attorney General’s.
+
+**Proposition-level authority:** Part I of Justice Roberts’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Limits and questions not reached:** Jurisdiction over a legal application does not settle the degree of deference in every such case.
+
+**Treatment of earlier authority:** *INS v. St. Cyr* distinguishes judicial enforcement of legal eligibility rules from review of the agency’s ultimate exercise of discretion.
+
+##### Can an event materially change eligibility when the applicant already knew of the underlying risk?
+
+**Holding:** The changed-circumstances exception requires a change materially affecting eligibility and filing within a reasonable period in light of that change. An event can give a previously known risk new legal significance. A finding about relocation under the withholding standard, which asks whether persecution is more likely than not, does not settle whether the change materially affects the applicant’s well-founded fear of persecution for asylum.
+
+**Proposition-level authority:** Part II of Justice Roberts’s opinion, joined by the same seven Justices as Part I.
+
+**Material application:** Gomis accepted the agency’s facts about the forced cutting of her younger sister after Senegal prohibited the practice and her family’s unsuccessful effort to obtain police protection. She was entitled to review of whether these events could materially alter her eligibility.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment was vacated only to the extent it foreclosed review of the asylum filing exception. Materiality and the reasonableness of the filing interval remained to be addressed. The withholding and Convention Against Torture dispositions stand.
+
+**Treatment of earlier authority:** *INS v. Ventura* ordinarily requires remand to the agency of material factual or discretionary questions it has yet to decide.
+
+##### Can Khan obtain a remand without challenging the agency’s independent ruling on the length of his delay?
+
+**Holding:** Extraordinary circumstances must directly relate to the failure to file within the first year, and the applicant must still file within a reasonable period assessed on his own circumstances. Even assuming Khan’s depression met the first requirement, the unchallenged, individualized finding that nearly five years was unreasonable independently sustained the denial. His objection to a categorical bar on multiyear delays did not reach the agency’s actual ground.
+
+**Proposition-level authority:** Part III of Justice Roberts’s opinion, joined by the other seven Associate Justices. Stone-Zsela did not join.
+
+**Operative remedy or transition:** The Seventh Circuit’s judgment was affirmed, including its dispositions on withholding, Convention Against Torture protection and reopening.
+
+### Fabricated permanent-resident records and the rescission period
+
+#### Kim v. Holder
+
+**Docket or dockets:** No. 08-1356. Eighth Circuit No. 08-2211, 560 F.3d 833 (2009).
+**Decided:** March 31, 2010.
+
+##### Whether a fabricated status record starts the five-year period for rescinding an adjustment
+
+**Holding:** The five-year period in 8 U.S.C. § 1256(a) runs from an actual adjustment to permanent-resident status. Creation of a baseless record and issuance of a card outside a lawful grant do not start it. The Government may begin removal without first obtaining rescission. Where status exists, the immigration judge’s removal order suffices to rescind it.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), eight Justices. Stone-Zsela dissented.
+
+**Limits and questions not reached:** The Court leaves open whether, after five years, the Government may attack a genuine adjustment through removal based solely on original ineligibility.
+
+**Treatment of earlier authority:** INS v. St. Cyr protects consequences of a completed legal transaction, which a fabricated status record does not establish. Fernandez-Vargas v. Gonzales requires identification of the operative event before assigning temporal consequences. The finding of no grant distinguishes the actual adjustment at issue in Garcia v. Attorney General (Third Circuit).
+
+##### Whether the agency could use the bribed official’s list to find that Kim received no genuine adjustment
+
+**Holding:** The agency may consider probative evidence when its use is fundamentally fair and the person charged has a meaningful opportunity to challenge it. The list matched Kim’s alien number, and live testimony, agency records and sworn evidence corroborated the scheme and his acquisition of the card. Together they supported the finding by clear and convincing evidence that no adjustment occurred. The record did not compel the reviewing court to reject that finding.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), eight Justices. Stone-Zsela dissented.
+
+**Material application:** The list alone tied the number directly to the official. Kim could contest the identification and corroboration, and identified no particular mistake or unreliability in the match. The finding did not require proof that Kim knew of the bribery.
+
+##### Whether the card established returning-resident treatment, lawful admission or eligibility for cancellation
+
+**Holding:** Without lawful permanent residence, Kim could not claim returning-resident treatment under § 1101(a)(13)(C). As an applicant for admission he was subject to both sustained grounds, presence without admission or parole under § 1182(a)(6)(A)(i) and lack of a valid entry document under § 1182(a)(7)(A)(i)(I). Possession of the card also did not satisfy the first requirement for cancellation under § 1229b(a), lawful permanent-resident admission for at least five years.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), eight Justices. Stone-Zsela dissented.
+
+**Limits and questions not reached:** The trip occasioned inspection of the card and did not itself extinguish lawful status. Neither sustained charge required knowing fraud. The willful-misrepresentation charge was not independently sustained. Failure to meet the five-year requirement made it unnecessary to decide seven years’ continuous residence after an admission, the absence of an aggravated-felony conviction or discretionary equities.
+
+**Operative remedy or transition:** The denial of the petition for review is affirmed. The removal order and denial of cancellation stand.
 
 ### Voluntary departure and the statutory motion to reopen
 
@@ -891,10 +982,33 @@ See also [continuing eligibility for cancellation after removal (Federal Courts:
 
 **Material application:** Helping another possess cocaine in South Dakota established only ordinary possession, for which the corresponding first federal offense carried at most a year. Quantity as evidence of a possible intent to distribute did not establish that element. The then-applicable federal felonies for qualifying recidivist possession, first-offense possession of more than five grams of cocaine base, or possession of flunitrazepam supplied no predicate here.
 
-**Limits and questions not reached:** The Court reserved a disputed recidivist predicate and the full scope of the separate illicit-trafficking category. The INA’s independent controlled-substance ground for removal, which excepts a single offense involving personal possession of 30 grams or less of marijuana, still reaches the conceded cocaine offense.
+**Limits and questions not reached:** The Court reserved a disputed recidivist predicate and the full scope of the separate illicit-trafficking category. The INA’s independent controlled-substance ground for removal, which excepts a single offense involving personal possession of 30 grams or less of marijuana, still reaches the conceded cocaine offense. [Carachuri-Rosendo v. Holder, June 14, 2010](../HOLDINGS.md#can-an-uncharged-prior-conviction-turn-a-later-state-simple-possession-conviction-into-a-federal-aggravated-felony) resolves the recidivism question for an enhancement never charged or adjudicated. The required state procedure for an adjudicated enhancement remains open.
 
 **Operative remedy or transition:** The agency must consider the remaining requirements for cancellation and, if they are met, decide whether to grant it in its discretion.
 
 **Treatment of earlier authority:**
 
 - *Leocal v. Ashcroft* compared the elements of an offense with the INA's incorporated federal crime-of-violence definition. The Court applies that method to the separate federal drug-felony definition and to the classification on which a statutory review restriction would depend.
+
+### Recidivist possession and the cancellation bar
+
+#### Carachuri-Rosendo v. Holder, 560 U.S. 563 (2010) — recidivist possession and cancellation
+
+**Docket or dockets:** No. 09-60.
+**Decided:** June 14, 2010.
+
+See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggravated-felony-classification-after-the-applicants-removal-when-it-bars-consideration-of-cancellation) for review of the legal classification after removal.
+
+##### Can an uncharged prior conviction turn a later state simple-possession conviction into a federal aggravated felony?
+
+**Holding:** When federal felony status would depend on recidivism, the comparison required by 8 U.S.C. §§1101(a)(43)(B) and 1229b(a)(3) turns on the possession offense and punishment established in the criminal case. A prior that the prosecutor could have charged but neither invoked nor obtained an adjudication on cannot make the later conviction a felony under the incorporated federal drug laws. An immigration judge cannot supply the missing enhancement.
+
+**Proposition-level authority:** Justice Stevens’s opinion for seven Justices. Scalia and Thomas separately concurred in the judgment.
+
+**Material application:** Texas obtained a misdemeanor conviction for possessing alprazolam without invoking the earlier marijuana conviction. A first federal offense of simple alprazolam possession carried at most one year. To seek the higher federal maximum under 21 U.S.C. §844(a), the prosecutor would have had to give timely notice of the prior under §851 and afford an opportunity to contest it.
+
+**Limits and questions not reached:** The Court did not decide which state procedures suffice when recidivism was charged and adjudicated, whether they must match §851, or whether every fact raising a maximum must be a formal element.
+
+**Operative remedy or transition:** The Fifth Circuit was reversed. Controlled-substance removability remained conceded. The agency must consider the other statutory requirements for cancellation and, if they are met, exercise its discretion.
+
+**Treatment of earlier authority:** *Lopez v. Gonzales* requires a federal felony counterpart to the conviction and preserves possession offenses that qualify as federal felonies independently of state grading. *Nijhawan v. Holder* permitted a separate inquiry into the loss from an established fraud because its statute calls for that circumstance. *United States v. Rodriquez* concerned a maximum legally applicable to the criminal judgment under the Armed Career Criminal Act.

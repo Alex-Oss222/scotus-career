@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## First Amendment
 
@@ -1530,6 +1530,31 @@ Section 100.05(1)(g) requires written refund terms and conditions when a refund 
 
 **Later-authority backlinks:** City of Boerne v. Flores, June 25, 1997, resolves the reserved §5 power question and limits future State and local applications at that scope.
 
+### Religious exercise in federal custody at Guantánamo
+
+#### Rasul v. Myers, 563 F.3d 527 (D.C. Cir. 2009) (judgment below) — RFRA coverage at Guantánamo
+
+**Docket or dockets:** No. 09-227.
+**Decided:** June 14, 2010.
+
+See [Civil Rights](../HOLDINGS.md#does-the-fifth-amendment-protect-unconvicted-detainees-against-deliberate-torture-in-settled-federal-custody-at-guantánamo) for the Fifth and Eighth Amendment custody questions and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-former-detainee-recover-damages-from-a-federal-officer-for-deliberate-custodial-torture-at-guantánamo) for personal damages and the conduct-date immunity rulings.
+
+##### Are these Guantánamo detainees persons within the Religious Freedom Restoration Act?
+
+**Holding:** These four individuals are persons within 42 U.S.C. §2000bb-1 regardless of their citizenship or entitlement to press a domestic constitutional free-exercise claim. Personhood and territorial coverage are distinct statutory questions.
+
+**Proposition-level authority:** Part V(a) of Justice Sotomayor’s opinion, unanimous.
+
+##### What protection does RFRA afford the religious exercise of detainees in federal custody at Guantánamo?
+
+**Holding:** RFRA governs the conduct of the federal custodians who exercise all custodial authority at this base despite Cuba’s retained sovereignty. A detainee must show that federal action substantially burdened sincere religious exercise, even under a rule of general applicability. The Government must then establish that imposing that burden on that person is the least restrictive means of furthering a compelling governmental interest.
+
+**Proposition-level authority:** Part V(b) of Justice Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
+
+**Material application:** Forced shaving, obstruction of prayer, denial of materials for worship and deliberate desecration require examination of their practical effects on the exercise alleged. An insult by itself does not establish a substantial burden.
+
+**Treatment of earlier authority:** *City of Boerne v. Flores* concerned congressional authority over the States and leaves the federal duty intact. *Gonzales v. O Centro Espírita Beneficente União do Vegetal* requires a claimant-specific justification. *Cutter v. Wilkinson* requires consideration of genuine custodial security needs. *Navajo Nation v. United States Forest Service* distinguishes interference with the means of practice from an objection to government conduct alone.
+
 ### Truthful alcohol-content labeling
 
 #### Rubin v. Coors Brewing Co.
@@ -1813,6 +1838,35 @@ The denial concerned religious activity, defined by the Guidelines as primarily 
 - Church of Scientology v. Clearwater: distinguishes RFRA burdens and exemptions from constitutional financing authority.
 
 **Later-authority backlinks:** Agostini v. Felton; Chancellor, Board of Education of the City of New York v. Felton, Nos. 96-552 and 96-553, June 23, 1997, Holdings I–II; First Amendment — Public instruction on religious-school premises.
+
+### Open membership and eligibility for leadership in a student recognition program
+
+#### Christian Legal Society Chapter of the University of California, Hastings College of the Law v. Martinez, 561 U.S. 661 (2010)
+
+**Docket or dockets:** No. 08-1371.
+**Decided:** June 28, 2010.
+
+##### May a public law school condition recognition on allowing every student to attend, join, vote and run for office?
+
+**Holding:** In a limited forum for student organizations, a public law school may condition recognition and its benefits on eligibility of every enrolled student to participate at all four levels, provided the condition is reasonable in light of the forum’s educational purposes and applies without regard to viewpoint. Hastings could apply the stipulated condition to the chapter’s voting membership and leadership.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stevens, Kennedy, Breyer, Sotomayor and herself.
+
+**Material application:** The condition furthers shared access to student-supported activities and interaction among students. It also permits administration without testing the sincerity of groups’ membership criteria. The school neither installs a leader nor dictates the group’s message. The chapter can elect its leaders from among eligible candidates, express its faith, and meet independently.
+
+**Treatment of earlier authority:** *Rosenberger v. Rector and Visitors of the University of Virginia* and *Board of Regents v. Southworth* require viewpoint neutrality in the terms and administration of benefits for private student speech. *Boy Scouts of America v. Dale* requires examining how the particular role affects expression, including voting and leadership here. *Hurley* involved compelled alteration of a private speaker’s presentation. *California Democratic Party v. Jones* involved outsiders choosing a party’s nominee. *Rumsfeld v. FAIR* distinguishes access from attribution, with the additional question here of a member’s power to speak for the group.
+
+##### Does free exercise require an exemption for a chapter that reserves votes and leadership to religious adherents?
+
+**Holding:** A group’s religious reason for limiting voting and leadership does not itself entitle it to recognition on different terms under a generally applicable, viewpoint-neutral condition that treats comparable religious and secular restrictions alike.
+
+**Proposition-level authority:** Ginsburg, joined by Stevens, Kennedy, Breyer and Sotomayor. Stone-Zsela agrees only in the rejection of the independent Free Exercise Clause claim and supplies no additional ground.
+
+**Limits and questions not reached:** The stipulation establishes the policy’s terms. Whether Hastings tolerated comparable exclusions by other groups while enforcing the condition against this chapter presents a separate question.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment on the stipulated policy is affirmed, 5–4. That court may consider a selective-enforcement challenge to the extent the chapter preserved it.
+
+**Treatment of earlier authority:** *Employment Division v. Smith* governs the request for a religious exemption from a neutral, generally applicable condition. *Church of the Lukumi Babalu Aye v. Hialeah* requires examining comparable secular exceptions and targeting in the policy’s actual administration.
 
 ### Editorial authority over an independent public university newspaper
 
@@ -2285,9 +2339,13 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 
 **Proposition-level authority:** Souter’s Part I, unanimous.
 
+**Current-force modification:** The requirement of a genuine pedagogical ground extends to an eligible private contribution a family chooses for a defined classroom activity. A school may enforce age-appropriate requirements and prevent an adult from leading worship. Intentional exclusion of an otherwise eligible choice for its religious viewpoint requires heightened justification. See *Busch v. Marple Newtown School District*.
+
 **Material application:** The teacher-only submission is not presumed publicly attributable to the school or an open forum. Objective inquiry may be distinguished from devotion or personal testimony. Genuine factual or evaluative mistakes can remain pedagogical judgments, while a legally impermissible categorical religious ban does not become valid as an honest academic mistake. The full policy permits objective, respectful, balanced academic religious treatment without promoting tenets or demeaning belief and accommodates student-initiated belief or nonbelief; neither provision guarantees approval.
 
 **Limits and questions not reached:** No universal curricular viewpoint neutrality, unrestricted topic choice, religion-based exemption, perfect-accuracy duty or independent Free Exercise, Establishment or equal-protection holding.
+
+**Later-authority backlinks:** [Busch v. Marple Newtown School District, June 17, 2010 — family choice within a classroom assignment](../HOLDINGS.md#when-may-a-school-exclude-a-familys-chosen-religious-reading-from-a-kindergarten-activity).
 
 ##### Whether the summary-judgment record establishes lawful cause or the same-decision defense
 
@@ -2312,6 +2370,35 @@ No earlier decision is overruled. The separate opinions' broader grounds do not 
 - **Mt. Healthy City School District Board of Education v. Doyle, 429 U.S. 274:** Applies the claimant's protected-conduct and substantial-or-motivating-factor burden and defendants' separate preponderance same-decision defense. A possible lawful reason is not sufficient proof, and partial improper motivation does not automatically establish entitlement to relief.
 
 No precedent is overruled.
+
+### A family’s religious contribution to a public-school assignment
+
+#### Busch v. Marple Newtown School District, 567 F.3d 89 (3d Cir. 2009) (judgment below) — classroom speech
+
+**Docket or dockets:** No. 09-315 (Third Circuit No. 07-2967).
+**Decided:** June 17, 2010.
+
+See also [equality claims](../HOLDINGS.md#how-must-the-federal-and-pennsylvania-equality-claims-over-the-excluded-classroom-reading-be-tested) in Civil Rights and [responsibility and relief](../HOLDINGS.md#what-responsibility-immunity-and-injury-findings-govern-relief-for-the-classroom-exclusion) in Federal Courts: Immunities and Remedies.
+
+##### When may a school exclude a family's chosen religious reading from a kindergarten activity?
+
+**Holding:** A school may enforce teaching requirements genuinely related to the activity, including limits on subject, duration and age-appropriate presentation. It may prevent an adult from conducting worship. When a school lets a family choose its contribution within those limits, it may not exclude an eligible contribution solely for its religious viewpoint. The family must show that protected expression substantially motivated the exclusion. The school may establish by a preponderance that it would have made the same decision for a lawful pedagogical reason.
+
+**Proposition-level authority:** Kennedy’s Part I on federal free speech, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Roberts and Sotomayor.
+
+**Material application:** Wesley’s choice of the Bible and his mother’s proposal to read from it could be a family selection within the invitation or an adult-led devotional exercise outside it. Attribution, the practice actually followed and any pressure on children to participate bear on that distinction. The teacher’s separate holiday lessons inform the comparison but do not decide it. Each side’s summary-judgment motion requires drawing reasonable inferences for its opponent.
+
+**Treatment of earlier authority:** *Hazelwood* permits reasonable control over instruction. *Settle* extends the requirement of a genuine pedagogical ground to an invited family contribution. *Lamb’s Chapel*, *Rosenberger* and *Good News Club* protect private viewpoint choice on an opened subject. *Lee* and *Santa Fe* require consideration of school direction and pressure to participate in a religious exercise. *Mt. Healthy* supplies the motivating-factor and same-decision burdens.
+
+##### What justification must support intentional religious-viewpoint exclusion under the federal and Pennsylvania speech claims?
+
+**Holding:** The school must offer heightened constitutional justification if it intentionally excluded an otherwise eligible private contribution because of its religious viewpoint. Ordinary curricular reasonableness is insufficient. The coextensive Pennsylvania speech claim receives the same analysis.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Scalia, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela joins Part I on federal speech and concurs only in the judgment on Pennsylvania speech.
+
+**Limits and questions not reached:** The Court prescribes no particular level of heightened scrutiny. The judgments concerning establishment and endorsement were outside the grant.
+
+**Operative remedy or transition:** Both defense speech judgments are vacated for separate reconsideration of the cross-motions. The Court does not decide whether the reading had to be allowed.
 
 ### Direct athletic recruiting by league member schools
 
@@ -3370,6 +3457,48 @@ No ultimate liability, damages, reinstatement, restoration of salary, costs, com
 
 **Treatment of earlier authority:** *Mt. Healthy* supplies the two causal burdens. *Hartman* concerns an intervening prosecutor and imposes no probable-cause requirement on retaliation by the supervisors who themselves took the employment action. *Harlow* and *Anderson* require objective, particularized notice at the time of conduct. *Brewster* and *Boring* were then available. *Urofsky*, *Hope* and *Hosty* came later.
 
+### Gubernatorial advisers speaking about workplace discrimination
+
+#### Office of the Alaska Governor v. EEOC, 564 F.3d 1062 (9th Cir. 2009) (en banc, judgment below) — gubernatorial adviser’s speech
+
+**Docket or dockets:** No. 09-384 (Ninth Circuit No. 07-70174).
+**Decided:** June 17, 2010.
+
+See also [immunity in the administrative forum](../HOLDINGS.md#can-state-immunity-prevent-the-eeoc-from-adjudicating-these-gubernatorial-appointees-gera-complaints) in Federal Courts: Immunities and Remedies and [statutory employment claims and relief](../HOLDINGS.md#what-must-the-eeoc-decide-before-granting-gera-relief-to-either-appointee) in Labor and Employment.
+
+##### When can a gubernatorial adviser claim protection for speaking about discrimination in the governor’s office?
+
+**Holding:** Identify the employee’s actual duties, speaker, audience, subject and purpose to determine whether she spoke for herself on a public concern or performed work assigned by the State. For private-capacity speech on a public concern, weigh the interests of the employee and public against impairment of the office’s operations or a reasonable forecast of impairment supported by facts. The need for political confidence depends on the duties actually entrusted to the employee. The employee must show protected speech substantially motivated the challenged act. The State may prove by a preponderance that lawful reasons would actually have produced the same result.
+
+**Proposition-level authority:** Stevens’s Part II, joined in full by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stone-Zsela joins the actual-duty, public-concern and causation inquiries, without joining the forecast ground.
+
+**Material application:** Evaluate Ward’s workplace interview and later press conference separately. Alaska acknowledged that the press conference prompted paid leave and an investigation. The Commission must find whether either caused actionable injury and determine separately what motivated discharge. The adviser’s title alone does not settle capacity or impairment.
+
+**Treatment of earlier authority:** *Garcetti* and *Greenwell* distinguish the government’s own communications from an employee’s personal speech. *Pickering* weighs the relevant interests, and *Branti* ties political allegiance to the job’s functions. *Waters* permits a genuine, reasonable understanding of the facts. A deficient investigation alone does not establish retaliation. *Mt. Healthy* assigns the motivating-factor and same-decision burdens.
+
+### Public employees’ electoral speech
+
+#### Greenwell v. Parsley, 541 F.3d 401 (6th Cir. 2008) (judgment below) — official-capacity retaliation
+
+**Docket or dockets:** No. 08-1328 (Sixth Circuit No. 07-5694).
+**Decided:** March 23, 2010.
+
+See Federal Courts: Immunities and Remedies on [the sheriff’s immunity from personal damages for the September 2005 discharge](../HOLDINGS.md#was-it-clearly-established-in-september-2005-that-the-sheriff-could-not-dismiss-a-deputy-whose-electoral-challenge-and-policy-message-appeared-together).
+
+##### May a sheriff justify dismissal for a deputy’s public policy message simply by treating the deputy as an electoral rival?
+
+**Holding:** When a deputy speaks as a citizen to voters about his candidacy and proposes a change in public service, the employer must weigh the employee’s and public’s speech interests against the actual duties and operational needs of the office. Rivalry or the title of deputy alone cannot justify discipline for the message. A supported prediction of impairment of confidence, confidentiality, discipline or cooperation can suffice before disruption occurs. Political allegiance may be required when the particular job demands it.
+
+**Proposition-level authority:** Kennedy, Part I, joined by Stone-Zsela, Stevens, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas dissented on the official-capacity claim.
+
+**Material application:** Parsley marked the newspaper’s account of both Greenwell’s candidacy and his proposal to follow up on complaints, confronted him and referred to his public announcement in dismissing him. This permitted an inference that the message contributed to the discharge. Greenwell must establish that protected speech was a substantial or motivating factor. The government may prevail by proving by a preponderance that it would have made the same decision without that speech.
+
+**Limits and questions not reached:** The Court did not decide whether the act of filing for office alone is protected.
+
+**Operative remedy or transition:** The official-capacity judgment was vacated for determination of the competing interests, causation, any same-decision defense and government responsibility, including final policymaking authority. Compensation requires a proper defendant and compensable loss. Prospective relief requires a continuing injury redressable by an official with present authority. The remand requires neither a trial nor an award. It excludes the dismissed conspiracy and other-defendant claims and the state-law theories outside the Court’s review.
+
+**Treatment of earlier authority:** *Connick* and *Garcetti* govern public concern and the capacity in which the employee spoke. *Pickering* requires the workplace balance, *Branti* the inquiry into functional need for allegiance, and *Mt. Healthy* the motivating-factor and same-decision inquiries. *Clements* concerned eligibility for office. *Carver v. Dennis* concerned rival candidacy alone. Neither foreclosed inquiry into this communication.
+
 ### Assigned instructional production and the asserted personal speech right
 
 #### Boring v. Buncombe County Board of Education
@@ -4166,6 +4295,27 @@ The backup's religious-content limits retain the same official mechanism and do 
 - Robinson v. City of Edmond: applies the distinction between official institutional presentation and private expression without converting its seal holding into a categorical monument rule.
 - Brentwood Academy: reinforces examination of actual governmental responsibility; the athletic-association application supplies no automatic rule for adjoining private land.
 
+### Religious monuments and transfer of public land
+
+#### Salazar v. Buono, 559 U.S. 700 (2010) — governmental religious presentation after conveyance
+
+**Docket or dockets:** No. 08-472.
+**Decided:** April 28, 2010.
+
+See Federal Courts: Justiciability on [the decree beneficiary’s standing to challenge the transfer](../HOLDINGS.md#does-a-decree-beneficiary-have-standing-to-challenge-a-transfer-threatening-the-protection-the-decree-secured) and Federal Courts: Immunities and Remedies on [modification of the injunction and the fractured judgment vacating the transfer order](../HOLDINGS.md#how-must-a-court-account-for-transfer-legislation-when-deciding-whether-to-modify-prospective-relief).
+
+##### When does transferring a monument to private ownership cure the Government’s religious presentation?
+
+**Holding:** A genuine change in ownership cures the establishment violation to the extent the Government ceases presenting the religious message as its own. The party alleging continued unconstitutional presentation must establish a governmental function after the transfer. Relief must end any such official presentation and respect genuinely private expression.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion for the Court, joined by Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** The memorial designation, the use condition and reversion, responsibility for the display and upkeep, and the parcel’s physical relationship to the preserve bear on the identity of the speaker. The religious message alone does not identify the speaker. A lawful purpose of honoring veterans does not settle who controls the message.
+
+**Limits and questions not reached:** No majority determined whether this exchange would actually end the governmental presentation.
+
+**Treatment of earlier authority:** Freedom From Religion Foundation, Inc. v. City of Marshfield applies to a federal divestiture. Actual public operation and ineffective separation can perpetuate governmental presentation after a genuine sale. Agostini v. Felton directs attention to the function attributable to the Government.
+
 ### University scholarship and approval of public equipment use
 
 #### Urofsky v. Gilmore
@@ -4456,6 +4606,27 @@ Incorporated section 18.2-390 definitions:
 **Operative remedy or transition:** The decree must target paragraph (3), require a lawful delivery decision and preserve genuine neutral reasons for choosing offsite service. Stipulated adequacy, safety and separate-room facts need not be reproved; no new hearing, damages, equipment withdrawal or particular fee award is required. The independent IDEA entitlement rejection remains intact.
 
 **Treatment of earlier authority:** Mitchell supplies relief fitted to the established defect while preserving independent lawful applications.
+
+### Municipal reimbursement for secular work on church exteriors
+
+#### American Atheists, Inc. v. City of Detroit Downtown Development Authority (judgment below, 567 F.3d 278) — public reimbursement for church exteriors
+
+**Docket or dockets:** Sixth Circuit Nos. 07-2398, 07-2400 and 07-2445.
+**Decided:** June 21, 2010.
+
+##### Could Detroit reimburse church signs and protective glazing under its exterior-improvement program?
+
+**Holding:** A city may reimburse a religious property owner for eligible secular exterior work on the same terms as other owners when the expenditure finances a distinct secular function. Neutral eligibility alone cannot justify buying a devotional message or a fixture whose use is inseparably devotional. The inquiry turns on what the city actually paid for and whether religious activity can be attributed to the city.
+
+**Proposition-level authority:** Thomas for a unanimous Court, Part II.
+
+**Material application:** Detroit inspected the work and required proof of costs. All three signs identified church property. Two could display changing messages, but the churches chose and paid for the messages. Clear storm coverings protected two existing stained-glass windows without creating or restoring their religious images.
+
+**Operative remedy or transition:** The restraints on all four reimbursements were dissolved.
+
+**Treatment of earlier authority:** *Agostini v. Felton* directs attention to the function and attribution of the aid. *Mitchell v. Helms* requires a showing of actual religious use, beyond the possibility of diversion. *Columbia Union College v. Oliver* directs courts to identify the specific work public money purchases.
+
+For the taxpayers' standing, see [Federal Courts: Justiciability](../HOLDINGS.md#could-detroit-taxpayers-challenge-the-unpaid-grants-or-obtain-relief-against-the-city-for-grants-it-had-already-paid). For retrospective relief and the fee award, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-taxpayers-obtain-repayment-or-another-tracing-proceeding-against-st-johns).
 
 ### Official religious assurances in science instruction
 
@@ -4794,6 +4965,34 @@ For these consolidated *Rucker* matters, March 26, 2002, Nos. 00-1770 and 00-178
 **Operative remedy or transition:** The Court reversed the Eleventh Circuit and restored Williams’s pandering conviction against the facial objections reserved by his plea. His separate possession conviction stands. For fair notice and enforcement, see [Civil Rights](../HOLDINGS.md#does-the-federal-pandering-statute-give-fair-notice-and-constrain-enforcement).
 
 **Treatment of earlier authority:** *Virginia v. Hicks* requires substantial protected applications relative to the provision’s lawful reach. *Pittsburgh Press* permits regulation of an offer to transact in contraband, here including a gift. *Ashcroft v. Free Speech Coalition* continues to protect nonobscene virtual works accurately described and their possession. Another speaker’s false marketing cannot make the work itself contraband.
+
+### Coordinated instruction and independent political advocacy
+
+#### Holder v. Humanitarian Law Project, 561 U.S. 1 (2010) — directed instruction and independent advocacy
+
+**Docket or dockets:** Nos. 08-1498 and 09-89.
+**Decided:** June 21, 2010.
+**Companion or consolidated matters:** The Government's petition (No. 08-1498) and the plaintiffs' cross-petition (No. 09-89) concerned the same as-applied challenge.
+
+##### Could Congress prohibit the proposed peaceful instruction as a service knowingly delivered to the PKK?
+
+**Holding:** A restriction on the instructor's expression requires demanding First Amendment review. Congress may prohibit the knowing provision of coordinated instruction or expert assistance to a designated organization when the service builds its operational capacity in a way that justifies the burden on speech. For both proposed courses, the skills imparted to the PKK's own personnel, access to outside assistance, increased standing and potential release of resources for violence justified prohibiting the directed transfer. Neither proof of a purpose to further violence nor proof that the teacher knew the particular lessons would advance unlawful activity was required.
+
+**Proposition-level authority:** Part II of Stevens's opinion. Stevens, Scalia, Kennedy, Thomas and Roberts adopted the rule and its application to both courses. Stone-Zsela supplied a sixth vote solely for the conditional rule about a service's contribution to operational capacity.
+
+**Limits and questions not reached:** The plaintiffs remain free to teach the public, advocate peaceful ends or petition international organizations on their own initiative. Teaching PKK members to petition on the group's behalf presented a different application from making an independent appeal.
+
+**Treatment of earlier authority:** *Rumsfeld v. Forum for Academic and Institutional Rights* involved allowing a recruiter to speak for itself. Here the Government had to justify restricting the teachers' own speech. *NAACP v. Claiborne Hardware Co.* protects association alone. *Rice v. Paladin Enterprises* involved civil liability for intentional assistance that contributed to a murder, leaving lesser mental states open. This statute addresses a knowing transfer before an attack.
+
+##### What relief did the record support on the Government's petition and the plaintiffs' cross-petition?
+
+**Holding:** The description of the two PKK courses supplied enough information about the proposed service and its recipients to dissolve the injunction on the existing record. The statute's definitions and alternative knowledge requirements foreclose broader immunity for personnel or scientific or technical expert assistance and foreclose a general exemption for providers lacking a specific intent to advance terrorism.
+
+**Proposition-level authority:** Stevens, Scalia, Kennedy, Thomas and Roberts joined Part III on dissolution. All nine rejected broader immunity. All eight Associate Justices joined Part IV affirming the denial of relief as entered.
+
+**Operative remedy or transition:** In No. 08-1498 the Court reversed and directed dissolution of the personal injunction for the two courses. The vote on that disposition was 5–4. In No. 09-89 the Court affirmed the denial of broader relief, 8–1.
+
+For the reviewability of the proposed projects, see [Federal Courts: Justiciability](../HOLDINGS.md#which-proposed-courses-or-advocacy-projects-presented-a-live-pre-enforcement-challenge-to-2339b). For fair notice, statutory exclusions and approval, see [Civil Rights](../HOLDINGS.md#did-the-material-support-statute-give-fair-notice-of-its-application-to-the-two-proposed-pkk-courses).
 
 ### Functional software, purposeful links and copyright restraints
 
@@ -5355,6 +5554,38 @@ For territorial reach and Pike review in this decision, March 17, 2003, Second C
 - Ibanez v. Florida Department of Business and Professional Regulation preserves actual justification and burden review; the State's description of a mandate does not settle its character or validity.
 - United States v. United Foods, Inc., 533 U.S. 405, is distinguished as a private promotional-financing case whose express factual-disclosure and health-purpose reservation leaves this issue open.
 
+### Restrictions on bankruptcy advice and disclosures in advertising
+
+#### Milavetz, Gallop & Milavetz, P.A. v. United States, 559 U.S. 229 (2010) — protected advice and advertising
+
+**Docket or dockets:** Nos. 08-1119 and 08-1225.
+**Decided:** March 8, 2010.
+**Companion or consolidated matters:** United States v. Milavetz, Gallop & Milavetz, P.A., No. 08-1225, is the Government’s cross-petition on borrowing advice.
+
+See Bankruptcy on [which lawyers qualify as debt relief agencies and what borrowing advice the first clause prohibits](../HOLDINGS.md#when-is-a-lawyer-or-firm-a-debt-relief-agency) and Civil Rights on [whether the borrowing-advice restriction gives fair notice and constrains enforcement](../HOLDINGS.md#does-the-first-borrowing-advice-prohibition-so-construed-give-adequate-notice-and-constrain-enforcement).
+
+##### Does § 526(a)(4)’s first borrowing-advice clause reach enough protected advice to sustain the overbreadth judgment?
+
+**Holding:** The Eighth Circuit’s overbreadth judgment cannot stand once the first clause is confined to affirmative advice to incur more debt because the prospect of bankruptcy relief motivates the recommendation. Legitimate independent borrowing advice and explanations of a loan’s risks, benefits and legality remain available.
+
+**Proposition-level authority:** Breyer for a unanimous Court.
+
+**Operative remedy or transition:** The Court reversed on this issue in No. 08-1225.
+
+##### May Congress require debt relief agencies to disclose what their covered consumer advertisements offer?
+
+**Holding:** Congress may require the factual disclosures in §§ 528(a)(3)–(4) and (b)(2) as applied to the firm’s covered advertising. The disclosures address the risk that a promise of debt relief conceals bankruptcy as the means. They reasonably serve the prevention of deception and leave advertisers free to explain their legal services. Proof that a particular customer of the firm was deceived is unnecessary.
+
+**Proposition-level authority:** Breyer, Stone-Zsela, Stevens, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor adopted the advertising analysis. Thomas concurred in the judgment on this issue.
+
+**Material application:** A public advertisement for bankruptcy assistance or benefits must clearly and conspicuously identify bankruptcy relief and state, in the prescribed or substantially similar words, that the advertiser is a debt relief agency helping people file for relief under the Bankruptcy Code. This includes chapter 13 assistance advertised without naming the chapter and references to debt counseling when the advertised service is bankruptcy assistance. A public offer of help with defaults, foreclosure, eviction, excessive debt, collection pressure or inability to pay consumer debts must instead disclose that the help *may* involve bankruptcy, along with the agency-and-services statement.
+
+**Limits and questions not reached:** An advertisement directed to creditors for creditor representation falls outside these requirements. A firm representing creditors remains covered when advertising qualifying services to consumer debtors. No actual or proposed advertisement supported a ruling about particular wording, burden, mixed audiences or state-law services. Noncommercial discussion was outside the case.
+
+**Operative remedy or transition:** In No. 08-1119 the Court affirmed denial of declaratory relief against the advertising requirements.
+
+**Treatment of earlier authority:** *Zauderer* permits factual disclosures reasonably related to preventing deception unless unjustified or unduly burdensome. *In re R.M.J.* and *Ibanez* protect truthful professional descriptions from unsupported restrictions. The demonstrated risk of concealing bankruptcy supplies the justification here. *National Electrical Manufacturers Association v. Sorrell* concerned product labeling for health or environmental purposes.
+
 ### Public access and protected closure of adversarial removal hearings
 
 #### North Jersey Media Group, Inc. v. Ashcroft, 308 F.3d 198 (judgment below)
@@ -5470,6 +5701,27 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 **Limits and questions not reached:** The harmful-to-minors definition combines predominant appeal to morbid interest in violence, patent offensiveness under adult community standards concerning minors, and lack of serious literary, artistic, political or scientific value for the age group. Graphic violence additionally requires realistic serious injury to a human or humanlike being, including amputation, decapitation, dismemberment, bloodshed, mutilation, maiming or disfigurement. At least five machines trigger partitioning and concealed sight lines; warnings and other restrictions also apply to smaller establishments. These coverage limits do not establish causal fit. The preliminary showing does not establish a universal scientific conclusion or final liability.
 
 **Treatment of earlier authority:** Reno requires precision in minors-directed restrictions; Free Speech Coalition rejects suppression beyond a justified harmful category; Playboy requires comparison with materially less burdensome protection.
+
+### Facial overbreadth and commercial depictions of animal cruelty
+
+#### United States v. Stevens, 559 U.S. 460 (2010)
+
+**Docket or dockets:** No. 08-769.
+**Decided:** April 20, 2010.
+
+##### Whether former 18 U.S.C. § 48 facially prohibited too much protected expression
+
+**Holding:** Former § 48 was facially invalid because the commercial depictions it prohibited included a substantial amount of protected expression relative to its legitimate reach. Neither sale for profit nor a judgment that the expression’s social costs exceed its value removes the entire class from First Amendment protection. That facial defect barred prosecution without requiring Stevens to prove that any particular charged video was itself protected.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** The law reached knowing creation, sale or possession for interstate or foreign commerce for commercial gain of a visual or auditory depiction of intentional maiming, mutilation, torture, wounding or killing of a living animal. Illegality could depend on federal law or the law where the depiction was created, sold or possessed regardless of where the depicted act occurred. An ordinary film of a lawful hunt could therefore be forbidden elsewhere. The exception for serious religious, political, scientific, educational, journalistic, historical or artistic value did not protect all such films. Neither prosecutorial restraint nor a construction limited to abuse procured for filming could cure the breadth of the enacted language.
+
+**Limits and questions not reached:** The Court leaves open legislation confined to crush videos. Punishing animal abuse itself or intentional participation in an unlawful transaction remains permissible under laws reaching that conduct.
+
+**Operative remedy or transition:** The judgment setting aside the convictions on all three sales is affirmed.
+
+**Treatment of earlier authority:** Broadrick v. Oklahoma and Virginia v. Hicks require a realistic comparison of protected and legitimate applications across the statute. New York v. Ferber and Ashcroft v. Free Speech Coalition tie the child-exploitation rationale to abuse in making the depiction. American Amusement Machine Association v. Kendrick rejects a violence-by-analogy exception to speech protection. United States v. Williams concerned an offer of an unlawful transaction, and Rice v. Paladin Enterprises concerned intentional criminal assistance. Neither ground was an element here. Milavetz permits a narrowing interpretation grounded in the statutory text.
 
 ### Access to disciplinary files
 

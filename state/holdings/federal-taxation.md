@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Federal Taxation
 
@@ -1595,3 +1595,28 @@ For the exclusive forum, claimant eligibility, filing period and distinction fro
 ### Recovery of third-party property taken by tax levy
 
 For the exclusive wrongful-levy remedy, the time to sue or request return of the property, and the distinction between a levy and a payment to discharge a lien, see *EC Term of Years Trust v. United States*, 550 U.S. 429, No. 05-1541, April 30, 2007, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#exclusive-remedy-for-property-wrongfully-taken-by-tax-levy).
+
+### IRS summonses for tax-accrual papers prepared in anticipation of litigation
+
+#### Textron Inc. and Subsidiaries v. United States, 577 F.3d 21 (1st Cir. 2009) (en banc, judgment below)
+
+**Docket or dockets:** No. 09-750.
+**Decided:** June 21, 2010.
+
+##### Which tax-accrual papers prepared for both litigation and financial reporting qualify as work product?
+
+**Holding:** To establish work-product protection under Civil Rule 26(b)(3) against an IRS summons under 26 U.S.C. §7602, the taxpayer must identify a reasonably anticipated dispute and show how it caused the taxpayer or its representative to prepare a document or passage materially differently from what financial reporting alone would have required. Work that would have been done in substantially the same form for the accounts remains producible. Anticipation of litigation does not require a plan to use the paper in court.
+
+**Proposition-level authority:** Breyer’s opinion, Part I, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Sotomayor.
+
+**Material application:** Reserve figures required for Textron’s audited accounts remained ordinary business material. An assessment prepared to defend a particular dispute could be protected even if its conclusion informed the reserve. Counsel’s involvement and the prospect of an audit did not justify withholding the entire file.
+
+**Treatment of earlier authority:** *Hickman v. Taylor* protects an advocate’s litigation preparation while leaving independently obtainable facts available. *United States v. Arthur Young & Co.* permits a summons for an independent auditor’s ordinary accrual work. That rule leaves a separate inquiry into litigation analysis prepared for the taxpayer.
+
+##### How must the court separate, protect and order production of the papers covered by the tax summons?
+
+**Holding:** The taxpayer must substantiate protection document by document and, where practicable, passage by passage. The court must order production of segregable business material, may inspect disputed passages privately and may allow supported redactions. For qualifying work, disclosure waives protection if made to an adversary or if it materially increased an adversary’s access. To obtain unwaived ordinary work product, the IRS must show substantial need and inability to obtain its substantial equivalent without undue hardship. An order for production must protect counsel’s litigation impressions, conclusions, opinions and legal theories.
+
+**Proposition-level authority:** The same six Justices joined Part II of Breyer’s opinion.
+
+**Operative remedy or transition:** The Court vacated the First Circuit’s judgment reversing the district court’s refusal to enforce the summons. On remand the district court must determine which auditor-created papers Textron possesses or can obtain and decide protection, waiver and need where disputed. Showing the spreadsheets to an independent auditor did not itself establish waiver. The convenience of using the taxpayer’s risk assessments did not establish substantial need.

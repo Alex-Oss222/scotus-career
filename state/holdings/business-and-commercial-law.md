@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Business and Commercial Law
 
@@ -598,6 +598,25 @@ The communication and defense provisions invoked in the objection retain their e
 
 - Brown v. Gardner, December 12, 1994: applies respect for enacted conditions and rejection of an added category restriction; it does not create a new FDCPA proof rule or resolve conduct liability.
 - Green v. Hocking, 9 F.3d 18: rejects the lower-court categorical litigation-exemption approach as inconsistent with the enacted definition and attorney-exemption repeal; it supplies no continuing exemption in this Court's law.
+
+#### Jerman v. Carlisle, McNellie, Rini, Kramer & Ulrich LPA, 559 U.S. 573 (2010)
+
+**Docket or dockets:** No. 08-1200.
+**Decided:** April 21, 2010.
+
+##### Whether a mistake about the Fair Debt Collection Practices Act qualifies for the bona fide error defense
+
+**Holding:** A collector’s mistaken interpretation of the FDCPA itself cannot excuse a violation under 15 U.S.C. § 1692k(c). The collector must prove by a preponderance of the evidence an unintentional violation resulting from a bona fide error despite procedures reasonably adapted to prevent it. A deliberate act can produce an unintended violation, but a good-faith misunderstanding of the Act does not qualify merely because the collector researched the matter or trained its staff.
+
+**Proposition-level authority:** Opinion of the Court (Sotomayor), eight Justices. Kennedy dissented.
+
+**Material application:** The firm chose to require a written dispute in its notice. Its defense rested on the legality of that choice, independently of the debtor’s prior payment. The district court found a notice violation under § 1692g(a)(3), which concerns the thirty-day opportunity to dispute validity. Timely written notice disputing a debt under §§ 1692g(a)(4) and (b) separately requires the collector to cease collecting the disputed amount until it obtains and mails verification or a copy of a judgment. A timely written request under §§ 1692g(a)(5) and (b) for the name and address of an original creditor different from the current one requires obtaining and mailing that information before collection resumes. The Court reviewed the defense to the notice claim.
+
+**Limits and questions not reached:** The Court leaves mistakes about other laws open. Section 1692k(e) separately protects good-faith conformity with an FTC advisory opinion even if later amended, rescinded or held invalid. The firm established no such conformity.
+
+**Operative remedy or transition:** The judgment upholding the defense is reversed. The notice claim and any relief available under § 1692k return for further proceedings.
+
+**Treatment of earlier authority:** Heintz v. Jenkins subjects lawyers who regularly collect consumer debts through litigation to the Act and left legal error unresolved. Bank One Chicago v. Midwest Bank & Trust concerned a differently worded exclusion of legal errors. Safeco Insurance Co. v. Burr addressed willfulness for enhanced liability under the Fair Credit Reporting Act. Neither changes this defense.
 
 ### Color trademarks and functionality
 
@@ -1267,6 +1286,42 @@ Independent procedural challenges and section 43's distinct notice, comment, pub
 
 **Treatment of earlier authority:** Markman preserves the distinction between construction and factual application. Warner-Jenkinson preserves each material claim boundary and provides no new equivalents contention or authority to weigh disputed infringement evidence.
 
+### Patent claims that describe a product by its preparation
+
+#### Astellas Pharma, Inc. v. Lupin Limited — infringement of the cefdinir claims
+
+**Docket or dockets:** No. 09-335.
+**Decided:** May 24, 2010.
+**Companion or consolidated matters:** The consolidated appeals in *Abbott Laboratories v. Sandoz, Inc.*, 566 F.3d 1282 (Fed. Cir. 2009), concerned a final Virginia infringement judgment for Lupin and preliminary relief against Sandoz in Illinois. For the latter ruling, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-abbott-established-likely-infringement-by-sandoz-in-illinois).
+
+##### When does process language require proof of the manufacturing step for literal infringement?
+
+**Holding:** Under 35 U.S.C. §§112 and 271(a), the judge must construe the issued claim before comparing it with the accused product. If the claim requires a manufacturing step, the patentee must show that the step was performed. If the words instead define an objective property of the finished article, proof that the accused product has that property suffices regardless of how it was made.
+
+**Proposition-level authority:** Part I(a) of Ginsburg’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The patentability of a product over an earlier product is a separate issue outside this infringement case.
+
+**Treatment of earlier authority:** *Markman* assigns claim construction to the judge and disputed facts about the accused article to the factfinder. *Vitronics* requires reading the process terms in the claim’s context, including the specification and relevant prosecution history.
+
+##### Did claims 2–5 require proof that Lupin used the specified preparation steps?
+
+**Holding:** The acts of isolation and preparation in claims 2–5 limit the claimed crystalline cefdinir. The words “obtainable by,” read in this patent, do not permit the patentee to replace proof that Lupin used the steps with evidence that a similar product could be made that way. No evidence showed that Lupin performed the required steps.
+
+**Proposition-level authority:** Part I(b) of Ginsburg’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Stevens concurred in the Virginia literal-infringement judgment on another ground.
+
+**Operative remedy or transition:** The final Virginia judgment for Lupin on literal infringement of claims 2–5 is affirmed. Literal infringement of claim 1 and invalidity remain dismissed without prejudice by stipulation.
+
+##### Did therapeutic similarity establish infringement of claims 1–5 by equivalents?
+
+**Holding:** For each material limitation the patentee must show literal satisfaction or an insubstantial substitution in its technical context. A shared therapeutic effect did not establish that Lupin’s product, almost entirely crystal form B, was equivalent to the claimed form A, or identify a substitute for each required preparation step.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** The final Virginia judgment for Lupin on infringement by equivalents of claims 1–5 is affirmed.
+
+**Treatment of earlier authority:** *Warner-Jenkinson* requires equivalence to be proved for each material element.
+
 ### Foreign-currency options and statutory coverage
 
 #### Dunn v. Commodity Futures Trading Commission
@@ -1907,6 +1962,33 @@ The District Court's invalidity result for issued claims 1–6 is sustained on t
 - **Warner-Jenkinson Co. v. Hilton Davis Chemical Co.:** Applied to preserve every material limitation; its infringement and prosecution-surrender rules are not replaced by this eligibility ruling.
 - **Pfaff v. Wells Electronics, Inc.:** Preserved as governing the separate commercial-offer and readiness conditions of the on-sale bar; it supplies no mathematical-claim eligibility test.
 
+### Process patents and claims to hedge commodity-price risk
+
+#### Bilski v. Kappos, 561 U.S. 593 (2010)
+
+**Docket or dockets:** No. 08-964.
+**Decided:** June 28, 2010.
+
+##### Is a particular machine or a physical transformation indispensable to eligibility for a process patent?
+
+**Holding:** Under 35 U.S.C. §§100(b) and 101, a court or examiner must consider all the steps of the claimed process together to determine whether the combination applies a principle to a distinct operation. A tie to a particular machine or transformation of an article into a different state or thing is substantial evidence of such an application. Neither is a statutory prerequisite. Laws of nature, physical phenomena and abstract ideas remain ineligible.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Limits and questions not reached:** Commercial use does not disqualify an otherwise eligible process. A useful financial result alone cannot make a calculation eligible. Section 273 provides an infringement defense for certain prior users and establishes no particular method’s eligibility.
+
+**Treatment of earlier authority:** *Diamond v. Diehr* requires examination of the whole combination, including mathematical steps that control an actual operation. *State Street Bank & Trust Co. v. Signature Financial Group, Inc.* rejects both categorical exclusion of commercial methods and eligibility based solely on useful financial output. Its inquiry applies to method claims as well as programmed-machine claims.
+
+##### Do offsetting transactions, a formula describing them or a commodity-market restriction make these hedging claims eligible?
+
+**Holding:** The fixed-price transactions, selection of parties exposed to the opposite risk and offsetting transactions in the application describe how to perform the hedge itself. Taken together, those steps, their mathematical expression and their limitation to particular markets supply no distinct implementing operation. All claims in the application therefore cover the abstract idea and are ineligible under §101.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Operative remedy or transition:** The Court affirmed rejection of every submitted claim on the abstract-idea ground despite the Federal Circuit’s error in treating machine or transformation as the exclusive test.
+
+**Treatment of earlier authority:** *Gottschalk v. Benson* excludes a claim that would give the applicant practical control over performance of a mathematical idea. *Parker v. Flook* distinguishes a field restriction or incidental implementation from a patentable application. The hedging claims lack the distinct operation the calculations controlled in *Diehr*.
+
 ### I. Private approval does not itself make the auditor the public speaker
 
 #### Wright v. Ernst & Young LLP
@@ -2021,6 +2103,23 @@ For the separate Clayton Act holding in Steamfitters, January 10, 2000, Third Ci
 **Operative remedy or transition:** Reinstatement of this count is vacated. The Second Circuit must determine whether the alleged investment directly injured Ideal. If the count proceeds, Ideal must prove the investment, resulting loss and damages.
 
 **Treatment of earlier authority:** *Holmes* measures the direct relation to the violation charged here, funding the competing outlet with racketeering proceeds.
+
+#### Hemi Group, LLC v. City of New York, 559 U.S. 1 (2010)
+
+**Docket or dockets:** No. 08-969.
+**Decided:** January 25, 2010.
+
+##### Whether a seller’s failure to report sales to the State permits a city to recover its residents’ unpaid cigarette taxes under civil RICO
+
+**Holding:** A city cannot recover its residents’ unpaid cigarette taxes from a seller under 18 U.S.C. §1964(c) on these allegations. Even assuming deliberate mail or wire fraud and prompt transmission of sales reports by the State, the seller owed a reporting duty to the State, the buyers owed the City the tax, and payment depended on the buyers paying or the City collecting from them. The seller had no duty to collect and remit the tax.
+
+**Proposition-level authority:** Roberts’s Part I, joined at this case-specific level by Stone-Zsela, Scalia, Thomas and Ginsburg. Only Roberts, Scalia and Thomas joined Part II’s general directness rationale in full. Stone-Zsela joined its explanation of this reporting chain. Sotomayor took no part.
+
+**Limits and questions not reached:** The City’s ownership of a fixed tax debt and the seller’s alleged intent to frustrate collection did not establish what the City could have collected. The Court left open whether unpaid taxes constitute RICO property. Separate enterprise allegations and proposed amendments fall outside this judgment.
+
+**Operative remedy or transition:** Reverse the Second Circuit and remand for dismissal of the reporting-based damages claim against Hemi.
+
+**Treatment of earlier authority:** *Holmes* and *Anza* supply the direct-injury requirement. *Bridge* permits recovery for a direct loss from fraud on someone else. There the fraud allocated winning bids. Here it concealed a tax obligation that the City still had to collect.
 
 ### Civil RICO injury from mail fraud directed to a third party
 
@@ -2278,6 +2377,13 @@ For the unanimous finality holding, see this case, No. 99-1235, December 11, 200
 **Operative remedy or transition:** Affirm the Ninth Circuit; the federal compulsion and injunction order remains reversed. Independently applicable law and preserved defenses govern the state proceeding.
 
 **Treatment of earlier authority:** Allied-Bruce's actual-commerce and state-court rules survive for covered agreements; the employment exclusion it reserved is resolved here. Gilmer's securities-registration agreement does not decide the employment-contract category. First Options and Casarotto retain assent, delegation and general-defense rules without enlarging statutory coverage. Green Tree's finality, access and cost-development holdings and Eastern Associated Coal's section 301 award review retain their separate settings.
+
+#### Rent-A-Center, West, Inc. v. Jackson, 561 U.S. 63 (2010) — FAA coverage of hiring forms
+
+**Docket or dockets:** No. 09-497.
+**Decided:** June 21, 2010.
+
+For the §1 exclusion of a separately signed arbitration and delegation form required for employment, and the disposition of an FAA motion under that form, see [Labor and Employment](../HOLDINGS.md#does-the-faa-cover-a-separate-arbitration-and-delegation-form-that-an-employee-had-to-sign-to-obtain-the-job).
 
 ### Securities fraud in an option sale
 
@@ -3089,6 +3195,33 @@ For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment 
 
 **Treatment of earlier authority:** First Options preserves the difference between independent judicial determination of foundational assent and limited review of an entrusted issue. Mastrobuono protects real contractual limits without converting every asserted interpretive mistake into excess of power.
 
+#### Stolt-Nielsen S.A. v. AnimalFeeds International Corp., 559 U.S. 662 (2010) — contractual permission and excess of arbitral power
+
+**Docket or dockets:** No. 08-1198.
+**Decided:** April 27, 2010.
+
+See Federal Courts: Justiciability on [immediate review of a partial award deciding class procedure](../HOLDINGS.md#may-the-carriers-challenge-a-partial-award-authorizing-class-procedure-before-certification-or-liability-is-decided).
+
+##### Does delegating the class-procedure question authorize class proceedings?
+
+**Holding:** Submitting class procedure to an arbitrator selects the interpreter. The party seeking aggregation must still show authorization in the integrated bargain under neutral governing law. Contract language, an applicable default rule or commercial usage binding these parties can supply it. Silence alone establishes neither permission nor prohibition.
+
+**Proposition-level authority:** Scalia for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts. Sotomayor did not participate.
+
+**Treatment of earlier authority:** Green Tree Financial Corp. v. Bazzle assigns interpretation of class procedure under an accepted broad agreement to the arbitrator unless the parties provide otherwise. First Options of Chicago, Inc. v. Kaplan reserves foundational assent and substantive coverage for independent judicial decision absent clear and unmistakable delegation. The express submission here resolved who would interpret the charters.
+
+##### When does a class-authorization award exceed the panel’s powers under 9 U.S.C. §10(a)(4)?
+
+**Holding:** A court must respect an arbitrator’s actual interpretation of the submitted bargain even if mistaken. A panel exceeds its powers when, despite a stipulation that the parties reached no agreement on class arbitration, it relies on its policy preference and the absence of an express prohibition without identifying a contractual term, governing rule or binding usage authorizing aggregation.
+
+**Proposition-level authority:** Scalia for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts. Sotomayor did not participate.
+
+**Material application:** Other arbitral awards and the commercial practice discussed by the panel supplied no basis attributable to these charter parties.
+
+**Operative remedy or transition:** The Court reversed and directed vacatur of the partial award. Arbitration may continue within the parties’ agreements. The vacated award cannot bind absent claimants.
+
+**Treatment of earlier authority:** Bazzle requires a contractual basis for aggregation and limited review of the interpretation actually made. Hall Street Associates, L.L.C. v. Mattel, Inc. confines expedited vacatur to statutory grounds. Substitution of policy for contract falls within §10(a)(4).
+
 ### Consistent patent scope in infringement and prior-art analysis
 
 #### Amazon.com, Inc. v. Barnesandnoble.com, Inc. — claim scope and prior art
@@ -3205,6 +3338,39 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 **Operative remedy or transition:** The judgment imposing a no-confusion defense burden is vacated. Ordinary summary-judgment rules govern the actual presentation and disputes under each statutory requirement. Undisputed proof of the complete defense requires protection of that particular fair use; otherwise ordinary proceedings determine the conditions and relief.
 
 **Treatment of earlier authority:** Park ’N Fly, Inc. v. Dollar Park and Fly, Inc. preserves incontestability subject to express statutory defenses. Qualitex Co. v. Jacobson Products Co., March 28, 1995, and TrafFix Devices, Inc. v. Marketing Displays, Inc., March 20, 2001, preserve statutory limits independent of source-identifying value; functionality doctrine is unchanged.
+
+### Laches in petitions to cancel a disparaging trademark registration
+
+#### Harjo v. Pro-Football, Inc.
+
+**Docket or dockets:** No. 09-326.
+**Decided:** June 1, 2010.
+
+##### Can a registrant raise laches against a petitioner entitled to seek cancellation at any time?
+
+**Holding:** Under §14(3) of the Lanham Act, a person who believes that the registration has harmed or will harm that person may at any time seek cancellation of a mark that was disparaging when registered. Under §19 the registrant may establish laches by proving that this petitioner delayed unreasonably after becoming able to challenge this registration and that the delay materially prejudiced the registrant’s defense or economic position. The tribunal must also weigh the public interest in enforcing the registration condition. Time alone and spending that would have occurred anyway do not establish prejudice.
+
+**Proposition-level authority:** Part I of Scalia’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The defense bars only the particular petitioner. Other eligible claimants may seek cancellation. The Court does not decide whether any mark was disparaging when registered.
+
+**Treatment of earlier authority:** *Kansas v. Colorado* requires prejudice attributable to delay. *eBay v. MercExchange* requires an assessment of the particular equities, including the public interest. *City of Sherrill* recognizes reliance on changed economic commitments when delay bears on affirmative relief.
+
+##### Did the delay after Romero reached majority prejudice the owner of the five earlier registrations?
+
+**Holding:** Romero accepted that the nearly eight years after he reached majority in 1984 constituted unreasonable delay as to the five existing registrations. Expansion of the club’s related commercial uses during that period supported the finding that earlier notice would have given it a meaningful opportunity to adjust its investments. The owner need not identify a specific transaction it would have forgone.
+
+**Proposition-level authority:** Part II of Scalia’s opinion, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Operative remedy or transition:** The bar to cancellation of those five registrations is affirmed on economic prejudice alone. The Court did not need to decide whether a former club president’s death impaired the defense.
+
+##### Did the separate 29-month delay after registration of the cheerleaders’ mark support laches?
+
+**Holding:** The delay for this mark began when it was registered in 1990. Romero’s knowledge of the related team and cheerleaders’ names and their asserted connection supported the finding that waiting 29 months after registration was unreasonable. Investment in the related identity during those months supported the finding that the club lost a meaningful opportunity to reconsider its commitments. Pre-registration knowledge could inform diligence without starting the delay period earlier.
+
+**Proposition-level authority:** Part III of Scalia’s opinion, joined by Kennedy, Thomas, Breyer and Roberts.
+
+**Operative remedy or transition:** The judgment barring these petitioners’ challenge to the 1990 registration is affirmed.
 
 ### Foreign arbitral annulment and recognition authority
 
@@ -3339,6 +3505,35 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 
 **Treatment of earlier authority:** *Twombly* governs ordinary Rule 8 pleading. The comparative requirement here derives from the securities statute. *Dura Pharmaceuticals v. Broudo* separately requires allegations of economic loss and a causal connection to the misrepresentation.
 
+### Discovery of securities fraud and the limitations period
+
+#### Merck & Co., Inc. v. Reynolds, 559 U.S. 633 (2010)
+
+**Docket or dockets:** No. 08-905.
+**Decided:** April 27, 2010.
+
+##### Which facts must be discovered to start the two-year securities-fraud limitations period?
+
+**Holding:** For a private §10(b) and Rule 10b-5 claim, the facts constituting the violation under 28 U.S.C. §1658(b)(1) include facts supporting an inference of fraudulent intent. A warning that calls for inquiry starts the clock only if it reveals the necessary facts. Discovery does not require a confession, knowledge of the legal theory or trial-ready proof.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** Ernst & Ernst v. Hochfelder makes culpable state of mind an element of securities fraud. Tellabs requires a strong inference from particularized allegations considered together at pleading. Its pleading test does not set the discovery date.
+
+##### Whose discovery starts the period, and how does it relate to the five-year deadline?
+
+**Holding:** The two years run from the earlier of actual discovery or the date a reasonably diligent investor would have discovered the necessary facts. The party asserting the defense must show what a reasonable inquiry would have revealed and when it would have revealed the necessary facts, even if the investor ignored the warning. Suit must also meet the separate five-year deadline measured from the violation, whichever deadline expires first.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Kennedy, Breyer, Roberts and Sotomayor.
+
+##### Did the Vioxx warnings establish a time bar on the face of this complaint?
+
+**Holding:** The VIGOR results, the FDA’s September 2001 letter and the earlier product-liability allegations raised doubts about cardiovascular risk and Merck’s explanation. They neither disclosed facts showing that the speakers knew their explanation was false nor established that inquiry would have uncovered such facts before November 6, 2001, two years before suit.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** The Court affirmed reinstatement of the action. The parties may develop the facts on remaining defenses and the merits.
+
 ### Private securities-fraud claims against suppliers to an issuer
 
 #### Stoneridge Investment Partners, LLC v. Scientific-Atlanta, Inc., 552 U.S. 148 (2008)
@@ -3371,6 +3566,35 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 **Proposition-level authority:** Part III of Kennedy’s opinion, joined by Stevens, Scalia, Souter, Thomas, Ginsburg and Roberts. Stone-Zsela joined both substantive parts and the remand, but voted to reverse the dismissals.
 
 **Operative remedy or transition:** The Court vacated the judgment as to both suppliers, 7–1, and remanded, 8–0, for separate review of the pleadings and preserved independent objections. Liability and pleading sufficiency remain undecided.
+
+### Private securities fraud and the location of the transaction
+
+#### Morrison v. National Australia Bank Ltd., 561 U.S. 247 (2010) — territorial coverage and control-person liability
+
+**Docket or dockets:** No. 08-1191.
+**Decided:** June 24, 2010.
+
+For §27 jurisdiction over the purchasers’ suit, see [Federal Courts](../HOLDINGS.md#does-a-foreign-purchase-deprive-a-federal-court-of-jurisdiction-over-a-substantial-exchange-act-claim).
+
+##### Which transactions may support a private damages claim under Exchange Act §10(b)?
+
+**Holding:** Section 10(b) and Rule 10b-5 cover transactions in securities on domestic exchanges and domestic purchases or sales of other securities, regardless of the issuer’s or purchaser’s nationality. Substantial deceptive conduct in this country or domestic effects cannot substitute for a covered transaction.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Scalia, Thomas and Roberts. Breyer agreed in its application to these purchases. Sotomayor took no part.
+
+**Material application:** The claimed Florida accounting fraud concerned ordinary shares purchased in Australia and traded only on foreign exchanges. A U.S. listing of separate depositary receipts did not list those ordinary shares here.
+
+**Limits and questions not reached:** The Court did not locate a disputed off-exchange transaction or decide the treatment of the same security listed in two countries. The appeal concerned private damages under Rule 10b-5(b). The depositary-receipt purchaser did not appeal his separate dismissal for failure to allege damages. Subsections (a) and (c) and any remedy under foreign law were outside the case.
+
+**Treatment of earlier authority:** *EEOC v. Arabian American Oil Co.* supplies the presumption of domestic application. *Microsoft v. AT&T* directs attention to the regulated act. The Second Circuit’s conduct and effects inquiries in *Bersch* and *Schoenbaum* cannot replace a covered transaction. *Hartford Fire* and *Empagran* construe the antitrust statutes. *Central Bank of Denver* and *Stoneridge* retain their rules for affirmative substantial assistance and reliance on an underlying securities fraud once the transaction requirement is satisfied.
+
+##### May the pleaded control-person count survive dismissal of its only underlying securities violation?
+
+**Holding:** Liability under §20(a) depends on a violation by the controlled person. The purchasers pleaded only the insufficient §10(b) claim as a predicate. Their dependent count therefore fails without deciding control or the statutory defense of good faith and noninducement.
+
+**Proposition-level authority:** Kennedy’s Part III was joined by all seven participating Associate Justices. Stone-Zsela joined only the disposition of this count.
+
+**Operative remedy or transition:** Dismissal of both federal counts was affirmed on the merits under Rule 12(b)(6).
 
 ### Utility-patent reproduction restrictions
 
@@ -3518,3 +3742,62 @@ For Grokster's current-version evidence and cross-motion ruling, No. 04-480, dec
 **Proposition-level authority:** Stone-Zsela’s unanimous opinion.
 
 **Operative remedy or transition:** The Federal Circuit must restore summary judgment invalidating claim 4. Teleflex cannot recover against KSR for infringement of that claim.
+
+### Termination and nonrenewal of petroleum franchises
+
+#### Mac’s Shell Service, Inc. v. Shell Oil Products Co., 559 U.S. 175 (2010)
+
+**Docket or dockets:** Nos. 08-240 and 08-372.
+**Decided:** March 2, 2010.
+**Companion or consolidated matters:** The dealers petitioned in No. 08-240. The franchisors petitioned in Shell Oil Products Co. v. Mac’s Shell Service, Inc., No. 08-372. One opinion resolves both.
+
+##### Must the dealer actually lose a protected element of the franchise to establish constructive termination?
+
+**Holding:** A dealer alleging constructive termination under the Petroleum Marketing Practices Act must show at least that the franchisor’s conduct forced the dealer to give up the trademark, the franchisor’s fuel or occupancy of the station premises. Only after the dealer establishes termination does § 2805(c) require the franchisor to produce evidence of a statutory defense.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Material application:** Loss of a rent subsidy caused no dealer to abandon a protected element. The dealer who left before expiration had already planned to convert the property and did not attribute his departure to the rent change.
+
+**Limits and questions not reached:** The Court did not decide whether the Act recognizes constructive termination or what additional conditions would suffice. No claim rested solely on a threatened termination or on an interim order preserving the parties’ former arrangement.
+
+**Operative remedy or transition:** In No. 08-372 the Court reversed. Federal termination relief falls. Independent Massachusetts contract and pricing judgments survive, with the same loss recoverable only once and fees and costs reconsidered on the surviving grounds.
+
+**Treatment of earlier authority:** *Pennsylvania State Police v. Suders* distinguishes conditions capable of compelling departure from a departure caused by those conditions. The petroleum statute identifies the relationships protected here.
+
+##### Does accepting and performing a protested renewal establish statutory nonrenewal?
+
+**Holding:** A dealer who accepts renewal and operates under its terms cannot establish nonrenewal by challenging those terms, even if the dealer protested. Continued performance establishes continuation of the franchise relationship, without any need to find waiver of a violation.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Limits and questions not reached:** If a dealer rejects changes, § 2802(b)(3)(A) permits nonrenewal for failure to agree only when the changes result from determinations made in good faith in the normal course of business and the impasse does not result from insistence on the terms to convert the premises to operation by the franchisor’s employees or agents for its own benefit or otherwise prevent renewal. Section 2804 requires notice. Under § 2805(b)(2), termination or nonrenewal, sufficiently serious merits questions and less hardship to the franchisor from an injunction than to the dealer from denial can support preliminary relief. The Court left the general availability of constructive nonrenewal unresolved.
+
+**Operative remedy or transition:** In No. 08-240 the Court affirmed the judgment setting aside the federal nonrenewal verdict.
+
+### Investment advisers’ compensation and independent board approval
+
+#### Jones v. Harris Associates L.P., 559 U.S. 335 (2010)
+
+**Docket or dockets:** No. 08-586.
+**Decided:** March 30, 2010.
+
+##### When does a mutual fund adviser’s compensation breach its fiduciary duty under § 36(b)?
+
+**Holding:** Under § 36(b) of the Investment Company Act, the plaintiff must prove that the fee is so disproportionate to the services furnished that independent parties bargaining at arm’s length could not have agreed to it. The Securities and Exchange Commission or a security holder acting for the company may sue. Personal misconduct is unnecessary, and full disclosure alone cannot justify a fee outside the lawful range.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Treatment of earlier authority:** The Court adopts *Gartenberg*’s substantive fee standard. *Pepper v. Litton* supplies the independent-bargaining comparison, while § 36(b) places the burden on the plaintiff. *Daily Income Fund* identifies the structural conflict in the adviser–fund relationship and the security holder’s action for the company.
+
+##### What weight do approval of the fee and comparisons with other accounts receive?
+
+**Holding:** The court must assess all relevant circumstances and give board or shareholder approval the weight those circumstances justify. Informed, diligent scrutiny by disinterested directors merits considerable weight. A flawed process or withheld information calls for closer examination of the fee, but the plaintiff must still prove disproportion. An institutional price comparison can warrant trial when a substantial differential survives allowance for material differences in services and other evidence also places the fund’s fee outside the arm’s-length range.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Limits and questions not reached:** Comparisons must account for actual services and quality, risks, expenses and obligations, as applicable. Performance, costs and profits, economies of scale and whether investors share in them may also matter. Other mutual funds’ fees may reflect similar bargaining constraints and are not conclusive. A comparison with institutional clients is one permissible avenue of proof.
+
+**Operative remedy or transition:** The judgment was vacated for reconsideration of summary judgment. Trial requires a genuine dispute of material fact. In the security holder’s action on its behalf, the fund may recover actual damages caused by breach only from a recipient of the compensation, up to the amount that recipient received. No damages are available for a period more than one year before suit.
+
+**Treatment of earlier authority:** *Burks v. Lasker* recognizes the independent directors’ primary role in reviewing the advisory relationship and supports giving their informed judgment appropriate weight.

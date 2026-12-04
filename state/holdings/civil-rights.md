@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Civil Rights
 
@@ -623,6 +623,8 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 
 **Proposition-level authority:** Part A of O’Connor’s opinion, joined by Stone, White, Stevens, Kennedy and Souter; six Justices adopt this rule and its application. Blackmun’s concurrence in the judgment is not counted as a join. O’Connor’s Part B, joined by White, Kennedy and Souter, has only four votes for extending *Whitley* to every prison excessive-force claim. No *Marks* aggregation supplies that universal rule.
 
+**Current-force modification:** *Wilkins v. Gaddy* extends the injury rule to screening an unrestrained prisoner’s specific allegations of a gratuitous, nontrivial beating. Modest injury alone cannot defeat that pleading. Injury remains evidence of force, purpose and damages. The mental-state standard for every use of prison force and the general treatment of isolated, unauthorized abuse remain open.
+
 **Material application:** Hudson was handcuffed and shackled; the undisturbed findings established unnecessary repeated blows and supervisory condonation. Dental and facial injuries confirmed that the force was not trivial. The findings satisfied even *Whitley*’s heightened culpability inquiry.
 
 **Limits and questions not reached:** No comprehensive mental-state standard for every force setting, psychological-injury-only rule, immunity decision, or exhaustive rule for unusual forms of cruelty is adopted. Medical-care, confinement-conditions, legitimate-discipline and compensation rules remain distinct.
@@ -632,6 +634,8 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 **Material judgment:** Reversal and remand, 7–2: Stone, White, Blackmun, Stevens, O’Connor, Kennedy and Souter; Scalia and Thomas dissent.
 
 **Treatment of earlier authority:** *Whitley v. Albers*, 475 U.S. 312, is applied as a sufficient ground on these findings; its disturbance rule is not extended universally. *Wilson v. Seiter*, 501 U.S. 294, is distinguished: its objective-deprivation requirement does not become a significant-injury floor for this beating. *Estelle v. Gamble*, 429 U.S. 97, supplies the prohibition of unnecessary and wanton pain while retaining the distinct serious-medical-need and deliberate-indifference requirements.
+
+**Later-authority backlinks:** [Wilkins v. Gaddy, February 22, 2010 — significant injury at screening](../HOLDINGS.md#whether-an-unrestrained-prisoner-must-plead-significant-injury-from-a-gratuitous-beating).
 
 ##### Whether an assumed isolated, unauthorized assault sustains affirmance on this record
 
@@ -680,6 +684,25 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 - Wolff: applies witness qualifications and the separate process inquiry once protected liberty is implicated.
 - Hewitt; Thompson: require whole-scheme substantive analysis rather than a one-way mandatory-word inference.
 - Meachum: preserves ordinary authorized custody without making every punitive restraint legally unconstrained.
+
+#### Wilkins v. Gaddy, 559 U.S. 34 (2010)
+
+**Docket or dockets:** No. 08-10914.
+**Decided:** February 22, 2010.
+
+##### Whether an unrestrained prisoner must plead significant injury from a gratuitous beating
+
+**Holding:** At screening, specific allegations of an unprovoked, nontrivial beating by a guard state an Eighth Amendment force claim without a threshold amount of physical injury. The court must accept the facts pleaded and examine the force, its apparent purpose and any need for discipline. Accidental harm or trivial contact does not establish a malicious beating. The nature and degree of injury remain evidence of force, intent, causation and compensable harm.
+
+**Proposition-level authority:** Per curiam opinion joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas joined only the judgment.
+
+**Material application:** Wilkins alleged that Gaddy threw him down and punched, kicked, kneed and choked him without provocation in his cell. Those allegations satisfy even the heightened standard for force used maliciously and sadistically to cause harm. His modest injuries did not conclusively establish a legitimate disciplinary response.
+
+**Limits and questions not reached:** The Court establishes neither a mental-state rule for every use of prison force nor a general rule on isolated, unauthorized abuse. Proof of the attack, defenses, causation and damages remain open.
+
+**Operative remedy or transition:** Reverse and remand to reinstate the original complaint, which sufficed without the later medical records. Reopening permits ordinary consideration of any request to amend.
+
+**Treatment of earlier authority:** *Hudson v. McMillian*’s rejection of a significant-injury floor for an established malicious beating extends to a specifically pleaded beating of an unrestrained prisoner. *Whitley* supplies the heightened standard satisfied by these allegations. *Erickson* governs screening on the pleaded facts.
 
 ### Psychiatric confinement
 
@@ -2142,6 +2165,27 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Lab
 
 **Later-authority backlinks:** Prison Litigation Reform Act of 1995, Pub. L. 104-134, Title VIII, enacted April 26, 1996: §802, additional §3626(a)(1) findings and express prospective-relief transition. This is a noncase-law change, not an overruling or new judicial holding.
 
+### Medical danger from shackling a prisoner in advanced labor
+
+#### Nelson v. Correctional Medical Services — Eighth Amendment medical care
+
+**Docket or dockets:** No. 07-2481 (8th Cir.).
+**Decided:** June 7, 2010.
+
+See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-may-an-appellate-court-decide-before-trial-on-an-officers-appeal-from-denial-of-qualified-immunity) for this decision’s rulings on interlocutory review and the officer’s fair warning.
+
+##### When can continuing restraints during labor constitute deliberate indifference to a prisoner’s serious medical needs?
+
+**Holding:** An officer violates the Eighth Amendment by knowingly continuing restraints that expose a prisoner in labor to a substantial risk of serious harm when the officer disregards that risk without adequate security justification. Actual awareness may be inferred from an obvious danger. Negligence is insufficient, and an officer who responds reasonably to the danger incurs no liability on this ground even if injury follows.
+
+**Proposition-level authority:** Part II of Justice Kennedy’s opinion, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Sotomayor. The other three Justices assumed a violation for purposes of immunity without deciding the merits.
+
+**Material application:** On Nelson’s supported account, the officer reattached her ankles to opposite sides of a hospital bed during advanced labor despite a nurse’s objection, interference with movement and examinations, and no apparent threat. A jury could find that the officer perceived the danger and knowingly persisted.
+
+**Limits and questions not reached:** The Court held the evidence sufficient for trial. What the officer knew, the security need, her response and any resulting harm remained for the factfinder.
+
+**Treatment of earlier authority:** *Estelle v. Gamble* protects prisoners against deliberate indifference to serious medical needs. *Farmer v. Brennan* requires personal awareness and unreasonable disregard of the risk.
+
 ### Abortion access and provision-specific review
 
 #### Fargo Women’s Health Organization v. Schafer
@@ -3070,6 +3114,23 @@ Shahar v. Bowers, March 2, 1998, Part III-B, intermediate scrutiny for sexual-or
 - Lewis v. Casey, decided June 24, 1996: its requirement of effective relief tied to the proved injury and genuine government choice of means informs the remand. Its prisoner-claim and prison-conditions statutory rules are not transferred to this admissions dispute.
 No earlier holding is overruled.
 
+### Equal treatment of family contributions to classroom activities
+
+#### Busch v. Marple Newtown School District, 567 F.3d 89 (3d Cir. 2009) (judgment below) — equality claims
+
+**Docket or dockets:** No. 09-315 (Third Circuit No. 07-2967).
+**Decided:** June 17, 2010.
+
+See also [classroom speech](../HOLDINGS.md#when-may-a-school-exclude-a-familys-chosen-religious-reading-from-a-kindergarten-activity) in First Amendment and [responsibility and relief](../HOLDINGS.md#what-responsibility-immunity-and-injury-findings-govern-relief-for-the-classroom-exclusion) in Federal Courts: Immunities and Remedies.
+
+##### How must the federal and Pennsylvania equality claims over the excluded classroom reading be tested?
+
+**Holding:** A judgment rejecting an equality challenge under ordinary rational-basis review cannot stand when its sole premise was a free-speech determination that has been set aside. The family must establish intentional differential treatment and show comparability within the actual classroom invitation. Deliberate exclusion of an eligible private contribution for its religious viewpoint requires the same heightened justification as on the speech claim. The Pennsylvania equality claim as litigated follows the federal analysis.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Scalia, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela supports both equality judgments without joining the rationale.
+
+**Operative remedy or transition:** Vacate both equality judgments and examine each cross-motion on its own terms, including whether other speakers were admitted on comparable terms and whether the school intentionally singled out this family.
+
 ### Appellate access after parental termination
 
 #### M.L.B. v. S.L.J.
@@ -3141,6 +3202,35 @@ For the other questions in Abebe-Jira v. Negewo, No. 95-8873; Eleventh Circuit N
 **Operative remedy or transition:** Affirm both damages components for each plaintiff, 7-2. Each retains $200,000 compensatory and $300,000 punitive damages, $1.5 million in total, against the granted categorical objections; no amount reassessment or new TVPA claim is adjudicated.
 
 **Treatment of earlier authority:** Arms supplies the traditional distinction between reparation and punishment for aggravated wrongdoing; Franklin's punitive reservation remains intact and is not treated as authorization. TXO and BMW remain controlling at their existing procedural and substantive scopes; no new excessiveness test is announced.
+
+### Protection against intentional torture in settled federal custody
+
+#### Rasul v. Myers, 563 F.3d 527 (D.C. Cir. 2009) (judgment below) — constitutional protections in Guantánamo custody
+
+**Docket or dockets:** No. 09-227.
+**Decided:** June 14, 2010.
+
+See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-former-detainee-recover-damages-from-a-federal-officer-for-deliberate-custodial-torture-at-guantánamo) for the personal damages action and qualified immunity, and [First Amendment](../HOLDINGS.md#are-these-guantánamo-detainees-persons-within-the-religious-freedom-restoration-act) for the statutory religious-exercise claim.
+
+##### Does the Fifth Amendment protect unconvicted detainees against deliberate torture in settled federal custody at Guantánamo?
+
+**Holding:** Federal officers who exercise enduring and exclusive custodial control at Guantánamo may not intentionally subject an unconvicted detainee to calculated abuse designed to inflict severe physical or mental suffering. Cuba’s ultimate sovereignty does not preclude this protection in settled United States custody. The purpose of the conduct, genuine security needs and the opportunity for deliberate choice distinguish torture from accidental injury or a legitimate custodial measure.
+
+**Proposition-level authority:** Part I of Justice Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer. Kennedy withheld assent to the constitutional damages action and the Count 5 remand.
+
+**Limits and questions not reached:** The claims concerned completed acts in settled custody. The Court did not review battlefield capture or decide whether any individual official had committed the acts alleged.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* locates the protection against preconviction punishment in due process. *Rochin v. California* recognizes a limit on brutal executive conduct. *County of Sacramento v. Lewis* looks to culpability, necessity and opportunity to deliberate. *Chavez v. Martinez* permits separate inquiry into interrogation methods as executive abuse. *Rasul v. Bush* requires a substantive and remedial basis for each civil claim. *Boumediene v. Bush* treated practical federal control as significant for habeas at this site. That reasoning reaches deliberate custodial torture here without altering the habeas holding.
+
+##### Could these unconvicted detainees invoke the Eighth Amendment’s prohibition on cruel and unusual punishments?
+
+**Holding:** The Eighth Amendment’s custodial punishment protection applies after criminal conviction and sentence. None of these detainees had been convicted and sentenced, so Count 6 failed.
+
+**Proposition-level authority:** Part IV of Justice Sotomayor’s opinion, unanimous.
+
+**Operative remedy or transition:** The judgment dismissing Count 6 was affirmed.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* distinguishes the protections applicable to custody before conviction from the Eighth Amendment’s punishment rule.
 
 ### Discriminatory school protection and individual responsibility
 
@@ -3969,6 +4059,35 @@ For the separate commerce holding, see United States v. Rybar, Third Circuit No.
 **Operative remedy or transition:** The District must cease enforcing the disabling requirement against Heller’s lawful home possession. The remaining severable provisions continue to operate.
 
 **Treatment of earlier authority:** *Wright* protects functional home possession. *Seegars* recognized the present storage burden for standing despite a possible emergency defense. The Court now resolves its constitutionality as applied.
+
+### Municipal prohibitions on ordinary handguns in the home
+
+#### McDonald v. City of Chicago, 561 U.S. 742 (2010) — incorporation and protected home possession
+
+**Docket or dockets:** No. 08-1521.
+**Decided:** June 28, 2010.
+
+##### May a municipality defeat a personal arms claim on the ground that the Second Amendment binds only the federal government?
+
+**Holding:** The Fourteenth Amendment’s Due Process Clause applies the personal arms guarantee to States and to municipalities exercising state authority. A resident may invoke it for keeping arms, including acquisition necessary to exercise that right, without belonging to an organized militia. Chicago’s exercise of state power supplies no ground to dismiss the residents’ claims.
+
+**Proposition-level authority:** Thomas’s Part I, unanimous.
+
+**Limits and questions not reached:** The Court leaves the residents’ proposed independent ground under the Privileges or Immunities Clause undecided because the established due-process ground affords the protection at issue.
+
+**Treatment of earlier authority:** *Love v. Pepersack* had already displaced the state-nonapplication holdings of *United States v. Cruikshank* and *Presser v. Illinois*. *Presser* continues to govern unauthorized armed organizations.
+
+##### May Chicago prevent qualified residents from keeping an ordinary working handgun at home for lawful defense?
+
+**Holding:** Chicago may neither prohibit ordinary operable handguns for lawful defense in the home nor make the required authorization unavailable to otherwise qualified residents. The availability of other kinds of firearms and the dangers the city attributes to handguns cannot justify eliminating this ordinary class from the home.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor. Stevens and Breyer join Part I and the reversal only.
+
+**Limits and questions not reached:** Chicago may address dangerous possession and regulate acquisition. Courts assess genuine regulations by their practical operation and cumulative burden under *United States v. Wright*.
+
+**Treatment of earlier authority:** *Wright* separates constitutional coverage from justification and protects meaningful home possession. *District of Columbia v. Heller* protects an ordinary defensive class as a whole, including the practical ability to use the arm at home. Those rules govern Chicago’s restrictions.
+
+For relief on the Chicago residents’ claims, see [Federal Courts: Immunities and Remedies, relief for a municipal prohibition on home handguns](../HOLDINGS.md#relief-for-a-municipal-prohibition-on-home-handguns).
 
 ### Stillbirth, personhood and state tort remedies
 
@@ -5482,6 +5601,37 @@ For the other questions in Fraternal Order of Police v. United States, decided 1
 
 **Treatment of earlier authority:** *Runyon* protects a claimant’s opportunity to enter a proposed private contract. The 1991 amendment displaced *Patterson*’s limit on postformation conduct while retaining the need for an affected contractual right, as *Rivers* explains. *Shaare Tefila* addressed protected groups and *Goodman* addressed a union’s refusal to press grievances. Neither authorizes recovery on corporate rights belonging solely to another.
 
+### Racial interference with a shopper’s own retail transaction
+
+#### Gregory v. Dillard’s, Inc.
+
+**Docket or dockets:** No. 09-322.
+**Decided:** May 3, 2010.
+
+##### Which retail transactions and burdens does 42 U.S.C. § 1981 cover?
+
+**Holding:** Section 1981 reaches intentional discrimination because of race that materially interferes with a shopper’s own existing contract or concrete effort to enter one. A completed sale remains subject to the guarantee of equal terms, performance and enjoyment. Before sale, a shopper may prove interference without formal tender, abandonment or an identically situated white customer. Surveillance, delay or insult may support an inference of racial intent or interference in context. Hostility alone does not establish impairment of an identified bargain.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Domino’s Pizza, Inc. v. McDonald* requires contractual rights personal to the claimant. *Rivers v. Roadway Express, Inc.* explains the 1991 amendment’s protection of performance and benefits as well as formation. *CBOCS West, Inc. v. Humphries* concerned retaliation injuring the reporter’s own contractual interests. These shoppers claimed direct discrimination.
+
+##### What must each shopper plead, and why did the nine individual complaints fail?
+
+**Holding:** Each shopper must allege facts identifying a personal transaction and permitting a reasonable inference that the retailer intentionally burdened it because of race. Evidence is unnecessary at pleading. General allegations about a retailer’s practices, without facts connecting them to each claimant’s own transaction and burden, are insufficient.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, unanimous.
+
+**Operative remedy or transition:** The nine pleading dismissals were affirmed. The dismissal of the pendent Missouri claims without prejudice stood. Class certification lay outside the appeal.
+
+##### What evidence required separate review of the three proposed clothing purchases and the cologne-counter claim?
+
+**Holding:** On summary judgment, each shopper’s concrete steps toward purchase and the alleged interference must be assessed together, drawing reasonable inferences in that shopper’s favor. Gregory’s selection of pants and the Turners’ selection of children’s clothing identified proposed purchases. The Turners’ purchase of other goods and their departure without the selected clothes did not settle whether racial confrontation or surveillance had impeded those transactions. For McKinney, the wait at the counter and the withdrawal of testers had to be considered together in deciding whether he intended to buy and whether the clerk intentionally impeded him because of race. Sampling alone need not indicate an intended purchase.
+
+**Proposition-level authority:** Roberts’s Part III on Gregory and both Turners was unanimous. Part IV on McKinney was joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor, giving it seven votes with Roberts.
+
+**Operative remedy or transition:** All four summary judgments were vacated. The Eighth Circuit must assess the existing evidence for each individual under the equal-contracting rule. It may sustain summary judgment wherever that evidence remains insufficient.
+
 ### Retaliation for protecting equal rights in contracting
 
 #### CBOCS West, Inc. v. Humphries, 553 U.S. 442 (2008)
@@ -5963,6 +6113,42 @@ The facial vagueness/expression theory is rejected 8–1 by Stevens, O'Connor, S
 **Proposition-level authority:** Thomas’s opinion of the Court, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer and Roberts.
 
 **Limits and questions not reached:** The plea preserved a facial challenge to the pandering count. For the statutory elements and the separate facial overbreadth ruling, see [First Amendment](../HOLDINGS.md#what-proposals-does-the-federal-pandering-and-solicitation-statute-reach).
+
+#### Milavetz, Gallop & Milavetz, P.A. v. United States, 559 U.S. 229 (2010) — fair notice of prohibited borrowing advice
+
+**Docket or dockets:** Nos. 08-1119 and 08-1225.
+**Decided:** March 8, 2010.
+**Companion or consolidated matters:** United States v. Milavetz, Gallop & Milavetz, P.A., No. 08-1225, is the Government’s cross-petition on borrowing advice.
+
+See Bankruptcy on [which lawyers qualify as debt relief agencies and what borrowing advice the first clause prohibits](../HOLDINGS.md#when-is-a-lawyer-or-firm-a-debt-relief-agency) and First Amendment on [the overbreadth challenge to the advice restriction and the disclosures required in bankruptcy advertising](../HOLDINGS.md#does--526a4s-first-borrowing-advice-clause-reach-enough-protected-advice-to-sustain-the-overbreadth-judgment).
+
+##### Does the first borrowing-advice prohibition, so construed, give adequate notice and constrain enforcement?
+
+**Holding:** The first clause satisfies Fifth Amendment notice and enforcement requirements. The authority enforcing it must prove that the prospect of exploiting bankruptcy relief motivated the adviser’s recommendation. The proximity of filing and an official’s assessment that a loan was imprudent cannot substitute for that proof.
+
+**Proposition-level authority:** Breyer, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor adopted this ground. Stone-Zsela concurred in the judgment on vagueness.
+
+**Operative remedy or transition:** In No. 08-1225 the Court reversed the declaration invalidating the first clause. The preenforcement judgment determines no violation, fee or contract liability, injunction against misconduct or penalty.
+
+### Fair notice of prohibited training and expert assistance
+
+#### Holder v. Humanitarian Law Project, 561 U.S. 1 (2010) — fair notice of prohibited material support
+
+**Docket or dockets:** Nos. 08-1498 and 09-89.
+**Decided:** June 21, 2010.
+**Companion or consolidated matters:** The Government's petition (No. 08-1498) and the plaintiffs' cross-petition (No. 09-89) concerned the same as-applied challenge.
+
+##### Did the material-support statute give fair notice of its application to the two proposed PKK courses?
+
+**Holding:** Under 18 U.S.C. §2339B(a)(1), a provider must know of the group's designation, its terrorist activity or its terrorism, present or past. The provision reaches knowing supply, attempts and conspiracies without requiring a universal purpose to advance violence. Teaching the identified PKK students how to use international legal procedures and prepare humanitarian petitions imparts specific skills and uses specialized legal knowledge. The recipients, skills and relationship sufficiently identify prohibited training and expert assistance and constrain enforcement.
+
+**Proposition-level authority:** Stevens for a unanimous Court, Part I.B.
+
+**Limits and questions not reached:** A service entails undertaking work for the organization, including at its direction or in coordination with it. Membership, contact, sympathy and advocacy on one's own initiative are insufficient. Providing personnel under §2339B(h) requires furnishing a person to work under the group's direction or control or to organize, manage, supervise or direct its operations. An offer to teach alone does not establish such a role. Medicine and religious materials fall outside the material-support definition. Under §2339B(j), the Secretary of State, with the Attorney General's concurrence, may approve personnel, training or expert assistance unless it may be used for terrorist activity. That approval provision does not extend to services as a separate category. The plaintiffs had no approval. The Court did not reach facial licensing or vagueness challenges or possible applications based on the use of service revenues.
+
+**Treatment of earlier authority:** *United States v. Williams* distinguishes ascertainable conduct from abstract advocacy and factual uncertainty from absence of a legal standard. *City of Chicago v. Morales* requires objective constraints on enforcement. *NAACP v. Claiborne Hardware Co.* preserves the distinction between responsibility for one's own conduct and liability for others' violence based on association.
+
+For the reviewable proposals, see [Federal Courts: Justiciability](../HOLDINGS.md#which-proposed-courses-or-advocacy-projects-presented-a-live-pre-enforcement-challenge-to-2339b). For the speech restriction and disposition of both petitions, see [First Amendment](../HOLDINGS.md#could-congress-prohibit-the-proposed-peaceful-instruction-as-a-service-knowingly-delivered-to-the-pkk).
 
 ### Holding 1— Beneficial mitigation does not eliminate underlying-impairment coverage
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -778,6 +778,25 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 - **United States v. Armstrong:** Its source- and claim-sensitive preliminary inquiry is respected; the selective-prosecution test and comparator showing do not replace Rule 6.
 - **Liteky v. United States:** Its federal §455(a) appearance rule is distinguished from the constitutional standard for relief from a state conviction; appearance alone does not resolve this habeas claim.
 
+#### Wellons v. Hall, 558 U.S. 220 (2010)
+
+**Docket or dockets:** No. 09-5731.
+**Decided:** January 19, 2010.
+
+##### Whether the rejection of bias on the existing record resolved Wellons’s requests to develop the facts
+
+**Holding:** A state court’s refusal to revisit a claim it considers already decided does not itself establish procedural default. Where the appellate decision may have relied on that mistaken bar, rejecting a bias claim on the evidence already produced does not show that the court independently decided whether the prisoner should be allowed to obtain missing evidence. The court must separately give reasoned consideration to discovery and to a hearing.
+
+**Proposition-level authority:** Per curiam, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Material application:** Wellons identified unrecorded trial contacts, a proposed reunion and gifts from jurors to the judge and bailiff. Specific allegations that could support relief if substantiated can establish good cause for focused discovery under Habeas Rule 6. Section 2254(e)(2) restricts a hearing if the applicant’s lack of diligence or greater fault caused the failure to develop facts in state court. He must then establish either a previously unavailable constitutional rule made retroactive on collateral review by the Supreme Court or a factual predicate previously undiscoverable by due diligence. He must also show by clear and convincing evidence that, absent constitutional error, no reasonable factfinder would have found him guilty of the underlying offense.
+
+**Limits and questions not reached:** An actual state merits adjudication remains subject to §2254(d). The Court left actual bias unresolved and ordered neither discovery, a hearing nor a writ.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment was vacated for reconsideration of both development requests free of the mistaken bar.
+
+**Treatment of earlier authority:** *Cone v. Bell* requires identifying the actual ground of the state decision. *Lawrence v. Chater* permits return when an intervening decision undermines a potentially consequential premise. *Bracy v. Gramley* governs discovery for good cause, and *Williams v. Taylor*, 529 U.S. 420, governs the threshold for hearing restrictions.
+
 ### Temporal reach of federal habeas amendments
 
 #### Lindh v. Murphy
@@ -798,6 +817,21 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 **Operative remedy or transition:** The Seventh Circuit is reversed and must consider the appeal under pre-AEDPA habeas law; no writ is awarded.
 
 **Treatment of earlier authority:** Landgraf supplies the statutory-direction inquiry and Rivers its provision-specific operation. Felker is distinguished because its authorization-review proceedings began after enactment and its other Title I timing questions were reserved; its successive-petition and retained-original-authority holdings remain. Hughes Aircraft requires attention to the actual statutory change and does not displace the chapter comparison.
+
+#### Bobby v. Van Hook, 558 U.S. 4 (2009) — law governing the habeas petition
+
+**Docket or dockets:** No. 09-144.
+**Decided:** November 9, 2009.
+
+##### Which law governs a 1995 federal application challenging a capital sentence
+
+**Holding:** The filing date of the federal habeas application governs the ordinary 1996 amendments to chapter 153. They apply to applications filed after enactment. Van Hook filed in 1995, and neither party invoked a special capital-case provision, so the federal court applies *Strickland* directly.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous.
+
+**Treatment of earlier authority:** *Lindh v. Murphy*, 521 U.S. 320, supplies the filing-date rule for the ordinary chapter 153 amendments.
+
+For counsel’s investigation and the independent ruling on penalty prejudice in *Bobby v. Van Hook*, No. 09-144, November 9, 2009, see Criminal Procedure: Sentencing and Capital Punishment, under Capital mitigation investigation and whole-record prejudice.
 
 ### Immigration review channels and statutory habeas
 
@@ -2026,6 +2060,37 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 
 **Treatment of earlier authority:** *Williams v. Taylor* supplies the separate statutory barrier to relief. *Early v. Packer* and *Woodford v. Visciotti* require review of the substance of the state adjudication even when the state court did not cite the governing case.
 
+### Actual-verdict harmlessness and an independent ineffective-assistance claim
+
+#### Berghuis v. Thompkins, 560 U.S. 370 (2010) — grounds for collateral relief
+
+**Docket or dockets:** No. 08-1470.
+**Decided:** June 1, 2010.
+
+##### Could Michigan establish that the wrongly admitted custodial answer did not contribute to the verdict?
+
+**Holding:** When a federal court reaches a preserved constitutional error in admitting a custodial statement without a valid waiver, the State must prove beyond a reasonable doubt on the whole record that the error did not contribute to the verdict actually returned. The prosecution used Thompkins’s answer to corroborate disputed identification evidence in closing argument and rebuttal. The general verdicts did not establish that the jury independently found intentional assistance. Evidence sufficient to support either theory did not carry the State’s burden.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Sotomayor.
+
+**Operative remedy or transition:** The Sixth Circuit’s conditional writ stands on admission of the jail answer. Michigan must release Thompkins unless it commences a new trial within 180 days of the final federal-court judgment. On this record the prosecution may not use the answer in its case in chief at retrial.
+
+**Treatment of earlier authority:** *Withrow v. Williams* permits collateral review of a properly presented waiver claim. *Williams v. Taylor* supplies the objective-unreasonableness rule applied to Michigan’s admission decision. *Brecht v. Abrahamson* applies *Chapman v. California*’s noncontribution burden to preserved constitutional trial error on habeas. *O’Neal v. McAninch* assigns material doubt to the State. *Fry v. Pliler* applies the burden even if the state court did not use *Chapman*, subject to §2254(d) review of an independently sufficient state harmlessness ruling. Michigan sustained admission on the merits. *California v. Roy* and *Hedgpeth v. Pulido* require attention to the verdict the jury actually returned.
+
+##### Did omission of the credibility-only instruction independently entitle Thompkins to a writ?
+
+**Holding:** Thompkins failed to establish a reasonable probability of a different lawful verdict if the jury had been told to use Purifoy’s prior judgments only to assess credibility. Under *Strickland*, the counterfactual changes the instruction in the trial the jury heard. Both attributed admissions, including the jail answer, remain in evidence for that inquiry. The identification, weapons evidence, parties’ arguments and other instructions reduced the risk that jurors used the acquittals to decide who fired. That risk did not undermine confidence in the verdict.
+
+**Proposition-level authority:** Part III-B(1) of Breyer’s opinion, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Independent alternative holding:** Section 2254(d)(1) separately bars relief because Michigan reasonably applied *Strickland* in finding no prejudice. The defense’s use of the weapons evidence, the prosecutor’s disclaimer, the instructions on accomplice credibility and identity, and the evidence independent of the prior judgments supported that adjudication even allowing for the risk of misuse of the acquittals.
+
+**Proposition-level authority for alternative holding:** Part III-B(2) of Breyer’s opinion, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Operative remedy or transition:** The Court reversed the Sixth Circuit’s independent grant on the instruction claim and reinstated denial of relief on that ground.
+
+**Treatment of earlier authority:** *Strickland v. Washington* assigns the prisoner the burden of showing prejudice from counsel’s omission. *Waddington v. Sarausad* requires consideration of the charge, arguments and paths to the verdict. *Williams v. Taylor* and *Bell v. Cone* require an objectively unreasonable state application before habeas relief is available. For the distinct waiver and performance rulings, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#did-the-state-prove-waiver-before-using-thompkinss-custodial-answer-in-its-case-in-chief) and [Criminal Procedure](../HOLDINGS.md#did-competent-representation-require-an-instruction-limiting-use-of-the-alleged-accomplices-prior-judgments), respectively.
+
 ### An invalid alternative theory in a general verdict on habeas review
 
 #### Hedgpeth v. Pulido, 555 U.S. 57 (2008)
@@ -2169,6 +2234,23 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 **Operative remedy or transition:** Vacated and remanded, 5–4. The case is remanded for determination of (1) whether meaningful original review of the ineffective-assistance claim against the 1986 convictions was unavailable or materially frustrated through circumstances not reasonably attributable to Coss, and whether he pursued reasonably available corrective procedures with reasonable diligence; (2) whether the applicable former section 2254(b) exhaustion requirements were satisfied or excused; (3) whether the established or properly reconsidered constitutional findings support relief; and (4) whether the defective convictions materially affected the sentence under which Coss remains confined. The former provision requires exhaustion, no available state corrective process, or circumstances rendering that process ineffective to protect the prisoner's rights. The existing deficient-performance, trial-prejudice and consideration determinations keep their lawful scope unless lawfully displaced. If all four determinations support relief, the federal court may issue a conditional writ requiring constitutionally lawful resentencing or release from custody sustained solely by the invalid sentencing judgment. The expired 1986 convictions are not independently vacated, the current sentence is not reduced by this judgment, and no return to this Court is directed.
 
 **Treatment of earlier authority:** Strickland's distinct deficient-performance and trial-prejudice inquiries remain, and the existing lower determinations are not discarded by the remand. Lindh's filing-date distinction preserves the former framework, and Fiore's separation of constitutional merits from actually outstanding habeas conditions remains useful at that scope without transferring its later-filed petition's statutory rules to this case.
+
+### Appellate disposition of reserved habeas grounds
+
+#### Corcoran v. Levenhagen, 558 U.S. 1 (2009)
+
+**Docket or dockets:** No. 08-10495.
+**Decided:** October 20, 2009.
+
+##### What an appellate mandate must do with sentencing claims expressly left open after the petitioner obtained full relief on another ground
+
+**Holding:** When a district court grants all requested sentencing relief on one habeas ground and expressly reserves other live grounds, reversal on the successful ground requires the appellate court to decide the others, identify a sufficient reason they cannot support relief, or return them for decision. One reason may dispose of several claims if it applies to each.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous.
+
+**Operative remedy or transition:** The Court vacated only the Seventh Circuit’s direction to deny the four reserved claims. The lower courts may decide waiver or the merits on a sufficient record. Rejection of the original Sixth Amendment ground stands. The remand grants neither a writ nor a new sentencing hearing.
+
+**Treatment of earlier authority:** *Bell v. Cone*, 543 U.S. 447, preserves an independent sentencing challenge when the ground on which relief was awarded fails.
 
 ### Capital habeas certificates and issue-specific appellate return
 
@@ -2416,6 +2498,25 @@ The combined circumstances control; neither an unexpected absence, a scheduling 
 
 - Trest v. Cain (December 9, 1997): applies its distinction between procedural default and jurisdiction; it supplies neither an automatic hearing entitlement nor the underlying due-process violation.
 - O'Sullivan v. Boerckel (June 7, 1999): preserves ordinary exhaustion through a state's normal review opportunities; the present adequacy holding does not dispense with otherwise applicable habeas requirements.
+
+### Discretionary state procedural defaults
+
+#### Beard v. Kindler, 558 U.S. 53 (2009)
+
+**Docket or dockets:** No. 08-992.
+**Decided:** December 8, 2009.
+
+##### Whether judicial discretion to excuse a state default necessarily makes the rule inadequate to bar federal habeas review
+
+**Holding:** A state procedural rule may furnish an adequate ground even if state judges have discretion to excuse noncompliance. Adequacy is a federal question turning on whether the rule was firmly established and regularly followed at the time of default. Different outcomes in different circumstances do not by themselves show irregularity. Independence turns on the ground the state court actually used.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Operative remedy or transition:** The Court vacated the Third Circuit’s categorical rejection of the state ground. On remand it must examine Pennsylvania’s practice at the relevant time, distinguishing dismissal of Kindler’s motions while he was a fugitive from refusal to reinstate them after his return. A later mandatory rule cannot establish earlier practice. If the ground was independent and adequate, review requires a properly established exception, such as cause and actual prejudice or actual innocence. An inadequate ground requires no excuse.
+
+**Limits and questions not reached:** The Court did not decide whether Pennsylvania applied a then-existing adequate rule to Kindler, whether its application was exorbitant, or whether his underlying federal claims warranted relief.
+
+**Treatment of earlier authority:** *Stewart v. Smith* directs inquiry to the actual basis of the state ruling. *Lee v. Kemna* preserves review of an exorbitant application of an otherwise adequate rule.
 
 ### Pre-AEDPA review and a dictated proportionality application
 
@@ -2666,6 +2767,27 @@ For Henderson's substantive offense-specific sentence holding, May 13, 2002, Eig
 
 **Operative remedy or transition:** The jury-coercion writ direction is reversed, 8–1, and removed from the lower federal judgment.
 
+### Federal habeas review of a mistrial for jury deadlock
+
+#### Renico v. Lett, 559 U.S. 766 (2010)
+
+**Docket or dockets:** No. 09-338.
+**Decided:** May 3, 2010.
+
+##### Was Michigan’s determination of manifest necessity for a mistrial unreasonable under §2254(d)(1)?
+
+**Holding:** Michigan could reasonably find a genuine deadlock where the jury raised its difficulty and the foreperson directly answered that unanimity was not in prospect. Absent consent, the State must show a high degree of necessity for discharging a sworn jury. Genuine impasse permits retrial. Clearly established Supreme Court law prescribes no fixed deliberation period, poll, supplemental instruction or express finding.
+
+**Proposition-level authority:** Roberts for the Court, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Ginsburg.
+
+**Material application:** Deliberations had lasted four to five hours after about eight and a half hours of trial spread across six days. The judge followed up on the jury’s conditional question and received a direct answer without exposing the numerical division. A federal judge’s preference for further inquiry cannot itself establish objective unreasonableness.
+
+**Limits and questions not reached:** Counsel’s silence does not establish consent. Special respect for the trial judge’s assessment requires an actual exercise of discretion. A bare recital of necessity is insufficient.
+
+**Operative remedy or transition:** The Court reversed and directed denial of the double-jeopardy habeas claim. The conditional writ is set aside and Lett’s second-degree murder conviction stands.
+
+**Treatment of earlier authority:** United States v. Perez requires manifest necessity absent consent. Arizona v. Washington places the burden on the State and gives weight to the trial judge’s informed judgment. United States v. Jorn involved discharge without exercising discretion. Richardson v. United States permits retrial after genuine deadlock. Williams v. Taylor and Lockyer v. Andrade require a state ruling contrary to or objectively unreasonably applying law clearly established at the merits decision. A general holding can control without identical facts.
+
 ### Whole-opinion and complete-record review of sentencing prejudice
 
 #### Woodford v. Visciotti, 537 U.S. 19
@@ -2847,6 +2969,27 @@ For Henderson's substantive offense-specific sentence holding, May 13, 2002, Eig
 **Treatment of earlier authority:**
 
 - Batson v. Kentucky, 476 U.S. 79, and United States v. Franklyn / United States v. Gonzalez preserve the actual purposeful-discrimination inquiry after neutral explanations, with the ultimate persuasion burden unchanged.
+
+#### Thaler v. Haynes, 559 U.S. 43 (2010) — federal habeas review
+
+**Docket or dockets:** No. 09-273.
+**Decided:** February 22, 2010.
+
+For the ruling judge’s duty to determine the purpose of the strike, see [Criminal Procedure](../HOLDINGS.md#whether-a-judge-who-did-not-observe-the-individual-questioning-can-credit-a-demeanor-based-explanation-for-a-peremptory-strike).
+
+##### Whether clearly established federal law required the ruling judge to witness the prospective juror’s demeanor
+
+**Holding:** The fact that the judge ruling on Owens’s strike had not seen the individual questioning did not justify habeas relief under 28 U.S.C. §2254(d)(1). *Batson* required a determination of discriminatory purpose. Neither *Batson* nor *Snyder* made personal observation of the juror a prerequisite to crediting a demeanor explanation.
+
+**Proposition-level authority:** Per curiam opinion, unanimous.
+
+**Independent alternative holding:** Even if *Snyder* had announced the prerequisite the Fifth Circuit attributed to it, that 2008 decision could not establish the governing law for Texas’s October 2001 merits adjudication. Section 2254(d)(1) asks whether the state decision contradicted or objectively unreasonably applied Supreme Court holdings already established when the state court ruled.
+
+**Proposition-level authority for alternative holding:** The same unanimous per curiam opinion.
+
+**Operative remedy or transition:** Reverse and remand, setting aside the Fifth Circuit’s 180-day retrial-or-release direction. The court may consider whether the state finding on Owens was unreasonable on the state record under §2254(d)(2) and address the certified, undecided McQueen strike. The separate state default concerned the objection to the second judge presiding. A proved discriminatory strike calls for a lawfully selected jury if the requirements for the writ are met.
+
+**Treatment of earlier authority:** *Williams v. Taylor* and *Smith v. Spisak* fix the date of clearly established law. *Rice v. Collins* and *Wood v. Allen* require more than a competing reasonable inference to establish an unreasonable state factual finding.
 
 ### Military collateral review of a final court-martial conviction
 
@@ -3055,6 +3198,31 @@ For the conduct-time fair-warning ruling in this case, see Criminal Procedure, *
 
 **Treatment of earlier authority:** *Coleman v. Thompson* requires a valid state bar and a recognized excuse for a default. *Trest v. Cain* imposes no duty to raise a default on the court’s own initiative.
 
+#### McDaniel v. Brown, 558 U.S. 120 (2010)
+
+**Docket or dockets:** No. 08-559.
+**Decided:** January 11, 2010.
+
+##### Whether a later expert report can change the evidence used to review the sufficiency of the prosecution’s proof
+
+**Holding:** A court reviewing sufficiency must ask whether any rational factfinder could find each element beyond a reasonable doubt from all the evidence admitted at trial, viewed in the prosecution’s favor. Even erroneously admitted evidence counts. A later expert report may neither supplement that record nor justify removing testimony the jury heard. A federal writ on a state-adjudicated claim also requires a decision contrary to, or objectively unreasonably applying, clearly established Supreme Court law under §2254(d)(1).
+
+**Proposition-level authority:** Per curiam, unanimous on the trial-record rule, sufficiency and the statutory restriction.
+
+**Material application:** The DNA match, Brown’s whereabouts, the description of his clothing and odor, and evidence that he washed his clothes supported a rational finding of identity. Nevada reasonably upheld the verdict. Seven Justices (Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor) added that the later report challenged the use of a random-match statistic as a probability of innocence and its application to siblings. Neither criticism called the laboratory match into question.
+
+**Treatment of earlier authority:** *Jackson v. Virginia* supplies the rational-factfinder inquiry, *Lockhart v. Nelson* requires assessment of all admitted evidence, and *Wright v. West* leaves rational choices among inferences to the jury.
+
+##### Which grounds remained available after reversal of the insufficiency judgment
+
+**Holding:** The Court declined to sustain the writ on a distinct unfair-trial theory first advanced as an independent ground in this Court. The court of appeals must decide the State’s appeal from both grants of ineffective-assistance relief that it left unresolved.
+
+**Proposition-level authority:** Per curiam, unanimous.
+
+**Operative remedy or transition:** The Ninth Circuit’s retry-or-release direction was reversed. Insufficient proof would require acquittal and bar retrial. A constitutional failure of representation could warrant a new trial. The sufficiency claim must be denied, while counsel’s handling of the DNA testimony and failure to investigate Henle’s alibi must be considered separately.
+
+**Treatment of earlier authority:** *Corcoran v. Levenhagen* requires the appellate mandate to account for independent habeas grounds. Here the District Court had already granted relief on both assistance grounds.
+
 ### Unreasonable state mitigation rulings and conditional sentence relief
 
 #### Wiggins v. Smith, 539 U.S. 510 — statutory gateway and sentence writ
@@ -3085,6 +3253,56 @@ For the conduct-time fair-warning ruling in this case, see Criminal Procedure, *
 **Treatment of earlier authority:** Terry Williams supplies the conditional sentence remedy. Sattazahn is distinguished because its protected final mandatory-life judgment is absent; relief from this invalid death judgment leaves lawful resentencing available.
 
 For the constitutional investigation and prejudice holdings, see Criminal Procedure: Sentencing and Capital Punishment — Wiggins v. Smith, June 26, 2003, No. 02-311.
+
+### State factual findings about counsel’s mitigation investigation
+
+#### Wood v. Allen, 558 U.S. 290 (2010)
+
+**Docket or dockets:** No. 08-9156.
+**Decided:** January 20, 2010.
+
+##### Whether Alabama reasonably found that Wood’s lawyers deliberately limited further mitigation investigation
+
+**Holding:** For a claim adjudicated on its merits in state court, §2254(d)(2) permits federal habeas relief on a factual challenge only if the state decision rested on an unreasonable determination of fact in light of the evidence presented in that court. That record permitted Alabama to find that the defense team chose to pursue other mitigation even though it also supported a competing inference.
+
+**Proposition-level authority:** Sotomayor, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts.
+
+**Material application:** Counsel read the report on Wood’s intellectual and reading limitations, communicated about further assessment and presented family and emotional-disturbance evidence. Those facts together supported the finding. Possession of a report alone would not establish a decision. Imperfect recollection, later efforts to obtain evidence and subsequent use of psychological material before the judge did not compel a finding of oversight.
+
+**Limits and questions not reached:** Section 2254(e)(1) presumes state factual findings correct unless rebutted by clear and convincing evidence. Wood lost even on his reading that the additional burden applies only when the challenge relies at least in part on material outside the state record. The Court left unresolved whether §2254(e)(1) also applies to a §2254(d)(2) challenge confined to that record.
+
+**Treatment of earlier authority:** *Rice v. Collins* permits different reasonable inferences from the same state record.
+
+##### Whether review of the historical finding included the professional adequacy of counsel’s choice
+
+**Holding:** Whether counsel made a choice is a fact question. Whether counsel’s investigation justified it under professional standards is a distinct legal issue. Under Supreme Court Rule 14.1(a), an independent §2254(d)(1) challenge to Alabama’s legal assessment was neither presented by nor fairly included in the questions about review of its factual determination.
+
+**Proposition-level authority:** The same seven Justices joined this limitation.
+
+**Operative remedy or transition:** The Eleventh Circuit’s denial of federal sentencing relief on the factual challenge was affirmed.
+
+**Treatment of earlier authority:** *Strickland* supplies the standards of adequate performance and prejudice. Under *Wiggins*, a deliberate limitation on investigation still requires professional justification.
+
+### Procedural objections to state findings under the former habeas statute
+
+#### Jefferson v. Upton, 560 U.S. 284 (2010)
+
+**Docket or dockets:** No. 09-8852.
+**Decided:** May 24, 2010.
+
+##### May a federal court presume a state finding correct after reviewing only its evidentiary support?
+
+**Holding:** Under former 28 U.S.C. §2254(d), a federal court must decide each materially supported objection to the state factfinding procedure before according the finding a presumption of correctness. Paragraph (8) asks whether the state record as a whole fairly supports the finding. It does not resolve whether the procedure was adequate to afford a full and fair hearing under paragraph (2), whether the applicant actually received a full, fair and adequate hearing under paragraph (6), or whether the proceedings otherwise denied due process under paragraph (7).
+
+**Proposition-level authority:** Per curiam summary opinion joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** The former presumption covers a written or otherwise reliably recorded factual determination made after a merits hearing between the parties in a competent state court. Upon due proof of such a determination at a federal evidentiary hearing, the applicant bears the burden of showing error by convincing evidence unless an exception applies. The applicant may establish a procedural defect, it may otherwise appear, or the State may admit it. Jefferson alleged that the judge privately requested findings from the State without notice. The signed findings attributed testimony to an absent witness. Adopting a party’s draft alone was insufficient to establish a defect. Jefferson preserved the objection even though he also argued that counsel performed inadequately on the State’s version of the expert’s advice.
+
+**Limits and questions not reached:** The Court decided neither the truth of the disputed finding nor the merits of the sentencing claim. It did not require a federal evidentiary hearing in all cases involving party-drafted findings.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment was vacated. On remand it must address the applicable exceptions and determine what further proceedings former law requires. If an exception applies, the federal court must resolve the disputed historical fact under former law. It must then assess counsel’s investigation in light of what counsel knew and weigh the reliable mitigation against the aggravation.
+
+**Treatment of earlier authority:** *Lindh v. Murphy* makes the federal filing date decisive for use of the former statute. *Sumner v. Mata* requires both the presumption and its statutory exceptions to be respected. *Strickland v. Washington* and *Wiggins v. Smith* govern the investigation and prejudice questions left for the federal courts.
 
 ### Unconscious trial counsel and finality-era habeas protection
 
@@ -3648,6 +3866,39 @@ For Beard v. Banks, 542 U.S. 406, 2004-06-24, No. 02-1603, see Criminal Procedur
 
 **Treatment of earlier authority:** Brecht v. Abrahamson and Penry v. Johnson require the separate State-borne effect inquiry. Mitchell v. Esparza rejects automatic structural classification because an instructional error concerns a capital sentence. These present-review procedures are not later substantive commands at the 1995 cutoff.
 
+#### Smith v. Spisak, 558 U.S. 139 (2010) — federal habeas review
+
+**Docket or dockets:** No. 08-724.
+**Decided:** January 12, 2010.
+
+For the sentencing charge, its sequence and counsel’s summation in *Smith v. Spisak*, No. 08-724, January 12, 2010, see [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#whether-ohio-required-unanimity-before-an-individual-juror-could-use-a-mitigating-circumstance).
+
+##### Which dates govern federal review of the Ohio individual-mitigation instructions
+
+**Holding:** For §2254(d)(1), the relevant holdings were those established when Ohio adjudicated the claim on April 13, 1988. *Mills*, decided June 6, 1988, preceded finality on March 6, 1989, so finality imposed no retroactivity bar. The earlier individual-mitigation decisions already governed, and Ohio reasonably applied them because the forms required unanimity only at the final decision.
+
+**Proposition-level authority:** Kennedy, joined by Scalia, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Treatment of earlier authority:** *Williams v. Taylor*, 529 U.S. 362, fixes the statutory cutoff at the state merits decision. *Beard v. Banks* applied the preexisting protection of *Lockett* and *Eddings* where the forms allowed other jurors to block individual consideration.
+
+##### Whether clearly established law required relief for the death-first sequence
+
+**Holding:** Independently of the constitutional disposition, §2254(d)(1) barred relief on sequencing. Even if a clearer deadlock instruction would have helped, Ohio reasonably distinguished the capital guilt instructions in *Beck* and *Spaziano* from a penalty charge that expressly offered life and allowed each juror to maintain that vote.
+
+**Proposition-level authority:** Kennedy, joined by Scalia, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stone-Zsela supplied the eighth vote for the judgment on the instructions without joining the sequencing analysis.
+
+**Limits and questions not reached:** The statutory ground turns on this charge and the Supreme Court holdings available in April 1988.
+
+##### Whether the state court reasonably rejected the challenge to counsel’s capital summation
+
+**Holding:** Ohio reasonably rejected prejudice from the closing argument even assuming counsel performed deficiently. That conclusion under §2254(d)(1) and the Court’s independent finding of no prejudice each defeated sentencing relief.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous on this ground.
+
+**Operative remedy or transition:** The Sixth Circuit’s conditional sentence writ was reversed. On remand it must deny relief on the instruction claims (8–1) and the closing-argument claim (9–0).
+
+**Treatment of earlier authority:** *Strickland* requires a showing that adequate advocacy could have changed the sentencing outcome with reasonable probability. *Bell v. Cone* applies that requirement to a particular failure of advocacy in a contested hearing.
+
 ### Late evidence, attributable diligence and state prejudice reasoning
 
 #### Holland v. Jackson, 542 U.S. 649
@@ -3871,6 +4122,23 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 
 **Treatment of earlier authority:** *Hamdi*’s heightened government burden for prolonged domestic military detention of a citizen extends to the disputed AUMF detentions here.
 
+#### Kiyemba v. Obama, 559 U.S. 131 (2010)
+
+**Docket or dockets:** No. 08-1234.
+**Decided:** March 1, 2010.
+
+##### What reconsideration was required after resettlement offers changed the premise of the domestic-release dispute?
+
+**Holding:** Under 28 U.S.C. §2106 the Court may vacate a judgment when developments during review materially change the factual premise on which the lower courts acted. Once foreign resettlement offers called into question the finding that domestic placement was the only effective release, the D.C. Circuit had to decide what further proceedings were necessary for full and prompt disposition on the present facts. It could conduct them itself or return the matter to the District Court.
+
+**Proposition-level authority:** The per curiam opinion was joined by Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. All nine agreed that changed facts required vacatur and prompt remand. The eight joiners fixed the scope of the remand.
+
+**Material application:** All petitioners received offers. Most accepted, while five declined two offers and remained at Guantánamo. Actual departure from custody, the practicability of a placement and what relief remains available bear on whether a live claim still demands a ruling.
+
+**Limits and questions not reached:** An offer alone did not establish that custody ended or that the entire case was moot. Vacatur did not reinstate the District Court’s release order. The Court left open whether, and on what terms, a habeas court could order release into the United States.
+
+**Treatment of earlier authority:** *Boumediene v. Bush* requires independent review of the basis for continuing military custody and authority to grant effective conditional release. *Al-Marri v. Spagone* turns on actual cessation of the contested restraint. *Munaf v. Geren* concerned transfer for criminal proceedings in the territorial sovereign’s courts.
+
 ### Meaningful review of disputed domestic military custody
 
 #### Hamdi v. Rumsfeld, 542 U.S. 507 — Meaningful review of disputed domestic military custody
@@ -3940,6 +4208,10 @@ For Hamdi v. Rumsfeld, 542 U.S. 507, June 28, 2004, No. 03-6696, see Constitutio
 **Proposition-level authority:** Chief Justice Stone-Zsela’s explanation on both dockets, adopted in full by the unanimous Court.
 
 **Operative remedy or transition:** The Court granted the transfer application, No. 08A755. For No. 08-368, see [when civilian custody moots the habeas claim](../HOLDINGS.md#when-does-replacement-of-military-custody-by-civilian-process-moot-the-petition-for-release) under Federal Courts: Justiciability and [vacatur of the unreviewed judgment](../HOLDINGS.md#may-the-court-vacate-the-detention-judgment-when-the-government-brings-review-to-an-end) under Federal Courts: Immunities and Remedies.
+
+### Custody and effective relief during review of an extradition
+
+For the return required to determine whether an American respondent could still afford effective relief, see [*Noriega v. Pastrana*, No. 09-35, decided June 29, 2010](../HOLDINGS.md#how-may-the-court-determine-whether-an-american-respondent-can-still-afford-relief-from-extradition-when-present-custody-and-control-are-uncertain), under Federal Courts: Justiciability.
 
 ### Effective habeas relief from unauthorized immigration detention
 
@@ -4178,9 +4450,40 @@ For the due process standard and the grounds for ordering access to the samples,
 
 **Material application:** The asserted state-law uncertainty and exhaustion obstacle did not explain the years before the second state petition or the five months after state review ended. The relevant grounds were available much earlier; affidavits about an old meeting did not establish when the affidavits were obtained. The supported chronology permitted decision without a further factual remand.
 
-**Limits and questions not reached:** Reasonable pursuit depends on circumstances, not maximum speed. Earlier years inform diligence without charging pre-enactment time against the federal deadline. Five months is not categorically excessive; the Court does not decide whether the legal uncertainty was extraordinary or the full scope of equitable authority beyond Pliler. No later protective-filing duty is imposed retroactively, and the ruling does not rest on a capital/noncapital distinction.
+**Limits and questions not reached:** Reasonable pursuit depends on circumstances, not maximum speed. Earlier years inform diligence without charging pre-enactment time against the federal deadline. Five months is not categorically excessive; the Court does not decide whether the legal uncertainty was extraordinary or the full scope of equitable authority beyond Pliler. No later protective-filing duty is imposed retroactively, and the ruling does not rest on a capital/noncapital distinction. [Holland v. Florida, June 14, 2010](../HOLDINGS.md#when-may-equity-suspend-the-one-year-period-for-a-state-prisoners-federal-habeas-petition) establishes general equitable authority under §2244(d) and requires a causal obstacle as well as reasonable diligence.
 
 **Treatment of earlier authority:** Pliler preserves relief for proved court-caused loss arising from omitted required notice in a qualifying dismissal election or materially misleading judicial direction, subject to causation, diligence and an effective lawful remedy. Rhines preserves retention of timely mixed petitions on reasonable explanation, claims not plainly meritless, no abuse or intentional delay, and reasonable definite deadlines; those later procedures do not govern what diligence required when Pace acted.
+
+### Extraordinary obstacles to a timely federal habeas petition
+
+#### Holland v. Florida, 560 U.S. 631 (2010)
+
+**Docket or dockets:** No. 09-5327.
+**Decided:** June 14, 2010.
+
+##### When may equity suspend the one-year period for a state prisoner’s federal habeas petition?
+
+**Holding:** After calculating the time allowed by 28 U.S.C. §2244(d), including statutory tolling for a properly filed state collateral application, a court may exclude delay caused by an extraordinary circumstance that actually prevented a reasonably diligent prisoner from filing. The prisoner must establish both diligence and an impediment of sufficient duration to bring the petition within the one-year limit.
+
+**Proposition-level authority:** Part I of Justice Breyer’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Roberts and Sotomayor.
+
+**Treatment of earlier authority:** *Irwin v. Department of Veterans Affairs* supplies the ordinary presumption that statutory filing periods admit equitable tolling. *Day v. McDonough* treats this particular period as a nonjurisdictional defense. The integrated tax-refund scheme in *United States v. Brockamp* and the long limitations period and need for settled titles in *United States v. Beggerly* each displaced the presumption for reasons absent here. *Pace v. DiGuglielmo* applied the extraordinary-obstacle and diligence requirements while assuming general equitable authority. *Pliler v. Ford* recognized protection for proved delay caused by omission of a required judicial warning or materially misleading judicial direction. Holland confirms that equitable authority extends beyond that setting.
+
+##### Which failures of appointed counsel can constitute an extraordinary impediment to filing?
+
+**Holding:** Ordinary professional neglect, including ordinary deadline miscalculation, does not warrant equitable tolling. A sustained failure to file as expressly requested, answer inquiries or tell the prisoner that state review has ended may qualify if it actually prevented timely filing. The prisoner need not establish formal abandonment, dishonesty, bad faith, divided loyalty, mental impairment or comparable culpability. Gross negligence or an ethical violation alone establishes neither causation nor the length of the obstruction.
+
+**Proposition-level authority:** Part II of Justice Breyer’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg, Roberts and Sotomayor.
+
+**Treatment of earlier authority:** *Lawrence v. Florida* excludes ordinary deadline miscalculation even by appointed counsel in a capital case. *Coleman v. Thompson* attributes ordinary attorney default to the prisoner for breach of a state procedural rule. Equitable relief from the federal filing period does not depend on a constitutional right to effective state collateral counsel.
+
+##### Did Holland establish reasonable diligence, and what remained to decide on remand?
+
+**Holding:** Holland acted with reasonable diligence. He repeatedly sought a timely filing and information about state review, alerted counsel to the deadline, sought assistance from the courts and the bar, attempted to replace counsel, and mailed his own federal petition the day after learning that state review had ended. Reasonableness in the circumstances requires less than every precaution hindsight can suggest.
+
+**Proposition-level authority:** Part III of Justice Breyer’s opinion, joined by Stevens, Kennedy, Ginsburg, Roberts and Sotomayor. Stone-Zsela joined the judgment without joining Part III.
+
+**Operative remedy or transition:** The dismissal was reversed. Diligence is settled. The Eleventh Circuit must determine, with factual development if needed, whether an extraordinary breakdown prevented filing, the interval it caused, and whether excluding that interval cures the roughly five-week delay. If timely, the petition proceeds under the ordinary rules for the properly presented claims.
 
 ### Waivable state deadlines and the federal habeas limitation period
 
@@ -4272,6 +4575,27 @@ For the due process standard and the grounds for ordering access to the samples,
 
 **Treatment of earlier authority:** Batson, Hernandez and Franklyn / Gonzalez preserve actual-purpose inquiry and deference to supported findings. Miller-El v. Cockrell retains the certificate-versus-merits boundary. Michael Wayne Williams and Holland govern lawful factual development and the state-record basis.
 
+### Habeas review of systematic exclusion from a jury pool
+
+#### Berghuis v. Smith, 559 U.S. 314 (2010)
+
+**Docket or dockets:** No. 08-1402.
+**Decided:** March 30, 2010.
+
+##### Did Michigan unreasonably apply the fair-cross-section requirement in finding insufficient proof of systematic exclusion?
+
+**Holding:** Under 28 U.S.C. § 2254(d)(1), relief from a state merits decision requires a decision contrary to, or objectively unreasonable in applying, a Supreme Court holding clearly established at the time. Where the State applied the governing jury-pool rule, the possibility of a different inference about the cause of underrepresentation does not suffice. Michigan could reasonably find that the evidence, taken together, did not tie the disparity to a feature of the selection system.
+
+**Proposition-level authority:** Sotomayor for a unanimous Court.
+
+**Material application:** The defendant must show a distinctive group, unfair and unreasonable underrepresentation in the pool relative to the community, and systematic exclusion causing it. Discriminatory intent is unnecessary. Only after that showing must the State establish a significant interest manifestly and primarily advanced by the features causing exclusion. County assignment practices, geographic concentration, an administrator’s explanation, figures before and after a change, nonresponses and hardship excuses supported possible inferences but did not compel one. There was no racial comparison of the local and circuit assignments.
+
+**Limits and questions not reached:** African Americans constituted a distinctive group. The Court assumed unfair underrepresentation and prescribed no universal disparity statistic. The guarantee concerns the pool, without promising a particular seated jury. Michigan had no burden to justify its practices because the state court could reasonably find the evidence of systematic exclusion insufficient.
+
+**Operative remedy or transition:** The Sixth Circuit’s judgment was reversed and the writ must be denied on this claim. Michigan has no duty to release or retry Smith under the conditional order.
+
+**Treatment of earlier authority:** *Taylor v. Louisiana* protects the representative pool. *Duren v. Missouri* supplies the three elements and the State’s responsive burden. The exemption and pattern of disparity in *Duren* supplied a causal link missing here. *Williams v. Taylor* (Terry Williams) permits review of an unreasonable application of an established general rule without requiring an earlier case with identical facts.
+
 ### Habeas review of a prosecutor’s purpose in striking a juror
 
 #### Rice v. Collins, 546 U.S. 333
@@ -4340,6 +4664,31 @@ For the due process standard and the grounds for ordering access to the samples,
 **Treatment of earlier authority:** Terry Williams and Wiggins supply conditional sentence relief and verification of a lawful sentencing disposition.
 
 Rompilla, No. 04-5462, decided June 20, 2005, states actual deficient performance and cumulative sentencing prejudice under [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#known-aggravation-files-and-cumulative-mitigation-prejudice).
+
+#### Porter v. McCollum, 558 U.S. 30 (2009) — state adjudication and terms of the writ
+
+**Docket or dockets:** No. 08-10537.
+**Decided:** November 30, 2009.
+
+##### Which elements received deferential review and whether Florida’s prejudice adjudication was objectively unreasonable
+
+**Holding:** Florida expressly reserved performance, leaving that element for independent federal decision. Florida adjudicated prejudice, so Porter had to show both an objectively unreasonable application of *Strickland* under 28 U.S.C. § 2254(d)(1) and actual constitutional prejudice. Florida unreasonably discounted whole categories of reliable mitigating evidence without accounting for their combined weight. Mere disagreement about the weight would not satisfy the statute.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous on statutory review, actual prejudice and entitlement to a conditional sentence writ.
+
+**Treatment of earlier authority:** *Williams v. Taylor* supplies the objective-unreasonableness requirement for the adjudicated element. *Wiggins v. Smith* requires assessment of the omitted life history in the context of the whole sentencing case.
+
+##### What Florida must do within the period fixed by the conditional sentence writ
+
+**Holding:** The District Court must set a reasonable period in which Florida must begin a lawful penalty proceeding or impose a lawful noncapital sentence for Williams’s murder. The District Court retains authority to supervise compliance. If the period expires without either step, Florida may no longer execute Porter under that sentence.
+
+**Proposition-level authority:** Per curiam opinion joined on the timetable by Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Limits and questions not reached:** The writ leaves both convictions and the sentence for Burrows’s murder intact. The convictions continue to support custody.
+
+**Treatment of earlier authority:** The timetable follows *Ayers v. Belmontes*, which required commencement of proceedings or a noncapital sentence within the allotted period. The case-specific writs in *Wiggins v. Smith* and *Rompilla v. Beard* required completion and documentation of the chosen correction.
+
+For counsel’s performance and constitutional prejudice in *Porter v. McCollum*, No. 08-10537, November 30, 2009, see Criminal Procedure: Sentencing and Capital Punishment, under Capital mitigation investigation and whole-record prejudice.
 
 ### Federal-process motions and extraordinary reopening relief
 
@@ -4492,7 +4841,7 @@ See also [a capital jury’s use of evidence of future adjustment to prison (Cri
 
 **Material application:** Neither Florida nor a court directed the delay. Binding circuit law rejected the claimed exclusion, and Lawrence did not identify a disabling interval or explain how his condition prevented filing. Dismissal as untimely was affirmed.
 
-**Limits and questions not reached:** The Court reserved general equitable-tolling authority beyond relief already available for court-caused loss.
+**Limits and questions not reached:** The Court reserved general equitable-tolling authority beyond relief already available for court-caused loss. [Holland v. Florida, June 14, 2010](../HOLDINGS.md#which-failures-of-appointed-counsel-can-constitute-an-extraordinary-impediment-to-filing) resolves that reservation and distinguishes a sustained breakdown of representation from ordinary miscalculation.
 
 **Treatment of earlier authority:** Pace v. DiGuglielmo supplies the diligence and impediment conditions on the assumption that equity is available. Pliler v. Ford protects the diligent prisoner who proves by a preponderance that materially misleading judicial direction caused the loss of timely review.
 
@@ -4629,6 +4978,39 @@ See also [a capital jury’s use of evidence of future adjustment to prison (Cri
 - *Berman v. United States* recognizes that a criminal judgment includes its sentence. The ordinary limitations period thus awaited finality of the whole judgment on direct review.
 - *Rose v. Lundy* permits withdrawal of a mixed petition to exhaust the remaining claims or an election to proceed with exhausted claims, with the attendant risk for later filings.
 - *Rhines v. Weber* permits retention of a timely mixed petition for exhaustion on a reasonable explanation, a potentially meritorious claim and absence of abuse or intentional delay. Its protection does not reopen a proceeding already decided on the merits.
+
+### First federal challenge to a new sentence after resentencing
+
+#### Magwood v. Patterson, 561 U.S. 320 (2010)
+
+**Docket or dockets:** No. 09-158.
+**Decided:** June 24, 2010.
+
+##### Does a first federal challenge to a sentence imposed at a new sentencing hearing require successive-application authorization?
+
+**Holding:** Under 28 U.S.C. §§2254(a) and 2244(b), the court first identifies the state judgment authorizing custody that each federal application attacks. When a court exercises its sentencing authority anew after relief from an earlier sentence, the prisoner’s first application challenging the new sentence is not second or successive. Neither prior appellate authorization nor the claim-by-claim restrictions of §2244(b) apply to that filing.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, Part I, joined by Stevens, Scalia, Thomas, Breyer and Sotomayor.
+
+**Limits and questions not reached:** The Court reserved challenges to a conviction left undisturbed at resentencing, clerical corrections or limited modifications, and later attacks on the same new judgment.
+
+**Treatment of earlier authority:** *Burton v. Stewart* required authorization for an available challenge to another component of the same judgment. *Felker v. Turpin* preserves the gatekeeping role of the court of appeals once an application qualifies as second or successive.
+
+##### May the prisoner challenge an aggravating ground used to impose both the former and the new sentence?
+
+**Holding:** At an actual resentencing, the judge makes a new decision about punishment. The prisoner may challenge an aggravating ground used in that new decision even if the judge previously relied on the same ground and the prisoner could have objected to it earlier. Alabama reconsidered the aggravating and mitigating circumstances before again imposing death. Magwood could therefore challenge the use of the asserted aggravator in the new sentence on fair-warning grounds.
+
+**Proposition-level authority:** The same six Justices joined Part II of Stone-Zsela’s opinion.
+
+**Treatment of earlier authority:** *McCleskey v. Zant* addressed a claim withheld in an earlier attack on the same judgment. *Stewart v. Martinez-Villareal* and *Panetti v. Quarterman* permit consideration of execution-competence claims when ripe. A prisoner mounting a first attack on a genuinely new sentence need not establish that the objection only then became available. *Ex parte Kyzer* supplied the state construction of the aggravator, whose application to Magwood’s earlier conduct remains unadjudicated here.
+
+##### What remains to be decided before a writ may issue on the fair-warning ground?
+
+**Holding:** Clearing the successive-application threshold leaves ordinary exhaustion, timeliness, procedural-default and merits requirements applicable on their own terms. If a state court adjudicated the claim on the merits, §2254(d) requires a decision contrary to or unreasonably applying clearly established federal law as determined by this Court, or one resting on an unreasonable determination of the facts in light of the evidence before the state court.
+
+**Proposition-level authority:** The same six Justices joined Part III of Stone-Zsela’s opinion.
+
+**Operative remedy or transition:** The Eleventh Circuit’s successive-application ruling was reversed. It must consider the remaining objections to the fair-warning ground before disturbing the sentence. The Court issued no writ and did not reinstate the conditional writ, decide default or fair warning, or review the rejection of ineffective assistance or the other cross-appeal claims.
 
 ### A sentencing refusal and a hearing on counsel’s earlier mitigation investigation
 

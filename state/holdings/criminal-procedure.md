@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Criminal Procedure
 
@@ -813,6 +813,23 @@ For the State's standing to assert excluded jurors' rights in *Georgia v. McColl
 - Morgan v. Illinois (June 15, 1992) — preserved for meaningful inquiry into disqualifying bias; no new assumption based on race follows.
 - United States v. Zolin, 491 U.S. 554 — used for availability of confidential judicial consideration, not to decide a concrete privilege dispute here.
 
+#### Thaler v. Haynes, 559 U.S. 43 (2010) — demeanor-based strikes
+
+**Docket or dockets:** No. 09-273.
+**Decided:** February 22, 2010.
+
+For the effect of the two judges’ roles on federal habeas review, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#whether-clearly-established-federal-law-required-the-ruling-judge-to-witness-the-prospective-jurors-demeanor).
+
+##### Whether a judge who did not observe the individual questioning can credit a demeanor-based explanation for a peremptory strike
+
+**Holding:** A judge may credit a prosecutor’s race-neutral account of a prospective juror’s demeanor although a different judge observed the individual questioning. Once the challenger raises an inference of discrimination and the prosecutor gives a race-neutral reason, the ruling judge must assess from a reliable basis in the available evidence whether that reason actually motivated the strike. The challenger retains the ultimate burden of proving purposeful discrimination.
+
+**Proposition-level authority:** Per curiam opinion, unanimous.
+
+**Material application:** The judge ruling on the Owens strike could assess the prosecutor as the explanation was given. Firsthand observations, testimony and the contemporaneous record may carry different weight. The reviewing court may neither supply an observation the judge never made nor treat the opportunity to observe as conclusive.
+
+**Treatment of earlier authority:** *Batson* requires a genuine determination of purpose. *Miller-El v. Dretke* requires attention to the prosecutor’s actual reasons in light of the whole record. *Snyder* permits a supported implicit finding on direct review. It does not presume acceptance of a demeanor reason merely because the judge saw the juror.
+
 ### Counsel’s consent to magistrate-supervised felony jury selection
 
 #### Gonzalez v. United States, 553 U.S. 242 (2008)
@@ -829,6 +846,31 @@ For the State's standing to assert excluded jurors' rights in *Georgia v. McColl
 **Limits and questions not reached:** Counsel expressly agreed and the district judge retained the power to correct rulings. Gonzalez’s silence supplied no finding of personal consent. The Court left open whether silence by both counsel and the accused could suffice. The convictions were affirmed.
 
 **Treatment of earlier authority:** *Gomez* bars felony jury selection by a magistrate over objection. *Peretz* permits the limited assignment by consent under district-court control. *New York v. Hill* recognizes counsel’s authority over trial management, while *Florida v. Nixon* distinguishes decisions reserved to the accused, including a guilty plea. *Roell* concerns final civil adjudication by a magistrate. *Nguyen* concerns a statutorily defective appellate tribunal.
+
+### Public attendance at jury selection
+
+#### Presley v. Georgia, 558 U.S. 209 (2010)
+
+**Docket or dockets:** No. 09-5270.
+**Decided:** January 19, 2010.
+
+##### Whether the accused’s public-trial right extends to jury selection in state court
+
+**Holding:** The Sixth Amendment, applicable to the States through the Fourteenth, protects the accused’s right to public jury selection. Whoever seeks exclusion must identify an overriding interest likely to be prejudiced. The judge must consider reasonable alternatives, confine the closure to what is necessary, and make findings adequate to justify it and permit review. The same requirements govern a closure the judge initiates.
+
+**Proposition-level authority:** Per curiam, joined on both questions and the remedy by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Treatment of earlier authority:** *Press-Enterprise* recognizes the public’s qualified First Amendment right to observe jury selection. *Gannett* locates the accused’s protection in the public-trial guarantee. The Court applies *Waller*’s closure requirements to the selection of the accused’s jury.
+
+##### Whether a judge must consider alternatives to closure when the parties propose no seating arrangement
+
+**Holding:** Before excluding the public, the trial court must take every reasonable measure to accommodate attendance even when no party proposes a particular alternative. General concerns about space and contact with jurors cannot routinely justify excluding every spectator. A concrete danger or threat of prejudicial communication may support a restriction tailored to it.
+
+**Proposition-level authority:** The same seven Justices joined the per curiam opinion.
+
+**Material application:** Counsel objected to the exclusion of Presley’s uncle. Reserving seats, splitting the group of prospective jurors or instructing them offered possible accommodations. Even assuming an overriding interest, the judge’s failure to consider alternatives defeated the order.
+
+**Operative remedy or transition:** The preserved exclusion throughout jury selection required reversal on direct review without an inquiry into its effect on the verdict. If the State retries Presley, jury selection must be open subject to a restriction justified on the required showing.
 
 ### Speedy trial
 
@@ -905,6 +947,31 @@ No fixed deadline or automatic violation from elapsed time alone is established.
 **Proposition-level authority:** Justice Ginsburg’s opinion for all nine participating Justices.
 
 **Operative remedy or transition:** The conviction is reversed and the indictment must be dismissed. The district judge must explain whether dismissal permits another prosecution and address custody or release in light of the proceedings that remain.
+
+### Pretrial motion preparation under the Speedy Trial Act
+
+#### Bloate v. United States, 559 U.S. 196 (2010)
+
+**Docket or dockets:** No. 08-728.
+**Decided:** March 8, 2010.
+
+##### Does court-granted time to prepare a pretrial motion automatically stop the seventy-day clock?
+
+**Holding:** Time granted to prepare a motion before filing counts toward the seventy-day trial limit unless another exclusion applies. Section 3161(h)(1)(D), formerly (F), automatically excludes time from filing through the hearing or other prompt disposition. Deciding an extension request does not automatically exclude the preparation time that follows.
+
+**Proposition-level authority:** Sotomayor for eight Justices. Breyer dissented.
+
+**Treatment of earlier authority:** *Henderson v. United States* governs the postfiling period. *Gozlon-Peretz v. United States* gives the specific filing boundary effect within the broader exclusion for proceedings concerning the defendant.
+
+##### What findings allow exclusion of prefiling preparation time in an ends-of-justice continuance?
+
+**Holding:** When granting a continuance under § 3161(h)(7), formerly (h)(8), the judge must actually find that the ends of justice served outweigh both the defendant’s and the public’s interests in a speedy trial. The judge may place the reasons on the record as late as the ruling on dismissal but may not perform the balancing retroactively. A defense request alone cannot make the finding.
+
+**Proposition-level authority:** Sotomayor for the same eight Justices.
+
+**Operative remedy or transition:** The Eighth Circuit must recalculate, giving effect to other valid exclusions. If more than seventy nonexcluded days elapsed, § 3162(a)(2) requires dismissal on Bloate’s timely motion. In choosing dismissal with or without prejudice, the court must weigh among other matters the seriousness of the offense, the circumstances leading to dismissal and the effects of reprosecution on administration of the Act and of justice.
+
+**Treatment of earlier authority:** *Zedner v. United States* requires the timely balance and recognizes the public interest the defendant cannot waive. *United States v. Taylor*, 487 U.S. 326, requires reasons for the form of dismissal selected.
 
 ### Delay by appointed counsel and delay in providing counsel
 
@@ -1247,6 +1314,33 @@ No precedent is overruled.
 - Richardson v. Marsh, 481 U.S. 200: applies the ordinary instruction-following presumption, not an irrebuttable cure.
 - Zafiro, January 25, 1993: consistent record-specific instruction analysis; no blanket rule that instructions cure intrusions.
 
+### Forfeited instructions on the effective date of a criminal statute
+
+#### United States v. Marcus, 560 U.S. 258 (2010)
+
+**Docket or dockets:** No. 08-1341.
+**Decided:** May 24, 2010.
+
+##### What must the jury find when forced-labor or sex-trafficking evidence spans enactment?
+
+**Holding:** A conviction under 18 U.S.C. §1589 or §1591 requires proof beyond a reasonable doubt that the charged offense occurred after the provisions took effect on October 28, 2000. Earlier conduct may explain later events. Due process forbids applying these prospective statutes to a completed course of conduct that was not a federal offense when it occurred.
+
+**Proposition-level authority:** Breyer’s opinion, joined throughout by Scalia, Kennedy, Thomas, Ginsburg and Roberts. Stone-Zsela also joins the governing rule for both counts. Sotomayor took no part.
+
+**Treatment of earlier authority:** *Marks v. United States* distinguishes retrospective legislation under the Ex Post Facto Clause from retroactive application under the Due Process Clause. *Bouie* requires fair notice that the conduct was criminal.
+
+##### When does an unpreserved omission of the effective-date instruction warrant relief on direct appeal?
+
+**Holding:** Under Criminal Rule 52(b), the defendant must establish a clear or obvious error affecting substantial rights. For an omitted effective-date instruction he ordinarily must show a reasonable probability that the error affected the particular verdict, sufficient to undermine confidence in its outcome. Even then correction is discretionary and requires a serious effect on the fairness, integrity or public reputation of the proceedings. A conceivable route to conviction based solely on earlier conduct establishes neither prejudice nor grounds for discretionary correction.
+
+**Proposition-level authority:** Breyer, Scalia, Kennedy, Thomas, Ginsburg and Roberts join the opinion throughout. Stone-Zsela joins this rule and the need for count-specific review on remand, but would vacate rather than reverse.
+
+**Material application:** The missing date created an identifiable invalid route to conviction. The reviewing court can assess its effect on each count from the charge, evidence on either side of enactment, arguments and actual findings. The Court reserves the effect of a truly structural error on the prejudice requirement.
+
+**Operative remedy or transition:** Six Justices reverse the Second Circuit’s new-trial judgment on both counts and remand for separate determinations of prejudice and discretionary correction. No verdict is conclusively reinstated and neither count receives an automatic new trial.
+
+**Treatment of earlier authority:** *Olano* separates the requirements of Rule 52(b), *Dominguez Benitez* supplies the probability required for prejudice, and *Cotton*, *Puckett* and *Johnson* preserve ordinary forfeiture review for serious or constitutional errors. *Hedgpeth* allows examination of an identifiable invalid theory without importing its collateral-review burden. *Neder* permits evaluation of an omitted element under the standard for preserved error. *Sullivan v. Louisiana* concerned a defective reasonable-doubt instruction that impaired every finding.
+
 ### Forfeited objections to the Government’s breach of a plea agreement
 
 #### Puckett v. United States, 556 U.S. 129 (2009)
@@ -1576,6 +1670,23 @@ For the other question-level holdings in Sullivan v. Louisiana, June 1, 1993, No
 - Blockburger v. United States, 284 U.S. 299: elements comparison applied to the threat and assault-with-intent-to-kill counts.
 - Ashe v. Swenson, 397 U.S. 436: issue-preclusion defense preserved for the remanded threat charges.
 - Young v. United States ex rel. Vuitton, 481 U.S. 787: judicial-order enforcement function recognized; it does not determine offense identity.
+
+### Public authority over punitive criminal contempt
+
+#### Robertson v. United States ex rel. Watson, 560 U.S. 272 (2010)
+
+**Docket or dockets:** No. 08-6261.
+**Decided:** May 24, 2010.
+
+##### Can a private complainant prosecute a completed protection-order violation in her own right?
+
+**Holding:** In a congressionally created court, the protected person may request enforcement and participate as the law permits. Punishment for a completed violation of the order exercises the sovereign’s criminal authority. The complainant has no personal power to prosecute the offense, and her initiation of the proceeding cannot by itself defeat an accused’s reliance on a public prosecutor’s promise to forgo further charges.
+
+**Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy and Sotomayor.
+
+**Operative remedy or transition:** The judgment sustaining all three criminal contempt convictions is vacated. The District of Columbia Court of Appeals must consider which public authority the United States Attorney’s plea promise bound, what charges the promise covered, the effect of Robertson’s raising it only after the contempt finding, and any remedy due for breach. Watson retains the protection-order remedies available under District law.
+
+**Treatment of earlier authority:** *Bloom* gives punitive contempt the safeguards of a criminal prosecution. *Providence Journal* locates prosecutorial authority in the sovereign even when appointed counsel conducts the case. *Dixon* applies criminal jeopardy to a privately initiated, nonsummary punitive contempt prosecution. *Young* preserves appointment of disinterested private counsel to act for the public.
 
 ### Excessive fines and federal civil forfeiture
 
@@ -4241,6 +4352,25 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 
 **Treatment of earlier authority:** *Taylor v. United States* and *Shepard v. United States* govern identification of the offense of conviction. Their limits on that inquiry leave the prosecution free to prove a separate element of the current charge. The contextual approach of *Barnhart v. Thomas* connects the domestic relationship to the person committing the misdemeanor. Under *United States v. Shabani*, the rule of lenity plays no role once the text and structure resolve the issue.
 
+### Interstate travel under the federal sex-offender registration law
+
+#### Carr v. United States, 560 U.S. 438 (2010)
+
+**Docket or dockets:** No. 08-1301.
+**Decided:** June 1, 2010.
+
+##### When does a state offender’s travel support prosecution for failure to register under 18 U.S.C. §2250(a)?
+
+**Holding:** For a state-law offender charged under the interstate-travel branch, the federal registration duty under SORNA must already have attached when the defendant crosses state lines, and the knowing failure to register or update as required must follow that travel. The trip need not have been undertaken to evade registration. A crossing completed before SORNA was enacted cannot supply the travel element for a later default.
+
+**Proposition-level authority:** Breyer’s opinion for the Court. Stone-Zsela, Stevens, Scalia, Kennedy, Roberts and Sotomayor join the enacted-text construction, application and remedy. Stevens, Kennedy, Breyer, Roberts and Sotomayor also find confirmation in the House committee report.
+
+**Limits and questions not reached:** Section 2250(a)(2)(A) provides a separate nexus for convictions under federal law (including military law), District of Columbia or tribal law, or the law of a United States territory or possession. The statutory ruling made Carr’s constitutional challenge unnecessary.
+
+**Operative remedy or transition:** The Seventh Circuit’s judgment is reversed. Because the charge alleged only Carr’s move to Indiana before enactment, the conviction must be set aside and the count dismissed.
+
+**Treatment of earlier authority:** *Scarborough* permitted an earlier interstate movement of a firearm to supply the nexus for later possession. Section 2250(a)(2)(B) requires travel by the registrant as part of the charged sequence.
+
 ### Sufficiency, counsel, confession and distinct Brady elements
 
 #### Lucas v. Johnson
@@ -5855,6 +5985,45 @@ Rule 16(d)(1) permits protective relief on sufficient showing, including an ex p
 
 **Treatment of earlier authority:** *Arizona v. Fulminante* distinguishes discrete trial mistakes from defects in the proceeding’s framework. *Sullivan v. Louisiana* requires an actual adjudication to review, while *Neder v. United States* allows review of a discrete jury omission against the actual verdict. That record cannot reveal how excluded counsel would have investigated, negotiated or tried the case, so *Chapman* harmless-error review is unavailable.
 
+### A defense concession over the accused’s express decision to maintain innocence
+
+#### Delaware v. Cooke, reviewing *Cooke v. State*, 977 A.2d 803 (Del. 2009)
+
+**Docket or dockets:** No. 09-570.
+**Decided:** June 29, 2010.
+
+##### Who chooses whether to maintain factual innocence when counsel proposes a concession of guilt?
+
+**Holding:** A competent accused who expressly denies the charged acts and directs counsel to seek acquittal on that basis controls that objective under the Sixth Amendment. Counsel may urge a concession to avoid a death sentence and choose the witnesses, evidence and arguments consistent with the accused’s objective. Counsel may not ask the jury for a verdict that requires it to find that the accused committed the acts he denies.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Limits and questions not reached:** The Court did not decide how litigation should be conducted for an accused found incompetent.
+
+**Treatment of earlier authority:** *Brookhart v. Janis* limits counsel’s authority to concede guilt over the client’s protest and applies to counsel’s request for a guilty-but-mentally-ill verdict. *Faretta v. California* recognizes the accused’s personal stake in choosing the defense. *Jones v. Barnes* preserves counsel’s control over how to pursue it. *Florida v. Nixon* continues to govern a consulted defendant’s silence when counsel maintains an adversarial defense. Cooke expressly rejected the concession.
+
+##### What must the trial judge do on learning that counsel proposes to concede guilt against the accused’s chosen objective?
+
+**Holding:** The judge must hear the accused in time to prevent a contrary concession and clarify the accused’s objective on the record. If counsel can pursue that lawful choice, the judge may direct counsel to do so. If counsel cannot, the judge must appoint replacement counsel who can.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Limits and questions not reached:** No particular form of inquiry is required. A dispute over tactics within an agreed objective does not entitle the accused to new counsel.
+
+##### Must the accused prove a probable change in verdict when counsel actually urged the jury to find guilt over his express objection?
+
+**Holding:** A competent accused whose lawyer actually urged the jury to adopt an objective contrary to his express decision to maintain innocence is entitled to a new trial without showing that the jury probably would have acquitted him. The denial occurs when counsel advocates guilt in place of the defense the accused chose.
+
+**Proposition-level authority:** Scalia’s opinion for the unanimous Court.
+
+**Material application:** After advising the judge of Cooke’s objection, counsel urged a guilty-but-mentally-ill verdict on all eleven charges. The jury’s rejection of the mental-illness qualification did not cure counsel’s concession of the acts.
+
+**Limits and questions not reached:** The remedy rests on the concession actually made. The Court did not require automatic reversal for a judge’s failure to inquire alone.
+
+**Operative remedy or transition:** The Court affirmed the order setting aside all eleven convictions and the death sentence that depended on them. Delaware may retry every charge. The state court’s ruling on the search claim stands.
+
+For jurisdiction to review the state order before retrial, see [*Delaware v. Cooke*](../HOLDINGS.md#may-the-court-review-delawares-binding-sixth-amendment-ruling-before-cooke-is-retried), No. 09-570, decided June 29, 2010, under Federal Courts.
+
 ### Attachment of the right to counsel at a first judicial appearance
 
 #### Rothgery v. Gillespie County, 554 U.S. 191 (2008)
@@ -5997,6 +6166,155 @@ The independent habeas eligibility rule and reasonable-state-assessment holding 
 **Treatment of earlier authority:** Lanier's source-and-notice distinction is preserved while statutory coverage receives its own adjudication. The lower judgment's unresolved alternative grounds and the actual special verdict retain their procedural force.
 
 The single structuring unit and duplicate-punishment correction are under Criminal Procedure: Sentencing and Capital Punishment, this case, decided April 23, 2003, judgment below 286 F.3d 92.
+
+### Impartial juries, honest-services conspiracy and the effect of an invalid object
+
+#### Skilling v. United States, 561 U.S. 358 (2010)
+
+**Docket or dockets:** No. 08-1394.
+**Decided:** June 24, 2010.
+
+##### Did local publicity and the effects of Enron’s collapse deny Skilling an impartial jury in Houston?
+
+**Holding:** The Sixth Amendment requires jurors who can put earlier impressions aside and decide the case on the trial evidence. Rule 21(a) requires transfer on motion when local prejudice makes a fair trial impossible. A court may presume prejudice when exceptional conditions displace ordinary adjudication. Absent such conditions, it must examine the selection process and the impartiality of the jurors who sat. Extensive publicity and widespread financial losses alone do not establish prejudice.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Ginsburg.
+
+**Material application:** Houston’s size and diversity, the nearly four years since the collapse and individual screening weighed against presuming prejudice. After a codefendant’s guilty plea renewed attention, the trial judge allowed time and examined prospective jurors about their impressions. The juror who strongly criticized Enron’s executives distinguished the company’s conduct from Skilling’s guilt. The mixed verdict supported the judge’s assessment, although acquittals could not cure the seating of a biased juror. The Court affirmed the rejection of a new trial on this ground.
+
+**Limits and questions not reached:** The Court had no occasion to decide whether a presumption of prejudice, once established, could be rebutted. Skilling presented no distinct claim that the court abused its discretion under Rule 21(a).
+
+**Treatment of earlier authority:** *Rideau v. Louisiana* involved repeated broadcasts of the accused’s confession. In *Estes v. Texas* and *Sheppard v. Maxwell*, publicity intruded on the proceedings themselves. *Irvin v. Dowd* and *Murphy v. Florida* direct attention to the nature of the exposure and whether the selected jurors held fixed opinions. *Patton v. Yount* gives weight to the trial judge’s assessment of a juror’s answers and demeanor.
+
+##### Which schemes to deprive another of honest services fall within 18 U.S.C. §1346?
+
+**Holding:** Section 1346 reaches a scheme to purchase a breach of a public or private fiduciary’s entrusted duty through a bribe, or to return part of a payment as a kickback for securing business or favorable action. The Government must prove the corrupt exchange beyond a reasonable doubt, along with fraudulent intent, materiality and the use of the mails or wires required by the charged statute. State law may identify a fiduciary relationship. A breach of state duty or concealment of a personal financial interest does not supply the exchange.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Sotomayor.
+
+**Material application:** The charge alleged that Skilling misrepresented Enron’s finances to protect his own pay and stock. It identified no bribe or kickback for doing so. The honest-services object submitted on count 1 was legally invalid.
+
+**Treatment of earlier authority:** *McNally v. United States* construed property fraud. Congress restored the distinct historical core of honest-services fraud in §1346. The established meaning of a corrupt exchange supplies the federal notice required by *United States v. Handakas* and resolves the statutory scope left open there. *United States v. Stevens* requires a basis in the statute for narrowing its reach.
+
+##### When may a general conspiracy verdict stand on direct review after the jury was instructed on an invalid object?
+
+**Holding:** If the defendant preserved the objection, the Government must prove beyond a reasonable doubt that the legally invalid object did not contribute to the verdict. The reviewing court examines the charge, arguments, evidence and findings the jury actually made. Sufficient proof of a lawful object cannot by itself establish harmlessness, and the court cannot resolve a genuinely disputed fact for the jury. It must examine separately any effects on convictions linked to the invalid object.
+
+**Proposition-level authority:** All nine agreed on Part III of Roberts’s opinion and this remand. Stevens, Breyer and Sotomayor would also have granted a new trial on the jury claim.
+
+**Operative remedy or transition:** The appellate judgment was vacated insofar as it sustained the invalid object. The Fifth Circuit must review count 1 and any demonstrated prejudice to the twelve securities-fraud, five auditor-statement and one insider-trading convictions. Where the Government cannot establish harmlessness, the Fifth Circuit must direct a new trial on a lawful surviving theory and provide for resentencing as necessary. All nine acquittals stand.
+
+**Treatment of earlier authority:** *Griffin v. United States* permits jurors to reject a factually unsupported lawful object. It does not cure instructions that authorized an unlawful one. *Neder v. United States* requires a reliable inference about the verdict returned. *Hedgpeth v. Pulido* treats an identifiable invalid alternative as reviewable trial error.
+
+### Private honest-services fraud, objections to instructions and general verdicts
+
+#### Black v. United States, 561 U.S. 465 (2010)
+
+**Docket or dockets:** No. 08-876.
+**Decided:** June 24, 2010.
+
+##### May undisclosed self-dealing by a corporate fiduciary support an honest-services conviction?
+
+**Holding:** An instruction permitting conviction under §1346 for misuse of a corporate position for the fiduciary’s own gain or another participant’s gain omits an element. The Government must prove a bribe or kickback in exchange for the breach of an entrusted duty. Adding foreseeable economic harm to the self-dealing instruction would still leave out that exchange.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Roberts.
+
+**Limits and questions not reached:** Whether purported noncompetition payments diverted company property without authorization is a distinct property-fraud question. The invalid honest-services charge did not decide it.
+
+**Treatment of earlier authority:** *McNally v. United States* preserves the distinct property offense. *United States v. Handakas* requires federal law to give the private fiduciary fair warning at the time of the conduct.
+
+##### Does seeking a general verdict forfeit a timely objection to a legally invalid fraud instruction?
+
+**Holding:** A defendant preserves the challenge under Criminal Rule 30(d) by identifying the instruction and the grounds for objection before the jury retires. Opposing questions that would require the jury to identify its theory of guilt neither invites the instructional error nor forfeits review. The defendant need not propose or accept special findings.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, unanimous.
+
+**Material application:** The defendants challenged the private-gain instruction, opposed asking the jurors to choose a theory while deciding guilt, and proposed asking them after a guilty verdict. Their objection to the legal theory remained available when the court took a general verdict.
+
+##### What must the court of appeals establish before sustaining the fraud verdicts, and how must it address Black’s separate obstruction claim?
+
+**Holding:** On direct review of preserved error, the Government must prove beyond a reasonable doubt that the invalid ground did not contribute to each defendant’s verdict on each transaction. A separate verdict can supply a disputed lawful finding only if it necessarily resolved that matter for that defendant and transaction. A ruling on evidentiary sufficiency under Rule 29 cannot establish what the jury found. A claim that the error prejudiced another count requires its own preservation and prejudice analysis.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion and the judgment vacating and remanding, unanimous.
+
+**Operative remedy or transition:** The Seventh Circuit must examine APC counts 1 and 6 separately for Black, Boultbee, Kipnis and Atkinson, and Forum/Paxton count 7 for Black, Boultbee and Atkinson. Kipnis signed the APC agreements without taking fees, and his count 7 acquittal stands. Black’s count 13 obstruction conviction remains in place while the court examines whether the fraud error prejudiced that verdict. If forfeited, his claim requires plain error affecting substantial rights and warranting discretionary correction for a serious effect on the fairness, integrity or public reputation of the proceedings. Retrial of an affected fraud conviction is available on a lawful surviving theory. The sentences must reflect the surviving convictions.
+
+**Treatment of earlier authority:** *Griffin v. United States* distinguishes a failure of proof from the submission of an unlawful theory. *Neder v. United States* and *Hedgpeth v. Pulido* allow review of the instruction’s effect on the actual verdict, under the Government’s direct-review burden here. *United States v. Olano* governs the obstruction claim if forfeited.
+
+### Public honest-services fraud and state ethics evidence before trial
+
+#### Weyhrauch v. United States, 561 U.S. 476 (2010)
+
+**Docket or dockets:** No. 08-1196.
+**Decided:** June 24, 2010.
+
+##### Must the Government prove a separate violation of state disclosure law when it charges the sale of a state official’s services?
+
+**Holding:** An intentional mail- or wire-fraud scheme in which a state official exchanges entrusted services for a bribe or kickback falls within §1346 regardless of the State’s disclosure requirements. The Government must prove the corrupt exchange beyond a reasonable doubt at trial. A promise of paid work may supply consideration. An undisclosed hope of future employment cannot by itself establish a bargain.
+
+**Proposition-level authority:** Stevens’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** Evidence of Weyhrauch’s pursuit of work from VECO while handling petroleum-tax legislation could bear on an agreement. Neither employment discussions alone nor a breach of state disclosure rules established the purchase of official action.
+
+**Treatment of earlier authority:** *McNally v. United States* distinguishes property fraud from the honest-services offense Congress restored. *United States v. Handakas* requires federal notice at the time of the conduct. State law identifies duties of office, while federal law defines their criminal sale.
+
+##### How must the trial court assess each item of ethics evidence on the Government’s pretrial appeal?
+
+**Holding:** The Government must identify a lawful theory charged in the indictment and what each item of evidence tends to establish under it. The judge must then decide relevance and unfair prejudice under the ordinary rules of evidence. Ethics training, publications, committee service, disclosure customs and silence may bear on knowledge, intent or concealment if linked to a charged exchange or an independent offense. They cannot be admitted solely to establish undisclosed self-interest as the federal offense.
+
+**Proposition-level authority:** Stevens’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. All nine supported vacatur and further consideration of evidence tied to an independent valid charge.
+
+**Operative remedy or transition:** The Ninth Circuit’s pretrial judgment was vacated. The district court must examine each proposed use under the actual indictment. The Court determined neither guilt nor the admissibility of the proffer as a whole.
+
+### Referendum contributions, federal bribery and honest-services mailings
+
+#### Siegelman v. United States / Scrushy v. United States
+
+**Docket or dockets:** No. 09-182 (Siegelman) and No. 09-167 (Scrushy).
+**Decided:** June 29, 2010.
+**Companion or consolidated matters:** One opinion resolves separate petitions by the recipient and the payer tried together in *United States v. Siegelman*, 561 F.3d 1215 (11th Cir. 2009).
+
+##### What agreement makes a referendum contribution a bribe in a prosecution for a completed exchange under §666?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the donor and the official communicated an agreement to exchange the contribution for a specific exercise of official power. The undertaking must be explicit in substance. Words or conduct understood by both parties may establish it without a witness to an express promise. Political support, a desire for access or favorable action following a contribution does not alone prove a purchase. The official need neither solicit the payment nor perform the promised act.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, unanimous.
+
+**Material application:** The recipient and payer provisions of §666(a) respectively required corrupt acceptance or agreement to accept value by a covered state agent, and corrupt giving to influence or reward the agent. The state transaction or series had to involve at least $5,000 in value, and Alabama had to receive more than $10,000 in federal program benefits in a one-year period. The two $250,000 contributions, the solicitation, the account of their delivery and the appointment supported the jury’s findings that Siegelman accepted the price of the Board seat (count 3) and Scrushy paid it (count 4). Both convictions stand.
+
+**Treatment of earlier authority:** *McCormick v. United States* required a specific exchange for a political contribution under the Hobbs Act. Part I extends that safeguard to the completed referendum bargain under §666. *Evans v. United States* treats knowing acceptance for the official undertaking as sufficient without initiation or performance by the official.
+
+##### What must the Government prove on honest-services counts involving the same contributions, and how is a broader instruction reviewed?
+
+**Holding:** Honest-services fraud based on these contributions requires a specific bargain for the breach of an entrusted duty. Mail fraud also requires fraudulent intent, materiality and use of the mails to execute the scheme. An instruction permitting conviction for a concealed conflict and intended influence without a purchase is erroneous. On direct review of a preserved objection the Government must prove beyond a reasonable doubt that the instruction did not contribute to each defendant’s verdict on each count. A companion verdict establishes a disputed fact only for the defendant and transaction it necessarily resolved.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** Part II also applies *McCormick*’s specific-exchange safeguard when the contribution is charged as honest-services fraud. *Skilling* supplies the bribe-or-kickback requirement and the actual-verdict inquiry. *Weyhrauch* allows state law to identify the duties of office while federal law defines the corrupt exchange. *Black* preserves the instructional objection despite a general verdict and limits what a separate verdict can prove. *Griffin* addresses a lawful theory unsupported by the evidence. Under *Neder* and *Hedgpeth*, the reviewing court can examine trial error for harmlessness without deciding a disputed issue that the jury left unresolved.
+
+##### Did the invalid instruction contribute to the conspiracy or to either successor-letter verdict for either defendant?
+
+**Holding:** The error was harmless beyond a reasonable doubt on count 5 and on each of counts 6 and 7 for each defendant. Each man’s own bribery verdict established his part in the same sale. Read with the instructions, arguments and proof, each conspiracy verdict established knowing agreement to that object and an overt act in furtherance of it. The separate verdict on each successor letter, together with that defendant’s exchange and conspiracy findings and the way the mailing was submitted, established that he used the letter to carry the purchased appointment forward.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Breyer and Roberts. Five Justices therefore sustained each conviction for each man.
+
+**Material application:** Count 6 concerned the letter appointing HealthSouth vice president Thom Carman to the balance of Scrushy’s term after his resignation. Count 7 concerned the later letter renewing Carman’s appointment for a full term. Neither bribery verdict found a promise concerning Carman, and the conspiracy verdicts did not identify a particular overt act. The Government showed that each mailing furthered the purchased arrangement. It did not have to show a false statement in the letter, a reference to the bribe or a second payment for the letter.
+
+##### Do the Board appointment and successor letters establish harmlessness on either of Scrushy’s later project-notice counts?
+
+**Holding:** Purchase of the appointment gave HealthSouth an opportunity to benefit. It did not establish that either the hospital notice (count 8) or the mobile PET scanner notice (count 9) executed that purchase or a later corrupt bargain. Neither project verdict supplies the missing finding for the other. Each requires review on the theory charged, the trial proof and the verdict on that project.
+
+**Proposition-level authority:** Part IV of Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Roberts. Six supported the separate review of each count.
+
+**Operative remedy or transition:** The appellate affirmances on both counts were vacated. For each, the Eleventh Circuit must identify every lawful exchange theory actually charged, including any alleged later payment to another Board member for action connected to that notice. It must acquit if the original proof, viewed favorably to the Government, would not allow a rational jury to find every element beyond a reasonable doubt on any such theory. With sufficient proof, it may affirm only if the Government proves beyond a reasonable doubt that the erroneous theory did not contribute to that actual verdict. Otherwise it must set aside the conviction. A properly instructed retrial is permissible only on a sufficiently supported lawful charge. No new bargain may be added on remand. Scrushy’s counts 4–7 stand, with resentencing to the extent the surviving counts change.
+
+##### May Siegelman be retried on his reversed project counts, and did the fraud error affect his obstruction judgment?
+
+**Holding:** The appellate reversals of Siegelman’s counts 8 and 9 for insufficient evidence of his knowing participation bar retrial under the Double Jeopardy Clause. His count 17 conviction under §1512(b)(3) rests on separate proof of an attempt to conceal a motorcycle payment. No prejudice from the fraud instruction was identified in that verdict.
+
+**Proposition-level authority:** Part V of Sotomayor’s opinion, unanimous.
+
+**Operative remedy or transition:** The judgment in Siegelman’s case was affirmed. His count 16 acquittal stands. The district court must complete the previously ordered resentencing on counts 3, 5, 6, 7 and 17.
 
 ### Express waiver of an earlier plea-bargain dispute
 
@@ -6430,6 +6748,50 @@ For the new-trial remedy in *Snyder*, No. 06-10119, March 19, 2008, see [Federal
 **Treatment of earlier authority:** Brady does not invalidate an informed plea merely because later evidence changes the defendant’s assessment of the plea choice.
 
 Bradshaw, No. 04-637, decided June 13, 2005, states the independent death-sentence inquiry under [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#independent-capital-review-of-materially-conflicting-prosecution-accounts).
+
+### Advice about removal before a noncitizen pleads guilty
+
+#### Padilla v. Kentucky, 559 U.S. 356 (2010)
+
+**Docket or dockets:** No. 08-651.
+**Decided:** March 31, 2010.
+
+##### What defense counsel must tell a noncitizen about a guilty plea’s deportation consequences
+
+**Holding:** If immigration law at the time makes the deportation consequence of the contemplated conviction clear, the Sixth Amendment requires counsel to explain it accurately. Genuine uncertainty requires a warning of the material risk of removal. The duty includes giving advice even when the client has received no affirmative misinformation. Counsel need not predict whether or when an order will be executed.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor. Roberts concurred only in the judgment.
+
+**Material application:** The exception to 8 U.S.C. § 1227(a)(2)(B)(i) for a single offense of possessing 30 grams or less of marijuana for personal use did not cover Padilla’s trafficking offense. His deportability was clear, so counsel’s alleged assurance that long residence protected him contradicted the statute.
+
+**Limits and questions not reached:** The Court leaves open the plea-taking judge’s duties and retroactive application to other convictions.
+
+**Treatment of earlier authority:** Strickland v. Washington governs reasonable professional performance when counsel advised the plea. Hill v. Lockhart applies that protection to the plea decision. INS v. St. Cyr recognizes the practical weight of removal consequences in the plea bargain.
+
+##### What a defendant must prove to withdraw a plea because of deficient immigration advice
+
+**Holding:** In addition to deficient representation, the defendant must show a reasonable probability that competent advice would have led him to reject the plea and insist on trial, a choice that must have been rational in his circumstances. The importance of avoiding deportation bears on that choice but does not establish prejudice by itself.
+
+**Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor. Roberts concurred only in the judgment.
+
+**Operative remedy or transition:** Kentucky must determine what counsel said and decide performance and prejudice. The conviction stands unless Padilla proves both. He may then withdraw the plea and the prosecution may resume.
+
+**Treatment of earlier authority:** Hill v. Lockhart makes the probability of a different plea decision the measure of prejudice.
+
+### Defense counsel’s use of an alleged accomplice’s prior judgments
+
+#### Berghuis v. Thompkins, 560 U.S. 370 (2010) — counsel’s performance
+
+**Docket or dockets:** No. 08-1470.
+**Decided:** June 1, 2010.
+
+##### Did competent representation require an instruction limiting use of the alleged accomplice’s prior judgments?
+
+**Holding:** On this record, counsel defending on the theory that Purifoy fired the shots performed deficiently by failing to request an instruction confining Purifoy’s acquittals, weapons conviction and later guilty pleas to their bearing on his credibility. Counsel could use the weapons convictions for impeachment while protecting against the inference that the acquittals established who fired. The prosecutor’s disclaimer of binding effect and the court’s accomplice-credibility charge did not supply that limit.
+
+**Proposition-level authority:** Part III-A of Breyer’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Sotomayor.
+
+**Treatment of earlier authority:** *Strickland v. Washington* assesses the reasonableness of counsel’s choice in light of the defense at the time. For the distinct question whether this omission warranted collateral relief, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#could-michigan-establish-that-the-wrongly-admitted-custodial-answer-did-not-contribute-to-the-verdict).
 
 ### Appellate advocacy for indigent plea defendants and actual waiver
 

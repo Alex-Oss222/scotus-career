@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Maritime Law
 
@@ -715,6 +715,36 @@ The public must receive adequate notice of the wreck's location. For the third c
 **Operative remedy or transition:** Reverse and remand. These federal rules apply to all still-open direct-review cases within their scope, including earlier shipments. Final judgments retain finality; independently valid procedural and remedial rules remain operative, but reliance alone does not justify selective nonapplication.
 
 **Treatment of earlier authority:** Harper supplies equal application to nonfinal direct-review cases. Reynoldsville distinguishes independently valid remedial rules from reliance-only withholding of governing law.
+
+### Carmack coverage and forum selection for import through shipments
+
+#### Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp., 561 U.S. 89 (2010)
+
+**Docket or dockets:** Nos. 08-1553 and 08-1554.
+**Decided:** June 21, 2010.
+**Companion or consolidated matters:** The ocean carrier's and the railroad's petitions arose from the same through shipments and were decided together.
+
+##### Does the inland handoff under an overseas import through bill begin a new rail shipment under the Carmack Amendment?
+
+**Holding:** The receiving rail carrier's obligation to issue a bill under 49 U.S.C. §11706(a) depends on who received the goods at the beginning of the shipment tendered by the shipper. Transfer to a railroad to perform the inland part of a single carriage contract made overseas does not begin a second shipment. A railroad receiving goods for an independently tendered covered shipment owes the statutory duty even if it fails to issue the bill.
+
+**Proposition-level authority:** Scalia for the Court, joined by Stone-Zsela, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** The cargo owners tendered the goods in China for delivery to inland U.S. destinations. The ocean carrier hired the railroad to perform part of that undertaking. Physical possession in the United States and regulation of the domestic rail service did not show a second tender.
+
+**Limits and questions not reached:** Imported goods can be tendered anew after through carriage ends. The Court did not decide the rules for separately contracted domestic carriage or for exports.
+
+**Treatment of earlier authority:** *Norfolk Southern Railway Co. v. Kirby* treats a through undertaking that includes inland carriage as maritime while preserving any statute that applies on its own terms.
+
+##### May the shippers invoke Carmack venue to avoid the Tokyo clauses in their claims against either carrier?
+
+**Holding:** Where Carmack does not attach to the overseas through shipment, §11706(d) gives the cargo owners no statutory venue objection to a foreign judicial forum clause covering the ocean carrier and its inland rail contractor. The shipper's claim for damage during the rail leg falls within the same undertaking.
+
+**Proposition-level authority:** Scalia for the same six Justices.
+
+**Operative remedy or transition:** The Ninth Circuit's judgment was reversed in both cases. On remand the courts must enforce the Tokyo clauses as to both carriers.
+
+**Treatment of earlier authority:** *Vimar Seguros y Reaseguros v. M/V Sky Reefer* preserved mandatory cargo protections in enforcing a foreign arbitration clause. Here the judicial forum clause operated without surrender of any applicable statutory venue protection.
 
 ### Foreign-vessel drug conspiracies and sovereign enforcement consent
 

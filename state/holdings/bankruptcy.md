@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Bankruptcy
 
@@ -48,7 +48,7 @@
 
 **Material application:** Taylor knew of the lawsuit and its potentially substantial proceeds. Uncertainty about value allowed timely inquiry, objection or a request for extension; it did not suspend the deadline until collection. Rule 9006(b)(3) confines enlargement to Rule 4003(b)’s conditions; the August 1, 1991 supplemental-schedule wording does not reopen the expired period.
 
-**Limits and questions not reached:** The Court does not decide §105(a), unpreserved fraud, unscheduled property, differently limited exemption claims, retroactivity, alternative valuation, liens or good faith. Rule 4003(c)’s burden on the objector remains applicable in a properly presented objection proceeding.
+**Limits and questions not reached:** The Court does not decide §105(a), unpreserved fraud, unscheduled property, differently limited exemption claims, retroactivity, alternative valuation, liens or good faith. Rule 4003(c)’s burden on the objector remains applicable in a properly presented objection proceeding. [Schwab v. Reilly, June 17, 2010](../HOLDINGS.md#does-a-fixed-dollar-exemption-equal-to-the-scheduled-market-estimate-remove-the-whole-asset-from-the-estate) resolves the reach of a fixed-dollar claim under a capped exemption when the scheduled market estimate equals the amount claimed.
 
 **Operative remedy or transition:** The Third Circuit is affirmed. Its reversal of the $23,483.75-plus-interest turnover order stands; the scheduled proceeds remain exempt against this untimely theory. No alternative recovery, sanction or new award is adjudicated.
 
@@ -57,6 +57,31 @@
 - United States v. Ron Pair Enterprises, Inc., 489 U.S. 235 — applied: a coherent Bankruptcy Code provision is enforced according to its terms; no general power to replace explicit procedure with an equitable exception follows from bankruptcy administration.
 - Connecticut National Bank v. Germain, March 9, 1992 — consistent with its text/coexistence rule: substantive exemption eligibility and the procedure for contesting a claim perform different work. Its separate bankruptcy appellate-jurisdiction holding remains unchanged.
 - In re Dembs, 757 F.2d 777, and In re Peterson, 920 F.2d 1389 — rejected insofar as their colorability requirement permits a late objection of this kind; that requirement cannot govern the §522(l) consequence decided here.
+
+#### Schwab v. Reilly, 560 U.S. 770 (2010)
+
+**Docket or dockets:** No. 08-538.
+**Decided:** June 17, 2010.
+
+##### Does a fixed-dollar exemption equal to the scheduled market estimate remove the whole asset from the estate?
+
+**Holding:** When the asset description, cited exemption provision and amount claimed identify an allowable dollar interest under a capped provision, that sum defines the exemption. A matching estimate of the asset’s market value does not expand the claim. A trustee who accepts the exemption in full may seek to administer any excess value without first objecting to the amount claimed.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Thomas and Sotomayor.
+
+**Material application:** Reilly claimed $1,850 for tools of the trade and $8,868 of her residual allowance under §522(d)(6) and (5). Each amount was within the allowance available at filing. Their total equaled her $10,718 valuation of her catering equipment, but her separate estimate did not claim all present or future market value.
+
+##### What interest becomes final when the exemption objection deadline expires?
+
+**Holding:** Under §522(l) and the applicable Rule 4003(b), an uncontested exemption becomes final as to the interest actually claimed, even if no colorable statutory basis supports it. The ordinary objection period expires 30 days after the creditors’ meeting concludes or 30 days after filing a relevant amendment or supplemental schedules, whichever is later. The court may extend the period for cause on a timely request. An express claim to the asset or to its full market value, including a claim to 100 percent of market value, requires a timely objection if disputed.
+
+**Proposition-level authority:** Scalia’s opinion of the Court, joined by Stone-Zsela, Stevens, Kennedy, Thomas and Sotomayor.
+
+**Limits and questions not reached:** An effective full-value exemption protects the entire value. The Court leaves open whether it necessarily entitles the debtor to keep the item itself.
+
+**Operative remedy or transition:** Reverse and remand for consideration of the sale application under ordinary bankruptcy procedures. Reilly keeps her $10,718 exemption. A lawful sale may realize net excess proceeds for the estate. The Court neither authorizes the sale itself nor treats the trustee’s appraisal as a realized price.
+
+**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* enforces the objection deadline against a trustee disputing the interest actually claimed. Its unlimited claim to uncertain lawsuit proceeds did not resolve how to identify a capped dollar claim.
 
 ### Liens and claim valuation
 
@@ -1305,6 +1330,25 @@ For Hood, No. 02-1606, decided May 17, 2004, the discharge-jurisdiction and inde
 - Grogan v. Garner, 498 U.S. 279: applied for the ordinary civil proof standard in discharge litigation.
 - Brunner v. New York State Higher Education Services Corp., 831 F.2d 395: its realistic three-part organization is adopted as a new Supreme Court rule; more restrictive certainty and permanent-disability glosses cannot govern this statutory exception.
 
+### Confirmation and discharge of student-loan interest
+
+#### United Student Aid Funds, Inc. v. Espinosa, 559 U.S. 260 (2010) — undue hardship at confirmation
+
+**Docket or dockets:** No. 08-1134.
+**Decided:** March 23, 2010.
+
+See Federal Courts on [the effect of a final confirmation order on a creditor with timely, specific notice](../HOLDINGS.md#is-a-final-confirmation-order-void-for-omitting-an-adversary-proceeding-and-an-undue-hardship-finding-despite-timely-notice-to-the-creditor).
+
+##### What finding must the bankruptcy judge make before confirming a plan that would discharge covered student debt?
+
+**Holding:** Under §§ 523(a)(8) and 1325(a)(1), before confirming a Chapter 13 plan, the bankruptcy court must determine that the debtor has established undue hardship, even when the proposed discharge concerns only student-loan interest and the creditor remains silent. Rules 7001(6) and 7004 ordinarily require an adversary proceeding and service. A creditor may waive service and the parties may stipulate facts, but the judge must decide whether those facts establish hardship.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** The confirmed plan contained no hardship determination. Its binding effect after timely review expired did not supply one.
+
+**Treatment of earlier authority:** *Educational Credit Management Corp. v. Polleys* governs contested hardship, including a minimal standard of living, the probable persistence of the inability to pay and good-faith efforts to repay.
+
 ### Bankruptcy removal and Securities Act nonremoval
 
 #### California Public Employees’ Retirement System v. WorldCom, Inc. — securities nonremoval
@@ -1386,6 +1430,25 @@ That exception applies only when all three conditions hold: the plan was establi
 
 **Treatment of earlier authority:** Owens Corning and United States v. Noland require a legal basis for bankruptcy relief altering substantive rights. Taylor v. Freeland & Kronz enforces express statutory and rule provisions but reserved the fraud-remedy issue and did not decide conversion for established abuse.
 
+### Changes in income or expenses at Chapter 13 confirmation
+
+#### Hamilton v. Lanning, 560 U.S. 505 (2010)
+
+**Docket or dockets:** No. 08-998.
+**Decided:** June 7, 2010.
+
+##### When may a bankruptcy court adjust the statutory disposable-income figure in projecting Chapter 13 payments?
+
+**Holding:** When the trustee or an allowed unsecured claimant objects to confirmation, §1325(b)(1) requires full payment of the allowed unsecured claim under the effective-date measure or commitment of all projected disposable income to unsecured creditors for the applicable period. Under the second route the court begins with statutory disposable income. In an exceptional case it may account for an increase or decrease in income or expenses shown to be known or virtually certain at confirmation.
+
+**Proposition-level authority:** Justice Thomas’s opinion for eight Justices. Scalia dissented.
+
+**Material application:** The ordinary starting point is average income over the six calendar months preceding the filing month under §101(10A), less deductions under §1325(b)(2). For above-median debtors §1325(b)(3) incorporates the expense rules in §707(b)(2)(A) and (B). Lanning’s one-time buyout had ended, leaving $149.03 a month after expenses at her new job. The Tenth Circuit’s judgment upholding confirmation at $144 a month for 60 months was affirmed.
+
+**Limits and questions not reached:** A projection does not authorize general revision of statutory expense allowances. Section 1325(a)(6) separately requires a feasible plan.
+
+**Treatment of earlier authority:** *Till v. SCS Credit Corp.* concerns the present value of deferred payments on a secured claim. Here the court projects income available for unsecured claims. Feasibility remains an independent requirement.
+
 ### Contractual fees for litigating federal bankruptcy issues
 
 #### Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co., 549 U.S. 443 (2007)
@@ -1406,3 +1469,33 @@ For the reserved objection under § 506(b) and the bounds of the question grante
 **Operative remedy or transition:** The disallowance was vacated. The lower courts must determine coverage of work on the plan and disclosure statement, enforceability, the amount proved and any independent objection properly open on remand. The stipulation preserved a right to seek allowance subject to objection, without guaranteeing payment.
 
 **Treatment of earlier authority:** Butner and Security Mortgage preserve contractual fee rights enforceable under applicable law unless bankruptcy law displaces them. Raleigh preserves the substantive incidents of the underlying claim. The Ninth Circuit’s Fobian rule is rejected to the extent it made the legal subject of counsel’s work dispositive.
+
+### Lawyers acting as debt relief agencies
+
+#### Milavetz, Gallop & Milavetz, P.A. v. United States, 559 U.S. 229 (2010) — coverage and borrowing advice
+
+**Docket or dockets:** Nos. 08-1119 and 08-1225.
+**Decided:** March 8, 2010.
+**Companion or consolidated matters:** United States v. Milavetz, Gallop & Milavetz, P.A., No. 08-1225, is the Government’s cross-petition on borrowing advice.
+
+See First Amendment on [the overbreadth challenge to the advice restriction and the disclosures required in bankruptcy advertising](../HOLDINGS.md#does--526a4s-first-borrowing-advice-clause-reach-enough-protected-advice-to-sustain-the-overbreadth-judgment) and Civil Rights on [whether the borrowing-advice restriction gives fair notice and constrains enforcement](../HOLDINGS.md#does-the-first-borrowing-advice-prohibition-so-construed-give-adequate-notice-and-constrain-enforcement).
+
+##### When is a lawyer or firm a debt relief agency?
+
+**Holding:** A lawyer or firm comes within §§ 101(3), (4A) and (12A) when it provides bankruptcy assistance for money or other valuable consideration to an individual with primarily consumer debts and nonexempt property below the applicable statutory ceiling ($164,250 at decision), unless an exclusion applies. Assistance includes furnishing information or advice, preparing or filing papers, or representing the client with the express or implied purpose of providing bankruptcy aid.
+
+**Proposition-level authority:** Breyer for a unanimous Court on coverage. Scalia withheld assent only from the subsidiary reliance on legislative materials.
+
+**Limits and questions not reached:** The exclusions cover officers, directors, employees and agents acting for a provider or petition preparer in that capacity, § 501(c)(3) tax-exempt organizations, creditors restructuring debts owed to themselves to that extent, depository institutions and credit unions within the definitions incorporated by § 101(12A) and their affiliates or subsidiaries, and authors, publishers, distributors and sellers of copyrighted works acting in that capacity. The separate inclusion of petition preparers and the preservation of state authority over admission to practice under § 526(d)(2) supply no profession-wide lawyer exemption.
+
+**Operative remedy or transition:** In No. 08-1119 the Court affirmed coverage of the firm’s qualifying practice.
+
+##### What recommendation to borrow in contemplation of bankruptcy does the first clause of § 526(a)(4) prohibit?
+
+**Holding:** The first clause bars affirmative advice to an assisted or prospective assisted person to incur additional debt because the prospect of bankruptcy relief drives the recommendation. It permits discussion of borrowing and its consequences and recommendations serving legitimate purposes independent of filing. Advice aimed at exploiting bankruptcy can come within the prohibition without proof of every element of fraud.
+
+**Proposition-level authority:** Breyer for a unanimous Court.
+
+**Limits and questions not reached:** The separate clause concerning debt incurred to pay a lawyer or petition preparer did not expand this prohibition. No fee-financing arrangement was presented, and the Court decided neither the scope of that clause as to a particular arrangement nor the constitutionality of such an application.
+
+**Treatment of earlier authority:** *Conrad, Rubin & Lesser v. Pender* reads contemplation of bankruptcy as a causal condition. Here the question is what impelled the adviser’s recommendation.

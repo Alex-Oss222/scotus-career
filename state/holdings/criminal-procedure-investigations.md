@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -216,6 +216,8 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 **Proposition-level authority:** Part III of Souter's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas and Ginsburg. All nine directly join this preservation and application of the clear-invocation rule.
 
+**Current-force modification:** *Maryland v. Shatzer* permits police to initiate a new interview without counsel after at least 14 days of genuine release from interrogation custody, fresh warnings and a valid waiver. The protection against police initiation continues during uninterrupted custody or a shorter break. Later answers elicited in violation of the original request cannot undo it.
+
 **Limits and questions not reached:** The Court decides postwaiver invocation in the Miranda/Edwards framework accepted by the parties and applied through the military rules. It does not independently resolve direct Fifth Amendment operation in military proceedings, Sixth Amendment attachment, prewaiver conduct, initial-warning adequacy, invalid initial waiver or the separate October 20 interview and evidence dispute. Section 3501 was not the Government's merits ground and supplies no alternative holding on construction, applicability or constitutionality. Withrow's collateral and coercion rules and Stansbury's objective custody inquiry remain distinct.
 
 **Operative remedy or transition:** The Court of Military Appeals is affirmed unanimously on the postwaiver invocation issue. No exclusion, new trial or remand follows; the separate October 20 dispute and any §3501 ground remain undecided.
@@ -224,6 +226,8 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 
 - Edwards v. Arizona: applies and preserves cessation, counsel-presence and suspect-initiation/valid-waiver requirements.
 - Smith v. Illinois: applies and preserves the ban on undoing a clear initial invocation through later answers elicited in violation of counsel protection.
+
+**Later-authority backlinks:** [Maryland v. Shatzer, February 24, 2010 — police initiation after a break in custody](../HOLDINGS.md#when-may-police-initiate-a-new-custodial-interview-without-counsel-after-a-clear-request-for-interrogation-counsel).
 
 #### Maryland v. Blake, 381 Md. 218, 849 A.2d 410 (judgment below)
 
@@ -249,6 +253,50 @@ For the other question-level holdings in Minnesota v. Dickerson, June 7, 1993, N
 **Operative remedy or transition:** The Court affirmed suppression of the statements. Maryland may prosecute on other lawfully admissible evidence.
 
 **Treatment of earlier authority:** *Oregon v. Bradshaw* requires separate findings on initiation and waiver. A waiver cannot cure the absence of independent initiation.
+
+#### Florida v. Powell, 559 U.S. 50 (2010) — counsel warnings
+
+**Docket or dockets:** No. 08-1175.
+**Decided:** February 23, 2010.
+
+For jurisdiction to review Florida’s judgment, see [Federal Courts](../HOLDINGS.md#whether-florida-rested-suppression-of-powells-statement-on-an-adequate-and-independent-state-ground).
+
+##### Whether Tampa’s warning communicated the right to have counsel present during questioning
+
+**Holding:** Before custodial interrogation, officers must reasonably convey both the right to consult a lawyer and the right to have the lawyer present during questioning. Read as a whole, Tampa’s advice that Powell could consult a lawyer before answering any question, could obtain appointed counsel before questioning if indigent, and could exercise the described rights at any time during the interview communicated both protections without a prescribed formula.
+
+**Proposition-level authority:** Ginsburg’s opinion, joined on the merits by Scalia, Kennedy, Thomas, Roberts and Sotomayor. Stone-Zsela and Breyer joined only the jurisdictional part.
+
+**Limits and questions not reached:** The inquiry concerns the full warning as understood by an ordinary listener. Past experience with police cannot supply missing advice. Florida may independently require more under its own constitution.
+
+**Operative remedy or transition:** Reverse and remand. The federal warning ground for suppressing Powell’s statement falls. The state court may address its own law and conduct further proceedings consistent with the federal ruling.
+
+**Treatment of earlier authority:** *Miranda* and *Dickerson* require effective advice of the constitutional safeguards. *Prysock* and *Duckworth* permit different wording and sequence and require the clauses to be read together.
+
+#### Maryland v. Shatzer, 559 U.S. 98 (2010)
+
+**Docket or dockets:** No. 08-680.
+**Decided:** February 24, 2010.
+
+##### Can a sentenced prisoner leave interrogation custody by returning to ordinary prison life?
+
+**Holding:** A sentenced prisoner experiences a genuine break in interrogation custody when investigators relinquish control and the prisoner returns to the ordinary conditions of serving the sentence. Continued incarceration does not preclude that break. A change of officers, offenses or rooms does not establish one.
+
+**Proposition-level authority:** Part I of Scalia’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** The detective ended the 2003 interview when Shatzer requested counsel. Shatzer returned to his customary routine in the general population, the investigation closed and no special restraint followed his refusal to speak.
+
+##### When may police initiate a new custodial interview without counsel after a clear request for interrogation counsel?
+
+**Holding:** An unequivocal custodial request for counsel requires questioning to stop. Police may initiate a new interrogation without counsel after at least 14 days measured from actual release from interrogation custody, upon fresh warnings and a knowing, intelligent and voluntary waiver. During continuous custody or a shorter break, questioning requires counsel’s presence or the suspect’s independent reopening of substantive communication followed by a valid waiver. Consultation alone does not permit police to initiate.
+
+**Proposition-level authority:** Part II of Scalia’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. These six Justices adopt the interval and apply it to both statements.
+
+**Limits and questions not reached:** Once the full interval has passed, police need not prove individual recovery from the earlier pressure or consultation with counsel. The State must prove the waiver, and actual coercion remains open to challenge. The Court reserved the effect of an extraordinary lapse during uninterrupted interrogation custody. *Montejo v. Louisiana* separately governs police initiation about a charged offense after assertion of the attached Sixth Amendment right.
+
+**Operative remedy or transition:** The Court unanimously reversed and remanded as to both March 2006 statements. About two and a half years of ordinary confinement preceded the March 2 interview. Shatzer received new warnings and waived on March 2 and March 7. No intervening request restarted the waiting period before the second statement. His fresh request after that statement governed further questioning.
+
+**Treatment of earlier authority:** *Edwards v. Arizona* bars repeated police initiation after invocation. The 14-day rule sets the endpoint following a genuine break. *Arizona v. Roberson* preserves the protection despite a new investigation, *Minnick v. Mississippi* requires counsel’s presence when police initiate while the protection applies, and *Maryland v. Blake* governs independent reopening and waiver. *Davis v. United States* governs a possible present request after waiver and bars using later answers to undo a clear request. *Miranda*, *Dickerson* and *Florida v. Powell* continue to require effective warnings, including the availability of counsel throughout questioning, and a valid waiver.
 
 ### Federal presentment and confessions
 
@@ -1233,6 +1281,23 @@ The directly supported propositions above control their subjects. The two judgme
 
 **Treatment of earlier authority:** *Wilson v. Arkansas* treats announcement as part of overall reasonableness. *Banks* makes the necessary wait depend on circumstances, including the danger that delay would create.
 
+#### Michigan v. Fisher, 558 U.S. 45 (2009)
+
+**Docket or dockets:** No. 09-91.
+**Decided:** December 7, 2009.
+
+##### Whether officers needed to identify a second victim before entering to prevent imminent serious injury
+
+**Holding:** Specific facts known at the threshold may give officers an objectively reasonable basis to enter a home without a warrant to assist someone seriously injured or prevent imminent serious injury. Officers need not have seen an assault on an identified victim. Entry and subsequent conduct must remain within the scope and duration of the emergency.
+
+**Proposition-level authority:** Per curiam summary opinion joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts.
+
+**Material application:** The officers saw broken windows, damage to a truck and fence, and blood on the truck and house door while Fisher continued shouting and throwing objects inside. Even accepting that Fisher’s cut hand accounted for the blood and that he could decline aid for himself, the ongoing disturbance supported immediate protective entry. The rifle first seen inside could not justify entry.
+
+**Operative remedy or transition:** The Court reversed suppression on the federal emergency-entry ground and returned the case to the Michigan courts. Any independent suppression ground remains for those courts.
+
+**Treatment of earlier authority:** *Brigham City v. Stuart*, 547 U.S. 398, applies the objective emergency-aid rule to prevention as well as treatment of serious injury.
+
 ### Consent to a shared-home search over a present resident’s objection
 
 #### Georgia v. Randolph, 547 U.S. 103
@@ -1618,6 +1683,41 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 **Operative remedy or transition:** The Arizona judgment is affirmed. The cocaine remains suppressed in any further prosecution.
 
 **Treatment of earlier authority:** *Chimel* supplies the immediate-control ground, measured at the search. *Belton* defines the compartment and containers within the scope of a justified search. It does not authorize a categorical search after a secured occupant’s arrest. The Court adopts directly the offense-evidence ground that controlled the secured-occupant search in [*Thornton*](../HOLDINGS.md#when-offense-evidence-justifies-a-contemporaneous-search-after-the-recent-occupant-is-secured). *Robinson* permits a search of the arrestee’s person and does not extend that authority to an inaccessible car.
+
+### Secured drivers, reliance on circuit precedent and vehicle inventories
+
+#### McCane v. United States, 573 F.3d 1037 (10th Cir. 2009) (judgment below)
+
+**Docket or dockets:** No. 09-402.
+**Decided:** June 14, 2010.
+
+##### May police search a secured driver’s passenger compartment for evidence of driving on a suspended license?
+
+**Holding:** An arrest of a recent occupant justifies a passenger-compartment search if the arrestee can reach it when searched or the officer has an objectively reasonable basis to believe it contains evidence of the arrest offense. With McCane and his passenger secured in a patrol car and the suspension independently confirmed, neither ground justified the search that disclosed the pistol.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** *Thornton v. United States* confines a search after restraint to an offense-specific evidentiary basis absent independent authority. *Arizona v. Gant* confirms the access and evidence grounds. *Griffith v. Kentucky* makes the constitutional rule applicable to cases still on direct review.
+
+##### May the Government rely on circuit precedent that the Supreme Court had displaced before the search?
+
+**Holding:** A circuit decision that had already lost its authority under controlling Supreme Court law when the officer acted cannot justify admitting the direct fruits on grounds of objectively reasonable reliance. The Tenth Circuit’s broader reading of *New York v. Belton* in *United States v. Humphrey* no longer governed when the officer searched McCane’s car after *Thornton*.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Limits and questions not reached:** The Court reserved a search expressly authorized by binding precedent still in force at the time of the search and overruled only afterward.
+
+**Treatment of earlier authority:** *United States v. Leon* and *Massachusetts v. Sheppard* involved reasonable reliance on judicial authorization. *Illinois v. Krull* concerned statutory authorization, and *Arizona v. Evans* concerned a non-police court employee’s mistake. *Herring v. United States* required exclusion for a false police report of an active warrant and rejects subjective good faith as a sufficient answer.
+
+##### What must the Government prove to admit McCane’s pistol through inevitable discovery in a vehicle inventory?
+
+**Holding:** The Government must establish by a preponderance that lawful impoundment and the standardized inventory procedures officers actually would have used would have disclosed the pistol. Calling for a tow before the search did not by itself establish a lawful impoundment or a procedure that would uncover the covered pistol in the driver’s door pocket.
+
+**Proposition-level authority:** Justice Roberts’s opinion of the Court, unanimous.
+
+**Operative remedy or transition:** On vacatur and remand, the pistol may be used if inevitable discovery is proved. Otherwise it must be excluded. The courts must then determine independently whether McCane’s spontaneous statement on seeing the pistol was a fruit of the search. Voluntariness alone does not settle that question. To sustain the conviction despite constitutional trial error, the Government must show harmlessness beyond a reasonable doubt. Prejudicial error requires setting the conviction aside. Because the evidence actually admitted was sufficient, retrial on admissible evidence is permissible.
+
+**Treatment of earlier authority:** *Nix v. Williams* supplies the inevitable-discovery burden. *Colorado v. Bertine* and *Florida v. Wells* require standardized inventory practices that constrain discretion. *Chapman v. California* controls the Government’s harmless-error burden. *Lockhart v. Nelson* measures sufficiency for retrial on the full trial record.
 
 ### Probable cause and ready mobility require no additional emergency
 
@@ -2042,6 +2142,27 @@ No automatic civil liability, general fruit-of-the-statement rule, mandatory war
 - **United States v. Alvarez-Sanchez, 511 U.S. 350 (1994):** Its subsection-(c) relevant-presentment-duty rule, six-hour protection, transportation-and-distance proviso and reservations remain. Today's decision resolves the distinct voluntariness-only displacement question that it reserved.
 - **Stansbury v. California, 511 U.S. 318 (1994), and Thompson v. Keohane, 516 U.S. 99 (1995):** Their objective custody rule and distinction between ultimate constitutional classification and historical facts remain; no new custody or credibility finding is made.
 - **Davis v. United States, 512 U.S. 452 (1994):** Its actual postwaiver clarification, clear-invocation and waiver rules remain; its reservation of the overall section-3501 question is not treated as an earlier answer.
+
+### Implied waiver after prolonged silence about the offense
+
+#### Berghuis v. Thompkins, 560 U.S. 370 (2010) — waiver of silence
+
+**Docket or dockets:** No. 08-1470.
+**Decided:** June 1, 2010.
+
+##### Did the State prove waiver before using Thompkins’s custodial answer in its case in chief?
+
+**Holding:** The prosecution must prove by a preponderance of the evidence that the warned suspect knowingly, intelligently and voluntarily chose to relinquish the right to silence. That choice may be expressed by words or conduct, including in the act of speaking. Understanding the warnings and eventually giving an uncoerced incriminating answer after prolonged questioning did not establish waiver here.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Sotomayor.
+
+**Material application:** Thompkins understood the warnings and declined to sign an acknowledgment. Over roughly two and three-quarter hours he made occasional gestures and brief replies, but the State identified no earlier response about the shooting. His answers to personal questions near the end did not indicate a choice to discuss the crime. Michigan inferred relinquishment from the incriminating answer itself. Even accepting its factual findings, that application of established waiver law was objectively unreasonable under 28 U.S.C. §2254(d)(1).
+
+**Limits and questions not reached:** No majority decided whether Thompkins invoked silence or what restrictions an ambiguous indication of silence before waiver places on further questioning.
+
+**Treatment of earlier authority:** *Miranda v. Arizona* assigns the waiver burden to the State. *North Carolina v. Butler* allows an implied waiver and involved an expressed willingness to talk. *Moran v. Burbine* distinguishes comprehension from a voluntary choice to give up the right. *Colorado v. Connelly* supplies the standard of proof. *Dickerson v. United States* preserves the constitutional waiver safeguard for case-in-chief use.
+
+For the conditional writ and the separate grounds for denying relief on the instruction claim, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#could-michigan-establish-that-the-wrongly-admitted-custodial-answer-did-not-contribute-to-the-verdict). For counsel’s duty to seek a limiting instruction, see [Criminal Procedure](../HOLDINGS.md#did-competent-representation-require-an-instruction-limiting-use-of-the-alleged-accomplices-prior-judgments).
 
 ### Consular advice and admissibility of custodial statements
 
@@ -2636,6 +2757,43 @@ Minnesota v. Carter and Ferguson v. City of Charleston are applied at their reta
 
 Zurcher v. Stanford Daily is applied to preserve lawful evidence searches without requiring suspicion of wrongdoing by every affected record holder.
 
+### Operational audits of public employees’ electronic communications
+
+#### City of Ontario v. Quon, 560 U.S. 746 (2010)
+
+**Docket or dockets:** No. 08-1332.
+**Decided:** June 17, 2010.
+
+##### What justifies a public employer’s inspection of communications to measure workplace needs?
+
+**Holding:** Where communications are protected and workplace-search principles govern the acquisition, a public employer may conduct a warrantless audit if reasonable grounds support the work purpose when the inspection begins and the measures taken are proportionate and reasonably related to that purpose. Each later inspection must be justified according to its own objective and scope.
+
+**Proposition-level authority:** Stone-Zsela’s Part I for eight Justices. Scalia joins the threshold assumptions and the actual application in Parts II and III, without joining the general framework.
+
+**Limits and questions not reached:** The Court assumed Quon had a reasonable expectation of privacy, obtaining transcripts stored by the City’s service provider was a search, and workplace-search principles applied to that acquisition. It left the general privacy of electronic messages open.
+
+**Treatment of earlier authority:** *O’Connor v. Ortega* recognizes the operational needs of a public employer. *Leventhal v. Knapek*’s requirement of justification at inception and proportionality in scope extends from investigating employee misuse to an audit of actual work needs.
+
+##### Was the two-month audit of the city-issued pagers reasonable?
+
+**Holding:** Repeated excess charges, a supported need to distinguish personal traffic from work usage, and selection of two months for two affected officers justified obtaining and inspecting their transcripts. The employer need not adopt the least intrusive conceivable alternative. A provider’s possible breach of its disclosure obligations would not by itself make the employer’s inspection unreasonable.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, unanimous.
+
+**Material application:** The initial sample included off-duty and intimate correspondence. Its justification rested on the information and purpose preceding acquisition, even allowing for the supervisor’s prior assurances. The later internal-affairs review excluded off-duty traffic. Counts alone could not distinguish work from personal use, self-redaction would preclude independent classification, and advance notice might change the usage being measured.
+
+**Limits and questions not reached:** No claim attributed an independent statutory violation or knowing procurement of a provider violation to a government employee.
+
+##### Can Quon’s three correspondents recover for the same inspection?
+
+**Holding:** A correspondent may assert a personal Fourth Amendment interest. The three correspondents challenged the same inspection on the same ground as Quon. Once that inspection was upheld, their claims failed because they identified no distinct unreasonable act.
+
+**Proposition-level authority:** Stone-Zsela’s Part III, unanimous.
+
+**Limits and questions not reached:** The Court assumed that each correspondent had a protected interest. It did not attribute Quon’s notice to them or decide what privacy a sender retains after transmission or voluntary disclosure by a recipient.
+
+**Operative remedy or transition:** Reverse and enter judgment for the municipal petitioners on the four Fourth Amendment claims. Chief Scharf’s personal immunity and the separate provider-liability and state-law dispositions stand.
+
 ### Compelled prison-treatment disclosures and self-incrimination
 
 #### McKune v. Lile, 536 U.S. 24
@@ -2767,9 +2925,13 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Proposition-level authority:** Stone-Zsela's Part II, joined by O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; seven direct votes. Scalia does not join this framework, and Stevens does not approve the searches on the merits.
 
+**Current-force modification:** The inception-and-scope rule also governs a supported audit of a public employer’s operational needs when workplace-search principles apply. Each later inspection still needs justification at its inception and in its scope. See *City of Ontario v. Quon*.
+
 **Limits and questions not reached:** The rule governs internal employment-misconduct investigation, not ordinary police evidence collection, general monitoring or unrelated personal contents. An anonymous complaint is assessed through its specificity, work connection and proposed intrusion; it is neither automatically sufficient nor automatically irrelevant. O'Connor v. Ortega's divided opinions did not already establish one unified rationale; this decision directly adopts the inception-and-scope framework.
 
 **Treatment of earlier authority:** Ortega's inception-and-scope approach receives seven direct votes here; Robinette and Arvizu retain their independent-justification requirements. Knights supplies no employee-consent fiction.
+
+**Later-authority backlinks:** [City of Ontario v. Quon, June 17, 2010 — audits of workplace needs](../HOLDINGS.md#what-justifies-a-public-employers-inspection-of-communications-to-measure-workplace-needs).
 
 ##### These four inspections were reasonable
 
@@ -2970,6 +3132,25 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 **Operative remedy or transition:** The Eighth Circuit judgment is affirmed against the initial-stop challenge, 5–4; the conviction survives that challenge.
 
 **Treatment of earlier authority:** J. L.'s unsupported concealed-possession accusation is distinguished by the temporal and moving-episode connection here. Valentine preserves the difference between identifying a target or possession and reliable grounds for unlawful conduct; the reported maneuvers themselves describe wrongdoing.
+
+### Anonymous allegations of impaired driving
+
+#### Virginia v. Harris
+
+**Docket or dockets:** No. 08-1385. Judgment below, 276 Va. 689, 668 S.E.2d 141 (2008).
+**Decided:** April 20, 2010.
+
+##### When an anonymous accusation of impaired driving justifies detaining the identified driver
+
+**Holding:** The facts known before detention, taken together, must give the officer an objective basis to credit the accusation of impairment. Accurate identification, ordinary braking and a voluntary stop did not corroborate an anonymous conclusion that gave no timing, observations or basis of knowledge. The danger can affect how much further corroboration is practicable, but cannot supply the missing basis for suspecting this driver. A sufficiently reliable report permits action before the officer witnesses another dangerous maneuver.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), eight Justices. Roberts dissented.
+
+**Material application:** Harris stopped voluntarily before the officer turned on emergency lights and positioned his patrol car behind the Altima. Evidence of impairment obtained after the seizure could not justify it.
+
+**Operative remedy or transition:** The fruits of the detention are excluded. Virginia’s reversal of the conviction and dismissal of the indictment stand.
+
+**Treatment of earlier authority:** Terry v. Ohio requires objective grounds when detention begins. Florida v. J. L. distinguishes accurate identification from credible information about wrongdoing. Alabama v. White illustrates corroboration by accurate prediction. United States v. Wheat sustained a stop on a prompt, sufficiently detailed firsthand report of dangerous maneuvers. United States v. Arvizu requires cumulative assessment even of individually innocent acts. Ornelas v. United States requires independent review of ultimate suspicion, deference to supported historical findings and due weight to grounded local inferences.
 
 ### Provider retrieval in executing a stored-communications warrant
 

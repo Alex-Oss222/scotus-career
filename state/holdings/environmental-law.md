@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Environmental Law
 
@@ -1024,6 +1024,15 @@ For the six-Justice ruling on independent regulatory construction, see [Administ
 
 **Operative remedy or transition:** The judgment is reversed unanimously and remanded to remove the EIS and full-conformity requirements predicated on that independent increase.
 
+### Relief following vacatur of a crop deregulation
+
+#### Monsanto Co. v. Geertson Seed Farms, 561 U.S. 139 (2010) — relief for deficient review of alfalfa deregulation
+
+**Docket or dockets:** No. 09-475.
+**Decided:** June 21, 2010.
+
+For the growers' challenge to unconditional deregulation and the seed companies' right to appeal the added restraints, see [Federal Courts: Justiciability](../HOLDINGS.md#did-particular-conventional-alfalfa-growers-have-standing-to-challenge-unconditional-deregulation). For refusal of the proposed planting plan and the showing required for prospective restraints after vacatur under the National Environmental Policy Act, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-district-court-refuse-to-enter-the-conditional-commercial-planting-plan-as-its-own-judgment).
+
 ### Wilderness management and environmental supplementation
 
 #### Norton v. Southern Utah Wilderness Alliance, 542 U.S. 55 — Wilderness management and environmental supplementation
@@ -1089,6 +1098,10 @@ For severability of the mercury standards, see [Federal Courts: Immunities and R
 **Operative remedy or transition:** Affirmance of nationwide vacatur leaves the units subject to §112 unless lawfully delisted.
 
 **Treatment of earlier authority:** *Massachusetts v. EPA* requires EPA to use the statutory criteria for the power it exercises. The criteria for entering this list differ from those governing removal.
+
+### Review of the startup, shutdown and malfunction exemption
+
+For the time to challenge a Clean Air Act exemption after EPA removes a binding plan requirement, see [*American Chemistry Council v. Sierra Club*, No. 09-495, decided June 24, 2010](../HOLDINGS.md#when-does-withdrawal-of-a-binding-safeguard-start-a-new-period-for-review-of-an-older-clean-air-act-exemption), under Federal Courts.
 
 ### Emissions increases from modifications to existing generating units
 

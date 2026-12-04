@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -398,6 +398,27 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 - Thomas Jefferson University v. Shalala, June 24, 1994: distinguishes persuasive, noncontrolling weight for an agency’s own-regulation interpretation from a program statement construing a statute; its own-regulation rule remains intact.
 - MCI Telecommunications Corp. v. American Telephone & Telegraph Co., June 17, 1994: preserves the statutory-boundary requirement; administrative practice does not independently rewrite the credit provision.
 - Crandon v. United States, 494 U.S. 152: applies ordinary text and context before lenity; the Court finds no residual ambiguity in the presented federal-release category.
+
+### Time to determine the amount of mandatory restitution
+
+#### Dolan v. United States, 560 U.S. 605 (2010)
+
+**Docket or dockets:** No. 09-367.
+**Decided:** June 14, 2010.
+
+##### May a sentencing court fix the amount of mandatory restitution after the ninety-day deadline when it timely imposed the obligation?
+
+**Holding:** Under 18 U.S.C. §§3663A and 3664(d)(5), a judge who makes clear before the ninety days expire that restitution will be imposed, leaving only the initial valuation open, retains authority to determine the amount after the deadline. When the loss cannot be ascertained ten days before sentencing, the prosecutor or probation officer must notify the court, and the court must set a date for final determination within ninety days after sentencing. The missed date does not extinguish the victim’s entitlement to restitution.
+
+**Proposition-level authority:** Justice Ginsburg’s opinion of the Court, joined by Stone-Zsela, Thomas, Breyer and Sotomayor.
+
+**Material application:** The judge imposed restitution at sentencing and reserved the amount in the judgment. Neither the probation report nor the late hearing supplied a timely judicial valuation. The Government still had to establish the victim’s compensable loss by a preponderance, and Dolan had an opportunity to contest it. Restitution covers the full proven loss. The defendant’s means bear on the payment schedule.
+
+**Limits and questions not reached:** The Court did not decide whether the judge could first impose restitution after the deadline without a timely indication that it would be ordered. A defendant may seek prompt determination, including mandamus where available, or show actual impairment from delay. The Court prescribed no particular remedy for prejudice. A victim discovering additional losses may petition within sixty days of discovery upon showing good cause for their initial omission.
+
+**Operative remedy or transition:** Affirmance left in force the $104,649.78 order payable at $250 a month.
+
+**Treatment of earlier authority:** *Brock v. Pierce County* and *United States v. James Daniel Good Real Property* distinguish an official duty to act by a date from forfeiture of the underlying authority. *United States v. Montalvo-Murillo* applies that distinction to a judicial hearing. *Barnhart v. Peabody Coal Co.* looks to the statutory consequence of a missed date. *Zedner v. United States* enforced the Speedy Trial Act’s express dismissal remedy, which has no counterpart here.
 
 ### Guidelines departure review
 
@@ -2093,6 +2114,27 @@ The other §3583(e) branches are not invoked. Paragraph (3) permits revocation u
 
 **Treatment of earlier authority:** The decision construes §§3624(e) and 3583(e) directly. No earlier Supreme Court holding is overruled or limited. The prior vacatur of Johnson's firearm convictions is accepted as the procedural history of his case; the Court does not decide the substantive §924(c) question.
 
+### Annual good-conduct credit under former federal sentencing law
+
+#### Barber v. Thomas, 560 U.S. 474 (2010)
+
+**Docket or dockets:** No. 09-5201.
+**Decided:** June 7, 2010.
+
+##### Does former 18 U.S.C. §3624(b) base annual good-conduct credit on the sentence imposed or the time actually served?
+
+**Holding:** Under the 1988 text, a prisoner serving a term longer than one year, other than a life sentence, earns 54 days for a full year actually served with satisfactory compliance with disciplinary rules approved by the Attorney General and issued to the prisoner. The Bureau evaluates compliance within 15 days after each year ends. For unsatisfactory compliance it may award less or nothing. It prorates the final year or fraction by actual time served and awards the credit within the final six weeks.
+
+**Proposition-level authority:** Justice Breyer’s opinion, joined by Scalia, Thomas, Roberts and Sotomayor.
+
+**Material application:** The imposed term determines eligibility and the balance against which earned credits apply. An award vests on receipt and cannot be withdrawn. A credit left unearned cannot be granted later.
+
+**Limits and questions not reached:** Ordinary statutory construction supports the Bureau’s computation independently of agency deference. Even assuming lenity applies, no grievous ambiguity remains. Whether another administrative construction was authorized remained open. The later exemplary-compliance and deferred-vesting language did not govern these petitioners.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgments denying recalculation for both prisoners were affirmed.
+
+**Treatment of earlier authority:** *Atlantic Cleaners & Dyers, Inc. v. United States* permits a repeated statutory phrase to take its sense from context. *Mistretta v. United States* supplies the background of determinate sentencing and earned reductions. Under *United States v. Granderson*, lenity addresses uncertainty remaining after interpretation.
+
 ### Retrospective loss of parole consideration and substitute review
 
 #### Garner v. Jones, 529 U.S. 244 (2000)
@@ -2253,6 +2295,38 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 **Proposition-level authority:** The same seven Justices joined the statutory application in Stone-Zsela’s opinion.
 
 **Operative remedy or transition:** The Oregon Supreme Court’s judgment is affirmed. The six convictions stand. Resentencing must set aside the two within-episode increases and proceed on the facts lawfully established. Any new adjudication of an aggravating fact requires authority under state law and the element protections above.
+
+### Federal sentence coordination with a future state sentence
+
+#### Brockman v. United States and Rollins v. United States
+
+**Docket or dockets:** Nos. 08-1427 (Brockman) and 08-1453 (Rollins).
+**Decided:** April 28, 2010.
+**Companion or consolidated matters:** The Court decided the two sentencing cases in one opinion. Part I governs Brockman’s express direction and Part II governs Rollins’s refusal and prediction.
+
+##### May a federal judge order consecutive service to a state sentence that has yet to be imposed?
+
+**Holding:** Section 3584(a) authorizes a binding choice when multiple terms are imposed together or the defendant already faces an undischarged term. Pending state charges satisfy neither trigger, so the federal judge may set the federal term and recommend how it should be served but lacks authority under § 3584(a) to bind the federal term to the unissued state sentence. Brockman’s order requiring consecutive service exceeded that authority.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, joined by Stone-Zsela, Stevens, Ginsburg and Breyer.
+
+**Limits and questions not reached:** Within the authorized situations, terms imposed together run concurrently unless the court orders or a statute mandates otherwise. Terms imposed at different times run consecutively absent a concurrency order. These defaults add no occasion to bind service. The judge considers §3553(a) under §3584(b) and may not impose consecutive terms for an attempt and the offense that was its sole objective. The Bureau of Prisons may designate a state institution as federal law permits and must consider a relevant judicial statement. It cannot resentence. The later state judge retains authority over the state judgment.
+
+**Operative remedy or transition:** Brockman preserved his objection. The Fifth Circuit judgment is vacated, and the federal court must remove its consecutive-service command.
+
+**Treatment of earlier authority:** United States v. Wilson assigns initial detention-credit decisions to federal officials after service begins, forbids double credit and allows subsequent review. Witte v. United States requires an actual undischarged term for its Guidelines rule. United States v. Gonzales enforces §924(c)’s prohibition for an existing term. Oregon v. Ice addresses factfinding where the law already authorizes the sentencing choice.
+
+##### Did the refusal of advance concurrency and a prediction of consecutive service impose a reviewable sentencing error in Rollins?
+
+**Holding:** Oral and written sentencing terms determine whether the judge imposed a binding consecutive-service order. Denying advance concurrency and predicting consecutive service did not impose such an order here. The reviewing court’s endorsement of anticipatory sentencing authority did not alter the sentence it affirmed.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by Stevens, Scalia, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Limits and questions not reached:** Silence in a written judgment would not cancel a binding oral command. Failing to object in time forfeits the claim. Waiver requires intentional relinquishment. Under Rule 52(b), the defendant ordinarily must establish clear or obvious error affecting substantial rights. Correction then remains discretionary and requires a serious effect on the fairness, integrity or public reputation of judicial proceedings.
+
+**Operative remedy or transition:** Rollins made no separate objection to a consecutive command. There was no such command or resulting prejudice, and the Eighth Circuit judgment stands.
+
+**Treatment of earlier authority:** United States v. Olano distinguishes forfeiture from waiver and sets the conditions for discretionary plain-error correction. Puckett v. United States applies each condition separately to a forfeited sentencing claim.
 
 ### Discretionary early release after drug treatment
 
@@ -2784,6 +2858,29 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2002, appear under Criminal Procedure.
 
+### Machinegun status and the thirty-year firearm minimum
+
+#### United States v. O’Brien, 560 U.S. 218 (2010)
+
+**Docket or dockets:** No. 08-1569.
+**Decided:** May 24, 2010.
+
+##### How must the Government establish machinegun status to trigger the thirty-year minimum under amended §924(c)(1)(B)(ii)?
+
+**Holding:** For use or carriage of a firearm during and in relation to a crime of violence or drug trafficking, or possession in furtherance of such a crime, the amended statute makes machinegun status an element of an aggravated offense. To obtain the thirty-year minimum the Government must charge that element in the indictment and establish it by a valid admission as an element or by proof beyond a reasonable doubt to the jury. Upon a valid jury waiver the judge may determine the element under that same standard.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion, joined by Stone-Zsela, Stevens, Scalia, Kennedy, Breyer, Roberts and Sotomayor.
+
+**Independent alternative holding:** Even if Congress had classified machinegun status as a sentencing condition, the Constitution would require the same charging, admission or factfinding procedures. A fact that makes a higher minimum binding removes lower terms from the range authorized by the plea or verdict. A judge may still weigh ordinary facts in selecting a sentence within the authorized range.
+
+**Proposition-level authority for alternative holding:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Stevens, Scalia, Thomas, Roberts and Sotomayor.
+
+**Limits and questions not reached:** The Court does not construe the amended clauses covering other weapons or decide whether the defendant must know the features that make the gun a machinegun.
+
+**Operative remedy or transition:** The machinegun count was dismissed and neither defendant admitted the element in pleading to the remaining charges. The First Circuit is affirmed as to both. O’Brien’s consecutive 102-month term and Burgess’s consecutive 84-month term stand without the machinegun minimum.
+
+**Treatment of earlier authority:** *Castillo*’s analysis of firearm type under the former statute extends to machineguns under the amended text. *Harris*’s statutory treatment of brandishing concerns a different clause. *Apprendi* requires element procedures for present-offense facts raising a maximum, and *Angle* extended the protection to binding minimums, displacing *McMillan*’s ordinary judicial-finding rule. *Harris* applied that constitutional protection to brandishing and *Dean* to discharge.
+
 ### Capital finality after a mandatory life judgment on penalty deadlock
 
 #### Sattazahn v. Pennsylvania, 537 U.S. 101
@@ -3115,6 +3212,73 @@ For independent federal review and the disposition of the convictions, see [Fede
 **Treatment of earlier authority:** Strickland and Terry Williams supply separate whole-record prejudice. Visciotti's method remains effective, but its deference to an actual state prejudice ruling is distinguished from the unadjudicated element here.
 
 For the independent §2254(d)(1) ruling and conditional sentence writ, see Federal Courts: Habeas and Collateral Review — Wiggins v. Smith, June 26, 2003, No. 02-311.
+
+#### Bobby v. Van Hook, 558 U.S. 4 (2009) — capital mitigation investigation and prejudice
+
+**Docket or dockets:** No. 09-144.
+**Decided:** November 9, 2009.
+
+##### Whether further mitigation investigation was constitutionally required or could have changed Van Hook’s sentence
+
+**Holding:** Counsel may end a capital mitigation investigation when information reasonably available at the time supports the professional judgment that further inquiry would duplicate evidence already developed. A promising lead to materially different evidence requires informed consideration. A later professional guideline can illuminate an earlier norm only with support in contemporaneous practice.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous on performance.
+
+**Material application:** Interviews with relatives and a family friend, together with consultations with two mental-health professionals, developed evidence of violence at home, childhood substance use and psychological problems. Counsel reasonably concluded that further interviews would largely cover those subjects. The 2003 guidelines alone could not establish what the Constitution required of counsel in 1985.
+
+**Independent alternative holding:** Even assuming deficient investigation, the additional accounts of the mother’s psychiatric commitment and severe family violence did not establish a reasonable probability of a different penalty. Measured against the evidence the judges had already heard and the substantial aggravating weight of the planned robbery, the additional details did not undermine confidence in the sentence.
+
+**Proposition-level authority for alternative holding:** Per curiam opinion joined on this ground by Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Operative remedy or transition:** The Sixth Circuit must deny relief on the mitigation-investigation claim.
+
+**Treatment of earlier authority:** *Strickland v. Washington* governs professional judgment at the time of counsel’s work and prejudice on the whole sentencing record. *Wiggins v. Smith* and *Rompilla v. Beard* required inquiry into substantial leads and identifiable sources that counsel had left unexplored. Van Hook’s counsel had developed the subjects to which the additional leads pointed.
+
+For the governing federal habeas regime in *Bobby v. Van Hook*, No. 09-144, November 9, 2009, see Federal Courts: Habeas and Collateral Review, under Temporal reach of federal habeas amendments.
+
+#### Porter v. McCollum, 558 U.S. 30 (2009) — capital investigation and penalty prejudice
+
+**Docket or dockets:** No. 08-10537.
+**Decided:** November 30, 2009.
+
+##### Whether counsel’s limited investigation of Porter’s life history deprived him of effective assistance at sentencing
+
+**Holding:** Capital counsel must investigate accessible leads to significant mitigation far enough to make an informed choice about pursuing them. Counsel performed deficiently by overlooking available family, school, health and military sources despite leads in the competency evaluations. Porter’s limits on contact with his former wife and son left those sources available.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous on performance and on actual prejudice below.
+
+**Treatment of earlier authority:** *Strickland v. Washington*, *Wiggins v. Smith* and *Rompilla v. Beard* require a reasonable investigation or an informed reason for stopping. In *Bobby v. Van Hook*, counsel reasonably expected duplication after developing the core mitigation. Porter’s counsel had uncovered little of the history the available leads would have revealed.
+
+##### Whether the omitted evidence raised a reasonable probability of a different penalty for Williams’s murder
+
+**Holding:** Counsel’s omissions undermined confidence in the death sentence. The court must weigh the evidence the sentencers heard together with the reliable evidence they would have heard, including evidence supporting mercy even if it does not satisfy a statutory mitigating circumstance, against the aggravation that could lawfully support death. A reasonable probability does not require proof that a life sentence was more likely than a death sentence.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous.
+
+**Material application:** Porter’s decorated combat service and lasting trauma, childhood abuse and cognitive impairments would have given the jury a materially different account of his life. Military absences and disputed expert opinions affected the weight of that evidence. The surviving aggravation included violent-felony convictions, burglary and cold, calculated premeditation. The heinousness factor had already been struck.
+
+**Treatment of earlier authority:** *Williams v. Taylor* and *Wiggins v. Smith* require reweighing the full mitigation against the lawful aggravation under *Strickland*.
+
+For review of Florida’s prejudice adjudication and the terms of the conditional writ in *Porter v. McCollum*, No. 08-10537, November 30, 2009, see Federal Courts: Habeas and Collateral Review, under Review of capital-investigation adjudications and conditional sentence relief.
+
+#### Sears v. Upton, 561 U.S. 945 (2010)
+
+**Docket or dockets:** No. 09-8854.
+**Decided:** June 29, 2010.
+
+##### May a court reject sentencing prejudice from a deficient investigation because the jury already heard a supported case for mercy?
+
+**Holding:** Once deficient capital-sentencing investigation is established, the court must weigh the mitigation actually presented together with the credible evidence a reasonable investigation would have uncovered, the aggravation and the prosecution’s reasonably available response. The prisoner must show a reasonable probability of a different sentencing balance sufficient to undermine confidence in the sentence. A supported plea for mercy at trial cannot substitute for that comparison. The prisoner need neither prove that a different sentence was more likely than not nor identify a juror who would have voted differently.
+
+**Proposition-level authority:** Per curiam summary merits opinion joined throughout by Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Material application:** The family described the harm Sears’s execution would cause them. Evidence of head injuries, cognitive impairment, abuse and a difficult childhood could change the jury’s assessment of his culpability. Georgia must weigh that evidence along with its potential to undermine the family’s testimony or support evidence of aggression or an adverse diagnosis. One juror’s reported difficulty with the decision bears on context and does not establish how the juror would have voted.
+
+**Limits and questions not reached:** The state habeas judge had already found the investigation deficient. On direct review of the state collateral judgment under §1257, the Court decided only that Georgia had used an inadequate method to assess prejudice. It did not determine the weight of the omitted evidence or find prejudice.
+
+**Operative remedy or transition:** The Court vacated the Georgia Supreme Court’s judgment and remanded for a reasoned decision on prejudice. If Sears establishes prejudice, the state court must vacate his death sentence and grant a new penalty proceeding. If he falls short, the court may deny his claim. His convictions stand.
+
+**Treatment of earlier authority:** *Strickland v. Washington* supplies the reasonable-probability standard. *Wiggins v. Smith* requires comparison with the sentencing case competent investigation would have permitted. *Rompilla v. Beard* requires weighing omitted impairment and life-history evidence even when the defendant’s family testified in mitigation.
 
 ### Recidivist elements and the federal aggravated charge
 
@@ -3464,6 +3628,45 @@ For Beard v. Banks, 542 U.S. 406, 2004-06-24, No. 02-1603, see Federal Courts: H
 
 **Treatment of earlier authority:** Mills v. Maryland and McKoy v. North Carolina apply to the unanimity mechanism. Boyde v. California supplies reasonable-likelihood review; Middleton v. McNeil requires the complete charge and context.
 
+#### Smith v. Spisak, 558 U.S. 139 (2010) — capital sentencing
+
+**Docket or dockets:** No. 08-724.
+**Decided:** January 12, 2010.
+
+For the collateral-review grounds in *Smith v. Spisak*, No. 08-724, January 12, 2010, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#which-dates-govern-federal-review-of-the-ohio-individual-mitigation-instructions).
+
+##### Whether Ohio required unanimity before an individual juror could use a mitigating circumstance
+
+**Holding:** A State may require unanimity on the ultimate death recommendation if each juror remains free to give effect to a mitigating circumstance the other jurors reject. The charge and forms together must create a reasonable likelihood of interference with that freedom to violate the individual-mitigation rule. Ohio required agreement only on the final weighing and recommendation.
+
+**Proposition-level authority:** Kennedy’s ruling was joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stevens agreed with this proposition in a separate writing.
+
+**Treatment of earlier authority:** *Lockett* and *Eddings* protect each juror’s consideration of relevant mitigation. Under *Mills* and *Beard v. Banks*, other jurors cannot veto its use. *Boyde* directs courts to read the entire charge and verdict forms. Unlike the forms in *Beard*, Ohio’s imposed no separate unanimity requirement on mitigating facts.
+
+##### Whether considering death first denied an Ohio juror a meaningful vote for life
+
+**Holding:** The death-first sequence preserved each juror’s lawful choice on this charge. The State had to prove beyond a reasonable doubt that aggravation outweighed mitigation, all evidence was to be considered, and life remained available if the State failed to carry its burden. The charge required neither abandonment of a vote for life nor unanimous rejection of death before a juror could consider life.
+
+**Proposition-level authority:** Kennedy, joined by Scalia, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Stone-Zsela concurred only in the judgment on sequencing.
+
+**Material application:** Spisak had presented this injury on direct appeal despite omitting a citation to *Beck v. Alabama*. Although a final jury deadlock would result in life under Ohio law, silence about that consequence did not deprive a juror of the choice the charge expressly allowed.
+
+**Independent alternative holding:** The statutory reasonableness of Ohio’s decision independently bars relief. See [the §2254(d)(1) ruling](../HOLDINGS.md#whether-clearly-established-law-required-relief-for-the-death-first-sequence).
+
+**Proposition-level authority for alternative holding:** Kennedy and the same six Justices who joined the sequencing holding.
+
+**Treatment of earlier authority:** *Beck* bars withdrawal of a supported noncapital verdict that the law makes available. *Spaziano* identifies the distortion caused by withholding a genuine alternative. The Ohio penalty jury retained its lawful life option.
+
+##### Whether deficiencies in counsel’s penalty-phase summation prejudiced Spisak
+
+**Holding:** A challenge to a particular summation in an otherwise contested penalty hearing requires proof of a reasonable probability that competent advocacy would have yielded a different lawful sentence. Even assuming deficient performance and assessing prejudice independently, Spisak failed to make that showing.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous on the closing-argument claim.
+
+**Material application:** A better summation could have asked for life and related the experts’ testimony to culpability. The jury heard that evidence, as well as Spisak’s own account of the deliberate shootings, his motives and his willingness to kill again.
+
+**Treatment of earlier authority:** *Bell v. Cone* applies *Strickland* prejudice to a discrete failure of advocacy. *Cronic* permits a presumption for a complete failure of adversarial testing.
+
 ### Capital mitigation relevance, coherent verdicts and preserved-error relief
 
 #### Smith v. Texas, 543 U.S. 37
@@ -3603,6 +3806,41 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Material judgment:** All nine accept Booker's sentence vacatur once the constitutional premise governs; five support the mandatory-framework directions. Fanfan's sentence is affirmed against the presented challenge, 5–4, by Stevens, Stone-Zsela, Scalia, Souter and Thomas.
 
 **Treatment of earlier authority:** Blakely and Gatewood distinguish sentence relief from independent authority for aggravated proceedings. Griffith and Olano retain their respective direct-review and four-part forfeiture functions.
+
+### Retroactive guideline amendments and final prison terms
+
+#### Dillon v. United States, 560 U.S. 817 (2010)
+
+**Docket or dockets:** No. 09-6338.
+**Decided:** June 17, 2010.
+
+##### How much of a final prison term may the court reduce under §3582(c)(2)?
+
+**Holding:** For a sentence based on a guideline range the Sentencing Commission has lowered, the court substitutes the listed retroactive amendment and retains all other guideline determinations. An amendment that leaves the applicable range intact authorizes no reduction. Under the 2008 policy statement the amended minimum ordinarily sets the floor. An originally below-range sentence may allow a comparably below-range reduction. A lawful original departure can qualify without substantial assistance. No term may fall below time already served.
+
+**Proposition-level authority:** Stevens’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The governing version of §1B1.10 determines the extent of the comparable reduction. The 2008 statement generally disfavors a further reduction after an original nonguidelines sentence based on §3553(a) and *Booker*. That provision creates no independent advisory-variance power.
+
+**Treatment of earlier authority:** *Stinson* requires attention to the Commission’s delegated authority. Congress authorized it under 28 U.S.C. §994(u) to set the extent of retroactive reductions and expressly made consistency with its applicable policy statement a condition of §3582(c)(2) relief.
+
+##### How does the sentencing court choose among the reductions the policy statement permits?
+
+**Holding:** Once it has established the permissible extent of a reduction, the court may grant all, some or none. It must consider the applicable §3553(a) factors and the nature and seriousness of any danger that reducing the term would pose to a person or the community. It may consider conduct since the original sentencing.
+
+**Proposition-level authority:** Stevens’s unanimous opinion of the Court.
+
+**Material application:** The retroactive crack-cocaine amendment lowered Dillon’s drug range from 262–327 to 210–262 months. His original term was at the minimum, precluding a comparably below-range reduction. Rehabilitation could inform the choice within the authorized range. The court reduced the term to 210 months.
+
+##### Does a retroactive guideline reduction reopen an unrelated sentencing determination or permit a further reduction under Booker?
+
+**Holding:** Section 3582(c)(2) leaves a final sentence intact except to the extent the amendment and policy statement permit a reduction. Retaining the term or reducing it within those bounds involves no new finding that increases permissible punishment. The proceeding provides no authority to disregard the amended minimum, reject the original binding Guidelines as such, or recalculate a criminal-history determination unaffected by the amendment.
+
+**Proposition-level authority:** Stevens’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** Affirm the 210-month drug term and unaffected consecutive 60-month firearm term. Any direct or collateral attack on the original sentence must meet the requirements of its own vehicle.
+
+**Treatment of earlier authority:** *Booker* retains binding ranges supported by constitutionally established facts and requires withholding an enhancement dependent on a fact lacking the requisite proof or admission. Under *Blakely*, the decisive change is an increase above what the verdict or valid admissions authorized. Declining a further reduction of a final sentence makes no such increase.
 
 ### Appellate review of a sentence within a stated Guidelines range
 
@@ -3869,6 +4107,25 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** Affirm the Missouri collateral judgment. Simmons's conviction and life sentence without eligibility for probation, parole or release except by gubernatorial action remain effective; authority to execute him for this offense must be removed. Other qualifying death judgments receive authorized noncapital correction when lawfully reached.
 
 **Treatment of earlier authority:** Stanford v. Kentucky is overruled at its permission to execute for offenses committed at sixteen or seventeen. That permission has no surviving force. Atkins explains why individual mitigation may not cure a categorical capital-selection defect; the age ruling is made here rather than attributed retroactively to Atkins.
+
+### Life sentences for juvenile nonhomicide offenses
+
+#### Graham v. Florida, 560 U.S. 48 (2010)
+
+**Docket or dockets:** No. 08-7412.
+**Decided:** May 17, 2010.
+
+##### May a State sentence a juvenile who committed a nonhomicide offense to life without a meaningful opportunity for release?
+
+**Holding:** Under the Eighth and Fourteenth Amendments, a State imposing life imprisonment for a nonhomicide offense committed before age eighteen must give the offender a meaningful opportunity during life to obtain release by demonstrating maturity and rehabilitation. A sentencing judge’s initial assessment of youth and danger cannot substitute for later consideration, even when the crime was violent or the offender repeatedly engaged in serious misconduct. Extraordinary executive clemency alone is insufficient. The State may continue confinement for life if meaningful consideration shows that release is unwarranted.
+
+**Proposition-level authority:** Kennedy’s Parts I and III were joined by Stone-Zsela, Stevens, Ginsburg, Breyer and Sotomayor. In Part II, Kennedy, Stevens, Ginsburg, Breyer and Sotomayor also concluded that the rarity and concentration of the sentence in actual domestic practice and the limited force of retribution and deterrence, the uncertainty of lifelong danger and the foreclosure of rehabilitation support the categorical rule. International practice corroborated their conclusion. Roberts supplied a seventh vote only for relief on Graham’s individual record.
+
+**Limits and questions not reached:** The Court did not decide whether the rule extends to aggregate terms of years or to an offender also serving a homicide sentence. The State chooses the mechanism and timing of a meaningful opportunity. The decision sets no deadline for a hearing and guarantees no release.
+
+**Operative remedy or transition:** The Court reversed the judgment sustaining Graham’s life sentence on revocation for armed burglary committed at sixteen. The later home invasion could bear on danger and rehabilitation without changing the original crime or his age when he committed it. Florida must resentence him or provide an enforceable opportunity to obtain release on the required showing. The convictions and probation revocation stand.
+
+**Treatment of earlier authority:** *Roper v. Simmons* supplies the age-at-offense line and reduced juvenile culpability, extended here from execution to permanent confinement for nonhomicide. *Atkins v. Virginia* explains why reduced culpability and the risk of individual error can support a categorical limit. *Kennedy v. Louisiana* distinguishes taking life from serious injury without homicide. *Ewing v. California* and *Lockyer v. Andrade* require attention to the confinement actually imposed, while *Andrade*’s federal habeas requirements remain specific to that posture. *Solem v. Helm* and *Henderson v. Norris* distinguish ordinary release consideration from exceptional clemency. *Harmelin v. Michigan* continues to govern individual gross-disproportionality challenges.
 
 ### Capital eligibility for civilian rape of a child
 
@@ -4197,6 +4454,33 @@ See also [continuing supervision restraints in a sentencing appeal (Federal Cour
 **Operative remedy or transition:** The Tenth Circuit’s judgment is reversed. The sentencing court must recalculate the range without counting the DUI convictions toward the fifteen-year minimum. The firearm conviction stands.
 
 **Treatment of earlier authority:** *Taylor* requires classification by elements. *James* continues to cover Florida attempted dwelling burglary because an overt act directed toward entry creates the characteristic confrontation risk of completed burglary. *Leocal* distinguishes accidental injury from the active use of force under a different statute. *Shepard* limits the records used to identify a conviction on a plea, and *Gatewood* requires a verdict or valid admission for a disputed historical fact essential to an increased range. The established convictions here present a question of law.
+
+### Violent force under the Armed Career Criminal Act
+
+#### Johnson v. United States, 559 U.S. 133 (2010)
+
+**Docket or dockets:** No. 08-6925.
+**Decided:** March 2, 2010.
+
+##### What degree of force must a prior offense require under the ACCA elements clause?
+
+**Holding:** An offense satisfies 18 U.S.C. § 924(e)(2)(B)(i) only if its elements require the use, attempted use or threatened use against another person of force capable of causing physical pain or injury. The force need not actually injure anyone. Deliberate offensive contact alone falls short.
+
+**Proposition-level authority:** Roberts for eight Justices. Thomas dissented.
+
+**Treatment of earlier authority:** *Leocal v. Ashcroft* directs courts to read the force requirement in the context of the federal statute. The common-law protection against offensive touching does not define a violent felony under the Act.
+
+##### How must a court classify a Florida battery conviction when the plea papers do not identify the statutory alternative?
+
+**Holding:** The sentencing court may use authorized conviction records to identify the alternative necessarily established. If those records do not establish an alternative that requires violent force, the least conduct sufficient for conviction governs.
+
+**Proposition-level authority:** Roberts for the same eight Justices.
+
+**Material application:** Florida permits conviction for unwanted intentional touching, striking or deliberately causing bodily harm. Johnson’s plea papers established no more than the touching alternative. Felony status for repeat battery did not increase the force that alternative requires.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment was reversed. Johnson must be resentenced without this predicate. The Government disclaimed the residual clause at sentencing and cannot invoke it on remand. The ammunition conviction stands.
+
+**Treatment of earlier authority:** *Taylor v. United States* requires comparison of elements. *Shepard v. United States* limits which plea materials identify an alternative necessarily admitted. *State v. Hearns* supplies the Florida elements.
 
 ### Failure to report for confinement as an armed-career-criminal predicate
 

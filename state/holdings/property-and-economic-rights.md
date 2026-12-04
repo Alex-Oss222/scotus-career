@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Property and Economic Rights
 
@@ -1032,6 +1032,37 @@ The Court does not decide whether Texas has taken the interest, whether compensa
 - **Lucas v. South Carolina Coastal Council:** Its distinction between antecedent title limits and new governmental restrictions is applied. Its complete-land-use deprivation rule is not extended to decide the unpresented IOLTA taking question.
 - **Penn Central Transportation Co. v. New York City:** Its contextual takings inquiry remains available where applicable below; the Court makes no economic-impact, expectations or character-of-action determination here.
 
+### Ownership and enforcement of a statutory share of punitive damages
+
+#### Reust v. Alaska — allocation of the punitive award
+
+**Docket or dockets:** No. 09-195.
+**Decided:** April 27, 2010.
+
+See Federal Courts on [the finality of the state ownership judgment despite the remaining accounting](../HOLDINGS.md#is-an-ownership-judgment-final-under-1257a-when-the-remaining-state-accounting-cannot-change-the-entitlement).
+
+##### Did Alaska take the claimant’s property by enforcing its statutory share of punitive damages?
+
+**Holding:** When the statute in force before a claim accrues reserves half of any punitive award for the State, subject to its proportionate fees and costs, the verdict secures separate interests for the State and the claimant. The claimant never acquires the reserved share. A later settlement or indemnity agreement cannot dispose of it without the State’s consent.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Material application:** Alaska could neither bring nor join a suit to recover punitive damages. Reust’s prosecution of the tort claim did not give him ownership of the entire verdict. The first appeal preserved the award subject to application of the correct cap.
+
+**Limits and questions not reached:** The decision concerns a prospectively divided punitive award. It does not reach compensatory damages or a retrospective diversion of vested proceeds.
+
+**Treatment of earlier authority:** Board of Regents v. Roth identifies the entitlement governing law confers. Webb’s Fabulous Pharmacies and Phillips protect property the claimant already owns. Palazzolo makes prior notice alone insufficient to defeat a taking. Under Brown v. Legal Foundation of Washington the inquiry ends here at ownership of the disputed share.
+
+##### Does prospective allocation of part of a punitive award to the general fund satisfy due process, and when must the claimant be heard?
+
+**Holding:** Reserving a public share rationally serves punishment and deterrence while preserving a substantial incentive for private enforcement. When the State seeks payment, the claimant must have a meaningful opportunity to dispute its entitlement and the calculation. Postverdict intervention with notice, proceedings on enforcement and appellate review supplied that opportunity here.
+
+**Proposition-level authority:** Stevens for a unanimous Court.
+
+**Material application:** Reust could contest ownership, the settlement, costs and interest. The Constitution did not require adjudicating the State’s demand before there was an award. The allocation decides distribution and leaves the constitutional limits on the size of an award against the tortfeasor untouched.
+
+**Operative remedy or transition:** The Court affirmed. On the state remand the court must deduct Alaska’s proportionate costs and use the original 4.25 percent interest rate.
+
 ### Retroactive Coal Act assessments and identified property
 
 #### Eastern Enterprises v. Apfel
@@ -1232,6 +1263,72 @@ For a section 1336 boundary dispute, section 1337(g)(5) credits the agreement ac
 **Treatment of earlier authority:**
 
 - United States v. Alaska, June 19, 1997: implemented through the original schedule, qualified relief and administrative terms. The normal-baseline and Dinkum holdings and the separate Petroleum Reserve and prestatehood Refuge title grounds remain unchanged. No new title determination or new assent to the prior reasoning follows from entry of the decree.
+
+### Beach restoration, littoral title and access
+
+#### Stop the Beach Renourishment, Inc. v. Florida Department of Environmental Protection, 560 U.S. 702 (2010) — preexisting title, accretion and access
+
+**Docket or dockets:** No. 08-1151 (Florida Supreme Court Nos. SC06-1447 and SC06-1449).
+**Decided:** June 17, 2010.
+
+See also [association’s injury and scope of review](../HOLDINGS.md#could-the-association-obtain-review-of-the-alleged-loss-of-its-members-beachfront-property-rights) in Federal Courts: Justiciability.
+
+##### What property must a claimant establish when challenging a state judgment as a taking?
+
+**Holding:** The claimant must identify an established property interest and show that the challenged judgment deprived the owner of it. The reviewing court independently examines the state law preceding the judgment to determine what the owner possessed. The challenged court’s own declaration of title cannot resolve that threshold inquiry.
+
+**Proposition-level authority:** Ginsburg’s opinion, unanimous among the eight participants. Stevens took no part.
+
+**Limits and questions not reached:** Because the owners lost neither asserted right, the Court left open whether a state court’s actual extinguishment of an established right would give rise to a federal claim for compensation or other relief. The separate writings supply no additional controlling constitutional rule.
+
+**Treatment of earlier authority:** *Lucas* requires accounting for preexisting limitations on title. *Phillips* looks to the incidents of ownership under antecedent law, and *Reust* requires examining the actual interest despite a later change in description.
+
+##### Who owns land added suddenly to Florida’s submerged ground and later deposits against that land?
+
+**Holding:** Under Florida law, gradual, imperceptible accretions ordinarily belong to the adjoining upland owner, even when a stranger’s works cause them. Sudden restoration by fill on state-owned submerged ground leaves the old boundary fixed. The State owns the new strip subject to existing public and private rights, and later accretions attach to the strip rather than the now-separated upland.
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices.
+
+**Material application:** The erosion-control line lay at or seaward of the former mean high-water line. No fill occupied the owners’ former ground and no accrued deposit was taken from them.
+
+**Treatment of earlier authority:** *Sand Key* concerns gradual deposits adjoining private land. *Martin v. Busch* recognizes Florida’s power to reclaim its own submerged land after a sudden shoreline change.
+
+##### Did the intervening restored beach take a right to water access or continuing contact with the water?
+
+**Holding:** Florida protects effective access to the water. It does not recognize a distinct right to perpetual physical contact between the upland fee boundary and the water despite a sudden change in the shoreline. The Act preserves passage across the public strip and the owners’ rights of access, view, boating, bathing and fishing. Neither the state judgment nor the project itself deprived the owners of those interests.
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices.
+
+**Operative remedy or transition:** Affirm the Florida judgment. The boundary and state title to the restored strip stand, without compensation to the association. Florida must employ eminent domain where restoration cannot reasonably proceed without taking private property.
+
+**Treatment of earlier authority:** *Thiesen* protects practical waterfront access. *Sand Key*’s description of ordinary contact between upland and water does not preserve such contact across an avulsion.
+
+### Partial highway takings and loss of access to the remaining parcel
+
+#### Kimco of Evansville, Inc. v. Indiana, reviewing *State v. Kimco of Evansville, Inc.*, 902 N.E.2d 206 (Ind. 2009)
+
+**Docket or dockets:** No. 09-197.
+**Decided:** June 24, 2010.
+
+##### When does a partial taking require compensation for impaired access to the remaining property?
+
+**Holding:** Under the Fifth and Fourteenth Amendments, the owner receives the value of the property taken plus any loss in the market value of the remainder caused by the taking or by the use of the acquired land in the completed project. To recover for impaired access, the owner must identify an existing right under state law and prove substantial interference with its reasonable use that is special to the property. A before-and-after appraisal measures a legally attributable loss only after the right and the cause of injury are established.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer and Sotomayor.
+
+**Limits and questions not reached:** Indiana protects reasonable ingress and egress. It does not guarantee access at every point along a frontage, a particular route, passing trade or approval of a driveway the owner never applied for. Traffic changes that would independently have reduced market value cannot support a severance award.
+
+**Treatment of earlier authority:** *Bauman v. Ross* allows recovery for injury to the part retained. *United States v. Grizzard* recognizes injury caused by the project’s use of the part taken, and *United States v. Miller* includes legally attributable severance loss in the valuation. *Campbell v. United States* excludes harm caused solely by acquisition or use of other owners’ land. *Stop the Beach Renourishment* requires identification of the property rights the owner already held.
+
+##### Could Indiana exclude all evidence of impaired access because both original entrances remained?
+
+**Holding:** No. Where the State extinguished existing frontage rights and placed part of the required approach to an entrance on the condemned strip, the owner must have an opportunity to separate any resulting special injury to access from the effects of ordinary traffic regulation. Retaining both entrances did not settle whether their practical use had been substantially impaired.
+
+**Proposition-level authority:** The same seven Justices joined Stone-Zsela’s opinion on the right to a new valuation.
+
+**Material application:** Indiana acquired rights that foreclosed adding, relocating or widening entrances along the strip. The northbound merge-lane marking lay on the strip, and northbound drivers had to use the lane to reach the southern entrance. Kimco still had to prove the value of the rights lost and any causal injury. Indiana could show that congestion, circuity or the median’s restriction on southbound turns accounted for the claimed loss independently of the taking.
+
+**Operative remedy or transition:** The Court vacated the Indiana Supreme Court’s judgment and required a new valuation of the strip, temporary easement, existing frontage interests, supported cure costs and any proven special loss to the remainder. The tribunal must exclude independent traffic effects, avoid double recovery and account for the earlier payment for loss of access to Lloyd Expressway. The undifferentiated $2.3 million verdict does not set the award.
 
 ### Finality, successor acquisition and retained use in regulatory takings
 

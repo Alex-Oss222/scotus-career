@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2008
-**Processed through:** August 17, 2009, after 94 Court events on 93 inventory rows and three admitted sources.
-**Edition:** December 2, 2026
+**Last completed October Term:** 2009
+**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
+**Edition:** December 4, 2026
 
 ## Election Law
 
@@ -526,11 +526,15 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 
 **Proposition-level authority:** Souter’s Part I, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer.
 
+**Current-force modification:** The results inquiry extends to disqualification that lasts only during incarceration. For that qualification the causal proof must connect relevant discrimination to the convictions and custody that produced the loss of the vote. The claimant retains the ultimate burden under the totality of the circumstances. See *Simmons v. Galvin*.
+
 **Limits and questions not reached:** General criminal-justice inequality, disparate numbers or a desired racial share of voters cannot establish why the qualification denies equal access. Florida may offer competing causal explanations. Even a lawful reenactment leaves the §2 results question open.
 
 **Operative remedy or transition:** Reverse the categorical exclusion of this class’s §2 claim, vacate summary judgment for Florida and remand for proof under the statutory standard. The class consists of citizens who have completed incarceration, probation and parole but remain ineligible until restoration of civil rights.
 
 **Treatment of earlier authority:** *Holder v. Hall* separates coverage from proof of unequal opportunity and the remedy. Under *Mixon*, the comparison here is access to the same election. The vote-dilution conditions in *Gingles* do not apply to denial of ballot access. *Richardson* permits ordinary felony disqualification, and *Hunter* bars racial discrimination in its adoption. *Georgia v. Ashcroft* recognizes preventive federal voting legislation, while its §5 benchmark and burden do not govern a §2 action.
+
+**Later-authority backlinks:** [Simmons v. Galvin, June 17, 2010 — disqualification during incarceration](../HOLDINGS.md#when-does-felony-disqualification-during-incarceration-violate-2-of-the-voting-rights-act).
 
 ##### Whether Florida’s 1968 reenactment broke the causal connection to an earlier discriminatory purpose
 
@@ -543,6 +547,25 @@ For the other questions in Johnson v. De Grandy, 1994-06-30, Nos. 92-519, 92-593
 **Operative remedy or transition:** Vacate summary judgment on the purpose claim. On each claim, permit appropriate factual development and adjudicate under its own burdens. A genuine material dispute may require trial. If a violation is proved, specify the affected voters, responsible officials and steps necessary to cure the barrier. Florida’s qualification remains in force pending adjudication. The separate judgment on inability to pay restitution in the restoration process was outside review.
 
 **Treatment of earlier authority:** *Arlington Heights* and *Hunter* supply the motivating-purpose and actual same-decision inquiry. *Brooks* relied on trial findings about the adoption of its voting rule. Those findings create no presumption here. *Fordice* imposed a dismantling duty after segregation was proved and does not impose that duty on this summary-judgment record.
+
+### Loss of the vote during incarceration and the statutory results inquiry
+
+#### Simmons v. Galvin, 575 F.3d 24 (1st Cir. 2009) (judgment below) — incarcerated voters
+
+**Docket or dockets:** No. 09-920.
+**Decided:** June 17, 2010.
+
+See also [pleading and amending the voting claim](../HOLDINGS.md#what-allegations-plausibly-connect-criminal-process-discrimination-to-a-massachusetts-prisoners-ballot-loss) in Federal Courts.
+
+##### When does felony disqualification during incarceration violate §2 of the Voting Rights Act?
+
+**Holding:** Section 2 reaches a felony qualification that suspends the vote only during incarceration. Under the totality of circumstances the claimant must prove by a preponderance a racial disparity in disqualification, relevant discrimination in the criminal process, a material causal link from that discrimination to the convictions and imprisonment producing disqualification, and resulting unequal opportunity on account of race to participate in the election. The State may rebut causation by explaining the disparity on other grounds.
+
+**Proposition-level authority:** Stone-Zsela’s Part I, joined by Stevens, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Limits and questions not reached:** No discriminatory purpose in adopting the voting qualification need be shown. Section 2 does not demand racial proportionality in prison populations. The separate ex post facto judgment was outside review. The Massachusetts voting qualification remains in effect.
+
+**Treatment of earlier authority:** *Johnson v. Governor of Florida*’s results rule for disqualification continuing after release also governs loss of ballot access during imprisonment alone. *Richardson v. Ramirez*’s recognition of ordinary felony disqualification leaves open a §2 claim that discrimination materially determines whom the rule excludes.
 
 ### Judicial elections and Section 2
 
@@ -1348,6 +1371,25 @@ Related questions in Libertarian Party of Florida v. Smith, 1998-09-21, dockets 
 - Arlington Heights makes the full historical and decisionmaking context relevant to purpose.
 - Hunter v. Underwood and Mt. Healthy supply the distinct motivating-factor and same-enactment sequence, including the defenders' burden.
 - Bossier Parish keeps statutory results and purpose separate; its preclearance posture does not transfer a different burden into this suit.
+
+### Intentional discrimination in administering a party primary
+
+#### United States v. Brown — primary administration
+
+**Docket or dockets:** Fifth Circuit No. 07-60588, 561 F.3d 420 (2009).
+**Decided:** March 30, 2010.
+
+See Federal Courts: Immunities and Remedies on [the scope and duration of the neutral administrator’s authority](../HOLDINGS.md#when-a-court-may-transfer-primary-election-duties-to-a-neutral-administrator-and-restrain-interference).
+
+##### Whether § 2 protects white voters against intentional discrimination in a state-authorized party primary
+
+**Holding:** Section 2 of the Voting Rights Act protects citizens of every race against deliberate racial manipulation of access to the ballot, voting assistance, ballot review or counting in a state-authorized party primary when the practice denies an equal opportunity to participate in choosing the nominee.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Material application:** The threatened challenges to 174 white voters bore on intent without establishing that 174 ballots had been rejected. Discriminatory absentee-ballot handling, obstruction of scrutiny, unsolicited assistance and staffing departures supported the finding of intentional unequal treatment. Neither the race of the winners alone nor a right to proportional representation supplies the basis for liability.
+
+**Treatment of earlier authority:** United States v. Classic and Smith v. Allwright recognize voting and counting in a public primary as part of the electoral process. Brooks v. Barnes tests the actual opportunity to participate in the challenged nomination practice. California Democratic Party v. Jones preserves freedom of party advocacy and endorsement. Holder v. Hall’s alternative-structure comparison is unnecessary where officials apply the same ballot rules unequally.
 
 ### The reimbursement condition does not establish the claimed exclusion or transfer of electoral authority
 
@@ -3703,6 +3745,35 @@ The comparator establishes factual capacity, impairment and causation within the
 
 Vieth's justiciability and personal-standing holding, April 28, 2004, No. 02-1580, appears under Federal Courts: Justiciability; its operative remedial doctrine appears under Federal Courts: Immunities and Remedies.
 
+### Public inspection of referendum signatures and protection against disclosure
+
+#### Doe v. Reed, 561 U.S. 186 (2010)
+
+**Docket or dockets:** No. 09-559.
+**Decided:** June 24, 2010.
+
+##### May Washington generally permit public inspection of signatures submitted to qualify a referendum for the ballot?
+
+**Holding:** A referendum signature both expresses a political choice and counts toward placing a measure on the ballot. Compelled disclosure receives exacting scrutiny. The State must show a substantial relation to a sufficiently important interest, with a justification commensurate with the actual burden. Public inspection permits people to detect unauthorized names, duplicate signatures and mistakes that officials may miss. The integrity of the count justifies Washington’s general rule without proof that inspection is the best available means.
+
+**Proposition-level authority:** Kennedy’s Part I, joined by Stone-Zsela, Stevens, Ginsburg, Breyer, Roberts and Sotomayor. Scalia supplied the eighth vote for the judgment alone.
+
+**Limits and questions not reached:** Risks peculiar to Referendum 71 could not sustain an injunction against public inspection of referendum petitions generally. The Court did not decide whether public interest in the identities of a measure’s supporters would independently justify disclosure.
+
+**Treatment of earlier authority:** *Buckley v. Valeo* supplies exacting scrutiny. *McIntyre v. Ohio Elections Commission* protected an anonymous leaflet whose author performed no official electoral act. *Buckley v. American Constitutional Law Foundation* addressed identifying a circulator while soliciting signatures. Neither decides public inspection of signatures after their submission for counting.
+
+##### What showing can protect particular referendum signers from disclosure?
+
+**Holding:** A claimant may obtain protection upon showing a reasonable probability of threats, harassment or reprisals if the signers are identified. Evidence concerning the petition or similarly situated people may suffice without personal threats to every signer. Ordinary criticism alone is insufficient. A claimant may also establish another concrete burden on association disproportionate to the public benefit. For either ground, the court must weigh the verification interest that remains and limit relief to the people and identifying information for which the showing warrants protection.
+
+**Proposition-level authority:** Kennedy, Stevens, Ginsburg, Breyer, Roberts and Sotomayor adopted both grounds in Part II. Stone-Zsela joined the threats, harassment or reprisals ground.
+
+**Limits and questions not reached:** The Court prescribed no particular interim safeguard or hearing procedure while the District Court considers a request for protection.
+
+**Operative remedy or transition:** The reversal of the general preliminary injunction on Count I was affirmed. Count II returned to the District Court for consideration of the evidence concerning Referendum 71. The judgment neither ordered release of those names nor granted protection to those signers.
+
+**Treatment of earlier authority:** *Buckley v. Valeo* permits relief for a demonstrated risk of reprisals. *Citizens United v. Federal Election Commission* recognizes both that protection and relief for a different concrete, disproportionate burden from public reporting.
+
 ### Mid-decade congressional redistricting and district-specific electoral opportunity
 
 #### League of United Latin American Citizens v. Perry, 548 U.S. 399 — statewide and district challenges
@@ -3849,6 +3920,67 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 **Limits and questions not reached:** Section 204 withdrew the statutory nonprofit exception for these targeted communications. A proposed §434(f)(2)(E) account limited to eligible individual donors neither revives that exception nor establishes constitutional qualification. Its terms and practical availability bear separately on the justification for exclusive political-committee financing. Resolve the actual funding alternatives where material.
 
 **Treatment of earlier authority:** Massachusetts Citizens for Life, Day v. Holahan and McConnell preserve a functional protection for voluntary political associations.
+
+#### Citizens United v. Federal Election Commission, 558 U.S. 310 (2010)
+
+**Docket or dockets:** No. 08-205.
+**Decided:** January 21, 2010.
+
+##### Whether an on-demand cable film urging viewers to judge a presidential candidate is an electioneering communication
+
+**Holding:** A cable feature offered on demand may qualify as publicly distributed during a presidential primary if at least 50,000 people in the primary State can receive it. Subscriber choice, the film’s length and the number who actually request it do not alter that conclusion. The sustained appeal to judge Clinton’s fitness for office was electoral advocacy even without an express instruction to vote.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part I, unanimous.
+
+**Limits and questions not reached:** The primary definition covers broadcast, cable or satellite messages identifying a federal candidate within 30 days of a primary, preference election, nominating convention or caucus, or 60 days of a general, special or runoff election. The House and Senate targeting requirements measure potential reception by 50,000 people in the district or State electing the candidate. Separate exclusions apply to communications already regulated as expenditures or independent expenditures, qualifying debates or forums, and communications by or for their sponsors devoted solely to promoting them. The statutory fallback requires a final decision finding the primary definition constitutionally insufficient. This judgment leaves that definition in operation.
+
+**Treatment of earlier authority:** *FEC v. Wisconsin Right to Life* protected broadcasts asking listeners to contact their senators about pending legislation. The appeal to voters about Clinton’s fitness for office serves a different purpose.
+
+##### When Congress may require a separate political fund to finance an independent electoral film
+
+**Holding:** Under 2 U.S.C. §441b as extended by §203 of the Bipartisan Campaign Reform Act, Congress may require a voluntary political fund for definite electoral advocacy if the Government establishes that ordinary commercial treasury funds would materially finance the expenditure and justifies a funding channel the association can actually use. Independent editorial publication and the voluntarily funded advocacy of a qualifying political association receive protection even when the message is electoral.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part II, joined by Stone-Zsela, Stevens, Breyer and Sotomayor.
+
+**Material application:** The association must substantiate economic claims on its assets, material accumulations from business, the extent of corporate or union financing or control, and the voluntary political source of the funds for the purchase. Nonprofit status alone does not establish qualification. An incidental commercial receipt, a corporate gift or an imperfect donor policy alone does not defeat it. A qualifying individual-donor account under §434(f)(2)(E) can help trace the money. It confers no constitutional exemption by itself and does not revive the statutory nonprofit exemption withdrawn by §204.
+
+**Limits and questions not reached:** Independent editorial judgment can be exercised by a noninstitutional publisher. The statutory exception for news, commentary and editorials excludes facilities owned or controlled by a political party, a political committee or a candidate. A cable operator’s independent selection of programming, a publisher’s editorial choice and a sponsor’s purchase of electoral placement require separate examination. Neither payment nor documentary form settles the press question.
+
+**Operative remedy or transition:** Vacate the financing judgment for the feature and deny a general injunction. On remand distinguish production, cable placement and promotion costs, identify who funded and controlled the placement, determine who made the editorial decision and assess the practical funding options. Enjoin enforcement against the expenditure and proven materially equivalent applications if the expenditure is protected or the Commission fails to justify the restriction. The financing of the advertisements was outside the decree. Section 401 preserves separately operative provisions and applications.
+
+**Treatment of earlier authority:** *Austin* and *McConnell* retain the commercial-treasury rule for electoral spending, subject to protections for issue advocacy, the press and qualifying associations. *Massachusetts Citizens for Life* and *Day* protect political funds reflecting voluntary association. *Wisconsin Right to Life v. FEC* requires expenditure-specific review of message, source, organization and practicable alternatives. *Clifton* protects editorial judgment while permitting separate examination of a paid electoral placement.
+
+##### Whether the film and each of its three promotions qualify for an exemption from external electioneering reports
+
+**Holding:** Section 201 reports may be required when the Government shows that the information sought substantially serves a sufficiently important interest in informing voters or identifying electoral funding. The purchases promoting the candidate-specific film to primary voters meet that requirement for the film, each ten-second spot and the thirty-second spot. A demonstrated reasonable probability of threats, harassment or reprisals, or another concrete disproportionate burden, requires protection of sensitive information to the extent warranted after weighing the remaining justification. Citizens United made no such showing.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part III, unanimous as to each communication.
+
+**Material application:** Section 434(f) requires a report within 24 hours of the disclosure date once direct production or airing costs exceed $10,000 in a calendar year. Public distribution triggers the initial disclosure date when the threshold has been met. Each additional aggregate above $10,000 requires another report. The report names the spender, those directing the activity and the records custodian, identifies a nonindividual spender’s principal place of business, and specifies payments above $200, their recipients and the candidates and elections concerned. The donor threshold is at least $1,000 in aggregate contributions from the beginning of the preceding calendar year through disclosure. Where a qualifying account of direct electioneering donations by individual citizens, nationals or lawful permanent residents pays for the communication, report qualifying contributors to that account. Otherwise report qualifying contributors to the spender, even without an earmark for the advertisement.
+
+**Operative remedy or transition:** Affirm denial of an exemption for each of the four broadcasts. The reporting duty operates independently of the financing restriction.
+
+**Treatment of earlier authority:** *Buckley* and *McConnell* permit substantially related source reporting. *Brown v. Socialist Workers ’74 Campaign Committee* supplies the protection against concrete risks to association.
+
+##### Whether the film must identify its sponsor on the broadcast
+
+**Holding:** Section 311 may require the payer for an independent televised electoral appeal to identify itself on the program where identification materially informs the audience and no concrete basis for protection is shown. The payer must give its name and permanent street address, phone number or website, disclose the absence of candidate authorization, make a spoken statement of responsibility and provide a legible display for at least four seconds. Section 311 has no monetary threshold.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part IV, unanimous.
+
+**Operative remedy or transition:** Affirm denial of the film’s exemption from on-screen identification, regardless of its ultimate entitlement to use treasury funds.
+
+**Treatment of earlier authority:** *McConnell* permits viewers of an electoral appeal to learn who paid for it.
+
+##### Whether sponsor identification may occupy four seconds of the promotional spots
+
+**Holding:** Section 311 also applies separately to both ten-second advertisements and the thirty-second advertisement naming Clinton and inviting viewers to obtain the electoral film near the primary. Identification at the time of the invitation materially informs those viewers. An external report serves a different audience, and the four-second burden on each short spot did not establish a concrete injury warranting an exemption.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part V, joined by every Justice except Thomas.
+
+**Operative remedy or transition:** Affirm denial of an exemption on each advertisement.
+
+**Treatment of earlier authority:** *McIntyre* protects anonymous individual political leaflets. *McConnell* permits source identification on paid, candidate-specific broadcasts.
 
 ### Treasury financing of legislative appeals during an election
 
