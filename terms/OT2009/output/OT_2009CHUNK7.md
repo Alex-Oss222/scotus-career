@@ -11,7 +11,7 @@
 | June 14, 2010 | *Holland v. Florida* | Reversed and remanded | The Eleventh Circuit must determine whether and for how long an extraordinary circumstance prevented filing. Holland’s reasonable diligence is established. |
 | June 14, 2010 | *McCane v. United States* | Vacated and remanded | The case returns for a ruling on whether a lawful inventory would have disclosed the pistol. |
 | June 14, 2010 | *Rasul v. Myers* | Vacated and remanded in part, affirmed in part | Count 5 returns for adjudication of each officer’s responsibility and immunity. The dismissals of Counts 6 and 7 are final. |
-| June 17, 2010 | *Busch v. Marple Newtown School District* | Affirmed in part, vacated in part, and remanded | The four speech and equality claims return to the district court. The two establishment judgments stand. |
+| June 17, 2010 | *Busch v. Marple Newtown School District* | Vacated and remanded on the speech and equality claims | The four claims return to the district court. The establishment judgments below remain undisturbed. |
 | June 17, 2010 | *City of Ontario v. Quon* | Reversed and remanded | The Ninth Circuit must give effect to judgment for the municipal petitioners on all four Fourth Amendment claims. |
 | June 17, 2010 | *Dillon v. United States* | Affirmed | The modification order stands. Dillon serves the reduced total of 270 months. |
 | June 17, 2010 | *New Process Steel, L.P. v. National Labor Relations Board* | Enforcement of both orders reversed and case remanded | Both charges return for fresh adjudication by a lawfully constituted Board or an authorized group. |
@@ -572,26 +572,27 @@ Merits decision, June 17, 2010
 
 #### Chronology and Posture
 
-Submitted on the merits. The date of oral argument is unreported. On certiorari to the United States Court of Appeals for the Third Circuit. The case asks on what grounds a public school may exclude a parent's religious reading from an invited classroom contribution, and whether its screening of the reading itself violated the federal or Pennsylvania Constitution. All nine Justices participated in the submission and decision.
+Submitted on the merits. The date of oral argument is unreported. On certiorari to the United States Court of Appeals for the Third Circuit. The case asks whether a public school violates the First Amendment by excluding the religious reading of an invited classroom participant and what level of scrutiny governs that exclusion.
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated in the submission and decision.
 
 #### Judgment
 
+The Court vacates the four judgments for the defendants on speech and equality and remands the case.
+
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
-| --- | --- | --- | --- | --- |
-| Federal free speech and Pennsylvania free speech | Both defense judgments vacated, 7–2 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor | Stevens and Breyer | Remand for separate evaluation of the cross-motions and, where necessary, responsibility and relief. |
-| Federal equal protection and Pennsylvania equality | Both defense judgments vacated, 7–2 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor | Stevens and Breyer | Remand for separate evaluation of the cross-motions and, where necessary, responsibility and relief. |
-| Federal and Pennsylvania establishment claims | Both defense judgments affirmed, 9–0 | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | — | Judgments for the district, the superintendent and the principal stand. |
+|---|---|---|---|---|
+| Federal free speech and Pennsylvania free speech | Both judgments vacated, 7–2 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor | Stevens, Breyer | Reconsider each speech claim separately. |
+| Federal equal protection and Pennsylvania equality | Both judgments vacated, 7–2 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor | Stevens, Breyer | Reconsider each equality claim separately. |
 
-#### Opinions
+#### Opinion Topology
 
-KENNEDY, J., delivered the opinion of the Court. STEVENS, J., filed an opinion concurring in part and dissenting in part, in which BREYER, J., joined.
+KENNEDY, J., delivered the opinion of the Court, in which SCALIA, THOMAS, GINSBURG, ROBERTS, and SOTOMAYOR, JJ., joined, and in which STONE-ZSELA, C. J., joined in part. STEVENS, J., filed a dissenting opinion, in which BREYER, J., joined.
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
-| --- | --- | --- | --- | --- |
-| Opinion of the Court | Kennedy | Scalia, Thomas, Ginsburg, Roberts and Sotomayor | Vacate and remand on speech and equality. Affirm on establishment. | Throughout |
-| Opinion of the Court (partial join) | Kennedy | Stone-Zsela | Agrees with all six judgments | Part I and Part IV as it concerns federal free speech. Concurs in the judgment alone on Pennsylvania free speech, federal equal protection, Pennsylvania equality, federal establishment and Pennsylvania establishment, adding no ground on those five claims. |
-| Opinion of the Court (partial joins) | Kennedy | Stevens and Breyer | Affirm on establishment | Part III |
-| Concurrence in part and dissent in part | Stevens | Breyer | Would affirm on speech and equality as well | In full |
+|---|---|---|---|---|
+| Opinion of the Court | Kennedy | Scalia, Thomas, Ginsburg, Roberts and Sotomayor in full. Stone-Zsela in part. | All seven support vacatur and remand on all four claims. | Stone-Zsela joins Part I and Part III insofar as it concerns federal free speech. He concurs in the judgment alone on Pennsylvania free speech, federal equal protection and Pennsylvania equality, adding no ground on those claims. |
+| Dissent | Stevens | Breyer | Would affirm on all four claims. | Speech and equality. |
 
 #### Controlling Propositions and Authority
 
@@ -605,13 +606,11 @@ On the family's own motion the court must credit evidence supporting a genuine d
 
 ##### II. The four speech and equality judgments require reconsideration on the terms on which the claims were litigated.
 
-Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor further hold that intentional viewpoint discrimination against an otherwise eligible private selection requires heightened constitutional justification on the federal speech claim. Ordinary curricular reasonableness cannot sustain that discrimination. These six apply the same speech rule to the coextensive Pennsylvania claim. They also hold that a court cannot sustain differential treatment under ordinary rational-basis review solely on a prior determination that the exclusion respected free speech, when that prior determination must itself be set aside. The family must establish intentional differential treatment and identify comparable contributions. If the school intentionally singled out an otherwise permissible private contribution because of its religious viewpoint, the school must give a constitutionally sufficient justification under heightened scrutiny. The scope of the invitation, the difference between recounting home experience and conducting worship, and the school's treatment of comparable secular and religious choices bear on that inquiry. The same analysis governs the Pennsylvania equality theory presented here.
+Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor further hold that intentional viewpoint discrimination against an otherwise eligible private selection requires heightened constitutional justification on the federal speech claim. Ordinary curricular reasonableness cannot sustain that discrimination. These six apply the same speech rule to the coextensive Pennsylvania claim. They also hold that a court cannot sustain differential treatment under ordinary rational-basis review solely on a prior determination that the exclusion respected free speech, when that prior determination must itself be set aside. The family must establish intentional differential treatment and identify comparable contributions. If the school intentionally singled out an otherwise permissible private contribution because of its religious viewpoint, the school must give the same heightened justification. The scope of the invitation, the difference between recounting home experience and conducting worship, and the school's treatment of comparable secular and religious choices bear on that inquiry. The same analysis governs the Pennsylvania equality theory presented here.
 
-##### III. Screening the proposed reading did not entangle the school in religion.
+The level of scrutiny for excluding an otherwise eligible contribution because of its religious viewpoint remains open because no majority agrees on a specific test. The six Justices who require heightened justification specify no further standard. Chief Justice Stone-Zsela joins the rule against viewpoint exclusion within the invitation. Justices Stevens and Breyer would uphold this exclusion as a curricular decision.
 
-Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor hold that reviewing a passage proposed for a single classroom visit does not violate the federal Establishment Clause, or the corresponding Pennsylvania protection as invoked here, through excessive entanglement. Under *Agostini*, the inquiry turns on the religious authority or function the government actually exercised. Cook screened proposed classroom content. That act involved no continuing supervision of religious practice and no decision about doctrine, truth or observance. Even if the particular exclusion discriminated against the family's viewpoint, that injury belongs to the speech and equality claims.
-
-##### IV. Relief depends on the wrong, the defendant and the injury.
+##### III. Relief depends on the wrong, the defendant and the injury.
 
 Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor adopt these directions. Stone-Zsela joins them as applied to federal free speech. For an actionable federal violation, identify Principal Cook's and Superintendent Mesaros's respective acts and determine whether a district policy, custom or decision by a final policymaker caused it. Under *Morse* and *Rasul*, any personal claim for damages requires a separate determination of qualified immunity, measured by the fair warning each official had in 2004. A decision delivered afterward cannot provide that warning. If the family establishes liability, compensate actual injuries proved to have resulted from the violation. Award nominal damages for an actionable violation without proved compensatory loss. A declaration requires a live legal interest that the declaration would redress. Costs and prevailing-party fees depend on the adjudication and applicable law. State-law remedies require their own legal basis.
 
@@ -625,25 +624,26 @@ Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor adopt these directions.
 - *Good News Club v. Milford Central School* requires examining what a private religious activity does. The permission-based after-school setting there differs from compulsory kindergarten instruction.
 - *Lee v. Weisman* identifies official organization of prayer and the pressure on pupils to participate as grounds for invalidating school worship.
 - *Santa Fe Independent School District v. Doe* establishes that placing an officially arranged religious exercise in private hands does not cure official direction. A family choosing its own presentation may stand differently.
-- *Agostini v. Felton* makes the governmental function and the relationship actually created by the challenged conduct decisive to the entanglement inquiry.
 - *Morse v. Frederick* measures an educator's personal immunity by fair warning about the act when it occurred.
 - *Rasul v. Myers* requires individual assessment of conduct-date notice distinct from the underlying constitutional injury.
 
 #### Law After Decision
 
-A child-specific invitation can leave part of a classroom exercise to private choice. In that part, courts must determine who selected the message, what limits the school actually enforced, and whether religious viewpoint accounted for exclusion. A school retains authority to structure its instruction and protect young pupils against adult-led devotion. A family's challenge to discriminatory exclusion and its claim that administrators assumed religious authority require separate decisions.
+A child-specific invitation can leave part of a classroom exercise to private choice. In that part, courts must determine who selected the message, what limits the school actually enforced, and whether religious viewpoint accounted for exclusion. A school retains authority to structure its instruction and protect young pupils against adult-led devotion.
 
-#### Separate Writings
+#### Separate Positions Relevant to the Decision
 
-Justice Stevens, joined by Justice Breyer, concurs in part and dissents in part. Both join the Court's resolution of the establishment claims. They would affirm the other four judgments. A child may show a poster about his church, identify the Bible as his favorite book and explain how his family practices its faith. In the Justices' view, putting an adult at the front of a compulsory kindergarten class to read an exhortation to give thanks to God changes the activity. Even crediting Wesley's choice of the Bible, the school could treat that oral presentation as devotional and enforce an age-appropriate curricular boundary. The teacher's choice of lessons describing religious holidays, on different occasions and on terms the teacher controlled, offers no comparable favored reading. The same distinction defeats the equality claims. *Good News Club* protected attendance at an independent after-school activity with parental permission. Stevens distinguishes instruction about belief from inculcation, and Breyer emphasizes both the captive audience and, as in *Summum*, the government's actual role in presenting the message. Their reasoning would permit schools to teach about religion and admit family religious perspectives consistent with the exercise.
-
-#### Mandate, Remedy, and Stage
-
-The Third Circuit shall return the four speech and equality claims to the district court. On each cross-motion, draw reasonable inferences for the opposing party. Determine the actual reason for the exclusion, the control and attribution of the message, comparability and intent, and any genuinely disputed material facts. Resolve defendant-specific responsibility, properly presented personal immunity and the relief supported on each surviving theory. The defense judgments on both establishment claims stand.
+Justice Stevens, joined by Justice Breyer, dissents. They would affirm the four speech and equality judgments. A child may show a poster about his church, identify the Bible as his favorite book and explain how his family practices its faith. In the Justices' view, putting an adult at the front of a compulsory kindergarten class to read an exhortation to give thanks to God changes the activity. Even crediting Wesley's choice of the Bible, the school could treat that oral presentation as devotional and enforce an age-appropriate curricular boundary. The teacher's choice of lessons describing religious holidays, on different occasions and on terms the teacher controlled, offers no comparable favored reading. The same distinction defeats the equality claims. *Good News Club* protected attendance at an independent after-school activity with parental permission. Stevens distinguishes instruction about belief from inculcation, and Breyer emphasizes both the captive audience and, as in *Summum*, the government's actual role in presenting the message. Their reasoning would permit schools to teach about religion and admit family religious perspectives consistent with the exercise.
 
 #### Source Notes
 
 *Busch v. Marple Newtown School District*, 567 F.3d 89 (3d Cir. 2009), No. 07-2967. U.S. Const., amends. I and XIV. 42 U.S.C. §§1983, 1988. The Pennsylvania claims were presented as coextensive with the corresponding federal guarantees.
+
+#### Mandate, Remedy, and Stage
+
+The four claims return for separate evaluation of the parties' cross-motions and, where necessary, responsibility and relief. The federal and Pennsylvania judgments below on establishment and endorsement fall outside the grant of review and remain undisturbed.
+
+The Third Circuit shall return the four speech and equality claims to the district court. On each cross-motion, draw reasonable inferences for the opposing party. Determine the actual reason for the exclusion, the control and attribution of the message, comparability and intent, and any genuinely disputed material facts. Resolve defendant-specific responsibility, properly presented personal immunity and the relief supported on each surviving theory.
 
 **End of entry: *Busch v. Marple Newtown School District*, Merits decision, June 17, 2010.**
 
@@ -655,37 +655,40 @@ Merits decision, June 17, 2010
 
 #### Chronology and Posture
 
-Argued April 19, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. The questions are whether Ontario's audit of messages on a police officer's city-issued pager was an unreasonable search and whether the three people who exchanged messages with him may recover for that inspection. All nine Justices participated at argument and decision.
+Argued April 19, 2010. On certiorari to the United States Court of Appeals for the Ninth Circuit. The questions are whether Ontario's audit of messages on a police officer's city-issued pager was an unreasonable search and whether the three people who exchanged messages with him may recover for that inspection.
+
+Chief Justice Stone-Zsela and Justices Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision.
 
 #### Judgment
 
+The Court reverses and remands on all four Fourth Amendment claims.
+
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
-| --- | --- | --- | --- | --- |
-| Jeff Quon’s Fourth Amendment claim | Reversed, 9–0 | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | — | Remanded for judgment for the municipal petitioners. |
-| Fourth Amendment claims of Jerilyn Quon, Steve Trujillo and April Florio | Reversed, 9–0 on each claim | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | — | Remanded for judgment for the municipal petitioners on all three claims. |
+|---|---|---|---|---|
+| Jeff Quon's claim concerning the pager audit | Reversed, 9–0 | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor | — | Judgment for the municipal petitioners on remand. |
+| Jerilyn Quon's, Steve Trujillo's and April Florio's claims concerning the same inspection | Reversed, 9–0 on each | Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor | — | Judgment for the municipal petitioners on each claim on remand. |
 
-#### Opinions
+#### Opinion Topology
 
-STONE-ZSELA, C. J., delivered the opinion of the Court. STEVENS, J., filed a concurring opinion. SCALIA, J., filed an opinion concurring in part and in the judgment.
+STONE-ZSELA, C. J., delivered the opinion of the Court, in which STEVENS, KENNEDY, THOMAS, GINSBURG, BREYER, ROBERTS, and SOTOMAYOR, JJ., joined, and in which SCALIA, J., joined in part. STEVENS, J., filed a concurring opinion. SCALIA, J., filed an opinion concurring in part and concurring in the judgment.
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
-| --- | --- | --- | --- | --- |
-| Opinion of the Court | Stone-Zsela | Stevens, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | Reverse on all four claims | Throughout |
-| Opinion of the Court (partial join) | Stone-Zsela | Scalia | Reverse on all four claims | The threshold assumptions and Parts II and III, including the actual audit’s reasonableness, the role of alternatives and the correspondents’ claims |
-| Concurrence | Stevens | — | Joins the Court in full | The administrative purpose of the audit |
-| Concurrence in part and in the judgment | Scalia | — | Agrees in the judgment on all four claims | Withholds assent to Part I’s general workplace framework |
+|---|---|---|---|---|
+| Opinion of the Court | Stone-Zsela | Stevens, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor in full. Scalia in part. | Reversal on all four claims. | Scalia joins the threshold assumptions and Parts II and III, including the reasonableness of the audit, the role of alternatives and the correspondents' claims. |
+| Concurrence | Stevens | — | Joins the Court's judgment and opinion in full. | All four respondents. |
+| Concurrence in part and in the judgment | Scalia | — | Agrees in the judgment on all four claims. | Withholds assent to Part I's general workplace framework. |
 
 #### Controlling Propositions and Authority
 
-##### I. A public employer must justify its acquisition of private message contents for an operational audit.
+##### I. A public employer must justify a workplace search for an operational audit.
 
-Stone-Zsela, Stevens, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor hold that when the Fourth Amendment protects work-device communications, an employer may obtain and inspect them without a warrant for a supported administrative purpose if reasonable grounds justify the inspection at its outset and the measures used are reasonably related and proportionate to the work need. Each later examination requires justification for its own purpose and scope.
+Stone-Zsela, Stevens, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor hold that when the Fourth Amendment protects work-device communications and workplace-search principles govern their acquisition, a public employer may obtain and inspect them without a warrant for a supported administrative purpose if reasonable grounds justify the inspection at its outset and the measures used are reasonably related and proportionate to the work need. Each later examination requires justification for its own purpose and scope.
 
-*O'Connor v. Ortega* recognized the practical needs of government employers. *Leventhal v. Knapek* required reasonable grounds and proportionate means for an internal misconduct investigation. It also explained why a public employer's ownership and limited administrative access may coexist with an employee's privacy in contents. Those principles apply to Ontario's administrative audit of pagers issued to its SWAT officers, including its decision to obtain messages stored by its service provider. All nine Justices assume for decision that Jeff Quon had a reasonable expectation of privacy, that obtaining the transcripts was a search, and that workplace principles apply to this acquisition. The issue can be resolved on reasonableness even crediting the employee's account of the privacy assurance. That makes a general ruling about expectations in electronic correspondence unnecessary.
+*O'Connor v. Ortega* recognized the practical needs of government employers. *Leventhal v. Knapek* required reasonable grounds and proportionate means for an internal misconduct investigation. It also explained why a public employer's ownership and limited administrative access may coexist with an employee's privacy in contents. Those principles govern a workplace search to measure work needs as well as one to investigate misconduct. All nine Justices assume for decision that Jeff Quon had a reasonable expectation of privacy, that obtaining transcripts of messages stored by the City's service provider was a search, and that workplace principles apply to this acquisition. The issue can be resolved on reasonableness even crediting the employee's account of the privacy assurance. That makes a general ruling about expectations in electronic correspondence unnecessary.
 
 ##### II. This audit was reasonably initiated and carried out.
 
-All nine Justices hold that repeated overages, a jury-found need to measure actual work usage and a two-month sample of the two officers whose pagers exceeded the allowance justified obtaining and examining their transcripts. An ordinary private employer could reasonably make the same cost inquiry. The Fourth Amendment permits a proportionate means of determining actual work needs even when other means could be proposed.
+All nine Justices hold that repeated overages, a jury-found need to measure actual work usage and a two-month sample of the two officers whose pagers exceeded the allowance justified obtaining and examining their transcripts. The Fourth Amendment permits a proportionate means of determining actual work needs even when other means could be proposed.
 
 Ontario provided 25,000 characters per month. Jeff Quon knew that a written monitoring policy applied to pagers, but Lieutenant Duke had accepted reimbursement and had repeatedly refrained from auditing. Even taking the assurance in Quon's favor, the City had grounds to learn whether officers were paying for work communications or whether personal use explained the excess. Counts alone could not tell which. The City initially received complete transcripts, including off-duty traffic and intimate personal messages. Removing off-duty messages from the later internal-affairs assessment narrowed that assessment. The initial acquisition stands on the work need, the selection of two users and two months, and the need to distinguish work messages from personal traffic. Intimate messages discovered during the audit could not have justified beginning it.
 
@@ -699,26 +702,26 @@ Jeff's wife Jerilyn Quon, Sergeant Steve Trujillo and dispatcher April Florio ea
 
 #### Precedent Treatment
 
-- *O'Connor v. Ortega* recognized that ordinary work needs can justify reasonable public-employer searches and that everyday employer practice bears on the concrete inquiry. The audit is reasonable under both approaches described there.
-- *Leventhal v. Knapek* required justification at inception and proportionate scope for an investigation of employee misuse of a work computer. The Court extends that method to an operational audit of city-issued pagers, including access to the provider's stored transcripts. Its requirement of separate grounds for later inspections continues to govern.
+- *O'Connor v. Ortega* recognized that ordinary work needs can justify reasonable public-employer searches. The Court applies that principle to the City's inquiry into its pager allowance.
+- *Leventhal v. Knapek* required justification at inception and proportionate scope for an investigation of employee misuse of a work computer. The Court extends that method to a workplace audit of the allowance for city-issued pagers. It assumes the method governs the acquisition of transcripts from the provider. Its requirement of separate grounds for later inspections continues to govern.
 
 #### Law After Decision
 
-A public employer can use a limited sample of message contents to resolve a supported question about its communications allowance. Courts must assess what the employer obtained at each stage, why the employer needed it then and how much private material it exposed. A correspondent may assert a personal interest and identify a distinct unreasonable act. These correspondents rested their challenge on the same audit and the same asserted defect.
+When workplace-search principles govern the acquisition, a public employer can use a limited sample of message contents to resolve a supported question about its communications allowance. Courts must assess what the employer obtained at each stage, why the employer needed it then and how much private material it exposed. A correspondent may assert a personal interest and identify a distinct unreasonable act. These correspondents rested their challenge on the same audit and the same asserted defect.
 
-#### Separate Writings
+#### Separate Positions Relevant to the Decision
 
 Justice Stevens concurs. As Justice Blackmun explained in his *Ortega* dissent, the character of the challenged search can matter to the privacy reasonably expected in a workplace. An office or device can leave an employee substantial room for private activities. A SWAT officer who knew his department might scrutinize use of its pagers had a more limited expectation as against this short administrative sample. Stevens's *Leventhal* concurrence objected to warrantless searches for employee misconduct. The jury found that Scharf wanted to know whether the work allowance was adequate. Stevens joins the Court's merits reasoning and its conclusions for all four respondents on that ground.
 
 Justice Scalia concurs in part and in the judgment. His *Ortega* and *Leventhal* opinions would recognize Fourth Amendment coverage without making the threshold turn on uncertain workplace customs, and would test the conduct by what a reasonable private employer could do. An ordinary employer facing repeated excess charges could inspect a short sample independently to find out who should pay. The prospect of a less intrusive alternative does not defeat that conclusion. Scalia joins the Court's actual application and its resolution of all three correspondents' claims. He withholds assent to adoption of a general framework turning on workplace expectations or prescribing the inception-and-scope inquiry for other searches.
 
-#### Mandate, Remedy, and Stage
-
-The Ninth Circuit shall give effect to judgment for the municipal petitioners on Jeff Quon's, Jerilyn Quon's, Steve Trujillo's and April Florio's Fourth Amendment claims. Chief Scharf retains his personal qualified immunity. The separate judgment concerning Arch Wireless under the Stored Communications Act and the state-law dispositions continue on their own terms.
-
 #### Source Notes
 
 *Quon v. Arch Wireless Operating Co.*, 529 F.3d 892 (9th Cir. 2008). U.S. Const., amend. IV. 18 U.S.C. §2702 concerns provider disclosures. *O'Connor v. Ortega*, 480 U.S. 709 (1987). *Leventhal v. Knapek*, decided June 17, 2002.
+
+#### Mandate, Remedy, and Stage
+
+The Ninth Circuit shall give effect to judgment for the municipal petitioners on Jeff Quon's, Jerilyn Quon's, Steve Trujillo's and April Florio's Fourth Amendment claims. Chief Scharf retains his personal qualified immunity. The separate judgment concerning Arch Wireless under the Stored Communications Act and the state-law dispositions continue on their own terms.
 
 **End of entry: *City of Ontario v. Quon*, Merits decision, June 17, 2010.**
 
@@ -919,20 +922,31 @@ Merits decision, June 17, 2010
 
 Argued December 2, 2009. On certiorari to the Supreme Court of Florida. Walton County and the City of Destin sought to restore a critically eroded beach by placing sand seaward of the private uplands. The First District set aside the permit determination. The Florida Supreme Court quashed that decision and rejected a facial challenge to the Beach and Shore Preservation Act in this restoration setting. The owners' association contends that the state judgment took two property rights without just compensation, the right to future deposits of sand and the right to have the owners' land continue to touch the water.
 
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Stevens took no part in the argument or decision.
+
 #### Judgment
 
 **Affirmed on both asserted property rights, 8–0.**
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.  
-**Not participating:** Stevens took no part in the argument or decision.
+**Not participating:** Stevens.
 
 The Florida judgment quashing the First District's decision stands. The State holds title to the restored strip, the project boundary stands, and the association recovers no compensation.
 
-#### Opinions
+#### Opinion Topology
 
 GINSBURG, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and SCALIA, KENNEDY, THOMAS, BREYER, ROBERTS, and SOTOMAYOR, JJ., joined. SCALIA, J., filed a concurring opinion, in which THOMAS and ROBERTS, JJ., joined. KENNEDY, J., filed a concurring opinion, in which SOTOMAYOR, J., joined. BREYER, J., filed a concurring opinion, in which GINSBURG, J., joined.
 
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court | Ginsburg | Stone-Zsela, Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor | Affirmance on both asserted rights. | Review, preexisting property rights and affirmance. |
+| Concurrence | Scalia | Thomas and Roberts | All three also join the Court in full. | Would recognize a taking when a court extinguishes established private property for public use. |
+| Concurrence | Kennedy | Sotomayor | Both also join the Court in full. | Discuss due process and reserve the need for a distinct judicial-takings remedy. |
+| Concurrence | Breyer | Ginsburg | Both also join the Court in full. | Would reserve both general constitutional theories until their resolution matters to the judgment. |
+
 #### Controlling Propositions and Authority
+
+All eight participating Justices join each holding of the Court.
 
 ##### 1. Identify the owners' rights under the law in force before the challenged judgment.
 
@@ -942,7 +956,7 @@ The association alleges injury to its members' adjoining land. The city and coun
 
 ##### 2. Sudden restoration on state-owned submerged land fixes the boundary and determines who receives later accretions.
 
-Under Florida law, sand added gradually and imperceptibly to waterfront land ordinarily belongs to its owner, and the boundary follows the changing mean high-water line. *Sand Key* applies this rule even when works undertaken by a stranger cause the gradual deposits. An avulsion, a sudden and perceptible change of shore, leaves the existing property boundary in place. *Martin v. Busch* and *State v. Florida National Properties* recognize the State's ownership and ability to reclaim its own land after a sudden change.
+Under Florida law, sand added gradually and imperceptibly to waterfront land ordinarily belongs to its owner, and the boundary follows the changing mean high-water line. *Sand Key* applies this rule even when works undertaken by a stranger cause the gradual deposits. An avulsion, a sudden and perceptible change of shore, leaves the existing property boundary in place. *Martin v. Busch* recognizes the State's ownership and ability to reclaim its own land after a sudden change.
 
 Florida owns the submerged land seaward of the owners' boundary. It could restore that land through sudden fill subject to existing public and private rights. Its erosion-control line was recorded at or seaward of the former mean high-water line. The owners identify no placement of sand on their side of the boundary and no accrued deposit taken from them. They argue that the State deliberately created the strip, whereas natural forces ordinarily produce an avulsion. The distinction in the earlier cases turns on how the shore changed and who owned the ground restored. *Sand Key* gives the upland owner a gradual addition touching his land. It gives him no superior claim to land suddenly created on another owner's ground. Once the State's strip separates the two, new accretions attach to that strip.
 
@@ -959,28 +973,27 @@ The association's direct challenge to the restoration rests on the same supposed
 - *Reust v. Alaska* requires a court to test actual ownership before giving effect to a later description of the interest.
 - *Board of Trustees v. Sand Key Associates* protects gradual accretions, including deposits caused by a stranger's work. The Court distinguishes the sudden addition to the State's ground here.
 - *Martin v. Busch* supports Florida's right to reclaim its own submerged land after a sudden change.
-- *State v. Florida National Properties* supports the distinction between a change in the water's position and a change in title after avulsion.
 - *Thiesen v. Gulf, Florida & Alabama Railway* protects effective access to the water. The statutory right of passage preserves that access here.
 
 #### Law After Decision
 
 A claim that a state judgment took property begins with the particular right the claimant possessed before the judgment. In the Florida restoration setting presented here, sudden fill on state-owned submerged ground leaves the old boundary in place, future accretions follow the new state-owned strip, and the upland owners retain the protected uses of the water. The Court's common holding decides both asserted interests. The source and remedy of a federal claim for an actual judicial extinguishment remain open.
 
-#### Separate Writings
+#### Separate Positions Relevant to the Decision
 
-Justice Scalia concurs, joined by Justices Thomas and Roberts. They would hold that the Fifth Amendment's compensation condition applies through the Fourteenth Amendment when a court extinguishes an established property right for public use. The owner loses the same property whether a legislature, executive officer or court acts. *Webb's Fabulous Pharmacies* forbids converting private property into public property by declaration. *Lucas* and *Phillips* require the claimant first to establish the right allegedly taken. These Justices distinguish clarification of unsettled property law from actual extinction of an existing right. Surprise, the concern in Justice Stewart's concurrence in *Hughes v. Washington*, is an imperfect measure: a surprising decision can respect title and a foreseeable one can take it. Due process addresses arbitrariness, while the Takings Clause expressly protects ownership even when the public acquisition is lawful. On direct review a court could set aside an uncompensated confiscatory judgment. Here the owners showed no extinction.
+Justice Scalia concurs, joined by Justices Thomas and Roberts. They would hold that the Fifth Amendment's compensation condition applies through the Fourteenth Amendment when a court extinguishes an established property right for public use. The owner loses the same property whether a legislature, executive officer or court acts. *Webb's Fabulous Pharmacies* forbids converting private property into public property by declaration. *Lucas* and *Phillips* require the claimant first to establish the right allegedly taken. These Justices distinguish clarification of unsettled property law from actual extinction of an existing right. Surprise, the concern in Justice Stewart's concurrence in *Hughes v. Washington*, is an imperfect measure. A surprising decision can respect title and a foreseeable one can take it. Due process addresses arbitrariness, while the Takings Clause expressly protects ownership even when the public acquisition is lawful. On direct review a court could set aside an uncompensated confiscatory judgment. Here the owners showed no extinction.
 
-Justice Kennedy concurs, joined by Justice Sotomayor. They would first consider due process when a state court arbitrarily destroys a settled property right while purporting to develop the common law. Justice Stewart's opinion in *Hughes* identifies the problem of an unforeseeable change, and *Lingle* distinguishes an arbitrary exercise of power from a taking of identified property. Justice Kennedy's reasoning in *Eastern Enterprises* likewise distinguishes the two constitutional inquiries. Recognizing a judicial power of eminent domain poses a further question: who can select property for acquisition and obligate the public treasury to pay for it? A court reviewing the same case may still restore a right. An owner whose right was lost in an earlier, concluded case faces different timing and remedial questions. These Justices reserve whether ordinary due-process safeguards would be insufficient if a court actually displaced an established right.
+Justice Kennedy concurs, joined by Justice Sotomayor. They would first consider due process when a state court arbitrarily destroys a settled property right while purporting to develop the common law. Justice Stewart's opinion in *Hughes* identifies the problem of an unforeseeable change, and *Lingle* distinguishes an arbitrary exercise of power from a taking of identified property. Justice Kennedy's reasoning in *Eastern Enterprises* likewise distinguishes the two constitutional inquiries. Recognizing a judicial power of eminent domain also raises the question who can select property for acquisition and obligate the public treasury to pay for it. A court reviewing the same case may still restore a right. An owner whose right was lost in an earlier, concluded case faces different timing and remedial questions. These Justices reserve whether ordinary due-process safeguards would be insufficient if a court actually displaced an established right.
 
 Justice Breyer concurs, joined by Justice Ginsburg. They assume the owners' federal premise for purposes of deciding this claim. As the ownership and compensation inquiries in *Phillips* and *Brown v. Legal Foundation of Washington* illustrate, the court must identify the interest the owners could actually realize. Florida law supplies no right to prevail here. Announcing a general federal test now would invite review of a wide range of state-law property decisions without knowing which affected parties could seek review, when they could do so, or what relief a court could grant. They would decide those questions only in a case that turns on them.
-
-#### Mandate, Remedy, and Stage
-
-The state judgment remains in effect. The recorded erosion-control line, state ownership of the restored strip and the statutory protections for the owners' use of the water govern this project.
 
 #### Source Notes
 
 U.S. Const., Amends. V and XIV. Fla. Stat. §§161.141, 161.161, 161.191, 161.201, 161.211. *Walton County v. Stop the Beach Renourishment, Inc.*, 998 So. 2d 1102 (Fla. 2008). *Lucas*, 505 U.S. 1003. *Phillips*, 524 U.S. 156. *Reust v. Alaska*, No. 09-195 (Apr. 27, 2010). *Webb's Fabulous Pharmacies, Inc. v. Beckwith*, 449 U.S. 155. *Hughes v. Washington*, 389 U.S. 290, 296–298 (Stewart, J., concurring). *Lingle*, 544 U.S. 528. *Brown*, 538 U.S. 216.
+
+#### Mandate, Remedy, and Stage
+
+The state judgment remains in effect. The recorded erosion-control line, state ownership of the restored strip and the statutory protections for the owners' use of the water govern this project.
 
 **End of entry: *Stop the Beach Renourishment, Inc. v. Florida Department of Environmental Protection*, Merits decision, June 17, 2010.**
 
