@@ -388,14 +388,14 @@ Merits decision on certiorari.
 
 ## Judgment & Remedy
 
-Affirmed on the challenge to the stipulated policy, 5–4. Supporting: Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Opposing: Stone-Zsela, Scalia, Thomas and Roberts. On the separate claim to an exemption on religious-exercise grounds alone, Stone-Zsela agrees with its rejection without adding a ground. Scalia, Thomas and Roberts base their proposed relief on the functions exercised by voting members and leaders; they claim no categorical religious privilege. The lower court may consider a properly preserved claim that Hastings applied a different rule in practice.
+Affirmed on the challenge to the stipulated policy, 5–4. Supporting: Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Opposing: Stone-Zsela, Scalia, Thomas and Roberts. Six Justices vote to reject the independent Free Exercise claim. Ginsburg gives the Court’s reasons, joined by Stevens, Kennedy, Breyer and Sotomayor. Chief Justice Stone-Zsela agrees in the judgment alone. Scalia would reverse to protect the chapter’s choice of who votes on its creed and who speaks for it. Thomas would reverse to preserve equal access for religious viewpoints and the chapter’s control over those roles. Roberts would reverse where the condition gives students authority to shape the chapter’s creed or choose its spokesperson. He would remand to determine the functions of disputed offices if they are unclear. Scalia, Thomas and Roberts seek relief on speech and association grounds, claim no categorical religious privilege, and record no vote on the independent claim. The lower court may consider a properly preserved claim that Hastings applied a different rule in practice.
 
 ## Opinion Topology
 
 | Writing | Author | Joins and scope |
 |---|---|---|
-| Signed lead | Ginsburg | Stevens, Kennedy, Ginsburg, Breyer and Sotomayor throughout. Stone-Zsela agrees in the disposition of the independent Free Exercise Clause claim only. |
-| Dissent | Stone-Zsela | Scalia, Thomas and Roberts join the role-specific ground and the remand. |
+| Signed lead | Ginsburg | Stevens, Kennedy, Ginsburg, Breyer and Sotomayor throughout. Six Justices vote to reject the independent Free Exercise claim. Ginsburg gives the Court’s reasons, joined by Stevens, Kennedy, Breyer and Sotomayor. Chief Justice Stone-Zsela agrees in the judgment alone. |
+| Dissent | Stone-Zsela | Scalia, Thomas and Roberts join the role-specific ground and the remand. Scalia would reverse to protect the chapter’s choice of who votes on its creed and who speaks for it. Thomas would reverse to preserve equal access for religious viewpoints and the chapter’s control over those roles. Roberts would reverse where the condition gives students authority to shape the chapter’s creed or choose its spokesperson. He would remand to determine the functions of disputed offices if they are unclear. Scalia, Thomas and Roberts seek relief on speech and association grounds, claim no categorical religious privilege, and record no vote on the independent claim. |
 
 ## Holdings
 

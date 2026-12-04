@@ -419,7 +419,7 @@ Argued April 19, 2010. The Ninth Circuit affirmed summary judgment for Hastings 
 | Claim | Disposition | Positions on the judgment |
 | --- | --- | --- |
 | Challenge to the stipulated recognition policy | Affirmed, 5–4. | **Supporting:** Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. **Opposing:** Stone-Zsela, Scalia, Thomas and Roberts. |
-| Independent claim to an exemption on religious-exercise grounds alone | Exemption denied. | Stone-Zsela agrees in its rejection without adding a ground. Scalia, Thomas and Roberts base their proposed relief on the functions exercised by voting members and leaders. They claim no categorical religious privilege. |
+| Independent claim to an exemption on religious-exercise grounds alone | Exemption denied. | Six Justices vote to reject the independent Free Exercise claim. Ginsburg gives the Court’s reasons, joined by Stevens, Kennedy, Breyer and Sotomayor. Chief Justice Stone-Zsela agrees in the judgment alone. Scalia would reverse to protect the chapter’s choice of who votes on its creed and who speaks for it. Thomas would reverse to preserve equal access for religious viewpoints and the chapter’s control over those roles. Roberts would reverse where the condition gives students authority to shape the chapter’s creed or choose its spokesperson. He would remand to determine the functions of disputed offices if they are unclear. Scalia, Thomas and Roberts seek relief on speech and association grounds, claim no categorical religious privilege, and record no vote on the independent claim. |
 
 #### Opinions
 
@@ -427,8 +427,8 @@ GINSBURG, J., delivered the opinion of the Court. STONE-ZSELA, C. J., filed a di
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 | --- | --- | --- | --- | --- |
-| Opinion of the Court | Ginsburg | Stevens, Kennedy, Breyer and Sotomayor | Sustains the stipulated recognition condition and rejects the independent Free Exercise Clause claim. | Throughout. Stone-Zsela agrees only in the disposition of the independent Free Exercise Clause claim. |
-| Dissent | Stone-Zsela | Scalia, Thomas and Roberts | Stone-Zsela would vacate. Scalia, Thomas and Roberts would reverse as to voting and expressive leadership. All four would remand for Hastings to reconsider the application. | The ground concerning voting and leadership, and the proposed remand. |
+| Opinion of the Court | Ginsburg | Stevens, Kennedy, Breyer and Sotomayor | Sustains the stipulated recognition condition and rejects the independent Free Exercise Clause claim. | Throughout. Six Justices vote to reject the independent Free Exercise claim. Chief Justice Stone-Zsela agrees in the judgment alone. |
+| Dissent | Stone-Zsela | Scalia, Thomas and Roberts | Stone-Zsela would vacate. Scalia, Thomas and Roberts would reverse as to voting and expressive leadership. All four would remand for Hastings to reconsider the application. | The ground concerning voting and leadership, and the proposed remand. Scalia, Thomas and Roberts seek relief on speech and association grounds, claim no categorical religious privilege, and record no vote on the independent claim. |
 
 #### Holdings
 
