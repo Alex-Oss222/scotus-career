@@ -46,22 +46,17 @@ KENNEDY, J., delivered the opinion of the Court. SCALIA, J., filed a dissenting 
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 | --- | --- | --- | --- | --- |
-| Opinion of the Court | Kennedy | Stevens, Ginsburg, Breyer and Sotomayor | Affirm the vacatur. | Parts I and II. |
-| Opinion of the Court | Kennedy | Stone-Zsela | Agrees in affirmance. | Part I, on the new legal ground for review. |
+| Opinion of the Court | Kennedy | Stone-Zsela, Stevens, Ginsburg, Breyer and Sotomayor | Affirm the vacatur. | Throughout. |
 
 #### Holdings
 
-##### I. A new legal ground for review
+##### A new legal ground for review
 
 Under Clean Air Act §307(b)(1), a petitioner challenging an older rule on a ground arising after its original review period must base the petition solely on that later ground and file within sixty days after it arises. An amendment that removes an enforceable safeguard paired with an exemption can supply such a ground for review of the combination. The petitioner must identify the legal change and when it occurred.
 
 In 1994 a source operating under the exemption still had to develop and implement a plan and minimize emissions. The 2002 amendment removed automatic incorporation of plan details into operating permits. In 2003 access to the plan came to depend on a specific, reasonable request. In 2006 EPA removed the enforceable duty to follow the plan. Sierra Club petitioned within sixty days of that last change. Industry correctly observes that the statutory objection to exempt intervals could have been leveled in 1994. But the objection that the exemption now operates without mandatory plan adherence depends on a legal circumstance that first existed in 2006. The same words can have a different legal effect when the government removes the very obligation that governed their use. The timely petition reaches that changed regime. Neither an unsolicited comment nor the agency’s later denial of reconsideration independently renewed the original period. An unrelated standard requires its own ground for timely review.
 
-##### II. Continuous protection during exceptional operations
-
-Sections 112(d) and 302(k) require an applicable emission limitation that operates continuously for sources covered by the hazardous-air-pollutant standards. EPA may adopt controls fitted to different operating conditions. It cannot excuse all compliance with an applicable standard during startup, shutdown or malfunction and substitute a general obligation to minimize and report emissions. That obligation leaves the governing limit unspecified precisely when the exemption operates.
-
-Section 112(h) allows a design, equipment, work-practice or operational standard consistent with the statute when prescribing or enforcing an emission standard is infeasible. That route addresses pollutants that cannot be emitted through a capture conveyance, or whose conveyance would be inconsistent with law, and circumstances in which applying a measurement method to a class of sources is technologically or economically impracticable. The authority to use those alternatives answers the objection that a single numerical limit may be unsuitable during exceptional operations. The rule before the Court imposed no such substitute standard.
+The validity of the exemption and the standards that may replace it are outside the question presented. The D.C. Circuit’s ruling on those matters remains undisturbed.
 
 #### Precedent Treatment
 
@@ -70,7 +65,7 @@ Section 112(h) allows a design, equipment, work-practice or operational standard
 
 #### Law After Decision
 
-A timely petition identifying the loss of mandatory plan adherence may test the exemption as it operates after the change. A source covered by §112 must remain subject to a lawful continuous standard, including any valid condition-specific substitute EPA adopts.
+A timely petition identifying the loss of mandatory plan adherence may test the exemption as it operates after the change.
 
 #### Separate Opinion
 
@@ -78,7 +73,7 @@ Scalia, joined by Thomas and Roberts, would set aside the vacatur, dismiss the c
 
 #### Mandate, Remedy, and Stage
 
-EPA and covered sources must proceed under the applicable standards while the vacatur remains in force. EPA may promulgate lawful replacements for periods of startup, shutdown or malfunction.
+EPA and covered sources must proceed under the applicable standards while the vacatur remains in force.
 
 **Source Notes.** Clean Air Act §§112(d), 112(h), 302(k), 307(b)(1). 40 C.F.R. §63.6(f)(1), (h)(1). 67 Fed. Reg. 16582 (2002), 68 Fed. Reg. 32586 (2003), 71 Fed. Reg. 20446 (2006). Sierra Club v. EPA, 551 F.3d 1019 (D.C. Cir. 2008).
 
@@ -263,7 +258,7 @@ The Court holds that 18 U.S.C. §1346 reaches a scheme to deprive another of hon
 
 ##### III. The effect of the invalid conspiracy object is measured against the verdict actually returned
 
-All nine agree that a general conspiracy verdict submitted on both a valid and a legally invalid ground can stand on direct review only if the Government shows beyond a reasonable doubt that the error did not contribute to the verdict. A reviewing court must examine whether and how the invalid theory affected other convictions before disturbing or preserving them on that account.
+All nine agree that a general conspiracy verdict submitted over a preserved objection on both a valid and a legally invalid ground can stand on direct review only if the Government shows beyond a reasonable doubt that the error did not contribute to the verdict. A reviewing court must examine whether and how the invalid theory affected other convictions before disturbing or preserving them on that account.
 
 Count 1 allowed conviction on the honest-services theory as well as on lawful property- or securities-fraud grounds. *Griffin* permits reliance on a general verdict when an alternative is lawful but lacks evidentiary support. Jurors may reject an unproved theory. They cannot be expected to identify an error of law in the judge’s instructions. Under *Neder* and *Hedgpeth*, submission of the wrong legal ground permits harmless-error review. Evidence that could support a valid conspiracy is insufficient by itself. The court must relate the instructions, parties’ submissions, findings necessarily made and record to the verdict returned. It may not supply a jury finding on a genuinely disputed fact. The same inquiry must be made separately wherever the prosecution or instructions linked another count to this object.
 
@@ -433,7 +428,7 @@ GINSBURG, J., delivered the opinion of the Court. STONE-ZSELA, C. J., filed a di
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 | --- | --- | --- | --- | --- |
 | Opinion of the Court | Ginsburg | Stevens, Kennedy, Breyer and Sotomayor | Sustains the stipulated recognition condition and rejects the independent Free Exercise Clause claim. | Throughout. Stone-Zsela agrees only in the disposition of the independent Free Exercise Clause claim. |
-| Dissent | Stone-Zsela | Scalia, Thomas and Roberts | Would vacate and direct Hastings to reconsider the application. | The ground concerning voting and leadership, and the proposed remand. |
+| Dissent | Stone-Zsela | Scalia, Thomas and Roberts | Stone-Zsela would vacate. Scalia, Thomas and Roberts would reverse as to voting and expressive leadership. All four would remand for Hastings to reconsider the application. | The ground concerning voting and leadership, and the proposed remand. |
 
 #### Holdings
 
@@ -464,7 +459,7 @@ A public law school can open recognition to groups willing to allow all students
 
 #### Separate Opinion
 
-Stone-Zsela, joined by Scalia, Thomas and Roberts, would vacate and direct Hastings to reconsider the application. *Dale* requires a group to demonstrate the expressive consequence of the disputed role. Here voting members choose the officers and those officers communicate the chapter’s faith. A guest can attend or take part without choosing who formulates or conveys that message. *Jones* protects a group’s choice of representative, and *Hurley* protects control over its own expression. *FAIR* required space for recruiters who spoke only for themselves. Making the chapter surrender eligibility to govern and represent it as the price of the same opportunities other groups receive burdens a demonstrated expressive function, even under a uniform rule. The four would permit open attendance, protect those voting and leadership roles for which the burden is shown, order equal recognition if the chapter meets the remaining lawful conditions, and leave any preserved discriminatory-enforcement issue for findings.
+Stone-Zsela would vacate. Scalia, Thomas and Roberts would reverse as to voting and expressive leadership. All four would remand for Hastings to reconsider the application. *Dale* requires a group to demonstrate the expressive consequence of the disputed role. Here voting members choose the officers and those officers communicate the chapter’s faith. A guest can attend or take part without choosing who formulates or conveys that message. *Jones* protects a group’s choice of representative, and *Hurley* protects control over its own expression. *FAIR* required space for recruiters who spoke only for themselves. Making the chapter surrender eligibility to govern and represent it as the price of the same opportunities other groups receive burdens a demonstrated expressive function, even under a uniform rule. The four would permit open attendance, protect those voting and leadership roles for which the burden is shown, order equal recognition if the chapter meets the remaining lawful conditions, and leave any preserved discriminatory-enforcement issue for findings.
 
 #### Mandate, Remedy, and Stage
 
@@ -760,7 +755,7 @@ The Court issued its order per curiam. STONE-ZSELA, C. J., filed an opinion conc
 
 Article III requires a controversy capable of judicial redress at the time of decision. An order directed to an American official may prevent a surrender that official still controls. If surrender has occurred, an order can no longer prevent it, but a respondent’s continuing authority may permit other meaningful relief. Under *Church of Scientology of California v. United States*, effective partial relief suffices. A request for repatriation and the possibility of diplomatic persuasion do not by themselves show that a judicial order could secure any relief from an American respondent.
 
-The certification below establishes that Noriega was found extraditable. His earlier American detention and France’s assurances about his treatment establish neither the present custodian nor the power to prevent or remedy surrender. *Al-Marri v. Spagone* distinguishes a transfer during review of the same restraint from custody under independent legal process. The parties must identify the present custodian, the place and legal basis of detention, the date and authority for any transfer, any stay or authorization under Rule 36, and any continuing American restraint, joint control, undertaking or other concrete power by which the respondent can afford relief. They must identify what order would give that relief and how it would operate.
+The certification below establishes that Noriega was found extraditable. His earlier American detention and France’s assurances about his treatment establish neither the present custodian nor the power to prevent or remedy surrender. *Al-Marri v. Spagone* distinguishes a transfer during review of the same restraint from custody under independent legal process. The return must identify the present custodian, the place and legal basis of detention, the date and authority for any transfer, any stay or authorization under Rule 36, and any continuing American restraint, joint control, undertaking or other concrete power by which the respondent can afford relief. It must also identify what order would give that relief and how it would operate. Noriega may respond with his position on the relief presently available.
 
 The Court can first receive the respondent’s return and Noriega’s response. If a material fact is disputed, a limited remand can then secure findings on that dispute after both parties are heard, with a report back to this Court. The Court reserves mootness, the treatment of the judgment below, the scope of §5(a), and the Convention questions because the present facts do not establish whether effective relief is available.
 
@@ -898,7 +893,7 @@ Count 6 concerned the letter appointing HealthSouth vice president Thom Carman t
 
 Count 8 concerned the Board’s notice awarding HealthSouth a certificate for a rehabilitation hospital. Count 9 concerned the notice for a mobile PET scanner. Both awards occurred while Carman served. Buying access to the Board created an opportunity to favor HealthSouth. That fact does not show that either particular award executed the purchased appointment, that another official sold a decision, or that the jury found such a connection. A verdict on one project supplies no missing finding on the other.
 
-On each count the Eleventh Circuit must identify any lawful corrupt-exchange theory actually charged, including whether a claimed later payment to Board member Tim Adams was charged as a bribe or kickback for conduct connected to that particular notice. It must determine whether the original trial evidence, viewed in the Government’s favor, would permit a rational jury to find each lawful element beyond a reasonable doubt. A new bargain may not be supplied on remand.
+On each count the Eleventh Circuit must identify any lawful corrupt-exchange theory actually charged, including whether a claimed later payment to another Board member was charged as a bribe or kickback for conduct connected to that particular notice. It must determine whether the original trial evidence, viewed in the Government’s favor, would permit a rational jury to find each lawful element beyond a reasonable doubt. A new bargain may not be supplied on remand.
 
 If the evidence was insufficient on every lawful charged theory, enter a judgment of acquittal. If the evidence was sufficient, affirm only if the Government establishes beyond a reasonable doubt that the invalid theory did not contribute to Scrushy’s actual verdict on that count. Otherwise set aside the conviction. The Government may seek a properly instructed new trial on a sufficiently supported lawful charged theory. It cannot retry an insufficient case to supply missing evidence or prosecute undisclosed self-dealing alone.
 

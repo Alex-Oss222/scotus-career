@@ -15,7 +15,7 @@ Record facts and date-eligible authorities: [case preparation and earlier writin
 
 ## Chief Justice and compatibility
 
-Stone-Zsela votes to affirm and joins Part I. The approved ground is the material loss of legally enforceable safeguards paired with the exemption. He directs that the vacatur remain effective generally. His supplement expressly confines his question to timeliness. He concurs in the resulting judgment on Part II without joining its substantive construction of §112. No fallback applies.
+Stone-Zsela votes to affirm and joins the Court’s opinion. His ground is the material loss of legally enforceable safeguards paired with the exemption. He directs that the vacatur remain effective generally. His supplement expressly confines his question to timeliness. No fallback applies.
 
 ## Continuity and audit annex
 
@@ -59,19 +59,15 @@ The five Associates who would affirm rely on the later-arising-ground proviso. T
 
 ## Form, assignment and final compatibility
 
-A signed opinion on plenary review addresses the two related questions in one writing. Part I identifies the new statutory ground for review; Part II explains the vacatur on the resulting regulatory record. 
+A signed opinion on plenary review identifies the new statutory ground for review. 
 
-The assigning Justice is Stone-Zsela. Judgment coalition: Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Sotomayor. Eligible full joiners: Stevens, Kennedy, Ginsburg, Breyer, Sotomayor. Counts before assignment: Stone-Zsela 9, Stevens 11, Scalia 10, Kennedy 9, Thomas 11, Ginsburg 10, Breyer 11, Roberts 10, Sotomayor 10. Last counted event: Textron Inc. and Subsidiaries v. United States, No. 09-750. 577 F.3d 21 (1st Cir. 2009) (en banc). Balance pool: Kennedy, Ginsburg, Sotomayor. Assigned to Kennedy. Kennedy’s distinction between review of an operative implementation choice and reopening earlier legal objections in Whitman fits the division between the old exemption and the new ground. His formulation preserves the Chief’s timing join and the five votes for the merits.
+The assigning Justice is Stone-Zsela. Judgment coalition: Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Sotomayor. Eligible full joiners: Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer, Sotomayor. Counts before assignment: Stone-Zsela 9, Stevens 11, Scalia 10, Kennedy 9, Thomas 11, Ginsburg 10, Breyer 11, Roberts 10, Sotomayor 10. Last counted event: Textron Inc. and Subsidiaries v. United States, No. 09-750. 577 F.3d 21 (1st Cir. 2009) (en banc). Balance pool: Stone-Zsela, Kennedy, Ginsburg, Sotomayor. Assigned to Kennedy. Kennedy’s distinction between review of an operative implementation choice and reopening earlier legal objections in Whitman fits the division between the old exemption and the new ground. His formulation preserves the Chief’s timing join.
 
 ## Controlling holdings
 
-**I. A new legal ground for review.** Kennedy writes for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Under Clean Air Act §307(b)(1), a petitioner challenging an older rule on a ground arising after its original review period must base the petition solely on that later ground and file within sixty days after it arises. An amendment that removes an enforceable safeguard paired with an exemption can supply such a ground for review of the combination. The petitioner must identify the legal change and when it occurred.
+**A new legal ground for review.** Kennedy writes for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Under Clean Air Act §307(b)(1), a petitioner challenging an older rule on a ground arising after its original review period must base the petition solely on that later ground and file within sixty days after it arises. An amendment that removes an enforceable safeguard paired with an exemption can supply such a ground for review of the combination. The petitioner must identify the legal change and when it occurred.
 
 In 1994 a source operating under the exemption still had to develop and implement a plan and minimize emissions. The 2002 amendment removed automatic incorporation of plan details into operating permits. In 2003 access to the plan came to depend on a specific, reasonable request. In 2006 EPA removed the enforceable duty to follow the plan. Sierra Club petitioned within sixty days of that last change. Industry correctly observes that the statutory objection to exempt intervals could have been leveled in 1994. But the objection that the exemption now operates without mandatory plan adherence depends on a legal circumstance that first existed in 2006. The same words can have a different legal effect when the government removes the very obligation that governed their use. The timely petition reaches that changed regime. Neither an unsolicited comment nor the agency’s later denial of reconsideration independently renewed the original period. An unrelated standard requires its own ground for timely review.
-
-**II. Continuous protection during exceptional operations.** Kennedy writes for Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Sections 112(d) and 302(k) require an applicable emission limitation that operates continuously for sources covered by the hazardous-air-pollutant standards. EPA may adopt controls fitted to different operating conditions. It cannot excuse all compliance with an applicable standard during startup, shutdown or malfunction and substitute a general obligation to minimize and report emissions. That obligation leaves the governing limit unspecified precisely when the exemption operates.
-
-Section 112(h) allows a design, equipment, work-practice or operational standard consistent with the statute when prescribing or enforcing an emission standard is infeasible. That route addresses pollutants that cannot be emitted through a capture conveyance, or whose conveyance would be inconsistent with law, and circumstances in which applying a measurement method to a class of sources is technologically or economically impracticable. The authority to use those alternatives answers the objection that a single numerical limit may be unsuitable during exceptional operations. The rule before the Court imposed no such substitute standard.
 
 ## Public Projection
 
@@ -95,18 +91,16 @@ Affirmed, 6–3. Supporting: Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and
 
 | Writing | Author | Joins and scope |
 |---|---|---|
-| Signed lead | Kennedy | Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor on Part I. Stevens, Kennedy, Ginsburg, Breyer and Sotomayor on Part II. |
+| Signed lead | Kennedy | Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor throughout. |
 | Dissent | Scalia | Thomas and Roberts join throughout. |
 
 ## Holdings
 
-**I. A new legal ground for review.** Kennedy writes for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Under Clean Air Act §307(b)(1), a petitioner challenging an older rule on a ground arising after its original review period must base the petition solely on that later ground and file within sixty days after it arises. An amendment that removes an enforceable safeguard paired with an exemption can supply such a ground for review of the combination. The petitioner must identify the legal change and when it occurred.
+**A new legal ground for review.** Kennedy writes for Stone-Zsela, Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Under Clean Air Act §307(b)(1), a petitioner challenging an older rule on a ground arising after its original review period must base the petition solely on that later ground and file within sixty days after it arises. An amendment that removes an enforceable safeguard paired with an exemption can supply such a ground for review of the combination. The petitioner must identify the legal change and when it occurred.
 
 In 1994 a source operating under the exemption still had to develop and implement a plan and minimize emissions. The 2002 amendment removed automatic incorporation of plan details into operating permits. In 2003 access to the plan came to depend on a specific, reasonable request. In 2006 EPA removed the enforceable duty to follow the plan. Sierra Club petitioned within sixty days of that last change. Industry correctly observes that the statutory objection to exempt intervals could have been leveled in 1994. But the objection that the exemption now operates without mandatory plan adherence depends on a legal circumstance that first existed in 2006. The same words can have a different legal effect when the government removes the very obligation that governed their use. The timely petition reaches that changed regime. Neither an unsolicited comment nor the agency’s later denial of reconsideration independently renewed the original period. An unrelated standard requires its own ground for timely review.
 
-**II. Continuous protection during exceptional operations.** Kennedy writes for Stevens, Kennedy, Ginsburg, Breyer and Sotomayor. Sections 112(d) and 302(k) require an applicable emission limitation that operates continuously for sources covered by the hazardous-air-pollutant standards. EPA may adopt controls fitted to different operating conditions. It cannot excuse all compliance with an applicable standard during startup, shutdown or malfunction and substitute a general obligation to minimize and report emissions. That obligation leaves the governing limit unspecified precisely when the exemption operates.
-
-Section 112(h) allows a design, equipment, work-practice or operational standard consistent with the statute when prescribing or enforcing an emission standard is infeasible. That route addresses pollutants that cannot be emitted through a capture conveyance, or whose conveyance would be inconsistent with law, and circumstances in which applying a measurement method to a class of sources is technologically or economically impracticable. The authority to use those alternatives answers the objection that a single numerical limit may be unsuitable during exceptional operations. The rule before the Court imposed no such substitute standard.
+The validity of the exemption and the standards that may replace it are outside the question presented. The D.C. Circuit’s ruling on those matters remains undisturbed.
 
 ## Precedent Treatment
 
@@ -116,7 +110,7 @@ Section 112(h) allows a design, equipment, work-practice or operational standard
 
 ## Law After Decision
 
-A timely petition identifying the loss of mandatory plan adherence may test the exemption as it operates after the change. A source covered by §112 must remain subject to a lawful continuous standard, including any valid condition-specific substitute EPA adopts.
+A timely petition identifying the loss of mandatory plan adherence may test the exemption as it operates after the change.
 
 ## Separate Writings
 
@@ -124,7 +118,7 @@ Scalia, joined by Thomas and Roberts, would set aside the vacatur, dismiss the c
 
 ## Procedure After Action
 
-EPA and covered sources must proceed under the applicable standards while the vacatur remains in force. EPA may promulgate lawful replacements for periods of startup, shutdown or malfunction.
+EPA and covered sources must proceed under the applicable standards while the vacatur remains in force.
 
 ## Source Notes
 
