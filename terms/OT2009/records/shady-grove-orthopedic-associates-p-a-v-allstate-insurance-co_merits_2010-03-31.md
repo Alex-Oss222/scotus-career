@@ -1,7 +1,7 @@
 **Case and dockets:** Shady Grove Orthopedic Associates, P.A. v. Allstate Insurance Co., No. 08-1008.
 **Event and date:** October Term 2009 merits decision, 2010-03-31.
 **Result:** Reverse the Second Circuit and remand, 6–3. Six join the collision and the permissibility of applying Rule 23 to these claims. Four would test validity by what the Federal Rule regulates. Two would also examine whether the state restriction defines the right or remedy. Three find no collision and would affirm.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

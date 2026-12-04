@@ -1,7 +1,7 @@
 **Case and dockets:** Schwab v. Reilly, No. 08-538.
 **Event and date:** Merits decision on certiorari to the United States Court of Appeals for the Third Circuit, 2010-06-17. Argued November 3, 2009.
 **Result:** Reversed and remanded, 6–3. Reilly's $10,718 exemption stands. Schwab may seek to sell the equipment for the estate subject to that interest.
-**Version / lineage:** Original decision of June 17, 2010. OT2009, chunk 7, inventory 99.
+**Version / lineage:** Original decision.
 
 ## Decision, parties and participation
 

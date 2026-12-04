@@ -1,7 +1,7 @@
 **Case and dockets:** Greenwell v. Parsley, No. 08-1328 (Sixth Circuit No. 07-5694)
 **Event and date:** October Term 2009 merits decision, 2010-03-23.
 **Result:** Vacate the official-capacity judgment on the federal retaliation claim and remand, 7–2. Affirm personal damages immunity for Parsley, 8–1.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

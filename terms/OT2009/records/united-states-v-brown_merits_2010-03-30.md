@@ -1,7 +1,7 @@
 **Case and dockets:** United States v. Brown, Fifth Circuit No. 07-60588, 561 F.3d 420 (5th Cir. 2009).
 **Event and date:** October Term 2009 merits decision, 2010-03-30.
 **Result:** Affirm the Fifth Circuit on § 2 liability, 9–0, and on the district court’s August 27, 2007 prospective decree, 9–0.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

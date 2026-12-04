@@ -1,7 +1,7 @@
 **Case and dockets:** Reed Elsevier, Inc. v. Muchnick, No. 08-103
 **Event and date:** October Term 2009 merits decision, 2010-03-02.
 **Result:** Reverse the Second Circuit's jurisdictional vacatur of settlement approval and class certification, 8–0, and remand for the outstanding objections. Judicial estoppel and the claimed actual invocation of registration supply no alternative basis to affirm, 8–0 on disposition and seven on the reasons. Sotomayor took no part.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

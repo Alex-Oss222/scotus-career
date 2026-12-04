@@ -1,7 +1,7 @@
 **Case and dockets:** Carachuri-Rosendo v. Holder, No. 09-60.
 **Event and date:** Plenary merits decision, October Term 2009, 2010-06-14. Argued March 31, 2010.
 **Result:** Fifth Circuit reversed, 9–0. Return the cancellation application to the agency. Seven Justices join the Court's grounds. Scalia and Thomas each concur in the judgment.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Case, participation and law entering
 

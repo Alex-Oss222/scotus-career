@@ -1556,7 +1556,7 @@ Section 2254(e)(2)’s restrictions on material the applicant failed to develop 
 
 When the State declines to reconsider a properly presented claim solely because it considers the claim previously decided, identify the earlier decision and the claim it actually resolved. If no earlier court reached that claim and there was no actual default, the refusal supplies neither a procedural bar nor a state merits adjudication. The federal court reviews the claim independently, subject to §2254(e)(1) for state findings of historical fact.
 
-Decide a request to develop missing evidence independently of whether the existing record proves the underlying claim. Habeas Rule 6 permits focused discovery for good cause where specific allegations, if developed, could support relief. Consider a request for an evidentiary hearing separately under § 2254(e)(2) and the applicable hearing requirements. An unexplained assumption that the claim already failed does not dispose of either request.
+Decide a request to develop missing evidence separately from whether the existing record proves the claim. Habeas Rule 6 permits discovery for good cause. Under *Bracy v. Gramley*, specific allegations that could support relief if developed can establish good cause for focused discovery. For an evidentiary hearing, § 2254(e)(2), as construed in *Williams v. Taylor* (Michael Williams), imposes the hearing restrictions above when lack of diligence or greater fault attributable to the applicant caused the failure to develop the facts in state court. Rejection of the claim on the existing record alone leaves both requests unanswered.
 
 **Authority by component:**
 
@@ -1574,9 +1574,9 @@ Decide a request to develop missing evidence independently of whether the existi
 
 - *Cone v. Bell*, April 28, 2009. First holding, six Justices, mistaken reliance on an earlier adjudication and the resulting standard of review.
 
-- *Wellons v. Hall*, January 19, 2010. Separate decisions on the existing merits record, good cause for discovery and eligibility for a hearing.
+- *Wellons v. Hall*, January 19, 2010, applied Rule 6 and *Bracy* to discovery and § 2254(e)(2) and *Michael Williams* to a hearing. Once *Cone* removed the mistaken procedural bar, the court of appeals had to explain its decision on each request. Its discussion of the evidence already before it did not show that it had decided whether Wellons could develop further evidence.
 
-**Present operation effective:** *Wellons v. Hall*, January 19, 2010, for separate consideration of factual-development requests.
+**Present operation effective:** *Cone v. Bell*, April 28, 2009.
 
 **Earlier component dates:** The two Williams v. Taylor decisions, April 18, 2000, for the stated legal-review and diligence constructions; the enacted factual presumption and other unchanged components retain their original authority.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Bloate v. United States, No. 08-728
 **Event and date:** October Term 2009 merits decision, 2010-03-08.
 **Result:** Eighth Circuit reversed and case remanded to recalculate the speedy-trial clock, 8–1.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

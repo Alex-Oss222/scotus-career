@@ -1,7 +1,7 @@
 **Case and dockets:** McDaniel v. Brown, No. 08-559
 **Event and date:** Merits disposition on certiorari, 2010-01-11
 **Result:** Reversed and remanded to deny the insufficiency ground and decide the State's appeal on the two existing assistance grounds, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, jurisdiction and participation
 

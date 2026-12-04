@@ -1,7 +1,7 @@
 **Case and dockets:** Bobby v. Van Hook, No. 09-144
 **Event and date:** Reasoned summary disposition on petition for certiorari, 2009-11-09
 **Result:** Certiorari granted; Sixth Circuit reversed and case remanded to deny sentencing relief on this claim, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, jurisdiction and participation
 

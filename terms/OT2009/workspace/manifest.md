@@ -151,7 +151,9 @@ These five matters remain open at their OT2008 stages and are additional to the 
 | *Medellín v. Texas*, No. 08-5573 (petition for certiorari) | Pending on the ordinary certiorari docket with no action scheduled. | No OT2009 event date scheduled. |
 | *Center for Auto Safety v. Chrysler LLC*, No. 08-1513 (petition for certiorari) | Pending on the ordinary certiorari docket with no action scheduled. | No OT2009 event date scheduled. |
 
-The following proceedings remain on this Court’s docket after their scheduled events. Their next action has no assigned date.
+Four proceedings remain on the Court’s docket after their scheduled events. Together with the five unscheduled carryovers, nine matters remain open. None has a date set for its next action.
+
+**South Carolina v. North Carolina, No. 138, Original.** The Catawba River Water Supply Project and Duke Energy participate as parties before the Special Master. Charlotte is excluded. The amount of water to be apportioned and the terms of a decree remain pending. [January 20 intervention decision](../records/south-carolina-v-north-carolina_original-intervention_2010-01-20.md)
 
 **Alabama v. North Carolina.** The Court retains its original jurisdiction. The Master will take further submissions and, if necessary, evidence on Counts III–V. The Master must distinguish the States’ equitable claims from any claim of the Commission for its own recovery, address the legal basis for relief and any immunity question that an independent claim presents, and report to the Court.
 

@@ -1,7 +1,7 @@
 **Case and dockets:** False Claims Act public-disclosure amendment, Pub. L. 111-148, § 10104(j)(2)
 **Event and date:** Effective federal statutory amendment, 2010-03-23.
 **Result:** Congress replaced 31 U.S.C. § 3730(e)(4), including its dismissal direction, disclosure channels, and original-source exception.
-**Version / lineage:** Original admitted source. No earlier source record superseded.
+**Version / lineage:** Original source admission.
 
 ## Authority and effective date
 

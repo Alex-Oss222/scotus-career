@@ -1,7 +1,7 @@
 **Case and dockets:** Union Pacific Railroad Co. v. Brotherhood of Locomotive Engineers and Trainmen, No. 08-604
 **Event and date:** Merits decision on certiorari, 2009-12-08.
 **Result:** Affirm the Seventh Circuit's judgment setting aside all five grievance dismissals, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Entry and authority
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Corcoran v. Levenhagen, No. 08-10495
 **Event and date:** Reasoned summary disposition on petition for certiorari, 2009-10-20
 **Result:** Certiorari granted; direction to deny the petition vacated and case remanded, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, jurisdiction and participation
 

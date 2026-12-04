@@ -1,7 +1,7 @@
 **Case and dockets:** Beard v. Kindler, No. 08-992
 **Event and date:** Merits decision on certiorari, 2009-12-08.
 **Result:** Vacate the Third Circuit's judgment and remand, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Entering law and participation
 

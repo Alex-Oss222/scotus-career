@@ -1,7 +1,7 @@
 **Case and dockets:** Alvarez v. Smith, No. 08-351
 **Event and date:** Merits review on certiorari, 2009-12-08.
 **Result:** Federal claim moot, 9–0. Vacate the Seventh Circuit's judgment and remand for dismissal, 8–1.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Entry, participation and authority
 

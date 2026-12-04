@@ -1,7 +1,7 @@
 **Case and dockets:** Holland v. Florida, No. 09-5327.
 **Event and date:** Plenary merits decision, October Term 2009, 2010-06-14. Argued March 1, 2010.
 **Result:** Eleventh Circuit reversed and case remanded, 7–2. Seven recognize equitable tolling. Six hold Holland was reasonably diligent and return extraordinary circumstances, causation and timeliness for determination.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Case, participation and law entering
 

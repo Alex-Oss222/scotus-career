@@ -1,7 +1,7 @@
 **Case and dockets:** Johnson v. United States, No. 08-6925
 **Event and date:** October Term 2009 merits decision, 2010-03-02.
 **Result:** Eleventh Circuit reversed and case remanded for resentencing without the disputed battery predicate, 8–1.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

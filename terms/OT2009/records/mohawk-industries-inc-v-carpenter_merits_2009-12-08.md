@@ -1,7 +1,7 @@
 **Case and dockets:** Mohawk Industries, Inc. v. Carpenter, No. 08-678
 **Event and date:** Merits decision on certiorari, 2009-12-08.
 **Result:** Affirm dismissal of the interlocutory appeal, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Entering law and authority
 

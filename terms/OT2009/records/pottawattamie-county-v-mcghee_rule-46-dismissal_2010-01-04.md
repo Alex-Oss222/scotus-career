@@ -1,7 +1,7 @@
 **Case and dockets:** Pottawattamie County v. McGhee, No. 08-1065
 **Event and date:** Clerk's entry of dismissal on joint agreement under Rule 46.1, 2010-01-04.
 **Result:** Writ dismissed by the Clerk on the agreement of all parties. No judicial vote.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, chronology and authority
 

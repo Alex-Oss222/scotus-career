@@ -1,7 +1,7 @@
 **Case and dockets:** United Student Aid Funds, Inc. v. Espinosa, No. 08-1134
 **Event and date:** October Term 2009 merits decision, 2010-03-23.
 **Result:** Ninth Circuit affirmed and creditor’s motion for relief from the final confirmation order denied, 9–0.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

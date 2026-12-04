@@ -1,7 +1,7 @@
 **Case and dockets:** Smith v. Spisak, No. 08-724
 **Event and date:** Merits decision on certiorari, 2010-01-12
 **Result:** Sixth Circuit reversed and case remanded to deny both grounds for a sentence writ; 8–1 on the instructions and 9–0 on closing-argument assistance.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Channel, entering law and participation
 

@@ -1,7 +1,7 @@
 **Case and dockets:** New Process Steel, L.P. v. National Labor Relations Board, No. 08-1457.
 **Event and date:** Merits decision, 2010-06-17. Argued March 23, 2010.
 **Result:** Seventh Circuit reversed and case remanded, 5–4. The two challenged unfair-labor-practice orders require fresh consideration by a lawfully constituted Board or authorized group.
-**Version / lineage:** Original decision of June 17, 2010. Individual non-Chief commitments and their historical reconciliation were fixed before the Chief Justice's position entered.
+**Version / lineage:** Original decision.
 
 ## Record, review and law entering
 

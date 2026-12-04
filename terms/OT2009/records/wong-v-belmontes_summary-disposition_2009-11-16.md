@@ -1,7 +1,7 @@
 **Case and dockets:** Wong v. Belmontes, No. 08-1263
 **Event and date:** Summary jurisdictional disposition on petition for certiorari, 2009-11-16
 **Result:** Certiorari granted; later judgment vacated as to the additional sentencing claim and case remanded for dismissal of that claim, 9–0.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, reach and participation
 

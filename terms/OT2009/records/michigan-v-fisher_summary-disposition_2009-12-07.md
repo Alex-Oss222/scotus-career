@@ -1,7 +1,7 @@
 **Case and dockets:** Michigan v. Fisher, No. 09-91
 **Event and date:** Reasoned summary disposition on petition for certiorari, 2009-12-07
 **Result:** Certiorari granted; suppression judgment reversed and case remanded, 7–2.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Law, jurisdiction and participation
 

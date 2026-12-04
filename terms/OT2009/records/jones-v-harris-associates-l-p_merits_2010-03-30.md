@@ -1,7 +1,7 @@
 **Case and dockets:** Jones v. Harris Associates L.P., No. 08-586
 **Event and date:** October Term 2009 merits decision, 2010-03-30.
 **Result:** Vacate the Seventh Circuit's affirmance of summary judgment and remand for application of the § 36(b) arm's-length compensation standard, 9–0.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

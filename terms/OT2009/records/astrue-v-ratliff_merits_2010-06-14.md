@@ -1,7 +1,7 @@
 **Case and dockets:** Astrue v. Ratliff, No. 08-1322.
 **Event and date:** Plenary merits decision, October Term 2009, 2010-06-14. Argued February 22, 2010.
 **Result:** Eighth Circuit reversed and case remanded, 9–0. The claimant owns the EAJA award, which is available for lawful offset against her federal debt.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Case, participation and law entering
 

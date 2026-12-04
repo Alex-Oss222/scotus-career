@@ -1,7 +1,7 @@
 **Case and dockets:** Kim v. Holder, No. 08-1356. Sungwook Kim v. Eric H. Holder, Jr., Attorney General. Eighth Circuit No. 08-2211, 560 F.3d 833 (8th Cir. 2009).
 **Event and date:** October Term 2009 merits decision, 2010-03-31.
 **Result:** Affirm the Eighth Circuit’s judgment denying Kim’s petition for review of the Board’s removal order and denial of cancellation, 8–1. Stone-Zsela would vacate and remand on a limited repose rule. The majority affirms on the supported finding that no adjustment occurred. Two members of the majority also agree with the circuit’s broader statutory construction.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

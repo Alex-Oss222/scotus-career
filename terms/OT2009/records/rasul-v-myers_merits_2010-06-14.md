@@ -1,7 +1,7 @@
 **Case and dockets:** Rasul v. Myers, No. 09-227.
 **Event and date:** Merits decision, 2010-06-14, October Term 2009.
 **Result:** Vacated as to Count 5 and remanded, 5–4. Affirmed as to Counts 6 and 7, each 9–0. The dismissals of Counts 1–4 stand outside the grant.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 

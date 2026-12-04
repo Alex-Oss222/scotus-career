@@ -1,7 +1,7 @@
 **Case and dockets:** Milavetz, Gallop & Milavetz, P.A. v. United States, No. 08-1119, and United States v. Milavetz, Gallop & Milavetz, P.A., No. 08-1225
 **Event and date:** October Term 2009 merits decision, 2010-03-08.
 **Result:** No. 08-1119, affirm the Eighth Circuit on attorney coverage and the constitutionality of the advertising disclosures as applied, each 9–0. No. 08-1225, reverse its invalidation of the first borrowing-advice prohibition, 9–0. Remand for proceedings consistent with the opinion. The United States prevails on both cross-petitions.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

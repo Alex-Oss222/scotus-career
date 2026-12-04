@@ -1,7 +1,7 @@
 **Case and dockets:** Mac's Shell Service, Inc. v. Shell Oil Products Co., No. 08-240, and Shell Oil Products Co. v. Mac's Shell Service, Inc., No. 08-372
 **Event and date:** October Term 2009 merits decision, 2010-03-02.
 **Result:** Affirm the First Circuit in the dealers' No. 08-240, denying reinstatement of the federal nonrenewal verdict, 9–0. Reverse in the franchisors' No. 08-372, setting aside the federal termination verdict, 9–0. Remand the consolidated cases to implement the judgments and account for surviving state awards and fees.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

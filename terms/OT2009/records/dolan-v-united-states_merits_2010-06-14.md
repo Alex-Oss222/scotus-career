@@ -1,7 +1,7 @@
 **Case and dockets:** Dolan v. United States, No. 09-367.
 **Event and date:** Plenary merits decision, October Term 2009, 2010-06-14. Argued April 20, 2010.
 **Result:** Tenth Circuit affirmed, 5–4. The district court retained authority to fix the amount of the restitution it had already said it would impose.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Case, participation and law entering
 

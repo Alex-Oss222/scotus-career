@@ -1,7 +1,7 @@
 **Case and dockets:** Hollingsworth v. Perry, No. 09A648.
 **Event and date:** Application for stay pending review, 2010-01-13.
 **Result:** Stay of live transmission to other federal courthouses granted, 5–4.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Event, authority and participation
 

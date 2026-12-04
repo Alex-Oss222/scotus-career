@@ -1,7 +1,7 @@
 **Case and dockets:** Padilla v. Kentucky, No. 08-651.
 **Event and date:** October Term 2009 merits decision, 2010-03-31.
 **Result:** Reverse the Kentucky Supreme Court and remand, 7–2. Six join the graduated affirmative duty, one concurs in the judgment on a narrower warning-and-misadvice ground, and two would affirm.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

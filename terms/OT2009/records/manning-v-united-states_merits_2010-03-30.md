@@ -1,7 +1,7 @@
 **Case and dockets:** Manning v. United States, 546 F.3d 430 (7th Cir. 2008)
 **Event and date:** October Term 2009 merits decision, 2010-03-30.
 **Result:** Application of the FTCA judgment bar reversed; employee judgment restored subject to the agents’ conditional cross-appeal, 5–4. Judgment for the United States stands.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

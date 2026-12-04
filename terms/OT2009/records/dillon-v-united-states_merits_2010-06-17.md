@@ -1,7 +1,7 @@
 **Case and dockets:** Dillon v. United States, No. 09-6338.
 **Event and date:** Merits decision on certiorari to the United States Court of Appeals for the Third Circuit, 2010-06-17. Argued March 30, 2010.
 **Result:** Affirmed, 9–0, on the amended sentencing floor and on the request to revisit the original sentencing determinations. The reduced 270-month term stands.
-**Version / lineage:** Original decision of June 17, 2010. OT2009, chunk 7, inventory 100.
+**Version / lineage:** Original decision.
 
 ## Decision, participation and operative relief
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Presley v. Georgia, No. 09-5270.
 **Event and date:** Certiorari and summary disposition, 2010-01-19.
 **Result:** Certiorari granted. Judgment reversed and case remanded, 7–2. Thomas and Scalia would hear the case on full briefing and argument.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Event, authority and participation
 

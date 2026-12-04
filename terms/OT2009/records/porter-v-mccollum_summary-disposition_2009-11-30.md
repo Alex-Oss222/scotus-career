@@ -1,7 +1,7 @@
 **Case and dockets:** Porter v. McCollum, No. 08-10537
 **Event and date:** Reasoned summary disposition on petition for certiorari, 2009-11-30
 **Result:** Certiorari granted on penalty-phase assistance; reversed and remanded for a conditional sentence writ, 9–0; eight require timely commencement, the Chief would require a completed penalty proceeding or a noncapital sentence within the period.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Entering law and reach
 

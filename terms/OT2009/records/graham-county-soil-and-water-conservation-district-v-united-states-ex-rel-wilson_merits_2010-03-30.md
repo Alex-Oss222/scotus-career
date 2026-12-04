@@ -1,7 +1,7 @@
 **Case and dockets:** Graham County Soil and Water Conservation District v. United States ex rel. Wilson, No. 08-304
 **Event and date:** October Term 2009 merits decision, 2010-03-30.
 **Result:** Reverse the Fourth Circuit's federal-only construction of the former administrative-source provision and remand, 7–2. Petitioners obtain consideration of the reports, not dismissal of all claims.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

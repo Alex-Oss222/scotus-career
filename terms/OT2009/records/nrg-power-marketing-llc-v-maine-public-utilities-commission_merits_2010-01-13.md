@@ -1,7 +1,7 @@
 **Case and dockets:** NRG Power Marketing, LLC v. Maine Public Utilities Commission, No. 08-674.
 **Event and date:** Merits decision on certiorari, 2010-01-13.
 **Result:** D.C. Circuit judgment reversed in relevant part and case remanded, 8–1.
-**Version / lineage:** Original decision; first entry.
+**Version / lineage:** Original decision.
 
 ## Event, authority and participation
 

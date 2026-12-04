@@ -1,7 +1,7 @@
 **Case and dockets:** McCane v. United States, No. 09-402.
 **Event and date:** Merits decision, 2010-06-14, October Term 2009.
 **Result:** Judgment vacated and case remanded, 9–0. The government must establish an independent lawful basis to use the firearm.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Event, record and entering law
 

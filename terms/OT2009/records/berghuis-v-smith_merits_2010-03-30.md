@@ -1,7 +1,7 @@
 **Case and dockets:** Berghuis v. Smith, No. 08-1402
 **Event and date:** October Term 2009 merits decision, 2010-03-30.
 **Result:** Reverse and remand, 9–0. Deny habeas relief on the fair-cross-section claim and set aside the 180-day release-or-retry condition.
-**Version / lineage:** Original decision. No earlier decision record superseded.
+**Version / lineage:** Original decision.
 
 ## Entering law and chronology
 

@@ -1,7 +1,7 @@
 **Case and dockets:** Edison Electric Institute v. Piedmont Environmental Council, No. 09-343.
 **Event and date:** Merits decision, 2010-06-14, October Term 2009.
 **Result:** Affirmed on the question presented, 6–3. A timely final denial does not trigger federal siting authority under the one-year clause.
-**Version / lineage:** Original decision of June 14, 2010.
+**Version / lineage:** Original decision.
 
 ## Event, record and authority
 
