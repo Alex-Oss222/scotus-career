@@ -11,7 +11,7 @@ Research cutoff: 2010-06-24. The opening authorities and the dated public-law ha
 
 ## Chief Justice and final compatibility
 
-The Chief joins the decision on Count I, the integrity rationale, the reasonable-probability standard for threats or reprisals, and the return of Count II for a meaningful hearing. His approved position requires the district court to hear a supported request for interim protection before release can defeat the claim. He does not supply a seventh vote for the independent concrete-disproportionate-burden ground. Both counts and the available relief are addressed expressly. No fallback applies.
+The Chief joins the decision on Count I, the integrity rationale, the reasonable-probability standard for threats or reprisals, and the return of Count II for a meaningful hearing. He understands the remand to require the district court to hear a supported request for interim protection before release can defeat the claim. In his view, the court may safeguard identifying information while it receives evidence. He does not supply a seventh vote for the independent concrete-disproportionate-burden ground. Both counts and the available relief are addressed expressly. No fallback applies.
 
 ## Assignment and final joins
 
@@ -29,7 +29,7 @@ In *McIntyre v. Ohio Elections Commission*, the writer of a private political le
 
 **II. A signer may establish grounds for narrower protection before disclosure.** The same seven Justices agree that a claimant may show a reasonable probability that public identification will subject signers to threats, harassment or reprisals. Evidence may concern the petition or similarly situated people. Each signer need not have received a personal threat. Ordinary criticism or disagreement alone does not establish the risk. Six Justices, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor, also recognize another concrete associational burden shown to be disproportionate to the public benefit. Under either ground the court must consider what verification interest remains and confine protection to the people and identifying information for which it is justified.
 
-As *Citizens United v. Federal Election Commission* recognizes for public reporting, ordinary disclosure and protection against a demonstrated injury can coexist. The signers say it would be too late to obtain relief after public release. The District Court should give the signers a meaningful opportunity to present a supported request for interim protection before disclosure would defeat its purpose. The court may safeguard identifying information while it receives evidence. Whether to grant interim relief, and its scope, depend on the showing made. Count II, concerning the dangers to Referendum 71 signers in particular, was outside the preliminary ruling reviewed here.
+As *Citizens United v. Federal Election Commission* recognizes for public reporting, ordinary disclosure and protection against a demonstrated injury can coexist. The signers say it would be too late to obtain relief after public release. Whether to grant relief, and its scope, depend on the showing made. Count II, concerning the dangers to Referendum 71 signers in particular, was outside the preliminary ruling reviewed here.
 
 ## Continuity and audit annex
 
@@ -37,7 +37,7 @@ As *Citizens United v. Federal Election Commission* recognizes for public report
 
 **Thomas, dissenting.** Delivering a signature to an official for validation discloses a political association to the State. Making that association available on demand to the public imposes a further and potentially lasting burden. Thomas would require the State to meet strict scrutiny. Officials can inspect signatures and investigate irregularities without making everyone's identity available for unrestricted distribution. He finds those more confined means sufficient to protect the count. The possibility of later litigation offers too little protection to ordinary signers who must risk exposure to vindicate their anonymity. He would reverse on Count I and restore preliminary protection.
 
-The general preliminary injunction remains reversed. Count II remains before the District Court. A supported request for interim protection should be heard before disclosure would defeat its purpose. The court may grant such relief to the extent the evidence warrants.
+The general preliminary injunction remains reversed. Count II remains before the District Court. The court may grant petition-specific relief to the extent the evidence warrants.
 
 ### Independent commitments
 
@@ -111,7 +111,7 @@ Affirmed, 8–1. The preliminary injunction against disclosure of referendum pet
 
 | Writing | Author | Agreement |
 |---|---|---|
-| Signed lead | Kennedy | Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor join throughout. Stone-Zsela joins the general disclosure holding and the protection available upon a showing of probable threats, harassment or reprisals. The Chief understands the remand to require a meaningful opportunity to be heard on a supported request for interim relief before disclosure would defeat its purpose. The six other Justices also recognize another concrete disproportionate burden as a ground of protection. |
+| Signed lead | Kennedy | Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor join throughout. Stone-Zsela joins the general disclosure holding and the protection available upon a showing of probable threats, harassment or reprisals. The Chief understands the remand to require a meaningful opportunity to be heard on a supported request for interim relief before disclosure would defeat its purpose. In his view, the court may safeguard identifying information while it receives evidence. The six other Justices also recognize another concrete disproportionate burden as a ground of protection. |
 | Concurrence in the judgment | Scalia | Writing for himself, he would affirm on the public character of the act of lawmaking. |
 | Dissent | Thomas | Writing for himself, he would reverse and restore preliminary protection on Count I. |
 
@@ -125,7 +125,7 @@ In *McIntyre v. Ohio Elections Commission*, the writer of a private political le
 
 **II. A signer may establish grounds for narrower protection before disclosure.** The same seven Justices agree that a claimant may show a reasonable probability that public identification will subject signers to threats, harassment or reprisals. Evidence may concern the petition or similarly situated people. Each signer need not have received a personal threat. Ordinary criticism or disagreement alone does not establish the risk. Six Justices, Stevens, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor, also recognize another concrete associational burden shown to be disproportionate to the public benefit. Under either ground the court must consider what verification interest remains and confine protection to the people and identifying information for which it is justified.
 
-As *Citizens United v. Federal Election Commission* recognizes for public reporting, ordinary disclosure and protection against a demonstrated injury can coexist. The signers say it would be too late to obtain relief after public release. The District Court should give the signers a meaningful opportunity to present a supported request for interim protection before disclosure would defeat its purpose. The court may safeguard identifying information while it receives evidence. Whether to grant interim relief, and its scope, depend on the showing made. Count II, concerning the dangers to Referendum 71 signers in particular, was outside the preliminary ruling reviewed here.
+As *Citizens United v. Federal Election Commission* recognizes for public reporting, ordinary disclosure and protection against a demonstrated injury can coexist. The signers say it would be too late to obtain relief after public release. Whether to grant relief, and its scope, depend on the showing made. Count II, concerning the dangers to Referendum 71 signers in particular, was outside the preliminary ruling reviewed here.
 
 ## Precedent Treatment
 
@@ -146,7 +146,7 @@ Washington may ordinarily permit inspection of signatures submitted to qualify a
 
 ## Procedure After Action
 
-The general preliminary injunction remains reversed. Count II remains before the District Court. A supported request for interim protection should be heard before disclosure would defeat its purpose. The court may grant such relief to the extent the evidence warrants.
+The general preliminary injunction remains reversed. Count II remains before the District Court. The court may grant petition-specific relief to the extent the evidence warrants.
 
 ## Source Notes
 
