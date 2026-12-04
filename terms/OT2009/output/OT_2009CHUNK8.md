@@ -11,6 +11,7 @@
 | June 21, 2010 | *Holder v. Humanitarian Law Project* | Merits decision | The injunction must be dissolved as to the two PKK courses. The denial of broader relief stands. |
 | June 21, 2010 | *Kawasaki Kisen Kaisha Ltd. v. Regal-Beloit Corp.* | Merits decision | Both cases return to the Ninth Circuit to enforce the Tokyo forum clauses. |
 | June 21, 2010 | *Monsanto Co. v. Geertson Seed Farms* | Merits decision | The prospective restraints must be set aside. Vacatur of unconditional deregulation remains in force. |
+| June 21, 2010 | *Rent-A-Center, West, Inc. v. Jackson* | Merits decision | The District Court must deny the FAA motion. Jackson’s §1981 claims return to the District Court. |
 | June 21, 2010 | *Textron Inc. and Subsidiaries v. United States* | Merits decision | The IRS summons returns to the district court for review by document and, where practicable, by passage. |
 | June 24, 2010 | *Doe v. Reed* | Merits decision | The general preliminary injunction remains reversed. The Referendum 71 claim returns to the District Court. |
 | June 24, 2010 | *Granite Rock Co. v. International Brotherhood of Teamsters* | Merits decision | The July 2 finding governs in arbitration. The dismissal of the interference claim stands. |
@@ -546,6 +547,75 @@ The lower courts must remove the prohibition on partial deregulation and the nat
 
 ---
 
+### Rent-A-Center, West, Inc. v. Jackson, No. 09-497
+
+Merits decision, June 21, 2010
+
+#### Chronology and Posture
+
+Argued April 26, 2010. On writ of certiorari to the United States Court of Appeals for the Ninth Circuit. All nine Justices participated at argument and decision.
+
+Antonio Jackson sued his employer for race discrimination and retaliation under 42 U.S.C. §1981. The District Court for the District of Nevada dismissed the action and ordered arbitration. The Ninth Circuit set aside that order. It upheld the rejection of Jackson’s cost objection and remanded for the District Court to consider his objections to the agreement’s claim coverage and discovery terms.
+
+Rent-A-Center asks who decides an employee’s unconscionability challenge when a signed arbitration agreement expressly assigns questions of enforceability to the arbitrator.
+
+#### Judgment
+
+**Affirmed and remanded, 9–0.**
+
+**Supporting:** Stone-Zsela, Stevens, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+The judgment of the Ninth Circuit is affirmed on the ground that §1 of the Federal Arbitration Act (FAA) excludes Jackson’s hiring agreement. The order dismissing Jackson’s suit and compelling arbitration remains set aside.
+
+#### Opinions
+
+ROBERTS, J., delivered the opinion of the Court on statutory coverage and the directions on remand, in which STONE-ZSELA, C. J., and STEVENS, SCALIA, KENNEDY, THOMAS, GINSBURG, BREYER and SOTOMAYOR, JJ., joined in full. STONE-ZSELA, C. J., filed a concurring opinion, writing alone.
+
+#### Controlling Propositions and Authority
+
+##### I. An employer cannot use the Federal Arbitration Act to enforce a separate arbitration agreement that an employee had to sign to take the job.
+
+Section 1 excludes contracts of employment of workers within the reach of the commerce power invoked for the Act, including workers outside transportation. The exclusion extends to a term assigning disputes about the agreement’s enforceability to an arbitrator. Section 2 enforces written arbitration promises in transactions the Act covers, subject to ordinary contract defenses. For an excluded agreement, §3 supplies no stay and §4 supplies no order to compel performance of that term. All nine Justices join Justice Roberts’s opinion on this rule and its application.
+
+*Circuit City Stores, Inc. v. Adams* construed §1 to reach a retail worker’s employment contract. *EEOC v. Waffle House, Inc.* applied that rule to an employee’s arbitration promise. Although Jackson signed the form himself and sues for his own injury, the employment exclusion in *Waffle House* rested on the character of the promise. The Commission’s independent right to sue was a separate ground there. Rent-A-Center required Jackson’s signature as a condition of hiring him. Printing the promise on its own sheet did not give it a purpose independent of obtaining that job. In *Gilmer v. Interstate/Johnson Lane Corp.*, the promise arose from registration with a securities exchange.
+
+Rent-A-Center relies on the express assignment of enforceability questions and on Jackson’s failure in the District Court to identify a defect specific to that assignment. Those facts address what the parties submitted and the defense he raised. Neither supplies the statutory authority the employer invoked. *First Options of Chicago, Inc. v. Kaplan* concerns consent to have an arbitrator decide whether a dispute must be arbitrated. *Buckeye Check Cashing, Inc. v. Cardegna* separates a covered arbitration promise from a challenge to the larger contract. Both presuppose an agreement within the Act when federal compulsion is sought. The Court leaves open who would decide an employee’s unconscionability challenge under such a delegation in a covered agreement. Section 1 disposes of the only federal motion before the Court, so that question does not arise here.
+
+##### II. The District Court must deny the federal motion and proceed with Jackson’s §1981 action.
+
+An order enforcing this excluded agreement would require an independent source of authority that was available, properly invoked and preserved. The record identifies none. All nine Justices join this direction.
+
+The employer asked for a federal order on the strength of its own hiring form. The hiring condition is established, and Jackson may defend the judgment setting the order aside on that ground without seeking greater relief. The District Court retains jurisdiction over his federal claims. As *14 Penn Plaza LLC v. Pyett* illustrates, a collective agreement may present a separate basis for arbitration under labor law after §1 excludes the FAA remedy. Jackson signed an individual hiring agreement. Section 1981 supplies his claims, and the employer identified no independent enforcement ground in its motion. Deciding whether the terms were unconscionable under Nevada law could not give the District Court the federal enforcement power the employer sought. The further examination of unconscionability directed below is therefore unnecessary.
+
+#### Precedent Treatment
+
+- *Circuit City Stores, Inc. v. Adams*, 532 U.S. 105, supplies the employment exclusion for transportation and nontransportation workers within the relevant reach of commerce. It governs an arbitration form required as a condition of hiring.
+- *EEOC v. Waffle House, Inc.*, 534 U.S. 279, applied that exclusion to an employment arbitration promise. Its coverage holding governs a private signatory’s suit as well. Its separate ground protecting the Commission’s own enforcement action depended on the Commission’s status as a nonparty.
+- *Gilmer v. Interstate/Johnson Lane Corp.*, 500 U.S. 20, involved a securities-registration undertaking. A separate signature on a mandatory hiring form does not establish that kind of distinct transaction.
+- *14 Penn Plaza LLC v. Pyett*, 556 U.S. 247, distinguishes the exclusion of an employment contract under the Act from the authority to enforce a collective agreement under independent law. Its collective-bargaining route requires a source of enforcement distinct from the Act.
+- *First Options of Chicago, Inc. v. Kaplan*, 514 U.S. 938, supplies the assent rule for submitting arbitrability to an arbitrator. The clarity of an assignment does not enlarge the Act’s coverage.
+- *Buckeye Check Cashing, Inc. v. Cardegna*, 546 U.S. 440, preserves the separate force of an arbitration promise in a covered transaction when the larger contract’s validity is challenged. Separability supplies no federal remedy for an excluded hiring agreement.
+
+#### Law After Decision
+
+The §1 employment exclusion governs a mandatory hiring agreement even when the arbitration and delegation promises appear in a separately signed document. Where the employer’s own showing establishes that hiring condition, the court must deny compulsion under the Act even if the employee challenged the agreement as a whole. Independently enforceable obligations retain whatever force their own governing law and the parties’ preservation of the issue give them.
+
+#### Separate Opinions
+
+**Chief Justice Stone-Zsela, concurring alone.** He joins the Court’s opinion. Assuming the Act applied, he would enforce a clear and unmistakable agreement to let the arbitrator decide enforceability unless the formation or enforceability of that delegation itself was put in issue. *First Options* requires actual assent to the assignment. The Act’s severability principle gives the assignment effect apart from the remaining terms. A judge would decide a genuine dispute over assent and hear an objection whose alleged facts show that a cost or procedure could prevent the party from obtaining a decision on enforceability itself. The challenger needs no special words if the facts identify that defect. An objection confined to the cost or conduct of arbitration on the merits would go to the arbitrator. Jackson signed an express assignment and attacked the arbitration agreement as a whole in the District Court. On the Chief Justice’s assumption, the arbitrator would decide that general defense.
+
+#### Source Notes
+
+9 U.S.C. §§1–4 (2006). 42 U.S.C. §1981 (2006). *Jackson v. Rent-A-Center West, Inc.*, 581 F.3d 912, 914–16, 919–20 (9th Cir. 2009).
+
+#### Mandate, Remedy, and Stage
+
+The Ninth Circuit must return the case to the District Court for the District of Nevada with directions to deny the FAA motion. Jackson’s §1981 claims proceed in the ordinary course unless an independent basis for enforcing the agreement was available, properly invoked and preserved. The record identifies none.
+
+**End of entry: Rent-A-Center, West, Inc. v. Jackson, merits decision, June 21, 2010.**
+
+---
+
 ### Textron Inc. and Subsidiaries v. United States, No. 09-750
 
 Merits decision, June 21, 2010
@@ -922,9 +992,3 @@ The Second Circuit's judgment of dismissal stands on Rule 12(b)(6). No further p
 **End of entry: Morrison v. National Australia Bank Ltd., merits decision, June 24, 2010.**
 
 ---
-
-## Workflow Blockers
-
-| Case or matter | Exact blocker |
-|---|---|
-| Rent-A-Center v. Jackson | The matter remains open. Federal Arbitration Act §1 excludes the arbitration form required for hiring under *Circuit City* and *Waffle House*. A supplemental choice is required to supply a ground for enforcing the delegation in the excluded agreement or an alternative judgment for that condition. |
