@@ -88,7 +88,7 @@ The Court affirms the injunction in a signed opinion.
 
 ## Holdings
 
-**Indiana may regulate what the lender does in Indiana. It may not license the making of these Illinois loans or set their price.** The six Justices joining Roberts hold that, under the Commerce Clause, solicitation in the borrower’s State does not permit that State to prescribe the price of credit contracted for and extended in a face-to-face transaction in another State. A licensing requirement that makes the validity of that same loan depend on permission from the borrower’s State also operates on the extension of credit itself.
+**Indiana may regulate what the lender does in Indiana. It may not license the making of these Illinois loans or set their price.** The six Justices who join the opinion of the Court, including Roberts, hold that, under the Commerce Clause, solicitation in the borrower’s State does not permit that State to prescribe the price of credit contracted for and extended in a face-to-face transaction in another State. A licensing requirement that makes the validity of that same loan depend on permission from the borrower’s State also operates on the extension of credit itself.
 
 Midwest sought out Indiana customers. It registered liens there and used Indiana repossession and auction services. Those acts give Indiana a real consumer-protection interest. But the borrowers traveled to Illinois, signed and delivered their title documents and spare keys there, and took Illinois checks. Payments went back to Illinois. Indiana’s law reached the bargain at closing. Midwest faced loss of the loan’s enforceability for failure to obtain a license and refund of charges above Indiana’s ceiling. Those consequences differ from local regulation of advertisements or recovery of collateral.
 
@@ -153,7 +153,7 @@ The Court vacates the judgment and remands the retaliation claim.
 
 ## Holdings
 
-**An employee can file a complaint orally.** The six Justices joining Stone-Zsela hold that under 29 U.S.C. §215(a)(3), an oral or written complaint qualifies in form when its content and circumstances give a reasonable recipient fair notice that the employee asserts rights under the Fair Labor Standards Act and calls for their protection. A recognizable claim suffices. No particular words or citation to the Act are required.
+**An employee can file a complaint orally.** The six Justices who join the opinion of the Court, including Stone-Zsela, hold that under 29 U.S.C. §215(a)(3), an oral or written complaint qualifies in form when its content and circumstances give a reasonable recipient fair notice that the employee asserts rights under the Fair Labor Standards Act and calls for their protection. A recognizable claim suffices. No particular words or citation to the Act are required.
 
 Congress protected an employee who has filed any complaint. The term “filed” requires a communication sufficiently definite to register a grievance. That function can be performed in a conversation as well as on paper. The neighboring protections for proceedings and testimony do not confine complaints to documents. Workers who cannot easily prepare written submissions can report violations orally, and a public enforcement office can receive their reports that way. At the same time a casual remark or question that conveys no identifiable claim of wage rights gives the recipient no fair notice. The Act protects a complaint as an event to which an employer can respond. *Crawford* illustrates why employee reporting matters, but it construed Title VII’s distinct opposition provision. The reading here follows the FLSA’s own text and enforcement scheme.
 
@@ -493,7 +493,7 @@ Skoien v. United States, No. 10-7005. Decided on full merits submission. Decided
 
 ## Participation
 
-At submission and decision, Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated.
+At submission and decision, Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Justice Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
@@ -501,22 +501,22 @@ The Court affirms the judgment sustaining the conviction.
 
 ## Judgment & Remedy
 
-**Affirmed, 7–2.** The conviction for possession of the shotgun stands.
+**Affirmed, 6–2.** The conviction for possession of the shotgun stands.
 
-**Supporting:** Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+**Supporting:** Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
 
-**Opposing:** Scalia and Thomas would vacate the appellate judgment and remand for further proceedings on the Government’s justification.
+**Opposing:** Scalia and Thomas would vacate the appellate judgment and remand for further proceedings on the Government’s justification. Kagan took no part.
 
 ## Opinion Topology
 
 | Writing | Author | Joins and scope |
 | --- | --- | --- |
-| Signed lead | Breyer | Full opinion and affirmance (seven, including the author): Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. |
+| Signed lead | Breyer | Full opinion and affirmance (six, including the author): Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. |
 | Dissent | Scalia | Thomas joins in full. Both would vacate the appellate judgment and remand. |
 
 ## Holdings
 
-**Congress may prohibit private possession of a firearm during probation after two qualifying domestic-violence convictions.** Seven Justices join Breyer’s opinion. Under *United States v. Wright*, a court first asks whether the law burdens protected keeping or bearing, then whether the government has justified the restriction in light of its actual severity. Keeping an ordinary shotgun for private use falls within the personal guarantee. Section 922(g)(9) reaches all firearm possession within its terms, including keeping a gun between hunting trips. *Fraternal Order of Police v. United States* treated the same restriction on persons convicted of domestic violence as substantial when applied to official possession. On this private-possession record, intermediate scrutiny likewise requires the Government to show an important objective and a substantial relationship to it, without unnecessarily eliminating protected activity.
+**Congress may prohibit private possession of a firearm during probation after two qualifying domestic-violence convictions.** Six Justices join Breyer’s opinion. Under *United States v. Wright*, a court first asks whether the law burdens protected keeping or bearing, then whether the government has justified the restriction in light of its actual severity. Keeping an ordinary shotgun for private use falls within the personal guarantee. Section 922(g)(9) reaches all firearm possession within its terms, including keeping a gun between hunting trips. *Fraternal Order of Police v. United States* treated the same restriction on persons convicted of domestic violence as substantial when applied to official possession. On this private-possession record, intermediate scrutiny likewise requires the Government to show an important objective and a substantial relationship to it, without unnecessarily eliminating protected activity.
 
 Preventing a renewed domestic assault from becoming lethal is an important objective. Each battery had resulted in a qualifying conviction. The second involved a different victim. About a year later, while still under supervision, Skoien had ready access to the shotgun. Those admitted circumstances give the Seventh Circuit’s evidence about recurring domestic violence and the lethality of firearms concrete force here. Even allowing for dispute over the reach of the studies that court cited, the justification for this application does not depend on a statistical prediction about every person ever convicted. A hunting exception would leave the same gun within reach. Limiting the prohibition to a former victim’s home would likewise preserve immediate access elsewhere. The Constitution requires no additional finding of present dangerousness on these facts.
 
@@ -586,7 +586,7 @@ The Court reinstates the federal records-access action against the responsible V
 
 ## Holdings
 
-**An independent state advocacy office may sue the responsible state officials to end a continuing denial of its own federal right of access to records.** Seven Justices join Thomas’s opinion. Under *Ex parte Young*, the court asks whether the complaint alleges a continuing violation of federal law by an officer who can remedy it and whether the requested decree would operate prospectively. A public plaintiff must have independent authority to sue and a concrete interest adverse to the defendants. The court must also respect the means of enforcement Congress chose and examine what the decree would actually do.
+**An independent state advocacy office may sue the responsible state officials to end a continuing denial of its own federal right of access to records.** Seven Justices join Thomas’s opinion. Under *Ex parte Young*, the court asks whether the complaint alleges a continuing violation of federal law by an officer who can remedy it and whether the requested decree would operate prospectively. A public plaintiff must have capacity to sue under the law governing it and a concrete interest adverse to the defendants. An office empowered to litigate independently of the officials it sues has that capacity. The court must also respect the means of enforcement Congress chose and examine what the decree would actually do.
 
 The Developmental Disabilities Assistance and Bill of Rights Act and the Protection and Advocacy for Individuals with Mental Illness Act require a participating State to designate an independent protection and advocacy system. It may designate a private organization or a public office. The Acts authorize the system to investigate reported abuse or neglect or act on probable cause, give it access to records in defined circumstances and authorize it to seek legal remedies. Federal oversight and the possibility of withdrawing funds leave that authority intact. Virginia chose a public office, empowered it to litigate independently and allowed it its own counsel. Officials with control over the requested records continue to withhold them on grounds of state peer-review confidentiality. That refusal injures the Office’s own federal interest. An order directing the officers to afford access can end the injury today even though the events under investigation are past.
 
@@ -606,7 +606,7 @@ Virginia’s interest in directing its government warrants examining whether a f
 
 ## Law After Decision
 
-When an independent public office has authority to litigate and federal law grants it investigative access, its status as an arm of the State does not immunize officials who are presently withholding records from it. The claim must present a genuine dispute over the office’s own federal right, and the particular officials sued must be able to end the alleged violation. The decree may compel future compliance within the federal statute’s terms. Federal jurisdiction depends on the Office’s own federal right and its legal independence from the officials it sues.
+When an independent public office has authority to litigate and federal law grants it investigative access, its status as an arm of the State does not immunize officials who are presently withholding records from it. The claim must present a genuine dispute over the office’s own federal right, and the particular officials sued must be able to end the alleged violation. The decree may compel future compliance within the federal statute’s terms. Here federal jurisdiction rests on the Office’s own federal right and its legal independence from the officials it sues. An office without that independence would have to establish its capacity to sue and its adversity to the officials under the law governing it; whether such an office may sue remains open.
 
 ## Separate Writings
 
@@ -717,19 +717,17 @@ The Court reverses the Federal Circuit and directs dismissal of the later-filed 
 
 | Writing | Author | Joins and scope |
 | --- | --- | --- |
-| Signed lead | Stone-Zsela | Stone-Zsela, Breyer, Roberts and Sotomayor join Parts I and II, including the author. Scalia, Kennedy and Thomas join Part II only. Part II is the opinion of the Court. |
+| Signed lead | Stone-Zsela | Stone-Zsela, Breyer, Roberts and Sotomayor join Parts I and II, including the author. Part I would retain the requirement that both the operative facts and the practical relief overlap. Scalia, Kennedy and Thomas join Part II only. Part II is the opinion of the Court. |
 | Concurrence in part and in the judgment | Scalia | Kennedy and Thomas join in full. All three join Part II’s application and dismissal. They would also overrule the requirement of remedial overlap. |
 | Dissent | Ginsburg | No joins. She agrees in her dissent with retaining both statutory requirements and dissents from dismissing the entire compensation action. |
 
 ## Holdings
 
-**The two suits sought money for the same alleged shortfall.** Seven Justices join Stone-Zsela in Part II. They agree that when the same claimant already has a suit against the United States pending in another court, 28 U.S.C. §1500 bars the later Court of Federal Claims action if both rest on substantially the same operative facts and the relief sought in the first could make good a material part of the loss claimed in the second. That combination is sufficient for dismissal. The Justices divide over whether overlapping relief is necessary in every case.
+**The two suits sought money for the same alleged shortfall.** Seven Justices, including Stone-Zsela, join Part II. They agree that when the same claimant already has a suit against the United States pending in another court, 28 U.S.C. §1500 bars the later Court of Federal Claims action if both rest on substantially the same operative facts and the relief sought in the first could make good a material part of the loss claimed in the second. That combination is sufficient for dismissal. The Justices divide over whether overlapping relief is necessary in every case.
 
 Under *Keene Corp. v. United States*, the comparison is made when the second complaint is filed. Both complaints alleged that the federal trustees had failed to keep and render accurate accounts of the Nation’s assets. The district complaint requested an accounting and correction of the accounts, including restitution or disgorgement. The Nation acknowledged that if assets belonging to it were missing from the books, a court might order their restoration. The compensation complaint asked for a finding of liability and damages for losses caused by the same alleged failure, among other breaches. Replacing a missing sum in the trust would make good at least part of the shortfall that the damages demand seeks to recover. The Federal Circuit’s distinction between equity and damages overlooks that practical effect. An accounting alone could tell the Nation what happened to its property without compensating it. Its complaint asked for both the information and monetary restoration.
 
 The Nation seeks to preserve the later action while the accounting proceeds. But the jurisdictional defect attaches to the compensation claim as it stood at filing. Its demand included the same accounting loss for which restoration was already sought. Trimming a prayer later cannot give the court authority over a claim it lacked power to hear at inception. The pleadings provide no separately identified compensation claim for a distinct loss on which to retain this action. A stay would postpone the exercise of jurisdiction the court lacks.
-
-**The rule for suits seeking genuinely different relief remains the rule of *United States v. Loveladies Harbor, Inc.*** Part I, joined by Stone-Zsela, Breyer, Roberts and Sotomayor, would retain the requirement that both the operative facts and the practical relief overlap. Ginsburg agrees on that rule in dissent. In *Loveladies Harbor*, setting aside a permit denial could restore the owner’s ability to use its land. Compensation for a denial left in place would pay for a deprivation already suffered. Congress assigned the two forms of relief to different courts. Shared evidence or the expense of a second proceeding does not make either remedy satisfy the demand for the other. The Government can obtain dismissal here under the existing statutory construction, which already reaches a demand for the same recovery in different terms.
 
 ## Precedent Treatment
 

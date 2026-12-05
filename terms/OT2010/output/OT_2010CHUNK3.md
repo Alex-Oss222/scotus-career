@@ -493,19 +493,21 @@ Merits decision, April 4, 2011
 
 Decided on full merits submission. On certiorari to the Seventh Circuit. After his second domestic-battery conviction, Skoien kept a shotgun and used it to hunt deer while on probation. His conditional guilty plea preserved his claim that the federal ban on private firearm possession could not constitutionally be applied to him. The en banc court affirmed. Skoien seeks reversal of the conviction.
 
-All nine Justices participated at submission and decision.
+Eight Justices participated at submission and decision.
 
 #### Judgment
 
-**Judgment sustaining the conviction for possession of the shotgun affirmed, 7–2.**
+**Judgment sustaining the conviction for possession of the shotgun affirmed, 6–2.**
 
-**Supporting:** Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+**Supporting:** Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor.
 
 **Opposing:** Scalia and Thomas.
 
+**Not participating:** Kagan. No reason was publicly stated.
+
 #### Opinions
 
-BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and KENNEDY, GINSBURG, ROBERTS, SOTOMAYOR, and KAGAN, JJ., joined. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined.
+BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and KENNEDY, GINSBURG, ROBERTS, and SOTOMAYOR, JJ., joined. SCALIA, J., filed a dissenting opinion, in which THOMAS, J., joined.
 
 #### Holding
 
@@ -574,7 +576,7 @@ THOMAS, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and
 
 #### Holding
 
-**An independent state advocacy office may sue the responsible state officials to end a continuing denial of its own federal right of access to records.** Under *Ex parte Young*, the court asks whether the complaint alleges a continuing violation of federal law by an officer who can remedy it and whether the requested decree would operate prospectively. A public plaintiff must have independent authority to sue and a concrete interest adverse to the defendants. The court must also respect the means of enforcement Congress chose and examine what the decree would actually do.
+**An independent state advocacy office may sue the responsible state officials to end a continuing denial of its own federal right of access to records.** Under *Ex parte Young*, the court asks whether the complaint alleges a continuing violation of federal law by an officer who can remedy it and whether the requested decree would operate prospectively. A public plaintiff must have capacity to sue under the law governing it and a concrete interest adverse to the defendants. An office empowered to litigate independently of the officials it sues has that capacity. The court must also respect the means of enforcement Congress chose and examine what the decree would actually do.
 
 The Developmental Disabilities Assistance and Bill of Rights Act and the Protection and Advocacy for Individuals with Mental Illness Act require a participating State to designate an independent protection and advocacy system. It may designate a private organization or a public office. The Acts authorize the system to investigate reported abuse or neglect or act on probable cause, give it access to records in defined circumstances and authorize it to seek legal remedies. Federal oversight and the possibility of withdrawing funds leave that authority intact. Virginia chose a public office, empowered it to litigate independently and allowed it its own counsel. Officials with control over the requested records continue to withhold them on grounds of state peer-review confidentiality. That refusal injures the Office’s own federal interest. An order directing the officers to afford access can end the injury today even though the events under investigation are past.
 
@@ -594,7 +596,7 @@ Virginia’s interest in directing its government warrants examining whether a f
 
 #### Law After Decision
 
-When an independent public office has authority to litigate and federal law grants it investigative access, its status as an arm of the State does not immunize officials who are presently withholding records from it. The claim must present a genuine dispute over the office’s own federal right, and the particular officials sued must be able to end the alleged violation. The decree may compel future compliance within the federal statute’s terms. Federal jurisdiction depends on the Office’s own federal right and its legal independence from the officials it sues.
+When an independent public office has authority to litigate and federal law grants it investigative access, its status as an arm of the State does not immunize officials who are presently withholding records from it. The claim must present a genuine dispute over the office’s own federal right, and the particular officials sued must be able to end the alleged violation. The decree may compel future compliance within the federal statute’s terms. Here federal jurisdiction rests on the Office’s own federal right and its legal independence from the officials it sues. An office without that independence would have to establish its capacity to sue and its adversity to the officials under the law governing it; whether such an office may sue remains open.
 
 #### Separate Writings
 
@@ -715,19 +717,13 @@ STONE-ZSELA, C. J., announced the judgment of the Court and delivered the opinio
 | Concurrence in part and in the judgment | Scalia | Kennedy and Thomas | Agrees with Part II and dismissal | Entire concurrence. The three would overrule the requirement of remedial overlap. |
 | Dissent | Ginsburg | Wrote alone | Opposes dismissal of the entire compensation action | Agrees in dissent with retaining both statutory requirements. |
 
-#### Holdings
-
-##### Part II. The Nation’s claims
+#### Holding
 
 **The two suits sought money for the same alleged shortfall.** In Part II, the seven Justices who join the opinion of the Court agree that when the same claimant already has a suit against the United States pending in another court, 28 U.S.C. §1500 bars the later Court of Federal Claims action if both rest on substantially the same operative facts and the relief sought in the first could make good a material part of the loss claimed in the second. That combination is sufficient for dismissal. The Justices divide over whether overlapping relief is necessary in every case.
 
 Under *Keene Corp. v. United States*, the comparison is made when the second complaint is filed. Both complaints alleged that the federal trustees had failed to keep and render accurate accounts of the Nation’s assets. The district complaint requested an accounting and correction of the accounts, including restitution or disgorgement. The Nation acknowledged that if assets belonging to it were missing from the books, a court might order their restoration. The compensation complaint asked for a finding of liability and damages for losses caused by the same alleged failure, among other breaches. Replacing a missing sum in the trust would make good at least part of the shortfall that the damages demand seeks to recover. The Federal Circuit’s distinction between equity and damages overlooks that practical effect. An accounting alone could tell the Nation what happened to its property without compensating it. Its complaint asked for both the information and monetary restoration.
 
 The Nation seeks to preserve the later action while the accounting proceeds. But the jurisdictional defect attaches to the compensation claim as it stood at filing. Its demand included the same accounting loss for which restoration was already sought. Trimming a prayer later cannot give the court authority over a claim it lacked power to hear at inception. The pleadings provide no separately identified compensation claim for a distinct loss on which to retain this action. A stay would postpone the exercise of jurisdiction the court lacks.
-
-##### Suits seeking genuinely different relief
-
-**The rule for suits seeking genuinely different relief remains the rule of *United States v. Loveladies Harbor, Inc.*** The four Justices who subscribe to Part I would retain the requirement that both the operative facts and the practical relief overlap. Ginsburg agrees on that rule in dissent. In *Loveladies Harbor*, setting aside a permit denial could restore the owner’s ability to use its land. Compensation for a denial left in place would pay for a deprivation already suffered. Congress assigned the two forms of relief to different courts. Shared evidence or the expense of a second proceeding does not make either remedy satisfy the demand for the other. The Government can obtain dismissal here under the existing statutory construction, which already reaches a demand for the same recovery in different terms.
 
 #### Precedent Treatment
 
