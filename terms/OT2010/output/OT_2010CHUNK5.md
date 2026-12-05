@@ -102,7 +102,7 @@ Merits decision, May 26, 2011
 
 #### Chronology and Posture
 
-On plenary submission on certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers.
+On plenary submission on certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers. The question is whether the First Amendment permits the Commission to require such an association to register, organize, maintain records and report as a political committee, rather than requiring only disclosure of its independent expenditures and associated contributions.
 
 All nine Justices participated at submission and decision.
 
@@ -167,7 +167,7 @@ Eight Justices participated at argument and decision.
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
 
-**Not participating:** Kagan took no part.
+**Not participating:** Kagan took no part. No reason was publicly stated.
 
 #### Opinions
 
@@ -692,7 +692,7 @@ Eight Justices participated.
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Not participating:** Roberts took no part at argument or decision.
+**Not participating:** Roberts took no part at argument or decision. No reason was publicly stated.
 
 #### Opinions
 
@@ -714,7 +714,7 @@ Section 282 both presumes a patent valid and places the burden of establishing i
 
 ##### Evidence the examiner never saw
 
-New evidence can make the fixed burden easier to meet. When a party makes a proper request supported by the record, the trial court may explain that the jury can decide whether the examiner lacked material evidence and, if so, what additional weight it deserves. Such an instruction is ordinarily appropriate on a supported request. Its terms depend on the case. The examiner's failure to consider evidence can weaken the factual basis for the grant. It does not change the required degree of persuasion each time a party presents an item outside the patent file.
+New evidence can make the fixed burden easier to meet. When a party makes a proper request supported by the record, the trial court may explain that the jury can decide whether the examiner lacked material evidence and, if so, what additional weight it deserves. The terms of any such instruction depend on the case. The examiner's failure to consider evidence can weaken the factual basis for the grant. It does not change the required degree of persuasion each time a party presents an item outside the patent file.
 
 Under *Pfaff*, the actual claimed invention must have been both on sale in the United States and ready for patenting before the statutory cutoff. An enabling description can establish readiness without a working prototype. The parties agreed that i4i sold S4 before the critical date. They disputed whether that product embodied the claimed invention. Under *Markman*, the court construes the claim and the factfinder determines what the product actually contained. The examiner never considered S4. A jury could give that fact and the evidence about S4 their full weight while applying the usual standard. Microsoft requested a preponderance instruction and preserved its objection to the higher burden. It never requested an instruction on evidentiary weight in the trial court. Raising that different point in reply supplies no basis for a new trial.
 
@@ -770,15 +770,15 @@ They would uphold the enhancement on the granted challenge. The firearm convicti
 
 #### Opinions
 
-GINSBURG, J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I and II and an opinion with respect to Parts III-A and III-B. SOTOMAYOR, J., and SCALIA, J., filed opinions concurring in part and in the judgment. KENNEDY, J., and THOMAS, J., filed opinions dissenting in part.
+GINSBURG, J., announced the judgment of the Court and delivered the opinion of the Court with respect to Parts I and II and an opinion with respect to Parts III-A and III-B. SOTOMAYOR, J., and SCALIA, J., filed opinions concurring in part and in the judgment. KENNEDY, J., and THOMAS, J., filed opinions concurring in part and dissenting.
 
 | Writing | Author | Joined by | Relationship to judgment | Scope joined |
 |---|---|---|---|---|
 | Opinion announcing the judgment | Ginsburg | Stone-Zsela and Kagan in full. Sotomayor in Parts I, II and III-A. Kennedy, Breyer and Roberts in Parts I and II. Scalia and Thomas in Part I. | Reverses and remands for resentencing. | All nine join Part I identifying the offense. Seven join Part II on the two-part comparison, four join Part III-A on kind, and three join Part III-B on degree. |
 | Concurrence in part and in the judgment | Sotomayor | — | Votes to reverse. | Joins Parts I, II and III-A. Finds comparable risk in degree. |
 | Concurrence in part and in the judgment | Scalia | — | Votes for resentencing. | Joins Part I. Relies on the burglary comparison and lenity. |
-| Dissent in part | Kennedy | Breyer and Roberts in full. Thomas as to injury risk. | All four would affirm. | Breyer and Roberts join on kind and degree. Thomas joins only the assessment of injury risk. |
-| Separate dissent in part | Thomas | — | Would affirm. | Joins Part I of the lead opinion and the degree-of-risk portion of Kennedy’s dissent. The risk comparison is sufficient for him. |
+| Concurrence in part and dissent | Kennedy | Breyer and Roberts in full. Thomas as to injury risk. | All four would affirm. | Breyer and Roberts join on kind and degree. Thomas joins only the assessment of injury risk. |
+| Separate concurrence in part and dissent | Thomas | — | Would affirm. | Joins Part I of the lead opinion and the degree-of-risk portion of Kennedy’s dissent. The risk comparison is sufficient for him. |
 
 #### Controlling Law and Grounds for the Judgment
 
@@ -817,9 +817,9 @@ Sykes’s basic flight conviction cannot count as the third predicate for his en
 
 **Scalia, concurring in part and in the judgment.** Where no listed crime supplies a closer parallel, Scalia uses completed burglary as the risk benchmark, as in his separate writing in *Chambers*. The record gives no satisfactory reason to conclude that simple flight ordinarily exposes another person to at least the danger of confronting a burglar. Statistics covering aggravated conduct cannot resolve that doubt. Under *Ladner*, serious uncertainty remaining after construction of a criminal law is resolved in the accused's favor. That rule supplies a statutory ground for resentencing.
 
-**Kennedy, joined by Breyer and Roberts, dissenting in part.** The officer has already confronted the driver by ordering a stop. Using a moving vehicle to evade that officer keeps the immediate contest going. Interception endangers the officer, passengers, other motorists and pedestrians during the offense. That risk is at least comparable to a confrontation in burglary. The conduct is also purposeful, violent and aggressive in the sense relevant to *Begay*: the driver deliberately turns an ongoing stop into a pursuit. Unlike the passive absence in *Chambers*, the danger does not depend on a subsequent attempt to arrest an absent offender. The separate state risk element does not prevent a dangerous chase from being prosecuted as simple flight. The dissent would affirm without resting its conclusion on an Indiana-specific numerical injury rate.
+**Kennedy, joined by Breyer and Roberts, concurring in part and dissenting.** The officer has already confronted the driver by ordering a stop. Using a moving vehicle to evade that officer keeps the immediate contest going. Interception endangers the officer, passengers, other motorists and pedestrians during the offense. That risk is at least comparable to a confrontation in burglary. The conduct is also purposeful, violent and aggressive in the sense relevant to *Begay*: the driver deliberately turns an ongoing stop into a pursuit. Unlike the passive absence in *Chambers*, the danger does not depend on a subsequent attempt to arrest an absent offender. The separate state risk element does not prevent a dangerous chase from being prosecuted as simple flight. The dissent would affirm without resting its conclusion on an Indiana-specific numerical injury rate.
 
-**Thomas, dissenting in part.** Thomas joins Kennedy’s assessment of the danger but reads the residual clause to ask whether the offense ordinarily presents a serious potential risk of physical injury comparable to a listed crime. The text does not make purpose, violence and aggression a second prerequisite. The elements put the officer and motorist in an existing encounter. Pursuit evidence confirms the evident danger of continuing the flight in a vehicle. Because he finds the risk comparison satisfied, he would uphold the sentence.
+**Thomas, concurring in part and dissenting.** Thomas joins Kennedy’s assessment of the danger but reads the residual clause to ask whether the offense ordinarily presents a serious potential risk of physical injury comparable to a listed crime. The text does not make purpose, violence and aggression a second prerequisite. The elements put the officer and motorist in an existing encounter. Pursuit evidence confirms the evident danger of continuing the flight in a vehicle. Because he finds the risk comparison satisfied, he would uphold the sentence.
 
 #### Source Notes
 
@@ -850,7 +850,7 @@ Eight Justices participated.
 | Talk America, No. 10-313 | Sixth Circuit judgment reversed and case remanded, 8–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | Give effect to the Michigan order for the existing facilities used for technically feasible interconnection. |
 | Isiogu, No. 10-329 | Same judgment reversed and case remanded, 8–0 | The same eight Justices | The same Michigan order applies. |
 
-**Not participating:** Kagan took no part at argument or decision.
+**Not participating:** Kagan took no part at argument or decision. No reason was publicly stated.
 
 #### Opinions
 

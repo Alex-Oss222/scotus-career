@@ -6,7 +6,7 @@
 
 ### Event, law entering and participation
 
-Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers.
+Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers. The question is whether the First Amendment permits the Commission to require such an association to register, organize, maintain records and report as a political committee, rather than requiring only disclosure of its independent expenditures and associated contributions.
 
 All nine Justices participated at submission and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
 
@@ -76,7 +76,7 @@ All eight Associates support affirming the application of registration, designat
 
 ## Event
 
-Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers.
+Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers. The question is whether the First Amendment permits the Commission to require such an association to register, organize, maintain records and report as a political committee, rather than requiring only disclosure of its independent expenditures and associated contributions.
 
 ## Participation
 

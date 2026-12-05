@@ -244,7 +244,7 @@ Yellowstone River Compact, arts. II(G), II(H), V(A) and V(B), 65 Stat. 663, 665โ
 <!-- source-record: apex-oil-co-v-united-states_merits_2011-05-16.md -->
 ## Event
 
-*Apex Oil Co., Inc. v. United States*, No. 09-1023. On certiorari to the United States Court of Appeals for the Seventh Circuit. Submitted for plenary decision. Decided May 16, 2011. The question is whether Apex's Chapter 11 discharge relieved it of a cleanup injunction because performing the work would require substantial expenditures.
+*Apex Oil Co., Inc. v. United States*, No. 09-1023. On certiorari to the United States Court of Appeals for the Seventh Circuit. Submitted for plenary decision. Decided May 16, 2011. Apex asserts that its Chapter 11 discharge relieved it of the cleanup injunction. The question is whether an injunction requiring a reorganized debtor to remediate continuing environmental contamination constitutes a dischargeable claim under 11 U.S.C. ยง101(5)(B) when compliance requires substantial expenditures but the statute authorizing the injunction provides no alternative right to monetary payment.
 
 ## Participation
 

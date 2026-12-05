@@ -71,7 +71,7 @@ The cases return to the Ninth Circuit to implement partial vacatur. Its constitu
 <!-- source-record: keating-v-federal-election-commission_merits_2011-05-26.md -->
 ## Event
 
-Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers.
+Keating v. Federal Election Commission, No. 10-145. Decided May 26, 2011, on plenary submission. On certiorari to the D.C. Circuit, sitting en banc. SpeechNow.org is an unincorporated association funded voluntarily by individuals for the sole purpose of making independent electoral expenditures. The court of appeals invalidated the individual contribution ceiling but sustained the separate organizational and reporting requirements. Keating challenges those requirements. The group accepts independent-expenditure reports and disclaimers. The question is whether the First Amendment permits the Commission to require such an association to register, organize, maintain records and report as a political committee, rather than requiring only disclosure of its independent expenditures and associated contributions.
 
 ## Participation
 
@@ -131,7 +131,7 @@ Ashcroft v. al-Kidd, No. 10-98. Argued March 2, 2011. Decided May 31, 2011. On c
 
 ## Participation
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
@@ -434,7 +434,7 @@ Securities Exchange Act of 1934 §10(b), 15 U.S.C. §§78j(b), 78u-4(b)(4). 17 C
 <!-- source-record: fox-v-vice_merits_2011-06-06.md -->
 ## Event
 
-Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. It nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
+Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. The district court nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
 
 ## Participation
 
@@ -624,7 +624,7 @@ Microsoft Corp. v. i4i Limited Partnership, No. 10-290. Argued April 18, 2011. D
 
 ## Participation
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan participated. Roberts took no part at argument or decision.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan participated. Roberts took no part at argument or decision. No reason was publicly stated.
 
 ## Public Action
 
@@ -648,7 +648,7 @@ The judgment of the Federal Circuit is affirmed, 8–0. Supporting: Stone-Zsela,
 
 Section 282 both presumes a patent valid and places the burden of establishing invalidity on the party asserting it. Congress used a phrase with an established meaning in patent litigation. Before the 1952 Act, *Radio Corp. of America v. Radio Engineering Laboratories* required convincing evidence to overcome an issued patent, including when the examiner lacked the evidence later given at trial. Reading the statute as merely allocating an ordinary civil burden would discard an important part of that settled usage. Nothing in the Act supplies a different burden for previously unseen evidence. *KSR* applied the heightened burden on an obviousness defense while deciding the ultimate legal issue independently. The same distinction governs the on-sale defense here.
 
-**Evidence the examiner never saw.** New evidence can make the fixed burden easier to meet. When a party makes a proper request supported by the record, the trial court may explain that the jury can decide whether the examiner lacked material evidence and, if so, what additional weight it deserves. Such an instruction is ordinarily appropriate on a supported request. Its terms depend on the case. The examiner's failure to consider evidence can weaken the factual basis for the grant. It does not change the required degree of persuasion each time a party presents an item outside the patent file.
+**Evidence the examiner never saw.** New evidence can make the fixed burden easier to meet. When a party makes a proper request supported by the record, the trial court may explain that the jury can decide whether the examiner lacked material evidence and, if so, what additional weight it deserves. The terms of any such instruction depend on the case. The examiner's failure to consider evidence can weaken the factual basis for the grant. It does not change the required degree of persuasion each time a party presents an item outside the patent file.
 
 Under *Pfaff*, the actual claimed invention must have been both on sale in the United States and ready for patenting before the statutory cutoff. An enabling description can establish readiness without a working prototype. The parties agreed that i4i sold S4 before the critical date. They disputed whether that product embodied the claimed invention. Under *Markman*, the court construes the claim and the factfinder determines what the product actually contained. The examiner never considered S4. A jury could give that fact and the evidence about S4 their full weight while applying the usual standard. Microsoft requested a preponderance instruction and preserved its objection to the higher burden. It never requested an instruction on evidentiary weight in the trial court. Raising that different point in reply supplies no basis for a new trial.
 
@@ -704,8 +704,8 @@ The Seventh Circuit’s judgment is reversed and the case remanded for resentenc
 | Signed lead | Ginsburg | Stone-Zsela, Ginsburg and Kagan subscribe in full. Part I, the identification of the prior offense, has all nine. Kennedy, Breyer, Roberts and Sotomayor also join Part II, the existing two-part comparison. Sotomayor also joins Part III-A on the failure of the comparison in kind. Part III-B on degree has the three full subscribers. |
 | Concurrence in part and in the judgment | Sotomayor | Alone. Joins Parts I, II and III-A. Finds comparable risk in degree. |
 | Concurrence in part and in the judgment | Scalia | Alone. Joins Part I and votes for resentencing on his burglary comparison and lenity ground. |
-| Dissent in part | Kennedy | Breyer and Roberts join in full. Thomas joins the dissent’s assessment of injury risk. All four support affirmance. |
-| Separate dissent in part | Thomas | Alone. Joins Part I of the lead and the degree-of-risk portion of Kennedy’s dissent. The risk comparison is sufficient for him. |
+| Concurrence in part and dissent | Kennedy | Breyer and Roberts join in full. Thomas joins the dissent’s assessment of injury risk. All four support affirmance. |
+| Separate concurrence in part and dissent | Thomas | Alone. Joins Part I of the lead and the degree-of-risk portion of Kennedy’s dissent. The risk comparison is sufficient for him. |
 
 ## Holdings
 
@@ -738,9 +738,9 @@ Sykes’s basic flight conviction cannot count as the third predicate for his en
 
 **Scalia, concurring in part and in the judgment.** Where no listed crime supplies a closer parallel, Scalia uses completed burglary as the risk benchmark, as in his separate writing in *Chambers*. The record gives no satisfactory reason to conclude that simple flight ordinarily exposes another person to at least the danger of confronting a burglar. Statistics covering aggravated conduct cannot resolve that doubt. Under *Ladner*, serious uncertainty remaining after construction of a criminal law is resolved in the accused's favor. That rule supplies a statutory ground for resentencing.
 
-**Kennedy, joined by Breyer and Roberts, dissenting in part.** The officer has already confronted the driver by ordering a stop. Using a moving vehicle to evade that officer keeps the immediate contest going. Interception endangers the officer, passengers, other motorists and pedestrians during the offense. That risk is at least comparable to a confrontation in burglary. The conduct is also purposeful, violent and aggressive in the sense relevant to *Begay*: the driver deliberately turns an ongoing stop into a pursuit. Unlike the passive absence in *Chambers*, the danger does not depend on a subsequent attempt to arrest an absent offender. The separate state risk element does not prevent a dangerous chase from being prosecuted as simple flight. The dissent would affirm without resting its conclusion on an Indiana-specific numerical injury rate.
+**Kennedy, joined by Breyer and Roberts, concurring in part and dissenting.** The officer has already confronted the driver by ordering a stop. Using a moving vehicle to evade that officer keeps the immediate contest going. Interception endangers the officer, passengers, other motorists and pedestrians during the offense. That risk is at least comparable to a confrontation in burglary. The conduct is also purposeful, violent and aggressive in the sense relevant to *Begay*: the driver deliberately turns an ongoing stop into a pursuit. Unlike the passive absence in *Chambers*, the danger does not depend on a subsequent attempt to arrest an absent offender. The separate state risk element does not prevent a dangerous chase from being prosecuted as simple flight. The dissent would affirm without resting its conclusion on an Indiana-specific numerical injury rate.
 
-**Thomas, dissenting in part.** Thomas joins Kennedy’s assessment of the danger but reads the residual clause to ask whether the offense ordinarily presents a serious potential risk of physical injury comparable to a listed crime. The text does not make purpose, violence and aggression a second prerequisite. The elements put the officer and motorist in an existing encounter. Pursuit evidence confirms the evident danger of continuing the flight in a vehicle. Because he finds the risk comparison satisfied, he would uphold the sentence.
+**Thomas, concurring in part and dissenting.** Thomas joins Kennedy’s assessment of the danger but reads the residual clause to ask whether the offense ordinarily presents a serious potential risk of physical injury comparable to a listed crime. The text does not make purpose, violence and aggression a second prerequisite. The elements put the officer and motorist in an existing encounter. Pursuit evidence confirms the evident danger of continuing the flight in a vehicle. Because he finds the risk comparison satisfied, he would uphold the sentence.
 
 ## Procedure After Action
 
@@ -759,7 +759,7 @@ Talk America, Inc. v. Michigan Bell Telephone Co., No. 10-313, and Isiogu v. Mic
 
 ## Participation
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision. No reason was publicly stated.
 
 ## Public Action
 

@@ -9,7 +9,7 @@ On certiorari to the Seventh Circuit, 579 F.3d 734. Apex presents the legal effe
 
 ## Participation and the Chief's position
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated on full merits submission and at decision. The argument date is unestablished. Stone-Zsela approves affirmance because the Government holds no right in this action to receive money instead of abatement. Apex can arrange performance. EPA oversees the work and the district court retains implementation authority. This ground preserves *Kovacs* where dispossession has converted compliance into a money demand and confines *Meghrig* to its own statutory setting. The Chief joins throughout. No fallback used.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated on full merits submission and at decision. The argument date is unestablished. Stone-Zsela approves affirmance because the Government holds no right in this action to receive money instead of abatement. Apex can arrange performance. EPA oversees the work and the district court retains implementation authority. This ground preserves *Kovacs* where dispossession has converted compliance into a money demand and applies *Meghrig*'s distinction between completed and continuing harm. The Chief joins throughout. No fallback used.
 
 ## Opinion form, compatibility and assignment
 
@@ -77,7 +77,7 @@ There is no merits departure to attribute to a Justice and no separate Associate
 
 ## Event
 
-*Apex Oil Co., Inc. v. United States*, No. 09-1023. On certiorari to the United States Court of Appeals for the Seventh Circuit. Submitted for plenary decision. Decided May 16, 2011. The question is whether Apex's Chapter 11 discharge relieved it of a cleanup injunction because performing the work would require substantial expenditures.
+*Apex Oil Co., Inc. v. United States*, No. 09-1023. On certiorari to the United States Court of Appeals for the Seventh Circuit. Submitted for plenary decision. Decided May 16, 2011. Apex asserts that its Chapter 11 discharge relieved it of the cleanup injunction. The question is whether an injunction requiring a reorganized debtor to remediate continuing environmental contamination constitutes a dischargeable claim under 11 U.S.C. §101(5)(B) when compliance requires substantial expenditures but the statute authorizing the injunction provides no alternative right to monetary payment.
 
 ## Participation
 

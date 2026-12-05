@@ -8,7 +8,7 @@
 
 Talk America, Inc. v. Michigan Bell Telephone Co., No. 10-313, and Isiogu v. Michigan Bell Telephone Co., No. 10-329. Argued March 30, 2011. Decided June 9, 2011. On certiorari to the Sixth Circuit. Michigan directed Michigan Bell to provide existing entrance facilities to competitors at cost-based rates when used to interconnect networks. The Sixth Circuit held that the Federal Communications Commission’s withdrawal of compulsory access to these facilities as unbundled network elements also displaced the state order. Talk America and the Michigan commissioners petitioned separately for review of that judgment.
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision. No reason was publicly stated.
 
 October Term 2010. Six constitute a quorum. A majority of the participating Court requires five. The applicable law is that effective before 2011-06-09. The preflight and its dated entering-law selections identify the governing propositions and their effective authorities.
 
@@ -80,7 +80,7 @@ Talk America, Inc. v. Michigan Bell Telephone Co., No. 10-313, and Isiogu v. Mic
 
 ## Participation
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated. Kagan took no part at argument or decision. No reason was publicly stated.
 
 ## Public Action
 

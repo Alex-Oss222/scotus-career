@@ -6,7 +6,7 @@
 
 ### Event, law entering and participation
 
-Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. It nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
+Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. The district court nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
 
 Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision.
 
@@ -66,7 +66,7 @@ Scalia and Kennedy distinguish eligibility from recoverable costs under *Farrar*
 
 ## Event
 
-Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. It nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
+Fox v. Vice, No. 10-114. Argued March 22, 2011. Decided June 6, 2011. On certiorari to the Fifth Circuit. Fox sued Vice and the town over conduct in an election for police chief, asserting federal civil-rights and state-law claims. The defendants removed the case. After Fox conceded the federal claims, the district court dismissed them with prejudice and returned the surviving state claims to state court. Vice died during the litigation. His executor represents his estate. The district court nevertheless awarded the defendants all their fees, including discovery expenses useful in state court. The Fifth Circuit affirmed. The questions are whether a defendant can recover fees in a suit containing both frivolous and nonfrivolous claims and what part of its bill it can recover.
 
 ## Participation
 

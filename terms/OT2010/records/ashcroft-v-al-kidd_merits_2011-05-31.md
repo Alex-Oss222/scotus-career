@@ -8,7 +8,7 @@
 
 Ashcroft v. al-Kidd, No. 10-98. Argued March 2, 2011. Decided May 31, 2011. On certiorari to the Ninth Circuit, which affirmed the refusal to dismiss Abdullah al-Kidd’s personal damages claim against former Attorney General John Ashcroft. Al-Kidd alleged that Ashcroft authorized witness warrants to detain suspects for investigation. Officers arrested him in March 2003 before he boarded an international flight. He spent sixteen days in custody and was never called to testify in the identified prosecution. The Court granted review of absolute and qualified immunity on the policy claim. Liability for misstatements in the warrant application was excluded from the grant.
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part. No reason was publicly stated.
 
 October Term 2010. Six constitute a quorum. A majority of the participating Court requires five. The applicable law is that effective before 2011-05-31. The preflight and its dated entering-law selections identify the governing propositions and their effective authorities.
 
@@ -89,7 +89,7 @@ Ashcroft v. al-Kidd, No. 10-98. Argued March 2, 2011. Decided May 31, 2011. On c
 
 ## Participation
 
-Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part.
+Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
