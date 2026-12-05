@@ -621,13 +621,13 @@ Argued October 12, 2010. Eight Justices participated at argument and decision. O
 
 #### Opinions
 
-SOTOMAYOR, J., delivered the opinion of the Court, in which SCALIA, KENNEDY, THOMAS, BREYER, and ROBERTS, JJ., joined in full, and in which STONE-ZSELA, C. J., joined in part. GINSBURG, J., filed an opinion concurring in the judgment.
+SOTOMAYOR, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and SCALIA, KENNEDY, THOMAS, BREYER, and ROBERTS, JJ., joined in full. GINSBURG, J., filed an opinion concurring in the judgment.
 
 | Writing or portion | Agreement | Relationship to judgment |
 |---|---|---|
-| Plea-choice standard and its distinction from trial-confession error | The Chief Justice and the six Justices joining the full opinion | The probable decision to reject the offer and stand trial governs plea prejudice. |
+| Plea-choice standard and its distinction from trial-confession error | The seven Justices joining the opinion | The probable decision to reject the offer and stand trial governs plea prejudice. |
 | Prejudice | The same seven Justices | Independently sufficient ground for reversal. Oregon could reasonably find no probable choice of trial. |
-| Performance | The six Justices joining the full opinion | Independently sufficient ground for reversal. Oregon could reasonably find counsel’s advice competent. |
+| Performance | The same seven Justices | Independently sufficient ground for reversal. Oregon could reasonably find counsel’s advice competent. |
 | Ginsburg concurrence | Ginsburg alone | Judgment only. On independent review Moore failed to show he would have chosen trial. |
 
 #### Controlling Propositions and Authority

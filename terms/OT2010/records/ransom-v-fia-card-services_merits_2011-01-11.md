@@ -122,7 +122,7 @@ Ransom may submit a plan that accounts for his projected disposable income witho
 
 | Writing | Author | Agreement | Relationship to judgment | Scope |
 |---|---|---|---|---|
-| Signed lead | Kagan | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | Affirm | The applicable expense category, statutory starting figure and treatment of a prospective change. |
+| Signed lead | Kagan | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor | Affirm | The applicable expense category, statutory starting figure and treatment of a prospective change. |
 | Concurrence | Stone-Zsela | Alone | Joins the Court’s opinion and judgment | Scheduled amount once a qualifying obligation exists. |
 | Dissent | Scalia | Alone | Would reverse and remand | Use the one-car allowance even when the car is paid off. |
 
