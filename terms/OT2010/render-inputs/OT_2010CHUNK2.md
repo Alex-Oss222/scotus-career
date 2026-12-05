@@ -23,13 +23,13 @@ The Court reverses the judgment dismissing CSX’s challenge and remands for fur
 
 | Writing | Author | Agreement and scope |
 | --- | --- | --- |
-| Signed lead | Kennedy | The seven Justices supporting reversal join in full. |
-| Concurrence | Stone-Zsela | Alone. Joins the Court and explains how he would compare carriers’ effective tax burdens. |
+| Signed lead | Kennedy | Scalia, Breyer, Roberts, Sotomayor and Kagan join in full. Stone-Zsela joins except the requirement that the railroad establish the absence of a sufficient justification. |
+| Concurrence | Stone-Zsela | Alone. Joins the Court except the justification requirement and explains how he would compare carriers’ effective tax burdens. |
 | Dissent | Thomas | Ginsburg joins in full. Both would affirm the dismissal on the ground that CSX failed to allege discrimination in comparison with commercial and industrial taxpayers generally. |
 
 ## Holdings
 
-**An exemption can be the means of discriminating against a railroad.** Under 49 U.S.C. §11501(b)(4), a rail carrier may challenge a sales or use tax on the ground that the State exempts other taxpayers. To prevail the railroad must establish that the tax imposes an unjustified disadvantage compared with taxpayers similarly situated in the relevant respects. The seven Justices joining the opinion of the Court adopt this rule and its application to CSX.
+**An exemption can be the means of discriminating against a railroad.** Under 49 U.S.C. §11501(b)(4), a rail carrier may challenge a sales or use tax on the ground that the State exempts other taxpayers. To prevail the railroad must establish that the tax imposes an unjustified disadvantage compared with taxpayers similarly situated in the relevant respects. The seven Justices joining the opinion of the Court adopt this rule and its application to CSX, except that Stone-Zsela does not join the requirement that the railroad establish the disadvantage is unjustified.
 
 Alabama taxes the railroad’s use or purchase of diesel while sparing specified motor and water carriers. The levy on CSX is the tax it challenges. The exemption explains the difference. Charging one class nothing can produce the same disadvantage as charging it a lower positive rate. The favored carrier may itself engage in interstate commerce. The prohibition reaches another discriminatory tax, without restricting the form of the preference or requiring that the tax substitute for a property tax.
 
@@ -46,7 +46,7 @@ Courts hearing a claim about a nonproperty tax must consider the exemptions that
 
 ## Separate Writings
 
-**Stone-Zsela, concurring.** A railroad should be permitted to compare its diesel purchases with those of carriers competing for the same freight. Once the railroad identifies materially comparable taxpayers and an unequal charge, the State may explain the difference. A genuinely equivalent tax on the competitor’s use of that fuel can justify an exemption. Adding up unrelated general taxes would obscure what the challenged charge does. The separate treatment of truck and water carriage requires separate evidence before the court grants or denies an injunction under §11501(c).
+**Stone-Zsela, concurring.** A railroad should be permitted to compare its diesel purchases with those of carriers competing for the same freight. Once the railroad identifies materially comparable taxpayers and an unequal charge, the State may explain the difference. He does not join the requirement that the railroad also establish the absence of a sufficient justification. A genuinely equivalent tax on the competitor’s use of that fuel can justify an exemption. Adding up unrelated general taxes would obscure what the challenged charge does. The separate treatment of truck and water carriage requires separate evidence before the court grants or denies an injunction under §11501(c).
 
 **Thomas, dissenting, joined by Ginsburg.** An exemption can be discriminatory. The missing allegation is that Alabama has disadvantaged railroads compared with the general body of commercial and industrial taxpayers. In their reading, the three specific protections and the residual prohibition serve a common design. Tying railroad treatment to the treatment of businesses with local political influence checks discriminatory taxation without giving a railroad every preference any competitor receives. *ACF Industries* illustrates the role of that common comparison. Exempting so many businesses that the railroad is singled out could state a claim. Identifying these two exempt groups under a generally applicable tax does not. They would affirm on that ground.
 
@@ -336,7 +336,7 @@ Federal Communications Commission v. AT&T Inc., No. 09-1279. Argued January 19, 
 
 ## Participation
 
-At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
@@ -391,7 +391,7 @@ The mandate removes the requirement that the FCC weigh AT&T’s institutional pr
 
 ## Participation
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
@@ -434,7 +434,7 @@ None.
 
 ## Procedure After Action
 
-On remand the Veterans Court may entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
+On remand the Veterans Court must entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
 
 ## Source Notes
 
@@ -449,7 +449,7 @@ On remand the Veterans Court may entertain the representative’s request to exc
 
 ## Participation
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 

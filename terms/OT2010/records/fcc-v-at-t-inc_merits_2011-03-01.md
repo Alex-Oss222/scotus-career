@@ -7,7 +7,7 @@
 
 Federal Communications Commission v. AT&T Inc., No. 09-1279. Argued January 19, 2011. Decided March 1, 2011. On certiorari to the Third Circuit. AT&T reported possible overbilling under a federal telecommunications program. After the FCC investigated, CompTel requested the enforcement file. The FCC protected information about individuals and certain business information. AT&T sought review, claiming a privacy interest for the company itself. The court of appeals accepted that claim as legally available and returned it to the FCC for balancing.
 
-At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part. No reason was publicly stated.
 
 Review proceeds on certiorari under 28 U.S.C. §1254(1). Six qualified members constitute a quorum. Five votes constitute a majority here.
 
@@ -97,7 +97,7 @@ Federal Communications Commission v. AT&T Inc., No. 09-1279. Argued January 19, 
 
 ## Participation
 
-At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+At argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 

@@ -7,7 +7,7 @@
 
 *Henderson v. Shinseki*, No. 09-1036. Argued December 6, 2010. Decided March 1, 2011. On certiorari to the Federal Circuit sitting en banc. The Veterans Court dismissed Henderson’s appeal from the Board of Veterans’ Appeals because he filed his notice fifteen days late. The Federal Circuit affirmed. Henderson’s authorized representative seeks review after his death. The question is whether the 120-day filing period limits the Veterans Court’s jurisdiction and thus bars it from considering an excuse for lateness.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 Review proceeds on certiorari under 28 U.S.C. §1254(1). Six qualified members constitute a quorum. Five votes constitute a majority here.
 
@@ -17,7 +17,7 @@ As of March 1, 2011, *Arbaugh* and *Reed Elsevier* distinguish procedural requir
 
 ## Chief Justice — fixed position and final joins
 
-The approved position supports the entire signed opinion. Stone-Zsela votes for reversal and remand, relying on the distinct functions of §§7252(a) and 7266(a), the nature of first judicial review of a benefits denial, and the limited reach of *Bowles*. His fixed remedy permits the Veterans Court to entertain the tolling question and, if the applicable rule allows relief, to develop the evidence needed to decide whether Henderson’s illness actually caused his delay despite diligence. Benefits review follows if the notice is timely or the delay legally excused. Treating the availability of relief as an open question preserves both the conditional remedy and his refusal to equate diagnosis with personal entitlement. No material change since approval, exercise of fallback or separate ground.
+The approved position supports the entire signed opinion. Stone-Zsela votes for reversal and remand, relying on the distinct functions of §§7252(a) and 7266(a), the nature of first judicial review of a benefits denial, and the limited reach of *Bowles*. His fixed remedy requires the Veterans Court to entertain the tolling question and, if the applicable rule allows relief, to develop the evidence needed to decide whether Henderson’s illness actually caused his delay despite diligence. Benefits review follows if the notice is timely or the delay legally excused. Treating the availability of relief as an open question preserves both the conditional remedy and his refusal to equate diagnosis with personal entitlement. No material change since approval, exercise of fallback or separate ground.
 
 ## Judgment and opinion form
 
@@ -54,7 +54,7 @@ From March 1, 2011, §7252(a) supplies the Veterans Court’s power to hear an a
 
 None.
 
-On remand the Veterans Court may entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
+On remand the Veterans Court must entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
 
 ## Sources, chronology and validation
 
@@ -102,7 +102,7 @@ Scalia and Roberts retain *Bowles* for the established system of ordinary civil 
 
 ## Participation
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
@@ -145,7 +145,7 @@ None.
 
 ## Procedure After Action
 
-On remand the Veterans Court may entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
+On remand the Veterans Court must entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
 
 ## Source Notes
 

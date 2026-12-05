@@ -42,7 +42,13 @@ The Court reverses the judgment dismissing CSX’s challenge. The lower courts m
 
 #### Opinion Topology
 
-KENNEDY, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and SCALIA, BREYER, ROBERTS, SOTOMAYOR, and KAGAN, JJ., joined. STONE-ZSELA, C. J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion, in which GINSBURG, J., joined.
+KENNEDY, J., delivered the opinion of the Court, in which SCALIA, BREYER, ROBERTS, SOTOMAYOR, and KAGAN, JJ., joined, and in which STONE-ZSELA, C. J., joined except as to the requirement that the railroad establish the absence of a sufficient justification. STONE-ZSELA, C. J., filed a concurring opinion. THOMAS, J., filed a dissenting opinion, in which GINSBURG, J., joined.
+
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court | Kennedy | Scalia, Breyer, Roberts, Sotomayor and Kagan in full. Stone-Zsela except as to the requirement that the railroad establish the absence of a sufficient justification. | Reversal and remand. | All seven join the rule that an exemption can be the means of discriminating against a railroad and its application to CSX. Six join the requirement that the railroad establish the absence of a sufficient justification. |
+| Concurrence | Stone-Zsela | Writing alone | Agrees with reversal and remand. | Joins the opinion of the Court except the justification requirement. Explains how he would compare carriers’ effective tax burdens. |
+| Dissent | Thomas | Ginsburg | Would affirm the dismissal. | CSX failed to allege discrimination in comparison with commercial and industrial taxpayers generally. |
 
 #### Holdings
 
@@ -65,7 +71,7 @@ Courts hearing a claim about a nonproperty tax must consider the exemptions that
 
 #### Separate Writings
 
-**Stone-Zsela, concurring.** A railroad should be permitted to compare its diesel purchases with those of carriers competing for the same freight. Once the railroad identifies materially comparable taxpayers and an unequal charge, the State may explain the difference. A genuinely equivalent tax on the competitor’s use of that fuel can justify an exemption. Adding up unrelated general taxes would obscure what the challenged charge does. The separate treatment of truck and water carriage requires separate evidence before the court grants or denies an injunction under §11501(c).
+**Stone-Zsela, concurring.** A railroad should be permitted to compare its diesel purchases with those of carriers competing for the same freight. Once the railroad identifies materially comparable taxpayers and an unequal charge, the State may explain the difference. He does not join the requirement that the railroad also establish the absence of a sufficient justification. A genuinely equivalent tax on the competitor’s use of that fuel can justify an exemption. Adding up unrelated general taxes would obscure what the challenged charge does. The separate treatment of truck and water carriage requires separate evidence before the court grants or denies an injunction under §11501(c).
 
 **Thomas, dissenting, joined by Ginsburg.** An exemption can be discriminatory. The missing allegation is that Alabama has disadvantaged railroads compared with the general body of commercial and industrial taxpayers. In their reading, the three specific protections and the residual prohibition serve a common design. Tying railroad treatment to the treatment of businesses with local political influence checks discriminatory taxation without giving a railroad every preference any competitor receives. *ACF Industries* illustrates the role of that common comparison. Exempting so many businesses that the railroad is singled out could state a claim. Identifying these two exempt groups under a generally applicable tax does not. They would affirm on that ground.
 
@@ -381,7 +387,7 @@ Eight Justices participated at argument and decision.
 **Reversed, 8–0.**
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.  
-**Not participating:** Kagan.
+**Not participating:** Kagan. No reason was publicly stated.
 
 The Court reverses the Third Circuit’s judgment recognizing an interest in corporate personal privacy under Exemption 7(C). The FCC may proceed on CompTel’s request under the exemptions applicable to the information in its file.
 
@@ -436,7 +442,7 @@ Eight Justices participated at argument and decision.
 **Reversed and remanded, 8–0.**
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.  
-**Not participating:** Kagan.
+**Not participating:** Kagan. No reason was publicly stated.
 
 The Federal Circuit must return the appeal to the Veterans Court for consideration of the remaining timeliness questions.
 
@@ -475,7 +481,7 @@ From March 1, 2011, §7252(a) supplies the Veterans Court’s power to hear an a
 
 #### Mandate, Remedy, and Stage
 
-On remand the Veterans Court may entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
+On remand the Veterans Court must entertain the representative’s request to excuse the late notice. It must resolve any disputed threshold issue about the availability of relief, take the evidence needed on Henderson’s diligence and the effect of his disability if those facts matter under the applicable rule, and determine whether the delay is excused. If the appeal may proceed, the Veterans Court will review the Board’s benefits decision.
 
 **End of entry: Henderson v. Shinseki, Merits decision, March 1, 2011.**
 
@@ -496,7 +502,7 @@ Eight Justices participated at argument and decision.
 **Reversed and remanded, 8–0.**
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.  
-**Not participating:** Kagan.
+**Not participating:** Kagan. No reason was publicly stated.
 
 Proctor Hospital was not entitled to judgment as a matter of law. Staub’s request to restore the verdict immediately is denied pending appellate review of the jury instruction.
 

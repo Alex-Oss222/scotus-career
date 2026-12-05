@@ -7,7 +7,7 @@
 
 *Staub v. Proctor Hospital*, No. 09-400. Argued November 2, 2010. Decided March 1, 2011. On certiorari to the Seventh Circuit, which reversed a jury verdict for Staub. The question is when an employer is responsible under the Uniformed Services Employment and Reemployment Rights Act (USERRA) for a biased supervisor’s part in another officer’s decision to fire an employee. Staub seeks restoration of his verdict.
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 Review proceeds on certiorari under 28 U.S.C. §1254(1). Six qualified members constitute a quorum. Five votes constitute a majority here.
 
@@ -112,7 +112,7 @@ Published noncontrolling position for continuity, March 1, 2011: Thomas, concurr
 
 ## Participation
 
-Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part.
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor participated at argument and decision. Justice Kagan took no part. No reason was publicly stated.
 
 ## Public Action
 
