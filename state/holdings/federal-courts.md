@@ -6418,7 +6418,7 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 **Docket or dockets:** No. 07-1356.
 **Decided:** April 29, 2009.
 
-For the effect of deliberate elicitation and the limits on impeachment, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#when-does-deliberate-elicitation-through-a-state-agent-violate-the-attached-right-to-counsel).
+For the effect of deliberate elicitation and the bar on impeachment, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#when-does-deliberate-elicitation-through-a-state-agent-violate-the-attached-right-to-counsel).
 
 ##### Could Kansas obtain Supreme Court review before retrying Ventris?
 
