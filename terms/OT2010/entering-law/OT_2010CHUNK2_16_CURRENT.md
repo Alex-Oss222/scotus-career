@@ -1,0 +1,19 @@
+# CSX Transportation, Inc. v. Alabama Department of Revenue — law effective before 2011-02-22
+
+The following completed decisions and source were effective before this event. Only legally pertinent propositions are reproduced. A decision released on the event date supplies no law here.
+
+- wilson-v-corcoran_summary-merits_2010-11-08
+- abbott-v-united-states-and-gould-v-united-states_merits_2010-11-15
+- oneida-indian-nation-foreclosure-waiver_source_2010-11-29
+- los-angeles-county-v-humphries_merits_2010-11-30
+- costco-wholesale-v-omega_merits_2010-12-13
+- Madison_County_v_Oneida_Indian_Nation_of_New_York_vacatur_and_remand_2011-01-10
+- mayo-foundation-v-united-states_merits_2011-01-11
+- ransom-v-fia-card-services_merits_2011-01-11
+- harrington-v-richter_merits_2011-01-19
+- nasa-v-nelson_merits_2011-01-19
+- premo-v-moore_merits_2011-01-19
+- chase-bank-v-mccoy_merits_2011-01-24
+- ortiz-v-jordan_merits_2011-01-24
+- swarthout-v-cooke-and-cate-v-clay_summary-reversal_2011-01-24
+- thompson-v-north-american-stainless-lp_merits_2011-01-24
