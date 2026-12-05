@@ -1,0 +1,53 @@
+# October Term 2010 · chunk 3 validation
+
+Twelve of the thirteen scheduled matters resulted in decisions, from March 21 through April 26, 2011. Cullen v. Pinholster remains pending. There are now 41 completed inventory events, one admitted source, one stopped inventory matter and 53 other open inventory matters. The eight unscheduled carryovers retain their opening stages. Rosillo-Puga v. Holder is the next scheduled event, also dated April 26.
+
+## Intake, participation and separate contexts
+
+The approved chunk splits into thirteen neutral, historical-comparison and Chief-position sections. Each Section II contains the Approved status. The published roster and participation material was checked against the October Term 2010 argument calendar and the U.S. Reports. Kagan took no part in Kasten, Astra, Stewart, Sossamon or Tohono. She participated in the Skoien merits decision; the historical petition is a different event. Felkner was submitted on the petition and response. Mills and Skoien were properly before the Court on full merits submission. Their supplied records establish no oral-argument date. All events had a quorum. Five were needed for the judicial dispositions. The four-vote petition rule and the merits majority were tested separately in Felkner.
+
+The A, B and C entering-law selections were made with the repository’s entering-law builder and include the selected governing paragraphs, including operative qualifications under limits headings, the applicable standards and the dated public current-term material. The prior-writing addendum collects the case-by-case excerpts copied by script from earlier term renders and the material published noncontrolling positions in the available final continuity notes. The earlier files consulted for separate writings were the public outputs and that block only. OT1991 and OT1992 have no final workspace continuity file at that path. The sitting author or joiner, the case, the term and the stated ground travel with the selection. The frozen area sections and subsequent reviews are the parts of the consolidated addendum used by the independent readers.
+
+A search during preflight returned unsolicited historical material concerning Felkner and Kasten in one context and Tohono in another. The affected preparers confined the affected portions to mechanical copies. A fresh neutral reader validated the supplied materials and decisional alternatives in NEUTRAL_REVIEW_A and NEUTRAL_REVIEW_C. Independent models then received those reviews and the neutral inputs without the excluded material or an account of its substance. A separate control context verified institutional facts and retrieved comparator opinions. The historical reconcilers saw the applicable frozen independent handoffs before comparison and received no Chief supplement or separate Chief petition vote. The frozen part files preserve the actual handoffs. The consolidated copies reproduce their case sections.
+
+All 99 participating Associate positions were checked individually in both stages. Each independent matter has a disposition, legal ground, supporting authority and scope of agreement for each participating Associate. Felkner’s separate Chief petition vote was neutral and was kept out of reconciliation. The vote to grant was sufficient; two Associates who preferred denial joined the unanimous summary merits judgment. The petition tally is absent from the Public Projection. The two additional grants supplied no historical Supreme Court merits votes.
+
+## Chronology and authority
+
+The dated checks are recorded in the CHRONOLOGY handoff. Same-day decisions use the law effective before the date. Earlier same-day Records count for assignment in alphabetical order. Rosillo-Puga, the April 26 matter in the adjacent chunk, had no completed disposition and supplied neither law nor an authorship count. Mills takes account of this Court’s Quill and Capital One Bank without extending tax nexus to the price of an Illinois loan. Connick uses Carter’s already-operative obvious-need rule and Humphries on attribution of municipal fault. Bryan County supplied an order for reargument, not the historical merits rule. Winn preserves Hibbs on the prior tax-jurisdiction objections and resolves the standing and pleading questions on the actual Hein and Zelman rules.
+
+The judicial question in Pinholster was refreshed in a clean context after Felkner. The latter addresses state factual findings under §2254(d)(2). California’s first petition materials included Woods; the second proffer relied on Stalberg and sought judicial notice of the earlier exhibits. Olson and Vinogradov supplied new expert opinions in federal court. The reconciled commitments tested the state evidence at its full extent. Richter, Holland and the two Williams decisions retain their distinct functions. The April refresh checks Astra against the federal access suit and the RLUIPA claim, Stewart against the damages question on April 20, and both the April 19 and April 20 rulings against the filing-date and remedial-overlap questions in Tohono. No intervening decision displaced the final two cases’ neutral premises.
+
+## Dispositions and opinion assignments
+
+Opinion form, propositions and eligible full joiners were set before assignment. The counts were recalculated for each signed lead from actual prior opinion tables. The Chief assigned the eleven signed leads. Felkner’s per curiam summary opinion and the stopped Pinholster matter supplied no counted lead. The two opinions for March 22 and the three for March 29 were counted in alphabetical case order within each date. After this chunk the cumulative counted leads are Stone-Zsela 4, Scalia 4, Kennedy 4, Thomas 4, Ginsburg 5, Breyer 4, Roberts 4, Sotomayor 4 and Kagan 4.
+
+| Date | Matter | Action and vote | Lead |
+| --- | --- | --- | --- |
+| March 21 | Felkner | Grant; reverse and remand, 9–0 on the merits | Per curiam |
+| March 21 | Mills | Affirm the as-applied injunction, 6–3 | Roberts |
+| March 22 | Kasten | Vacate and remand, 6–2 | Stone-Zsela |
+| March 22 | Matrixx | Affirm reinstatement, 9–0 | Ginsburg |
+| March 29 | Astra | Reverse, 8–0 | Kennedy |
+| March 29 | Connick | Affirm the $14 million judgment, 5–4 | Kagan |
+| March 29 | Tolentino | Vacate and remand for a hearing, 7–2 | Scalia |
+| April 4 | Arizona Christian / Garriott | Affirm both dockets, 5–4 on each disposition | Sotomayor |
+| April 4 | Pinholster | Stopped; three distinct mandates | No assignment |
+| April 4 | Skoien | Affirm, 7–2 | Breyer |
+| April 19 | Stewart | Reverse and remand, 7–1 | Thomas |
+| April 20 | Sossamon | Affirm, 6–2 | Roberts |
+| April 26 | Tohono | Reverse and remand for dismissal without prejudice, 7–1 | Stone-Zsela |
+
+## Open matter
+
+No five Justices support a common mandate in Cullen v. Pinholster. Stone-Zsela, Ginsburg, Sotomayor and Kagan would affirm the conditional penalty writ. Scalia, Kennedy, Thomas and Roberts would reverse and terminate it. Breyer would set aside the judgment and return both §2254(d)(1) applications to the Ninth Circuit for decision on the state record. The four termination votes cannot support a remand that permits the writ to survive. The four affirmance votes likewise do not reopen the question. All nine participated. Eight agree about the evidence usable at the statutory gateway; that conclusion has no independent disposition and creates no precedent in this pending case. No further action is dated or supported. The manifest retains the matter as stopped. The stopped-assembly note preserves the exact votes and grounds. No Decision Record, opinion assignment or public case entry was generated. Bobby v. Mitts must take the habeas law actually effective before its own date.
+
+## Section 15 negative-statement check
+
+Passed for Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action in all twelve decision kernels and their Public Projections. The generated Render Input reproduces the final blocks. The review distinguished legal limits and relief sought from consequences already implicit in a disposition. Kasten states the objective fair-notice standard separately from actual knowledge relevant to causation; its alternative recipient question was not fairly presented. Matrixx tests the allegations at dismissal. Tolentino directs findings about the stop and acquisition of the motor-vehicle evidence. Winn states what proof the taxpayers need on remand without unnecessarily disclaiming a disqualification. Stewart distinguishes the Office’s right to sue from whether the requested reports meet the separate Acts’ conditions; its holding does not adjudicate entitlement to particular files. Sossamon distinguishes an authorization for a private claim, a damages waiver and the different reach of the nondiscrimination provision. Tohono distinguishes seven votes for the sufficient application from the four full lead joiners and Ginsburg’s separate agreement with the pre-existing rule. The stated limits of the injunction, of the judgment on the state comparison in Felkner and of the future rehabilitation issue in Skoien follow the grounds and relief actually presented.
+
+## Mechanical and public-output checks
+
+Verified all twelve natural-key Records, exact original-decision lineage, the eleven public headings in order, identity of each controlling-holdings section to its Public Projection and exact Record-to-Render Input projection. The named judgment coalitions exhaust the participating roster on all decided components; an opponent of jurisdiction in Winn receives no vote on constitutional sufficiency. Sossamon distinguishes six judgment votes from the eight agreeing on the residual clause. The workspace preserves the public rules, published separate opinions, operative remedies and open proceedings. The neutral projection omits the Pinholster internal split. All new records and public handoffs use Stone-Zsela for the Chief’s surname.
+
+The ledger was regenerated in no-history mode. The manifest and Render Input were regenerated with the stopped matter specified. Checked relative links and natural anchors in new handoffs, signed-lead arithmetic, runtime split freshness, and byte identity for the consolidated neutral, commitments, reconciliation, participation and prior-writing handoffs. The term checker examined the synchronized Holdings, seven briefs, 95 inventory rows, three Render Inputs, 42 Records and the two previous chunk outputs. It reported zero errors and zero warnings. No version-control operation was run. The operator retains the repository commit; public rendering is a separate task.

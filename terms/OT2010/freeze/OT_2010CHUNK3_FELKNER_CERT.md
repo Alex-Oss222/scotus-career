@@ -1,0 +1,5 @@
+# Separate petition commitment · Felkner v. Jackson
+
+**No. 10-797 · March 21, 2011 · confidential petition poll.** Chief Justice Stone-Zsela, participating on the petition and response, votes to grant review of whether California unreasonably found no purposeful discrimination in the two challenged strikes. This is a final, neutrally modeled petition-stage vote.
+
+The unpublished memorandum supplies little reason to expend a plenary sitting on fact-bound comparisons. The grant of a federal writ displacing a completed state adjudication, however, presents a recurring question about the proper function of collateral review. A state court actually assessed the explanations on a closed record, and the petition places the competing comparisons squarely before the Court. The Chief would take the case on that limited question and consider disposition on the existing submissions. A grant requires four votes and commits him to no merits judgment. No further development identified in the packet calls for a hold or a remand for reconsideration.
