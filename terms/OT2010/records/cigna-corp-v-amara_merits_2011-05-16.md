@@ -9,7 +9,7 @@ On certiorari to the Second Circuit, 348 F. App'x 627, which summarily affirmed 
 
 ## Participation and the Chief's position
 
-Argued November 30, 2010. Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan participated at submission and decision. Sotomayor took no part. Stone-Zsela votes to vacate the existing statutory basis for the award, retain the class's established disclosure findings, and remand under §502(a)(3). He requires an authorized basis to change the operative instrument and proof appropriate to the specific equitable remedy. His express objection to universal individual detrimental reliance is answered by Parts II and III. Common proof is permissible when it establishes the requisite facts. He joins all parts. No fallback used.
+Argued November 30, 2010. Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan participated at submission and decision. Sotomayor took no part. No reason was publicly stated. Stone-Zsela votes to vacate the existing statutory basis for the award, retain the class's established disclosure findings, and remand under §502(a)(3). He requires an authorized basis to change the operative instrument and proof appropriate to the specific equitable remedy. His express objection to universal individual detrimental reliance is answered by Parts II and III. Common proof is permissible when it establishes the requisite facts. He joins all parts. No fallback used.
 
 ## Opinion form, compatibility and assignment
 
@@ -93,7 +93,7 @@ Scalia and Thomas agree with the benefits holding and judgment and with leaving 
 
 ## Participation
 
-Eight Justices participated. Justice Sotomayor took no part.
+Eight Justices participated. Justice Sotomayor took no part in the consideration or decision of this case. No reason was publicly stated.
 
 ## Public Action
 

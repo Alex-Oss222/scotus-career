@@ -26,7 +26,12 @@ Merits decision, April 26, 2011
 
 #### Chronology and Posture
 
-On certiorari to the United States Court of Appeals for the Tenth Circuit. Submitted for decision on the merits. Does departure strip an immigration judge of authority to reopen or reconsider a case on the judge's own initiative?
+On certiorari to the United States Court of Appeals for the Tenth Circuit. Submitted for decision on the merits.
+
+**Questions Presented**
+
+1. After Rosillo-Puga's removal, did the regulatory departure bar deprive the immigration judge of authority to reopen or reconsider the proceedings on the judge's own motion?
+2. May a reviewing court uphold the denial of Rosillo-Puga's statutory motion as untimely when the agency relied on the departure bar, and what effect does untimeliness have on his separate request for the judge to act on the judge's own motion?
 
 All nine Justices participated in the submission and decision.
 
@@ -58,7 +63,7 @@ Here the judge invoked a categorical disability and the Board adopted it. Neithe
 
 ##### The personal motion
 
-All nine Justices agree that the thirty-day period for reconsideration and ninety-day period for reopening under 8 U.S.C. §1229a(c)(6)–(7) had expired, and no exception was established. Rosillo-Puga waived administrative appeal in 2003. His May 7, 2007 filing followed execution of the order by about three and a half years. *Flores v. Ashcroft* later questioned the treatment of his Indiana conviction, but that decision neither vacated his order nor supplied a fresh filing period. *Dada* protects the statutory opportunity within its terms. It gives no personal entitlement on this filing. Whether departure bars an otherwise timely statutory motion is outside this case.
+All nine Justices agree that the thirty-day period for reconsideration and ninety-day period for reopening under 8 U.S.C. §1229a(c)(6)–(7) had expired, and no exception was established. Because the filing dates are undisputed and no exception to the statutory deadlines is at issue, a reviewing court may uphold the denial of Rosillo-Puga's statutory motion as untimely even though the agency relied on another ground, but the immigration judge must decide on remand whether to reopen or reconsider on the judge's own initiative. Rosillo-Puga waived administrative appeal in 2003. His May 7, 2007 filing followed execution of the order by about three and a half years. *Flores v. Ashcroft* later questioned the treatment of his Indiana conviction, but that decision neither vacated his order nor supplied a fresh filing period. *Dada* protects the statutory opportunity within its terms. It gives no personal entitlement on this filing. Whether departure bars an otherwise timely statutory motion is outside this case.
 
 #### Precedent Treatment
 
@@ -357,7 +362,7 @@ Eight Justices participated.
 
 **Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan.
 
-**Not participating:** Sotomayor.
+**Not participating:** Sotomayor, who took no part in the consideration or decision of this case. No reason was publicly stated.
 
 The benefits provision cannot sustain the order changing CIGNA's plan and compelling payments under the changed formula. The class retains its established findings concerning misleading disclosures and may pursue equitable relief.
 
@@ -650,8 +655,8 @@ All nine Justices participated in argument and decision.
 
 | Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
 |---|---|---|---|---|
-| General Dynamics, No. 09-1298 | Vacated and remanded, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — | The contractors cannot convert the impairment of the defense into a termination for convenience or reinstatement of the $1.2 billion award General Dynamics seeks. |
-| Boeing, No. 09-1302 | Vacated and remanded, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — | The Government cannot collect approximately $1.35 billion in progress payments by prevailing on a default whose substantial defense cannot be tried. |
+| General Dynamics, No. 09-1298 | Vacated and remanded, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — | The Government may not collect the approximately $1.35 billion in disputed progress payments from either contractor, and neither contractor may recover compensation for termination for convenience. |
+| Boeing, No. 09-1302 | Vacated and remanded, 9–0 | Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan | — | The Government may not collect the approximately $1.35 billion in disputed progress payments from either contractor, and neither contractor may recover compensation for termination for convenience. |
 
 On those interdependent demands, funds and property remain where they stood when suit began. The courts below may resolve genuinely independent grounds on permissible evidence.
 
@@ -673,7 +678,7 @@ Here the contractors contend that the Government withheld superior knowledge abo
 
 ##### Reciprocal monetary relief
 
-When a valid privilege makes a substantial defense to contractual default impossible to try and both parties' demands for affirmative recovery require resolving it, the court must withhold relief on both demands and leave the parties with the funds and property each held at the beginning of litigation. The rule concerns judicial remedies under federal procurement law. As in *Totten*, a court that cannot fairly determine the disputed undertaking leaves the contested remedy unenforced. This application follows the evidentiary inquiry required for a procurement contract.
+When a valid privilege makes a substantial defense to contractual default impossible to try and both parties' demands for affirmative recovery require resolving it, the court must withhold relief on both demands and leave the parties with the funds and property each held at the beginning of litigation. The rule concerns judicial remedies under federal procurement law. This application follows the evidentiary inquiry required for a procurement contract.
 
 A timely challenge denied the contracting officer's default determination conclusive effect. Applying the ordinary burden of proving excuse to give the Government an affirmative repayment award would let exclusion establish the Government's entitlement. Conversely, conversion to a convenience termination requires a determination that the contractors were not in default or that default was excusable. The record permits neither determination. Nor can the court use the missing proof to calculate losses from performance or anticipated profit. *Winstar* and *Hercules* require a sufficient contractual basis for a payment award. This disposition protects Boeing against recovery on the impaired claim and therefore resolves its demand for relief without deciding the Fifth Amendment question.
 
@@ -681,7 +686,7 @@ A timely challenge denied the contracting officer's default determination conclu
 
 - *United States v. Reynolds* governs formal assertion and independent judicial assessment of the privilege. Properly privileged material remains excluded even when its exclusion defeats a remedy.
 - *El-Masri v. United States* requires findings about the affected issues, substitute evidence and fair adjudication of what remains. The Court applies that inquiry to a procurement defense and the interdependent repayment demand.
-- *Totten v. United States* bars judicial enforcement of a secret espionage agreement. Its refusal to afford a remedy where fair adjudication is impossible supplies an analogy for the result after exclusion here.
+- *Totten v. United States* concerned a suit founded on a secret espionage agreement. The existence and terms of the A-12 procurement contract are public. *El-Masri* requires the court to determine whether the superior-knowledge defense can be fairly tried using nonprivileged evidence or adequate substitutes. Here it cannot. Enforcing the Government's repayment demand would defeat a substantial defense the contractors cannot present. Awarding termination-for-convenience compensation would treat that same defense as proved.
 - *Tenet v. Doe* ties the threshold espionage bar to a right whose proof requires establishing a covert undertaking. Proof of the aircraft contract itself presents no such obstacle.
 - *United States v. Winstar Corp.* requires an established contractual undertaking to support recovery against the Government. The loss of a means to try default establishes no right to convenience compensation.
 - *Hercules, Inc. v. United States* requires a legally supported undertaking before procurement risks can be charged to the Government. Exclusion of evidence creates no substitute promise to pay.
