@@ -1,0 +1,170 @@
+**Case and dockets:** Harrington v. Richter, No. 09-587
+**Event and date:** Merits decision on certiorari — 2011-01-19.
+**Result:** Ninth Circuit reversed and remanded, 8–0. The writ must be denied on the forensic-assistance claim.
+**Version / lineage:** Original decision.
+
+## Chronology, parties and reach
+
+Harrington v. Richter, No. 09-587. Argued October 12, 2010. Decided 2011-01-19. On writ of certiorari to the United States Court of Appeals for the Ninth Circuit, sitting en banc. California’s highest court summarily denied Richter’s claim that inadequate investigation of blood evidence deprived him of effective assistance at trial. The Ninth Circuit set aside the federal judgment denying relief. The Court considers whether 28 U.S.C. §2254(d) governs the summary order and whether California could reasonably reject the claim. Premo v. Moore is separately decided today and concerns advice to accept a plea. 
+
+Participating at argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part. Six constitute a quorum. 8 participated. Five votes suffice for a merits majority. 
+
+## Law entering the decision
+
+### Issue 1: Does a summary denial qualify as merits adjudication under § 2254(d), and was rejection of the Strickland claim unreasonable?
+- **Controlling Simulated Law:** Williams v. Taylor gives independent force to the contrary-to and objectively unreasonable application clauses. Wood v. Allen separates the fact of a strategic choice from the adequacy of the investigation supporting it. Knowles v. Mirzayance sustained an investigated tactical decision on its own record.
+- **Current Reusable Doctrine:** Strickland requires objectively deficient representation and a reasonable probability of a different result. Section 2254(d) adds its statutory review condition for a claim already adjudicated.
+- **Other Governing Law:** 28 U.S.C. § 2254(d). Strickland v. Washington, 466 U.S. 668 (1984). Williams v. Taylor, 529 U.S. 362 (2000).
+- **Existing Rule’s Reach:** Strickland governs investigated professional choices and prejudice at trial. Section 2254(d) governs state merits adjudications even where federal judges would assess the constitutional question differently on independent review.
+- **Open Point:** What inference follows from an unexplained rejection and whether realistic forensic investigation could have made a material difference to this verdict.
+### Issue 2: Could omission of blood-expert testimony have changed the verdict?
+- **Controlling Simulated Law:** Williams v. Taylor requires objective unreasonableness for relief under § 2254(d)(1). Strickland permits disposition on lack of prejudice without deciding deficiency.
+- **Current Reusable Doctrine:** Assess the probability of a different result against the complete trial record, including plausible rebuttal. A merely conceivable effect is insufficient.
+- **Other Governing Law:** 28 U.S.C. § 2254(d). Strickland v. Washington, 466 U.S. 668 (1984). Williams v. Taylor, 529 U.S. 362 (2000).
+- **Existing Rule’s Reach:** The effect of comparable evidence must be assessed against what a properly investigated defense would have added and the State could have answered.
+- **Open Point:** The claim was presented to the state court and the competing expert accounts permit resolution on prejudice.
+
+The issue-specific [entering-law selection](../entering-law/OT_2010CHUNK1_B.md) supplies the effective authorities and qualifications; the [dated current-term slice](../entering-law/OT_2010CHUNK1_8_CURRENT.md) identifies intervening law. 
+
+## Chief Justice’s position and compatibility
+
+The Chief’s approved judgment is reversal and remand for denial of the writ on this claim. He joins the rebuttable presumption, review of possible legally sufficient grounds anchored to the actual record and the prejudice ground. His approval distinguishes counsel’s actual investigation from legal evaluation, allows rebuttal and leaves open liability for unjustified failure to investigate decisive evidence. It supplies no additional determination that California reasonably found counsel’s preparation professionally adequate here. He therefore withholds the independent performance ground. No separate opinion is needed because the signed lead states the whole ground he adopts. No fallback.
+
+## Form, coalition and assignment
+
+Signed plenary opinion with separable statutory, performance and prejudice grounds. The six full joiners agree on both independently sufficient applications under §2254(d)(1). The Chief’s seven-vote joins do not supply a seventh performance vote. Testing professional reasonableness against the supported record preserves Sotomayor’s join without finding a conscious tactical choice. Ginsburg independently finds deficient preparation and no prejudice and concurs only in the judgment. All eight vote to reverse. Neither this case nor Premo takes entering law from the other.
+
+Stone-Zsela assigns. Count before assignment: Stone-Zsela 0, Scalia 0, Kennedy 1, Thomas 1, Ginsburg 1, Breyer 1, Roberts 0, Sotomayor 0, Kagan 1. Last signed lead counted: Ransom v. FIA Card Services, N.A., No. 09-907, 2011-01-11. Eligible authors: Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor. Balance pool: Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor. Roberts writes. Roberts can connect the antecedent question in his Cone concurrence, whether the state court decided the claim, to the two independent grounds for deference he accepted in Knowles. The distinction matters because a silent order supplies neither a finding of conscious strategy nor a reason to discard the record.
+
+## Controlling holdings
+
+**How a federal court reviews an unexplained state denial.** Stone-Zsela, Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor join this portion of the Court’s opinion. When a state court denies a properly presented federal claim without reasons, the reviewing court presumes it adjudicated the merits. A reasoned lower decision, a rule of state procedure or another reliable indication can make a different explanation more likely and overcome the presumption. Richter presented his federal ineffective-assistance claim to the California Supreme Court. Its summary denial and the procedural record supply no more likely ground than a decision on the claim.
+
+Section 2254(d) governs a claim already adjudicated on the merits. As *Early v. Packer* explains, state compliance does not depend on citing this Court’s cases. The same principle permits a state court to decide without a written explanation or a choice between the two requirements of *Strickland*. *Ylst* gives significance to an earlier reasoned state disposition. *Cone* permits independent review when the state courts did not reach the claim. Under the unreasonable-application clause of §2254(d)(1), a federal court identifies arguments that supported or could support the result on the evidence before the state court. Under *Williams v. Taylor*, the question is whether any fair-minded jurist could defend the result on a legally sufficient ground under this Court’s holdings at the time. Federal disagreement on the underlying constitutional issue is insufficient. A legally supportable argument draws its facts from the state record.
+
+**Reasonableness of counsel’s preparation.** Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor join this independently sufficient ground of the Court’s opinion. California could reasonably find that counsel’s preparation and cross-examination met *Strickland*’s standard of professional competence. A reasonable lawyer must investigate material leads or have a professionally reasonable basis, in the circumstances then known, for limiting the investigation. The defense could contest the rival accounts through testimony and cross-examination. Counsel exposed weaknesses in the blood analysis. The prosecution itself did not plan to use expert testimony until shortly before presenting it, and independent testing could have strengthened its account. The blood evidence mattered, as Justice Ginsburg emphasizes. But its potential significance did not make consulting or producing a defense expert the only professionally reasonable course on the facts counsel faced. *Wiggins* requires a reasonable basis for stopping investigation. *Wood v. Allen* distinguishes a historical finding about what counsel consciously decided from the legal assessment of an available course. The record supports the latter assessment without a factual finding about counsel’s private deliberations.
+
+**Reasonableness of the prejudice determination.** The seven Justices who join the review holding also join this independently sufficient ground. Even assuming inadequate investigation, California could reasonably find the omission insufficient to undermine confidence in the verdict. *Strickland* requires a reasonable probability of a different result, one sufficient to undermine confidence in the verdict. The defendant need not show a probability greater than one half, but must show more than a conceivable benefit. Examine the proposed expert proof alongside the evidence already heard and the counterproof it would invite. A mixed sample could contain the victim’s blood, a possibility the defense had partly established at trial. It could also contain the surviving witness’s blood. The competing inference from the size and location of the pool did little to answer the spatter near the couch, the blood patterns on the victim’s face, the survivor’s account or the evidence of flight, disposal of the guns and changing explanations. The competing experts did not identify the shooter, and the prosecution could contest the defense’s account of the pooling. Those facts support California’s rejection under §2254(d)(1), regardless of an independent federal assessment of counsel’s preparation.
+
+## Continuity and stage
+
+Federal courts apply a rebuttable merits presumption to the unexplained denial of a properly presented federal claim. If it stands, §2254(d)(1) requires testing lawful, record-supported grounds for the state result against this Court’s then-established holdings. In an ineffective-assistance case, a reasonable rejection on either performance or prejudice sustains the adjudication. Trial prejudice turns on the difference additional investigation could have made to the whole case.
+
+The mandate returns the case to the Ninth Circuit for disposition consistent with denial of relief on the forensic-assistance claim. The order for habeas relief is set aside.
+
+Justice Ginsburg concurs in the judgment. In her view counsel’s failure even to consult a blood expert before trial was deficient given the importance of the disputed physical evidence. On her own application of Strickland, however, the posttrial affidavits did too little to weaken the prosecution’s proof to establish a reasonable probability of a different verdict. That constitutional conclusion suffices for her vote. She reaches neither the merits presumption nor the Court’s alternative rulings about what California could reasonably decide.
+
+## Sources and status
+
+562 U.S. 86. Richter v. Hickman, 578 F.3d 944 (9th Cir. 2009) (en banc). 28 U.S.C. §2254(d). Strickland v. Washington, 466 U.S. 668 (1984). Williams v. Taylor, 529 U.S. 362 (2000). Wood v. Allen, 558 U.S. 290 (2010). The lower-court decision and neutral record supply the facts and procedural posture. The opening registers establish the law in force. The official report confirms argument or submission and participation. Research cutoff: 2011-01-19. The event takes effect on that date.
+
+## Audit annex
+
+### Independent commitments
+
+**No. 09-587. October 12 argument, January 19 decision.** Kagan took no part. Reverse the Ninth Circuit's grant of habeas relief and remand consistently with denial of this claim. No conditional retrial. Three distinct propositions are available.
+
+1. When a state court has been presented with a federal claim and denies relief without explanation, presume a merits adjudication unless evidence of a different ground, including state procedural law, makes a nonmerits explanation more likely. No contrary indication appears here. *Ylst* deals with a prior reasoned state disposition; *Cone v. Bell* distinguishes a mistaken refusal to reconsider a claim no court heard on its substance. Silence neither resolves the petitioner's procedural history regardless of the evidence nor disables §2254(d). The statute governs decisions and contains no written-reasons requirement. Under *Williams v. Taylor* and *Early v. Packer*, test whether reasons supported by the state record could justify the denial under this Court's holdings at the state adjudication. Granting relief for an unreasonable application requires that no fair-minded jurist could defend the result on a legally sufficient, record-supported ground. Counting judges, crediting evidence the State lacked or inventing a factual finding about counsel's private intentions would answer a different question.
+2. On performance, *Strickland* requires reasonable investigation or a reasonable professional limit on it. The question under §2254(d) is whether California could reasonably conclude that competent counsel might rely on the eyewitness account, cross-examination and the vulnerabilities of the State's case rather than commission a blood analysis and invite a contest over the reconstruction. A contested location at the scene gives the petitioner a substantial reason to investigate. But neither *Strickland* nor *Wiggins* requires a particular expert in every case where testimony would assist. The later disagreement between experts does not show that the failure to hire one fell outside the range in which professionally reasonable judgments could differ. This is a sufficient state-review ground. It entails no historical finding of a deliberately investigated strategy, no rule allowing neglect of an obvious decisive lead, and no expert-for-expert obligation.
+3. Independently, California could reasonably find no reasonable probability of a different verdict, even assuming deficient preparation. Blood pooling could support Richter's account about where an injured person was, lending the defense a potential corroborating fact. The opposing forensic interpretation, the limited inference from the position of one victim to who inflicted the injuries, and the trial's competing eyewitness account prevent the proposed evidence from deciding the identification question. *Strickland*, *Gentry* and *Visciotti* require the entire evidentiary comparison including realistic rebuttal. The probability must undermine confidence, potentially below an even chance but more than a conceivable effect. Crediting the favorable expert in isolation did not justify federal relief. Independently applying *Strickland* without §2254(d) is a further, distinct route; only the rows expressly adopting that route supply a vote for it.
+
+| Justice | Judgment, grounds, authority and limits of agreement |
+|---|---|
+| Scalia | Reverse on 1–3. His *Wiggins* and *Rompilla* dissents accepted reasonable state evaluation of the investigation actually available; his *Williams* application dissent and *Berghuis* join separated state reasonableness and constitutional prejudice. Declining a forensic contest is objectively defensible on the available record. Even if the omission were deficient, the dispute over the pool's meaning does not displace the testimonial case. He also finds no prejudice on independent review. |
+| Kennedy | Reverse on 1–3. His *Rompilla* dissent protects reasonable stopping points while his *Wood v. Allen* dissent refuses to attribute a specific choice to counsel from an inadequate record. Here the summary order resolves the constitutional claim, without finding that counsel had privately selected a particular tactic. The surviving plausible reasons defeat a writ on this record. He also finds the competing blood reconstructions insufficient under independent prejudice review, as in the separate statutory and constitutional inquiries he adopted in *Knowles*. |
+| Thomas | Reverse on 1–3 and, independently, actual lack of prejudice. His *Knowles* opinion distinguished historical findings, independent assessment and the statutory bar. His *Fretwell* concurrence explains why circuit authority supplies no controlling constitutional expert requirement for a state court. Permitting a circumstances-dependent professional choice leaves intact the duty to investigate. A posttrial expert's willingness to testify does not establish the probability this jury would have reached a different verdict. |
+| Ginsburg | Reverse on the narrower independent absence of prejudice, assuming deficient preparation. Her *Knowles* join accepted the independent constitutional grounds without joining that case's state-record alternative. Her *Cone* opinion required a genuine merits adjudication and weighed all the evidence of guilt together; her *Berghuis* separate join found concrete prejudice where an omitted instruction enabled an especially damaging misuse of prior verdicts. Here the alternative physical reconstruction has an answer and does not resolve who did the shooting. She does not need to adopt the general presumption, a universal formulation of hypothetical reasons, or an assessment of counsel's investigation. Her reservation leaves the settled *Early* and *Cone* rules in place. |
+| Breyer | Reverse on 1–3. His *Price* opinion and *Knowles* join distinguish a reasonable state answer from the federal judge's own preference. His *Renico* dissent required evidence capable of supporting the legal determination; it does not foreclose the present inference where the federal claim was actually presented and no procedural explanation appears. A blood expert might have strengthened the defense, but reasonable counsel could use the testimonial dispute and the State could challenge the physical inference. Joins statutory performance and prejudice and will join independent lack of prejudice on that complete comparison. |
+| Roberts | Reverse on 1–3 and independently no prejudice. His *Landrigan* dissent join and *Knowles* join recognize that a record can sustain both reasonable state adjudication and a finding that contestable, two-sided evidence supplies no constitutional prejudice. His *Cone* concurrence calls for identifying what was adjudicated; a supported procedural denial would rebut the inference here. Neither a new expert nor a federal preference for presenting one establishes entitlement to a new trial. |
+| Sotomayor | Reverse. Joins 1 and 3 and independent lack of prejudice. Her *Renico* dissent and *Porter*, *Van Hook* and *Berghuis* positions condition deference on a record that can actually support the proposed ground. The expert conflict creates an intelligible reason to reject prejudice even on independent review. She joins the absence of a categorical requirement to call an expert and the §2254(d) performance conclusion insofar as it assesses what a reasonable lawyer could have done on the known evidence. Withhold any inference that this lawyer consciously chose to stop after an adequate investigation. |
+
+### Historical reconciliation
+
+**No. 09-587.** Argued October 12, 2010. January 19, 2011. Historical comparison: 562 U.S. 86, 90, 97–114. Kennedy wrote for Roberts, Scalia, Thomas, Breyer, Alito and Sotomayor. Ginsburg concurred only in the judgment. Kagan took no part. All participants reversed and remanded. Ginsburg expressly found counsel deficient for failure even to consult a blood expert before trial. She denied relief because the posttrial affidavits did too little to weaken the prosecution’s case.
+
+**Reconciled statutory holding.** Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor join the following grounds in full. A federal claim presented to a state court and denied without reasons is presumed decided on its merits absent an indication or state procedural principle making another explanation more likely. California’s summary denial meets that test. Under §2254(d) a state court need not write reasons or specify which element it found wanting. Under subsection (d)(1), a federal court tests arguments that supported or could have supported the disposition against this Court’s then-established holdings. It may find an unreasonable application only when fair-minded jurists could not defend the result on any such legally sufficient ground supported by the state record. *Early* forecloses a reasons requirement. *Ylst* addresses the significance of an earlier reasoned decision. *Cone* preserves independent review when the state courts never reached the claim.
+
+There are two sufficient state-review grounds. First, California could reasonably find constitutionally adequate preparation. A trial defense based on conflicting accounts and cross-examination gave counsel a reasonable alternative to opening a forensic inquiry whose results might undermine his client. The prosecution itself did not plan expert testimony until shortly before presenting it. Defense counsel elicited weaknesses in its conclusions. *Strickland* requires a reasonable investigation or a reasonable limit in light of what counsel knew. It does not compel consulting, retaining or calling a matching expert in every case. *Wiggins* does not insulate unexplained neglect of an obvious lead. *Wood v. Allen* distinguishes the reasonableness of an available course from proof that counsel privately chose it. No finding of a specific unrecorded strategic deliberation is necessary.
+
+Second, California could reasonably find no reasonable probability of a different verdict even assuming deficient preparation. A mixed sample could not exclude the victim’s blood but did not establish who shot him or eliminate the surviving witness’s blood. Defense counsel had already elicited part of that concession. Evidence concerning the pool’s volume did not displace the blood spatter near the couch, the victim’s facial blood patterns, the surviving witness’s account or the nonforensic evidence of flight, disposal of guns and changing explanations. The probability must be substantial enough to undermine confidence in the result. It need not exceed one half. The possibility that an expert might have helped is insufficient. Reverse and remand for proceedings consistent with denial of relief on this claim. No conditional new trial.
+
+| Justice | Historical alignment and reconciled scope |
+|---|---|
+| Scalia | Full historical majority join. His *Wiggins* and *Rompilla* dissents and *Williams* application position support reasonable state evaluation on both prongs. |
+| Kennedy | Historical author. His *Rompilla* and *Wood* dissents support an objectively defensible stopping point without invention of a specific historical fact about counsel. |
+| Thomas | Full historical majority join. His *Knowles* writing separates historical fact, independent constitutional assessment and statutory review. A lower-court expectation of expert evidence does not supply governing Supreme Court law. |
+| Breyer | Full historical majority join. His *Price* writing and *Renico* dissent permit deference for an evidentially supported determination. Both competing expert evidence and trial testimony support this one. |
+| Roberts | Full historical majority join. His *Cone* concurrence calls for identifying whether the federal claim was adjudicated. Its presentation and the absence of a more likely procedural ground support the presumption here. His *Knowles* join supports the two statutory grounds. |
+| Sotomayor | Full historical majority join. Her *Renico* dissent and *Porter* and *Van Hook* positions oppose deference to an unsupported factual hypothesis. The majority’s professional-reasonableness inquiry makes no finding of a conscious strategic decision. This resolves the provisional condition on her performance join. |
+| Ginsburg | Judgment only. On the known importance of the contested physical evidence she finds the failure even to consult a blood expert deficient. Independent assessment of the affidavits against the remaining trial evidence nevertheless defeats prejudice. Her *Knowles* join distinguishes the independent constitutional decision from the statutory alternative. Her *Berghuis* separate join turned on concrete proof of harm missing here. She need not reach the presumption, possible grounds for the summary denial or the §2254(d) application. She affirmatively disagrees about counsel’s lapse and does not separately deny that some summary orders decide claims on the merits. |
+
+The provisional assumption of deficiency in Ginsburg’s row understates her actual ground. Neither the investigation nor the trial record has changed in a way that warrants removing her express finding. For the other six, a willingness to credit the State’s evidence does not turn the majority’s two §2254(d) grounds into an independent merits holding. Their *Knowles* positions addressed a materially different evidentiary record and did not require that second decision in every habeas case. Ginsburg’s independent no-prejudice ground remains hers. The historical disposition and division of grounds are preserved.
+
+
+
+## Public Projection
+
+## Event
+
+Harrington v. Richter, No. 09-587. Argued October 12, 2010. Decided 2011-01-19. On writ of certiorari to the United States Court of Appeals for the Ninth Circuit, sitting en banc. California’s highest court summarily denied Richter’s claim that inadequate investigation of blood evidence deprived him of effective assistance at trial. The Ninth Circuit set aside the federal judgment denying relief. The Court considers whether 28 U.S.C. §2254(d) governs the summary order and whether California could reasonably reject the claim. Premo v. Moore is separately decided today and concerns advice to accept a plea.
+
+## Participation
+
+Participating at argument and decision: Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+
+## Public Action
+
+The Court reverses the judgment directing habeas relief and remands the case.
+
+## Judgment & Remedy
+
+**Reversed and remanded, 8–0.**
+
+**Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor.
+
+**Not participating:** Kagan.
+
+The Ninth Circuit must dispose of the forensic-assistance claim consistently with denial of the writ. Richter’s conviction stands on this claim.
+
+## Opinion Topology
+
+| Writing | Author | Agreement | Relationship to judgment | Scope |
+|---|---|---|---|---|
+| Signed lead | Roberts | Scalia, Kennedy, Thomas, Breyer, Sotomayor join in full. Stone-Zsela joins the review of a summary order and the independent state-review ground on prejudice. | Reverse and remand | Seven join the merits presumption, the standard of review and the prejudice holding. Six join the independently sufficient performance holding. |
+| Concurrence in the judgment | Ginsburg | Alone | Reverse and remand | Deficient failure to consult a blood expert, but insufficient prejudice on independent constitutional review. |
+
+## Holdings
+
+**How a federal court reviews an unexplained state denial.** Stone-Zsela, Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor join this portion of the Court’s opinion. When a state court denies a properly presented federal claim without reasons, the reviewing court presumes it adjudicated the merits. A reasoned lower decision, a rule of state procedure or another reliable indication can make a different explanation more likely and overcome the presumption. Richter presented his federal ineffective-assistance claim to the California Supreme Court. Its summary denial and the procedural record supply no more likely ground than a decision on the claim.
+
+Section 2254(d) governs a claim already adjudicated on the merits. As *Early v. Packer* explains, state compliance does not depend on citing this Court’s cases. The same principle permits a state court to decide without a written explanation or a choice between the two requirements of *Strickland*. *Ylst* gives significance to an earlier reasoned state disposition. *Cone* permits independent review when the state courts did not reach the claim. Under the unreasonable-application clause of §2254(d)(1), a federal court identifies arguments that supported or could support the result on the evidence before the state court. Under *Williams v. Taylor*, the question is whether any fair-minded jurist could defend the result on a legally sufficient ground under this Court’s holdings at the time. Federal disagreement on the underlying constitutional issue is insufficient. A legally supportable argument draws its facts from the state record.
+
+**Reasonableness of counsel’s preparation.** Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor join this independently sufficient ground of the Court’s opinion. California could reasonably find that counsel’s preparation and cross-examination met *Strickland*’s standard of professional competence. A reasonable lawyer must investigate material leads or have a professionally reasonable basis, in the circumstances then known, for limiting the investigation. The defense could contest the rival accounts through testimony and cross-examination. Counsel exposed weaknesses in the blood analysis. The prosecution itself did not plan to use expert testimony until shortly before presenting it, and independent testing could have strengthened its account. The blood evidence mattered, as Justice Ginsburg emphasizes. But its potential significance did not make consulting or producing a defense expert the only professionally reasonable course on the facts counsel faced. *Wiggins* requires a reasonable basis for stopping investigation. *Wood v. Allen* distinguishes a historical finding about what counsel consciously decided from the legal assessment of an available course. The record supports the latter assessment without a factual finding about counsel’s private deliberations.
+
+**Reasonableness of the prejudice determination.** The seven Justices who join the review holding also join this independently sufficient ground. Even assuming inadequate investigation, California could reasonably find the omission insufficient to undermine confidence in the verdict. *Strickland* requires a reasonable probability of a different result, one sufficient to undermine confidence in the verdict. The defendant need not show a probability greater than one half, but must show more than a conceivable benefit. Examine the proposed expert proof alongside the evidence already heard and the counterproof it would invite. A mixed sample could contain the victim’s blood, a possibility the defense had partly established at trial. It could also contain the surviving witness’s blood. The competing inference from the size and location of the pool did little to answer the spatter near the couch, the blood patterns on the victim’s face, the survivor’s account or the evidence of flight, disposal of the guns and changing explanations. The competing experts did not identify the shooter, and the prosecution could contest the defense’s account of the pooling. Those facts support California’s rejection under §2254(d)(1), regardless of an independent federal assessment of counsel’s preparation.
+
+## Precedent Treatment
+
+- *Early v. Packer* permits a state decision to satisfy federal law without citing this Court’s authorities. Its focus on the adjudication extends to an order giving no reasons.
+- *Ylst v. Nunnemaker* keeps an earlier reasoned decision relevant in identifying the basis of an unexplained later order.
+- *Cone v. Bell* preserves independent federal review where the state courts did not address the federal claim on its merits.
+- *Williams v. Taylor* supplies the objective unreasonable-application standard and the relevant body of Supreme Court holdings. The standard now expressly governs a summary merits decision.
+- *Strickland v. Washington* supplies the separate performance and prejudice inquiries. Each supports a reasonable state disposition on this trial record.
+- *Wiggins v. Smith* requires a reasonable investigation or a reasonable basis to stop, assessed against the leads actually available.
+- *Wood v. Allen* separates the historical fact of a deliberate choice from the assessment of its professional reasonableness. That distinction permits review without inventing a private decision by counsel.
+
+## Law After Decision
+
+Federal courts apply a rebuttable merits presumption to the unexplained denial of a properly presented federal claim. If it stands, §2254(d)(1) requires testing lawful, record-supported grounds for the state result against this Court’s then-established holdings. In an ineffective-assistance case, a reasonable rejection on either performance or prejudice sustains the adjudication. Trial prejudice turns on the difference additional investigation could have made to the whole case.
+
+## Separate Writings
+
+Justice Ginsburg concurs in the judgment. In her view counsel’s failure even to consult a blood expert before trial was deficient given the importance of the disputed physical evidence. On her own application of Strickland, however, the posttrial affidavits did too little to weaken the prosecution’s proof to establish a reasonable probability of a different verdict. That constitutional conclusion suffices for her vote. She reaches neither the merits presumption nor the Court’s alternative rulings about what California could reasonably decide.
+
+## Procedure After Action
+
+The mandate returns the case to the Ninth Circuit for disposition consistent with denial of relief on the forensic-assistance claim. The order for habeas relief is set aside.
+
+## Source Notes
+
+562 U.S. 86. Richter v. Hickman, 578 F.3d 944 (9th Cir. 2009) (en banc). 28 U.S.C. §2254(d). Strickland v. Washington, 466 U.S. 668 (1984). Williams v. Taylor, 529 U.S. 362 (2000). Wood v. Allen, 558 U.S. 290 (2010).

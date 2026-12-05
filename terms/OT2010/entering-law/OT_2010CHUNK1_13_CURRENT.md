@@ -1,0 +1,22 @@
+# Law effective before 2011-01-24
+
+- 2010-11-08: Wilson v. Corcoran, No. 10-91
+- 2010-11-15: Abbott v. United States, No. 09-479, and Gould v. United States, No. 09-7073
+- 2010-11-29: Declaration of Irrevocable Waiver of Immunity, Oneida Indian Nation Ordinance No. O-10-1; related proceeding, Madison County v. Oneida Indian Nation of New York, No. 10-72.
+- 2010-11-30: Los Angeles County v. Humphries, No. 09-350
+- 2010-12-13: Costco Wholesale Corp. v. Omega, S.A., No. 08-1423
+- 2011-01-10: Madison County, New York, et al. v. Oneida Indian Nation of New York, No. 10-72
+- 2011-01-11: Mayo Foundation for Medical Education and Research v. United States, No. 09-837
+- 2011-01-11: Ransom v. FIA Card Services, N.A., No. 09-907
+- 2011-01-19: Harrington v. Richter, No. 09-587
+- 2011-01-19: National Aeronautics and Space Administration v. Nelson, No. 09-530
+- 2011-01-19: Premo v. Moore, No. 09-658
+
+### Mayo Foundation for Medical Education and Research v. United States, No. 09-837 — 2011-01-11
+**Who may draw the student–employee line.** All eight participating Justices join this portion of the Court’s opinion. Section 3121(b)(10) excepts from FICA employment services performed in the employ of a school, college or university by a student enrolled and regularly attending classes there. The court determines what the statute requires and what choice Congress assigned. The word *student* describes a relationship to the employing institution. Enrollment and classroom attendance satisfy distinct conditions, but a person can meet both and also work full time for pay. Congress left room to distinguish service incidental to study from service in which employment predominates. Section 7805(a) authorizes Treasury to make the rules needed to administer that classification. Treasury exercised this power in a binding, prospective regulation after notice and comment. The statute supplies authority for this choice independently of any weight given Treasury’s judgment.
+
+**How courts review Treasury regulations.** Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor join this holding. Courts apply the ordinary framework for delegated rulemaking to tax regulations. Under *Chevron* and *Mead*, the court enforces the choices Congress made, determines whether Congress conferred authority to make binding rules on the point left open, and, when Treasury exercised that authority, gives effect to its reasonable choice. *Haggar* applied that inquiry to a binding customs regulation. *Atlantic Mutual* sustained an authorized Treasury choice within a statutory classification. The same statutory authority can support a binding classification here. *National Muffler* supplies no separate tax-specific test. The passage of time since enactment, a change of agency view, or adoption in response to litigation does not independently reduce the regulation’s legal force. History can bear on whether the agency gave a sound explanation. Neither *Rowan* nor *Vogel Fertilizer* justifies lesser weight solely because Treasury used a general grant of rulemaking power. This case concerns an exercise of authority to bind, a question distinct from the persuasive value of informal guidance.
+
+**What counts as full-time employment.** All eight join this portion. Treasury may exclude services performed by an employee whom the employer considers full time or whose normal schedule is at least forty hours per week. The forty-hour rule applies even when the employer uses another classification. The educational value of those services does not change that classification. Mayo’s residents were enrolled in medical training and learned through the clinical care they delivered, but they also received stipends for regular patient care over working weeks well above forty hours. An employer can administer a payroll tax by reference to an ordinary work schedule. The rule spares both employer and government from judging each resident’s curriculum and gives full-time workers the benefit as well as the cost of Social Security coverage, including disability and survivors’ protection. Congress did not require individual curriculum review wherever service also teaches. Outside the full-time rule the remaining student criteria govern the employment–education relationship.
+
+The Eighth Circuit’s judgment disposing of the refund claims stands. The institutions remain liable for FICA on the residents’ covered services.
