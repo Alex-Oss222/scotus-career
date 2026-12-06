@@ -60,7 +60,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -159,7 +159,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -258,7 +258,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -356,7 +356,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -455,7 +455,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -554,7 +554,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -652,7 +652,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -851,7 +851,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -949,7 +949,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -1048,7 +1048,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -1146,7 +1146,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
@@ -1243,7 +1243,7 @@
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
 * **Current-Through Baseline:** July 7, 2011.
 
 ## B. JUDGMENT AND REMEDY
