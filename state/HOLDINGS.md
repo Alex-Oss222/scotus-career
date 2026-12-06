@@ -1435,19 +1435,29 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 **Docket or dockets:** No. 09-1555.
 **Decided:** June 20, 2011.
 
+##### May Congress prohibit a violent felon’s purchase of body armor in a sale made within one State?
+
+**Holding:** Congress, under its commerce and incidental powers, may prohibit a person convicted of a qualifying violent felony from purchasing body armor covered by 18 U.S.C. §921(a)(35), including in a sale made wholly within one State. The purchase prohibition in §931(a) validly reaches that sale.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela wrote for the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The local purchase and a purchase from an out-of-state seller draw on the same interstate supply, and exempting the local sale would let the place of final sale defeat the restriction on who may buy. Enacted findings on interstate traffic in body armor and the inadequacy of existing controls support including local purchases as a class.
+
+**Treatment of earlier authority:** *United States v. Lopez* requires an identified interstate connection before a court aggregates the effects of a class of local conduct.
+
 ##### Does a lawful interstate sale of body armor give Congress power to punish a violent felon’s later local possession of it?
 
-**Holding:** A prior interstate sale brings the vest within the definition of body armor in 18 U.S.C. §921(a)(35). To punish later noneconomic possession under §931(a), the Government must also identify a present connection between the conduct charged and interstate commerce. That connection may rest on the need to include the class of possession in an otherwise valid interstate regulation, or on demonstrated substantial interstate effects beyond the reasonable control of the affected States. The article’s commercial history alone supplies neither.
+**Holding:** A past interstate sale establishes the statutory product connection but does not by itself give Congress that power. Congress may nonetheless prohibit a qualifying violent felon’s possession of commercially distributed body armor as a reasonably adapted and integral means of enforcing §931(a)’s valid prohibition on purchases by the same class.
 
-**Proposition-level authority:** Chief Justice Stone-Zsela wrote for the Court, joined by Scalia, Kennedy, Thomas and Roberts.
+**Proposition-level authority:** Chief Justice Stone-Zsela wrote for the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Material application:** Three years after a California manufacturer sold the vest to a Washington distributor, Alderman wore it in Washington. His plea established possession and a qualifying conviction. It did not connect him to interstate acquisition, transportation or resale. The Government showed neither how exempting this class of possession would materially impair the purchase restriction nor how the class caused substantial cross-border harm. The public costs of violence could not supply the missing connection.
+**Material application:** A purchase ban alone would let a prohibited recipient keep armor whenever the item and its possessor could be proved but the acquisition could no longer be reconstructed. The prosecution must establish the statutory predicates, including the qualifying conviction and the armor’s sale or offer for sale in interstate or foreign commerce, at trial beyond a reasonable doubt; the defendant’s own purchase is not an element, and §931(b)’s occupational affirmative defense keeps its statutory scope. Alderman admitted the predicates. The unexplained passage of his vest from lawful buyers to him illustrates the enforcement problem and is no finding that he bought it.
 
-**Limits and questions not reached:** The judgment reaches this possession count. An interstate sale or shipment to a prohibited recipient remains within Congress’s power because the transaction itself crosses a border.
+**Limits and questions not reached:** Whether body armor independently receives Second Amendment protection was not presented.
 
-**Operative remedy or transition:** The Court reversed and remanded. The Ninth Circuit must direct the district court to vacate the conviction, dismiss the §931 possession count and remove any sentence attributable to it.
+**Operative remedy or transition:** The Ninth Circuit’s judgment is affirmed, and the conviction on the possession count stands.
 
-**Treatment of earlier authority:** *United States v. Lopez* requires a constitutional connection before a court aggregates effects. *National Association of Home Builders v. Babbitt* identifies when a local class impairs an interstate regulation or produces a substantial interstate spillover. *Bishop* and *Stokes* involved forcible interference with vehicles used as instrumentalities of commerce. *Rybar* concerned possession of the very machinegun stock whose addition to the market Congress prohibited, and *Raich* concerned local production of the same fungible drug Congress regulated. *Scarborough* construed a firearm statute’s commerce language and did not decide the constitutional issue here.
+**Treatment of earlier authority:** *National Association of Home Builders v. Babbitt* requires identification of the valid interstate regulation, the covered local class and the functional relationship between them. *United States v. Gonzalez*, decided with *United States v. Franklyn* on October 22, 1998, and *Gillespie v. City of Indianapolis* sustained recipient-possession restrictions enforcing supply prohibitions; their principle is extended to a purchase restriction directed at the recipient. *United States v. Rybar* and *Gonzales v. Raich* support class-wide inclusion without proof of each defendant’s transaction once the enforcement relationship is established. *Lopez*, *Home Builders*, *Gonzalez*, *Gillespie*, *Rybar* and *Raich* are each preserved. *Scarborough v. United States* continues to supply its construction of the firearm statute.
 
 ### Federal power to provide for civil commitment at the end of lawful criminal custody
 

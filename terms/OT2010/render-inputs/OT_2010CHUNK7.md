@@ -13,58 +13,58 @@ Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer
 
 ## Public Action
 
-The Court reverses the judgment sustaining the body-armor possession conviction.
+The Court affirms the judgment sustaining the body-armor possession conviction.
 
 ## Judgment & Remedy
 
-Reversed and remanded, 5–4. Supporting: Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. Opposing: Ginsburg, Breyer, Sotomayor and Kagan. The Ninth Circuit must direct the district court to vacate the conviction and dismiss the §931 possession count.
+Affirmed, 5–4. Supporting: Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Opposing: Scalia, Kennedy, Thomas and Roberts. The judgment of the Ninth Circuit is affirmed, and the conviction and judgment on the §931 possession count stand.
 
 ## Opinion Topology
 
 | Writing | Author | Joined by | Scope |
 |---|---|---|---|
-| Signed lead | Stone-Zsela | Scalia, Kennedy, Thomas, Roberts | Entire opinion and judgment. |
-| Dissent | Breyer | Ginsburg, Sotomayor, Kagan | Would affirm on the ground that the possession restriction enforces the ban on purchases by the same class of recipients. |
+| Signed lead | Stone-Zsela | Ginsburg, Breyer, Sotomayor, Kagan | Entire opinion and judgment. |
+| Dissent | Scalia | Kennedy, Thomas, Roberts | Would reverse because no relationship between this possession prohibition and the enforcement of a valid interstate regulation has been shown. |
 
 ## Holdings
 
-**Local possession after a completed interstate sale.** Chief Justice Stone-Zsela’s opinion for five Justices holds that Congress may prohibit a local act of possession under its commerce and incidental powers when the act or its regulation bears a present constitutional connection to interstate commerce. Proof that the article was once traded across a state line satisfies the statutory definition of body armor. That history alone cannot sustain a prosecution for later noneconomic possession. Courts must identify the conduct being punished and the interstate activity, effect or regulatory function to which that conduct is connected.
+**Local purchases of commercially distributed body armor.** Chief Justice Stone-Zsela’s opinion for five Justices holds that Congress, under its commerce and incidental powers, may prohibit a person convicted of a qualifying violent felony from purchasing body armor covered by 18 U.S.C. §921(a)(35), including in a sale made wholly within one State. The purchase prohibition in §931(a) validly reaches that sale.
 
-Article I, §8, clauses 3 and 18 authorize regulation of interstate commerce and measures appropriate to carry that power into execution. Section 931(a) bars a person with a qualifying violent-felony conviction from purchasing, owning or possessing body armor. Section 921(a)(35) identifies protective coverings sold or offered for sale in interstate or foreign commerce. The California manufacturer’s sale to a Washington distributor put this vest within that definition. The distributor then sold it to the Washington Department of Corrections. Three years after the interstate sale, police found Alderman wearing it. His plea establishes his possession and his prior robbery conviction. It supplies no evidence that he took part in an interstate acquisition, transport or resale.
+**Possession as a means of enforcing the purchase prohibition.** The same five Justices hold that Congress may prohibit that class’s possession of commercially distributed body armor as a reasonably adapted and integral means of enforcing the valid prohibition on its purchases. A past interstate sale establishes the statutory product connection but does not by itself give Congress power to punish later possession. The Government must establish the offense’s statutory predicates, including the qualifying prior conviction and the armor’s sale or offer for sale in interstate or foreign commerce; at trial its burden is proof beyond a reasonable doubt. The defendant’s own purchase of the armor is not an element. The occupational affirmative defense in §931(b) keeps its statutory scope. Alderman admitted the predicates, and his conviction stands. Whether body armor independently receives Second Amendment protection was not presented.
 
-*Lopez* requires an identifiable interstate connection before the effects of a class of local conduct can be aggregated. The costs of later violence do not supply that connection. *Bishop* and *Stokes* sustained federal protection of vehicles against forcible taking because the seizure itself impaired a means of transportation. Alderman’s retention of this vest impaired no such instrumentality. *Scarborough* construed the commerce language of a firearm statute. It does not answer what constitutional work a completed sale performs in this prosecution.
+Article I, §8, clauses 3 and 18 authorize regulation of interstate commerce and measures appropriate to carry that power into execution. *Lopez* requires an identified interstate connection before the effects of a class of local conduct may be aggregated. A purchase from an in-state dealer is an economic transaction. A prohibited buyer who orders a vest from an out-of-state seller and one who buys the same vest after a local dealer takes delivery draw on the same interstate supply. Exempting the second sale would let the place of final sale defeat Congress’s restriction on who may buy the product. Congress could reasonably include local purchases as a class. Its findings on interstate traffic in body armor and the inadequacy of existing controls support that judgment.
 
-The dissent argues that a possession ban enforces the purchase restriction when a prohibited buyer can conceal or bypass the purchase. Under *Home Builders*, the Government must demonstrate the connection to enforcement or a genuine interstate spillover. In *Rybar*, retention of prohibited new machineguns defeated a restriction on that very stock. In *Raich*, exempt local production supplied the same fungible commodity Congress regulated in the national market. The vest here passed through lawful sales. The purchase bar and the public-safety interest in excluding violent felons from access do not explain how exempting this later possession would materially impair regulation of interstate acquisitions. Nor does the record establish a substantial cross-border effect of the possession class beyond reasonable state control. Congress may regulate an interstate sale or shipment to a prohibited recipient on the strength of that transaction. The Government’s proof here warrants dismissal of the possession count.
+Possession needs its own justification, because a person can possess armor without buying it. *Home Builders* calls for identification of the valid interstate regulation, the covered local class and the functional relationship between them. Here they are the purchase prohibition, possession of covered armor by the same recipients, and enforcement. A purchase ban alone would let a prohibited recipient keep armor whenever the Government could prove the item and its possessor but could no longer reconstruct the acquisition. A possession ban by the same class answers that difficulty. *Gonzalez* and *Gillespie* sustained recipient-possession restrictions enforcing prohibitions on supplying firearms or ammunition to the covered class. Section 931 applies that principle on the buyer’s side of the transaction.
+
+Once that relationship is established, *Rybar* and *Raich* support including the class without proof of each defendant’s transaction. This vest passed from a California manufacturer through a Washington distributor to the Washington Department of Corrections. Those lawful sales do not defeat a rule directed at the prohibited recipient. The record resumes with Alderman wearing the vest. That gap illustrates the enforcement problem. It supplies no finding that Alderman bought the vest, and his conviction requires none. Treating a past interstate sale as enough by itself would dispense with the need to identify any independently valid market restriction.
 
 ## Precedent Treatment
 
-*United States v. Lopez* supplies the requirement to identify the interstate connection before aggregating effects. It governs a later possession charge even when the statute identifies the commercial history of the article.
+*United States v. Lopez* supplies the requirement to identify the interstate connection before aggregating effects. The statute’s reference to a past sale defines the article; the connection for this possession offense lies in enforcement of the purchase prohibition.
 
-*National Association of Home Builders v. Babbitt* supplies the inquiry into impairment of a valid federal rule or substantial cross-border effects beyond the reasonable capacity of the affected States. The proof of prior sale supplied neither connection to this possession.
+*National Association of Home Builders v. Babbitt* requires identification of the valid interstate regulation, the covered local class and the functional relationship between them. All three are identified for possession of body armor by the class barred from buying it.
 
-*United States v. Bishop* and *United States v. Stokes* retain their force for forcible interference with vehicles as instrumentalities of commerce. That interference was absent here.
+*United States v. Gonzalez*, decided with *United States v. Franklyn* on October 22, 1998, and *Gillespie v. City of Indianapolis*, April 17, 2000, sustained recipient-possession restrictions that enforced separate prohibitions on supplying firearms or ammunition to the covered class. Their principle is extended to a purchase restriction directed at the recipient himself.
 
-*United States v. Rybar* sustains the possession restriction integral to control of prohibited machinegun stock. The lawful vest and the possession prosecuted here stand in a different relation to the underlying commerce.
-
-*Gonzales v. Raich* sustains regulation of a local source that would undermine control of the same commodity in a national market. The United States identified no comparable impairment here.
+*United States v. Rybar* and *Gonzales v. Raich* support class-wide inclusion without proof of each defendant’s transaction once the enforcement relationship is established. *Lopez*, *Home Builders*, *Gonzalez*, *Gillespie*, *Rybar* and *Raich* are each preserved.
 
 *Scarborough v. United States*, 431 U.S. 563, continues to supply the statutory construction of the firearm provision it considered.
 
 ## Law After Decision
 
-When federal law punishes local possession and uses an earlier sale or offer to define the article, the Government must still connect the conduct it prosecutes to a constitutional ground for regulating commerce. The Government may rely on a demonstrated class-wide enforcement need. The three-year-old lawful sale and this record of possession do not establish one.
+Congress may bar persons convicted of a qualifying violent felony from buying covered body armor, in local as well as interstate sales, and may bar their possession of commercially distributed armor to enforce that restriction. In testing such a possession restriction, courts identify the commercial transaction Congress may regulate and then ask how the possession restriction protects that regulation against evasion or material impairment. A past interstate sale establishes the statutory product connection. It cannot supply a missing enforcement relationship.
 
 ## Separate Writings
 
-**Justice Breyer, dissenting, joined by Justices Ginsburg, Sotomayor and Kagan.** Congress regulated acquisition as well as possession. It excluded violent felons from purchasing a particular class of commercially marketed protective equipment. Under *McCulloch v. Maryland* and *Raich*, Congress may protect that valid restriction against modes of obtaining and retaining the same merchandise that would make a purchase ban ineffective. The coverage of the two rules matters. Both concern the same recipients and the same market-defined goods. A buyer can obscure a transaction after delivery or use an intermediary. Requiring the prosecutor to reconstruct the person’s acquisition would preserve those routes. The purchase prohibition thus supplies a federal purpose independent of prosecuting possession. The dissenters would sustain the conviction on that class-wide enforcement ground, even though the Government could not trace Alderman’s own acquisition. They do not rely on the public cost of violent crime or the product’s commercial history standing alone.
+**Justice Scalia, dissenting, joined by Justices Kennedy, Thomas and Roberts.** The vest’s interstate sale satisfies the statutory definition. It does not show that punishing possession three years later carries out a federal rule of commerce. To sustain the ban as a means of enforcement under *Home Builders*, the Government must show what an exemption would let a person evade, or how it would materially impair a valid interstate regulation. The vest passed through lawful sales to lawful buyers, and those transactions were complete. That §931(a) also forbids purchases by violent felons does not identify which acquisitions are evaded, or how regulation of interstate purchasing is impaired, so as to support a ban on all later possession however the armor was obtained. The difficulty of proving a purchase and the benefit of keeping protective equipment from violent offenders do not supply that showing on this record. *Rybar* concerned possession that defeated a restriction on that very machinegun stock. *Raich* concerned local production of the same fungible substance whose production and distribution federal law controlled. The recipient-firearm cases reached possession that would circumvent an actual interstate supply restriction. This lawfully marketed vest stands differently. Its retention impaired no instrumentality of commerce, the statutory construction in *Scarborough* cannot decide the constitutional question, and no substantial cross-border effect is established. The dissenters would require neither an individual crossing of a state line nor a separate prohibition on sellers. They would reverse, vacate the conviction and remand for dismissal of the possession count.
 
 ## Procedure After Action
 
-The mandate returns the case to the Ninth Circuit with instructions to order dismissal of the possession count. The district court must remove the conviction and any sentence attributable to that count.
+The judgment of the Court of Appeals is affirmed, and Alderman’s conviction on the possession count stands. The case is concluded.
 
 ## Source Notes
 
-U.S. Const., Art. I, §8, cls. 3, 18. 18 U.S.C. §§921(a)(35), 931(a)–(b). United States v. Alderman, 565 F.3d 641, 643–58 (9th Cir. 2009).
+U.S. Const., Art. I, §8, cls. 3, 18. 18 U.S.C. §§921(a)(35), 931(a)–(b). James Guelff and Chris McCurley Body Armor Act of 2002, Pub. L. No. 107-273, §11009(b), 116 Stat. 1819–21. United States v. Alderman, 565 F.3d 641, 643–58 (9th Cir. 2009).
 
 ---
 
