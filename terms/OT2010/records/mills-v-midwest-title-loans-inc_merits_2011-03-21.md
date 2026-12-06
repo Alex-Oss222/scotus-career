@@ -105,6 +105,8 @@ For the five Associates voting to affirm, *Pike* continues to govern substantiat
 
 Kennedy, Ginsburg, Roberts, Sotomayor and Kagan agree on the as-applied direct-control ground for both requirements. None relies on the absence of an Indiana office, a local preference or a conflict with a compulsory Illinois rate. No balancing is necessary to reach this application. *Pike* remains available for proven incidental burdens of an evenhanded local measure. The injunction protects Midwest from threatened enforcement on the transactions at issue. It gives borrowers no damages, refunds or cancellation judgment. No comprehensive choice-of-law, jurisdictional or multistate lending rule is supported. The three votes to reverse share neither a general Commerce rule nor Breyer's proposed opportunity to pursue a preserved burden claim.
 
+**Historical departure:** The historical October 4, 2010 denial of certiorari disclosed no individual merits vote. On plenary review, Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan uphold the injunction because Indiana’s licensing and price requirements directly prescribe the terms of loans completed in Illinois. Scalia would dissolve the injunction because Indiana neither discriminates nor imposes a restriction materially indistinguishable from one barred by precedent. Thomas would dissolve it because congressional silence creates no judicially enforceable restriction. Breyer sees a lending business conducted in both States and would remand for any preserved claim of excessive interstate burden under *Pike*.
+
 ## Public Projection
 
 ## Event

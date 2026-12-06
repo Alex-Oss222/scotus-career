@@ -73,6 +73,8 @@ In *Ohio v. Kovacs*, a receiver had displaced the debtor from possession and the
 
 There is no merits departure to attribute to a Justice and no separate Associate ground requiring a distinct writing.
 
+**Historical departure:** The historical October 4, 2010 denial of certiorari disclosed no individual merits vote. On plenary review, all nine Justices sustain the Hartford abatement injunction. Apex can arrange the cleanup, and breach of the decree gives the Government no right to payment in place of performance, so the duty survives the Chapter 11 discharge.
+
 ## Public Projection
 
 ## Event

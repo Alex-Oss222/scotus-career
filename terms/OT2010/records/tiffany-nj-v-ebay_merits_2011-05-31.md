@@ -36,6 +36,8 @@ The historical November 29, 2010 denial supplies no Supreme Court merits vote, r
 
 Research cutoff 2011-05-31. The public source notes identify the record and authority supporting the disposition. The dated judgment and operative scope appear below.
 
+**Historical departure:** The November 29, 2010 denial of review disclosed no individual merits position. All nine Justices participated in the separate merits submission, including Sotomayor, who had taken no part on the petition. They affirmed for eBay under *Inwood* because general awareness of counterfeiting did not establish that eBay continued serving a seller it knew or had reason to know was infringing. Reliable evidence of recurring infringement by an identified seller can give the operator reason to know without a new notice for each listing.
+
 ### Frozen independent positions
 
 Full merits submission, no argument date established. All nine participate; five votes required. Certiorari from a judgment after a bench trial. The Court decides the standard of contributory trademark infringement independently and accepts the district court's historical findings unless clearly erroneous. Neither other infringement or dilution theories nor the false-advertising claim is within the grant. On the separate remand the trial court again found for eBay on false advertising.

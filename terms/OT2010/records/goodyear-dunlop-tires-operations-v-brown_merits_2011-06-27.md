@@ -31,6 +31,8 @@ Research cutoff and effective date: 2011-06-27. The sources below support the st
 
 All eight Associates and the Chief agree on the missing defendant-specific affiliation and the ensuing dismissal. The writing uses incorporation and principal operations descriptively. It does not add an exclusive home requirement. Scalia’s earlier reservation about a further fairness test does not bar joining the opinion, which stops at insufficient contacts.
 
+**Historical departure:** The historical Court also reversed unanimously. Thomas applied his *Metropolitan Life* opinion, under which a course of local business deliberately maintained by the defendant can support jurisdiction over an unrelated claim. Scalia and Kennedy had joined that contacts holding. Ginsburg and Breyer had found even the stronger contacts there insufficient. All nine agreed that the affiliates’ sales here showed no such course of business attributable to any of the three manufacturers. Incorporation and principal operations, the historical examples of a corporate home, illustrate the required affiliation. Making home a separate necessary condition would displace the earlier holding. Because the contacts failed, the Court had no occasion to reach the independent defense of compelling unfairness preserved by *Metropolitan Life* or to resolve Scalia’s reservation about it.
+
 #### Independent determinations
 
 ##### Independent commitments · Goodyear Dunlop Tires Operations, S.A. v. Brown · No. 10-76

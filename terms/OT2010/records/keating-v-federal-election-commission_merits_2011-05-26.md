@@ -72,6 +72,8 @@ The November 1, 2010 historical order denied certiorari. It provides no Supreme 
 
 All eight Associates support affirming the application of registration, designation of a treasurer, maintenance of records, and periodic reporting. The relevant statutory threshold is more than $1,000 in covered contributions received or expenditures made in a calendar year, subject to statutory exclusions and the constitutional limits. Under exacting scrutiny the government must show a substantial relationship to a sufficiently important interest. General receipts matter here because all serve independent electoral advocacy. Identifying the purchaser or itemizing particular purchases misses the sources of unearmarked contributions. There is no record showing of a reasonable probability of threats, harassment or reprisals or a concrete disproportionate associational burden. Tailor relief to a supported injury and require justification for the remaining exposure. The ruling leaves incidental issue advocacy, conceded expenditure reports and disclaimers, and the unpetitioned contribution-cap ruling outside the judgment. No historical Supreme Court merits departure can be attributed to any Associate.
 
+**Historical departure:** The historical November 1, 2010 denial of certiorari disclosed no individual merits vote. The plenary grant reaches only the organizational and reporting duties. All nine Justices sustain registration, designation of a treasurer, recordkeeping and periodic reporting as applied to this exclusively electoral association because the disclosures identify sources of financing that reports on particular purchases would miss. The separate contribution limit falls outside the grant.
+
 ## Public Projection
 
 ## Event

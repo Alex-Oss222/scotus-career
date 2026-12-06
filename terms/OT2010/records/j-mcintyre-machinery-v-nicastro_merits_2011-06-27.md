@@ -31,6 +31,8 @@ Research cutoff and effective date: 2011-06-27. The sources below support the st
 
 Marks is unnecessary for the expressly shared Part I. Even treated separately, Breyer’s failure-of-proof rationale supports this deficient record under more than one potential substantive rule. It is not a general affirmative rule that regular sales alone confer jurisdiction. Four would insist on targeting the particular State, and the dissenters would find purposeful indirect service on evidence the reversing Justices find insufficient.
 
+**Historical departure:** The historical reversal rested on separate rationales. Here Kennedy confines Part I to the insufficiency of this distribution record. Breyer joins Kennedy, Scalia, Thomas and Roberts in Part I because the national sales plan, out-of-state promotion and one established delivery showed neither a regular flow into New Jersey nor other purposeful service of that market. The showing therefore fails under either distribution approach left open in *Asahi*. Only Kennedy, Scalia, Thomas and Roberts subscribe to Part II’s general forum-targeting rule. Breyer leaves open whether a regular flow would suffice.
+
 #### Independent determinations
 
 ##### Independent commitments · J. McIntyre Machinery, Ltd. v. Nicastro · No. 09-1343

@@ -6146,17 +6146,18 @@ Deliberate torture of an unconvicted detainee in enduring, exclusively American 
 
 **Governing question:** When does procedural due process require access to evidence that could establish innocence after conviction?
 
-**Current rule:** A State offering relief on qualifying new evidence of innocence must administer that opportunity fairly. To obtain controlled access, the prisoner must identify evidence held exclusively by the State that could materially establish innocence under its law, and show that the procedures available to pursue the protected interest are fundamentally inadequate as applied to the request. A court may order testing under preservation safeguards when the denial forecloses a fair opportunity to obtain the proof. The State may enforce diligence, reliability and materiality requirements. The ultimate state burden for setting aside a conviction governs any later request for that relief; demanding the missing proof as a condition of access can close the remedy in practice. Brady’s trial-disclosure duty does not continue after judgment to generate new scientific results.
+**Current rule:** A State offering relief on qualifying new evidence of innocence must administer that opportunity fairly. The prisoner must identify evidence held exclusively by the State, explain how testing could materially establish innocence under state law, and show that the available procedure is fundamentally inadequate in practice. If the prisoner makes that showing, the district court must provide effective access. It sets the terms of testing to safeguard custody and preservation of the evidence. The State may enforce diligence, reliability and materiality requirements. The ultimate state burden for setting aside a conviction governs any later request for that relief; demanding the missing proof as a condition of access can close the remedy in practice. Brady’s trial-disclosure duty does not continue after judgment to generate new scientific results.
 
 **Authority by component:**
 
 - *District Attorney’s Office for the Third Judicial District v. Osborne*, June 18, 2009. Part II (unanimous), the state-created liberty interest, procedural inadequacy and the limit of trial disclosure. Part III (five Justices), controlled access to potentially decisive evidence when the procedure denies a fair opportunity. An access order leaves the conviction in force.
+- *Skinner v. Switzer*, March 7, 2011. Kennedy’s unanimous opinion requires effective access on a sufficient showing and leaves the factual determination and protective terms to the district court on remand.
 
-**Present operation effective:** *District Attorney’s Office for the Third Judicial District v. Osborne*, June 18, 2009.
+**Present operation effective:** *District Attorney’s Office for the Third Judicial District v. Osborne*, June 18, 2009, for the state-created interest and controlled-access standard. *Skinner v. Switzer*, March 7, 2011, for the district court’s obligation once the prisoner makes the required showing.
 
 **Open question:** No majority decided whether substantive due process independently entitles a prisoner to testing. The availability of federal release solely on proof of innocence remains open.
 
-**Holdings navigation:** [What process is due when state law offers relief on new evidence of innocence?](holdings/civil-rights.md#what-process-is-due-when-state-law-offers-relief-on-new-evidence-of-innocence) [When Alaska must permit controlled testing of evidence in its exclusive custody](holdings/civil-rights.md#when-alaska-must-permit-controlled-testing-of-evidence-in-its-exclusive-custody).
+**Holdings navigation:** [What process is due when state law offers relief on new evidence of innocence?](holdings/civil-rights.md#what-process-is-due-when-state-law-offers-relief-on-new-evidence-of-innocence) [When Alaska must permit controlled testing of evidence in its exclusive custody](holdings/civil-rights.md#when-alaska-must-permit-controlled-testing-of-evidence-in-its-exclusive-custody). [When must a federal district court order controlled access to biological evidence under a state innocence remedy?](holdings/civil-rights.md#when-must-a-federal-district-court-order-controlled-access-to-biological-evidence-under-a-state-innocence-remedy).
 
 ## Criminal procedure, evidence, and punishment
 
@@ -8021,6 +8022,22 @@ Under §853(a)(1), the Government may trace drug proceeds through an asset bough
 **Exceptions and limits:** Commission commentary cannot override statutory construction. No rule makes statutory precedent categorically irreversible or resolves an unusually heavy carrier’s distinct constitutional challenge or an unpresented temporal/exemption issue.
 
 **Holdings navigation:** [Neal v. United States, 516 U.S. 284](holdings/criminal-procedure-sentencing-and-capital.md#neal-v-united-states-516-us-284).
+
+### Chemical identity and mixture weight under the former cocaine-base penalties
+
+**Governing question:** What must the jury find to apply the former statutory thresholds for cocaine base?
+
+**Current rule:** Under former 21 U.S.C. §841(b)(1)(A)(iii) and (B)(iii), the Government must prove to the jury beyond a reasonable doubt that the mixture or substance described in clause (ii) contains chemically basic cocaine and that its total weight reaches the applicable threshold. Subparagraph (A) requires at least fifty grams of the whole mixture or substance, and (B) requires at least five grams. Crack, freebase and coca paste containing the base qualify. Cocaine hydrochloride alone does not. The Government need not establish that the drug was crack or prove a particular manufacturing process. The narrower Guidelines definition governs only the Guidelines calculation.
+
+**Authority by component:**
+
+- *DePierre v. United States*, June 9, 2011. All nine Justices joined Parts I and II of Kagan’s opinion on chemical identity, quantity, proof and the separate Guidelines calculation.
+
+**Present operation effective:** *DePierre*, June 9, 2011.
+
+**Exceptions and limits:** The Court left open the chemical state of cocaine in unprocessed coca leaves and the temporal reach of the Fair Sentencing Act of 2010, which changed the quantities.
+
+**Holdings navigation:** [Which substances and quantities triggered the former cocaine-base penalties?](holdings/criminal-procedure-sentencing-and-capital.md#which-substances-and-quantities-triggered-the-former-cocaine-base-penalties) [What must the jury find, and does the Guidelines definition govern the statutory minimum?](holdings/criminal-procedure-sentencing-and-capital.md#what-must-the-jury-find-and-does-the-guidelines-definition-govern-the-statutory-minimum).
 
 ### Administrative medical-intake questions during booking
 
@@ -16021,11 +16038,27 @@ Compare the precise warning state law required, the approved reference labeling 
 
 **Holdings navigation:** [When does federal labeling approval make compliance with a stronger state warning duty impossible?](holdings/constitutional-structure.md#when-does-federal-labeling-approval-make-compliance-with-a-stronger-state-warning-duty-impossible) [Did Vermont’s duty to warn defeat an established federal policy governing IV push?](holdings/constitutional-structure.md#did-vermonts-duty-to-warn-defeat-an-established-federal-policy-governing-iv-push). [When does the federal requirement of matching generic labeling displace a state duty to give a stronger drug warning?](holdings/constitutional-structure.md#when-does-the-federal-requirement-of-matching-generic-labeling-displace-a-state-duty-to-give-a-stronger-drug-warning).
 
+### State damages claims challenging vaccine design
+
+**Governing question:** Which state duties can support a damages claim against a manufacturer for injury or death from a covered vaccine’s side effects?
+
+**Current rule:** For a covered vaccine administered after October 1, 1988, identify the state-law duty on which recovery depends. Section 22(b)(1) of the National Childhood Vaccine Injury Act bars claims that the manufacturer should have used a different design, whether pleaded as negligent design or strict liability. If the manufacturer properly prepared the vaccine and supplied proper directions and warnings, it need not disprove a safer alternative design in each case.
+
+**Authority by component:**
+
+- *Bruesewitz v. Wyeth LLC*, February 22, 2011. Scalia, joined by Kennedy, Thomas, Breyer and Roberts, applies the design bar to both theories.
+
+**Present operation effective:** *Bruesewitz*, February 22, 2011.
+
+**Exceptions and limits:** After rejecting a compensation judgment, a claimant may still pursue faulty preparation or improper directions or warnings under their own requirements. The distinct warning presumption in §22(b)(2) applies if the manufacturer proves material compliance with the applicable federal drug and licensing requirements relating to the vaccine and the injury at issue. The plaintiff may defeat the presumption by showing fraud or intentional and wrongful withholding of information from the Secretary during approval, or intentional and wrongful withholding of safety or efficacy information after approval. The plaintiff may also show by clear and convincing evidence that the manufacturer failed to use due care despite compliance. Section 22(c) separately forecloses liability resting solely on failure to warn the injured recipient or the recipient’s legal representative directly. The judgment resolves only the two design theories.
+
+**Holdings navigation:** [Whether the federal vaccine statute bars strict-liability and negligent-design claims based on a safer alternative design](holdings/constitutional-structure.md#whether-the-federal-vaccine-statute-bars-strict-liability-and-negligent-design-claims-based-on-a-safer-alternative-design).
+
 ### State employer sanctions and federal work-authorization verification
 
 **Governing question:** When may a State enforce federal work-authorization requirements through business licensing or mandatory verification after hire?
 
-**Current rule:** Under 8 U.S.C. §1324a(h)(2), federal law preempts state or local civil or criminal sanctions for employing unauthorized workers or recruiting or referring them for a fee, except sanctions through licensing and similar laws. Suspension or revocation of genuine authority to do business qualifies, including authority conferred by incorporation documents. A separate civil fine does not. A State may use the federal determination of the worker’s status as binding, determine the employer’s knowledge or intent itself, and impose a licensing consequence without a prior federal adjudication of employer liability. Federal good-faith I-9 verification remains an affirmative defense and E-Verify use a rebuttable presumption of compliance. Federal hiring-discrimination protections remain applicable.
+**Current rule:** Under 8 U.S.C. §1324a(h)(2), federal law preempts state or local civil or criminal sanctions for employing unauthorized workers or recruiting or referring them for a fee, except sanctions through licensing and similar laws. Suspension or revocation of genuine authority to do business qualifies, including authority conferred by incorporation documents. A separate civil fine does not. Arizona must obtain the federal determination of the worker’s immigration status. The state court may consider only the federal determination on that question. It decides whether the employer acted knowingly or intentionally and which licensing consequence follows. The exception contains no requirement that a federal tribunal first adjudicate employer liability. Federal good-faith I-9 verification remains an affirmative defense and E-Verify use a rebuttable presumption of compliance. Federal hiring-discrimination protections remain applicable.
 
 Ordinarily voluntary federal enrollment does not bar a State from requiring post-hire use of E-Verify while preserving federal verification and contest procedures. The program may not be used to screen applicants, and the employer may not take adverse action on a tentative nonconfirmation during a timely contest. Failure to use the program forfeits the state compliance presumption and is not itself a ground for license revocation under the law upheld. Section 402(e)(2) separately permits a federal order for an unauthorized-employment or unfair immigration-related employment practice under INA §§274A(e)(4) or 274B(g) to require participation in a covered State.
 
@@ -20528,6 +20561,22 @@ When enforcement of federal reclamation instruments would determine the United S
 
 **Holdings navigation:** [Hercules, Inc. v. United States, 516 U.S. 417](holdings/business-and-commercial-law.md#hercules-inc-v-united-states-516-us-417); [United States v. Winstar Corp., 518 U.S. 839 (1996)](holdings/business-and-commercial-law.md#united-states-v-winstar-corp-518-us-839-1996). [Smith v. Central Arizona Water Conservation District, 418 F.3d 1028 (judgment below) — federal reclamation contracts](holdings/business-and-commercial-law.md#smith-v-central-arizona-water-conservation-district-418-f3d-1028-judgment-below--federal-reclamation-contracts).
 
+### Third-party enforcement of the standard §340B manufacturer pricing agreement
+
+**Governing question:** May a covered health facility recover overcharges as a third-party beneficiary of the manufacturer’s agreement with the Secretary of Health and Human Services?
+
+**Current rule:** A covered facility cannot recover damages as a third-party beneficiary for breach of the §340B price ceiling when the standard agreement merely repeats the statutory duty, makes no independent pricing promise, and gives the facility no private right to enforce the ceiling. Congress assigned enforcement to the Secretary. The facility may bring an overcharge complaint to the Secretary, who may investigate, obtain reimbursement or terminate the manufacturer’s participation.
+
+**Authority by component:**
+
+- *Astra USA, Inc. v. Santa Clara County*, March 29, 2011. Kennedy wrote for all eight participating Justices on enforcement of the statutory price promise.
+
+**Present operation effective:** *Astra*, March 29, 2011.
+
+**Exceptions and limits:** The rule concerns the statutory price promise in the standard agreement. Congress directed the Secretary in 2010 to establish binding administrative dispute resolution subject to judicial review. That procedure was still under development when the Court decided the case.
+
+**Holdings navigation:** [Whether §340B facilities can recover overcharges as third-party beneficiaries of the manufacturers’ standard agreements with the Secretary](holdings/federal-courts-immunities-and-remedies.md#whether-340b-facilities-can-recover-overcharges-as-third-party-beneficiaries-of-the-manufacturers-standard-agreements-with-the-secretary).
+
 ### Firearm registration supporting making-and-transfer taxes
 
 **Governing question:** The taxing-power basis for §5861(d) within the genuine NFA making-and-transfer tax system.
@@ -21986,6 +22035,22 @@ The dedication-specific governmental burden does not govern an ordinary permit d
 **Open question:** The general proof quantum in Compact enforcement and categorical availability of laches remain unresolved. Kansas v. Colorado, June 11, 2001, settles the availability and component limits of monetary compensation and additional prejudgment interest as stated in Compensation and delayed-payment interest for a State's compact loss; final numerical computation remains in the original action. Case-specific actual-use allowances, percentages, ceilings and modeled quantities are not permanent pumping or accounting rules. No missing-data burden shift, perfect-model requirement, universal calibration-error threshold or generic storage permission is created.
 
 **Holdings navigation:** [2. The protected pumping baseline is actual use, not hypothetical capacity](holdings/constitutional-structure.md#the-protected-pumping-baseline-is-actual-use-not-hypothetical-capacity); [4. The separate reservoir bargain supplies no independent pumping credit](holdings/constitutional-structure.md#the-separate-reservoir-bargain-supplies-no-independent-pumping-credit); [5. The pleaded Trinidad claim requires the Compact’s material depletion](holdings/constitutional-structure.md#the-pleaded-trinidad-claim-requires-the-compacts-material-depletion); [7. The adopted usable-water method fits this liability record](holdings/constitutional-structure.md#the-adopted-usable-water-method-fits-this-liability-record); [8. The separate WWSP prior-approval ruling is confirmed on its narrow ground](holdings/constitutional-structure.md#the-separate-wwsp-prior-approval-ruling-is-confirmed-on-its-narrow-ground); [9. Lake McKinney is dismissed for failure to prove unauthorized retention](holdings/constitutional-structure.md#lake-mckinney-is-dismissed-for-failure-to-prove-unauthorized-retention). [Kansas v. Colorado, 533 U.S. 1 — Interstate water compact damages and prejudgment interest](holdings/constitutional-structure.md#kansas-v-colorado-533-us-1); [Kansas v. Colorado, 533 U.S. 1 — Sovereign ownership of interstate compact compensation](holdings/federal-courts-immunities-and-remedies.md#kansas-v-colorado-533-us-1).
+
+### Improved irrigation under the Yellowstone River Compact
+
+**Governing question:** When does reduced return flow from more efficient irrigation establish an enlargement of a protected appropriation or a breach of Article V(A)?
+
+**Current rule:** Compare the claimed change with the appropriation Article V(A) protected on January 1, 1950. If the appropriator uses the same lawful diversion at the same point for the same land and agricultural purpose, more efficient irrigation may increase consumption and reduce downstream return flow. That reduction alone establishes neither enlargement of the right nor breach by the upstream State. Article II(H) defines beneficial use by useful depletion without fixing historical consumption as a ceiling. Article II(G) separately defines diversion, and Article V(B) governs supplemental supplies and the division of remaining unappropriated water.
+
+**Authority by component:**
+
+- *Montana v. Wyoming*, May 2, 2011. Ginsburg, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Sotomayor, applies the law governing the protected appropriation and the Compact’s terms.
+
+**Present operation effective:** *Montana v. Wyoming*, May 2, 2011.
+
+**Exceptions and limits:** The ruling settles only the States’ dispute over improved irrigation within the existing right. Individual water rights, the new-acreage, storage and groundwater claims, and Montana’s separate exception concerning curtailment of its later uses were outside that ruling.
+
+**Holdings navigation:** [Whether Article V(A) of the Yellowstone River Compact preserves downstream return flows from less efficient irrigation](holdings/constitutional-structure.md#whether-article-va-of-the-yellowstone-river-compact-preserves-downstream-return-flows-from-less-efficient-irrigation).
 
 
 ### Reasonable prevention and a separately held automobile interest

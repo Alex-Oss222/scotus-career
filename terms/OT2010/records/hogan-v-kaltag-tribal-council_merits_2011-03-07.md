@@ -133,6 +133,8 @@ Historical check: No. 09-960, order of October 4, 2010, denied certiorari. It di
 
 Nine participate at submission and decision. Five votes constitute a majority. The six-Justice coalition rests on retained member-status jurisdiction before the wardship order, the three dissenters on compulsory adjudication of the nonmember father’s parental rights. The same six and three divide on recognition because all require a valid underlying decree. Kennedy, Thomas and Roberts accept the availability of appropriately prospective official relief when a federal duty exists. Compare Kennedy’s Baker separate and the three Justices’ nonmember-jurisdiction positions identified in the reconciliation. The difference between a merits grant here and the historical denial of certiorari presents no historical merits position from which to depart.
 
+**Historical departure:** The historical October 4, 2010 denial of certiorari disclosed no individual merits vote. On plenary review, Stone-Zsela, Scalia, Ginsburg, Breyer, Sotomayor and Kagan conclude that Kaltag retained authority to determine the domestic status of its member child in her home village and that Alaska must recognize the resulting adoption decree. Kennedy, Thomas and Roberts would reverse because the tribe lacked authority to terminate the nonmember father’s rights without his consent or another basis for compulsory jurisdiction, leaving no valid decree that Alaska must recognize.
+
 ## Public Projection
 
 ## Event

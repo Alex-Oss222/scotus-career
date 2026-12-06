@@ -142,7 +142,7 @@ United States v. Gonzales, 520 U.S. 1 (1997), requires consecutive service of a 
 
 ### Declaration of Irrevocable Waiver of Immunity, Oneida Indian Nation Ordinance No. O-10-1; related proceeding, Madison County v. Oneida Indian Nation of New York — 2010-11-29
 
-The ordinance describes the waiver as irrevocable and perpetual. It preserves the Nation’s other rights, challenges and defenses concerning liability for real-property taxes and their lawful amount.
+The Oneida Indian Nation enacted a waiver of sovereign immunity from state, county and local proceedings to enforce real-property taxes by foreclosure throughout the United States. The ordinance describes the waiver as irrevocable and perpetual. It preserves the Nation’s other rights, challenges and defenses concerning liability for real-property taxes and their lawful amount.
 
 
 

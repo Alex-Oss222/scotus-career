@@ -79906,7 +79906,7 @@ For the delegated choice and notice supporting the 1975 rule, see [Administrativ
 
 ##### Whether an employee may file an oral complaint within the meaning of the Fair Labor Standards Act’s antiretaliation provision
 
-**Holding:** An oral or written complaint satisfies the filing requirement of 29 U.S.C. §215(a)(3) if, in context, a reasonable recipient would recognize that the employee was asserting rights under the Act and seeking their protection. No prescribed words or citation are necessary. A casual remark conveying no identifiable wage claim is insufficient.
+**Holding:** Under 29 U.S.C. §215(a)(3), an oral or written complaint qualifies as to form if, in context, a reasonable recipient would recognize that the employee was asserting rights under the Act and seeking their protection. No prescribed words or citation are necessary. A casual remark conveying no identifiable wage claim is insufficient.
 
 **Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
 

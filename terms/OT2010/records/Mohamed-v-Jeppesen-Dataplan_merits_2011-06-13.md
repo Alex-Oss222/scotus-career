@@ -35,6 +35,8 @@ Research cutoff: 2011-06-13. Mohamed v. Jeppesen Dataplan, Inc., 614 F.3d 1070 (
 
 ### Audit annex
 
+**Historical departure:** The May 16, 2011 denial of review disclosed no individual merits position. With Kagan taking no part, all eight participating Justices vacated the en banc dismissal and remanded because the court of appeals had identified the risk of disclosure without explaining what exclusion of privileged evidence would prevent the parties from proving. Under *El-Masri* and *General Dynamics*, the district court must consider feasible substitutes and determine for each affected claim whether exclusion prevents proof of an essential element or fair presentation of an indispensable defense.
+
 ### Independent commitments
 
 No. 10-778. Merits submission June 13, 2011. No argument date is supplied. Kagan took no part. The five plaintiffs allege that a private flight-services company knowingly assisted their transport to secret detention and abuse. Their duties theory is independent of any Government promise. The agency head made a formal claim supported by public and classified declarations. No commitment assumes the content of a classified declaration. Review concerns the en banc court's conclusion that nonprivileged and privileged proof could not be separated and its reliance on risks to adversarial adjudication.
