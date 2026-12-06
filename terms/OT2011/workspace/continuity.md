@@ -2,9 +2,9 @@
 
 ## Scope and Chronology Cursor
 
-October Term 2011 is current through March 28, 2012. The divergence point is October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela took Rehnquist’s place. The three opening trackers are the December 5, 2026 edition, processed through July 7, 2011, after all 95 OT2010 Court events and one admitted source. The 23 doctrinal Holdings volumes and the continuous register agree. Holdings supplies controlling propositions and their current force. Standards and Tests supplies their operative tests and qualifications. Standing State supplies the Court’s setting, practices, and pending docket. [Doctrinal Holdings index](../../../state/holdings/INDEX.md) · [Continuous Holdings register](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
+October Term 2011 is current through April 24, 2012. The divergence point is October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela took Rehnquist’s place. The three opening trackers are the December 5, 2026 edition, processed through July 7, 2011, after all 95 OT2010 Court events and one admitted source. The 23 doctrinal Holdings volumes and the continuous register agree. Holdings supplies controlling propositions and their current force. Standards and Tests supplies their operative tests and qualifications. Standing State supplies the Court’s setting, practices, and pending docket. [Doctrinal Holdings index](../../../state/holdings/INDEX.md) · [Continuous Holdings register](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
 
-55 Court events are complete through March 28, 2012. 52 inventory matters remain open. Eleven unscheduled matters carry their opening stages. Vartelas v. Holder and FAA v. Cooper share Setser’s March 28 entering law. [Full-term manifest](manifest.md)
+68 Court events are complete through April 24, 2012. 39 inventory matters remain open. Eleven unscheduled matters carry their opening stages. The next chunk shares the April 24 date with Wood. Its independently scheduled events use the law preceding that date. [Full-term manifest](manifest.md)
 
 ### Final event dates of earlier terms
 
@@ -33,7 +33,7 @@ October Term 2011 is current through March 28, 2012. The divergence point is Oct
 
 ## Completed Events and Admitted Sources
 
-The following 55 dispositions are effective on the dates shown. No noncase source was admitted.
+The following 68 dispositions are effective on the dates shown. No noncase source was admitted.
 
 - 2011-10-31 · [Cavazos v. Smith](../records/cavazos-v-smith_summary-disposition_2011-10-31.md). Ninth Circuit reversed and case remanded to reinstate denial of the sufficiency claim, 6–3. Three Justices favored plenary review before decision.
 - 2011-11-03 · [R.J. Reynolds Tobacco Co. v. Martin](../records/rj-reynolds-tobacco-co-v-martin_merits_2011-11-03.md). Vacated and remanded, 6–3, for review of the independent grounds for liability and damages and retrial of inseparable issues as necessary.
@@ -93,6 +93,20 @@ The following 55 dispositions are effective on the dates shown. No noncase sourc
 - 2012-03-26 · [Zivotofsky v. Clinton](../records/zivotofsky-v-clinton_merits_2012-03-26.md). Political-question dismissal rejected, 8–1. Judgment vacated and case remanded for an initial merits decision on both records, 7–2. Stone-Zsela would order enforcement now. Breyer would affirm dismissal.
 - 2012-03-27 · [Preston v. Leake](../records/preston-v-leake_merits_2012-03-27.md). Affirmed, 6–3, on the facial challenge. Reversed, 5–4, as applied to Preston's proposed personal contributions of no more than $25. Remanded for relief confined to Preston.
 - 2012-03-28 · [Setser v. United States](../records/setser-v-united-states_merits_2012-03-28.md). Fifth Circuit judgment vacated and remanded, 5–4, to strike both mandatory directions concerning future state imprisonment. The 151-month federal term stands. No further relief on the implementation objection.
+
+- 2012-03-28 · [Federal Aviation Administration v. Cooper](../records/federal-aviation-administration-v-cooper_merits_2012-03-28.md). The Ninth Circuit is affirmed by an equally divided Court. Kagan took no part.
+- 2012-03-28 · [Vartelas v. Holder](../records/vartelas-v-holder_merits_2012-03-28.md). Second Circuit reversed and case remanded, 7–2. Former entry law governs the admission ground conceded by Vartelas's counsel.
+- 2012-03-30 · [Bronx Household of Faith v. Board of Education](../records/bronx-household-of-faith-v-board-of-education_merits_2012-03-30.md). Second Circuit reversed, 9–0. Remand for permanent equal-access relief against the worship-service exclusion in this after-hours school forum.
+- 2012-04-02 · [Florence v. Board of Chosen Freeholders of County of Burlington](../records/florence-v-board-of-chosen-freeholders-of-county-of-burlington_merits_2012-04-02.md). Reversed in part, vacated in part, and remanded, 7–2. The former Essex order violated the Fourth Amendment insofar as it required intimate exhibition by nonindictable-offense entrants without individualized reasonable suspicion. The actual practices under the successor Essex directive and at Burlington require separate findings.
+- 2012-04-02 · [Forsyth County v. Joyner](../records/forsyth-county-v-joyner_merits_2012-04-02.md). Fourth Circuit affirmed, 5–4. Declaratory and prospective relief against the county's established opening-prayer practice stands.
+- 2012-04-02 · [Rehberg v. Paulk](../records/rehberg-v-paulk_merits_2012-04-02.md). Eleventh Circuit affirmed, 8–1. All nine distinguish supplying evidence from personally initiating process. Eight extend absolute testimonial immunity to grand-jury witnesses and reject the proposed exception for knowing material official falsification.
+- 2012-04-02 · [Vasquez v. United States](../records/vasquez-v-united-states_dismissal_2012-04-02.md). Writ dismissed as improvidently granted. The Seventh Circuit's judgment affirming the conspiracy conviction stands.
+- 2012-04-17 · [Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk AS](../records/caraco-pharmaceutical-laboratories-ltd-v-novo-nordisk-as_merits_2012-04-17.md). Federal Circuit reversed and case remanded, 9–0. Caraco may counterclaim in Novo's infringement action for correction of the repaglinide patent-use description.
+- 2012-04-17 · [Filarsky v. Delia](../records/filarsky-v-delia_merits_2012-04-17.md). Ninth Circuit reversed as to Filarsky's categorical disqualification, 9–0. The lawyer's own qualified-immunity defense returns for consideration.
+- 2012-04-17 · [Indian River School District v. Doe](../records/indian-river-school-district-v-doe_merits_2012-04-17.md). Third Circuit affirmed, 7–2. The direction to enter summary judgment for the Does on the school board's official prayer policy stands.
+- 2012-04-18 · [Kappos v. Hyatt](../records/kappos-v-hyatt_merits_2012-04-18.md). Affirmed, 9–0. The Federal Circuit’s vacatur of summary judgment stands. The §145 civil action returns for consideration of Hyatt’s declaration under ordinary rules and independent findings on disputed facts affected by new evidence.
+- 2012-04-18 · [Mohamad v. Palestinian Authority](../records/mohamad-v-palestinian-authority_merits_2012-04-18.md). Affirmed, 9–0. The Torture Victim Protection Act authorizes damages actions against natural persons. The family’s claims under the Act against the Palestinian Authority and the Palestine Liberation Organization remain dismissed.
+- 2012-04-24 · [Wood v. Milyard](../records/wood-v-milyard_merits_2012-04-24.md). Reversed, 9–0, and remanded to the Tenth Circuit. Colorado deliberately waived its §2244(d) defense. The court of appeals must review Wood’s certified claims. Six Justices also recognize exceptional appellate authority to enforce an inadvertently forfeited defense with appropriate safeguards.
 
 ## Current Law
 
@@ -858,6 +872,150 @@ Section 3584(a) permits binding coordination only when sentences are imposed tog
 - *United States v. Gonzales* enforced the separate §924(c) bar on concurrency with an existing state term. Its statutory command supplies no authority to prescribe service against an unpronounced term.
 - *Oregon v. Ice* addressed who finds facts that state law makes a condition of consecutive punishment. The power to coordinate a federal sentence depends here on the federal statutory conditions.
 
+### Federal Aviation Administration v. Cooper · 2012-03-28
+
+The equal division establishes no holding of this Court on whether mental or emotional injury alone can constitute actual damages under the Privacy Act.
+
+The Ninth Circuit's construction of actual damages governs Cooper's action. The equal division creates no nationwide rule on the kinds of compensable loss. Under Doe v. Chao, a claimant seeking the statutory minimum must prove actual damages caused by a qualifying violation.
+
+### Vartelas v. Holder · 2012-03-28
+
+A lawful permanent resident whose qualifying offense, guilty plea and conviction preceded the 1996 immigration legislation retains the benefit of the former entry rule for a brief, casual and innocent trip abroad. The resident need not prove personal reliance on the earlier law. All seven Justices in the majority join this rule and its application to the legal premise of the Board's decision.
+
+Under former law, Rosenberg v. Fleuti gave a returning permanent resident the opportunity to show that a trip caused no meaningful interruption of residence and hence no new entry. Section 301 of the Illegal Immigration Reform and Immigrant Responsibility Act changed the consequences of travel. Under 8 U.S.C. §1101(a)(13)(C)(v), a returning resident who committed an offense identified in §1182(a)(2) is treated as seeking admission unless, since the offense, the resident received a waiver under §1182(h) or cancellation of removal under §1229b(a).
+
+Landgraf asks first whether Congress prescribed the provision's temporal reach. Section 301's effective date supplies no instruction attaching the new travel disability to earlier offenses. Elsewhere, in §321(b), Congress expressly applied its amended aggravated-felony definition to convictions entered before, on or after enactment. In the absence of comparable direction here, the question is whether the provision attaches a new legal consequence to completed conduct. The Government and the dissent point to a voluntary trip made years after enactment. But the very choice the statute now imposes on this resident, to stay home or face admission proceedings after an ordinary family visit, arises solely from the old offense. The trip gives officers the occasion to impose the disability. It supplies no fresh wrongdoing. Fernandez-Vargas involved unlawful conduct that continued after enactment. Here the criminal conduct and plea were complete. As in INS v. St. Cyr, a resident need not establish what he privately expected at the time of his plea to invoke the presumption against retroactive legislation.
+
+Vartelas was entitled to contest entry under Fleuti. The Board must reassess prejudice from counsel's concession using that rule and decide the remaining requirements for reopening.
+
+Officers and reviewing courts must apply the former entry rule when the only asserted basis for treating a returning permanent resident as seeking admission after a brief, innocent excursion is a qualifying pre-enactment offense of the kind at issue here. Under that rule the consequence turns on whether the departure meaningfully interrupted residence. Abandonment of residence and new criminal conduct supply different statutory predicates.
+
+### Bronx Household of Faith v. Board of Education · 2012-03-30
+
+**Equal access for private worship.** When a school district opens its facilities after hours to a broad range of private civic and community meetings, it may not exclude an otherwise comparable congregation's meeting because its prayer, preaching and fellowship together constitute a worship service. All nine Justices join this holding and the establishment ruling that follows.
+
+In Bronx Household of Faith v. Community School District No. 10 the Court decided this congregation's right to equal consideration for its Sunday worship in this forum. The Board now permits prayer and discussion of Scripture while barring a gathering it classifies as a worship service. The revised distinction still turns on what the same words and acts mean to the people assembled. As Widmar v. Vincent explained, a civil official has no sound basis for deciding when religious speech becomes worship. Lamb's Chapel and Good News Club likewise prohibit a district from removing a religious perspective or devotional form from otherwise permitted private expression. The recurring applications here establish no change in the way the congregation uses the space that would distinguish the earlier worship decision. A genuine, evenhanded limit on a use remains available. The district may restrict recurring bookings, enforce capacity and scheduling rules, recover common costs and prevent one group from excluding others.
+
+**The Board's establishment defense.** Giving these private organizers the same nonexclusive opportunity to use the school that other community groups receive does not make their worship the City's own or preferentially subsidize it. In the earlier Bronx Household decision, attribution turned on who actually organized and controlled the religious exercise. Here the congregation conducts its own meetings on Sundays. The school makes meeting space available to comparable private groups, ordinarily without rent and subject to common custodial or security charges. The record shows neither preferential control nor displacement of another user. The City's concern that an observer might equate recurring access with school sponsorship cannot justify the exclusion on those facts.
+
+In this after-hours forum, worship services receive the same consideration and bear the same operating conditions as comparable private gatherings. A school may address genuine exclusive occupancy or scheduling conflicts through rules applied on equal terms. Recurrence and access to the same generally rent-free space used by other community groups do not by themselves establish either preference or school sponsorship.
+
+### Florence v. Board of Chosen Freeholders of County of Burlington · 2012-04-02
+
+**Authority.** Every holding and policy determination below rests on the opinion of Breyer, joined throughout by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan. Each has seven direct votes.
+
+**What an officer may require at intake.** The Fourth Amendment permits reasonable observation of a minor-offense arrestee changing, showering, being deloused or undergoing ordinary health and safety screening upon entry to general population. An officer who directs the entrant to expose a normally concealed intimate area for close visual inspection must have individualized reasonable suspicion that the entrant is concealing a weapon or other contraband. The officer must conduct an authorized examination privately and in a reasonable manner.
+
+*Bell v. Wolfish* weighs the scope, manner, place and justification for the search. A contact visit in *Bell* gave a prisoner a particular opportunity to receive contraband. *Nassau County v. Shain* applied that balance to minor-offense entrants and held that common custody or judicial remand alone cannot justify the additional intimate inspection. The distinction turns on what the officer directs the detainee to display. An officer can look for visible injuries, vermin, gang markings and readily apparent contraband during an ordinary shower or change of clothing. A direction to lift the genitals to expose a concealed area for examination adds a substantial invasion of privacy.
+
+The counties and the dissent rightly identify a danger: even someone arrested for a minor offense may carry a concealed item, voluntarily or under pressure, before officers have enough information to identify the carrier. That risk justifies supervising all entrants. It does not distinguish the person ordered to expose intimate areas from anyone else entering the jail. Officers can search removed clothing and act on reliable information, the actual circumstances of the offense or arrest, pertinent personal conduct or an identified security event that gives objective grounds to suspect this person of concealment. The formal charge need not involve drugs or violence. The counties’ general security evidence identifies no operational difference that warrants abandoning *Shain*; the distinction leaves ordinary screening available immediately. Florence’s paid-fine warrant and destination in general population supplied no such individual grounds.
+
+**Former Essex order.** When a county orders officers to inspect every arriving detainee’s body openings and inner thighs without a suspicion requirement, the county’s written policy establishes the constitutional violation on the common policy question for covered minor-offense admissions. Essex Order 89-17, effective September 2002, required that examination before showering. Its compulsory terms resolve what Essex prescribed during the order’s overlap with the certified period, even though officers disputed a strip-search custom. The partial judgment restored here reaches the mandatory intimate examination from March 3, 2003 until the order’s replacement in April 2005. It leaves officers free to make reasonable health observations covered by the same order. Florence testified that at Essex he had to lift his genitals, turn, squat and cough. Proof that all officers used those maneuvers is unnecessary to resolve the written policy. Entitlement to individual relief depends on what happened to each claimant.
+
+**Later Essex and Burlington practices.** For each facility and period the court must distinguish what the written policy authorized from what an attributable practice actually required. Class membership establishes directed undressing without articulated suspicion. Under the municipal-liability rule of *Monell v. Department of Social Services*, a claimant relying on a contrary practice must establish that an attributable county policy or custom caused the unconstitutional inspection.
+
+At Essex, Directive 04-06 required showers and observation of markings, vermin, disease, sores and injuries. For a nonindictable offense it prohibited a strip search without reasonable suspicion that the search would disclose a weapon, drugs or other contraband. Testimony that up to three people showered under observation at a time and that officers lacked training to distinguish offense grades bears on administration. Uniform showers are compatible with the written safeguard. The District Court must determine whether officers continued to require intimate exhibition, over what period and with what county authority.
+
+At Burlington, §1186 conditioned a strip search for an offense other than a crime on reasonable suspicion that a weapon, controlled substance or other contraband would be found. Directing an entrant to turn so that an officer can see visible marks on the front and back can be reasonable ordinary observation. Florence testified to a direction to lift his genitals at arm’s length. Officer Gallagher described requiring some men to lift their genitals; other officers described lifting or spreading as part of a distinct strip search. A box on Florence’s form recorded that no strip search took place. The search’s name and the checked form cannot resolve the conflicting evidence about what officers directed, why they directed it or how widely the practice extended.
+
+For a minor-offense entrant, a court must identify the actual instruction and the scope of observation. A facility may supervise ordinary undressing and apply reasonable health and safety measures to all entrants. To require deliberate exposure of a normally concealed intimate area, it needs objective grounds particular to the detainee. A written county command can settle the constitutional policy question for its period of operation. Where the written rule protects against such an inspection and the claim rests on contrary practice, the practice and its attribution to the county require proof.
+
+### Forsyth County v. Joyner · 2012-04-02
+
+A county may solemnize its legislative deliberations with prayer under Marsh v. Chambers. It exceeds that allowance when its continuing practice makes devotion identified with one faith the board's own opening act before residents there to conduct public business. Broad eligibility to give the prayer does not cure the resulting official preference. All five members of the Court's majority join this rule, its application and the remedy.
+
+Marsh traced legislative chaplaincy to the First Congress. The historical practice allows legislators to open their deliberations with prayer but forbids exploiting the occasion to advance or disparage a faith. The first question is whose occasion it is. As Tanford v. Brand and Chaudhuri v. Tennessee illustrate, a speaker may compose the words and still deliver the devotional part of a government program. The agenda here designated an invocation, the clerk sought a leader to give it, and the commission began public business with the exercise. That organization distinguishes the official opening from a resident's private remarks in a generally available comment period.
+
+Here the evidence of preference lies in how the county repeatedly used its opening. Nearly four-fifths of the sampled prayers following adoption of the written policy expressly identified Christianity. That sustained course at the start of the board's own meetings matters because people coming to seek government action encountered it as the commission's ceremony. An open list and the absence of script approval weigh against exclusion in choosing speakers. They leave in place the particular religious identification that this practice produced. A count of words, an isolated sectarian reference or a numerical threshold does not supply the rule. The county can comply by changing its own opening, without screening speakers' theology or apportioning invocations among faiths.
+
+An adult legislative body using prayer at its own meetings must remain within Marsh in actual operation. An inclusive invitation system bears on that inquiry, but courts may remedy a sustained official practice identifying the body's proceedings with a particular faith. Relief addresses the government's conduct and preserves independent religious expression.
+
+### Rehberg v. Paulk · 2012-04-02
+
+**A witness who supplies evidence and a person who puts legal process in motion perform different acts.** Part I, joined by all nine Justices, holds that testifying before an indicting grand jury does not itself make an investigator a complaining witness, even if the grand jury acts on the evidence. The common-law distinction turns on what the person did to procure process. In Malley v. Briggs the officer applied for a warrant. In Fletcher v. Kalina the prosecutor personally swore to facts to obtain one. Paulk's official employment, his appearance before the grand juries and the weight they may have given his accusations do not establish that he performed either act.
+
+The distinction also protects the right to challenge a separate investigation. Under Buckley v. Fitzsimmons and Milstein v. Cooley, creating false evidence in an investigative capacity is distinct from later presenting it. Under Zahrey v. Coffey an official who knowingly manufactures materially false evidence for use in legal proceedings and thereby causes unjustified physical confinement may answer for that earlier act. Later testimony does not erase the fabrication. The claimant must identify and prove the independent act and its causal connection to the deprivation.
+
+**Absolute immunity follows the grand-jury witness function.** Part II, joined by the eight Justices supporting affirmance, holds that a witness, public or private, has absolute immunity from §1983 damages based on grand-jury testimony, including an allegation that the witness knowingly gave material false testimony. A claimant cannot circumvent immunity by alleging an agreement to give the same evidence, by attacking a preparatory discussion inseparable from giving it, or by using the testimony as the basis of another damages claim for initiating or continuing the prosecution.
+
+Briscoe v. LaHue protects testimony at trial even against a charge of police perjury. Grand-jury testimony serves the same evidentiary function before a body charged with deciding whether to indict. A civil action over what the witness said would discourage candid cooperation and draw the confidential proceedings into collateral litigation. Although a grand jury lacks trial cross-examination, a witness who lies under oath remains subject to prosecution for perjury. The dissent would permit suit where an official knowingly gives material false evidence and causes an independent constitutional injury. Requiring particularized pleading and ultimate proof of those matters would still oblige a public witness to defend the truth of the testimony whenever a plaintiff adequately alleged that it brought about a deprivation. The functional protection recognized in Briscoe forecloses that civil inquiry. Rehberg's allegations about testimony and an agreement to present it fall within the protection. Dismissal of the resulting indictments does not establish an independently actionable act of fabrication.
+
+Grand-jury witnesses receive the same §1983 protection for their testimony as trial witnesses. A complaint resting on what a witness said or agreed to say before the grand jury is barred however the plaintiff names the claim. Courts must assess separately a personal act initiating process or investigative creation of false evidence on which the plaintiff can establish an actionable deprivation independently of the protected testimony.
+
+### Vasquez v. United States · 2012-04-02
+
+The dismissal establishes no holding on harmless error or the Sixth Amendment.
+
+The dismissal leaves governing harmless-error law unchanged.
+
+### Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk AS · 2012-04-17
+
+**What may be corrected.** A patent-use description that a brand manufacturer must submit under FDA's rules is patent information within 21 U.S.C. §355(j)(5)(C)(ii)(I). Its accuracy is subject to the correction remedy Congress provided. All nine Justices join both holdings and the remand.
+
+Federal law calls for information identifying patents that claim an approved drug or an approved use. Under 21 C.F.R. §314.53 the holder describes the use its method patent covers. FDA lists that description as a use code and uses it to decide whether the generic applicant's proposed label overlaps the asserted coverage. The agency does not itself construe the patent in performing that comparison. Novo would confine patent information to the patent number and expiration date expressly required by statute. But it is the statutory duty to identify a patent as claiming the drug or an approved use that FDA's rule implements. The fact that a regulation specifies the form of the required description does not put that description beyond correction.
+
+**When the counterclaim lies.** A generic applicant sued for infringement may counterclaim to correct a use code when it wrongly represents as patented an approved method the applicant seeks to market and blocks its proposed omission of the patented use from its label. The patent may validly claim a different approved use.
+
+Section 355(j)(2)(A)(viii) allows an applicant to seek approval for uses outside the method patent by omitting the protected use from its proposed labeling. Section 355(j)(5)(C)(ii)(I) empowers the court to require the holder to correct or delete its patent information when the patent does not claim the relevant approved method. Novo reads the latter provision to authorize relief only if the patent claims no approved method at all. That would give deletion work to do but disable correction precisely when a patent properly listed for one use blocks an applicant seeking approval for another. Novo's revised code described management of diabetes generally, although its patent claimed use of repaglinide with metformin. A corrected description can preserve that combination and permit FDA to consider a proposed label for the other two approved uses.
+
+A sued generic applicant can obtain an order against the brand to bring the use description into line with actual method-patent coverage. Partial inaccuracy calls for a correction that preserves accurate coverage. FDA retains responsibility for deciding whether the generic application and its proposed labeling meet the requirements for marketing approval.
+
+### Filarsky v. Delia · 2012-04-17
+
+A private person temporarily retained to assist municipal officers who remain closely engaged in a particular public task may invoke the qualified immunity available for that function. A lawyer working alongside city officials in their own personnel investigation fits that rule. All nine Justices join the eligibility holding and the direction to consider his individual defense.
+
+When Congress enacted §1983, governments regularly drew on lawyers, physicians and others who performed public duties for a limited time while continuing in private practice. The common-law treatment of that service supports looking to the public work and the relationship in which the individual performed it. Officials who need an occasional specialist must be able to recruit one; an outside professional can hesitate to exercise public judgment as readily as a salaried colleague. Delia points to the lawyer's professional independence, compensation and private incentives. Those circumstances do not establish the arrangement considered in Richardson v. McKnight, where a private firm independently managed a prison on a continuing commercial basis. Wyatt v. Cole concerned creditors using public process to pursue their own interests. Here the city kept responsibility for the inquiry, the chief signed the order, and city officers carried it out. Filarsky was acting in a municipal investigation, with the city's disciplinary authority behind the demand.
+
+Eligibility gives Filarsky access to the ordinary objective defense. Under Harlow v. Fitzgerald and Hope v. Pelzer, the question is whether the law when he acted made the unlawfulness of his own conduct apparent to a reasonable official in his position. Clear notice can follow from an established rule applied to new facts. Filarsky's role in directing production after objection differs from that of the officials who accompanied Delia home. The court of appeals must consider his defense on that basis.
+
+Private employment alone does not disqualify a temporary participant in a government team from invoking qualified immunity for its public work. The court examines the actual engagement and the historical and practical grounds for protection. An eligible individual answers for his own conduct under the law in force at the time.
+
+### Indian River School District v. Doe · 2012-04-17
+
+**The setting and the prohibition on official school prayer.** A school board that schedules and conducts its own devotional opening at meetings where students regularly participate as students is conducting an official school religious exercise. The Establishment Clause forbids that practice. The legislative-prayer allowance does not apply simply because the board also exercises governing powers. Seven Justices join the determination of the setting, attribution and inapplicability of the legislative exception. Six members of the Court join the further conclusion that this school sponsorship independently establishes the violation, even for a student who experiences no pressure to participate.
+
+Marsh v. Chambers accommodates the historical practice of legislators opening their deliberations with prayer. Indian River's board sets school policy, but its official meetings are also occasions for students to receive awards, take part in programs and bring school matters before people who have authority over them. What matters is the capacity in which students regularly appear. They are participants in the schools' work, not children who happen to observe an adult legislature. A board member delivers the opening under the board's own policy. The exercise is therefore part of what the school presents to its students.
+
+Lee v. Weisman bars officials from organizing worship in an official school ceremony. Ingebretsen v. Jackson Public School District and Santa Fe Independent School District v. Doe explain why assigning words or delivery to someone else does not privatize a religious exercise the school arranges. Here the board controls the place on the program and supplies the speaker as well. A student can refrain from praying, but the board still confronts that student with official worship when the student comes forward for school business. Under the six-Justice sponsorship holding that is sufficient, without proof of a compelled gesture, verbal response or individual sense of coercion. A genuine moment of silence leaves each person's use of it free, and a student speaking independently in a generally open comment period speaks on the student's own behalf.
+
+The official-school-worship prohibition governs a school board's own prayer at meetings that regularly bring students before the board for recognition, educational programs or other school business. Relief reaches the board's devotional practice throughout that program. Courts can enforce the prohibition without requiring proof that a particular student was pressured or prescribing what a private speaker may say.
+
+### Kappos v. Hyatt · 2012-04-18
+
+**Admission of new evidence.** In a civil action under 35 U.S.C. §145 an applicant may offer new evidence on an issue presented to the Patent and Trademark Office, subject to the Federal Rules of Evidence and Civil Procedure. The applicant’s ability to produce the evidence during examination is not a separate ground for exclusion. The unanimous opinion of the Court controls this holding and the rule of factfinding below.
+
+Congress provided two routes after an adverse agency decision. Section 141 permits an appeal on the administrative record. Section 145 permits a civil action against the Director. Its predecessor authorized a suit in equity, which *Butterworth v. United States ex rel. Hoe* explained could proceed on competent evidence presented to the court. The Director points to the value of a complete examination and the risk that an applicant might hold evidence back. Those concerns cannot supply a diligence requirement absent from the statute and the rules governing civil suits. The examiner had addressed the written description supporting Hyatt’s claims. His declaration identified passages in the specification bearing on that very issue. The District Court erred by excluding it simply because he could have offered it earlier.
+
+**Findings on the combined evidence.** When admissible new evidence bears on a disputed material fact, the district judge must find that fact independently on the new evidence and the agency record together. Agency findings addressed solely by the administrative record receive the applicable review under the Administrative Procedure Act.
+
+The examiner could assess only the evidence then before the Office. Giving an agency finding presumptive force on a materially different record would require the applicant to overcome a determination the Office never made. *Morgan v. Daniels* gave particular weight to a determination of priority between competing inventors on the same proof. Its rule does not extend to findings on Hyatt’s augmented record in a civil action against the Director. The judge may credit the Office’s technical assessment, consider the earlier opportunity to present the declaration and weigh Hyatt’s explanation for its timing. The ordinary distinction between the weight and admissibility of evidence gives the Director a means of testing the declaration on its merits. The judge must decide any affected written-description dispute on all the admitted proof. The grant concerns evidence supporting issues already presented to the Office.
+
+Beginning April 18, 2012, the court hearing a §145 action must identify which disputed facts the new proof affects. Independent trial findings govern those disputes. Ordinary administrative review governs the findings that rest entirely on the original record.
+
+### Mohamad v. Palestinian Authority · 2012-04-18
+
+**Who may be sued for torture or extrajudicial killing.** Under §2(a) of the Torture Victim Protection Act, only a natural person may be held liable for subjecting another individual to torture or extrajudicial killing under actual or apparent authority, or color of law, of a foreign nation. The rule excludes governmental bodies and private organizations alike. Part I of the opinion of the Court states this holding for all nine Justices.
+
+Congress used the same word, “individual,” for the defendant and for the victim. The Act speaks of a victim whose physical or mental suffering occurs in another’s custody or physical control, and of a victim whose death can give rise to recovery. Both uses describe a human being. For a killing, Congress authorized recovery by the victim’s legal representative or a “person” entitled to claim for wrongful death. The Dictionary Act ordinarily includes corporations and associations, as well as individuals, within the word “person.” The choice of the narrower term for defendants matters particularly because the broader one appears in the same provision.
+
+The family argues that organizations can order, finance and carry out torture through agents, and that victims may be unable to identify or collect from the responsible officers. Those difficulties explain the practical stakes. Agency law can attribute an agent’s acts to a principal when the governing law makes the principal answerable. It cannot enlarge the class Congress made liable. An officer may personally subject someone to torture or killing while exercising the authority of an organization. The organization remains a distinct defendant. Taking the allegations concerning Rahim as pleaded, neither organization sued by his family falls within §2(a).
+
+Part II, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan, adds confirmation. The proposal to replace the broader word “person” with “individual” accords with the distinction in the enacted text. The committee discussion addressed the difficulty of proceeding against the PLO itself. That discussion supports the statutory reading already reached in Part I.
+
+From April 18, 2012, a plaintiff seeking damages under either TVPA liability clause must identify a human defendant within the Act. A natural person who acts through an institution remains answerable upon proof of the statutory elements and satisfaction of the Act’s independent conditions. This construction is specific to the TVPA.
+
+### Wood v. Milyard · 2012-04-24
+
+**Deliberate waiver.** The one-year filing limit for a state prisoner’s first federal habeas petition under 28 U.S.C. §2244(d) is a defense the State may deliberately give up. Once the State knowingly elects to forego it, neither the district court nor the court of appeals may enforce it. Part I of the opinion of the Court states this holding for all nine Justices.
+
+The statute limits the time for filing and leaves the courts’ adjudicatory authority intact. *Day v. McDonough* distinguished the State’s mistaken concession based on a miscount from an informed decision to proceed without the defense. The latter choice belongs to the State throughout the proceeding. Asked about timeliness, Colorado twice chose not to contest it. Its accompanying refusal to concede that Wood had filed on time reserved its view of the calculation. A litigant can surrender a defense without agreeing that the facts would defeat it. The District Court proceeded to judgment on the merits. Appellate briefing could give Wood fair warning of a new issue, but could not revive a defense Colorado had deliberately relinquished.
+
+**Forfeiture on appeal.** In an exceptional case, a court of appeals reviewing a first federal habeas petition may raise and enforce §2244(d) on its own if the record supports inadvertent forfeiture and the interests of justice warrant intervention. The court must identify the specific timeliness issue, give both parties fair notice and a meaningful opportunity to address the dates and tolling, and determine that delay in raising the defense has caused the prisoner no significant prejudice. Part II of the opinion of the Court states this holding for Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan.
+
+The parties ordinarily choose which defenses to litigate. The statute’s interests in finality and judicial economy can nevertheless justify a court’s intervention after an oversight. *Day* allowed the trial judge to correct an evident mistake without awaiting an amended pleading. *Granberry v. Greer* permitted a court of appeals to consider overlooked exhaustion where comity called for inquiry. Exhaustion protects the state courts’ opportunity to decide a claim. The analogy here is the limited discretion to act in a habeas proceeding when an omitted defense affects interests beyond the parties. Neither decision makes initiative routine or obligatory. The case for restraint grows stronger on appeal, when the parties and the trial judge may already have spent substantial effort resolving the merits. The reviewing court must weigh that investment, the parties’ control of the litigation, and the reasons to prefer timeliness to a merits decision in the particular case. *Trest v. Cain* distinguished discretionary power from a duty to raise an unasserted default. Colorado’s express election here failed the threshold condition of forfeiture.
+
+From April 24, 2012, an appellate court considering a state prisoner’s first federal habeas proceeding must honor an informed surrender of §2244(d). In cases of inadvertent forfeiture, the exceptional power to intervene requires a record supporting that distinction, fair adversarial consideration, absence of significant prejudice from delay, and a judgment that intervention serves the interests of justice at the appellate stage.
+
 ## Material Published Noncontrolling Positions
 
 ### Cavazos v. Smith · 2011-10-31
@@ -1080,9 +1238,65 @@ Justice Scalia, joined by Justices Kennedy and Thomas, concurs in Part I and dis
 
 **Justice Scalia, joined by Justices Thomas, Roberts and Sotomayor, dissenting.** The four would overrule Brockman to the extent that it displaced traditional judicial authority over federal service in relation to an identified but anticipated state sentence. Section 3584(a) governs sentences imposed together and sentences involving an existing undischarged term. Regulating those situations does not, in their view, withdraw traditional authority elsewhere. A federal judge with enough information can prescribe either relationship and may forbear when information is inadequate. The State still chooses its own sentences. The dissent accepts the weight of a statutory precedent but finds the decision recent, its displacement of sentencing authority consequential and no established reliance sufficient to perpetuate it. A recommendation can be disregarded. The Bureau's placement and credit functions under §3621(b) and Wilson do not give it the judge's sentencing power. The four would retain Rollins's distinction between a command and a prediction, as well as §3584's conditions, defaults and statutory limits in the situations Congress addressed. Assuming reasonableness review applies, they would affirm both directions. The two distinct purposes were intelligible at sentencing. The later state overlap could pose a serious execution problem without making the earlier federal judgment unreasonable. Any challenge to the actual computation belongs in subsequent proceedings.
 
+### Vartelas v. Holder · 2012-03-28
+
+Stone-Zsela joins the Court and would hold that this week-long family visit was an innocent excursion under Fleuti. In his view it did not interrupt residence in any meaningful sense. Counsel's concession therefore surrendered a valid defense to the admission ground, and the Board must consider the remaining requirements for reopening on that premise.
+
+Scalia, joined by Thomas, would affirm. Applying the relevant-activity inquiry he advanced in Landgraf and St. Cyr, he identifies departure and return as the events the current admission law regulates. The old conviction takes on significance only when a resident voluntarily seeks to cross the border after the law has changed. Continued residence alone would not activate the provision. The difficulty the choice poses for family travel does not render a rule governing that future crossing retroactive. On that reading the Board used the proper admission rule in assessing prejudice.
+
+### Florence v. Board of Chosen Freeholders of County of Burlington · 2012-04-02
+
+Scalia, joined by Thomas, would affirm the Third Circuit on the certified constitutional question for both counties and both Essex periods. They would overrule *Shain* insofar as it makes individualized suspicion indispensable to reasonable noncontact visual security screening upon entry to general population. In their view, *Bell* permits jail officials to inspect likely places of concealment before an entrant mixes with people already in custody. An entrant charged with a minor offense may carry contraband for someone else. The risk can be real precisely when officers lack reliable individual information. A supervised shower or search of the clothing may miss an item hidden against the body.
+
+The dissent accepts what the former Essex order required, including the examination of every opening, and recognizes that neither county produced facility-specific smuggling affidavits. It would nonetheless uphold reasonable noncontact visual inspections against this class claim based on the absence of individual suspicion. On that view, even proof of reasonable focused inspection under the later Essex directive or of a reasonable genital-lift instruction at Burlington would not establish the asserted federal violation. The counties may impose a more protective written policy. *Bell* would continue to subject the purpose, scope, place and manner of a search to review, including a challenge to abusive execution.
+
+### Forsyth County v. Joyner · 2012-04-02
+
+Scalia, joined by Kennedy, Thomas and Roberts, would reverse and set aside the restraint. The county arranged an official opening within Marsh's historical setting, invited clergy without a denominational preference and left them to speak in their own words. These Justices would require further evidence that officials directed, exploited or used the prayers to prefer one faith, or placed pressure on residents to participate. Otherwise the faith-specific words of successive volunteers do not show that the county adopted their beliefs. Requiring officials to correct that pattern could force them to prescribe the religious content of future prayers.
+
+### Rehberg v. Paulk · 2012-04-02
+
+Stone-Zsela joins Part I. He agrees that Paulk did not become a complaining witness solely by giving evidence and that distinct investigative fabrication remains separately actionable. He would qualify the protection for an official who knowingly supplies a materially false fact, including in testimony, and thereby causes an independently actionable constitutional deprivation. In his view §1983's protection against personal misuse of state authority warrants a corresponding limit on the implied defense. The same standard should govern officials who testify before trial and grand juries. He would narrow Briscoe and qualify Milstein insofar as its functional protection extends to an official's own knowing, material falsification. A claimant must specify the statement, prove its falsity and the official's knowledge, and establish material effect, causation and actionable injury. Those conditions protect honest error, debatable inferences and falsehoods that caused no deprivation. The Chief would remand the personal claims falling within the exception or alleging separate investigative misconduct for ordinary pleading, proof and summary judgment. Dismissal of the indictments proves none of the required elements.
+
+### Vasquez v. United States · 2012-04-02
+
+Stone-Zsela would reverse and grant a new trial on the conspiracy count. Under Kotteakos v. United States, Rule 52(a) asks for fair assurance that an error did not substantially sway the jury's verdict. The Sixth Amendment allows an appellate court to consider the strength of the admissible evidence for that purpose. In his view the panel displaced the jury when it instead treated its own assessment of guilt as sufficient. The jury could properly use Marina's calls to assess her interest in protecting her husband. Without a limiting instruction it could also take her report of defense counsel's advice as an informed judgment that conviction was inevitable. The cash, flight and Cruz's testimony supported the charge, but Cruz cooperated with prosecutors and first reported Vasquez's alleged reference to the money shortly before trial. Marina disputed the inference of knowledge. This jury acquitted on attempted possession. In these circumstances Stone-Zsela lacks fair assurance that the improper use left the conspiracy verdict unaffected. He would permit retrial on that count with any permissible impeachment confined to its lawful use.
+
+Kennedy, joined by Ginsburg and Sotomayor, would vacate the Seventh Circuit's judgment and direct that court to reassess the effect of the error under Rule 52(a). Marina had admitted her interest before the calls were played. What the prosecution gained by letting jurors credit a lawyer's apparent assessment of the defense is therefore distinct from what it gained by exposing her bias. The ambiguity about whom the lawyer meant, the permissible impeachment and the other evidence of guilt all bear on the difference the added use made. The government must give fair assurance on the whole record that this jury's verdict was not substantially influenced. Those Justices would leave that assessment to the panel in the first instance and resolve the appeal on the evidentiary ground without passing on the constitutional question.
+
+### Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk AS · 2012-04-17
+
+Sotomayor joins both statutory rulings. She explains why the remedy can still be difficult to use. FDA accepts the brand's description without deciding patent scope, while its short use-code field and instructions about indications can lead a brand acting in good faith to describe the approved indication more broadly than its patent claims. Novo changed its code after a required labeling change. A generic firm can point out the mismatch but cannot compel the brand to file the infringement action that opens the statutory counterclaim. The limits of the administrative process help explain the need for correction when the gateway is satisfied and the obstacle that remains when it is not.
+
+### Filarsky v. Delia · 2012-04-17
+
+Stone-Zsela would place on Filarsky the burden of showing genuine uncertainty in the law governing his order. The attorney's contract and the chief's signature cannot turn a clear legal prohibition into a doubtful one. An identical earlier decision is unnecessary if existing law already gave fair warning. The question on remand is whether legal uncertainty about compelled removal of property from a home protected the lawyer who insisted on it after Delia objected.
+
+Ginsburg emphasizes the difference between advising the city and giving the command. The officers remained outside the home. Filarsky, the legal adviser, personally directed Delia to produce its contents after voluntary access was refused. Wells's signature and the officers' entitlement to immunity do not establish how a reasonable lawyer in Filarsky's position would have understood his own earlier instruction. Ginsburg would have the court of appeals consider that distinction on remand.
+
+Sotomayor emphasizes that a closely integrated engagement supplies a sufficient basis for allowing this lawyer to claim the defense. Professionals hired temporarily can differ in how independently they act, who controls their work and how private incentives bear on it. The city retained responsibility for this investigation, even though the lawyer may have initiated the disputed command. Sotomayor would examine those circumstances in other engagements and avoid treating either the duration of the retainer or a contractual label as conclusive.
+
+### Indian River School District v. Doe · 2012-04-17
+
+Kennedy, joined by Sotomayor, finds an additional and sufficient ground in the practical choice confronting these students. Students seeking recognition, participating in school programs or appearing on school matters must decide whether to join the officials' prayer, make their abstention apparent before those officials, or forgo the school occasion. Lee v. Weisman recognizes that this pressure can be substantial without a legal penalty. The incidental presence of a child at an adult legislative session would give the argument a different factual basis. Kennedy joins the Court's treatment of this setting and its judgment. Sotomayor also joins the Court's independent sponsorship ground. Two Justices adopt this separate ground as applied here.
+
+Scalia, joined by Thomas, would reverse the policy judgment. They agree the board conducts the prayer but view it as an opening addressed to the adults who deliberate. They accept Forsyth County's limit on the use of a legislative opening to advance one faith and find no comparable denominational pattern here. The holding of awards ceremonies and the appearance of students on later business do not themselves demonstrate that members asked students to worship or conditioned a school opportunity on assent. Those Justices would sustain the policy while permitting relief against a demonstrated use of the exercise to enlist or pressure students in a particular educational appearance.
+
+### Kappos v. Hyatt · 2012-04-18
+
+Sotomayor, joined by Breyer, concurs in full. In their view a judge retains ordinary equitable authority to address an applicant’s deliberate suppression of evidence or refusal to cooperate. *Barrett* involved a deliberate refusal to answer questions in the patent proceeding. *Dowling* distinguishes a failure attributable to negligence, lack of foresight or counsel’s mistake. Mere prior availability establishes none of the misconduct that could justify an equitable response. The reason Hyatt offered his declaration late may bear on its weight, and the record supplies no finding of deliberate obstruction. They join the remand under the ordinary rules.
+
+### Mohamad v. Palestinian Authority · 2012-04-18
+
+Breyer concurs, writing alone. He joins both parts of the Court’s opinion but gives the legislative history greater weight. Ordinary usage favors a human defendant, although in some settings the word “individual” can identify a corporate unit. The deliberate replacement of “person” with “individual,” together with the committee discussion recognizing the resulting difficulty of suing the PLO, persuades him that Congress chose the human meaning here despite the practical objection. He agrees that both claims were properly dismissed.
+
+### Wood v. Milyard · 2012-04-24
+
+Scalia, joined by Thomas and Breyer, concurs in Part I and the judgment. They agree that Colorado’s waiver requires review of Wood’s certified claims. They would also require the State to assert the defense before an appellate court could enforce it after inadvertent forfeiture. The ordinary rules of pleading and amendment, Civil Rules 8(c) and 15, entrust the choice to the defending party. *Day* binds district courts in its setting of an evident error before judgment. *Granberry* concerned a different defense protecting the state courts’ opportunity to hear a claim. Neither supplies power to take up an unpleaded limitation for the State after merits judgment. A reviewing court may in an exceptional case flag the issue and invite the State’s position. Notice permits inquiry and a response. It does not substitute for the State’s own decision whether to invoke the defense.
+
 ## Current Procedure and Institution
 
-Kagan took no part in the consideration or decision of Golan v. Holder. The Court announced no reason.
+Kagan took no part in the consideration or decision of Golan v. Holder and Federal Aviation Administration v. Cooper. The Court announced no reason.
 
 All nine seats are occupied throughout OT2011. The August 7, 2010 allotment order governs all thirteen circuits for the full calendar. The register records no change in membership, seniority, or allotments during the term. [Composition register](../../../foundation/COURT_COMPOSITION.md#order-effective-august-7-2010) · [Standing State](../../../state/STANDING_STATE.md#1-current-court)
 
@@ -1104,7 +1318,7 @@ In rows 1–42, the neutral participation field says “No case-specific disqual
 
 Since October 7, 1991, the Circuit Justice refers an application for interim relief in an inventory matter to the full Court. The order names the referring Justice and the participating majority decides relief. Under the October 2, 1995 practice, the Circuit Justice or designated substitute may take necessary temporary action pending that decision. Each participating Justice gives a signed explanation of a Court action deciding relief, and the Circuit Justice explains the final disposition even in dissent. The Chief Justice or designated substitute certifies the action for issuance. Other applications follow ordinary Circuit Justice practice. [Standing practices](../../../state/STANDING_STATE.md#3-standing-practices)
 
-15 additional grants have been decided through chunk 4. The remaining 14 await their scheduled merits events. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
+18 additional grants have been decided through chunk 5. The remaining 11 await their scheduled merits events. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
 
 ### Procedure following chunk 1
 
@@ -1336,10 +1550,64 @@ The District Court must enter a declaration and appropriately confined prospecti
 
 The Fifth Circuit shall return the case to the District Court to strike both binding directions. The court may enter a nonbinding recommendation. The 151-month federal term and the two Texas sentences stand. The mandate does not order plenary resentencing. The Bureau's initial computation and any placement decision are subject to their ordinary review procedures.
 
+### Procedure following chunk 5
+
+### Federal Aviation Administration v. Cooper · 2012-03-28
+
+The case returns for proceedings under the Ninth Circuit's judgment. Cooper may offer proof that an intentional or willful Privacy Act violation caused him actual emotional injury.
+
+### Vartelas v. Holder · 2012-03-28
+
+The petition returns through the Second Circuit to the Board for proceedings on the motion to reopen.
+
+### Bronx Household of Faith v. Board of Education · 2012-03-30
+
+On remand the district court may consider a narrower proposed injunction if it fully protects equal access. The judgment concerns the worship-service branch of the Board's rule. The separately pending religion-clause claims and the February 24 interim order remain in their own proceedings.
+
+### Florence v. Board of Chosen Freeholders of County of Burlington · 2012-04-02
+
+The case returns for proceedings consistent with the three component judgments. The District Court will determine individual exposure, causation, compensable injury, damages and remaining defenses as necessary, using subclasses or individual proceedings where appropriate. Florence’s separate visual body-cavity claim was outside the class certification. The District Court’s separate denial of preliminary injunctive relief for failure to show a real likelihood of another search stands. Personal immunity, including notice at the time of particular conduct, and the separate arrest-warrant verification claim lay outside the certified interlocutory question.
+
+### Forsyth County v. Joyner · 2012-04-02
+
+The Fourth Circuit's judgment stands. The county must comply with the continuing relief against the practice as conducted. It may open with secular remarks or silence and permit residents to speak independently under its ordinary forum rules.
+
+### Rehberg v. Paulk · 2012-04-02
+
+The Eleventh Circuit's judgment stands. The testimonial immunity issue and the derivative conspiracy claim are concluded.
+
+### Vasquez v. United States · 2012-04-02
+
+Proceedings on this writ are concluded. The conspiracy conviction and the acquittal on attempted possession remain in place.
+
+### Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk AS · 2012-04-17
+
+On remand the court must entertain Caraco's counterclaim and determine the correction needed to describe the patented repaglinide–metformin use accurately. FDA then considers the proposed generic label under the ordinary approval requirements.
+
+### Filarsky v. Delia · 2012-04-17
+
+The case returns for consideration of Filarsky's individual defense under the clearly established law governing his conduct when he ordered production. The Court of Appeals must distinguish his role from the roles of the municipal employees whose immunity it already sustained.
+
+### Indian River School District v. Doe · 2012-04-17
+
+The case returns for entry of summary judgment for the Does on the school-board prayer policy and enforcement of the declaration and prospective relief against the board's conduct of prayer at these meetings. The board may retain the genuine-silence alternative.
+
+### Kappos v. Hyatt · 2012-04-18
+
+The case returns to the District Court under the Federal Circuit’s judgment. The judge must rule on the declaration under the ordinary rules, weigh the admissible proof with the patent record, make the necessary findings on the written description and adjudicate Hyatt’s entitlement to the claims under the patent statute.
+
+### Mohamad v. Palestinian Authority · 2012-04-18
+
+The judgment ends the family’s TVPA claims against the Palestinian Authority and the Palestine Liberation Organization on the ground that neither is a statutory defendant.
+
+### Wood v. Milyard · 2012-04-24
+
+The Tenth Circuit must review the certified double-jeopardy and jury-waiver claims within its appellate jurisdiction, subject to any other properly preserved defense. The State’s relinquished limitations defense is excluded from that review.
+
 ## Blockers and Revalidation Needs
 
-There is no stopped matter in chunks 1 through 4. Compare each later related case with the effective rules above. The same-date groups do not supply entering law to each other. [Calendar comparisons](neutral-projection.md#same-term-relationships)
+There is no stopped matter in chunks 1 through 5. Compare each later related case with the effective rules above. The same-date groups do not supply entering law to each other. [Calendar comparisons](neutral-projection.md#same-term-relationships)
 
 ## Source and Research Cutoff
 
-The opening sources are processed through July 7, 2011. Each linked Record identifies its sources and cutoff at its effective date. The latest effective decision in this projection is dated March 28, 2012. [Ledger](ledger.md) · [Manifest](manifest.md)
+The opening sources are processed through July 7, 2011. Each linked Record identifies its sources and cutoff at its effective date. The latest effective decision in this projection is dated April 24, 2012. [Ledger](ledger.md) · [Manifest](manifest.md)

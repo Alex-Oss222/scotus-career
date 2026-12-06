@@ -1,0 +1,5 @@
+﻿# Mohamad · reconciliation clarification before assembly
+
+The suggestion that Thomas may accept a recital of corroborating history is limited by his frozen Samantar position. He withholds assent to committee explanations as a ground for statutory meaning. A separate reasoning part drawing an inference from those explanations is outside his join. Scalia also withholds. Breyer may join that part and explain why he gives the history more weight. This supersedes the list of possible joins in the initial reconciliation on this single point. No judgment vote changes.
+
+**Historical departure:** Thomas historically subscribed to the corroborative legislative-history part. His separate treatment of enacted categories and committee explanations in this Court’s Samantar decision, unlike an unqualified collective historical join, supplies the Justice-specific reason to withhold from a discrete part using committee statements as an interpretive ground. The operative actor limitation rests independently on the enacted text.
