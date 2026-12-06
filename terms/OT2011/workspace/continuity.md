@@ -2,9 +2,9 @@
 
 ## Scope and Chronology Cursor
 
-October Term 2011 is current through March 20, 2012. The divergence point is October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela took Rehnquist’s place. The three opening trackers are the December 5, 2026 edition, processed through July 7, 2011, after all 95 OT2010 Court events and one admitted source. The 23 doctrinal Holdings volumes and the continuous register agree. Holdings supplies controlling propositions and their current force. Standards and Tests supplies their operative tests and qualifications. Standing State supplies the Court’s setting, practices, and pending docket. [Doctrinal Holdings index](../../../state/holdings/INDEX.md) · [Continuous Holdings register](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
+October Term 2011 is current through March 28, 2012. The divergence point is October 7, 1991, when Chief Justice Alex-Lamar Stone-Zsela took Rehnquist’s place. The three opening trackers are the December 5, 2026 edition, processed through July 7, 2011, after all 95 OT2010 Court events and one admitted source. The 23 doctrinal Holdings volumes and the continuous register agree. Holdings supplies controlling propositions and their current force. Standards and Tests supplies their operative tests and qualifications. Standing State supplies the Court’s setting, practices, and pending docket. [Doctrinal Holdings index](../../../state/holdings/INDEX.md) · [Continuous Holdings register](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
 
-42 Court events are complete through March 20, 2012. 65 inventory matters remain open. Eleven unscheduled matters carry their opening stages. The next chunk opens with the March 20 matters, including Lee v. Lampert. They share the pre-March 20 legal baseline with Martinez v. Ryan. [Full-term manifest](manifest.md)
+55 Court events are complete through March 28, 2012. 52 inventory matters remain open. Eleven unscheduled matters carry their opening stages. Vartelas v. Holder and FAA v. Cooper share Setser’s March 28 entering law. [Full-term manifest](manifest.md)
 
 ### Final event dates of earlier terms
 
@@ -33,7 +33,7 @@ October Term 2011 is current through March 20, 2012. The divergence point is Oct
 
 ## Completed Events and Admitted Sources
 
-The following 42 dispositions are effective on the dates shown. No noncase source was admitted.
+The following 55 dispositions are effective on the dates shown. No noncase source was admitted.
 
 - 2011-10-31 · [Cavazos v. Smith](../records/cavazos-v-smith_summary-disposition_2011-10-31.md). Ninth Circuit reversed and case remanded to reinstate denial of the sufficiency claim, 6–3. Three Justices favored plenary review before decision.
 - 2011-11-03 · [R.J. Reynolds Tobacco Co. v. Martin](../records/rj-reynolds-tobacco-co-v-martin_merits_2011-11-03.md). Vacated and remanded, 6–3, for review of the independent grounds for liability and damages and retrial of inseparable issues as necessary.
@@ -79,6 +79,20 @@ The following 42 dispositions are effective on the dates shown. No noncase sourc
 - 2012-02-29 · [Kurns et al. v. Railroad Friction Products Corp. et al.](../records/kurns-v-railroad-friction-products-corp_merits_2012-02-29.md). Affirmed. All nine Justices affirm summary judgment for the manufacturers on defective design. Five also affirm summary judgment on the warning claims, including the claimed failure to communicate separately with repair workers. Four would reinstate the independent warning theory and remand.
 - 2012-03-05 · [Martel v. Clair](../records/martel-v-clair_merits_2012-03-05.md). Ninth Circuit reversed and remanded, 8–1 on the denial of substitution. All nine reject the Ninth Circuit's unrestricted retrospective reopening of the habeas proceedings.
 - 2012-03-20 · [Martinez v. Ryan, Director, Arizona Department of Corrections](../records/martinez-v-ryan_merits_2012-03-20.md). Reversed and remanded, 9–0. All nine apply Mackall to Arizona's compulsory first collateral forum and return the outstanding default and habeas questions to the federal courts. Six expressly reserve the constitutional question. Stone-Zsela, Scalia, and Thomas would answer it in the negative.
+
+- 2012-03-20 · [Coleman v. Court of Appeals of Maryland](../records/coleman-v-court-of-appeals-of-maryland_merits_2012-03-20.md). Fourth Circuit reversed and case remanded, 6–3. Coleman may pursue his FMLA self-care claim against his state employer.
+- 2012-03-20 · [Lee v. Lampert](../records/lee-v-lampert_merits_2012-03-20.md). Ninth Circuit affirmed, 9–0. Lee’s first federal habeas petition must be dismissed as untimely. Six Justices hold that a sufficient showing of factual innocence can overcome the time bar.
+- 2012-03-20 · [Mayo Collaborative Services v. Prometheus Laboratories, Inc.](../records/mayo-collaborative-services-v-prometheus-laboratories-inc_merits_2012-03-20.md). Federal Circuit reversed, 9–0. Judgment for Mayo on the ineligibility of the asserted diagnostic claims.
+- 2012-03-20 · [Roberts v. Sea-Land Services, Inc.](../records/roberts-v-sea-land-services-inc_merits_2012-03-20.md). Ninth Circuit affirmed on the initial maximum, 8–1. The fiscal 2002 ceiling of $966.08 per week applies under the newly-awarded clause.
+- 2012-03-20 · [Thalheimer v. City of San Diego](../records/thalheimer-v-city-of-san-diego_merits_2012-03-20.md). Ninth Circuit judgment vacated as to the challenged preliminary relief, 9–0. Remanded to dismiss that part of the interlocutory appeal as moot. The January merits judgment stands.
+- 2012-03-21 · [Lafler v. Cooper](../records/lafler-v-cooper_merits_2012-03-21.md). Sixth Circuit judgment vacated as to the terms of the conditional writ and case remanded, 6–3. Cooper's entitlement to relief stands. Michigan must timely reoffer the original plea or release him from the challenged custody.
+- 2012-03-21 · [Missouri v. Frye](../records/missouri-v-frye_merits_2012-03-21.md). Missouri Court of Appeals judgment vacated and case remanded, 7–2, for findings on the probable completion of the lost misdemeanor bargain.
+- 2012-03-21 · [NOM v. McKee](../records/nom-v-mckee_merits_2012-03-21.md). First Circuit judgment affirmed within the grant, 9–0. Maine may apply its non-major-purpose political-committee registration and financial reporting requirements as construed.
+- 2012-03-21 · [Sackett v. Environmental Protection Agency](../records/sackett-v-environmental-protection-agency_merits_2012-03-21.md). Ninth Circuit reversed and remanded for pre-enforcement review of EPA’s statutory authority over the Sacketts’ property, 9–0.
+- 2012-03-26 · [Credit Suisse Securities (USA) LLC v. Simmonds](../records/credit-suisse-securities-usa-llc-v-simmonds_merits_2012-03-26.md). Ninth Circuit judgment vacated as to the 24 timeliness cases and remanded, 5–3. All eight reject automatic tolling until disclosure.
+- 2012-03-26 · [Zivotofsky v. Clinton](../records/zivotofsky-v-clinton_merits_2012-03-26.md). Political-question dismissal rejected, 8–1. Judgment vacated and case remanded for an initial merits decision on both records, 7–2. Stone-Zsela would order enforcement now. Breyer would affirm dismissal.
+- 2012-03-27 · [Preston v. Leake](../records/preston-v-leake_merits_2012-03-27.md). Affirmed, 6–3, on the facial challenge. Reversed, 5–4, as applied to Preston's proposed personal contributions of no more than $25. Remanded for relief confined to Preston.
+- 2012-03-28 · [Setser v. United States](../records/setser-v-united-states_merits_2012-03-28.md). Fifth Circuit judgment vacated and remanded, 5–4, to strike both mandatory directions concerning future state imprisonment. The 151-month federal term stands. No further relief on the implementation objection.
 
 ## Current Law
 
@@ -691,6 +705,159 @@ The second state trial judge invoked preclusion and separately found that the pr
 
 When Arizona requires a prisoner to raise trial ineffectiveness first under Rule 32, a federal court must examine an asserted loss of that first opportunity under *Mackall*. The prisoner bears the burden of showing substantiality, the absence or material deficiency of initial representation, causation, and the required actual prejudice. Proving those predicates opens federal review of the trial claim subject to the habeas statutes. Six Justices decide the default under *Mackall* without reaching the constitutional question. Three would decide that question against Martinez; the Court leaves it open.
 
+### Coleman v. Court of Appeals of Maryland · 2012-03-20
+
+An eligible employee may sue a covered State employer directly for a violation of the FMLA self-care duty. Congress’s commerce power and its power to enforce constitutional sex equality each sustain that suit. A court determines entitlement to leave, violation and recoverable loss under the Act. Recovery for denied compensation requires loss caused by the violation. Where compensation was not lost, the employee may instead establish directly resulting monetary loss up to twelve weeks of wages or salary. Appropriate equitable relief is also available under §2617.
+
+- *Nevada Department of Human Resources v. Hibbs* supplies the statutory authorization and commerce-enforcement rule and remains controlling on family care. Its distinct §5 analysis now extends to the role self-care plays in protecting employment equality.
+- *Garcia v. San Antonio Metropolitan Transit Authority* supports federal regulation of States as employers. *EEOC v. Wyoming* likewise recognizes federal commerce authority over covered public employment.
+- *Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank* supplies the distinction between Congress’s authority to regulate, its choice of an appropriate private remedy and its express authorization of that remedy.
+- *Kimel v. Florida Board of Regents* applies the commerce-enforcement rule to employment duties.
+- *Board of Trustees of the University of Alabama v. Garrett* sustains an employment action on the commerce ground and requires an independent §5 justification. Its treatment of disability accommodation under rational-basis review differs from preventive legislation addressed to sex discrimination.
+- *City of Boerne v. Flores* governs the fit between the constitutional injury and the scope of preventive legislation.
+- *United States v. Virginia* supplies heightened review of sex classifications and excludes sex-role stereotypes as their justification.
+- *Geduldig v. Aiello* retains its force on pregnancy classifications. The design of the integrated leave program supports the §5 judgment even on its terms.
+
+### Lee v. Lampert · 2012-03-20
+
+A court considering an untimely first federal habeas petition must evaluate a properly supported claim of factual innocence on the entire probative record. The prisoner bears the burden of showing that, more likely than not, no reasonable juror would convict beyond a reasonable doubt. Passage permits adjudication of the independent constitutional claim subject to federal habeas requirements. The filing deadline governs when the showing fails.
+
+- *Schlup v. Delo* supplies the demanding probability threshold for a claim of innocence of the offense. The Court extends that safeguard to the one-year bar on a first federal application.
+- *Carriger v. Stewart* requires one assessment of all probative evidence, including impeachment, in determining the likely response of reasonable jurors.
+- *House v. Bell* distinguishes the gateway showing from proof of an independent constitutional claim. Its application illustrates the weight new evidence may carry when it undercuts the prosecution’s corroboration.
+- *Strickland v. Washington* supplies the performance and prejudice requirements for the independent assistance claim if a prisoner obtains merits review.
+- *Holland v. Florida* continues to govern suspension of the filing period for delay caused by an extraordinary obstacle despite reasonable diligence. The innocence inquiry serves a different function once the period has expired.
+
+### Mayo Collaborative Services v. Prometheus Laboratories, Inc. · 2012-03-20
+
+Diagnostic claims whose practical scope consists of observing a natural relationship by conventional means and conveying its significance fail §101. A claim specifying a therapeutic intervention or an improved assay must be assessed according to what its own limitations accomplish together. Novelty, nonobviousness and adequate disclosure retain their separate statutory functions.
+
+- *O’Reilly v. Morse* distinguishes an inventor’s particular means from a claim covering every way of achieving the same result.
+- *Gottschalk v. Benson* directs attention to whether the claim would in practice foreclose future applications of the principle.
+- *Diamond v. Diehr* permits a formula to contribute to an eligible process when the claimed steps use it to control a distinct operation. That application distinguishes the rubber-curing claims from these diagnostic claims.
+- *Parker v. Flook* establishes that linking a principle to familiar activity in a particular field can still claim the principle itself.
+- *Bilski v. Kappos* governs the significance of transformation. It is substantial but inconclusive evidence that the process puts a principle to work.
+- *State Street Bank & Trust Co. v. Signature Financial Group* requires examination of the whole claimed combination. Conventional implementation and useful information alone did not distinguish the calculation there and do not distinguish the correlation here.
+
+### Roberts v. Sea-Land Services, Inc. · 2012-03-20
+
+Under the newly-awarded clause, the same initial fiscal-year ceiling applies whether an employer pays the disability compensation voluntarily, a tribunal adjudicates it, or the employer pays part of what it owes before an order issues. The governing year is the one in which compensable disability first entitled the worker to benefits. A later order can enforce arrears at that ceiling. The separate statutory provision for people currently receiving permanent-total disability or death benefits governs annual adjustments within its own scope.
+
+- *Estate of Cowart v. Nicklos Drilling Co.* distinguishes the vesting of a compensation right from its acknowledgment or adjudication under the third-party settlement provision. The Court applies that distinction in light of the different language and function of §906(c).
+- *Ingalls Shipbuilding, Inc. v. Director, Office of Workers’ Compensation Programs* preserves the distinction between a vested entitlement and a future contingent interest. It likewise concerned the settlement statute.
+- *Bath Iron Works Corp. v. Director, Office of Workers’ Compensation Programs* distinguishes the onset of a disabling injury from a later event with a separate statutory function, there the filing protection for a hearing-loss claim.
+- *Metropolitan Stevedore Co. v. Rambo* ties nonscheduled disability compensation to injury-related earning capacity. Its rules for modification and future risk retain their force.
+
+### Thalheimer v. City of San Diego · 2012-03-20
+
+Courts reviewing an interim campaign-finance injunction must identify relief still available from that injunction once a merits judgment governs the same application of the law. A dispute over present enforcement proceeds through review of the merits judgment. The constitutionality of the City’s ceiling lies outside this interlocutory writ.
+
+- *University of Texas v. Camenisch* distinguishes a provisional likelihood assessment from a final adjudication.
+- *Newton County Wildlife Association v. Rogers* controls the mootness and limited vacatur of the expired interim appeal.
+- *Grupo Mexicano de Desarrollo v. Alliance Bond Fund* preserves review where an interim injury can still support recovery on an injunction bond.
+- *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* requires an equitable determination of vacatur when appellate review becomes unavailable. Responsibility for the loss of review remains material.
+
+### Lafler v. Cooper · 2012-03-21
+
+An accused who rejects a real plea proposal on deficient legal advice may prove a Sixth Amendment injury despite a fair trial. Proof must connect the advice to the client's choice, the likely actions of prosecutor and judge, and a less severe lawful disposition. On collateral review of a state merits adjudication the prisoner must also satisfy the federal statutory limit. A court may restore a lost charge concession through a conditional reoffer. Approval of a new plea and the ultimate state sentence remain matters for informed state judicial judgment.
+
+- *Strickland v. Washington* supplies the separate requirements of deficient performance and a probable adverse difference. Both apply to advice to reject an existing plea.
+- *Hill v. Lockhart* applied those requirements when advice caused a defendant to plead guilty. Its causal inquiry also reaches a defendant who went to trial in consequence of deficient advice.
+- *Greene v. Fisher* fixes the federal-law comparison at the last state merits adjudication.
+- *Early v. Packer* directs examination of the state court's actual standard, irrespective of its citations.
+- *Williams v. Taylor* (Terry Williams) supplies the distinct contrary-rule and unreasonable-application grounds and the ordinary prejudice comparison for a lawful lost benefit.
+- *Harrington v. Richter* requires deference wherever fair-minded jurists could sustain the state application.
+- *Cullen v. Pinholster* confines the §2254(d)(1) comparison to the state record.
+- *Lockhart v. Fretwell* excluded reliance on a displaced substantive rule. Michigan's lawful offer presents a different kind of lost benefit.
+- *United States v. Ruiz* recognized that loss of a discretionary plea recommendation through a constitutional violation can warrant relief after a later valid proceeding. Its disclosure rule rested on the government's bargaining condition.
+- *United States v. Morrison* requires the scope of Sixth Amendment relief to match the injury. Here that requires restoring the offer and the occasion for state judicial consideration.
+
+### Missouri v. Frye · 2012-03-21
+
+The Sixth Amendment protects a defendant's opportunity to receive and consider a formal favorable plea offer before expiration. A later valid guilty plea can coexist with prejudice from the earlier failure of counsel. Relief depends on a probable better disposition under the actual terms and the state procedures governing withdrawal and approval.
+
+- *Strickland v. Washington* governs both counsel's failure to deliver an offer and the causal connection between that omission and the loss.
+- *Hill v. Lockhart* makes the relevant comparison turn on the choice at issue. The alternative here is a timely misdemeanor plea.
+- *Padilla v. Kentucky* confirms that the right to competent assistance operates while a plea decision remains open.
+- *Mabry v. Johnson* preserves the prosecutor's lawful authority to withdraw an unconsummated offer. That authority enters the causal inquiry.
+- *Lockhart v. Fretwell* excluded a lost benefit unavailable under governing law. The misdemeanor proposal was lawful.
+- *United States v. Ruiz* permits examination of the loss of a favorable recommendation despite a later valid plea and preserves the effect of independent lawful reasons to withhold it.
+- *Premo v. Moore* required evidence of a real bargaining alternative. The prosecutor's written options supply evidence absent there.
+- *United States v. Morrison* measures any eventual relief by the actual injury proved.
+
+### NOM v. McKee · 2012-03-21
+
+An organization with a primarily nonelectoral mission can be required to register and account for substantial candidate financing when the law defines the covered advocacy objectively, sets a meaningful financial threshold, and limits the return to electoral transactions and those who fund them for that purpose. Maine may enforce the recurring duties within those bounds. A speaker remains free to seek protection on evidence particular to a disclosure or demand.
+
+- *Buckley v. Valeo* supplies the protection against imposing full committee obligations through an uncertain definition of electoral activity.
+- *Akins v. FEC* rejects a wholesale exemption for a multipurpose organization that engages in genuinely covered candidate financing. The speaker's other activities do not settle the constitutional question.
+- *North Carolina Right to Life v. Bartlett* requires a discernible boundary before incidental electoral influence can give rise to continuing committee obligations.
+- *FEC v. Maine Right to Life Committee* allows context to explain electoral meaning that the communication itself conveys. That approach gives content to Maine's limiting construction.
+- *Keating v. FEC* requires examination of the financial and administrative obligations imposed on an electoral association. The Court applies that inquiry here to a group with another principal purpose.
+- *Citizens United v. FEC* supplies the substantial-relationship standard for disclosure of independent electoral financing and permits protection on a substantiated showing of reprisals.
+- *Doe v. Reed* preserves particularized protective relief where a generally justified disclosure requirement exposes speakers to a concrete risk.
+- *McIntyre v. Ohio Elections Commission* protects personal anonymous political leafleting. The external accounting for substantial candidate-election transactions presents a distinct burden.
+
+### Sackett v. Environmental Protection Agency · 2012-03-21
+
+An owner subject to a final EPA compliance order may use the APA to test whether the Clean Water Act covers the property. The possibility of negotiating with EPA, awaiting an enforcement action, or applying to the Corps for a permit does not supply adequate court review of the outstanding order. A stay pending review requires its own showing.
+
+- *Bennett v. Spear* supplies both elements of APA finality and explains why an operative agency decision can be final despite the need for subsequent enforcement.
+- *United States v. Erika* infers preclusion from the distinction Congress drew between closely comparable Medicare payment determinations. The Act supplies no such distinction for compliance orders.
+- *Block v. Community Nutrition Institute* gives effect to a statutory review route reserved for regulated handlers of milk after administrative exhaustion. Here the owners cannot invoke a comparable procedure.
+- *United States v. Fausto* gives effect to deliberate exclusion of a class of employees from a comprehensive system of administrative and judicial review. Congress made no comparable exclusion of landowners receiving compliance orders.
+- *Thunder Basin Coal Co. v. Reich* requires use of an available statutory channel for meaningful judicial review. Its channeling rule does not defer a landowner’s challenge to a Clean Water Act order until EPA elects to seek enforcement.
+
+### Credit Suisse Securities (USA) LLC v. Simmonds · 2012-03-26
+
+Section 16(b) permits traditional equitable tolling in actions to recover short-swing profits, including those alleging insider status through group ownership. Realization starts the clock. The person invoking equity must identify each period of obstruction, prove diligence and causation, and account for information available from other sources. A report still outstanding after the material facts became reasonably discoverable affords no further discovery-based extension.
+
+- *Holmberg v. Armbrecht* supplies the federal equitable rule for concealment that frustrates diligent discovery.
+- *Irwin v. Department of Veterans Affairs* supplies the rebuttable presumption favoring traditional equitable tolling.
+- *Federal Election Commission v. Williams* distinguishes an inadequate or misleading report from an obstacle that actually prevents timely suit despite reasonable diligence.
+- *Holland v. Florida* supplies the requirements of reasonable diligence and an extraordinary circumstance causing untimeliness.
+- *TRW Inc. v. Andrews* gives effect to the statutory event Congress selected as the trigger. Equitable suspension preserves that trigger.
+- *Lampf, Pleva, Lipkind, Prupis & Petigrow v. Gilbertson* enforced a separate outside period in a different securities action. Its reference to §16(b) did not decide equitable tolling under this provision.
+- *Merck & Co. v. Reynolds* construed express discovery and repose periods for securities fraud. Its five-year outside limit depends on that statutory design.
+- *Beach v. Ocwen Federal Bank* enforced statutory language extinguishing the right to rescind. Section 16(b) addresses bringing suit to recover profit.
+- *Whittaker v. Whittaker Corp.* is disapproved insofar as it requires a §16(a) filing to start or resume the two years.
+- *Litzler v. CC Investments, L.D.C.* is disapproved insofar as it requires actual notice despite earlier reasonable discoverability.
+
+### Zivotofsky v. Clinton · 2012-03-26
+
+A Jerusalem-born citizen denied the designation available under §214(d) may obtain judicial determination of the statutory claim and the President's asserted constitutional defense. Courts distinguish the question whether the Government may be ordered to make a particular entry from the political decision whether to recognize sovereignty over the territory. The validity of the passport and consular-report commands against the recognition defense awaits initial adjudication below.
+
+- *Baker v. Carr* requires identification of the precise issue, any textual commitment of it and the availability of judicial standards. The Court applies that inquiry to a claim for identified documents.
+- *Marbury v. Madison* places the interpretation of an Act of Congress and the adjudication of a constitutional objection within the judicial function.
+- *Powell v. McCormack* distinguishes determining the limits of constitutional authority from exercising the authority committed to a political branch.
+- *Japan Whaling Assn. v. American Cetacean Society* permits judicial interpretation of legal obligations with substantial foreign-relations consequences.
+- *Nixon v. United States* concerned the Senate's constitutionally committed authority over the conduct of impeachment trials. Its treatment of that function does not bar review of the Secretary's refusal.
+- *Williams v. Suffolk Insurance Co.* requires a court to respect the Executive's determination concerning sovereignty when the question bears on the controversy. That rule permits examination of the domestic legal effect of this statutory entry.
+- *Bond v. United States* supports returning a claim for an initial merits decision after a threshold dismissal is set aside.
+
+### Preston v. Leake · 2012-03-27
+
+North Carolina may continue to enforce §163-278.13C(a) subject to the constitutional protection established for Preston's genuine personal gifts. Other applications depend on their facts. The choice of any generally applicable dollar limit belongs to the legislature. State law distinguishes uncompensated time and independent spending from payments or goods supplied at a campaign's request, suggestion or in cooperation with it. A lobbyist may speak, canvass, display a sign, arrange meetings, or assist at a fundraiser whose costs others pay or fully reimburse. A lobbyist may contribute to an independently controlled political committee and recommend a recipient without a determinative vote. Subsection (b) separately restricts collecting or bundling contributions.
+
+- *North Carolina Right to Life v. Bartlett* permits review of a credible threat to electoral participation.
+- *Buckley v. Valeo* supplies closely drawn scrutiny for contributions that provide resources to candidates.
+- *Russell v. Burris* requires objective support for the fit of a particular contribution limit and attention to whether the regulated funds actually reach candidates.
+- *Nixon v. Shrink Missouri Government PAC* requires evidence appropriate to the restriction and meaningful room for association under an anticorruption limit.
+- *Randall v. Sorrell* requires consideration of how a limit operates in practice and confines the judicial remedy to the defect established.
+- *Federal Election Commission v. Beaumont* sustained a corporate restriction on evidence about the regulated source and the operation of its voluntary fund. A committee's independent choice of recipients does not reproduce an individual's own contribution.
+- *McConnell v. Federal Election Commission* invalidated §318's categorical prohibition on minor donors because the proof of false-donor evasion did not justify banning genuine gifts from minors' own resources. Source and evidentiary fit must likewise be examined here.
+
+### Setser v. United States · 2012-03-28
+
+Section 3584(a) permits binding coordination only when sentences are imposed together or the defendant is already subject to undischarged imprisonment. A pending state charge or potential imprisonment upon revocation permits a nonbinding recommendation. An express advance order must be corrected whether it calls for consecutive or concurrent service. Later state proceedings may affect lawful designation and credit administration but cannot confer judicial authority retroactively.
+
+- *Brockman v. United States* controls the unpronounced revocation sentence and the unpronounced new-offense sentence. Its statutory trigger governs both prospective consecutive and prospective concurrent directions.
+- *Rollins v. United States* permits refusal of advance concurrency and nonbinding statements about administration. It distinguishes those acts from the mandatory terms of this judgment.
+- *United States v. Wilson* gives the Bureau initial responsibility for §3585(b) credit, including the bar on credit for detention already credited elsewhere. A court reviewing the sentence keeps that calculation separate from correction of the judgment.
+- *Witte v. United States* recognized coordination involving an actual undischarged term. Setser was on probation and had no existing state prison term.
+- *United States v. Gonzales* enforced the separate §924(c) bar on concurrency with an existing state term. Its statutory command supplies no authority to prescribe service against an unpronounced term.
+- *Oregon v. Ice* addressed who finds facts that state law makes a condition of consecutive punishment. The power to coordinate a federal sentence depends here on the federal statutory conditions.
+
 ## Material Published Noncontrolling Positions
 
 ### Cavazos v. Smith · 2011-10-31
@@ -849,6 +1016,70 @@ Stone-Zsela agrees that §§3599(e) and 3006A(c) supply the interests-of-justice
 
 In Part B, Scalia and Thomas preserve the objection they made in *Mackall*. Under their reading of *Carrier* and *Coleman*, an acting lawyer remains the prisoner's agent, and ordinarily the lawyer's failure to press a claim is attributable to the prisoner. They distinguish the actual loss of representation addressed in *Maples*. The notice, time request, and letter here reflect continuing representation. A language barrier known to counsel may bear on why the prisoner failed to act, but it cannot establish that counsel unreasonably omitted either trial claim or that the claim had merit. Because *Mackall* governs Arizona's compulsory first forum, they join the limited remand, including examination of the state trial judge's alternative ruling, and would confine the equitable exception to its established reach.
 
+### Coleman v. Court of Appeals of Maryland · 2012-03-20
+
+**Chief Justice Stone-Zsela, concurring.** *Hibbs* binds the Court on Congress's power under Article I. The Chief joined that holding there. He rests his own judgment here on §5. The Pregnancy Discrimination Act requires equal treatment for pregnancy and comparable inability to work. An employer can offer virtually no medical leave to either group and satisfy an equality rule framed in those terms. Reserving an entitlement to pregnant workers creates a different incentive to avoid employing women. Congress addressed both risks in §2601(b)(4) through limited leave for serious illness on equal terms, ordinarily unpaid and subject to certification. That is sufficient constitutional authority to hear Coleman's claim and require him to prove it.
+
+**Justice Ginsburg, concurring, joined by Justice Breyer throughout and by Justices Sotomayor and Kagan in Part A.** Part A questions *Geduldig*’s treatment of a pregnancy distinction as ordinarily sex-neutral. Capacity for pregnancy is specific to one sex, and assumptions about motherhood can determine whom an employer hires or retains. These four Justices would recognize that connection directly. Even accepting *Geduldig*, an employment scheme that concentrates the perceived costs of family leave on women creates an incentive to discriminate. Neutral medical leave makes the scheme effective for men and women alike. In Part B, Ginsburg and Breyer would also sustain legislation when Congress could reasonably judge it appropriate to enforce equality. They independently join the Court’s conclusion under *Boerne*. Sotomayor and Kagan join only Part A of this concurrence.
+
+**Justice Kennedy, dissenting, joined by Justices Scalia and Thomas.** Congress can regulate this employment and clearly intended to authorize suit. The dissent would reconsider the Article I enforcement holdings of *Hibbs*, *Garrett*, *Kimel* and *Florida Prepaid* insofar as they permit Congress to compel an unwilling State to pay damages in a private action. On §5, *Boerne* permits preventive legislation supported by a sufficiently close relationship to a constitutional injury. The evidence of stereotyped family caregiving in *Hibbs* does not establish comparable unconstitutional administration of sick leave by States. Evidence concerning pregnancy across the workforce and predictions about employer incentives do not, in their view, justify treasury liability for denial of leave for serious illness generally. The disproportionate burden on single parents likewise fails to connect this remedy to unconstitutional state conduct. They would affirm dismissal of the damages action against the State while leaving the underlying employment duty in force.
+
+**Justice Thomas, dissenting separately.** Thomas joins Kennedy in full. He also maintains the objection he made in *Hibbs* to the §5 fit even for family-care leave. In his view the evidence specific to self-care supplies still less reason to impose a private damages remedy against a State. He would affirm.
+
+### Lee v. Lampert · 2012-03-20
+
+**Justice Scalia, concurring in part and in the judgment, joined by Justice Thomas.** Section 2244(d) defines the starting dates and the exclusion for a properly filed state application. In particular, §2244(d)(1)(D) accounts for facts a diligent prisoner could discover only later. Congress also prescribed expressly when evidence of innocence matters to a successive application. These Justices would enforce the first-petition time limit subject to its statutory terms and the binding equitable rule in *Holland*. In their view, *Schlup* and *House* excuse a different procedural bar and do not justify adding another exception to the statute. They independently join Part II. The new interviews, evidence of Nachand’s conduct and impeachment, taken together, leave a reasonable jury free to credit the earlier disclosure concerning Lee. Either ground would sustain dismissal.
+
+### Roberts v. Sea-Land Services, Inc. · 2012-03-20
+
+**Justice Ginsburg, concurring in part and dissenting in part.** Ginsburg agrees that a formal order cannot be indispensable in a system that expects most benefits to be paid voluntarily. She reads §906(c) to refer to recognition of the particular worker’s right, either through a voluntary undertaking to pay or through an order. Congress distinguished an award from entitlement elsewhere in the Act. *Cowart* concerned language expressly referring to entitlement. Reading this provision to require recognition also gives employers a reason to pay promptly. A resumption after an actual interruption constitutes another award. An ordinary check implementing continuing payments does not.
+
+She would apply the fiscal 2002 ceiling to the voluntary period from March 11, 2002, through July 15, 2003. She would apply the fiscal 2003 ceiling to resumed voluntary payments from September 1, 2003, through May 17, 2005. The October 12, 2006 order would supply the fiscal 2007 ceiling of $1,114.44 for the previously uncompensated interval in 2003 and the period following the May 2005 cutoff, including prospective payments insofar as the initial-cap provision governs. Payment reports allow claims examiners to check rates and pursue apparent underpayments, and statutory assessments can attach to delinquency. She would reverse in part and remand for recalculation on these terms, preserving the separate disposition concerning permanent-total benefits.
+
+### Lafler v. Cooper · 2012-03-21
+
+**Justice Scalia, joined by Justice Thomas throughout and by Justice Roberts in Part I, dissents.** Part I would deny the writ under §2254(d)(1) on either reading of the state decision. Michigan stated both *Strickland* requirements. *Hill* addressed an entered plea, and *Ruiz* addressed a prosecutor's unlawful condition. Neither holding compelled a state court by March 2005 to recognize the consequences of a rejected offer after a fair trial. Even if the constitutional rule reached such an injury, Cooper's proposal of a different charge and the rejection of two offers permitted a reasonable assessment of causation adverse to him. Federal disagreement with that assessment does not establish objective unreasonableness. Roberts joins only this ground.
+
+Parts II and III would also deny constitutional relief on the merits. Scalia and Thomas accept the professional error and the lawfulness of the original terms. They find no impairment of the adjudication Cooper received or of a sentencing entitlement. *Mabry v. Johnson* leaves an unexecuted proposal without the force of a plea agreement. Here the State did not impose the unlawful price for a benefit that led to relief in *Ruiz*. They object that requiring renewed terms while permitting the original judgment to stand gives the state judge little legal direction about which result would cure the injury. In their view the difficulties of reconstructing and supervising discretionary bargains also counsel against making their regulation a constitutional function. They would reverse with instructions to deny the writ.
+
+### Missouri v. Frye · 2012-03-21
+
+**Chief Justice Stone-Zsela, concurring in part and in the judgment.** The Chief joins Parts I and II. He would give Missouri a more definite instruction if Frye establishes a reasonable probability that the misdemeanor plea would have been completed. The State must then renew the offer and the judge must consider an acceptance on the record. The lost concession changed the grade of conviction. Merely changing punishment for the felony would leave that injury in place. *Hill* requires proof of Frye's probable choice, and *Mabry* makes the State's lawful opportunity to withdraw part of the inquiry. The timing of likely judicial action in relation to the arrest matters to both withdrawal and approval. Upon renewal the ninety-day recommendation would carry precisely its original legal force. If the necessary probability is absent, the felony judgment must stand.
+
+**Justice Scalia, joined by Justice Thomas, dissenting.** The lawyer failed his professional obligation to deliver both offers. In the dissenters' view, Frye nevertheless pleaded guilty through a valid adjudication and lost no proceeding to which he was entitled. *Mabry* allowed withdrawal of an unexecuted bargain. *Ruiz* involved a prosecutor who exacted an unconstitutional price for a benefit. Missouri offered lawful terms, and the omission was counsel's. The dissenters accept that the bargain was lawful under *Fretwell*. Their objection concerns the interest protected by the Sixth Amendment and the difficulty of finding an injury to it by estimating the acts of two officials free to exercise judgment. Professional standards or legislation can require communication of offers without setting aside an otherwise valid felony plea on this basis. They would reverse and restore that judgment.
+
+### NOM v. McKee · 2012-03-21
+
+**Chief Justice Stone-Zsela, concurring.** The Chief joins the Court's opinion and judgment. The voter has the same interest in who paid for a candidate appeal whether its sponsor spends a small or large share of its resources on elections. *Bartlett* protects ordinary discussion and *Citizens United* permits protection against unnecessary exposure when a speaker shows a concrete risk. In the Chief's view the State must administer this regime impartially. Officials may not use compelled returns for reprisals, selective enforcement or viewpoint discrimination. Credible evidence of likely threats or harassment calls for protection calibrated to the risk. An actual claim of retaliatory use would require facts beyond this challenge.
+
+### Sackett v. Environmental Protection Agency · 2012-03-21
+
+Ginsburg concurs and joins the Court’s opinion in full. The Sacketts contest EPA’s authority to regulate their parcel. The agency’s completed determination of coverage imposed duties the owners could challenge under §704 and *Bennett*. A landowner who accepts federal coverage but seeks immediate review of the details or conditions of a restoration plan would present a different question. The owners’ jurisdictional challenge gives no occasion to decide it.
+
+### Credit Suisse Securities (USA) LLC v. Simmonds · 2012-03-26
+
+Justice Scalia, joined by Justices Kennedy and Thomas, concurs in Part I and dissents from Part II and the judgment. Section 16(b) creates an exceptional right to recover profit irrespective of deceit and fixes an endpoint by reference to the very profit recovered. The three read that design and the unqualified limit on suit as sufficient to overcome the ordinary presumption favoring equity. They find support in Lampf's description of §16(b), in Merck's distinction between discovery and repose, and in Beach's enforcement of a transaction-based endpoint despite missing disclosures. They distinguish the ordinary civil enforcement limitation in FEC v. Williams. Even on an equitable reading, a reporting omission could not justify waiting after the facts were known or discoverable with diligence. They would restore the 24 timeliness dismissals without an individual inquiry into concealment.
+
+### Zivotofsky v. Clinton · 2012-03-26
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The Chief Justice would decide the added constitutional question and order the Secretary to enter Israel on both documents. Two dismissals, the evidence on diplomatic consequences and full briefing make the legal question ready. Under Justice Jackson's analysis in Youngstown, a President acting against Congress's express direction must establish exclusive constitutional authority over the particular act. Congress's power to document citizenship reaches the requested entries. Kent and passport legislation dating to 1856 support Congress's role. Congress's provision for a requested Taiwan birthplace entry illustrates the distinction between a document field and an act of recognition, although “Taiwan” can describe a geographical area while “Israel” names a recognized state. Williams requires respect for the Executive's determination of sovereignty. Respecting that determination leaves room to record a citizen's requested designation without giving it the legal force of a territorial declaration. Foreign observers may attach a different meaning to the entry. That risk does not confer exclusive executive authority over it. He would order conforming records on this citizen's request and leave the President free to communicate the Nation's position on Jerusalem.
+
+**Justice Sotomayor, concurring in part and in the judgment.** Part I, joined by Justice Breyer, preserves all six considerations identified in Baker. They concern a constitutional commitment to another branch, the absence of judicial standards, the need for a prior policy choice by a nonjudicial body, inability to proceed without disrespect for another branch, an unusual need to adhere to a political decision already made, and the risk of embarrassment from inconsistent official pronouncements. Some concern authority and competence. The last three address exceptional circumstances of prudence. Political consequences and difficulty ordinarily do not suffice. In Part II, for herself alone, Justice Sotomayor explains that describing an interest as statutory cannot make an act committed elsewhere reviewable. The availability of ordinary legal sources likewise matters only if they yield a meaningful standard. Here a court can compare Congress's document requirement with the President's claimed authority without itself selecting a territorial policy. Both claims should return for an initial merits judgment.
+
+**Justice Breyer, dissenting.** Justice Breyer would affirm the dismissal under Baker's prudential considerations. Foreign relations lie primarily with the elected branches. Assessing the likely significance of these documents involves contested predictions about an exceptionally sensitive policy and the cost of inconsistent official messages. The existing records establish citizenship and remain usable, and the personal interest in changing the designation carries less weight here than a threatened deprivation of liberty or property. Finally, Congress and the Executive have substantial political means to accommodate the disagreement. He relies on those circumstances together. He joins only Part I of Justice Sotomayor's writing. Were a court to proceed, he would prefer a first merits adjudication below to a decision here directing immediate reissuance.
+
+### Preston v. Leake · 2012-03-27
+
+**Chief Justice Stone-Zsela, joined by Justices Kennedy and Thomas, concurring in part and dissenting in part.** The three would invalidate the categorical prohibition on lawful direct gifts from a registered lobbyist's own money. It covers every amount, every covered candidate and the entire period of registration, even in the absence of any connection between a donor's lobbying work and a candidate. That sweep reaches a substantial range of ordinary personal association compared with the record of dangerous exchanges. Russell and Shrink Missouri require the State to justify closing that channel. The distinction between evidence of exchanges involving contractors and evidence concerning lobbyists in Green Party of Connecticut v. Garfield illustrates why one source cannot stand in for another. North Carolina's own evidence supports regulating lobbying-related corruption but fails to explain why disclosure, enforcement against conduits and a supported modest limit cannot counter the danger. A political committee's separate choice or the chance to volunteer does not cure the complete exclusion. The three would protect the class's direct personal giving, preserve separable restrictions on indirect payments, bribery, false attribution and bundling, and remand for relief consistent with state severability law. Randall leaves selection of any future amount limit to the legislature.
+
+**Justice Ginsburg, joined by Justices Breyer, Sotomayor and Kagan, concurring in part and dissenting in part.** The four would affirm the judgment in full. Under Buckley and Shrink Missouri the State may prevent a documented corruption risk before a particular payment can be linked to an exchange. These donors have continuing paid access, and their future contacts cannot reliably be identified in advance. Even a recurring nominal payment in a lobbyist's own name can signal a continuing financial tie to a recipient. Disclosure identifies that transfer but cannot prevent the signal. Requiring the State to determine the donor's lobbying agenda before regulating a payment would impair prevention. The source-specific record supplies the connection missing in McConnell's minor-donor case. Randall calls for attention to practical burdens. Loss of the right to give personally is real, but the restriction lasts only during registration, reaches designated state offices and permits substantial independent advocacy and unpaid campaign work. The four would uphold the ban on the proposed gifts on this record without attributing any wrongdoing to Preston.
+
+### Setser v. United States · 2012-03-28
+
+**Chief Justice Stone-Zsela, concurring.** The Chief Justice also addresses Setser's claim that Texas's later concurrency decision itself established substantive unreasonableness. A judge may reasonably wish to add punishment for violation of an earlier probation while avoiding cumulative punishment for the same new conduct. As recommendations, those different judgments were rational on the information available when pronounced. Texas's decision made the commands incompatible for the overlapping days because giving effect to one could frustrate the other. That later difficulty does not, of itself, establish that the original predictions were unreasonable. Brockman requires removal of both commands in any event. He would leave actual service to the authorities responsible for designation and credit.
+
+**Justice Scalia, joined by Justices Thomas, Roberts and Sotomayor, dissenting.** The four would overrule Brockman to the extent that it displaced traditional judicial authority over federal service in relation to an identified but anticipated state sentence. Section 3584(a) governs sentences imposed together and sentences involving an existing undischarged term. Regulating those situations does not, in their view, withdraw traditional authority elsewhere. A federal judge with enough information can prescribe either relationship and may forbear when information is inadequate. The State still chooses its own sentences. The dissent accepts the weight of a statutory precedent but finds the decision recent, its displacement of sentencing authority consequential and no established reliance sufficient to perpetuate it. A recommendation can be disregarded. The Bureau's placement and credit functions under §3621(b) and Wilson do not give it the judge's sentencing power. The four would retain Rollins's distinction between a command and a prediction, as well as §3584's conditions, defaults and statutory limits in the situations Congress addressed. Assuming reasonableness review applies, they would affirm both directions. The two distinct purposes were intelligible at sentencing. The later state overlap could pose a serious execution problem without making the earlier federal judgment unreasonable. Any challenge to the actual computation belongs in subsequent proceedings.
+
 ## Current Procedure and Institution
 
 Kagan took no part in the consideration or decision of Golan v. Holder. The Court announced no reason.
@@ -869,11 +1100,11 @@ All nine seats are occupied throughout OT2011. The August 7, 2010 allotment orde
 
 The Chief Justice assigns an opinion on a judgment component when he is in the judgment majority. Otherwise the most senior participating Associate Justice in that majority assigns.
 
-In rows 1–42, the neutral participation field says “No case-specific disqualification identified.” In rows 43–107, it says “None identified.” No brief establishes that a Justice took no part. At Run, verify participation at argument or submission and again at decision under Engine §6. A later report of historical nonparticipation calls for case-specific verification. Keep the reason unstated unless established.
+In rows 1–42, the neutral participation field says “No case-specific disqualification identified.” In rows 43–107, it says “None identified.” No brief establishes that a Justice took no part. At Run, verify participation at argument or submission and again at decision under Engine §6. A later report of historical nonparticipation calls for case-specific verification. Keep the reason unstated unless established. Roberts took no part in Credit Suisse Securities (USA) LLC v. Simmonds at argument or decision. The Court announced no reason.
 
 Since October 7, 1991, the Circuit Justice refers an application for interim relief in an inventory matter to the full Court. The order names the referring Justice and the participating majority decides relief. Under the October 2, 1995 practice, the Circuit Justice or designated substitute may take necessary temporary action pending that decision. Each participating Justice gives a signed explanation of a Court action deciding relief, and the Circuit Justice explains the final disposition even in dissent. The Chief Justice or designated substitute certifies the action for issuance. Other applications follow ordinary Circuit Justice practice. [Standing practices](../../../state/STANDING_STATE.md#3-standing-practices)
 
-11 additional grants have been decided through chunk 3. The remaining 18 await their scheduled merits events. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
+15 additional grants have been decided through chunk 4. The remaining 14 await their scheduled merits events. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
 
 ### Procedure following chunk 1
 
@@ -1051,10 +1282,64 @@ The case returns to the Ninth Circuit for further proceedings on the appeal with
 
 The Ninth Circuit's judgment is reversed. On remand the federal district court must decide the cause and prejudice questions for each defaulted trial-assistance claim. A claim for which default is excused may proceed to review under *Strickland* and the statutes governing state merits adjudications, evidence, and federal habeas relief. The mandate directs further federal proceedings. It leaves the Arizona judgment of conviction in force.
 
+### Procedure following chunk 4
+
+### Coleman v. Court of Appeals of Maryland · 2012-03-20
+
+The Fourth Circuit’s judgment affirming the immunity dismissal is reversed. The case returns for proceedings on the self-care claim, including discovery, the employer’s defenses and any relief established under §2617. The judgment concerns the direct statutory action against the state employer.
+
+### Lee v. Lampert · 2012-03-20
+
+The judgment directing the District Court to dismiss the petition stands. Oregon is relieved of the District Court’s 120-day release-or-retrial obligation.
+
+### Mayo Collaborative Services v. Prometheus Laboratories, Inc. · 2012-03-20
+
+The Federal Circuit’s judgment is reversed. Judgment is for Mayo on the asserted diagnostic claims of U.S. Patents Nos. 6,355,623 and 6,680,302. Those claims cannot support infringement liability against Mayo.
+
+### Roberts v. Sea-Land Services, Inc. · 2012-03-20
+
+The Ninth Circuit’s determination of Roberts’s initial ceiling is affirmed. Its treatment of the permanent-total years under the other clause of §906(c) remains operative.
+
+### Thalheimer v. City of San Diego · 2012-03-20
+
+The Ninth Circuit shall dismiss the appeal insofar as it challenges the former provisional protection for contributions attributable to the Lincoln Club’s independent expenditures. The district court’s January 20 judgment remains in place and subject to ordinary final-judgment review. The other rulings on the cross-appeals remain undisturbed.
+
+### Lafler v. Cooper · 2012-03-21
+
+The Sixth Circuit must return the case to the District Court to enter and enforce the revised conditional writ against Cooper's custodian. If Michigan fails to satisfy the condition within the time fixed, Cooper must be released from the challenged custody. If he accepts a timely renewed offer, the state court must consider it under Part III.
+
+### Missouri v. Frye · 2012-03-21
+
+The Missouri Court of Appeals must arrange for findings on the timing and probable completion of the misdemeanor disposition and for judgment under Parts II and III. The existing order permitting withdrawal has been vacated.
+
+### NOM v. McKee · 2012-03-21
+
+The district court must carry out the First Circuit's mandate directing judgment for the election officials on the vagueness claims. The mandate's dispositions concerning other statutory provisions and unsealing remain in force on their own grounds.
+
+### Sackett v. Environmental Protection Agency · 2012-03-21
+
+The Ninth Circuit’s judgment is reversed. On remand the district court must hear the challenge to EPA’s authority and determine under the APA whether the property falls within the Act and whether the order may stand. It may consider a properly supported request for interim protection. Review alone does not suspend the order.
+
+### Credit Suisse Securities (USA) LLC v. Simmonds · 2012-03-26
+
+The case returns to the Court of Appeals for further proceedings, including individual determinations in the District Court under the standard stated above. In each of the 24 actions the court may determine the dates of profit realization and the amount of any recoverable profit insofar as necessary to resolve timeliness. The 30 dismissals for deficient demand remain in force.
+
+### Zivotofsky v. Clinton · 2012-03-26
+
+On remand the lower courts must hear the constitutional defense as it applies to the passport and the Consular Report of Birth Abroad and enter a merits judgment on the requested relief. The mandate does not itself require either entry to be changed.
+
+### Preston v. Leake · 2012-03-27
+
+The District Court must enter a declaration and appropriately confined prospective injunction protecting Preston's own proposed direct gifts of no more than $25. The judgment denying facial relief stands. The district court may neither install a replacement ceiling nor exempt disguised, reimbursed or conduit contributions.
+
+### Setser v. United States · 2012-03-28
+
+The Fifth Circuit shall return the case to the District Court to strike both binding directions. The court may enter a nonbinding recommendation. The 151-month federal term and the two Texas sentences stand. The mandate does not order plenary resentencing. The Bureau's initial computation and any placement decision are subject to their ordinary review procedures.
+
 ## Blockers and Revalidation Needs
 
-There is no stopped matter in chunks 1 through 3. Compare each later related case with the effective rules above. The same-date groups do not supply entering law to each other. [Calendar comparisons](neutral-projection.md#same-term-relationships)
+There is no stopped matter in chunks 1 through 4. Compare each later related case with the effective rules above. The same-date groups do not supply entering law to each other. [Calendar comparisons](neutral-projection.md#same-term-relationships)
 
 ## Source and Research Cutoff
 
-The opening sources are processed through July 7, 2011. Each linked Record identifies its sources and cutoff at its effective date. The last effective decisions in this projection are March 20, 2012. [Ledger](ledger.md) · [Manifest](manifest.md)
+The opening sources are processed through July 7, 2011. Each linked Record identifies its sources and cutoff at its effective date. The latest effective decision in this projection is dated March 28, 2012. [Ledger](ledger.md) · [Manifest](manifest.md)

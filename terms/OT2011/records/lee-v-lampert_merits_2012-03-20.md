@@ -1,0 +1,206 @@
+**Case and dockets:** Lee v. Lampert, 653 F.3d 929 (9th Cir. 2011) (en banc)
+**Event and date:** Merits decision on full merits submission, 2012-03-20
+**Result:** Ninth Circuit affirmed, 9–0. Lee’s first federal habeas petition must be dismissed as untimely. Six Justices hold that a sufficient showing of factual innocence can overcome the time bar.
+**Version / lineage:** Original decision.
+
+## Event, participation and entering law
+
+Lee v. Lampert. Decided March 20, 2012, on full merits submission. The Court granted review of the en banc Ninth Circuit’s judgment in No. 09-35276, which reversed a conditional writ of habeas corpus and directed dismissal. Lee’s Oregon conviction became final on September 30, 1996. He first sought state postconviction relief on February 23, 1998. Those proceedings became final on September 24, 2001, and he filed his first federal petition on March 11, 2002. The parties agree the one-year period expired. The District Court heard evidence, found ineffective assistance of trial counsel, and gave Oregon 120 days to retry or release Lee. The questions are whether reliable evidence of factual innocence can open review of an independent constitutional claim on an untimely first petition and whether Lee has presented sufficient proof.
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision.
+
+Immediately before March 20, 2012, Schlup, Carriger and House governed the whole-record reasonable-juror assessment of crime innocence. They did not decide the effect of an expired §2244(d) period on a first application. Holland permitted equitable tolling of the period for the time an extraordinary obstacle actually prevented a diligent prisoner from filing. Gonzalez v. Thaler concerned finality and the calculation of the period. The parties agree Lee filed late. The restrictions on successive petitions, the separate death-eligibility standard in Sawyer and the prohibition on executing a prisoner who affirmatively proves factual innocence in Davis do not supply a rule for this application.
+
+The dated authorities, including operative qualifications, are in the [chunk reading slice](../entering-law/OT_2011CHUNK4_DATED.md). The [prior public writings](../entering-law/OT_2011CHUNK4_PREFLIGHT.md) identify the Justice-specific authority available at decision.
+
+## Chief Justice’s position
+
+Stone-Zsela joins both parts and the judgment. He would apply Schlup to a first, otherwise untimely application raising an independent constitutional claim. Unexplained delay affects the weight of the proffer. It does not create a second diligence requirement. Lee has identified no period lost to a qualifying Holland obstacle. The new evidence leaves the early disclosure concerning Lee and allows a reasonable juror to credit abuse by both men. The Chief would affirm dismissal and leave the release-or-retry order reversed. No fallback is used.
+
+# SECTION II: STONE POSITION SUPPLEMENT
+
+## A. STATUS
+
+* **Approval Status:** Approved.
+* **Current-Through Baseline:** July 7, 2011.
+
+## B. JUDGMENT AND REMEDY
+
+* **Stone's Controlled Judgment or Disposition:** I would affirm the Ninth Circuit’s judgment directing dismissal.
+* **Stone's Remedy and Remand Position:** The district court must dismiss Lee’s petition as untimely. Its order to release or retry him cannot take effect.
+* **Remedial Reach:** Only Lee’s first petition and the conditional order directing his release or retrial are affected.
+* **Practical Relief:** Withdraw the conditional writ and enter dismissal under §2244(d).
+
+## C. ISSUE POSITIONS
+
+### Issue 1: Whether actual innocence satisfying Schlup permits merits consideration after §2244(d) expires
+
+* **Threshold and Merits Reach:** The petition is untimely under §2244(d). Decide the gateway before reaching either the trial lawyer’s performance or §2254(d)’s restriction on merits relief.
+* **Question Stone Resolves:** May a prisoner obtain review of an untimely first §2254 petition on a showing of factual innocence, and did Lee make that showing?
+* **Stone's Legal Position:** I would recognize the Schlup gateway for an untimely first petition but find that Lee has not carried its burden.
+* **Reach Calibration:** Intermediate. The timely-filing obstacle is recurrent and the same evidentiary threshold works for first petitions. A freestanding acquittal remedy exceeds the habeas claim. Disposing of the case solely on delay would leave the gateway unresolved.
+* **Stone's Proposed Holding:** A prisoner who presents reliable new evidence must show, on the whole record, that it is more likely than not that no reasonable juror would convict beyond a reasonable doubt. That showing permits review of an otherwise untimely constitutional claim. The evidence of Lee’s separate abuse remains sufficient for a reasonable juror to convict, even crediting the evidence concerning Nachand.
+* **Reach Within the Question:** Untimely first federal habeas petitions asserting an independent constitutional violation and reliable new evidence of factual innocence.
+* **Next-Case Guidance:** A reliable recantation or corroborated third-party confession must be weighed with inculpatory evidence, including credibility findings. Passing the gateway still leaves each constitutional and statutory merits requirement for decision.
+* **Transition:** Not applicable.
+* **Essential Reasoning and Record Application:** Congress adopted a nonjurisdictional filing period against a tradition of protecting against punishment of the innocent. The constitutional wrong alleged is ineffective assistance. The gateway opens a court to that claim without supplying a freestanding writ. Delay bears on credibility but is no independent diligence veto. The expert questioned some interviews without discrediting all early disclosures. Jurors already knew Nachand’s conviction, the child’s initial account and the possible confusion of names. Even taken together, the proffer permits a reasonable juror to credit the independent disclosures concerning Lee.
+* **Precedent Treatment:** Holland v. Florida, 560 U.S. 631 (2010), suspends the clock for time lost by a diligent petitioner to an extraordinary obstacle. Lee has not identified such lost time. The distinct Schlup exception permits a first hearing of a constitutional claim when reliable new evidence shows that enforcing a procedural bar would work a miscarriage of justice. I would apply that exception to the nonjurisdictional §2244(d) bar. It does not confer a freestanding right to acquittal or a general extension for successive applications.
+* **Boundary or Reserved Question:** Lee seeks review of ineffective assistance, not a freestanding remedy. He faces no capital execution to which the separate Davis rule could apply.
+
+## Judgment and writings
+
+**Affirmed, 9–0. Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The District Court must dismiss Lee’s petition as untimely. Its conditional order requiring Oregon to retry or release him within 120 days remains reversed.
+
+Kennedy delivers the lead opinion.
+
+| Writing | Author and subscribers | Scope |
+| --- | --- | --- |
+| Opinion of the Court, Part I | Kennedy delivered the opinion. Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan subscribe. | A sufficiently strong showing of factual innocence opens review of an otherwise untimely constitutional claim on a first petition. |
+| Opinion of the Court, Part II | Kennedy. All nine Justices subscribe. | Lee’s proof falls short even assuming the exception applies. Roberts joins only this part and reserves the statutory question. |
+| Concurrence in part and in the judgment | Scalia, joined by Thomas | Both join Part II. They would also dismiss on the ground that §2244(d) supplies no separate innocence exception. |
+
+## Controlling holdings
+
+**I. When factual innocence permits review of a late first petition.** A state prisoner who files a first federal habeas petition after the one-year period in 28 U.S.C. §2244(d) has expired may obtain merits review of an independent constitutional claim if new, reliable evidence, considered with the entire probative record, shows that more likely than not no reasonable, properly instructed juror would convict beyond a reasonable doubt. A court weighs unexplained delay insofar as it bears on the reliability of the evidence. Diligence is not a separate condition for this exception. The six Justices subscribing to Part I adopt this rule.
+
+Congress enacted a nonjurisdictional limit against the settled habeas practice of allowing a prisoner to show that a procedural bar would produce a miscarriage of justice. *Schlup v. Delo* defined that safeguard for innocence of the offense. *House v. Bell* applied it to defaulted claims on a first petition. The filing statute provides a later start when the factual predicate could first have been discovered with due diligence and excludes time during which a properly filed state collateral application is pending. Those rules determine whether a petition is late in the first place. The express restrictions in §2244(b) govern a second or successive application. Nothing in those provisions withdraws the traditional safeguard on a first application. The high evidentiary burden protects the State’s interest in finality while accounting for the risk that a constitutional error has put an innocent person in prison.
+
+*Holland v. Florida* allows equitable tolling for time a reasonably diligent prisoner actually lost to an extraordinary obstacle. Lee identifies no such time. Innocence opens review despite expiration of the period. It need not explain why filing was late. A prisoner who passes must still establish the constitutional claim under the applicable rules of §2254. For an ineffective-assistance claim, Strickland v. Washington requires deficient performance and resulting prejudice.
+
+**II. The evidence leaves a reasonable basis to convict Lee.** All nine Justices hold that, even applying the exception Lee seeks, the combined evidence does not meet its threshold. *Carriger v. Stewart* and *House* require a court to weigh the old and new evidence together, including reliable impeachment and probative evidence the trial jury never heard. The court respects supported findings of historical fact and the hearing judge’s opportunity to observe witnesses. It makes its own legal assessment of how reasonable jurors would respond to the whole record.
+
+An expert challenged the way the child was interviewed. Police material and the child’s later account identifying Robert Nachand, without naming Lee, add support for the defense. The new challenges to family witnesses also bear on credibility. But the trial jury already knew about Nachand’s conviction and heard the alternative-abuser theory, including the possible confusion of names. The babysitter described an earlier, spontaneous disclosure concerning Lee. An objection to the later questioning does not account for that separate disclosure. A juror could credit the child’s account of Nachand and the earlier identification of Lee because both men could have abused the same child. Unlike the new forensic evidence in *House*, which undermined central corroboration of the prosecution’s account, this proffer strengthens a defense the jury heard while leaving the earlier identification available to a reasonable juror. The evidence therefore does not open review of Lee’s claim concerning trial counsel.
+
+## Precedent, law after decision and continuity
+
+- *Schlup v. Delo* supplies the demanding probability threshold for a claim of innocence of the offense. The Court extends that safeguard to the one-year bar on a first federal application.
+- *Carriger v. Stewart* requires one assessment of all probative evidence, including impeachment, in determining the likely response of reasonable jurors.
+- *House v. Bell* distinguishes the gateway showing from proof of an independent constitutional claim. Its application illustrates the weight new evidence may carry when it undercuts the prosecution’s corroboration.
+- *Strickland v. Washington* supplies the performance and prejudice requirements for the independent assistance claim if a prisoner obtains merits review.
+- *Holland v. Florida* continues to govern suspension of the filing period for delay caused by an extraordinary obstacle despite reasonable diligence. The innocence inquiry serves a different function once the period has expired.
+
+A court considering an untimely first federal habeas petition must evaluate a properly supported claim of factual innocence on the entire probative record. The prisoner bears the burden of showing that, more likely than not, no reasonable juror would convict beyond a reasonable doubt. Passage permits adjudication of the independent constitutional claim subject to federal habeas requirements. The filing deadline governs when the showing fails.
+
+**Justice Scalia, concurring in part and in the judgment, joined by Justice Thomas.** Section 2244(d) defines the starting dates and the exclusion for a properly filed state application. In particular, §2244(d)(1)(D) accounts for facts a diligent prisoner could discover only later. Congress also prescribed expressly when evidence of innocence matters to a successive application. These Justices would enforce the first-petition time limit subject to its statutory terms and the binding equitable rule in *Holland*. In their view, *Schlup* and *House* excuse a different procedural bar and do not justify adding another exception to the statute. They independently join Part II. The new interviews, evidence of Nachand’s conduct and impeachment, taken together, leave a reasonable jury free to credit the earlier disclosure concerning Lee. Either ground would sustain dismissal.
+
+The judgment directing the District Court to dismiss the petition stands. Oregon is relieved of the District Court’s 120-day release-or-retrial obligation.
+
+## Sources and status
+
+*Lee v. Lampert*, 653 F.3d 929, 932–46 (9th Cir. 2011) (en banc), No. 09-35276. 28 U.S.C. §§2244(b), 2244(d), 2254. *Schlup v. Delo*, 513 U.S. 298. *House v. Bell*, 547 U.S. 518. *Holland v. Florida*, 560 U.S. 631.
+
+Research cutoff 2012-03-20. The lower judgment and established argument or submission facts supply the record. The term inventory places the matter before the Court on this date. The Court’s adjudication, joins and assignment are the decision of this term. Validation is recorded in the [chunk validation](../freeze/OT_2011CHUNK4_VALIDATION.md).
+
+## Audit annex
+
+### Frozen independent commitments
+
+March 20, 2012. Merits review of the en banc Ninth Circuit, 653 F.3d 929. All nine participated at submission and decision. The State invokes an expired §2244(d) period on Lee's first federal application. No dispute over the commencement date, statutory exclusion, waiver or certificate supplies a different disposition. Gonzalez v. Thaler concerns computation and the certificate. It supplies no answer about innocence. The companion default question supplies no premise for this decision.
+
+**Disputed rule and available dispositions.** The affirmative rule would allow an otherwise late first petition presenting an independent federal constitutional claim to proceed if reliable new evidence, assessed with the entire probative record, makes it more likely than not that no reasonable, properly instructed juror would find guilt beyond a reasonable doubt. The submission may include impeachment, trial evidence and reliable evidence never heard by the jury. The judge respects supported factual findings and the hearing judge’s opportunity to evaluate witnesses but determines the likely response of reasonable jurors independently. Schlup, Carriger and House supply this standard. None previously applied it to the enacted clock. Holland excludes time lost to an extraordinary obstacle despite reasonable diligence. An innocence gateway would excuse the procedural bar without excluding days or demanding a separate showing that innocence evidence prevented filing. Unexplained delay may diminish the reliability of the proof. Section 2244(d)(1)(D) retains its discovery-and-diligence function for calculating the clock. Section 2244(b) has different conditions for a successive application. Neither Sawyer's death-eligibility standard nor Davis's substantive prohibition on executing a person affirmatively proved innocent of the capital offense supplies the rule here.
+
+The statutory alternative would enforce the deadline after the express commencement and tolling provisions and any applicable Holland relief. It would bar even a late first applicant meeting Schlup unless another basis makes the filing timely. The strongest objection is that the traditional miscarriage-of-justice safeguard keeps a potentially innocent prisoner's independent constitutional claim from going unheard and that Congress expressly narrowed repeat applications while making no comparable change to that safeguard on first review. A third path assumes the safeguard and affirms solely for inadequate evidence, leaving a stronger claimant's statutory argument open.
+
+**Application and mandate.** Assess the interviewing expert's critique, the police material on Nachand, the later account identifying him without mentioning Lee, and the new attacks on the family witnesses together. The original jury already knew of Nachand's abuse and conviction. His conduct can coexist with Lee's. The later account and impeachment appreciably strengthen the defense but do not erase the babysitter's account of the child's earlier spontaneous disclosure about Lee. Criticism of later questioning does not explain away that earlier identification. This is different from House, where the new forensic proof independently undermined two principal corroborating inferences. Lee has not shown it more likely than not that no reasonable juror would convict on the full record. Respect for the hearing judge does not convert the judge's view of counsel's work into the gateway conclusion. Affirm the en banc judgment directing dismissal as untimely. The district court's 120-day release-or-retrial order remains reversed. If the showing had been made under the affirmative rule, the next question would be the independent assistance claim under the applicable §2254 and Strickland requirements. Passage alone would supply neither a new trial nor release. No decision on the assistance claim, any freestanding noncapital innocence claim, new evidence-taking entitlement, or a repeat petition.
+
+| Associate Justice | Judgment, grounds and permissible joins |
+| --- | --- |
+| Scalia | Affirm. Reject a judicial innocence exception to the enacted first-petition time limit. His Holland Part I treated the four starting dates and express state-pendency provision as Congress's judgments about timing. Holland now binds as to extraordinary obstacles that caused the delay, but Lee offers innocence as an independent reason to disregard the clock. Schlup and House concerned different bars. Independently join the whole-record insufficiency conclusion even assuming the gateway. His Carriger dissent and House separate writing applied the governing probability rule to the enlarged record. No need for a new capital standard, a categorical exclusion of available-at-trial evidence, or a decision on assistance. A separate writing should explain both grounds if the opinion extends Schlup. |
+| Kennedy | Affirm on both the availability of the limited gateway and its failure here. His House opinion required a legal assessment of what a reasonable jury could do with all the evidence and recognized that some inculpatory evidence can survive successful passage. His Holland join distinguishes the equitable clock inquiry. The discovery provision calculates when time begins and does not expressly abolish the historic safeguard. His earlier Schlup preference for a higher threshold does not displace the standard he applied in House. The independent earlier disclosure and the compatibility of both perpetrators distinguish Lee's case. Joins the common rule and application, with no general extension to successive proceedings. |
+| Thomas | Affirm. Section 2244(d) specifies discovery of the factual predicate as a trigger and adds a defined state-pendency exclusion. Section 2244(b)'s express treatment of innocence demonstrates that Congress knew how to legislate a special route. He would reject a further time-bar exception and also find Lee short even under the existing Schlup quantum. His Holland join was confined to its alternative Part II. His separate joins in Carriger and House support rejection of the evidence on an assumed gateway without revising the quantum or ignoring impeachment. His Herrera and Davis views concern freestanding relief and supply no independent ground to reject a claim of trial error. Joins a statutory separate writing limited to this application and independently joins insufficiency. |
+| Ginsburg | Affirm, recognizing the gateway. Her Schlup, Carriger and House joins require considering favorable evidence together, including impeachment of witnesses who connect the defendant to the crime. Pace and Lawrence distinguish genuine statutory time exclusions from barriers that would foreclose a first hearing. Congress's discovery rule leaves room for the distinct innocence safeguard. Although the later account did not identify Lee and the interviews themselves deserve scrutiny, the jury could credit the prior spontaneous disclosure and conclude both men abused the child. Joins both holdings, with delay pertinent to weight and no extra diligence prerequisite. |
+| Breyer | Affirm on both propositions. His Schlup and House joins require the entire record; his Holland opinion requires an actual obstruction and diligence for ordinary equitable tolling. Failure to establish that sort of obstacle supplies no answer to a first applicant who can meet Schlup. His Dretke preference for deciding an available ordinary assistance claim first cannot resolve this case: timeliness bars the claim unless the antecedent gateway opens. The new impeachment is material to the inquiry but leaves the earlier disclosure capable of sustaining a reasonable conviction. No basis to retry the claim or remand on the already developed proof. |
+| Roberts | Affirm on the assumed-gateway ground alone. In Davis he supported fact development without recognizing a substantive right unnecessary to the transfer. His Holland join accepts ordinary equitable tolling, with its causation and diligence requirements. Giving Lee the more favorable legal premise and the benefit of all his new material leaves a reasonable basis for conviction independent of the later interviews. He would withhold judgment on whether §2244(d) admits this different exception until it matters. He joins the insufficiency analysis and mandate. He joins neither categorical answer to availability and would explain that reservation separately if necessary. |
+| Sotomayor | Affirm, recognizing a gateway and finding its burden unmet. Her Holland join supports a first-petition clock open to limited equitable protection while retaining the actual statutory filing rule. House supplies the separate historical-finding and ultimate-juror inquiries. Oregon's argument from finality has force because stale evidence becomes harder to test. The stringent probability requirement and scrutiny of particular delay address that concern without making diligence a distinct bar. The supplemental evidence permits a more powerful defense but does not displace the earlier account. Joins the limited rule and the application, without prejudging assistance or curtailing impeachment proof. |
+| Kagan | Affirm on the gateway rule and evidentiary holding. House and Carriger distinguish proof that a particular prosecution witness is open to attack from the probable response of reasonable jurors to all the evidence. Her join in Wetzel v. Lambert's separate writing recognizes the independent value of impeachment even where another perpetrator cannot be proved. Here the two-abuser explanation was already available to the jury and the earlier disclosure survives the added attacks. Section 2244(d)(1)(D) remains fully operative for claims relying on newly discoverable facts whether or not the prisoner can meet Schlup. Neither a stand-alone diligence condition nor a new innocence entitlement follows. |
+
+### Historical reconciliation
+
+**Comparator and reach.** The en banc Ninth Circuit recognized a factual-innocence gateway on a first petition but reversed the conditional writ for insufficient proof and directed dismissal. The concurrence below would have decided sufficiency alone. The historical comparator supplies no Supreme Court merits vote, opinion, or disposition of Lee's federal constitutional claim. The comparator identifies no historical Supreme Court petition order or docket. The additional grant puts both availability and sufficiency before this Court. Neither an undisclosed petition-stage position nor the lower court's votes establish any Associate's merits position. Ninth Circuit No. 09-35276, 653 F.3d 929, 932–46 (2011). The materials do not supply an argument date in this Court.
+
+**Availability, proof and remedy.** Kennedy, Ginsburg, Breyer, Sotomayor and Kagan would hold that a late first §2254 applicant may obtain consideration of an independent constitutional claim if new reliable evidence, weighed with all probative evidence, makes it more likely than not that no reasonable, properly instructed juror would convict beyond a reasonable doubt. Impeachment and probative evidence outside the trial record count. Unexplained delay bears on reliability and creates no additional diligence prerequisite. Section 2244(d)(1)(D) still determines when newly discoverable facts start the clock. Holland's ordinary equitable tolling accounts for time lost despite reasonable diligence to an extraordinary obstacle. The gateway neither stops the clock nor requires that innocence evidence have prevented timely filing. The five distinguish the express successive-application rules in §2244(b).
+
+All eight Associates join the judgment and the whole-record finding of insufficiency, three on the assumption that the gateway is available. The interviewing expert's critique, police material on Nachand, subsequent account naming him without mentioning Lee and family-witness impeachment strengthen the defense. The jury already knew of Nachand's abuse and conviction. The child's earlier spontaneous identification of Lee to the babysitter can stand apart from the criticized later interviews, and both men could have abused the child. Respect supported historical facts and the hearing judge's opportunity to observe witnesses. Independently assess what a reasonable jury would make of the full evidence. Lee falls short of the required probability. Affirm the judgment directing dismissal as untimely. The district court's release-or-retry order within 120 days remains reversed. Passage would only permit adjudication of ineffective assistance under the applicable requirements of §2254 and Strickland. No decision on counsel's performance, a freestanding noncapital claim, a new hearing or repeat petitions.
+
+| Associate | Reconciled joins and distinct grounds |
+| --- | --- |
+| Scalia | Affirm. Join insufficiency expressly assuming Schlup applies. Would also enforce the enacted limitations period, subject to applicable statutory provisions and binding Holland relief. His Holland Part I objection to judicial expansion, Carriger dissent and House separate analysis distinguish the statutory ground from his assessment of the evidence. A separate opinion should state both grounds if a writing recognizes the gateway. |
+| Kennedy | Affirm and join both propositions. House supplies his whole-record reasonable-juror inquiry, despite his earlier preference in Schlup for greater proof. The statutory clock regulates ordinary applications without expressly abolishing the first-petition miscarriage-of-justice safeguard. The earlier disclosure survives here, unlike the corroborative forensic inferences discredited in House. |
+| Thomas | Affirm. Join insufficiency on the same assumed premise as Scalia. Also join the statutory objection. Congress specified factual discovery, time excluded for pending state proceedings and separate innocence conditions for successive applications. His Holland Part II join, Carriger and House support no further time exception. Can join the statutory separate opinion without asserting a higher evidentiary threshold. |
+| Ginsburg | Affirm and join both. Her Schlup, Carriger and House joins support weighing the new impeachment without an independent diligence bar. The impeachment bears on the challenged accounts, but leaves the babysitter's evidence and the possibility of two perpetrators. |
+| Breyer | Affirm and join both. His Holland tolling ground asks what prevented filing. His Schlup and House joins ask what a reasonable juror would do. Dretke's preference for an available ordinary path cannot reach the assistance claim while this procedural bar stands. The developed record permits final decision. |
+| Roberts | Affirm and join insufficiency alone. Unlike an applicant whose new proof meets the test, Lee gains nothing even if he is right on statutory availability. His Davis procedural join and Holland tolling join permit a reservation without adopting either competing statutory answer. A short separate concurrence is warranted unless that reservation is fully apparent from an express partial join. |
+| Sotomayor | Affirm and join both. Her Holland join leaves the demanding, distinct miscarriage-of-justice inquiry open. Risk from stale claims bears on the reliability of particular proof. The expert's critique of later interviewing does not account for the independent earlier disclosure. |
+| Kagan | Affirm and join both. The independent value of impeachment reflected in her Wetzel separate join warrants assessment even absent proof identifying the sole perpetrator. The alternative-abuser theory was known at trial. Newly discoverable evidence still matters under §2244(d)(1)(D) even where insufficient for the gateway. |
+
+**Historical departure:** The change is additional Supreme Court merits review of the en banc judgment. No historical merits commitments of individual Justices exist to be changed. The affirmative rule agrees with the en banc majority. Scalia and Thomas would reject its extension to the enacted deadline, and Roberts would withhold decision on the extension. All eight agree with the court of appeals on this applicant's proof and the operative judgment.
+
+### Final compatibility and assignment
+
+A signed opinion resolves both granted questions in one first-petition case. Part I states the statutory holding and the distinction between opening review and stopping the clock. Part II evaluates Lee's proof on the assumption most favorable to him and affirms. Six Justices join both. Scalia and Thomas can subscribe to Part II on that assumption. They separately reject Part I's construction of the statute. Roberts joins Part II on the same assumption and reserves Part I, for his evidentiary conclusion suffices to dispose of the petition. His reservation is fully expressed by this limited join. Keeping Part II independent preserves all three positions and avoids any suggestion that nine adopt the exception. All six full subscribers are eligible to carry the entire opinion. The same-day matter concerning cause for a default supplies neither a procedural premise nor a common judgment. The final text requires no change to any reconciled commitment.
+
+Before assignment: Stone-Zsela 3, Scalia 4, Kennedy 4, Thomas 4, Ginsburg 5, Breyer 3, Roberts 4, Sotomayor 4, Kagan 3. Last counted lead: Coleman v. Court of Appeals of Maryland, No. 10-1016 (2012-03-20, Ginsburg). Eligible authors: Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor, Kagan. Balance pool: Stone-Zsela, Kennedy, Breyer, Sotomayor, Kagan. Chief Justice Stone-Zsela assigns the signed lead to Kennedy. Kennedy's position in House distinguishes reweighing the entire record from demanding affirmative proof of innocence. He can explain why the original disclosure still sustains Lee's verdict on evidence the entire bench accepts while keeping the six-Justice limitations rule distinct from that unanimous application.
+
+## Public Projection
+
+## Event
+
+Lee v. Lampert. Decided March 20, 2012, on full merits submission. The Court granted review of the en banc Ninth Circuit’s judgment in No. 09-35276, which reversed a conditional writ of habeas corpus and directed dismissal. Lee’s Oregon conviction became final on September 30, 1996. He first sought state postconviction relief on February 23, 1998. Those proceedings became final on September 24, 2001, and he filed his first federal petition on March 11, 2002. The parties agree the one-year period expired. The District Court heard evidence, found ineffective assistance of trial counsel, and gave Oregon 120 days to retry or release Lee. The questions are whether reliable evidence of factual innocence can open review of an independent constitutional claim on an untimely first petition and whether Lee has presented sufficient proof.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision.
+
+## Public Action
+
+The Court affirms the Ninth Circuit.
+
+## Judgment & Remedy
+
+**Affirmed, 9–0. Supporting:** Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The District Court must dismiss Lee’s petition as untimely. Its conditional order requiring Oregon to retry or release him within 120 days remains reversed.
+
+## Opinion Topology
+
+Kennedy delivers the lead opinion.
+
+| Writing | Author and subscribers | Scope |
+| --- | --- | --- |
+| Opinion of the Court, Part I | Kennedy delivered the opinion. Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan subscribe. | A sufficiently strong showing of factual innocence opens review of an otherwise untimely constitutional claim on a first petition. |
+| Opinion of the Court, Part II | Kennedy. All nine Justices subscribe. | Lee’s proof falls short even assuming the exception applies. Roberts joins only this part and reserves the statutory question. |
+| Concurrence in part and in the judgment | Scalia, joined by Thomas | Both join Part II. They would also dismiss on the ground that §2244(d) supplies no separate innocence exception. |
+
+## Holdings
+
+**I. When factual innocence permits review of a late first petition.** A state prisoner who files a first federal habeas petition after the one-year period in 28 U.S.C. §2244(d) has expired may obtain merits review of an independent constitutional claim if new, reliable evidence, considered with the entire probative record, shows that more likely than not no reasonable, properly instructed juror would convict beyond a reasonable doubt. A court weighs unexplained delay insofar as it bears on the reliability of the evidence. Diligence is not a separate condition for this exception. The six Justices subscribing to Part I adopt this rule.
+
+Congress enacted a nonjurisdictional limit against the settled habeas practice of allowing a prisoner to show that a procedural bar would produce a miscarriage of justice. *Schlup v. Delo* defined that safeguard for innocence of the offense. *House v. Bell* applied it to defaulted claims on a first petition. The filing statute provides a later start when the factual predicate could first have been discovered with due diligence and excludes time during which a properly filed state collateral application is pending. Those rules determine whether a petition is late in the first place. The express restrictions in §2244(b) govern a second or successive application. Nothing in those provisions withdraws the traditional safeguard on a first application. The high evidentiary burden protects the State’s interest in finality while accounting for the risk that a constitutional error has put an innocent person in prison.
+
+*Holland v. Florida* allows equitable tolling for time a reasonably diligent prisoner actually lost to an extraordinary obstacle. Lee identifies no such time. Innocence opens review despite expiration of the period. It need not explain why filing was late. A prisoner who passes must still establish the constitutional claim under the applicable rules of §2254. For an ineffective-assistance claim, Strickland v. Washington requires deficient performance and resulting prejudice.
+
+**II. The evidence leaves a reasonable basis to convict Lee.** All nine Justices hold that, even applying the exception Lee seeks, the combined evidence does not meet its threshold. *Carriger v. Stewart* and *House* require a court to weigh the old and new evidence together, including reliable impeachment and probative evidence the trial jury never heard. The court respects supported findings of historical fact and the hearing judge’s opportunity to observe witnesses. It makes its own legal assessment of how reasonable jurors would respond to the whole record.
+
+An expert challenged the way the child was interviewed. Police material and the child’s later account identifying Robert Nachand, without naming Lee, add support for the defense. The new challenges to family witnesses also bear on credibility. But the trial jury already knew about Nachand’s conviction and heard the alternative-abuser theory, including the possible confusion of names. The babysitter described an earlier, spontaneous disclosure concerning Lee. An objection to the later questioning does not account for that separate disclosure. A juror could credit the child’s account of Nachand and the earlier identification of Lee because both men could have abused the same child. Unlike the new forensic evidence in *House*, which undermined central corroboration of the prosecution’s account, this proffer strengthens a defense the jury heard while leaving the earlier identification available to a reasonable juror. The evidence therefore does not open review of Lee’s claim concerning trial counsel.
+
+## Precedent Treatment
+
+- *Schlup v. Delo* supplies the demanding probability threshold for a claim of innocence of the offense. The Court extends that safeguard to the one-year bar on a first federal application.
+- *Carriger v. Stewart* requires one assessment of all probative evidence, including impeachment, in determining the likely response of reasonable jurors.
+- *House v. Bell* distinguishes the gateway showing from proof of an independent constitutional claim. Its application illustrates the weight new evidence may carry when it undercuts the prosecution’s corroboration.
+- *Strickland v. Washington* supplies the performance and prejudice requirements for the independent assistance claim if a prisoner obtains merits review.
+- *Holland v. Florida* continues to govern suspension of the filing period for delay caused by an extraordinary obstacle despite reasonable diligence. The innocence inquiry serves a different function once the period has expired.
+
+## Law After Decision
+
+A court considering an untimely first federal habeas petition must evaluate a properly supported claim of factual innocence on the entire probative record. The prisoner bears the burden of showing that, more likely than not, no reasonable juror would convict beyond a reasonable doubt. Passage permits adjudication of the independent constitutional claim subject to federal habeas requirements. The filing deadline governs when the showing fails.
+
+## Separate Writings
+
+**Justice Scalia, concurring in part and in the judgment, joined by Justice Thomas.** Section 2244(d) defines the starting dates and the exclusion for a properly filed state application. In particular, §2244(d)(1)(D) accounts for facts a diligent prisoner could discover only later. Congress also prescribed expressly when evidence of innocence matters to a successive application. These Justices would enforce the first-petition time limit subject to its statutory terms and the binding equitable rule in *Holland*. In their view, *Schlup* and *House* excuse a different procedural bar and do not justify adding another exception to the statute. They independently join Part II. The new interviews, evidence of Nachand’s conduct and impeachment, taken together, leave a reasonable jury free to credit the earlier disclosure concerning Lee. Either ground would sustain dismissal.
+
+## Procedure After Action
+
+The judgment directing the District Court to dismiss the petition stands. Oregon is relieved of the District Court’s 120-day release-or-retrial obligation.
+
+## Source Notes
+
+*Lee v. Lampert*, 653 F.3d 929, 932–46 (9th Cir. 2011) (en banc), No. 09-35276. 28 U.S.C. §§2244(b), 2244(d), 2254. *Schlup v. Delo*, 513 U.S. 298. *House v. Bell*, 547 U.S. 518. *Holland v. Florida*, 560 U.S. 631.
