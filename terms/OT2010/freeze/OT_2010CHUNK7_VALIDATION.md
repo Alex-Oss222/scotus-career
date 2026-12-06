@@ -1,0 +1,57 @@
+# October Term 2010 · chunk 7 validation
+
+## Intake, chronology and scope of the handoffs
+
+Thirteen inventory entries cover June 20, June 23, June 27 and July 7, 2011. Thirteen Section II approval fields read Approved. The mechanical Section I, II and III exports matched the supplied brief. Section I was copied before modeling. The directed inventory supplies Alderman’s merits submission and decision date; the record supplies no date of oral argument. The official argument dates for the ten other plenary matters are in the neutral calendar. Eight Associates participated in each case except Juvenile Male, in which the United States’ own certiorari petition identifies Kagan as its counsel of record. Seven Associates and the Chief decided that proceeding. All cases had a quorum.
+
+The earlier public-writings addendum and opening-law selections are case-specific. Prior-term writings were copied from the earlier public outputs and the material published-position sections of final continuity notes where available. The addendum identifies the source limitations in the earliest terms. It reports a discrepancy concerning Kennedy’s position in Comstock without using the disputed additional writing as part of his Alderman ground. The substantive conditions in Holdings include those recorded under limits headings. The holdings volumes and the compatibility register were checked for agreement.
+
+Alderman uses the pre-June 20 law, including Bond. The four June 20 judgments in chunk 6 do not supply law to it. The June 23 files include all five June 20 matters. June 27 adds the six June 23 decisions, including Sorrell; Goodyear and J. McIntyre use the same baseline. July 7 includes all five June 27 decisions. Later-date modelers could prepare provisional positions from the then-completed public record. They assessed the effective intervening decisions and published positions before the corresponding date-specific freezes were released.
+
+Unsolicited later search results reached initial neutral researchers for Alderman, Bullcoming and Juvenile Male; a result concerning the McIntyre lower-court record was also sent through a clean review. The affected researchers produced no commitments for those matters. Fresh neutral reviewers checked the permitted framing, competing grounds and sources. Separate independent contexts recorded each participating Associate’s result, authority and join limits before the historical reconciliation. The 13 case handoffs account for 103 participating Associate determinations. Historical comparison used the supplied comparators and the relevant reported opinions. Reconciliation precedes exposure of the Chief’s approved position. The neutral, independent and reconciled aggregates reproduce their constituent handoffs and the runtime copies agree with the freezes.
+
+## Case-specific checks
+
+- Alderman has a five-member as-applied judgment after a historical denial of review that supplied no merits tally. The commercial definition, the purchase-enforcement theory, spillovers, and dismissal of the actual count are distinct.
+- Stern separates statutory core classification, Article III finality, the §157(b)(5) trial allocation and the excluded consent question. The Texas judgment precedes independent Article III adjudication. Ginsburg’s earlier nondebtor positions did not change the creditor-filing premise underlying her historical dissent.
+- Freeman’s verified plea reserved objections to the anticipated history and left the judge to calculate the range. The fixed disposition and the distinct withdrawal conditions remain intact. The supplementary neutral check and the eight individual assessments preceded final reconciliation. Five join the sentencing-record rule and six support the limited modification proceeding. The substituted 37–46 months plus 60 yields 97–106, subject to the time-served floor.
+- Sorrell distinguishes the supplier’s sale, disclosure and permission to use from the promoter’s downstream use. The judgment covers the challenged marketing applications. The permitted disclosures, scope of consent, narrower construction and different separate grounds remain identifiable.
+- PLIVA identifies the two state judgments and all three docket numbers, independent relabeling, communications to prescribers, adverse-event reporting, coordinated requests and the effect of a stronger reference warning already approved. The proof of personal causation was not adjudicated.
+- Bullcoming distinguishes the absent analyst’s formal assertions from a machine reading or an independent expert opinion. The State bears the Chapman burden on any properly available harmless-error review. Roberts’s own earlier full Melendez-Diaz join explains his material historical departure.
+- McBride preserves the different work of negligence, actual contribution, comparative negligence and the damages reduction. The employee-safety-statute condition in §53 is distinct from the ordinary negligence theory submitted to the jury.
+- Arizona Free Enterprise addresses both electoral formulas, the primary-only early-contribution deduction, the six-percent adjustment, qualifying independent expenditures, multiple recipients and the funding cap. Each Associate reconsidered the evidence of speakers who reportedly withheld advocacy, delayed it or spent in another race. The Committee’s August 2008 balance does not establish its resources in the 2006 primary. All eight retained their initial dispositions after distinguishing that evidence under Daggett. Brown preserves the already-severed alternative definition, the remaining content definition, retail and packaging provisions, exceptions, evidence of harm and the separate voting coalitions.
+- Goodyear distinguishes local shipment quantities from each manufacturer’s attributable conduct. Scalia’s full join concerns insufficient contacts, and the previously binding fairness defense is attributed to Metropolitan Life. In J. McIntyre five agree on the insufficient showing, four would establish a broader targeting rule, and Breyer supplies no fifth vote for an affirmative regular-flow rule.
+- Juvenile Male separates the petition, the fee motion, the directed appellate dismissal and the three votes for an initial appellate determination. Kagan took no part. The Rule 39 motion received a neutral filing check and seven additional individual determinations before the Chief’s disposition-only fallback was applied.
+- Leal Garcia distinguishes the three stays, the original writ, the presently available judicial remedies, the pending bill and the international obligation. The vacated prejudice discussion in the earlier federal litigation is not a binding merits determination. The Fifth Circuit allotment supplies Scalia’s explanatory role. The four votes for an interim stay concern the state petition through ordinary consideration at the end of September or an earlier disposition or order. A separate neutral and individual review traced the United States’ amicus motion to 11A1 and 11A2 alone. The signed positions and certification are checked independently of the votes on the separate components.
+
+## Opinion assignments
+
+The count was recomputed from the term's opinion tables in effective-date and case-name order. A signed lead counts once. The Alderman assignment counts Tapia last and leaves the earlier-recorded June 20 assignments intact. The full set of five June 20 decisions enters every subsequent count. The assignment statements identify eligible full joiners and the comparison pool. Scalia assigns in J. McIntyre because the Chief dissents; the two procedural matters add no plenary lead.
+
+| Event | Matter | Prior counted leads | Lead or public form |
+|---|---|---:|---|
+| 2011-06-20 | Alderman v. United States | 71 | Stone-Zsela |
+| 2011-06-23 | Bullcoming v. New Mexico | 76 | Roberts |
+| 2011-06-23 | CSX Transportation, Inc. v. McBride | 77 | Sotomayor |
+| 2011-06-23 | Freeman v. United States | 78 | Breyer |
+| 2011-06-23 | PLIVA, Inc. v. Mensing; Actavis Elizabeth, LLC v. Mensing; Actavis, Inc. v. Demahy | 79 | Thomas |
+| 2011-06-23 | Sorrell v. IMS Health Inc. | 80 | Sotomayor |
+| 2011-06-23 | Stern v. Marshall | 81 | Roberts |
+| 2011-06-27 | Arizona Free Enterprise Club’s Freedom Club PAC v. Bennett and McComish v. Bennett | 82 | Kagan |
+| 2011-06-27 | Brown v. Entertainment Merchants Association | 83 | Ginsburg |
+| 2011-06-27 | Goodyear Dunlop Tires Operations, S.A. v. Brown | 84 | Thomas |
+| 2011-06-27 | J. McIntyre Machinery, Ltd. v. Nicastro | 85 | Kennedy |
+| 2011-06-27 | United States v. Juvenile Male | 86 | Summary disposition on petition |
+| 2011-07-07 | Leal Garcia v. Texas | 86 | Consolidated applications and original writ |
+
+The 11 new signed plenary leads bring the term to 86. Final counts are Stone-Zsela 9, Scalia 9, Kennedy 10, Thomas 10, Ginsburg 10, Breyer 10, Roberts 10, Sotomayor 9, Kagan 9.
+
+## Section 15 negative-statement check
+
+Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action were reviewed for all thirteen entries. The review tested each negative formulation against an actual issue, necessary limit, contrary argument, finding, remedy or legally supported reservation. It removed redundant non-liability language after the jurisdictional dismissal in J. McIntyre, kept the present-tense constitutional error distinct from a possible new trial in Bullcoming, and preserved the Chief’s actual scope in Stern, PLIVA and Freeman. Divided rationales, claims outside a limited grant and the difference between an insufficient factual showing and a broader constitutional rule are identified where they affect the law declared. Case-specific limits and applications appear in the controlling holdings; dissent-only grounds remain in the opinion topology and separate writings. The five-block review passed.
+
+## Final state
+
+United States granted leave to file on 11A1 and 11A2. Applications for stays denied, 5–4 on 11A1 and 9–0 each on 11A2 and 11A21. Original habeas petition 11-5002 denied, 9–0. Certiorari petitions 11-5001 and 11-5081 remain pending. The two associated petitions for certiorari have their own procedural status; no later disposition or execution is assumed. The original eight unscheduled matters and the continuing Montana special-master proceeding retain their separate entries.
+
+All 13 chunk matters have dated Records. The ledger contains 96 Records, comprising 95 scheduled matters and one admitted source. The manifest shows all 95 inventory events completed. The continuity note and current-term neutral projection preserve the resulting law, published noncontrolling positions, procedure and actual pending dockets. All 126 distinct relative file targets in the four workspace projections resolved. The chunk Render Input is generated from all 13 Public Projections and was compared with each source. The eleven-block order, original lineage, verbatim controlling-holdings transfer, public form of the Chief’s name, arithmetic and participation for the twelve judgment lineups and four July 7 components, assignment counts and output boundary were checked. The checker examined seven briefs, seven Render Inputs, 96 Records and six existing public outputs. No public render was created for this chunk. The term checker passed with zero warnings; no history-object lookup was needed.

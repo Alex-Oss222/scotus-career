@@ -1,0 +1,18 @@
+# Independent ancillary commitments · Leal Garcia · July 7, 2011
+
+The July 1 request presents one procedural question. The Solicitor General seeks leave for the United States to file the submitted amicus brief in support of stay applications 11A1 and 11A2. The Clerk recorded that request on both application dockets and the related case dockets. The brief's cover and its statement of scope identify the two applications and expressly disclaim support for either underlying petition. No leave is sought on application 11A21 or federal docket 11-5081. All eight Associates participate.
+
+The Court can grant the motion and consider the existing submission in deciding the two referred stay applications. Rules 21 and 22 govern motions and applications. Rule 37.5 addresses service and objections to leave. Rule 37.4 generally dispenses with a leave motion for the Solicitor General in the proceedings covered by Rule 37. The petition and oral-argument provisions of Rules 37.2 and 37.3 do not list these standalone stay applications. The Court can decide the actual request without declaring a government filing right or requiring the parties' written consent under the petition procedure. No separate objection to leave is recorded. Opposition to Leal's requested relief does not establish opposition to receipt of the paper, and docketing the paper did not decide the motion.
+
+| Associate | Commitment on the July 1 motion |
+| --- | --- |
+| Scalia | Grant leave as to 11A1 and 11A2. In presenting the referred applications he would receive the Executive's actual description of the reciprocal and diplomatic consequences. He would decide its weight when addressing each stay. |
+| Kennedy | Grant the single motion on both identified dockets. The United States speaks to an international obligation and to its own position on interim relief. Receiving that account leaves the requirements for a judicial remedy to the Court. |
+| Thomas | Grant leave on 11A1 and 11A2. The Court may receive the Government's paper on the referred applications without treating it as support for an underlying petition or as authority to compel Texas to provide a new proceeding. |
+| Ginsburg | Grant the requested leave. The submission supplies the Executive's own assessment of matters pertinent to both requests. Its availability permits consideration without another invitation for the same views. |
+| Breyer | Grant the motion on the applications it identifies. The Government's account of reciprocity and its specific request for time can inform the equities. Receipt leaves the Court to decide the judicial basis and permissible duration of relief. |
+| Roberts | Grant leave to file on 11A1 and 11A2. No separate objection to receipt or procedural defect calls for delay. Granting leave establishes neither a party's consent nor sufficient prospects for either stay. |
+| Sotomayor | Grant leave within the scope the Solicitor General prescribed. The state-review stay and the stay ancillary to original habeas retain their separate standards even though the same paper may be considered in both. |
+| Kagan | Grant the single request for 11A1 and 11A2. The paper is available and relevant to the two applications. No further briefing is needed to decide whether to receive it. No entry on the underlying dockets extends its scope to either petition. |
+
+Each Associate would dispose of leave in the order. No individual separate writing is proposed on receipt of the brief. The grant of leave neither adjudicates the three stay applications or the original writ nor changes whether either ordinary certiorari petition remains pending.
