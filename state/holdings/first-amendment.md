@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## First Amendment
 
@@ -2996,7 +2996,11 @@ For the related state claim’s retention after revival of federal claims, see V
 
 **Proposition-level authority:** Souter's Parts I and IV, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer; six Justices.
 
+**Current-force modification:** *Borough of Duryea v. Guarnieri* extends the protection for a lawful, nonsham benefits petition to an employee’s suit for personal redress and to an authorized employment grievance that can go to an independent decisionmaker with power to bind the employer. An internal request for supervisory reconsideration alone falls outside that rule.
+
 **Limits and questions not reached:** The rule addresses lawful, non-sham use of the established external benefits mechanism, not every personal request or internal grievance. Government may contest eligibility, reject fraud or ineligible claims, enforce neutral filing rules, change prospective terms lawfully and act for independent job reasons. The admitted benefit cost supplies no independent disruption here, but operational costs are not universally irrelevant.
+
+**Later-authority backlinks:** [Borough of Duryea v. Guarnieri, No. 09-1476, June 20, 2011 — protection for employment petitions seeking independent adjudication](../HOLDINGS.md#may-a-public-employer-retaliate-for-a-grievance-or-lawsuit-that-seeks-independent-adjudication-of-a-personal-employment-claim).
 
 ##### The access and protected-right equality branches require reconsideration
 
@@ -3017,6 +3021,33 @@ For the related state claim’s retention after revival of federal claims, see V
 **Operative remedy or transition:** Count 1’s categorical denial is reversed and its defense judgment vacated; count 2 and the protected-right branch of count 3 return; independent economic equality and substantive due process remain rejected. Count 5 nonretention is vacated for reconsideration. No immediate partial liability, reinstatement, backpay, damages or compulsory proceedings are ordered.
 
 **Treatment of earlier authority:** Perry and Mt. Healthy retain the entitlement/protection distinction and actual causation defense. California Motor Transport and Smith supply the petition/access principles applied to this established benefits mechanism. Pickering, Connick and Rankin retain their employee-speech rules; the Court distinguishes the present petition rather than finding public-concern speech. Umbehr and O'Hare retain their distinct contractor and affiliation holdings and causal limits. Beach, Heller and Romer remain the ordinary equality authorities within their actual scopes. Collins supplies the limited substantive-due-process analysis; Albright remains fractured. Crawford-El, Harlow, Anderson and Elder preserve ordinary proof and personal defenses. Chicago governs supplemental discretion. No precedent is overruled.
+
+### Public-employee petitions for independent adjudication
+
+#### Borough of Duryea v. Guarnieri, 564 U.S. 379 (2011)
+
+**Docket or dockets:** No. 09-1476.
+**Decided:** June 20, 2011.
+
+##### May a public employer retaliate for a grievance or lawsuit that seeks independent adjudication of a personal employment claim?
+
+**Holding:** The Petition Clause protects an employee who lawfully seeks personal redress from a court or through an authorized grievance process capable of submitting the claim to an independent decisionmaker with power to bind the employer. No showing of public concern is required. Sham filings fall outside the protection. A grievance label or request to a supervisor alone does not establish access to independent adjudication.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Material application:** The arbitrator could and did order reinstatement on the dismissal grievance, and the federal court could grant relief against the Borough in the later suit. The employer could defend both claims, enforce neutral rules and act for independent job reasons. The ordinary burden of defending the proceedings supplied no lawful ground for retaliation.
+
+**Treatment of earlier authority:** The Court extends the [protection recognized in *Valot v. Southeast Local School District Board of Education*](../HOLDINGS.md#these-lawful-unemployment-benefit-petitions-are-protected-despite-their-private-financial-subject) from claims under an external benefits system to authorized binding arbitration and judicial redress. *Connick v. Myers* continues to screen employee speech for public concern. That threshold does not govern these petitions.
+
+##### What must be shown to recover under § 1983 for the two retaliatory employment actions?
+
+**Holding:** The employee must establish a material adverse action attributable to the employer and show that the protected petition was a substantial or motivating factor. The employer may prevail by showing by a preponderance that it would actually have taken the same action for independent reasons.
+
+**Proposition-level authority:** The same six Justices joined Kagan’s opinion on both reprisals.
+
+**Operative remedy or transition:** The jury could award compensation for the council’s directives following the grievance and its withholding of overtime following the lawsuit without a public-concern finding. The awards of $45,000 and $358 respectively stand. Rejection of punitive damages is undisturbed. The second finding establishes retaliation for filing suit independently of entitlement to the overtime claimed.
+
+**Treatment of earlier authority:** *Mt. Healthy City School District Board of Education v. Doyle* supplies the employee’s causation burden and the employer’s same-decision defense.
 
 ### University prayer and genuine moments of silence
 
@@ -3781,6 +3812,24 @@ For the maintained-own-injury and alternative-ground holdings in United Reportin
 - **Mueller v. Allen:** Its general tax-deduction relationship remains distinct and is not displaced by this application.
 - **Zobrest v. Catalina Foothills School District:** Its antecedent-law remand supplies no Establishment Clause merits holding or general tuition entitlement.
 - **Bronx Household of Faith v. Community School District No. 10:** Its bounded private-expression and worship-access protection remains intact; forum access differs from purchasing integrated instruction.
+
+#### Arizona Christian School Tuition Organization v. Winn / Garriott v. Winn, 563 U.S. 125 (2011) — scholarship payments for religious instruction
+
+**Docket or dockets:** Nos. 09-987 and 09-991.
+**Decided:** April 4, 2011.
+**Companion or consolidated matters:** No. 09-991 presents the sufficiency of the Establishment Clause claim. For taxpayer standing in No. 09-987, [see Federal Courts: Justiciability](../HOLDINGS.md#whether-an-arizona-taxpayer-may-seek-to-stop-the-revenue-director-from-recognizing-scholarship-credits-alleged-to-finance-religious-instruction), *Winn*, decided April 4, 2011.
+
+##### Whether allegations that an intermediary directs credited contributions to inseparably religious tuition state an Establishment Clause claim
+
+**Holding:** Taxpayers state a claim by alleging that a scholarship organization restricts credited payments to tuition that purchases instruction inseparable from religious formation. A family’s choice of school does not establish at the pleading stage that the family independently controlled the benefit or that the payment bought secular instruction.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Limits and questions not reached:** Liability requires proof of what particular payments finance and who controls their use. Religious affiliation, enrollment figures and the possibility of diversion alone do not establish an unconstitutional use. Genuinely private family choice and public payment for reliably separated secular services remain permissible. The State may show independent control or enforceable safeguards and reliable accounting for the financed services.
+
+**Operative remedy or transition:** Affirm reinstatement of the claim and allow proof of the alleged uses. Any prospective decree must stop the religious financing proved at the affected providers while preserving separable lawful uses.
+
+**Treatment of earlier authority:** *Agostini v. Felton* applies *Lemon v. Kurtzman* to the function of the financed activity and whether it is attributable to government. *Zelman v. Simmons-Harris* requires examination of the service actually purchased despite the route through the family and preserves genuine private benefits and separately identifiable secular instruction.
 
 ### Public funding of a religious prison rehabilitation curriculum
 
@@ -5704,6 +5753,47 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 
 **Treatment of earlier authority:** Reno requires precision in minors-directed restrictions; Free Speech Coalition rejects suppression beyond a justified harmful category; Playboy requires comparison with materially less burdensome protection.
 
+### Retail restrictions and compelled labeling for violent video games
+
+#### Brown v. Entertainment Merchants Association, 564 U.S. 786 (2011)
+
+**Docket or dockets:** No. 08-1448.
+**Decided:** June 27, 2011.
+
+##### Whether the First Amendment protects violent interactive games sold at retail
+
+**Holding:** Video games communicate through narrative, images and the player’s choices. A game remains protected expression when the player may choose violent acts and when the work is sold to minors at retail. Violent content does not constitute a category of material obscene as to minors.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *American Amusement Machine Association v. Kendrick* established protection for interactive violent games. *Ginsberg v. New York* addresses sexual material obscene as to minors. *United States v. Stevens* forecloses creating a new unprotected category by weighing a class of works’ perceived costs and value.
+
+##### Whether California justified its content-based restriction on sales or rentals of violent games to minors
+
+**Holding:** A State restricting minors’ access to games because of violent content must substantiate a compelling protective interest and narrowly tailor the restriction to the demonstrated risk, including showing why materially less restrictive measures would be inadequate. The evidence must fit the asserted injury and the works, minors and transactions covered. Responsible prediction is permissible without scientific certainty, a prescribed study design or proof of a completed assault. California’s retail prohibition failed that standard on the final record.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Sotomayor and Kagan. Roberts joined the judgment only on this part.
+
+**Material application:** Section 1746.1 covered sales or rentals to persons under eighteen of labeled games giving the player the choice to kill, maim, dismember or sexually assault a human image. The whole game had to appeal to minors’ deviant or morbid interests as judged by a reasonable person, depict the acts in a manner patently offensive under prevailing community standards of suitability for minors, and lack serious literary, artistic, political or scientific value for minors. The State’s evidence of associations and short-term aggression did not sufficiently connect the defined games to serious physical or psychological injury, justify restricting all ages, distinguish comparable depictions in other media, or establish the inadequacy of voluntary ratings, retailer policies and home controls.
+
+**Limits and questions not reached:** A parent, grandparent, aunt, uncle or legal guardian could sell or rent to the minor, but parental permission did not allow the minor to buy directly from an ordinary retailer. Reasonable reliance after demanding and viewing proof of adult age, or the manufacturer’s failure to affix the required label, supplied defenses. The penalty of up to $1,000 per violation exempted a person employed solely as a salesclerk or in a similar position who neither owned an interest in the business nor managed it. Those qualifications did not cure the overreach.
+
+**Treatment of earlier authority:** *Kendrick* supplies strict scrutiny. Its preliminary assessment of an arcade ordinance did not resolve this retail record. *United States v. Playboy Entertainment Group* requires consideration of materially less restrictive protection available to families.
+
+##### Whether California could require an official age designation on a game’s package
+
+**Holding:** The State may not compel sellers and distributors to convey its contestable evaluation of an expressive work’s content without sufficient justification. Section 1746.2’s official “18” mark required businesses to judge morbid appeal, offensiveness and serious value. The State supplied neither a sufficient justification for compelling that evaluation nor a valid sales restriction that the mark could implement.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion, joined by the same seven Justices as Part II. Roberts joined the judgment only on this part.
+
+**Material application:** Every covered game imported or distributed for California retail sale had to carry a white “18” outlined in black, measuring at least two inches on each side, on the front of its package. Voluntary ratings remained available.
+
+**Limits and questions not reached:** Reinstatement of the conceded alternative definition in §1746(d)(1)(B), which omitted the serious-value requirement, and its associated terms in (d)(2) and (3) was outside the grant. The First Amendment judgment left the separate vagueness and equal-protection claims undecided.
+
+**Operative remedy or transition:** The Court affirmed the statewide permanent injunction against §§1746.1 and 1746.2 and their penalties, 8–1 on both provisions. The lower court’s severance under §1746.5 remained in effect.
+
+**Treatment of earlier authority:** *National Electrical Manufacturers Association v. Sorrell* permits justified, proportionate disclosure of verifiable facts about a product and its disposal. That rationale does not justify compelling a seller’s official content classification.
+
 ### Facial overbreadth and commercial depictions of animal cruelty
 
 #### United States v. Stevens, 559 U.S. 460 (2010)
@@ -6055,6 +6145,37 @@ For ripeness and the scope of equitable relief, see this case, decided April 7, 
 **Limits and questions not reached:** This holding concerns the presented credit-derived commercial targeting function, not information merely because it is sold or because the speaker is a corporation. Noncommercial reporting and independently acquired public facts fall outside that question. The complete source, receipt, reuse, redisclosure and account-number qualifications have their primary statement in this case’s Administrative Law entry.
 
 **Treatment of earlier authority:** Central Hudson and Fox supply substantial interest, material advancement and proportional fit. Edenfield requires a real connection to the asserted harm; 44 Liquormart’s unsupported suppression of truthful product information differs. Discovery Network and Greater New Orleans require comparison with allowed disclosures without an all-sources-at-once rule. The June 2002 Trans Union reasoning extends to the separately authorized GLBA channels. U.S. West preserves independent speech review and its distinct approval mechanism; United Reporting permits the concrete own-injury challenge. NEMA’s factual-product-disclosure rule remains distinct.
+
+### Access to prescriber information for drug marketing
+
+#### Sorrell v. IMS Health Inc., 564 U.S. 552 (2011)
+
+**Docket or dockets:** No. 10-779.
+**Decided:** June 23, 2011.
+
+##### Whether restricting access to and use of prescriber-identifying data for drug marketing burdens protected speech
+
+**Holding:** The First Amendment requires justification when the State conditions access to lawfully obtained prescribing information on the recipient’s proposed message or restricts a promoter’s use of that information to prepare truthful communications to physicians about lawful drugs. Payment for the data does not remove that protection.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** Vermont regulated prescriptions written by prescribers doing business in the State and dispensed there. Section 4631(d) separately covered suppliers’ sales, licenses or exchanges for value, suppliers’ permission to use the information for promotion, and manufacturers’ and marketers’ own promotional use. The sale clause contained no express marketing limitation. Only its application to marketing was challenged. Prescribers could authorize those uses at licensing or renewal and revoke consent. Users had to check the consent list at least every six months. Patient identifiers had been removed.
+
+**Treatment of earlier authority:** *Lanphere & Urbaniak* and *United Reporting* require examination of an access condition tied to proposed speech when the condition burdens the challengers’ own activities.
+
+##### Whether Vermont’s marketing restrictions survive commercial-speech review
+
+**Holding:** A restriction that singles out truthful promotion of lawful drugs must directly and materially advance a substantial state interest and fit that interest reasonably. Vermont failed that standard as to the supplier’s transfer, permission to use, and the promoter’s own use. Comparable exposure of physicians’ prescribing preferences remained permissible, and reducing expenditure by making truthful promotion less effective did not supply the missing fit.
+
+**Proposition-level authority:** The same six Justices joined Sotomayor’s opinion on each challenged application.
+
+**Material application:** The State has a substantial interest in protecting physicians against unwanted commercial exploitation of their prescribing histories. Reimbursement, formulary compliance, patient management, authorized utilization review and research remained permissible. The statute also allowed dispensing to patients or their representatives, prescription transmission between prescribers and pharmacies, among pharmacies and on transfer of ownership, care and safety communications, other legally authorized uses and disclosures, authorized transmission to government law enforcement on official duty, and marketing with data that could not reasonably identify a prescriber. Research authorization alone did not permit countermarketing. Health plans could still identify prescribing preferences and use them to influence physicians. The trial finding that tailored visits affected prescribing did not establish a distinct privacy harm from this use or a health injury from prescribing a newer drug. Education, substitution and the State’s purchasing decisions addressed prescribing and costs directly.
+
+**Limits and questions not reached:** Ordinary commercial-speech scrutiny sufficed. The Court did not prescribe a heightened standard for every data transaction, invalidate consent requirements generally, or pass on neutral confidentiality rules, patient privacy or deceptive promotion.
+
+**Operative remedy or transition:** The Second Circuit was affirmed. Prospective relief bars enforcement against the suppliers and promoters in the challenged marketing applications.
+
+**Treatment of earlier authority:** *Central Hudson* supplies the substantial-interest, advancement and fit requirements. *Fox* allows a reasonable choice among effective measures. *Discovery Network* and *Edenfield* require a supported connection between the selected uses and the claimed harm in the professional setting. *U.S. West* and the two *Trans Union* decisions preserve genuinely fitted protections against disclosure for a distinct secondary use. *Western States Medical Center* requires attention to direct regulation of the underlying conduct when the State seeks to change the effects of truthful persuasion.
 
 ### Clinical recommendations and purposeful unlawful assistance
 
@@ -6902,6 +7023,33 @@ See also [personal standing after a challenged legislative district assignment (
 
 **Treatment of earlier authority:** *Bennett v. Hendrix* supplies the ordinary-firmness measure. *Mt. Healthy City School District Board of Education v. Doyle* permits the government to prove an independent lawful reason sufficient to produce the same action.
 
+### Legislative conflict-of-interest rules governing votes and participation
+
+#### Nevada Commission on Ethics v. Carrigan, 564 U.S. 117 (2011)
+
+**Docket or dockets:** No. 10-568.
+**Decided:** June 13, 2011.
+
+##### Does an elected official have a personal First Amendment right to cast a binding vote despite a material private conflict?
+
+**Holding:** A neutral law may disqualify an official from exercising the public’s voting power on a matter when a private commitment would materially affect a reasonable person’s independent judgment. No separate level of speech scrutiny, including strict scrutiny or public-employee balancing, governs that official act. Its expressive aspect does not establish the substantial burden on protected expression, relative to legitimate applications, required for facial overbreadth.
+
+**Proposition-level authority:** Scalia’s opinion, Part I, unanimous.
+
+**Material application:** Nevada covered commitments to a household member, a relative within the third degree by blood, adoption or marriage, an employer of the officer or a household member, a person in a substantial continuing business relationship with the officer, and other commitments or relationships substantially similar to one of those four. Carrigan disclosed his campaign manager’s work for the developer. Disclosure did not authorize his vote if disqualification applied.
+
+**Treatment of earlier authority:** *Raines v. Byrd* distinguishes personal rights from institutional voting power. *Republican Party of Minnesota v. White* concerned a candidate’s own statements, and *Doe v. Reed* concerned a citizen’s petition signature. *United States v. Stevens* supplies the substantial-overbreadth requirement.
+
+##### May the same recusal also prevent advocacy of the measure within the decisional proceeding?
+
+**Holding:** A legislative body may bar a member validly disqualified from the vote from advocating passage or defeat of the measure in that proceeding. Nevada otherwise allowed the officer to participate in its consideration.
+
+**Proposition-level authority:** Scalia’s opinion, Part II, joined by Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela joined only Part I and the judgment.
+
+**Limits and questions not reached:** No independently sufficient challenge to the paired advocacy restriction was presented. Objections based on private political association or vagueness were unpreserved. Speech outside the decisional proceeding was beyond the question decided.
+
+**Operative remedy or transition:** The state supreme court’s facial overbreadth judgment was reversed. It must reconsider the censure without applying strict scrutiny to the vote and subject to its rules of preservation.
+
 ### Substantial burdens from individualized religious land-use decisions
 
 #### County of Sutter v. Guru Nanak Sikh Society of Yuba City, 456 F.3d 978 (judgment below)
@@ -6920,3 +7068,38 @@ See also [personal standing after a challenged legislative district assignment (
 **Treatment of earlier authority:** Cutter’s distinction between the claimant’s substantial-burden showing and the government’s justification applies by analogy under the land-use provision’s own coverage requirements.
 
 For Congress’s enforcement power and the permit injunction, see [Constitutional Structure](../HOLDINGS.md#congressional-protection-against-religious-discrimination-in-discretionary-zoning) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#injunction-requiring-issuance-of-a-religious-land-use-permit), this case, Ninth Circuit No. 03-17343, April 9, 2007.
+
+### Funeral picketing and civil liability for public advocacy
+
+#### Snyder v. Phelps, 562 U.S. 443 (2011)
+
+**Docket or dockets:** No. 09-751.
+**Decided:** March 2, 2011.
+
+##### May a private mourner recover for intentional infliction of emotional distress from peaceful public-issue picketing near a funeral?
+
+**Holding:** The First Amendment bars damages based on a jury’s finding of outrageousness when peaceful speakers address matters of public concern from a lawful public place and the harm to the mourner arises from the message without an independent invasion of his protected interests. Courts must independently assess the content, form and context of the whole communication.
+
+**Proposition-level authority:** Kagan for the unanimous Court.
+
+**Material application:** Although some signs could be understood personally, the picketers expressed previously held views on public issues from public land about 1,000 feet from the church, followed police directions and left access and the service undisturbed.
+
+**Limits and questions not reached:** Neither a later online publication nor the validity of a content-neutral funeral buffer law was before the Court.
+
+**Treatment of earlier authority:** *Hustler Magazine v. Falwell* identified the danger of using outrageousness to punish a disfavored view. That protection extends to this private mourner on these facts. *Bose* requires independent constitutional review, and *Connick* and *Dun & Bradstreet* supply the whole-record public-concern inquiry.
+
+##### Did the picket invade Snyder’s seclusion or interfere with worship or assembly?
+
+**Holding:** A family may be protected against an actual invasion of its funeral service. The father, who saw only the tops of the signs on his way to the service and learned their message later on television, was not a captive audience. The distant picket neither forced its message upon the family at worship nor entered private space, blocked access or disrupted assembly. Damages cannot rest on intrusion on this record.
+
+**Proposition-level authority:** Kagan for the unanimous Court.
+
+**Treatment of earlier authority:** *Frisby v. Schultz* concerned focused picketing at an inescapable place, the home. *Madsen v. Women’s Health Center* tied restrictions to demonstrated interference with access. Neither circumstance existed at the funeral.
+
+##### Can a civil-conspiracy verdict stand on the two constitutionally protected predicate acts?
+
+**Holding:** A conspiracy verdict based entirely on the same picketing cannot stand once the First Amendment forecloses the only alleged wrongs, intentional infliction of emotional distress and intrusion upon seclusion.
+
+**Proposition-level authority:** Kagan for the unanimous Court.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment setting aside the damages awards on all three claims was affirmed.

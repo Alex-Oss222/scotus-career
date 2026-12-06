@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Federal Courts
 
@@ -3214,6 +3214,44 @@ For the governing law and the landowners’ claimed beneficiary rights in *Smith
 
 **Treatment of earlier authority:** *Reynolds* supplies the privilege and exclusion rules. *Sosa* retains the requirement of a basis for a domestic action beyond the Alien Tort Statute’s jurisdictional grant. *Wilkie* retains the separate inquiry into alternative relief and the legal and institutional grounds for extending federal-officer damages liability. For the distinction between the privilege and the bar on enforcing espionage undertakings, see [Federal Courts: Justiciability](../HOLDINGS.md#does-the-bar-on-enforcing-secret-espionage-agreements-foreclose-independent-claims-over-a-rendition).
 
+#### Mohamed v. Jeppesen Dataplan, Inc. — evidentiary privilege and dismissal of claims against a contractor
+
+**Docket or dockets:** No. 10-778.
+**Decided:** June 13, 2011.
+
+##### How must a court assess the evidence and defenses before dismissing independent-duty claims against a contractor on state-secrets grounds?
+
+**Holding:** After the responsible department head personally considers the matter and formally invokes the privilege, the judge must independently assess whether disclosing the identified evidence would pose a reasonable danger of revealing a state secret. The judge may assess evidence by category, with need informing the depth of inquiry. Established secrets must be excluded. After considering feasible alternatives, the court must dismiss an affected claim against a particular defendant if exclusion prevents proof of an essential element or deprives that defendant of a fair opportunity to present an indispensable defense.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous among eight participants. Kagan did not participate.
+
+**Material application:** Dismissal may precede discovery when the record establishes that dependency. Several claims may be resolved by a supported common finding if they depend on the same indispensable matter. Public reports may lead to independent proof even when official confirmation is privileged. The court must hear the parties on independent evidence, substitutions and separable issues, explain its grounds publicly as far as security allows and preserve necessary protected findings under seal. A closed merits proceeding cannot use privileged evidence.
+
+**Operative remedy or transition:** The Ninth Circuit’s wholesale dismissal was vacated. The district court must examine each plaintiff’s proof and the contractor’s defenses, protect privileged material and dismiss only claims that satisfy the test.
+
+**Treatment of earlier authority:** *United States v. Reynolds* governs invocation, judicial review and exclusion. *El-Masri v. United States* requires the claim- and defendant-specific inquiry even where the Government intervenes in litigation against a contractor. *General Dynamics Corp. v. United States* recognized that loss of a defense can prevent fair adjudication, but its remedy addressed reciprocal procurement claims.
+
+For [the scope of the bar on enforcing a secret undertaking](../HOLDINGS.md#does-a-covert-agreement-bar-a-third-partys-suit-against-a-contractor-for-breach-of-an-independent-duty), see Federal Courts: Justiciability.
+
+### State secrets and proof of a procurement defense
+
+#### General Dynamics Corp. v. United States and The Boeing Co. v. United States, 563 U.S. 478 (2011) — proof of a defense to default
+
+**Docket or dockets:** Nos. 09-1298 and 09-1302.
+**Decided:** May 23, 2011.
+
+**Companion or consolidated matters:** Both petitions sought review of the same default judgment under the Navy’s A-12 contract. For the monetary consequences of excluding the evidence, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-may-recover-when-both-sides-monetary-claims-depend-on-the-same-untriable-defense-to-default).
+
+##### When may a court conclude that military secrets prevent a fair trial of a procurement defense?
+
+**Holding:** In a suit on an ordinary procurement contract, the department head must formally invoke the privilege after personally considering the claim. The judge independently assesses the danger of disclosing military secrets, with scrutiny appropriate to the need for the evidence. After excluding privileged proof, the court must identify the affected claim or defense, hear the parties on substitutes such as public evidence, admissions or stipulations, and determine which issues can fairly be tried separately. The court must explain the impairment publicly as security allows and may give additional reasons under seal.
+
+**Proposition-level authority:** Stone-Zsela for the unanimous Court in both cases.
+
+**Material application:** The contractors produced sufficient admissible evidence that their superior-knowledge defense, if unanswered, could survive summary judgment. The Government also had a triable claim. Deciding whether the Government withheld knowledge needed for performance would require the protected information. Two earlier disclosures and the demonstrated inadequacy of substitute proof justified ending that inquiry.
+
+**Treatment of earlier authority:** *United States v. Reynolds* governs assertion and judicial examination of the privilege. *El-Masri v. United States* requires the court to test alternative proof and separate issues before denying adjudication. The threshold bar of *Totten v. United States* and *Tenet v. Doe* applies to a right founded on a covert espionage agreement. Here the contract itself was public.
+
 ### Diversity damages and civil-jury review
 
 #### Gasperini v. Center for Humanities, Inc., 518 U.S. 415 (1996)
@@ -3630,6 +3668,29 @@ For the conditional-community-liberty, revocation-process and remedy holdings in
 
 **Operative remedy or transition:** Decertification of the existing core-liability and punitive components is affirmed, but the mandate requiring dismissal and foreclosing reconsideration because the tort has not matured is vacated. Individual litigation or a materially narrower supported class proposal may proceed under all applicable Rule 23 requirements, without a certification presumption, discovery entitlement or deadline. The unappealed Rule 23(b)(2) equitable/medical-monitoring denial is not reopened.
 
+### Class certification and the relevance of disputed merits facts
+
+#### Erica P. John Fund, Inc. v. Halliburton Co., 563 U.S. 804 (2011) — Rule 23 inquiry and remand
+
+**Docket or dockets:** No. 09-1403.
+**Decided:** June 6, 2011.
+
+For the distinction between classwide reliance and ultimate economic loss, see [Business and Commercial Law](../HOLDINGS.md#must-securities-purchasers-show-a-fraud-caused-loss-to-invoke-the-market-price-presumption-of-reliance-at-certification).
+
+##### Could the district court deny class certification solely for lack of proof that a corrective disclosure caused loss?
+
+**Holding:** The proponent must establish Rule 23(a) and, for this damages class, predominance and superiority under Rule 23(b)(3). Courts must resolve disputed merits facts bearing on those requirements. They may not make proof of loss causation a condition of common proof of reliance when that element does not bear on the proposed means of establishing reliance.
+
+**Proposition-level authority:** Breyer’s unanimous opinion for the Court.
+
+**Material application:** The district court identified failure to prove that a revelation caused loss as the sole obstacle to certification. The Fifth Circuit expressly required that showing.
+
+**Limits and questions not reached:** The Court left open whether and when a defendant may contest the misstatement’s effect on the purchase price at certification and who bears the burden on such a challenge.
+
+**Operative remedy or transition:** The Court vacated and remanded for reconsideration without the loss-causation prerequisite. It did not certify the class. The Fifth Circuit could consider preserved independent objections in the first instance.
+
+**Treatment of earlier authority:** Castano v. American Tobacco Co. requires proof of actual Rule 23 requirements even where they overlap the merits. It did not authorize the unrelated merits requirement imposed here.
+
 ### Finality and conditional summons enforcement
 
 #### United States v. Jose
@@ -4016,6 +4077,44 @@ For Boggs v. Boggs, June 2, 1997, No. 96-79, on survivor protection, distributed
 **Operative remedy or transition:** The jurisdictional dismissal is reversed and remanded by Stevens, O'Connor, Scalia, Kennedy, Souter and Thomas; Stone-Zsela would vacate instead. The prima-facie conclusion leaves ordinary factual, service, limitations, venue, transfer and merits questions open, requires no new hearing on already resolved matters, and does not disturb the other defendant's separate judgment.
 
 **Treatment of earlier authority:** Burger King's demanding unfairness burden governs. Asahi's severe international burdens distinguish its result without limiting fairness protection to foreign defendants. Keeton keeps choice of law and a favorable limitations period separate from personal jurisdiction.
+
+#### Goodyear Dunlop Tires Operations, S.A. v. Brown, 564 U.S. 915 (2011)
+
+**Docket or dockets:** No. 10-76.
+**Decided:** June 27, 2011.
+
+##### When do sales through an affiliate support general jurisdiction over a foreign manufacturer on an unrelated claim?
+
+**Holding:** To establish jurisdiction over an unrelated claim, the plaintiff must show sustained business in the forum attributable to each defendant over a reasonable period. An affiliate’s distribution can count if the manufacturer directed the sales or maintained or supported the local operation. Common ownership and repeated sales of its products establish no such relationship by themselves. The forum’s interest and the hardship of suit elsewhere cannot supply the missing contacts.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Material application:** Other companies shipped the three subsidiaries’ tires to North Carolina over several years. The evidence identified no local operations, solicitation or dealer relationships attributable to the manufacturers themselves. The accident occurred in France and involved a type of tire never distributed in North Carolina.
+
+**Limits and questions not reached:** Incorporation and principal operations are examples of sufficient affiliation. The Court adopted no exclusive home-forum rule. The parents had not preserved their single-enterprise theory. Because the contacts were insufficient, the Court had no occasion to decide whether the exercise of jurisdiction would otherwise be compellingly unfair.
+
+**Operative remedy or transition:** The Court reversed and directed dismissal for lack of personal jurisdiction as to the French, Turkish and Luxembourg subsidiaries. The judgment permits suit in another competent forum and does not dispose of the claim against the domestic parent or decide tort liability.
+
+**Treatment of earlier authority:** *International Shoe* relates the contacts required to the scope of the jurisdiction asserted. *Metropolitan Life Insurance Co. v. Robertson-Ceco Corp.* credited a distribution network that the defendant supported, together with its own solicitation, visits and former office. Its multiyear inquiry and its separate defense of compelling unfairness after sufficient contacts are shown continue to govern. *Perkins* involved actual management of corporate affairs in the forum. *Helicopteros* shows why repeated transactions and visits can fall short for an unrelated claim.
+
+### Specific jurisdiction over a manufacturer selling through a distributor
+
+#### J. McIntyre Machinery, Ltd. v. Nicastro, 564 U.S. 873 (2011)
+
+**Docket or dockets:** No. 09-1343.
+**Decided:** June 27, 2011.
+
+##### Did national promotion and a distributor’s isolated New Jersey delivery support jurisdiction over the manufacturer for an injury caused there by that machine?
+
+**Holding:** A plaintiff invoking specific jurisdiction must connect the foreign manufacturer’s own conduct to the forum and to the claim. Even though the New Jersey purchaser saw the machine at an out-of-state trade show the manufacturer attended and bought it through the manufacturer’s chosen American distribution channel, the national sales plan, promotion and single proved delivery were insufficient. The plaintiff showed neither a regular, expected flow of machines into New Jersey nor other conduct by the maker purposefully serving that State. The local injury established the connection to the sale but could not supply the missing forum conduct.
+
+**Proposition-level authority:** Part I alone is the opinion of the Court. Kennedy wrote for Scalia, Thomas, Breyer and Roberts as well as himself. The five joined the evidentiary ground directly.
+
+**Limits and questions not reached:** Whether a regular, expected flow through an intermediary would itself suffice remains open. Only Kennedy, Scalia, Thomas and Roberts joined Part II’s proposed general requirement of conduct directed to the particular State. Breyer’s concurrence in part and in the judgment supplies no broader controlling rule.
+
+**Operative remedy or transition:** The Court reversed and remanded for dismissal of the action against the English manufacturer for lack of personal jurisdiction on this record.
+
+**Treatment of earlier authority:** *International Shoe* requires adequate contacts of the defendant with the forum. *World-Wide Volkswagen* distinguishes direct or indirect efforts to serve a market from a product’s predictable arrival through another person’s conduct. *Asahi* left competing accounts of when distribution through intermediaries establishes sufficient contacts. Part I resolves the failure of proof here without choosing among them.
 
 ### Specific jurisdiction and electronic commercial dealings
 
@@ -5250,6 +5349,45 @@ No categorical bar on medical monitoring, tobacco class actions, class size or i
 - Amchem Products, Inc. v. Windsor, decided June 25, 1997, supplies the requirement to satisfy applicable Rule 23 conditions and preserve lawful representation. Its settlement-specific conflicts and (b)(3) predominance application are not adopted as Barnes facts or requirements. Its limited antecedent nonmerits sequencing does not permit assumed jurisdiction to decide individual substantive claims.
 - In re Rhone-Poulenc Rorer, decided February 26, 1997, preserves lawful substantive defenses. The Court does not extend its distinct jury constraints into a new Seventh Amendment holding about this proposed equitable relief.
 
+### Class certification of challenges to discretionary pay and promotion decisions
+
+#### Wal-Mart Stores, Inc. v. Dukes, 564 U.S. 338 (2011)
+
+**Docket or dockets:** No. 10-277.
+**Decided:** June 20, 2011.
+
+##### What must the proponent show to establish commonality in a challenge to delegated employment decisions?
+
+**Holding:** Rule 23(a)(2) requires proof of at least one material contention capable of a common answer for the proposed class. Delegation can supply such a question if evidence connects a common method of decisionmaking to the alleged discrimination at the scale proposed. The judge must identify the practice, examine the proof and resolve disputed facts necessary to certification even if they overlap the merits. The common answer may favor the employer.
+
+**Proposition-level authority:** Ginsburg’s Parts I and II, joined by all nine Justices.
+
+**Limits and questions not reached:** Delegating discretion neither establishes commonality nor forecloses it. One common question can suffice under (a)(2). Predominance under (b)(3) is a separate requirement. No majority decided whether the existing nationwide evidence established commonality.
+
+**Treatment of earlier authority:** *General Telephone Co. of Southwest v. Falcon* requires a link between the representatives’ claims and the class claims. *Watson v. Fort Worth Bank & Trust* allows a Title VII challenge to a subjective decision process. *Castano v. American Tobacco Co.* requires present support for the proposed class and a workable adjudication. *Erica P. John Fund v. Halliburton* distinguishes disputed facts material to certification from unrelated merits elements.
+
+##### May a mandatory injunction class obtain backpay requiring a separate decision on each claimant’s entitlement?
+
+**Holding:** Rule 23(b)(2) permits a mandatory class when generally applicable conduct makes a single injunction or corresponding declaration appropriate for the class as a whole. It does not authorize backpay requiring individual decisions about the reasons for each pay or promotion decision. Characterizing backpay as equitable or the injunction as primary cannot supply the notice and opportunity for exclusion that (b)(3) provides.
+
+**Proposition-level authority:** Ginsburg’s Parts I and II, joined by all nine Justices.
+
+**Limits and questions not reached:** Employment on the complaint date alone does not establish a former employee’s continuing interest in prospective relief. The Court reserved whether a genuinely incidental payment calculable ministerially from a classwide injunction may accompany it.
+
+**Treatment of earlier authority:** *Barnes v. American Tobacco Co.* requires a demonstrated connection among the conduct challenged, the people who can benefit and the proof and defenses the relief entails.
+
+##### What may the district court consider after the nationwide mandatory certification is set aside?
+
+**Holding:** The employees may pursue their individual claims and seek alternative certification under (b)(3). They must prove all applicable (a) prerequisites, predominance and superiority. Each proposed class or subclass requires representatives and evidence appropriate to its scope. An injunction class needs a common practice and representatives who stand to benefit. An issue class under (c)(4) requires a genuinely separable common issue and preservation of individual claims and defenses.
+
+**Proposition-level authority:** Ginsburg’s Part III, joined by Stone-Zsela, Breyer, Sotomayor and Kagan, leaves the alternative request open on remand. All nine set aside mandatory certification. The eight Associate Justices voted for formal reversal and Stone-Zsela for vacatur.
+
+**Limits and questions not reached:** The Court neither certified the alternative class nor foreclosed the same nationwide proposal on the existing proof. The general relationship between issue certification and action-wide predominance fell outside the grant.
+
+**Operative remedy or transition:** The district court must identify the proposed class, representatives, evidence, relief and procedure, apply the requirements of the chosen subdivision and preserve individual defenses. A certified (b)(3) class must receive the best practicable notice, including individual notice to members identifiable by reasonable effort and an opportunity to opt out.
+
+For the individual statutory defense to backpay and the limit on extrapolating sample awards, see *Wal-Mart Stores, Inc. v. Dukes*, No. 10-277, June 20, 2011, Federal Courts: Immunities and Remedies, [Title VII backpay and individual defenses in class proceedings](../HOLDINGS.md#may-sample-trials-determine-individual-title-vii-backpay-awards-without-permitting-the-employer-to-rebut-each-claim).
+
 ### 1. Rule 23.1 objection does not itself confer the party status needed for this appeal
 
 #### California Public Employees' Retirement System and Florida State Board of Administration v. Paul Felzen et al.
@@ -6223,6 +6361,37 @@ For the claims covered by those orders, see [Bankruptcy](../HOLDINGS.md#which-di
 For the pretext inference, actual sufficiency determination and verdict-preserving mandate, see Reeves v. Sanderson Plumbing Products, Inc., No. 99-536, June 12, 2000, under Labor and Employment, intentional employment discrimination and pretext.
 
 ### Postverdict motions and the application of preservation requirements
+
+#### Ortiz v. Jordan, 562 U.S. 180 (2011) — objections to the verdict and trial by consent
+
+**Docket or dockets:** No. 09-737.
+**Decided:** January 24, 2011.
+
+For the effect of trial on review of a factual immunity denial in *Ortiz v. Jordan*, No. 09-737, decided January 24, 2011, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-an-officer-can-overturn-a-verdict-by-appealing-the-pretrial-denial-of-immunity-on-disputed-facts).
+
+##### What preserves an evidentiary-sufficiency challenge to a civil jury verdict
+
+**Holding:** A party seeking appellate judgment for insufficient evidence must identify the particular ground in a timely Rule 50(a) motion and renew it after the verdict under Rule 50(b). Failure to renew precludes ordinary judgment on the evidentiary ground while leaving appellate jurisdiction over the final judgment intact.
+
+**Proposition-level authority:** Ginsburg, joined on this ground by Stone-Zsela, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Both officers moved before the verdict. Neither renewed the motion. The Sixth Circuit could not rely on evidence first introduced at trial to displace either verdict.
+
+**Treatment of earlier authority:** *Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc.* requires renewal so the trial court has the first opportunity to assess the proof and select the warranted remedy. That requirement applies to these factual immunity defenses.
+
+##### Whether an unpreserved weight-of-the-evidence objection justified a new trial
+
+**Holding:** A challenge to the weight of the evidence may support a new trial on a properly grounded Rule 59 motion. Neither officer filed one, and Ortiz objected. The officers’ later charge that Ortiz had forfeited a Rule 50 objection did not turn their weight argument into a preserved challenge to evidentiary sufficiency.
+
+**Proposition-level authority:** Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+##### Whether omission of a First Amendment label defeated an issue tried by consent
+
+**Holding:** Rule 15(b)(2) treats an issue tried by express or implied consent as if it had been pleaded. Bright and the trial court addressed whether Bright punished Ortiz for reporting the assaults. The missing constitutional label supplied no ground to set aside the verdict against Bright.
+
+**Proposition-level authority:** Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The Sixth Circuit must give effect to the $350,000 verdict against Jordan and the $275,000 verdict against Bright, subject to any distinct issue independently preserved and still open.
 
 #### Unitherm Food Systems, Inc. v. Swift-Eckrich, Inc., 546 U.S. 394
 
@@ -8289,6 +8458,25 @@ For Sherrill's sovereign-tax and amendment-defense holdings, No. 03-855, March 2
 
 ### Parallel state judgments and original federal jurisdiction
 
+#### Skinner v. Switzer, 562 U.S. 521 (2011) — original federal jurisdiction
+
+**Docket or dockets:** No. 09-9000.
+**Decided:** March 7, 2011.
+
+For the civil vehicle and standard for obtaining testing in this case, see [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#must-a-prisoner-use-habeas-corpus-to-seek-dna-testing-whose-results-might-support-a-later-attack-on-his-conviction) and [Civil Rights](../HOLDINGS.md#when-must-a-federal-district-court-order-controlled-access-to-biological-evidence-under-a-state-innocence-remedy), respectively.
+
+##### May a federal district court hear Skinner’s procedural challenge after Texas courts denied his testing requests?
+
+**Holding:** A district court has original jurisdiction over a prisoner’s independent federal challenge to the continuing operation of a state postconviction testing rule as authoritatively construed, if an order directed to the custodian can redress the alleged injury while leaving the state judgments intact. Federal district courts may not review and reject the state judgment itself as the source of the injury.
+
+**Proposition-level authority:** Kennedy for the unanimous Court.
+
+**Material application:** Skinner accepted Texas’s construction of its statute and challenged the fairness of the procedure it affords. His two unsuccessful state applications did not transform that claim into an appeal.
+
+**Operative remedy or transition:** Any properly raised preclusion defense remains to be decided under 28 U.S.C. § 1738.
+
+**Treatment of earlier authority:** *Exxon Mobil Corp. v. Saudi Basic Industries Corp.* and *District of Columbia Court of Appeals v. Feldman* distinguish an independent challenge to a rule from review of the judgment applying it. *Lance v. Dennis* keeps preclusion separate from jurisdiction.
+
 #### Exxon Mobil Corp. v. Saudi Basic Industries Corp.
 
 **Docket or dockets:** No. 03-1696; judgment below, 364 F.3d 102.
@@ -8910,3 +9098,41 @@ For the allegations of carrier agreement tested in *Twombly*, see [Antitrust](..
 **Treatment of earlier authority:** Hibbs v. Winn ties finality to actual judicial reconsideration. Applying it to review already granted identifies the final disposition without extending the statutory filing period.
 
 For the ceiling on Guam’s borrowing, see [Constitutional Structure](../HOLDINGS.md#guams-statutory-limit-on-public-borrowing), this case, No. 06-116, March 27, 2007.
+
+### Customs jurisdiction over a challenge to an enacted rate
+
+#### Totes-Isotoner Corp. v. United States — jurisdiction over an enacted tariff rate
+
+**Docket or dockets:** No. 09-1360.
+**Decided:** February 23, 2011.
+
+For the importer’s Article III injury and its Fifth Amendment claim in *Totes-Isotoner Corp. v. United States*, No. 09-1360, decided February 23, 2011, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-an-importer-assessed-a-higher-duty-for-gloves-designated-for-men-has-standing-to-challenge-the-differential) and [Civil Rights](../HOLDINGS.md#whether-intended-wearer-tariff-headings-state-a-fifth-amendment-claim-and-what-standard-governs-a-proved-personal-sex-classification), respectively.
+
+##### Whether the trade court may hear a constitutional challenge to an enacted duty without a customs protest
+
+**Holding:** Where the importer paid the amount prescribed by Congress, accepts the officer’s classification of the goods and challenges the rate’s constitutionality, collection alone supplies no protestable Customs decision. When a protest affords no adequate remedy, 28 U.S.C. §1581(i) gives the Court of International Trade exclusive residual jurisdiction over that challenge.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, unanimous.
+
+**Limits and questions not reached:** A genuine dispute about which tariff heading applies ordinarily requires a customs protest under 19 U.S.C. §1514 and review of its denial under §1581(a). Residual jurisdiction cannot cure a missed protest in such a case.
+
+**Treatment of earlier authority:** *United States v. United States Shoe Corp.* distinguishes the collection of a legislated charge from a protestable decision. *United States v. Clintwood Elkhorn Mining Co.* enforced an express internal-revenue refund prerequisite that does not govern these tariff payments.
+
+### Time to appeal to the Veterans Court
+
+#### Henderson v. Shinseki, 562 U.S. 428 (2011)
+
+**Docket or dockets:** No. 09-1036.
+**Decided:** March 1, 2011.
+
+##### Does a late notice of appeal from the Board of Veterans’ Appeals deprive the Veterans Court of jurisdiction?
+
+**Holding:** The jurisdiction conferred by 38 U.S.C. § 7252(a) survives an untimely filing. Section 7266(a) requires a claimant to file within 120 days after notice of the final Board decision is properly mailed. That mandatory procedural rule is enforceable subject to any legally available defense or exception. Its text, structure and history supply no clear congressional indication that it limits the Veterans Court’s adjudicatory authority.
+
+**Proposition-level authority:** Thomas for all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** The Court did not decide whether equitable tolling is available or whether Henderson’s psychiatric illness prevented timely filing despite reasonable diligence. The Secretary’s position on the legal question did not resolve it.
+
+**Operative remedy or transition:** The jurisdictional dismissal was reversed. The Veterans Court must consider the remaining timeliness questions before reviewing the benefits denial.
+
+**Treatment of earlier authority:** *Arbaugh v. Y & H Corp.* and *Reed Elsevier v. Muchnick* distinguish statutory filing requirements from the grant of judicial power. *Bowles v. Russell* concerned an ordinary court-to-court appeal, and *John R. Sand & Gravel v. United States* a limitations provision long settled as jurisdictional. Neither history attaches to this first judicial review of a Board decision.

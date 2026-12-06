@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Immigration
 
@@ -150,6 +150,33 @@ For the showing required for a stay and the disposition of Nken’s application,
 **Operative remedy or transition:** The Seventh Circuit’s jurisdictional dismissal was reversed for review of the Board’s denial on Kucana’s claim of changed conditions in Albania.
 
 **Treatment of earlier authority:** *Dada v. Mukasey* recognizes a statutory opportunity to offer material new facts. The Court reads *INS v. Doherty* as preserving the Board’s discretion and deferential review of its exercise.
+
+#### Rosillo-Puga v. Holder
+
+**Docket or dockets:** No. 09-1367.
+**Decided:** April 26, 2011.
+
+##### Whether removal extinguishes an immigration judge’s power to reopen or reconsider on the judge’s own initiative
+
+**Holding:** Under 8 C.F.R. §1003.23(b)(1), an immigration judge may reopen or reconsider a matter the judge decided on the judge’s own initiative at any time unless jurisdiction has vested in the Board of Immigration Appeals. Departure does not extinguish that authority. The departed person may alert the judge to an error without converting the judge’s independent decision into the person’s motion. A reviewing court may correct a categorical denial of such authority.
+
+**Proposition-level authority:** Sotomayor’s opinion for eight Justices. Thomas dissented on this question.
+
+**Limits and questions not reached:** The judge may decline to act after recognizing the authority. Reviewability of such a discretionary refusal remains open.
+
+**Operative remedy or transition:** Vacate the Tenth Circuit’s judgment insofar as it upheld the denial of authority. Remand through that court to the agency to decide whether to act on its own initiative. The executed removal order remains effective unless the agency lawfully changes it.
+
+**Treatment of earlier authority:** *Chase Bank v. McCoy* requires independent construction of the regulation, which distinguishes the party’s motion from the judge’s authority. *Kucana v. Holder* preserved review of party motions where discretion comes from regulation and reserved review of discretionary own-motion refusals.
+
+##### Whether a court may uphold denial of this late personal motion on a ground the agency did not use
+
+**Holding:** Where the filing dates are undisputed and no exception to the statutory periods is at issue, a reviewing court may uphold denial of the personal motion as untimely although the agency invoked the departure bar. Under 8 U.S.C. §1229a(c)(6)–(7), the ordinary periods are thirty days for reconsideration and ninety days for reopening. Both had expired years before the filing, and the intervening circuit decision neither vacated the order nor restarted either period.
+
+**Proposition-level authority:** Sotomayor’s eight-Justice opinion. Thomas agreed on the deadlines and denial of personal relief, making that disposition unanimous.
+
+**Limits and questions not reached:** The effect of departure on an otherwise timely personal motion remains open. Expiration of these periods supplies no ground for denying the judge’s authority to act independently.
+
+**Treatment of earlier authority:** *Dada v. Mukasey* protects the statutory opportunity within its terms. It does not extend the ordinary periods after enforced removal.
 
 ### Review of the statutory exceptions to the one-year asylum filing deadline
 
@@ -1012,3 +1039,30 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Operative remedy or transition:** The Fifth Circuit was reversed. Controlled-substance removability remained conceded. The agency must consider the other statutory requirements for cancellation and, if they are met, exercise its discretion.
 
 **Treatment of earlier authority:** *Lopez v. Gonzales* requires a federal felony counterpart to the conviction and preserves possession offenses that qualify as federal felonies independently of state grading. *Nijhawan v. Holder* permitted a separate inquiry into the loss from an established fraud because its statute calls for that circumstance. *United States v. Rodriquez* concerned a maximum legally applicable to the criminal judgment under the Armed Career Criminal Act.
+
+### State licensing sanctions and federal verification of employment eligibility
+
+#### Chamber of Commerce of the United States of America v. Whiting, 563 U.S. 582 (2011)
+
+**Docket or dockets:** No. 09-115.
+**Decided:** May 26, 2011.
+
+##### Does federal law permit Arizona to suspend or revoke business licenses for knowingly or intentionally employing unauthorized workers?
+
+**Holding:** The Immigration Reform and Control Act, 8 U.S.C. §1324a(h)(2), preempts state and local civil or criminal sanctions for employing unauthorized workers or recruiting or referring them for a fee, except through licensing and similar laws. Suspension or revocation of genuine authority to do business, including corporate and partnership authorizations, falls within that exception. The exception extends beyond occupational and recruiting licenses. A civil fine independent of a license remains preempted.
+
+**Proposition-level authority:** Thomas, joined by Stone-Zsela, Scalia, Kennedy and Roberts. Kagan took no part.
+
+**Material application:** Arizona must obtain and accept the federal determination of the worker’s immigration status. The state court decides the employer’s knowledge or intent and the license consequence without awaiting a federal adjudication of employer liability. Good-faith I-9 verification is an affirmative defense, and E-Verify use creates a rebuttable presumption of compliance. For a first knowing violation, termination and three years of quarterly reporting are mandatory, while suspension for up to ten business days is discretionary. A first intentional violation requires termination, five years of quarterly reporting and at least ten days’ suspension. Permanent revocation requires a qualifying repeat violation at the same location during probation there.
+
+**Treatment of earlier authority:** Under *Crosby v. National Foreign Trade Council*, a state sanction cannot frustrate Congress’s allocation of decision-making authority. Arizona imposes licensing consequences while preserving the federal determination of worker status, the federal defenses and federal hiring-discrimination protections.
+
+##### May Arizona require post-hire use of E-Verify?
+
+**Holding:** Section 402 generally makes private enrollment voluntary under federal law. Section 402(e)(2) permits a federal order under INA §274A(e)(4) or §274B(g) to require program participation and compliance in hiring, recruiting or referring individuals in a covered State. Those limits on federal compulsion leave Arizona free to require post-hire verification using federal determinations so long as federal verification and contest procedures remain available.
+
+**Proposition-level authority:** Thomas, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
+
+**Material application:** Employers may not screen applicants through E-Verify or take adverse action on a tentative nonconfirmation during a timely contest. Nonuse forfeits the Arizona presumption of compliance. It does not itself authorize revocation.
+
+**Operative remedy or transition:** The Court affirmed the denial of facial injunctive relief against both provisions.

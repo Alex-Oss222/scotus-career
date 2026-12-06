@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Election Law
 
@@ -2073,6 +2073,29 @@ For the separate Rule 60(b)(6) finality holding in Reform Party, April 10, 2000,
 
 For the pre-enforcement review holding in North Carolina Right to Life v. Bartlett, May 1, 2000, review of 168 F.3d 705 (no Supreme Court docket supplied), see Federal Courts — Pre-enforcement review of electoral speech restrictions.
 
+### Political-committee duties of a continuing independent-expenditure association
+
+#### Keating v. Federal Election Commission — registration and disclosure
+
+**Docket or dockets:** No. 10-145.
+**Decided:** May 26, 2011.
+
+For the effect of compelled registration on mootness, see [Federal Courts: Justiciability](../HOLDINGS.md#did-compelled-registration-during-suit-moot-the-challenge-to-political-committee-status).
+
+##### When may the FEC require an independent-expenditure association to register and report as a political committee?
+
+**Holding:** Under 2 U.S.C. §§431(4), 432–434, an association devoted exclusively to recurring independent electoral expenditures with voluntary donations may be required to register, designate a treasurer, keep records and report covered receipts and disbursements periodically if, in a calendar year, covered contributions received or covered expenditures made exceed $1,000. Those duties must bear a substantial relationship to a sufficiently important governmental interest.
+
+**Proposition-level authority:** Roberts’s unanimous opinion for the Court.
+
+**Material application:** Identifying who financed SpeechNow.org’s advocacy justified each duty, including accounting for pooled donations given between purchases or without earmarking. Reports of individual purchases and sponsor disclaimers would not identify all those sources.
+
+**Limits and questions not reached:** A reasonable probability of threats, harassment or reprisals permits donor-specific relief. A concrete showing of disproportionate associational harm requires justification for any remaining disclosure. SpeechNow.org made neither showing. Occasional electoral advocacy by a multipurpose organization was outside the grant.
+
+**Operative remedy or transition:** The four committee obligations were upheld as applied, and the injunction was denied. The judgment striking the individual contribution ceiling stood.
+
+**Treatment of earlier authority:** Buckley v. Valeo supplies the disclosure standard and protection for donors facing reprisals. Citizens United v. FEC permits justified source disclosure for voluntarily financed advocacy, including the records and recurring reports needed here. North Carolina Right to Life v. Bartlett protects groups whose issue advocacy has only incidental electoral effects. Doe v. Reed preserves tailored relief for concrete associational injury.
+
 ### Appointed school boards and withdrawal of existing elections
 
 #### Mixon v. Ohio
@@ -2258,6 +2281,28 @@ Section 1125(13) forbids spending beyond available fund revenue. If revenue cann
 **Limits and questions not reached:** These qualifications identify the adjudicated mechanism rather than independent constitutional holdings for every administrative detail. The separate section 1019 disclosure claim, gubernatorial ceiling, unsupported party-specific theory, and unpursued primary-allocation and section 1017 claims are outside the grant. Participant terminology commands no governmental stigmatization of nonparticipants.
 
 **Operative remedy or transition:** Rejection of the presented challenges is affirmed, with a 6-3 contribution judgment, 5-4 judgments on each responsive trigger, and six votes rejecting the additional combination ground. No component is invalidated, so no severability remedy, replacement formula, automatic prior-ceiling revival, repayment, retrospective liability, or reopened election follows.
+
+#### Arizona Free Enterprise Club’s Freedom Club PAC v. Bennett and McComish v. Bennett, 564 U.S. 721 (2011)
+
+**Docket or dockets:** Nos. 10-238 and 10-239.
+**Decided:** June 27, 2011.
+**Companion or consolidated matters:** No. 10-238 and *McComish v. Bennett*, No. 10-239, were decided together.
+
+##### Whether candidate financing and independent expenditures may trigger capped public grants to one or more qualifying opponents
+
+**Holding:** A viewpoint-neutral voluntary public-financing program may pay capped supplements to qualifying candidates who accept financing restrictions in response to a private candidate’s spending or fundraising or to independent advocacy. Private speakers must remain free to raise money, spend it and communicate on their usual terms. The formula may neither penalize the exercise of those rights independently nor substantially curtail private advocacy in practice. One expenditure may trigger payments to several opponents under those conditions. Maintaining a viable voluntary financing option is permissible. Equalizing influence cannot justify substantial suppression of advocacy.
+
+**Proposition-level authority:** Kagan’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Sotomayor on both candidate measures and the independent-expenditure additions in both dockets.
+
+**Material application:** In a contested primary each qualifying same-party opponent received cycle-to-date private spending above the adjusted primary limit, less six percent for fundraising costs and early contributions raised for the public candidate. In a contested general election, the measure was cycle-to-date private contributions, including personal funds spent, less expenditures through the end of the primary. Each qualifying opponent on the ballot for that office received the excess over the adjusted general-election limit, less six percent. Independent spending for the private opponent or against the public candidate counted under the corresponding primary spending or general fundraising measure. Support for a public candidate could generate grants to other qualifying public opponents. Spending solely against a private candidate triggered none. Each recipient’s supplements were capped at twice the initial grant per election, permitting total funding of three initial grants.
+
+**Limits and questions not reached:** A single speaker’s lost advocacy can establish substantial impairment even if overall spending rises. Evidence of abstention, delay and redirection, alongside continued advocacy, did not establish substantial suppression from either trigger here. A materially suppressive application or discriminatory administration remains open to challenge.
+
+**Operative remedy or transition:** The Ninth Circuit was affirmed in both dockets. The injunction against responsive payments was denied.
+
+**Treatment of earlier authority:** *Buckley* permits voluntary public financing with conditions accepted by participants and rejects suppression for competitive parity. *Daggett* sustained Maine’s capped candidate and independent triggers and left multiple recipients open. Its practical-burden inquiry sustains the Arizona formulas on this record. *Davis* concerned unequal private fundraising and coordinated-party privileges. Arizona changed neither. *Day v. Holahan* invalidated Minnesota’s particular mechanism without a controlling rule against all responsive benefits. *National Committee of the Reform Party* supplies no entitlement to a competitive advantage absent material suppression or discriminatory administration.
+
+For standing to challenge these formulas in both dockets, see [the June 27, 2011 standing ruling under Federal Courts: Justiciability](../HOLDINGS.md#whether-private-candidates-and-independent-groups-have-standing-to-challenge-the-responsive-payments).
 
 ### Corporate contributions and true-source attribution
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Federal Taxation
 
@@ -1620,3 +1620,51 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 **Proposition-level authority:** The same six Justices joined Part II of Breyer’s opinion.
 
 **Operative remedy or transition:** The Court vacated the First Circuit’s judgment reversing the district court’s refusal to enforce the summons. On remand the district court must determine which auditor-created papers Textron possesses or can obtain and decide protection, waiver and need where disputed. Showing the spreadsheets to an independent auditor did not itself establish waiver. The convenience of using the taxpayer’s risk assessments did not establish substantial need.
+
+### Student employment and the FICA tax
+
+#### Mayo Foundation for Medical Education and Research v. United States, 562 U.S. 44 (2011)
+
+**Docket or dockets:** No. 09-837.
+**Decided:** January 11, 2011.
+
+##### Whether Treasury may distinguish full-time service from service incidental to study under the student FICA exception
+
+**Holding:** Section 3121(b)(10) of the Internal Revenue Code excepts services for a school, college or university when the employee is a student enrolled and regularly attending classes there. Enrollment and attendance alone do not decide whether service is incidental to study. Congress left room for Treasury under §7805(a) to distinguish service in which employment predominates. That authority follows from the statutes independently of the weight accorded Treasury’s interpretation.
+
+**Proposition-level authority:** Breyer’s opinion, joined on this question by all eight participating Justices. Kagan took no part.
+
+##### Which workers the full-time rule excludes from the student exception
+
+**Holding:** Treasury may exclude the services of employees the employer considers full time and those whose normal schedule is at least forty hours a week regardless of the employer’s designation. Clinical work can be educational and still fall within the exclusion. For workers outside this rule, the remaining criteria for service incidental to study govern.
+
+**Proposition-level authority:** The same eight Justices joined Breyer’s classification holding.
+
+**Operative remedy or transition:** The full-time rule applies to services performed on or after April 1, 2005. The assessments for the residents’ full-time patient care in the second quarter of 2005 stand.
+
+For the general standard of review for Treasury regulations in *Mayo*, No. 09-837, January 11, 2011, see [Administrative Law](../HOLDINGS.md#whether-binding-treasury-regulations-receive-a-distinct-tax-specific-standard-of-review).
+
+### Railroad sales and use taxes under the 4-R Act
+
+#### CSX Transportation, Inc. v. Alabama Department of Revenue, 562 U.S. 277 (2011)
+
+**Docket or dockets:** No. 09-520.
+**Decided:** February 22, 2011.
+
+##### Whether a railroad may challenge a nonproperty tax by identifying exemptions for other taxpayers
+
+**Holding:** A railroad taxed on the purchase or use of diesel may challenge the levy under 49 U.S.C. §11501(b)(4) on the ground that the State exempts other taxpayers who are similarly situated in relevant respects. The favored taxpayer can itself operate in interstate commerce. The challenged tax need not replace a property tax, and the railroad need not plead discrimination in comparison with commercial and industrial taxpayers generally.
+
+**Proposition-level authority:** Kennedy, joined by Stone-Zsela, Scalia, Breyer, Roberts, Sotomayor and Kagan on this ground.
+
+**Treatment of earlier authority:** *Department of Revenue of Oregon v. ACF Industries* rests on the specific comparator Congress defined for ad valorem property taxation. Its treatment of ordinary property exemptions does not bar a challenge to exemptions from a transactional tax. *CSX Transportation v. Georgia State Board of Equalization* permits judicial examination of a valuation method to enforce the assessment prohibition. The residual prohibition likewise governs according to its terms.
+
+##### What a railroad must prove to obtain relief from the allegedly discriminatory transaction tax
+
+**Holding:** A railroad seeking relief under §11501(c) must establish that the challenged tax puts it at a disadvantage compared with relevantly similar taxpayers and that the difference lacks sufficient justification. The five-percent threshold for the assessment claims in §11501(b)(1) and (2) does not govern this claim.
+
+**Proposition-level authority:** Kennedy, Scalia, Breyer, Roberts, Sotomayor and Kagan adopt the burden concerning justification. Stone-Zsela joins the comparative-disadvantage requirement and the remand.
+
+**Limits and questions not reached:** The Court left open the proper comparison group, the effect of Alabama’s position below on its ability to dispute that group, the justification for either exemption and the ultimate showing of discrimination. Exempt truckers pay another state fuel charge. No equivalent charge on exempt water carriers was identified. One comparison cannot decide the other by assumption.
+
+**Operative remedy or transition:** The lower courts must hear CSX’s reinstated challenge. An injunction against collection depends on proof of the violation.

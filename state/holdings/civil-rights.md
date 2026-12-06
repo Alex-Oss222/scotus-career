@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Civil Rights
 
@@ -2743,6 +2743,23 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 **Operative remedy or transition:** The three registration convictions are affirmed against the presented arms objection independently of the unresolved §922(o) application.
 
 **Treatment of earlier authority:** Miller, Sonzinsky and Freed preserve registration's separate tax-administration role; Love distinguishes constitutional coverage from lawful regulation.
+
+#### Skoien v. United States
+
+**Docket or dockets:** No. 10-7005.
+**Decided:** April 4, 2011.
+
+##### Whether §922(g)(9) may prohibit private shotgun possession during probation following two qualifying domestic-violence convictions
+
+**Holding:** Private possession of an ordinary shotgun falls within the right to keep and bear arms. On the admitted facts, the substantial restriction imposed by 18 U.S.C. §922(g)(9) satisfies intermediate scrutiny. Two recent domestic batteries against different victims and ready access to the gun during probation substantially connect this disqualification to the important objective of preventing a renewed assault from becoming lethal. The Constitution requires no separate present-danger finding on this record.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts and Sotomayor. Kagan took no part.
+
+**Material application:** A hunting exception or restriction confined to a former victim’s home would leave the same gun accessible. Skoien’s conditional-plea conviction stands.
+
+**Limits and questions not reached:** Repeat convictions and supervision explain the constitutional result here. Section 922(g)(9) requires only one qualifying conviction and has no probation-based expiration. The judgment does not depend on whether discretionary restoration was practically available to Skoien. Continued disqualification after supervision and a long period of demonstrated rehabilitation remains open.
+
+**Treatment of earlier authority:** *United States v. Wright* measures the justification required by the actual severity of the restriction and requires a substantial relationship to the objective without unnecessary elimination of protected activity. *Fraternal Order of Police v. United States* and *Gillespie v. City of Indianapolis* sustained official-use restrictions. The former’s reasoning extends to private possession on this record. *District of Columbia v. Heller* and *McDonald v. City of Chicago* protect functional home defense by qualified residents. *Napier* and *Emerson* concerned disqualification under particular civil protective orders. *United States v. Hayes* supplies the misdemeanor force-element and actual domestic-relationship predicates, both conceded here.
 
 ### Affirmative danger and conduct-time qualified immunity
 
@@ -6382,6 +6399,35 @@ No misconduct, innocence, actual policy, policymaker knowledge, pattern, supervi
 - **Chalfin v. Specter, Specter v. Moak, and Duggan v. 807 Liberty Avenue:** Supply their stated Pennsylvania structural classifications; none alone decides federal attribution or every office function.
 - **Walker v. City of New York:** Its lower-court elaboration does not become a separate binding Supreme Court test; Canton governs.
 
+#### Connick v. Thompson, 563 U.S. 51 (2011)
+
+**Docket or dockets:** No. 09-571.
+**Decided:** March 29, 2011.
+
+##### Whether a jury could find deliberate indifference to a known need to train prosecutors to recognize and disclose favorable evidence
+
+**Holding:** A final training policymaker’s conscious failure to address a particular deficiency is deliberate indifference under §1983 when a pattern of past violations gives notice of the deficiency or the need for instruction is otherwise obvious in known, recurring circumstances. Earlier disclosure violations need not involve the same kind of evidence if they reveal the same difficulty in carrying out the duty.
+
+**Proposition-level authority:** Opinion of the Court (Kagan), joined by Stone-Zsela, Ginsburg, Breyer and Sotomayor.
+
+**Material application:** Four earlier disclosure reversals involving different evidence, limited practical instruction, reliance on supervisors and experienced prosecutors’ conflicting understandings permitted the jury to find that Connick knew of the need and disregarded it. The staff’s legal education and ethical obligations did not foreclose that finding.
+
+**Limits and questions not reached:** Connick’s final authority under Louisiana law over training his own prosecutors and the underlying *Brady* violation were accepted. Absolute immunity was outside the grant.
+
+**Treatment of earlier authority:** *Monell*, *Collins v. City of Harker Heights* and *Los Angeles County v. Humphries* require attribution of the federal wrong to the institution’s own decision across forms of relief. *McMillian v. Monroe County* identifies the policymaker by state law and function. *City of Canton v. Harris* and *Carter v. City of Philadelphia* supply the notice and fault standards. *Reeves v. Sanderson Plumbing Products, Inc.* requires whole-record review, with reasonable inferences for the verdict winner and credibility left to the jury.
+
+##### Whether the trial evidence allowed the jury to find that the identified training omission actually caused the suppression of favorable blood evidence
+
+**Holding:** The plaintiff must show that instruction addressing the identified deficiency would have prevented the deprivation. Evidence that successive prosecutors had concrete opportunities to recognize and transmit the blood report, but understood the disclosure duty differently, permitted the jury to find that another prosecutor with adequate instruction would have corrected even a colleague’s intentional concealment.
+
+**Proposition-level authority:** Opinion of the Court (Kagan), joined by Stone-Zsela, Ginsburg, Breyer and Sotomayor.
+
+**Limits and questions not reached:** A single lawyer’s intentional concealment, without more, would leave the effect of better training speculative. Later opportunities to correct nondisclosure can show prevention, but cannot establish that the policymaker had advance notice.
+
+**Operative remedy or transition:** The Court affirmed the Fifth Circuit’s judgment sustaining the $14 million compensatory award against the district attorney’s office.
+
+**Treatment of earlier authority:** *Brady v. Maryland* supplies the duty to disclose material favorable evidence. *Canton* and *Carter* require proof that the identified omission caused the deprivation as well as proof of institutional fault.
+
 ### Private enforcement of Title VI disparate-impact regulations
 
 #### Powell v. Ridge
@@ -6710,7 +6756,11 @@ No complete visitation test follows from agreement in the judgment.
 
 **Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer; seven Justices.
 
+**Current-force modification:** NASA v. Nelson, decided January 19, 2011, extends the acquisition rule to a federal agency that requires a contract employee to disclose objectively intimate medical information to retain access to a federal workplace. The employee may seek prospective relief before disclosure to outsiders or an adverse employment decision. The justification turns on the work or access need, the actual information sought, its intended use and the safeguards in place.
+
 **Limits and questions not reached:** The authorization does not expressly list medical records, so actual coverage must be determined. One year limits its duration without limiting subject matter. A legitimate, confined fitness inquiry remains possible; neither every administrative flaw nor failure to prove each datum indispensable establishes a violation.
+
+**Later-authority backlinks:** [NASA v. Nelson, January 19, 2011 — intimate medical information sought from federal contract employees](../HOLDINGS.md#what-protection-applies-when-a-federal-agency-conditions-contractors-continued-facility-access-on-disclosure-of-intimate-medical-information)
 
 ##### When financial content falls within the intimate-information protection
 
@@ -9150,6 +9200,25 @@ Wilkinson, No. 04-495, decided June 13, 2005, states requirements for the confor
 
 ### Procedural due process and postconviction access to biological evidence
 
+#### Skinner v. Switzer, 562 U.S. 521 (2011) — fair opportunity to obtain innocence evidence
+
+**Docket or dockets:** No. 09-9000.
+**Decided:** March 7, 2011.
+
+For original jurisdiction and the availability of a civil action while custody continues, see [Federal Courts](../HOLDINGS.md#may-a-federal-district-court-hear-skinners-procedural-challenge-after-texas-courts-denied-his-testing-requests) and [Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#must-a-prisoner-use-habeas-corpus-to-seek-dna-testing-whose-results-might-support-a-later-attack-on-his-conviction), respectively.
+
+##### When must a federal district court order controlled access to biological evidence under a state innocence remedy?
+
+**Holding:** Where state law provides relief on new proof of innocence, a prisoner seeking a testing order must identify evidence exclusively in state custody, explain how the requested test could materially establish innocence under state law, and show that the available procedures in practice deny a fair opportunity to obtain it. The State may demand diligence, materiality and reliability. Requiring proof obtainable only by the withheld test can make the procedure fundamentally inadequate.
+
+**Proposition-level authority:** Kennedy for the unanimous Court.
+
+**Material application:** Texas permitted testing if the relevant method was unavailable or could not yield probative results at trial, or if testing was omitted through no fault of the prisoner and the interests of justice required it. For the 2001 request, Skinner had to establish by a preponderance a reasonable probability that exculpatory results would have prevented prosecution or conviction. For the second request, filed under the rule effective September 1, 2003, he had to show by a preponderance that favorable results would have prevented conviction. Both versions required the same showing that the request did not seek unreasonable delay in carrying out the sentence or administering justice. Counsel had declined testing at trial because the results might incriminate Skinner. The effect of those conditions on his opportunity to obtain material proof required findings.
+
+**Operative remedy or transition:** The Court reversed the threshold dismissal without ordering testing. The district court must examine the testing available, trial counsel’s decision to forgo it, the value of the proposed tests and any alternative means of access. If Skinner establishes the required predicates, the court must provide effective access under enforceable custody and preservation safeguards. The conviction and sentence stand.
+
+**Treatment of earlier authority:** *Osborne* supplied the fair-opportunity standard and ordered testing on an established Alaska record. Texas’s procedures and Skinner’s actual opportunities require their own findings. *Brady v. Maryland* imposes no postjudgment duty to generate a new test result.
+
 #### District Attorney’s Office for the Third Judicial District v. Osborne, 557 U.S. 52 (2009) — state-created innocence remedy
 
 **Docket or dockets:** No. 08-6.
@@ -9316,3 +9385,109 @@ For the parents’ procedural and tuition claims in *Winkelman*, see [Federal Co
 **Operative remedy or transition:** The Sixth Circuit must lift the counsel requirement and hear the parents’ own challenge to their son’s program. The adequacy of the offer remains for the lower courts.
 
 **Treatment of earlier authority:** *Cavanaugh v. Cardinal Local School District* can no longer support a counsel requirement based on the premise that the child alone may challenge the offer. *Arlington Central School District Board of Education v. Murphy* addressed whether the State had notice of a separate financial obligation to pay expert fees. Parental enforcement here imposes the educational obligation the State undertook.
+
+### Municipal policy or custom in actions for prospective relief
+
+#### Los Angeles County v. Humphries, 562 U.S. 29 (2010)
+
+**Docket or dockets:** No. 09-350.
+**Decided:** November 30, 2010.
+
+##### Whether a local government’s own policy or custom must cause the federal injury for declaratory or injunctive relief under §1983
+
+**Holding:** A plaintiff seeking prospective relief from a municipality under 42 U.S.C. §1983 must prove by a preponderance of the evidence that the municipality’s own official policy, decision of a final policymaker, or settled practice caused the deprivation of a federal right. This requirement applies to declarations, injunctions and damages alike. Employment of the individual responsible, or an official’s power to correct the violation, does not establish municipal responsibility.
+
+**Proposition-level authority:** Ginsburg’s opinion for all eight participating Justices. Kagan took no part.
+
+**Operative remedy or transition:** On remand the courts must identify which government had final authority over the opportunity to challenge continued listing on California’s child-abuse index and whether a County decision or settled omission caused the injury. The State’s separate obligations stand.
+
+**Treatment of earlier authority:** *Monell v. Department of Social Services* supplies the policy-or-custom requirement for every form of §1983 relief against the municipality. *McMillian v. Monroe County* requires identifying the responsible government under state law for the particular function.
+
+For the declaration’s effect on attorney’s fees in *Humphries*, No. 09-350, November 30, 2010, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-declaratory-relief-supports-a-1988-fee-award-against-the-municipality-charged).
+
+### Public-employment screening and intimate medical information
+
+#### National Aeronautics and Space Administration v. Nelson, 562 U.S. 134 (2011)
+
+**Docket or dockets:** No. 09-530.
+**Decided:** January 19, 2011.
+
+##### What protection applies when a federal agency conditions contractors’ continued facility access on disclosure of intimate medical information
+
+**Holding:** The Fifth Amendment protects contract employees against an unjustified federal demand for objectively intimate medical information as a condition of continued access to a government workplace. The court considers the actual information, its intimacy, the connection to a legitimate work or access requirement, the scope of the demand, its intended use and the effective safeguards. The agency must justify acquisition itself. A worker facing loss of access can seek prospective relief before an outside disclosure or adverse personnel decision.
+
+**Proposition-level authority:** Stone-Zsela, joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas joined only the applications to both forms, the safeguards analysis and the ruling on preliminary relief. Kagan took no part.
+
+**Limits and questions not reached:** Continued employment does not supply blanket consent. Contract status, long tenure and nonsensitive work bear on the justification for screening. The Constitution permits a reasonably fitted inquiry without requiring the least intrusive means or proof that every question is indispensable.
+
+**Treatment of earlier authority:** *Denius v. Dunlap* protects intimate medical information at compulsory acquisition in public employment and extends here to federal contractor screening. *Herring v. Keenan* supplies the federal constitutional protection and the connection between official function, recipient and justification. *Sheets v. Salt Lake County* addressed disclosure of information supplied for a limited purpose. *Sterling v. Borough of Minersville* addressed an official ultimatum. Neither restricts protection to its particular form of intrusion. *Whalen v. Roe* gives weight to safeguards against exposure in a justified government collection.
+
+##### Whether NASA may ask about drug treatment on SF-85 and request adverse suitability information from references on Form 42
+
+**Holding:** On SF-85, when the applicant reports recent illegal drug involvement, NASA may ask about related counseling or treatment because seeking help can mitigate the significance of that conduct for employment. Form 42 may invite a reference to provide and explain adverse information bearing on suitability. Given the stated employment purposes and actual controls on access and use, a possible volunteered answer outside the inquiry does not justify restraining the form as framed.
+
+**Proposition-level authority:** All eight participating Justices joined these applications in Stone-Zsela’s opinion.
+
+**Limits and questions not reached:** The treatment follow-up seeks no diagnoses, therapy notes or general release. The reference inquiry requires no production of medical records, and the employees identified no imminent unrelated demand. The Court did not classify every item a reference might volunteer.
+
+##### Which limits on retention and disclosure bear on the risks of these two inquiries
+
+**Holding:** The Privacy Act’s restrictions, evaluated against the actual recipients and allowed uses, reduced the risk of an unjustified transfer of these answers. They supplement the agency’s employment justification. Section 552a(e)(1) permits maintenance only of information relevant and necessary to an authorized purpose. Section 552a(e)(10) requires appropriate administrative, technical and physical safeguards. For a disclosure from a system of records, §552a(b) ordinarily requires the subject’s written request or prior written consent, subject to exceptions including access by agency personnel who need the record for their duties and a published routine use compatible with collection.
+
+**Proposition-level authority:** All eight participating Justices joined this portion of Stone-Zsela’s opinion.
+
+**Material application:** References may learn the subject and purpose of the check. Designated laboratory employees may check completeness and cannot disclose the information further. Caltech receives no adverse investigative information. The media or public notice permits release in the public interest only where it would not constitute an unwarranted invasion of personal privacy. The record showed no plausible undue release under that notice.
+
+For the preliminary restraints on the forms in *NASA v. Nelson*, No. 09-530, January 19, 2011, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whether-the-evidence-justified-preliminary-restraints-on-nasas-drug-treatment-follow-up-and-reference-questions).
+
+### Equal protection and sex classifications in tariff schedules
+
+#### Totes-Isotoner Corp. v. United States — sex distinctions in tariff headings
+
+**Docket or dockets:** No. 09-1360.
+**Decided:** February 23, 2011.
+
+For the importer’s standing and the trade court’s jurisdiction in *Totes-Isotoner Corp. v. United States*, No. 09-1360, decided February 23, 2011, see [Federal Courts: Justiciability](../HOLDINGS.md#whether-an-importer-assessed-a-higher-duty-for-gloves-designated-for-men-has-standing-to-challenge-the-differential) and [Federal Courts](../HOLDINGS.md#whether-the-trade-court-may-hear-a-constitutional-challenge-to-an-enacted-duty-without-a-customs-protest), respectively.
+
+##### Whether intended-wearer tariff headings state a Fifth Amendment claim and what standard governs a proved personal sex classification
+
+**Holding:** An importer plausibly states a Fifth Amendment claim by alleging that a higher duty applies to otherwise comparable merchandise because it is designated for persons of one sex. It need not separately allege hostility toward that sex. If sex proves to be the operative basis for unequal treatment of persons, the Government must establish a genuine, important objective and a substantial relationship between that objective and the distinction.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Totes paid a 14 percent duty on men’s seamed leather gloves. Comparable lined or unlined seamed gloves for other persons bore a 12.6 percent duty. That alleged comparison and assessment sufficed at the pleading stage.
+
+**Limits and questions not reached:** Whether the tariff actually distinguishes persons on the basis of sex, what proof establishes that connection, whether the Government can justify the classification and what equalization or repayment is authorized remain unresolved. The age claim was outside the grant.
+
+**Material judgment:** Five Justices set aside the dismissal and remanded for adjudication. Stone-Zsela voted to vacate. Ginsburg, Breyer, Sotomayor and Kagan voted to reverse. Scalia, Kennedy, Thomas and Roberts would have affirmed. The Court awarded no refund.
+
+**Treatment of earlier authority:** *Ashcroft v. Iqbal* supplies the plausibility requirement. *Personnel Administrator v. Feeney* requires a showing of discriminatory purpose for a facially neutral classification with disparate effects. *United States v. Virginia* supplies the Government’s burden for a proved personal sex classification, including in a tariff.
+
+### Due process before confinement for unpaid child support
+
+#### Turner v. Rogers, 564 U.S. 431 (2011)
+
+**Docket or dockets:** No. 10-10.
+**Decided:** June 20, 2011.
+
+##### When may a court order coercive confinement for unpaid child support without appointing counsel for an indigent respondent?
+
+**Holding:** When the parent or custodian seeking support is unrepresented and the financial question is straightforward, due process permits a hearing without appointed counsel only if safeguards can fairly establish the respondent’s present ability to pay the amount required for release. The respondent must receive notice that present ability is decisive, a form or equivalent way to supply financial information, and a meaningful opportunity at the hearing to discuss that information and answer questions and adverse statements. The judge must expressly find ability to pay before ordering confinement.
+
+**Proposition-level authority:** Breyer’s opinion, joined by Kennedy, Ginsburg, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Counsel may be necessary if other procedures cannot fairly protect liberty. Debt owed to the State, a represented opposing party and unusual financial complexity fall outside the decision. An unconditional punishment calls for criminal protections.
+
+**Treatment of earlier authority:** *Hicks v. Feiock* and *United Mine Workers v. Bagwell* require a genuine opportunity to end a civil coercive sanction by complying. *Lassiter v. Department of Social Services* assigns special weight to the threatened loss of liberty, and *Mathews v. Eldridge* weighs the risk of error, the value of assistance and the competing interests. *Alabama v. Shelton* governs imprisonment on a criminal conviction.
+
+##### Could the Court review the alternative safeguards in resolving Turner’s counsel claim, and did this hearing afford due process?
+
+**Holding:** The claim that counsel was required put the adequacy of the procedures offered in counsel’s place before the Court. On the hearing record, past default and a finding of willful contempt did not establish a present ability to pay the entire $5,728.76 required for release. Turner had no effective notice or focused opportunity to establish his means, and the judge made no express ability finding. The commitment violated due process.
+
+**Proposition-level authority:** Breyer and the same four joining Justices adopted the hearing and review grounds. Stone-Zsela supplied a sixth vote to vacate in the judgment only.
+
+**Operative remedy or transition:** Vacatur reaches the contempt and confinement adjudication and leaves the underlying support obligation in force. Any new coercive confinement requires a fair determination of Turner’s ability at that time to meet the actual release condition.
+
+**Treatment of earlier authority:** *Bearden v. Georgia* distinguishes unwillingness to pay from inability despite genuine efforts. *Alkire v. Irving* applies the distinction to imprisonment for fines and costs and rejects an earlier agreement as proof of current ability.
+
+For jurisdiction after the sentence ended, see *Turner v. Rogers*, No. 10-10, June 20, 2011, Federal Courts: Justiciability, [Mootness and completed sentences](../HOLDINGS.md#did-completion-of-turners-civil-contempt-sentence-moot-his-challenge-to-the-procedures-authorizing-confinement).

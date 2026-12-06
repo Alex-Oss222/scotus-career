@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Environmental Law
 
@@ -1175,3 +1175,26 @@ For enforcement-stage review and the fair-notice reservation, see [Federal Court
 **Treatment of earlier authority:** Whitman requires the agency to use the criterion Congress enacted. Norton v. Southern Utah Wilderness Alliance permits a court to require legally assigned action while leaving the technical determination with the agency.
 
 For proprietary standing and the State’s additional territorial interest, see [Federal Courts: Justiciability](../HOLDINGS.md#standing-to-challenge-federal-inaction-contributing-to-loss-of-coastal-land), this case, No. 05-1120, April 2, 2007.
+
+### Displacement of federal nuisance claims for power-plant emissions
+
+#### American Electric Power Co. v. Connecticut, 564 U.S. 410 (2011)
+
+**Docket or dockets:** No. 10-174.
+**Decided:** June 20, 2011.
+
+##### May a federal court set declining carbon-dioxide limits for covered power plants under federal nuisance law?
+
+**Holding:** Clean Air Act § 111 displaces federal common-law nuisance claims seeking judicially fixed caps and annual reductions for fossil-fuel power plants covered by its stationary-source program. Congress spoke directly by assigning the initial regulatory decision to EPA and the States. Displacement requires neither a numerical limit in the statute nor a particular agency result. Federal common law supplies no parallel remedy while EPA considers standards or after it lawfully declines to set them.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts and Kagan. Thomas joined the displacement judgment once the Court sustained jurisdiction. Sotomayor took no part.
+
+**Material application:** Section 111 gives EPA responsibility for standards for covered new sources, with state plans and federal oversight for covered existing sources. Section 111(d)(1) excludes pollutants covered by the ambient-air and hazardous-pollutant programs from its existing-source route. Section 307(b) allows judicial review of qualifying final agency action.
+
+**Limits and questions not reached:** The Court leaves open whether private trusts otherwise could invoke federal nuisance law and whether applicable state law supplies a remedy that survives federal preemption.
+
+**Operative remedy or transition:** All eight participants supported dismissal of the federal common-law claims and remand of the state claims once jurisdiction was sustained. The lower courts must address jurisdiction over those claims and, if they reach them, governing state law and preemption.
+
+**Treatment of earlier authority:** *City of Milwaukee v. Illinois* requires displacement when Congress addresses the common-law question through a regulatory program. *Massachusetts v. EPA* establishes greenhouse-gas coverage under the Act. Its motor-vehicle provision sets no limit for these stationary sources.
+
+For the separate threshold rulings in both actions, see *American Electric Power Co. v. Connecticut*, No. 10-174, June 20, 2011, Federal Courts: Justiciability, [Article III and claims for reduction of power-plant emissions](../HOLDINGS.md#what-must-owners-plead-in-each-action-seeking-reductions-in-emissions-that-threaten-their-land).

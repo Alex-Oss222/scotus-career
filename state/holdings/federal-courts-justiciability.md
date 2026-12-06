@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Federal Courts: Justiciability
 
@@ -70,6 +70,21 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 
 **Later-authority backlinks:** Randell v. Johnson, judgment below 227 F.3d 300, April 25, 2001: partial resolution of the expressly reserved civil invalidation question.
 
+#### Turner v. Rogers, 564 U.S. 431 (2011) — mootness
+
+**Docket or dockets:** No. 10-10.
+**Decided:** June 20, 2011.
+
+##### Did completion of Turner’s civil-contempt sentence moot his challenge to the procedures authorizing confinement?
+
+**Holding:** A completed contempt sentence remains reviewable when its duration was too short for full review and the same person reasonably faces recurrence. Turner served the twelve-month term before appellate review could finish. His continuing support obligation and repeated proceedings, including later imprisonment, established a concrete prospect that the procedure would reach him again.
+
+**Proposition-level authority:** All nine Justices agreed on this jurisdictional proposition. Breyer wrote for the Court.
+
+**Treatment of earlier authority:** *Southern Pacific Terminal Co. v. ICC* recognizes the exception for actions too brief for full review. *Weinstein v. Bradford* requires a reasonable expectation of recurrence for the same complaining party.
+
+For appointment of counsel and the safeguards required before coercive confinement, see *Turner v. Rogers*, No. 10-10, June 20, 2011, Civil Rights, [Due process before confinement for unpaid child support](../HOLDINGS.md#when-may-a-court-order-coercive-confinement-for-unpaid-child-support-without-appointing-counsel-for-an-indigent-respondent).
+
 ### Mootness of a challenge to early-release eligibility during supervised release
 
 #### Burkey v. Marberry
@@ -107,6 +122,33 @@ For this case’s other questions, see *United States v. R. L. C.*, March 24, 19
 **Operative remedy or transition:** The Court certified to the Supreme Court of Montana whether continued registration depends on the validity of the expired federal condition or rests on an independent state duty. Montana may reformulate the question under its Rule 15. The Court retained the petition and left the Ninth Circuit’s judgment in place.
 
 **Treatment of earlier authority:** *Spencer v. Kemna* requires a continuing, redressable consequence after the challenged restraint expires. *Carr v. United States* addresses the sequence of elements in a federal failure-to-register prosecution and does not determine the source of a Montana duty.
+
+#### United States v. Juvenile Male, 564 U.S. 932 (2011)
+
+**Docket or dockets:** No. 09-940.
+**Decided:** June 27, 2011.
+
+##### Could continued registration or the value of a favorable precedent keep the challenge to the expired juvenile-supervision condition live?
+
+**Holding:** A respondent challenging only an expired supervision condition must identify a concrete continuing consequence of that condition that the relief sought is likely to alleviate. An independently imposed registration obligation and the possibility that a favorable opinion might persuade another court supply no redress on their own.
+
+**Proposition-level authority:** Per curiam on the petition for certiorari. Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas and Roberts adopted this ground and the recurrence and vacatur ground below. The vote was 5–3 on deciding mootness and directing dismissal. Justice Kagan took no part.
+
+**Material application:** Montana’s answer to the certified question established that the delinquency adjudication itself triggered state registration. Removing the expired federal condition could not remove that duty or a duty arising directly from federal statute. The respondent identified no other consequence that relief on this appeal could change.
+
+**Limits and questions not reached:** The decision determines neither whether the Sex Offender Registration and Notification Act independently required this respondent to register nor whether applying it to his pre-enactment adjudication would violate the Ex Post Facto Clause.
+
+**Treatment of earlier authority:** *Spencer v. Kemna* requires proof of continuing injury from the particular expired sanction. The earlier *United States v. Juvenile Male*, 560 U.S. 558 (2010), made the source of the registration duty decisive. Montana’s answer established that the duty would persist without the federal condition. *Burkey v. Marberry* distinguishes a concrete prospect of relief in another proceeding from the possible persuasive value of a favorable ruling.
+
+##### Could the recurrence exception support a merits judgment entered after the respondent aged out of juvenile supervision?
+
+**Holding:** The challenged action must be too short for full review and the same litigant must reasonably face it again. At twenty-one this respondent could no longer face juvenile supervision. His appeal was already moot when the Ninth Circuit decided it, and Article III barred that court from reaching the constitutional claim.
+
+**Proposition-level authority:** The same five Justices joined this ground in the per curiam opinion.
+
+**Operative remedy or transition:** The Court granted the petition, vacated only the Ninth Circuit’s judgment and directed dismissal of the appeal as moot. Certification had resolved the only identified question about continuing injury. The delinquency adjudication and Montana’s answer stood.
+
+**Treatment of earlier authority:** *Turner v. Rogers* applied the recurrence exception where an ongoing obligation and repeated enforcement showed the same litigant could again face confinement. The respondent’s age foreclosed that prospect here.
 
 ### A return on present custody and available relief in an extradition challenge
 
@@ -835,6 +877,23 @@ See Labor and Employment on [continued EEOC investigation after the employee rec
 
 **Treatment of earlier authority:** Church of Scientology of California v. United States makes the availability of effective judicial relief decisive even after disclosure.
 
+### Effective relief after protected disclosure of privileged material
+
+#### United States v. Jicarilla Apache Nation, 564 U.S. 162 (2011) — effective relief after production
+
+**Docket or dockets:** No. 10-382.
+**Decided:** June 13, 2011.
+
+##### Does compliance with a discovery order under a protective order moot the Government’s challenge to disclosure?
+
+**Holding:** The controversy remains live after the Government produces the communications under an order restricting third-party disclosure when return of the documents and exclusion from use can still afford effective relief. Limiting onward disclosure does not determine whether the Nation may keep or use the documents.
+
+**Proposition-level authority:** Kennedy’s opinion, Part III, joined by Scalia, Thomas, Ginsburg, Breyer and Roberts. Kagan did not participate.
+
+**Treatment of earlier authority:** *Mohawk Industries v. Carpenter* recognizes that exclusion at trial can afford relief even after disclosure.
+
+For [the Government’s privilege for trust advice](../HOLDINGS.md#may-the-tribal-beneficiary-compel-federal-counsels-confidential-advice-on-ordinary-administration-of-its-funds) and [the requirements for mandamus](../HOLDINGS.md#does-application-of-the-wrong-fiduciary-exception-rule-require-a-writ-directing-return-of-the-documents), see the related rulings in this case.
+
 ### Review of a continuing nondebtor release in a consummated plan
 
 #### In re Metromedia Fiber Network, Inc., 416 F.3d 136 (judgment below) — review after plan implementation
@@ -1397,6 +1456,38 @@ For the equitable disposition in this case, see [Federal Courts: Immunities and 
 **Limits and questions not reached:** The Court did not decide what process Illinois owed for retaining cash or vehicles. Dismissal of these prospective claims creates no independent bar to a later damages action.
 
 **Treatment of earlier authority:** *Arizonans for Official English v. Arizona* requires a continuing claim for effective relief. *Krimstock v. Kelly* continues to govern a live challenge to prolonged retention of an instrumentality vehicle without equivalent prompt neutral review.
+
+### Review by prevailing officials and loss of a continuing controversy
+
+#### Camreta v. Greene and Alford v. Greene, 563 U.S. 692 (2011) — reviewability and mootness
+
+**Docket or dockets:** Nos. 09-1454 and 09-1478.
+**Decided:** May 26, 2011.
+**Companion or consolidated matters:** Camreta petitioned in No. 09-1454 and Alford in No. 09-1478. The Court disposed of both petitions together.
+
+For the scope of partial vacatur, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-part-of-the-ninth-circuits-ruling-had-to-be-vacated-when-the-school-interview-dispute-became-moot).
+
+##### When may an officer who prevailed on qualified immunity seek review of the adverse constitutional ruling?
+
+**Holding:** Under 28 U.S.C. §1254(1), an officer may seek discretionary review of a court of appeals’ constitutional ruling despite prevailing on damages if the ruling binds the officer’s own continuing performance of the same duties and a decision can still affect the opposing party. The usual certiorari criteria govern.
+
+**Proposition-level authority:** Kagan’s opinion for the Court, joined by Stone-Zsela, Scalia, Ginsburg and Roberts. Breyer and Sotomayor reserved this question.
+
+**Material application:** The Ninth Circuit’s school-interview ruling required Camreta to change his continuing investigative work in Oregon or risk damages in a future case. Its effect on his own conduct distinguished his petition from an objection to a favorable judgment’s reasoning or to a precedent governing others.
+
+**Limits and questions not reached:** The Court did not decide whether a prevailing officer may appeal a district court ruling to a court of appeals.
+
+**Treatment of earlier authority:** Deposit Guaranty National Bank v. Roper permits a prevailing party with a surviving personal stake to seek review. A binding rule for the officer’s recurring conduct can supply that stake. Pearson v. Callahan illustrates how a constitutional determination can bind an officer separately from the judgment on immunity.
+
+##### Did the child retain a personal stake in review of the Oregon school-interview ruling?
+
+**Holding:** The officer’s continuing professional stake could not sustain these petitions once the child no longer stood to gain damages or prospective protection. Neither petition presented a live controversy over the constitutional standard for the interview.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Stone-Zsela, Scalia, Ginsburg and Roberts. Sotomayor and Breyer independently agreed on mootness.
+
+**Material application:** S.G. left the immunity judgment unchallenged, moved to Florida with no plans to return to Oregon and was approaching adulthood. The county had obtained an unappealed judgment for lack of evidence of a county policy, and the district court had denied reinstatement.
+
+**Limits and questions not reached:** The Court did not decide the school interview’s legality, Alford’s separate stake, or what effect a still-pending claim against the county might have had.
 
 ### Death during review of a term of imprisonment
 
@@ -2981,6 +3072,28 @@ For the two expenditures, see [First Amendment](../HOLDINGS.md#whether-an-americ
 
 **Treatment of earlier authority:** *Flast* requires a connection to congressional spending and to its specific constitutional limitation. *Bowen v. Kendrick* extends review to the administration of that appropriation. *Meek* recognizes the members’ taxpayer status as a basis for representation. *Freedom From Religion Foundation v. McCallum* directs attention to the actual public disbursement.
 
+### Taxpayer standing to challenge earmarked scholarship credits
+
+#### Arizona Christian School Tuition Organization v. Winn / Garriott v. Winn, 563 U.S. 125 (2011) — taxpayer standing
+
+**Docket or dockets:** Nos. 09-987 and 09-991.
+**Decided:** April 4, 2011.
+**Companion or consolidated matters:** The two petitions seek review of the same judgment. No. 09-987 presents standing. For the constitutional claim in No. 09-991, [see First Amendment](../HOLDINGS.md#whether-allegations-that-an-intermediary-directs-credited-contributions-to-inseparably-religious-tuition-state-an-establishment-clause-claim), *Winn*, decided April 4, 2011.
+
+##### Whether an Arizona taxpayer may seek to stop the revenue director from recognizing scholarship credits alleged to finance religious instruction
+
+**Holding:** A state taxpayer has standing to seek prospective relief when the legislature allows a designated payment to discharge an equal amount of tax otherwise due, the taxpayer traces the displaced tax to alleged religious support, and relief against the responsible official can stop that use. The taxpayer need not establish that an injunction will reduce the taxpayer’s own bill.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Material application:** Arizona specified both the organizations eligible to receive credited payments and their use for scholarships. The taxpayers identified organizations that allegedly restricted awards to religious instruction and a revenue director who could stop recognizing future credits. The direct payment to an intermediary and a donor’s decision whether to participate did not break that chain.
+
+**Limits and questions not reached:** Ordinary after-tax gifts, deductions at the donor’s marginal rate and a general interest in state receipts lack the alleged substitution and direction. The taxpayers must substantiate the continuing financing and the availability of effective relief as the case proceeds.
+
+**Operative remedy or transition:** The common judgment reinstating the action was affirmed. The taxpayers may pursue prospective relief against the director.
+
+**Treatment of earlier authority:** *Flast v. Cohen* permits taxpayer challenges to identified fiscal support for religion. *Hein v. Freedom From Religion Foundation* requires identification of the expenditure, alleged religious use, responsible official and effective relief. The same inquiry reaches this dollar-for-dollar substitute for paying tax. *DaimlerChrysler Corp. v. Cuno* requires injury and redressability for the particular claim. *Hibbs v. Winn* had resolved the tax-forum objections in this litigation and left standing open.
+
 ### Taxpayer standing to challenge executive conference spending
 
 #### Hein v. Freedom From Religion Foundation, Inc., 551 U.S. 587 (2007)
@@ -3821,6 +3934,21 @@ No categorical competitor-standing bar follows.
 
 **Treatment of earlier authority:** Ordinary injury and remedial requirements remain applicable to the actual claim and relief.
 
+### Continuing disclosure obligations after compelled registration
+
+#### Keating v. Federal Election Commission — continuing obligations
+
+**Docket or dockets:** No. 10-145.
+**Decided:** May 26, 2011.
+
+For the constitutional limits on those obligations, see [Election Law](../HOLDINGS.md#when-may-the-fec-require-an-independent-expenditure-association-to-register-and-report-as-a-political-committee).
+
+##### Did compelled registration during suit moot the challenge to political-committee status?
+
+**Holding:** SpeechNow.org’s registration during the litigation left the challenge live because committee status continued to require filings and accounting.
+
+**Proposition-level authority:** Roberts’s unanimous opinion for the Court.
+
 ### Standing and recurrence in challenges to unequal candidate financing rules
 
 #### Davis v. Federal Election Commission, 554 U.S. 724 (2008) — jurisdiction over each campaign-finance claim
@@ -3845,6 +3973,24 @@ No categorical competitor-standing bar follows.
 **Proposition-level authority:** Kennedy’s Part I, unanimous.
 
 **Treatment of earlier authority:** Both *Wisconsin Right to Life* decisions allow review of short-lived election restrictions when concrete plans establish recurring exposure for the same speaker. Exact repetition of every past act is unnecessary. For the financing and reporting decisions, see [Election Law](../HOLDINGS.md#may-congress-give-an-opponent-preferential-private-financing-rules-when-a-house-candidate-spends-personal-funds).
+
+### Standing to challenge responsive public campaign grants
+
+#### Arizona Free Enterprise Club’s Freedom Club PAC v. Bennett and McComish v. Bennett, 564 U.S. 721 (2011) — standing
+
+**Docket or dockets:** Nos. 10-238 and 10-239.
+**Decided:** June 27, 2011.
+**Companion or consolidated matters:** The same standing ruling governs both consolidated dockets.
+
+##### Whether private candidates and independent groups have standing to challenge the responsive payments
+
+**Holding:** A candidate or independent organization intending to finance advocacy in a race covered by the matching formula has standing when the predictable financing consequences bear on its own choices and prospective relief would remove them. The speaker need not establish the substantial burden required to prevail on the First Amendment claim to show competitive injury for standing.
+
+**Proposition-level authority:** All nine agreed. Kagan, Stone-Zsela, Ginsburg, Breyer and Sotomayor adopted the threshold holding in the Court’s opinion. Kennedy, Scalia, Thomas and Roberts accepted it while dissenting on the merits.
+
+**Treatment of earlier authority:** *Davis v. FEC* recognizes a competitive injury sufficient to challenge a financing scheme independently of whether the speaker ultimately prevails.
+
+For the primary, general-election and independent-expenditure grants in both dockets, see [the June 27, 2011 ruling on the financing measures under Election Law](../HOLDINGS.md#whether-candidate-financing-and-independent-expenditures-may-trigger-capped-public-grants-to-one-or-more-qualifying-opponents).
 
 ### Whether compliance and the absence of a completed cutoff foreclose a live funding-condition challenge
 
@@ -4194,6 +4340,21 @@ For threshold sequencing before the possible Tucker Act objection in Tenet, Marc
 
 **Treatment of earlier authority:** *Totten* and *Tenet v. Doe* govern claims founded on a secret espionage agreement. *Reynolds* governs objections to evidence needed to prove or defend these independent claims. For the findings required before dismissal, see [Federal Courts](../HOLDINGS.md#when-may-excluding-state-secrets-require-dismissal-of-a-civil-claim-before-discovery).
 
+#### Mohamed v. Jeppesen Dataplan, Inc. — third-party claims independent of a covert agreement
+
+**Docket or dockets:** No. 10-778.
+**Decided:** June 13, 2011.
+
+##### Does a covert agreement bar a third party’s suit against a contractor for breach of an independent duty?
+
+**Holding:** A third party whose asserted right to relief arises independently of a covert agreement may litigate an alleged breach subject to ordinary evidentiary rules, including the state-secrets privilege. The plaintiffs’ claims that Jeppesen assisted in their mistreatment did not seek enforcement of an undertaking between the contractor and the Government.
+
+**Proposition-level authority:** Roberts’s opinion, unanimous among eight participants. Kagan did not participate.
+
+**Limits and questions not reached:** The Court did not decide whether the alleged violation of international law supports a civil action.
+
+**Treatment of earlier authority:** *Totten v. United States* bars a suit founded on the secret undertaking itself. *El-Masri v. United States* distinguishes independent duties from enforcement of such agreements. For the consequence of excluding privileged evidence in this case, see [the evidentiary ruling in Federal Courts](../HOLDINGS.md#how-must-a-court-assess-the-evidence-and-defenses-before-dismissing-independent-duty-claims-against-a-contractor-on-state-secrets-grounds).
+
 ### A continuing districting injunction after legislative replacement
 
 #### Black Political Task Force v. Galvin — continuing controversy
@@ -4505,3 +4666,64 @@ The constitutional ruling on the combined presidential-year requirements appears
 **Treatment of earlier authority:** Georgia v. Tennessee Copper recognizes the State’s interest in preserving its territory beyond its ownership of particular parcels. Massachusetts v. Mellon bars a different claim, in which a State purports to represent its citizens against the Federal Government.
 
 For the scope of the new-vehicle provision and EPA’s duty on the petition, see [Environmental Law](../HOLDINGS.md#greenhouse-gases-from-new-motor-vehicles), this case, No. 05-1120, April 2, 2007.
+
+### Article III and claims for reduction of power-plant emissions
+
+#### American Electric Power Co. v. Connecticut, 564 U.S. 410 (2011) — standing and justiciability
+
+**Docket or dockets:** No. 10-174.
+**Decided:** June 20, 2011.
+
+##### What must owners plead in each action seeking reductions in emissions that threaten their land?
+
+**Holding:** At least one plaintiff in each action must allege a concrete injury to its own interests, fairly traceable to the named defendants and likely to be reduced by the particular relief sought. An owner satisfies that pleading burden by identifying threatened land, connecting the defendants’ substantial emissions to the cumulative risk to that land, and explaining how enforceable reductions could slow its injury. Other emitters’ contributions and the absence of a quantified estimate of land saved do not defeat those allegations.
+
+**Proposition-level authority:** Stone-Zsela’s Part I, joined by Kennedy, Ginsburg, Breyer and Kagan, controls jurisdiction in both actions. Scalia, Thomas and Roberts would dismiss both for lack of standing. Sotomayor took no part.
+
+**Material application:** The public plaintiffs alleged injury to their own property and the trusts separately alleged injury to land they owned. Both actions sought limits directly applicable to five identified generators. Later stages require proof appropriate to those stages.
+
+**Treatment of earlier authority:** *Lujan v. Defenders of Wildlife* ties the plaintiff’s showing to the stage of the case. *Massachusetts v. EPA* recognizes the redress afforded by an achievable reduction of cumulative harm. Its special solicitude for a State seeking statutory review was unnecessary to these ownership claims.
+
+##### Did the widespread injury or the political choices involved in setting caps bar a court from determining which law governs?
+
+**Holding:** Owners asserting injury to their own land need not be turned away on prudential grounds because the harm is widespread. The political-question doctrine permits a court to decide whether Congress assigned emissions regulation elsewhere. The policy judgments that designing caps would require do not prevent judicial interpretation of that allocation.
+
+**Proposition-level authority:** The same five Justices joined Stone-Zsela’s Part I.
+
+For the displacement of federal nuisance claims and the remand concerning state nuisance law, see *American Electric Power Co. v. Connecticut*, No. 10-174, June 20, 2011, Environmental Law, [Displacement of federal nuisance claims for power-plant emissions](../HOLDINGS.md#may-a-federal-court-set-declining-carbon-dioxide-limits-for-covered-power-plants-under-federal-nuisance-law).
+
+### Importer standing to challenge tariff classifications
+
+#### Totes-Isotoner Corp. v. United States — importer standing
+
+**Docket or dockets:** No. 09-1360.
+**Decided:** February 23, 2011.
+
+For customs jurisdiction and the Fifth Amendment claim in *Totes-Isotoner Corp. v. United States*, No. 09-1360, decided February 23, 2011, see [Federal Courts](../HOLDINGS.md#whether-the-trade-court-may-hear-a-constitutional-challenge-to-an-enacted-duty-without-a-customs-protest) and [Civil Rights](../HOLDINGS.md#whether-intended-wearer-tariff-headings-state-a-fifth-amendment-claim-and-what-standard-governs-a-proved-personal-sex-classification), respectively.
+
+##### Whether an importer assessed a higher duty for gloves designated for men has standing to challenge the differential
+
+**Holding:** The importer’s own payment of the higher statutory duty is a concrete injury traceable to the rate schedule and redressable in a court empowered to remedy an unlawful assessment. The importer can challenge that charge even though the tariff description refers to the intended wearers. Whether the tariff actually denies equal treatment is a merits question.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Craig v. Boren* recognizes the standing of a vendor directly affected by a restriction on transactions with its customers. The challenged assessment here fell on the importer itself.
+
+### Standing to contest federal power in a criminal prosecution
+
+#### Bond v. United States, 564 U.S. 211 (2011)
+
+**Docket or dockets:** No. 09-1227.
+**Decided:** June 16, 2011.
+
+##### May a person prosecuted under federal law defend on the ground that the Constitution reserves the asserted power to the States?
+
+**Holding:** A defendant need not establish independent standing to resist an exercise of federal power directed against her. On appeal, she must show a concrete injury caused by the judgment that the court can redress. Convictions that continue to restrain her supply that injury even if the Government agrees that the lower court used the wrong standing rule. She may invoke federalism for her own protection whether her objection concerns the absence of an enumerated power or an intrusion on state sovereignty. A State need neither participate nor consent.
+
+**Proposition-level authority:** Kennedy’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** A party seeking affirmative relief must meet the ordinary injury and redress requirements. Third-party-standing limits still govern a litigant asserting someone else’s rights. The Court leaves open whether 18 U.S.C. § 229 covers Bond’s conduct and whether the treaty-implementing or commerce power supports its application.
+
+**Operative remedy or transition:** The Third Circuit must consider the defense Bond preserved to her two § 229 convictions. It may address statutory coverage first. Reversal of the standing ruling leaves the convictions in place pending review and leaves the other counts and the independent vagueness, overbreadth, suppression and sentencing rulings undisturbed.
+
+**Treatment of earlier authority:** *Tennessee Electric Power Co. v. TVA* retains its ruling that the utilities lacked a cause of action against lawful competition. Its discussion of absent state officials supplies no standing bar. *Association of Data Processing Service Organizations v. Camp* distinguishes injury from entitlement to relief. *New York v. United States* and *Gregory v. Ashcroft* recognize individual liberty as a purpose of federalism, and *INS v. Chadha* permits a structural challenge to an order binding the individual. *United States v. Comstock* concerns the distinct merits inquiry into the connection to an enumerated end.

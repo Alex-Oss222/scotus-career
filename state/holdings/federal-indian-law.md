@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Federal Indian Law
 
@@ -1048,6 +1048,25 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 - **Duro v. Reina:** Its former nonmember-Indian restriction is recognized as altered by Congress within Congress's constitutional authority. Its reasoning does not establish an immutable bar to this restoration.
 - **Strate v. A-1 Contractors; Atkinson Trading Co. v. Shirley; Nevada v. Hicks:** Their source-specific civil-jurisdiction holdings remain intact. They do not constitutionalize the criminal restriction that the express statute changes here.
 
+### Federal legal advice concerning the administration of tribal trust funds
+
+#### United States v. Jicarilla Apache Nation, 564 U.S. 162 (2011) — privilege for tribal trust-fund advice
+
+**Docket or dockets:** No. 10-382.
+**Decided:** June 13, 2011.
+
+##### May the tribal beneficiary compel federal counsel’s confidential advice on ordinary administration of its funds?
+
+**Holding:** The United States is the client when federal officials consult government counsel in confidence about their statutory management of tribal trust funds. The private-trust fiduciary exception does not entitle the beneficiary to otherwise privileged advice merely because it concerns ordinary administration exclusively for the tribe’s benefit. The Government need not show an actual conflict in the consultation.
+
+**Proposition-level authority:** Kennedy’s opinion, Part I, joined by Scalia, Thomas, Ginsburg, Breyer and Roberts. Kagan did not participate.
+
+**Limits and questions not reached:** The Nation may obtain the accounting and nonprivileged information due under the governing trust duties. Underlying facts remain discoverable under ordinary rules. Whether individual communications were privileged in the first instance, privilege was waived, or unprivileged portions could be separated remained open. Attorney work product lay outside the question presented. Part II’s account of a further statutory duty to furnish trust information had four votes and settled no such question.
+
+**Treatment of earlier authority:** *United States v. Navajo Nation* requires an identified statutory undertaking. *United States v. White Mountain Apache Tribe* permits ordinary fiduciary principles to illuminate responsibilities for entrusted property. *Gros Ventre Tribe v. United States* distinguishes an actual management undertaking from general regulatory authority. The Government undertook to manage these funds, but none of those rules made the Nation the client of federal counsel.
+
+For [effective relief after production](../HOLDINGS.md#does-compliance-with-a-discovery-order-under-a-protective-order-moot-the-governments-challenge-to-disclosure) and [the requirements for mandamus](../HOLDINGS.md#does-application-of-the-wrong-fiduciary-exception-rule-require-a-writ-directing-return-of-the-documents), see the related rulings in this case.
+
 ### Tribal support-cost promises and distinct appropriations qualifications
 
 #### Cherokee Nation of Oklahoma v. Leavitt, 543 U.S. 631
@@ -1141,3 +1160,32 @@ For compensation, waiver and the proof-dependent remand in this case, March 4, 2
 **Treatment of earlier authority:** Oneida II preserves the limitation on extinguishing federal protection through a state limitations period.
 
 For Sherrill's discovery ruling, No. 03-855, March 29, 2005, see Federal Courts — Particularized discovery requests before judgment. For preliminary relief and the preserved independent immunity judgments, see Federal Courts: Immunities and Remedies — Independent relief and collection limits after Sherrill.
+
+### Concurrent tribal jurisdiction and recognition of adoption decrees
+
+#### Hogan v. Kaltag Tribal Council — custody jurisdiction and recognition
+
+**Docket or dockets:** No. 09-960.
+**Decided:** March 7, 2011.
+
+For the prospective order enforcing the federal duty of the officials responsible for the birth certificate, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#may-a-federal-court-order-alaska-officials-to-issue-a-substitute-birth-certificate-giving-effect-to-a-valid-tribal-adoption).
+
+##### Could Kaltag begin a custody proceeding concerning a member child living in its community outside a reservation?
+
+**Holding:** When no state case is pending, a tribe retains concurrent authority to initiate and decide a custody proceeding for a member child living in its off-reservation community. It may determine and terminate a nonmember parent’s rights insofar as necessary to establish the child’s domestic status. Alaska’s concurrent jurisdiction under Public Law 280 does not require a state filing first or reassumption of exclusive jurisdiction under 25 U.S.C. § 1918.
+
+**Proposition-level authority:** Ginsburg for Stone-Zsela, Scalia, Breyer, Sotomayor, Kagan and herself.
+
+**Material application:** The member mother participated, the father from another tribe received notice and declined involvement, and the prospective adoptive parents petitioned their own tribal court, which referred the matter to Kaltag. The father’s absence did not constitute consent. The decree imposed no personal liability and regulated no independent conduct of his.
+
+**Limits and questions not reached:** Jurisdiction must exist at inception. Later wardship continued the existing proceeding. Section 1911(a) governs exclusive jurisdiction based on reservation residence or domicile, subject to federal law vesting jurisdiction in the State, and preserves exclusive jurisdiction over a tribal ward wherever resident or domiciled. In a state foster-care or termination proceeding for an off-reservation child, § 1911(b) requires transfer on petition by a parent, the Indian custodian or the child’s tribe, subject to good cause to keep the case, objection by either parent or the tribal court’s decision to decline. Section 1911(c) gives the Indian custodian and the tribe a right to intervene at any point in such a state proceeding. No state proceeding existed here.
+
+**Treatment of earlier authority:** *United States v. Wheeler* recognizes retained authority over members’ domestic relations. *Montana*, *Strate*, *Hicks*, *Atkinson Trading* and *Plains Commerce* examine the nonmember activity, property or liability actually regulated. *Alaska v. Native Village of Venetie Tribal Government* concerns territorial taxing authority. *Holyfield* addresses exclusive reservation jurisdiction under the federal domicile rule.
+
+##### Must Alaska recognize the adoption and document the parental status established by Kaltag?
+
+**Holding:** Under 25 U.S.C. § 1911(d), Alaska must give a valid tribal child-custody decree the practical effect accorded comparable adjudications of other sovereigns. Requiring this family to establish its status anew through a state cultural-adoption process would deny recognition to Kaltag’s decree.
+
+**Proposition-level authority:** Ginsburg for Stone-Zsela, Scalia, Breyer, Sotomayor, Kagan and herself.
+
+**Treatment of earlier authority:** *Baker v. General Motors Corp.* distinguishes recognition of an adjudicated status from enforcement of another sovereign’s directions concerning how a court conducts its own proceedings.

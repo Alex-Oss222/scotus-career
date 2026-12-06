@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Bankruptcy
 
@@ -1137,6 +1137,27 @@ For the authorized review channel and its limits in this decision, January 27, 2
 - Pennsylvania Department of Public Welfare v. Davenport, 495 U.S. 552, and Ohio v. Kovacs, 469 U.S. 274, supply the distinction between an enforceable monetary obligation and a regulatory duty; the FCC's notes establish the former.
 - In re Dow Corning Corp. (November 5, 2002) is distinguished: its rejection of compulsory independent-claim releases through general plan powers leaves §525(a)'s express protection fully effective.
 
+### Discharge of environmental abatement obligations
+
+#### Apex Oil Co., Inc. v. United States, judgment below 579 F.3d 734
+
+**Docket or dockets:** No. 09-1023.
+**Decided:** May 16, 2011.
+
+##### Whether a Chapter 11 discharge reaches a cleanup injunction when breach gives the Government no right to payment
+
+**Holding:** Under 11 U.S.C. §§101(5)(B) and 1141(d), a duty enforceable in equity is a bankruptcy claim if its breach entitles the creditor to payment in place of performance. When a debtor can still arrange abatement and the Government can insist only on the work, the duty survives confirmation. The cost of performing it and the preconfirmation origin of contamination do not create a payment entitlement. A regulatory purpose likewise does not shield an actual money claim from discharge.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** A continuing hydrocarbon plume endangered groundwater and homes in Hartford, Illinois. The RCRA §7003 decree required Apex to arrange abatement under EPA supervision. Payments to contractors for remediation would satisfy Apex’s obligation to them and gave the United States no right here to their price.
+
+**Limits and questions not reached:** The classification concerns the performance decree enforced in this action. The Court did not decide EPA’s authority to recover costs under §7003 or a right to relief under CERCLA.
+
+**Operative remedy or transition:** The Court affirmed the Seventh Circuit. Apex must arrange the work, and the district court retains authority over implementation.
+
+**Treatment of earlier authority:** *Ohio v. Kovacs* treated an obligation as a claim after a receiver displaced the debtor and the State sought money. *FCC v. NextWave* looks to the Government’s actual entitlement despite its regulatory purpose. *Meghrig v. KFC Western* distinguishes a present danger from a completed private cleanup and reserved EPA cost recovery. *United States v. Atlantic Research* and *Cooper Industries v. Aviall Services* address incurred costs and contribution under distinct CERCLA causes of action.
+
 ### Bankruptcy discharge and restoration of veterans’ home-loan guaranties
 
 #### Ayes v. Department of Veterans Affairs
@@ -1370,6 +1391,37 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 **Treatment of earlier authority:** Things Remembered, Inc. v. Petrarca and Connecticut National Bank v. Germain supply statutory coexistence: general removal authority does not itself repeal the claim-specific prohibition. The absence in §1452(a) of §1441(a)’s saving phrase does not create the asserted override; bankruptcy centralization cannot supply an unenacted exception.
 
+### Final adjudication of an estate counterclaim against a creditor
+
+#### Stern v. Marshall, 564 U.S. 462 (2011)
+
+**Docket or dockets:** No. 10-179.
+**Decided:** June 23, 2011.
+
+##### Whether the estate’s counterclaim is statutorily core and whether the creditor could waive district-court trial of his own claim
+
+**Holding:** Under 28 U.S.C. §157(b)(2)(C), an estate counterclaim against a creditor who filed a claim against the estate is a core proceeding, even when state law supplies the cause of action and deciding the creditor’s claim would not resolve the counterclaim. Section 157(b)(1) authorizes the bankruptcy judge to decide a referred core matter subject to review, within Article III’s limits. Section 157(b)(5) allocates trial of personal-injury tort claims to the district court, and a claimant can waive that allocation.
+
+**Proposition-level authority:** Part I of Roberts’s opinion for a unanimous Court.
+
+**Material application:** Pierce sought a distribution and submitted his defamation claim for decision by the bankruptcy judge. He thereby waived any §157(b)(5) trial objection on his own claim.
+
+**Limits and questions not reached:** Whether defamation qualified as a personal-injury tort was unnecessary to the waiver ruling.
+
+##### Whether filing a proof of claim conferred power to enter final judgment on the estate’s compulsory state-law tort counterclaim, and which judgment bound the estates
+
+**Holding:** Filing a proof of claim submits issues necessary to its allowance or disallowance to the bankruptcy judge. When an estate’s compulsory counterclaim seeks affirmative damages for an independent state-law tort and allowance does not require deciding liability for that tort, filing alone cannot confer power to enter final judgment on the counterclaim. An Article III court must independently adjudicate it on this record. Its judgment takes effect on its own date. Under §1738, an intervening state judgment receives the preclusive effect that state law gives it.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy and Thomas.
+
+**Material application:** Rejecting the defamation claim did not require finding wrongful interference with a gift, causation of its loss or damages. Overlapping evidence, compulsory pleading, the power to withdraw the reference and appellate review of a bankruptcy judgment did not assign the district judge initial responsibility for those additional findings. A recommendation followed by independent district-court determination remains distinct from entry of final judgment by the bankruptcy judge.
+
+**Limits and questions not reached:** Waiver of the statutory trial allocation on Pierce’s own claim did not settle final adjudication of the estate’s tort. Consent through other litigation conduct and the effect of express, knowing consent were outside the grant.
+
+**Operative remedy or transition:** The Ninth Circuit was affirmed. The bankruptcy award lacked final effect on the counterclaim. The Texas judgment intervened before the District Court’s independent adjudication, and the later federal judgment could not relate back to the bankruptcy award. The Texas judgment controls between the estates.
+
+**Treatment of earlier authority:** *Marshall v. Marshall* preserved the federal forum and left final adjudicative authority and priority for decision. *Northern Pipeline* protects final adjudication of independent private liability by an Article III court. *Katchen* and *Langenkamp* permit bankruptcy adjudication of a preference necessarily resolved in claims allowance. *Schor*’s limited counterclaim power in a specialized proceeding chosen by the parties did not support final adjudication here.
+
 ### Retirement-account exemptions
 
 #### Rousey v. Jacoway
@@ -1431,6 +1483,31 @@ That exception applies only when all three conditions hold: the plan was establi
 **Treatment of earlier authority:** Owens Corning and United States v. Noland require a legal basis for bankruptcy relief altering substantive rights. Taylor v. Freeland & Kronz enforces express statutory and rule provisions but reserved the fraud-remedy issue and did not decide conversion for established abuse.
 
 ### Changes in income or expenses at Chapter 13 confirmation
+
+#### Ransom v. FIA Card Services, N.A., 562 U.S. 61 (2011)
+
+**Docket or dockets:** No. 09-907.
+**Decided:** January 11, 2011.
+
+##### Whether a Chapter 13 debtor who owns a vehicle free of loan or lease obligations may deduct the scheduled vehicle-ownership expense
+
+**Holding:** On an objection by the trustee or a holder of an allowed unsecured claim, §1325(b)(1) requires a plan either to pay the allowed unsecured claim in full under the effective-date measure or to commit all projected disposable income to unsecured creditors for the applicable commitment period. For an above-median-income debtor, §§1325(b)(3) and 707(b)(2)(A)(ii)(I) allow a National or Local Standards expense only if the debtor will incur expenses of that kind during the plan. The ownership category covers vehicle loans and leases. A debtor with neither may claim the distinct operating allowance but may take no ownership allowance.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices. Scalia dissented.
+
+**Limits and questions not reached:** The Standards provide scheduled amounts for applicable categories, while Other Necessary Expenses use actual amounts. IRS collection materials identify what the vehicle table measures and carry no independent power to alter the Code. The ordinary ownership allowance cannot exceed the schedule. The Court leaves open whether a debtor paying less than the schedule gets the full amount and how the exclusion for debt payments operates when a qualifying loan or lease exists.
+
+##### Whether a possible future vehicle replacement warrants an adjustment to projected disposable income at confirmation
+
+**Holding:** A possibility that the debtor will need another car does not justify subtracting an ownership expense from projected disposable income. The court starts with statutory disposable income and may adjust in an exceptional case for a change known or virtually certain at confirmation.
+
+**Proposition-level authority:** The same eight Justices joined Kagan’s opinion on the projection.
+
+**Limits and questions not reached:** Section 707(b)(2)(B) separately permits a special-circumstances showing for necessary additional expenses or income adjustments with no reasonable alternative. The debtor must itemize and document them, explain the necessity in detail and attest to accuracy under oath. After confirmation and before completion of payments, §1329(a)(1) allows the debtor, trustee or holder of an allowed unsecured claim to request increased or reduced payments on claims of a particular class.
+
+**Operative remedy or transition:** The denial of confirmation stands. Ransom may propose a conforming plan without the ownership allowance for his paid-off car.
+
+**Treatment of earlier authority:** *Hamilton v. Lanning* governs departures from the statutory starting figure for known or virtually certain changes. The ownership-expense ruling determines what enters that figure.
 
 #### Hamilton v. Lanning, 560 U.S. 505 (2010)
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Criminal Procedure
 
@@ -131,6 +131,19 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 **Treatment of earlier authority:** Rule 11(a)(2) is applied according to the express reservation and prosecutorial consent. United States v. Broce, 488 U.S. 563, is distinguished because an unconditional plea's consequences do not defeat this reservation. Strunk v. United States, 412 U.S. 434, supplies the consequence of success on the reserved claim.
 
 ### Confrontation and hearsay
+
+#### Michigan v. Bryant, 562 U.S. 344 (2011)
+
+**Docket or dockets:** No. 09-150.
+**Decided:** February 28, 2011.
+
+##### Whether confrontation barred the officers’ testimony identifying Bryant as Covington’s assailant
+
+**Authority of the judgment:** By a vote of 5–3, the Court vacated the Michigan Supreme Court’s order for a new trial. The Confrontation Clause does not exclude these particular gas-station answers as uncross-examined testimony. Sotomayor, Kennedy, Breyer and Roberts relied on the emergency purpose of the exchange. Thomas concurred in the judgment on the absence of a solemn examination or deliberate substitute. Neither rationale controls under *Marks v. United States*. An informal retrospective accusation can satisfy the four Justices’ test for testimony while falling outside Thomas’s. A formal examination serving an immediate protective purpose can produce the opposite result. Stone-Zsela, Scalia and Ginsburg dissented. Kagan took no part.
+
+**Limits and questions not reached:** *Crawford v. Washington* and *Davis v. Washington* / *Hammon v. Indiana* continue to govern the classification of each material part of an exchange. The Court announced no broader emergency rule. Michigan abandoned the dying-declaration ground, leaving the constitutional reach of that exception unresolved.
+
+**Operative remedy or transition:** Michigan’s courts must address any remaining state-law objection, including the foundation for an excited utterance. The judgment does not require admission under state law.
 
 #### White v. Illinois, 502 U.S. 346 (1992)
 
@@ -269,9 +282,13 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Stevens, Souter, Thomas, Ginsburg and Roberts.
 
+**Current-force modification:** *Bullcoming v. New Mexico* extends this rule to signed, unsworn law-enforcement certifications offered to prove facts about a particular specimen. A colleague who neither performed nor observed the analysis cannot stand in for the person making those assertions.
+
 **Limits and questions not reached:** The prosecution must produce the person whose testimonial assertion it offers. Merely handling the sample does not require a witness to appear. Ordinary records made to operate or maintain equipment may serve a different purpose. The defense need not identify a scientific error before it can confront the declarant.
 
 **Treatment of earlier authority:** *Crawford* requires confrontation when a declaration serves as a substitute for testimony, regardless of a court’s assessment of its reliability. *Davis* and *Hammon* direct attention to what the statement was objectively made to accomplish. Neither scientific subject matter nor classification as an official or business record changes the evidentiary purpose of these affidavits. *Giles* supplies the purpose requirement for forfeiture by wrongdoing.
+
+**Later-authority backlinks:** [Bullcoming v. New Mexico, No. 09-10876, June 23, 2011 — unsworn certification and substitute testimony](../HOLDINGS.md#may-a-second-analyst-introduce-the-certifying-analysts-signed-blood-alcohol-report-for-its-truth).
 
 ##### Who must produce a forensic analyst after the accused objects to the certificate?
 
@@ -282,6 +299,25 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 **Material application:** Melendez-Diaz objected to the three certificates when they were offered. The Commonwealth presented none of the analysts and established neither waiver nor an earlier opportunity to cross-examine.
 
 **Operative remedy or transition:** The Massachusetts Appeals Court’s judgment is reversed. Under *Chapman*, the Commonwealth must establish beyond a reasonable doubt, for each affected conviction, that admitting the three certificates did not contribute to the verdict. The court must weigh their combined effect against the other admissible proof. One inadmissible certificate cannot corroborate another. The court may sustain a conviction if the Commonwealth meets its burden. Otherwise it must set the conviction aside for retrial or dismissal. Any certificate offered at retrial must satisfy the confrontation rule.
+
+#### Bullcoming v. New Mexico, 564 U.S. 647 (2011)
+
+**Docket or dockets:** No. 09-10876.
+**Decided:** June 23, 2011.
+
+##### May a second analyst introduce the certifying analyst’s signed blood-alcohol report for its truth?
+
+**Holding:** A signed official laboratory report prepared to prove a fact at trial is testimonial when its maker certifies the condition of a particular specimen, the procedures followed and the result. An oath is unnecessary. When the accused timely objects and has neither waived confrontation nor forfeited it by intentionally preventing testimony, the prosecution must produce the certifying analyst or establish both unavailability and an adequate prior opportunity for cross-examination. A colleague who neither performed nor observed the test cannot supply that opportunity by explaining laboratory practice.
+
+**Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** Caylor’s signature vouched for what he did with Bullcoming’s blood as well as the reported concentration. His unpaid leave established neither unavailability nor prior cross-examination. Razatos could explain the instrument but could not answer for Caylor’s handling of this vial or his account of the result.
+
+**Limits and questions not reached:** The prosecution need not call everyone who handled the specimen. A witness may give independent evidence from a new test the witness performed. The Court did not decide whether machine output alone or a genuinely independent expert opinion based on otherwise inadmissible material could be admitted.
+
+**Treatment of earlier authority:** *Crawford v. Washington* requires an opportunity to examine the absent declarant whose testimonial statements the State offers for their truth. *Melendez-Diaz v. Massachusetts* extends to this signed, unsworn forensic certification. The divided emergency-questioning decision in *Michigan v. Bryant* leaves that rule in force.
+
+For the remand under *Chapman*, see [the harmless-error ruling under Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-the-state-establish-to-preserve-the-conviction-despite-the-confrontation-error).
 
 ### Purposeful procurement of a witness’s absence
 
@@ -972,6 +1008,41 @@ No fixed deadline or automatic violation from elapsed time alone is established.
 **Operative remedy or transition:** The Eighth Circuit must recalculate, giving effect to other valid exclusions. If more than seventy nonexcluded days elapsed, § 3162(a)(2) requires dismissal on Bloate’s timely motion. In choosing dismissal with or without prejudice, the court must weigh among other matters the seriousness of the offense, the circumstances leading to dismissal and the effects of reprosecution on administration of the Act and of justice.
 
 **Treatment of earlier authority:** *Zedner v. United States* requires the timely balance and recognizes the public interest the defendant cannot waive. *United States v. Taylor*, 487 U.S. 326, requires reasons for the form of dismissal selected.
+
+### Filed motions and transportation under the Speedy Trial Act
+
+#### United States v. Tinklenberg, 563 U.S. 647 (2011)
+
+**Docket or dockets:** No. 09-1498.
+**Decided:** May 26, 2011.
+
+##### Does a pretrial motion automatically exclude time when the trial date stays the same?
+
+**Holding:** Under 18 U.S.C. §3161(h)(1)(D), formerly (F), the filing of a pretrial motion automatically excludes the days from filing through hearing or other prompt disposition, including both endpoints. The exclusion applies without proof of actual or expected postponement. For motions decided on the papers, prompt disposition and the separate thirty-day cap on time actually under advisement still govern.
+
+**Proposition-level authority:** Sotomayor for all eight participating Justices in Parts I, II-A, III and IV. Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor alone joined Part II-B’s further explanation about reconstructing a hypothetical trial schedule. Kagan took no part.
+
+**Treatment of earlier authority:** *Henderson v. United States* governs the full filing-to-hearing interval. Under *Bloate v. United States*, prefiling preparation falls outside that automatic exclusion. *Zedner v. United States* requires the judge granting an ends-of-justice continuance to weigh the interests of the public and defendant then and record the reasons by the time of the dismissal ruling.
+
+##### Which days count toward the ten-day transportation allowance for a competency examination?
+
+**Holding:** Section 3161(h)(1)(F), formerly (H), measures transportation from another district or to and from a place of examination or hospitalization in calendar days between the transportation order and arrival. Time exceeding ten days is presumptively unreasonable. The Government may justify a particular excess. The specific travel rule governs the journey even where the competency proceedings are separately excludable.
+
+**Proposition-level authority:** Sotomayor for all eight participating Justices.
+
+**Material application:** The then-effective Criminal Rule 45(a) weekend and holiday exclusions did not govern a period prescribed by Congress. Even using the later facility-designation date, twenty days elapsed. Neither routine airlift schedules nor the holidays explained the actual delay. Ten excess days counted toward trial time.
+
+##### Did the corrected count require dismissal, and could the Government prosecute Tinklenberg again?
+
+**Holding:** On a timely defense motion, §3162(a)(2) requires dismissal when more than seventy nonexcluded days have run. Whether dismissal bars reprosecution depends separately on the seriousness of the offense, the circumstances causing dismissal, and the effects of reprosecution on administration of the Act and of justice. A respondent seeking the same judgment may rely on a preserved alternative basis without a cross-petition.
+
+**Proposition-level authority:** Sotomayor for all eight participating Justices.
+
+**Material application:** Excluding nine motion days from the Sixth Circuit’s 73 and restoring eight improperly excluded travel days yielded 72. Although the offense was serious, the overrun short and the prosecution in good faith, Tinklenberg had served both his prison sentence and his additional sentence for violating supervised release.
+
+**Operative remedy or transition:** The Court affirmed dismissal with prejudice. The separate supervised-release challenges remained dismissed as moot.
+
+**Treatment of earlier authority:** *Zedner v. United States* requires dismissal for a proved overrun. *United States v. Taylor* requires a reasoned, case-specific choice concerning reprosecution.
 
 ### Delay by appointed counsel and delay in providing counsel
 
@@ -2759,6 +2830,35 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 - United States v. Russell: preserves punishment of unsuccessful endeavors but does not eliminate the judicial object.
 - Ratzlaf v. United States; Staples v. United States: preserve offense-specific mens rea construction; their distinct elements do not replace those enacted here.
 - Hubbard v. United States: distinguishes §1001 entity coverage from these obstruction counts.
+
+### Witness tampering and communication to federal officers
+
+#### Fowler v. United States, 563 U.S. 668 (2011)
+
+**Docket or dockets:** No. 10-5443.
+**Decided:** May 26, 2011.
+
+##### What federal connection must the jury find when a killing was intended to prevent a report to law enforcement generally?
+
+**Holding:** Under 18 U.S.C. §1512(a)(1)(C), the prosecution must prove beyond a reasonable doubt that the defendant killed to prevent communication about the commission or possible commission of a federal offense and that, had the person communicated, there was a reasonable likelihood that at least one relevant communication would reach a federal officer. The report may pass through local officers. A remote possibility is insufficient, while the likelihood need not exceed one half. Section 1512(g)(2) dispenses with proof that the defendant knew a recipient’s federal status.
+
+**Proposition-level authority:** Kagan, joined by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Scalia joined only the judgment of vacatur and remand. Ginsburg dissented.
+
+**Material application:** Ordinary referral practices, joint investigations or facts particular to the crime may establish a route to a federal officer. Federal jurisdiction over the possible crime, without more, cannot establish the likely destination of a report. If the defendant targeted a particular officer, the officer’s actual federal status can establish the connection.
+
+**Treatment of earlier authority:** *In re Winship* supplies the burden of proof, and *Jones v. United States*, 526 U.S. 227, treats the facts defining the offense as jury questions. *United States v. Aguilar* and *Arthur Andersen LLP v. United States* concern obstruction directed at judicial work or evidence for an identifiable proceeding. Section 1512(a)(1)(C) here reaches an interrupted communication before any proceeding is identified.
+
+##### What review follows an affirmance based on the mere possibility of federal communication?
+
+**Holding:** The possibility finding could not sustain affirmance. The court of appeals must determine preservation and review the trial evidence under the reasonable-likelihood standard to the extent the applicable standard of review permits. A later referral of different information is evidence of a possible route but does not establish by itself where the victim’s own report would have gone.
+
+**Proposition-level authority:** Kagan for the same seven Justices.
+
+**Limits and questions not reached:** The Court left the sufficiency of the evidence to the Eleventh Circuit. Fowler moved for acquittal at trial but did not articulate the precise objection then under review.
+
+**Operative remedy or transition:** Vacated and remanded. On preserved review, the court must view the evidence and reasonable inferences in favor of the verdict and direct acquittal on Count 1 if no rational jury could find the required likelihood beyond a reasonable doubt. Forfeiture invokes Rule 52(b). If the evidence suffices but the instructions were erroneous, harmless- or plain-error review governs, and a reversible instructional error may permit retrial. The firearm count and sentence are affected only insofar as they depend on the disposition of Count 1.
+
+**Treatment of earlier authority:** *United States v. Olano* and *United States v. Cotton* require plain error affecting substantial rights and, before discretionary correction, a serious effect on the fairness, integrity or public reputation of proceedings. The defendant ordinarily bears the burden on substantial rights. *Jones v. United States*, 529 U.S. 848, governs acquittal for preserved insufficiency and limits further relief to its actual consequences for other counts.
 
 ### Criminal forfeiture and waiver
 

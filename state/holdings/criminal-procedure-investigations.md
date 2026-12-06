@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -298,6 +298,33 @@ For jurisdiction to review Florida’s judgment, see [Federal Courts](../HOLDING
 
 **Treatment of earlier authority:** *Edwards v. Arizona* bars repeated police initiation after invocation. The 14-day rule sets the endpoint following a genuine break. *Arizona v. Roberson* preserves the protection despite a new investigation, *Minnick v. Mississippi* requires counsel’s presence when police initiate while the protection applies, and *Maryland v. Blake* governs independent reopening and waiver. *Davis v. United States* governs a possible present request after waiver and bars using later answers to undo a clear request. *Miranda*, *Dickerson* and *Florida v. Powell* continue to require effective warnings, including the availability of counsel throughout questioning, and a valid waiver.
 
+### Childhood and Miranda custody at school
+
+#### J.D.B. v. North Carolina, 564 U.S. 261 (2011)
+
+**Docket or dockets:** No. 09-11121.
+**Decided:** June 16, 2011.
+
+##### How does a child’s age affect the objective test for Miranda custody, including questioning at school?
+
+**Holding:** When officers know a child’s age or it would be objectively apparent to a reasonable officer, they and reviewing courts must consider whether a reasonable person of that age in the circumstances would perceive restraint equivalent to formal arrest. At school the question is whether the pupil could end police questioning and return to ordinary school activities. Compulsory attendance or communicated suspicion alone does not establish custody.
+
+**Proposition-level authority:** Breyer’s Part I, joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Age can have little weight in a particular encounter. The inquiry does not require estimating the child’s individual maturity or subjective susceptibility. Voluntariness of the statements was outside the grant.
+
+**Treatment of earlier authority:** *Miranda v. Arizona* requires warnings before custodial questioning if the answers are to be used in the prosecution’s case in chief. *Stansbury v. California* considers an officer’s suspicion insofar as words or conduct communicate it and affect the objective understanding of restraint. *Yarborough v. Alvarado* sustained a permissible state determination about an older teenager on deferential habeas review and left this direct-review question open.
+
+##### Who must determine whether and when this school interview became custodial?
+
+**Holding:** The state court’s categorical exclusion of age required a new custody determination. The competing accounts of when the investigator told the child he could leave or stop answering precluded a ruling here on custody at each stage or suppression of particular admissions.
+
+**Proposition-level authority:** Breyer’s Part II, joined by Kennedy, Ginsburg, Sotomayor and Kagan. Stone-Zsela joined the reversal and remand and Part I only.
+
+**Operative remedy or transition:** North Carolina must settle the circumstances and sequence of questioning, assess restraint independently at each relevant stage with age included, then decide suppression and the effect on the juvenile adjudication. The Court ordered no immediate exclusion.
+
+**Treatment of earlier authority:** *Thompson v. Keohane* distinguishes the historical circumstances of questioning from the legal determination of custody.
+
 ### Federal presentment and confessions
 
 #### United States v. Alvarez-Sanchez, 511 U.S. 350
@@ -591,6 +618,25 @@ For the other questions in this decision, see Federal Courts — Adequate and in
 **Operative remedy or transition:** Reverse and remand. Suppress the evidence acquired through the unlawful entry absent a preserved exception supported by facts. On any available, preserved harmless-error inquiry the State must prove beyond a reasonable doubt that admission did not contribute to the drug verdict. Otherwise vacate that conviction and conduct further proceedings on admissible evidence. The firearm acquittal stands.
 
 **Treatment of earlier authority:** *Murray* governs independent source, *Nix* inevitable discovery and *Wong Sun* attenuation. *Pennsylvania Board of Probation & Parole v. Scott* directs attention to the incentive of the institution that gains from the search. *Evans* and *Leon* concern reasonable reliance on an erroneous court record or a defective warrant, respectively. They do not excuse the executing officers’ own unjustified entry.
+
+### Suppression of motor-vehicle records retrieved through a challenged stop
+
+#### Tolentino v. New York, 563 U.S. 123 (2011)
+
+**Docket or dockets:** No. 09-11556.
+**Decided:** March 29, 2011.
+
+##### Whether an existing motor-vehicle record is categorically admissible when officers use a name obtained during a challenged stop to find proof of the charged offense
+
+**Holding:** When officers use a name obtained during a challenged stop to retrieve a government record proving an element of a crime, the court must determine whether the stop was lawful and, if unlawful, whether the officers exploited it to obtain that evidence. If they did, the record must be suppressed unless the State shows an independent lawful source, an intervening circumstance sufficient to break the causal connection, or inevitable discovery by lawful means, the last proved by a preponderance.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The suspension record predated the stop and accurately described Tolentino’s license. Neither fact established how the police connected him to that record for this prosecution. The state court denied a hearing without resolving whether loud music supplied a lawful traffic justification.
+
+**Operative remedy or transition:** The judgment was vacated for a suppression hearing on the asserted traffic justification, exploitation and any supported ground for admission. If suppression is required, the state courts must exclude the records and grant the resulting relief from the guilty plea. Otherwise they may sustain the conviction on the lawful basis established at the hearing.
+
+**Treatment of earlier authority:** *INS v. Lopez-Mendoza* concerns jurisdiction over the accused. It does not resolve admissibility of documentary evidence of the offense. *Wong Sun v. United States* and *Brendlin v. California* require tracing the acquisition of the particular evidence and any break in the causal chain. *Hudson v. Michigan* requires an evidentiary basis for admission. *Murray v. United States* requires genuine independent acquisition. *Nix v. Williams* places the burden of proving inevitable discovery by a preponderance on the prosecution.
 
 ### Student searches and athletic drug testing
 
@@ -1256,6 +1302,41 @@ The directly supported propositions above control their subjects. The two judgme
 - Payton and Hayden retain the need for an actual home-entry exception. Wilson and Richards retain separate, particularized announcement rules and Richards's already governing independent ultimate review. No general police-created-exigency doctrine or announcement-exclusion rule is adopted.
 - Murray and Karo retain genuine independence and supported untainted-warrant possibilities. Leon, Evans and Olano retain their stated institutional, factual and procedural limits; no later warrant or consent is treated as an automatic cure.
 
+#### Kentucky v. King, 563 U.S. 452 (2011)
+
+**Docket or dockets:** No. 09-1272.
+**Decided:** May 16, 2011.
+
+##### When police conduct prevents reliance on a risk of imminent evidence destruction at a home
+
+**Holding:** Police may rely on a genuine emergency arising after a lawful request for cooperation. They may not rely on urgency their own Fourth Amendment violation or objective threat of a violation caused. A loud knock and identification alone assert no authority to enter. The occupant may refuse to answer or consent. An officer’s purpose, a preference for different tactics, an earlier opportunity to seek a warrant, and foreseeable destruction following a lawful knock do not independently bar reliance.
+
+**Proposition-level authority:** Parts I and II of Kennedy’s opinion, joined by Stone-Zsela, Scalia, Thomas, Breyer, Roberts, Sotomayor and Kagan. The seven who voted to reverse joined these parts, as did Stone-Zsela, who voted to vacate. Ginsburg voted to affirm.
+
+**Material application:** On Kentucky’s account the officers heard movement after identifying themselves and before announcing entry. The later announcement could not cause the earlier sounds. The state court could consider contrary evidence of an earlier unlawful demand.
+
+##### What the State must prove before officers may force entry to prevent destruction
+
+**Holding:** The State must establish probable cause and specific facts known before force that reasonably indicated particular evidence would be destroyed in the time needed to obtain a warrant. The necessity limits the entry and its scope. Discoveries inside cannot justify the initial intrusion.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion for the same eight Justices.
+
+**Material application:** Marijuana odor may establish probable cause, while the nature and timing of movement bear on whether destruction was imminent. The opportunity to obtain a warrant bears on available time. The Kentucky court assumed urgency and did not decide that factual issue.
+
+**Limits and questions not reached:** The pursued suspect’s awareness of pursuit was outside the grant. The Court did not determine whether the entry at King’s apartment was justified.
+
+**Operative remedy or transition:** The Court reversed the Kentucky judgment resting on foreseeability and remanded for a determination of actual exigency, admissibility and the effect on King’s conditional plea. Failure to establish the asserted justification requires suppression.
+
+**Treatment of earlier authority:** *Kirk v. Louisiana* requires probable cause and an exigency for an evidentiary home entry. *Brigham City v. Stuart* and *Michigan v. Fisher* assess emergencies from objective circumstances known at the time. *Johnson v. United States* found drug odor insufficient without a genuine emergency. *Illinois v. McArthur* concerned a limited restraint outside the home, and *United States v. Banks* addressed the wait before executing an existing warrant. Neither supplies authority to cross this threshold.
+
+##### How an appellate court reviews a finding of exigency
+
+**Holding:** The appellate court independently decides whether the established facts met the constitutional standard for immediate entry. It reviews historical facts, credibility determinations and factual subsidiary inferences for clear error and gives due weight to practical inferences grounded in experience.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion, joined by Thomas, Breyer, Roberts, Sotomayor and Kagan. Scalia joined reversal but did not join Part III.
+
+**Treatment of earlier authority:** *United States v. Fields / Crawley* separates authority for entry from the manner of announcement and supplies independent review of ultimate constitutional necessity.
+
 ### Emergency aid during a violent altercation in the home
 
 #### Brigham City v. Stuart, 547 U.S. 398
@@ -1718,6 +1799,33 @@ For the other questions and complete operative scope in Hanlon v. Berger, 1999-0
 **Operative remedy or transition:** On vacatur and remand, the pistol may be used if inevitable discovery is proved. Otherwise it must be excluded. The courts must then determine independently whether McCane’s spontaneous statement on seeing the pistol was a fruit of the search. Voluntariness alone does not settle that question. To sustain the conviction despite constitutional trial error, the Government must show harmlessness beyond a reasonable doubt. Prejudicial error requires setting the conviction aside. Because the evidence actually admitted was sufficient, retrial on admissible evidence is permissible.
 
 **Treatment of earlier authority:** *Nix v. Williams* supplies the inevitable-discovery burden. *Colorado v. Bertine* and *Florida v. Wells* require standardized inventory practices that constrain discretion. *Chapman v. California* controls the Government’s harmless-error burden. *Lockhart v. Nelson* measures sufficiency for retrial on the full trial record.
+
+#### Davis v. United States, 564 U.S. 229 (2011)
+
+**Docket or dockets:** No. 09-11328.
+**Decided:** June 16, 2011.
+
+##### Did a circuit rule allowing a passenger-compartment search incident to arrest authorize the search of Davis’s jacket?
+
+**Holding:** After the lawful arrest of a recent vehicle occupant, officers may search the passenger compartment incident to arrest when the arrestee can reach it at the time of the search or there is an objectively reasonable basis then to expect evidence of the arrest offense in the vehicle. A circuit decision permitting a categorical search ceased to govern once controlling Supreme Court law required that connection.
+
+**Proposition-level authority:** Roberts’s unanimous opinion of the Court.
+
+**Material application:** The driver and Davis were secured in separate patrol cars. Nothing known to the officers indicated that the jacket contained evidence of the driver’s intoxication or of Davis’s false identification. Discovery of the gun could not justify the search after the fact.
+
+**Treatment of earlier authority:** *Thornton v. United States* supplied the controlling offense-evidence limit on searches involving secured recent occupants, displacing the broader circuit permission in *United States v. Gonzalez* before this search. *Arizona v. Gant* subsequently adopted the access and offense-evidence grounds by an express majority. *Griffith v. Kentucky* applies the constitutional rule on direct review.
+
+##### Can reliance on a displaced circuit decision or a possible inventory justify admitting the revolver?
+
+**Holding:** When the police rely on circuit authority already displaced at the time of a search, the direct fruits must be excluded unless the Government establishes an independent lawful ground for admission. To admit the gun by inevitable discovery, the Government had to prove by a preponderance that lawful impoundment would have occurred and the standardized inventory actually used in that event would have revealed the gun inside the jacket. A possible inventory did not establish that independent ground.
+
+**Proposition-level authority:** Roberts’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The Court leaves open the effect of objectively reasonable reliance on precedent that expressly authorized the search when undertaken and was overruled only afterward.
+
+**Operative remedy or transition:** The revolver and its direct fruits must be suppressed. The Eleventh Circuit must set the conviction aside unless the Government shows beyond a reasonable doubt that admission of the gun did not contribute to the verdict. Any retrial may use only other lawfully admissible proof.
+
+**Treatment of earlier authority:** *McCane v. United States* governs both reliance on superseded circuit authority and proof of an actual lawful inventory. *Herring v. United States* supplies no general good-faith exception based on the executing officer’s personal innocence. *Nix v. Williams* sets the inevitable-discovery burden, and *Chapman v. California* governs harmlessness.
 
 ### Probable cause and ready mobility require no additional emergency
 

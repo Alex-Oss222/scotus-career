@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Labor and Employment
 
@@ -971,6 +971,23 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 
 **Treatment of earlier authority:** Landgraf and Rivers require application of enacted temporal direction first; that inquiry resolves the claim without a new default presumption.
 
+#### CIGNA Corp. v. Amara, 563 U.S. 421 (2011) — enforcement of plan terms
+
+**Docket or dockets:** No. 09-804.
+**Decided:** May 16, 2011.
+
+##### Whether ERISA §502(a)(1)(B) authorizes a benefits award on different terms because the summary misdescribed the plan
+
+**Holding:** Section 502(a)(1)(B) enforces the operative plan, including terms validly incorporated, adopted by amendment or reformed on an independent equitable ground. An administrator’s materially misleading summary does not itself amend the plan or authorize payment under a substitute formula. Appellate review of the statutory authority to grant relief is independent.
+
+**Proposition-level authority:** Part I of Breyer’s opinion for all eight participating Justices. Sotomayor did not participate. Scalia and Thomas joined Part I and the judgment but withheld assent from Parts II and III.
+
+**Material application:** CIGNA’s plan promised the greater of the old accrued benefit and the cash-balance benefit, including the initial deposit. The decree awarded the old benefit plus later accruals, excluding that deposit. The decree required a change of terms. The duties to prepare and furnish understandable summaries under §§102 and 104 and to give notice of a significant reduction in future accrual rates under §204(h) conferred no amendment power.
+
+**Operative remedy or transition:** The Court vacated the Second Circuit judgment and preserved the findings of misleading disclosure for equitable proceedings. For the grounds and proof governing those proceedings, see *CIGNA Corp. v. Amara*, No. 09-804, May 16, 2011, [under Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-traditional-equitable-remedies-502a3-permits-for-a-misleading-pension-disclosure).
+
+**Treatment of earlier authority:** *Curtiss-Wright v. Schoonejongen* requires an authorized amendment. *Lockheed v. Spink* distinguishes plan design from fiduciary administration even when one company performs both functions.
+
 ### ERISA preemption and hospital-payment measures
 
 #### New York State Conference of Blue Cross & Blue Shield Plans v. Travelers Insurance Co. / Pataki v. Travelers Insurance Co. / Hospital Association of New York State v. Travelers Insurance Co.
@@ -1832,6 +1849,27 @@ For the delegated choice and notice supporting the 1975 rule, see [Administrativ
 
 **Treatment of earlier authority:** Under *Auer v. Robbins*, independent construction of the two regulations resolves their relationship. Under *Christensen v. Harris County*, Labor’s 2005 advisory memorandum supports that reading through its reasons. Its preparation during litigation does not defeat those reasons or make the memorandum a source of the exemption.
 
+### Oral complaints and retaliation under the Fair Labor Standards Act
+
+#### Kasten v. Saint-Gobain Performance Plastics Corp., 563 U.S. 1 (2011)
+
+**Docket or dockets:** No. 09-834.
+**Decided:** March 22, 2011.
+
+##### Whether an employee may file an oral complaint within the meaning of the Fair Labor Standards Act’s antiretaliation provision
+
+**Holding:** Under 29 U.S.C. §215(a)(3), an oral or written complaint qualifies as to form if, in context, a reasonable recipient would recognize that the employee was asserting rights under the Act and seeking their protection. No prescribed words or citation are necessary. A casual remark conveying no identifiable wage claim is insufficient.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+
+**Material application:** Kasten’s account of repeated protests to supervisors that the placement of the timeclocks unlawfully deprived workers of pay for changing protective gear could establish the required notice if credited.
+
+**Limits and questions not reached:** The grant concerned the form of a complaint. Whether filing solely with the employer qualifies, what Kasten communicated and why he was discharged remained unresolved.
+
+**Operative remedy or transition:** The Seventh Circuit’s summary judgment for the employer was vacated. On remand the lower courts must address properly available defenses, including recipient coverage if presented, and, if necessary, the facts of the complaint and retaliatory causation.
+
+**Treatment of earlier authority:** *Crawford v. Metropolitan Government of Nashville and Davidson County* recognized oral opposition under Title VII. *Burlington Northern & Santa Fe Railway Co. v. White* explained the role of protection against retaliation in statutory enforcement. The FLSA’s own filing language supplies the fair-notice requirement.
+
 ### Religious accommodation and completed mixed-motive proof
 
 #### Brown v. Polk County
@@ -2107,6 +2145,33 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 ### Title VII retaliation and material adversity
 
+#### Thompson v. North American Stainless, LP, 562 U.S. 170 (2011)
+
+**Docket or dockets:** No. 09-291.
+**Decided:** January 24, 2011.
+
+##### When an employer’s reprisal against a third person constitutes retaliation under Title VII
+
+**Holding:** Section 704(a) reaches an employer’s action against another person because an employee opposed an unlawful practice, made a charge, testified, assisted or participated in a Title VII investigation, proceeding or hearing, if the action might well deter a reasonable worker in that employee’s circumstances from exercising the protected right. The gravity of the injury and the relationship between the two people bear on deterrence. No fixed list of relationships governs.
+
+**Proposition-level authority:** Thomas for all eight participating Justices. Kagan took no part.
+
+**Material application:** Discharging a charging employee’s fiancé and coworker to punish her for filing an EEOC charge would meet the standard. Her own working conditions could remain the same and her charge could proceed.
+
+**Treatment of earlier authority:** *Burlington Northern & Santa Fe Railway Co. v. White* supplies the objective, context-sensitive material-adversity rule. It also reaches retaliation carried out through someone else.
+
+##### Whether the employee fired as the means of retaliation may sue in his own name
+
+**Holding:** Under §706(f)(1), a person who completes the statutory charge process may sue for injury to an interest at least arguably within those protected by the Title VII provision invoked. An employee whom the employer deliberately fires to punish the coworker who engaged in protected activity suffers such an employment injury even though he did not engage in that activity himself.
+
+**Proposition-level authority:** Thomas for all eight participating Justices.
+
+**Limits and questions not reached:** A derivative loss in share value would fall outside the employment interests protected here. The employer’s motive for discharging Thompson remained disputed.
+
+**Operative remedy or transition:** The Court reversed summary judgment and reinstated Thompson’s individual action. He had filed his own charge and conciliation had failed.
+
+**Treatment of earlier authority:** *Trafficante v. Metropolitan Life Insurance Co.* retains its Fair Housing Act holding. The Court disapproves its suggestion that constitutional injury alone suffices under Title VII. *Lujan v. National Wildlife Federation*, *Clarke v. Securities Industry Association* and *National Credit Union Administration v. First National Bank & Trust Co.* direct attention to the interests protected by the particular provision.
+
 #### Burlington Northern & Santa Fe Railway Co. v. White, 548 U.S. 53
 
 **Docket or dockets:** No. 05-259.
@@ -2126,9 +2191,13 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 
 **Proposition-level authority:** Breyer’s opinion, unanimous.
 
+**Current-force modification:** Thompson v. North American Stainless, LP, decided January 24, 2011, extends the material-adversity rule to deliberate retaliation through another person. The court assesses whether the act against that person might well deter a reasonable worker in the charging employee’s circumstances, considering both the injury and the relationship. Discharging a fellow employee to punish his fiancée for filing a charge meets that standard on the allegations.
+
 **Material application:** A jury could separately find material adversity in the transfer from preferred forklift work to harder, dirtier duties within the same job description and the 37-day suspension without pay or assurance of repayment. Restored wages did not erase hardship and distress during the suspension.
 
 **Operative remedy or transition:** Affirm the verdict on both acts. The jury found cause and used a more restrictive employment-terms instruction, so the railroad was not entitled to another trial. The $43,500 compensatory award, including $3,250 for medical expenses, stands. The railroad had already paid the lost wages.
+
+**Later-authority backlinks:** [Thompson v. North American Stainless, LP, January 24, 2011 — material adversity through injury to a third person](../HOLDINGS.md#when-an-employers-reprisal-against-a-third-person-constitutes-retaliation-under-title-vii)
 
 ### Retaliation under the federal-sector Age Discrimination in Employment Act
 
@@ -4587,6 +4656,8 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 
 **Proposition-level authority:** Roberts’s opinion of the Court, eight Justices. Ginsburg agreed that the causal standards must be equivalent and joined the judgment only.
 
+**Current-force modification:** *CSX Transportation, Inc. v. McBride* specifies the shared measure that *Sorrell* left open. For ordinary negligence, actual contribution to the injury, however slight, suffices for either party. Neither must establish causal directness. The comparative reduction and employee-safety-statute exception continue to govern.
+
 **Limits and questions not reached:** A single legal standard may be expressed in different words. The Court did not choose a comprehensive formulation of proximate cause or decide the degree of causal directness sufficient for either party.
 
 **Treatment of earlier authority:**
@@ -4594,6 +4665,8 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 - *Urie v. Thompson* reads the negligence principles underlying FELA in light of the changes Congress made. That approach preserves the common-law symmetry in causal contribution.
 - *Consolidated Rail Corp. v. Gottshall* takes the common law as the starting point for FELA negligence unless the Act displaces it. Its method applies to the relationship between the liability and comparative-negligence provisions.
 - *Norfolk & Western Railway Co. v. Ayers* distinguishes a railroad's liability for an indivisible injury involving third parties from the deduction authorized for an employee's own negligence. Today's rule governs the latter comparison.
+
+**Later-authority backlinks:** [CSX Transportation, Inc. v. McBride, No. 10-235, June 23, 2011 — the common causal measure under §§51 and 53](../HOLDINGS.md#what-causal-connection-must-a-railroad-employee-prove-in-an-ordinary-negligence-action-under-the-federal-employers-liability-act).
 
 ##### Whether Missouri could require a direct contribution only from the employee and what followed from the mismatch
 
@@ -4606,6 +4679,31 @@ For Pennsylvania State Police v. Suders, 542 U.S. 129, 2004-06-14, No. 03-95, se
 **Treatment of earlier authority:**
 
 - *Rogers v. Missouri Pacific Railroad Co.* permits submission when the evidence reasonably supports some contribution by railroad negligence even if other causes operated. The precise causal-directness instruction lies outside this grant.
+
+#### CSX Transportation, Inc. v. McBride, 564 U.S. 685 (2011)
+
+**Docket or dockets:** No. 10-235.
+**Decided:** June 23, 2011.
+
+##### What causal connection must a railroad employee prove in an ordinary negligence action under the Federal Employers’ Liability Act?
+
+**Holding:** The employee bears the burden under 45 U.S.C. §51. The evidence must show that it is more likely than not that the railroad failed to use reasonable care and that this failure made some actual contribution, however slight, to the injury. A risk the railroad knew or reasonably should have foreseen bears on breach. The judge submits causation when the evidence would allow a reasonable jury to find actual contribution. The jury need not also find that the injury followed directly, naturally or probably from the breach.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Thomas, Ginsburg, Breyer and Kagan.
+
+**Material application:** Employment explained why McBride was aboard the train. The evidence of his assignment, equipment and training tied the alleged negligence to the repeated brake use that injured his hand.
+
+**Treatment of earlier authority:** *Rogers v. Missouri Pacific Railroad Co.* supplies both the threshold for submission and the causal fact the jury must find. *Consolidated Rail Corp. v. Gottshall* addresses the distinct limits on claims for emotional injury.
+
+##### What causal standard and damages reduction apply to the railroad’s comparative-negligence defense?
+
+**Holding:** Under 45 U.S.C. §53, the railroad must show that the employee’s own negligence actually contributed to the injury under the same standard as the employee’s claim. Damages decrease in proportion to the employee’s share. No reduction for employee negligence is permitted when a railroad violation of a statute enacted for employee safety contributed to the injury.
+
+**Proposition-level authority:** The same six Justices joined Sotomayor’s opinion on employee negligence and the award.
+
+**Operative remedy or transition:** The Court affirmed the Seventh Circuit. The judgment already reflected the jury’s one-third deduction from $275,000 for McBride’s share of the negligence. No contributing violation of an employee-safety statute was at issue.
+
+**Treatment of earlier authority:** *Norfolk Southern Railway Co. v. Sorrell* required a common standard for the two parties and reserved the degree of contribution that would suffice. The Court identifies the *Rogers* standard as the common measure.
 
 ### Pre-Pregnancy Discrimination Act service credit in a current pension
 
@@ -4662,3 +4760,30 @@ For review of the verdict and the limits on monetary relief in *Ledbetter*, see 
 **Treatment of earlier authority:** *Bazemore v. Friday* reaches current wages determined by discriminatory individual evaluations as well as wages paid under a discriminatory schedule. *National Railroad Passenger Corp. v. Morgan* retains a separate clock for each completed discrete decision. *United Air Lines v. Evans* and *Delaware State College v. Ricks* distinguish a new violation from continuing losses caused by a completed employment decision.
 
 **Later-authority backlinks:** Lilly Ledbetter Fair Pay Act of 2009, Pub. L. 111-2, §§ 2(4), 3–6, 123 Stat. 5–7 (January 29, 2009), on statutory timing for compensation claims.
+
+### Uniformed service and discriminatory supervisory discipline
+
+#### Staub v. Proctor Hospital, 562 U.S. 411 (2011)
+
+**Docket or dockets:** No. 09-400.
+**Decided:** March 1, 2011.
+
+##### When does a supervisor’s hostility to uniformed service make an employer liable for another officer’s adverse employment decision?
+
+**Holding:** Under 38 U.S.C. § 4311(a) and (c)(1), protected service or status is a motivating factor when a supervisor acting within the scope of employment, or in a manner otherwise attributable to the employer under agency law, takes a service-biased step intending to cause an adverse employment action and that step proximately causes the action. The supervisor must desire the consequence or believe it substantially certain. The employer defeats liability by proving, by a preponderance of the evidence, that it would have taken the same action without the protected service or status.
+
+**Proposition-level authority:** Scalia for seven participating Justices. Thomas joined the judgment only. Kagan took no part.
+
+**Limits and questions not reached:** The supervisor need not wield final authority or singular influence, or receive a delegation to find facts. Merely foreseeing an adverse decision is insufficient. Section 4311 covers initial employment, reemployment, retention, promotion and employment benefits. It protects membership, an application for membership or service, performance of service and an obligation to serve.
+
+**Treatment of earlier authority:** *Faragher v. Boca Raton* ties attribution to the supervisory authority the employer conferred. *Kawaauhau v. Geiger* distinguishes an intended consequence from an intended act. Under *Desert Palace v. Costa*, circumstantial evidence can establish discriminatory motivation. USERRA supplies the same-action defense here.
+
+##### Does an independent investigation break the causal connection to biased discipline, and did the evidence permit the verdict?
+
+**Holding:** An investigation can establish that the employer actually decided on grounds wholly independent of the biased act. Merely reviewing the file or considering additional grounds does not sever causation if the decisionmaker still relied on the biased report and the other grounds did not independently justify the action.
+
+**Proposition-level authority:** Scalia for seven participating Justices. Thomas joined the judgment only. Kagan took no part.
+
+**Material application:** Supervisors hostile to Staub’s reserve duties issued a disciplinary direction and reported its violation. The final decisionmaker relied on that violation. The evidence permitted the jury to find the intent and causal connection required for liability.
+
+**Operative remedy or transition:** The hospital was not entitled to judgment as a matter of law. The Seventh Circuit must decide whether the charge’s failure to explain intent and proximate cause separately prejudiced the hospital. A prejudicial error requires a new trial. Otherwise the verdict may stand, subject to any other preserved ground.

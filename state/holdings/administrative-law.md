@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Administrative Law
 
@@ -298,6 +298,48 @@ For the permitting authority and new-source standard, see [Environmental Law](..
 **Treatment of earlier authority:** *Mead* distinguishes binding delegated lawmaking from a project-specific explanation. *Auer* and *Rapanos* require independent judicial interpretation before crediting the agency’s view. *Arkansas v. Oklahoma* respects supported technical findings while requiring compliance with the standards that govern the discharge.
 
 ### Freedom of Information Act
+
+#### Federal Communications Commission v. AT&T Inc., 562 U.S. 397 (2011)
+
+**Docket or dockets:** No. 09-1279.
+**Decided:** March 1, 2011.
+
+##### Can a corporation claim personal privacy in law-enforcement records under FOIA Exemption 7(C)?
+
+**Holding:** For records or information compiled for law-enforcement purposes, 5 U.S.C. § 552(b)(7)(C) permits withholding to the extent disclosure could reasonably be expected to cause an unwarranted invasion of an individual’s personal privacy. The definition of “person” in § 551(2) does not give corporations a personal privacy interest. An agency cannot weigh the corporation’s own embarrassment or reputational injury under Exemption 7(C).
+
+**Proposition-level authority:** Roberts for all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** Information in corporate records can implicate the personal privacy of identifiable individuals, including employees or owners. Exemption 4 separately protects qualifying trade secrets and privileged or confidential commercial or financial information. Reasonably segregable nonexempt material must be released.
+
+**Operative remedy or transition:** The Third Circuit’s judgment was reversed. The FCC may process CompTel’s request, applying any exemption that covers the particular information. The judgment does not direct release of the whole file.
+
+**Treatment of earlier authority:** *Department of Justice v. Reporters Committee* and *National Archives v. Favish* recognize the privacy of the individual whose life or family is affected. *Department of State v. Ray* concerns the distinct, clearly-unwarranted-invasion standard under Exemption 6.
+
+#### Milner v. Department of the Navy, 562 U.S. 562 (2011)
+
+**Docket or dockets:** No. 09-1163.
+**Decided:** March 7, 2011.
+
+##### Does FOIA Exemption 2 cover operational records whose release might allow circumvention of agency rules?
+
+**Holding:** Under 5 U.S.C. § 552(b)(2), requested information must relate exclusively to rules or practices that the agency ordinarily keeps for its own use and that concern its relationship with employees, such as hiring, pay, leave or discipline. Public interest in a personnel matter does not disqualify it. Internal use by employees and a serious risk of circumvention do not bring operational material within Exemption 2.
+
+**Proposition-level authority:** Kagan for eight Justices. Breyer dissented.
+
+**Material application:** The Navy’s maps and explosives-safety data concerned facility operations. Nothing in their contents concerned conditions of employment.
+
+**Treatment of earlier authority:** *Department of the Air Force v. Rose* left circumvention open. The Court rejected the D.C. Circuit’s broader rule in *Crooker*. *Klamath Water Users* and *FCC v. AT&T* require attention to each exemption’s own statutory threshold.
+
+##### What must the Navy establish to withhold the explosives-safety records under Exemption 7(F)?
+
+**Holding:** The agency must prove that the information was compiled for law-enforcement purposes and that its disclosure could reasonably be expected to endanger any individual’s life or physical safety. The court must independently assess each requirement and order release of every reasonably segregable nonexempt portion.
+
+**Proposition-level authority:** Kagan for eight Justices. Breyer dissented.
+
+**Operative remedy or transition:** The Court reversed withholding under Exemption 2 and remanded for determination of the preserved § 552(b)(7)(F) claim. The mandate leaves the extent of disclosure for the lower court after that determination.
+
+**Treatment of earlier authority:** *Center for National Security Studies v. Department of Justice* permits evidence supporting a defined category and protection of sensitive submissions. *Department of Justice v. Landano* places the burden of justification and segregation on the agency.
 
 #### United States Department of State v. Ray, 502 U.S. 164 (1991)
 
@@ -1364,6 +1406,21 @@ No independently dispositive procedural defect is established; missing documenta
 **Operative remedy or transition:** The California judgment is affirmed, 9-0, without agency or evidentiary remand, a special transition rule or newly ordered agency action. The confined section 85 classification and state-law displacement appear under Business and Commercial Law, National-bank interest classification and interstate permission.
 
 ### Interpretation of agency regulations
+
+#### Chase Bank USA, N.A. v. McCoy, 562 U.S. 195 (2011) — interpretation of former Regulation Z
+
+**Docket or dockets:** No. 09-329.
+**Decided:** January 24, 2011.
+
+For the resulting default-rate disclosure obligation in *Chase Bank USA, N.A. v. McCoy*, No. 09-329, decided January 24, 2011, see [Business and Commercial Law](../HOLDINGS.md#whether-exercising-a-disclosed-power-to-raise-the-interest-rate-after-default-changed-a-credit-term-under-former-regulation-z).
+
+##### What weight the Board’s litigation explanation receives when the original regulation and commentary resolve the question
+
+**Holding:** A court first uses the ordinary tools of construction, including the promulgated text, structure and original commentary. The Board’s invited explanation of former Regulation Z received persuasive weight because it was reasoned and consistent with its earlier statements. The original materials resolved whether a specifically disclosed discretionary increase changed a term, leaving no uncertainty for the Board to resolve with controlling force.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Treatment of earlier authority:** Under *Auer v. Robbins*, a controlling agency construction requires genuine residual uncertainty, delegated authority to resolve it and an authoritative, fair and considered interpretation consistent with governing law and fair notice. *Skidmore v. Swift & Co.* measures persuasive force by the agency’s reasoning. *Ford Motor Credit Co. v. Milhollin* and *Household Credit Services, Inc. v. Pfennig* recognize the Board’s experience and responsibilities under TILA. *Mayo Foundation* concerned delegated statutory choice exercised by a binding rule, a different function from explaining an existing regulation.
 
 #### Auer v. Robbins
 
@@ -2667,6 +2724,37 @@ For Verizon Communications, May 13, 2002, Nos. 00-511, 00-555, 00-587, 00-590 an
 
 **Treatment of earlier authority:** Wisconsin Public Intervenor v. Mortier supplies ordinary state use of authorized subdivisions. Medtronic v. Lohr preserves clause-specific preemption analysis; Geier v. American Honda preserves independently established actual conflict.
 
+### Existing entrance facilities and cost-based telephone interconnection
+
+#### Talk America, Inc. v. Michigan Bell Telephone Co. and Isiogu v. Michigan Bell Telephone Co., 564 U.S. 50 (2011)
+
+**Docket or dockets:** Nos. 10-313 and 10-329.
+**Decided:** June 9, 2011.
+
+**Companion or consolidated matters:** Talk America and the Michigan commissioners sought review of the same Sixth Circuit judgment. One opinion governs both petitions.
+
+##### When must an incumbent supply an existing entrance facility at a cost-based rate?
+
+**Holding:** Under 47 U.S.C. §251(c)(2), an incumbent must provide an existing facility when a requesting carrier uses it as a technically feasible physical link for the two networks to exchange traffic. The incumbent bears the burden of showing that interconnection at the requested point or by the requested method is technically infeasible. The rate under §252(d)(1) must be cost-based, just, reasonable and nondiscriminatory, and may include a reasonable profit.
+
+**Proposition-level authority:** Scalia’s opinion on both questions, unanimous among eight participants. Kagan did not participate.
+
+**Material application:** The FCC withdrew compulsory leasing of these facilities as unbundled network elements under §251(c)(3). A carrier seeking a link solely to carry traffic within its own network cannot compel that lease under the interconnection provision. A facility physically connecting the two networks for mutual exchange remains subject to §251(c)(2) without an impairment showing. Michigan Bell did not dispute that the requested links were feasible.
+
+**Limits and questions not reached:** The Court decided neither whether an incumbent must build a new facility nor the price for any particular link.
+
+**Operative remedy or transition:** Both cases return to the Sixth Circuit to give effect to Michigan’s order requiring access to the existing facilities for interconnection at cost-based rates.
+
+**Treatment of earlier authority:** *AT&T Corp. v. Iowa Utilities Board* applies necessity and impairment criteria to unbundling under the national rules. *Verizon Communications v. FCC* permits cost-based pricing for interconnection.
+
+##### What weight does the FCC’s litigation explanation receive when its published rules and order resolve the issue?
+
+**Holding:** The Act, regulations and published order independently establish the distinction between interconnection and internal carriage. The FCC’s explanation of the two uses carries persuasive weight because it accords with those sources and explains the technical distinction. Its litigation brief creates no obligation.
+
+**Proposition-level authority:** Scalia’s opinion for all eight participants.
+
+**Treatment of earlier authority:** *Auer v. Robbins* and *Chase Bank USA v. McCoy* permit controlling weight only when independent construction leaves genuine uncertainty, Congress delegated that choice, and the responsible agency gives an authoritative, considered and adequately explained answer consistent with governing law and binding judicial constructions, without unfair surprise. *Skidmore v. Swift & Co.* supplies persuasive weight according to reasoning, thoroughness and consistency.
+
 ### Initial agency determination of unresolved country conditions
 
 #### INS v. Ventura, 537 U.S. 12
@@ -3655,3 +3743,22 @@ For damages and election of forum, see [Federal Courts: Immunities and Remedies]
 **Operative remedy or transition:** The Court reversed and remanded for a new certification determination for 1999–2000 using fiscal 1998 figures. If the recalculated disparity exceeds 25 percent, New Mexico cannot offset federal Impact Aid on equalization grounds for that year. The Secretary must address resulting allocations for the plaintiff districts through program procedures.
 
 **Treatment of earlier authority:** Mead and Brand X leave technical administration to the Secretary within the delegation and require courts to enforce Congress’s choice of the unit of comparison.
+
+### Judicial review of Treasury regulations
+
+#### Mayo Foundation for Medical Education and Research v. United States, 562 U.S. 44 (2011) — review of Treasury regulations
+
+**Docket or dockets:** No. 09-837.
+**Decided:** January 11, 2011.
+
+##### Whether binding Treasury regulations receive a distinct tax-specific standard of review
+
+**Holding:** The ordinary framework for delegated rulemaking governs Treasury regulations. A court independently enforces what Congress settled, determines whether Congress authorized Treasury to bind on the point left open and, if Treasury exercised that authority, gives effect to its reasonable choice. Elapsed time, a change of position, a response to litigation or reliance on a general rulemaking grant supplies no independent basis for reduced legal force. Administrative history may bear on the adequacy of Treasury’s explanation.
+
+**Proposition-level authority:** Breyer, joined by Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor. Stone-Zsela joined the separate statutory and classification holdings. Kagan took no part.
+
+**Limits and questions not reached:** This holding concerns binding regulations. It does not determine the persuasive weight of informal guidance.
+
+**Treatment of earlier authority:** *Chevron* and *United States v. Mead Corp.* supply the delegation inquiry. *United States v. Haggar Apparel Co.* applied it to a binding customs rule, and *Atlantic Mutual Insurance Co. v. Commissioner* gave effect to a reasonable Treasury choice within a statutory classification. *National Muffler Dealers Assn. v. United States* no longer supplies an independent test for these regulations. *Rowan Cos. v. United States* and *United States v. Vogel Fertilizer Co.* retain their statutory inquiries, but a general grant of rulemaking power alone cannot support lesser weight under either decision.
+
+For the student-employment exception and its full-time classification in *Mayo*, No. 09-837, January 11, 2011, see [Federal Taxation](../HOLDINGS.md#whether-treasury-may-distinguish-full-time-service-from-service-incidental-to-study-under-the-student-fica-exception).

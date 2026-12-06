@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Business and Commercial Law
 
@@ -993,6 +993,31 @@ The district court's invocation of §3 does not incorporate §§3–4 wholesale 
 
 **Later-authority backlinks:** [Preston v. Ferrer, No. 06-1463, February 20, 2008 — prior adjudication by the Labor Commissioner](../HOLDINGS.md#may-a-state-send-a-whole-contract-licensing-defense-to-an-administrative-officer-before-the-agreed-arbitration).
 
+#### AT&T Mobility LLC v. Concepcion, 563 U.S. 333 (2011)
+
+**Docket or dockets:** No. 09-893.
+**Decided:** April 27, 2011.
+
+##### Whether FAA §2 displaces California’s contract defense to this consumer class waiver
+
+**Holding:** Section 2 permits California to refuse enforcement of a class waiver that effectively shields a business from liability for systematic small consumer losses, if it applies the same contract defense to an equivalent waiver in court. Under California’s rule the pertinent circumstances are a nonnegotiable consumer contract, predictably small individual disputes, and an alleged deliberate scheme to take small sums from many customers. Adhesion alone does not invalidate the waiver.
+
+**Proposition-level authority:** Opinion of the Court (Breyer), joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** AT&T covered costs for nonfrivolous claims and promised at least $7,500 and double attorney’s fees to a claimant who obtained an award above its last written offer. Those incentives operated only for customers who discovered and pursued the charge. They did not preclude California from considering the small losses the company could retain even if it offered each claimant full compensation. The allegation of a deliberate scheme remained to be proved.
+
+**Treatment of earlier authority:** *Doctor’s Associates v. Casarotto* requires equal treatment of arbitration and other contracts. *Ticknor v. Choice Hotels International* permits a court to consider the actual operation of an ordinary defense in the particular bargain. California’s *Discover Bank* rule supplied the factors bearing on practical exculpation in either forum.
+
+##### Whether either individual or class arbitration may be compelled after the nonseverable waiver fails
+
+**Holding:** FAA §4 authorizes a court to compel arbitration according to an enforceable agreement. Where the parties prohibit class arbitration and make their waiver nonseverable, invalidating the waiver leaves the dispute in court. Neither side can compel arbitration on different terms.
+
+**Proposition-level authority:** The same five Justices joined Breyer’s opinion on the contractual consequence.
+
+**Operative remedy or transition:** The Ninth Circuit’s refusal to compel individual arbitration stands. The consumers may seek class certification under Rule 23 in the district court.
+
+**Treatment of earlier authority:** *Stolt-Nielsen v. AnimalFeeds* requires a basis in the parties’ agreement for class arbitration. Here the contract expressly withheld that authority.
+
 ### Arbitration and mandatory first adjudication by a state agency
 
 #### Preston v. Ferrer, 552 U.S. 346 (2008)
@@ -1663,6 +1688,23 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 
 ### Copyright first sale and reimportation
 
+#### Costco Wholesale Corp. v. Omega, S.A., 562 U.S. 40 (2010)
+
+**Docket or dockets:** No. 08-1423.
+**Decided:** December 13, 2010.
+
+##### Whether the first-sale defense covers copies manufactured abroad with the copyright holder’s authority and sold abroad with its consent
+
+**Holding:** When the same copyright proprietor authorizes foreign manufacture of a particular copy and its first sale into ownership abroad, the copy’s owner or a person acting with the owner’s authority may import and dispose of it in the United States without renewed copyright permission. The first-sale limitation in 17 U.S.C. §109(a) qualifies the §106(3) distribution right on which the applicable §602(a) importation claim depends.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Breyer, Roberts and Sotomayor. Kagan took no part.
+
+**Limits and questions not reached:** Ownership permits disposition of the particular copy, without conferring a reproduction right. The import restriction retains force before an authorized first sale and against importers who lack ownership or the owner’s authorization. Separately granted territorial rights were outside the question presented.
+
+**Operative remedy or transition:** The Ninth Circuit must apply the owner’s defense to the watches and enter judgment for Costco on the distribution claim if authorized manufacture, first sale and ownership are undisputed.
+
+**Treatment of earlier authority:** *Quality King Distributors v. L’anza Research International* linked importation to the limited distribution right in a domestic-manufacture round trip. The same statutory relationship covers these authorized foreign-made copies. *Bobbs-Merrill Co. v. Straus* distinguishes a sale into ownership from an effort to retain copyright control of resale.
+
 #### Quality King Distributors, Inc. v. L’anza Research International, Inc.
 
 **Docket or dockets:** No. 96-1470.
@@ -1674,7 +1716,11 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 
 **Proposition-level authority:** Part I of Scalia's opinion of the Court, joined in full by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight Justices adopt the complete owner-or-authorized-person rule and its domestic-manufacture boundary. Stone-Zsela joins the rule only as it concerns reimportation by the lawful owner, giving that narrower proposition nine votes; he does not join the extension to a person authorized by that owner.
 
+**Current-force modification:** Costco Wholesale Corp. v. Omega, S.A., decided December 13, 2010, resolves the foreign-manufacture question for a copy made abroad with the copyright proprietor’s authority and sold into ownership abroad with that same proprietor’s consent. Its owner, or someone the owner authorizes, may import and dispose of the copy in the United States under §109(a). Separate territorial grants and reproduction rights remain outside that extension.
+
 **Limits and questions not reached:** The case concerns domestically manufactured copies sold abroad with permission. Foreign manufacture remains unresolved, as do reproduction, counterfeiting, independent contract duties, trademark confusion, labeling and consumer-protection law. Section 602(a) retains operation for unlawful copies and importers lacking ownership or the owner’s authorization; territorial price preferences create no statutory exception.
+
+**Later-authority backlinks:** [Costco Wholesale Corp. v. Omega, S.A., December 13, 2010 — authorized foreign manufacture and first sale](../HOLDINGS.md#whether-the-first-sale-defense-covers-copies-manufactured-abroad-with-the-copyright-holders-authority-and-sold-abroad-with-its-consent)
 
 ##### The categorical importation judgment cannot stand
 
@@ -1837,6 +1883,27 @@ Related questions in Securities and Exchange Commission v. First Jersey Securiti
 
 For the other questions in Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank, decided 1999-06-23, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
+### Ownership of inventions made under a federal funding agreement
+
+#### Board of Trustees of the Leland Stanford Junior University v. Roche Molecular Systems, Inc., 563 U.S. 776 (2011)
+
+**Docket or dockets:** No. 09-1159.
+**Decided:** June 6, 2011.
+
+##### Can a contractor’s Bayh–Dole election give it an inventor’s title or displace a prior private assignment?
+
+**Holding:** Under 35 U.S.C. §§201(e) and 202(a), a nonprofit or small-business contractor may elect, within a reasonable time after disclosure, to retain against the Government an interest it already owns in an invention conceived or first actually reduced to practice in the funded work. The election is subject to the Act and authorized funding terms. Neither the funding nor the election conveys an inventor’s title to the contractor or defeats an interest previously conveyed to a third party.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Kennedy, Thomas, Roberts, Sotomayor and Kagan.
+
+**Material application:** On the chain of title accepted below, Holodniy promised to assign rights to Stanford, then conveyed an interest to Cetus, Roche’s predecessor. Stanford’s later assignments and election left Roche’s co-ownership defense intact.
+
+**Limits and questions not reached:** The Government retains its statutory license and conditional march-in rights in covered inventions. Section 202(d) permits the agency, after consulting a contractor that declines to elect, to grant an inventor’s request to retain rights. It does not vest original title in the contractor. The Court did not decide the private-law effect or priority of promises and present assignments of future inventions.
+
+**Operative remedy or transition:** The Federal Circuit was affirmed. Stanford could not maintain its infringement suit against Roche on the theory that federal funding displaced Roche’s interest.
+
+**Treatment of earlier authority:** United States v. Dubilier Condenser Corp. distinguishes the inventor’s original title from rights an employer acquires by agreement or employment specifically to invent. In re Cybernetic Services, Inc. looks to the interest conveyed, and its security-interest recording rule supplies no priority here. The Court accepted the chain resulting from the Federal Circuit’s use of FilmTec Corp. v. Allied-Signal Inc. without adopting that court’s private-law rule.
+
 ### Compatible federal fraud remedies do not impair the actual state insurance scheme
 
 #### Humana Inc. v. Forsyth
@@ -1915,6 +1982,31 @@ The Co-Payor action may proceed subject to proof of every RICO element, causatio
 - **Elizabeth v. Pavement Co., 97 U.S. 126:** Preserved. Genuine controlled experimentation remains distinct from ordinary commercial exploitation; no experimental-use question is separately adjudicated here.
 - **Markman v. Westview Instruments:** Its allocation of claim-construction and infringement functions remains intact. It does not itself decide when an invention is on sale.
 - **Warner-Jenkinson Co. v. Hilton Davis Chemical Co.:** Its claim-element and prosecution-history rules remain intact. The present inquiry concerns readiness of the actual claimed invention, without changing those rules.
+
+### Proof of patent invalidity and prior art the examiner did not consider
+
+#### Microsoft Corp. v. i4i Limited Partnership, 564 U.S. 91 (2011)
+
+**Docket or dockets:** No. 10-290.
+**Decided:** June 9, 2011.
+
+##### What burden applies to disputed facts underlying invalidity, including those the examiner did not consider?
+
+**Holding:** In a civil challenge to an issued patent, 35 U.S.C. §282 requires clear and convincing evidence of disputed facts necessary to establish invalidity, including facts based on evidence the examiner never considered. The court decides legal questions independently.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for seven participating Justices on the statutory rule and the jury instruction below. Thomas concurred in the judgment only. Roberts did not participate.
+
+**Treatment of earlier authority:** *Radio Corp. of America v. Radio Engineering Laboratories* supplied the established quantum of proof incorporated in §282. *KSR International v. Teleflex* applied that burden to facts bearing on obviousness. It applies equally at trial to facts supporting the on-sale defense. *Amazon.com v. Barnesandnoble.com* concerned the different showing needed to defeat preliminary relief.
+
+##### How may the factfinder weigh previously unseen evidence, and what instruction did Microsoft preserve?
+
+**Holding:** Evidence the examiner lacked may weaken the factual basis for issuing the patent and help the challenger meet the same burden. On a proper request supported by the evidence, a trial judge may instruct jurors to determine whether the examiner lacked material evidence and what additional weight it deserves. The judge retains discretion over the instruction and its terms.
+
+**Proposition-level authority:** Stone-Zsela’s seven-Justice opinion.
+
+**Material application:** Microsoft preserved its request for a lower burden, but its first request for an evidentiary-weight instruction came in reply on appeal. It was not entitled to a new trial on that ground.
+
+**Treatment of earlier authority:** *Pfaff v. Wells Electronics* required a commercial offer of the claimed invention in the United States before the statutory cutoff and readiness for patenting by then. An enabling description can establish readiness without a working prototype. The parties agreed on the timing of the S4 sale. Under *Markman v. Westview Instruments*, the judge construed the claim, while whether S4 contained the claimed invention was for the factfinder.
 
 ### Part I-A — Business use supplies no separate exclusion
 
@@ -3285,6 +3377,33 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 - **Chevron U.S.A. v. Natural Resources Defense Council:** Applied within those actual authority and statutory limits to the reasonable regulatory choice.
 - **Smiley v. Citibank:** Distinguished as a construction of national-bank interest. That statute's category does not determine the TILA finance-charge category.
 
+### Knowledge and deliberate avoidance in active patent inducement
+
+#### Global-Tech Appliances, Inc. v. SEB S.A., 563 U.S. 754 (2011)
+
+**Docket or dockets:** No. 10-6.
+**Decided:** May 31, 2011.
+
+##### What conduct and knowledge must a patentee establish for active inducement under 35 U.S.C. §271(b)?
+
+**Holding:** The patentee must prove by a preponderance that another person directly infringed, that the defendant affirmatively acted with the intent to bring about the infringing acts, and that the defendant knew those acts infringed the patent. Knowledge that the acts would occur is insufficient.
+
+**Proposition-level authority:** Thomas’s opinion for eight Justices. Kennedy agreed in dissent that knowledge of the acts’ infringing character is required.
+
+**Treatment of earlier authority:** Aro Manufacturing Co. v. Convertible Top Replacement Co. required knowledge of the patent and infringement for contributory infringement under §271(c). The common origin of the two indirect-liability provisions supports applying that knowledge requirement under §271(b). MGM Studios Inc. v. Grokster, Ltd. illustrates affirmative encouragement in copyright, while the Patent Act governs the requisite knowledge here.
+
+##### When can deliberate avoidance satisfy the inducer’s knowledge requirement, and was the proof sufficient?
+
+**Holding:** The knowledge requirement is met if the inducer subjectively believed infringement was highly probable and deliberately took steps to avoid confirming it. Deliberate indifference to a risk, negligence in failing to investigate, or copying alone is insufficient. A genuine belief in noninfringement defeats the subjective element.
+
+**Proposition-level authority:** Thomas’s opinion for eight Justices. Kennedy dissented from treating deliberate avoidance as knowledge and from affirmance on this record.
+
+**Material application:** A rational jury could infer both elements before direct notice from Pentalpha’s copying the working design of an unmarked foreign fryer for the U.S. market, its executive’s knowledge that U.S. marking was not required abroad, and its withholding the source of the design from the lawyer conducting its U.S. patent search.
+
+**Limits and questions not reached:** The preserved challenge concerned sufficiency. No instruction objection had been pursued in the Federal Circuit, and the Court found no exceptional reason to consider one.
+
+**Operative remedy or transition:** The evidence supported affirmance of the inducement verdict under the correct standard despite the Federal Circuit’s use of deliberate indifference.
+
 ### Patent exhaustion on sale of components embodying an invention
 
 #### Quanta Computer, Inc. v. LG Electronics, Inc., 553 U.S. 617 (2008)
@@ -3340,6 +3459,33 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 **Operative remedy or transition:** The judgment imposing a no-confusion defense burden is vacated. Ordinary summary-judgment rules govern the actual presentation and disputes under each statutory requirement. Undisputed proof of the complete defense requires protection of that particular fair use; otherwise ordinary proceedings determine the conditions and relief.
 
 **Treatment of earlier authority:** Park ’N Fly, Inc. v. Dollar Park and Fly, Inc. preserves incontestability subject to express statutory defenses. Qualitex Co. v. Jacobson Products Co., March 28, 1995, and TrafFix Devices, Inc. v. Marketing Displays, Inc., March 20, 2001, preserve statutory limits independent of source-identifying value; functionality doctrine is unchanged.
+
+### Continued marketplace services and contributory trademark infringement
+
+#### Tiffany (NJ) Inc. v. eBay Inc.
+
+**Docket or dockets:** No. 10-300.
+**Decided:** May 31, 2011.
+
+##### When does continuing to supply a marketplace service to an infringing seller create trademark liability?
+
+**Holding:** The trademark owner must prove by a preponderance that a seller infringed, the marketplace operator could interrupt the use of its service for that infringement, and it continued the assistance after concrete information gave it knowledge or reason to know of identifiable infringement. Control and awareness that some goods are counterfeit do not suffice.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion for the Court.
+
+**Treatment of earlier authority:** Inwood Laboratories, Inc. v. Ives Laboratories, Inc. extends from the continued supply of goods to a controlled service through which the seller infringes. Tiffany invoked continued supply, leaving Inwood’s distinct inducement ground outside the claim. Hard Rock Cafe Licensing Corp. v. Concession Services, Inc. provides a persuasive marketplace analogy for practical control and deliberate avoidance.
+
+##### What notice of particular infringement requires a marketplace operator to respond?
+
+**Holding:** A transaction, an identified seller’s ongoing trafficking, or repeated reliable reports of that seller’s counterfeiting may supply the requisite knowledge or reason to know. Formal notice or a separate listing number for each recurrence is unnecessary. Removing a listing while continuing to serve a known repeat infringer may be continued supply. An operator cannot deliberately avoid confirmation of suspected particular infringement.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion for the Court.
+
+**Material application:** The legal standard received independent review. The trial findings that eBay promptly removed reported listings, sanctioned repeat sellers and neither avoided particular information nor continued to assist an identified ongoing infringer were not clearly erroneous. General knowledge of counterfeits, profits and removal power in a market also carrying genuine resales did not require screening every listing.
+
+**Limits and questions not reached:** The judgments on direct infringement, dilution and false advertising were outside the grant.
+
+**Operative remedy or transition:** The judgment for eBay on contributory infringement was affirmed.
 
 ### Laches in petitions to cancel a disparaging trademark registration
 
@@ -3486,6 +3632,56 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 
 **Treatment of earlier authority:** Swierkiewicz v. Sorema N.A. separates evidentiary proof from modest notice pleading without excusing a legally adequate account of the substantive claim.
 
+### Classwide reliance and fraud-caused loss in securities actions
+
+#### Erica P. John Fund, Inc. v. Halliburton Co., 563 U.S. 804 (2011) — common reliance and loss causation
+
+**Docket or dockets:** No. 09-1403.
+**Decided:** June 6, 2011.
+
+For the duty to resolve actual certification issues and the remand, see [Federal Courts](../HOLDINGS.md#could-the-district-court-deny-class-certification-solely-for-lack-of-proof-that-a-corrective-disclosure-caused-loss).
+
+##### Must securities purchasers show a fraud-caused loss to invoke the market-price presumption of reliance at certification?
+
+**Holding:** A purchaser invoking Basic’s rebuttable presumption at class certification need not show that later disclosure of the truth caused an economic loss. When the predicates for common reliance are established, purchases on an efficient market after a public misstatement and before correction may support reliance through the market price without individual proof that each buyer read the statement.
+
+**Proposition-level authority:** Breyer’s unanimous opinion for the Court.
+
+**Limits and questions not reached:** To recover, purchasers must ultimately prove by a preponderance that the fraud proximately caused actual loss under 15 U.S.C. §78u-4(b)(4). Price inflation at purchase or a later price decline alone does not establish that connection. Neither one corrective announcement nor a particular economic study is indispensable.
+
+**Treatment of earlier authority:** Basic Inc. v. Levinson permits common, rebuttable proof of reliance through price in an efficient market. Dura Pharmaceuticals, Inc. v. Broudo requires proof of fraud-caused economic loss, a distinct element that does not condition use of Basic.
+
+### Securities disclosures about adverse drug events and pleading scienter
+
+#### Matrixx Initiatives, Inc. v. Siracusano, 563 U.S. 27 (2011)
+
+**Docket or dockets:** No. 09-1156.
+**Decided:** March 22, 2011.
+
+##### Whether the absence of statistically significant evidence of causation defeats a claim that undisclosed adverse-event reports made an issuer’s statements misleading
+
+**Holding:** Under §10(b) of the Exchange Act and Rule 10b-5(b), reports of adverse drug events can be material without statistically significant evidence of causation if their source, content and context make it substantially likely that a reasonable investor would regard them as significantly altering the total mix of available information. An issuer that speaks must disclose the material facts needed to keep its statements from misleading investors. Materiality alone creates no duty to publish every report.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Material application:** The complaint connected clinicians’ reports of loss of smell, a planned scientific presentation and litigation to assurances about safety and projected growth for the product responsible for most of Matrixx’s sales. Those allegations sufficed at the pleading stage.
+
+**Treatment of earlier authority:** *TSC Industries, Inc. v. Northway, Inc.* supplies the reasonable-investor and total-mix standard. *Basic Inc. v. Levinson* applies it to uncertain developments and forecloses a rigid statistical cutoff here.
+
+##### Whether the complaint pleaded the strong inference of scienter required for the challenged statements and omissions
+
+**Holding:** For each challenged act or omission, Exchange Act §21D(b)(2) requires particularized allegations that, considered together in light of the responsible speaker’s knowledge at the time, support a cogent inference of culpability at least as compelling as the plausible innocent explanation. The allegations concerning management’s response to specific medical reports and its public assurances satisfied that requirement.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous.
+
+**Material application:** The allegations that management learned of particular concerns, objected to naming Zicam in a presentation and then publicly discounted the link supported the inference even allowing for reasonable doubt about causation. Receipt of a warning or its materiality alone would not establish scienter.
+
+**Limits and questions not reached:** The parties assumed that deliberate recklessness sufficed. The Court did not determine the minimum culpability §10(b) requires or whether the investors would prove liability or loss.
+
+**Operative remedy or transition:** The Ninth Circuit’s reinstatement of the claims against Matrixx and its officers was affirmed.
+
+**Treatment of earlier authority:** *Tellabs, Inc. v. Makor Issues & Rights, Ltd.* requires comparison of culpable and innocent explanations of the allegations taken together. That comparison is distinct from materiality.
+
 ### Pleading the required state of mind in private securities actions
 
 #### Tellabs, Inc. v. Makor Issues & Rights, Ltd., 551 U.S. 308 (2007)
@@ -3568,6 +3764,41 @@ For jurisdiction over the petition despite the disputed agreement, see *Sarhank 
 **Proposition-level authority:** Part III of Kennedy’s opinion, joined by Stevens, Scalia, Souter, Thomas, Ginsburg and Roberts. Stone-Zsela joined both substantive parts and the remand, but voted to reverse the dismissals.
 
 **Operative remedy or transition:** The Court vacated the judgment as to both suppliers, 7–1, and remanded, 8–0, for separate review of the pleadings and preserved independent objections. Liability and pleading sufficiency remain undecided.
+
+### Fund prospectuses, affirmative assistance and control-person liability
+
+#### Janus Capital Group, Inc. v. First Derivative Traders, 564 U.S. 135 (2011)
+
+**Docket or dockets:** No. 09-525.
+**Decided:** June 13, 2011.
+
+##### Who makes a fund’s prospectus statements, and when does an adviser make a separate statement?
+
+**Holding:** Under Rule 10b-5(b), a person makes a statement by issuing it under that person’s own authority or adopting it as that person’s own communication. A fund retaining final authority over content and whether and how to issue its prospectus makes the statements in the filing. Another person may make a separate assertion by publicly accepting responsibility for those words. Naming the speaker when the original statement appears is one way to establish responsibility. Public adoption may also be shown without it.
+
+**Proposition-level authority:** Thomas’s opinion on all three questions and the mandate, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
+
+**Material application:** The fund filed in its own name. Its adviser’s drafting and management work, alleged administration of a contrary trading policy, and distribution of the fund’s identified prospectuses on a shared website did not establish that the adviser made the filed statements.
+
+**Treatment of earlier authority:** *Wright v. Ernst & Young* distinguishes private approval from the defendant’s own public assertion. The distinction applies to fund advisers.
+
+##### What must private investors allege against someone who assisted another speaker’s fraud?
+
+**Holding:** Private §10(b) liability may rest on affirmative, substantial assistance to an underlying fraud if the assistant knew or severely recklessly disregarded both the deception and its own assisting role. Investors must plead reliance on the underlying fraud and resulting economic loss, with particular allegations of each defendant’s acts and a culpable inference, on the allegations as a whole, at least as compelling as a plausible innocent account. Investors need not have known the assistant’s identity.
+
+**Proposition-level authority:** Thomas’s five-Justice opinion.
+
+**Limits and questions not reached:** The purchasers of parent-company stock must connect their own loss to revelation of the fraud, including the effect of withdrawals on those shares. The Court did not decide whether they presented or adequately pleaded the assistance claim.
+
+**Treatment of earlier authority:** *Central Bank of Denver v. First Interstate Bank* preserves the private assistance claim despite the SEC’s enforcement authority under §20(e). *Stoneridge Investment Partners v. Scientific-Atlanta* permits reliance on the principal fraud despite concealed assistance. *Basic v. Levinson* permits rebuttable market reliance when a material public deception affected the price in an efficient market and the investor traded before disclosure of the truth. *Tellabs v. Makor Issues & Rights* requires comparative evaluation of scienter, including the ordinary-professional-services explanation here. Under *Dura Pharmaceuticals v. Broudo*, price inflation at purchase or a later decline alone does not establish loss causation.
+
+##### What must be established before control-person liability may be imposed on the adviser’s parent?
+
+**Holding:** Section 20(a) requires an underlying violation by a person the defendant controlled. A controller may defend by establishing good faith and that it did not directly or indirectly induce the violation.
+
+**Proposition-level authority:** Thomas’s five-Justice opinion.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment was vacated. The lower courts must evaluate any properly presented separate assertion by the adviser or culpable assistance on its own elements, apply ordinary preservation and pleading rules to any proposed amendment, and reconsider the parent’s liability in light of any surviving violation by the adviser.
 
 ### Private securities fraud and the location of the transaction
 
@@ -3803,3 +4034,22 @@ For Grokster's current-version evidence and cross-motion ruling, No. 04-480, dec
 **Operative remedy or transition:** The judgment was vacated for reconsideration of summary judgment. Trial requires a genuine dispute of material fact. In the security holder’s action on its behalf, the fund may recover actual damages caused by breach only from a recipient of the compensation, up to the amount that recipient received. No damages are available for a period more than one year before suit.
 
 **Treatment of earlier authority:** *Burks v. Lasker* recognizes the independent directors’ primary role in reviewing the advisory relationship and supports giving their informed judgment appropriate weight.
+
+### Notice of default interest rates under former Regulation Z
+
+#### Chase Bank USA, N.A. v. McCoy, 562 U.S. 195 (2011) — notice of a default-rate increase
+
+**Docket or dockets:** No. 09-329.
+**Decided:** January 24, 2011.
+
+For the weight of the Board’s interpretation of its own rule in *Chase Bank USA, N.A. v. McCoy*, No. 09-329, decided January 24, 2011, see [Administrative Law](../HOLDINGS.md#what-weight-the-boards-litigation-explanation-receives-when-the-original-regulation-and-commentary-resolve-the-question).
+
+##### Whether exercising a disclosed power to raise the interest rate after default changed a credit term under former Regulation Z
+
+**Holding:** When the agreement adequately disclosed the default triggers, rate bounds and power to apply a higher rate to an existing balance, an issuer could exercise discretion within those terms without giving a change-in-terms notice under former §226.9(c). A general power to change rates without specific terms does not suffice. The increase need not be automatic.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Limits and questions not reached:** Former §226.6(a)(2) required disclosure of each periodic rate that might apply. Former §226.9(c)(1) required written notice to potentially affected consumers for a change to a term subject to disclosure or an increase in the required minimum periodic payment. The ordinary lead time was fifteen days. The consumer’s agreement to the change, or a default- or delinquency-based increase in a periodic rate or other finance charge, allowed shorter notice, still before the effective date. Section 226.9(c)(2) separately excused notice of other changes resulting from delinquency or default and expressly excepted increases in a periodic rate or other finance charge from that exemption.
+
+**Operative remedy or transition:** The Court reversed and remanded. McCoy could not recover for lack of advance notice solely because Chase applied its disclosed provision. The later forty-five-day regime governs only transactions within its own effective period.

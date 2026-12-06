@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2009
-**Processed through:** June 29, 2010, after all 128 completed OT2009 Court events and one admitted source.
-**Edition:** December 4, 2026
+**Last completed October Term:** 2010
+**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
+**Edition:** December 5, 2026
 
 ## Constitutional Structure
 
@@ -1428,6 +1428,27 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 - Stirone v. United States, 361 U.S. 212: supplies the grand-jury allegation boundary invoked against substituting trial proof for a necessary indictment allegation; the renewed objection remains conditional and is not decided after affirmance on another sufficient ground.
 - Russell v. United States, 369 U.S. 749: supplies the grand-jury allegation boundary invoked against curing omission of a necessary offense allegation through later proof; that conditional indictment objection is left unresolved because the commerce ground is sufficient.
 
+### Interstate sales and later local possession of body armor
+
+#### Alderman v. United States, 565 F.3d 641 (judgment below)
+
+**Docket or dockets:** No. 09-1555.
+**Decided:** June 20, 2011.
+
+##### Does a lawful interstate sale of body armor give Congress power to punish a violent felon’s later local possession of it?
+
+**Holding:** A prior interstate sale brings the vest within the definition of body armor in 18 U.S.C. §921(a)(35). To punish later noneconomic possession under §931(a), the Government must also identify a present connection between the conduct charged and interstate commerce. That connection may rest on the need to include the class of possession in an otherwise valid interstate regulation, or on demonstrated substantial interstate effects beyond the reasonable control of the affected States. The article’s commercial history alone supplies neither.
+
+**Proposition-level authority:** Chief Justice Stone-Zsela wrote for the Court, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** Three years after a California manufacturer sold the vest to a Washington distributor, Alderman wore it in Washington. His plea established possession and a qualifying conviction. It did not connect him to interstate acquisition, transportation or resale. The Government showed neither how exempting this class of possession would materially impair the purchase restriction nor how the class caused substantial cross-border harm. The public costs of violence could not supply the missing connection.
+
+**Limits and questions not reached:** The judgment reaches this possession count. An interstate sale or shipment to a prohibited recipient remains within Congress’s power because the transaction itself crosses a border.
+
+**Operative remedy or transition:** The Court reversed and remanded. The Ninth Circuit must direct the district court to vacate the conviction, dismiss the §931 possession count and remove any sentence attributable to it.
+
+**Treatment of earlier authority:** *United States v. Lopez* requires a constitutional connection before a court aggregates effects. *National Association of Home Builders v. Babbitt* identifies when a local class impairs an interstate regulation or produces a substantial interstate spillover. *Bishop* and *Stokes* involved forcible interference with vehicles used as instrumentalities of commerce. *Rybar* concerned possession of the very machinegun stock whose addition to the market Congress prohibited, and *Raich* concerned local production of the same fungible drug Congress regulated. *Scarborough* construed a firearm statute’s commerce language and did not decide the constitutional issue here.
+
 ### Federal power to provide for civil commitment at the end of lawful criminal custody
 
 #### United States v. Comstock, 560 U.S. 126 (2010)
@@ -1666,6 +1687,25 @@ For the other questions in this decision, see Federal Taxation — Federal oblig
 
 - Texas v. New Mexico, 462 U.S. 554 (1983): applies the actual Compact obligation and protected entitlement as the basis for adjudication; failure to prove this claimed injury creates no general immunity for downstream development.
 
+#### Montana v. Wyoming, 563 U.S. 368 (2011)
+
+**Docket or dockets:** No. 137, Original.
+**Decided:** May 2, 2011.
+
+##### Whether Article V(A) of the Yellowstone River Compact preserves downstream return flows from less efficient irrigation
+
+**Holding:** An appropriator whose right Article V(A) preserved as of January 1, 1950 may use the same lawful diversion at the same point to irrigate the same land more efficiently for the same agricultural purpose. A resulting increase in consumption and corresponding loss of return flow to Montana, even if proved, do not alone establish an enlargement of the right or a breach by Wyoming.
+
+**Proposition-level authority:** Opinion and order of the Court (Ginsburg), joined on both the appropriative-law and compact-text grounds by Stone-Zsela, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Scalia dissented and Kagan did not participate.
+
+**Material application:** A junior appropriator may challenge an injurious enlargement of an earlier right. The usual protection against injury applies to a change in diversion point, place of use or purpose. Both States’ law allows reuse of water while the irrigator retains control. A downstream right to appropriate water after it returns to the stream carries no entitlement to continued releases from the same fields. Article II(H) identifies beneficial use by useful depletion without fixing a permanent ceiling at historical consumption. Article II(G) separately defines diversion, and Article V(B) separately apportions supplemental and remaining unappropriated supplies. Neither gives Montana the asserted return-flow entitlement.
+
+**Limits and questions not reached:** The Court accepted reduced downstream flows for purposes of the pleading. It decided only the States’ rights on the efficiency allegation. It did not adjudicate individual rights, the new-acreage, storage or groundwater claims, or Montana’s separate exception concerning curtailment of its later uses.
+
+**Operative remedy or transition:** The Court overruled Montana’s first exception and dismissed the efficiency theory alone. It retained original jurisdiction and returned the remaining matters to the Special Master.
+
+**Treatment of earlier authority:** *Nebraska v. Wyoming* requires an established entitlement before the Court may enforce an interstate allocation. *Kansas v. Colorado* enforced an express depletion restriction in the Arkansas River Compact. Its historical-use benchmark does not govern under the different Yellowstone language.
+
 ### Legislative punishment and land-use regulation
 
 #### Ambassador Books & Video, Inc. v. City of Little Rock
@@ -1691,6 +1731,25 @@ For the other questions in this decision, see First Amendment — Adult-business
 - O’Brien — individual motive evidence alone does not conclusively characterize the enactment; the independent punishment inquiry remains.
 
 ### Motor-vehicle safety and common-law preemption
+
+#### Williamson v. Mazda Motor of America, Inc., 562 U.S. 323 (2011)
+
+**Docket or dockets:** No. 08-1314.
+**Decided:** February 23, 2011.
+
+##### Whether Standard 208’s rear inner-seat belt options preempted a state claim challenging the choice of a lap-only belt
+
+**Holding:** Federal permission to choose between restraint designs leaves a common-law duty enforceable unless compliance with both duties is impossible or the state duty would defeat a significant federal objective served by preserving the choice. Under the 1989 version of Standard 208, a manufacturer could install a lap-and-shoulder belt in the rear inner seat. Preserving the lap-only alternative did not serve an objective that a state design claim would frustrate.
+
+**Proposition-level authority:** Breyer, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor. Thomas concurred only in the judgment. Kagan took no part.
+
+**Material application:** Installation cost principally explained the decision against requiring the shoulder belt nationally in these seats. Cost can bear on a regulatory objective, but the cost of imposing a national minimum alone did not show a federal objective of keeping some lap-only belts in use.
+
+**Limits and questions not reached:** Former 15 U.S.C. §1392(d) required an identical state standard for the same aspect of performance while permitting higher requirements for vehicles or equipment procured for governmental use. Former §1397(k) separately preserved common-law liability despite federal compliance. The grant excluded the warning question.
+
+**Operative remedy or transition:** The judgment dismissing the design claim was reversed and the case remanded. The family must still prove breach, causation and damages under California law.
+
+**Treatment of earlier authority:** *Geier v. American Honda Motor Co.* permits proof of an actual conflict despite the common-law saving clause. The deliberately varied passive-restraint program there served development and public acceptance. The inner-seat option here served no comparable purpose.
 
 #### Freightliner Corp. v. Myrick
 
@@ -5276,6 +5335,26 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 **Treatment of earlier authority:** *Dowhal* involved the FDA’s definitive rejection of the particular warning a state claim would require. *Geier* involved a federal policy deliberately preserving options the state duty would foreclose. *Altria* requires examination of the duty the state actually imposed.
 
+#### PLIVA, Inc. v. Mensing, 564 U.S. 604 (2011)
+
+**Docket or dockets:** Nos. 09-993, 09-1039 and 09-1501.
+**Decided:** June 23, 2011.
+**Companion or consolidated matters:** *PLIVA, Inc. v. Mensing*, No. 09-993, and *Actavis Elizabeth, LLC v. Mensing*, No. 09-1039, concern the same Minnesota claims. *Actavis, Inc. v. Demahy*, No. 09-1501, concerns a Louisiana claim. One opinion governs all three dockets.
+
+##### When does the federal requirement of matching generic labeling displace a state duty to give a stronger drug warning?
+
+**Holding:** A generic manufacturer invoking impossibility must prove that, at the time of exposure, the particular warning state law required differed from the approved reference warning and federal law gave the manufacturer no independent authority to deliver it. Under the pre-2007 labeling regime, a manufacturer could ask the FDA to coordinate a stronger common warning. Permission to ask did not allow the manufacturer to give that warning pending approval, and the defense requires no proof that the FDA would have refused a request. If federal law already required adoption of the stronger reference warning, the duty to match it cannot establish impossibility.
+
+**Proposition-level authority:** Thomas’s opinion for the Court in all three cases, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
+
+**Material application:** The Minnesota and Louisiana claims each called for a stronger warning of tardive dyskinesia during the patient’s use of generic metoclopramide. Under 21 U.S.C. §355(j) and the governing FDA regulations, differences attributable to different manufacturers or an approved difference in the drug did not permit a different risk warning. A changes-being-effected supplement could implement an approved reference change. Neither that procedure nor a separate letter to prescribers authorized unilateral delivery of a stronger warning. Reporting adverse events did not itself warn the patients as state law required.
+
+**Limits and questions not reached:** Federal safety-reporting duties remain subject to federal enforcement. The Court decided the pleaded claims against generic manufacturers under the law governing the exposures. It did not determine the warnings’ adequacy, individual injury causation or how the FDA would have responded to an earlier request.
+
+**Operative remedy or transition:** The Court reversed both appellate judgments. On remand the Eighth Circuit must apply the defense to Mensing’s claims in Nos. 09-993 and 09-1039 and the Fifth Circuit to Demahy’s claim in No. 09-1501, insofar as each required a warning stronger than the approved reference warning.
+
+**Treatment of earlier authority:** *Wyeth v. Levine* places the burden on the manufacturer and requires clear evidence of federal rejection when the manufacturer already has authority to strengthen its label. Its rejection inquiry does not govern a change requiring prior coordinated action. *Williamson v. Mazda Motor of America* concerned a federally permitted design choice. *Bruesewitz v. Wyeth* construed an express vaccine-injury defense. Here the operative conflict is between the two warning duties.
+
 ### Pesticide duties and clause-specific federal preemption
 
 #### Bates v. Dow Agrosciences LLC, 544 U.S. 431 — FIFRA and state pesticide duties
@@ -5619,6 +5698,27 @@ For the treaty's domestic effect and the disposition of the state application in
 
 **Operative remedy or transition:** The Court reversed the Kentucky Court of Appeals and remanded. The governmental-debt preference supplies no ground for the class’s requested refunds or prospective relief.
 
+### Dormant Commerce Clause limits on licensing and pricing interstate loans
+
+#### Mills v. Midwest Title Loans, Inc.
+
+**Docket or dockets:** No. 09-1325.
+**Decided:** March 21, 2011.
+
+##### Whether Indiana may require its license and impose its price ceiling on title loans made in person in Illinois to Indiana residents
+
+**Holding:** When a borrower travels to another State and the lender makes and funds the loan there in person, the Commerce Clause bars the borrower’s State from fixing the price of that transaction or conditioning the loan’s enforceability on its own license. Solicitation and collateral recovery in the borrower’s State do not give that State authority over the terms of the out-of-state closing.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), joined by Stone-Zsela, Kennedy, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** Midwest solicited Indiana residents and used Indiana liens, repossessions and auctions. The borrowers signed the agreements, delivered their title documents and spare keys, and received the lender’s checks in Illinois. Indiana’s ceiling would require refunds of excess charges and its licensing law would impair the lender’s right to enforce the loans. No conflicting Illinois price mandate was necessary.
+
+**Limits and questions not reached:** Indiana retains authority over conduct there, including solicitation and recovery of collateral. The Court did not decide which State’s law governs a borrower’s private suit.
+
+**Operative remedy or transition:** The permanent injunction against enforcement of both requirements for Midwest’s specified Illinois loans was affirmed.
+
+**Treatment of earlier authority:** *Healy v. Beer Institute* and *Brown-Forman Distillers Corp. v. New York State Liquor Authority* apply to a direct price command even without a price tied to another State. *Pharmaceutical Research and Manufacturers of America v. Walsh* concerned bargaining pressure. *National Electrical Manufacturers Association v. Sorrell* and *Star Scientific, Inc. v. Beales* concerned obligations triggered by local sales. *Quill Corp. v. North Dakota* and *Capital One Bank v. Commissioner of Revenue* recognize tax nexus from local market activity without locating the credit transaction there. *Pike v. Bruce Church, Inc.* continues to govern incidental burdens of evenhanded local regulation.
+
 ### Congressional protection against religious discrimination in discretionary zoning
 
 #### County of Sutter v. Guru Nanak Sikh Society of Yuba City, 456 F.3d 978 (judgment below)
@@ -5654,3 +5754,22 @@ For the substantial burden and permit injunction, see [First Amendment](../HOLDI
 **Operative remedy or transition:** The Court reversed the declaration permitting use of full appraised value. Before ordering the Attorney General to approve the proposed bonds, Guam’s courts must apply the ceiling to the debt they would create.
 
 For the timeliness of direct review, see [Federal Courts](../HOLDINGS.md#time-for-review-after-withdrawal-of-territorial-appellate-jurisdiction), this case, No. 06-116, March 27, 2007.
+
+### Federal vaccine law and state design-defect claims
+
+#### Bruesewitz v. Wyeth LLC, 562 U.S. 223 (2011)
+
+**Docket or dockets:** No. 09-152.
+**Decided:** February 22, 2011.
+
+##### Whether the federal vaccine statute bars strict-liability and negligent-design claims based on a safer alternative design
+
+**Holding:** For a covered vaccine administered after October 1, 1988, §22(b)(1) of the National Childhood Vaccine Injury Act bars state damages claims against the manufacturer for injury or death caused by a side effect attributed to the vaccine’s design. Where the vaccine was properly prepared and accompanied by proper directions and warnings, the manufacturer need not prove that a different design could not have avoided the harm. The bar applies to strict liability and negligent design alike.
+
+**Proposition-level authority:** Scalia, joined by Kennedy, Thomas, Breyer and Roberts. Kagan took no part.
+
+**Limits and questions not reached:** Rejection of a compensation judgment leaves civil claims for faulty preparation or improper directions or warnings subject to their own requirements. The separate §22(b)(2) warning presumption requires proof of material compliance with applicable federal drug and licensing requirements relating to the vaccine and injury. It may be overcome by proof of fraud or intentional and wrongful withholding of information from the Secretary during approval, intentional and wrongful withholding of safety or efficacy information after approval, or clear and convincing evidence of lack of due care despite compliance. Section 22(c) separately bars liability based solely on failure to warn the injured recipient or the recipient’s legal representative directly. The Court adjudicated the two design theories alone.
+
+**Operative remedy or transition:** Summary judgment for Wyeth stands on both design theories.
+
+**Treatment of earlier authority:** *Wyeth v. Levine* required actual conflict to displace the drug-warning duty at issue there. Congress supplied an express vaccine defense here. FDA approval by itself establishes neither conflict nor the scope of that defense. *Shalala v. Whitecotton* governs proof under the Vaccine Injury Table, a question distinct from the scope of a later civil action.
