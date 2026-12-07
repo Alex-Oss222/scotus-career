@@ -82,7 +82,7 @@ Scalia, Kennedy, Thomas and Roberts reverse in both dockets and restore judgment
 
 **Departure and limits.** Review on the merits replaces a historical denial with no merits precedent. The four who would uphold the displays reject the panel’s attribution on the actual control evidence. Those who would affirm liability require actual continuing official presentation under Buono and Robinson rather than presuming that privately chosen crosses on public land are unconstitutional. No provisional Associate disposition changes. No certiorari vote is transferred. Comparative research cutoff April 24, 2012.
 
-**Historical departure:** The historical denial supplied no merits judgment. On the scheduled merits review Ginsburg, Breyer, Sotomayor and Kagan find official identification by the authorized badge, while Scalia, Kennedy, Thomas and Roberts distinguish the identification of the trooper from adoption of his family?s chosen symbol.
+**Historical departure:** The historical denial supplied no merits judgment. On the scheduled merits review Ginsburg, Breyer, Sotomayor and Kagan find official identification by the authorized badge, while Scalia, Kennedy, Thomas and Roberts distinguish the identification of the trooper from adoption of his family’s chosen symbol.
 
 ### Compatibility, opinion form and assignment
 

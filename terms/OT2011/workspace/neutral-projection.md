@@ -81,7 +81,7 @@ Since October 7, 1991, the Circuit Justice refers an application for interim rel
 
 ## Open proceedings
 
-Standing State carries eleven proceedings forward from OT2010. Each remains open at the stage below. All 29 additional grants have received merits decisions. Their identifier cells preserve the supplied lower-court citations and any lower-court docket numbers. [Standing State docket](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up)
+Standing State carries eleven proceedings forward from OT2010. Each remains open at the stage below. All 29 additional grants have been decided. Their identifier cells preserve the supplied lower-court citations and any lower-court docket numbers. [Standing State docket](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up)
 
 | Carried matter | Stage at opening under Standing State | OT2011 scheduling |
 | --- | --- | --- |

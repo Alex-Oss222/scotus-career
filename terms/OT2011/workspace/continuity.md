@@ -2237,7 +2237,7 @@ In rows 1–42, the neutral participation field says “No case-specific disqual
 
 Since October 7, 1991, the Circuit Justice refers an application for interim relief in an inventory matter to the full Court. The order names the referring Justice and the participating majority decides relief. Under the October 2, 1995 practice, the Circuit Justice or designated substitute may take necessary temporary action pending that decision. Each participating Justice gives a signed explanation of a Court action deciding relief, and the Circuit Justice explains the final disposition even in dissent. The Chief Justice or designated substitute certifies the action for issuance. Other applications follow ordinary Circuit Justice practice. [Standing practices](../../../state/STANDING_STATE.md#3-standing-practices)
 
-All 29 additional grants have received merits decisions. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
+All 29 additional grants have been decided. The eleven other proceedings in Standing State §4 retain the stages and outstanding acts set out in the carryover table. No OT2011 date is scheduled in those proceedings. [Manifest carryover table](manifest.md#unscheduled-carryovers)
 
 ### Procedure following chunk 1
 
