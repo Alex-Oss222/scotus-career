@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Administrative Law
 
@@ -940,6 +940,8 @@ Section 718.3(c) expresses the policy of giving claimants the benefit of all rea
 
 ##### The redistribution provision limits newly shifted educational costs
 
+<a id="the-redistribution-provision-reasonably-limits-newly-shifted-educational-costs"></a>
+
 **Holding:** Read according to its text, its structure and the authorized reimbursement system it implements, 42 C.F.R. §413.85(c)'s prohibition on increased reimbursement from redistribution of educational costs applies to the established transfer of previously medical-college-borne educational costs to the hospital's patient-care account, even when the underlying clinical education is generally eligible. The Secretary's explanation is persuasive, and the Administrator's actual rationale must be and is supported; but the Court does not give the Secretary's reading controlling weight merely because it is permissible. That construction sustains the challenged denial for the reporting year ending June 30, 1985; it does not establish a universal historic-dollar ceiling, make every newly measured expense ineligible, or decide the separate community-support ground.
 
 **Proposition-level authority:** Justice Kennedy's Opinion of the Court, Part I, joined by Chief Justice Stone-Zsela and Justices Blackmun, Scalia and Souter. Five participating Justices directly adopt this regulatory construction, the weight it gives the Secretary's explanation, its application and its limits.
@@ -1456,6 +1458,25 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 
 **Treatment of earlier authority:** *Deaton* distinguishes interpretation of the tributary rule from proof of the physical route. *Auer v. Robbins* requires independent judicial examination under the controlling standard before an agency’s reading of its regulation can govern.
 
+### Agency interpretations first advanced in overtime litigation
+
+#### Christopher v. SmithKline Beecham Corp., 567 U.S. 142 (2012) — interpretive weight
+
+**Docket or dockets:** No. 11-204.
+**Decided:** June 18, 2012.
+
+For the outside-sales exemption itself, see [Labor and Employment](../HOLDINGS.md#do-nonbinding-prescribing-commitments-count-as-the-representatives-own-outside-sales).
+
+##### What weight does the Secretary’s interpretation of the outside-sales regulations receive?
+
+**Holding:** A court must first interpret the governing statute and regulations for itself. Such weight requires genuine remaining ambiguity within the agency’s delegated authority and an authoritative, consistent, considered interpretation that affords fair warning. The Secretary’s changing litigation positions failed those conditions. Their reasoning could receive weight to the extent persuasive.
+
+**Proposition-level authority:** Breyer’s Part I, unanimous.
+
+**Material application:** Labor first required involvement in a consummated transaction, then a transfer of title. Giving the new condition controlling effect for work already performed would unfairly surprise an industry that had long operated under a different understanding. The statutory inclusion of contracts to sell and consignments also precluded a universal title-transfer requirement.
+
+**Treatment of earlier authority:** *Auer v. Robbins* supplies the conditions for deference. *Long Island Care at Home v. Coke* involved an established interpretation reached through adequate regulatory proceedings. *Skidmore v. Swift & Co.* permits a court to adopt persuasive reasons on independent review.
+
 ### Controlled-substance prescribing and the limits of delegated medical judgment
 
 #### Gonzales v. Oregon, 546 U.S. 243 (2006)
@@ -1492,6 +1513,35 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 **Operative remedy or transition:** The Court affirmed the judgment setting aside the directive. Federal officials may pursue an individual proceeding on independently lawful grounds but cannot sanction physicians solely on the directive’s categorical premise.
 
 **Treatment of earlier authority:** *Christensen v. Harris County* and *Skidmore v. Swift & Co.* make the directive’s weight depend on its reasons and relevant expertise. *United States v. Moore* sustains enforcement against a practitioner dealing drugs through prescriptions. *Gonzales v. Raich* sustains Congress’s power to include unauthorized local activity in the drug regime. *Washington v. Glucksberg* and *Vacco v. Quill* concern constitutional challenges to state prohibitions and supply no federal prescription ban.
+
+### Pre-enforcement review of a Clean Water Act compliance order
+
+#### Sackett v. Environmental Protection Agency, 566 U.S. 120 (2012)
+
+**Docket or dockets:** No. 10-1062.
+**Decided:** March 21, 2012.
+
+##### When does an EPA compliance order asserting wetlands jurisdiction constitute final agency action?
+
+**Holding:** An order under the Clean Water Act is final under 5 U.S.C. §704 when EPA has completed its determination that the property is covered and the order imposes present obligations or other legal consequences. A continuing invitation to discuss the decision does not undo its finality.
+
+**Proposition-level authority:** Stone-Zsela for a unanimous Court on both questions.
+
+**Material application:** EPA denied a hearing and provided no administrative appeal. Its order required the Sacketts to restore the parcel and provide access. It affected permit processing and, on EPA’s understanding, increased potential daily liability. Any actual civil penalty still required judicial assessment.
+
+**Treatment of earlier authority:** *Bennett v. Spear* supplies the two requirements of a completed decision and legal consequences.
+
+##### Could the owners obtain judicial review of EPA’s authority over their parcel before enforcement?
+
+**Holding:** The owners may challenge the order’s statutory basis under the Administrative Procedure Act. The Clean Water Act leaves that review available, and no other adequate judicial remedy exists. The owners cannot make EPA bring an enforcement action or elect administrative penalties under §309(g). A Corps permit would address a different decision, and the Corps generally declines to process an application while the order stands unless doing so is clearly appropriate.
+
+**Proposition-level authority:** Stone-Zsela for all nine Justices.
+
+**Limits and questions not reached:** The Court did not decide federal coverage of the parcel. Availability of statutory review removed the premise of the conditional due-process question.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was reversed. The district court must hear the challenge to EPA’s statutory authority. Review does not stay the order. Interim relief requires a separate showing.
+
+**Treatment of earlier authority:** *Thunder Basin Coal Co. v. Reich* requires a party to use an available channel for meaningful review. Unlike the review schemes in *United States v. Erika*, *Block v. Community Nutrition Institute* and *United States v. Fausto*, the Act neither gives these owners an adequate channel they can invoke nor evidences a congressional decision to exclude them from review.
 
 ### Review of completed biological consultation
 
@@ -1552,6 +1602,27 @@ For Bennett v. Spear, No. 95-813, decided March 19, 1997, see Federal Courts, �
 **Operative remedy or transition:** Affirmed. Both indecency findings remain set aside. The Commission may reconsider its policy and explain a new determination. The First Amendment challenges were outside the grant.
 
 **Treatment of earlier authority:** FCC v. Pacifica Foundation addressed a sustained daytime monologue and gives context and child exposure significance without resolving an isolated utterance. Action for Children’s Television v. FCC dealt with the invalid blanket sixteen-hour restriction and preserved the uniform nighttime protection. Neither decision supplies the explanation missing here.
+
+### Fair notice of civil forfeiture for broadcast indecency
+
+#### Federal Communications Commission v. Fox Television Stations, Inc., 567 U.S. 239 (2012) — ABC station forfeitures
+
+**Docket or dockets:** No. 10-1293.
+**Decided:** June 21, 2012.
+
+For the two vacated Fox findings and the facial constitutional judgment, see [Federal Courts: Justiciability](../HOLDINGS.md#could-a-court-review-the-constitutionality-of-the-two-vacated-fox-indecency-findings).
+
+##### Did ABC have fair warning that its brief depiction of nudity could be punished?
+
+**Holding:** The Fifth Amendment forbids a civil forfeiture when the agency’s guidance and enforcement practice at the time of the conduct did not give a person of ordinary intelligence fair warning of punishment. The FCC’s 2001 guidance emphasized context, including duration and repetition. Its general warning about nudity and its practice of declining to punish brief depictions gave inadequate notice that the momentary scene ABC aired on February 25, 2003 could draw this penalty.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, joined throughout by Scalia, Kennedy, Thomas, Breyer, Roberts and Kagan. Ginsburg concurred in the judgments only. Sotomayor took no part.
+
+**Limits and questions not reached:** There is no categorical requirement of repetition or a minimum duration. The 2004 *Golden Globes* order came too late to supply notice for this broadcast. The validity of a lawfully explained prospective policy remains open.
+
+**Operative remedy or transition:** The setting aside of the 2008 order imposing $27,500 on each of 45 stations, a total of $1,237,500, was affirmed. The Commission may neither collect those forfeitures nor reimpose them for this broadcast under the order.
+
+**Treatment of earlier authority:** *FCC v. Pacifica Foundation* sustained contextual regulation of a prolonged, explicit daytime monologue. It supplied no fair warning that this brief visual depiction would incur a penalty.
 
 ### Material contradictions in an agency’s explanation
 
@@ -1861,6 +1932,8 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 
 **Proposition-level authority:** Scalia's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer.
 
+**Current-force modification:** *Kappos v. Hyatt* carries administrative-record review into a §145 civil action for Office findings whose evidentiary basis remains unchanged. When admissible new evidence bears on a disputed material fact, the district judge must find that fact independently on the combined record. Direct review under §141 continues on the agency record.
+
 **Limits and questions not reached:** The Federal Circuit must use the APA framework in this direct PTO appeal. Section 559 continues to preserve additional requirements actually established by prior law; the asserted general patent-review exception fails. Section 706(2)(E) applies on its statutory hearing-record predicates, while (A) and authorized trial-de-novo review under (F) retain their separate terms. The Court does not collapse those categories or govern district-court findings on a new evidentiary record.
 
 **Operative remedy or transition:** Reversed and remanded, 7–2. **Supporting:** Stone-Zsela, Stevens, O'Connor, Scalia, Souter, Thomas and Breyer. **Opposing:** Kennedy and Ginsburg. The Federal Circuit must identify and apply the proper APA §706 category to the PTO's factual findings on the whole record. The Court chooses neither §706(2)(A) nor (E) and decides no patentability question.
@@ -1872,6 +1945,37 @@ For the other questions in AT&T Corp. v. Iowa Utilities Board, decided 1999-01-2
 - Allentown Mack requires scrutiny under the actual announced governing standard; it supplies no patent exception or general de novo review.
 - Greenwich Collieries requires identification of the statutory departure actually invoked; its persuasion-burden holding is not itself an appellate-review standard.
 - Haggar preserves its distinction between lawful delegated legal interpretation and factual adjudication; it does not select the standard for direct PTO factual review.
+
+**Later-authority backlinks:** [Kappos v. Hyatt, April 18, 2012](../HOLDINGS.md#how-does-the-district-judge-decide-facts-when-new-evidence-supplements-the-patent-record) — review of supplemented and unchanged findings.
+
+### New evidence and judicial findings in patent application actions
+
+#### Kappos v. Hyatt, 566 U.S. 431 (2012)
+
+**Docket or dockets:** No. 10-1219.
+**Decided:** April 18, 2012.
+
+##### May a patent applicant introduce previously available evidence in a civil action against the Director under 35 U.S.C. §145?
+
+**Holding:** An applicant may offer evidence on an issue presented to the Patent and Trademark Office under the ordinary federal rules of evidence and civil procedure. Prior availability during examination supplies no separate diligence requirement for admission.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Material application:** The examiner had considered the adequacy of the claims’ written description. Hyatt’s declaration identified supporting passages in the specification. Its timing alone could not justify its exclusion.
+
+**Limits and questions not reached:** The decision concerns additional evidence on issues already presented to the Office.
+
+**Treatment of earlier authority:** *Butterworth v. United States ex rel. Hoe* distinguished an independent civil action on competent proof from an appeal confined to the patent record. Sections 145 and 141 preserve those respective routes.
+
+##### How does the district judge decide facts when new evidence supplements the patent record?
+
+**Holding:** The judge must independently determine each disputed material fact affected by admissible new evidence on the combined court and agency record. The judge may weigh the Office’s technical assessment, the earlier opportunity to present the evidence and the explanation for its timing. The Office’s finding has no presumption of correctness on the augmented record. Findings whose evidentiary record did not change remain subject to the applicable review under the Administrative Procedure Act.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** The Federal Circuit’s vacatur of summary judgment for the Director was affirmed. The district court must rule on the declaration under ordinary civil rules, make the necessary written-description findings and decide Hyatt’s entitlement to the claims.
+
+**Treatment of earlier authority:** *Morgan v. Daniels* gave weight to an earlier priority determination between competing inventors on the same proof. It supplies no presumption on new proof here. *Dickinson v. Zurko* continues to govern review of Office findings on the agency record.
 
 ### Trade-court factfinding does not eliminate lawful delegated interpretation
 
@@ -2509,6 +2613,23 @@ Section 212(g) prohibits orders inconsistent with state retail-marketing-area la
 
 **Treatment of earlier authority:** State Farm requires review of the reason FERC gave. Brand X allows the agency to draw a reasoned distinction within its delegated authority.
 
+### Review of federal approval of state Medicaid payment reductions
+
+#### Douglas v. Independent Living Center of Southern California, Inc., 565 U.S. 606 (2012) — review of federal approvals
+
+**Docket or dockets:** Nos. 09-958, 09-1158 and 10-283.
+**Decided:** February 22, 2012.
+
+##### How may a party challenge federal approval of the precise Medicaid reduction and period at issue?
+
+**Holding:** Once the Centers for Medicare & Medicaid Services approves a particular rate for the challenged period, lack of federal authorization cannot sustain an injunction against the State for implementing that rate in that period. A party contesting the approval must seek review under the Administrative Procedure Act against the appropriate federal defendant on the administrative record. Section 702 permits relief other than money damages for a qualifying plaintiff. Section 704 requires final agency action and no other adequate judicial remedy. Under §706 the court reviews the agency’s reasons and consideration of the statutory factors for arbitrary, capricious or otherwise unlawful action.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan in all three dockets.
+
+**Limits and questions not reached:** The Court did not decide the validity of the October approvals. Approval did not establish compliance as to uncovered measures or dates. For state-officer relief and the docket-specific mandate, see *Douglas*, Nos. 09-958, 09-1158 and 10-283, February 22, 2012, [under Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-continuing-injury-and-scope-of-relief-can-sustain-the-rate-injunctions-after-the-federal-decisions).
+
+**Operative remedy or transition:** The plaintiffs may seek leave to amend or bring a related APA action meeting those conditions. Relief against a state officer cannot set aside the federal decision.
+
 ### Medicaid spousal income and resource protection
 
 #### Wisconsin Department of Health and Family Services v. Blumer, 534 U.S. 473
@@ -2546,6 +2667,33 @@ A forecast neither transfers income nor commands a transfer. Section 1396r-5(d)(
 - Christensen v. Harris County, May 1, 2000: an advisory interpretation's authority and persuasive quality remain distinct; optional conduct is not converted into a compulsory transfer.
 - Skidmore v. Swift & Co., 323 U.S. 134: the actual reasoning and experience receive the persuasive weight they earn.
 - Chevron U.S.A. Inc. v. Natural Resources Defense Council, Inc., 467 U.S. 837: its role for lawful delegated choices remains; the independent construction here creates no broader revision.
+
+### Child status and dependency for Title II survivor benefits
+
+#### Astrue v. Capato, 566 U.S. 541 (2012) — statutory routes to survivor benefits
+
+**Docket or dockets:** No. 11-159.
+**Decided:** May 21, 2012.
+
+##### How may a child conceived after the insured’s death establish eligibility for Title II survivor benefits?
+
+**Holding:** A biological child of married parents must establish child status under 42 U.S.C. §416(h) and meet the requirements of §402(d), including actual or statutorily deemed dependency. Section 416(e)’s categories alone do not establish entitlement. Section 416(h)(2)(A) recognizes an applicant who has the status of a child for intestate succession to personal property under the law of the insured’s domicile at death, including an after-conceived child if that law permits.
+
+Under §416(h)(2)(B), a son or daughter may also qualify if the parents went through a marriage ceremony invalid only because of a prior undissolved marriage or a procedural defect in the ceremony. Section 416(h)(3)(C) accepts the insured’s written acknowledgment, a judicial decree of parentage, or a court order requiring support because of parentage, if made before death. It also accepts parentage shown to the Commissioner’s satisfaction together with cohabitation or contributions to the applicant’s support at death. Section 402(d)(3) dispenses with separate proof of lost support where it deems dependency.
+
+**Proposition-level authority:** All nine joined Part I of Ginsburg’s opinion and the disposition.
+
+**Independent alternative holding:** Even assuming the statute permits a choice, the Commissioner permissibly applied §416(h)’s routes to children of undisputed as well as disputed parentage through 20 C.F.R. §404.355, a notice-and-comment rule adopted under §§405(a) and 902(a)(5). No controlling judicial construction foreclosed that choice.
+
+**Proposition-level authority for alternative holding:** Ginsburg’s Part II, joined by Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela joined Part I only.
+
+**Material application:** The marriage was valid. Storing sperm and intending to have more children did not acknowledge these twins in writing. There was no predeath decree or support order, and the twins’ conception after death precluded cohabitation or contributions at death. Only the state inheritance route remained.
+
+**Operative remedy or transition:** The Third Circuit was reversed. On remand it must review the Commissioner’s contested Florida-domicile finding for substantial evidence and apply the proper State’s intestacy law. If Florida governs, the denial stands because its afterborn-heir provision requires conception before death and its assisted-reproduction provision gives the twins no claim on this record in the absence of provision for them in their father’s will.
+
+**Treatment of earlier authority:** *Barnhart v. Walton* recognizes delegated interpretive authority within the Social Security scheme. *Brand X* and *Home Concrete* preserve prior authoritative constructions of the particular statutory issue decided.
+
+See Civil Rights on [equal protection in survivor-benefit eligibility](../HOLDINGS.md#do-title-iis-inheritance-and-family-tie-criteria-violate-equal-protection-as-applied-to-the-capato-twins).
 
 ### Medicaid recovery from an allocated tort settlement
 
@@ -2821,6 +2969,23 @@ For [the family-specific group and motive inquiries](../HOLDINGS.md#what-the-boa
 **Treatment of earlier authority:** *Aguirre-Aguirre* and *Eurodif* recognize the agency’s choice within a statutory delegation, while *Carcieri* requires courts to enforce meaning Congress has fixed. *Chenery* forecloses affirmance on a ground first offered in litigation. *Ventura* and *Gonzales v. Thomas* require ordinary remand for unresolved agency work affecting refugee status.
 
 For the scope of *Fedorenko* in *Negusie v. Holder*, No. 07-499, March 3, 2009, see [Immigration](../HOLDINGS.md#does-fedorenko-require-the-board-to-disregard-coercion-when-applying-the-inas-persecutor-bar).
+
+### Delegated choice in calculating residence for immigration relief
+
+#### Holder v. Martinez Gutierrez, 566 U.S. 583 (2012) — delegated choice in computing residence
+
+**Docket or dockets:** Nos. 10-1542 and 10-1543.
+**Decided:** May 21, 2012.
+
+**Companion or consolidated matters:** No. 10-1543 is *Holder v. Sawyers*. For the periods required of each applicant and the disposition in each docket, see [Immigration](../HOLDINGS.md#must-the-board-credit-a-parents-earlier-immigration-status-or-residence-toward-a-childs-eligibility-for-cancellation-of-removal), same cases, dockets and date.
+
+##### Did the Board exercise its delegated authority in choosing an individual computation, and how could that computation govern despite contrary circuit precedent?
+
+**Holding:** The Board reasonably exercised its delegated authority in distinguishing a child’s own admission, status and actual residence from domicile derived from a parent. In *Escobar* and *Ramirez-Vargas*, it explained that statutory choice. A binding judicial construction remains effective until judicial reconsideration or congressional change. The Court’s own rejection of the Ninth Circuit’s compulsory-imputation rules on review of both judgments permits the Board’s construction to govern.
+
+**Proposition-level authority:** Kagan’s opinion for all eight Associate Justices on delegated interpretive choice. Stone-Zsela joined the individual computations and judgments.
+
+**Treatment of earlier authority:** *INS v. Aguirre-Aguirre* recognizes the Board’s delegated judgment within statutory bounds. *Negusie v. Holder* requires attention to whether the Board actually made a reasoned choice or mistakenly believed precedent compelled it. *Brand X* and *Home Concrete* preserve the authority of a binding judicial construction until a court reconsiders it or Congress changes the law.
 
 ### Delegated interstate motor-carrier registration fees
 
@@ -3143,6 +3308,23 @@ The hospital civil-action and causal-harm requirements are under Federal Courts:
 **Limits and questions not reached:** The 1999 official account already required actual services and reasonable aggregate compensation. The record establishes no contrary official assurance or newly imposed legislative duty. A clarification label or disagreement with circuit reasoning alone would not establish permissible earlier application.
 
 **Treatment of earlier authority:** Smiley permits judicial use of a current authoritative interpretation without clear contrary earlier guidance; Lechmere preserves binding judicial statutory construction. Landgraf and Bowen continue to govern genuinely new retrospective legislative obligations.
+
+### HUD’s authority over unshared mortgage settlement charges
+
+#### Freeman v. Quicken Loans, Inc., 566 U.S. 624 (2012) — limits of HUD’s interpretation
+
+**Docket or dockets:** No. 10-1042.
+**Decided:** May 24, 2012.
+
+##### May HUD’s policy statement extend § 8(b) to a charge retained entirely by one settlement-service provider?
+
+**Holding:** HUD’s authority to interpret the statute does not permit it to dispense with the exchange required by 12 U.S.C. § 2607(b). Its policy statement cannot subject a wholly retained charge to liability under that provision.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** *Heimmermann v. First Union Mortgage Corp.* sustained HUD’s interpretation of mortgage-broker compensation and referral payments under §§ 8(a) and 8(c)(2). That ruling stands within the limits of those provisions. *Brand X* and *Home Concrete* require the court to determine what choices Congress delegated before giving an agency interpretation controlling force.
+
+For the elements of the borrowers’ § 8(b) claims, see *Freeman*, No. 10-1042, May 24, 2012, under [Business and Commercial Law](../HOLDINGS.md#does--8b-of-the-real-estate-settlement-procedures-act-reach-an-allegedly-unearned-charge-retained-entirely-by-one-provider).
 
 ### Ascertainable medical-facility duties and residual sanctions
 
@@ -3677,6 +3859,23 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** No forbearance finding is made. The challengers' separate objection that the Commission inadequately explained its different treatment of cable and telephone-company DSL is not decided. Potential Title I ancillary authority does not automatically supply every common-carrier obligation for a service classified outside telecommunications service.
 
 **Treatment of earlier authority:** MCI is applied: a power to modify statutory requirements does not permit removing a covered service from the statutory category. Iowa Utilities Board's national implementing authority is preserved within the statutory category. Smiley's protection of adequately explained change within lawful authority is unaffected.
+
+### Treasury rulemaking after a binding construction of the tax statute
+
+#### United States v. Home Concrete & Supply, LLC, 566 U.S. 478 (2012) — Treasury’s authority after Colony
+
+**Docket or dockets:** No. 11-139.
+**Decided:** April 25, 2012.
+
+##### Could Treasury reclassify an overstated basis as an omission after Colony construed the governing language?
+
+**Holding:** Treasury Regulation §301.6501(e)-1 cannot subject a disclosed sale with an inflated basis to the six-year assessment period. *Colony* fixed the meaning of the materially unchanged omission provision. Section 7805(a)’s general rulemaking authority leaves Treasury no discretion to reverse that determination for these assessments.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Scalia, Breyer and Roberts.
+
+**Treatment of earlier authority:** Under *National Cable & Telecommunications Association v. Brand X Internet Services*, a prior decision settling a statute’s meaning binds the agency on that issue. *Mayo Foundation* subjects Treasury regulations to the ordinary inquiry into delegated authority. Difficulty of interpretation in *Colony* did not leave the question to Treasury.
+
+See Federal Taxation on [the assessment period for an overstated basis](../HOLDINGS.md#does-overstating-basis-on-a-disclosed-sale-trigger-the-six-year-assessment-period).
 
 ### Limitations on federal royalty demands and contract suits
 

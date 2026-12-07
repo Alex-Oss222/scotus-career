@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## First Amendment
 
@@ -192,11 +192,15 @@ For the continuing controversy over retrospective relief, see [Federal Courts: J
 
 **Proposition-level authority:** Justice Kennedy’s Part I and both remands, unanimous.
 
+**Current-force modification:** Knox makes affirmative authorization a federal requirement for a separately imposed electoral assessment collected through the public payroll after the annual notice. Prior objectors and those silent at the annual notice must each assent before collection. Davenport’s permission for States to condition other electoral uses of compulsory fees remains in force.
+
 **Material application:** Washington could withhold compulsory collection altogether. It could therefore limit the electoral uses of money collected under that authority while leaving the union free to spend members’ dues and voluntary contributions on the same activity.
 
 **Operative remedy or transition:** Effective May 11, 2007, [2007 Wash. Laws ch. 438, §§1–2](https://lawfilesext.leg.wa.gov/biennium/2007-08/Htm/Bills/Session%20Laws/House/2079.SL.htm) retained the authorization condition in subsection (1). Under new subsection (2), a labor organization spending general-treasury funds for the covered contributions or expenditures does not use agency fees if that treasury contains enough revenue from other sources to fund them. The Court upheld the former consent requirement and vacated both state judgments. The teachers’ claims for past spending and the State’s enforcement claims return for determination of authorization, expenditures and relief available under state law. The Act does not specify its effect on pre-amendment claims or penalties. The state courts must determine its effect on the teachers’ claims, the State’s penalty and the prospective injunction.
 
 **Treatment of earlier authority:** *Abood* distinguished representation expenses from compelled ideological support. *Hudson* established safeguards for objectors. Neither gives a union a constitutional entitlement to spend compulsory fees on elections until an employee objects. *Machinists v. Street* addressed an objector’s remedy under federal union-shop law.
+
+**Later-authority backlinks:** [Knox v. Service Employees International Union, Local 1000](../HOLDINGS.md#may-a-public-sector-union-deduct-a-new-electoral-levy-from-a-nonmember-who-has-not-affirmatively-authorized-it), June 21, 2012, on consent to a new payroll assessment.
 
 ##### Whether the former consent condition infringed the union’s right to choose its members or to finance political speech
 
@@ -205,6 +209,37 @@ For the continuing controversy over retrospective relief, see [Federal Courts: J
 **Proposition-level authority:** Justice Kennedy’s Part II. All except Chief Justice Stone-Zsela joined the compelled-membership ruling. Kennedy, Stevens, Scalia, Souter, Thomas and Ginsburg joined the campaign-finance and content-based rulings.
 
 **Treatment of earlier authority:** *Bellotti* and *Austin* involved resources obtained independently of the State’s fee-collection power. *Regan* and *Cornelius* distinguish restrictions on access to governmental support from restrictions on expression financed independently.
+
+### Political assessments collected from public-sector union nonmembers
+
+#### Knox v. Service Employees International Union, Local 1000, 567 U.S. 298 (2012) — notice and affirmative authorization
+
+**Docket or dockets:** No. 10-1121.
+**Decided:** June 21, 2012.
+
+For the continuing dispute over past deductions, see [Federal Courts: Justiciability](../HOLDINGS.md#did-the-unions-refund-offer-moot-the-class-claim-for-past-payroll-deductions).
+
+##### What notice must a union give before collecting a new electoral assessment?
+
+**Holding:** A public-sector union that adds a separate electoral assessment after the annual objection period must give nonmembers fresh notice before collection. It must explain the proposed use, provide timely access to impartial review and safeguard reasonably disputed amounts pending decision. An existing general objection remains effective. An annual estimate for ordinary representation expenses cannot disclose the uses of a subsequently created political fund.
+
+**Proposition-level authority:** Thomas’s Part I, unanimous.
+
+**Material application:** The new Political Fight-Back Fund financed ballot advocacy. Its consequences for public employees did not make that advocacy a bargaining expense. The union collected part of the increase even from prior objectors.
+
+**Treatment of earlier authority:** *Abood* distinguishes chargeable representation from compulsory political support. *Hudson* supplies the procedural safeguards. *Gibson v. Florida Bar* preserves a general objection and protects disputed money before expenditure.
+
+##### May a public-sector union deduct a new electoral levy from a nonmember who has not affirmatively authorized it?
+
+**Holding:** Before collecting a separately imposed electoral assessment through the public payroll, the union must disclose the amount and political purpose and obtain each nonmember’s affirmative authorization. This applies both to prior objectors and to employees who were silent at the annual notice. Even a fresh opportunity to object would not authorize compulsory collection by default.
+
+**Proposition-level authority:** Thomas’s Part II, joined by Stone-Zsela, Scalia, Kennedy and Roberts. All nine voted to reverse, but only these five joined the consent rule and its repayment terms.
+
+**Limits and questions not reached:** The ordinary representation fee remains governed by *Abood* and *Hudson*. The general agency-shop arrangement was outside the dispute.
+
+**Operative remedy or transition:** On remand the district court must notify the class, identify each deduction and refund, determine disputed entitlements and order repayment of the special political assessments collected without assent, less actual refunds. A prospective injunction requires a continuing threat.
+
+**Treatment of earlier authority:** *Street* requires expression of dissent under the Railway Labor Act. That rule supplies no assent to a new political levy. *Davenport* upheld a State’s authority to demand authorization. For this special electoral assessment the First Amendment itself requires it.
 
 ### Compulsory public-sector fees for pooled litigation
 
@@ -1451,6 +1486,37 @@ For the other questions in this decision, see Federal Courts — Federal merits 
 - Jones v. Wolf, 443 U.S. 595 (1979): distinguishes neutral property adjudication from review of ministerial selection and preserves the former within its own limits.
 - Employment Division v. Smith, 494 U.S. 872 (1990): distinguishes regulation of ordinary conduct by neutral general law from civil control of the choice of religious leaders; its rule is not replaced.
 
+### Ministerial office and dismissal of a religious-school teacher
+
+#### Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC, 565 U.S. 171 (2012)
+
+**Docket or dockets:** No. 10-553.
+**Decided:** January 11, 2012.
+
+##### Ministerial status of a commissioned teacher who taught secular subjects and led religious instruction and worship
+
+**Holding:** Where a religious-school teacher’s duties are mixed and her status is disputed, the court may consider together the office the congregation entrusted to her, her preparation for and acceptance of the call, her own representations, and the religious work she performed. That evidence established a ministerial office here despite the predominance of secular teaching and the availability of lay substitutes for the religious work.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Material application:** Perich studied for and received a commission, accepted the call, described her work as a ministry and claimed the minister’s housing allowance. She taught religion four days a week, led daily prayer and devotions and sometimes led chapel.
+
+**Limits and questions not reached:** Title or time allocation alone does not decide status. The Court did not decide whether the same duties standing alone would suffice. Secular teaching at a religious school alone does not establish ministerial office.
+
+**Treatment of earlier authority:** Kedroff v. St. Nicholas Cathedral protects the choice of ecclesiastical officials. Young v. Northern Illinois Conference recognized the ministerial-selection defense for an undisputed minister. The Court applies it here to a teacher whose ministerial role was contested.
+
+##### Whether a minister may recover for retaliation premised on the congregation’s removal of her from office
+
+**Holding:** The Free Exercise and Establishment Clauses protect a congregation’s decision to remove its minister. A court with jurisdiction over a substantial employment claim must give effect to that defense on the merits when liability depends on the removal, whether the plaintiff seeks reinstatement or monetary relief. A retaliation or pretext theory does not authorize a jury to pass on the congregation’s reasons for its choice.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** Under Young, the defense leaves open a genuinely severable, independently pleaded claim that can be resolved without deciding religious doctrine, fitness for ministry or the choice of a minister. Perich had abandoned reinstatement and conceded that her parallel Michigan claim followed her federal claim.
+
+**Operative remedy or transition:** Summary judgment for the congregation was restored on both dismissal-based retaliation claims. Backpay, front pay, compensatory and punitive damages, and attorney’s fees all depended on liability for the removal.
+
+**Treatment of earlier authority:** Young governs selection-dependent liability regardless of the relief requested. Employment Division v. Smith concerned neutral regulation of outward conduct and does not authorize civil review of the choice of a minister.
+
 ### Public-employee honoraria restrictions
 
 #### United States v. National Treasury Employees Union
@@ -2642,6 +2708,33 @@ For personal standing and both intervention rulings, see *Ingebretsen*, March 19
 
 **Treatment of earlier authority:** *Lee* forecloses the lower-court *Jones II* criteria as a categorical graduation safe harbor while leaving genuine private graduation speech protected.
 
+### Official prayer at school board meetings with student participants
+
+#### Indian River School District v. Doe
+
+**Docket or dockets:** Third Circuit judgment, 653 F.3d 256 (2011).
+**Decided:** April 17, 2012.
+
+##### Does the legislative-prayer exception cover this school board’s devotional opening?
+
+**Holding:** When students regularly come before a school board in their capacity as students, a prayer scheduled by the board and delivered by one of its members is an official school exercise. The board’s legislative duties do not bring that exercise within the historical allowance for legislative prayer.
+
+**Proposition-level authority:** Ginsburg’s opinion on the setting, attribution, legislative-prayer distinction and relief, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Students came to be recognized, take part in educational programs and appear before the officials responsible for their schools. Their presence was part of the board’s school business.
+
+**Treatment of earlier authority:** *Marsh v. Chambers* concerns prayer opening the deliberations of an adult legislature. *Forsyth County v. Joyner* addresses denominational identification in a county’s legislative opening. The board’s school exercise falls under the school-prayer decisions whatever faith the prayer expresses.
+
+##### Must a student show personal pressure to establish that the board’s sponsorship of prayer violates the Establishment Clause?
+
+**Holding:** The school board’s sponsorship of worship in this setting itself violates the Establishment Clause. A student need not show pressure to join, a compelled response or a penalty for abstaining.
+
+**Proposition-level authority:** Ginsburg, joined on this ground by Stone-Zsela, Breyer, Roberts, Sotomayor and Kagan. Kennedy joined the setting, attribution and remedy but withheld assent from this ground.
+
+**Operative remedy or transition:** Seven Justices affirmed the Third Circuit’s direction to enter summary judgment for the families. The board must end its spoken devotional opening. It may use neutral remarks or a genuine period of silence. Students and other participants remain free to speak for themselves during open comment.
+
+**Treatment of earlier authority:** *Lee v. Weisman* bars school-organized worship. *Ingebretsen* and *Santa Fe* preserve the distinction between a private speaker and a school exercise delivered by someone else. *Tanford* applies that distinction even when the speaker chooses the words, and *Chaudhuri* permits unprescribed silence. *Bronx Household of Faith* protects private organizers using a forum after hours, a different setting from the board’s own program.
+
 ### Religious access to private adult programs
 
 #### Church on the Rock v. City of Albuquerque
@@ -2979,6 +3072,27 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 
 **Treatment of earlier authority:** Lee and Ingebretsen's official-worship prohibition is applied to the actual university commencement program; their separate substantial-pressure rules remain unchanged and need not be applied to find a violation here. Engel and Schempp retain their official-worship protections despite nonsectarian wording and permission to abstain. Lemon remains the governing test as Agostini modified it: the specific-prohibition route resolves this governmental organization of worship, and primary religious effect is evidence rather than an independent prong. Agostini's onsite secular-service holding does not authorize governmental worship. Marsh is distinguished by its legislative context, and Sherman by its civic exercise. Pinette, Rosenberger, Good News and Mergens preserve genuinely private religious expression; their neutral-access holdings do not authorize governmental worship. No precedent is overruled.
 
+### Religious preference in a county commission’s opening prayers
+
+#### Forsyth County v. Joyner, 653 F.3d 341 (4th Cir. 2011) (judgment below)
+
+**Docket or dockets:** Review of the Fourth Circuit judgment reported at 653 F.3d 341.
+**Decided:** April 2, 2012.
+
+##### When does a county’s legislative-prayer practice make one faith’s devotion the commission’s own?
+
+**Holding:** A county may open legislative deliberations with prayer, but it exceeds the historical allowance when its sustained practice identifies the board’s official opening before residents conducting public business with one faith. Inviting clergy on inclusive terms and allowing them to choose their words do not cure a preference the county’s practice actually produces.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Material application:** The board placed the invocation on its agenda, the clerk recruited the speaker and the board used the exercise to open public business. Nearly four-fifths of the prayers sampled under the policy expressly identified Christianity. That pattern bore on the use the county made of its ceremony.
+
+**Limits and questions not reached:** Neither an isolated faith-specific reference nor a particular percentage establishes a violation by itself. Relief addresses the county’s conduct. It does not require officials to edit prayers, divide opportunities among faiths or restrict residents’ independent remarks.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment is affirmed. The declaration and prospective injunction against the practice as conducted remain in effect.
+
+**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer within the historical limit against using the occasion to advance or disparage a faith. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
+
 ### Public-employee petitions for benefits
 
 #### Valot v. Southeast Local School District Board of Education
@@ -3154,6 +3268,35 @@ For the related state claim’s retention after revival of federal claims, see V
 - **Perry Education and Cornelius:** Preserve reasonable, viewpoint-neutral genuine subject and activity limits; consistency alone does not validate an exclusion.
 - **Widmar:** Supports the distinction between private religious exercise in a forum and a governmental religious program.
 - **Perry v. Los Angeles Police Department:** Supplies no traditional-public-forum classification or transplanted tailoring standard for this school.
+
+### Exclusion of recurring worship services from an after-hours school forum
+
+#### Bronx Household of Faith v. Board of Education, 650 F.3d 30 (2d Cir. 2011) (judgment below)
+
+**Docket or dockets:** Second Circuit No. 07-5291-cv.
+**Decided:** March 30, 2012.
+
+##### May a school forum open to comparable community meetings exclude a congregation’s recurring worship service?
+
+**Holding:** A school that opens its premises after hours to a broad range of private community groups must consider an otherwise eligible congregation’s meeting on equal terms. A rule allowing prayer, preaching and fellowship individually cannot exclude those same activities because the congregation combines them in a worship service.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Limits and questions not reached:** The school may apply evenhanded limits on recurring bookings, occupancy and scheduling, charge common costs and protect other groups against displacement. The judgment reaches the worship-service branch of the rule.
+
+**Treatment of earlier authority:** *Bronx Household of Faith v. Community School District No. 10* governs this congregation’s use of this forum. *Widmar* explains the difficulty of classifying private expression as worship. *Lamb’s Chapel* protects a religious perspective on a permitted subject, and *Good News Club* protects its expression in devotional form.
+
+##### Does equal access to the school for privately organized Sunday worship establish religion?
+
+**Holding:** Offering the congregation the same nonexclusive use and common financial terms as other eligible groups does not make the school the sponsor of the worship or give the congregation a preferential subsidy. Recurring use alone does not establish either ground for exclusion.
+
+**Proposition-level authority:** Opinion of the Court (Stone-Zsela), unanimous.
+
+**Material application:** The congregation controlled its own meetings. Other groups likewise ordinarily paid no rent and were subject to the same custodial or security charges. No group lost access or gave up control of the space to the congregation.
+
+**Operative remedy or transition:** The Second Circuit’s judgment is reversed. The district court must enter permanent relief on the speech claim that secures equal consideration for the congregation and like applicants. The injunction must address the worship-service exclusion. A narrower decree is permissible only if it fully protects equal access. The judgment leaves the separate religion-clause claims and their interim order undisturbed.
+
+**Treatment of earlier authority:** The earlier *Bronx Household* decision and *Lamb’s Chapel* distinguish private access from governmental adoption of an exercise.
 
 ### Purposeful operational assistance to crime
 
@@ -4365,6 +4508,45 @@ See Federal Courts: Justiciability on [the decree beneficiary’s standing to ch
 
 **Treatment of earlier authority:** Freedom From Religion Foundation, Inc. v. City of Marshfield applies to a federal divestiture. Actual public operation and ineffective separation can perpetuate governmental presentation after a genuine sale. Agostini v. Felton directs attention to the function attributable to the Government.
 
+### Attribution of privately owned memorials bearing police insignia
+
+#### Utah Highway Patrol Ass’n v. American Atheists — the State’s use of its patrol insignia
+
+**Docket or dockets:** Nos. 10-1276 and 10-1297. Judgment below, 616 F.3d 1145 (10th Cir. 2010), rehearing reported at 637 F.3d 1095.
+**Decided:** April 24, 2012.
+**Companion or consolidated matters:** The association petitioned in No. 10-1276, and Lance Davenport and the other state officials petitioned in No. 10-1297. One opinion governs both.
+
+##### Does Utah’s authorization of the patrol insignia identify the State with the standardized memorial crosses?
+
+**Holding:** Utah violated the Establishment Clause by authorizing its highway patrol’s official badge on a prominent, repeated series of roadside and station-house crosses. Although families consented and a private association bought and maintained the crosses, the State continued to put its agency’s credentials on the religious symbol. The challengers showed that the integrated display conveyed that identification to people encountering it.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Material application:** Motorists could recognize the cross and badge before they could read the fallen officer’s name. A disclaimer away from the display did little to change that local presentation. Families and the association retain their freedom to commemorate officers in their own names.
+
+**Treatment of earlier authority:** *Pleasant Grove City v. Summum* looks to selection, control and presentation, here the State’s continued use of its emblem even on private property. *Capitol Square v. Pinette* protects private religious speech in a neutral forum, which confers no right to use government credentials. *Salazar v. Buono* places the burden of showing continued official presentation on the challengers.
+
+See Federal Courts: Justiciability on [standing to challenge the patrol memorials](../HOLDINGS.md#do-repeated-encounters-with-the-utah-patrol-memorials-support-standing-against-officials-who-control-the-site-or-the-emblem) and Federal Courts: Immunities and Remedies on [site-specific relief](../HOLDINGS.md#what-relief-must-end-official-religious-identification-at-each-utah-patrol-memorial).
+
+### Federal adoption of a sectarian symbol for veterans’ collective service
+
+#### Mount Soledad Memorial Ass’n v. Trunk — religious identification at the federal memorial
+
+**Docket or dockets:** No. 11-998. Judgment below, 629 F.3d 1099 (9th Cir. 2011), rehearing reported at 660 F.3d 1091.
+**Decided:** May 21, 2012.
+
+##### Does the federal presentation of Mount Soledad’s dominant cross as the common symbol of veterans’ service violate the Establishment Clause?
+
+**Holding:** After acquiring and retaining the integrated Mount Soledad memorial, the United States violated the Establishment Clause by presenting its dominant Latin cross as the shared symbol of service by all the veterans honored there. The government speaks through the arrangement it adopts and controls. The symbol’s public function depends on its history and physical relation to the entire memorial.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The cross, dedicated in 1954 and long used at Easter, stood above veterans’ plaques added later. Congress acquired the entire arrangement in 2006. Inclusive individual tributes and a legitimate commemorative purpose did not alter the cross’s continuing role above them. An emblem chosen for one individual’s grave presents a different question.
+
+**Treatment of earlier authority:** *Pleasant Grove City v. Summum* attributes an adopted public monument to the government that selects, controls and presents it. *Utah Highway Patrol Ass’n v. American Atheists* distinguishes attribution of the display from the religious identification it conveys. *Van Orden* and *McCreary County* examine a symbol’s current civic function in its historical and physical setting.
+
+See Federal Courts: Immunities and Remedies on [selection of effective relief](../HOLDINGS.md#how-must-the-district-court-choose-relief-for-the-federal-presentation-at-mount-soledad).
+
 ### University scholarship and approval of public equipment use
 
 #### Urofsky v. Gilmore
@@ -5446,9 +5628,13 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 
 **Proposition-level authority:** Ginsburg's Part II-A, joined by O'Connor, Scalia, Kennedy, Souter, Thomas and Stone-Zsela; seven Justices. Stone-Zsela joins only this severable proposition.
 
+**Current-force modification:** *Golan v. Holder* extends the actual-burden inquiry to restoration of protection for eligible foreign works. When formerly free uses require a license, the assessment includes the notice, transition and compensated derivative-work provisions for reliance parties as well as the ordinary copyright safeguards.
+
 **Material application:** The delayed reproduction, preservation and dissemination of protected expression impose an actual burden. Access to facts, ideas and some fair uses does not equal the unrestricted use possible after expiration.
 
 **Treatment of earlier authority:** Harper & Row and Campbell provide an actual accommodation for expression rather than categorical immunity. Corley requires assessment of the particular burden but addressed an access-circumvention function and tailored injunction.
+
+**Later-authority backlinks:** [Golan v. Holder, January 18, 2012](../HOLDINGS.md#does-restoring-copyrights-in-eligible-foreign-works-facially-violate-the-speech-rights-of-former-users) — speech burdens on users who relied on public access.
 
 ##### Whether the actual twenty-year duration change violates the First Amendment
 
@@ -5461,6 +5647,25 @@ For the injunction's operative coverage and asset-restraint disposition in Plann
 **Operative remedy or transition:** The actual speech challenge to the existing-term extension is rejected. Copyright Clause authority and the limited challenged application appear under Constitutional Structure, Eldred v. Ashcroft, No. 01-618, January 15, 2003.
 
 **Treatment of earlier authority:** Corley's function-specific content-neutral scrutiny is distinguished from duration policy. Quality King preserves domestic-copy distribution exhaustion without granting reproduction rights. Tasini preserves right-specific collective-work limits without an archival privilege. Neither rule converts safeguards into categorical speech immunity.
+
+### Copyright restoration and reliance on prior public access
+
+#### Golan v. Holder, 565 U.S. 302 (2012) — First Amendment
+
+**Docket or dockets:** No. 10-545.
+**Decided:** January 18, 2012.
+
+##### Does restoring copyrights in eligible foreign works facially violate the speech rights of former users?
+
+**Holding:** Section 514 survives the facial First Amendment challenge. Courts must examine the uses actually burdened, the expression still available through ordinary copyright safeguards, and the protections for people who relied on prior public access. Even though some full performances and reprints now require a license, the content-neutral restoration, with its notice, transition and compensation provisions, sufficiently serves the substantial interest in reciprocal copyright protection.
+
+**Proposition-level authority:** Ginsburg for seven Justices in Part II, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Sotomayor. Kagan took no part.
+
+**Material application:** Section 104A(d)(2) protects continuing pre-eligibility users, those who made or acquired copies or phonorecords before eligibility, and qualifying successors, assignees or licensees receiving a covered derivative work or significant assets. Covered continuing uses have twelve months from the earlier effective individual notice or Federal Register publication following a filing in the first 24 months of restoration. Infringing copies or phonorecords newly made after notice receive no such grace period. Under §104A(d)(3) a reliance party may continue exploiting a derivative work through the restored term for reasonable compensation if it was prepared before December 8, 1994 for a then-eligible country or before a later country’s eligibility date. If agreement fails, the district court sets compensation in light of potential or actual harm to the original’s market or value and the parties’ relative expressive contributions. An ordinary performance does not necessarily qualify as a derivative.
+
+**Operative remedy or transition:** The Court denied declaratory and injunctive relief against §514. Its finite restoration and reliance protections remain enforceable.
+
+**Treatment of earlier authority:** *Eldred v. Ashcroft* requires examining the speech burden in practice. *Campbell v. Acuff-Rose Music* requires considering purpose, nature, amount and market effect together. Fair use may preserve criticism or quotation without permitting a full performance or reprint that substitutes for the original. The Copyright Clause holding in this case appears [under Constitutional Structure](../HOLDINGS.md#may-congress-restore-copyright-in-an-eligible-foreign-work-already-in-the-american-public-domain).
 
 ### Defined clinic-access interference and protected advocacy
 
@@ -5814,6 +6019,31 @@ For American Amusement Machine Association v. Kendrick, March 25, 2003, Seventh 
 **Operative remedy or transition:** The judgment setting aside the convictions on all three sales is affirmed.
 
 **Treatment of earlier authority:** Broadrick v. Oklahoma and Virginia v. Hicks require a realistic comparison of protected and legitimate applications across the statute. New York v. Ferber and Ashcroft v. Free Speech Coalition tie the child-exploitation rationale to abuse in making the depiction. American Amusement Machine Association v. Kendrick rejects a violence-by-analogy exception to speech protection. United States v. Williams concerned an offer of an unlawful transaction, and Rice v. Paladin Enterprises concerned intentional criminal assistance. Neither ground was an element here. Milavetz permits a narrowing interpretation grounded in the statutory text.
+
+### Criminal punishment for false claims of military honors
+
+#### United States v. Alvarez, 567 U.S. 709 (2012)
+
+**Docket or dockets:** No. 11-210.
+**Decided:** June 28, 2012.
+
+##### Does knowing falsity alone remove a statement from First Amendment protection?
+
+**Holding:** A content-based criminal prohibition on speech must satisfy strict scrutiny unless an established exception applies. A knowingly false assertion about one’s own military honors falls within no exception solely because the assertion can be disproved. Fraud, perjury and defamation address distinct injuries or corruption of a legal proceeding.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg and Roberts. Breyer and Kagan concur only in the judgment.
+
+**Treatment of earlier authority:** Stevens and Brown bar creating a categorical exception by weighing speech’s perceived value against its costs. Sullivan and Gertz govern reputational injury and the safeguards for defamation. Madigan permits enforcement against materially deceptive fundraising on proof of the elements of fraud.
+
+##### May former 18 U.S.C. §704(b) punish a bare false claim of military decoration wherever made?
+
+**Holding:** Former §704(b) is facially invalid. Although protecting military honors is a compelling interest, the offense covered even a private boast and required no gain, reliance, disruption of an official function or comparable harm. That unconstitutional reach was substantial in relation to legitimate applications. Verification, public correction and targeted laws against fraud or impersonation protect the interest more precisely.
+
+**Proposition-level authority:** Sotomayor, Stone-Zsela, Kennedy, Ginsburg and Roberts join this holding. Breyer and Kagan supply two further votes for the judgment alone.
+
+**Limits and questions not reached:** The Court cannot supply a material-harm or fraudulent-purpose element omitted by Congress. The separate prohibition on unauthorized physical wearing was outside the charge.
+
+**Operative remedy or transition:** Affirmed, 7–2. The district court must vacate the conviction and sentence for the Medal of Honor claim, for which subsection (c) enhanced punishment, and dismiss the §704(b) count.
 
 ### Access to disciplinary files
 

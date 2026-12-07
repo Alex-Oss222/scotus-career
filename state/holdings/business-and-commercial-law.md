@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Business and Commercial Law
 
@@ -759,6 +759,23 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 
 **Treatment of earlier authority:** *First Options of Chicago, Inc. v. Kaplan* grounds arbitration in consent determined under ordinary contract principles.
 
+### Arbitration of direct and derivative investor claims
+
+#### KPMG LLP v. Cocchi, 565 U.S. 18 (2011)
+
+**Docket or dockets:** No. 10-1521.
+**Decided:** November 7, 2011.
+
+##### Must a court decide arbitrability count by count when investors assert both personal rights and rights that may belong to their funds?
+
+**Holding:** For each count the court must identify who owns the asserted right and decide whether an arbitration agreement binds that holder and covers the claim. On a proper demand, every covered claim must proceed to arbitration even if personal claims remain in court. An investor asserting the fund’s right takes it subject to the fund’s agreement. A partnership interest alone does not bind the investor to arbitrate a personal right.
+
+**Proposition-level authority:** Unanimous per curiam summary disposition.
+
+**Operative remedy or transition:** The Court vacated Florida’s blanket refusal to compel arbitration. The negligent-misrepresentation and Florida deceptive-practices counts classified as personal may proceed in court absent an independent basis to bind the investors. Florida must determine ownership and coverage of the professional-malpractice and aiding-and-abetting counts before assigning them to a forum.
+
+**Treatment of earlier authority:** *First Options* requires consent. *Arthur Andersen v. Carlisle* applies ordinary state contract law to enforcement by or against nonsignatories. Under the Delaware law the parties accepted, *Tooley* identifies the owner of a claim by who suffered the injury and who would obtain the recovery. *Dean Witter Reynolds v. Byrd* requires arbitration of covered counts despite the resulting division of proceedings.
+
 ### Arbitration assent, delegation and appellate review
 
 #### First Options of Chicago, Inc. v. Kaplan
@@ -938,6 +955,32 @@ For the immediate appeal from a refusal to stay trial, see [Federal Courts](../H
 **Operative remedy or transition:** The injunction must be narrowed to permit suit. Whether a particular state lending duty is preempted and whether a bank violated it remain open.
 
 **Treatment of earlier authority:** *Guthrie v. Harkness* illustrates a court’s independent authority to order production. *First National Bank in St. Louis v. Missouri* recognizes a State’s use of suit to enforce an applicable branching law. *NationsBank*, *Smiley* and *Brand X* give effect to agency choices within delegated discretion. Congress fixed the boundary of the Comptroller’s authority here. *Barnett Bank* governs a bank’s defense that the particular obligation prevents or significantly interferes with its federal power. *Watters* ended in an equal division and established no rule on visitation.
+
+### Arbitration of nursing-home injury and death claims
+
+#### Marmet Health Care Center, Inc. v. Brown, 565 U.S. 530 (2012)
+
+**Docket or dockets:** Nos. 11-391 and 11-394.
+**Decided:** February 21, 2012.
+**Companion or consolidated matters:** No. 11-391 concerns the Brown and Taylor agreements. No. 11-394 concerns Marchio’s claim on behalf of Willett’s estate.
+
+##### May a State reserve all nursing-home injury and death claims for its courts despite a predispute agreement to arbitrate?
+
+**Holding:** Section 2 of the Federal Arbitration Act displaces a state public-policy rule barring predispute arbitration of nursing-home personal-injury and wrongful-death claims as a class. A written arbitration clause in a contract evidencing a transaction involving commerce is enforceable subject to generally applicable contract defenses. Concern for vulnerable residents may bear on a defense to an individual agreement under those same rules.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous in both dockets.
+
+**Treatment of earlier authority:** *Southland Corp. v. Keating* binds state courts to §2. *Doctor’s Associates, Inc. v. Casarotto* requires equal treatment of contract defenses, including when state law singles out arbitration of a particular subject.
+
+##### What must be decided about each agreement once the categorical state prohibition falls?
+
+**Holding:** A court may compel arbitration only to the extent an enforceable agreement binds the claimant and covers the claim. It must determine assent, including authority to sign for someone else, and apply properly presented defenses on the same terms as for comparable contracts. A relative’s signature alone cannot establish authority to bind the resident or all statutory beneficiaries.
+
+**Proposition-level authority:** Per curiam summary opinion, unanimous in both dockets.
+
+**Operative remedy or transition:** Both petitions granted, both judgments vacated and both cases remanded, 9–0. In No. 11-391 the state court must reconsider unconscionability separately for Brown and Taylor. It may consider one-sided collection rights, fees and the circumstances of admission to the extent evenhanded contract law gives them weight. No. 11-394 presented only the certified statutory objection. The state court’s answer that federal law displaces W. Va. Code §16-5C-15(c) for the covered agreement stands. Other contract defenses must be properly presented before they may be decided. The Court ordered no claim to arbitration.
+
+**Treatment of earlier authority:** *AT&T Mobility LLC v. Concepcion* allows review of a term’s practical effect on access to relief where the same state-law objection would apply to an equivalent waiver in court. Any order compelling arbitration must respect the terms left enforceable.
 
 ### Arbitration and generally applicable contract law
 
@@ -2054,6 +2097,27 @@ The District Court's invalidity result for issued claims 1–6 is sustained on t
 - **Warner-Jenkinson Co. v. Hilton Davis Chemical Co.:** Applied to preserve every material limitation; its infringement and prosecution-surrender rules are not replaced by this eligibility ruling.
 - **Pfaff v. Wells Electronics, Inc.:** Preserved as governing the separate commercial-offer and readiness conditions of the on-sale bar; it supplies no mathematical-claim eligibility test.
 
+### Patent eligibility of claims to diagnostic correlations
+
+#### Mayo Collaborative Services v. Prometheus Laboratories, Inc., 566 U.S. 66 (2012)
+
+**Docket or dockets:** No. 10-1150.
+**Decided:** March 20, 2012.
+
+##### Do conventional drug administration or testing and a statement of what a metabolite level means claim an eligible process?
+
+**Holding:** Under 35 U.S.C. §101, claims that require only conventional steps to learn a natural relationship and recognition of its significance are ineligible. Courts examine the steps individually and in combination to determine whether the claimed process uses the relationship in a distinct operation. Familiar steps may together supply such an application. A physical transformation is substantial evidence of application but is not conclusive.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** In the asserted claims of Patents Nos. 6,355,623 and 6,680,302, administering a thiopurine identifies the relevant patients. Measuring metabolites by any means and recognizing the dose implications of the readings completes the process without requiring any change in treatment. The claims that omit administration and measure a patient already treated have the same defect. Numerical limits specify the natural relationship while leaving the claims broad enough to cover later improved methods of obtaining the same information.
+
+**Limits and questions not reached:** The Court does not decide claims requiring a particular therapeutic intervention or an improved assay. Novelty, nonobviousness and disclosure requirements remain separate from eligibility.
+
+**Operative remedy or transition:** The Federal Circuit is reversed. Mayo has judgment on the asserted claims’ ineligibility, foreclosing infringement liability on those claims.
+
+**Treatment of earlier authority:** *Bilski v. Kappos* treats transformation as evidence of application, and *State Street Bank & Trust Co. v. Signature Financial Group* directs examination of the entire combination. *Diamond v. Diehr* used a formula to control a curing press. *Parker v. Flook* shows why adding familiar activity in a particular field can leave the principle itself as the claim. *O’Reilly v. Morse* and *Gottschalk v. Benson* distinguish a particular application from a claim that forecloses other means of obtaining the result.
+
 ### Process patents and claims to hedge commodity-price risk
 
 #### Bilski v. Kappos, 561 U.S. 593 (2010)
@@ -3103,6 +3167,25 @@ For the interlocutory appeal and the distinct Fifth Amendment damages claim, see
 
 **Treatment of earlier authority:** Mastrobuono supplies contextual interpretation; Vimar supplies the distinction between a predicted and an established statutory conflict without transplanting its COGSA retained-action remedy. First Options preserves antecedent agreement protection. Howsam remains specific to forum timing. Green Tree concerns a distinct financial obstacle to access, and Specht preserves actual assent and scope.
 
+### Arbitration of credit repair claims
+
+#### CompuCredit Corp. v. Greenwood, 565 U.S. 95 (2012)
+
+**Docket or dockets:** No. 10-948.
+**Decided:** January 10, 2012.
+
+##### Whether CROA’s required disclosure of a right to sue and its nonwaiver provision preclude arbitration
+
+**Holding:** The Credit Repair Organizations Act requires the separate precontract notice of a right to sue under 15 U.S.C. §1679c(a) and preserves the claim and remedies under §1679g. Section 1679f(a) protects those rights without guaranteeing an initial judicial forum. Under §2 of the Federal Arbitration Act, courts must enforce a valid agreement covering the claim if the consumer can pursue the full statutory relief in arbitration.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), joined by Stone-Zsela, Kennedy, Thomas, Breyer and Roberts. Kagan and Sotomayor concurred in the judgment only. Ginsburg dissented.
+
+**Limits and questions not reached:** The available recovery includes the greater of actual loss caused by the violation and the amount paid to the organization, discretionary punitive damages, and costs and reasonable attorney’s fees for a successful action. The cardholders identified no contractual surrender of those remedies. The fees they challenged in the credit transaction did not themselves establish a defect in the arbitration agreement.
+
+**Operative remedy or transition:** Reversed, 8–1, for enforcement as to the covered claims, subject to any live, generally applicable contract defense.
+
+**Treatment of earlier authority:** Gilmer v. Interstate/Johnson Lane Corp. asks whether Congress required a judicial forum for the statutory claim. AT&T Mobility LLC v. Concepcion preserves generally applicable contract defenses on the same terms that apply to other contracts.
+
 ### Copyright in original visual arrangements of familiar elements
 
 #### Boisson v. Banian, Ltd., 273 F.3d 262 (judgment below)
@@ -3247,6 +3330,23 @@ For Specht’s FAA §4 formation-trial ruling, decided March 31, 2003, judgment 
 **Limits and questions not reached:** Actual work and reasonable aggregate service compensation remain relevant without legalizing an actual purchased referral. This independent construction does not make every detail of HUD’s administrative implementation the only interpretation the statute permits; the separate eight-Justice administrative holdings appear in Administrative Law.
 
 **Treatment of earlier authority:** The statutory referral prohibition and compensation allowance are independently construed; HUD’s service-and-value implementation may not erase either command.
+
+### Unshared mortgage settlement charges under RESPA
+
+#### Freeman v. Quicken Loans, Inc., 566 U.S. 624 (2012) — unearned shares of settlement charges
+
+**Docket or dockets:** No. 10-1042.
+**Decided:** May 24, 2012.
+
+##### Does § 8(b) of the Real Estate Settlement Procedures Act reach an allegedly unearned charge retained entirely by one provider?
+
+**Holding:** For a federally related mortgage loan, 12 U.S.C. § 2607(b) requires a charge for a settlement service, a subsequent division of that charge between at least two persons, and a recipient who took a share without performing services that earned it. Paying the provider’s bill does not itself divide the charge. A borrower seeking damages under § 8(d) must establish both the split and the recipient’s unearned share. No referral agreement is required for this § 8(b) claim.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, unanimous.
+
+**Material application:** Quicken retained the entire charge in each instance. The affirmed summary judgments dispose of the federal § 8(b) claims even assuming the borrowers received none of the services for which they paid.
+
+For HUD’s authority over undivided charges, see *Freeman*, No. 10-1042, May 24, 2012, under [Administrative Law](../HOLDINGS.md#may-huds-policy-statement-extend--8b-to-a-charge-retained-entirely-by-one-settlement-service-provider).
 
 ### Class-arbitration interpretation and independent contractual authority
 
@@ -3703,6 +3803,33 @@ For the duty to resolve actual certification issues and the remand, see [Federal
 
 **Treatment of earlier authority:** *Twombly* governs ordinary Rule 8 pleading. The comparative requirement here derives from the securities statute. *Dura Pharmaceuticals v. Broudo* separately requires allegations of economic loss and a causal connection to the misrepresentation.
 
+### The time to recover an insider’s short-swing profits
+
+#### Credit Suisse Securities (USA) LLC v. Simmonds, 566 U.S. 221 (2012)
+
+**Docket or dockets:** No. 10-1261.
+**Decided:** March 26, 2012.
+
+##### Does a missing insider report delay the start of the two-year period or automatically suspend it?
+
+**Holding:** Under §16(b) of the Securities Exchange Act the two years for recovery of short-swing profits run from realization of the profit. Failure to file an ownership report under §16(a) neither changes that starting point nor automatically suspends the period until filing. Assuming equitable tolling is available, a reporting omission that concealed a transaction ceases to justify delay once the facts needed to sue are known or would be discovered through reasonable diligence.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, joined by all eight participating Justices. Roberts did not participate.
+
+**Material application:** Section 16(b) allows recovery for the issuer of a covered insider’s profit from a purchase and sale, or a sale and purchase, of its equity securities less than six months apart. A security holder may sue on the issuer’s behalf if the issuer fails or refuses to sue within 60 days of demand or thereafter fails diligently to prosecute.
+
+**Treatment of earlier authority:** *TRW Inc. v. Andrews* gives effect to the statutory trigger for suit. The Court disapproved *Whittaker v. Whittaker Corp.* to the extent it requires a report to start or resume the clock, and *Litzler v. CC Investments* to the extent it requires actual notice after reasonable discovery was possible.
+
+##### When may equity suspend the two years from realization in a short-swing-profit action?
+
+**Holding:** An issuer or security holder claiming equitable tolling must prove reasonable diligence and an extraordinary circumstance that actually prevented timely suit. The court excludes only the interval during which the obstruction caused the delay. This rule also governs claims of insider status through group ownership. In determining when an issuer knew enough to sue, the court must identify whose knowledge the law attributes to it. An adverse insider’s position alone is insufficient.
+
+**Proposition-level authority:** Part II of Breyer’s opinion and the remand, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan, 5–3.
+
+**Operative remedy or transition:** The Ninth Circuit’s timeliness judgment in 24 actions was vacated. Each requires findings on realization, available information, diligence and the duration of any actual obstacle. Claims still untimely after that inquiry must be dismissed. The 30 dismissals for defective demand stand.
+
+**Treatment of earlier authority:** *Irwin v. Department of Veterans Affairs* supplies the presumption favoring traditional equitable tolling. *Holmberg v. Armbrecht*, *FEC v. Williams* and *Holland v. Florida* require a link between the obstacle and delay despite diligence. *Lampf* and *Merck & Co. v. Reynolds* enforced separately enacted outside limits, and *Beach v. Ocwen Federal Bank* construed language extinguishing the underlying right. None decides the effect of this single period for bringing suit.
+
 ### Discovery of securities fraud and the limitations period
 
 #### Merck & Co., Inc. v. Reynolds, 559 U.S. 633 (2010)
@@ -3888,6 +4015,29 @@ For this April 19, 2005 decision, Federal Circuit Nos. 03-1177 and 03-1228, see 
 **Limits and questions not reached:** The agreed instruction required a preponderant, objectively reasonable prospect of relatively direct contribution to FDA-relevant information, separate consideration of activities and no actual-submission requirement. NCI’s later IND was excluded from trial evidence and cannot replace admissible proof on the verdict challenge.
 
 **Operative remedy or transition:** Vacate and remand for review of Merck’s preserved evidentiary challenge; eliminate liability and damages for uses established as exempt while preserving consequences of independently actionable uses. The dependent $6.375 million damages judgment must be addressed through proper proceedings.
+
+### Correction of a brand manufacturer’s patent-use code
+
+#### Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk AS, 566 U.S. 399 (2012)
+
+**Docket or dockets:** No. 10-844.
+**Decided:** April 17, 2012.
+
+##### Is a brand manufacturer’s description of a patented use information subject to correction under the Hatch-Waxman Act?
+
+**Holding:** A description of the use covered by a method patent that a brand manufacturer must file under FDA rules is patent information subject to correction under 21 U.S.C. §355(j)(5)(C)(ii)(I). The remedy reaches that description as well as the patent number and expiration date.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+##### When may a generic applicant obtain correction of a code for a patent that covers one of several approved uses?
+
+**Holding:** A generic applicant sued for infringement may counterclaim to correct a use code that wrongly includes an unpatented approved method the applicant seeks to market and thereby blocks a proposed label omitting the patented use under §355(j)(2)(A)(viii). If the patent covers a different approved method, correction preserves that accurate part of the listing.
+
+**Proposition-level authority:** Opinion of the Court (Scalia), unanimous.
+
+**Material application:** Novo’s patent covered repaglinide with metformin, but its revised code broadly described diabetes treatment and obstructed consideration of Caraco’s label for the two other approved uses.
+
+**Operative remedy or transition:** The Federal Circuit’s judgment is reversed and the counterclaim reinstated. The court must determine what change to order Novo to make to its description of the patented combination. FDA compares the proposed labeling with the submitted description and retains authority over marketing approval. That comparison does not call on FDA to decide what the patent covers.
 
 ### Copyright inducement and independent secondary-liability rules
 

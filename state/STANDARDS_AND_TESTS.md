@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: STANDARDS AND TESTS
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Federal courts and judicial remedies
 
@@ -222,6 +222,8 @@ For final relief against an agency’s procedural exemption, an association must
 
 A property owner seeking direct relief against contributors to cumulative climate injury may plead ordinary standing by identifying threatened land, alleging a substantial contribution by the named defendants and explaining how enforceable reductions could slow the injury. Each action requires at least one plaintiff with standing for the relief sought. At the pleading stage the owner need not quantify the land a decree would save or claim the special solicitude afforded a State seeking statutory review. Evidence must support the allegations at the appropriate later stage. The widespread character of the harm does not require prudential dismissal of an owner’s claim for injury to its own property.
 
+A purchaser who alleges that an unlawful referral payment under 12 U.S.C. §2607(a) actually secured the referral of the purchaser’s own settlement business, and that the purchaser paid for the affected service, alleges a concrete injury without a price premium. The actual referral connects the transaction to the challenged payment, and the statutory personal recovery would redress that injury. Authorization to claim damages does not supply standing to someone whose own transaction was unaffected. Statutory liability remains to be established.
+
 **Authority by component:**
 
 - Stage-specific evidentiary requirement and existing injury, traceability and redressability elements: Lujan v. Defenders of Wildlife, “1. Article III elements must be supported at the litigation stage”, June 12, 1992; Scalia Part II, joined by White, Kennedy, Souter and Thomas (five).
@@ -235,11 +237,13 @@ A property owner seeking direct relief against contributors to cumulative climat
 
 - Pleading standing for incremental injury to an owner’s property (Part I.A) — *American Electric Power Co. v. Connecticut*, June 20, 2011.
 
-**Present operation effective:** *American Electric Power Co. v. Connecticut*, June 20, 2011.
+- *First American Financial Corp. v. Edwards*, June 28, 2012, seven-Justice holding on concrete injury, traceability and redress for the purchaser whose own referral was bought.
+
+**Present operation effective:** *First American Financial Corp. v. Edwards*, June 28, 2012.
 
 **Exceptions and limits:** No purchased-ticket or particular-document requirement is adopted. The redressability application to absent agencies, binding force of the challenged regulation upon those agencies, effect of particular funding changes and ESA §7(a)(2)'s foreign reach are not controlling holdings.
 
-**Holdings navigation:** [Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992) — Standing and personal injury](holdings/federal-courts-justiciability.md#lujan-v-defenders-of-wildlife-504-us-555-1992). [Massachusetts v. EPA — partial redress of territorial injury](holdings/federal-courts-justiciability.md#can-achievable-vehicle-emissions-reductions-redress-a-states-loss-of-its-own-coastal-land). [Massachusetts v. EPA — weight of the State’s interest](holdings/federal-courts-justiciability.md#what-further-weight-does-the-states-territorial-interest-receive). [What proof of a member’s threatened injury can sustain a final judgment after the site-specific dispute settles?](holdings/federal-courts-justiciability.md#what-proof-of-a-members-threatened-injury-can-sustain-a-final-judgment-after-the-site-specific-dispute-settles) [What becomes of a nationwide injunction when the association lacks standing on the claims supporting it?](holdings/federal-courts-immunities-and-remedies.md#what-becomes-of-a-nationwide-injunction-when-the-association-lacks-standing-on-the-claims-supporting-it). [What must owners plead in each action seeking reductions in emissions that threaten their land?](holdings/federal-courts-justiciability.md#what-must-owners-plead-in-each-action-seeking-reductions-in-emissions-that-threaten-their-land) [Did the widespread injury or the political choices involved in setting caps bar a court from determining which law governs?](holdings/federal-courts-justiciability.md#did-the-widespread-injury-or-the-political-choices-involved-in-setting-caps-bar-a-court-from-determining-which-law-governs).
+**Holdings navigation:** [Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992) — Standing and personal injury](holdings/federal-courts-justiciability.md#lujan-v-defenders-of-wildlife-504-us-555-1992). [Massachusetts v. EPA — partial redress of territorial injury](holdings/federal-courts-justiciability.md#can-achievable-vehicle-emissions-reductions-redress-a-states-loss-of-its-own-coastal-land). [Massachusetts v. EPA — weight of the State’s interest](holdings/federal-courts-justiciability.md#what-further-weight-does-the-states-territorial-interest-receive). [What proof of a member’s threatened injury can sustain a final judgment after the site-specific dispute settles?](holdings/federal-courts-justiciability.md#what-proof-of-a-members-threatened-injury-can-sustain-a-final-judgment-after-the-site-specific-dispute-settles) [What becomes of a nationwide injunction when the association lacks standing on the claims supporting it?](holdings/federal-courts-immunities-and-remedies.md#what-becomes-of-a-nationwide-injunction-when-the-association-lacks-standing-on-the-claims-supporting-it). [What must owners plead in each action seeking reductions in emissions that threaten their land?](holdings/federal-courts-justiciability.md#what-must-owners-plead-in-each-action-seeking-reductions-in-emissions-that-threaten-their-land) [Did the widespread injury or the political choices involved in setting caps bar a court from determining which law governs?](holdings/federal-courts-justiciability.md#did-the-widespread-injury-or-the-political-choices-involved-in-setting-caps-bar-a-court-from-determining-which-law-governs). [Does a paid referral of a homebuyer’s own settlement-service business establish injury without an overcharge?](holdings/federal-courts-justiciability.md#does-a-paid-referral-of-a-homebuyers-own-settlement-service-business-establish-injury-without-an-overcharge).
 
 ### The domestic-relations exception to diversity jurisdiction
 
@@ -617,6 +621,8 @@ Civil relief after an established appearance violation must account for injustic
 
 For reinstatement under 8 U.S.C. §1231(a)(5), distinguish an earlier crossing from continued unlawful presence after April 1, 1997 and a later basis for adjustment. If reinstatement withdraws no legal consequence attached to a completed prechange transaction, the former date of reentry does not bar applying the statute to that continued presence and later request. A prechange plea surrendering trial rights in exchange for eligibility for relief, or a materially different prior application, requires examination of its own legal consequences. Subjective reliance is unnecessary.
 
+When a permanent resident’s qualifying offense, guilty plea and conviction preceded the 1996 immigration law, a later brief, casual and innocent trip does not itself trigger §1101(a)(13)(C)(v) on the basis of that offense. Apply the former entry rule and determine whether the trip meaningfully interrupted residence. Personal reliance on prior law is unnecessary. A new offense or abandonment of residence is a distinct predicate.
+
 **Authority by component:**
 
 - Sequential temporal inquiry: Landgraf v. USI Film Products — Determine statutory temporal reach before applying the presumption against new retrospective consequences, 1994-04-26. Stevens’s general-framework portion, joined by Stone-Zsela, O’Connor, Souter and Ginsburg; five Justices adopt this organizing rule. Scalia, Kennedy and Thomas concur on a distinct relevant-activity approach, not as additional joins at this level of generality.
@@ -624,11 +630,13 @@ For reinstatement under 8 U.S.C. §1231(a)(5), distinguish an earlier crossing f
 
 - [Fernandez-Vargas v. Gonzales](../terms/OT2005/records/fernandez-vargas-v-gonzales_merits_2006-06-22.md#holdings), June 22, 2006. Sole holding, temporal trigger for reinstatement and distinction between continuing conduct and a completed legal exchange.
 
-**Present operation effective:** June 22, 2006.
+- *Vartelas v. Holder*, March 28, 2012, seven-Justice holding on return from a brief trip following a pre-enactment offense, plea and conviction.
+
+**Present operation effective:** *Vartelas v. Holder*, March 28, 2012.
 
 **Earlier component dates:** Rivers v. Roadway Express, Inc, 1994-04-26.
 
-**Holdings navigation:** [Determine statutory temporal reach before applying the presumption against new retrospective consequences](holdings/federal-courts.md#determine-statutory-temporal-reach-before-applying-the-presumption-against-new-retrospective-consequences); [Corrective legislative purpose does not itself give an amendment retrospective reach](holdings/civil-rights.md#corrective-legislative-purpose-does-not-itself-give-an-amendment-retrospective-reach). [Fernandez-Vargas v. Gonzales, 548 U.S. 30](holdings/immigration.md#fernandez-vargas-v-gonzales-548-us-30).
+**Holdings navigation:** [Determine statutory temporal reach before applying the presumption against new retrospective consequences](holdings/federal-courts.md#determine-statutory-temporal-reach-before-applying-the-presumption-against-new-retrospective-consequences); [Corrective legislative purpose does not itself give an amendment retrospective reach](holdings/civil-rights.md#corrective-legislative-purpose-does-not-itself-give-an-amendment-retrospective-reach). [Fernandez-Vargas v. Gonzales, 548 U.S. 30](holdings/immigration.md#fernandez-vargas-v-gonzales-548-us-30). [Which entry rule governs a returning permanent resident whose qualifying offense, plea and conviction predate IIRIRA?](holdings/immigration.md#which-entry-rule-governs-a-returning-permanent-resident-whose-qualifying-offense-plea-and-conviction-predate-iirira).
 
 **Exceptions and limits:** An express congressional direction concerning the temporal operation of a statute resolves the threshold statutory question, subject to applicable constitutional limits. Such a direction does not alone determine whether Congress may constitutionally require reconsideration of an already completed Article III judgment. Landgraf concerns statutory consequences for earlier conduct in litigation properly before the courts and does not decide that separate final-judgment issue.
 
@@ -1137,6 +1145,8 @@ Otherwise authorized preliminary injunctive relief must be narrow, no broader th
 
 *implementation of continuing obligations:* Each continued duty requires written, record-based findings of a current and ongoing federal violation and the statutory need, narrowness and least-intrusiveness conditions. Relief may exceed the bare constitutional minimum when those findings establish its remedial necessity. Government must substantiate a proposed narrower cure as adequate to correct the proved violation; its silence or failure to support an alternative does not replace the court’s independent findings. Supported orders must identify responsible officials in their official capacities, required acts and a reasonable compliance schedule, and obtain verifiable condition reports within demonstrated need and lawful authority. Duties end when their current statutory justification ceases, while a measure necessary to prevent recurrence may continue after completion of an act. Enforcement of a valid, sufficiently definite command requires the applicable notice, opportunity to respond and judicial determination.
 
+If a categorical treatment exclusion causes the proven federal violation and patient-specific orders would leave clinicians bound to withhold necessary care, §3626(a)(1) permits an order against enforcement of the exclusion itself. The court must satisfy the statutory requirements for relief contrary to state law and leave officials free to select medically adequate alternatives and supported security measures.
+
 **Authority by component:**
 
 - Enacted conditions, scope and all-relief transition: PLRA §§802–804 — Source, authority and operative text, §802, original 18 U.S.C. §3626(a)(1)–(2), (c)–(d), (g) and §802(b)(1), April 26, 1996.
@@ -1147,7 +1157,11 @@ Otherwise authorized preliminary injunctive relief must be narrow, no broader th
 
 - *current obligations and implementation:* [Benjamin v. Fraser, May 20, 2004, Part IV.A (all nine on substantive relief and statutory conditions), Part IV.B (Stone-Zsela, Stevens, O’Connor, Kennedy, Souter, Ginsburg and Breyer)](../terms/OT2003/records/benjamin_v_fraser_merits_2004-05-20.md#holdings). Rufo’s equitable modification burdens are not added to the separate statutory termination route.
 
-**Present operation effective:** Pub. L. 105-119, §123, 1997-11-26, for the federal-requirement condition; the other statutory conditions and Lewis qualifications retain their original dates.
+- *Smith v. Fields*, June 7, 2012, Part II (six Justices), relief against a common statutory barrier.
+
+**Present operation effective:** *Smith v. Fields*, June 7, 2012.
+
+**Earlier component dates:** Pub. L. 105-119, §123, 1997-11-26, for the federal-requirement condition; the other statutory conditions and Lewis qualifications retain their original dates.
 
 *implementation component:* May 20, 2004; the earlier statutory predicates and dates remain effective.
 
@@ -1157,7 +1171,7 @@ Otherwise authorized preliminary injunctive relief must be narrow, no broader th
 
 **Related current rules:** Prison-conditions termination motions and automatic stays states the separate actual-motion triggers; Prisoner-release orders and prison crowding supplies additional release-order requirements.
 
-**Holdings navigation:** [Lewis v. Casey, 518 U.S. 343 (1996)](holdings/federal-courts-immunities-and-remedies.md#lewis-v-casey-518-us-343-1996). [Plyler v. Moore (1997-06-23) — Federal Courts / Prison access and prospective relief](holdings/federal-courts-immunities-and-remedies.md#plyler-v-moore).
+**Holdings navigation:** [Lewis v. Casey, 518 U.S. 343 (1996)](holdings/federal-courts-immunities-and-remedies.md#lewis-v-casey-518-us-343-1996). [Plyler v. Moore (1997-06-23) — Federal Courts / Prison access and prospective relief](holdings/federal-courts-immunities-and-remedies.md#plyler-v-moore). [Could the injunction against Wisconsin’s treatment exclusion extend beyond the named prisoners’ prescriptions?](holdings/federal-courts-immunities-and-remedies.md#could-the-injunction-against-wisconsins-treatment-exclusion-extend-beyond-the-named-prisoners-prescriptions).
 
 **Former-rule note:** Before November 26, 1997, §3626(a)(1)(B)(i) required federal permission rather than a federal requirement for the departure from state law. Section 123 applies the revised term from enactment, including pending cases.
 
@@ -1477,6 +1491,10 @@ After computing statutory time, a court may toll §2244(d) if the prisoner estab
 
 A properly filed request for judicial reexamination of the pertinent judgment or claim outside direct review suspends the federal clock even if the sentence is lawful and the prisoner seeks only leniency. The court looks to what the state judge may reconsider, regardless of the request’s title or its filing in the criminal case. Executive clemency and requests for documents or counsel to prepare a later challenge do not themselves seek judicial reexamination. Exclude the time the qualifying request is pending and count overlapping qualifying periods only once.
 
+Where the prisoner forgoes available discretionary review in the State’s highest court, §2244(d)(1)(A) fixes finality at expiration of the state deadline for seeking that review. The prisoner receives no additional period for seeking Supreme Court review directly from the intermediate judgment. A later mandate affects this inquiry only insofar as state law makes it affect the availability of further direct review. A delay before state collateral proceedings can begin is distinct from the pendency of a properly filed application under §2244(d)(2).
+
+An informed election to forgo the time defense binds the district and appellate courts even if the State disputes the prisoner’s dates. An appellate court may raise inadvertent forfeiture in an exceptional case only if the record supports inadvertence, the court identifies the specific issue, gives both parties fair notice and a meaningful opportunity to address dates and tolling, and finds no significant prejudice from delay. It must weigh the parties’ control, the work already devoted to the merits and the particular interests of justice favoring timeliness review.
+
 **Authority by component:**
 
 - Four alternative latest-event triggers and pending-state-review exclusion: Source, authority and operative text, Public Law 104-132, Title I, §101, 28 U.S.C. §2244(d), enacted 1996-04-24; the Record’s retained complete enacted text supplies these components.
@@ -1501,17 +1519,22 @@ A properly filed request for judicial reexamination of the pertinent judgment or
 
 - Judicial reconsideration for leniency as collateral review under §2244(d)(2) — *Wall v. Kholi*, March 7, 2011.
 
-**Present operation effective:** *Wall v. Kholi*, March 7, 2011.
+- Unused state discretionary review, the mandate and the federal finality date: *Gonzalez v. Thaler*, January 10, 2012, Part II (eight Justices).
+- *Wood v. Milyard*, April 24, 2012, Part I (unanimous) on waiver and Part II (six Justices) on exceptional appellate intervention after forfeiture.
+
+**Present operation effective:** *Wood v. Milyard*, April 24, 2012.
 
 **Earlier component dates:** Pace, April 27, 2005, for exception-bearing genuine filing deadlines; Carey, June 17, 2002, retains its interval-pendency rule and earlier statutory timing components remain operative.
 
 **Effective transition:** Enacted April 24, 1996. “Temporal reach of ordinary AEDPA habeas amendments” states Lindh's noncapital chapter 153 application-date construction, effective 1997-06-23. Separately directed provisions, chapter 154's express pending-case clause and Felker's successive-petition treatment remain distinct; Lindh does not settle every other Title I provision's application to pending proceedings. Authority: Lindh v. Murphy — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application, Ginsburg's six-Justice opinion, 1997-06-23.
 
-**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Artuz v. Bennett, 531 U.S. 4 — Habeas limitations and state collateral review](holdings/criminal-procedure.md#artuz-v-bennett-531-us-4); [Duncan v. Walker, 533 U.S. 167 — Federal habeas pendency and statutory limitation periods](holdings/federal-courts-habeas.md#duncan-v-walker-533-us-167). [Day v. McDonough, 547 U.S. 198](holdings/federal-courts-habeas.md#day-v-mcdonough-547-us-198), [Evans v. Chavis, 546 U.S. 189 (2006)](holdings/federal-courts-habeas.md#evans-v-chavis-546-us-189-2006). [Burton — finality of the sentence](holdings/federal-courts-habeas.md#when-the-ordinary-one-year-filing-period-begins-and-whether-a-prisoner-may-await-finality-of-the-sentence). [Lawrence — time spent seeking federal certiorari from state collateral review](holdings/federal-courts-habeas.md#does-seeking-federal-certiorari-from-a-final-state-collateral-judgment-toll-the-federal-habeas-period). [Allen — enforcement of a waivable state filing deadline](holdings/federal-courts-habeas.md#does-a-state-collateral-application-toll-the-federal-limitation-period-when-the-state-invokes-a-waivable-deadline-and-the-court-dismisses-the-whole-application-as-late). [When does the judgment become final after the State grants an out-of-time direct appeal?](holdings/federal-courts-habeas.md#when-does-the-judgment-become-final-after-the-state-grants-an-out-of-time-direct-appeal) [What time does a subsequent, properly filed state collateral application exclude?](holdings/federal-courts-habeas.md#what-time-does-a-subsequent-properly-filed-state-collateral-application-exclude). [Holland v. Florida — When may equity suspend the one-year period for a state prisoner’s federal habeas petition?](holdings/federal-courts-habeas.md#when-may-equity-suspend-the-one-year-period-for-a-state-prisoners-federal-habeas-petition). [Holland v. Florida — Which failures of appointed counsel can constitute an extraordinary impediment to filing?](holdings/federal-courts-habeas.md#which-failures-of-appointed-counsel-can-constitute-an-extraordinary-impediment-to-filing). [Holland v. Florida — Did Holland establish reasonable diligence, and what remained to decide on remand?](holdings/federal-courts-habeas.md#did-holland-establish-reasonable-diligence-and-what-remained-to-decide-on-remand). [Does a properly filed state motion for discretionary reduction of a lawful sentence toll the federal habeas filing period?](holdings/federal-courts-habeas.md#does-a-properly-filed-state-motion-for-discretionary-reduction-of-a-lawful-sentence-toll-the-federal-habeas-filing-period).
+**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Artuz v. Bennett, 531 U.S. 4 — Habeas limitations and state collateral review](holdings/criminal-procedure.md#artuz-v-bennett-531-us-4); [Duncan v. Walker, 533 U.S. 167 — Federal habeas pendency and statutory limitation periods](holdings/federal-courts-habeas.md#duncan-v-walker-533-us-167). [Day v. McDonough, 547 U.S. 198](holdings/federal-courts-habeas.md#day-v-mcdonough-547-us-198), [Evans v. Chavis, 546 U.S. 189 (2006)](holdings/federal-courts-habeas.md#evans-v-chavis-546-us-189-2006). [Burton — finality of the sentence](holdings/federal-courts-habeas.md#when-the-ordinary-one-year-filing-period-begins-and-whether-a-prisoner-may-await-finality-of-the-sentence). [Lawrence — time spent seeking federal certiorari from state collateral review](holdings/federal-courts-habeas.md#does-seeking-federal-certiorari-from-a-final-state-collateral-judgment-toll-the-federal-habeas-period). [Allen — enforcement of a waivable state filing deadline](holdings/federal-courts-habeas.md#does-a-state-collateral-application-toll-the-federal-limitation-period-when-the-state-invokes-a-waivable-deadline-and-the-court-dismisses-the-whole-application-as-late). [When does the judgment become final after the State grants an out-of-time direct appeal?](holdings/federal-courts-habeas.md#when-does-the-judgment-become-final-after-the-state-grants-an-out-of-time-direct-appeal) [What time does a subsequent, properly filed state collateral application exclude?](holdings/federal-courts-habeas.md#what-time-does-a-subsequent-properly-filed-state-collateral-application-exclude). [Holland v. Florida — When may equity suspend the one-year period for a state prisoner’s federal habeas petition?](holdings/federal-courts-habeas.md#when-may-equity-suspend-the-one-year-period-for-a-state-prisoners-federal-habeas-petition). [Holland v. Florida — Which failures of appointed counsel can constitute an extraordinary impediment to filing?](holdings/federal-courts-habeas.md#which-failures-of-appointed-counsel-can-constitute-an-extraordinary-impediment-to-filing). [Holland v. Florida — Did Holland establish reasonable diligence, and what remained to decide on remand?](holdings/federal-courts-habeas.md#did-holland-establish-reasonable-diligence-and-what-remained-to-decide-on-remand). [Does a properly filed state motion for discretionary reduction of a lawful sentence toll the federal habeas filing period?](holdings/federal-courts-habeas.md#does-a-properly-filed-state-motion-for-discretionary-reduction-of-a-lawful-sentence-toll-the-federal-habeas-filing-period). [Finality under §2244(d)(1)(A) when a prisoner forgoes discretionary review in the State’s highest court](holdings/federal-courts-habeas.md#finality-under-2244d1a-when-a-prisoner-forgoes-discretionary-review-in-the-states-highest-court) [May a federal court enforce the one-year habeas time bar after the State deliberately waives it?](holdings/federal-courts-habeas.md#may-a-federal-court-enforce-the-one-year-habeas-time-bar-after-the-state-deliberately-waives-it) [When may a court of appeals enforce an inadvertently forfeited §2244(d) defense on its own?](holdings/federal-courts-habeas.md#when-may-a-court-of-appeals-enforce-an-inadvertently-forfeited-2244d-defense-on-its-own).
 
 
 
 **Related current rules:** “Court-directed mixed-petition elections and loss of timely review” supplies the separate notice, causal-loss, diligence and lawful-remedy requirements. [Pliler v. Ford — Parts I–IV](../terms/OT2003/records/pliler_v_ford_merits_2004-06-21.md#holdings) does not change the statutory exclusion of federal pendency or the earlier commencement and state-pendency dates. “Retention of timely mixed petitions during state exhaustion” governs a stay for exhaustion. Section 2254(b)(2) permits merits denial of an unexhausted application.
+
+**Related current rule:** Crime innocence as a gateway to otherwise barred habeas claims governs the effect of a sufficient innocence showing on an untimely first petition.
 
 ### Habeas and §2255 appeals and appellate certificates
 
@@ -1524,6 +1547,8 @@ An authorized judge’s actually issued, issue-specific certificate admits the i
 At the certificate stage after rejection of constitutional merits, reasonable debate concerns the district court’s assessment under the actual governing habeas restrictions, not the abstract constitutional claim alone. The applicant need not conclusively prove factual or legal unreasonableness by clear and convincing evidence before obtaining the appeal. Sections 2254(d)(2) and (e)(1) retain their distinct functions for merits adjudication; an indisputably applicable habeas bar cannot be bypassed by an arguable abstract claim.
 
 A final order resolving only a request for appointment or the scope of counsel under §3599, without disposing of the habeas petition, is appealable under §1291 without a certificate. Section 2253(c)(1)(A) governs the final order disposing of the state prisoner’s challenge to detention, including a procedural dismissal that ends it.
+
+For an appeal from a final order denying a state prisoner’s habeas petition, actual issuance by an authorized justice or judge confers appellate jurisdiction under §2253(c)(1) even when the certificate names only the procedural ruling and omits the debatable constitutional issue required by §2253(c)(3). The specification duty is mandatory. A timely objection requires the court to address the omission by an appropriate amendment or remand for specification. An objection first raised after the court of appeals has decided the certified issue does not undo the appeal.
 
 **Authority by component:**
 
@@ -1540,13 +1565,15 @@ A final order resolving only a request for appointment or the scope of counsel u
 
 - Harbison v. Bell, April 1, 2009, unanimous Part I on the independent final representation order.
 
-**Present operation effective:** Harbison, April 1, 2009, for the separate representation-order boundary.
+- Issued certificate omitting the constitutional issue, jurisdiction and correction: *Gonzalez v. Thaler*, January 10, 2012, Part I (eight Justices).
+
+**Present operation effective:** *Gonzalez v. Thaler*, January 10, 2012.
 
 **Effective transition:** Amended §2253(c) governs an applicant’s appeal initiated after April 24, 1996 even when identified pre-AEDPA law governs district adjudication of the earlier application. A CPC label or an earlier contrary legal position does not supply missing authorization. This does not apply amended §2254(d) to the earlier application or establish a universal temporal rule for every amendment. Authority: Slack v. McDaniel, Part II, April 26, 2000. The distinct timing rules in “Temporal reach of ordinary AEDPA habeas amendments” retain their scope.
 
 **Exceptions and limits:** Rule 22’s circuit-judge transfer language does not repeal the Supreme Court’s distinct original habeas authority; see “Supreme Court original habeas after an authorization-review bar.”
 
-**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Hohn v. United States, 524 U.S. 236 — Certiorari review of certificate denials](holdings/federal-courts-habeas.md#hohn-v-united-states-524-us-236). [Peguero v. United States — The issued certificate supplied the appellate authorization in this case](holdings/federal-courts-habeas.md#the-issued-certificate-supplied-the-appellate-authorization-in-this-case-1). [When does an appeal from a final order on representation require a certificate of appealability?](holdings/federal-courts-habeas.md#when-does-an-appeal-from-a-final-order-on-representation-require-a-certificate-of-appealability).
+**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Hohn v. United States, 524 U.S. 236 — Certiorari review of certificate denials](holdings/federal-courts-habeas.md#hohn-v-united-states-524-us-236). [Peguero v. United States — The issued certificate supplied the appellate authorization in this case](holdings/federal-courts-habeas.md#the-issued-certificate-supplied-the-appellate-authorization-in-this-case-1). [When does an appeal from a final order on representation require a certificate of appealability?](holdings/federal-courts-habeas.md#when-does-an-appeal-from-a-final-order-on-representation-require-a-certificate-of-appealability). [Appellate jurisdiction over a state prisoner’s habeas appeal when an issued certificate identifies only a procedural issue](holdings/federal-courts-habeas.md#appellate-jurisdiction-over-a-state-prisoners-habeas-appeal-when-an-issued-certificate-identifies-only-a-procedural-issue).
 
 **Former-rule note:** House v. Mayo no longer governs insofar as it denied §1254(1) certiorari jurisdiction over that judicial certificate determination; Hohn, 1998-06-15. Its distinct §1651 extraordinary/common-law certiorari discussion and other holdings are not displaced.
 
@@ -1590,6 +1617,10 @@ Presume that an unexplained state denial of a properly presented federal claim a
 
 Under §2254(d)(1), review of each state merits decision is confined to the material before that court when it decided the claim, whether or not its order gave reasons. Consider all material submitted, including evidence the state court did not mention. A later federal submission cannot establish that the state adjudication was contrary to, or unreasonably applied, this Court’s then-existing holdings, even when the prisoner diligently sought a state hearing. Once the prisoner independently satisfies §2254(d), evidence lawfully developed in federal court may help establish actual entitlement to relief under §2254(a). If the State never adjudicated the claim on the merits, address fair presentation, exhaustion, any applicable procedural bar and its exceptions, and the conditions for federal development separately. Where the State has adjudicated the same claim more than once, examine the record for each decision. For a claim of ineffective assistance, an objectively reasonable rejection of either deficient performance or prejudice sustains the denial.
 
+For each claim, identify its last actual state merits adjudication. Section 2254(d)(1) measures that adjudication against Supreme Court holdings in force on that date. A later merits ruling has its own benchmark. Continuing discretionary review, or closing it without another merits determination, leaves the earlier date in place. Rules governing new holdings on direct review and finality for the federal filing period do not move that date.
+
+When a state court gives multiple reasons independently sufficient to sustain a merits judgment, the applicant must overcome each under §2254(d) on the state record. Address each ground in substance. A reasonable ground independently sustaining the judgment requires denial. Overcoming all grounds does not itself establish the underlying constitutional claim.
+
 **Authority by component:**
 
 - Merits-relief restriction, factual presumption/rebuttal and cumulative hearing conditions: Source, authority and operative text, Public Law 104-132, Title I, §104(2)–(4), 28 U.S.C. §2254(d)–(e), enacted 1996-04-24; the Record’s retained complete enacted text supplies these components.
@@ -1612,7 +1643,10 @@ Under §2254(d)(1), review of each state merits decision is confined to the mate
 - Rebuttable merits presumption and record-supported grounds for an unexplained state denial — *Harrington v. Richter*, January 19, 2011.
 - Parts I–II, record limit for review under §2254(d)(1) and distinct proof of entitlement under §2254(a) — *Cullen v. Pinholster*, April 4, 2011.
 
-**Present operation effective:** *Cullen v. Pinholster*, April 4, 2011.
+- Identifying the claim-specific merits decision when discretionary review continues: *Greene v. Fisher*, November 8, 2011, unanimous opinion.
+- *Wetzel v. Lambert*, February 21, 2012, six-Justice per curiam holdings on independent state grounds and the underlying merits inquiry.
+
+**Present operation effective:** *Wetzel v. Lambert*, February 21, 2012.
 
 **Earlier component dates:** The two Williams v. Taylor decisions, April 18, 2000, for the stated legal-review and diligence constructions; the enacted factual presumption and other unchanged components retain their original authority.
 
@@ -1620,7 +1654,7 @@ Under §2254(d)(1), review of each state merits decision is confined to the mate
 
 **Unresolved interaction:** Neither exclusive general allocation between the contrary-to and unreasonable-application clauses commands a majority in Terry Williams; no Marks synthesis supplies one. No universal unreasonable-extension or refusal-to-extend rule is adopted. Section 2254(d)(2), §2254(e)(1), and the hearing conditions retain distinct work. Michael Wayne Williams does not replace the former-law Keeney rule outside the amendment’s temporal domain. Satisfaction of a statutory gateway does not itself establish the underlying constitutional violation or authorize relief.
 
-**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Bradshaw v. Richey, 546 U.S. 74](holdings/federal-courts-habeas.md#bradshaw-v-richey-546-us-74). [Does an erroneous state ruling that a federal claim was already decided bar independent habeas review?](holdings/federal-courts-habeas.md#does-an-erroneous-state-ruling-that-a-federal-claim-was-already-decided-bar-independent-habeas-review). [Wellons v. Hall — Whether the rejection of bias on the existing record resolved Wellons’s requests to develop the facts](holdings/federal-courts-habeas.md#whether-the-rejection-of-bias-on-the-existing-record-resolved-wellonss-requests-to-develop-the-facts). [Whether rejection of a state factual determination permits a federal court to order resentencing for a state-law error](holdings/federal-courts-habeas.md#whether-rejection-of-a-state-factual-determination-permits-a-federal-court-to-order-resentencing-for-a-state-law-error) [How §2254(d) applies when a state court denies a properly presented federal claim without reasons](holdings/federal-courts-habeas.md#how-2254d-applies-when-a-state-court-denies-a-properly-presented-federal-claim-without-reasons) [Whether California reasonably rejected the claim that trial counsel should have obtained forensic blood expertise](holdings/federal-courts-habeas.md#whether-california-reasonably-rejected-the-claim-that-trial-counsel-should-have-obtained-forensic-blood-expertise) [How a federal court reviews unexplained state decisions rejecting both elements of a penalty-investigation claim](holdings/federal-courts-habeas.md#how-a-federal-court-reviews-unexplained-state-decisions-rejecting-both-elements-of-a-penalty-investigation-claim) [When §2254(e)(2) limits federal development of facts absent from the state proceedings](holdings/federal-courts-habeas.md#when-2254e2-limits-federal-development-of-facts-absent-from-the-state-proceedings) [Which record governs review under §2254(d)(1) of a claim already decided on its merits](holdings/federal-courts-habeas.md#which-record-governs-review-under-2254d1-of-a-claim-already-decided-on-its-merits).
+**Holdings navigation:** [Lindh v. Murphy (1997-06-23) — The chapter 153 amendments at issue do not govern this pre-enactment noncapital application](holdings/federal-courts-habeas.md#the-chapter-153-amendments-at-issue-do-not-govern-this-pre-enactment-noncapital-application). [Bradshaw v. Richey, 546 U.S. 74](holdings/federal-courts-habeas.md#bradshaw-v-richey-546-us-74). [Does an erroneous state ruling that a federal claim was already decided bar independent habeas review?](holdings/federal-courts-habeas.md#does-an-erroneous-state-ruling-that-a-federal-claim-was-already-decided-bar-independent-habeas-review). [Wellons v. Hall — Whether the rejection of bias on the existing record resolved Wellons’s requests to develop the facts](holdings/federal-courts-habeas.md#whether-the-rejection-of-bias-on-the-existing-record-resolved-wellonss-requests-to-develop-the-facts). [Whether rejection of a state factual determination permits a federal court to order resentencing for a state-law error](holdings/federal-courts-habeas.md#whether-rejection-of-a-state-factual-determination-permits-a-federal-court-to-order-resentencing-for-a-state-law-error) [How §2254(d) applies when a state court denies a properly presented federal claim without reasons](holdings/federal-courts-habeas.md#how-2254d-applies-when-a-state-court-denies-a-properly-presented-federal-claim-without-reasons) [Whether California reasonably rejected the claim that trial counsel should have obtained forensic blood expertise](holdings/federal-courts-habeas.md#whether-california-reasonably-rejected-the-claim-that-trial-counsel-should-have-obtained-forensic-blood-expertise) [How a federal court reviews unexplained state decisions rejecting both elements of a penalty-investigation claim](holdings/federal-courts-habeas.md#how-a-federal-court-reviews-unexplained-state-decisions-rejecting-both-elements-of-a-penalty-investigation-claim) [When §2254(e)(2) limits federal development of facts absent from the state proceedings](holdings/federal-courts-habeas.md#when-2254e2-limits-federal-development-of-facts-absent-from-the-state-proceedings) [Which record governs review under §2254(d)(1) of a claim already decided on its merits](holdings/federal-courts-habeas.md#which-record-governs-review-under-2254d1-of-a-claim-already-decided-on-its-merits). [Which state decision fixes clearly established Supreme Court law under §2254(d)(1)?](holdings/federal-courts-habeas.md#which-state-decision-fixes-clearly-established-supreme-court-law-under-2254d1) [Could Lambert obtain habeas relief without overcoming the state court’s reading of the police notation?](holdings/federal-courts-habeas.md#could-lambert-obtain-habeas-relief-without-overcoming-the-state-courts-reading-of-the-police-notation) [If Lambert overcomes each state ground, what constitutional showing remains?](holdings/federal-courts-habeas.md#if-lambert-overcomes-each-state-ground-what-constitutional-showing-remains).
 
 **Current wording authority:** Early v. Packer and Woodford v. Visciotti, November 4, 2002, clarify how actual state reasoning and terminology are read under the existing statutory standard. Their particular reasonable-application outcomes do not alter the independent statutory and constitutional requirements.
 
@@ -2499,13 +2533,15 @@ A payer challenging the constitutionality of a congressionally fixed tariff rate
 
 **Consequence or recurring remedy:** The remaining default requirements, including actual prejudice where required, still apply. An excused default permits adjudication only: relief on the underlying claim remains governed by Strickland and the applicable habeas law, and the excuse does not itself require an evidentiary hearing.
 
-**Exceptions and limits:** The exception does not establish a constitutional right to collateral counsel, create an independent ground for habeas relief based on collateral representation, or excuse the separate statutory and equitable requirements governing federal habeas relief. It does not extend automatically to ordinary collateral appeals, successive applications, negligent representation unrelated to the default, claims that could meaningfully have been presented on direct review with adequate counsel, or independent claims seeking relief for collateral counsel’s performance, and it does not excuse limitation periods or authorize successive federal applications. Coleman’s rule attributing collateral counsel’s error to the prisoner continues to govern ordinary collateral review, including collateral appeals, successive proceedings and claims that received a meaningful initial collateral adjudication. Where they govern, §2254(i) and, in qualifying capital cases, §2261(e) bar treating collateral counsel’s ineffectiveness as a ground for relief; the exception supplies only cause and displaces neither §2254(e)(2) nor §2244’s limits where those provisions apply.
+**Exceptions and limits:** The exception does not establish a constitutional right to collateral counsel, create an independent ground for habeas relief based on collateral representation, or excuse the separate statutory and equitable requirements governing federal habeas relief. It does not extend automatically to ordinary collateral appeals, successive applications, negligent representation unrelated to the default, claims that could meaningfully have been presented on direct review with adequate counsel, or independent claims seeking relief for collateral counsel’s performance, and it does not excuse limitation periods or authorize successive federal applications. Coleman’s rule attributing a functioning agent’s error to the prisoner continues to govern ordinary collateral review, including collateral appeals, successive proceedings and claims that received a meaningful initial collateral adjudication. Where they govern, §2254(i) and, in qualifying capital cases, §2261(e) bar treating collateral counsel’s ineffectiveness as a ground for relief; the exception supplies only cause and displaces neither §2254(e)(2) nor §2244’s limits where those provisions apply.
 
 **Open question:** Whether similar reasoning reaches other categories of assistance claims, including claims concerning appellate counsel, is reserved.
 
 **Related current rules:** “Defaulted ineffective assistance offered as cause for another default” states how a trial-assistance claim excused under this exception may, once constitutional ineffectiveness is established, supply cause for another default (Edwards, April 25, 2000).
 
 **Holdings navigation:** [Mackall v. Angelone, No. 97-7747 (1998-06-26)](holdings/federal-courts-habeas.md#mackall-v-angelone).
+
+**Related current rule:** Abandonment by counsel as cause for a missed collateral appeal governs an actual loss of representation.
 
 ### Appellate delay sanctions after dismissal rather than affirmance
 
@@ -3042,19 +3078,28 @@ A military service appellate court that reviewed a court-martial conviction unde
 
 ### Omitted available claims and the section 2255 savings clause
 
-**Governing question:** Whether omission from an earlier merits proceeding makes section 2255 inadequate or ineffective.
+**Governing question:** When does §2255(e) permit a federal prisoner to use §2241 to test a conviction or a binding sentencing predicate after an earlier collateral proceeding?
 
 **Current rule:** An available claim omitted from an earlier collateral proceeding decided on its merits does not make the section 2255 remedy inadequate or ineffective merely because the prisoner now cannot satisfy the successive-motion conditions. Section 2241 cannot circumvent those conditions on that basis. The All Writs Act likewise supplies no substitute route for the same regulated conviction challenge; an independently authorized remedy must establish its own authority, forum and procedural predicates.
+
+Assess reasonable opportunity under the law of the sentencing circuit while the first §2255 motion was available. An adverse analogy or an expectation of defeat does not foreclose a claim that binding precedent then left open. Independently, a prisoner claiming substantive innocence under an intervening statutory decision must identify a binding construction that excludes the conduct underlying each challenged conviction. A guilty plea does not by itself bar the showing. A broader view in a separate writing cannot supply it.
+
+A federal prisoner may invoke §2241 under §2255(e) in the district of confinement against the custodian to test a binding sentencing enhancement if the prisoner contested the indispensable predicate, binding adverse precedent foreclosed reconsideration during the first §2255 proceeding, a later substantive construction applies to the final sentence and excludes that predicate, and no effective §2255 avenue permits the excess detention to be tested. The prisoner must establish continuing custody attributable to the sentence and a material increase caused by the higher binding range. A sentence within the statutory maximum can qualify. A nonbinding recommendation, immaterial error or inability alone to meet §2255(h) cannot. On proof of the predicate’s exclusion and the custody it added, the habeas court may require prompt lawful resentencing or termination of custody sustained solely by the excess if lawful custody has ended. Resentencing requires calculation of the authorized range and credit, with a lawful, independent basis for any departure.
 
 **Authority by component:**
 
 - United States v. Barrett; First Circuit No. 96-2355, 178 F.3d 34; no Supreme Court docket supplied. — Canonical Decision Record, Holdings, I. An omitted available claim does not establish an inadequate section 2255 remedy; II. The All Writs Act supplies no substitute for the failed statutory route, 2000-05-22; Ginsburg Part I with all eight other Justices; Part II with all seven other Associates, Stone-Zsela concurring only in that disposition.
 
-**Present operation effective:** 2000-05-22; the component authority identified above.
+- *Prost v. Anderson*, February 21, 2012, Part I (all nine), sentencing-circuit opportunity and adverse analogy; Part II (seven), conduct-specific comparison to the controlling statutory construction.
+- Binding enhancement, habeas jurisdiction, causation and conditional remedy: *Gilbert v. United States*, February 25, 2012, Part I (five Justices).
+
+**Present operation effective:** *Gilbert v. United States*, February 25, 2012.
 
 **Exceptions and limits:** An intervening substantive rule showing noncriminal conduct without an earlier reasonable opportunity remains unresolved. A procedural evidentiary violation is not itself substantive innocence. Authorization-review bars, evidentiary innocence gateways and claims never receiving first merits consideration retain their distinct rules.
 
 **Related current rules:** Federal-prisoner limitation and successive-motion certification supplies the independent authorization conditions and ordinary-review bar.
+
+**Holdings navigation:** [Could Prost obtain review under §2241 of his challenge to the drug-proceeds laundering convictions?](holdings/federal-courts-habeas.md#could-prost-obtain-review-under-2241-of-his-challenge-to-the-drug-proceeds-laundering-convictions) [When may a federal prisoner use §2241 to contest custody attributable to a legally inapplicable binding enhancement?](holdings/federal-courts-habeas.md#when-may-a-federal-prisoner-use-2241-to-contest-custody-attributable-to-a-legally-inapplicable-binding-enhancement) [What relief may the habeas court grant upon proof of excess custody?](holdings/federal-courts-habeas.md#what-relief-may-the-habeas-court-grant-upon-proof-of-excess-custody).
 
 ### Standing to enforce assigned monetary claims
 
@@ -3904,13 +3949,17 @@ In classifying a statutory filing deadline, examine the text, structure and sett
 
 **Current rule:** Section 1331 supplies jurisdiction over a substantial federal claim, without itself creating a right of action or waiving sovereign immunity. Under 5 U.S.C. §7121(a)(1), exclusivity of a negotiated administrative procedure for grievances it covers does not itself withdraw federal jurisdiction or create a judicial remedy. Classify the actual personnel action under the provisions governing the employee, including any exclusions, elections and review routes. Decide whether the statutory scheme displaces jurisdiction or the remedy sought. A clear congressional indication is required to shut every judicial forum to a colorable constitutional claim. To rely on nonexhaustion, identify a legally required and available route covering the claim, the consequence of nonuse, and, for a forfeitable defense, whether it was preserved. Distinguish failure to initiate required proceedings from omission of optional further agency review.
 
+A covered employee contesting a removal appealable under the Civil Service Reform Act must proceed through the Merit Systems Protection Board and judicial review under 5 U.S.C. §7703 when that route allows independent judicial decision of the employee’s constitutional objection and effective employment relief. A facial attack on the statute used to remove the employee does not open an original §1331 action. The Board can decide whether the employment disability applies and thereby avoid or narrow the constitutional question. A final Board refusal to act for want of authority also permits judicial review.
+
 **Authority by component:**
 
 - [Whitman v. Department of Transportation](../terms/OT2005/records/whitman-v-department-of-transportation_merits_2006-06-05.md#holdings), June 5, 2006. Three holdings, baseline jurisdiction, classification under the applicable personnel scheme, and source and preservation of exhaustion.
 
-**Present operation effective:** June 5, 2006.
+- *Elgin v. Department of the Treasury*, June 11, 2012, seven-Justice holding on review of covered removals, constitutional objections and meaningful relief.
 
-**Holdings navigation:** [Whitman v. Department of Transportation, 547 U.S. 512 — personnel review and exhaustion](holdings/administrative-law.md#whitman-v-department-of-transportation-547-us-512--personnel-review-and-exhaustion), [Whitman v. Department of Transportation, 547 U.S. 512 — federal-question jurisdiction](holdings/federal-courts.md#whitman-v-department-of-transportation-547-us-512--federal-question-jurisdiction).
+**Present operation effective:** *Elgin v. Department of the Treasury*, June 11, 2012.
+
+**Holdings navigation:** [Whitman v. Department of Transportation, 547 U.S. 512 — personnel review and exhaustion](holdings/administrative-law.md#whitman-v-department-of-transportation-547-us-512--personnel-review-and-exhaustion), [Whitman v. Department of Transportation, 547 U.S. 512 — federal-question jurisdiction](holdings/federal-courts.md#whitman-v-department-of-transportation-547-us-512--federal-question-jurisdiction). [Where must a covered federal employee challenge a removal on the ground that its statutory basis is unconstitutional?](holdings/federal-courts.md#where-must-a-covered-federal-employee-challenge-a-removal-on-the-ground-that-its-statutory-basis-is-unconstitutional).
 
 ### Pretrial habeas review of a military commission’s authority
 
@@ -4150,14 +4199,18 @@ Absent a lawful suspension, a substitute for habeas must allow an independent ju
 
 The Government must promptly state its actual authority and supporting facts. The court independently decides legal authority, provides meaningful access to counsel and notice, allows effective testing and material new evidence where necessary, gives reasons and can order unlawful custody ended subject to appropriate conditions and reasonable time for implementation. Prior findings receive the weight their procedures and reliability warrant. When prolonged detention at Guantánamo rests on disputed AUMF status, the Government must prove qualifying status and the facts supporting continuing combat-related detention by clear and convincing evidence. The Government retains ultimate persuasion and must establish reliability. Genuine security needs or impracticability permit protected disclosure, reliable summaries or reliable hearsay that preserve an effective contest. The rule requires neither access to every classified item nor confrontation of every source, and adds no independent dangerousness element.
 
+An official intelligence report’s regular preparation may authenticate the document. It creates no presumption of accurate attribution, translation or transmission where that link is disputed. The Government must establish reliability. Assess corroboration, demonstrated reporting practices and the person’s supported circumstances together. For alleged membership, consider how the prisoner functioned in relation to the group. A specific order is one means of proving service. Disbelief of an innocent explanation alone cannot prove either detention predicate. If the Government fails to prove qualifying status or the continuing combat-related basis for custody by clear and convincing evidence, issue an enforceable conditional writ ending that custody after reasonable implementation time. The judge may supervise compliance. The Government may arrange a lawful transfer but cannot extend detention indefinitely for investigation.
+
 **Authority by component:**
 
 - Boumediene v. Bush, June 12, 2008, Parts II–IV. Six Justices adopt the functional reach inquiry, the requirements for an adequate substitute and the protections and remedy in district court.
 - Boumediene, June 12, 2008, Part V. Five Justices require clear and convincing proof of the facts necessary to continued AUMF custody at Guantánamo and retain the Government’s ultimate burden.
 
-**Present operation effective:** Boumediene, June 12, 2008.
+- *Uthman v. Obama*, with *Latif* and *Almerfedi*, February 21, 2012, unanimous holdings on proof, meaningful testing and conditional release, and the six-Justice ruling on disputed reporting links.
 
-**Holdings navigation:** [Boumediene — constitutional reach during overseas custody](holdings/federal-courts-habeas.md#when-does-the-suspension-clause-protect-a-foreign-national-detained-at-guantánamo). [Boumediene — adequacy of a substitute for the writ](holdings/federal-courts-habeas.md#can-direct-review-of-combatant-status-determinations-substitute-for-habeas-on-these-detention-records). [Boumediene — hearing protections and effective relief](holdings/federal-courts-habeas.md#what-process-must-a-district-court-afford-these-guantánamo-petitioners). [Boumediene — clear and convincing proof of continued detention](holdings/federal-courts-habeas.md#who-bears-the-ultimate-burden-for-prolonged-guantánamo-detention-under-a-disputed-aumf-classification).
+**Present operation effective:** *Uthman v. Obama*, February 21, 2012.
+
+**Holdings navigation:** [Boumediene — constitutional reach during overseas custody](holdings/federal-courts-habeas.md#when-does-the-suspension-clause-protect-a-foreign-national-detained-at-guantánamo). [Boumediene — adequacy of a substitute for the writ](holdings/federal-courts-habeas.md#can-direct-review-of-combatant-status-determinations-substitute-for-habeas-on-these-detention-records). [Boumediene — hearing protections and effective relief](holdings/federal-courts-habeas.md#what-process-must-a-district-court-afford-these-guantánamo-petitioners). [Boumediene — clear and convincing proof of continued detention](holdings/federal-courts-habeas.md#who-bears-the-ultimate-burden-for-prolonged-guantánamo-detention-under-a-disputed-aumf-classification). [What must the Government prove to continue prolonged detention at Guantánamo under a disputed AUMF classification?](holdings/federal-courts-habeas.md#what-must-the-government-prove-to-continue-prolonged-detention-at-guantánamo-under-a-disputed-aumf-classification) [How must the habeas judge test the evidence for each detention predicate?](holdings/federal-courts-habeas.md#how-must-the-habeas-judge-test-the-evidence-for-each-detention-predicate) [What findings did Uthman’s companions and the evidence of his journey require?](holdings/federal-courts-habeas.md#what-findings-did-uthmans-companions-and-the-evidence-of-his-journey-require) [Could the judge presume correct identification and recording of the statements attributed to Latif?](holdings/federal-courts-habeas.md#could-the-judge-presume-correct-identification-and-recording-of-the-statements-attributed-to-latif) [Could the appellate court direct denial of Almerfedi’s writ on his itinerary, money and alleged admissions?](holdings/federal-courts-habeas.md#could-the-appellate-court-direct-denial-of-almerfedis-writ-on-his-itinerary-money-and-alleged-admissions) [What relief follows if either detention predicate fails?](holdings/federal-courts-habeas.md#what-relief-follows-if-either-detention-predicate-fails).
 
 ### Statutory habeas and local criminal proceedings for citizens held overseas
 
@@ -4257,13 +4310,17 @@ An applicant seeking to preserve appellate review must identify a judicial proce
 
 **Current rule:** A party seeking a preliminary injunction must establish likely success on the merits, likely irreparable injury before judgment without preliminary protection, equities favoring the particular restraint, and consistency with the public interest. A mere possibility of irreparable harm is insufficient. Evaluate the protection each proposed condition adds in light of safeguards already in force and weigh that benefit against its practical burdens and public consequences. A likely environmental review violation does not itself justify relief. A provisional substitute imposed for the duration of an appeal expires at disposition. To continue it, the court needs a present equitable basis for that particular command.
 
+Once a merits judgment supersedes a preliminary injunction, an appeal confined to the interim restraint remains live only if the court can remedy a distinct continuing consequence of that restraint, such as liability on a bond. Current enforcement under the merits judgment must be challenged through review of that judgment. When ordinary decision of the merits forecloses interim review and no distinct redress remains, vacate the obsolete appellate determination to the extent under review and dismiss that part of the interlocutory appeal.
+
 **Authority by component:**
 
 - Winter v. Natural Resources Defense Council, Inc., November 12, 2008, seven-Justice Parts I–II on the required showing and justification for each condition, and six-Justice Part IV on continuation of an appellate substitute.
 
-**Present operation effective:** November 12, 2008.
+- *Thalheimer v. City of San Diego*, March 20, 2012, unanimous holdings on a superseded preliminary restraint and the scope of vacatur.
 
-**Holdings navigation:** [What must the applicant prove for a preliminary injunction against the exercises?](holdings/federal-courts-immunities-and-remedies.md#what-must-the-applicant-prove-for-a-preliminary-injunction-against-the-exercises) [Did the findings or the balance of interests justify the two additional sonar restrictions?](holdings/federal-courts-immunities-and-remedies.md#did-the-findings-or-the-balance-of-interests-justify-the-two-additional-sonar-restrictions) [Could either appellate substitute continue after the temporary stay expired?](holdings/federal-courts-immunities-and-remedies.md#could-either-appellate-substitute-continue-after-the-temporary-stay-expired).
+**Present operation effective:** *Thalheimer v. City of San Diego*, March 20, 2012.
+
+**Holdings navigation:** [What must the applicant prove for a preliminary injunction against the exercises?](holdings/federal-courts-immunities-and-remedies.md#what-must-the-applicant-prove-for-a-preliminary-injunction-against-the-exercises) [Did the findings or the balance of interests justify the two additional sonar restrictions?](holdings/federal-courts-immunities-and-remedies.md#did-the-findings-or-the-balance-of-interests-justify-the-two-additional-sonar-restrictions) [Could either appellate substitute continue after the temporary stay expired?](holdings/federal-courts-immunities-and-remedies.md#could-either-appellate-substitute-continue-after-the-temporary-stay-expired). [Did the City retain a redressable interest in the preliminary restraint after a merits judgment governed the same contributions?](holdings/federal-courts-justiciability.md#did-the-city-retain-a-redressable-interest-in-the-preliminary-restraint-after-a-merits-judgment-governed-the-same-contributions) [What part of the interlocutory judgment should be vacated?](holdings/federal-courts-justiciability.md#what-part-of-the-interlocutory-judgment-should-be-vacated).
 
 ### Appellate disposition of independent habeas grounds
 
@@ -4496,6 +4553,92 @@ If a separately binding writ already requires the full correction sought, an add
 **Present operation effective:** *J. McIntyre Machinery, Ltd. v. Nicastro*, June 27, 2011.
 
 **Holdings navigation:** [Did national promotion and a distributor’s isolated New Jersey delivery support jurisdiction over the manufacturer for an injury caused there by that machine?](holdings/federal-courts.md#did-national-promotion-and-a-distributors-isolated-new-jersey-delivery-support-jurisdiction-over-the-manufacturer-for-an-injury-caused-there-by-that-machine).
+
+### Prospective relief against state payment reductions and review of federal plan approval
+
+**Governing question:** How does a court identify the defendant, review route and scope of prospective relief when a state payment reduction is challenged and the federal agency later approves a plan amendment?
+
+**Current rule:** A Medicaid beneficiary or provider injured or threatened by an ongoing state payment measure may seek prospective relief against the responsible officer under Ex parte Young upon proving a conflict with §30(A) and the equitable grounds for relief. Federal funding oversight and the absence of a §1983 right do not alone foreclose that suit. Payments must meet the statute’s efficiency, economy and quality requirements and enlist enough providers to give patients access at least to the extent available to the general population in the same geographic area. Neither a preferred rate nor the absence of a cost study alone proves a conflict. Match the challenged measure and period to the actual federal approval. To contest an approval covering that reduction and period, challenge final federal action under the APA against the appropriate federal defendant on the administrative record, subject to §702’s nonmonetary relief and §704’s final-action and no-other-adequate-judicial-remedy requirements. Review the agency’s reasoning and statutory compliance under §706. A state-officer injunction cannot invalidate the approval. Outside its scope, test the continuing state conduct, injury, redress and equitable grounds for the specific relief sought. A concrete threat of recoupment can give an expired reduction continuing effect.
+
+**Authority by component:**
+
+- *Douglas v. Independent Living Center of Southern California*, February 22, 2012, six-Justice holdings on the state-officer action, the APA route after approval, and relief for a measure and period with continuing effects.
+
+**Present operation effective:** *Douglas v. Independent Living Center of Southern California*, February 22, 2012.
+
+**Holdings navigation:** [When may an injured Medicaid beneficiary or provider enjoin a state officer’s implementation of a payment reduction?](holdings/federal-courts-immunities-and-remedies.md#when-may-an-injured-medicaid-beneficiary-or-provider-enjoin-a-state-officers-implementation-of-a-payment-reduction) [How may a party challenge federal approval of the precise Medicaid reduction and period at issue?](holdings/administrative-law.md#how-may-a-party-challenge-federal-approval-of-the-precise-medicaid-reduction-and-period-at-issue) [What continuing injury and scope of relief can sustain the rate injunctions after the federal decisions?](holdings/federal-courts-immunities-and-remedies.md#what-continuing-injury-and-scope-of-relief-can-sustain-the-rate-injunctions-after-the-federal-decisions).
+
+### Abandonment by counsel as cause for a missed collateral appeal
+
+**Governing question:** When may loss of representation excuse a prisoner’s failure to take a timely state collateral appeal?
+
+**Current rule:** The prisoner must establish that counsel abandoned the representation without the prisoner’s knowledge, that no lawyer actually remained responsible for protecting the appeal when action was required, and that the loss caused the missed deadline. A prisoner who reasonably believed counsel remained responsible is not chargeable with that undisclosed loss. Examine what the lawyers undertook and did. Formal appearances, service on local counsel and firm affiliation are relevant but do not establish ongoing representation by themselves. A functioning agent’s negligence remains attributable to the prisoner. External cause opens the separate inquiry into actual prejudice.
+
+**Authority by component:**
+
+- Actual loss of agency, causation and the separate prejudice requirement: *Maples v. Thomas*, January 18, 2012 (seven Justices).
+
+**Present operation effective:** *Maples v. Thomas*, January 18, 2012.
+
+**Holdings navigation:** [When does abandonment by collateral counsel supply cause for missing a state appeal?](holdings/federal-courts-habeas.md#when-does-abandonment-by-collateral-counsel-supply-cause-for-missing-a-state-appeal).
+
+### Replacing appointed counsel in capital habeas proceedings
+
+**Governing question:** When may a federal court replace appointed counsel in a capital habeas proceeding and what relief follows an inadequate substitution decision?
+
+**Current rule:** Under 18 U.S.C. §3599(e) and its predecessor, on motion of the defendant or appointed attorney the court may substitute a similarly qualified lawyer when the interests of justice require replacement. Review is for abuse of discretion. A court ordinarily must inquire far enough into a concrete, unanswered complaint to exercise informed discretion. The existing record may suffice. The timing and substance of the complaint, the inquiry it warrants, the extent and cause of any breakdown, and the legal work a replacement could still perform may inform the decision. A disabling conflict, lack of qualifications or complete abandonment is not indispensable.
+
+If defective handling impaired representation, tailor the remedy to lawful work a replacement lawyer could have performed at the time. A later appointment does not by itself reopen a judgment, amend the petition, excuse exhaustion or confer an opportunity to present new claims without an authorized procedural route.
+
+**Authority by component:**
+
+- Interests-of-justice substitution, adequate inquiry, abuse-of-discretion review and limits of corrective relief: *Martel v. Clair*, March 5, 2012 (nine Justices on the governing standard and rejection of automatic reopening).
+
+**Present operation effective:** *Martel v. Clair*, March 5, 2012.
+
+**Holdings navigation:** [What governs a motion to replace appointed federal capital habeas counsel?](holdings/federal-courts-habeas.md#what-governs-a-motion-to-replace-appointed-federal-capital-habeas-counsel) [What work may be restored after an erroneous substitution decision?](holdings/federal-courts-habeas.md#what-work-may-be-restored-after-an-erroneous-substitution-decision).
+
+### Using a class verdict to establish an element of an individual claim
+
+**Governing question:** When may a court give a common verdict conclusive effect in later individual proceedings?
+
+**Current rule:** The defendant must have had a full opportunity to litigate the common issue in the class proceeding. Before withholding a disputed liability element from the individual jury, require the party invoking the judgment to establish that the first jury necessarily resolved a proposition that covers this claim. Compare the earlier verdict, instructions and record with the specific element. The opportunity to litigate, evidence that would permit a finding, and the claimant’s class membership do not establish that the jury made it. A finding necessarily embracing the relevant class of transactions, period or course of conduct can suffice. If an element was erroneously withdrawn, preserve independent liability determinations and only the relief each supports under governing law. Retry affected issues that cannot be separated.
+
+**Authority by component:**
+
+- *R.J. Reynolds Tobacco Co. v. Martin*, November 3, 2011, opinion of six Justices. Proponent’s burden, identity and necessity of the earlier finding, and independent grounds for relief.
+
+**Present operation effective:** *R.J. Reynolds Tobacco Co. v. Martin*, November 3, 2011.
+
+**Holdings navigation:** [When may the Engle class verdict establish defect or negligence in an individual smoker’s suit?](holdings/federal-courts.md#when-may-the-engle-class-verdict-establish-defect-or-negligence-in-an-individual-smokers-suit) [Which individual liability findings and awards survive an erroneous preclusion instruction?](holdings/federal-courts.md#which-individual-liability-findings-and-awards-survive-an-erroneous-preclusion-instruction).
+
+### Taxable costs for interpretation
+
+**Governing question:** Which language services may a federal court tax against the losing party as interpreter compensation?
+
+**Current rule:** Before exercising discretion under Rule 54(d)(1), determine whether the service is covered by 28 U.S.C. §1920(6). Compensation for interpreting live communications between languages, including signed testimony, qualifies. The cost of producing a written translation of an existing document requires independent authority, however necessary or reasonably priced the translation. For a covered service the court may assess necessity and amount.
+
+**Authority by component:**
+
+- *Taniguchi v. Kan Pacific Saipan, Ltd.*, May 21, 2012, scope of §1920(6) and the court’s discretion over costs (six Justices).
+
+**Present operation effective:** *Taniguchi v. Kan Pacific Saipan, Ltd.*, May 21, 2012.
+
+**Holdings navigation:** [May a prevailing party tax the cost of translating an existing document as interpreter compensation?](holdings/federal-courts-immunities-and-remedies.md#may-a-prevailing-party-tax-the-cost-of-translating-an-existing-document-as-interpreter-compensation).
+
+### Political questions and judicial review of statutory rights in foreign affairs
+
+**Governing question:** When is a claim to enforce a statutory right justiciable despite an objection that it would intrude on foreign-affairs powers?
+
+**Current rule:** Identify the function the plaintiff’s claim requires the court to perform. A court may decide whether an asserted constitutional power defeats enforcement of a statutory right when ordinary interpretation of statute and Constitution, history and practice supplies judicial standards and no constitutional text commits that adjudicatory function to a political branch. Diplomatic consequences alone do not make the question political. A court may accept the Executive’s determination concerning foreign sovereignty while deciding the legal effect of an individual’s statutory claim. This justiciability rule leaves the merits of the asserted exclusive power for separate decision.
+
+**Authority by component:**
+
+- *Zivotofsky v. Clinton*, March 26, 2012, Part I (seven on the reasoning and an eighth on textual commitment and judicial standards).
+
+**Present operation effective:** *Zivotofsky v. Clinton*, March 26, 2012.
+
+**Holdings navigation:** [May a court decide a Jerusalem-born citizen’s document claims and the Secretary’s recognition-power defense?](holdings/federal-courts-justiciability.md#may-a-court-decide-a-jerusalem-born-citizens-document-claims-and-the-secretarys-recognition-power-defense).
 
 ## Civil rights and constitutional remedies
 
@@ -5055,6 +5198,8 @@ A parent or legal guardian is exempt from every FACE penalty and civil remedy, i
 
 A specific personal judicial action may foreclose a parallel section 1983 action where the latter would bypass Congress’s mandatory filing and adjudication conditions. For the siting restrictions in 47 U.S.C. §332(c)(7)(B), the thirty-day action and expedited hearing and decision under clause (v) establish that incompatibility. The defendant bears the foreclosure showing. Courts may not invent a hybrid action borrowing the short deadline. Section 601(c)(1)’s saving clause preserves independently existing rights, not a second incompatible route for this new entitlement. Fees and damages dependent exclusively on the foreclosed section 1983 claim fail with it; direct statutory relief retains its own basis, and direct-TCA damages remain unresolved.
 
+Under 42 U.S.C. §§672(a)–(b) and 675(4)(A), the family providing foster care to an eligible child has an individual right to a maintenance payment reasonably covering food, clothing, shelter, daily supervision, school supplies, the child’s personal incidentals, liability insurance for the child, reasonable travel home for visitation and reasonable travel to remain in the school of enrollment at placement. The family may enforce that right under §1983. Federal plan oversight and possible withdrawal of funds do not supply the family with an incompatible personal remedy. The provider must identify an enumerated cost the payment fails reasonably to cover. The State may reasonably estimate those costs, and neither listing an item nor showing a particular family spent more resolves coverage.
+
 **Authority by component:**
 
 - Blessing v. Freestone — A §1983 statutory claim must identify an individual right, 1997-04-21; unanimous Opinion of the Court, holding 1, supplies the provision-specific right inquiry
@@ -5072,7 +5217,11 @@ A specific personal judicial action may foreclose a parallel section 1983 action
 
 - Covered assistance and promptness rights, compatible enforcement and fitted prospective relief: Canonical Decision Record `sabree-ex-rel-sabree-v-richman_merits_2005-03-29.md`, Public Projection / Holdings / I. The identified assistance and promptness commands create individual rights; II. Medicaid’s hearing and funding mechanisms do not foreclose this section 1983 action; III. Prospective enforcement proceeds through findings and effective lawful relief, March 29, 2005; Scalia’s unanimous opinion.
 
-**Present operation effective:** Sabree, March 29, 2005, for the identified assistance and reasonable-promptness rights and their enforceability; Rancho Palos Verdes, March 22, 2005, for the incompatible personal siting-review channel; Gonzaga, June 20, 2002, for the two-question framework, the individual-entitlement factors and FERPA's nondisclosure right. Earlier right-creation and foreclosure rules retain their dates and scope.
+- *California State Foster Parent Association v. Wagner*, June 18, 2012, eight-Justice holdings on the designated family payee’s entitlement, measure of payment and §1983 enforcement.
+
+**Present operation effective:** *California State Foster Parent Association v. Wagner*, June 18, 2012.
+
+**Earlier component dates:** Sabree, March 29, 2005, for the identified assistance and reasonable-promptness rights and their enforceability; Rancho Palos Verdes, March 22, 2005, for the incompatible personal siting-review channel; Gonzaga, June 20, 2002, for the two-question framework, the individual-entitlement factors and FERPA's nondisclosure right. Earlier right-creation and foreclosure rules retain their dates and scope.
 
 **Controlling construction:** Sections 1320a-2 and 1320a-10 forbid denying enforceability solely because a Social Security Act provision appears in state-plan requirements; they neither create every asserted right nor disturb the preserved result that §671(a)(15) is not privately enforceable. Title IV-D's aggregate substantial-compliance measure, adequate staffing and satisfactory computerized administration create no individual entitlement to general program adequacy. Its audits, corrective plans and funding sanctions alone do not foreclose every otherwise existing individual claim.
 
@@ -5082,7 +5231,7 @@ A specific personal judicial action may foreclose a parallel section 1983 action
 
 **Related current rules:** Private enforcement of Adoption Assistance Act reasonable-efforts and reporting clauses retains its provision-specific outcomes and unresolved §671(a)(16) question.
 
-**Holdings navigation:** [Blessing v. Freestone (1997-04-21) — Civil Rights / Federal statutory rights and child-support enforcement](holdings/civil-rights.md#blessing-v-freestone). [Bruneau v. South Kortright Central School District — 1. Independent constitutional claims remain available](holdings/civil-rights.md#1-independent-constitutional-claims-remain-available-1); [Bruneau v. South Kortright Central School District — 2. The identified statutory right is not categorically foreclosed under section 1983](holdings/civil-rights.md#2-the-identified-statutory-right-is-not-categorically-foreclosed-under-section-1983); [Gonzaga University v. Doe — I. Section 1983 asks whether Congress created the right and whether it excluded the remedy](holdings/federal-courts-immunities-and-remedies.md#i-section-1983-asks-whether-congress-created-the-right-and-whether-it-excluded-the-remedy); [Gonzaga University v. Doe — II. An individual right rests on identified beneficiaries, a binding obligation and definiteness](holdings/federal-courts-immunities-and-remedies.md#ii-an-individual-right-rests-on-identified-beneficiaries-a-binding-obligation-and-definiteness); [Gonzaga University v. Doe — III. FERPA secures freedom from unauthorized disclosure through a prohibited policy or practice](holdings/federal-courts-immunities-and-remedies.md#iii-ferpa-secures-freedom-from-unauthorized-disclosure-through-a-prohibited-policy-or-practice); [Gonzaga University v. Doe — IV. FERPA's administrative scheme is not incompatible with Section 1983](holdings/federal-courts-immunities-and-remedies.md#iv-ferpas-administrative-scheme-is-not-incompatible-with-section-1983); [Gonzaga University v. Doe — V. State action and particular remedies are reserved](holdings/federal-courts-immunities-and-remedies.md#v-state-action-and-particular-remedies-are-reserved).
+**Holdings navigation:** [Blessing v. Freestone (1997-04-21) — Civil Rights / Federal statutory rights and child-support enforcement](holdings/civil-rights.md#blessing-v-freestone). [Bruneau v. South Kortright Central School District — 1. Independent constitutional claims remain available](holdings/civil-rights.md#1-independent-constitutional-claims-remain-available-1); [Bruneau v. South Kortright Central School District — 2. The identified statutory right is not categorically foreclosed under section 1983](holdings/civil-rights.md#2-the-identified-statutory-right-is-not-categorically-foreclosed-under-section-1983); [Gonzaga University v. Doe — I. Section 1983 asks whether Congress created the right and whether it excluded the remedy](holdings/federal-courts-immunities-and-remedies.md#i-section-1983-asks-whether-congress-created-the-right-and-whether-it-excluded-the-remedy); [Gonzaga University v. Doe — II. An individual right rests on identified beneficiaries, a binding obligation and definiteness](holdings/federal-courts-immunities-and-remedies.md#ii-an-individual-right-rests-on-identified-beneficiaries-a-binding-obligation-and-definiteness); [Gonzaga University v. Doe — III. FERPA secures freedom from unauthorized disclosure through a prohibited policy or practice](holdings/federal-courts-immunities-and-remedies.md#iii-ferpa-secures-freedom-from-unauthorized-disclosure-through-a-prohibited-policy-or-practice); [Gonzaga University v. Doe — IV. FERPA's administrative scheme is not incompatible with Section 1983](holdings/federal-courts-immunities-and-remedies.md#iv-ferpas-administrative-scheme-is-not-incompatible-with-section-1983); [Gonzaga University v. Doe — V. State action and particular remedies are reserved](holdings/federal-courts-immunities-and-remedies.md#v-state-action-and-particular-remedies-are-reserved). [What maintenance payment does Title IV-E require a participating State to make to the family providing foster care?](holdings/civil-rights.md#what-maintenance-payment-does-title-iv-e-require-a-participating-state-to-make-to-the-family-providing-foster-care) [May family foster-care providers enforce their maintenance-payment right through §1983?](holdings/federal-courts-immunities-and-remedies.md#may-family-foster-care-providers-enforce-their-maintenance-payment-right-through-1983).
 
 **Covered assistance and promptness:** Under 42 U.S.C. §§1396a(a)(10) and (8), eligible beneficiaries have individual rights to covered medical assistance their participating State has adopted and to its reasonably prompt provision. The claimant must identify the adopted benefit and satisfy its financial, categorical and clinical conditions. The operative §1396d(a) definition is payment of part or all of covered costs, not an assumed general service entitlement. The definition covers otherwise qualifying care provided in or after the third month before the application month; the distinct qualified-Medicare-beneficiary cost-sharing rule begins after the month that status is acquired. The financing-versus-furnishing question remains unresolved under that dated definition pending developed remedial facts.
 
@@ -5186,21 +5335,25 @@ State law creates a property interest in protective services when it establishes
 
 **Holdings navigation:** [Gilbert v. Homar (1997-06-09) — Civil Rights / Public-employment suspension and continuing process](holdings/civil-rights.md#gilbert-v-homar).
 
-### Qualified-immunity eligibility of commercial prison employees
+### Qualified immunity for private persons performing public work
 
-**Governing question:** Whether employees of an independently managed commercial prison receive Harlow immunity for delegated custody.
+**Governing question:** When may a private person performing public work invoke qualified immunity?
 
 **Current rule:** Full-time guards of a private for-profit firm independently undertaking substantial continuing prison management, under limited direct governmental supervision and potential market competition, do not receive Harlow qualified immunity merely because they perform governmental custody. State attribution and immunity eligibility are separate; eligibility requires its own historical and functional justification before the content of qualified immunity is applied.
+
+A private person retained temporarily to assist public officers who remain closely engaged in a particular public task may invoke the qualified immunity available for that function. Assess the actual relationship and the historical and practical grounds for protection. For an eligible participant, determine whether the law when the individual acted made the unlawfulness of that person’s own conduct apparent to a reasonable official in that position. Eligibility neither confers immunity on the merits nor makes immunity turn on the outcome for other team members.
 
 **Authority by component:**
 - Institutional eligibility exclusion: Richardson v. McKnight, Richardson v. McKnight — I. These commercial prison employees are not eligible for Harlow immunity, Stone-Zsela with Stevens, O'Connor, Souter, Ginsburg and Breyer (six), 1997-06-23.
 - Unresolved merits and private defense: Richardson, Richardson v. McKnight — II. Denial of immunity does not establish a constitutional violation or personal liability, same six-Justice opinion, 1997-06-23.
 
-**Present operation effective:** Richardson v. McKnight, 1997-06-23.
+- *Filarsky v. Delia*, April 17, 2012, unanimous holding on temporary private service alongside public officers and individual assessment of the defense.
 
-**Open question:** Brief private assistance, adjunct service, close official supervision and governmental integration remain open. So do the availability, elements and burdens of a separate private good-faith defense. The rule establishes neither state action, constitutional injury, causation, damages nor corporate liability, and leaves eligible public officials' Harlow protection intact.
+**Present operation effective:** *Filarsky v. Delia*, April 17, 2012.
 
-**Holdings navigation:** [Richardson v. McKnight (1997-06-23) — I. These commercial prison employees are not eligible for Harlow immunity](holdings/civil-rights.md#i-these-commercial-prison-employees-are-not-eligible-for-harlow-immunity); [Richardson v. McKnight (1997-06-23) — Civil Rights / Section 1983 immunity](holdings/civil-rights.md#richardson-v-mcknight).
+**Open question:** The availability, elements and burdens of a separate private good-faith defense remain open. The rule establishes neither state action, constitutional injury, causation, damages nor corporate liability, and leaves eligible public officials' Harlow protection intact.
+
+**Holdings navigation:** [Richardson v. McKnight (1997-06-23) — I. These commercial prison employees are not eligible for Harlow immunity](holdings/civil-rights.md#i-these-commercial-prison-employees-are-not-eligible-for-harlow-immunity); [Richardson v. McKnight (1997-06-23) — Civil Rights / Section 1983 immunity](holdings/civil-rights.md#richardson-v-mcknight). [May a temporarily retained professional claim qualified immunity for work alongside municipal officers?](holdings/federal-courts-immunities-and-remedies.md#may-a-temporarily-retained-professional-claim-qualified-immunity-for-work-alongside-municipal-officers) [How is retained counsel’s individual immunity assessed once he is eligible to raise the defense?](holdings/federal-courts-immunities-and-remedies.md#how-is-retained-counsels-individual-immunity-assessed-once-he-is-eligible-to-raise-the-defense).
 
 ### Culpable material deception in warrants and additional detention
 
@@ -5795,19 +5948,25 @@ In stopping a fleeing vehicle, potentially lethal force requires an objectively 
 
 ### Direct constitutional liability of private federal custodians
 
-**Governing question:** When a private corporation performing federal custody may answer in damages for its own Eighth Amendment wrong.
+**Governing question:** When is constitutional damages liability available against a private federal custodian for its own conduct or against an employee for personal failure to provide care?
 
 **Current rule:** A private corporate federal custodian is subject to a confined constitutional damages action when its own policy, established practice or authorized corporate decision causes an Eighth Amendment violation in performing custody. Deliberate indifference, direct corporate attribution and causation must be proved. Negligence, employee misconduct without that attribution and automatic vicarious liability do not suffice. The cause does not extend merely because a corporation contracts with the United States.
+
+For an Eighth Amendment claim that private federal prison employees denied medical care or custodial assistance, examine whether applicable state law imposes personal liability on the responsible employees and meaningfully compensates the same bodily injury. If it does, no additional implied federal damages action lies against them. The state action can serve those functions despite differences in fault elements or limits on some damages. The corporate custodian remains answerable for its own culpable policy, practice or authorized decision under the separate corporate rule.
 
 **Authority by component:**
 
 - Canonical Decision Record `correctional-services-corp-v-malesko_merits_2001-11-27.md`, Public Projection / Holdings / A private federal custodian answers for its own constitutional misconduct; Application and limit, 2001-11-27; Stevens with Stone-Zsela, Souter, Ginsburg and Breyer, five.
 
-**Present operation effective:** Correctional Services Corp. v. Malesko, 2001-11-27.
+- *Minneci v. Pollard*, January 10, 2012, opinion of seven Justices. Adequate personal state-law redress for bodily injury and distinction from an operator’s own constitutional wrong.
 
-**Exceptions and limits:** Meyer's bar on direct federal-agency damages remains operative. This rule does not decide individual private-employee liability or revive a separately time-barred claim.
+**Present operation effective:** *Minneci v. Pollard*, January 10, 2012.
 
-**Related current rules:** No direct federal-agency Bivens damages action governs the distinct agency defendant; Qualified-immunity eligibility of commercial prison employees governs its own immunity question and does not itself create a damages cause.
+**Exceptions and limits:** Meyer's bar on direct federal-agency damages remains operative. A separately time-barred claim remains barred. For employees, a different constitutional injury or a state remedy that cannot reach the responsible employee or meaningfully redress the injury requires separate analysis.
+
+**Related current rules:** No direct federal-agency Bivens damages action governs the distinct agency defendant; Qualified immunity for private persons performing public work governs its own immunity question and does not itself create a damages cause.
+
+**Holdings navigation:** [Implied Eighth Amendment damages against private prison staff when state law reaches the responsible employees and compensates the injury](holdings/federal-courts-immunities-and-remedies.md#implied-eighth-amendment-damages-against-private-prison-staff-when-state-law-reaches-the-responsible-employees-and-compensates-the-injury).
 
 ### Substantial limitation in performing manual tasks
 
@@ -6114,6 +6273,8 @@ Resolve express statutory exclusivity before considering an implied personal rem
 
 Deliberate torture of an unconvicted detainee in enduring, exclusively American custody at Guantánamo violates Fifth Amendment due process. The Eighth Amendment custodial punishment provision applies after conviction and sentence. Where enacted remedies do not adequately redress completed torture in that setting, the detainee may seek damages from an officer plausibly alleged to have intentionally inflicted, directed or specifically authorized the abuse and thereby caused actual injury. Rank, general policy responsibility and a subordinate’s conduct do not suffice. For qualified immunity, determine whether established law gave that officer fair warning in the actual custody and circumstances when the officer acted. An obvious prohibition may suffice without a factually identical decision. Criminal or military restrictions alone do not establish constitutional notice.
 
+The same Fifth Amendment protection extends to an unconvicted detainee abroad when American custody is settled and functionally exclusive, the officer has time to deliberate and intentionally inflicts severe suffering without a legitimate custodial purpose. Determine actual control of the detainee and facility, the character and duration of custody and the conditions facing the officer. A detainee may seek compensatory damages for proven injury personally caused by the officer’s infliction, direction or specific authorization of the torture if no adequate enacted remedy exists and adjudication would not intrude upon a concrete military operation. Before allowing tailored factual development, test the allegations as to the facility, the officer’s own conduct, causation, opportunity to deliberate and any operational obstacle. Knowing participation under these conditions can be an obvious constitutional violation without an earlier decision naming the technique or location. Assess fair warning separately for each officer under the law at the time.
+
 **Authority by component:**
 
 - Other means of redress, institutional objections, and the bounded action for coercion over a refused conveyance, with its causation, attribution, injury, same-decision and statutory-bar components: Wilkie v. Robbins, Holding II, June 25, 2007.
@@ -6122,11 +6283,13 @@ Deliberate torture of an unconvicted detainee in enduring, exclusively American 
 
 - Parts I–IV, due process, personal damages and fair warning in settled federal custody: *Rasul v. Myers*, June 14, 2010.
 
-**Present operation effective:** *Rasul*, June 14, 2010 for personal liability and fair warning for custodial torture at Guantánamo.
+- *Ali v. Rumsfeld*, June 14, 2012. Part I extends substantive protection to functionally equivalent custody abroad (six Justices). Parts II.A–B supply the personal damages conditions, initial scrutiny of operational obstacles and fair-warning rule (five).
+
+**Present operation effective:** *Ali v. Rumsfeld*, June 14, 2012.
 
 **Exceptions and limits:** *Wilkie* preserves existing remedies on their own terms and recognizes no action against an agency, no general malicious-administration tort, no vicarious liability and no damages solely for failed negotiations. The action does not make the Government’s desire to acquire land unlawful. Qualified immunity requires fair warning when each officer acted, and *Wilkie* leaves the officers’ fair warning undecided.
 
-**Holdings navigation:** [Wilkie — implied constitutional damages against federal officers](holdings/federal-courts-immunities-and-remedies.md#whether-federal-land-officers-face-an-implied-damages-action-for-retaliation-over-a-refused-easement). [Hui v. Castaneda — When does 42 U.S.C. §233(a) foreclose personal constitutional damages claims against Public Health Service personnel?](holdings/federal-courts-immunities-and-remedies.md#when-does-42-usc-233a-foreclose-personal-constitutional-damages-claims-against-public-health-service-personnel). [Hui v. Castaneda — Does the Westfall Act’s exception for constitutional claims preserve an action otherwise excluded by §233(a)?](holdings/federal-courts-immunities-and-remedies.md#does-the-westfall-acts-exception-for-constitutional-claims-preserve-an-action-otherwise-excluded-by-233a). [Rasul v. Myers — When may a former detainee recover damages from a federal officer for deliberate custodial torture at Guantánamo?](holdings/federal-courts-immunities-and-remedies.md#when-may-a-former-detainee-recover-damages-from-a-federal-officer-for-deliberate-custodial-torture-at-guantánamo). [Rasul v. Myers — Does qualified immunity categorically bar these personal Fifth Amendment claims?](holdings/federal-courts-immunities-and-remedies.md#does-qualified-immunity-categorically-bar-these-personal-fifth-amendment-claims). [Rasul v. Myers — Does the Fifth Amendment protect unconvicted detainees against deliberate torture in settled federal custody at Guantánamo?](holdings/civil-rights.md#does-the-fifth-amendment-protect-unconvicted-detainees-against-deliberate-torture-in-settled-federal-custody-at-guantánamo). [Rasul v. Myers — Could these unconvicted detainees invoke the Eighth Amendment’s prohibition on cruel and unusual punishments?](holdings/civil-rights.md#could-these-unconvicted-detainees-invoke-the-eighth-amendments-prohibition-on-cruel-and-unusual-punishments).
+**Holdings navigation:** [Wilkie — implied constitutional damages against federal officers](holdings/federal-courts-immunities-and-remedies.md#whether-federal-land-officers-face-an-implied-damages-action-for-retaliation-over-a-refused-easement). [Hui v. Castaneda — When does 42 U.S.C. §233(a) foreclose personal constitutional damages claims against Public Health Service personnel?](holdings/federal-courts-immunities-and-remedies.md#when-does-42-usc-233a-foreclose-personal-constitutional-damages-claims-against-public-health-service-personnel). [Hui v. Castaneda — Does the Westfall Act’s exception for constitutional claims preserve an action otherwise excluded by §233(a)?](holdings/federal-courts-immunities-and-remedies.md#does-the-westfall-acts-exception-for-constitutional-claims-preserve-an-action-otherwise-excluded-by-233a). [Rasul v. Myers — When may a former detainee recover damages from a federal officer for deliberate custodial torture at Guantánamo?](holdings/federal-courts-immunities-and-remedies.md#when-may-a-former-detainee-recover-damages-from-a-federal-officer-for-deliberate-custodial-torture-at-guantánamo). [Rasul v. Myers — Does qualified immunity categorically bar these personal Fifth Amendment claims?](holdings/federal-courts-immunities-and-remedies.md#does-qualified-immunity-categorically-bar-these-personal-fifth-amendment-claims). [Rasul v. Myers — Does the Fifth Amendment protect unconvicted detainees against deliberate torture in settled federal custody at Guantánamo?](holdings/civil-rights.md#does-the-fifth-amendment-protect-unconvicted-detainees-against-deliberate-torture-in-settled-federal-custody-at-guantánamo). [Rasul v. Myers — Could these unconvicted detainees invoke the Eighth Amendment’s prohibition on cruel and unusual punishments?](holdings/civil-rights.md#could-these-unconvicted-detainees-invoke-the-eighth-amendments-prohibition-on-cruel-and-unusual-punishments). [When does the Fifth Amendment protect unconvicted detainees in American custody abroad against deliberate torture?](holdings/civil-rights.md#when-does-the-fifth-amendment-protect-unconvicted-detainees-in-american-custody-abroad-against-deliberate-torture) [When may a former detainee obtain compensation from an officer for torture in American military custody abroad?](holdings/federal-courts-immunities-and-remedies.md#when-may-a-former-detainee-obtain-compensation-from-an-officer-for-torture-in-american-military-custody-abroad) [Did the pleaded acts of deliberate torture in 2003–04 permit blanket qualified immunity at dismissal?](holdings/federal-courts-immunities-and-remedies.md#did-the-pleaded-acts-of-deliberate-torture-in-200304-permit-blanket-qualified-immunity-at-dismissal).
 
 ### State forum rules that defeat a federal personal-capacity remedy
 
@@ -6158,6 +6321,48 @@ Deliberate torture of an unconvicted detainee in enduring, exclusively American 
 **Open question:** No majority decided whether substantive due process independently entitles a prisoner to testing. The availability of federal release solely on proof of innocence remains open.
 
 **Holdings navigation:** [What process is due when state law offers relief on new evidence of innocence?](holdings/civil-rights.md#what-process-is-due-when-state-law-offers-relief-on-new-evidence-of-innocence) [When Alaska must permit controlled testing of evidence in its exclusive custody](holdings/civil-rights.md#when-alaska-must-permit-controlled-testing-of-evidence-in-its-exclusive-custody). [When must a federal district court order controlled access to biological evidence under a state innocence remedy?](holdings/civil-rights.md#when-must-a-federal-district-court-order-controlled-access-to-biological-evidence-under-a-state-innocence-remedy).
+
+### Qualified immunity for officers requesting search warrants
+
+**Governing question:** When does an officer lose qualified immunity for requesting a category of seizures that a magistrate approved?
+
+**Current rule:** For each materially distinct category of items requested, ask whether the application so plainly lacked support that no reasonably competent officer could believe it justified. Assess the facts presented to the issuing magistrate and the legal notice available at the time of the conduct. Information the applicant withheld cannot support the request. Supervisory and prosecutorial review and issuance of the warrant bear on whether competent officers could disagree about a disclosed connection, but cannot supply a plainly missing factual link. Account for a reasonable factual mistake once and consider separately whether the law clearly established the boundary.
+
+**Authority by component:**
+
+- *Messerschmidt v. Millender*, February 22, 2012, governing-standard holding, six Justices. Category-specific review of the application and weight of independent approvals.
+
+**Present operation effective:** *Messerschmidt v. Millender*, February 22, 2012.
+
+**Holdings navigation:** [When is a warrant applicant liable in damages for seeking an unsupported category of property?](holdings/federal-courts-immunities-and-remedies.md#when-is-a-warrant-applicant-liable-in-damages-for-seeking-an-unsupported-category-of-property).
+
+### Eligible defendants in civil actions for torture or extrajudicial killing
+
+**Governing question:** Who may be held liable for torture or extrajudicial killing under §2(a) of the Torture Victim Protection Act?
+
+**Current rule:** Each liability clause reaches only a natural person who subjects another individual to torture or extrajudicial killing under actual or apparent authority, or color of law, of a foreign nation. Governmental bodies and private organizations are outside the defendant class. An individual may act through an institution. Agency attribution cannot make the organization a statutory defendant.
+
+**Authority by component:**
+
+- *Mohamad v. Palestinian Authority*, April 18, 2012, Part I, unanimous. Natural-person threshold for both causes of action.
+
+**Present operation effective:** *Mohamad v. Palestinian Authority*, April 18, 2012.
+
+**Holdings navigation:** [Can a governmental body or private organization be sued under either liability clause of the Torture Victim Protection Act?](holdings/civil-rights.md#can-a-governmental-body-or-private-organization-be-sued-under-either-liability-clause-of-the-torture-victim-protection-act).
+
+### Grand-jury witness immunity and acts independent of testimony
+
+**Governing question:** Which acts of a grand-jury witness are immune from damages under §1983?
+
+**Current rule:** Public and private witnesses have absolute immunity for grand-jury testimony, including knowing material falsehoods. A claimant cannot evade it by alleging a conspiracy to testify, attacking preparatory discussions inseparable from testimony, or using the testimony itself to support a damages claim for initiating or continuing prosecution. Giving evidence does not itself make the witness a person who instituted process. Assess separately an independently actionable act of procuring process or fabricating investigative evidence. The claimant must establish the act and its causal connection to the deprivation independently of the protected testimony.
+
+**Authority by component:**
+
+- *Rehberg v. Paulk*, April 2, 2012, Part I (all nine), distinction between testifying and instituting process; Part II (eight), testimony, inseparable preparation and circumvention.
+
+**Present operation effective:** *Rehberg v. Paulk*, April 2, 2012.
+
+**Holdings navigation:** [Does giving evidence before a grand jury make the witness a complaining witness or protect a separate investigative fabrication?](holdings/federal-courts-immunities-and-remedies.md#does-giving-evidence-before-a-grand-jury-make-the-witness-a-complaining-witness-or-protect-a-separate-investigative-fabrication) [Does absolute witness immunity bar §1983 damages for grand-jury testimony and an agreement to give it?](holdings/federal-courts-immunities-and-remedies.md#does-absolute-witness-immunity-bar-1983-damages-for-grand-jury-testimony-and-an-agreement-to-give-it).
 
 ## Criminal procedure, evidence, and punishment
 
@@ -6860,6 +7065,8 @@ An unpreserved breach of a material plea promise is subject to ordinary Rule 52(
 
 If a forfeited temporal-instruction error allowed conviction wholly for conduct predating a prospective offense, assess each count against the charge, proof on each side of enactment, arguments and jury findings. Prior conduct may supply context, but due process forbids a conviction resting solely on it. The identifiable invalid path is trial error. A possibility of reliance does not show the required reasonable probability of an affected outcome or establish that discretionary correction is warranted.
 
+Specifying a constitutional challenge in the grant of review does not cure its forfeiture below. Contesting proof of a statutory condition for prosecution does not by itself preserve a distinct challenge to Congress’s authority to enact the offense. Such an objection to the conviction is subject to Rule 52(b) even if a dissent below raised it.
+
 **Authority by component:**
 
 - Forfeiture, waiver and the limits on plain-error authority: United States v. Olano — Forfeiture, waiver and the limits on plain-error authority, 1993-04-26. O'Connor’s Opinion of the Court; Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
@@ -6877,9 +7084,11 @@ If a forfeited temporal-instruction error allowed conviction wholly for conduct 
 
 - *United States v. Marcus*, May 24, 2010. Timing of the offense, invalid instructional path and count-specific prejudice and remedial discretion.
 
-**Present operation effective:** *United States v. Marcus*, May 24, 2010, for forfeited temporal-instruction errors.
+- *United States v. Cardales-Luna*, January 21, 2012, five-Justice forfeiture holding.
 
-**Holdings navigation:** [United States v. Olano, 507 U.S. 725 (1993)](holdings/criminal-procedure.md#united-states-v-olano-507-us-725-1993). [Johnson v. United States (1997-05-12) — The jury-element violation is reviewed as forfeited error](holdings/criminal-procedure.md#the-jury-element-violation-is-reviewed-as-forfeited-error); [Johnson v. United States (1997-05-12) — Plainness is measured at appellate consideration in this intervening-law setting](holdings/criminal-procedure.md#plainness-is-measured-at-appellate-consideration-in-this-intervening-law-setting). [How plain-error review applies to an unpreserved breach of a plea promise](holdings/criminal-procedure.md#how-plain-error-review-applies-to-an-unpreserved-breach-of-a-plea-promise). [United States v. Marcus — What must the jury find when forced-labor or sex-trafficking evidence spans enactment?](holdings/criminal-procedure.md#what-must-the-jury-find-when-forced-labor-or-sex-trafficking-evidence-spans-enactment). [United States v. Marcus — When does an unpreserved omission of the effective-date instruction warrant relief on direct appeal?](holdings/criminal-procedure.md#when-does-an-unpreserved-omission-of-the-effective-date-instruction-warrant-relief-on-direct-appeal).
+**Present operation effective:** *United States v. Cardales-Luna*, January 21, 2012.
+
+**Holdings navigation:** [United States v. Olano, 507 U.S. 725 (1993)](holdings/criminal-procedure.md#united-states-v-olano-507-us-725-1993). [Johnson v. United States (1997-05-12) — The jury-element violation is reviewed as forfeited error](holdings/criminal-procedure.md#the-jury-element-violation-is-reviewed-as-forfeited-error); [Johnson v. United States (1997-05-12) — Plainness is measured at appellate consideration in this intervening-law setting](holdings/criminal-procedure.md#plainness-is-measured-at-appellate-consideration-in-this-intervening-law-setting). [How plain-error review applies to an unpreserved breach of a plea promise](holdings/criminal-procedure.md#how-plain-error-review-applies-to-an-unpreserved-breach-of-a-plea-promise). [United States v. Marcus — What must the jury find when forced-labor or sex-trafficking evidence spans enactment?](holdings/criminal-procedure.md#what-must-the-jury-find-when-forced-labor-or-sex-trafficking-evidence-spans-enactment). [United States v. Marcus — When does an unpreserved omission of the effective-date instruction warrant relief on direct appeal?](holdings/criminal-procedure.md#when-does-an-unpreserved-omission-of-the-effective-date-instruction-warrant-relief-on-direct-appeal). [Did an objection to proof of flag-state consent preserve an Article I challenge to the maritime drug prosecution, and was the asserted error plain?](holdings/criminal-procedure.md#did-an-objection-to-proof-of-flag-state-consent-preserve-an-article-i-challenge-to-the-maritime-drug-prosecution-and-was-the-asserted-error-plain).
 
 
 ### Authoritative interpretive Guidelines commentary
@@ -6994,6 +7203,8 @@ Receipt of a firearm in exchange for drugs does not by itself establish that the
 
 An officer who knows that continued restraints during labor pose a substantial risk of serious harm violates the Eighth Amendment by maintaining them in disregard of that risk without an adequate security justification. Assess the officer’s actual awareness and response in light of the medical and security circumstances.
 
+The same standard governs interruption of medically necessary prescribed care. Officials may choose an adequate alternative and take genuine security risks into account. They may not knowingly enforce a categorical treatment exclusion that leaves no medically adequate response to a known substantial risk of serious harm. Cost savings cannot make an ineffective substitute adequate. A diagnosis alone establishes no entitlement to a particular treatment.
+
 **Authority by component:**
 
 - Preventive protection does not require existing disease: Helling v. McKinney — Preventive protection does not require existing disease, 1993-06-18. White’s Opinion of the Court, Preventive protection does not require existing disease portion; Stone-Zsela, White, Blackmun, Stevens, O’Connor, Kennedy, Souter (7 Justices). Direct proposition-level majority; no Marks aggregation.
@@ -7002,9 +7213,11 @@ An officer who knows that continued restraints during labor pose a substantial r
 
 - Continued medical restraint during labor and the officer’s individual response: *Nelson v. Correctional Medical Services*, June 7, 2010.
 
-**Present operation effective:** *Nelson*, June 7, 2010 for continued restraint despite a known medical danger.
+- *Smith v. Fields*, June 7, 2012, Part I (unanimous) on withdrawal of necessary prescribed care and Part II (six Justices) on a categorical treatment exclusion.
 
-**Holdings navigation:** [Helling v. McKinney, 509 U.S. 25 (1993)](holdings/criminal-procedure.md#helling-v-mckinney-509-us-25-1993); [Actual awareness and unreasonable disregard of substantial danger](holdings/civil-rights.md#actual-awareness-and-unreasonable-disregard-of-substantial-danger); [Circumstantial proof and reconsideration of summary judgment](holdings/civil-rights.md#circumstantial-proof-and-reconsideration-of-summary-judgment); [Current danger governs preventive relief](holdings/civil-rights.md#current-danger-governs-preventive-relief). [Nelson v. Correctional Medical Services — When can continuing restraints during labor constitute deliberate indifference to a prisoner’s serious medical needs?](holdings/civil-rights.md#when-can-continuing-restraints-during-labor-constitute-deliberate-indifference-to-a-prisoners-serious-medical-needs).
+**Present operation effective:** *Smith v. Fields*, June 7, 2012.
+
+**Holdings navigation:** [Helling v. McKinney, 509 U.S. 25 (1993)](holdings/criminal-procedure.md#helling-v-mckinney-509-us-25-1993); [Actual awareness and unreasonable disregard of substantial danger](holdings/civil-rights.md#actual-awareness-and-unreasonable-disregard-of-substantial-danger); [Circumstantial proof and reconsideration of summary judgment](holdings/civil-rights.md#circumstantial-proof-and-reconsideration-of-summary-judgment); [Current danger governs preventive relief](holdings/civil-rights.md#current-danger-governs-preventive-relief). [Nelson v. Correctional Medical Services — When can continuing restraints during labor constitute deliberate indifference to a prisoner’s serious medical needs?](holdings/civil-rights.md#when-can-continuing-restraints-during-labor-constitute-deliberate-indifference-to-a-prisoners-serious-medical-needs). [When does withdrawal of prescribed treatment violate a prisoner’s Eighth Amendment rights?](holdings/civil-rights.md#when-does-withdrawal-of-prescribed-treatment-violate-a-prisoners-eighth-amendment-rights) [May Wisconsin enforce its categorical exclusion when it prevents medically adequate prison care?](holdings/civil-rights.md#may-wisconsin-enforce-its-categorical-exclusion-when-it-prevents-medically-adequate-prison-care).
 
 ### Capacity to plead or waive counsel and independent valid waiver
 
@@ -7205,15 +7418,19 @@ When the Government traces a defendant’s property to the drug offense under 21
 
 When police questioning a child knew the child’s age or it would have been objectively apparent to a reasonable officer, assess the restraint from the standpoint of a reasonable child of that age. Its weight depends on the encounter. The court need not determine the individual child’s maturity, experience or susceptibility. At school, ask whether the pupil could end the questioning and return to ordinary school activities. Compulsory attendance does not by itself establish police custody.
 
+For a sentenced prisoner questioned by officials, ask whether a reasonable prisoner in the circumstances could end the interview and return to ordinary confinement and whether the interview added pressure comparable to formal arrest. Imprisonment, separation from other prisoners and investigation of an outside offense do not alone establish custody. Assess the practical effect of what the officers said and did. An assurance of a return to the cell counts to the extent that the officers made the choice real. If the interview amounts to custody, warnings must precede interrogation.
+
 **Authority by component:**
 
 - Objective arrest-equivalent restraint and communicated beliefs: Stansbury v. California — Custody turns on the circumstances communicated to the person questioned, 1994-04-26. The per curiam opinion, joined in full by Stone-Zsela, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas and Ginsburg; all nine adopt the rule and reversal with remand.
 
 - Objective consideration of childhood and the school setting (Part I) — *J.D.B. v. North Carolina*, June 16, 2011.
 
-**Present operation effective:** *J.D.B. v. North Carolina*, June 16, 2011.
+- Ordinary-confinement baseline, ability to end an interview, and added arrest-like pressure: *Howes v. Fields*, February 21, 2012 (six Justices on the constitutional rule).
 
-**Holdings navigation:** [Custody turns on the circumstances communicated to the person questioned](holdings/criminal-procedure-investigations.md#custody-turns-on-the-circumstances-communicated-to-the-person-questioned). [How does a child’s age affect the objective test for Miranda custody, including questioning at school?](holdings/criminal-procedure-investigations.md#how-does-a-childs-age-affect-the-objective-test-for-miranda-custody-including-questioning-at-school).
+**Present operation effective:** *Howes v. Fields*, February 21, 2012.
+
+**Holdings navigation:** [Custody turns on the circumstances communicated to the person questioned](holdings/criminal-procedure-investigations.md#custody-turns-on-the-circumstances-communicated-to-the-person-questioned). [How does a child’s age affect the objective test for Miranda custody, including questioning at school?](holdings/criminal-procedure-investigations.md#how-does-a-childs-age-affect-the-objective-test-for-miranda-custody-including-questioning-at-school). [Did the prison interview subject Fields to custody requiring Miranda warnings?](holdings/criminal-procedure-investigations.md#did-the-prison-interview-subject-fields-to-custody-requiring-miranda-warnings).
 
 ### Federal presentment delay and the confession safe harbor
 
@@ -7439,6 +7656,8 @@ When police improperly solicit discussion after a clear request for counsel, det
 
 After a clear request for counsel, police may initiate new custodial questioning without counsel only after at least fourteen days of genuine release from interrogation custody, fresh warnings and a knowing, intelligent and voluntary waiver. Count from actual release from the police-dominated setting. A sentenced prisoner’s return to ordinary prison life may begin the interval. Once it expires police need not prove that the suspect consulted counsel or personally recovered from the earlier pressure. A different questioner, room or investigation does not itself end custody. During uninterrupted custody or a shorter break, consultation between interviews alone does not authorize a police-initiated approach.
 
+A statement concerning counsel during a noncustodial encounter does not by itself invoke the Miranda right to counsel for a later custodial interrogation.
+
 **Authority by component:**
 
 - Possible-request trigger and lawful neutral clarification: Davis v. United States — I. A reasonable possible present request requires neutral clarification; II. The actual clarification and ensuing statements were lawful, 1994-06-24. Part I of Justice Souter's Opinion of the Court, joined by Chief Justice Stone-Zsela and Justices Blackmun, Stevens and Ginsburg. Five Justices directly adopt the mandatory clarification rule, its trigger and its limits; O'Connor, Scalia, Kennedy and Thomas decline this part. Part II of Souter's Opinion of the Court, joined by Stone-Zsela, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas and Ginsburg. All nine directly join this actual-clarification application and affirmance; the four Justices who reject a duty accept the permissibility of the clarification actually used.
@@ -7448,13 +7667,15 @@ After a clear request for counsel, police may initiate new custodial questioning
 
 - Break in interrogation custody and fourteen-day rule for a police-initiated interview (Parts I–II) — *Maryland v. Shatzer*, February 24, 2010.
 
-**Present operation effective:** *Maryland v. Shatzer*, February 24, 2010, for police reinitiation after release from interrogation custody.
+- *Bobby v. Dixon*, November 7, 2011, unanimous per curiam holding on a noncustodial reference to counsel.
 
-**Earlier component dates:** Davis v. United States, 1994-06-24.
+**Present operation effective:** *Bobby v. Dixon*, November 7, 2011.
+
+**Earlier component dates:** *Maryland v. Shatzer*, February 24, 2010, for police reinitiation after release from interrogation custody. Davis v. United States, 1994-06-24.
 
 **Open question:** Prewaiver statements, an independent military Fifth Amendment claim and §3501 are outside this holding.
 
-**Holdings navigation:** [A reasonable possible present request requires neutral clarification](holdings/criminal-procedure-investigations.md#a-reasonable-possible-present-request-requires-neutral-clarification); [The actual clarification and ensuing statements were lawful](holdings/criminal-procedure-investigations.md#the-actual-clarification-and-ensuing-statements-were-lawful); [A clear request requires cessation and cannot be undone by later answers](holdings/criminal-procedure-investigations.md#a-clear-request-requires-cessation-and-cannot-be-undone-by-later-answers). [Maryland v. Blake, 381 Md. 218, 849 A.2d 410 (judgment below)](holdings/criminal-procedure-investigations.md#maryland-v-blake-381-md-218-849-a2d-410-judgment-below). [Maryland v. Shatzer — Can a sentenced prisoner leave interrogation custody by returning to ordinary prison life?](holdings/criminal-procedure-investigations.md#can-a-sentenced-prisoner-leave-interrogation-custody-by-returning-to-ordinary-prison-life). [Maryland v. Shatzer — When may police initiate a new custodial interview without counsel after a clear request for interrogation counsel?](holdings/criminal-procedure-investigations.md#when-may-police-initiate-a-new-custodial-interview-without-counsel-after-a-clear-request-for-interrogation-counsel).
+**Holdings navigation:** [A reasonable possible present request requires neutral clarification](holdings/criminal-procedure-investigations.md#a-reasonable-possible-present-request-requires-neutral-clarification); [The actual clarification and ensuing statements were lawful](holdings/criminal-procedure-investigations.md#the-actual-clarification-and-ensuing-statements-were-lawful); [A clear request requires cessation and cannot be undone by later answers](holdings/criminal-procedure-investigations.md#a-clear-request-requires-cessation-and-cannot-be-undone-by-later-answers). [Maryland v. Blake, 381 Md. 218, 849 A.2d 410 (judgment below)](holdings/criminal-procedure-investigations.md#maryland-v-blake-381-md-218-849-a2d-410-judgment-below). [Maryland v. Shatzer — Can a sentenced prisoner leave interrogation custody by returning to ordinary prison life?](holdings/criminal-procedure-investigations.md#can-a-sentenced-prisoner-leave-interrogation-custody-by-returning-to-ordinary-prison-life). [Maryland v. Shatzer — When may police initiate a new custodial interview without counsel after a clear request for interrogation counsel?](holdings/criminal-procedure-investigations.md#when-may-police-initiate-a-new-custodial-interview-without-counsel-after-a-clear-request-for-interrogation-counsel). [Did Dixon’s refusal to speak without counsel outside custody invoke the right to counsel for a later interrogation?](holdings/criminal-procedure-investigations.md#did-dixons-refusal-to-speak-without-counsel-outside-custody-invoke-the-right-to-counsel-for-a-later-interrogation).
 
 ### Verdict consequences and the federal insanity jury
 
@@ -7623,6 +7844,8 @@ For a defaulted plea-intelligence claim, the same factual inquiry applies under 
 
 On a first habeas application the same gateway permits review of defaulted constitutional claims. The heightened proof and diligence conditions for a successive application under §2244(b) do not govern. Section 2254(e)(2) addresses qualifying new factfinding, not the assessment of an existing hearing record. Supported factual findings and the hearing judge’s opportunity to evaluate witnesses inform the inquiry, but the question remains what reasonable jurors would do. Passing the gateway opens review of the constitutional claims under their own requirements. The gateway decisions adopted no general entitlement to an immediate writ, or uniform burden of proof, on factual innocence alone.
 
+A state prisoner may also use this innocence showing on an untimely first federal habeas application to open review of an independent constitutional claim. Compute the statutory period and applicable exclusions first. Once the period has expired, the showing does not require proof that innocence caused delay, reasonable diligence or an extraordinary obstacle. Unexplained delay bears on the reliability of the proof. The prisoner must still satisfy the requirements for relief on the independent claim. Section 2244(b) governs successive applications separately.
+
 **Authority by component:**
 
 - Crime innocence invokes a demanding probability gateway: Crime innocence invokes a demanding probability gateway, 1995-01-23. Justice Stevens's Opinion of the Court, gateway and all-evidence portion, joined by Chief Justice Stone-Zsela and Justices O'Connor, Souter, Ginsburg and Breyer. Six of nine participants directly adopt this rule and explanation. Scalia, Kennedy and Thomas support a stricter crime-innocence quantum and would affirm.
@@ -7632,7 +7855,9 @@ On a first habeas application the same gateway permits review of defaulted const
 
 - [House v. Bell](../terms/OT2005/records/house-v-bell_merits_2006-06-12.md#holdings), June 12, 2006. Part I (six Justices), first-petition gateway, successive-application and hearing limits; Part II, no common freestanding standard.
 
-**Present operation effective:** June 12, 2006.
+- Factual innocence as a gateway through §2244(d) on a first petition: *Lee v. Lampert*, March 20, 2012, Part I (six Justices).
+
+**Present operation effective:** *Lee v. Lampert*, March 20, 2012.
 
 **Earlier component dates:** Bousley v. United States, 1998-05-18, for plea-specific operation; Schlup’s general gateway remains effective from 1995-01-23.
 
@@ -7644,7 +7869,7 @@ On a first habeas application the same gateway permits review of defaulted const
 
 **Related current rules:** Punishment-eligibility innocence as a gateway to barred habeas claims supplies the separate eligibility inquiry and proof quantum. Recall reopening completed state-prisoner habeas merits applies the appropriate gateway to completed-merits recall without changing its quantum. Execution after affirmative proof of innocence of the capital offense states the separate clear-and-convincing merits burden for a claim that the Constitution bars execution; passing this gateway does not by itself meet that burden.
 
-**Holdings navigation:** [Crime innocence invokes a demanding probability gateway](holdings/federal-courts-habeas.md#crime-innocence-invokes-a-demanding-probability-gateway); [This legal error requires a bounded remand despite the statutory refusal permission](holdings/federal-courts-habeas.md#this-legal-error-requires-a-bounded-remand-despite-the-statutory-refusal-permission). [Bousley v. United States — Collateral review of a misdescribed guilty plea](holdings/federal-courts-habeas.md#bousley-v-united-states); [Calderon v. Thompson — Recall of completed habeas merits mandates](holdings/federal-courts-habeas.md#calderon-v-thompson). [House v. Bell, 547 U.S. 518](holdings/federal-courts-habeas.md#house-v-bell-547-us-518).
+**Holdings navigation:** [Crime innocence invokes a demanding probability gateway](holdings/federal-courts-habeas.md#crime-innocence-invokes-a-demanding-probability-gateway); [This legal error requires a bounded remand despite the statutory refusal permission](holdings/federal-courts-habeas.md#this-legal-error-requires-a-bounded-remand-despite-the-statutory-refusal-permission). [Bousley v. United States — Collateral review of a misdescribed guilty plea](holdings/federal-courts-habeas.md#bousley-v-united-states); [Calderon v. Thompson — Recall of completed habeas merits mandates](holdings/federal-courts-habeas.md#calderon-v-thompson). [House v. Bell, 547 U.S. 518](holdings/federal-courts-habeas.md#house-v-bell-547-us-518). [When does evidence of factual innocence open review of a first petition after the one-year period has expired?](holdings/federal-courts-habeas.md#when-does-evidence-of-factual-innocence-open-review-of-a-first-petition-after-the-one-year-period-has-expired).
 
 ### Advisory capital sentencing recommendations without fixed weight
 
@@ -8029,15 +8254,19 @@ Under §853(a)(1), the Government may trace drug proceeds through an asset bough
 
 **Current rule:** Under former 21 U.S.C. §841(b)(1)(A)(iii) and (B)(iii), the Government must prove to the jury beyond a reasonable doubt that the mixture or substance described in clause (ii) contains chemically basic cocaine and that its total weight reaches the applicable threshold. Subparagraph (A) requires at least fifty grams of the whole mixture or substance, and (B) requires at least five grams. Crack, freebase and coca paste containing the base qualify. Cocaine hydrochloride alone does not. The Government need not establish that the drug was crack or prove a particular manufacturing process. The narrower Guidelines definition governs only the Guidelines calculation.
 
+For a first sentence imposed on or after August 3, 2010, apply the Fair Sentencing Act’s revised thresholds even when the offense predates it: 28 grams for the ordinary five-year minimum and 280 grams for the ten-year minimum. The statute controlled before the new Guidelines tables took effect November 1. Use the table lawfully applicable at sentencing, subject to limits on increasing punishment for earlier conduct. A table cannot preserve a superseded statutory minimum, and the new minimum does not itself authorize departure from the applicable range or substitution of the judge’s preferred ratio.
+
 **Authority by component:**
 
 - *DePierre v. United States*, June 9, 2011. All nine Justices joined Parts I and II of Kagan’s opinion on chemical identity, quantity, proof and the separate Guidelines calculation.
 
-**Present operation effective:** *DePierre*, June 9, 2011.
+- *Dorsey v. United States* and *Hill v. United States*, June 21, 2012, six-Justice holdings on the first-sentencing transition and the separate effective dates of the statute and Guidelines.
 
-**Exceptions and limits:** The Court left open the chemical state of cocaine in unprocessed coca leaves and the temporal reach of the Fair Sentencing Act of 2010, which changed the quantities.
+**Present operation effective:** *Dorsey v. United States* and *Hill v. United States*, June 21, 2012.
 
-**Holdings navigation:** [Which substances and quantities triggered the former cocaine-base penalties?](holdings/criminal-procedure-sentencing-and-capital.md#which-substances-and-quantities-triggered-the-former-cocaine-base-penalties) [What must the jury find, and does the Guidelines definition govern the statutory minimum?](holdings/criminal-procedure-sentencing-and-capital.md#what-must-the-jury-find-and-does-the-guidelines-definition-govern-the-statutory-minimum).
+**Exceptions and limits:** The chemical state of cocaine in unprocessed coca leaves remains open.
+
+**Holdings navigation:** [Which substances and quantities triggered the former cocaine-base penalties?](holdings/criminal-procedure-sentencing-and-capital.md#which-substances-and-quantities-triggered-the-former-cocaine-base-penalties) [What must the jury find, and does the Guidelines definition govern the statutory minimum?](holdings/criminal-procedure-sentencing-and-capital.md#what-must-the-jury-find-and-does-the-guidelines-definition-govern-the-statutory-minimum). [Which statutory quantities govern a pre-Act crack offense first sentenced on or after August 3, 2010?](holdings/criminal-procedure-sentencing-and-capital.md#which-statutory-quantities-govern-a-pre-act-crack-offense-first-sentenced-on-or-after-august-3-2010) [Which Guidelines apply between the Act’s effective date and the new tables?](holdings/criminal-procedure-sentencing-and-capital.md#which-guidelines-apply-between-the-acts-effective-date-and-the-new-tables).
 
 ### Administrative medical-intake questions during booking
 
@@ -9588,6 +9817,8 @@ When state law conditions a higher aggregate punishment through consecutive term
 
 For the ten-year minimum under 18 U.S.C. §924(c)(1)(A)(iii), the Government must charge and establish that the firearm used or carried during and in relation to a crime of violence or drug trafficking crime, or possessed in furtherance of it, fired during that offense. Discharge includes accidental firing by the defendant and requires no separate intent to fire. Trial testimony admitting an accidental shot is evidence of discharge and does not itself waive element adjudication.
 
+In a jury-triable prosecution the same safeguards govern any fact that increases the maximum criminal fine, including the number of days used to multiply a per-day ceiling. The federal charge must allege the aggravating fact as required, and the verdict, valid admission or finding beyond a reasonable doubt after lawful jury waiver must establish it. Neither the indictment alone nor evidence that would have supported an unmade finding enlarges the fine. A judge may set the amount within the authorized ceiling.
+
 **Authority by component:**
 
 - Apprendi v. New Jersey; No. 99-478. — Canonical Decision Record, Holdings, Present-offense facts necessary for a higher maximum require element protections, 2000-06-26; Stone-Zsela with Stevens, Scalia, Souter, Thomas and Ginsburg (six).
@@ -9609,7 +9840,9 @@ For the ten-year minimum under 18 U.S.C. §924(c)(1)(A)(iii), the Government mus
 
 - *collateral eligibility:* [Schriro v. Summerlin, June 24, 2004, Part I (all nine, procedural classification), Parts II–III (Breyer, Stone-Zsela, Stevens, Souter and Ginsburg, confined watershed rule and separate relief requirements)](../terms/OT2003/records/schriro-v-summerlin_merits_2004-06-24.md#holdings).
 
-**Present operation effective:** *Dean v. United States*, April 29, 2009, for discharge under §924(c)(1)(A)(iii).
+- *Southern Union Co. v. United States*, June 21, 2012, criminal-fine holding (seven Justices).
+
+**Present operation effective:** *Southern Union Co. v. United States*, June 21, 2012.
 
 *confined collateral rule:* June 24, 2004. Earlier substantive element protections retain their dates; the remaining collateral questions are unresolved.
 
@@ -9627,7 +9860,7 @@ Retroactivity establishes neither an actual omission nor entitlement to a writ. 
 
 *retained Guidelines remedy:* Booker applies to nonfinal cases on direct review. A forfeited claim must separately satisfy error, plainness, the ordinary showing of effect on substantial rights, and the discretionary fairness, integrity or public-reputation condition; an assumed identical sentence supplies no shortcut. Final judgments retain the independent deadlines, retroactivity rules and collateral gateways.
 
-**Holdings navigation:** [Who must find a fact that state law makes necessary for consecutive service?](holdings/criminal-procedure-sentencing-and-capital.md#who-must-find-a-fact-that-state-law-makes-necessary-for-consecutive-service) [Does the ten-year firearm minimum require an intent to fire, and who must determine discharge?](holdings/criminal-procedure-sentencing-and-capital.md#does-the-ten-year-firearm-minimum-require-an-intent-to-fire-and-who-must-determine-discharge) [Did the assumed omission of a finding on discharge affect Dean’s substantial rights?](holdings/criminal-procedure-sentencing-and-capital.md#did-the-assumed-omission-of-a-finding-on-discharge-affect-deans-substantial-rights).
+**Holdings navigation:** [Who must find a fact that state law makes necessary for consecutive service?](holdings/criminal-procedure-sentencing-and-capital.md#who-must-find-a-fact-that-state-law-makes-necessary-for-consecutive-service) [Does the ten-year firearm minimum require an intent to fire, and who must determine discharge?](holdings/criminal-procedure-sentencing-and-capital.md#does-the-ten-year-firearm-minimum-require-an-intent-to-fire-and-who-must-determine-discharge) [Did the assumed omission of a finding on discharge affect Dean’s substantial rights?](holdings/criminal-procedure-sentencing-and-capital.md#did-the-assumed-omission-of-a-finding-on-discharge-affect-deans-substantial-rights). [Who must find a fact that increases the maximum criminal fine for a jury-triable offense?](holdings/criminal-procedure-sentencing-and-capital.md#who-must-find-a-fact-that-increases-the-maximum-criminal-fine-for-a-jury-triable-offense) [How many days of unlawful storage did the general verdict establish for the per-day fine?](holdings/criminal-procedure-sentencing-and-capital.md#how-many-days-of-unlawful-storage-did-the-general-verdict-establish-for-the-per-day-fine).
 
 ### Miranda safeguards and the voluntariness-only admission rule
 
@@ -10200,13 +10433,19 @@ When an earlier capital judgment sustained death despite crediting intellectual 
 
 **Current rule:** The jail must have individualized reasonable suspicion of concealed weapons or contraband. It may rely on the offense, actual personal characteristics, arrest circumstances and other properly available facts; judicial remand or entry into common custody alone does not supply the justification for this intensely intrusive search.
 
+For a minor-offense entrant to general population, an officer may reasonably observe ordinary undressing, showering, delousing and health or safety screening. An instruction to display a normally concealed intimate area for close inspection requires objective grounds particular to the entrant for suspecting concealment of a weapon or other contraband. Conduct an authorized examination privately and reasonably. Identify what the officer actually directed. For a municipal policy claim, a written command to conduct the unconstitutional examination establishes the common policy violation for its period of operation. If the written policy instead protects against that search, prove a contrary practice attributable to the county and its causal role. Individual relief requires proof of what happened to the claimant.
+
 **Authority by component:**
 
 - Canonical Decision Record `Nassau-County-v-Shain_merits_2003-03-31.md`, Public Projection / Holdings / I. Reasonable suspicion for this misdemeanor intake search, 2003-03-31; Stone-Zsela, Stevens, O’Connor, Souter, Ginsburg and Breyer.
 
-**Present operation effective:** Nassau County v. Shain, March 31, 2003.
+- *Florence v. Board of Chosen Freeholders of County of Burlington*, April 2, 2012, seven-Justice holdings on ordinary observation versus directed intimate exhibition, and on proof of written policy or contrary county practice.
+
+**Present operation effective:** *Florence v. Board of Chosen Freeholders of County of Burlington*, April 2, 2012.
 
 **Exceptions and limits:** Personal immunity separately turns on the relevant law at the time of the search. No rule for materially different searches or detainee categories is supplied.
+
+**Holdings navigation:** [When must jail staff have individualized suspicion to inspect a minor-offense entrant at intake?](holdings/criminal-procedure-investigations.md#when-must-jail-staff-have-individualized-suspicion-to-inspect-a-minor-offense-entrant-at-intake) [What part of Essex Order 89-17 violated the Fourth Amendment for the certified class?](holdings/criminal-procedure-investigations.md#what-part-of-essex-order-89-17-violated-the-fourth-amendment-for-the-certified-class) [How must the class establish a county intake practice contrary to a written safeguard?](holdings/civil-rights.md#how-must-the-class-establish-a-county-intake-practice-contrary-to-a-written-safeguard).
 
 ### Enhancement periods and the unit of a continuing structuring offense
 
@@ -10421,7 +10660,9 @@ Classify each material segment as the circumstances evolve. Statements identifyi
 
 A sworn forensic certificate prepared to establish a charged element is testimonial when offered for its truth. The prosecution must produce the analyst whose assertion it offers, subject to the ordinary confrontation exceptions. It need not call every custodian, and the accused need not identify a scientific mistake. The power to subpoena the analyst does not transfer the production burden to the accused. A reasonable notice-and-demand procedure may require timely notice by the prosecution and an objection within a reasonable time. A timely objection keeps the burden of producing the witness on the prosecution. A record created for ordinary equipment maintenance may serve a different purpose. In testing harmlessness, one inadmissible certificate cannot serve as independent admissible corroboration of another.
 
-Identify the human assertions in a formal forensic report offered for their truth, including statements about the specimen, the procedure actually followed and the result. A formal certification prepared as trial evidence can be testimonial without an oath. A colleague who neither performed nor observed the analysis cannot substitute familiarity with routine procedures for examination of the certifying analyst. A witness may describe a fresh test the witness performed. The rule concerns human assertions offered for their truth; the Court left independent expert opinions and purely machine-generated material outside its holding.
+Identify the human assertions in a formal forensic report offered for their truth, including statements about the specimen, the procedure actually followed and the result. A formal certification prepared as trial evidence can be testimonial without an oath. A colleague who neither performed nor observed the analysis cannot substitute familiarity with routine procedures for examination of the certifying analyst. A witness may describe a fresh test the witness performed. The rule concerns human assertions offered for their truth; Bullcoming did not address an expert who conveys another analyst’s human assertion about the source of a specimen. The rule for that use appears above. Genuinely independent opinions and purely machine-generated material remain distinct.
+
+An expert may explain her own analysis, but a human assertion identifying the specimen on which it depends is used for its truth when the prosecution relies on that link. If its primary purpose was to establish evidence of a completed crime, the ordinary confrontation requirement applies to its maker, even without a signed report or when the assertion is described as the basis of an opinion. Cross-examination about the second analyst’s own comparison does not test the first analyst’s attribution. Independent testing, testimony from personal knowledge and genuinely nonassertive machine output remain available. The State need not produce every handler of the specimen.
 
 **Authority by component:** [Crawford v. Washington — I. A statement is testimonial when its principal evidentiary character is that of a substitute for testimony; II. Testimonial statements offered for their truth require confrontation, and reliability cannot substitute for it](../terms/OT2003/records/Crawford_v_Washington_merits_2004-03-08.md#holdings), March 8, 2004; Scalia with Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer (seven direct joins). Thomas concurs in the judgment on a narrower formal-materials ground and O’Connor under the received reliability rule; neither joins these propositions.
 
@@ -10435,7 +10676,9 @@ Identify the human assertions in a formal forensic report offered for their trut
 
 - Confronting the maker of a formal forensic certification — *Bullcoming v. New Mexico*, June 23, 2011.
 
-**Present operation effective:** *Bullcoming v. New Mexico*, June 23, 2011.
+- *Williams v. Illinois*, June 18, 2012, six-Justice holdings on expert comparison and the source witness.
+
+**Present operation effective:** *Williams v. Illinois*, June 18, 2012.
 
 **Earlier component dates:** March 8, 2004, on direct review and under ordinary direct-review principles.
 
@@ -10447,7 +10690,7 @@ Identify the human assertions in a formal forensic report offered for their trut
 
 **Effective transition:** Crawford applies to convictions still open on direct review at its announcement. It neither removes conduct or punishment from state power nor meets Teague’s watershed conditions of an impermissibly large prior risk of inaccuracy and a change in the understanding of bedrock fair-trial procedure. It cannot support federal collateral relief for convictions already final on March 8, 2004. An independently preserved challenge under the former confrontation rule remains available subject to the applicable habeas restrictions. Whorton does not decide how an actually qualifying Teague exception would interact with §2254(d)(1) or (2).
 
-**Holdings navigation:** [Davis v. Washington and Hammon v. Indiana, 547 U.S. 813](holdings/criminal-procedure.md#davis-v-washington-and-hammon-v-indiana-547-us-813). [Whorton — collateral reach of the testimonial-evidence rule](holdings/federal-courts-habeas.md#does-crawford-apply-on-federal-collateral-review-to-a-conviction-already-final-at-its-announcement). [Giles — wrongful procurement and purpose](holdings/criminal-procedure.md#when-does-wrongfully-causing-a-witnesss-absence-forfeit-the-right-to-confront-her-testimonial-accusation). [When does a sworn forensic certificate require confrontation of the analyst?](holdings/criminal-procedure.md#when-does-a-sworn-forensic-certificate-require-confrontation-of-the-analyst) [Who must produce a forensic analyst after the accused objects to the certificate?](holdings/criminal-procedure.md#who-must-produce-a-forensic-analyst-after-the-accused-objects-to-the-certificate). [May a second analyst introduce the certifying analyst’s signed blood-alcohol report for its truth?](holdings/criminal-procedure.md#may-a-second-analyst-introduce-the-certifying-analysts-signed-blood-alcohol-report-for-its-truth).
+**Holdings navigation:** [Davis v. Washington and Hammon v. Indiana, 547 U.S. 813](holdings/criminal-procedure.md#davis-v-washington-and-hammon-v-indiana-547-us-813). [Whorton — collateral reach of the testimonial-evidence rule](holdings/federal-courts-habeas.md#does-crawford-apply-on-federal-collateral-review-to-a-conviction-already-final-at-its-announcement). [Giles — wrongful procurement and purpose](holdings/criminal-procedure.md#when-does-wrongfully-causing-a-witnesss-absence-forfeit-the-right-to-confront-her-testimonial-accusation). [When does a sworn forensic certificate require confrontation of the analyst?](holdings/criminal-procedure.md#when-does-a-sworn-forensic-certificate-require-confrontation-of-the-analyst) [Who must produce a forensic analyst after the accused objects to the certificate?](holdings/criminal-procedure.md#who-must-produce-a-forensic-analyst-after-the-accused-objects-to-the-certificate). [May a second analyst introduce the certifying analyst’s signed blood-alcohol report for its truth?](holdings/criminal-procedure.md#may-a-second-analyst-introduce-the-certifying-analysts-signed-blood-alcohol-report-for-its-truth). [When does an expert’s comparison use an absent analyst’s identification of a specimen for its truth?](holdings/criminal-procedure.md#when-does-an-experts-comparison-use-an-absent-analysts-identification-of-a-specimen-for-its-truth) [Whom must the prosecution produce to prove which crime-scene specimen yielded the profile?](holdings/criminal-procedure.md#whom-must-the-prosecution-produce-to-prove-which-crime-scene-specimen-yielded-the-profile).
 
 ### Scope and execution of cargo inspections at the international border
 
@@ -11277,13 +11520,17 @@ Determine the legally applicable state maximum when the defendant was convicted,
 
 **Current rule:** Under 18 U.S.C. §3584(a), a judge may coordinate terms imposed together or a federal term with an existing undischarged term, considering the §3553(a) factors. Terms imposed together run concurrently unless a court orders or a statute mandates otherwise. Terms imposed at different times run consecutively unless the court orders concurrency. Consecutive terms may not be imposed for an attempt and its sole objective offense. These defaults do not authorize a binding order concerning a state sentence yet to be imposed. A federal judge may recommend a course of service. On review examine the oral and written sentence: remove an unauthorized binding command, but a prediction or refusal to order concurrency does not by itself require resentencing.
 
+The same limit applies to advance orders for concurrency and consecutiveness. A probationary sentence with possible revocation is not an undischarged term of imprisonment. A later state sentence cannot validate the earlier command retroactively. Remove the unauthorized direction while preserving an independently lawful federal term. After the state disposition, the Bureau of Prisons may designate a state facility under §3621(b) and must consider a pertinent judicial statement. Its separate calculation of detention credit under §3585(b) cannot credit time already counted against another sentence.
+
 **Authority by component:**
 
 - Limits on prospective consecutive orders and review of what the judge actually ordered: *Brockman v. United States* and *Rollins v. United States*, Parts I and II, April 28, 2010.
 
-**Present operation effective:** *Brockman* and *Rollins*, April 28, 2010.
+- *Setser v. United States*, March 28, 2012, both holdings (five Justices), binding concurrent and consecutive commands and their correction.
 
-**Holdings navigation:** [Brockman v. United States and Rollins v. United States — May a federal judge order consecutive service to a state sentence that has yet to be imposed?](holdings/criminal-procedure-sentencing-and-capital.md#may-a-federal-judge-order-consecutive-service-to-a-state-sentence-that-has-yet-to-be-imposed). [Brockman v. United States and Rollins v. United States — Did the refusal of advance concurrency and a prediction of consecutive service impose a reviewable sentencing error in Rollins?](holdings/criminal-procedure-sentencing-and-capital.md#did-the-refusal-of-advance-concurrency-and-a-prediction-of-consecutive-service-impose-a-reviewable-sentencing-error-in-rollins).
+**Present operation effective:** *Setser v. United States*, March 28, 2012.
+
+**Holdings navigation:** [Brockman v. United States and Rollins v. United States — May a federal judge order consecutive service to a state sentence that has yet to be imposed?](holdings/criminal-procedure-sentencing-and-capital.md#may-a-federal-judge-order-consecutive-service-to-a-state-sentence-that-has-yet-to-be-imposed). [Brockman v. United States and Rollins v. United States — Did the refusal of advance concurrency and a prediction of consecutive service impose a reviewable sentencing error in Rollins?](holdings/criminal-procedure-sentencing-and-capital.md#did-the-refusal-of-advance-concurrency-and-a-prediction-of-consecutive-service-impose-a-reviewable-sentencing-error-in-rollins). [Could a federal judge require consecutive service to a future state revocation term and concurrent service with a future state drug term?](holdings/criminal-procedure-sentencing-and-capital.md#could-a-federal-judge-require-consecutive-service-to-a-future-state-revocation-term-and-concurrent-service-with-a-future-state-drug-term) [How must the federal judgment be corrected after Texas ordered its two sentences to run together?](holdings/criminal-procedure-sentencing-and-capital.md#how-must-the-federal-judgment-be-corrected-after-texas-ordered-its-two-sentences-to-run-together).
 
 ### Retrial after a jury is discharged for deadlock
 
@@ -11291,13 +11538,17 @@ Determine the legally applicable state maximum when the defendant was convicted,
 
 **Current rule:** Absent the accused’s consent, the State must establish a high degree of necessity for discharging a sworn jury before verdict. A genuine deadlock permits retrial. Give special weight to the judge’s informed exercise of discretion on the actual record. Counsel’s silence does not establish consent, and a bare assertion of necessity does not establish impasse. No fixed deliberation time, poll, supplemental charge or express finding is invariably required. On federal habeas review of a state merits decision, disagreement over whether to continue deliberations is insufficient; apply §2254(d)(1) to the state court’s assessment.
 
+A progress report of unanimous votes against greater offenses does not finally acquit when the jury retains power to reconsider and resumes deliberations. An instruction to consider the grades in descending order need not make each successive vote final. After adequately establishing a genuine impasse, the judge may discharge the jury without a further poll or partial verdicts that would bind it to provisional determinations, even if the defense requested them. The rule concerning a completed acquittal still applies.
+
 **Authority by component:**
 
 - Manifest necessity, the trial judge’s discretion and the §2254(d)(1) inquiry: *Renico v. Lett*, May 3, 2010.
 
-**Present operation effective:** *Renico*, May 3, 2010.
+- *Blueford v. Arkansas*, May 24, 2012, five-Justice holdings on the provisional vote report and the necessity for discharge without partial verdicts.
 
-**Holdings navigation:** [Renico v. Lett — Was Michigan’s determination of manifest necessity for a mistrial unreasonable under §2254(d)(1)?](holdings/federal-courts-habeas.md#was-michigans-determination-of-manifest-necessity-for-a-mistrial-unreasonable-under-2254d1).
+**Present operation effective:** *Blueford v. Arkansas*, May 24, 2012.
+
+**Holdings navigation:** [Renico v. Lett — Was Michigan’s determination of manifest necessity for a mistrial unreasonable under §2254(d)(1)?](holdings/federal-courts-habeas.md#was-michigans-determination-of-manifest-necessity-for-a-mistrial-unreasonable-under-2254d1). [Did the forewoman’s report of unanimous votes against capital and first-degree murder acquit Blueford of those offenses?](holdings/criminal-procedure.md#did-the-forewomans-report-of-unanimous-votes-against-capital-and-first-degree-murder-acquit-blueford-of-those-offenses) [Did the trial judge have to ask for or accept partial verdicts on the murder grades before declaring a mistrial?](holdings/criminal-procedure.md#did-the-trial-judge-have-to-ask-for-or-accept-partial-verdicts-on-the-murder-grades-before-declaring-a-mistrial).
 
 ### Life imprisonment for nonhomicide offenses committed before eighteen
 
@@ -11333,13 +11584,17 @@ Determine the legally applicable state maximum when the defendant was convicted,
 
 **Current rule:** Under 18 U.S.C. § 2250(a)(2)(B), the Government must prove that federal registration was already required, the defendant then traveled in interstate commerce, and the defendant afterward knowingly failed to register or update as required. A trip completed before the duty attached cannot qualify. The Government need not prove travel to evade registration. The separate conviction-based route in § 2250(a)(2)(A) supplies its own nexus for a conviction under federal law, including military law, or the law of the District of Columbia, a Tribe, or a United States territory or possession.
 
+For a conviction before July 27, 2006, the federal registration duty under former 42 U.S.C. §16913(d) attaches only when the Attorney General validly specifies applicability to the offender’s class. This includes offenders who personally could have met an initial registration deadline. Identify a valid specification in force when the interstate trip occurred. A state registration duty or a federal specification effective only afterward does not establish the federal duty on that date. The defendant may contest the specification’s validity.
+
 **Authority by component:**
 
 - *Carr v. United States*, June 1, 2010. Order of the elements under the interstate-travel branch and distinction from conviction-based coverage.
 
-**Present operation effective:** *Carr v. United States*, June 1, 2010.
+- *Reynolds v. United States*, January 23, 2012, opinion of seven Justices. Valid specification for pre-enactment offenders and its place in the §2250(a)(2)(B) sequence.
 
-**Holdings navigation:** [Carr v. United States — When does a state offender’s travel support prosecution for failure to register under 18 U.S.C. §2250(a)?](holdings/criminal-procedure.md#when-does-a-state-offenders-travel-support-prosecution-for-failure-to-register-under-18-usc-2250a).
+**Present operation effective:** *Reynolds v. United States*, January 23, 2012.
+
+**Holdings navigation:** [Carr v. United States — When does a state offender’s travel support prosecution for failure to register under 18 U.S.C. §2250(a)?](holdings/criminal-procedure.md#when-does-a-state-offenders-travel-support-prosecution-for-failure-to-register-under-18-usc-2250a). [When did a person convicted before enactment become subject to federal sex-offender registration?](holdings/criminal-procedure.md#when-did-a-person-convicted-before-enactment-become-subject-to-federal-sex-offender-registration) [May a state offender challenge the specification when he traveled after the interim rule was issued?](holdings/criminal-procedure.md#may-a-state-offender-challenge-the-specification-when-he-traveled-after-the-interim-rule-was-issued).
 
 ### Annual good-conduct credit for time in custody
 
@@ -11490,6 +11745,84 @@ For an accepted fixed-term plea under Rule 11(c)(1)(C), the defendant may establ
 **Present operation effective:** *Tapia v. United States*, June 16, 2011.
 
 **Holdings navigation:** [May a federal judge choose or lengthen imprisonment to make rehabilitation possible?](holdings/criminal-procedure-sentencing-and-capital.md#may-a-federal-judge-choose-or-lengthen-imprisonment-to-make-rehabilitation-possible) [How must a reviewing court distinguish a recommendation from an unlawful use of imprisonment when the defendant did not object?](holdings/criminal-procedure-sentencing-and-capital.md#how-must-a-reviewing-court-distinguish-a-recommendation-from-an-unlawful-use-of-imprisonment-when-the-defendant-did-not-object).
+
+### Ineffective assistance causing the loss of a favorable plea offer
+
+**Governing question:** What must counsel communicate about an outstanding offer, how does the accused show that deficient representation cost a more favorable disposition, and what relief can restore the opportunity?
+
+**Current rule:** After charges are brought, counsel generally must make reasonable professional efforts to communicate a formal, favorable prosecution offer before it expires. Counsel’s deficient legal advice can also deprive the defendant of an offer the defendant knew of but rejected. There is no right to receive an offer. A later fair trial or valid guilty plea does not cure the loss.
+
+For either failure, the accused must show a reasonable probability of timely acceptance with competent representation, that the prosecution would have allowed the offer to reach the court, that the court would have approved it to the extent approval was discretionary, and that the resulting conviction, sentence or both would have been less severe. Consider the law governing withdrawal and approval and the probable sequence of events. A difference in punishment alone cannot establish these links. A state prisoner challenging a state merits adjudication must also satisfy §2254(d).
+
+Restore the opportunity to the extent the proved injury requires. If only punishment differs, the court may reconsider the sentence and choose the offered term, the trial term or a lawful intermediate term. A lost charge concession or mandatory minimum can make resentencing on the existing convictions inadequate. The court may require a reoffer within a definite time. Upon acceptance, the judge must give the agreement meaningful consideration. The judge may vacate some or all convictions and resentence, or retain the trial judgment for reasons addressing the injury. The recommendation has the force state law gives it. Prior willingness to accept responsibility and pertinent information learned later may bear on the choice. Exercising the trial right or an expiration caused by the deficient representation alone cannot justify denying relief.
+
+**Authority by component:**
+
+- Prejudice from rejecting an existing offer and injury-specific relief: *Lafler v. Cooper*, March 21, 2012, Parts II–III (six Justices).
+- *Missouri v. Frye*, March 21, 2012, Parts I–II (seven Justices), timely communication and prejudice from a lapsed offer; Part III (six), relief fitted to the lost concession.
+
+**Present operation effective:** *Lafler v. Cooper* and *Missouri v. Frye*, March 21, 2012.
+
+**Holdings navigation:** [Did Michigan’s rejection of Cooper’s plea-advice claim satisfy either ground for federal review under §2254(d)(1)?](holdings/federal-courts-habeas.md#did-michigans-rejection-of-coopers-plea-advice-claim-satisfy-either-ground-for-federal-review-under-2254d1) [How must a conditional writ remedy the loss of a plea offering charge dismissals and a sentencing recommendation?](holdings/federal-courts-habeas.md#how-must-a-conditional-writ-remedy-the-loss-of-a-plea-offering-charge-dismissals-and-a-sentencing-recommendation) [Can advice causing rejection of an offered plea cause Sixth Amendment prejudice despite a fair trial?](holdings/criminal-procedure.md#can-advice-causing-rejection-of-an-offered-plea-cause-sixth-amendment-prejudice-despite-a-fair-trial) [What must defense counsel do when a formal favorable plea offer can still be accepted?](holdings/criminal-procedure.md#what-must-defense-counsel-do-when-a-formal-favorable-plea-offer-can-still-be-accepted) [What prejudice must a defendant establish after pleading guilty on less favorable terms?](holdings/criminal-procedure.md#what-prejudice-must-a-defendant-establish-after-pleading-guilty-on-less-favorable-terms) [What relief follows the state court’s findings on the probable completion of the misdemeanor plea?](holdings/criminal-procedure.md#what-relief-follows-the-state-courts-findings-on-the-probable-completion-of-the-misdemeanor-plea).
+
+### Individualized sentencing before life without parole for juvenile homicide
+
+**Governing question:** What must the sentencer decide before imposing life without parole for homicide committed before age eighteen?
+
+**Current rule:** The Eighth Amendment requires an individualized decision by a sentencer who can impose a lesser lawful sentence. The sentencer must consider youth and its consequences for this offender, including immaturity, family and home conditions, pressure from others, the offender’s actual participation and intent, the disadvantages of youth in the criminal process, and capacity to change. A hearing that cannot change the mandatory penalty, or a transfer decision about where the child will be tried, does not satisfy that requirement.
+
+**Authority by component:**
+
+- *Miller v. Alabama* and *Jackson v. Hobbs*, June 25, 2012. Six Justices require discretion and consideration of youth and the offender’s own conduct.
+
+**Present operation effective:** *Miller v. Alabama*, June 25, 2012.
+
+**Holdings navigation:** [May a homicide conviction require life without parole for an offense committed before age eighteen?](holdings/criminal-procedure-sentencing-and-capital.md#may-a-homicide-conviction-require-life-without-parole-for-an-offense-committed-before-age-eighteen) [What individualized determination is required on Miller’s direct appeal and Jackson’s state habeas claim?](holdings/criminal-procedure-sentencing-and-capital.md#what-individualized-determination-is-required-on-millers-direct-appeal-and-jacksons-state-habeas-claim).
+
+### Due process screening of eyewitness identifications
+
+**Governing question:** When must the judge screen an eyewitness identification for reliability before the jury hears it?
+
+**Current rule:** The defendant must first show that law enforcement arranged an unnecessarily suggestive procedure. The trigger turns on official conduct and does not require an intent to influence the witness. If it is met, the judge must weigh the effect of the suggestion against the witness’s opportunity to observe, degree of attention, accuracy of any prior description, certainty at the confrontation and elapsed time. Exclude the identification if there is a very substantial likelihood of irreparable misidentification. Otherwise the jury assesses weight under ordinary evidentiary rules. For spontaneous identifications, afford a meaningful opportunity to test the evidence through the ordinary safeguards of trial. States may give greater evidentiary protection.
+
+**Authority by component:**
+
+- *Perry v. New Hampshire*, January 11, 2012, opinion of eight Justices. Police-arrangement threshold, reliability factors and exclusion standard.
+
+**Present operation effective:** *Perry v. New Hampshire*, January 11, 2012.
+
+**Holdings navigation:** [When must a judge screen an eyewitness identification for reliability under the Due Process Clause?](holdings/criminal-procedure.md#when-must-a-judge-screen-an-eyewitness-identification-for-reliability-under-the-due-process-clause).
+
+### Electronic tracking of a person’s movements
+
+**Governing question:** When does electronic acquisition of a sustained travel history constitute a Fourth Amendment search?
+
+**Current rule:** Officers conduct a search when, without the lawful possessor’s consent, they maintain and use a tracking device on a vehicle to acquire a linked record of travel of the extent obtained over four weeks in Jones. Installation alone on the exposed exterior under comparable conditions is insufficient. Independently, electronic acquisition of a continuous, integrated four-week history of a person’s public movements invades a reasonable expectation of privacy, whether or not officers physically attach a device. Ordinary observation of an individual trip remains permissible on the terms governing that observation. Neither holding fixes a minimum duration, decides the status of materially shorter or less complete tracking, or addresses compelled production of records held by third parties. Any justification for the search requires separate consideration.
+
+**Authority by component:**
+
+- *United States v. Jones*, January 23, 2012, Part II (five Justices) on sustained use of a protected effect and Part III (a different five) on acquisition of an integrated history. Each independently establishes a search.
+
+**Present operation effective:** *United States v. Jones*, January 23, 2012.
+
+**Holdings navigation:** [When does electronic tracking of a lawfully possessed car for four weeks constitute a Fourth Amendment search?](holdings/criminal-procedure-investigations.md#when-does-electronic-tracking-of-a-lawfully-possessed-car-for-four-weeks-constitute-a-fourth-amendment-search).
+
+### Accrued criminal liability after a statute or regulation changes
+
+**Governing question:** When does an intervening change in federal law release a penalty for an earlier offense?
+
+**Current rule:** A federal penalty ordinarily accrues when the offense is committed. Under 1 U.S.C. §109, repeal or reduction leaves the incurred liability enforceable unless the later Congress provides otherwise expressly or by necessary implication. Determine from the terms, operation and transition provisions of the later enactment which penalties it assigns to pending initial sentencings.
+
+When the offense consisted of violating a regulation, first determine whether the authorizing penal statute remained in force. A later, more permissive regulation does not erase liability for a completed offense under that continuing statute. If an intervening enactment partially repeals the penal statute, apply §109. A protection for conduct after the effective date does not by itself discharge an earlier penalty.
+
+**Authority by component:**
+
+- *Dorsey v. United States* and *Hill v. United States*, June 21, 2012, first holding (six Justices), the saving rule and necessary implication from a revised sentencing scheme.
+- *United States v. Masciandaro*, June 26, 2012, Part I (unanimous), continuing penalty statute and independent statutory-saving ground.
+
+**Present operation effective:** *United States v. Masciandaro*, June 26, 2012.
+
+**Holdings navigation:** [Which statutory quantities govern a pre-Act crack offense first sentenced on or after August 3, 2010?](holdings/criminal-procedure-sentencing-and-capital.md#which-statutory-quantities-govern-a-pre-act-crack-offense-first-sentenced-on-or-after-august-3-2010) [Did the 2009 revision of the park regulation release liability for an earlier loaded-vehicle offense?](holdings/criminal-procedure.md#did-the-2009-revision-of-the-park-regulation-release-liability-for-an-earlier-loaded-vehicle-offense) [Did the 2010 statute protecting qualifying possession in federal parks extinguish the accrued penalty?](holdings/criminal-procedure.md#did-the-2010-statute-protecting-qualifying-possession-in-federal-parks-extinguish-the-accrued-penalty).
 
 ## Liberty, psychiatric confinement and trial medication
 
@@ -11991,6 +12324,8 @@ The separate statutory exception in section 203 concerns section 501(c)(4) entit
 
 For an independent purchase of definite federal electoral advocacy, the Government must show material commercial-treasury financing and justify a workable voluntary political fund before it may require the sponsor to use that fund. The association must substantiate its sources, economic claimants, control and actual financing. Protect independent editorial publication, including by a noninstitutional publisher. Distinguish the carrier’s independent selection, the publisher’s editorial function and the sponsor’s paid placement. Payment alone does not defeat a press claim and documentary format alone does not establish it. Grant as-applied relief for protected financing or press activity, or if the Government fails to justify the restriction.
 
+A State seeking to require a separate voluntary fund for independent candidate advocacy must show both that commercial treasury money materially finances the proposed spending and that the eligible supporters could in practice finance that advocacy through the permitted fund. Corporate form, a committee available only on paper and generalized evidence of past corporate influence do not establish those facts. For an organization with mixed sources, determine the material source of the particular expenditure and whether its actual supporters have a usable route. Protect the expenditure if the State fails on either showing.
+
 **Authority by component:**
 
 - MCCL receives protection on its actual nonprofit characteristics: MCCL receives protection on its actual nonprofit characteristics, 1995-05-15. Stone-Zsela's Opinion of the Court, Part IV, joined by all eight Associates: nine direct votes on this as-applied holding. No general overruling or endorsement beyond Austin's surviving scope is adopted.
@@ -12003,13 +12338,15 @@ For an independent purchase of definite federal electoral advocacy, the Governme
 
 - *Citizens United v. Federal Election Commission*, January 21, 2010. Part II, source of funds, workable separate fund, press function and as-applied relief.
 
-**Present operation effective:** *Citizens United v. Federal Election Commission*, January 21, 2010, for the separate-fund justification and press inquiry for independently financed electoral broadcasts.
+- *American Tradition Partnership, Inc. v. Bullock*, June 25, 2012, five-Justice holding on the State’s financing-specific burden for independent candidate expenditures.
 
-**Earlier component dates:** 1998-09-14, for the new component; earlier component authorities retain their stated dates.
+**Present operation effective:** *American Tradition Partnership, Inc. v. Bullock*, June 25, 2012.
+
+**Earlier component dates:** *Citizens United v. Federal Election Commission*, January 21, 2010, for the separate-fund justification and press inquiry for independently financed electoral broadcasts. 1998-09-14, for the new component; earlier component authorities retain their stated dates.
 
 **Exceptions and limits:** Section 211B.15(15)’s safe harbor requires no business activity, no economic shareholders or claimants, no establishment by a business corporation or union, and a policy against significant contributions from them. Missing the literal checklist does not itself establish the constitutional regulatory predicate. This does not overrule Austin in its materially different corporate setting or immunize future changes in nonprofit operations. Stengel separately rejects the claimed categorical exemption for general-treasury direct candidate contributions. Day’s responsive-financing judgment has no controlling five-Justice framework and supplies none of this rule.
 
-**Holdings navigation:** [MCCL receives protection on its actual nonprofit characteristics](holdings/first-amendment.md#mccl-receives-protection-on-its-actual-nonprofit-characteristics). [Kentucky Right to Life, Inc. v. Stengel — Moot amended election claims and equitable judgment treatment](holdings/federal-courts-justiciability.md#kentucky-right-to-life-inc-v-stengel); [Kentucky Right to Life, Inc. v. Stengel — Corporate gifts, paid identification and distinct contribution limits](holdings/election-law.md#kentucky-right-to-life-inc-v-stengel). [Wisconsin Right to Life, Inc. v. Federal Election Commission, 546 U.S. 410](holdings/election-law.md#wisconsin-right-to-life-inc-v-federal-election-commission-546-us-410). [Citizens United v. Federal Election Commission — When Congress may require a separate political fund to finance an independent electoral film](holdings/election-law.md#when-congress-may-require-a-separate-political-fund-to-finance-an-independent-electoral-film).
+**Holdings navigation:** [MCCL receives protection on its actual nonprofit characteristics](holdings/first-amendment.md#mccl-receives-protection-on-its-actual-nonprofit-characteristics). [Kentucky Right to Life, Inc. v. Stengel — Moot amended election claims and equitable judgment treatment](holdings/federal-courts-justiciability.md#kentucky-right-to-life-inc-v-stengel); [Kentucky Right to Life, Inc. v. Stengel — Corporate gifts, paid identification and distinct contribution limits](holdings/election-law.md#kentucky-right-to-life-inc-v-stengel). [Wisconsin Right to Life, Inc. v. Federal Election Commission, 546 U.S. 410](holdings/election-law.md#wisconsin-right-to-life-inc-v-federal-election-commission-546-us-410). [Citizens United v. Federal Election Commission — When Congress may require a separate political fund to finance an independent electoral film](holdings/election-law.md#when-congress-may-require-a-separate-political-fund-to-finance-an-independent-electoral-film). [Could Montana require Champion Painting to finance its proposed candidate advocacy through a voluntary political fund?](holdings/election-law.md#could-montana-require-champion-painting-to-finance-its-proposed-candidate-advocacy-through-a-voluntary-political-fund) [Could Montana enforce the restriction against Western Tradition without findings about its proposed purchases?](holdings/election-law.md#could-montana-enforce-the-restriction-against-western-tradition-without-findings-about-its-proposed-purchases).
 
 **Current wording authority:** December 10, 2003; MCFL and Day’s constitutional route retains its earlier effective force despite withdrawal of the statutory exception.
 
@@ -12164,7 +12501,7 @@ For withdrawal based on refusing partisan support or supporting an opponent, app
 
 The claimant must show protected conduct was a substantial or motivating factor. Government may defeat the claim by proving by a preponderance that the same decision would have occurred absent that conduct; a merely possible lawful reason does not establish the defense. Entity attribution, personal defenses, injury and relief retain their separate requirements.
 
-For a public employee?s campaign communication to voters, distinguish seeking office from the statements the employee made about public business. Apply the public-concern and operational-balance inquiries to the actual message and job. A genuine requirement of political confidence, confidentiality or close cooperation, and a supported prediction that the speech will impair performance, may justify discipline. The employee?s job title or the employer?s dislike of a rival does not establish that justification. A claim based on political allegiance turns on whether it is appropriate to effective performance of this particular job. The same substantial-motivation and actual same-decision burdens apply.
+For a public employee’s campaign communication to voters, distinguish seeking office from the statements the employee made about public business. Apply the public-concern and operational-balance inquiries to the actual message and job. A genuine requirement of political confidence, confidentiality or close cooperation, and a supported prediction that the speech will impair performance, may justify discipline. The employee’s job title or the employer’s dislike of a rival does not establish that justification. A claim based on political allegiance turns on whether it is appropriate to effective performance of this particular job. The same substantial-motivation and actual same-decision burdens apply.
 
 **Authority by component:**
 
@@ -12296,11 +12633,13 @@ A promotional message is governmental for the compelled-private-subsidy objectio
 
 ### Candidate financing, political-committee thresholds and membership exclusions
 
-**Governing question:** Whether predominantly issue-oriented groups are exempt from FECA political-committee duties for otherwise covered candidate financing.
+**Governing question:** When may federal or state election law require political-committee registration and reports of candidate financing, and which receipts or payments may it cover?
 
 **Current rule:** Buckley and MCFL supply no categorical organization-wide major-purpose exemption for genuinely covered candidate financing. Section 431(4)(A) reaches a committee, club, association or other group receiving contributions aggregating over $1,000 in a calendar year or making expenditures aggregating over $1,000 in a calendar year, subject to actual definitions, exclusions and constitutional limits. Establish membership, covered transactions, actual candidate connection and thresholds before imposing duties. Where a contribution theory requires cooperation, consultation, concert, request or suggestion, ideological alignment, lobbying or partisan identity alone is insufficient. Independent expression retains its protection.
 
 A group organized solely to make recurring independent electoral expenditures from voluntarily donated funds may be required under 2 U.S.C. §§431(4), 432–434 to register, designate a treasurer, maintain records and report covered receipts and disbursements periodically once it exceeds the annual $1,000 contribution or expenditure threshold. The government must show a substantial relationship between those duties and a sufficiently important interest. Identifying the sources of pooled electoral financing can justify reporting general as well as earmarked donations to such an organization. A donor who shows a reasonable probability of threats, harassment or reprisals may obtain tailored relief. A concrete showing of disproportionate associational harm requires justification for any remaining disclosure.
+
+A State may impose ongoing committee registration and reporting on a multipurpose association when the State demonstrates a substantial relationship between each duty and a sufficiently important electoral interest. The trigger must define covered candidate financing objectively, use a meaningful financial threshold and confine continuing disclosure to the electoral transactions and those who fund them for that purpose. Maine’s duty arises when candidate-related contributions received exceed $5,000 in a calendar year or when candidate-related expenditures exceed $5,000 in that year. The two totals are measured separately. Covered advocacy expressly supports or opposes a candidate, or unmistakably identifies one and admits no reasonable nonelectoral reading. Context can clarify the message but cannot turn ordinary policy speech into candidate advocacy. Maine may require registration within seven days, electoral records generally for four years, quarterly and 11-day pre-election and 42-day post-election reports, and disclosure of donors giving more than $50 for the covered purpose. General supporters giving for other purposes are excluded. A concrete showing of likely threats, harassment or reprisals, or disproportionate burden, permits a particularized challenge.
 
 **Authority by component:**
 - No categorical major-purpose exemption: Akins, Akins v. FEC — III. Major purpose is not a categorical exemption for otherwise covered candidate financing, Souter Part III with Stevens, O'Connor, Ginsburg and Breyer (five for both candidate-cash/conduit and broader covered candidate-financing subparts; Kennedy joins only the former), 1997-06-25.
@@ -12308,13 +12647,15 @@ A group organized solely to make recurring independent electoral expenditures fr
 
 - Continuing independent expenditures, justification for organizational reporting and donor relief — *Keating v. Federal Election Commission*, May 26, 2011.
 
-**Present operation effective:** *Keating v. Federal Election Commission*, May 26, 2011.
+- *National Organization for Marriage v. McKee*, March 21, 2012, Parts I–II, unanimous. Objective financing threshold for multipurpose organizations, purpose-limited duties and particularized protection.
+
+**Present operation effective:** *National Organization for Marriage v. McKee*, March 21, 2012.
 
 **Controlling construction:** Section 431(9)(B)(iii) excludes membership-organization or corporate communications to members, stockholders, or executive or administrative personnel when the organization is not primarily organized to influence federal nomination or election. Its separate proviso requires reporting direct costs of communications expressly advocating a clearly identified candidate's election or defeat when costs exceed $2,000 per election, except communications primarily about other subjects, under §434(a)(4)(A)(i) and, for a general election, (ii). Section 441b(b)(2) separately excludes corporate communications on any subject to stockholders and executive or administrative personnel and their families, and labor communications to members and their families; its nonpartisan registration/get-out-the-vote exclusion covers those respective recipients. Its separate-fund exclusion covers establishment, administration and solicitation for a political separate segregated fund by a corporation, labor or membership organization, cooperative or corporation without capital stock. Its loan exception concerns ordinary-course national or State bank loans under banking law and regulations. Sections 431(8)(B)(vi) and (9)(B)(v) cross-reference activity allowed by §441b without importing the $2,000 proviso.
 
-**Open question:** Coverage of occasional advocacy by multipurpose associations remains open. The construction supplies no automatic membership, transaction, threshold or liability finding.
+**Open question:** The earlier federal decision left open coverage of occasional advocacy by multipurpose associations under the federal regime. The construction supplies no automatic membership, transaction, threshold or liability finding.
 
-**Holdings navigation:** [Akins v. FEC (1997-06-25) — III. Major purpose is not a categorical exemption for otherwise covered candidate financing](holdings/election-law.md#iii-major-purpose-is-not-a-categorical-exemption-for-otherwise-covered-candidate-financing); [Akins v. FEC (1997-06-25) — IV. Membership exclusions and their distinct reporting proviso govern the remand](holdings/election-law.md#iv-membership-exclusions-and-their-distinct-reporting-proviso-govern-the-remand). [When may the FEC require an independent-expenditure association to register and report as a political committee?](holdings/election-law.md#when-may-the-fec-require-an-independent-expenditure-association-to-register-and-report-as-a-political-committee).
+**Holdings navigation:** [Akins v. FEC (1997-06-25) — III. Major purpose is not a categorical exemption for otherwise covered candidate financing](holdings/election-law.md#iii-major-purpose-is-not-a-categorical-exemption-for-otherwise-covered-candidate-financing); [Akins v. FEC (1997-06-25) — IV. Membership exclusions and their distinct reporting proviso govern the remand](holdings/election-law.md#iv-membership-exclusions-and-their-distinct-reporting-proviso-govern-the-remand). [When may the FEC require an independent-expenditure association to register and report as a political committee?](holdings/election-law.md#when-may-the-fec-require-an-independent-expenditure-association-to-register-and-report-as-a-political-committee). [What candidate financing by an organization with a different major purpose may trigger Maine’s committee duties?](holdings/election-law.md#what-candidate-financing-by-an-organization-with-a-different-major-purpose-may-trigger-maines-committee-duties) [May Maine require recurring reports of that financing and identify the people who supplied it?](holdings/election-law.md#may-maine-require-recurring-reports-of-that-financing-and-identify-the-people-who-supplied-it).
 
 ### Adult access and content-based criminal network-speech restrictions
 
@@ -13360,22 +13701,28 @@ An appeal does not by itself suspend an election injunction, and a stay of a ref
 
 ### Affirmative authorization for electoral spending from compulsory fees
 
-**Governing question:** May a State condition electoral use of public employees’ compulsory agency fees on individual consent, and what counts as use of those fees in Washington?
+**Governing question:** When may a State require consent for electoral spending from compulsory fees, and when must a public-sector union obtain affirmative consent for a new political assessment?
 
 **Current rule:** A State may require a public-sector union to obtain a nonmember’s affirmative authorization before using that employee’s compulsory fees to influence an election or operate a political committee. Notice, silence and an opportunity to obtain a rebate do not supply affirmative consent. A right to object under federal law does not require a State to allow electoral spending until the employee objects. The condition concerns compulsory fees and leaves members’ dues and voluntary contributions available for electoral activity.
 
 Washington’s RCW 42.17.760(1) requires individual affirmative authorization for contributions or expenditures for either purpose that use a nonmember’s agency shop fees. Under subsection (2), a general-treasury contribution or expenditure for either purpose counts as using no agency fees if the treasury contains enough revenue from sources other than agency fees to fund it.
+
+Before a public-sector union collects a newly imposed, separate electoral assessment through payroll deductions, it must give nonmembers fresh notice disclosing the amount and political purpose. An annual estimate for ordinary representation costs does not disclose the new charge. The union must obtain each nonmember’s affirmative authorization, including from employees who were silent when the regular fee was announced. A fresh opportunity to object alone is insufficient. Relief requires accounting for political assessments collected without authorization. Ordinary representation fees remain subject to *Abood* and *Hudson*.
 
 **Authority by component:**
 
 - [Davenport v. Washington Education Association / Washington v. Washington Education Association](../terms/OT2006/records/davenport-v-washington-education-association-washington-v-washington-education-association_merits_2007-06-14.md#holdings), 2007-06-14. Holdings I–II, state authority to condition electoral use of compulsory fees and the distinction between compulsory and voluntarily obtained funds.
 - [2007 Wash. Laws ch. 438](../terms/OT2006/records/washington-agency-shop-fees-2007-ch-438_enactment_2007-05-11.md#operative-text), §1(1)–(2), affirmative authorization and the general-treasury rule. Section 2 made the amendment effective May 11, 2007.
 
-**Present operation effective:** Davenport, June 14, 2007, for constitutional authority to require affirmative consent. Washington’s treasury provision took effect May 11, 2007.
+- Fresh notice for a separate electoral assessment (unanimous Part I); affirmative assent and accounting for unauthorized collections (five-Justice Part II): *Knox v. Service Employees International Union, Local 1000*, June 21, 2012.
+
+**Present operation effective:** *Knox v. Service Employees International Union, Local 1000*, June 21, 2012.
+
+**Earlier component dates:** Davenport, June 14, 2007, for constitutional authority to require affirmative consent. Washington’s treasury provision took effect May 11, 2007.
 
 **Former-rule note:** Before May 11, 2007, RCW 42.17.760 required affirmative authorization without the later general-treasury provision. Claims concerning earlier expenditures and penalties survive for adjudication. Davenport leaves the amendment’s effect on those claims, the penalty and prospective relief to the state courts.
 
-**Holdings navigation:** [Davenport — authorization to spend compulsory fees](holdings/first-amendment.md#whether-a-state-may-require-a-nonmembers-affirmative-authorization-for-electoral-use-of-compulsory-agency-fees). [Davenport — the amendment and surviving claims for earlier expenditures](holdings/federal-courts-justiciability.md#whether-the-washington-agency-fee-amendment-mooted-the-two-pending-cases).
+**Holdings navigation:** [Davenport — authorization to spend compulsory fees](holdings/first-amendment.md#whether-a-state-may-require-a-nonmembers-affirmative-authorization-for-electoral-use-of-compulsory-agency-fees). [Davenport — the amendment and surviving claims for earlier expenditures](holdings/federal-courts-justiciability.md#whether-the-washington-agency-fee-amendment-mooted-the-two-pending-cases). [What notice must a union give before collecting a new electoral assessment?](holdings/first-amendment.md#what-notice-must-a-union-give-before-collecting-a-new-electoral-assessment) [May a public-sector union deduct a new electoral levy from a nonmember who has not affirmatively authorized it?](holdings/first-amendment.md#may-a-public-sector-union-deduct-a-new-electoral-levy-from-a-nonmember-who-has-not-affirmatively-authorized-it).
 
 ### Direct recruiting in voluntary school competition
 
@@ -13535,6 +13882,20 @@ Assess each reporting obligation separately. It must bear a substantial relation
 
 **Holdings navigation:** [Whether the First Amendment protects violent interactive games sold at retail](holdings/first-amendment.md#whether-the-first-amendment-protects-violent-interactive-games-sold-at-retail) [Whether California justified its content-based restriction on sales or rentals of violent games to minors](holdings/first-amendment.md#whether-california-justified-its-content-based-restriction-on-sales-or-rentals-of-violent-games-to-minors).
 
+### Criminal prohibitions of knowingly false speech
+
+**Governing question:** When may the government criminalize a statement because the speaker knows it to be false?
+
+**Current rule:** Knowing falsity alone does not put speech outside the First Amendment. A content-based criminal prohibition reaching false statements outside an established exception must satisfy strict scrutiny. Fraud to obtain a benefit, perjury in a regulated proceeding and actionable defamation each rest on grounds beyond falsity. In assessing a prohibition of bare lies, examine the harm the offense requires, the fit with the compelling interest asserted and the availability of narrower responses, including verification and correction. Substantial unconstitutional reach relative to the law’s legitimate applications warrants facial invalidation. A court may not supply an omitted material-harm or fraudulent-purpose element.
+
+**Authority by component:**
+
+- *United States v. Alvarez*, June 28, 2012, both holdings of the five-Justice opinion, constitutional protection, scrutiny and facial overbreadth.
+
+**Present operation effective:** *United States v. Alvarez*, June 28, 2012.
+
+**Holdings navigation:** [Does knowing falsity alone remove a statement from First Amendment protection?](holdings/first-amendment.md#does-knowing-falsity-alone-remove-a-statement-from-first-amendment-protection) [May former 18 U.S.C. §704(b) punish a bare false claim of military decoration wherever made?](holdings/first-amendment.md#may-former-18-usc-704b-punish-a-bare-false-claim-of-military-decoration-wherever-made).
+
 ## Religion and public schools
 
 ### Lemon test
@@ -13604,6 +13965,8 @@ This method requires real operational separation and reliable accountability for
 
 A school may not make an invocation an official representative component of its own ceremony and delegate to a student-majority election whether that component includes religious exercise. Such a mechanism is not transformed into private access by student authorship, optional attendance, possible silence or secular speech, or nonsectarian/nonproselytizing limits. The defect does not require a prayer already delivered or official editing of its words. Genuinely voluntary private prayer, independently chosen student expression, lawful secular messages and neutral private access remain protected; the holding adds no separate religious-pressure test.
 
+A school board’s own prayer at a meeting where students regularly participate in their capacity as students is an official school exercise. Examine the students’ role in the program and who arranges and delivers the devotional opening. A board’s governing authority does not bring that setting within the accommodation for legislative prayer. School sponsorship suffices even without proof of pressure on a particular student. Relief may reach the board’s devotional practice throughout the program while leaving genuine silence and independent private speech in an open comment period available.
+
 **Authority by component:**
 
 - Independently sufficient sponsorship ground: Lee v. Weisman, “Officially organized graduation worship is forbidden”, June 24, 1992; Blackmun's Part II joined by Stone, Stevens, O'Connor and Souter.
@@ -13616,13 +13979,17 @@ A school may not make an invocation an official representative component of its 
 
 - Santa Fe Independent School District v. Doe; No. 99-62. — Canonical Decision Record, Holdings, The school may not delegate its official religious choice to a student majority, 2000-06-19; Breyer with Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Ginsburg (seven).
 
-**Present operation effective:** Santa Fe, June 19, 2000, for the official student-majority religious-choice mechanism; Lee, Ingebretsen and Tanford retain their distinct earlier sponsorship and pressure components.
+- Educational setting, attribution and limits of legislative prayer (seven Justices); school sponsorship independently sufficient (six Justices): *Indian River School District v. Doe*, April 17, 2012.
+
+**Present operation effective:** *Indian River School District v. Doe*, April 17, 2012.
+
+**Earlier component dates:** Santa Fe, June 19, 2000, for the official student-majority religious-choice mechanism; Lee, Ingebretsen and Tanford retain their distinct earlier sponsorship and pressure components.
 
 **Exceptions and limits:** Lee applied existing school-worship principles and Lemon's then-independent primary-effect prong at this recurring graduation setting without creating a replacement establishment test. Private prayer and genuinely private equal-access speech remain distinct. Adult legislative prayer, general accommodation, funding and denominational aid retain their distinct rules. Tanford applies the specific-prohibition route of Lemon as Agostini modified it, without a separate coercion finding or an independent primary-effect prong. Other adult ceremonial arrangements, private remarks, nondevotional acknowledgment and silence are not adjudicated.
 
 **Related current rules:** Lemon test states the governing Establishment Clause inquiry as updated in Agostini v. Felton (June 23, 1997, Holding I).
 
-**Holdings navigation:** [Lee v. Weisman, 505 U.S. 577 (1992) — Official school prayer](holdings/first-amendment.md#lee-v-weisman-505-us-577-1992). [Ingebretsen v. Jackson Public School District (1997-03-19) — First Amendment / Official school worship and private student expression](holdings/first-amendment.md#ingebretsen-v-jackson-public-school-district). [Tanford v. Brand — Official university commencement prayer](holdings/first-amendment.md#tanford-v-brand).
+**Holdings navigation:** [Lee v. Weisman, 505 U.S. 577 (1992) — Official school prayer](holdings/first-amendment.md#lee-v-weisman-505-us-577-1992). [Ingebretsen v. Jackson Public School District (1997-03-19) — First Amendment / Official school worship and private student expression](holdings/first-amendment.md#ingebretsen-v-jackson-public-school-district). [Tanford v. Brand — Official university commencement prayer](holdings/first-amendment.md#tanford-v-brand). [Does the legislative-prayer exception cover this school board’s devotional opening?](holdings/first-amendment.md#does-the-legislative-prayer-exception-cover-this-school-boards-devotional-opening) [Must a student show personal pressure to establish that the board’s sponsorship of prayer violates the Establishment Clause?](holdings/first-amendment.md#must-a-student-show-personal-pressure-to-establish-that-the-boards-sponsorship-of-prayer-violates-the-establishment-clause).
 
 
 
@@ -13635,6 +14002,8 @@ A school may not make an invocation an official representative component of its 
 **Current rule:** When a public school admits private family-life and child-rearing discussion to an after-hours forum, it cannot exclude an otherwise eligible presentation solely for its religious viewpoint, even assuming a nonpublic forum. Neutral restrictions outside the forum's actual subjects remain possible. Equal access to voluntary, publicly accessible after-hours films without school sponsorship does not establish religion. That establishment holding concerns private speech, not an official devotional program; it supplies no replacement for the inherited establishment framework or universal ruling on worship restrictions. A State may not categorically exclude an otherwise eligible private unattended religious display from a forum actually opened to comparable expression merely because its message is religious or its location adjoins or lies within a capitol. Pinette’s access holding includes the proposal’s offered private-attribution safeguard; it establishes neither adequacy of a later sign nor a comprehensive establishment test. Chabad separately holds that an interior capitol location does not establish religion when actual context makes the expression clearly private. Actual selection, financing, control, adoption, preference or obscured private sponsorship can alter that conclusion; no forum label or unspecified sign decides attribution. In a generally available, privately edited student-publication program, a religious editorial viewpoint cannot exclude an otherwise eligible publication from printing support. Its secular expression purpose, broad neutral availability, independent attribution and controlled vendor payments together permit that benefit; neutrality alone does not authorize devotional financing or governmental worship.
 
 In a broad after-hours educational and community forum, an otherwise comparable private meeting cannot be excluded solely for its worship form; exact secular sacramental counterparts are not required. Genuine reasonable, viewpoint-neutral operational and activity limits remain available. An admitted instructional subject likewise cannot exclude comparable religious instruction merely while permitting religious discussion. Independent private worship in rented school space does not by itself establish religion; actual governmental adoption must be shown rather than inferred from religious identity or location.
+
+Where the same after-hours community space is generally available without rent, recurring, nonexclusive access on the same terms does not by itself subsidize the congregation or make its independently conducted worship the school’s own. The school may apply common scheduling, capacity, cost-recovery and anti-exclusivity rules.
 
 **Authority by component:**
 
@@ -13649,9 +14018,13 @@ In a broad after-hours educational and community forum, an otherwise comparable 
 
 - Private-worship attribution, religious instruction and otherwise comparable worship access in a broad community forum: Bronx Household of Faith v. Community School District No. 10 — Holdings 1–3, 1998-05-11.
 
-**Present operation effective:** Bronx Household of Faith, 1998-05-11, for the bounded private-worship access rule and attribution clarification. Earlier components retain their own dates: June 29, 1995: Pinette’s bounded access holding, Chabad’s expressly subsequent contextual interior-forum holding, and Rosenberger’s independent same-day publication-benefit holding. Lamb’s Chapel retains its original school-forum components. Agostini v. Felton, June 23, 1997, for the operation of these establishment components within the Lemon test as updated in Agostini's Holding I.
+- *Bronx Household of Faith v. Board of Education*, March 30, 2012, unanimous holding on recurring access on the same rent and operating terms as other community gatherings.
 
-**Holdings navigation:** [Lamb's Chapel v. Center Moriches Union Free School District, 508 U.S. 384 (1993)](holdings/first-amendment.md#lambs-chapel-v-center-moriches-union-free-school-district-508-us-384-1993); [2. Ohio’s categorical Establishment Clause defense cannot sustain this exclusion](holdings/first-amendment.md#ohios-categorical-establishment-clause-defense-cannot-sustain-this-exclusion); [2. Georgia’s categorical defense cannot sustain summary judgment excluding the private religious display](holdings/first-amendment.md#georgias-categorical-defense-cannot-sustain-summary-judgment-excluding-the-private-religious-display); [3. Interior location does not itself make clearly private expression governmental religion](holdings/first-amendment.md#interior-location-does-not-itself-make-clearly-private-expression-governmental-religion); [Religious viewpoint in the private publication program](holdings/first-amendment.md#religious-viewpoint-in-the-private-publication-program); [Permissible printing support on the actual program terms](holdings/first-amendment.md#permissible-printing-support-on-the-actual-program-terms); [Agostini v. Felton (1997-06-23) — I. Lemon governs through one inquiry into governmental religious authority and function](holdings/first-amendment.md#i-lemon-governs-through-one-inquiry-into-governmental-religious-authority-and-function). [Bronx Household of Faith v. Community School District No. 10 — Private worship in a broad school community forum](holdings/first-amendment.md#bronx-household-of-faith-v-community-school-district-no-10).
+**Present operation effective:** *Bronx Household of Faith v. Board of Education*, March 30, 2012.
+
+**Earlier component dates:** Bronx Household of Faith, 1998-05-11, for the bounded private-worship access rule and attribution clarification. Earlier components retain their own dates: June 29, 1995: Pinette’s bounded access holding, Chabad’s expressly subsequent contextual interior-forum holding, and Rosenberger’s independent same-day publication-benefit holding. Lamb’s Chapel retains its original school-forum components. Agostini v. Felton, June 23, 1997, for the operation of these establishment components within the Lemon test as updated in Agostini's Holding I.
+
+**Holdings navigation:** [Lamb's Chapel v. Center Moriches Union Free School District, 508 U.S. 384 (1993)](holdings/first-amendment.md#lambs-chapel-v-center-moriches-union-free-school-district-508-us-384-1993); [2. Ohio’s categorical Establishment Clause defense cannot sustain this exclusion](holdings/first-amendment.md#ohios-categorical-establishment-clause-defense-cannot-sustain-this-exclusion); [2. Georgia’s categorical defense cannot sustain summary judgment excluding the private religious display](holdings/first-amendment.md#georgias-categorical-defense-cannot-sustain-summary-judgment-excluding-the-private-religious-display); [3. Interior location does not itself make clearly private expression governmental religion](holdings/first-amendment.md#interior-location-does-not-itself-make-clearly-private-expression-governmental-religion); [Religious viewpoint in the private publication program](holdings/first-amendment.md#religious-viewpoint-in-the-private-publication-program); [Permissible printing support on the actual program terms](holdings/first-amendment.md#permissible-printing-support-on-the-actual-program-terms); [Agostini v. Felton (1997-06-23) — I. Lemon governs through one inquiry into governmental religious authority and function](holdings/first-amendment.md#i-lemon-governs-through-one-inquiry-into-governmental-religious-authority-and-function). [Bronx Household of Faith v. Community School District No. 10 — Private worship in a broad school community forum](holdings/first-amendment.md#bronx-household-of-faith-v-community-school-district-no-10). [May a school forum open to comparable community meetings exclude a congregation’s recurring worship service?](holdings/first-amendment.md#may-a-school-forum-open-to-comparable-community-meetings-exclude-a-congregations-recurring-worship-service) [Does equal access to the school for privately organized Sunday worship establish religion?](holdings/first-amendment.md#does-equal-access-to-the-school-for-privately-organized-sunday-worship-establish-religion).
 
 **Exceptions and limits:** No universal disclaimer duty, unconditional right to unattended displays, obligation to fund every religious activity, duty to keep a forum open or automatic immunity for nominal private sponsorship is created. Neutral identification rules may be considered; they are not ordered. The four-Justice additional attribution inquiry in Chabad is not a majority mandate. Pinette supplies no universal forum immunity or automatic attribution from location. Rosenberger's controlled vendor-funded printing benefit concerns financing, not merely facility access; religious editorial viewpoint there is not automatically purchased devotional instruction, and Rosenberger did not authorize every devotional expenditure.
 
@@ -13745,20 +14118,24 @@ At Guantánamo, RFRA protects persons in settled, exclusive federal custody rega
 
 ### Ministerial selection as a substantive constitutional defense
 
-**Governing question:** Title VII claims whose adjudication or relief controls selection of religious leaders.
+**Governing question:** When does adjudicating an employment claim or granting its remedy interfere with a religious body’s choice of its ministers?
 
 **Current rule:** The Religion Clauses bar applying Title VII to ministerial advancement and retention claims when adjudication would subject a church’s selection of religious leadership to civil review. The bar includes reinstatement, compelled reconsideration and damages resting on that same selection, including race, sex and retaliation theories. It is a substantive defense: a court with jurisdiction over a substantial Title VII claim under §706(f)(3) and §1331 must enter a merits dismissal, not deny subject-matter jurisdiction.
+
+When a religious-school teacher has mixed duties and ministerial status is disputed, a court may consider together the office the congregation conferred, the training and call through which the teacher assumed it, the teacher’s own representations, and the religious responsibilities actually entrusted and performed. Neither title nor the percentage of time devoted to secular instruction decides the question. Sharing religious tasks with lay teachers does not erase an office shown by the combined evidence. A claim that removal from such an office violated employment law, including a retaliation claim for damages, encounters the substantive defense even if the plaintiff challenges the sincerity of the stated religious reason. A court with jurisdiction adjudicates the defense on the merits.
 
 **Authority by component:**
 
 - Ministerial selection claims encounter a constitutional defense: Ministerial selection claims encounter a constitutional defense, 1995-01-17. Justice Souter's opinion, this proposition, joined by Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg, and Breyer. All nine adopt this claim-specific rule; their formal descriptions of the judgment are distinguished below.
 - The defense defeats the claims on their merits, not statutory jurisdiction: The defense defeats the claims on their merits, not statutory jurisdiction, 1995-01-17. Justice Souter's opinion, this proposition, joined by Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Scalia, Kennedy, Thomas, Ginsburg, and Breyer. All nine adopt the jurisdiction-and-merits distinction; eight vacate the jurisdictional judgment as a whole, while the Chief would vacate the jurisdictional characterization and affirm the dismissal on the merits.
 
-**Present operation effective:** 1995-01-17; the component authorities identified above.
+- Identifying a ministerial office in mixed duties and selection-dependent employment liability: *Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC*, January 11, 2012, unanimous opinion.
+
+**Present operation effective:** *Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC*, January 11, 2012.
 
 **Exceptions and limits:** The rule neither enlarges §702’s religious-preference permission nor exempts every religious employee or unrelated secular conduct. An independently pleaded salary, property, tort or contract claim remains outside this defense if it can be resolved without doctrine, ministerial fitness or selection. No comprehensive minister definition, fraud-or-collusion exception, RFRA disposition or new requirement to exhaust the denomination’s ultimate hierarchy is adopted.
 
-**Holdings navigation:** [Ministerial selection claims encounter a constitutional defense](holdings/first-amendment.md#ministerial-selection-claims-encounter-a-constitutional-defense); [The defense defeats the claims on their merits, not statutory jurisdiction](holdings/federal-courts.md#the-defense-defeats-the-claims-on-their-merits-not-statutory-jurisdiction).
+**Holdings navigation:** [Ministerial selection claims encounter a constitutional defense](holdings/first-amendment.md#ministerial-selection-claims-encounter-a-constitutional-defense); [The defense defeats the claims on their merits, not statutory jurisdiction](holdings/federal-courts.md#the-defense-defeats-the-claims-on-their-merits-not-statutory-jurisdiction). [Ministerial status of a commissioned teacher who taught secular subjects and led religious instruction and worship](holdings/first-amendment.md#ministerial-status-of-a-commissioned-teacher-who-taught-secular-subjects-and-led-religious-instruction-and-worship) [Whether a minister may recover for retaliation premised on the congregation’s removal of her from office](holdings/first-amendment.md#whether-a-minister-may-recover-for-retaliation-premised-on-the-congregations-removal-of-her-from-office).
 
 ### Genuine pedagogy and religious perspectives in graded assignments
 
@@ -13786,6 +14163,10 @@ When a school invites a family to choose what to present in a classroom activity
 
 **Current rule:** A municipality's adopted seal used to authenticate its communications, personnel and property is its own expression despite private design. Government violates the Establishment Clause when the whole context of its continuing civic expression identifies it with a particular faith; secular historical purpose and surrounding secular imagery alone do not cure that effect. Independently, a city may not deliberately and pervasively use a recognizable symbol of a particular faith as a permanent identifying part of its badge of present civil authority.
 
+Private ownership, financing and maintenance do not end attribution if an agency continues to authorize its official insignia on religious memorials and their presentation identifies the agency with the faith. A person repeatedly encountering the official identification may seek prospective relief against officials who control the site or use of the credentials. At each site the remedy must end the proved governmental identification within the defendant’s authority. Withdrawal of permission for the badge or another separation effective where the public encounters the display can suffice while leaving private tributes intact.
+
+A government that acquires and continues to present an integrated memorial answers for the meaning of the whole installation. Assess official selection, control and presentation, then the symbol’s design, history and present function. Inclusive tributes to individuals do not cure official use of a dominant sectarian symbol to represent everyone collectively. Any remedy must end the official identification. In assessing a proposed redesign, relocation or transfer, examine the resulting physical setting, designation and actual control.
+
 **Authority by component:**
 
 - Robinson v. City of Edmond — II. The adopted municipal seal is the City's own expression, 1997-03-31; Part II, all nine, supplies attribution
@@ -13793,7 +14174,10 @@ When a school invites a family to choose what to present in a classroom activity
 - Robinson v. City of Edmond — IV. Making a faith's badge the City's permanent civil identifier is independently forbidden, 1997-03-31; Part IV, all nine, supplies the independent present-civil-identification prohibition
 - Robinson v. City of Edmond — V. Relief must end the present official use and preserve the distinction from history, 1997-03-31; Part V, all nine, supplies the prospective-use/history distinction
 
-**Present operation effective:** Robinson v. City of Edmond, 1997-03-31.
+- *Utah Highway Patrol Ass’n v. American Atheists*, April 24, 2012, standing, official identification and effective separation (five Justices).
+- *Mount Soledad Memorial Ass’n v. Trunk*, May 21, 2012, five-Justice opinion. Official acquisition of a collective memorial and effective separation of its public presentation.
+
+**Present operation effective:** *Mount Soledad Memorial Ass’n v. Trunk*, May 21, 2012.
 
 **Consequence or recurring remedy:** Relief must end the unconstitutional current official use, allowing a reasonable implementation period; accurate contextual preservation of history remains permissible.
 
@@ -13801,7 +14185,7 @@ When a school invites a family to choose what to present in a classroom activity
 
 **Related current rules:** Lemon test states the governing Establishment Clause inquiry as updated in Agostini v. Felton (June 23, 1997, Holding I), in which purpose, effects and entanglement serve as evidence; Robinson's Part III contextual-affiliation ground was decided under Lemon's then-independent effects inquiry, and its Part IV civil-identifier prohibition is an independently sufficient ground.
 
-**Holdings navigation:** [Robinson v. City of Edmond (1997-03-31) — First Amendment / Official municipal religious identification](holdings/first-amendment.md#robinson-v-city-of-edmond); [Robinson v. City of Edmond (1997-03-31) — Whether this continuing civic identifier establishes an impermissible religious affiliation](holdings/first-amendment.md#whether-this-continuing-civic-identifier-establishes-an-impermissible-religious-affiliation).
+**Holdings navigation:** [Robinson v. City of Edmond (1997-03-31) — First Amendment / Official municipal religious identification](holdings/first-amendment.md#robinson-v-city-of-edmond); [Robinson v. City of Edmond (1997-03-31) — Whether this continuing civic identifier establishes an impermissible religious affiliation](holdings/first-amendment.md#whether-this-continuing-civic-identifier-establishes-an-impermissible-religious-affiliation). [Do repeated encounters with the Utah patrol memorials support standing against officials who control the site or the emblem?](holdings/federal-courts-justiciability.md#do-repeated-encounters-with-the-utah-patrol-memorials-support-standing-against-officials-who-control-the-site-or-the-emblem) [Does Utah’s authorization of the patrol insignia identify the State with the standardized memorial crosses?](holdings/first-amendment.md#does-utahs-authorization-of-the-patrol-insignia-identify-the-state-with-the-standardized-memorial-crosses) [What relief must end official religious identification at each Utah patrol memorial?](holdings/federal-courts-immunities-and-remedies.md#what-relief-must-end-official-religious-identification-at-each-utah-patrol-memorial) [Does the federal presentation of Mount Soledad’s dominant cross as the common symbol of veterans’ service violate the Establishment Clause?](holdings/first-amendment.md#does-the-federal-presentation-of-mount-soledads-dominant-cross-as-the-common-symbol-of-veterans-service-violate-the-establishment-clause) [How must the district court choose relief for the federal presentation at Mount Soledad?](holdings/federal-courts-immunities-and-remedies.md#how-must-the-district-court-choose-relief-for-the-federal-presentation-at-mount-soledad).
 
 ### Genuine moments of silence in public education
 
@@ -13986,6 +14370,20 @@ A State consents to private damages through its acceptance of federal assistance
 **Consequence or recurring remedy:** Relief must cure the established burden on the affected project. If review is complete, accepted conditions address the identified impacts and renewed discretion would perpetuate the violation, the court may direct issuance on those conditions. A materially different proposal remains subject to its own approval requirements.
 
 **Holdings navigation:** [County of Sutter — substantial burden in successive zoning decisions](holdings/first-amendment.md#when-do-successive-zoning-denials-substantially-burden-a-congregations-exercise-of-religion). [County of Sutter — individualized assessments](holdings/constitutional-structure.md#may-congress-require-justification-of-substantial-religious-burdens-imposed-through-individualized-land-use-assessments).
+
+### Prayer at the opening of legislative meetings
+
+**Governing question:** When does a legislative body’s use of prayer to open its meetings identify its official proceedings with a faith?
+
+**Current rule:** A legislative body may open its deliberations with prayer. Determine whether the body has made the exercise part of its own official proceedings before residents seeking government action or a speaker is addressing a genuinely private occasion. Examine the continuing practice. The government may not use its opening to advance or disparage a faith, including by repeatedly making devotion identified with one faith its own ceremony. Broad invitations and independent composition bear on preference but do not cure a sustained official identification. Neither an isolated reference nor a numerical quota controls. Relief may address the government’s opening without policing private theology or allocating speakers among faiths.
+
+**Authority by component:**
+
+- *Forsyth County v. Joyner*, April 2, 2012, five-Justice holding on the limits of legislative prayer under *Marsh*.
+
+**Present operation effective:** *Forsyth County v. Joyner*, April 2, 2012.
+
+**Holdings navigation:** [When does a county’s legislative-prayer practice make one faith’s devotion the commission’s own?](holdings/first-amendment.md#when-does-a-countys-legislative-prayer-practice-make-one-faiths-devotion-the-commissions-own).
 
 ## Reproductive liberty and abortion regulation
 
@@ -15176,6 +15574,34 @@ If entitled, the applicant receives a declaration and the court retains jurisdic
 
 **Holdings navigation:** [United States v. Brown — When a court may transfer primary-election duties to a neutral administrator and restrain interference](holdings/federal-courts-immunities-and-remedies.md#when-a-court-may-transfer-primary-election-duties-to-a-neutral-administrator-and-restrain-interference). [United States v. Brown — Whether § 2 protects white voters against intentional discrimination in a state-authorized party primary](holdings/election-law.md#whether--2-protects-white-voters-against-intentional-discrimination-in-a-state-authorized-party-primary).
 
+### Interim judicial districting while preclearance is pending
+
+**Governing question:** How must a court draw interim lines when an election requires new districts before a covered State secures preclearance?
+
+**Current rule:** Begin with the State’s enacted districting choices, preserve its lawful choices and justify each departure district by district. Section 5 withholds legal force from the unapproved enactment. Only the independent temporary judicial order authorizes the interim election. Depart for a constitutional or §2 objection only on a showing of likely success on that objection. A §2 claim depends on evidence of local electoral opportunity, cohesion and opposing bloc defeat, assessed under the governing vote-dilution rule. For a §5 objection, avoid a feature on a substantial objection showing a reasonable probability it will fail preclearance. A bare allegation is insufficient, and the challenger need not show failure is more likely than not. The interim court cannot grant preclearance. The State carries its distinct burden in the designated proceeding.
+
+**Authority by component:**
+
+- *Perry v. Perez*, January 20, 2012, Parts I–II, eight Justices. Source of the map’s authority and the two distinct showings for a district-specific departure.
+
+**Present operation effective:** *Perry v. Perez*, January 20, 2012.
+
+**Holdings navigation:** [What effect does an enacted but unprecleared plan have on an interim judicial map?](holdings/election-law.md#what-effect-does-an-enacted-but-unprecleared-plan-have-on-an-interim-judicial-map) [What must justify a district-specific departure for a constitutional, §2 or §5 objection?](holdings/election-law.md#what-must-justify-a-district-specific-departure-for-a-constitutional-2-or-5-objection).
+
+### Population equality in congressional districts
+
+**Governing question:** How must a State justify avoidable differences among the populations of its congressional districts?
+
+**Current rule:** Challengers must first show that a good-faith effort could have reduced or eliminated the population difference. The State must then show that legitimate districting objectives it consistently pursued justify the entire avoidable disparity. Its size bears on the strength of the showing, but no percentage excuses it. Compare feasible maps to determine what greater equality would cost in achieving those objectives. The State may show their combined effect without assigning a separate number of residents to each. Stating those objectives cannot justify a deviation if a more equal map serves them comparably well.
+
+**Authority by component:**
+
+- *Tennant v. Jefferson County Commission*, September 25, 2012, unanimous per curiam holdings on the parties’ burdens and comparison with feasible maps.
+
+**Present operation effective:** *Tennant v. Jefferson County Commission*, September 25, 2012.
+
+**Holdings navigation:** [How must a State justify an avoidable population difference below one percent among congressional districts?](holdings/election-law.md#how-must-a-state-justify-an-avoidable-population-difference-below-one-percent-among-congressional-districts) [Did West Virginia justify the entire 0.79 percent difference under S.B. 1008?](holdings/election-law.md#did-west-virginia-justify-the-entire-079-percent-difference-under-sb-1008).
+
 ## Federalism
 
 ### Compulsory state regulation or ownership of private obligations
@@ -15216,6 +15642,8 @@ The recipient-possession restrictions in §§922(g)(1) and (g)(9) have a distinc
 
 For covered body armor and the class barred by §931(a), the independently valid interstate regulation that the possession restriction enforces is the prohibition on purchases by that class. Congress may prohibit a person convicted of a qualifying violent felony from purchasing body armor covered by §921(a)(35), including in a sale made wholly within one State, and may prohibit that class’s possession of commercially distributed armor as a reasonably adapted and integral means of enforcing the purchase prohibition in §931(a). Identify the commercial transaction Congress may regulate, then ask how the possession restriction protects that regulation against evasion or material impairment. A prior interstate sale establishes the statutory product nexus; it cannot supply a missing enforcement relationship.
 
+When Congress requires a class to arrange financing as a means of carrying a valid interstate market regulation into effect, the Government must identify the independently valid regulation, the class actually reached, its genuine functional connection to the regulation, and market conduct that would materially frustrate the regulation without the requirement. Congress may reach financing decisions when guaranteed issue and community rating permit delayed enrollment, emergency care without advance payment shifts unpaid costs, and those financing decisions materially impair the same regulated insurance pool. A financing requirement reasonably adapted and integral to preventing that impairment need not be the least restrictive means. Anticipated demand for a product or the usefulness of added purchases alone does not establish that power.
+
 **Authority by component:**
 
 - Architecture; connection before magnitude; recognition of necessary inclusion; no-insertion rule: United States v. Lopez, April 26, 1995; Chief Justice Stone-Zsela’s Opinion of the Court joined by O’Connor, Scalia, Kennedy, and Thomas.
@@ -15239,7 +15667,11 @@ For covered body armor and the class barred by §931(a), the independently valid
 - Distinct statutory nexus and refusal to add a direct-effect element: Canonical Decision Record `united_states_v_griffin_and_langley_merits_1998-10-29.md`, Public Projection / Holdings / I. The supply restriction and recipient-possession rule supply the constitutional connection; II. The requested direct-effect instruction would add an element, 1998-10-29; unanimous opinion.
 - Recipient-purchase restriction, its reach to in-state sales and possession as its integral enforcement: Canonical Decision Record `alderman-v-united-states_merits_2011-06-20.md`, Public Projection / Holdings / Local purchases of commercially distributed body armor; Possession as a means of enforcing the purchase prohibition, 2011-06-20; Stone-Zsela’s opinion of the Court, joined by Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Present operation effective:** 1998-10-09 for §922(g)(9)’s recipient/supply connection; 1998-10-22 for §922(g)(1)’s connection; 1998-10-29 for its distinct statutory-nexus/constitutional-basis distinction and no-added-direct-effect instruction. 2011-06-20 for the recipient-purchase restriction and its possession counterpart. Earlier architecture and component dates remain unchanged.
+- *National Federation of Independent Business v. Sebelius*, June 28, 2012, Part II, five Justices. Necessary and Proper Clause basis for regulating the timing of financing and the material-frustration limit.
+
+**Present operation effective:** *National Federation of Independent Business v. Sebelius*, June 28, 2012.
+
+**Earlier component dates:** 1998-10-09 for §922(g)(9)’s recipient/supply connection; 1998-10-22 for §922(g)(1)’s connection; 1998-10-29 for its distinct statutory-nexus/constitutional-basis distinction and no-added-direct-effect instruction. 2011-06-20 for the recipient-purchase restriction and its possession counterpart. Earlier architecture and component dates remain unchanged.
 
 **Current wording authority:** Kirk, February 14, 1998, for the absence of a transaction-specific prerequisite within Hale's fitted stock regime; Robinson, March 23, 1998, for direct business-asset interference and class-wide magnitude; Home Builders, June 8, 1998, for the enacted taking class, the necessary-inclusion rule and its application to the ESA taking prohibition, the independent externality alternative, and the identification and support required for each.
 
@@ -15271,7 +15703,7 @@ For covered body armor and the class barred by §931(a), the independently valid
 - June 30, 1997 — Mussari/Schroeder: CLARIFIED / APPLIED. Clarified that Congress may protect a legally fixed payment obligation whose statutory relationship is itself cross-border. The different-State relation performs constitutional work; family-policy importance and social costs do not.
 - June 20, 2011 — Alderman: EXTENDED. Extended the recipient-and-supply relationship to a purchase restriction directed at the recipient, including in-state sales of the covered product, with possession by the same class as its integral enforcement. Past interstate sale alone remains insufficient.
 
-**Holdings navigation:** [United States v. Lopez](holdings/constitutional-structure.md#united-states-v-lopez); [United States v. Harris](holdings/constitutional-structure.md#united-states-v-harris); [American Life League v. Reno](holdings/constitutional-structure.md#american-life-league-v-reno); [United States v. Bishop](holdings/constitutional-structure.md#united-states-v-bishop-united-states-v-stokes-judgment-below-66-f3d-569); [United States v. Stokes, judgment below 66 F.3d 569](holdings/constitutional-structure.md#united-states-v-bishop-united-states-v-stokes-judgment-below-66-f3d-569); [United States v. Hale, judgment below 978 F.2d 1016](holdings/constitutional-structure.md#united-states-v-hale-judgment-below-978-f2d-1016); [Pic-A-State Pennsylvania, Inc. v. Reno](holdings/constitutional-structure.md#pic-a-state-pennsylvania-inc-v-reno); [United States v. Mussari](holdings/constitutional-structure.md#united-states-v-mussari-united-states-v-schroeder); [United States v. Schroeder](holdings/constitutional-structure.md#united-states-v-mussari-united-states-v-schroeder). [United States v. Robinson — Commerce power and business robbery](holdings/constitutional-structure.md#united-states-v-robinson); [United States v. Kirk — Machinegun regulation and the commerce power](holdings/constitutional-structure.md#united-states-v-kirk); [National Association of Home Builders v. Babbitt — Commerce authority over intrastate endangered-species takings](holdings/constitutional-structure.md#national-association-of-home-builders-v-babbitt). [Hiley v. Barrett — The possession restriction supports the distinct prohibited-recipient supply regime](holdings/constitutional-structure.md#the-possession-restriction-supports-the-distinct-prohibited-recipient-supply-regime-1); [United States v. Franklyn / United States v. Gonzalez — Gonzalez's ammunition conviction rests on a distinct supply-and-recipient connection](holdings/constitutional-structure.md#gonzalezs-ammunition-conviction-rests-on-a-distinct-supply-and-recipient-connection); [United States v. Griffin / United States v. Langley — The supply restriction and recipient-possession rule supply the constitutional connection](holdings/constitutional-structure.md#the-supply-restriction-and-recipient-possession-rule-supply-the-constitutional-connection-1); [United States v. Griffin / United States v. Langley — The requested direct-effect instruction would add an element](holdings/criminal-procedure.md#the-requested-direct-effect-instruction-would-add-an-element-1). [Alderman v. United States — Body-armor purchases, possession and the commerce power](holdings/constitutional-structure.md#alderman-v-united-states-565-f3d-641-judgment-below).
+**Holdings navigation:** [United States v. Lopez](holdings/constitutional-structure.md#united-states-v-lopez); [United States v. Harris](holdings/constitutional-structure.md#united-states-v-harris); [American Life League v. Reno](holdings/constitutional-structure.md#american-life-league-v-reno); [United States v. Bishop](holdings/constitutional-structure.md#united-states-v-bishop-united-states-v-stokes-judgment-below-66-f3d-569); [United States v. Stokes, judgment below 66 F.3d 569](holdings/constitutional-structure.md#united-states-v-bishop-united-states-v-stokes-judgment-below-66-f3d-569); [United States v. Hale, judgment below 978 F.2d 1016](holdings/constitutional-structure.md#united-states-v-hale-judgment-below-978-f2d-1016); [Pic-A-State Pennsylvania, Inc. v. Reno](holdings/constitutional-structure.md#pic-a-state-pennsylvania-inc-v-reno); [United States v. Mussari](holdings/constitutional-structure.md#united-states-v-mussari-united-states-v-schroeder); [United States v. Schroeder](holdings/constitutional-structure.md#united-states-v-mussari-united-states-v-schroeder). [United States v. Robinson — Commerce power and business robbery](holdings/constitutional-structure.md#united-states-v-robinson); [United States v. Kirk — Machinegun regulation and the commerce power](holdings/constitutional-structure.md#united-states-v-kirk); [National Association of Home Builders v. Babbitt — Commerce authority over intrastate endangered-species takings](holdings/constitutional-structure.md#national-association-of-home-builders-v-babbitt). [Hiley v. Barrett — The possession restriction supports the distinct prohibited-recipient supply regime](holdings/constitutional-structure.md#the-possession-restriction-supports-the-distinct-prohibited-recipient-supply-regime-1); [United States v. Franklyn / United States v. Gonzalez — Gonzalez's ammunition conviction rests on a distinct supply-and-recipient connection](holdings/constitutional-structure.md#gonzalezs-ammunition-conviction-rests-on-a-distinct-supply-and-recipient-connection); [United States v. Griffin / United States v. Langley — The supply restriction and recipient-possession rule supply the constitutional connection](holdings/constitutional-structure.md#the-supply-restriction-and-recipient-possession-rule-supply-the-constitutional-connection-1); [United States v. Griffin / United States v. Langley — The requested direct-effect instruction would add an element](holdings/criminal-procedure.md#the-requested-direct-effect-instruction-would-add-an-element-1). [Alderman v. United States — Body-armor purchases, possession and the commerce power](holdings/constitutional-structure.md#alderman-v-united-states-565-f3d-641-judgment-below). [May Congress sustain the minimum-coverage provision as a means of implementing insurance regulation or as a tax?](holdings/constitutional-structure.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax).
 
 ### IGRA State-action authorization and unresolved amenability
 
@@ -15401,11 +15833,15 @@ For regulation of a municipality’s own pollutant discharges, an optional third
 
 **Current rule:** Congress may authorize private enforcement against States when the underlying obligation and enforcement measure fall within its Article I authority and Congress unmistakably authorizes the State’s exposure to suit. The Patent Clause, together with the Necessary and Proper Clause, supports the express federal patent remedy of §§271(h) and 296. The Eleventh Amendment limits the citizen-State diversity grants, not jurisdiction over a federal question; an out-of-State plaintiff’s citizenship does not change the claim’s federal source, and Hans does not establish an immunity Congress cannot displace in this setting. The rule is claim-specific: it removes immunity from the authorized action without finding a violation or an entitlement to relief.
 
+Congress may enforce the FMLA self-care duty by the expressly authorized §2617 private action against a covered state employer. Regulation of the employment relationship falls within the commerce power, and the remedy tied to a breach is an appropriate means of enforcement. That Article I ground operates independently of Congress’s power to enforce sex equality. Under §2617, the employee may recover compensation lost because of the violation or, if no compensation was lost, actual monetary loss directly caused by the violation up to twelve weeks of wages or salary. The court may grant appropriate equitable relief.
+
 **Authority by component:**
 
 - Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank — Canonical Decision Record, Holdings, “Article I sustains the expressly authorized action”, 1999-06-23; Stone-Zsela Part III with Stevens, Souter, Ginsburg and Breyer. This ground alone sustains the judgment; Part II holds that Section 5 does not sustain the Patent Remedy Act at the scope presented.
 
-**Present operation effective:** Florida Prepaid, June 23, 1999.
+- *Coleman v. Court of Appeals of Maryland*, March 20, 2012, Part II (five), independent commerce-power basis for §2617 enforcement of self-care leave, and Part I (six), express authorization. Part IV governs the loss and relief recoverable under §2617.
+
+**Present operation effective:** *Coleman v. Court of Appeals of Maryland*, March 20, 2012.
 
 **Exceptions and limits:** The rule requires a valid enumerated-power obligation, an enforcement measure within that power and unmistakable congressional authorization; enacted clarity alone does not supply power. It does not rest on commercial-participation consent, which College Savings Bank rejects, and decides no actual litigation waiver. Validity, infringement, culpability and each remedy’s statutory and properly presented constitutional limits remain for ordinary adjudication; no compensation, injunction, fee or enhanced award is preapproved. The action is not converted into an officer suit; Young, Coeur d’Alene, Edelman and Pennhurst retain their boundaries.
 
@@ -15413,7 +15849,7 @@ For regulation of a municipality’s own pollutant discharges, an optional third
 
 **Related current rules:** “Congruent and proportional Fourteenth Amendment enforcement” states Florida Prepaid’s holding that Section 5 does not sustain the same patent remedy at the scope presented, so this Article I ground alone sustains it. “Express state-court FLSA remedies against public employers” separately governs the state-court forum. “Commercial participation and State consent to federal suit” remains intact.
 
-**Holdings navigation:** [Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank — Article I sustains the expressly authorized action](holdings/federal-courts-immunities-and-remedies.md#article-i-sustains-the-expressly-authorized-action).
+**Holdings navigation:** [Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank — Article I sustains the expressly authorized action](holdings/federal-courts-immunities-and-remedies.md#article-i-sustains-the-expressly-authorized-action). [Did Congress authorize an employee to sue a covered State employer for denying medical leave for the employee’s own condition?](holdings/federal-courts-immunities-and-remedies.md#did-congress-authorize-an-employee-to-sue-a-covered-state-employer-for-denying-medical-leave-for-the-employees-own-condition) [What constitutional power permits an eligible employee to enforce the self-care remedy directly against the State?](holdings/federal-courts-immunities-and-remedies.md#what-constitutional-power-permits-an-eligible-employee-to-enforce-the-self-care-remedy-directly-against-the-state).
 
 ### Express federal ADEA actions against state employers
 
@@ -15460,13 +15896,19 @@ For regulation of a municipality’s own pollutant discharges, an optional third
 
 A related funding condition is not facially coercive merely because the governing statute permits total as well as partial cessation, where lawful noncoercive enforcement is available and the record does not establish an unavoidable coercive demand. A concrete, credible threatened or imposed funding consequence remains subject to the genuine-choice inquiry; the State need not invariably endure completed cessation before seeking review. A lesser consequence can also be coercive in operation. Statutory discretion does not guarantee constitutional administration, and a theoretical lesser option cannot answer evidence that the actual demand destroys genuine choice.
 
+The State must establish practical compulsion and may do so before funds are cut off. The scale and institutional importance of an established program, a substantially new eligibility obligation and the consequences for existing beneficiaries can make refusal practically impossible even with an enhanced federal match. A reserved power to amend a program does not authorize using all existing funds as leverage for every new undertaking. Congress may offer enhanced Medicaid funds for a new eligibility class on expansion conditions. The Secretary must administer existing Medicaid grants independently of the State’s decision whether to accept and may not withhold existing funds solely because the State declines. Section 1396c remains available, with its procedures and lawful funding limits, for independent breaches of existing requirements and violations of expansion terms a State accepts. Section 1303 permits severing the coercive application while the two programs continue to operate.
+
 **Authority by component:**
 
 - Actual-choice inquiry and distinct statutory qualifications: Canonical Decision Record `Kansas_v_United_States_merits_2001-01-22.md`, Public Projection / Holdings / The pleaded funding arrangement preserves a genuine program choice, 2001-01-22; O'Connor's unanimous opinion.
 
 - Facial all-or-part authority and concrete-threat review: West Virginia v. United States Department of Health and Human Services, June 16, 2004, Holding II; Ginsburg for all nine Justices [Canonical Decision Record](../terms/OT2003/records/west_virginia_v_us_department_of_health_and_human_services_merits_2004-06-16.md#holdings).
 
-**Present operation effective:** West Virginia, June 16, 2004, for the facial-authority and concrete-threat distinctions; Kansas’s genuine-choice standard and retained qualifications remain effective January 22, 2001.
+- *National Federation of Independent Business v. Sebelius*, June 28, 2012, Part IV (seven Justices), compulsion through threatened loss of existing funds for a substantially new undertaking; Part V.B (all nine conditional on Part IV), severance of that application and continuing withholding authority.
+
+**Present operation effective:** *National Federation of Independent Business v. Sebelius*, June 28, 2012.
+
+**Earlier component dates:** West Virginia, June 16, 2004, for the facial-authority and concrete-threat distinctions; Kansas’s genuine-choice standard and retained qualifications remain effective January 22, 2001.
 
 **Exceptions and limits:** No fixed dollar, percentage or insolvency threshold governs, and the five-percent setting of Dole is not a safe harbor. A voluntary label cannot render actual compulsion irrelevant. The general-welfare, notice, relatedness and independent constitutional limits remain. This rule supplies neither a right to former grant terms nor an entitlement to discover an unpleaded theory. It does not independently adjudicate privacy, due process or a particular sanction.
 
@@ -15478,7 +15920,7 @@ Under section 666(d), the Secretary may exempt a law or procedure required by or
 
 Section 654(26) continues to require safeguards against unauthorized use or disclosure; prohibits whereabouts disclosure to another party subject to a protective order and to a person where physical or emotional harm is reasonably feared; requires notice to the Secretary when those prohibitions apply and reasonable evidence of domestic violence or child abuse indicates harmful disclosure; and requires court screening before further disclosure of flagged information received from the Secretary. If the court finds further disclosure could harm the parent or child, the court and its agents must not disclose it.
 
-**Holdings navigation:** [Kansas v. United States — Spending conditions and genuine state choice](holdings/constitutional-structure.md#kansas-v-united-states).
+**Holdings navigation:** [Kansas v. United States — Spending conditions and genuine state choice](holdings/constitutional-structure.md#kansas-v-united-states). [When does a condition on federal grants leave a State no genuine choice?](holdings/constitutional-structure.md#when-does-a-condition-on-federal-grants-leave-a-state-no-genuine-choice) [May existing Medicaid funds be withheld solely because a State declines the new expansion?](holdings/constitutional-structure.md#may-existing-medicaid-funds-be-withheld-solely-because-a-state-declines-the-new-expansion) [May a State contest the Medicaid funding condition before the Secretary orders a cutoff?](holdings/federal-courts-justiciability.md#may-a-state-contest-the-medicaid-funding-condition-before-the-secretary-orders-a-cutoff) [What relief follows from the unconstitutional use of existing Medicaid funds to enforce the expansion?](holdings/federal-courts-immunities-and-remedies.md#what-relief-follows-from-the-unconstitutional-use-of-existing-medicaid-funds-to-enforce-the-expansion).
 
 
 ### Express federal ADA Title I actions against state employers
@@ -15677,6 +16119,8 @@ Under Machinists, a State may not condition grants or program payments on a gene
 
 **Current rule:** FRSA §434 reaches common-law railroad duties only when operative federal rules substantially subsume the relevant subject, rather than merely touch it. Additional or more stringent covered requirements survive only when necessary to reduce an essentially local safety hazard, compatible with federal requirements and not an undue interstate-commerce burden. General crossing planning and MUTCD compliance alone do not preempt warning negligence. Sections 646.214(b)(3)-(4) displace independent device-selection duties when their federally participating installation predicates apply; abandoned gates, redirected funds or nonwarning circuitry do not alone establish them. Under (b)(3)(i), gates with flashing lights are required for multiple main-line tracks; nearby tracks allowing one train to obscure another; high speed with limited sight distance or moderately high highway and rail traffic; high vehicular or train volume, substantial schoolbus or hazardous-material traffic, unusually restricted sight distance, continuing accidents or combinations; or diagnostic-team recommendation. Under (b)(3)(ii), a diagnostic-team justification that gates are inappropriate permits FHWA to find those requirements inapplicable, without commanding omission. Otherwise (b)(4) requires FHWA approval of device choice. The separate (b)(2) highway-project route is unadjudicated. Track-class speed rules cover ordinary time-and-place excessive-speed negligence despite compliance with the federal maximum; local facts alone do not invoke the saving clause. A duty to slow or stop for a specific individual hazard remains unresolved. For an approved federally funded warning-device installation governed by §§646.214(b)(3)–(4), installation and operation of the project devices activate coverage of selection and adequacy without an additional individualized federal study or crossing-specific hearing. An alleged breach of a federal device requirement does not remove the project from that selection regime or permit an independent state selection standard. Coverage is not a finding of full compliance; duties concerning maintenance, federal standards, negligent operation or another subject not substantially subsumed remain independently subject to their own predicates.
 
+Distinguish the Federal Railroad Safety Act’s substantial-coverage inquiry from the field the Locomotive Inspection Act occupies. State law cannot prescribe the design, construction or materials of a locomotive, part or appurtenance, even through damages against its supplier for exposure during maintenance and without a federal rule prescribing the particular material. The same field displaces a state duty to warn of an intrinsic hazard as a condition of furnishing the equipment, even when the warning could be given through a separate communication. The place of injury alone does not bring an unrelated workplace duty within the field.
+
 **Authority by component:**
 
 - Coverage requires substantial subsumption of the actual duty: CSX Transportation, Inc. v. Easterwood — Coverage requires substantial subsumption of the actual duty, 1993-04-21. White’s Opinion of the Court, I; Stone-Zsela, White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas (9 Justices). Direct majority agreement at this level of generality; no Marks inference.
@@ -15685,9 +16129,13 @@ Under Machinists, a State may not condition grants or program payments on a gene
 
 - Completed operating federal project, no additional study prerequisite, and coverage distinct from compliance: Norfolk Southern Railway Co. v. Shanklin — The completed federal warning project displaces an independent state device-selection duty, April 17, 2000; Thomas joined by Stone-Zsela, O’Connor, Scalia, Kennedy, Souter and Breyer.
 
-**Present operation effective:** Shanklin, April 17, 2000, for the completed-project coverage and compliance distinction; Easterwood retains its gate conditions, local-hazard exception and distinct speed holding.
+- Independent federal occupation of locomotive-equipment design and materials (nine Justices); intrinsic-hazard warnings as a condition of supply (five Justices): *Kurns v. Railroad Friction Products Corp.*, February 29, 2012.
 
-**Holdings navigation:** [CSX Transportation, Inc. v. Easterwood, 507 U.S. 658 (1993)](holdings/tort-law.md#csx-transportation-inc-v-easterwood-507-us-658-1993).
+**Present operation effective:** *Kurns v. Railroad Friction Products Corp.*, February 29, 2012.
+
+**Earlier component dates:** Shanklin, April 17, 2000, for the completed-project coverage and compliance distinction; Easterwood retains its gate conditions, local-hazard exception and distinct speed holding.
+
+**Holdings navigation:** [CSX Transportation, Inc. v. Easterwood, 507 U.S. 658 (1993)](holdings/tort-law.md#csx-transportation-inc-v-easterwood-507-us-658-1993). [May a State impose a design or materials duty on manufacturers of locomotive parts used in repair shops?](holdings/constitutional-structure.md#may-a-state-impose-a-design-or-materials-duty-on-manufacturers-of-locomotive-parts-used-in-repair-shops) [May a State require a manufacturer to warn of an intrinsic asbestos hazard through instructions delivered separately from the equipment?](holdings/constitutional-structure.md#may-a-state-require-a-manufacturer-to-warn-of-an-intrinsic-asbestos-hazard-through-instructions-delivered-separately-from-the-equipment).
 
 ### Insurance liquidation priorities against federal priority
 
@@ -16066,13 +16514,31 @@ Compare the precise warning state law required, the approved reference labeling 
 
 Ordinarily voluntary federal enrollment does not bar a State from requiring post-hire use of E-Verify while preserving federal verification and contest procedures. The program may not be used to screen applicants, and the employer may not take adverse action on a tentative nonconfirmation during a timely contest. Failure to use the program forfeits the state compliance presumption and is not itself a ground for license revocation under the law upheld. Section 402(e)(2) separately permits a federal order for an unauthorized-employment or unfair immigration-related employment practice under INA §§274A(e)(4) or 274B(g) to require participation in a covered State.
 
+A State may not make seeking or performing unauthorized work itself a state crime. Congress directed §1324a’s verification duties and sanctions at employers and provided separately for specified misconduct by workers, including document fraud. The saving provision for employer licensing does not authorize the State to impose a criminal penalty on workers for the work itself.
+
 **Authority by component:**
 
 - Licensing exception to §1324a(h)(2) and state post-hire use of E-Verify under its federal safeguards — *Chamber of Commerce v. Whiting*, May 26, 2011.
 
-**Present operation effective:** *Chamber of Commerce v. Whiting*, May 26, 2011.
+- *Arizona v. United States*, June 25, 2012, six-Justice holding on employee solicitation or performance of unauthorized work.
 
-**Holdings navigation:** [Does federal law permit Arizona to suspend or revoke business licenses for knowingly or intentionally employing unauthorized workers?](holdings/immigration.md#does-federal-law-permit-arizona-to-suspend-or-revoke-business-licenses-for-knowingly-or-intentionally-employing-unauthorized-workers) [May Arizona require post-hire use of E-Verify?](holdings/immigration.md#may-arizona-require-post-hire-use-of-e-verify).
+**Present operation effective:** *Arizona v. United States*, June 25, 2012.
+
+**Holdings navigation:** [Does federal law permit Arizona to suspend or revoke business licenses for knowingly or intentionally employing unauthorized workers?](holdings/immigration.md#does-federal-law-permit-arizona-to-suspend-or-revoke-business-licenses-for-knowingly-or-intentionally-employing-unauthorized-workers) [May Arizona require post-hire use of E-Verify?](holdings/immigration.md#may-arizona-require-post-hire-use-of-e-verify). [May Arizona punish an unauthorized worker for soliciting or performing work?](holdings/immigration.md#may-arizona-punish-an-unauthorized-worker-for-soliciting-or-performing-work).
+
+### State enforcement of federal registration and removal requirements
+
+**Governing question:** When may a State enforce federal alien-registration requirements or use an immigration inquiry to arrest or continue holding a person?
+
+**Current rule:** Federal law occupies the field of alien registration, including carrying papers, penalties and enforcement. A State cannot separately prosecute a failure to meet the federal duty even if its offense duplicates federal law. State officials may communicate with federal immigration officials during independently lawful custody. That permission supplies neither a unilateral warrantless arrest power based on probable removability nor extra detention time to await a response. When the basis for custody expires, release the person unless an independent ground authorizes continued detention. Federal provisions for agreed, trained and supervised state participation retain their own conditions. Arizona §2(B) requires a reasonable attempt to verify status during lawful custody when practicable and supported by reasonable suspicion of unlawful presence, unless the inquiry could impede an investigation. It also directs a check before release of an arrested person. A valid Arizona driver’s or nonoperating identification license, valid tribal enrollment or other tribal identification, or valid federal, state or local identification from an issuer requiring proof of lawful presence establishes a presumption of lawful presence. A preimplementation facial injunction cannot rest on prolongation the statute need not require.
+
+**Authority by component:**
+
+- *Arizona v. United States*, June 25, 2012. Six Justices on the occupied registration field and limits of state arrest authority. All eight participating Justices on communication during existing lawful custody and the end of that custody.
+
+**Present operation effective:** *Arizona v. United States*, June 25, 2012.
+
+**Holdings navigation:** [May Arizona prosecute violations of federal alien-registration and document requirements?](holdings/immigration.md#may-arizona-prosecute-violations-of-federal-alien-registration-and-document-requirements) [May Arizona arrest without a warrant on an officer’s assessment that a public offense makes a person removable?](holdings/immigration.md#may-arizona-arrest-without-a-warrant-on-an-officers-assessment-that-a-public-offense-makes-a-person-removable) [May Arizona inquire into immigration status during lawful custody while awaiting a federal response?](holdings/immigration.md#may-arizona-inquire-into-immigration-status-during-lawful-custody-while-awaiting-a-federal-response).
 
 ## Immigration
 
@@ -16259,6 +16725,8 @@ Section 1226(e) likewise leaves independently proper §2241 jurisdiction to dete
 
 A disputed criminal predicate under §1252(a)(2)(C) may itself be reviewed to determine whether that restriction applies. An agency classification cannot conclusively establish its own review bar; the rule for conceded qualifying convictions does not decide a genuinely disputed offense classification.
 
+For a resident subject to former §212(c), the Board may not deny eligibility for discretionary relief in deportation proceedings solely because the charged ground of deportation lacks a comparable ground of exclusion. A different eligibility criterion must be consistent with the statute and rest on an explanation connecting the distinction to the waiver program or its administration. Whether an eligible resident merits the waiver remains an individual discretionary decision.
+
 **Authority by component:**
 
 - Reyes-Hernandez v. INS — I. Section 242(g) does not withdraw review of these completed-adjudication claims, 1997-05-12; eight Associates
@@ -16282,7 +16750,11 @@ A disputed criminal predicate under §1252(a)(2)(C) may itself be reviewed to de
 
 - Canonical Decision Record `leocal-v-ashcroft_merits_2004-11-09.md`, Public Projection / Holdings / Review of the disputed predicate, 2004-11-09; O'Connor's unanimous opinion.
 
-**Present operation effective:** Leocal, November 9, 2004, for judicial determination of a disputed §1252(a)(2)(C) criminal predicate; the earlier channel and transition components retain their stated dates.
+- Rejection of the comparable-grounds screen and requirement for a lawful alternative eligibility criterion: *Judulang v. Holder*, December 12, 2011, unanimous opinion.
+
+**Present operation effective:** *Judulang v. Holder*, December 12, 2011.
+
+**Earlier component dates:** Leocal, November 9, 2004, for judicial determination of a disputed §1252(a)(2)(C) criminal predicate; the earlier channel and transition components retain their stated dates.
 
 
 **Exceptions and limits:** An actual surrendered defense is necessary to the Reyes-Hernandez lost-option rationale, not to every possible retroactivity claim. Pleas and eligibility for discretionary relief are not categorically excluded as protected events. Mere filing, conviction, hardship or review expectations alone do not preserve the ordinary §440(a) channel; Goncalves’s pending-application eligibility construction rests on the distinct enacted structure of §440(d). No exemption for every preenactment conviction, pending proceeding or later reopening follows. Eligibility does not compel favorable discretion.
@@ -16298,7 +16770,7 @@ A disputed criminal predicate under §1252(a)(2)(C) may itself be reviewed to de
 
 Section 440(d) separately removes §212(c) eligibility for the same enumerated §241(a)(2) categories. IIRIRA §306(d) supplies the identical commission-date qualification in both dual-offense branches, effective as if included in AEDPA. The exact subsection references govern; these decisions do not reconstruct every underlying criminal definition or establish that every old conviction is protected.
 
-**Holdings navigation:** [Reyes-Hernandez v. INS (1997-05-12) — Section 242(g) does not withdraw review of these completed-adjudication claims](holdings/federal-courts.md#section-242g-does-not-withdraw-review-of-these-completed-adjudication-claims); [Reyes-Hernandez v. INS (1997-05-12) — The two AEDPA restrictions do not attach these new consequences to the completed concession](holdings/federal-courts.md#the-two-aedpa-restrictions-do-not-attach-these-new-consequences-to-the-completed-concession); [Hincapie-Nieto v. INS (1997-05-27) — Federal Courts / Immigration review transition](holdings/federal-courts.md#hincapie-nieto-v-ins); [Salazar-Haro v. INS (1997-06-16) — Federal Courts / Immigration review transition](holdings/federal-courts.md#salazar-haro-v-ins); [Kolster v. INS (1997-06-23) — II. Section 440(a) governs this ordinary petition](holdings/federal-courts-habeas.md#ii-section-440a-governs-this-ordinary-petition); [Kolster v. INS (1997-06-23) — III. Independent habeas jurisdiction survives for substantial legal and constitutional objections](holdings/federal-courts-habeas.md#iii-independent-habeas-jurisdiction-survives-for-substantial-legal-and-constitutional-objections). [Reno v. Goncalves — I. The actual statutory habeas channel survives](holdings/federal-courts-habeas.md#i-the-actual-statutory-habeas-channel-survives-1); [Reno v. American-Arab Anti-Discrimination Committee — I-A. The withdrawal reaches the named acts in these pending proceedings](holdings/immigration.md#i-a-the-withdrawal-reaches-the-named-acts-in-these-pending-proceedings-1); [Reno v. American-Arab Anti-Discrimination Committee — I-B. The individual-relief exception does not grant jurisdiction](holdings/immigration.md#i-b-the-individual-relief-exception-does-not-grant-jurisdiction); [Reno v. American-Arab Anti-Discrimination Committee — III-B. A confined construction preserves a capable constitutional forum](holdings/immigration.md#iii-b-a-confined-construction-preserves-a-capable-constitutional-forum); [Reno v. Goncalves — II. Section 440(d) does not govern this pending application](holdings/immigration.md#ii-section-440d-does-not-govern-this-pending-application-1). [Calcano-Martinez v. INS — Permanent immigration review restrictions and independent habeas](holdings/federal-courts-habeas.md#calcano-martinez-v-ins); [INS v. St. Cyr — Independent immigration habeas and legal eligibility](holdings/federal-courts-habeas.md#ins-v-st-cyr); [INS v. St. Cyr — Former-law eligibility after preenactment guilty pleas](holdings/immigration.md#ins-v-st-cyr).
+**Holdings navigation:** [Reyes-Hernandez v. INS (1997-05-12) — Section 242(g) does not withdraw review of these completed-adjudication claims](holdings/federal-courts.md#section-242g-does-not-withdraw-review-of-these-completed-adjudication-claims); [Reyes-Hernandez v. INS (1997-05-12) — The two AEDPA restrictions do not attach these new consequences to the completed concession](holdings/federal-courts.md#the-two-aedpa-restrictions-do-not-attach-these-new-consequences-to-the-completed-concession); [Hincapie-Nieto v. INS (1997-05-27) — Federal Courts / Immigration review transition](holdings/federal-courts.md#hincapie-nieto-v-ins); [Salazar-Haro v. INS (1997-06-16) — Federal Courts / Immigration review transition](holdings/federal-courts.md#salazar-haro-v-ins); [Kolster v. INS (1997-06-23) — II. Section 440(a) governs this ordinary petition](holdings/federal-courts-habeas.md#ii-section-440a-governs-this-ordinary-petition); [Kolster v. INS (1997-06-23) — III. Independent habeas jurisdiction survives for substantial legal and constitutional objections](holdings/federal-courts-habeas.md#iii-independent-habeas-jurisdiction-survives-for-substantial-legal-and-constitutional-objections). [Reno v. Goncalves — I. The actual statutory habeas channel survives](holdings/federal-courts-habeas.md#i-the-actual-statutory-habeas-channel-survives-1); [Reno v. American-Arab Anti-Discrimination Committee — I-A. The withdrawal reaches the named acts in these pending proceedings](holdings/immigration.md#i-a-the-withdrawal-reaches-the-named-acts-in-these-pending-proceedings-1); [Reno v. American-Arab Anti-Discrimination Committee — I-B. The individual-relief exception does not grant jurisdiction](holdings/immigration.md#i-b-the-individual-relief-exception-does-not-grant-jurisdiction); [Reno v. American-Arab Anti-Discrimination Committee — III-B. A confined construction preserves a capable constitutional forum](holdings/immigration.md#iii-b-a-confined-construction-preserves-a-capable-constitutional-forum); [Reno v. Goncalves — II. Section 440(d) does not govern this pending application](holdings/immigration.md#ii-section-440d-does-not-govern-this-pending-application-1). [Calcano-Martinez v. INS — Permanent immigration review restrictions and independent habeas](holdings/federal-courts-habeas.md#calcano-martinez-v-ins); [INS v. St. Cyr — Independent immigration habeas and legal eligibility](holdings/federal-courts-habeas.md#ins-v-st-cyr); [INS v. St. Cyr — Former-law eligibility after preenactment guilty pleas](holdings/immigration.md#ins-v-st-cyr). [May the Board deny consideration under former §212(c) solely for lack of a comparable exclusion ground?](holdings/immigration.md#may-the-board-deny-consideration-under-former-212c-solely-for-lack-of-a-comparable-exclusion-ground).
 
 ### Aggravated unlawful-reentry elements and authorized maximum
 
@@ -16510,13 +16982,17 @@ The Board must decide reopening on its own grounds and separately consider any r
 
 The Government must establish that loss by clear and convincing evidence. The person facing removal must have a reasonable opportunity to inspect and challenge the proof and present contrary evidence. Sentencing stipulations and restitution records can establish loss to the extent they reliably tie actual loss to the convicted scheme. A label or joint award alone does not establish the connection. Do not count intended loss or losses outside the convicted scheme from unrelated, acquitted, dismissed or uncharged conduct. The rule governs civil removal. It leaves proof and punishment in a subsequent criminal reentry case open.
 
+For clause (M)(i), conviction under 26 U.S.C. §7206(1) for willfully subscribing a materially false return or §7206(2) for willfully assisting the preparation of a materially false return necessarily involves deceit. Common-law reliance and specific intent to evade tax are unnecessary. The Government can be the victim. Section 1101(a)(43)(M)(ii) separately covers §7201 evasion when government revenue loss exceeds $10,000, including payment evasion. It does not exempt a different tax offense from clause (M)(i) if that offense satisfies its own deceit and actual-loss requirements. Prove each respondent’s loss from that respondent’s convicted conduct.
+
 **Authority by component:**
 
 - Nijhawan v. Holder, June 15, 2009, unanimous holdings distinguishing the fraud offense from the loss circumstance and requiring clear and convincing proof tied to the convicted conduct, under §§1229a(b)(4)(B) and (c)(3)(A).
 
-**Present operation effective:** Nijhawan, June 15, 2009.
+- Deceit under the elements of §7206(1) and (2), relationship to the specific §7201 clause and individual loss attribution: *Kawashima v. Holder*, February 21, 2012 (six Justices).
 
-**Holdings navigation:** [Must loss above $10,000 be an element of the fraud offense of conviction?](holdings/immigration.md#must-loss-above-10000-be-an-element-of-the-fraud-offense-of-conviction) [What proof connects actual victim losses to the convicted scheme in removal proceedings?](holdings/immigration.md#what-proof-connects-actual-victim-losses-to-the-convicted-scheme-in-removal-proceedings).
+**Present operation effective:** *Kawashima v. Holder*, February 21, 2012.
+
+**Holdings navigation:** [Must loss above $10,000 be an element of the fraud offense of conviction?](holdings/immigration.md#must-loss-above-10000-be-an-element-of-the-fraud-offense-of-conviction) [What proof connects actual victim losses to the convicted scheme in removal proceedings?](holdings/immigration.md#what-proof-connects-actual-victim-losses-to-the-convicted-scheme-in-removal-proceedings). [Do the false-return offenses in 26 U.S.C. §7206(1) and (2) necessarily involve deceit under the immigration statute?](holdings/immigration.md#do-the-false-return-offenses-in-26-usc-72061-and-2-necessarily-involve-deceit-under-the-immigration-statute) [Does the express designation of tax evasion exclude other tax crimes from the fraud-or-deceit clause?](holdings/immigration.md#does-the-express-designation-of-tax-evasion-exclude-other-tax-crimes-from-the-fraud-or-deceit-clause) [What loss must the Government establish for each spouse’s removal under clause (M)(i)?](holdings/immigration.md#what-loss-must-the-government-establish-for-each-spouses-removal-under-clause-mi).
 
 ### Stays of removal pending judicial review
 
@@ -16587,6 +17063,20 @@ The Government must establish that loss by clear and convincing evidence. The pe
 **Present operation effective:** *Rosillo-Puga v. Holder*, April 26, 2011.
 
 **Holdings navigation:** [Whether removal extinguishes an immigration judge’s power to reopen or reconsider on the judge’s own initiative](holdings/immigration.md#whether-removal-extinguishes-an-immigration-judges-power-to-reopen-or-reconsider-on-the-judges-own-initiative) [Whether a court may uphold denial of this late personal motion on a ground the agency did not use](holdings/immigration.md#whether-a-court-may-uphold-denial-of-this-late-personal-motion-on-a-ground-the-agency-did-not-use).
+
+### Individual status and residence for cancellation of removal
+
+**Governing question:** How may the Board compute the periods of residence and permanent-resident status required for cancellation, including for an applicant who lived with a parent?
+
+**Current rule:** Section 1229b(a) requires five years as a lawful permanent resident, seven years of continuous residence after admission in any status, and no aggravated-felony conviction. The Board may count the two periods using only the applicant’s own status and qualifying residence. The statute does not require credit for a parent’s earlier residence or status. Time living with a parent qualifies to the extent that it is the child’s own residence after admission. Sharing a home cannot confer an earlier admission or permanent-resident status. The distinct statutory stop-time rule determines when the qualifying residence period ends. Eligibility opens consideration for discretionary relief. Family circumstances may bear on that discretion.
+
+**Authority by component:**
+
+- Personal computation of both periods and the difference from derivative domicile: *Holder v. Martinez Gutierrez* and *Holder v. Sawyers*, May 21, 2012 (nine Justices); lawful, reasoned administrative choice (eight Justices).
+
+**Present operation effective:** *Holder v. Martinez Gutierrez*, May 21, 2012.
+
+**Holdings navigation:** [Did the Board exercise its delegated authority in choosing an individual computation, and how could that computation govern despite contrary circuit precedent?](holdings/administrative-law.md#did-the-board-exercise-its-delegated-authority-in-choosing-an-individual-computation-and-how-could-that-computation-govern-despite-contrary-circuit-precedent) [Must the Board credit a parent’s earlier immigration status or residence toward a child’s eligibility for cancellation of removal?](holdings/immigration.md#must-the-board-credit-a-parents-earlier-immigration-status-or-residence-toward-a-childs-eligibility-for-cancellation-of-removal).
 
 ## Labor, employment, and maritime law
 
@@ -18605,6 +19095,62 @@ For a public employer, knowledge of racial effects in designing a common selecti
 
 **Holdings navigation:** [Whether an employee may file an oral complaint within the meaning of the Fair Labor Standards Act’s antiretaliation provision](holdings/labor-and-employment.md#whether-an-employee-may-file-an-oral-complaint-within-the-meaning-of-the-fair-labor-standards-acts-antiretaliation-provision).
 
+### Distinguishing an employee’s sales from promotion of another person’s sales
+
+**Governing question:** Whose transaction counts in determining whether work away from the employer’s premises qualifies for the outside-sales exemption?
+
+**Current rule:** For the Fair Labor Standards Act outside-sales exemption, the employer must show that the employee’s primary duty is making sales or obtaining orders or contracts for paid services or the use of facilities, and that the employee customarily and regularly performs that duty away from the employer’s places of business. The employee need not transfer title or fill the order. Promotion incidental to the employee’s own sale can qualify. A nonbinding recommendation that influences someone else’s later transaction, without a sale or order obtained by the employee, does not.
+
+**Authority by component:**
+
+- *Christopher v. SmithKline Beecham Corp.*, June 18, 2012, five-Justice Part II, outside-sales duties under 29 U.S.C. §§203(k), 213(a)(1) and 29 C.F.R. §§541.500–.503.
+
+**Present operation effective:** *Christopher v. SmithKline Beecham Corp.*, June 18, 2012.
+
+**Holdings navigation:** [Do nonbinding prescribing commitments count as the representatives’ own outside sales?](holdings/labor-and-employment.md#do-nonbinding-prescribing-commitments-count-as-the-representatives-own-outside-sales).
+
+### Causal connection for compensation for an off-site injury
+
+**Governing question:** When does work performed away from the statutory compensation area produce a covered injury under 43 U.S.C. §1333(b)?
+
+**Current rule:** The claimant must show a significant causal connection between the work that caused the injury and the employer’s operations on the Outer Continental Shelf for exploration, development or removal of natural resources, or transportation of those resources by pipeline. Identify what the particular assignment did for those operations. An injury need not occur on the shelf. Employment that merely explains why the claimant was present, or the fraction of the claimant’s time usually worked on the shelf, cannot decide coverage. State payments for the same injury are credited.
+
+**Authority by component:**
+
+- *Pacific Operators Offshore v. Valladolid*, January 11, 2012, Part I (all nine), place of covered operations; Part II (eight), claimant’s significant-causal-link showing.
+
+**Present operation effective:** *Pacific Operators Offshore v. Valladolid*, January 11, 2012.
+
+**Holdings navigation:** [Whether an injury on land can qualify for compensation under the Outer Continental Shelf Lands Act](holdings/maritime-law.md#whether-an-injury-on-land-can-qualify-for-compensation-under-the-outer-continental-shelf-lands-act) [The causal connection required between an off-shelf injury and the employer’s covered operations](holdings/maritime-law.md#the-causal-connection-required-between-an-off-shelf-injury-and-the-employers-covered-operations).
+
+### Timing the initial statutory ceiling for disability compensation
+
+**Governing question:** Which annual compensation ceiling applies when voluntary payments or a formal order follow the onset of compensable disability?
+
+**Current rule:** Under 33 U.S.C. §906(c), select the initial fiscal-year maximum when injury first produces compensable loss of earning capacity. Apply the §906(a) waiting period: disability lasting four through fourteen days ordinarily earns compensation beginning on day four; when it lasts longer than fourteen days, compensation runs from onset. Section 906(b)(1) generally caps compensation at twice the applicable national average weekly wage, with its exception for death compensation required in a lump sum. A first check, partial payment, resumed payment or later order enforcing the same obligation does not reset the year. The separate rule for workers currently receiving permanent-total disability benefits or for death benefits governs their annual adjustments.
+
+**Authority by component:**
+
+- *Roberts v. Sea-Land Services*, March 20, 2012, Part I (all nine), coverage of voluntary payments; Part II (eight), entitlement as the trigger for the initial ceiling.
+
+**Present operation effective:** *Roberts v. Sea-Land Services*, March 20, 2012.
+
+**Holdings navigation:** [Does the Longshore and Harbor Workers’ Compensation Act require a formal award before the initial weekly ceiling can be determined?](holdings/maritime-law.md#does-the-longshore-and-harbor-workers-compensation-act-require-a-formal-award-before-the-initial-weekly-ceiling-can-be-determined) [Which fiscal year fixes the initial ceiling when entitlement, payment and adjudication occur at different times?](holdings/maritime-law.md#which-fiscal-year-fixes-the-initial-ceiling-when-entitlement-payment-and-adjudication-occur-at-different-times).
+
+### Religious employers and statutory preferences in hiring and retention
+
+**Governing question:** When may an employer invoke Title VII’s religious preference, and which jobs may it cover?
+
+**Current rule:** Under Title VII §702(a), the employer bears the burden of showing that it is a religious corporation, association or society. A religious organizational purpose, principal activities implementing it, public identification with the faith and principally noncommercial delivery of aid together suffice for a nonprofit relief organization. Those features are not each indispensable in every case. Courts may examine the charter, governance, funding, public representations, actual services and employment conditions without judging religious orthodoxy or the spiritual importance of an activity. Serving beneficiaries of every faith is consistent with religious status. Once qualified, the organization may prefer coreligionists to carry on any of its activities, including secular work. The exemption covers the authorized religious preference.
+
+**Authority by component:**
+
+- *Spencer v. World Vision*, May 22, 2012, both holdings (five Justices), qualification of the employer and scope of the preference.
+
+**Present operation effective:** *Spencer v. World Vision*, May 22, 2012.
+
+**Holdings navigation:** [How may a nonprofit relief organization establish its status as a religious employer under Title VII § 702(a)?](holdings/labor-and-employment.md#how-may-a-nonprofit-relief-organization-establish-its-status-as-a-religious-employer-under-title-vii--702a) [May a qualifying religious employer prefer coreligionists in secular work and dismiss these employees for religious nonadherence?](holdings/labor-and-employment.md#may-a-qualifying-religious-employer-prefer-coreligionists-in-secular-work-and-dismiss-these-employees-for-religious-nonadherence).
+
 ## Bankruptcy
 
 ### Ordinary-course eligibility of payments on long-term debt
@@ -19355,17 +19901,21 @@ Under §528(a)(3)–(4) and (b)(1), a covered public advertisement for bankruptc
 
 For an above-median debtor, use a National or Local Standards category under §707(b)(2)(A)(ii)(I) only if the debtor will incur the kind of expense it measures during the plan. The vehicle ownership amount covers loan or lease costs. A debtor with neither may still qualify for operating expenses. A possible future replacement alone does not qualify as a known or virtually certain change. The ordinary allowance cannot exceed the schedule. To claim special circumstances under §707(b)(2)(B), itemize and document additional expenses or an income adjustment for which there is no reasonable alternative, give a detailed explanation of necessity, and attest to accuracy under oath. Before payments are complete, a debtor, trustee or holder of an allowed unsecured claim may separately request a modification under §1329(a)(1) to increase or reduce payments on claims of a particular class.
 
+For an above-median debtor using the projected-income route after a qualifying objection, five years is the minimum duration of the commitment, including when projected disposable income is zero or negative. A shorter period is permissible only if the plan provides for full payment of all allowed unsecured claims during it. Duration alone imposes no minimum payment. A later change in income changes the payments only on a proper request and showing for modification before completion.
+
 **Authority by component:**
 
 - Statutory starting point, qualifying change and projection under §1325(b)(1) — *Hamilton v. Lanning*, June 7, 2010.
 
 - Qualifying expense categories, future costs and special circumstances for an above-median debtor — *Ransom v. FIA Card Services, N.A.*, January 11, 2011.
 
-**Present operation effective:** *Ransom v. FIA Card Services, N.A.*, January 11, 2011.
+- *Baud v. Carroll*, December 26, 2011, eight-Justice holding on the temporal commitment and §1325(b)(4)(B)’s full-payment exception.
+
+**Present operation effective:** *Baud v. Carroll*, December 26, 2011.
 
 **Open question:** The amount allowed for a qualifying payment below the schedule and the treatment of actual loan or lease payments under the debt-payment clause remain open.
 
-**Holdings navigation:** [Hamilton v. Lanning — When may a bankruptcy court adjust the statutory disposable-income figure in projecting Chapter 13 payments?](holdings/bankruptcy.md#when-may-a-bankruptcy-court-adjust-the-statutory-disposable-income-figure-in-projecting-chapter-13-payments). [Whether a Chapter 13 debtor who owns a vehicle free of loan or lease obligations may deduct the scheduled vehicle-ownership expense](holdings/bankruptcy.md#whether-a-chapter-13-debtor-who-owns-a-vehicle-free-of-loan-or-lease-obligations-may-deduct-the-scheduled-vehicle-ownership-expense) [Whether a possible future vehicle replacement warrants an adjustment to projected disposable income at confirmation](holdings/bankruptcy.md#whether-a-possible-future-vehicle-replacement-warrants-an-adjustment-to-projected-disposable-income-at-confirmation).
+**Holdings navigation:** [Hamilton v. Lanning — When may a bankruptcy court adjust the statutory disposable-income figure in projecting Chapter 13 payments?](holdings/bankruptcy.md#when-may-a-bankruptcy-court-adjust-the-statutory-disposable-income-figure-in-projecting-chapter-13-payments). [Whether a Chapter 13 debtor who owns a vehicle free of loan or lease obligations may deduct the scheduled vehicle-ownership expense](holdings/bankruptcy.md#whether-a-chapter-13-debtor-who-owns-a-vehicle-free-of-loan-or-lease-obligations-may-deduct-the-scheduled-vehicle-ownership-expense) [Whether a possible future vehicle replacement warrants an adjustment to projected disposable income at confirmation](holdings/bankruptcy.md#whether-a-possible-future-vehicle-replacement-warrants-an-adjustment-to-projected-disposable-income-at-confirmation). [Minimum duration of an objected-to Chapter 13 plan when projected disposable income is zero or negative](holdings/bankruptcy.md#minimum-duration-of-an-objected-to-chapter-13-plan-when-projected-disposable-income-is-zero-or-negative).
 
 ### Equitable performance duties and the right to payment on breach
 
@@ -19394,6 +19944,34 @@ For an above-median debtor, use a National or Local Standards category under §7
 **Present operation effective:** *Stern v. Marshall*, June 23, 2011.
 
 **Holdings navigation:** [Whether the estate’s counterclaim is statutorily core and whether the creditor could waive district-court trial of his own claim](holdings/bankruptcy.md#whether-the-estates-counterclaim-is-statutorily-core-and-whether-the-creditor-could-waive-district-court-trial-of-his-own-claim) [Whether filing a proof of claim conferred power to enter final judgment on the estate’s compulsory state-law tort counterclaim, and which judgment bound the estates](holdings/bankruptcy.md#whether-filing-a-proof-of-claim-conferred-power-to-enter-final-judgment-on-the-estates-compulsory-state-law-tort-counterclaim-and-which-judgment-bound-the-estates).
+
+### Distinguishing a creditor’s right to payment from an equity investment
+
+**Governing question:** How should a bankruptcy court classify an asserted debt when an objector contends the advance purchased equity?
+
+**Current rule:** On objection to a filed proof of debt, §502(b)(1) directs the bankruptcy court to determine what the parties’ agreement gave the claimant under applicable nonbankruptcy law. An enforceable right to payment as creditor can be contingent or unmatured. An advance that instead bought equity must receive equity treatment from its inception, whether the investor was an insider or an outsider. Section 105(a) supplies no alternative federal classification checklist. If the interest is an actual debt, changing its distribution priority requires an independent Code ground. Equitable subordination under §510(c) requires an allowed claim, notice, a hearing and a supported claim-specific equitable basis.
+
+**Authority by component:**
+
+- Original character of the advance, contingent debt, and distinction from equitable subordination: *In re Lothian Oil*, January 10, 2012, unanimous opinion.
+
+**Present operation effective:** *In re Lothian Oil*, January 10, 2012.
+
+**Holdings navigation:** [Source of law for deciding whether a purported debt was equity from its inception](holdings/bankruptcy.md#source-of-law-for-deciding-whether-a-purported-debt-was-equity-from-its-inception).
+
+### Credit bidding in nonconsensual plan sales free of liens
+
+**Governing question:** When may a Chapter 11 plan sell collateral free of liens over the objection of a secured creditor class?
+
+**Current rule:** Apply §1129(b)(2)(A)(ii). Under §363(k), the holder of an allowed claim secured by the property may bid and, if it buys the property, offset its claim against the price unless the bankruptcy court orders a restriction for cause on a supported determination. The plan cannot avoid that protection by offering a cash auction or the claim’s indubitable equivalent under clause (iii). The liens attach to sale proceeds, where they may receive treatment under clause (i) or (iii).
+
+**Authority by component:**
+
+- *RadLAX Gateway Hotel v. Amalgamated Bank*, May 29, 2012, unanimous participating Court. Specific sale provision, cause exception and treatment of proceeds.
+
+**Present operation effective:** *RadLAX Gateway Hotel v. Amalgamated Bank*, May 29, 2012.
+
+**Holdings navigation:** [May a Chapter 11 debtor sell collateral free of liens under a plan opposed by a secured class while denying the secured creditor a credit bid?](holdings/bankruptcy.md#may-a-chapter-11-debtor-sell-collateral-free-of-liens-under-a-plan-opposed-by-a-secured-class-while-denying-the-secured-creditor-a-credit-bid).
 
 ## Civil RICO and securities liquidation
 
@@ -19899,6 +20477,34 @@ Under 15 U.S.C. §77p(c) and the parallel Exchange Act removal provision, remova
 
 **Holdings navigation:** [Must securities purchasers show a fraud-caused loss to invoke the market-price presumption of reliance at certification?](holdings/business-and-commercial-law.md#must-securities-purchasers-show-a-fraud-caused-loss-to-invoke-the-market-price-presumption-of-reliance-at-certification) [Could the district court deny class certification solely for lack of proof that a corrective disclosure caused loss?](holdings/federal-courts.md#could-the-district-court-deny-class-certification-solely-for-lack-of-proof-that-a-corrective-disclosure-caused-loss).
 
+### Limitations and equitable tolling for recovery of an insider’s trading profits
+
+**Governing question:** When does time run on a claim to recover an insider’s short-swing profit, and what may suspend it?
+
+**Current rule:** Under Exchange Act §16(b), the two-year period to recover profits on a covered purchase and sale, or sale and purchase, less than six months apart starts when the profit is realized. Failure to make the separate §16(a) ownership report neither sets a new start date nor suspends the clock automatically. A claimant seeking tolling must show reasonable diligence and an extraordinary circumstance that actually prevented timely filing. Exclude only the period of actual obstruction. For concealment, determine when the necessary transactional facts became known or reasonably discoverable from all available sources. Identify whose knowledge is attributable to the issuer. An allegedly adverse insider’s position does not by itself impute knowledge. Dismiss a claim still untimely after any proved suspension.
+
+**Authority by component:**
+
+- *Credit Suisse Securities (USA) LLC v. Simmonds*, March 26, 2012. Part I (eight), realization and no automatic disclosure-based tolling. Part II (five), equitable suspension upon proof, chargeable knowledge and dismissal after accounting for the obstruction.
+
+**Present operation effective:** *Credit Suisse Securities (USA) LLC v. Simmonds*, March 26, 2012.
+
+**Holdings navigation:** [Does a missing insider report delay the start of the two-year period or automatically suspend it?](holdings/business-and-commercial-law.md#does-a-missing-insider-report-delay-the-start-of-the-two-year-period-or-automatically-suspend-it) [When may equity suspend the two years from realization in a short-swing-profit action?](holdings/business-and-commercial-law.md#when-may-equity-suspend-the-two-years-from-realization-in-a-short-swing-profit-action).
+
+### Valuing customer claims when reported positions were fabricated
+
+**Governing question:** How does the trustee calculate net equity when account statements report fictitious discretionary trades?
+
+**Current rule:** Under SIPA §§78lll(11) and 78fff-2(b), determine the obligation established by the broker’s records or other satisfactory proof before applying filing-date prices and deducting customer indebtedness. An independently supported entitlement to particular securities retains the ordinary valuation even if the broker misappropriated the purchase money. If the broker fabricated discretionary trades after the fact and nothing independently establishes the stated positions, the trustee may use verified deposits less verified withdrawals. A positive balance participates proportionately in the customer pool. A customer who withdrew at least the amount deposited has no positive claim on those cash flows.
+
+**Authority by component:**
+
+- Support for the customer’s entitlement, filing-date valuation and permissible net-investment method: *In re Madoff (Ryan v. Picard)*, January 11, 2012, unanimous opinion.
+
+**Present operation effective:** *In re Madoff (Ryan v. Picard)*, January 11, 2012.
+
+**Holdings navigation:** [How is a customer’s net equity measured when the broker invented the trades recorded on the customer’s statements?](holdings/bankruptcy.md#how-is-a-customers-net-equity-measured-when-the-broker-invented-the-trades-recorded-on-the-customers-statements).
+
 ## Antitrust
 
 ### Proof of market power in tying and aftermarket claims
@@ -20232,11 +20838,13 @@ For a challenged licensing agreement under Sherman Act §1, identify the owners 
 
 ## Federal taxation and governmental liability
 
-### Federal income-tax duties of corporate assignees and separate liquidating trusts
+### Identifying the person liable for postpetition income tax
 
-**Governing question:** Who files and pays income tax after a bankruptcy plan transfers corporate property or property into a separate liquidating trust, and whether plan silence excuses later duties.
+**Governing question:** Who owes federal income tax when a bankruptcy estate, assignee, debtor or separate liquidating trust receives the income, and how does that identity affect administration of the plan?
 
 **Current rule:** Under §6012(b)(3), an assignee holding all or substantially all of a corporation's property must file its income-tax returns whether or not the corporation dissolves or the assignee operates the business; §6151(a) requires payment of tax due with the returns. A separate liquidating trust organized to liquidate and distribute transferred property has its own filing obligation under §6012(b)(4), carried out by a fiduciary whose powers satisfy §7701(a)(6) and Regulation §301.7701-6; restrictions on discretion alone do not eliminate fiduciary status. When estate property passes directly into the separate trust without revesting in the debtor followed by a debtor contribution, the asserted grantor-trust theory does not displace that duty. Confirmation under §1141(a) of a plan silent about taxes and government failure to object do not exempt the assignee or fiduciary from statutory return and payment obligations arising after appointment.
+
+For an individual debtor’s postpetition sale, identify the person the tax laws charge before classifying the tax in bankruptcy. IRC §§1398–1399 create a separate income-tax estate for an individual’s Chapter 7 or 11 case, but not for Chapter 12. A Chapter 12 debtor’s own income tax therefore does not qualify as an estate-incurred administrative expense under §503(b)(1)(B)(i) or as a §507(a)(2) priority claim on that basis. Section 1222(a)(2)(A) changes the treatment of an existing governmental priority claim arising from disposition of a farm asset used in the debtor’s farming operation if the debtor receives a discharge. The exception neither transfers the debtor’s tax liability to the estate nor creates the prerequisite priority.
 
 **Authority by component:**
 
@@ -20244,11 +20852,13 @@ For a challenged licensing agreement under Sherman Act §1, identify the owners 
 - Separate liquidating trust, fiduciary status, and direct-transfer boundary: Holywell — Fiduciary of the separate liquidating trust, February 25, 1992.
 - No prospective tax exemption from silent confirmation: Holywell — A silent confirmed plan does not excuse prospective tax duties, February 25, 1992. Thomas's unanimous opinion controls all three components.
 
-**Present operation effective:** *Holywell*, February 25, 1992.
+- Taxpayer identification before administrative-priority and plan-discharge analysis: *Hall v. United States*, May 14, 2012 (five Justices).
+
+**Present operation effective:** *Hall v. United States*, May 14, 2012.
 
 **Exceptions and limits:** Grantor-trust provisions retain force where their actual predicates exist. This rule does not prescribe identical duties for every bankruptcy trustee or decide taxes already due before appointment, express adjudication of existing tax claims, amounts, penalties, deductions, or collection details.
 
-**Holdings navigation:** [Holywell Corp. v. Smith, 503 U.S. 47 (1992) — Bankruptcy fiduciaries’ filing and payment duties](holdings/federal-taxation.md#holywell-corp-v-smith-503-us-47-1992).
+**Holdings navigation:** [Holywell Corp. v. Smith, 503 U.S. 47 (1992) — Bankruptcy fiduciaries’ filing and payment duties](holdings/federal-taxation.md#holywell-corp-v-smith-503-us-47-1992). [Can an individual Chapter 12 debtor obtain unsecured plan treatment for federal income tax on a postpetition farm sale?](holdings/bankruptcy.md#can-an-individual-chapter-12-debtor-obtain-unsecured-plan-treatment-for-federal-income-tax-on-a-postpetition-farm-sale).
 
 ### Separate assets and enduring benefits in capitalization
 
@@ -20493,16 +21103,20 @@ When a person other than the assessed taxpayer claims an interest in property ac
 
 On removal following authorized certification under 28 U.S.C. §2679(d)(2), the federal court must retain the case even if it ultimately finds the employee acted outside employment scope. That finding restores the employee as defendant in federal court. An employee petition after the Attorney General refuses certification follows §2679(d)(3), which expressly requires remand after removal if the court finds the conduct outside scope. The Government may deny the alleged conduct while certifying. Give the plaintiff a fair opportunity to contest the facts, resolve disputes material to immunity and apply the scope law of the place of the alleged wrong. A dispute immaterial to scope remains for ordinary trial even if the parties disagree about what happened. A legal rejection of substitution that conclusively denies immunity from suit permits immediate appeal under §1291. The appellate court may also correct the inseparable remand contrary to §2679(d)(2), without generally reweighing contested evidence.
 
+An officer’s allegedly unlawful means of carrying out assigned federal custody or interrogation duties do not, by themselves, place those acts outside employment scope. For an in-scope law-of-nations tort, 28 U.S.C. §1350 supplies jurisdiction but does not itself prohibit the officer’s conduct or authorize a statutory damages action against the officer within §2679(b)(2)(B). Substitute the United States. Section 2679(b)(2)(A) separately preserves an otherwise available personal constitutional action.
+
 **Authority by component:**
 
 - Review of the scope certification: Review of the scope certification, 1995-06-14. Ginsburg’s Opinion of the Court, joined by Stone-Zsela, Stevens, O’Connor, Kennedy and Breyer; six Justices adopt the statutory review rule.
 - [Osborn v. Haley](../terms/OT2006/records/osborn-v-haley_merits_2007-01-22.md#holdings), January 22, 2007. Parts I–III, immediate review of a legal denial of substitution, conclusive selection of forum and judicial resolution of disputed scope.
 
-**Present operation effective:** January 22, 2007.
+- *Ali v. Rumsfeld*, June 14, 2012, Part III (unanimous), scope, the Alien Tort Statute and the Westfall Act’s distinct exceptions.
+
+**Present operation effective:** *Ali v. Rumsfeld*, June 14, 2012.
 
 **Exceptions and limits:** The foreign-country exception and other independently applicable defenses retain their force.
 
-**Holdings navigation:** [Review of the scope certification](holdings/federal-courts-immunities-and-remedies.md#review-of-the-scope-certification). [Osborn — retention of the federal forum](holdings/federal-courts.md#whether-rejection-of-employment-scope-allows-remand-after-removal-under-2679d2-and-whether-the-linked-remand-order-is-reviewable). [Osborn — review of immunity and contested substitution](holdings/federal-courts-immunities-and-remedies.md#osborn-v-haley-549-us-225-2007--review-of-employee-immunity-and-substitution).
+**Holdings navigation:** [Review of the scope certification](holdings/federal-courts-immunities-and-remedies.md#review-of-the-scope-certification). [Osborn — retention of the federal forum](holdings/federal-courts.md#whether-rejection-of-employment-scope-allows-remand-after-removal-under-2679d2-and-whether-the-linked-remand-order-is-reviewable). [Osborn — review of immunity and contested substitution](holdings/federal-courts-immunities-and-remedies.md#osborn-v-haley-549-us-225-2007--review-of-employee-immunity-and-substitution). [Did the Westfall Act require substitution on the law-of-nations tort claims, and did the United States waive immunity?](holdings/federal-courts-immunities-and-remedies.md#did-the-westfall-act-require-substitution-on-the-law-of-nations-tort-claims-and-did-the-united-states-waive-immunity).
 
 ### Rehabilitation Act federal-program coverage and damages consent
 
@@ -20542,9 +21156,11 @@ On removal following authorized certification under 28 U.S.C. §2679(d)(2), the 
 
 **Current rule:** Section 1491(a)(1) supplies jurisdiction, not a substantive promise: an actual authorized express or implied-in-fact undertaking is necessary, and fairness cannot create an obligation implied only in law. The Government’s ordinary specifications warranty assures performance of the prescribed procurement, but does not itself promise payment of a manufacturer’s third-party tort settlements or defense expenses. Compelled procurement and Defense Production Act §707 protection do not themselves create an indemnity or reimbursement promise. A demonstrated authorized financial undertaking may allocate the risk that valid later legislation prevents the promised treatment. Even assuming public and general sovereign action, ordinary impossibility does not discharge that assumed change-of-law risk. The actual bargain and its qualifications govern; general regulatory permission alone creates no immutable promise.
 
-For authorized self-determination support-cost promises backed by legally sufficient appropriations, administrative allocation to other demands does not discharge the promised reasonable and allowable costs. Identify the actual agreement, fiscal-year appropriation, contracting authority and conditions: an enacted funding limit or genuine contractual condition controls, while an internal allocation or committee-report expectation alone does not create that limit. Recovery must not duplicate transferred program or administrative funding and remains subject to ordinary causation and loss rules. Genuinely insufficient aggregate appropriations, uncontracted costs and other fiscal years require their own sources.
+For authorized self-determination support-cost promises backed by legally sufficient appropriations, administrative allocation to other demands does not discharge the promised reasonable and allowable costs. Identify the actual agreement, fiscal-year appropriation, contracting authority and conditions: a funding limit applicable to the particular contract or a genuine contractual condition controls, while an internal allocation or committee-report expectation alone does not create that limit. Recovery must not duplicate transferred program or administrative funding and remains subject to ordinary causation and loss rules. Funding legally insufficient for the individual contract, uncontracted costs and other fiscal years require their own sources.
 
 When enforcement of federal reclamation instruments would determine the United States’ own allocation and repayment obligations as a contracting party, federal law gives effect to ordinary contract principles and compatible incorporated state rules. A third party may enforce the particular promise only if the instrument, read in context, clearly manifests intent to confer that right on the claimant or an identifiable class. Naming each beneficiary is unnecessary. Expected benefit or a separate downstream contract cannot enlarge the Government’s undertaking.
+
+For a promised, reasonable and allowable tribal contract support cost, compare the obligation to the appropriation legally available for that fiscal year and purpose. If it was sufficient for the individual authorized contract, an aggregate statutory ceiling on agency spending does not excuse breach merely because competing contracts together exceed the account. The contractor’s entitlement is reduced only by a funding limit applicable to that contract under its terms or the statute. The Secretary’s protection for another tribe’s programs does not require proration. Upon breach, uncompensated loss is recoverable under the Contract Disputes Act payment procedure. The agency’s obligation to reimburse the Judgment Fund does not reduce the recovery or authorize administrative spending above the cap.
 
 **Authority by component:**
 
@@ -20555,7 +21171,9 @@ When enforcement of federal reclamation instruments would determine the United S
 
 - [Smith v. Central Arizona Water Conservation District](../terms/OT2005/records/smith-v-central-arizona-water-conservation-district_merits_2006-06-05.md#holdings), June 5, 2006. Second and third holdings, law governing the Government’s obligations and an intended beneficiary’s right of enforcement.
 
-**Present operation effective:** June 5, 2006.
+- *Salazar v. Ramah Navajo Chapter*, June 18, 2012, six-Justice opinion. Availability for the individual contract, distinction between an aggregate cap and individual limitation, and monetary relief.
+
+**Present operation effective:** *Salazar v. Ramah Navajo Chapter*, June 18, 2012.
 
 **Earlier component dates:** Cherokee Nation, March 1, 2005, for the distinction between legally sufficient appropriations and administrative underallocation on the identified authorized promises; earlier formation and allocated-risk rules retain their dates.
 
@@ -20563,7 +21181,7 @@ When enforcement of federal reclamation instruments would determine the United S
 
 **Open question:** Winstar supplies no majority comprehensive unmistakability framework or substantial-contractual-effect exception to sovereign acts. Its four-Justice threshold account and three-Justice substantial-effect alternative are noncontrolling; the eight-Justice assumed-risk holding does not depend on either.
 
-**Holdings navigation:** [Hercules, Inc. v. United States, 516 U.S. 417](holdings/business-and-commercial-law.md#hercules-inc-v-united-states-516-us-417); [United States v. Winstar Corp., 518 U.S. 839 (1996)](holdings/business-and-commercial-law.md#united-states-v-winstar-corp-518-us-839-1996). [Smith v. Central Arizona Water Conservation District, 418 F.3d 1028 (judgment below) — federal reclamation contracts](holdings/business-and-commercial-law.md#smith-v-central-arizona-water-conservation-district-418-f3d-1028-judgment-below--federal-reclamation-contracts).
+**Holdings navigation:** [Hercules, Inc. v. United States, 516 U.S. 417](holdings/business-and-commercial-law.md#hercules-inc-v-united-states-516-us-417); [United States v. Winstar Corp., 518 U.S. 839 (1996)](holdings/business-and-commercial-law.md#united-states-v-winstar-corp-518-us-839-1996). [Smith v. Central Arizona Water Conservation District, 418 F.3d 1028 (judgment below) — federal reclamation contracts](holdings/business-and-commercial-law.md#smith-v-central-arizona-water-conservation-district-418-f3d-1028-judgment-below--federal-reclamation-contracts). [Does an appropriation insufficient for all tribal contracts excuse a promise fully covered by that appropriation?](holdings/federal-indian-law.md#does-an-appropriation-insufficient-for-all-tribal-contracts-excuse-a-promise-fully-covered-by-that-appropriation) [How may a tribal contractor recover unpaid support costs when the agency has reached its spending cap?](holdings/federal-courts-immunities-and-remedies.md#how-may-a-tribal-contractor-recover-unpaid-support-costs-when-the-agency-has-reached-its-spending-cap).
 
 ### Third-party enforcement of the standard §340B manufacturer pricing agreement
 
@@ -21066,6 +21684,76 @@ In a criminal prosecution the defendant must supply a sufficient evidentiary fou
 **Present operation effective:** *Mayo Foundation for Medical Education and Research v. United States*, January 11, 2011.
 
 **Holdings navigation:** [Whether Treasury may distinguish full-time service from service incidental to study under the student FICA exception](holdings/federal-taxation.md#whether-treasury-may-distinguish-full-time-service-from-service-incidental-to-study-under-the-student-fica-exception) [Which workers the full-time rule excludes from the student exception](holdings/federal-taxation.md#which-workers-the-full-time-rule-excludes-from-the-student-exception).
+
+### Statutory tax classification in pre-enforcement challenges
+
+**Governing question:** When does the federal Anti-Injunction Act bar a pre-enforcement suit to restrain assessment or collection of an exaction?
+
+**Current rule:** Section 7421(a) applies to a statutory tax within its coverage. Identify how Congress classified the exaction and whether it directed that the payment be treated as a tax for the pertinent purpose. Calling a payment a penalty and borrowing methods for assessing and collecting taxes does not alone subject it to the bar. Congress can expressly treat a class of penalties as taxes, as it did in §6671(a) for its own subchapter. A payment’s separate constitutional validity under the taxing power does not determine this statutory classification.
+
+**Authority by component:**
+
+- *National Federation of Independent Business v. Sebelius*, June 28, 2012, Part I, unanimous. Statutory classification under §7421(a) and the distinction between collection mechanics and tax treatment.
+
+**Present operation effective:** *National Federation of Independent Business v. Sebelius*, June 28, 2012.
+
+**Holdings navigation:** [Does the Anti-Injunction Act bar a pre-enforcement challenge to the shared-responsibility payment?](holdings/federal-courts.md#does-the-anti-injunction-act-bar-a-pre-enforcement-challenge-to-the-shared-responsibility-payment).
+
+### Revenue-producing exactions that influence conduct and direct-tax apportionment
+
+**Governing question:** How is a payment intended to influence conduct classified under the federal taxing power, and when does it require apportionment?
+
+**Current rule:** Examine how the exaction operates. A bounded payment that produces revenue, leaves payment a lawful economic alternative to the conduct Congress seeks to encourage, requires no culpable intent and carries no criminal or additional sanction may operate as a tax despite a statutory penalty label. The amount relative to the alternative and the permitted means of collection bear on whether the choice is real. An exaction punishing a culpable violation of a prohibition presents a different case. A charge contingent on income and the absence of qualifying coverage is neither a tax on property as such nor a capitation imposed simply because a person exists, and requires no apportionment. This taxing-power ground authorizes the exaction without conferring an independent power to compel a purchase.
+
+**Authority by component:**
+
+- *National Federation of Independent Business v. Sebelius*, June 28, 2012, Part III, six Justices. Functional classification, lawful payment alternative, and apportionment.
+
+**Present operation effective:** *National Federation of Independent Business v. Sebelius*, June 28, 2012.
+
+**Holdings navigation:** [May Congress sustain the minimum-coverage provision as a means of implementing insurance regulation or as a tax?](holdings/constitutional-structure.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax).
+
+### Substantial omissions of gross income and extended assessment time
+
+**Governing question:** Under the governing version of §6501(e)(1)(A), which reporting errors trigger the six-year federal assessment period?
+
+**Current rule:** Under the version of §6501(e)(1)(A) construed in Home Concrete, the ordinary three-year period becomes six years when the taxpayer omits properly includible gross income exceeding 25 percent of gross income stated on the return. Overstating basis on a sale whose proceeds were reported is not an omission under that text, even if the understatement exceeds the threshold. For sales of goods or services in a trade or business use receipts before costs. Omit from the calculation items disclosed on the return or an attached statement sufficiently to apprise the Service of their nature and amount. Treasury cannot use its general rulemaking authority to treat a basis overstatement as an omission contrary to the settled construction of the materially unchanged text.
+
+**Authority by component:**
+
+- *United States v. Home Concrete & Supply, LLC*, April 25, 2012, both five-Justice holdings on reported sale proceeds, omitted income and the limits of the contrary regulation.
+
+**Present operation effective:** *United States v. Home Concrete & Supply, LLC*, April 25, 2012.
+
+**Holdings navigation:** [Does overstating basis on a disclosed sale trigger the six-year assessment period?](holdings/federal-taxation.md#does-overstating-basis-on-a-disclosed-sale-trigger-the-six-year-assessment-period) [Could Treasury reclassify an overstated basis as an omission after Colony construed the governing language?](holdings/administrative-law.md#could-treasury-reclassify-an-overstated-basis-as-an-omission-after-colony-construed-the-governing-language).
+
+### Sales between a partnership and a partner
+
+**Governing question:** When must nominal partnership contributions and distributions be treated as a sale between the partnership and a partner?
+
+**Current rule:** Under §707(a)(2)(B) and Treasury Regulations §§1.707-3 and 1.707-6, determine from the facts known at the first transfer whether a partner’s payment would have been made but for the partnership’s transfer of property and, when the transfers are separated in time, whether the later transfer is independent of the entrepreneurial risks of the venture. If the payment is consideration and the later performance does not depend on those risks, treat the exchange as a sale. Transfers within two years are presumed sales unless the facts and circumstances clearly establish otherwise. The risk of nonperformance of a fixed exchange differs from a genuine stake in operating results. A partnership’s power to allocate a valuable right that it gives up upon allocation can be property. Genuine partners can also buy as customers, in which case contribution and distribution treatment does not shield the sale proceeds.
+
+**Authority by component:**
+
+- *Virginia Historic Tax Credit Fund v. Commissioner*, January 23, 2012, unanimous Parts I–II on the parties’ separate capacities, consideration, entrepreneurial risk and the two-year presumption.
+
+**Present operation effective:** *Virginia Historic Tax Credit Fund v. Commissioner*, January 23, 2012.
+
+**Holdings navigation:** [Can a genuine partner purchase a partnership's right to allocate Virginia rehabilitation credits?](holdings/federal-taxation.md#can-a-genuine-partner-purchase-a-partnerships-right-to-allocate-virginia-rehabilitation-credits) [Did the investors' payments for specified allocations qualify as contributions or as sale proceeds?](holdings/federal-taxation.md#did-the-investors-payments-for-specified-allocations-qualify-as-contributions-or-as-sale-proceeds).
+
+### Tax ownership and genuine indebtedness in a financed sale and leaseback
+
+**Governing question:** Who may claim depreciation, interest and associated transaction costs in a financed sale and leaseback?
+
+**Current rule:** Determine separately who bears the economic exhaustion of the property for §§167 and 168 and whether the taxpayer owes genuine debt for §163(a). For depreciation, examine the actual benefits and burdens transferred, including meaningful exposure to residual value and commercially realistic alternatives to repurchase. For interest, examine whether the linked payments leave a genuine obligation to employ or repay borrowed capital. Protective arrangements or nonrecourse terms do not defeat actual ownership or borrowing, but nominal rights and circular, offsetting payments cannot establish either. Costs of entering a tax arrangement cannot be deducted as costs of an acquisition or financing that did not occur. Review subsidiary findings about payments, alternatives and expected conduct for clear error and decide the tax characterization independently.
+
+**Authority by component:**
+
+- *Wells Fargo v. United States*, January 18, 2012, unanimous Part I on ownership and review and Part II on indebtedness and associated costs.
+
+**Present operation effective:** *Wells Fargo v. United States*, January 18, 2012.
+
+**Holdings navigation:** [When does a sale and leaseback transfer the tax ownership required for depreciation?](holdings/federal-taxation.md#when-does-a-sale-and-leaseback-transfer-the-tax-ownership-required-for-depreciation) [Do the linked financing and associated costs of these transactions support interest and expense deductions?](holdings/federal-taxation.md#do-the-linked-financing-and-associated-costs-of-these-transactions-support-interest-and-expense-deductions).
 
 ## State taxation and interstate commerce
 
@@ -21860,6 +22548,20 @@ Effective November 29, 2010, Oneida Indian Nation Ordinance No. O-10-1 irrevocab
 
 **Holdings navigation:** [May the tribal beneficiary compel federal counsel’s confidential advice on ordinary administration of its funds?](holdings/federal-indian-law.md#may-the-tribal-beneficiary-compel-federal-counsels-confidential-advice-on-ordinary-administration-of-its-funds).
 
+### Adverse title claims and judicial review of federal trust acquisitions
+
+**Governing question:** When may a nonowner challenge the Secretary’s completed trust acquisition without triggering the Quiet Title Act’s exception for Indian lands?
+
+**Current rule:** Examine the interest and relief the claimant actually asserts. The Quiet Title Act exclusively governs a claim of a property interest adverse to federal title, and its waiver excludes trust or restricted Indian lands. A claimant seeking no right to own, occupy or control the parcel may invoke the APA §702 waiver for qualifying nonmonetary review of the acquisition, even if success could undo federal title. The claimant must still establish concrete personal injury fairly traceable to the acquisition and likely to be redressed, and complain of an interest arguably protected or regulated by the particular acquisition provision. A credible, specific injury to a neighbor’s use or enjoyment caused by development enabled by the acquisition may meet both requirements. Proximity or disagreement with federal policy alone does not.
+
+**Authority by component:**
+
+- Adverse ownership as the Quiet Title Act trigger, APA waiver and provision-specific standing for land-use injury: *Match-E-Be-Nash-She-Wish Band v. Patchak*, June 18, 2012 (eight Justices).
+
+**Present operation effective:** *Match-E-Be-Nash-She-Wish Band v. Patchak*, June 18, 2012.
+
+**Holdings navigation:** [May a neighbor injured by development challenge the selection of a parcel for acquisition in trust?](holdings/federal-courts-justiciability.md#may-a-neighbor-injured-by-development-challenge-the-selection-of-a-parcel-for-acquisition-in-trust) [Does the Indian-lands exception bar a neighbor who claims no interest in the land from challenging the acquisition?](holdings/federal-courts-immunities-and-remedies.md#does-the-indian-lands-exception-bar-a-neighbor-who-claims-no-interest-in-the-land-from-challenging-the-acquisition).
+
 ## Property and takings
 
 ### Boundary-preserving conditions for artificial coastal extension
@@ -22393,6 +23095,20 @@ Economic forecasts need rational support, not a guarantee that every projected b
 **Present operation effective:** *Kimco of Evansville, Inc. v. Indiana*, June 24, 2010.
 
 **Holdings navigation:** [Kimco of Evansville, Inc. v. Indiana, reviewing *State v. Kimco of Evansville, Inc.*, 902 N.E.2d 206 (Ind. 2009) — When does a partial taking require compensation for impaired access to the remaining property?](holdings/property-and-economic-rights.md#when-does-a-partial-taking-require-compensation-for-impaired-access-to-the-remaining-property). [Kimco of Evansville, Inc. v. Indiana, reviewing *State v. Kimco of Evansville, Inc.*, 902 N.E.2d 206 (Ind. 2009) — Could Indiana exclude all evidence of impaired access because both original entrances remained?](holdings/property-and-economic-rights.md#could-indiana-exclude-all-evidence-of-impaired-access-because-both-original-entrances-remained).
+
+### Navigability at statehood and title to a riverbed
+
+**Governing question:** How does a court identify which reaches of a riverbed passed to a State on admission to the Union?
+
+**Current rule:** Examine each physically distinct disputed reach in its ordinary natural condition at statehood. Ask whether it was used or reasonably capable of use as a highway for customary waterborne trade and travel. Actual voyages are probative but unnecessary, and practical seasonal commerce can suffice. A distinct impassable stretch bypassed by a necessary land portage can fall outside state title even on a commercially important route. Every minor obstruction does not create a separate segment. A party using present recreational boating to prove historical capacity must show meaningful comparability of modern to customary historical craft and no material change in the relevant water conditions.
+
+**Authority by component:**
+
+- *PPL Montana v. Montana*, February 22, 2012, unanimous. Segment-specific equal-footing title, portage and foundation for contemporary use.
+
+**Present operation effective:** *PPL Montana v. Montana*, February 22, 2012.
+
+**Holdings navigation:** [Which riverbeds pass to a State at admission, and how does a mandatory portage affect title?](holdings/property-and-economic-rights.md#which-riverbeds-pass-to-a-state-at-admission-and-how-does-a-mandatory-portage-affect-title) [What must modern recreational boating show about navigability at statehood?](holdings/property-and-economic-rights.md#what-must-modern-recreational-boating-show-about-navigability-at-statehood).
 
 ## Environmental and administrative law
 
@@ -23936,6 +24652,34 @@ The presumption follows the rate the parties freely negotiated, including on the
 
 **Holdings navigation:** [Did the widespread injury or the political choices involved in setting caps bar a court from determining which law governs?](holdings/federal-courts-justiciability.md#did-the-widespread-injury-or-the-political-choices-involved-in-setting-caps-bar-a-court-from-determining-which-law-governs) [May a federal court set declining carbon-dioxide limits for covered power plants under federal nuisance law?](holdings/environmental-law.md#may-a-federal-court-set-declining-carbon-dioxide-limits-for-covered-power-plants-under-federal-nuisance-law).
 
+### Fair warning before a civil penalty for violating an agency standard
+
+**Governing question:** When did an agency give constitutionally sufficient warning that particular conduct could result in a civil forfeiture?
+
+**Current rule:** The Fifth Amendment bars a civil forfeiture when the agency’s published guidance and enforcement practice at the time of the conduct failed to give a person of ordinary intelligence fair warning it was punishable. Assess the guidance as a whole alongside the agency’s treatment of comparable conduct. A later enforcement announcement cannot give retroactive warning. Set aside the forfeiture when adequate notice was absent. A constitutional attack on the prospective policy requires a live dispute in which its validity matters to relief.
+
+**Authority by component:**
+
+- *Federal Communications Commission v. Fox Television Stations*, June 21, 2012, seven-Justice holdings on contemporaneous fair warning and the limits of the facial judgment.
+
+**Present operation effective:** *Federal Communications Commission v. Fox Television Stations*, June 21, 2012.
+
+**Holdings navigation:** [Did ABC have fair warning that its brief depiction of nudity could be punished?](holdings/administrative-law.md#did-abc-have-fair-warning-that-its-brief-depiction-of-nudity-could-be-punished) [Could these proceedings support a facial judgment against the FCC’s current indecency regime?](holdings/federal-courts-justiciability.md#could-these-proceedings-support-a-facial-judgment-against-the-fccs-current-indecency-regime).
+
+### Pre-enforcement review of binding administrative compliance orders
+
+**Governing question:** When may the recipient seek judicial review of an agency compliance order before the agency sues to enforce it?
+
+**Current rule:** Under 5 U.S.C. §704, determine whether the agency has completed its decision and its order fixes obligations or produces legal consequences. An invitation to reconsider does not make an otherwise operative final order tentative. Review is available in the absence of statutory preclusion or another adequate remedy in court. A Clean Water Act compliance order may be challenged on statutory coverage where it imposes present obligations, the recipient cannot initiate an enforcement action and potential liability accumulates while the order remains outstanding. Seeking a permit from a different agency tests a different decision. Procedures for penalties the agency might separately elect do not give the recipient a means to test the outstanding order. A stay requires a separate showing.
+
+**Authority by component:**
+
+- *Sackett v. Environmental Protection Agency*, March 21, 2012, unanimous. Final agency action and review of statutory authority where no adequate alternative channel exists.
+
+**Present operation effective:** *Sackett v. Environmental Protection Agency*, March 21, 2012.
+
+**Holdings navigation:** [When does an EPA compliance order asserting wetlands jurisdiction constitute final agency action?](holdings/administrative-law.md#when-does-an-epa-compliance-order-asserting-wetlands-jurisdiction-constitute-final-agency-action) [Could the owners obtain judicial review of EPA’s authority over their parcel before enforcement?](holdings/administrative-law.md#could-the-owners-obtain-judicial-review-of-epas-authority-over-their-parcel-before-enforcement).
+
 ## Attorney's fees
 
 ### No contingency enhancement under the environmental fee provisions
@@ -24538,6 +25282,8 @@ Compulsory civil discovery into presidential advisory work requires consideratio
 
 *judicial-access class:* Title II’s bounded reasonable-accommodation duties securing access to judicial proceedings and their operative services validly prevent and remedy denials of meaningful judicial participation, including statutory violations without a separate individual constitutional tort. This resolves Garrett’s reserved fit question only for that class; other Title II services remain subject to their own inquiry.
 
+The bounded FMLA entitlement to leave for an employee’s own serious health condition, §2612(a)(1)(D), also validly enforces constitutional sex equality through §2617 against a covered state employer. The self-care provision works alongside family leave to prevent sex-based hiring and retention incentives. Inpatient care or continuing treatment by a health-care provider qualifies when the employee cannot perform the functions of the job. The ordinarily unpaid leave shares a twelve-workweek limit per twelve months across covered leave categories. Notice for foreseeable planned treatment and permissible medical certification further bound the entitlement. An eligible employee unable to perform the job because of a qualifying serious condition may enforce the statute without proving personal sex discrimination. Liability and relief still require the statutory violation and the relevant loss or basis for equitable relief.
+
 **Authority by component:**
 
 - Enforcement boundary and method: City of Boerne, City of Boerne v. Flores — I. Section 5 permits prevention and remedy, not replacement of a constitutional right, Kennedy with Stone-Zsela, Stevens, Scalia, Thomas and Ginsburg (six), 1997-06-25.
@@ -24550,13 +25296,17 @@ Compulsory civil discovery into presidential advisory work requires consideratio
 
 - *judicial-access class:* [Tennessee v. Lane, May 17, 2004, first holding; Stevens, Stone-Zsela, O’Connor, Kennedy, Souter, Ginsburg and Breyer](../terms/OT2003/records/Tennessee_v_Lane_merits_2004-05-17.md#holdings). The statutory claim, distinct defense burdens and actual remedial conditions appear in “Reasonable judicial access, accommodation defenses and effective relief.”
 
-**Present operation effective:** College Savings Bank, June 23, 1999, for the confined own-product-advertising boundary; Florida Prepaid, June 23, 1999, for the undifferentiated patent-liability limit; Morrison, May 15, 2000, for the corrective substitute remedy; Garrett, February 21, 2001, for Title I’s general requirements; Hibbs, May 27, 2003, for the bounded family-care entitlement; Boerne’s enforcement and preventive-fit framework remains effective June 25, 1997.
+- *Coleman v. Court of Appeals of Maryland*, March 20, 2012, Part III (five) on the preventive fit of self-care leave, with Parts I and IV (six) on authorization and the statutory claim.
+
+**Present operation effective:** *Coleman v. Court of Appeals of Maryland*, March 20, 2012.
+
+**Earlier component dates:** College Savings Bank, June 23, 1999, for the confined own-product-advertising boundary; Florida Prepaid, June 23, 1999, for the undifferentiated patent-liability limit; Morrison, May 15, 2000, for the corrective substitute remedy; Garrett, February 21, 2001, for Title I’s general requirements; Hibbs, May 27, 2003, for the bounded family-care entitlement; Boerne’s enforcement and preventive-fit framework remains effective June 25, 1997.
 
 *judicial access:* May 17, 2004; other components retain their existing dates.
 
 **Exceptions and limits:** Independent Fifteenth Amendment power and other sources of congressional authority retain their own law: Georgia v. Ashcroft, June 26, 2003, Part III, sustains the preventive §5 effects requirement, as applied to the original Senate plan, as enforcement under Section 2 of the Fifteenth Amendment, and an application defended instead as Fourteenth Amendment enforcement must be justified independently under this congruence and proportionality inquiry. The rule creates no general hearing requirement or evidentiary checklist. Hibbs adopts the bounded sex-role mechanism, not a rule that every absence of leave is unconstitutional or that pregnancy disability always amounts to forbidden sex discrimination. Morrison’s national prophylaxis rests on a documented, systematic denial; it would fail on a record of only isolated violations or with liability reaching substantially beyond the affected class, and it does not make private violence itself a constitutional violation.
 
-**Holdings navigation:** [City of Boerne v. Flores (1997-06-25) — I. Section 5 permits prevention and remedy, not replacement of a constitutional right](holdings/constitutional-structure.md#i-section-5-permits-prevention-and-remedy-not-replacement-of-a-constitutional-right). [College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board — This own-product-advertising theory does not establish the required §5 basis](holdings/federal-courts-immunities-and-remedies.md#this-own-product-advertising-theory-does-not-establish-the-required-5-basis); [Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank — Section 5 does not sustain the Patent Remedy Act at the scope presented](holdings/federal-courts-immunities-and-remedies.md#section-5-does-not-sustain-the-patent-remedy-act-at-the-scope-presented); [United States v. Morrison / Brzonkala v. Morrison, 529 U.S. 598 — Section 5 and the relationship to discriminatory state protection](holdings/constitutional-structure.md#section-5-and-the-relationship-to-discriminatory-state-protection); [Board of Trustees of the University of Alabama v. Garrett, 531 U.S. 356 — Private ADA Title I enforcement against state employers](holdings/federal-courts-immunities-and-remedies.md#board-of-trustees-of-the-university-of-alabama-v-garrett-531-us-356); [Nevada Department of Human Resources v. Hibbs, 538 U.S. 721 — Article I and Section 5 independently sustain the family-care action despite State immunity](holdings/federal-courts-immunities-and-remedies.md#article-i-and-section-5-independently-sustain-the-family-care-action-despite-state-immunity).
+**Holdings navigation:** [City of Boerne v. Flores (1997-06-25) — I. Section 5 permits prevention and remedy, not replacement of a constitutional right](holdings/constitutional-structure.md#i-section-5-permits-prevention-and-remedy-not-replacement-of-a-constitutional-right). [College Savings Bank v. Florida Prepaid Postsecondary Education Expense Board — This own-product-advertising theory does not establish the required §5 basis](holdings/federal-courts-immunities-and-remedies.md#this-own-product-advertising-theory-does-not-establish-the-required-5-basis); [Florida Prepaid Postsecondary Education Expense Board v. College Savings Bank — Section 5 does not sustain the Patent Remedy Act at the scope presented](holdings/federal-courts-immunities-and-remedies.md#section-5-does-not-sustain-the-patent-remedy-act-at-the-scope-presented); [United States v. Morrison / Brzonkala v. Morrison, 529 U.S. 598 — Section 5 and the relationship to discriminatory state protection](holdings/constitutional-structure.md#section-5-and-the-relationship-to-discriminatory-state-protection); [Board of Trustees of the University of Alabama v. Garrett, 531 U.S. 356 — Private ADA Title I enforcement against state employers](holdings/federal-courts-immunities-and-remedies.md#board-of-trustees-of-the-university-of-alabama-v-garrett-531-us-356); [Nevada Department of Human Resources v. Hibbs, 538 U.S. 721 — Article I and Section 5 independently sustain the family-care action despite State immunity](holdings/federal-courts-immunities-and-remedies.md#article-i-and-section-5-independently-sustain-the-family-care-action-despite-state-immunity). [Did Congress authorize an employee to sue a covered State employer for denying medical leave for the employee’s own condition?](holdings/federal-courts-immunities-and-remedies.md#did-congress-authorize-an-employee-to-sue-a-covered-state-employer-for-denying-medical-leave-for-the-employees-own-condition) [What constitutional power permits an eligible employee to enforce the self-care remedy directly against the State?](holdings/federal-courts-immunities-and-remedies.md#what-constitutional-power-permits-an-eligible-employee-to-enforce-the-self-care-remedy-directly-against-the-state) [What must Coleman establish once the immunity dismissal is reversed?](holdings/federal-courts-immunities-and-remedies.md#what-must-coleman-establish-once-the-immunity-dismissal-is-reversed).
 
 **Open question:** The own-product theory decides neither trademark appropriation, palming off, trade secrets, false statements about another’s product nor every Lanham Act application. Whether Daniels’s negligence rule governs patent deprivations commands no majority, and Florida Prepaid’s Section 5 holding rests on the Act’s failure to differentiate and states no negligence rule; Florida Prepaid finds no Florida remedy adequate or inadequate, equates no alleged willfulness with a constitutional wrong and reserves Section 5 for a different statute with a more closely demonstrated predicate. Lane resolves Title II’s fit for reasonable access to judicial proceedings and their operative services as stated below; Garrett’s reservation remains for other Title II applications and other ADA titles, each subject to its own fit analysis. Hibbs leaves self-care and other leave entitlements to their own Section 5 analysis. Morrison decides the presented private-assault action, not hypothetical color-of-law applications of §13981, an unpresented severability issue, a new state-action claim or other VAWA provisions. College Savings Bank neither sustains nor rejects a general Article I abrogation power; Florida Prepaid’s Article I ground appears in “Article I enforcement against States in federal court”.
 
@@ -24909,13 +25659,15 @@ A qualifying notice must substantially identify the copyrighted work or represen
 
 Section 512(m) does not permit conditioning safe harbors on affirmative monitoring or searching for facts of infringement, apart from qualifying standard technical measures, or on access/removal forbidden by law. Failure to qualify is not affirmative evidence against an independent noninfringement defense under (l). Under (j), a provider protected from monetary relief still may receive only the permitted forms of injunction: for non-(a) conduct, specified-site access restraint, termination of specified infringing accounts, or other necessary relief addressing specified copyrighted material at a particular online location that is least burdensome among comparably effective measures; for (a) conduct, only termination of specified infringing accounts and reasonable steps blocking a specific identified foreign online location. The court must consider cumulative system burden, likely owner harm, technical feasibility and effectiveness, effects on access to lawful material elsewhere, and comparably effective less burdensome means. Notice and an opportunity to appear are required except evidence-preservation or other orders with no material adverse network effect.
 
-### Finite copyright extensions and the actual expressive burden
+### Copyright extension, restoration and the actual expressive burden
 
-**Governing question:** Constitutional review of legislation extending the duration of existing copyrights.
+**Governing question:** How do the Copyright Clause and the First Amendment govern extensions of subsisting copyrights and restoration of protection for formerly free expression?
 
 **Current rule:** A finite extension may govern existing copyrights if rationally related to promoting progress through the copyright system; limited duration does not make the original expiration date immutable. Systemwide coordination, dissemination and preservation may supply the relationship without proof that added years induced creation of each completed work.
 
 Copyright's idea-expression distinction and fair use do not confer categorical First Amendment immunity. The challenger must identify the provision's actual expressive burden, and the court must assess the retained safeguards against that burden. For an ordinary finite duration extension leaving facts and ideas free, preserving qualifying fair use, and imposing neither compelled expression nor a separately content-selected restriction, those safeguards can suffice without additional heightened review of term policy.
+
+The same systemwide progress inquiry permits Congress to restore protection for the remaining ordinary United States term to eligible original foreign works still protected in their source country that entered the American public domain through national ineligibility, missed formalities or exclusion of pre-February 15, 1972 sound recordings, when restoration rationally advances progress. Prior free availability creates no permanent constitutional bar. For a formerly free expressive use, examine the use the restoration burdens, the actual protection that the idea–expression distinction and fair use leave for that use, and the notice, continued-use period and compensated derivative-work provisions protecting reliance parties. Full performance or reproduction that substitutes for the original market need not be a fair use. The fit between these safeguards and the substantial interest in reciprocal copyright protection sustained §514 on its face. The owner must show an author or rightholder was a national or domiciliary of an eligible country when the work was created. Published works must have appeared first in an eligible country without United States publication in the next 30 days. If eligibility rests solely on the WIPO Performances and Phonograms Treaty, only sound recordings qualify. Reliance protection covers a continuing use begun before source-country eligibility, earlier copies or phonorecords made or acquired by the user, and qualifying successors, assignees or licensees of a covered derivative work or significant assets. For those parties, qualifying Federal Register notice following filing within 24 months of restoration, or effective individual notice, starts a twelve-month period for continuing uses. The earlier effective notice controls. New infringing copies made after notice receive no grace period. A qualifying derivative work prepared before December 8, 1994 for a then-eligible source country, or before a later country became eligible, may continue to be exploited for the restored term upon reasonable compensation. Absent agreement, the district court sets compensation in light of market harm and relative expressive contributions.
 
 **Authority by component:**
 
@@ -24923,9 +25675,13 @@ Copyright's idea-expression distinction and fair use do not confer categorical F
 - Canonical Decision Record `Eldred-v-Ashcroft_merits_2003-01-15.md`, Public Projection / Holdings / II-A. Copyright safeguards do not create categorical First Amendment immunity; 2003-01-15. Seven direct joins.
 - Canonical Decision Record `Eldred-v-Ashcroft_merits_2003-01-15.md`, Public Projection / Holdings / II-B. The actual duration change does not violate the First Amendment; 2003-01-15. Six direct joins.
 
-**Present operation effective:** Eldred, January 15, 2003.
+- Restoration for the unexpired term and review of burdens on formerly free expression: *Golan v. Holder*, January 18, 2012, Parts I–II (seven Justices).
 
-**Exceptions and limits:** Originality, finite duration and genuine fair use remain limits. This supplies no universal scrutiny tier for copyright provisions and does not decide restoration of material already in the public domain.
+**Present operation effective:** *Golan v. Holder*, January 18, 2012.
+
+**Exceptions and limits:** Originality, finite duration and genuine fair use remain limits. No universal scrutiny tier governs copyright provisions. Section 104A grants no further term to a work whose ordinary American term has expired.
+
+**Holdings navigation:** [May Congress restore copyright in an eligible foreign work already in the American public domain?](holdings/constitutional-structure.md#may-congress-restore-copyright-in-an-eligible-foreign-work-already-in-the-american-public-domain) [Does restoring copyrights in eligible foreign works facially violate the speech rights of former users?](holdings/first-amendment.md#does-restoring-copyrights-in-eligible-foreign-works-facially-violate-the-speech-rights-of-former-users).
 
 
 ### Affirmative inducement of resulting copyright infringement
@@ -25244,6 +26000,20 @@ Trial-work services are distinct from substantial gainful activity. The operativ
 
 **Holdings navigation:** [Who must show that defective notice impaired a veteran’s opportunity to substantiate a claim?](holdings/administrative-law.md#who-must-show-that-defective-notice-impaired-a-veterans-opportunity-to-substantiate-a-claim) [How did the notice errors affect Sanders’s service-connection claim and Simmons’s increased-rating claim?](holdings/administrative-law.md#how-did-the-notice-errors-affect-sanderss-service-connection-claim-and-simmonss-increased-rating-claim).
 
+### Establishing a child’s relationship and dependency for survivor benefits
+
+**Governing question:** How does a claimant establish natural-child status and dependency for Title II benefits after an insured parent dies?
+
+**Current rule:** For a natural child claiming Title II survivor benefits, establish child status under 42 U.S.C. §416(h), even if biological parentage and the parents’ marriage are undisputed. Under §416(h)(2)(A), apply the intestacy law of the insured’s domicile at death to determine whether the claimant would take personal property as the insured’s child. A child conceived after death may qualify if that law permits. Section 416(h)(2)(B) separately covers a marriage ceremony that failed because of an undissolved earlier marriage or a defect in the ceremony’s procedure. Under §416(h)(3)(C), a son or daughter may qualify through a predeath written acknowledgment, judicial determination of parentage or parental support order, or by satisfying the Commissioner of parentage and establishing cohabitation with or contribution to the child’s support by the insured at death. Apply §402(d)’s separate entitlement requirements, including dependency. Where §402(d)(3) deems dependency, the child need not separately prove lost support.
+
+**Authority by component:**
+
+- *Astrue v. Capato*, May 21, 2012, Part I (unanimous), statutory routes to natural-child status and separate conditions for benefits.
+
+**Present operation effective:** *Astrue v. Capato*, May 21, 2012.
+
+**Holdings navigation:** [How may a child conceived after the insured’s death establish eligibility for Title II survivor benefits?](holdings/administrative-law.md#how-may-a-child-conceived-after-the-insureds-death-establish-eligibility-for-title-ii-survivor-benefits).
+
 ## Banking and consumer financial law
 
 ### National-bank annuity brokerage and §92 classification
@@ -25395,20 +26165,26 @@ Trial-work services are distinct from substantial gainful activity. The operativ
 
 ### Actual services and purchased-referral compensation
 
-**Governing question:** Whether compensation violates RESPA §2607’s referral prohibition or represents bona fide payment for work.
+**Governing question:** When does compensation for settlement services purchase a referral or constitute an unearned share of a charge under RESPA §2607?
 
 **Current rule:** The adopted HUD inquiry examines actual compensable goods, facilities or services and whether total direct and indirect compensation reasonably relates to their value. No, nominal or duplicative work supplies no compensable service, and the underlying loan is not itself a good furnished by the broker. Dollar-by-dollar service allocation, benefits only to one side and a fixed service count are not universal requirements. Neither legitimate work nor reasonable total pay cleanses a payment actually purchasing a referral; referral value cannot count as lawful service value.
 
 A rate-sheet premium and missing itemized linkage alone do not conclusively establish a purchased referral. Class certification requires actual common proof of the statutory elements and a workable treatment of material differences in services, compensation and defenses; individual issues do not categorically prohibit a class.
+
+Under RESPA §8(b), distinguish the original charge for a settlement service in a federally related mortgage loan from a later division of that charge. A borrower seeking damages must establish that one person gave another a share and that the recipient earned no such share through services actually performed. Section 8(b) requires no referral agreement. A provider’s retention of an entire charge, even for unperformed work, supplies no division. HUD’s interpretive authority cannot dispense with that exchange.
 
 **Authority by component:**
 
 - Canonical Decision Record `Heimmermann-v-First-Union-Mortgage-Corp_merits_2003-06-16.md`, Public Projection / Holdings / Part I. This official interpretation exercises the statutory assignment; 2003-06-16. Eight direct joins sustain the delegated two-part inquiry.
 - Canonical Decision Record `Heimmermann-v-First-Union-Mortgage-Corp_merits_2003-06-16.md`, Public Projection / Holdings / Part III. Independent statutory construction requires vacatur of this certification; 2003-06-16. All nine join the independent statutory and common-proof rule.
 
-**Present operation effective:** Heimmermann, June 16, 2003.
+- Division of a charge and unearned share under §8(b), distinct from §§8(a) and 8(c)(2): *Freeman v. Quicken Loans, Inc.*, May 24, 2012, unanimous opinion.
+
+**Present operation effective:** *Freeman v. Quicken Loans, Inc.*, May 24, 2012.
 
 **Effective transition:** The 2001 official interpretation may be used for the earlier transactions because it explains the existing 1999 service-and-value structure. This does not create retrospective legislative obligations or general agency power to displace a binding judicial construction of statutory text.
+
+**Holdings navigation:** [May HUD’s policy statement extend § 8(b) to a charge retained entirely by one settlement-service provider?](holdings/administrative-law.md#may-huds-policy-statement-extend--8b-to-a-charge-retained-entirely-by-one-settlement-service-provider) [Does § 8(b) of the Real Estate Settlement Procedures Act reach an allegedly unearned charge retained entirely by one provider?](holdings/business-and-commercial-law.md#does--8b-of-the-real-estate-settlement-procedures-act-reach-an-allegedly-unearned-charge-retained-entirely-by-one-provider).
 
 
 ### Knowing or reckless breach of a consumer-reporting duty
@@ -25483,6 +26259,8 @@ An arbitration agreement an employee must sign to take the job is part of the ex
 
 FAA §2 preserves an ordinarily applicable state defense when a class waiver would in practice shield systematic small losses from redress and the State applies the same defense to an equivalent waiver in court. Examine the particular terms and circumstances, including whether an adhesion agreement covers foreseeably small claims and the claimant alleges a deliberate scheme imposing such losses on many people. Procedures that reward consumers who recognize and pursue individual claims do not necessarily remove the practical shield. If the defense invalidates the waiver, follow the agreement’s severability terms. A nonseverable invalid waiver coupled with a prohibition of class arbitration leaves the parties in court. Section 4 supplies no authority to compel class arbitration without agreement.
 
+For a federal statutory claim covered by a valid agreement, ask whether Congress required a judicial forum. The Credit Repair Organizations Act’s required notice of a right to sue and prohibition on waiver preserve the notice, the claim and the statutory relief. They do not require initial adjudication by a court where the consumer can obtain the full relief in arbitration. Enforce the agreement subject to generally applicable contract defenses.
+
 **Authority by component:**
 
 - Section 2 continues to govern covered agreements in state court: Section 2 continues to govern covered agreements in state court, 1995-01-18. Justice Breyer's Opinion of the Court, joined by Chief Justice Stone-Zsela and Justices Stevens, O'Connor, Kennedy, Souter and Ginsburg. Seven of nine participating Justices directly adopt this proposition and explanation. Justices Scalia and Thomas would affirm on the state-court ground and do not reach the alternative commerce questions.
@@ -25494,11 +26272,13 @@ FAA §2 preserves an ordinarily applicable state defense when a class waiver wou
 
 - Evenhanded contract defense to a practically exculpatory class waiver and the effect of nonseverability — *AT&T Mobility LLC v. Concepcion*, April 27, 2011.
 
-**Present operation effective:** *AT&T Mobility LLC v. Concepcion*, April 27, 2011.
+- *CompuCredit Corp. v. Greenwood*, January 10, 2012, six-Justice holding on the statutory disclosure, nonwaiver provision and enforcement under FAA §2.
+
+**Present operation effective:** *CompuCredit Corp. v. Greenwood*, January 10, 2012.
 
 **Exceptions and limits:** Remote interstate history alone is not declared conclusive and the outer constitutional ceiling is reserved. Formation, consent, fraud, duress, unconscionability, severability and other ordinary contract questions retain their actual requirements and preservation limits; coverage alone orders no universal party-by-party arbitration.
 
-**Holdings navigation:** [Section 2 continues to govern covered agreements in state court](holdings/business-and-commercial-law.md#section-2-continues-to-govern-covered-agreements-in-state-court); [Coverage turns on actual commerce within Congress's power](holdings/business-and-commercial-law.md#coverage-turns-on-actual-commerce-within-congresss-power). [Circuit City Stores, Inc. v. Adams, 532 U.S. 105 — Employment contracts and the Federal Arbitration Act exclusion](holdings/business-and-commercial-law.md#circuit-city-stores-inc-v-adams-532-us-105). [Rent-A-Center, West, Inc. v. Jackson — Does the FAA cover a separate arbitration and delegation form that an employee had to sign to obtain the job?](holdings/labor-and-employment.md#does-the-faa-cover-a-separate-arbitration-and-delegation-form-that-an-employee-had-to-sign-to-obtain-the-job). [Rent-A-Center, West, Inc. v. Jackson — What must the district court do with the employer's motion and Jackson's §1981 action?](holdings/labor-and-employment.md#what-must-the-district-court-do-with-the-employers-motion-and-jacksons-1981-action). [Whether FAA §2 displaces California’s contract defense to this consumer class waiver](holdings/business-and-commercial-law.md#whether-faa-2-displaces-californias-contract-defense-to-this-consumer-class-waiver) [Whether either individual or class arbitration may be compelled after the nonseverable waiver fails](holdings/business-and-commercial-law.md#whether-either-individual-or-class-arbitration-may-be-compelled-after-the-nonseverable-waiver-fails).
+**Holdings navigation:** [Section 2 continues to govern covered agreements in state court](holdings/business-and-commercial-law.md#section-2-continues-to-govern-covered-agreements-in-state-court); [Coverage turns on actual commerce within Congress's power](holdings/business-and-commercial-law.md#coverage-turns-on-actual-commerce-within-congresss-power). [Circuit City Stores, Inc. v. Adams, 532 U.S. 105 — Employment contracts and the Federal Arbitration Act exclusion](holdings/business-and-commercial-law.md#circuit-city-stores-inc-v-adams-532-us-105). [Rent-A-Center, West, Inc. v. Jackson — Does the FAA cover a separate arbitration and delegation form that an employee had to sign to obtain the job?](holdings/labor-and-employment.md#does-the-faa-cover-a-separate-arbitration-and-delegation-form-that-an-employee-had-to-sign-to-obtain-the-job). [Rent-A-Center, West, Inc. v. Jackson — What must the district court do with the employer's motion and Jackson's §1981 action?](holdings/labor-and-employment.md#what-must-the-district-court-do-with-the-employers-motion-and-jacksons-1981-action). [Whether FAA §2 displaces California’s contract defense to this consumer class waiver](holdings/business-and-commercial-law.md#whether-faa-2-displaces-californias-contract-defense-to-this-consumer-class-waiver) [Whether either individual or class arbitration may be compelled after the nonseverable waiver fails](holdings/business-and-commercial-law.md#whether-either-individual-or-class-arbitration-may-be-compelled-after-the-nonseverable-waiver-fails). [Whether CROA’s required disclosure of a right to sue and its nonwaiver provision preclude arbitration](holdings/business-and-commercial-law.md#whether-croas-required-disclosure-of-a-right-to-sue-and-its-nonwaiver-provision-preclude-arbitration).
 
 **Open question:** Circuit City does not classify independent contractors or adjudicate an independent state-law enforcement basis. Gilmer’s securities-registration agreement remains distinct from a contract of employment.
 
@@ -25528,6 +26308,8 @@ Entrusting the panel with deciding class authorization does not confer that auth
 
 In a labor-contract suit under LMRA §301, the court resolves a dispute over when the parties assented if that date determines whether they agreed to submit the grievance. An independently established agreement can delegate the formation-date question. The presumption favoring arbitration concerns the reach of an existing promise. It supplies neither assent nor a date of assent.
 
+When a complaint asserts several rights, identify the holder of each right under governing law, then decide whether the agreement binds that holder and covers the claim. An investor asserting a fund’s right takes it subject to the fund’s agreement. Ownership of an interest in the fund does not alone bind the investor’s personal claims. On a proper demand, the court must refer each covered count even if an uncovered count continues in court.
+
 **Authority by component:**
 
 - Antecedent assent and delegation: Antecedent assent and delegation, 1995-05-22. Breyer's Opinion of the Court, Part I; Stone-Zsela, Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer on the antecedent-assent rule and application; Stevens, O'Connor, Scalia, Kennedy, Souter, Thomas, Ginsburg and Breyer alone on the additional conditional actual-delegation review rule (Stone-Zsela reserves that proposition) directly join this proposition.
@@ -25548,30 +26330,38 @@ In a labor-contract suit under LMRA §301, the court resolves a dispute over whe
 
 - Formation date as a judicial question under §301 unless independently submitted (Part I) — *Granite Rock Co. v. International Brotherhood of Teamsters*, June 24, 2010.
 
-**Present operation effective:** *Granite Rock Co. v. International Brotherhood of Teamsters*, June 24, 2010, for labor-contract formation disputes.
+- Ownership and coverage of each claim in a mixed complaint: *KPMG LLP v. Cocchi*, November 7, 2011, unanimous per curiam opinion.
 
-**Earlier component dates:** Bazzle, June 23, 2003, for class-procedure allocation and review; Specht, March 31, 2003, for the formation and trial components; Howsam, December 10, 2002, for procedural time conditions; First Options retains its antecedent-assent rule.
+**Present operation effective:** *KPMG LLP v. Cocchi*, November 7, 2011.
 
-**Holdings navigation:** [Antecedent assent and delegation](holdings/business-and-commercial-law.md#antecedent-assent-and-delegation); [Ordinary appellate review](holdings/business-and-commercial-law.md#ordinary-appellate-review). [Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440](holdings/business-and-commercial-law.md#buckeye-check-cashing-inc-v-cardegna-546-us-440), [Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below)](holdings/business-and-commercial-law.md#sarhank-group-v-oracle-corp-404-f3d-657-judgment-below). [Preston — initial decision on a whole-contract defense](holdings/business-and-commercial-law.md#may-a-state-send-a-whole-contract-licensing-defense-to-an-administrative-officer-before-the-agreed-arbitration). [When may a nonsignatory enforce a written arbitration agreement through a stay of trial?](holdings/business-and-commercial-law.md#when-may-a-nonsignatory-enforce-a-written-arbitration-agreement-through-a-stay-of-trial). [Stolt-Nielsen S.A. v. AnimalFeeds International Corp. — Does delegating the class-procedure question authorize class proceedings?](holdings/business-and-commercial-law.md#does-delegating-the-class-procedure-question-authorize-class-proceedings). [Stolt-Nielsen S.A. v. AnimalFeeds International Corp. — When does a class-authorization award exceed the panel’s powers under 9 U.S.C. §10(a)(4)?](holdings/business-and-commercial-law.md#when-does-a-class-authorization-award-exceed-the-panels-powers-under-9-usc-10a4). [Granite Rock Co. v. International Brotherhood of Teamsters — Who decides when the Local agreed to arbitrate a strike grievance that depends on the ratification date?](holdings/labor-and-employment.md#who-decides-when-the-local-agreed-to-arbitrate-a-strike-grievance-that-depends-on-the-ratification-date).
+**Earlier component dates:** *Granite Rock Co. v. International Brotherhood of Teamsters*, June 24, 2010, for labor-contract formation disputes. Bazzle, June 23, 2003, for class-procedure allocation and review; Specht, March 31, 2003, for the formation and trial components; Howsam, December 10, 2002, for procedural time conditions; First Options retains its antecedent-assent rule.
+
+**Holdings navigation:** [Antecedent assent and delegation](holdings/business-and-commercial-law.md#antecedent-assent-and-delegation); [Ordinary appellate review](holdings/business-and-commercial-law.md#ordinary-appellate-review). [Buckeye Check Cashing, Inc. v. Cardegna, 546 U.S. 440](holdings/business-and-commercial-law.md#buckeye-check-cashing-inc-v-cardegna-546-us-440), [Sarhank Group v. Oracle Corp., 404 F.3d 657 (judgment below)](holdings/business-and-commercial-law.md#sarhank-group-v-oracle-corp-404-f3d-657-judgment-below). [Preston — initial decision on a whole-contract defense](holdings/business-and-commercial-law.md#may-a-state-send-a-whole-contract-licensing-defense-to-an-administrative-officer-before-the-agreed-arbitration). [When may a nonsignatory enforce a written arbitration agreement through a stay of trial?](holdings/business-and-commercial-law.md#when-may-a-nonsignatory-enforce-a-written-arbitration-agreement-through-a-stay-of-trial). [Stolt-Nielsen S.A. v. AnimalFeeds International Corp. — Does delegating the class-procedure question authorize class proceedings?](holdings/business-and-commercial-law.md#does-delegating-the-class-procedure-question-authorize-class-proceedings). [Stolt-Nielsen S.A. v. AnimalFeeds International Corp. — When does a class-authorization award exceed the panel’s powers under 9 U.S.C. §10(a)(4)?](holdings/business-and-commercial-law.md#when-does-a-class-authorization-award-exceed-the-panels-powers-under-9-usc-10a4). [Granite Rock Co. v. International Brotherhood of Teamsters — Who decides when the Local agreed to arbitrate a strike grievance that depends on the ratification date?](holdings/labor-and-employment.md#who-decides-when-the-local-agreed-to-arbitrate-a-strike-grievance-that-depends-on-the-ratification-date). [Must a court decide arbitrability count by count when investors assert both personal rights and rights that may belong to their funds?](holdings/business-and-commercial-law.md#must-a-court-decide-arbitrability-count-by-count-when-investors-assert-both-personal-rights-and-rights-that-may-belong-to-their-funds).
 
 
 
-### Foreign cargo arbitration and nonwaivable COGSA protection
+### Foreign arbitration and prospective loss of nonwaivable maritime protections
 
-**Governing question:** Interaction of a foreign arbitration clause with COGSA §3(8).
+**Governing question:** When does a foreign arbitration clause threaten loss of a nonwaivable maritime protection, and at what stage can the court address the loss?
 
 **Current rule:** A foreign arbitration clause is not invalid under COGSA §3(8) merely because it increases inconvenience or enforcement expense. The FAA and COGSA operate together; nonwaivable cargo protections cannot be overridden by agreement. Where the record does not establish prospective diminution of those protections, the court retains the underlying action during arbitration so a concrete statutory-waiver objection can be considered through remedial authority lawfully available at enforcement.
+
+At referral under Article II(3) of the New York Convention, a seaman resisting a mandatory choice of foreign forum and governing law must establish that an otherwise applicable, nonwaivable federal protection would necessarily be lost in the chosen forum and that no effective later remedy is legally available. Resolve a concrete dispute about the effect of those choices before referral when necessary to decide the objection. Different legal terminology, a different measure of damages or speculative loss is insufficient. If loss is unproved, refer. If proved, determine severability under governing law and enforce any valid remainder that actually preserves the right. An inseverable waiver defeats compulsion. The court cannot write a new governing-law term.
+
+Article V permits objections at recognition and supplies no independent preaward public-policy defense. Retaining the removed action during arbitration on the district court’s own docket authority preserves only whatever later proceeding is otherwise authorized. A losing claimant has no automatic domestic avenue for review of the foreign award. The mandatory FAA §3 stay depends on an application meeting its terms.
 
 **Authority by component:**
 
 - Foreign arbitration costs and COGSA nonwaiver: Foreign arbitration costs and COGSA nonwaiver, 1995-06-19. Kennedy’s Opinion of the Court, joined by Stone-Zsela, O’Connor, Scalia, Souter, Thomas and Ginsburg; seven participating Justices adopt this statutory coexistence ground.
 - Retained jurisdiction and a concrete statutory-waiver objection: Retained jurisdiction and a concrete statutory-waiver objection, 1995-06-19. Kennedy’s Opinion of the Court; the same seven Justices support the retained-jurisdiction rule and remand.
 
-**Present operation effective:** 1995-06-19; the component authorities identified above.
+- At referral, actual prospective waiver in an international seaman’s agreement and limits on retained jurisdiction (Parts II and IV, eight Justices); factfinding and severability (Part III, six Justices); separate Convention stages (unanimous Part I): *Lindo v. NCL (Bahamas)*, November 25, 2011.
+
+**Present operation effective:** *Lindo v. NCL (Bahamas)*, November 25, 2011.
 
 **Exceptions and limits:** A stay authorizes no prospective substantive waiver and guarantees no plenary review of arbitral merits. Cargo liability and the eventual award remain separate.
 
-**Holdings navigation:** [Foreign arbitration costs and COGSA nonwaiver](holdings/maritime-law.md#foreign-arbitration-costs-and-cogsa-nonwaiver); [Retained jurisdiction and a concrete statutory-waiver objection](holdings/maritime-law.md#retained-jurisdiction-and-a-concrete-statutory-waiver-objection).
+**Holdings navigation:** [Foreign arbitration costs and COGSA nonwaiver](holdings/maritime-law.md#foreign-arbitration-costs-and-cogsa-nonwaiver); [Retained jurisdiction and a concrete statutory-waiver objection](holdings/maritime-law.md#retained-jurisdiction-and-a-concrete-statutory-waiver-objection). [May the court review a final dismissal accompanying a Convention referral and hear the objection to enforcement?](holdings/federal-courts.md#may-the-court-review-a-final-dismissal-accompanying-a-convention-referral-and-hear-the-objection-to-enforcement) [Must the removed Jones Act action remain pending if arbitration proceeds in Nicaragua?](holdings/federal-courts.md#must-the-removed-jones-act-action-remain-pending-if-arbitration-proceeds-in-nicaragua) [When may a seaman resist referral because the chosen forum and law would extinguish a federal right?](holdings/maritime-law.md#when-may-a-seaman-resist-referral-because-the-chosen-forum-and-law-would-extinguish-a-federal-right) [Did the conflicting evidence on Bahamian law require findings before referral, and what follows from those findings?](holdings/maritime-law.md#did-the-conflicting-evidence-on-bahamian-law-require-findings-before-referral-and-what-follows-from-those-findings).
 
 ### Clear collective waiver of a statutory discrimination forum
 
@@ -25642,7 +26432,7 @@ The FAA employment-contract exclusion forecloses a stay or order under §§3 and
 
 **Open question:** The decision does not determine the validity of an established waiver of an essential statutory remedy or supply plenary merits review.
 
-**Related current rules:** Prohibitive arbitral costs and effective statutory access governs proved financial barriers; Foreign cargo arbitration and nonwaivable COGSA protection governs its separate nonwaiver and retained-action setting.
+**Related current rules:** Prohibitive arbitral costs and effective statutory access governs proved financial barriers; Foreign arbitration and prospective loss of nonwaivable maritime protections governs its separate nonwaiver and retained-action setting.
 
 
 ### Foreign anti-suit relief protecting domestic award enforcement
@@ -25875,13 +26665,15 @@ A distinct public-disclosure limit applies when the specification expressly iden
 
 **Holdings navigation:** [Pfaff v. Wells Electronics, Inc. — Commercial offer and readiness for patenting](holdings/business-and-commercial-law.md#commercial-offer-and-readiness-for-patenting-1).
 
-### Mathematical applications and commercial use under patent §101
+### Patent eligibility of claims applying abstract ideas and natural relationships
 
-**Governing question:** When does a mathematical or commercial method, including a method performed with a machine, claim a patent-eligible application?
+**Governing question:** When do the limitations of a claimed process apply a mathematical idea or natural relationship in a patent-eligible way?
 
 **Current rule:** An otherwise eligible invention is not excluded merely because its use is commercial or concerns financial administration. Conversely, a mathematical calculation does not become eligible solely because it produces a useful financial result, is confined to a named business arrangement or is expressed as a programmed machine. The complete claimed combination must supply a patentable application rather than the calculation with ordinary implementation. All material limitations remain in the whole-claim inquiry; §112, paragraph 6, means-plus-function limitations include corresponding disclosed structure and equivalents. Mathematics and computer use do not themselves establish ineligibility.
 
 For a claimed process under §§100(b) and 101, ask what the steps together accomplish beyond stating or ordinarily carrying out the principle. A tie to a particular machine or transformation of an article into a different state or thing is a significant clue to a distinct application. Neither is indispensable. Laws of nature, physical phenomena and abstract ideas remain outside the statutory categories. Restricting an abstract principle to one market or expressing it in a formula does not supply an implementing operation.
+
+For a process based on a natural relationship, examine the limitations both separately and as a combination. Conventional observation followed by an instruction about what the result signifies does not claim an eligible application. Restricting the audience, specifying a numerical threshold or using a familiar physical measurement does not by itself supply one. Familiar steps can qualify in a combination that puts the relationship to work in a distinct operation. Assess an actual treatment step or improved measurement method by what the claim requires. Novelty, nonobviousness and disclosure remain separate inquiries.
 
 **Authority by component:**
 
@@ -25889,11 +26681,13 @@ For a claimed process under §§100(b) and 101, ask what the steps together acco
 
 - Machine-or-transformation clue and distinct implementation of an abstract idea: *Bilski v. Kappos*, June 28, 2010, both holdings.
 
-**Present operation effective:** *Bilski v. Kappos*, June 28, 2010, for the process inquiry.
+- *Mayo Collaborative Services v. Prometheus Laboratories*, March 20, 2012, unanimous Court. Application of a natural relationship under §101 and the whole-claim inquiry.
+
+**Present operation effective:** *Mayo Collaborative Services v. Prometheus Laboratories*, March 20, 2012.
 
 **Exceptions and limits:** No universal physical-transformation requirement, independent noncomputer-contribution test or rule that every program is abstract is adopted. Novelty, nonobviousness, disclosure and infringement remain separate requirements.
 
-**Holdings navigation:** [State Street Bank & Trust Co. v. Signature Financial Group, Inc. — Part I-A — Business use supplies no separate exclusion](holdings/business-and-commercial-law.md#part-i-a--business-use-supplies-no-separate-exclusion-1); [State Street Bank & Trust Co. v. Signature Financial Group, Inc. — Part I-B — Useful financial output is insufficient; the actual whole claim controls](holdings/business-and-commercial-law.md#part-i-b--useful-financial-output-is-insufficient-the-actual-whole-claim-controls). [Bilski v. Kappos — Is a particular machine or a physical transformation indispensable to eligibility for a process patent?](holdings/business-and-commercial-law.md#is-a-particular-machine-or-a-physical-transformation-indispensable-to-eligibility-for-a-process-patent). [Bilski v. Kappos — Do offsetting transactions, a formula describing them or a commodity-market restriction make these hedging claims eligible?](holdings/business-and-commercial-law.md#do-offsetting-transactions-a-formula-describing-them-or-a-commodity-market-restriction-make-these-hedging-claims-eligible).
+**Holdings navigation:** [State Street Bank & Trust Co. v. Signature Financial Group, Inc. — Part I-A — Business use supplies no separate exclusion](holdings/business-and-commercial-law.md#part-i-a--business-use-supplies-no-separate-exclusion-1); [State Street Bank & Trust Co. v. Signature Financial Group, Inc. — Part I-B — Useful financial output is insufficient; the actual whole claim controls](holdings/business-and-commercial-law.md#part-i-b--useful-financial-output-is-insufficient-the-actual-whole-claim-controls). [Bilski v. Kappos — Is a particular machine or a physical transformation indispensable to eligibility for a process patent?](holdings/business-and-commercial-law.md#is-a-particular-machine-or-a-physical-transformation-indispensable-to-eligibility-for-a-process-patent). [Bilski v. Kappos — Do offsetting transactions, a formula describing them or a commodity-market restriction make these hedging claims eligible?](holdings/business-and-commercial-law.md#do-offsetting-transactions-a-formula-describing-them-or-a-commodity-market-restriction-make-these-hedging-claims-eligible). [Do conventional drug administration or testing and a statement of what a metabolite level means claim an eligible process?](holdings/business-and-commercial-law.md#do-conventional-drug-administration-or-testing-and-a-statement-of-what-a-metabolite-level-means-claim-an-eligible-process).
 
 ### APA review of PTO factual findings
 
@@ -26030,6 +26824,34 @@ Failed candidates and results never ultimately submitted can qualify on the same
 **Present operation effective:** *Microsoft Corp. v. i4i Limited Partnership*, June 9, 2011.
 
 **Holdings navigation:** [What burden applies to disputed facts underlying invalidity, including those the examiner did not consider?](holdings/business-and-commercial-law.md#what-burden-applies-to-disputed-facts-underlying-invalidity-including-those-the-examiner-did-not-consider) [How may the factfinder weigh previously unseen evidence, and what instruction did Microsoft preserve?](holdings/business-and-commercial-law.md#how-may-the-factfinder-weigh-previously-unseen-evidence-and-what-instruction-did-microsoft-preserve).
+
+### New evidence and independent findings in a civil action for a patent
+
+**Governing question:** How must the district court address proof first offered in a civil action under 35 U.S.C. §145 on an issue the applicant presented to the Patent and Trademark Office?
+
+**Current rule:** Apply the ordinary federal rules of evidence and civil procedure. The applicant’s ability to have presented the evidence during examination does not independently justify exclusion. Identify each disputed material fact affected by admissible new proof and decide it independently on the agency record and the new evidence together. The court may weigh the Office’s technical assessment and the opportunity and explanation for presenting proof late. Findings challenged on the original record alone receive the applicable APA review. A direct §141 appeal proceeds on the administrative record.
+
+**Authority by component:**
+
+- Admission and weight of new evidence, independent findings on the combined proof and review of unchanged findings: *Kappos v. Hyatt*, April 18, 2012, unanimous opinion.
+
+**Present operation effective:** *Kappos v. Hyatt*, April 18, 2012.
+
+**Holdings navigation:** [May a patent applicant introduce previously available evidence in a civil action against the Director under 35 U.S.C. §145?](holdings/administrative-law.md#may-a-patent-applicant-introduce-previously-available-evidence-in-a-civil-action-against-the-director-under-35-usc-145) [How does the district judge decide facts when new evidence supplements the patent record?](holdings/administrative-law.md#how-does-the-district-judge-decide-facts-when-new-evidence-supplements-the-patent-record).
+
+### A counterclaim to correct overbroad patent-use information
+
+**Governing question:** When may an infringement defendant require the holder of an approved application to correct its description of patented uses?
+
+**Current rule:** Under 21 U.S.C. §355(j)(5)(C)(ii)(I), an applicant sued for infringement may counterclaim against the holder of the approved application when that holder’s required description wrongly claims an approved method the applicant seeks to market and blocks a proposed label omitting the patented use under §355(j)(2)(A)(viii). The description submitted under FDA regulations is patent information subject to correction. A valid patent on another approved method does not defeat the counterclaim. Order correction to the extent of the excess, preserving accurate coverage. FDA decides whether the resulting label and application qualify for approval.
+
+**Authority by component:**
+
+- *Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk A/S*, April 17, 2012, both unanimous holdings on correctable patent information and the scope of the counterclaim.
+
+**Present operation effective:** *Caraco Pharmaceutical Laboratories, Ltd. v. Novo Nordisk A/S*, April 17, 2012.
+
+**Holdings navigation:** [Is a brand manufacturer’s description of a patented use information subject to correction under the Hatch-Waxman Act?](holdings/business-and-commercial-law.md#is-a-brand-manufacturers-description-of-a-patented-use-information-subject-to-correction-under-the-hatch-waxman-act) [When may a generic applicant obtain correction of a code for a patent that covers one of several approved uses?](holdings/business-and-commercial-law.md#when-may-a-generic-applicant-obtain-correction-of-a-code-for-a-patent-that-covers-one-of-several-approved-uses).
 
 ## Family relationships
 
@@ -26223,6 +27045,16 @@ When a state or municipal restriction makes authorization to keep an ordinary op
 
 Section 922(g)(9) substantially burdens protected private possession of an ordinary firearm. On a challenge by a person still on probation following a recent repeat qualifying domestic-violence conviction, the interest in preventing a renewed assault from becoming lethal and the demonstrated fit between that risk and restricting ready access satisfy intermediate scrutiny. On those facts the Constitution does not require a separate present-danger finding or a hunting exception. Repetition and supervision establish the fit in this setting. Neither is an element of the statute. Continued disarmament following supervision and a long period of rehabilitation remains open.
 
+Ordinary defensive bearing of a handgun can be protected outside the home. A defendant prosecuted for carrying without a permit may challenge the application requirement. A State may enforce a reasonable application requirement against one who bypassed an available route and shows no denial, categorical exclusion, futility or comparable practical barrier. An applicant need not perform a useless act. If a special-danger condition in practice denies ordinarily qualified people any meaningful lawful means of carrying for ordinary self-defense, strict scrutiny applies. Examine actual eligibility, reasons for denials and effectiveness of review. The text of the condition by itself does not establish that practical exclusion.
+
+A defendant charged under §922(g)(1) may contest continued disarmament in the prosecution itself. A qualifying conviction supplies an adjudicated danger predicate. The defendant must identify concrete distinguishing circumstances, which may include the nature and remoteness of a nonviolent offense, rehabilitation and sustained lawful conduct. The Government must justify the substantial relation of continued disarmament to public safety and prove the statutory elements beyond a reasonable doubt. Evidence of subsequent dangerous conduct can establish that relation, including for firearms kept at home.
+
+Under §922(g)(3)’s unlawful-user branch the prosecution must show a pattern recent and regular enough to cover the time of firearm possession. Neither addiction nor consumption at the instant of possession is required. A remote use or bare history of arrests alone is insufficient. The disability ends when current unlawful use ends. On the facts in Yancey, daily marijuana use and actual concurrent possession of marijuana and a loaded handgun supply the public-safety fit under intermediate scrutiny without proof of a particular episode of intoxication while armed.
+
+A defensive handgun kept in a vehicle on public recreational land can fall within the right. Sleeping temporarily in a parked vehicle does not by itself invoke the categorical protection of a home. For a substantial site-specific restriction on immediate defensive use, examine the activities at the site, the particular safety risk and the lawful means of use or transport that remain. Permission to transport an unloaded arm preserves movement but does not provide immediate defense. An adequately supported site-based justification need not include a separate finding of personal dangerousness.
+
+When training is a condition of lawful home handgun possession, assess the training requirement together with the restrictions on access. Residents must retain a reasonably accessible lawful opportunity to train and maintain proficiency. Distance, cost, transportation, hours and access to continuing practice bear on actual availability. A municipal boundary alone does not decide it. A severe interference requires a compelling justification fitted to that burden, accounting for narrower effective safety or siting rules. If a successor scheme replaces the challenged ban, an interim order requires current evidence that its combined restrictions cause or credibly threaten substantially the same exclusion, along with all four preliminary-injunction predicates. Tailor relief to the barriers actually preventing access.
+
 **Exceptions and limits:** The home boundary protects a meaningful core; it does not grant immunity to every weapon, person or use. Necessary ammunition and transportation receive protection as incidents of protected keeping or bearing, not through coverage of every item or transport method. That boundary, the graduated standard and the application to particular facts perform different functions.
 
 **Application to particular persons:** The qualifying domestic-violence disability is a substantial regulation of particular persons under Wright's Core-Preservation Review and satisfies intermediate scrutiny on the developed official-use challenge. Keeping and bearing remain covered at Stage 1; at Stage 2, preventing armed recurrence is an important objective, the adjudicated violent-conduct predicate and conviction safeguards substantially connect the restriction to that objective, and the defined eligibility and relief limits constrain its burden; the personal right does not compel an official-use exception.
@@ -26264,13 +27096,19 @@ An otherwise qualified person may keep an ordinary handgun at home for lawful de
 
 - Intermediate scrutiny of private firearm possession during probation following repeated qualifying domestic violence — *Skoien v. United States*, April 4, 2011.
 
-**Present operation effective:** *Skoien v. United States*, April 4, 2011.
+- *Williams v. Maryland*, May 29, 2012, Part I (unanimous) on the criminal defense, Part II (seven Justices) on public defensive bearing, Part III (five) on effective exclusion.
+- *United States v. Barton*, June 21, 2012, both unanimous holdings, a felony disability and the defendant’s as-applied challenge.
+- *United States v. Yancey*, June 25, 2012, Part I (unanimous) on ongoing unlawful use, Part II (six Justices) on the as-applied fit and duration.
+- *United States v. Masciandaro*, June 26, 2012, Part II (seven Justices) on coverage in a vehicle and Part III (unanimous) on site-specific fit.
+- *Ezell v. City of Chicago*, August 11, 2012. All nine join the training-access holding. Seven join the severe-burden and likely-success holding concerning the former regime. Eight join the current-injury and tailored interim-remedy holding.
 
-**Open question:** Effectively eliminating all lawful public carry illustrates a core burden. The Court has not decided the validity of a particular public-carry law. Public-carry licensing, safety instruction, examinations, demonstrated proficiency, refresher training and recertification, including their classification and justification, are expressly reserved. No universal numerical rule, militia exclusion, military-weapon immunity or comprehensive prohibited-arms list is adopted.
+**Present operation effective:** *Ezell v. City of Chicago*, August 11, 2012.
+
+**Open question:** The validity of a particular special-need criterion depends on evidence of its practical operation. The Court has decided the access required when training is mandatory. It has not prescribed a general testing, refresher-training or recertification regime. No universal numerical rule, militia exclusion, military-weapon immunity or comprehensive prohibited-arms list is adopted.
 
 The tier and ultimate arms validity of Wright's machinegun restriction remain undecided. Hiley does not adjudicate the abandoned arms claim or its private-possession application; Wright and Fraternal Order of Police govern preserved arms challenges.
 
-**Holdings navigation:** [United States v. Wright — Core-Preservation Review](holdings/civil-rights.md#core-preservation-review-governs-restrictions-on-the-personal-arms-right); [Wright — Both-stage remand](holdings/civil-rights.md#the-machinegun-count-affirmance-requires-both-stages-in-the-first-instance); [Fraternal Order of Police — Conduct-based disability and official-use exclusion](holdings/civil-rights.md#core-preservation-review-permits-this-conduct-based-disability-and-official-use-exclusion); [Hiley — Preserved claims](holdings/federal-courts-justiciability.md#personal-arms-protection-does-not-revive-abandoned-claims). [United States v. Napier — Personal arms and civil domestic-violence orders](holdings/civil-rights.md#united-states-v-napier). [Heller — ordinary handguns at home](holdings/civil-rights.md#may-the-district-deny-registration-for-home-defense-to-an-entire-class-of-ordinary-handguns). [Heller — functional home possession](holdings/civil-rights.md#may-a-storage-requirement-keep-a-lawfully-possessed-firearm-continuously-inoperable-for-home-defense). [McDonald v. City of Chicago — May Chicago prevent qualified residents from keeping an ordinary working handgun at home for lawful defense?](holdings/civil-rights.md#may-chicago-prevent-qualified-residents-from-keeping-an-ordinary-working-handgun-at-home-for-lawful-defense). [McDonald v. City of Chicago — What relief must the lower courts provide on the Chicago residents’ home-possession claims?](holdings/federal-courts-immunities-and-remedies.md#what-relief-must-the-lower-courts-provide-on-the-chicago-residents-home-possession-claims). [Whether §922(g)(9) may prohibit private shotgun possession during probation following two qualifying domestic-violence convictions](holdings/civil-rights.md#whether-922g9-may-prohibit-private-shotgun-possession-during-probation-following-two-qualifying-domestic-violence-convictions).
+**Holdings navigation:** [United States v. Wright — Core-Preservation Review](holdings/civil-rights.md#core-preservation-review-governs-restrictions-on-the-personal-arms-right); [Wright — Both-stage remand](holdings/civil-rights.md#the-machinegun-count-affirmance-requires-both-stages-in-the-first-instance); [Fraternal Order of Police — Conduct-based disability and official-use exclusion](holdings/civil-rights.md#core-preservation-review-permits-this-conduct-based-disability-and-official-use-exclusion); [Hiley — Preserved claims](holdings/federal-courts-justiciability.md#personal-arms-protection-does-not-revive-abandoned-claims). [United States v. Napier — Personal arms and civil domestic-violence orders](holdings/civil-rights.md#united-states-v-napier). [Heller — ordinary handguns at home](holdings/civil-rights.md#may-the-district-deny-registration-for-home-defense-to-an-entire-class-of-ordinary-handguns). [Heller — functional home possession](holdings/civil-rights.md#may-a-storage-requirement-keep-a-lawfully-possessed-firearm-continuously-inoperable-for-home-defense). [McDonald v. City of Chicago — May Chicago prevent qualified residents from keeping an ordinary working handgun at home for lawful defense?](holdings/civil-rights.md#may-chicago-prevent-qualified-residents-from-keeping-an-ordinary-working-handgun-at-home-for-lawful-defense). [McDonald v. City of Chicago — What relief must the lower courts provide on the Chicago residents’ home-possession claims?](holdings/federal-courts-immunities-and-remedies.md#what-relief-must-the-lower-courts-provide-on-the-chicago-residents-home-possession-claims). [Whether §922(g)(9) may prohibit private shotgun possession during probation following two qualifying domestic-violence convictions](holdings/civil-rights.md#whether-922g9-may-prohibit-private-shotgun-possession-during-probation-following-two-qualifying-domestic-violence-convictions). [May a defendant who never sought a handgun permit contest the duty to apply or challenge a barrier to obtaining one?](holdings/federal-courts-justiciability.md#may-a-defendant-who-never-sought-a-handgun-permit-contest-the-duty-to-apply-or-challenge-a-barrier-to-obtaining-one) [Does the Second Amendment protect carrying an ordinary handgun outside the home for lawful self-defense?](holdings/civil-rights.md#does-the-second-amendment-protect-carrying-an-ordinary-handgun-outside-the-home-for-lawful-self-defense) [When does a special-need condition for a public-carry permit require strict scrutiny?](holdings/civil-rights.md#when-does-a-special-need-condition-for-a-public-carry-permit-require-strict-scrutiny) [May a defendant contest continued disarmament under §922(g)(1) on evidence of rehabilitation?](holdings/civil-rights.md#may-a-defendant-contest-continued-disarmament-under-922g1-on-evidence-of-rehabilitation) [Did Barton’s later gun sale justify the disability on both the sale and home-possession counts?](holdings/civil-rights.md#did-bartons-later-gun-sale-justify-the-disability-on-both-the-sale-and-home-possession-counts) [What connection must the Government show between unlawful drug use and possession of a firearm under the unlawful-user provision?](holdings/criminal-procedure.md#what-connection-must-the-government-show-between-unlawful-drug-use-and-possession-of-a-firearm-under-the-unlawful-user-provision) [Could the Government disarm Yancey on his admitted course of marijuana use and loaded possession?](holdings/civil-rights.md#could-the-government-disarm-yancey-on-his-admitted-course-of-marijuana-use-and-loaded-possession) [Did the Second Amendment cover the defensive handgun in the parked hatchback?](holdings/civil-rights.md#did-the-second-amendment-cover-the-defensive-handgun-in-the-parked-hatchback) [Could the park prohibit loaded firearms in motor vehicles at Daingerfield Island?](holdings/civil-rights.md#could-the-park-prohibit-loaded-firearms-in-motor-vehicles-at-daingerfield-island) [What access to range training must Chicago preserve when training is required for lawful home possession?](holdings/civil-rights.md#what-access-to-range-training-must-chicago-preserve-when-training-is-required-for-lawful-home-possession) [Were the applicants likely to prevail against Chicago’s original range exclusion?](holdings/civil-rights.md#were-the-applicants-likely-to-prevail-against-chicagos-original-range-exclusion) [What controversy survived repeal of the Chicago range ban?](holdings/federal-courts-justiciability.md#what-controversy-survived-repeal-of-the-chicago-range-ban) [What findings are required to enjoin present barriers to range training in Chicago?](holdings/federal-courts-immunities-and-remedies.md#what-findings-are-required-to-enjoin-present-barriers-to-range-training-in-chicago).
 
 **Limits of the civil-order application:** No fixed civil proof standard, maximum order duration or restoration procedure is adopted. The application involved possession in a vehicle, not a separately established home-possession event. The categorical home-protection rule remains; no principle makes every temporary total prohibition a substantial regulation. Other orders require their own predicates; Emerson supplies the confined threat-order rule stated above without approving every domestic-relations injunction.
 

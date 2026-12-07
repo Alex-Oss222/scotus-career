@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Federal Courts
 
@@ -4677,6 +4677,27 @@ Mandatory remission is a separate rule. It requires belief, with reasonable grou
 
 - **Steel Co. v. Citizens for a Better Environment:** Its jurisdiction-before-merits discipline is respected by determining the statutory channel before the Export Clause claim.
 
+### Tax collection and judicial review of the coverage provision
+
+#### National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012) — statutory bar to review
+
+**Docket or dockets:** Nos. 11-393, 11-398 and 11-400.
+**Decided:** June 28, 2012.
+
+**Companion or consolidated matters:** National Federation of Independent Business v. Sebelius (No. 11-393), Department of Health and Human Services v. Florida (No. 11-398) and Florida v. Department of Health and Human Services (No. 11-400) seek review of one Eleventh Circuit judgment.
+
+For the other questions in these cases, see [powers supporting minimum coverage](../HOLDINGS.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax), [review before a Medicaid cutoff](../HOLDINGS.md#may-a-state-contest-the-medicaid-funding-condition-before-the-secretary-orders-a-cutoff), [Medicaid remedy](../HOLDINGS.md#what-relief-follows-from-the-unconstitutional-use-of-existing-medicaid-funds-to-enforce-the-expansion).
+
+##### Does the Anti-Injunction Act bar a pre-enforcement challenge to the shared-responsibility payment?
+
+**Holding:** Section 7421(a) of the Internal Revenue Code does not bar this pre-enforcement suit. Congress designated the §5000A(b) exaction a penalty. Section 5000A(g) borrows procedures for its assessment and collection, while limiting criminal enforcement, liens and levies. It does not classify the payment as a tax for this statutory bar. By contrast, §6671(a) expressly treats the penalties in its own subchapter as taxes.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by all nine Justices.
+
+**Limits and questions not reached:** Whether the exaction functions as a tax within Congress’s constitutional power is a separate question. The States’ Medicaid claim seeks no restraint on tax assessment or collection.
+
+**Treatment of earlier authority:** Bob Jones University v. Simon applies the bar to a suit to restrain assessment or collection of a statutory tax. Collection by the Internal Revenue Service does not bring this payment within that holding.
+
 ### Labor-contract violation jurisdiction
 
 #### Textron Lycoming Reciprocating Engine Division v. United Automobile Workers
@@ -5926,17 +5947,23 @@ The Global mandatory certification and settlement approval must be vacated, with
 
 ##### III. The claim cannot proceed directly under federal-question jurisdiction
 
+<a id="ii-the-claim-cannot-proceed-directly-under-federal-question-jurisdiction"></a>
+
 **Holding:** Incorporated §405(h) bars the asserted 28 U.S.C. §1331 route because this request seeks reopening for additional Medicare reimbursement and derives its standing and substantive basis from the Medicare scheme. Describing the requested order as procedural does not remove that claim from the statute.
 
 **Proposition-level authority:** Kennedy's Part III, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer, commands eight votes. Stone-Zsela agrees only in the judgment on this component. This same eight-Justice coalition controls Holdings IV and V.
 
 ##### IV. The APA supplies no independent jurisdiction
 
+<a id="iii-the-apa-supplies-no-independent-jurisdiction"></a>
+
 **Holding:** The Administrative Procedure Act does not independently confer subject-matter jurisdiction over this refusal to reopen. Its review standards do not supply jurisdiction missing from the asserted statutory routes.
 
 **Proposition-level authority:** Kennedy's opinion, joined by Stevens, O'Connor, Scalia, Souter, Thomas, Ginsburg and Breyer (eight Justices); Stone-Zsela agrees only in the judgment on this component.
 
 ##### V. No clear duty to reopen these determinations supports mandamus
+
+<a id="iv-no-clear-duty-to-reopen-these-determinations-supports-mandamus"></a>
 
 **Holding:** Assuming without deciding that incorporated §405(h) does not universally preclude mandamus under 28 U.S.C. §1361, mandamus fails because no clear nondiscretionary duty to reopen these final determinations is established. The denial rests on the absence of that duty, not on failure to exhaust the available avenues concerning the refusal.
 
@@ -6504,6 +6531,33 @@ For the state-law requirements for enforcement by a nonsignatory, see [Business 
 **Treatment of earlier authority:** Catlin v. United States supplies ordinary finality by reference to what remains for decision. Digital Equipment Corp. v. Desktop Direct concerns premature collateral appeals and does not preclude review of an actual final judgment.
 
 For cost-based enforceability and the limited remand, see this case, No. 99-1235, December 11, 2000, under Business and Commercial Law, Effective financial access to arbitration.
+
+### Appeal and retention of a removed action referred to foreign arbitration
+
+#### Lindo v. NCL (Bahamas), Ltd. — review and retention of the removed action
+
+**Docket or dockets:** Eleventh Circuit No. 10-10367, 652 F.3d 1257 (11th Cir. 2011).
+**Decided:** November 25, 2011.
+
+##### May the court review a final dismissal accompanying a Convention referral and hear the objection to enforcement?
+
+**Holding:** Dismissal of the entire action after referral to arbitration is a final decision appealable under 9 U.S.C. §16(a)(3). Chapter 2 of the Federal Arbitration Act permitted removal under §205 and allows arbitration to be ordered at the agreed place under §206. A court may hear an objection to enforcement in the removed action. On a party’s request, Article II(3) of the New York Convention requires referral unless the agreement is null and void, inoperative or incapable of being performed.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, unanimous.
+
+**Limits and questions not reached:** Article V supplies defenses at recognition or enforcement of an award. Its public-policy defense creates no independent ground for preaward review.
+
+**Treatment of earlier authority:** *Green Tree Financial Corp.-Alabama v. Randolph* makes the complete dismissal appealable. For the showing required to defeat referral before an award, see *Lindo*, Eleventh Circuit No. 10-10367, November 25, 2011, [under Maritime Law](../HOLDINGS.md#when-may-a-seaman-resist-referral-because-the-chosen-forum-and-law-would-extinguish-a-federal-right).
+
+##### Must the removed Jones Act action remain pending if arbitration proceeds in Nicaragua?
+
+**Holding:** If the district court refers the seaman’s claim, it must retain and stay this action during arbitration. The stay rests on the Court’s remedial authority under 28 U.S.C. §2106 and the district court’s power to control its docket. Opposition to dismissal did not establish an application for the mandatory stay under 9 U.S.C. §3.
+
+**Proposition-level authority:** Part IV of Kennedy’s opinion, joined by Stone-Zsela, Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The Court vacated the final dismissal, 8–1.
+
+**Limits and questions not reached:** A party may invoke an applicable Article V defense if recognition is sought under §207. Retaining the action neither gives a losing claimant an automatic domestic annulment proceeding nor authorizes review of the award’s merits.
+
+**Treatment of earlier authority:** *Landis v. North American Co.* supplies the district court’s docket authority. The Court extends the retained-action remedy in *Vimar Seguros v. M/V Sky Reefer* to this seaman’s agreement. *TermoRio* and *Karaha Bodas* distinguish the domestic court’s recognition authority from supervisory authority at the arbitral seat.
 
 ### Certified campaign-finance constitutional questions
 
@@ -7163,6 +7217,27 @@ For Verizon Maryland and the consolidated United States case, May 20, 2002, Nos.
 **Treatment of earlier authority:** *Verizon Maryland* distinguishes the absence of a new jurisdictional grant from withdrawal of jurisdiction already conferred. *Fausto* permits an exclusive remedial scheme to be established by its structure.
 
 For classification of Whitman’s testing claims, the available channels and any exhaustion requirement in *Whitman*, No. 04-1131, decided June 5, 2006, see Administrative Law.
+
+### Exclusive judicial review of federal employee removal
+
+#### Elgin v. Department of the Treasury, 567 U.S. 1 (2012)
+
+**Docket or dockets:** No. 11-45.
+**Decided:** June 11, 2012.
+
+##### Where must a covered federal employee challenge a removal on the ground that its statutory basis is unconstitutional?
+
+**Holding:** The Civil Service Reform Act gives a covered employee challenging a covered removal an exclusive route through the Merit Systems Protection Board to judicial review when the reviewing court can decide the constitutional claim and provide effective employment relief. This includes a facial challenge to the removal statute seeking reinstatement and back pay. The Board can resolve issues of statutory coverage and develop the record. The Federal Circuit can decide the remaining constitutional questions independently, including on review of a final Board decision declining to act.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for the Court, joined by Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor.
+
+**Material application:** The removals under 5 U.S.C. §3328 gave the employees an appealable action under §§7512(1), 7513(d), 7701 and 7703. Whether the appointment bar applied could turn on the registration obligation or a knowing and willful failure to register. The route applies even if no facts are disputed.
+
+**Limits and questions not reached:** The Court assumed without deciding that the Board could not invalidate an Act of Congress. It left both the bill-of-attainder and sex-discrimination challenges to §3328 undecided.
+
+**Operative remedy or transition:** The First Circuit was affirmed on both constitutional theories. The District Court must replace its merits ruling with dismissal for lack of jurisdiction.
+
+**Treatment of earlier authority:** *Thunder Basin Coal Co. v. Reich* requires discernible legislative intent to channel the claim and meaningful judicial review. *Whitman v. Department of Transportation* requires examination of the particular employment statute, action and available route. *Free Enterprise Fund v. Public Company Accounting Oversight Board* concerned a collateral structural objection for which no existing agency order supplied effective review. These employees could challenge their removals without incurring another sanction.
 
 ### Jurisdiction to enforce an incorporated settlement
 
@@ -8613,6 +8688,23 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 
 **Treatment of earlier authority:** *Grable* permitted federal adjudication of a title dispute turning on the federal government’s tax-sale notice. Its statutory-balance and substantiality requirements do not open a federal forum to these private reimbursement suits.
 
+### Federal-question jurisdiction over private telephone consumer claims
+
+#### Mims v. Arrow Financial Services, LLC, 565 U.S. 368 (2012)
+
+**Docket or dockets:** No. 10-1195.
+**Decided:** January 18, 2012.
+
+##### Does the state-court option for a private Telephone Consumer Protection Act claim displace federal-question jurisdiction?
+
+**Holding:** Federal district courts have original jurisdiction under 28 U.S.C. §1331 over the private federal cause of action in 47 U.S.C. §227(b)(3), without diversity or a minimum amount in controversy. That provision permits filing in an appropriate state court when its state laws or court rules allow it. Neither that condition nor the exclusive federal forum specified for suits by state attorneys general withdraws federal jurisdiction over private claims.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Operative remedy or transition:** The jurisdictional dismissal was reversed. Mims must prove his statutory claim and entitlement to relief in district court.
+
+**Treatment of earlier authority:** *American Well Works Co. v. Layne & Bowler Co.* locates an ordinary federal question in the law creating the claim. *Whitman v. Department of Transportation* asks whether a specific statute displaces §1331 expressly or by fair implication. *Tafflin v. Levitt* recognizes state courts’ ordinary competence over federal causes, and *Breuer v. Jim’s Concrete of Brevard, Inc.* illustrates that permission to sue in state court can coexist with federal jurisdiction.
+
 ### Probate boundaries, diversity prerequisites and state-judgment effects
 
 #### Golden v. Golden
@@ -8719,6 +8811,31 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 **Operative remedy or transition:** Affirmance leaves the federal dismissal and the ungranted California-law preclusion determinations undisturbed.
 
 **Treatment of earlier authority:** Dodd v. Hood River County is reaffirmed on reservation of causes versus binding common issues. Forseth v. Village of Sussex is applied at its scope, as a rule of access to the federal forum before adjudication; it does not reopen a valid and final state judgment rendered in litigation pursued under the former requirement. England protects return following abstention at its proper scope, not relitigation of broader issues submitted to the state court. Allen and Kremer require recognition absent statutory displacement. Exxon Mobil preserves jurisdiction/preclusion distinctions; Lingle supplies no exemption from recognizing judgments. Williamson County’s state-compensation-litigation requirement, overruled in Forseth, supplied the owners’ route into state court, not an exception to §1738; its requirement of a definitive governmental decision is unaffected.
+
+### The preclusive effect of a class verdict in an individual action
+
+#### R.J. Reynolds Tobacco Co. v. Martin
+
+**Docket or dockets:** Florida First District Court of Appeal judgment, 53 So. 3d 1060 (Fla. 1st DCA 2010).
+**Decided:** November 3, 2011.
+
+##### When may the Engle class verdict establish defect or negligence in an individual smoker’s suit?
+
+**Holding:** Due process permits a class judgment to establish a disputed element against a defendant who fully litigated the common issue only if the party invoking the judgment shows that the class jury necessarily resolved the product or conduct issue on which the individual claim depends. A finding covering all relevant products or conduct can suffice without identifying a particular design mechanism.
+
+**Proposition-level authority:** Kagan, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** The class heard evidence about Lucky Strikes, but its general answers could rest on other cigarettes or other conduct. Reynolds’s participation in the class trial and the individual jury’s findings on class membership, addiction, causation and comparative fault did not establish which defect or negligent act the class jury had found.
+
+**Treatment of earlier authority:** *Engle* preserves the findings necessarily made in the Florida class action. *Russell v. Place* permits examination of the prior trial record to resolve an ambiguous verdict. *Ammex* assigns the burden of establishing its scope to the party asserting preclusion. *Smith v. Bayer* requires comparison of the issues resolved and the issues later taken from the factfinder.
+
+##### Which individual liability findings and awards survive an erroneous preclusion instruction?
+
+**Holding:** A separable finding remains effective to the extent it independently sustains the particular relief awarded under Florida law. The Florida court must test the concealment and conspiracy verdicts separately, determine which findings support the compensatory recovery and fault allocation, and determine which support the basis and amount of punitive damages. Individual reliance on concealment alone does not establish every element of a distinct claim.
+
+**Proposition-level authority:** Opinion of the Court (Kagan), with the same six-Justice majority.
+
+**Operative remedy or transition:** The individual appellate judgment was vacated. On remand Florida must compare the class verdict, instructions and trial record with the issues withheld from Martin’s jury, preserve each independently supported determination and its relief, and retry affected issues that cannot be separated. The class judgment stands.
 
 ### Supplemental jurisdiction over smaller related diversity claims
 

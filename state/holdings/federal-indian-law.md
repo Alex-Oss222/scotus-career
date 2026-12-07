@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Federal Indian Law
 
@@ -1082,6 +1082,8 @@ For [effective relief after production](../HOLDINGS.md#does-compliance-with-a-di
 
 **Proposition-level authority:** Opinion of the Court (Souter), unanimous.
 
+**Current-force modification:** Salazar v. Ramah Navajo Chapter extends the individual-contract rule to an enacted aggregate spending ceiling. If the authorized contract could be paid from the appropriation for that year and purpose, competing commitments do not reduce the promise unless the statute or the agreement limits the amount due to that contractor. The agency must still observe the ceiling on total spending.
+
 **Material application:** The FY1994–1997 lump sums were legally sufficient for the actual undertakings. The availability and congressional-adjustment clauses remain real contract conditions; the legal availability of funds is not defined by the agency's later chosen support-cost budget.
 
 **Limits and questions not reached:** The particular agreement, fiscal year, contracting authority and actual conditions govern. Costs must be reasonable and allowable, with no duplication of transferred program or administrative funding; causation and recoverable loss remain ordinary contract requirements. Different fiscal years, genuinely insufficient total appropriations and uncontracted costs are outside the decided undertakings.
@@ -1089,6 +1091,8 @@ For [effective relief after production](../HOLDINGS.md#does-compliance-with-a-di
 **Operative remedy or transition:** Reverse No. 02-1472 for ordinary adjudication of Cherokee's FY1997 and Shoshone-Paiute's FY1996–1997 claims under the resolved defenses. Affirm No. 03-853, preserving the Board determination for Cherokee's FY1994–1996 claims. Remaining amount, cost and loss proceedings occur only where genuinely unresolved; the affirmed determination is not reopened and no special evidentiary trial is prescribed. Awards use the statutory payment channel.
 
 **Treatment of earlier authority:** Hercules requires the actual authorized undertaking, and Winstar enforces that undertaking with its real qualifications. Lincoln preserves discretionary allocation of unrestricted lump sums while recognizing enforceable boundaries; these statutory and contractual duties prevent allocation from cancelling liability.
+
+**Later-authority backlinks:** [Salazar v. Ramah Navajo Chapter](../HOLDINGS.md#does-an-appropriation-insufficient-for-all-tribal-contracts-excuse-a-promise-fully-covered-by-that-appropriation), June 18, 2012, on aggregate ceiling and individual support costs.
 
 ##### What the separate no-required-reduction clause permits
 
@@ -1119,6 +1123,25 @@ For [effective relief after production](../HOLDINGS.md#does-compliance-with-a-di
 **Limits and questions not reached:** The original unrestricted appropriations did not already incorporate the report allocations as legal caps, so the later law is not merely clarification of such a cap. Congressional-adjustment clauses do not enlarge the enactment into cancellation of accrued liability. The Court construes the statute without holding it unconstitutional.
 
 **Treatment of earlier authority:** Lynch and Perry preserve the significance of genuine governmental obligations and support the account-limiting construction that avoids attributing repudiation of accrued claims to this appropriation restriction.
+
+### Aggregate spending ceilings and individual tribal contract promises
+
+#### Salazar v. Ramah Navajo Chapter, 567 U.S. 182 (2012) — contract support costs
+
+**Docket or dockets:** No. 11-551.
+**Decided:** June 18, 2012.
+
+For the payment of an unpaid contract balance, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#how-may-a-tribal-contractor-recover-unpaid-support-costs-when-the-agency-has-reached-its-spending-cap).
+
+##### Does an appropriation insufficient for all tribal contracts excuse a promise fully covered by that appropriation?
+
+**Holding:** The United States owes the reasonable, allowable support costs it promised in an authorized tribal self-determination contract when funds legally available for the year and purpose sufficed to pay that contract. A statutory ceiling on total spending binds the Secretary, but aggregate demand exceeding the ceiling does not reduce a contractor’s entitlement unless the statute or the agreement limits that entitlement individually.
+
+**Proposition-level authority:** Thomas’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Sotomayor and Kagan, on both the contract obligation and the remedy.
+
+**Material application:** The FY1994–2001 Bureau of Indian Affairs caps set no fixed or proportional share for any contractor. Section 450j-1(b) permitted the Secretary to preserve funds serving another tribe. It neither required proration nor made a prorated payment full performance. The Tenth Circuit’s rejection of the common funding defense was affirmed.
+
+**Treatment of earlier authority:** *Cherokee Nation of Oklahoma v. Leavitt* enforced promises despite administrative allocations. That rule reaches an enacted ceiling on a common account that sets no limit on the individual undertaking. *Ferris v. United States* puts the risk of competing commitments on the Government in those circumstances. *Hercules, Inc. v. United States* requires actual contracting authority and *United States v. Winstar Corp.* gives effect to the promise’s actual qualifications. *Lincoln v. Vigil* preserves the agency’s discretion to allocate funds within the enacted ceiling.
 
 ### Reacquired parcels and dormant sovereign tax protection
 

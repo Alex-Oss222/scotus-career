@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Election Law
 
@@ -1716,6 +1716,43 @@ The separate damages and certification judgments are left unreviewed and undistu
 
 For the other questions in National Committee of the Reform Party of the United States of America v. Democratic National Committee, decided 1999-03-17, at the dockets stated above, see Federal Courts.
 
+### A registered lobbyist’s direct personal contributions
+
+#### Preston v. Leake — lobbyist contributions
+
+**Docket or dockets:** Fourth Circuit No. 10-2294, 660 F.3d 726 (2011).
+**Decided:** March 27, 2012.
+
+For the pre-enforcement challenge, see [the justiciability holding](../HOLDINGS.md#could-preston-challenge-north-carolinas-prohibition-before-making-a-personal-contribution).
+
+##### What scrutiny governs North Carolina’s prohibition on contributions by registered lobbyists?
+
+**Holding:** A restriction on direct candidate contributions must be closely drawn to a sufficiently important interest in preventing exchanges of money for official action or the appearance of such exchanges. The State must show how the restriction fits the documented risk for these donors and candidates, taking account of the complete loss of personal giving. It need not prove a completed bribe or choose the least restrictive conceivable measure.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Buckley v. Valeo* supplies the contribution standard. *Russell v. Burris* and *Nixon v. Shrink Missouri Government PAC* require evidence appropriate to the donor, election and practical restriction on association.
+
+##### Did the lobbyist prohibition’s reach justify an injunction against all its applications?
+
+**Holding:** Preston failed to show that the protected gifts reached by N.C. Gen. Stat. §163-278.13C(a) were substantial in relation to its legitimate applications. The State documented a danger of actual or apparent corruption when a lobbyist contributes substantially to an official whose action the lobbyist is paid to obtain. A defect proved for identified personal gifts does not itself warrant setting aside the ban statewide.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Scalia, Ginsburg, Breyer, Sotomayor and Kagan, 6–3.
+
+**Material application:** During registration, subsection (a) bars direct and indirect contributions to General Assembly and Council of State candidates and their committees. The judgment denying facial relief was affirmed.
+
+##### Could the State bar Preston’s identified personal contributions of no more than $25?
+
+**Holding:** North Carolina may not bar the genuine gifts of no more than $25 that Preston proposed to make from her own money in her own name. The State’s evidence failed to explain why a modest enforceable limit, disclosure and enforcement against evasion would leave a material danger requiring that prohibition. Unpaid campaigning and suggestions to a committee that chooses its own recipients do not provide the same opportunity to give personally.
+
+**Proposition-level authority:** Part III of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy and Thomas, 5–4.
+
+**Limits and questions not reached:** The amount identifies Preston’s conduct. It establishes no constitutional minimum or statewide ceiling. Subsection (b) separately regulates collecting and bundling contributions.
+
+**Operative remedy or transition:** Summary judgment for the officials was reversed as to Preston’s own gifts. The district court must declare her rights and enter a prospective injunction confined to those gifts. It may not set a replacement limit or protect disguised, reimbursed or conduit payments.
+
+**Treatment of earlier authority:** *Randall v. Sorrell* calls for attention to practical burdens and limits relief to the defect proved. *FEC v. Beaumont* sustained a restriction on a corporate donor with a voluntary fund. *McConnell v. FEC* required evidence to justify barring genuine personal gifts by minors even where evasion through nominal donors was a legitimate concern.
+
 ### Contribution limits require actual anticorruption fit; two candidate categories fail here
 
 #### Russell v. Burris
@@ -2072,6 +2109,35 @@ For the separate Rule 60(b)(6) finality holding in Reform Party, April 10, 2000,
 - McIntyre v. Ohio Elections Commission preserves individual anonymous leaflets without determining every organizational disclosure duty. Russell v. Burris and Nixon v. Shrink Missouri Government PAC preserve their contribution-limit rules without supplying the missing expenditure-coverage boundary here.
 
 For the pre-enforcement review holding in North Carolina Right to Life v. Bartlett, May 1, 2000, review of 168 F.3d 705 (no Supreme Court docket supplied), see Federal Courts — Pre-enforcement review of electoral speech restrictions.
+
+### Committee registration and reporting by multipurpose organizations
+
+#### National Organization for Marriage v. McKee — candidate financing and disclosure
+
+**Docket or dockets:** First Circuit Nos. 10-2000 and 10-2049, 649 F.3d 34 (2011).
+**Decided:** March 21, 2012.
+
+For standing to challenge the requirements before enforcement, see [the justiciability holding](../HOLDINGS.md#could-nom-challenge-the-reporting-burden-before-it-undertook-its-planned-candidate-advocacy).
+
+##### What candidate financing by an organization with a different major purpose may trigger Maine’s committee duties?
+
+**Holding:** Maine may apply its committee law to a group whose major purpose lies elsewhere when it receives more than $5,000 in aggregate contributions, or makes more than $5,000 in aggregate expenditures, in a calendar year to influence a candidate’s nomination or election. Under the binding construction, that purpose covers express candidate advocacy and communications that unambiguously identify a candidate and reasonably admit only an electoral appeal for or against that candidate. Context may explain the message. The timing, speaker’s identity or mention of an officeholder cannot turn ordinary policy discussion into candidate advocacy.
+
+**Proposition-level authority:** Scalia’s unanimous opinion controls both electoral questions.
+
+**Treatment of earlier authority:** *Akins v. FEC* permits regulation of covered financing by a multipurpose group. *Buckley v. Valeo* and *North Carolina Right to Life v. Bartlett* require a definite boundary that excludes merely incidental electoral influence. *FEC v. Maine Right to Life Committee* permits context to illuminate electoral meaning conveyed by the words.
+
+##### May Maine require recurring reports of that financing and identify the people who supplied it?
+
+**Holding:** The duties bear a substantial relationship to voters’ sufficiently important interest in knowing who finances substantial candidate advocacy, including independent advocacy. Maine may require registration within seven days identifying the group, its responsible officials and the campaigns supported or opposed. It may generally require four years of electoral records, quarterly returns and reports 11 days before and 42 days after primary and general elections. The reports cover electoral disbursements and donors of more than $50 for that electoral purpose. General supporters who gave for other work fall outside the return. Maine requires neither incorporation nor a separate fund.
+
+**Proposition-level authority:** Scalia for all nine Justices.
+
+**Limits and questions not reached:** A person may seek narrower protection on concrete evidence of likely threats, harassment, reprisals or disproportionate burden. The independent-expenditure reports, on-message identification, separate ballot-question rules and unsealing order lay outside the grant. A regulation shortening filing deadlines was outside the appeal below.
+
+**Operative remedy or transition:** The First Circuit’s judgment was affirmed within the grant. The district court must enter judgment for the officials on vagueness under the limiting construction. The severance based on vagueness does not stand.
+
+**Treatment of earlier authority:** *Keating v. FEC* requires justification for the distinct accounting and reporting burdens. *Citizens United v. FEC* permits justified disclosure of independent electoral financing. *Doe v. Reed* preserves protection against a particular demonstrated risk. *McIntyre v. Ohio Elections Commission* concerned identification on an individual’s anonymous leaflets, a different demand from an accounting of electoral transactions.
 
 ### Political-committee duties of a continuing independent-expenditure association
 
@@ -2528,6 +2594,29 @@ For the Article II holding, see this case, No. 00-949, December 12, 2000, under 
 **Operative remedy or transition:** The Fifth Circuit is affirmed on the accepted population-base claim; no redistricting, demographic hearing or election relief is ordered.
 
 **Treatment of earlier authority:** Reynolds v. Sims and Avery v. Midland County supply districting equality without compelling an eligible-voter denominator. Burns v. Richardson preserves permissible population choices. Voinovich v. Quilter governs deviations within the legally relevant measure, without categorical protection below ten percent. United States Department of Commerce v. Montana preserves review despite legislative choice, without transferring its interstate-allocation holding to intrastate districts. Easley v. Cromartie and Smallwood v. Cromartie remain distinct racial-districting authority.
+
+### Population equality and combined districting objectives in congressional maps
+
+#### Tennant v. Jefferson County Commission, 567 U.S. 758 (2012)
+
+**Docket or dockets:** No. 11-1184.
+**Decided:** September 25, 2012.
+
+##### How must a State justify an avoidable population difference below one percent among congressional districts?
+
+**Holding:** Article I, §2 requires equal congressional district populations as nearly as practicable. Once challengers show that a good-faith effort could have reduced the difference, the State must explain the entire avoidable disparity by legitimate objectives it consistently pursued. The difference’s size affects the strength of the required showing. No percentage exempts the State from making it.
+
+**Proposition-level authority:** Unanimous per curiam summary disposition on direct appeal from the three-judge District Court for the Southern District of West Virginia.
+
+**Treatment of earlier authority:** *Wesberry* establishes the equality requirement for congressional districts within a State. *Karcher* assigns the respective burdens and permits comparison of feasible plans in light of the objectives actually pursued.
+
+##### Did West Virginia justify the entire 0.79 percent difference under S.B. 1008?
+
+**Holding:** West Virginia conceded avoidability but explained the 4,871-person spread between its largest and smallest districts. Its plan kept counties intact, avoided pairing incumbents and moved only one county containing about 1.5 percent of the State’s residents. More nearly equal maps sacrificed at least one of those objectives. The State need not assign a separate number of residents to each rationale when the same boundary serves several. A more equal feasible map serving the same objectives comparably well would defeat the proffered explanation.
+
+**Proposition-level authority:** Per curiam summary disposition, unanimous.
+
+**Operative remedy or transition:** Reverse the federal judgment. The three-judge court must set aside its declaration of an Article I violation and dissolve its injunction against using S.B. 1008. The remaining state constitutional claims were left undecided on remand.
 
 ### Actually coordinated political-party expenditures
 
@@ -3093,6 +3182,38 @@ For the vacatur of the Article I alternative and independent prematurity holding
 **Limits and questions not reached:** The rival triggers cannot be combined into a controlling fallback exception. The three-Justice wholesale-repeal theory also remains noncontrolling.
 
 Neither proposed account of the older provision's full operation commands a majority: three reserve it for unavoidable imminent-election inability to complete lawful redistricting; two apply it until the State completes its prescribed districting process, including preclearance. The seven-Justice feasible-map holding governs the remedy here.
+
+### Interim redistricting while preclearance is pending
+
+#### Perry v. Perez, 565 U.S. 388 (2012)
+
+**Docket or dockets:** Nos. 11-713, 11-714 and 11-715.
+**Decided:** January 20, 2012.
+**Companion or consolidated matters:** Consolidated direct appeals from the Texas congressional, state House and state Senate interim redistricting orders.
+
+##### What effect does an enacted but unprecleared plan have on an interim judicial map?
+
+**Holding:** When new districts are needed before a covered State obtains preclearance under §5 of the Voting Rights Act, the interim court must start from the enacted lines as evidence of state policy, preserve lawful choices, and identify the federal basis for each departure. Only an independent judicial map may govern the interim election. The enactment cannot take effect by its own force or through judicial approval in name alone.
+
+**Proposition-level authority:** Per curiam, Part I, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Thomas concurred only in the judgment vacating the orders.
+
+**Material application:** A preference for keeping precincts whole where state law permitted splits, or for reducing unchallenged population deviations still further, did not justify abandoning Texas’s choices.
+
+**Treatment of earlier authority:** *Growe v. Emison* preserves the State’s primary mapmaking role. *Upham v. Seamon* ties the permissible departure to the defect. The two *Lopez v. Monterey County* decisions bar enforcement of unapproved changes while permitting a necessary temporary judicial plan. *Northwest Austin* left §5 operative for Texas. *Balderas v. Texas* concerned a court without a new legislative plan to guide it.
+
+##### What must justify a district-specific departure for a constitutional, §2 or §5 objection?
+
+**Holding:** A constitutional or §2 challenge justifies departure only upon likely success on that district-specific objection. A constitutional participation claimant must show a cognizable individual injury. A §2 dilution claimant must show a feasible compact district with electoral capacity, political cohesion, usual defeat by opposing bloc voting under the challenged lines and unequal local opportunity under the total circumstances. For §5 the interim court must avoid a feature facing a substantial preclearance objection, meaning a reasonable probability that it will fail preclearance. A bare allegation is insufficient, and a challenger need not show the State will more likely than not lose.
+
+**Proposition-level authority:** The same eight Justices joined Part II and the remand directions.
+
+**Limits and questions not reached:** One cohesive protected group’s capacity to elect with dependable crossover votes can count under §2. Adding the populations of distinct groups establishes neither cohesion nor bloc defeat. The Court leaves distinct-group aggregation unresolved. On §5, Texas bears the ultimate burden in the District of Columbia to show no prohibited discriminatory purpose and no diminution of minority voters’ ability to elect preferred candidates relative to the lawful benchmark. The Texas panel may decide constitutional and §2 liability, but may not adjudicate final preclearance. None of those ultimate questions was decided here.
+
+**Material application:** No likelihood-of-success finding supported the change to House District 77. Substantial objections to features affecting Congressional District 33 could justify avoiding those features, but the orders did not explain whether the district responded to growth or combined distinct groups.
+
+**Operative remedy or transition:** The Court unanimously vacated all three interim orders. The immediate mandate, supported by eight, directed prompt replacement judicial maps, an explanation for every departure and coordination with election officials to determine what changes they could implement in time. The replacements govern until lawfully superseded.
+
+**Treatment of earlier authority:** *League of United Latin American Citizens v. Perry* requires evidence of local loss of opportunity. *Valdespino* and *Bartlett v. Strickland* preserve the single-group crossover route, while *Growe* requires proof of actual voting behavior and leaves distinct-group aggregation open. *Purcell v. Gonzalez* requires attention to the lawful relief election officials can implement in time.
 
 ### District residence of candidate-petition witnesses
 
@@ -4026,6 +4147,39 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 **Operative remedy or transition:** Affirm denial of an exemption on each advertisement.
 
 **Treatment of earlier authority:** *McIntyre* protects anonymous individual political leaflets. *McConnell* permits source identification on paid, candidate-specific broadcasts.
+
+### Separate political funds for independent candidate expenditures in Montana
+
+#### American Tradition Partnership, Inc. v. Bullock, 567 U.S. 516 (2012)
+
+**Docket or dockets:** No. 11-1179.
+**Decided:** June 25, 2012.
+
+##### Could Montana require Champion Painting to finance its proposed candidate advocacy through a voluntary political fund?
+
+**Holding:** Montana could apply its separate-fund requirement to Champion’s proposed independent spending from its ordinary commercial treasury. To enforce that requirement for definite candidate advocacy, the State must establish both material financing from business treasury resources and a voluntary route the eligible supporters can actually use to finance the proposed speech. Champion proposed to use company funds, and its sole shareholder could fund the political committee without a demonstrated practical impediment.
+
+**Proposition-level authority:** Per curiam summary disposition. Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan joined the opinion throughout and affirmed as to Champion, 5–4.
+
+**Limits and questions not reached:** Incorporation, the formal availability of a political committee and Montana’s history of corporate influence do not themselves establish either condition. An expenditure’s independence from a candidate distinguishes it from a contribution but leaves the financing inquiry open.
+
+**Treatment of earlier authority:** *Citizens United* applies to state enforcement of the limited commercial-financing rule retained from *Austin* and *McConnell*. *Massachusetts Citizens for Life* protects voluntary political resources of a qualifying association.
+
+##### Could Shooting Sports obtain relief against a prohibition on its proposed expenditure of members’ dues?
+
+**Holding:** The Montana Supreme Court’s construction permits Montana Shooting Sports Association to make its identified dues expenditure. The association therefore cannot obtain relief against a prohibition the state judgment does not impose.
+
+**Proposition-level authority:** All nine Justices agreed to affirm on the state-law ground. Only the five joining the per curiam opinion adopted its separate-fund rationale.
+
+##### Could Montana enforce the restriction against Western Tradition without findings about its proposed purchases?
+
+**Holding:** Western Tradition’s solicitations to corporations and individuals offered donor privacy and warranted examining whether it served as a conduit for commercial funds. They did not establish the material source of the money for each proposed purchase or whether the actual contributors could use the voluntary committee. Montana could not enforce the restriction against all of Western’s proposed spending on those facts.
+
+**Proposition-level authority:** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan joined the per curiam financing rule and remand instructions.
+
+**Material judgment:** All nine voted to set aside the judgment against Western. Vacatur commanded seven votes, including Kennedy and Roberts, who accepted it as partial relief. Only the five Justices who joined the per curiam opinion ordered the financing-specific remand, 5–4.
+
+**Operative remedy or transition:** Only Western’s claim returns for findings. If Montana fails to establish either material commercial financing or practical access to the permitted fund for the proposed expenditure, the court must enjoin enforcement against it.
 
 ### Treasury financing of legislative appeals during an election
 

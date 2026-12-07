@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Property and Economic Rights
 
@@ -185,6 +185,23 @@ For the absent-traveler standing holding in *Nordlinger v. Hahn*, June 18, 1992,
 
 - F. S. Royster Guano Co. v. Virginia, 253 U.S. 412 — applied to the rationality of the specific exemption.
 - Regan v. Taxation with Representation of Washington, 461 U.S. 540 — applied to reject automatic invalidity from a limited exemption.
+
+### Equal protection in the retirement of local assessments
+
+#### Armour v. Indianapolis, 566 U.S. 673 (2012)
+
+**Docket or dockets:** No. 11-161.
+**Decided:** June 4, 2012.
+
+##### May a city forgive unpaid sewer assessments when it closes the program without refunding completed payments?
+
+**Holding:** Under the Fourteenth Amendment’s rational-basis standard for ordinary economic classifications, when a city ends an assessment program, it may cancel outstanding installments and keep sums already paid if account status bears a rational relation to administering the transition. Ending collections on every open account saved further collection expense. Reopening completed accounts throughout the program would require separate retrospective adjustments, even if the city could readily refund these particular owners.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The Indiana Supreme Court’s judgment for the city was affirmed. No refund was due.
+
+**Treatment of earlier authority:** *Nordlinger v. Hahn* places on the owners the burden of showing that the fiscal distinction lacks a rational basis. *FCC v. Beach Communications* permits a reasonably conceivable administrative justification, and *Fitzgerald v. Racing Association of Central Iowa* applies that deference to revenue classifications. *Allegheny Pittsburgh Coal Co. v. County Commission* dealt with arbitrary valuation disparities persisting within an ongoing program. The properties here were assessed equally before the program ended.
 
 ### Public-use condemnation
 
@@ -2745,6 +2762,33 @@ Neither explanatory rationale controls other mineral reservations.
 - Penn Central Transportation Co. v. New York City retains the contextual property-burden inquiry.
 - Tahoe-Sierra Preservation Council, Inc. v. Tahoe Regional Planning Agency retains its continuing-property treatment and rejection of automatic temporal segmentation.
 - Nollan v. California Coastal Commission and Dolan v. City of Tigard retain their distinct nexus and rough-proportionality requirements for demanded property dedications.
+
+### Equal-footing title to riverbeds
+
+#### PPL Montana, LLC v. Montana, 565 U.S. 576 (2012)
+
+**Docket or dockets:** No. 10-218.
+**Decided:** February 22, 2012.
+
+##### Which riverbeds pass to a State at admission, and how does a mandatory portage affect title?
+
+**Holding:** On admission a State acquires the bed of each commercially meaningful reach used or reasonably suited, in its natural and ordinary condition, to customary waterborne trade and travel. Practical seasonal capacity can suffice without proof of actual voyages. A change in physical character that prevents such traffic can distinguish a reach from the usable waters above and below. The commercial importance of a route using a necessary overland bypass does not establish navigability of the impassable reach itself.
+
+**Proposition-level authority:** Unanimous opinion of the Court (Ginsburg).
+
+**Material application:** The extended portage around Great Falls showed that the Missouri could not carry ordinary commerce from the head of the first cataract to the foot of the last when Montana entered the Union in 1889. The State acquired no equal-footing title there. Neither the relative length of an obstruction nor a minor riffle alone fixes a title boundary.
+
+**Treatment of earlier authority:** *The Daniel Ball* supplies the test of practical commercial capacity. *United States v. Utah* applies it to particular beds at admission. *The Montello* recognized the importance of portages to federal regulatory authority over an interstate route. It did not allocate ownership of a bed travelers had to bypass.
+
+##### What must modern recreational boating show about navigability at statehood?
+
+**Holding:** The party offering modern recreational use must establish both that the craft are meaningfully comparable to those used for ordinary trade or travel at admission and that the relevant water conditions have not materially changed. The Madison River evidence lacked that foundation.
+
+**Proposition-level authority:** Unanimous opinion of the Court (Ginsburg).
+
+**Limits and questions not reached:** The limited grant left the ultimate burden of proof on title open. The decision concerns statehood title, without determining competing nonstate ownership, regulatory authority, public-trust rights or independent objections to rent.
+
+**Operative remedy or transition:** Reverse and set aside the rent award. Exclude the Great Falls cataracts, determine the historical capacity of the other disputed Missouri, Madison and Clark Fork reaches, and recompute rent only for beds that passed to Montana.
 
 ### Historic coastal title, juridical bays and federal reservation at statehood
 

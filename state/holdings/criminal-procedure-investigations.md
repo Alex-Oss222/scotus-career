@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -695,6 +695,23 @@ The trial findings establish increased drug use and discipline difficulties, ath
 **Treatment of earlier authority:**
 
 - Skinner v. Railway Labor Executives' Association, 489 U.S. 602: applied at the narrow medication-information context; no general approval of unrelated medical disclosure follows.
+
+### Miranda custody during a sentenced prisoner’s interview
+
+#### Howes v. Fields, 565 U.S. 499 (2012) — custody in a prison interview
+
+**Docket or dockets:** No. 10-680.
+**Decided:** February 21, 2012.
+
+##### Did the prison interview subject Fields to custody requiring Miranda warnings?
+
+**Holding:** When officials question a sentenced prisoner, the court must determine from the objective circumstances whether a reasonable prisoner could end the interview and return to ordinary confinement and whether the interview added pressures comparable to formal arrest. Separation from other inmates and questioning about an outside offense do not establish custody by themselves. The circumstances as a whole allowed Fields to end this interview, and Miranda warnings were not required.
+
+**Proposition-level authority:** Kagan’s opinion on constitutional custody, joined by Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. All nine joined the [federal habeas ruling](../HOLDINGS.md#could-michigan-reasonably-reject-fieldss-miranda-claim-under-the-law-established-at-its-merits-decision) in *Howes*, No. 10-680, February 21, 2012.
+
+**Material application:** Two armed deputies interviewed Fields for five to seven hours into the evening, apart from other inmates, and continued after he expressed a wish to stop talking. He was unrestrained, the door was sometimes open, and he was repeatedly told he could return to his cell. He needed an escort for ordinary prison movement. An assurance counts to the extent the officers’ conduct makes the choice real. It cannot replace warnings when the interview is custodial.
+
+**Treatment of earlier authority:** *Miranda v. Arizona* requires warnings for custodial interrogation. *Thompson v. Keohane* supplies the objective measure of arrest-equivalent restraint. *Mathis v. United States* rejects exemptions for a civil tax inquiry or confinement on another offense. *Illinois v. Perkins* illustrates the distinction between confinement and interrogation pressure, but involved an undercover questioner.
 
 ### Federal habeas review of Miranda custody
 
@@ -2208,6 +2225,35 @@ Knotts remains existing law at its actual scope. The concession to ordinary publ
 
 No earlier decision is overruled. Chapman and Neder inform Stevens's proposed remedy only; this decision makes no Court holding about constitutional harmlessness.
 
+### Vehicle tracking and privacy in an integrated travel history
+
+#### United States v. Jones, 565 U.S. 400 (2012)
+
+**Docket or dockets:** No. 10-1259.
+**Decided:** January 23, 2012.
+
+##### When does electronic tracking of a lawfully possessed car for four weeks constitute a Fourth Amendment search?
+
+**Holding:** Officers search a person's effect when, without the lawful possessor's consent, they keep a tracker attached to his vehicle and use it to obtain a linked account of his travels as extensive as the four-week record acquired here. Lawful possession suffices even though someone else holds title.
+
+**Proposition-level authority:** Part II of Justice Sotomayor's opinion, joined by Scalia, Kennedy, Thomas and Roberts. These five adopt the completed physical use of the vehicle as independently sufficient.
+
+**Independent alternative holding:** Acquiring a continuous, integrated electronic record of a person's movements over four weeks invades a reasonable expectation of privacy even if each trip took place on public roads. Equally revealing electronic monitoring constitutes a search even without physical attachment.
+
+**Proposition-level authority for alternative holding:** Part III of Justice Sotomayor's opinion, joined by Stone-Zsela, Ginsburg, Breyer and Kagan. These five independently adopt the privacy ground.
+
+**Limits and questions not reached:** Neither majority fixes the earliest point at which shorter or less complete tracking becomes a search. The Court leaves compulsory access to existing third-party records open. No other Justice joined the Chief Justice's separate writing on attachment alone.
+
+**Treatment of earlier authority:** Part II applies the protection of effects illustrated by *Entick v. Carrington*. *United States v. McIver* still governs attachment to an exposed exterior on comparable facts. The defendant there did not challenge monitoring. Part III extends *Katz v. United States* to the travel history actually compiled and distinguishes *United States v. Knotts*, which permitted following a particular public journey. *United States v. Karo* involved installation with the prior owner's consent and distinguishes an instrument's capacity from the information its use actually yields.
+
+##### Was there a preserved justification for reinstating the conviction obtained with the tracking evidence?
+
+**Holding:** The completed operation was a search. Agents installed the device outside both the territorial and time limits of the warrant, Jones did not consent, and the Government forfeited its alternative defense that its grounds for suspicion justified warrantless surveillance. No preserved justification supported reinstatement.
+
+**Proposition-level authority:** Parts I and IV of Justice Sotomayor's opinion, unanimous.
+
+**Operative remedy or transition:** The D.C. Circuit's reversal of the conspiracy conviction stands. Any further prosecution must exclude evidence derived from the unlawful tracking.
+
 ### Custodial statements and constitutional safeguards
 
 #### Dickerson v. United States, 530 U.S. 428 (2000)
@@ -3331,6 +3377,35 @@ For Shain’s conduct-date immunity holdings and reviewed relief, decided March 
 
 **Treatment of earlier authority:** Bell v. Wolfish's scope, manner, place and justification inquiry is applied; its contact-visit holding supplies no categorical justification for the blanket misdemeanor intake policy.
 
+### Intimate visual inspection at admission to a jail’s general population
+
+#### Florence v. Board of Chosen Freeholders of County of Burlington, 566 U.S. 318 (2012) — jail intake searches
+
+**Docket or dockets:** No. 10-945.
+**Decided:** April 2, 2012.
+
+##### When must jail staff have individualized suspicion to inspect a minor-offense entrant at intake?
+
+**Holding:** Staff may reasonably observe a person arrested for a minor offense while the person changes clothes, showers or undergoes delousing or ordinary health and security screening before entering general population. A direction to expose a normally concealed intimate area for close inspection requires objective, individualized reasonable suspicion that the entrant conceals a weapon or other contraband. Even a justified inspection must be private and reasonable in its manner.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined throughout by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Material application:** Officers may rely on pertinent facts about the offense, arrest, person or a particular security event. A drug or violent charge is not a prerequisite. A warrant for a paid fine and planned placement in general population supplied no individualized reason to suspect Florence.
+
+**Treatment of earlier authority:** *Bell v. Wolfish* balances scope, manner, place and justification. A contact visit gave the prisoners there a specific opportunity to acquire contraband. *Nassau County v. Shain* governs minor-offense entrants and makes common custody or judicial remand alone insufficient for a directed intimate inspection.
+
+##### What part of Essex Order 89-17 violated the Fourth Amendment for the certified class?
+
+**Holding:** Essex’s written command to inspect all entrants’ body openings and inner thighs before showering violated the Fourth Amendment for minor-offense entrants subjected to that requirement without individual suspicion. The order itself resolved the common policy question regardless of variation in the maneuvers individual officers used.
+
+**Proposition-level authority:** Breyer’s opinion for the same seven Justices.
+
+**Operative remedy or transition:** The Third Circuit’s judgment is reversed as to the compulsory intimate inspection. The certified class consists of people charged with nonindictable offenses who, from March 3, 2003, were held or processed at either jail and directed to undress before officers without prior articulated suspicion that they concealed weapons, drugs or other contraband. Partial summary judgment for the class is restored for the period from March 3, 2003 until Essex replaced the order in April 2005. The judgment permits reasonable health observations and leaves individual exposure and relief to be proved.
+
+**Limits and questions not reached:** The certified question concerned visual intake searches in connection with admission to general population. Florence’s separate visual body-cavity claim, the arrest-warrant verification claim and the officers’ personal immunity were outside it. The separate denial of preliminary relief stands because the showing did not establish a real likelihood of another search.
+
+For proof of a county practice under the successor Essex directive and Burlington’s rule, see [Civil Rights](../HOLDINGS.md#how-must-the-class-establish-a-county-intake-practice-contrary-to-a-written-safeguard).
+
 ### Subscriber records and exclusion after defective compulsory process
 
 #### United States v. Hambrick
@@ -3762,6 +3837,21 @@ For Drummond ex rel. Drummond v. City of Anaheim, 2004-06-17, No separate Suprem
 **Proposition-level authority:** Souter's application, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer; six direct joins. Kennedy joins this sufficient ground but not the intent-independent rule.
 
 **Operative remedy or transition:** The repeated confession must be excluded at any retrial, as must the initial statement already suppressed. Missouri may retry Seibert on independently admissible evidence within applicable procedure. The reversed conviction cannot itself support continued custody; custody must rest on valid charges and ordinary state authority.
+
+### A reference to counsel before custodial questioning
+
+#### Bobby v. Dixon, 565 U.S. 23 (2011) — request for counsel before custody
+
+**Docket or dockets:** No. 10-1540.
+**Decided:** November 7, 2011.
+
+##### Did Dixon’s refusal to speak without counsel outside custody invoke the right to counsel for a later interrogation?
+
+**Holding:** Dixon’s noncustodial reference to counsel did not invoke his *Miranda* right for custodial questioning five days later. The rule barring police-initiated questioning after a custodial invocation did not apply.
+
+**Proposition-level authority:** Unanimous per curiam summary reversal.
+
+**Treatment of earlier authority:** *Edwards v. Arizona* requires an invocation in custody. *Davis v. United States* continues to require clarification of a reasonable possible present request in the custodial setting it governs. For the distinct decision on the two statements and habeas relief, see *Bobby v. Dixon*, No. 10-1540, November 7, 2011, [under Federal Courts: Habeas and Collateral Review](../HOLDINGS.md#could-ohio-reasonably-admit-the-warned-murder-confession-after-deliberate-unwarned-questioning-about-forgery).
 
 ### Physical fruits of a voluntary unwarned answer
 

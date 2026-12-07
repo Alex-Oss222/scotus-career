@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Constitutional Structure
 
@@ -31,6 +31,8 @@
 - United States v. Will, 449 U.S. 200 — applied: clear substantive amendments may appear in appropriations legislation.
 - TVA v. Hill, 437 U.S. 153 — distinguished: the amendment here is express rather than an inferred repeal.
 - NLRB v. Jones & Laughlin Steel Corp., 301 U.S. 1 — preserved: a possible constitutionally valid construction reinforces, but does not replace, the enacted meaning.
+
+<a id="morgan-stanley--co-v-pacific-mutual-life-insurance-co"></a>
 
 **Later-authority backlinks:** Morgan Stanley & Co. v. Pacific Mutual Life Insurance Co., decided May 23, 1994, and affirmed by an equally divided Court without opinion, establishes no precedent and leaves open the final-judgment question expressly reserved in Robertson. Plaut v. Spendthrift Farm, Inc., decided April 18, 1995, answers that question for completed private judgments: Article III protects the conclusive disposition of a private case once its judgment has become final through the ordinary judicial process, and Congress may not, solely by changing the law previously applicable to a completed private action, require an Article III court to vacate that final judgment and reinstate the same litigation. Robertson's original pending-litigation holding remains unchanged.
 
@@ -365,6 +367,33 @@ No particular nonpromotional disclosure obligation is established.
 **Operative remedy or transition:** Reverse these preemption barriers, 7–2 with Stone, White, Blackmun, Stevens, O'Connor, Kennedy and Souter supporting and Scalia and Thomas opposing, and remand for claim-specific proceedings. No existing verdict is reinstated.
 
 **Treatment of earlier authority:** Garmon, 359 U.S. 236, preserves the regulatory effect of damages without making every damages claim a covered smoking-health requirement. Marks, 430 U.S. 188, supplies the separate narrower grounds for these surviving categories.
+
+### Preemption of state requirements for handling nonambulatory swine
+
+#### National Meat Association v. Harris, 565 U.S. 452 (2012)
+
+**Docket or dockets:** No. 10-224.
+**Decided:** January 23, 2012.
+
+##### May California prescribe the disposition of a nonambulatory pig at a federally inspected swine slaughterhouse?
+
+**Holding:** Within the Federal Meat Inspection Act's scope, 21 U.S.C. §678 displaces a different or additional state requirement governing an inspected plant's premises, facilities or operations. California therefore may not forbid a covered plant to buy or receive a pig that cannot walk without assistance, require the plant to begin euthanasia immediately, or bar processing the animal for human consumption solely because it cannot walk.
+
+**Proposition-level authority:** Justice Roberts for a unanimous Court, on both holdings and the scope of preliminary relief.
+
+**Material application:** A disqualifying condition requires condemnation. A nonambulatory pig otherwise goes through federal separation and examination as a suspect animal and may be approved for separate slaughter and processing. California Penal Code §599f(a)–(c) foreclosed those lawful choices even when the pig became disabled after arrival. The distinct federal rule requiring condemnation of nonambulatory disabled cattle does not govern swine.
+
+##### May California bar the plant's sale of federally approvable meat from such a pig?
+
+**Holding:** Section 678 also displaces §599f(b) as applied to a covered plant's sale of meat or products for human consumption from a pig that became nonambulatory. Conditioning sale on the plant's compliance with the displaced processing rule enforces the same additional operational requirement.
+
+**Proposition-level authority:** Justice Roberts's unanimous opinion.
+
+**Limits and questions not reached:** The live-animal sale prohibition in §599f(a) and off-site purchases were outside the challenge. States retain authority over cruelty that also violates federal law, consistent recordkeeping under §642, and, as §678 provides, prevention of distribution of adulterated or misbranded articles outside inspected establishments.
+
+**Operative remedy or transition:** The Ninth Circuit's judgment was reversed. Preliminary protection must be restored for the association's federally inspected swine plants only against the challenged purchase, receipt, processing, meat-sale and euthanasia requirements. The findings did not establish likely irreparable harm, a favorable balance of equities and the public interest for an injunction against §599f(e)'s separate restrictions on moving disabled animals. Relief on that provision requires its own showing. Final relief remains for the district court.
+
+**Treatment of earlier authority:** *Cipollone v. Liggett Group* directs courts to identify the duty actually enforced. *Bates v. Dow Agrosciences* distinguishes a genuinely parallel duty from an additional one. *Engine Manufacturers Association v. South Coast Air Quality Management District* explains how a transaction restriction can enforce an underlying production standard.
 
 ### Interstate commerce
 
@@ -3289,6 +3318,33 @@ Section 4.01-3 excludes vessels subject to 33 CFR 173.51 from subpart 4.05; pres
 - **Hines v. Davidowitz:** Its conflict principles remain available where actually supported; simultaneous state and federal requirements alone establish no exact conflict here.
 - **Florida Lime & Avocado Growers, Inc. v. Paul:** Its conflict principles remain available where actually supported; the Court neither infers impossibility from overlap nor makes physical impossibility the exclusive preemption test.
 
+### Federal preemption of state duties governing locomotive equipment
+
+#### Kurns v. Railroad Friction Products Corp., 565 U.S. 625 (2012)
+
+**Docket or dockets:** No. 10-879.
+**Decided:** February 29, 2012.
+
+##### May a State impose a design or materials duty on manufacturers of locomotive parts used in repair shops?
+
+**Holding:** The Locomotive Inspection Act occupies the field of design, construction and materials of locomotives and their parts and appurtenances. A state damages action cannot require different equipment even where no federal rule prescribes a material or device. The field includes a manufacturer’s selection of asbestos-containing parts handled by mechanics during repair. The Federal Railroad Safety Act did not reopen this field.
+
+**Proposition-level authority:** Scalia’s design and materials portion, unanimous.
+
+**Treatment of earlier authority:** *Napier v. Atlantic Coast Line Railroad Co.* establishes the scope of federal equipment regulation without requiring a federal order on the precise hazard. *Baltimore & Ohio Railroad Co. v. Groeger* recognizes that a jury can dictate equipment design by imposing liability for the omission of a device.
+
+##### May a State require a manufacturer to warn of an intrinsic asbestos hazard through instructions delivered separately from the equipment?
+
+**Holding:** A state duty to warn of a locomotive part’s intrinsic danger as a condition of supplying it regulates equipment within the federally occupied field. Preemption reaches the pleaded warning duty whether the warning is affixed to the part, printed in a manual, posted in a repair shop or delivered directly to a worker.
+
+**Proposition-level authority:** Scalia, Kennedy, Thomas, Roberts and Kagan joined the warning holding, 5–4.
+
+**Limits and questions not reached:** The place of exposure alone does not bring an unrelated workplace duty within the equipment field.
+
+**Operative remedy or transition:** Summary judgment for the manufacturers affirmed on design (9–0) and on the entire product-warning claim (5–4), including the separate-communication theory.
+
+**Treatment of earlier authority:** *Napier* reaches a condition on furnishing the product as well as its physical design. Changing the means of giving the warning leaves the subject of the duty unchanged.
+
 ### Federal preemption of railroad warning-device duties
 
 #### Norfolk Southern Railway Co. v. Shanklin, 529 U.S. 344 (2000)
@@ -4198,11 +4254,32 @@ For the interpretation supported by this additional ground, see [Election Law](.
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by O'Connor, Scalia, Kennedy, Souter and Thomas; six Justices. Part I controls.
 
+**Current-force modification:** *Golan v. Holder* extends the systemwide inquiry into the promotion of progress to eligible foreign works restored under 17 U.S.C. §104A. Congress may restore the balance of the ordinary American term on that showing. A work whose domestic term has expired receives no new term.
+
 **Limits and questions not reached:** Finite duration and promotion of progress remain genuine limits; historical repetition and private reward alone establish no power, and indefinite evasion of limited times is not authorized. The unchallenged new-work term, public-domain restoration and the amicus-only petition question lie outside this review.
 
 **Operative remedy or transition:** The challenged additional twenty years remain enforceable; declaratory and injunctive relief against the existing-term application is denied, 6–3. The First Amendment holdings appear under First Amendment, Eldred v. Ashcroft, No. 01-618, January 15, 2003.
 
 **Treatment of earlier authority:** Feist's constitutional originality boundary is preserved but does not fix an immutable expiration date. Historical legislative extensions support, without independently establishing, the constitutional interpretation.
+
+**Later-authority backlinks:** [Golan v. Holder, January 18, 2012](../HOLDINGS.md#may-congress-restore-copyright-in-an-eligible-foreign-work-already-in-the-american-public-domain) — restoration for the remaining domestic term.
+
+### Restoration of copyright in foreign works in the public domain
+
+#### Golan v. Holder, 565 U.S. 302 (2012) — Copyright Clause
+
+**Docket or dockets:** No. 10-545.
+**Decided:** January 18, 2012.
+
+##### May Congress restore copyright in an eligible foreign work already in the American public domain?
+
+**Holding:** The Copyright Clause permits restoration for the unexpired portion of the ordinary domestic term where restoration rationally promotes progress through the copyright system. Congress could find that reciprocal protection under §514 of the Uruguay Round Agreements Act would advance international distribution and investment in creation. A work’s former public availability does not itself bar finite restoration.
+
+**Proposition-level authority:** Ginsburg for seven Justices in Part I, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Sotomayor. Breyer dissented. Kagan took no part.
+
+**Limits and questions not reached:** Under 17 U.S.C. §104A the owner must establish originality, a live term in the source country, and American public-domain status attributable to national ineligibility, unmet formalities or the former exclusion of sound recordings fixed before February 15, 1972. At creation at least one author or rightholder must have been a national or domiciliary of an eligible country. A published work must have been published first in an eligible country and must have gone unpublished in the United States for the next 30 days. Eligibility based solely on the WIPO Performances and Phonograms Treaty extends only to sound recordings. Restoration does not restart an exhausted domestic term.
+
+**Treatment of earlier authority:** *Eldred v. Ashcroft* measured a finite extension by its contribution to progress across the copyright system. The Court applies that inquiry to restoration, which *Eldred* reserved. The speech holding in this case appears [under First Amendment](../HOLDINGS.md#does-restoring-copyrights-in-eligible-foreign-works-facially-violate-the-speech-rights-of-former-users).
 
 ### Congressional protection of reproductive-health services access
 
@@ -5488,11 +5565,15 @@ For this decision’s other questions, see [What relief follows when the Commerc
 
 **Proposition-level authority:** Opinion of the Court (Kennedy), unanimous.
 
+**Current-force modification:** National Federation of Independent Business v. Sebelius extends the necessary-inclusion principle to the financing of health care. Congress could reach delayed insurance enrollment because the rules for emergency care, guaranteed issue and community rating made delay shift costs within the regulated market and thereby materially impair the insurance rules. Anticipated demand for a product alone does not establish that connection.
+
 **Material application:** Cultivation creates, caregiver delivery transfers and possession retains the same fungible substance controlled through the CSA’s supply-and-authorization system. Local supply and substitution for market acquisition directly concern that system’s objects and enforceability. Section 801’s supply and differentiation findings support this mechanism.
 
 **Limits and questions not reached:** National health costs, crime or productivity consequences and the label “comprehensive” cannot substitute for the functional connection. Courts retain scrutiny of activity outside the enacted class, an invalid interstate regime and nominal or pretextual relationships. Individual interstate movement, commercial motive, a separate substantial interstate effect, least restrictive means or proof of measurable failure from every possible exemption is unnecessary. Household substitution alone would be insufficient.
 
 **Treatment of earlier authority:** Lopez requires an eligible connection before aggregation. Home Builders supplies reasonably adapted and integral inclusion; Gibbs permits genuinely connected local class members without individual border crossing or commercial motive. Rancho Viejo retains independent scrutiny of regime, class and genuine relationship; GDF rejects a routine member-specific effects hearing after that relationship is established. Their wildlife applications do not establish the distinct drug mechanism.
+
+**Later-authority backlinks:** [National Federation of Independent Business v. Sebelius](../HOLDINGS.md#may-congress-sustain-the-minimum-coverage-provision-as-a-means-of-implementing-insurance-regulation-or-as-a-tax), June 28, 2012, on minimum coverage as a means of implementing insurance regulation.
 
 ##### Whether medical purpose, no payment or state authorization removes these activities from federal inclusion
 
@@ -5507,6 +5588,57 @@ Section 802 includes planting, cultivation, growing and harvesting in production
 **Limits and questions not reached:** The accepted physician evidence and state-supervised medical purpose do not change the substance or its connection to federal supply control. The Court need not find individual diversion or failed California safeguards, and the established statutory relationship requires no further Commerce evidentiary proceeding. Distinct due-process, Ninth Amendment, patient-necessity and commandeering claims remain for their own preserved adjudication.
 
 **Treatment of earlier authority:** Oakland Cannabis remains confined to its distributor-specific statutory medical-necessity and equitable holdings; it did not resolve individual possession, patient necessity or independent constitutional claims.
+
+### Congressional powers supporting minimum coverage and conditions on Medicaid grants
+
+#### National Federation of Independent Business v. Sebelius, 567 U.S. 519 (2012) — coverage and spending powers
+
+**Docket or dockets:** Nos. 11-393, 11-398 and 11-400.
+**Decided:** June 28, 2012.
+
+**Companion or consolidated matters:** National Federation of Independent Business v. Sebelius (No. 11-393), Department of Health and Human Services v. Florida (No. 11-398) and Florida v. Department of Health and Human Services (No. 11-400) seek review of one Eleventh Circuit judgment.
+
+For the other questions in these cases, see [statutory bar to review](../HOLDINGS.md#does-the-anti-injunction-act-bar-a-pre-enforcement-challenge-to-the-shared-responsibility-payment), [review before a Medicaid cutoff](../HOLDINGS.md#may-a-state-contest-the-medicaid-funding-condition-before-the-secretary-orders-a-cutoff), [Medicaid remedy](../HOLDINGS.md#what-relief-follows-from-the-unconstitutional-use-of-existing-medicaid-funds-to-enforce-the-expansion).
+
+##### May Congress sustain the minimum-coverage provision as a means of implementing insurance regulation or as a tax?
+
+**Holding:** The Necessary and Proper Clause permits Congress to require minimum coverage as an integral means of implementing valid interstate insurance regulation. The Government must identify the valid regulation, the class reached and a genuine functional relationship between them. It must show how the class’s market conduct would materially frustrate that regulation in the provision’s absence. Separate proof of each person’s interstate activity and selection of the least restrictive means are unnecessary.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Sotomayor and Kagan. These five adopt the incidental-power ground as independently sufficient. Roberts concurs in the judgment on Part III alone.
+
+**Material application:** Guaranteed issue and community rating govern the insurance market. Participating hospitals must screen and stabilize emergency patients regardless of advance payment. Delaying enrollment until care is needed can thus shift costs to providers and insured patients while removing healthier people from the risk pool. Section 5000A addresses the class whose decisions would impair the two insurance rules.
+
+**Limits and questions not reached:** Anticipated demand for a product or the usefulness of additional purchasers to an insurance pool, by itself, does not justify a purchase requirement. No Part of the Court’s opinion sustains §5000A as a direct exercise of the commerce power.
+
+**Independent alternative holding:** Congress may enact the shared-responsibility payment under the taxing power without apportionment. Payment is a lawful economic choice. The exaction raises revenue through the income-tax return, varies with household and income circumstances, is bounded and ordinarily costs less than coverage. It requires no culpable intent, brings no criminal or additional sanction and restricts liens and levies. Liability contingent on income and lack of coverage is neither a tax on property as such nor a head tax due for mere existence. This construction gives Congress no independent taxing power to compel a purchase.
+
+**Proposition-level authority for alternative holding:** Part III of Stone-Zsela’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These six independently sustain the provision on this ground.
+
+**Operative remedy or transition:** In No. 11-398 the invalidation of §5000A is reversed, 6–3. The individual challengers receive no relief against the coverage provision.
+
+**Treatment of earlier authority:** McCulloch permits means adapted to an enumerated end. Lopez and Alderman require an interstate connection before aggregation. Home Builders, Parts II-A and III, Gibbs, Part II, and Raich require a genuine connection to an independently valid scheme. Raich’s necessary-inclusion principle extends from control of a fungible commodity to the financing of care under the linked health-market rules. Bailey v. Drexel Furniture Co. concerned punishment for a culpable violation, while Hylton distinguishes direct taxes on property or persons from contingent exactions.
+
+##### When does a condition on federal grants leave a State no genuine choice?
+
+**Holding:** A State must show that the structure and practical operation of the threatened loss compel acceptance. The inquiry weighs the scale and institutional importance of the funds, their connection to the new condition, notice, transition, feasible alternatives and the consequences of refusal. Qualitative evidence may suffice. There is no fixed dollar, percentage or insolvency threshold, and the State need not first lose funds.
+
+**Proposition-level authority:** Part IV of Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas, Breyer, Roberts and Kagan. Ginsburg and Sotomayor dissent from this holding.
+
+**Limits and questions not reached:** Notice, relatedness, a statutory description of participation as voluntary and Congress’s reserved power to amend the Social Security Act do not by themselves establish freedom to decline.
+
+**Treatment of earlier authority:** South Dakota v. Dole distinguishes inducement from compulsion without a numerical safe harbor. Kansas v. United States applies the practical-choice inquiry and found no coercion in the child-support funding arrangement there.
+
+##### May existing Medicaid funds be withheld solely because a State declines the new expansion?
+
+**Holding:** Congress may offer enhanced funding for coverage of a new eligibility class on the expansion’s terms. Section 1396c cannot be used to threaten existing Medicaid funds solely because a State declines that offer. The size of the loss, the reliance of existing beneficiaries and the addition of a substantially new undertaking would make refusal practically unavailable.
+
+**Proposition-level authority:** Part IV of Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas, Breyer, Roberts and Kagan. Ginsburg and Sotomayor dissent from this holding.
+
+**Material application:** The new class includes nonelderly adults with incomes up to 133 percent of the federal poverty level. Federal funding for newly eligible costs starts at 100 percent and declines to 90 percent. Federal Medicaid funding accounts for more than a tenth of total revenue in most States. The enhanced match, the Secretary’s discretion over the size of a cutoff, and notice and hearing procedures leave the threat to the existing program in place.
+
+**Limits and questions not reached:** The holding creates no general bar to amending an existing grant program. A participating State remains accountable for the expansion terms it accepts. No independent default under the existing program was before the Court.
+
+**Treatment of earlier authority:** West Virginia v. Department of Health and Human Services upheld §1396c against a facial challenge involving recovery of Medicaid’s own expenditures. That ruling survives for estate recovery. Here existing grants secure acceptance of a new eligibility undertaking.
 
 ### Commerce limits on annual fees for distinct local hauling
 

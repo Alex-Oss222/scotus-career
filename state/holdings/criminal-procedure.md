@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Criminal Procedure
 
@@ -311,6 +311,8 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 
 **Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Sotomayor and Kagan.
 
+**Current-force modification:** Williams v. Illinois extends the confrontation requirement to an absent analyst’s testimonial attribution of a specimen when a testifying expert conveys it orally for its truth. The requirement applies even if the report is never introduced. An expert may still testify to her own comparison or use a source independently established at trial.
+
 **Material application:** Caylor’s signature vouched for what he did with Bullcoming’s blood as well as the reported concentration. His unpaid leave established neither unavailability nor prior cross-examination. Razatos could explain the instrument but could not answer for Caylor’s handling of this vial or his account of the result.
 
 **Limits and questions not reached:** The prosecution need not call everyone who handled the specimen. A witness may give independent evidence from a new test the witness performed. The Court did not decide whether machine output alone or a genuinely independent expert opinion based on otherwise inadmissible material could be admitted.
@@ -318,6 +320,37 @@ For the Sixth Amendment scope and delay holdings in *Doggett v. United States*, 
 **Treatment of earlier authority:** *Crawford v. Washington* requires an opportunity to examine the absent declarant whose testimonial statements the State offers for their truth. *Melendez-Diaz v. Massachusetts* extends to this signed, unsworn forensic certification. The divided emergency-questioning decision in *Michigan v. Bryant* leaves that rule in force.
 
 For the remand under *Chapman*, see [the harmless-error ruling under Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-must-the-state-establish-to-preserve-the-conviction-despite-the-confrontation-error).
+
+**Later-authority backlinks:** [Williams v. Illinois](../HOLDINGS.md#whom-must-the-prosecution-produce-to-prove-which-crime-scene-specimen-yielded-the-profile), June 18, 2012, on oral attribution of the tested specimen.
+
+### Confrontation of the analyst who identifies the source of a DNA profile
+
+#### Williams v. Illinois, 567 U.S. 50 (2012) — expert testimony and specimen identity
+
+**Docket or dockets:** No. 10-8505.
+**Decided:** June 18, 2012.
+
+For harmless error on all four convictions, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#was-the-untested-attribution-of-the-dna-profile-harmless-on-any-count).
+
+##### When does an expert’s comparison use an absent analyst’s identification of a specimen for its truth?
+
+**Holding:** An expert may testify to a comparison she performed. If the match identifies the perpetrator only on the premise that a particular specimen produced the profile, the prosecution uses the absent analyst’s identification for its truth when it offers that identification through the expert to establish the link. An oral account of the basis of an opinion and a bench trial are subject to the same inquiry.
+
+**Proposition-level authority:** Roberts’s opinion, joined by Stone-Zsela, Scalia, Ginsburg, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The expert may use a source independently established at trial or explain a genuine hypothetical that the factfinder need not accept as true. Independent corroboration cannot cure the admission for its truth of the absent analyst’s own testimonial assertion.
+
+##### Whom must the prosecution produce to prove which crime-scene specimen yielded the profile?
+
+**Holding:** An analyst’s assertion identifying the source of a profile is testimonial when its primary purpose was to establish evidence of a completed crime, even before police knew the suspect’s identity. On timely objection, the prosecution must present that analyst for cross-examination or establish unavailability and an adequate prior opportunity for cross-examination, unless the accused waived the right or wrongfully procured the witness’s absence intending to prevent testimony.
+
+**Proposition-level authority:** Roberts’s opinion, joined by Stone-Zsela, Scalia, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** Lambatos compared the profiles and could explain the match statistics. She had no personal knowledge of which swabs Cellmark tested. Laboratory accreditation, evidence of shipment and return, and questions about her comparison supplied no opportunity to examine the person who attributed the profile to the victim’s swabs.
+
+**Limits and questions not reached:** Independent retesting, testimony based on personal knowledge and analysis of genuinely nonassertive machine data remain available. The State need produce only the maker of a testimonial assertion it offers for its truth. The ruling does not depend on introducing the report or establishing its form.
+
+**Treatment of earlier authority:** *Crawford* governs testimonial assertions used as true. *Davis* and *Hammon* distinguish evidence of a completed crime from statements made for immediate protection. *Bullcoming* reaches a testimonial source attribution relayed orally through an expert who performed only the comparison. *Melendez-Diaz* places production of the witness on the prosecution. *Giles* requires intentional wrongful prevention of testimony for forfeiture.
 
 ### Purposeful procurement of a witness’s absence
 
@@ -406,6 +439,31 @@ For the remand under *Chapman*, see [the harmless-error ruling under Federal Cou
 **Operative remedy or transition:** Reversed and remanded. Before retrial the Fifth Circuit must apply its determination separately to the five insider-trading and eight money-laundering charges. The district court must dismiss each count that requires proof contrary to a necessarily decided fact. The government may proceed on counts it can prove consistently with the acquittals.
 
 **Treatment of earlier authority:** *Abney* permits appellate review of the order denying the double-jeopardy motion before the disputed second trial.
+
+### Jury progress reports, deadlock and retrial on multiple homicide grades
+
+#### Blueford v. Arkansas, 566 U.S. 599 (2012)
+
+**Docket or dockets:** No. 10-1320.
+**Decided:** May 24, 2012.
+
+##### Did the forewoman’s report of unanimous votes against capital and first-degree murder acquit Blueford of those offenses?
+
+**Holding:** A report of votes made in response to an inquiry about the jury’s progress does not complete an acquittal when the jurors retain authority to reconsider and resume deliberations. An acquittal can be final without a signed verdict form. The question is whether the jury actually resolved the charge. Arkansas’s instruction to consider the grades in descending order made no intermediate vote irrevocable.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined throughout by Scalia, Kennedy, Thomas and Breyer (five Justices).
+
+**Treatment of earlier authority:** In *Green v. United States* a returned lesser-offense verdict and discharge concluded consideration of the greater charge. In *Smith v. Massachusetts* the trial proceeded after a completed acquittal. *Yeager v. United States* preserves a completed acquittal despite deadlock on other counts. None treats a provisional vote as final.
+
+##### Did the trial judge have to ask for or accept partial verdicts on the murder grades before declaring a mistrial?
+
+**Holding:** After learning the jury’s preliminary votes, allowing further deliberation and receiving a final report of genuine deadlock, the judge had sufficient grounds to discharge this jury over objection. Blueford’s timely request did not oblige the judge to change the verdict options, take the provisional votes as partial verdicts or question the jury again.
+
+**Proposition-level authority:** The same five Justices joined Roberts on manifest necessity and the absence of a duty to take partial verdicts in these circumstances.
+
+**Material judgment:** The Arkansas Supreme Court was affirmed. The five Justices joining Roberts permitted retrial for capital and first-degree murder. All nine permitted retrial for manslaughter, on which the jurors had divided, and negligent homicide, which they had not reached.
+
+**Treatment of earlier authority:** *United States v. Perez* requires the State to show a high degree of necessity for discharge over objection and recognizes a genuine impasse as sufficient. *Arizona v. Washington* leaves the trial judge discretion to assess whether further deliberation offers a reasonable prospect of agreement.
 
 ### Entrapment and evidentiary insufficiency
 
@@ -3053,6 +3111,25 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Treatment of earlier authority:** Muniz's physical/testimonial distinction is preserved; the medical-intake rule adopted here has the same limits for a recorded answer as for the separately admitted statement.
 
+### Reliability screening for eyewitness identifications
+
+#### Perry v. New Hampshire, 565 U.S. 228 (2012)
+
+**Docket or dockets:** No. 10-8974.
+**Decided:** January 11, 2012.
+
+##### When must a judge screen an eyewitness identification for reliability under the Due Process Clause?
+
+**Holding:** The accused must first show that law enforcement arranged an unnecessarily suggestive identification procedure. What the officers did controls regardless of their intent. If that threshold is met, the court must weigh the effect of the suggestion against the witness’s opportunity to observe, attention, accuracy of the prior description, certainty at the confrontation and elapsed time. Exclusion is required for a very substantial likelihood of irreparable misidentification. Otherwise ordinary evidentiary rules and a meaningful opportunity to contest the identification at trial protect the accused, and the jury may weigh it.
+
+**Proposition-level authority:** Stone-Zsela for eight Justices. Sotomayor dissented.
+
+**Material application:** Asked for a description, the witness volunteered that the man was beside an officer. Police neither arranged the view nor pointed the suspect out. Cross-examination and instructions allowed Perry to test the observation and the witness’s later failure to identify him. The conviction was affirmed without deciding the trial judge’s alternative finding about suggestiveness.
+
+**Limits and questions not reached:** States may provide additional evidentiary safeguards.
+
+**Treatment of earlier authority:** *Stovall v. Denno* supplies the official-confrontation threshold. *Neil v. Biggers* identifies the reliability considerations, and *Manson v. Brathwaite* requires weighing them against the improper suggestion. *United States v. Bishop* and *United States v. Stokes* continue to govern station identifications and claimed taint from those procedures.
+
 ### Public-record evidence and judicial notice
 
 #### United States v. Hale, judgment below 978 F.2d 1016
@@ -3641,6 +3718,25 @@ The admission must establish a conviction qualifying under §922(g)(1) and §921
 **Operative remedy or transition:** Affirm the conviction-sustaining judgment, 9–0, without a new trial, acquittal or sentence calculation.
 
 **Treatment of earlier authority:** Olano's fourth condition independently governs correction after forfeiture. Gaudin's classification reservation, Sullivan's vitiated-reasonable-doubt rule and Roy's distinct preserved personal-intent habeas inquiry remain intact.
+
+### Forfeited challenges to congressional power in a high-seas prosecution
+
+#### United States v. Cardales-Luna
+
+**Docket or dockets:** First Circuit No. 08-1028, 632 F.3d 731 (1st Cir. 2011).
+**Decided:** January 21, 2012.
+
+##### Did an objection to proof of flag-state consent preserve an Article I challenge to the maritime drug prosecution, and was the asserted error plain?
+
+**Holding:** Challenging the statutory proof of a foreign sovereign’s consent does not preserve an objection to Congress’s power to criminalize the voyage. The appellate dissent’s discussion and a grant specifying Article I did not cure the defendant’s forfeiture. On plain-error review, prosecution under an express high-seas drug prohibition with Bolivia’s consent was not clear or obvious constitutional error. Failure to establish plainness sufficed to affirm.
+
+**Proposition-level authority:** Scalia for the Court, joined by Thomas, Ginsburg, Roberts and Kagan. Stone-Zsela, Kennedy, Breyer and Sotomayor concurred only in the judgment on the two surviving drug counts. Their Article I rationale had four votes.
+
+**Limits and questions not reached:** No majority decided whether Article I permits this prosecution of a foreign national on a foreign-flagged vessel traveling between foreign countries without a United States nexus. Knowing participation and the sufficiency of the consent certificate lay outside the grant.
+
+**Material judgment:** The Court unanimously affirmed the convictions for conspiracy to possess with intent to distribute and for aiding and abetting possession with intent to distribute. The firearm count remained dismissed.
+
+**Treatment of earlier authority:** *United States v. Olano* makes correction of a forfeited error discretionary and requires a clear or obvious error affecting substantial rights and seriously affecting the fairness, integrity or public reputation of judicial proceedings. *United States v. Cotton* distinguishes an objection to the validity of a prosecution from lack of adjudicatory power. *United States v. Palmer* and *United States v. Furlong* construed earlier piracy legislation and do not clearly bar this consent-based prosecution. *United States v. Suerte* addressed a Fifth Amendment nexus objection to a covered conspiracy with flag-state consent, subject to fair warning and fundamental fairness. It informs plainness without answering the Article I question.
 
 ### Retrospective punishment and civil commitment
 
@@ -4300,6 +4396,37 @@ Bousley v. United States, No. 96-8516. Decided 1998-05-18: misdescribed offense 
 - Ratzlaf v. United States retains its residual-lenity rule for genuine uncertainty after interpretation. The Court finds the carrying question resolved for the accompanied conveyance presented here, without altering Ratzlaf's distinct willfulness holding.
 - Staples v. United States retains its requirement of knowledge of the regulated machinegun characteristics. It neither defines carrying nor adds knowledge of illegality to this offense.
 
+### Survival of accrued criminal liability under revised park firearms law
+
+#### United States v. Masciandaro, 638 F.3d 458 (judgment below) — survival of the charge
+
+**Docket or dockets:** Fourth Circuit No. 09-4839.
+**Decided:** June 26, 2012.
+
+##### Did the 2009 revision of the park regulation release liability for an earlier loaded-vehicle offense?
+
+**Holding:** The statutory authorization and criminal penalty in 16 U.S.C. §3 remained in force when the Secretary liberalized the rules for concealed possession on January 9, 2009. The regulatory change and the later injunction against the new regulation left liability intact for the June 5, 2008 offense under former 36 C.F.R. §2.4(b).
+
+**Proposition-level authority:** Roberts’s opinion, Part I, unanimous.
+
+**Treatment of earlier authority:** *United States v. Hark* preserves an offense completed under an earlier regulation when the penal statute continues, even without a saving clause in the regulation.
+
+##### Did the 2010 statute protecting qualifying possession in federal parks extinguish the accrued penalty?
+
+**Holding:** Section 512 of the Credit CARD Act bars the Secretary from making or enforcing a regulation against possession in a national park or wildlife refuge unit by a person otherwise entitled to possess the firearm whose possession complies with the law of the State containing the unit. That protection applies to possession from February 22, 2010. Its enforcement limitation gives no direction to release liability for conduct before that date.
+
+**Proposition-level authority:** Roberts’s opinion, Part I, unanimous.
+
+**Independent alternative holding:** Even if §512 partially repealed the penal enactment, 1 U.S.C. §109 preserved the penalty already incurred because Congress did not release it expressly or by necessary implication.
+
+**Proposition-level authority for alternative holding:** Roberts’s opinion, Part I, unanimous.
+
+**Limits and questions not reached:** The Court did not decide whether Masciandaro would qualify to possess the handgun under the successor law.
+
+**Treatment of earlier authority:** *Dorsey* found a necessary implication in Congress’s directions for first sentencing under a new penalty scheme. Section 512 contains no comparable instruction.
+
+For constitutional coverage and the justification for this restriction, see *Masciandaro*, Fourth Circuit No. 09-4839, June 26, 2012, under [Civil Rights](../HOLDINGS.md#did-the-second-amendment-cover-the-defensive-handgun-in-the-parked-hatchback).
+
 ### Willful unlicensed firearms dealing
 
 #### Bryan v. United States
@@ -4452,6 +4579,23 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 
 **Treatment of earlier authority:** *Taylor v. United States* and *Shepard v. United States* govern identification of the offense of conviction. Their limits on that inquiry leave the prosecution free to prove a separate element of the current charge. The contextual approach of *Barnhart v. Thomas* connects the domestic relationship to the person committing the misdemeanor. Under *United States v. Shabani*, the rule of lenity plays no role once the text and structure resolve the issue.
 
+### Current unlawful drug use as an element of a firearm offense
+
+#### United States v. Yancey, 621 F.3d 681 (judgment below) — current unlawful use
+
+**Docket or dockets:** Seventh Circuit No. 09-1138.
+**Decided:** June 25, 2012.
+
+##### What connection must the Government show between unlawful drug use and possession of a firearm under the unlawful-user provision?
+
+**Holding:** The unlawful-user branch of 18 U.S.C. §922(g)(3) requires a sufficiently recent and regular course of unlawful use extending to the time the accused possessed the firearm. The Government need not prove addiction or consumption at the instant of possession. Remote use or earlier arrests alone do not establish ongoing use.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part I, unanimous.
+
+**Material application:** Under the contemporaneous definition in 27 C.F.R. §478.11, Yancey’s plea admitted the necessary connection. He had used marijuana daily from age sixteen to eighteen and had both marijuana and a loaded pistol when arrested.
+
+For the constitutional application to the admitted conduct, see *Yancey*, Seventh Circuit No. 09-1138, June 25, 2012, under [Civil Rights](../HOLDINGS.md#could-the-government-disarm-yancey-on-his-admitted-course-of-marijuana-use-and-loaded-possession).
+
 ### Interstate travel under the federal sex-offender registration law
 
 #### Carr v. United States, 560 U.S. 438 (2010)
@@ -4470,6 +4614,31 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 **Operative remedy or transition:** The Seventh Circuit’s judgment is reversed. Because the charge alleged only Carr’s move to Indiana before enactment, the conviction must be set aside and the count dismissed.
 
 **Treatment of earlier authority:** *Scarborough* permitted an earlier interstate movement of a firearm to supply the nexus for later possession. Section 2250(a)(2)(B) requires travel by the registrant as part of the charged sequence.
+
+### Federal registration duties for offenders convicted before SORNA
+
+#### Reynolds v. United States, 565 U.S. 432 (2012)
+
+**Docket or dockets:** No. 10-6549.
+**Decided:** January 23, 2012.
+
+##### When did a person convicted before enactment become subject to federal sex-offender registration?
+
+**Holding:** A person convicted before the Sex Offender Registration and Notification Act took effect on July 27, 2006, acquires a federal registration duty only when the Attorney General validly specifies that the Act covers the person's class. Former 42 U.S.C. §16913(d) separately authorizes the Attorney General to specify coverage and to prescribe registration procedures. Coverage of this class does not turn on proof that an individual could not meet the ordinary initial deadline.
+
+**Proposition-level authority:** Justice Kennedy's opinion for seven, joined by Stone-Zsela, Thomas, Breyer, Roberts, Sotomayor and Kagan, controls both questions.
+
+**Limits and questions not reached:** The grant did not present the case of a person convicted after enactment but before the relevant jurisdiction implemented the Act.
+
+##### May a state offender challenge the specification when he traveled after the interim rule was issued?
+
+**Holding:** Under the interstate-travel branch of 18 U.S.C. §2250(a)(2)(B), an enforceable federal duty must exist when the offender travels, and a knowing failure to register or update must follow. Reynolds could contest the validity of the February 28, 2007 interim rule on which his federal duty depended. Neither his earlier Missouri registration nor the date of travel established the rule's validity.
+
+**Proposition-level authority:** Justice Kennedy's seven-Justice opinion.
+
+**Operative remedy or transition:** The Third Circuit's judgment was reversed. On remand it must address the preserved objection to dispensing with ordinary rulemaking procedures for good cause and, insofar as necessary, the constitutional delegation challenge. It must decide whether a valid specification covered Reynolds at the time of his trip and determine the consequence for his conditional plea.
+
+**Treatment of earlier authority:** *Carr v. United States* supplies the sequence of duty, travel and knowing default. The separate conviction-based ground in §2250(a)(2)(A) remains outside that sequence.
 
 ### Sufficiency, counsel, confession and distinct Brady elements
 
@@ -4595,6 +4764,27 @@ No undisclosed item, team possession or materiality is now established. Known in
 - Carriger preserves the factual/mixed-question distinction and conditional claim analysis without adopting universal file acquisition.
 
 Related questions in Lucas v. Johnson, 1998-09-28, dockets Fifth Circuit No. 96-10389, appear under Federal Courts — Commuted capital punishment, former habeas law and bounded relief.
+
+### Suppressed impeachment of the only witness identifying the accused
+
+#### Smith v. Cain, 565 U.S. 73 (2012)
+
+**Docket or dockets:** No. 10-8145.
+**Decided:** January 10, 2012.
+
+##### Materiality of suppressed statements disavowing the sole eyewitness’s ability to identify the accused
+
+**Holding:** On direct review of a state postconviction judgment, the State’s suppression of favorable impeachment evidence requires a new trial when its lawful uses, considered together against the whole trial record, create a reasonable probability of a different outcome sufficient to undermine confidence in the verdict. The defendant need not prove probable acquittal or legally insufficient evidence. Materiality establishes the prejudice required for relief.
+
+**Proposition-level authority:** Opinion of the Court (Ginsburg), joined by all except Thomas.
+
+**Material application:** No physical evidence or second identification connected Smith to any of the five killings. The jury heard the eyewitness identify Smith but never heard that he could give the investigating detective no description at the scene and later said he could not identify the attackers. Those contemporaneous statements impeached the only link to Smith even allowing for the State’s explanations and the other impeachment available at trial.
+
+**Limits and questions not reached:** The withheld statements supplied full trial relief on every count. The Court therefore did not decide the remaining disclosure allegations or whether the witness testified falsely and the State knew it. His inconsistent accounts permitted impeachment without resolving those disputed facts.
+
+**Operative remedy or transition:** Louisiana must set aside all five convictions. It may retry Smith after disclosing favorable evidence in time for effective use and must correct known materially false testimony at any retrial. Otherwise it must discharge him on these convictions.
+
+**Treatment of earlier authority:** Brady v. Maryland establishes the disclosure duty and United States v. Bagley extends it to material impeachment. Kyles v. Whitley charges prosecutors with investigating officers’ knowledge, requires cumulative assessment and forecloses a second harmlessness inquiry. Napue v. Illinois and Giglio v. United States separately govern the State’s knowing use or failure to correct false testimony, including testimony bearing on credibility, where there is any reasonable likelihood it affected the judgment.
 
 ### Meaningful standards for dispersal
 
@@ -6848,6 +7038,62 @@ For the new-trial remedy in *Snyder*, No. 06-10119, March 19, 2008, see [Federal
 **Treatment of earlier authority:** Brady does not invalidate an informed plea merely because later evidence changes the defendant’s assessment of the plea choice.
 
 Bradshaw, No. 04-637, decided June 13, 2005, states the independent death-sentence inquiry under [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#independent-capital-review-of-materially-conflicting-prosecution-accounts).
+
+### Failure to communicate a formal plea offer
+
+#### Missouri v. Frye, 566 U.S. 134 (2012)
+
+**Docket or dockets:** No. 10-444.
+**Decided:** March 21, 2012.
+
+##### What must defense counsel do when a formal favorable plea offer can still be accepted?
+
+**Holding:** After charges are filed, defense counsel generally must make reasonable professional efforts to communicate the terms of a formal favorable prosecution offer before it expires so the accused can decide whether to accept it. A subsequent plea colloquy cannot cure the failure to convey the offer in time.
+
+**Proposition-level authority:** Roberts’s Part I for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Frye’s lawyer had a mailing address for him but made no attempt to reach him about either written offer before both expired. That failure was deficient performance.
+
+**Treatment of earlier authority:** *Strickland v. Washington* supplies the standard of professional performance and the separate requirement of prejudice. *Hill v. Lockhart* and *Padilla v. Kentucky* apply the right to competent assistance while the accused can still make a plea decision.
+
+##### What prejudice must a defendant establish after pleading guilty on less favorable terms?
+
+**Holding:** The defendant must establish a reasonable probability that timely communication would have led him to accept, that the prosecution would have kept the offer available for presentation, that the judge would have accepted it where judicial approval was discretionary, and that the resulting conviction, sentence or both would have been less severe. State law governs the officials’ authority to withdraw or reject the offer. A valid subsequent guilty plea does not answer whether the earlier loss caused this injury.
+
+**Proposition-level authority:** Roberts’s Part II for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Frye’s likely timely acceptance of the misdemeanor offer was established. Missouri must determine the probable timing of presentation, the prosecutor’s and judge’s authority and probable choices, and the significance of a new arrest after the offer expired but possibly before presentation. The later recommendation and judicial refusal concerned the felony alternative. The difference between a recommended 90 days for a misdemeanor and the three years imposed for the felony cannot establish the officials’ choices by itself.
+
+**Treatment of earlier authority:** *Hill* compares the actual disposition with the choice competent assistance probably would have produced. *Mabry v. Johnson* preserves lawful discretion over an unaccepted proposal. *Lockhart v. Fretwell* excludes loss of a legally unavailable advantage. *United States v. Ruiz* permits examination of a lost discretionary recommendation despite a later valid plea. *Premo v. Moore* involved conjecture about bargaining leverage, while Frye’s prosecutor made a definite offer.
+
+##### What relief follows the state court’s findings on the probable completion of the misdemeanor plea?
+
+**Holding:** If any necessary link in the more favorable disposition is unproved, the felony judgment stands. If the loss is proved, relief must restore the opportunity to the extent needed to cure that loss. A lost charge concession may require a renewed offer and judicial consideration of an acceptance. A difference confined to punishment may be remedied at sentencing. A prosecutor’s sentencing recommendation carries only the force state law gives it.
+
+**Proposition-level authority:** Roberts’s Part III for Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela joins Parts I and II and the judgment but does not join this remedial holding.
+
+**Operative remedy or transition:** By seven votes to two the Court vacates the order permitting withdrawal of the felony plea. Missouri must make the missing findings, taking additional evidence as necessary, before determining relief.
+
+**Treatment of earlier authority:** *United States v. Morrison* measures the remedy by the constitutional injury actually established.
+
+### Deficient advice to reject a plea followed by a fair trial
+
+#### Lafler v. Cooper, 566 U.S. 156 (2012) — loss of a favorable plea
+
+**Docket or dockets:** No. 10-209.
+**Decided:** March 21, 2012.
+
+##### Can advice causing rejection of an offered plea cause Sixth Amendment prejudice despite a fair trial?
+
+**Holding:** When deficient legal advice causes the accused to reject a concrete plea offer, a fair trial does not cure the loss of a better lawful disposition. The accused must show a reasonable probability of timely acceptance with competent advice, continued availability from the prosecutor through presentation, judicial approval and a less severe conviction, sentence or both. The Constitution does not require the State to offer a bargain.
+
+**Proposition-level authority:** Sotomayor’s Part II for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Michigan conceded that counsel misstated the law of intent. The repeated definite offer, Cooper’s letter showing willingness to plead, the importance of that element to his choice, the conference record and the increase in punishment established the necessary probabilities together. The letter proposing a different charge was not an acceptance, and the sentence difference alone would not prove prejudice.
+
+**Treatment of earlier authority:** *Strickland v. Washington* requires deficient performance and resulting prejudice. *Hill v. Lockhart*’s comparison of actual and probable plea choices applies when deficient advice causes rejection. *Lockhart v. Fretwell* excluded a benefit unavailable under governing law. *Williams v. Taylor* confirms that the loss of a lawful benefit does not require an additional showing of unfairness. *United States v. Ruiz* recognizes the possible loss of a discretionary recommendation despite a later valid proceeding.
+
+For the grounds permitting federal review and the conditional writ in *Lafler v. Cooper*, No. 10-209, March 21, 2012, see Federal Courts: Habeas and Collateral Review, [review and relief for deficient advice to reject a plea](../HOLDINGS.md#review-and-relief-for-deficient-advice-to-reject-a-plea).
 
 ### Advice about removal before a noncitizen pleads guilty
 

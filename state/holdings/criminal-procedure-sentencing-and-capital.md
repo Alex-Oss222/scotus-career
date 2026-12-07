@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -2243,7 +2243,7 @@ For state-law classification, the independent federal habeas gateways, and the b
 
 **Proposition-level authority:** Justice Stone-Zsela's Opinion of the Court, joined by Stevens, Scalia, Souter, Thomas, Ginsburg. Six direct rationale votes control the rule, both procedural guarantees, the Count 18 application and the bounded remedy. This is a new constitutional holding; the earlier statutory decisions did not establish it.
 
-**Current-force modification:** United States v. Angle, June 20, 2002, extends the present-offense element rule to facts raising either binding end of a punishment range, including Guidelines ceilings and floors below an outer statutory maximum, and overrules McMillan's contrary unchanged-maximum minimum rule. Ring v. Arizona, June 24, 2002, extends the rule to the statutory aggravator necessary for death eligibility and overrules Walton to that extent. Limon v. Kansas, June 26, 2003, then requires element protections for nonjury juvenile-adjudication facts necessary to raise an adult maximum, including a binding grid ceiling. United States v. Gatewood, June 30, 2003, extends the rule to necessary adult recidivist facts raising a binding maximum or mandatory minimum, with applicable federal charging protection. The covered allocations are therefore no longer reserved. Judicial assessment within independently authorized punishment remains lawful; the distinct state-charging question and the difference between death eligibility and final sentence selection retain their earlier scope. *Oregon v. Ice* extends this rule to a statutory ceiling on aggregate custody. If a present-offense fact is necessary for consecutive service beyond the total the verdicts authorize, the defendant must validly admit it or a jury must find it beyond a reasonable doubt. After a valid jury waiver a judge may make the finding under the same burden.
+**Current-force modification:** United States v. Angle, June 20, 2002, extends the present-offense element rule to facts raising either binding end of a punishment range, including Guidelines ceilings and floors below an outer statutory maximum, and overrules McMillan's contrary unchanged-maximum minimum rule. Ring v. Arizona, June 24, 2002, extends the rule to the statutory aggravator necessary for death eligibility and overrules Walton to that extent. Limon v. Kansas, June 26, 2003, then requires element protections for nonjury juvenile-adjudication facts necessary to raise an adult maximum, including a binding grid ceiling. United States v. Gatewood, June 30, 2003, extends the rule to necessary adult recidivist facts raising a binding maximum or mandatory minimum, with applicable federal charging protection. The covered allocations are therefore no longer reserved. Judicial assessment within independently authorized punishment remains lawful; the distinct state-charging question and the difference between death eligibility and final sentence selection retain their earlier scope. *Oregon v. Ice* extends this rule to a statutory ceiling on aggregate custody. If a present-offense fact is necessary for consecutive service beyond the total the verdicts authorize, the defendant must validly admit it or a jury must find it beyond a reasonable doubt. After a valid jury waiver a judge may make the finding under the same burden. Southern Union Co. v. United States extends these protections to facts that increase the maximum criminal fine for a jury-triable offense, including each additional day that increases a per-day ceiling. A judge retains discretion to select an amount within the maximum the verdict or a valid admission authorizes.
 
 **Material application:** The plea's express reservation permits this claim; knowledge of possible exposure and admission of an unlawful purpose to frighten or harass do not admit the additional racial purpose. The lower court's view of strong evidence supplies neither an admission nor a jury verdict. The judgment sustaining the enhanced term is reversed and the term vacated, with the limited remand stated below. This application adopts no universal structural-error classification and does not automatically extend Neder's qualified materiality-error inquiry to every sentencing aggravator or plea defect.
 
@@ -2271,7 +2271,32 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 - **Neder v. United States:** Preserves its qualified actual-verdict inquiry for the materiality errors it decided; strong evidence does not supply an actual admission here, and no universal sentencing-error rule is adopted.
 - **Walton v. Arizona:** Leaves its capital rule undisturbed; the present noncapital decision does not resolve its relation to the broader constitutional theories in separate writings.
 
-**Later-authority backlinks:** United States v. Angle, June 20, 2002, binding punishment ranges and federal charging; Harris v. United States, June 24, 2002, mandatory brandishing minimum and its separate plain-error remedy; Ring v. Arizona, June 24, 2002, death-eligibility factfinding and qualified actual-verdict review. Limon v. Kansas, June 26, 2003, maximum-increasing nonjury juvenile predicates; United States v. Gatewood, June 30, 2003, necessary adult recidivist predicates raising a binding maximum or minimum and applicable federal charging. [Oregon v. Ice](../HOLDINGS.md#who-must-find-a-fact-that-state-law-makes-necessary-for-consecutive-service), January 14, 2009, on a statutory prerequisite to consecutive service.
+**Later-authority backlinks:** United States v. Angle, June 20, 2002, binding punishment ranges and federal charging; Harris v. United States, June 24, 2002, mandatory brandishing minimum and its separate plain-error remedy; Ring v. Arizona, June 24, 2002, death-eligibility factfinding and qualified actual-verdict review. Limon v. Kansas, June 26, 2003, maximum-increasing nonjury juvenile predicates; United States v. Gatewood, June 30, 2003, necessary adult recidivist predicates raising a binding maximum or minimum and applicable federal charging. [Oregon v. Ice](../HOLDINGS.md#who-must-find-a-fact-that-state-law-makes-necessary-for-consecutive-service), January 14, 2009, on a statutory prerequisite to consecutive service. [Southern Union Co. v. United States](../HOLDINGS.md#who-must-find-a-fact-that-increases-the-maximum-criminal-fine-for-a-jury-triable-offense), June 21, 2012, on facts increasing a criminal fine.
+
+### Jury findings for duration-based criminal fines
+
+#### Southern Union Co. v. United States, 567 U.S. 343 (2012)
+
+**Docket or dockets:** No. 11-94.
+**Decided:** June 21, 2012.
+
+##### Who must find a fact that increases the maximum criminal fine for a jury-triable offense?
+
+**Holding:** When the jury right attaches, a fact that raises the maximum criminal fine is an element of the aggravated offense. Applicable federal charging protections must be observed. The fact must be validly admitted, proved to a jury beyond a reasonable doubt, or found to that standard after a lawful jury waiver. The judge may select the amount within the authorized range.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Thomas, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Apprendi* extends to facts increasing a binding fine ceiling. *Blakely* measures the ceiling by the facts the verdict or admission establishes. *Booker* and *Gatewood* preserve judicial discretion within a lawfully determined range. *Oregon v. Ice* similarly requires element protections for a fact necessary to enlarge the authorized aggregate punishment through consecutive service.
+
+##### How many days of unlawful storage did the general verdict establish for the per-day fine?
+
+**Holding:** Under 42 U.S.C. §6928(d), each day of unlawful storage could support a fine up to $50,000. The indictment alleged 762 days, but the instructions permitted conviction for storage on any one day. The general verdict therefore authorized at most $50,000. Evidence that could have supported findings of additional days cannot substitute for the missing findings.
+
+**Proposition-level authority:** The same seven Justices joined Scalia on the verdict and remedy.
+
+**Operative remedy or transition:** The conviction stands. On remand the district court must vacate both the $6 million fine and the linked $12 million community-service obligation and resentence within the one-day fine ceiling. Any distinct probation condition requires its own statutory and factual justification and cannot replace the unauthorized fine.
+
+**Treatment of earlier authority:** *United States v. Angle* requires use of the lesser factual basis that suffices under the actual instructions and verdict.
 
 ### Jury findings for consecutive sentences
 
@@ -2295,6 +2320,33 @@ The pleas and convictions remain intact. The Court orders no acquittal, withdraw
 **Proposition-level authority:** The same seven Justices joined the statutory application in Stone-Zsela’s opinion.
 
 **Operative remedy or transition:** The Oregon Supreme Court’s judgment is affirmed. The six convictions stand. Resentencing must set aside the two within-episode increases and proceed on the facts lawfully established. Any new adjudication of an aggravating fact requires authority under state law and the element protections above.
+
+### Federal service in relation to two anticipated state sentences
+
+#### Setser v. United States, 566 U.S. 231 (2012)
+
+**Docket or dockets:** No. 10-7387.
+**Decided:** March 28, 2012.
+
+##### Could a federal judge require consecutive service to a future state revocation term and concurrent service with a future state drug term?
+
+**Holding:** Under 18 U.S.C. §3584(a) a federal court may bind the relationship between prison terms only when imposing them together or when the defendant is already subject to an undischarged prison term. Neither a probation sentence awaiting possible revocation nor a pending prosecution satisfies that condition. The judge may recommend how the federal term should be served. An express order for consecutive or concurrent service with the anticipated state term exceeds the judge’s authority, and the later state judgment cannot validate it.
+
+**Proposition-level authority:** Kagan’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer and Kagan controls both commands and the remedy, 5–4.
+
+**Limits and questions not reached:** For an authorized choice the court considers §3553(a), subject to statutes governing the terms. Simultaneously imposed terms run together unless the court orders or a statute requires consecutive service. Terms imposed at different times run consecutively unless the court orders concurrency. An attempt and the offense that was its sole objective cannot receive consecutive terms. These defaults confer no authority over an unpronounced term.
+
+**Treatment of earlier authority:** *Brockman v. United States* supplies the statutory trigger for either binding direction. *Rollins v. United States* permits refusal of advance concurrency, a prediction or a recommendation. *Witte v. United States* involved an existing undischarged term, *United States v. Gonzales* a distinct §924(c) mandate, and *Oregon v. Ice* factfinding under state law.
+
+##### How must the federal judgment be corrected after Texas ordered its two sentences to run together?
+
+**Holding:** Both unauthorized service directions must be removed. Their conflicting operation on the same days of Texas custody supplies no further basis on direct appeal to alter the 151-month federal term. Under §3621(b) the Bureau of Prisons may designate a state institution for federal service and must consider a pertinent judicial recommendation. It separately computes detention credit under §3585(b), which bars double credit for custody already credited to another sentence.
+
+**Proposition-level authority:** The same five Justices joined Kagan on the limited correction. No majority determined whether the directions themselves were reasonable when pronounced.
+
+**Operative remedy or transition:** The Fifth Circuit’s judgment was vacated with instructions to return the case for deletion of both commands. A nonbinding recommendation is permissible. The mandate orders no plenary resentencing and awards no designation or credit. Those matters concern execution, subject to administrative review and any available later §2241 challenge.
+
+**Treatment of earlier authority:** *United States v. Wilson* assigns initial detention-credit computation to the Bureau after sentencing.
 
 ### Federal sentence coordination with a future state sentence
 
@@ -2966,7 +3018,11 @@ The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2
 
 **Proposition-level authority:** Kagan’s opinion, Part I, unanimous. In Part III all except Scalia also rejected the contention that Congress’s concern about crack narrowed the chemical term.
 
+**Current-force modification:** Dorsey v. United States resolves the transition for first sentencing. The 28- and 280-gram thresholds apply to initial sentences on or after August 3, 2010, including for earlier conduct. The former five- and fifty-gram thresholds governed initial sentencing before that date. The chemical meaning of cocaine base and the rule for weighing a mixture continue to apply. Dorsey addresses no reopening of a final sentence.
+
 **Limits and questions not reached:** The Court did not determine the chemical state of cocaine in unprocessed coca leaves or the temporal reach of the Fair Sentencing Act of 2010, which changed the quantities while retaining the chemical term.
+
+**Later-authority backlinks:** [Dorsey v. United States and Hill v. United States](../HOLDINGS.md#which-statutory-quantities-govern-a-pre-act-crack-offense-first-sentenced-on-or-after-august-3-2010), June 21, 2012, on transition to the new statutory floors.
 
 ##### What must the jury find, and does the Guidelines definition govern the statutory minimum?
 
@@ -2977,6 +3033,33 @@ The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2
 **Material application:** The jury found at least fifty grams of the qualifying mixture under the correct instruction, supporting the ten-year statutory minimum.
 
 **Treatment of earlier authority:** *Neal v. United States* and *Stinson v. United States* permit the Guidelines and their commentary to govern within their own sphere while leaving the statutory penalty intact. Under *United States v. Granderson*, lenity had no work to do once statutory context and chemical usage resolved the term. *Harris v. United States* required jury proof of the facts indispensable to the higher range.
+
+### First sentencing after the Fair Sentencing Act of 2010
+
+#### Dorsey v. United States and Hill v. United States, 567 U.S. 260 (2012)
+
+**Docket or dockets:** Nos. 11-5683 (Dorsey) and 11-5721 (Hill).
+**Decided:** June 21, 2012.
+
+##### Which statutory quantities govern a pre-Act crack offense first sentenced on or after August 3, 2010?
+
+**Holding:** The Fair Sentencing Act’s thresholds govern first sentences imposed on or after August 3, 2010, including sentences for offenses committed earlier. Section 2 raised the quantities of crack triggering the ordinary five- and ten-year floors from 5 and 50 grams to 28 and 280 grams. Read with §8’s direction for expedited conforming Guidelines and the ordinary use of current tables at sentencing under §3553(a)(4), that change displaced by necessary implication the offense-date saving rule in 1 U.S.C. §109.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor in both dockets.
+
+**Limits and questions not reached:** The holding governs initial sentencing. A policy preference for leniency alone does not release a saved penalty.
+
+**Treatment of earlier authority:** *Great Northern Railway* recognizes that a later enactment may displace §109 by necessary implication. *Warden v. Marrero* otherwise preserves an incurred criminal penalty. *Neal* and *DePierre* keep the statutory quantities distinct from the Commission’s treatment of the offense.
+
+##### Which Guidelines apply between the Act’s effective date and the new tables?
+
+**Holding:** The revised statutory floors took effect on August 3 even though the Commission’s new tables took effect November 1, 2010. During that interval a court must apply the new floors together with the legally applicable existing table, subject to constitutional limits on increased punishment for earlier conduct. The lower statutory floor neither changes the Guidelines’ effective date nor frees the judge from a lawfully established binding range.
+
+**Proposition-level authority:** Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Operative remedy or transition:** Both ten-year judgments were vacated. Dorsey’s 5.5 grams carry no quantity-based minimum on this count, despite his prior drug felony. Hill’s 53 grams carry a five-year floor. Dorsey was first sentenced in September 2010, Hill in December. The district courts must calculate the legally applicable ranges and select sentences under the corrected statutory floors, the rules for authorized departures and applicable resentencing limits.
+
+**Treatment of earlier authority:** *Booker* and *Fanfan* bind the court to the range supported by facts established with the required charging protections and by verdict, valid admission or proof beyond a reasonable doubt after lawful jury waiver. *Kimbrough* and *Spears* foreclose replacing that range with a judge’s preferred crack ratio.
 
 ### Gross disproportionality of the golf-club theft recidivist sentence
 
@@ -4216,6 +4299,33 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** The Court reversed the judgment sustaining Graham’s life sentence on revocation for armed burglary committed at sixteen. The later home invasion could bear on danger and rehabilitation without changing the original crime or his age when he committed it. Florida must resentence him or provide an enforceable opportunity to obtain release on the required showing. The convictions and probation revocation stand.
 
 **Treatment of earlier authority:** *Roper v. Simmons* supplies the age-at-offense line and reduced juvenile culpability, extended here from execution to permanent confinement for nonhomicide. *Atkins v. Virginia* explains why reduced culpability and the risk of individual error can support a categorical limit. *Kennedy v. Louisiana* distinguishes taking life from serious injury without homicide. *Ewing v. California* and *Lockyer v. Andrade* require attention to the confinement actually imposed, while *Andrade*’s federal habeas requirements remain specific to that posture. *Solem v. Helm* and *Henderson v. Norris* distinguish ordinary release consideration from exceptional clemency. *Harmelin v. Michigan* continues to govern individual gross-disproportionality challenges.
+
+### Individualized sentencing for homicide committed before age eighteen
+
+#### Miller v. Alabama and Jackson v. Hobbs, 567 U.S. 460 (2012)
+
+**Docket or dockets:** Nos. 10-9646 (Miller) and 10-9647 (Jackson).
+**Decided:** June 25, 2012.
+
+##### May a homicide conviction require life without parole for an offense committed before age eighteen?
+
+**Holding:** The Eighth Amendment forbids mandatory life without parole for juvenile homicide. Before imposing that punishment the sentencer must consider the effects of youth, with actual authority to choose a lesser sentence. A transfer decision about adult prosecution or permission to submit mitigation under a fixed penalty does not supply that choice.
+
+**Proposition-level authority:** Kagan, Kennedy, Ginsburg, Breyer and Sotomayor join the opinion throughout. Stone-Zsela joins the prohibition on mandatory sentences and the reversal of both judgments, giving that holding six votes.
+
+**Material application:** The decision must allow consideration of immaturity, home and family circumstances, pressure from others, participation and intent, disadvantages in navigating criminal proceedings, and capacity for change.
+
+**Treatment of earlier authority:** Roper recognizes children’s diminished culpability and greater capacity for change. Graham supplies the importance of finality and retains its release-opportunity rule for nonhomicide. Eddings distinguishes weighing mitigation from excluding it. Harmelin continues to govern the adult sentence it upheld. Later review for gross disproportionality cannot cure a juvenile sentencing law that kept the judge from considering youth in the first place.
+
+##### What individualized determination is required on Miller’s direct appeal and Jackson’s state habeas claim?
+
+**Holding:** Each sentencer must weigh the child’s own role and have power to select a lesser sentence. Miller participated in the fatal beating and set the trailer on fire. Jackson’s felony-murder verdict established liability for his companion’s shooting during the robbery without resolving whether Jackson shot the victim or intended the killing. Both mandatory sentences foreclosed consideration of those differences.
+
+**Proposition-level authority:** Kagan, Kennedy, Ginsburg, Breyer and Sotomayor join the opinion as written. Stone-Zsela joins the reversal on the mandatory-sentence ground.
+
+**Limits and questions not reached:** The Court requires neither later release consideration for every homicide committed at fourteen nor a separate finding that Jackson killed or intended to kill before a discretionary sentence without parole. The mandate establishes no right to release.
+
+**Operative remedy or transition:** Both convictions stand. Alabama must resentence Miller with authority to impose a lesser term. Arkansas must grant relief from Jackson’s mandatory sentence on state collateral review and provide an individualized sentencing decision that considers his actual participation.
 
 ### Capital eligibility for civilian rape of a child
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Civil Rights
 
@@ -465,6 +465,23 @@ For this case’s other questions, see *Suter v. Artist M.*, March 25, 1992, No.
 
 **Later-authority backlinks:** Town of Castle Rock v. Gonzales, No. 04-278, decided June 27, 2005, develops the reserved independently created entitlement: a qualifying individualized protective entitlement, defined by an identified beneficiary, a definite entitlement to protective services, objective triggers and material constraints on withholding, is property, and Colorado's protective-order statute and an individualized order establish one. The investigative-procedure holding is unchanged.
 
+### Family foster-care maintenance payments under Title IV-E
+
+#### California State Foster Parent Association v. Wagner — the family provider’s payment right
+
+**Docket or dockets:** Ninth Circuit No. 09-15025, from N.D. Cal. No. C 07-05086 WHA. Judgment below, 624 F.3d 974 (9th Cir. 2010).
+**Decided:** June 18, 2012.
+
+For enforcement under §1983, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#may-family-foster-care-providers-enforce-their-maintenance-payment-right-through-1983).
+
+##### What maintenance payment does Title IV-E require a participating State to make to the family providing foster care?
+
+**Holding:** Under 42 U.S.C. §§672(a)–(b) and 675(4)(A), a family providing foster care has an individual right to a maintenance payment on behalf of each eligible child placed with it. The payment must reasonably cover food, clothing, shelter, day-to-day supervision, school supplies, personal incidentals for the child, liability insurance for the child, reasonable travel home for visits and reasonable travel so the child can attend the school of enrollment at placement. A State may reasonably estimate these costs. Identifying a category without reasonably covering its cost is insufficient, and one family’s above-estimate expense alone does not prove a deficiency.
+
+**Proposition-level authority:** Scalia’s opinion for eight Justices. Thomas dissented.
+
+**Treatment of earlier authority:** *Blessing v. Freestone* and *Gonzaga University v. Doe* require an identifiable beneficiary, a binding individual obligation and a definite measure. Although the child benefits, Congress designated the family as payee. *Wright* and *Wilder* permit judicial enforcement of a defined payment while leaving reasonable calculation methods to the State. *Suter v. Artist M.* concerned different reasonable-efforts and reporting provisions, and §1320a-2 forecloses a general objection based on inclusion in a state plan. *Sabree v. Richman* distinguishes a defined individual benefit from supervision of a whole system.
+
 ### Equal protection and corporate venue
 
 #### Burlington Northern Railroad Co. v. Ford, 504 U.S. 648 (1992)
@@ -703,6 +720,33 @@ Under the Court's separately counted five-Justice waiting and exclusive-delivery
 **Operative remedy or transition:** Reverse and remand to reinstate the original complaint, which sufficed without the later medical records. Reopening permits ordinary consideration of any request to amend.
 
 **Treatment of earlier authority:** *Hudson v. McMillian*’s rejection of a significant-injury floor for an established malicious beating extends to a specifically pleaded beating of an unrestrained prisoner. *Whitley* supplies the heightened standard satisfied by these allegations. *Erickson* governs screening on the pleaded facts.
+
+### Prison medical care under a categorical treatment exclusion
+
+#### Smith v. Fields — medically necessary treatment
+
+**Docket or dockets:** No. 11-561. Judgment below, *Fields v. Smith*, 653 F.3d 550 (7th Cir. 2011).
+**Decided:** June 7, 2012.
+
+For the scope of the injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-the-injunction-against-wisconsins-treatment-exclusion-extend-beyond-the-named-prisoners-prescriptions).
+
+##### When does withdrawal of prescribed treatment violate a prisoner’s Eighth Amendment rights?
+
+**Holding:** Officials violate the Eighth Amendment if they know that withdrawing necessary treatment from a prisoner with a serious medical need creates a substantial risk of serious harm and they unreasonably disregard it. Actual knowledge may be inferred from the evidence. A reasonable response satisfies the duty even if harm occurs. Prospective protection requires a continuing danger and a knowing, unreasonable response likely to continue.
+
+**Proposition-level authority:** Part I of Kagan’s opinion for a unanimous Court.
+
+**Material application:** The named prisoners’ prescriptions, the compulsory tapering of hormones and the evidence of serious symptoms supported the finding of knowledge. Counseling alone was inadequate for some of the patients. The evidence showed no security benefit from withdrawing treatment, and savings could not make ineffective care adequate.
+
+**Treatment of earlier authority:** *Estelle v. Gamble* distinguishes deliberate interference with necessary care from negligence or a choice between adequate treatments. *Farmer v. Brennan* supplies the knowledge and reasonable-response requirements, including the continuing danger necessary for prospective relief.
+
+##### May Wisconsin enforce its categorical exclusion when it prevents medically adequate prison care?
+
+**Holding:** Wisconsin may not knowingly enforce Act 105’s exclusion of hormone therapy or sex reassignment surgery when the exclusion prevents an adequate response to a known substantial risk of serious harm. Clinicians must be able to assess the individual patient and choose among adequate treatments in light of demonstrated risks and genuine security constraints.
+
+**Proposition-level authority:** Part II of Kagan’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+**Limits and questions not reached:** A diagnosis alone establishes no right to a prescription or surgery. The Eighth Amendment supported the relief in full. Equal protection was outside the grant.
 
 ### Psychiatric confinement
 
@@ -1093,6 +1137,8 @@ The State and district’s respective responsibilities must be assessed separate
 
 **Proposition-level authority:** Stone-Zsela's opinion of the Court is joined in full by Stevens, O'Connor, Souter, Ginsburg and Breyer. Six Justices directly adopt the eligibility rule, its limits and the bounded affirmance/remand.
 
+**Current-force modification:** *Filarsky v. Delia* resolves the reservation for a private lawyer temporarily retained to work alongside closely involved municipal officers in their own investigation. He may assert the ordinary individual defense. The denial of immunity to guards in an independently managed commercial prison continues to govern that setting.
+
 **Material application:** The historical showing did not establish modern immunity from suit for these employees. Potential competition, contractual accountability and private employment arrangements inform functional need without findings of perfect competition, particular insurance coverage or indemnification.
 
 **Limits and questions not reached:** State action is assumed only for the immunity appeal. Neither a constitutional violation, causation, damages, corporate immunity or liability, nor the existence, elements or burdens of an independent private good-faith defense is decided. Eligibility precedes application of Harlow; no replacement notice or conduct test is adopted.
@@ -1100,6 +1146,8 @@ The State and district’s respective responsibilities must be assessed separate
 **Operative remedy or transition:** Denial of qualified immunity is affirmed, 6–3, and the case is remanded for ordinary proceedings on unresolved predicates and independently available defenses. There is no automatic trial entitlement or damages award.
 
 **Treatment of earlier authority:** Wyatt's separation of attribution, immunity and a potential merits defense is applied in the commercial custodial setting. Harlow remains for eligible officials. Fletcher requires function-specific justification, while Behrens and Johnson v. Jones distinguish legal immunity review from factual-sufficiency appeals. Elder and Crawford-El preserve the actual governing law and constitutional proof requirements without creating eligibility or an additional evidentiary burden.
+
+**Later-authority backlinks:** [Filarsky v. Delia, April 17, 2012](../HOLDINGS.md#may-a-temporarily-retained-professional-claim-qualified-immunity-for-work-alongside-municipal-officers) — eligibility of temporarily retained private counsel.
 
 ### Spousal control of reproductive choice
 
@@ -2755,11 +2803,61 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 
 **Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts and Sotomayor. Kagan took no part.
 
+**Current-force modification:** United States v. Barton extends the inquiry into the continuing justification for disarmament to an individual defense under §922(g)(1) based on a remote, nonviolent felony and concrete evidence of rehabilitation. Skoien still governs possession during probation after the two domestic batteries. Barton does not decide continued disqualification under §922(g)(9) after supervision ends.
+
 **Material application:** A hunting exception or restriction confined to a former victim’s home would leave the same gun accessible. Skoien’s conditional-plea conviction stands.
 
 **Limits and questions not reached:** Repeat convictions and supervision explain the constitutional result here. Section 922(g)(9) requires only one qualifying conviction and has no probation-based expiration. The judgment does not depend on whether discretionary restoration was practically available to Skoien. Continued disqualification after supervision and a long period of demonstrated rehabilitation remains open.
 
 **Treatment of earlier authority:** *United States v. Wright* measures the justification required by the actual severity of the restriction and requires a substantial relationship to the objective without unnecessary elimination of protected activity. *Fraternal Order of Police v. United States* and *Gillespie v. City of Indianapolis* sustained official-use restrictions. The former’s reasoning extends to private possession on this record. *District of Columbia v. Heller* and *McDonald v. City of Chicago* protect functional home defense by qualified residents. *Napier* and *Emerson* concerned disqualification under particular civil protective orders. *United States v. Hayes* supplies the misdemeanor force-element and actual domestic-relationship predicates, both conceded here.
+
+**Later-authority backlinks:** [United States v. Barton](../HOLDINGS.md#may-a-defendant-contest-continued-disarmament-under-922g1-on-evidence-of-rehabilitation), June 21, 2012, on continued felony disarmament and rehabilitation.
+
+### A felony conviction and the continuing justification for disarmament
+
+#### United States v. Barton
+
+**Docket or dockets:** Review of 633 F.3d 168 (3d Cir. 2011). No docket number supplied.
+**Decided:** June 21, 2012.
+
+##### May a defendant contest continued disarmament under §922(g)(1) on evidence of rehabilitation?
+
+**Holding:** A defendant may raise an individual Second Amendment defense to a §922(g)(1) prosecution even though the conviction still qualifies under the statute. A defendant relying on a remote, nonviolent conviction must identify concrete circumstances bearing on the present risk, including the nature of the offense, elapsed time and sustained lawful conduct or rehabilitation. The Government must justify the substantial restriction by its substantial relationship to public safety and prove the statutory elements beyond a reasonable doubt.
+
+**Proposition-level authority:** Breyer’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** The Court leaves open who bears the ultimate burden of persuasion on the claimed constitutional exception. Statutory relief remains distinct. The law of the convicting jurisdiction governs whether there is a conviction. Section 921(a)(20) excludes antitrust, unfair-trade, restraint-of-trade and similar business-regulation offenses and state misdemeanors punishable by no more than two years from §922(g)(1)’s class of crimes punishable by more than one year. A conviction may cease to count after expungement, setting aside, pardon or restoration of civil rights. The proviso preserves the disability if the pardon, expungement or restoration expressly restricts the shipping, transport, possession or receipt of firearms. Barton claimed no such relief.
+
+**Treatment of earlier authority:** *Wright* requires justification proportionate to the actual restriction. *Skoien* upheld a disability after recent violence during supervision and left prolonged rehabilitation open. Its inquiry into the danger actually presented extends to a felony defendant who offers evidence of rehabilitation. *Fraternal Order of Police* concerned an official-use distinction and *Napier* a qualifying protective order. *Bean* requires an agency denial for statutory review under §925(c), a condition inapplicable to the constitutional defense in this prosecution.
+
+##### Did Barton’s later gun sale justify the disability on both the sale and home-possession counts?
+
+**Holding:** Barton’s recent sale of a loaded revolver with its serial number obliterated showed a continuing danger from his access to firearms despite the age of his convictions for receiving a stolen firearm and possessing cocaine with intent to distribute. That evidence justified disarmament both as to the revolver he sold and as to his possession of guns and ammunition at home. The valid applications also defeated his facial challenge.
+
+**Proposition-level authority:** Breyer’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** Both convictions affirmed without a further evidentiary hearing.
+
+**Treatment of earlier authority:** *Heller* gives defensive possession in the home special protection while allowing a justified individual disability. *Williams v. Maryland* protects ordinary defensive bearing by qualified persons.
+
+### Firearm possession during a continuing course of unlawful marijuana use
+
+#### United States v. Yancey, 621 F.3d 681 (judgment below) — constitutional application
+
+**Docket or dockets:** Seventh Circuit No. 09-1138.
+**Decided:** June 25, 2012.
+
+##### Could the Government disarm Yancey on his admitted course of marijuana use and loaded possession?
+
+**Holding:** Section 922(g)(3) survived intermediate scrutiny as applied to a daily marijuana user who possessed marijuana and a loaded pistol together. The risk of impaired judgment during this ongoing pattern of use and ready armed access substantially connected the restriction to the prevention of injury. The disability lasts only while the person remains a current unlawful user. The Government did not have to establish a threat or intoxication at a particular moment on these facts.
+
+**Proposition-level authority:** Ginsburg’s opinion, Part II, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan. The six affirmed the conviction.
+
+**Limits and questions not reached:** The Court did not decide the constitutionality of enforcement involving a different drug or under the separate addiction branch.
+
+**Treatment of earlier authority:** *Wright* requires justification commensurate with the actual burden and *Williams v. Maryland* recognizes protection for ordinary defensive bearing outside the home. *Skoien* and *Barton* tie personal disarmament to the evidence and duration of the particular risk. *Napier* concerns an operative protective order and *Fraternal Order of Police* an official-use disability.
+
+For the temporal element of the offense, see *Yancey*, Seventh Circuit No. 09-1138, June 25, 2012, under [Criminal Procedure](../HOLDINGS.md#what-connection-must-the-government-show-between-unlawful-drug-use-and-possession-of-a-firearm-under-the-unlawful-user-provision).
 
 ### Affirmative danger and conduct-time qualified immunity
 
@@ -3235,9 +3333,13 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-former-d
 
 **Proposition-level authority:** Part I of Justice Sotomayor’s opinion, joined by Stone-Zsela, Stevens, Kennedy, Ginsburg and Breyer. Kennedy withheld assent to the constitutional damages action and the Count 5 remand.
 
+**Current-force modification:** Ali v. Rumsfeld extends the duty beyond Guantánamo where American officers exercise settled, functionally exclusive custody over an unconvicted person and have time for deliberate choice. Actual control, the duration and character of confinement, and operational constraints determine whether custody at another facility is equivalent.
+
 **Limits and questions not reached:** The claims concerned completed acts in settled custody. The Court did not review battlefield capture or decide whether any individual official had committed the acts alleged.
 
 **Treatment of earlier authority:** *Bell v. Wolfish* locates the protection against preconviction punishment in due process. *Rochin v. California* recognizes a limit on brutal executive conduct. *County of Sacramento v. Lewis* looks to culpability, necessity and opportunity to deliberate. *Chavez v. Martinez* permits separate inquiry into interrogation methods as executive abuse. *Rasul v. Bush* requires a substantive and remedial basis for each civil claim. *Boumediene v. Bush* treated practical federal control as significant for habeas at this site. That reasoning reaches deliberate custodial torture here without altering the habeas holding.
+
+**Later-authority backlinks:** [Ali v. Rumsfeld](../HOLDINGS.md#when-does-the-fifth-amendment-protect-unconvicted-detainees-in-american-custody-abroad-against-deliberate-torture), June 14, 2012, on custodial protection abroad.
 
 ##### Could these unconvicted detainees invoke the Eighth Amendment’s prohibition on cruel and unusual punishments?
 
@@ -3248,6 +3350,33 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-former-d
 **Operative remedy or transition:** The judgment dismissing Count 6 was affirmed.
 
 **Treatment of earlier authority:** *Bell v. Wolfish* distinguishes the protections applicable to custody before conviction from the Eighth Amendment’s punishment rule.
+
+### Constitutional protection against torture in settled military custody abroad
+
+#### Ali v. Rumsfeld — constitutional protections in custody
+
+**Docket or dockets:** D.C. Circuit Nos. 07-5178, 07-5185, 07-5186 and 07-5187, consolidated below. Judgment below, 649 F.3d 762 (D.C. Cir. 2011).
+**Decided:** June 14, 2012.
+
+For personal damages, immunity and tort substitution, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-a-former-detainee-obtain-compensation-from-an-officer-for-torture-in-american-military-custody-abroad). For the retrospective declaration, see [Federal Courts: Justiciability](../HOLDINGS.md#could-the-released-detainees-obtain-a-declaration-about-completed-custodial-conduct).
+
+##### When does the Fifth Amendment protect unconvicted detainees in American custody abroad against deliberate torture?
+
+**Holding:** When American officers exercise settled, functionally exclusive custody over an unconvicted detainee abroad and have time for deliberate choice, the Fifth Amendment forbids intentionally inflicting severe suffering without a legitimate custodial purpose. The inquiry turns on actual control of the prisoner and facility, the character and duration of the detention and practical conditions at the time, including operational constraints in a foreign military theater.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Kagan. Kennedy joined the duty but did not join the damages or fair-warning grounds.
+
+**Material application:** The four Afghan and five Iraqi detainees alleged complete American custodial control and calculated abuse after confinement. Actual conditions at each facility and personal responsibility remained to be proved.
+
+**Treatment of earlier authority:** *Rochin v. California* supplies the prohibition on calculated official abuse. *Bell v. Wolfish* bars punishment before conviction. *County of Sacramento v. Lewis* distinguishes considered conduct from a decision under pressure that precludes deliberation. *Rasul v. Myers*’s protection at Guantánamo extends to settled and functionally equivalent custody elsewhere abroad. *Boumediene v. Bush* informs the practical inquiry into control without changing the scope of its habeas remedy.
+
+##### Could the former Afghan and Iraqi detainees recover on an Eighth Amendment punishment claim?
+
+**Holding:** The Eighth Amendment’s custodial punishment protection follows conviction. These unconvicted detainees could assert their custodial constitutional claims only under due process.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion, unanimous.
+
+**Operative remedy or transition:** Dismissal of the Eighth Amendment claims was affirmed. The independent Geneva Conventions count was outside the appeal.
 
 ### Discriminatory school protection and individual responsibility
 
@@ -3725,9 +3854,13 @@ For jurisdiction, political questions, invitee immunity and the remand limits, s
 
 **Proposition-level authority:** Opinion of the Court (Ginsburg), unanimous at this proposition.
 
+**Current-force modification:** *Mohamad v. Palestinian Authority* settles who may be sued under either TVPA liability clause. Only a natural person qualifies, including a person acting for an organization if the Act’s conditions are met. The statutory action excludes the organization itself. The separate action for deliberate personal involvement in official torture keeps its own requirements.
+
 **Limits and questions not reached:** Torture damages run to the injured individual; killing damages run to the individual's legal representative or a person entitled to claim in a wrongful-death action. The court shall decline to hear a claim when adequate and available remedies in the place where the conduct occurred have not been exhausted. Suit must commence within ten years after the cause arose. Extrajudicial killing means a deliberated killing not authorized by a previous judgment of a regularly constituted court affording indispensable judicial guarantees; it excludes a killing lawfully carried out under foreign national authority under international law. Torture requires intentionally inflicted severe physical or mental pain or suffering against a person in the offender's custody or physical control, excluding pain arising only from, inherent in, or incidental to lawful sanctions. Its purposes include obtaining information or a confession from the victim or a third person; punishing the victim for an act the victim or a third person committed or is suspected of committing; intimidating or coercing the victim or a third person; and discrimination of any kind. Mental pain means prolonged mental harm caused by intentional or threatened severe physical pain; administration, application, or threatened use of mind-altering substances or procedures calculated to disrupt profoundly the senses or personality; threatened imminent death; or a threat that another person imminently will suffer death, severe physical pain or suffering, or those substances or procedures. The TVPA does not rewrite every element of Abebe-Jira's separate action. No universal §1331 customary-law action or additional ATS action for ordinary official execution is decided.
 
 **Treatment of earlier authority:** Abebe-Jira's official-torture action and remedy limits remain intact; Suter preserves the distinctions among obligation, action and relief.
+
+**Later-authority backlinks:** [Mohamad v. Palestinian Authority, April 18, 2012](../HOLDINGS.md#can-a-governmental-body-or-private-organization-be-sued-under-either-liability-clause-of-the-torture-victim-protection-act) — defendants under the TVPA.
 
 ##### Nonrecognition alone does not defeat an adequately alleged official connection
 
@@ -3738,6 +3871,25 @@ For jurisdiction, political questions, invitee immunity and the remand limits, s
 **Material application:** The allegations permit proof of governmental attributes or concerted action with Yugoslavia or Serbia; neither a claimed presidency nor rejection of categorical dismissal establishes the connection.
 
 **Treatment of earlier authority:** Lugar supplies a joint-government-action analogy without importing the whole §1983 attribution framework. Abebe-Jira's official-authority requirement continues for its own norm.
+
+### Defendants under the Torture Victim Protection Act
+
+#### Mohamad v. Palestinian Authority, 566 U.S. 449 (2012)
+
+**Docket or dockets:** No. 11-88.
+**Decided:** April 18, 2012.
+
+##### Can a governmental body or private organization be sued under either liability clause of the Torture Victim Protection Act?
+
+**Holding:** Section 2(a) authorizes a damages action against a natural person who subjects another individual to torture or extrajudicial killing under actual or apparent authority, or color of law, of a foreign nation. An organization falls outside both liability clauses even if its agents committed the alleged wrong. An officer’s action on behalf of an organization does not by itself defeat the officer’s personal liability under the Act.
+
+**Proposition-level authority:** All nine joined Kennedy’s Part I on the enacted text, its application and the judgment. Six joined Part II, which also relied on the proposed change from “person” to “individual” and committee discussion of suits against the PLO as confirmation of that reading. They were Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela, Scalia and Thomas joined Part I only.
+
+**Limits and questions not reached:** The holding is specific to the TVPA. The Court did not adjudicate these defendants’ sovereign status, the liability of an individual officer, or a cause of action under another statute.
+
+**Operative remedy or transition:** The D.C. Circuit was affirmed. The family’s TVPA claims against the Palestinian Authority and the Palestine Liberation Organization were dismissed because neither is a natural person.
+
+**Treatment of earlier authority:** *Kadic v. Karadzic* and *Doe v. Karadzic* recognized the statutory action under color of foreign law. *Abebe-Jira v. Negewo* recognized a distinct action for personal participation in or supervision of official torture. *Sosa v. Alvarez-Machain* distinguished Alien Tort Statute jurisdiction from a domestic cause of action. The enacted TVPA determines its own defendants.
 
 ### Municipal liability and final policymaking
 
@@ -4105,6 +4257,33 @@ For the separate commerce holding, see United States v. Rybar, Third Circuit No.
 **Treatment of earlier authority:** *Wright* separates constitutional coverage from justification and protects meaningful home possession. *District of Columbia v. Heller* protects an ordinary defensive class as a whole, including the practical ability to use the arm at home. Those rules govern Chicago’s restrictions.
 
 For relief on the Chicago residents’ claims, see [Federal Courts: Immunities and Remedies, relief for a municipal prohibition on home handguns](../HOLDINGS.md#relief-for-a-municipal-prohibition-on-home-handguns).
+
+### Public defensive carrying and special-need licensing criteria
+
+#### Williams v. Maryland — public defensive carrying
+
+**Docket or dockets:** No. 10-1207 (No. 16/10 below).
+**Decided:** May 29, 2012.
+
+##### Does the Second Amendment protect carrying an ordinary handgun outside the home for lawful self-defense?
+
+**Holding:** The individual right to bear arms can protect carrying an ordinary handgun outside the home for lawful self-defense. States may regulate the manner of carrying. The home-defense cases do not define the geographic limit of protected bearing.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion of the Court, joined by Scalia, Kennedy, Thomas, Ginsburg, Roberts and Sotomayor (seven Justices).
+
+**Treatment of earlier authority:** *Love v. Pepersack* recognizes the individual right against the States. *District of Columbia v. Heller* and *McDonald v. City of Chicago* protect ordinary handguns for home defense. *McDonald* also distinguishes an available license from practical exclusion. *State v. Reid* illustrates the historical distinction between regulating the manner of carry and eliminating a lawful means of defensive carry.
+
+##### When does a special-need condition for a public-carry permit require strict scrutiny?
+
+**Holding:** If the condition in practice leaves ordinarily qualified people no meaningful lawful means to carry a handgun for self-defense unless they can show a danger special to them, the State must establish a compelling interest, narrow tailoring and the absence of a comparably effective, materially less restrictive alternative. The inquiry concerns actual access for people facing ordinary risks, including the operation of licensing and review.
+
+**Proposition-level authority:** Part III of Stone-Zsela’s opinion of the Court, joined by Kennedy, Ginsburg, Roberts and Sotomayor (five Justices).
+
+**Limits and questions not reached:** The statutory language and the duty to apply did not establish how Maryland administered its good-and-substantial-reason criterion. Williams’s record contained neither a decision on his eligibility nor proof of exclusion in practice. The Court did not decide the scrutiny applicable to Maryland’s actual practice or its validity.
+
+**Treatment of earlier authority:** *United States v. Wright* supplies the coverage and practical-severity inquiry and the strict scrutiny required for a core deprivation. Part III applies that rule when a special-danger requirement effectively closes every lawful route to ordinary defensive carry.
+
+For the unanimous ruling on Williams’s licensing defense and conviction, see *Williams*, No. 10-1207, May 29, 2012, under [Federal Courts: Justiciability](../HOLDINGS.md#may-a-defendant-who-never-sought-a-handgun-permit-contest-the-duty-to-apply-or-challenge-a-barrier-to-obtaining-one).
 
 ### Stillbirth, personhood and state tort remedies
 
@@ -6230,11 +6409,15 @@ The judgment is affirmed in part and vacated in part. The actual-disability clai
 
 **Proposition-level authority:** Part II-B is joined by O'Connor, Kennedy, Souter and Ginsburg as well as its author, Stone-Zsela. These five adopt the entire framework, including each tier, the practical-operation rule and the categorical home boundary. The rule is direct majority law, not a synthesis of separate opinions.
 
+**Current-force modification:** *Williams v. Maryland* resolves part of the public-carry licensing question. If a special-danger condition in practice forecloses meaningful lawful defensive carry by ordinarily qualified people, the State must meet strict scrutiny. Maryland could enforce the duty to apply against a defendant who neither applied nor showed a practical barrier. The Court left the operation of that State’s discretionary criterion undecided.
+
 **Material application:** Love identifies the personal holder, incorporates the guarantee and protects acquisition necessary to exercise it. Hale requires attention to the actual weapon and keeps coverage distinct from lawful regulation; military usefulness decides neither immunity nor exclusion. Rybar requires a genuine application instead of disposing of the claim through militia affiliation. Those decisions leave the measure of justification open. The Court now supplies that measure because a remand must identify how protected activity and permissible regulation relate. Text and history inform coverage and regulatory limits without creating a closed catalogue. A real individual guarantee requires protection against practical destruction, while regulation that leaves its exercise meaningfully available calls for a justification fitted to its actual burden. Public safety is important, but its invocation alone does not establish that fit. Conversely, recognizing a personal right does not subject every equipment rule or administrative step to strict scrutiny. Registration and a possession prohibition must be examined separately. The home boundary protects a meaningful core; it does not grant immunity to every weapon, person or use. Necessary ammunition and transportation receive protection as incidents of protected keeping or bearing, not through coverage of every item or transport method. That boundary, the graduated standard and the application to particular facts perform different functions.
 
 **Limits and questions not reached:** A core deprivation receives strict scrutiny: the government must establish a compelling interest, narrow tailoring and the absence of a comparably effective, materially less restrictive alternative. A substantial regulation receives intermediate scrutiny: an important governmental objective, a substantial relationship between the regulation and that objective, and a restriction that does not unnecessarily or effectively eliminate the protected activity. An incidental regulation imposing no meaningful interference receives deferential reasonableness review; arbitrary administration, discrimination and cumulative destruction of the right remain unconstitutional. Routine equipment specifications, administrative procedures and minor requirements qualify for that last category only when they do not materially obstruct the right. Actual operation controls: calling an effective prohibition a safety measure or administrative rule cannot reduce its level of review.
 
 Prohibiting ordinary functional handguns in the home and effectively eliminating all lawful public carry illustrate core burdens; no particular public-carry law is before the Court. Public-carry licensing, safety instruction, examinations, demonstrated proficiency, refresher training and recertification, including their classification and justification, are expressly reserved. No universal numerical rule, militia exclusion, military-weapon immunity or comprehensive prohibited-arms list is adopted.
+
+**Later-authority backlinks:** [Williams v. Maryland, May 29, 2012](../HOLDINGS.md#when-does-a-special-need-condition-for-a-public-carry-permit-require-strict-scrutiny) — practical exclusion from public defensive carry.
 
 ##### The machinegun-count affirmance requires both stages in the first instance
 
@@ -8346,6 +8529,25 @@ The commerce holding is under Constitutional Structure, Haney, May 19, 2003, jud
 
 **Treatment of earlier authority:** Craig supplies important-objective/substantial-relationship scrutiny. Hogan rejects unsupported sex-role allocation; Wiesenfeld rejects stereotyped parental-benefit distinctions. Virginia reinforces the current demand for genuine justification. Reeves protects reasonable verdict-supported findings against fresh credibility weighing.
 
+### Equal protection and survivor benefits for after-conceived children
+
+#### Astrue v. Capato, 566 U.S. 541 (2012) — equal protection in survivor-benefit eligibility
+
+**Docket or dockets:** No. 11-159.
+**Decided:** May 21, 2012.
+
+##### Do Title II’s inheritance and family-tie criteria violate equal protection as applied to the Capato twins?
+
+**Holding:** The federal criteria satisfy Fifth Amendment rational-basis review. Entitlement depends on verifiable inheritance rights or specified family ties that reasonably approximate support lost when the insured died. A child conceived after death could not then receive the insured’s support but can qualify under applicable inheritance law. The rules impose no categorical distinction based on parental marriage or method of conception and require no individual financial inquiry in every case.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion was joined by Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kagan. Those eight adopted rational-basis review.
+
+**Limits and questions not reached:** The decision addresses the federal classification as applied here. It does not adjudicate the independent constitutionality of a particular State’s inheritance law.
+
+**Treatment of earlier authority:** *Weinberger v. Salfi* permits administrable eligibility measures in a contributory benefits program. *Mathews v. Lucas* links verifiable family relationships and alternative routes of proof to probable dependency.
+
+See Administrative Law on [the routes to survivor benefits and the Commissioner’s rule](../HOLDINGS.md#how-may-a-child-conceived-after-the-insureds-death-establish-eligibility-for-title-ii-survivor-benefits).
+
 ### Tobacco-settlement obligations and economic classification
 
 #### Star Scientific, Inc. v. Beales, judgment below 278 F.3d 339 — tobacco-participant classification
@@ -8859,6 +9061,62 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 **Treatment of earlier authority:** Wright's complete coverage, graduated practical-burden and independent home-possession rules are reaffirmed. Emerson supplies an evidence-based safety application with its factual limits.
 
 For the conditional remedial scope in Nordyke, January 12, 2005, district-court No. CV-99-04389-MJJ, see Federal Courts: Immunities and Remedies; for the distinct facial speech issue, see First Amendment — Nordyke v. King.
+
+### Defensive possession in a parked vehicle at a federal recreational site
+
+#### United States v. Masciandaro, 638 F.3d 458 (judgment below) — defensive possession in a vehicle
+
+**Docket or dockets:** Fourth Circuit No. 09-4839.
+**Decided:** June 26, 2012.
+
+##### Did the Second Amendment cover the defensive handgun in the parked hatchback?
+
+**Holding:** Keeping an ordinary handgun for defense while resting in a parked car during a business trip falls within the Second Amendment even on federal recreational land. Temporary overnight use of the hatchback did not make it a home entitled to categorical protection for immediate access. The expiration of Masciandaro’s state permit did not resolve the challenge to the federal rule.
+
+**Proposition-level authority:** Roberts’s opinion, Part II, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg and Sotomayor. Breyer and Kagan assumed coverage in joining the judgment.
+
+**Treatment of earlier authority:** *Heller* protects immediate defense in the home. *Williams v. Maryland* recognizes defensive bearing outside it. *Nordyke* requires examination of the actual site and activity on public property.
+
+##### Could the park prohibit loaded firearms in motor vehicles at Daingerfield Island?
+
+**Holding:** The former vehicle provision satisfied intermediate scrutiny as applied at this marina, restaurant and bicycle trail, where pedestrians and vehicles shared the recreation site. The Government showed a substantial relationship between preventing injury from ready access to loaded weapons there and requiring transport in a condition that prevented ready use. The resulting loss of immediate defensive access was substantial, but lawful transport remained possible. This valid application also defeated the facial challenge.
+
+**Proposition-level authority:** Roberts’s opinion, Part III, unanimous.
+
+**Material application:** The former rule treated a fixed building used as a principal, regular alternate or vacation residence differently from temporary lodging and conveyances. In the latter an unloaded firearm could be rendered temporarily inoperable or packed, cased or stored against ready use. The distinct exception for certain nonmechanically propelled vessels lawfully used as shooting platforms did not cover the car.
+
+**Limits and questions not reached:** No individual dangerousness finding was required to justify this site-specific rule. The Court did not decide the treatment of other parks, ordinary travel routes, vehicles serving as homes or the successor law.
+
+**Operative remedy or transition:** The firearms conviction and $150 fine stand. The separate $50 parking fine was outside the appeal.
+
+**Treatment of earlier authority:** *Wright* measures justification by the practical burden. *Williams* applied strict scrutiny to the effective loss of ordinary public carry, while this restriction regulated the manner of possession at one site. *Barton* and *Yancey* required evidence supporting personal disabilities across settings.
+
+For survival of the earlier offense and the independent statutory saving ground, see *Masciandaro*, Fourth Circuit No. 09-4839, June 26, 2012, under [Criminal Procedure](../HOLDINGS.md#did-the-2010-statute-protecting-qualifying-possession-in-federal-parks-extinguish-the-accrued-penalty).
+
+### Access to mandatory training for lawful home possession of a handgun
+
+#### Ezell v. City of Chicago, 651 F.3d 684 (judgment below) — access to range training
+
+**Docket or dockets:** Seventh Circuit No. 10-3525.
+**Decided:** August 11, 2012.
+
+##### What access to range training must Chicago preserve when training is required for lawful home possession?
+
+**Holding:** A licensing authority that conditions lawful home handgun possession on range training must leave residents a lawful, reasonably accessible means of training. Courts assess the training prerequisite and restrictions on facilities together. Distance, cost, transportation, hours and access to continued practice determine whether facilities on either side of a city boundary are realistically available. The city may regulate noise, siting and safe operations while preserving practical access.
+
+**Proposition-level authority:** Ginsburg’s opinion on practical access, joined by all nine Justices.
+
+**Treatment of earlier authority:** *Wright* protects conduct necessary to keep and use lawful arms. *Heller* and *McDonald* protect effective defensive possession in the home subject to objective qualifications consistent with that right.
+
+##### Were the applicants likely to prevail against Chicago’s original range exclusion?
+
+**Holding:** The applicants showed likely success against the combined requirements of instructor-certified training, including four classroom hours and one range hour, and the citywide exclusion of public ranges despite exceptions for certain professional and public-safety uses. The severe practical interference required a compelling justification fitted to that burden. Chicago’s safety and land-use evidence supported targeted operating and siting rules but failed to justify excluding civilian ranges throughout the city.
+
+**Proposition-level authority:** Ginsburg’s conclusion on likely success under the former ordinance, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Sotomayor. Breyer and Kagan withheld assent on this question.
+
+**Limits and questions not reached:** Particular residents’ ability to travel to a suburban facility and obtain certification did not establish general access on reasonable terms or meet the ongoing need to maintain proficiency. This likelihood determination concerns the former ordinance.
+
+For the effect of repeal and the findings required for provisional relief, see *Ezell*, Seventh Circuit No. 10-3525, August 11, 2012, under [Federal Courts: Justiciability](../HOLDINGS.md#what-controversy-survived-repeal-of-the-chicago-range-ban) and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-findings-are-required-to-enjoin-present-barriers-to-range-training-in-chicago).
 
 ### Abortion-method coverage and necessary-care protection
 
@@ -9404,6 +9662,27 @@ For the parents’ procedural and tuition claims in *Winkelman*, see [Federal Co
 **Treatment of earlier authority:** *Monell v. Department of Social Services* supplies the policy-or-custom requirement for every form of §1983 relief against the municipality. *McMillian v. Monroe County* requires identifying the responsible government under state law for the particular function.
 
 For the declaration’s effect on attorney’s fees in *Humphries*, No. 09-350, November 30, 2010, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-declaratory-relief-supports-a-1988-fee-award-against-the-municipality-charged).
+
+### County responsibility for jail intake practices contrary to written safeguards
+
+#### Florence v. Board of Chosen Freeholders of County of Burlington, 566 U.S. 318 (2012) — county policy or custom
+
+**Docket or dockets:** No. 10-945.
+**Decided:** April 2, 2012.
+
+##### How must the class establish a county intake practice contrary to a written safeguard?
+
+**Holding:** Where a written policy conditions a strip search on individualized suspicion, §1983 liability for contrary practice requires proof that a county policy or custom caused the unconstitutional inspection at the facility and during the period in question. Membership in a class directed to undress in an officer’s presence establishes neither a command to expose a concealed intimate area nor county responsibility for such a command.
+
+**Proposition-level authority:** Breyer’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Material application:** Essex Directive 04-06 permitted supervised showers and health observations but required reasonable suspicion of weapons, drugs or other contraband for a strip search on a nonindictable charge. Burlington §1186 imposed a reasonable-suspicion requirement for an offense other than a crime. At Burlington, testimony about genital-lift instructions conflicted with descriptions of routine observation and the checked form. Neither the form nor what officers called the search settled the practice.
+
+**Operative remedy or transition:** The judgments concerning the successor Essex directive and Burlington are vacated. On remand, the district court must determine whether a contrary Essex practice continued, for what period and with what county authority, and determine the instructions actually given at Burlington, their purpose, extent and attribution. Individual exposure, causation, injury, damages and remaining defenses may be resolved through subclasses or individual proceedings as appropriate.
+
+**Treatment of earlier authority:** *Monell* requires a causal connection between the injury and an act or custom of the county itself.
+
+For the governing Fourth Amendment distinction, see [Criminal Procedure: Search, Seizure and Interrogation](../HOLDINGS.md#when-must-jail-staff-have-individualized-suspicion-to-inspect-a-minor-offense-entrant-at-intake).
 
 ### Public-employment screening and intimate medical information
 

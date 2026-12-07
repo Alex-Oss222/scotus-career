@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Labor and Employment
 
@@ -1350,6 +1350,31 @@ The diagnostic-center administrative instructions separately exclude investment 
 
 **Treatment of earlier authority:** *Brown* preserves the conduct-time remedial boundary; its constitutional and mixed-motive holdings do not enlarge this grant.
 
+### Title VII religious preferences at a nonprofit humanitarian organization
+
+#### Spencer v. World Vision
+
+**Docket or dockets:** No. 10-1316.
+**Decided:** May 22, 2012.
+
+##### How may a nonprofit relief organization establish its status as a religious employer under Title VII § 702(a)?
+
+**Holding:** The employer bears the burden of showing that it qualifies. A nonprofit’s religious founding purpose, principal activities carrying out that purpose, public identification with the faith and provision of aid principally outside substantial commercial exchange together suffice. The statute does not require every qualifying employer to exhibit all four features. Courts may examine the institution’s governance, support, public statements, work and employment practices without judging orthodoxy or the religious importance of an activity.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, joined throughout by Scalia, Kennedy, Thomas and Roberts (5–4).
+
+**Material application:** World Vision’s Christian charter and staff faith requirement were borne out by its public profession, evangelical outreach and relief work. Serving people of all faiths and allowing recipients to decline religious observance created no genuine factual dispute over its status on this record.
+
+##### May a qualifying religious employer prefer coreligionists in secular work and dismiss these employees for religious nonadherence?
+
+**Holding:** Section 702(a) permits the employer to prefer members of its religion in employment throughout its activities, including secular duties. The employees’ technology, facilities, purchasing, warehouse and office functions all supported World Vision’s work. The exemption covers the admitted religious ground for the discharges and extends only to the statutory religious preference.
+
+**Proposition-level authority:** The same five Justices joined Breyer on the scope of the exemption and its application to all three employees.
+
+**Operative remedy or transition:** Affirmance of the Ninth Circuit’s judgment, reported at 633 F.3d 723, sustains summary judgment for World Vision on the Title VII claims of Spencer, Youngberg and Hulse.
+
+**Treatment of earlier authority:** *Corporation of the Presiding Bishop v. Amos* sustained the statutory accommodation for secular work once the employer qualifies. *Hosanna-Tabor Evangelical Lutheran Church and School v. EEOC* governs the separate constitutional protection for ministerial selection. The statutory defense here turns on the employer’s character and the ground for discharge.
+
 ### Railroad automatic-coupler duties
 
 #### Norfolk & Western Railway Co. v. Hiles, 516 U.S. 400
@@ -1827,6 +1852,25 @@ Section 541.5d(a) preserves otherwise qualifying public employees under a pay sy
 **Limits and questions not reached:** Correction does not transform a settled recurring practice into an isolated error. General deductions when work is unavailable indicate absence of salary-basis intent and defeat exemption during that period.
 
 **Operative remedy or transition:** Affirmance is expressly conditioned on actual reimbursement and a future-compliance promise before disposing of the affected salary claim on restored exemption. Neither act is found complete; without both, that ground remains unavailable and lawful compensation consequences must be determined. No timetable, fixed overtime amount, restoration of the earlier $9,284 award or reopening of duties is ordered.
+
+### Overtime exemptions for pharmaceutical sales representatives
+
+#### Christopher v. SmithKline Beecham Corp., 567 U.S. 142 (2012) — outside sales
+
+**Docket or dockets:** No. 11-204.
+**Decided:** June 18, 2012.
+
+For the weight of the Secretary’s interpretation, see [Administrative Law](../HOLDINGS.md#what-weight-does-the-secretarys-interpretation-of-the-outside-sales-regulations-receive).
+
+##### Do nonbinding prescribing commitments count as the representatives’ own outside sales?
+
+**Holding:** Under 29 U.S.C. §§203(k) and 213(a)(1) and 29 C.F.R. §§541.500–.503, the employer must show that the employee’s primary duty is making sales or obtaining orders or contracts for paid services or the use of facilities, and that the employee customarily and regularly performs that duty away from the employer’s places of business. Promotion can qualify when incidental to the employee’s own transaction. Obtaining a physician’s nonbinding promise to consider prescribing a drug promotes later sales by others and does not qualify.
+
+**Proposition-level authority:** Breyer’s Part II, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts joined only Part I.
+
+**Material application:** The physician placed no order and retained discretion over every prescription. Field work, independence and incentive pay did not turn the pharmacy’s later sale into the representative’s transaction. Another person may pass title or fill an order the employee actually obtains.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was reversed, 5–4. On remand the district court must decide the separate administrative exemption under §§541.200–.202, including compensation, the relation of the primary duty to management or general business operations, and discretion on significant matters. If that defense fails, the court determines collective treatment under §216(b) and each claimant’s hours and wages. Extending the two-year period to three requires the employees to prove willfulness. Reducing additional liquidated damages requires the employer to establish both good faith and reasonable grounds.
 
 ### Wage and hour coverage of companionship services
 

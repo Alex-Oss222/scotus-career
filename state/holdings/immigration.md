@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Immigration
 
@@ -693,11 +693,15 @@ For the sex-equality holding in Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-20
 
 **Proposition-level authority:** Parts II and III of Stevens's opinion of the Court, joined by Stone-Zsela, O'Connor, Kennedy, Souter, Ginsburg and Breyer; seven direct votes.
 
+**Current-force modification:** *Vartelas v. Holder* extends protection of a completed pre-enactment plea to a different consequence of conviction. When the qualifying offense, plea and conviction preceded the 1996 change and that offense alone triggers the admission inquiry after a brief, innocent trip, the resident retains the former entry rule without proving personal reliance. The former §212(c) eligibility rule continues to govern requests for discretionary relief.
+
 **Material application:** St. Cyr's March 8, 1996 eligible plea surrendered trial rights before either amendment. Removing the opportunity for lawful consideration adds a consequence to that completed exchange even though relief was discretionary. The April 1, 1997 commencement and earlier-proceeding savings determine the procedural system for his April 10 proceeding, not this substantive consequence. No official immigration promise, subjective reliance, or proof that he would have elected trial is required.
 
 **Limits and questions not reached:** The rule does not decide trial convictions, postchange pleas, pleas entered while ineligible, unrelated later removal grounds or new disqualifications. Former conditions remain, including seven years of lawful unrelinquished domicile and the aggravated-felony bar when at least five years were served for the felony or felonies. No old-conviction exemption, constitutional invalidation or right to favorable discretion follows.
 
 **Treatment of earlier authority:** Landgraf supplies the temporal-direction and completed-event inquiry; Lindh requires provision-specific distinctions. Reyes-Hernandez supports protection of a surrendered option without requiring its particular deportability defense. Kolster's plea before eligibility is distinguished, preserving its rejection of universal subjective reliance. Goncalves's pending-application holding remains intact, while its eligible-plea and IIRIRA-repeal reservation is resolved. Goncalves and Mead permit no agency interpretation to override the statutory meaning reached by ordinary construction.
+
+**Later-authority backlinks:** [Vartelas v. Holder, March 28, 2012](../HOLDINGS.md#which-entry-rule-governs-a-returning-permanent-resident-whose-qualifying-offense-plea-and-conviction-predate-iirira) — admission after a brief trip.
 
 ##### What consideration and remedy the former-law eligibility judgment requires
 
@@ -710,6 +714,48 @@ For the sex-equality holding in Tuan Anh Nguyen v. INS, June 11, 2001, No. 99-20
 **Treatment of earlier authority:** Goncalves supplies the distinction between requiring consideration under lawful criteria and substituting judicial judgment for agency waiver discretion.
 
 For the jurisdiction question in INS v. St. Cyr, No. 00-767, decided June 25, 2001, see Federal Courts — Independent immigration habeas and legal eligibility.
+
+### Admission after travel by a permanent resident convicted before the 1996 amendments
+
+#### Vartelas v. Holder, 566 U.S. 257 (2012)
+
+**Docket or dockets:** No. 10-1211.
+**Decided:** March 28, 2012.
+
+##### Which entry rule governs a returning permanent resident whose qualifying offense, plea and conviction predate IIRIRA?
+
+**Holding:** When a lawful permanent resident’s qualifying offense, guilty plea and conviction all preceded the 1996 amendments and the offense is the sole ground for treating the resident as seeking admission after a brief trip abroad, the former entry rule governs. The resident may show that the excursion was brief, casual and innocent and caused no meaningful interruption of residence. No proof of personal reliance on former law is required.
+
+**Proposition-level authority:** Ginsburg’s opinion for the Court, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Under 8 U.S.C. §1101(a)(13)(C)(v), commission of an offense identified in §1182(a)(2) ordinarily requires treating a returning lawful permanent resident as an applicant for admission unless, since the offense, the resident obtained a waiver under §1182(h) or cancellation of removal under §1229b(a). Applying that rule solely because of Vartelas’s completed pre-enactment crime would impose a new disability on ordinary travel. Section 301’s effective date supplies no direction to do so.
+
+**Limits and questions not reached:** Abandonment of residence or a new offense would present a different ground for admission proceedings. The Court decided Vartelas’s entitlement to contest entry, leaving the effect of his particular trip and the remaining reopening requirements for the Board.
+
+**Operative remedy or transition:** The Second Circuit’s judgment is reversed. The Board must reconsider the motion to reopen, including whether counsel’s concession prejudiced Vartelas under the former rule.
+
+**Treatment of earlier authority:** *Landgraf* governs the temporal reach of the amendment. *Rosenberg v. Fleuti* supplies the former entry rule. *INS v. St. Cyr* supports protecting the legal consequences of a completed plea without requiring individual reliance. *Fernandez-Vargas* concerned unlawful conduct continuing after the change in law.
+
+### Comparable grounds for exclusion and deportation under former §212(c)
+
+#### Judulang v. Holder, 565 U.S. 42 (2011)
+
+**Docket or dockets:** No. 10-694.
+**Decided:** December 12, 2011.
+
+##### May the Board deny consideration under former §212(c) solely for lack of a comparable exclusion ground?
+
+**Holding:** For a lawful permanent resident subject to former §212(c) of the Immigration and Nationality Act, the Board acts arbitrarily under 5 U.S.C. §706(2)(A) when it denies consideration in deportation proceedings solely because the charged deportation category lacks a comparable exclusion category. Any substitute eligibility criterion must be consistent with the statute, and the Board must explain how it serves the waiver program or its administration.
+
+**Proposition-level authority:** Opinion of the Court (Sotomayor), unanimous.
+
+**Material application:** Judulang’s manslaughter conviction could support exclusion for a crime involving moral turpitude. Charging it instead as an aggravated-felony crime of violence subjected him to a broader deportation category. The range of offenses that fit the selected charge said nothing about his offense or his suitability for relief.
+
+**Limits and questions not reached:** The former eligibility conditions still govern, including seven years of lawful unrelinquished domicile and the bar for one or more aggravated felonies for which the applicant served at least five years. The Court prescribed no particular replacement policy and did not grant a waiver.
+
+**Operative remedy or transition:** The Ninth Circuit must return the case to the Board for a reasoned eligibility determination without the comparable-grounds screen and an exercise of discretion if Judulang is eligible.
+
+**Treatment of earlier authority:** *INS v. St. Cyr* protects consideration under the former law for otherwise eligible residents who entered qualifying pleas before repeal. *Motor Vehicle Manufacturers Assn. v. State Farm* requires a reasoned connection between the agency’s eligibility criterion and its statutory task.
 
 ### Reinstatement after pre-effective-date reentry
 
@@ -965,6 +1011,38 @@ For enforceable supervised release and lawful renewed custody in Clark and Benit
 
 - Shepard v. United States illustrates how permissible conviction records may identify a legally distinct alternative necessarily established by the conviction. They cannot supply a missing element through new findings about the driving.
 
+### Materially false tax returns and the aggravated-felony loss threshold
+
+#### Kawashima v. Holder, 565 U.S. 478 (2012)
+
+**Docket or dockets:** No. 10-577.
+**Decided:** February 21, 2012.
+**Companion or consolidated matters:** Akio Kawashima’s and Fusako Kawashima’s removal cases were reviewed together.
+
+##### Do the false-return offenses in 26 U.S.C. §7206(1) and (2) necessarily involve deceit under the immigration statute?
+
+**Holding:** A conviction for willfully subscribing a tax return materially false to the signer’s knowledge under §7206(1), or for willfully assisting the preparation of a materially false return under §7206(2), establishes deceit under 8 U.S.C. §1101(a)(43)(M)(i). The elements establish deliberate material deception without common-law reliance or intent to evade tax. For §7206(2), deceit by the person assisting suffices regardless of the taxpayer’s knowledge or consent.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy, Roberts and Sotomayor.
+
+##### Does the express designation of tax evasion exclude other tax crimes from the fraud-or-deceit clause?
+
+**Holding:** Section 1101(a)(43)(M)(ii) covers offenses described in §7201 when the Government loses more than $10,000 in revenue, including evasion of payment after a truthful return and correct assessment. This specific provision leaves clause (M)(i) applicable to a tax crime that independently meets its elements and loss requirements. The Government may be the victim of the deceit.
+
+**Proposition-level authority:** Thomas for the same six Justices.
+
+##### What loss must the Government establish for each spouse’s removal under clause (M)(i)?
+
+**Holding:** Actual victim loss exceeding $10,000 must be proved separately by clear and convincing evidence attributable to the respondent’s convicted conduct. Loss need not be an element of the offense. The respondent must have a reasonable opportunity to inspect and dispute the Government’s evidence and offer contrary proof.
+
+**Proposition-level authority:** Thomas for the same six Justices.
+
+**Limits and questions not reached:** The limited grant did not cover the sufficiency of either monetary showing. Akio’s established loss alone could not establish Fusako’s, and her plea agreement was absent from the administrative record.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment is affirmed as to both spouses. The denial of Akio’s petition stands. The Board must determine the loss attributable to Fusako before treating her conviction as an aggravated felony.
+
+**Treatment of earlier authority:** *Nijhawan v. Holder* distinguishes the character of the offense, established by its elements, from loss, established by reliable evidence tied to the convicted conduct under the civil removal burden.
+
 ### Actual victim loss from a fraud aggravated felony
 
 #### Nijhawan v. Holder, 557 U.S. 29 (2009)
@@ -1040,6 +1118,27 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 
 **Treatment of earlier authority:** *Lopez v. Gonzales* requires a federal felony counterpart to the conviction and preserves possession offenses that qualify as federal felonies independently of state grading. *Nijhawan v. Holder* permitted a separate inquiry into the loss from an established fraud because its statute calls for that circumstance. *United States v. Rodriquez* concerned a maximum legally applicable to the criminal judgment under the Armed Career Criminal Act.
 
+### A child’s own admission, permanent residence and eligibility for cancellation
+
+#### Holder v. Martinez Gutierrez, 566 U.S. 583 (2012) — eligibility for cancellation
+
+**Docket or dockets:** Nos. 10-1542 and 10-1543.
+**Decided:** May 21, 2012.
+
+**Companion or consolidated matters:** *Holder v. Martinez Gutierrez* (No. 10-1542) and *Holder v. Sawyers* (No. 10-1543) were decided together. For the Board’s authority to adopt individual computation, see [Administrative Law](../HOLDINGS.md#did-the-board-exercise-its-delegated-authority-in-choosing-an-individual-computation-and-how-could-that-computation-govern-despite-contrary-circuit-precedent), same cases, dockets and date.
+
+##### Must the Board credit a parent’s earlier immigration status or residence toward a child’s eligibility for cancellation of removal?
+
+**Holding:** Under 8 U.S.C. § 1229b(a), the Board may require the applicant to have personally held lawful permanent resident status for five years and continuously resided in the United States for seven years after admission in any status. A child’s qualifying time living with a parent counts. The Board need not count the parent’s earlier residence toward the seven years or the parent’s earlier permanent-resident status toward the five. An applicant who meets both periods and has no aggravated-felony conviction is eligible for discretionary cancellation.
+
+**Proposition-level authority:** Kagan’s opinion of the Court, unanimous on eligibility, the two individual calculations and both judgments.
+
+**Material application:** Martinez Gutierrez acquired admission and permanent resident status only in 2003 and met neither period. Sawyers met the five-year requirement. Under the separate stop-time provision his qualifying drug offense ended his period of continuous residence before he reached seven years.
+
+**Operative remedy or transition:** Both Ninth Circuit judgments were reversed. On remand the court must give effect to the Board’s determination that each respondent was ineligible.
+
+**Treatment of earlier authority:** The Court rejects the Ninth Circuit’s compulsory imputation of residence in *Cuevas-Gaspar v. Gonzales* and of permanent resident status in *Mercado-Zazueta v. Holder*. Earlier treatment of a minor’s domicile under former § 212(c) does not control legal status or actual residence after admission.
+
 ### State licensing sanctions and federal verification of employment eligibility
 
 #### Chamber of Commerce of the United States of America v. Whiting, 563 U.S. 582 (2011)
@@ -1066,3 +1165,48 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Material application:** Employers may not screen applicants through E-Verify or take adverse action on a tentative nonconfirmation during a timely contest. Nonuse forfeits the Arizona presumption of compliance. It does not itself authorize revocation.
 
 **Operative remedy or transition:** The Court affirmed the denial of facial injunctive relief against both provisions.
+
+### State registration, employment offenses, removal arrests and status inquiries
+
+#### Arizona v. United States, 567 U.S. 387 (2012)
+
+**Docket or dockets:** No. 11-182.
+**Decided:** June 25, 2012.
+
+##### May Arizona prosecute violations of federal alien-registration and document requirements?
+
+**Holding:** Federal law occupies the field of alien registration, including enforcement and penalties. Even a state offense that copies the federal duties to register and carry papers gives a second sovereign independent authority to prosecute. The United States showed likely success against §3 of S.B. 1070.
+
+**Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas dissent from the injunction on this provision. Kagan took no part.
+
+**Treatment of earlier authority:** Hines v. Davidowitz establishes the exclusivity of the federal registration system. Under Gade, that identified field displaces state supplementation.
+
+##### May Arizona punish an unauthorized worker for soliciting or performing work?
+
+**Holding:** Section 5(C) conflicts with the allocation of sanctions in the Immigration Reform and Control Act. Congress imposed hiring and verification duties on employers, restricted the use of verification records and separately punished particular worker misconduct such as document fraud. The State may not criminalize the worker’s act of seeking or doing the work itself.
+
+**Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas dissent from the injunction on this provision. Kagan took no part.
+
+**Treatment of earlier authority:** De Canas recognizes state authority over employment subject to governing federal law. Whiting sustains qualifying employer-license sanctions under an express saving clause and post-hire verification within federal procedures. Neither authorizes the state employee offense.
+
+##### May Arizona arrest without a warrant on an officer’s assessment that a public offense makes a person removable?
+
+**Holding:** Probable cause to believe a person committed an offense that makes the person removable does not itself authorize a warrantless state arrest under §6. Congress assigned initiation of civil removal to federal authorities and specified when state officers may exercise immigration arrest powers, including by agreement, training and federal supervision under 8 U.S.C. §1357(g). Permission to cooperate or exchange information supplies no independent arrest authority.
+
+**Proposition-level authority:** Kennedy’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts and Sotomayor. Scalia and Thomas dissent from the injunction on this provision. Kagan took no part.
+
+**Operative remedy or transition:** The preliminary injunctions against §§3, 5(C) and 6 remain in effect on remand. The likelihood of federal success and the disruption that separate state prosecutions and custody decisions would cause justify interim relief.
+
+##### May Arizona inquire into immigration status during lawful custody while awaiting a federal response?
+
+**Holding:** Federal law permits an immigration-status inquiry within an independently lawful stop, detention or arrest and requires federal officials to respond to authorized inquiries. Because §2(B) can operate within that limit, the United States did not establish before implementation that it necessarily requires unlawful detention. An unanswered inquiry supplies no extra time in custody. The officer must release the person when the lawful basis ends unless a separate ground permits further detention.
+
+**Proposition-level authority:** Kennedy’s opinion on §2(B), joined by all eight participants. Scalia and Thomas join only this holding and its judgment. Kagan took no part.
+
+**Material application:** When there is reasonable suspicion of unlawful presence, §2(B) calls for a reasonable attempt to check status if practicable, unless that could hinder an investigation. It also directs a check before an arrested person’s release. A valid Arizona driver’s license or nonoperating identification license, valid tribal enrollment or other tribal identification, or valid identification from a federal, state or local issuer requiring proof of lawful presence gives rise to a presumption of lawful presence.
+
+**Limits and questions not reached:** The United States confined its challenge to preemption. Profiling and challenges to the duration or operation of a particular stop were outside the decision.
+
+**Operative remedy or transition:** The lower courts must lift the facial preliminary injunction against §2(B).
+
+**Treatment of earlier authority:** Muehler v. Mena and Arizona v. Johnson permit questioning within lawful custody while requiring independent authority to prolong a seizure.

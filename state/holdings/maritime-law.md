@@ -1,10 +1,35 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Maritime Law
+
+### Annual maximum for newly awarded longshore disability compensation
+
+#### Roberts v. Sea-Land Services, Inc., 566 U.S. 93 (2012)
+
+**Docket or dockets:** No. 10-1399.
+**Decided:** March 20, 2012.
+
+##### Does the Longshore and Harbor Workers’ Compensation Act require a formal award before the initial weekly ceiling can be determined?
+
+**Holding:** The newly-awarded clause in 33 U.S.C. §906(c) applies when the employer pays compensation voluntarily, including when no formal award is ever entered. Unless the employer contests liability, §914(a) requires prompt periodic payment without an order. Section 906(b) generally caps compensation at twice the applicable national average weekly wage, determined annually, except for death compensation required to be paid in a lump sum.
+
+**Proposition-level authority:** Kagan’s Part I, unanimous.
+
+##### Which fiscal year fixes the initial ceiling when entitlement, payment and adjudication occur at different times?
+
+**Holding:** The initial maximum under §906(c) is the one in effect when injury first causes compensable incapacity to earn wages and entitles the employee to benefits. Under §906(a), disability lasting four through fourteen days ordinarily produces compensation beginning on day four. If it lasts more than fourteen days, compensation runs from onset. A later first payment, a resumption after interrupted payments or an order enforcing the same entitlement does not reset the initial ceiling.
+
+**Proposition-level authority:** Kagan’s Part II for eight Justices, all except Ginsburg, who joined Part I alone.
+
+**Operative remedy or transition:** The Ninth Circuit is affirmed on the initial maximum. Roberts stopped work in March 2002, so the fiscal 2002 maximum of $966.08 per week governs even though the order came in fiscal 2007.
+
+**Limits and questions not reached:** A separate clause governs employees currently receiving permanent-total disability or death benefits. The grant did not put in issue the Ninth Circuit’s application of the fiscal 2005 and 2006 rates during Roberts’s permanent-total period.
+
+**Treatment of earlier authority:** *Estate of Cowart v. Nicklos Drilling Co.* and *Ingalls Shipbuilding, Inc. v. Director, Office of Workers’ Compensation Programs* distinguish a vested right from later recognition or a contingent interest under the third-party settlement provision. *Bath Iron Works Corp. v. Director, Office of Workers’ Compensation Programs* distinguishes disability from a later statutory filing trigger. *Metropolitan Stevedore Co. v. Rambo* ties disability compensation to diminished earning capacity.
 
 ### Longshore compensation and third-party settlements
 
@@ -47,6 +72,31 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 **Operative remedy or transition:** Affirmance removes this forfeiture defense without awarding compensation, allocating credits or reopening settled defenses.
 
 **Treatment of earlier authority:** Cowart's existing-right threshold is applied without requiring prior payment or a formal award. Its approval and notification conditions remain intact.
+
+### Compensation for an off-shelf injury connected to shelf operations
+
+#### Pacific Operators Offshore, LLP v. Valladolid, 565 U.S. 207 (2012)
+
+**Docket or dockets:** No. 10-507.
+**Decided:** January 11, 2012.
+
+##### Whether an injury on land can qualify for compensation under the Outer Continental Shelf Lands Act
+
+**Holding:** Under 43 U.S.C. §1333(b) the employer’s qualifying natural-resource operations must occur on the Outer Continental Shelf. A disabling or fatal injury arising from those operations may qualify for the Act’s extension of Longshore Act compensation even when the injury occurs on land.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, unanimous.
+
+**Treatment of earlier authority:** Herb’s Welding, Inc. v. Gray governed ordinary Longshore Act coverage and reserved the shelf statute’s extension. Offshore Logistics, Inc. v. Tallentire addressed the geographic reach of wrongful-death law and supplies no injury-location requirement for this compensation provision.
+
+##### The causal connection required between an off-shelf injury and the employer’s covered operations
+
+**Holding:** The claimant must establish a significant causal link between the work that produced the injury and the employer’s operations on the shelf to explore for, develop, remove or transport by pipeline its natural resources. A connection based only on the employee’s job or the proportion of time usually spent offshore does not establish the required link.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Kagan. Scalia joined Part I and the judgment. He did not join the Part II standard.
+
+**Operative remedy or transition:** The agency must determine where the scrap came from, why Valladolid was consolidating it on land and what function the assignment served in shelf operations. Compensation depends on finding the required causal link and satisfying the other statutory conditions.
+
+**Treatment of earlier authority:** Holmes v. Securities Investor Protection Corp. distinguishes factual dependence from a legally sufficient causal relationship. Its civil RICO proximate-cause rule does not govern the compensation claim.
 
 ### Seaman status and compensation
 
@@ -384,6 +434,8 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court, joined by Stone-Zsela, O’Connor, Scalia, Souter, Thomas and Ginsburg; seven participating Justices adopt this statutory coexistence ground.
 
+**Current-force modification:** *Lindo v. NCL (Bahamas), Ltd.* extends the distinction between choosing a foreign forum and relinquishing a statutory protection to a seaman’s agreement. If the forum and law chosen together necessarily extinguish an otherwise applicable, nonwaivable federal protection and leave no effective later redress, a court may not compel arbitration to that extent. Increased expense or speculative loss still does not defeat referral.
+
 **Limits and questions not reached:** True foreign-court clauses, practical foreclosure on a materially different record and demonstrated substantive waiver remain open. Indussa's increased-cost inference is rejected for this arbitration clause, while its foreign-court application is reserved. The excluded adhesion defense is not reopened. COGSA's duties and notice/suit periods retain their protection despite ordinary forum expense.
 
 **Treatment of earlier authority:**
@@ -391,11 +443,15 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 - Mitsubishi Motors Corp. v. Soler Chrysler-Plymouth, Inc.: applies forum/substantive-right distinction and preserves its prospective-waiver reservation.
 - Allied-Bruce Terminix Cos. v. Dobson; Mastrobuono v. Shearson Lehman Hutton; First Options of Chicago v. Kaplan: preserve actual FAA coverage, consent, choice-of-law and review limits, without overriding COGSA.
 
+**Later-authority backlinks:** [Lindo v. NCL (Bahamas), November 25, 2011](../HOLDINGS.md#when-may-a-seaman-resist-referral-because-the-chosen-forum-and-law-would-extinguish-a-federal-right) — prospective waiver at referral.
+
 ##### Retained jurisdiction and a concrete statutory-waiver objection
 
 **Holding:** The present record does not establish that arbitration will diminish nonwaivable COGSA protection. The district court must retain the action during arbitration; the stay neither authorizes prospective waiver nor forecloses a properly supported statutory objection through the remedial authority lawfully available at enforcement.
 
 **Proposition-level authority:** Kennedy’s Opinion of the Court; the same seven Justices support the retained-jurisdiction rule and remand.
+
+**Current-force modification:** *Lindo v. NCL (Bahamas), Ltd.* extends the retained-action remedy to a removed Jones Act suit if referral proceeds. The stay in that case rests on docket authority. Retention preserves only proceedings over the foreign award that the law independently permits.
 
 **Limits and questions not reached:** No actual foreign-law rule, stowage-defense validity or diminished carrier liability is found. A demonstrated unambiguous tandem waiver with no lawful later protection cannot be cured merely by postponing review. The present speculative reduction does not establish that premise; final cargo liability and nondelegable duty remain undecided.
 
@@ -405,6 +461,33 @@ For the separate questions in Ingalls Shipbuilding, Inc. v. Director, Office of 
 
 - Mitsubishi Motors: preserves a concrete prospective-waiver/public-policy objection while distinguishing the presently speculative reduction.
 - First Options: retains the actual bounds on judicial review and agreement; does not guarantee unlimited review of arbitral merits.
+
+**Later-authority backlinks:** [Lindo v. NCL (Bahamas), November 25, 2011](../HOLDINGS.md#must-the-removed-jones-act-action-remain-pending-if-arbitration-proceeds-in-nicaragua) — retention of the removed action.
+
+### Foreign arbitration and the prospective waiver of a seaman’s remedy
+
+#### Lindo v. NCL (Bahamas), Ltd. — prospective waiver of a seaman’s federal remedy
+
+**Docket or dockets:** Eleventh Circuit No. 10-10367, 652 F.3d 1257 (11th Cir. 2011).
+**Decided:** November 25, 2011.
+
+##### When may a seaman resist referral because the chosen forum and law would extinguish a federal right?
+
+**Holding:** A seaman may object at referral under Convention Article II. If he proves that the contract’s combined choice of foreign arbitral forum and governing law would necessarily extinguish an otherwise applicable, nonwaivable federal protection, with no effective later means of redress, the court may not enforce the agreement to that extent.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by Stone-Zsela, Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Mitsubishi Motors v. Soler Chrysler-Plymouth* distinguishes choosing where to enforce a federal right from surrendering the right itself. *Sky Reefer* allowed arbitration where a feared loss of statutory protection was speculative. The Court applies that distinction to a seaman’s personal-injury remedy.
+
+##### Did the conflicting evidence on Bahamian law require findings before referral, and what follows from those findings?
+
+**Holding:** Before referring this claim, the district court must decide whether the Jones Act supplies an applicable nonwaivable protection and whether Lindo has proved that mandatory Bahamian law in the Nicaraguan arbitration would inevitably defeat it without effective later redress. The conflicting affidavits identified a concrete issue about recovery when employer negligence contributed even slightly to injury. The availability of a foreign negligence action did not resolve it. A stricter causation formula or a smaller award alone does not establish forfeiture.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion, joined by Ginsburg, Breyer, Roberts, Sotomayor and Kagan. The Court vacated immediate referral, 6–3.
+
+**Operative remedy or transition:** Refer the claim if Lindo fails to establish the waiver. If he establishes it, determine severability under the governing law and enforce a valid remainder that preserves the right. If the waiver is inseverable, refuse compulsion and proceed with the action. Severance does not permit the court to select a new governing law. For the stay required on referral, see *Lindo*, Eleventh Circuit No. 10-10367, November 25, 2011, [under Federal Courts](../HOLDINGS.md#must-the-removed-jones-act-action-remain-pending-if-arbitration-proceeds-in-nicaragua).
+
+**Treatment of earlier authority:** *CSX Transportation v. McBride* supplies the federal causation rule incorporated in the Jones Act. *PacifiCare Health Systems v. Book* permitted arbitration to resolve ambiguous remedial language. Lindo’s mandatory governing-law clause and conflicting evidence of its legal effect call for findings before referral.
 
 ### Prejudgment interest and comparative fault
 

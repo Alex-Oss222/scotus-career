@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Bankruptcy
 
@@ -523,6 +523,33 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 
 **Treatment of earlier authority:** *Ahlers* requires equity within the Code without itself construing §510(c) or prohibiting all equity. *Taylor v. Standard Gas*, *Pepper*, and *Comstock* preserve their misconduct-based applications without establishing a universal prerequisite. *Simonson*'s former statutory penalty prohibition supplies no present ranking. *Boteler* and *Nicholas* preserve postpetition penalties' distinct treatment and compliance function. *Things Remembered* supports giving compatible statutes separate effect; its remand-review ruling and separate equitable-remand theory do not authorize a new distribution rank.
 
+### Classification of advances as debt or equity
+
+#### In re Lothian Oil Inc.
+
+**Docket or dockets:** Fifth Circuit judgment, 650 F.3d 539 (5th Cir. 2011), concerning claims 164 and 171.
+**Decided:** January 10, 2012.
+
+##### Source of law for deciding whether a purported debt was equity from its inception
+
+**Holding:** When a party in interest objects to a proof of debt, 11 U.S.C. §502(b)(1) requires the court to determine whether the agreement and applicable nonbankruptcy law gave the claimant an enforceable creditor’s right to payment. An advance that purchased equity must receive equity treatment, whether made by an insider or an outsider. Section 105(a) supplies no independent federal equitable test for this classification.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous.
+
+**Limits and questions not reached:** Section 101(5)(A) recognizes contingent and unmatured rights to payment. Contingency or the risk of default alone does not make a debt equity. Equitable subordination under §510(c) concerns the priority of an allowed claim and requires its own claim-specific equitable ground, notice and a hearing.
+
+**Treatment of earlier authority:** Butner v. United States governs identification of legal interests created outside bankruptcy. Travelers Casualty & Surety Co. v. Pacific Gas & Electric Co. applies that principle to allowance and requires a statutory basis for disallowing an enforceable obligation. United States v. Noland limits equitable changes to the priority of an allowed claim.
+
+##### Classification under Texas law of Grossman’s two advances on production and equity-placement terms
+
+**Holding:** Both the $200,000 and the $150,000 advance acquired equity under Texas law. Although each agreement contemplated repayment, it tied repayment to equity placements, promised a one-percent production royalty, and specified neither conventional interest nor a fixed maturity. Together those terms gave Grossman a return dependent on the fortunes of the venture.
+
+**Proposition-level authority:** Opinion of the Court (Roberts), unanimous on both advances.
+
+**Operative remedy or transition:** The plan must treat both claims, Nos. 164 and 171, as equity. The separate signature objections and unrelated contract claim fell outside this review.
+
+**Treatment of earlier authority:** Arch Petroleum, Inc. v. Sharp supplies the Texas inquiry into the substance of the investment and the agreed return.
+
 ### Tax priority and equitable subordination
 
 #### United States v. Reorganized CF&I Fabricators of Utah, Inc., 518 U.S. 213 (1996)
@@ -561,6 +588,25 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 - **United States v. Sotelo, 436 U.S. 268 (1978):** Applies the rule that a penalty label does not change the character of liability for already-withheld taxes; distinguishes this independent funding-default sanction.
 - **United States v. Noland, May 13, 1996:** Applies the limit on class-based equitable reprioritization, including recurring reasons described as balancing. Preserves statutory equitable susceptibility even for priority claims. Its distinct administrative classification of postpetition tax penalties is not extended to this prepetition assessment.
 - **Pepper v. Litton, 308 U.S. 295 (1939):** Preserves its misconduct-based equitable application without converting misconduct into a necessary condition for every section 510(c) case. No precedent is overruled.
+
+### Postpetition farm-sale income tax in Chapter 12
+
+#### Hall v. United States, 566 U.S. 506 (2012)
+
+**Docket or dockets:** No. 10-875.
+**Decided:** May 14, 2012.
+
+##### Can an individual Chapter 12 debtor obtain unsecured plan treatment for federal income tax on a postpetition farm sale?
+
+**Holding:** The tax on the sale belongs to the individual debtor because 26 U.S.C. §§1398 and 1399 create no separate taxable estate for an individual in Chapter 12. The estate therefore did not incur a tax allowable as an administrative expense under 11 U.S.C. §503(b)(1)(B)(i) with §507(a)(2) priority. Section 1222(a)(2)(A) can change the treatment of a qualifying priority claim, but it cannot bring this personal postpetition tax into the plan as a dischargeable unsecured claim.
+
+**Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Scalia, Thomas and Sotomayor.
+
+**Limits and questions not reached:** Section 1222(a)(2) ordinarily requires full deferred cash payment of a priority claim unless its holder agrees otherwise. The farm-disposition exception reaches a governmental unit’s qualifying priority claim from a sale, transfer, exchange or other disposition of an asset used in the debtor’s farming operation, provided the debtor receives a discharge. A qualifying tax from a prepetition disposition can come within it.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment sustaining the United States’ objection to the proposed plan was affirmed. The Halls owe the tax outside the plan.
+
+**Treatment of earlier authority:** *Holywell Corp. v. Smith* assigned the tax duties of a Chapter 11 liquidating trustee according to the revenue laws. Those laws charge the individual debtors with the Chapter 12 sale income here.
 
 ### Employee benefit contributions and wage priority
 
@@ -610,6 +656,21 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 - Dewsnup v. Timm: preserves its bounded Chapter 7 §506(d) lien holding; it supplies no universal valuation rule.
 - Nobelman v. American Savings Bank: preserves protection of the specified principal-residence mortgage rights without extending it to this truck.
 - BFP v. Resolution Trust Corp.: preserves independent §548 valuation under realistically comparable forced-sale conditions; the different proposed transaction here requires the §506(a) retention measure. No foreclosure-price safe harbor is adopted.
+
+### Credit bidding in a nonconsensual Chapter 11 plan sale
+
+#### RadLAX Gateway Hotel, LLC v. Amalgamated Bank, 566 U.S. 639 (2012)
+
+**Docket or dockets:** No. 11-166.
+**Decided:** May 29, 2012.
+
+##### May a Chapter 11 debtor sell collateral free of liens under a plan opposed by a secured class while denying the secured creditor a credit bid?
+
+**Holding:** When a plan would sell collateral free of liens over the secured class’s objection, 11 U.S.C. § 1129(b)(2)(A)(ii) governs the sale. Under § 363(k) the holder of an allowed claim secured by the property may bid and, if it buys the collateral, offset its claim against the price unless the bankruptcy court orders otherwise for cause. The liens attach to the proceeds for treatment under clause (i) or (iii). Offering the creditor the indubitable equivalent of its claim under clause (iii) does not excuse compliance with the sale provision.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined by all eight participating Justices. Kennedy took no part.
+
+**Operative remedy or transition:** The Seventh Circuit’s affirmance of the refusal to approve the cash-only auction stands. The bankruptcy court made no finding of cause to restrict credit bidding. The debtors may allow credit bids, establish cause for a restriction, or propose other treatment the Code authorizes.
 
 ### Enabling-loan perfection and preference avoidance
 
@@ -1110,6 +1171,25 @@ For [finality of the consolidation order](../HOLDINGS.md#whether-creditors-concl
 
 **Treatment of earlier authority:** Dow Corning separately governs any attempt to extinguish a nonconsenting creditor’s independent claim against a nondebtor, including by a nominal consolidation. Section 524(e) preserves that separate liability. Section 524(g)’s channeling of asbestos claims through a confirmed-plan trust does not authorize elimination of bank guarantees under this proposal.
 
+### Net equity in a securities liquidation involving fictitious trades
+
+#### In re Madoff (Ryan v. Picard)
+
+**Docket or dockets:** Second Circuit No. 10-2378-bk (lead), consolidated net-equity appeals, 654 F.3d 229 (2d Cir. 2011).
+**Decided:** January 11, 2012.
+
+##### How is a customer’s net equity measured when the broker invented the trades recorded on the customer’s statements?
+
+**Holding:** Under the Securities Investor Protection Act, a trustee may use verified deposits minus verified withdrawals when a broker retroactively invented the trades in discretionary accounts and no independent evidence supports the reported positions. Positive balances share proportionately in customer property. A customer who withdrew at least the amount deposited has no positive net equity on those cash flows.
+
+**Proposition-level authority:** Kennedy for a unanimous Court.
+
+**Limits and questions not reached:** An independently established securities entitlement retains its filing-date value, less the statutory deduction for customer indebtedness. A genuine purchase instruction and confirmation can establish the obligation even if the broker failed to buy the security. Interest and inflation adjustments were reserved below.
+
+**Operative remedy or transition:** The trustee must give each claimant the basis of the cash calculation. The claimant may challenge an omitted deposit or other error in bankruptcy court.
+
+**Treatment of earlier authority:** The Court applies the Second Circuit’s distinction in *In re New Times Securities Services* between supported securities obligations and fictional gains. *Holmes v. Securities Investor Protection Corp.* distinguishes distribution in a liquidation from independent damages claims.
+
 ### Dischargeable auction debt and government license cancellation
 
 #### FCC v. NextWave Personal Communications, Inc., 537 U.S. 293
@@ -1525,6 +1605,25 @@ That exception applies only when all three conditions hold: the plan was establi
 **Limits and questions not reached:** A projection does not authorize general revision of statutory expense allowances. Section 1325(a)(6) separately requires a feasible plan.
 
 **Treatment of earlier authority:** *Till v. SCS Credit Corp.* concerns the present value of deferred payments on a secured claim. Here the court projects income available for unsecured claims. Feasibility remains an independent requirement.
+
+### Duration of a Chapter 13 plan with no projected disposable income
+
+#### Baud v. Carroll
+
+**Docket or dockets:** Sixth Circuit judgment, 634 F.3d 327 (6th Cir. 2011).
+**Decided:** December 26, 2011.
+
+##### Minimum duration of an objected-to Chapter 13 plan when projected disposable income is zero or negative
+
+**Holding:** When the trustee or a holder of an allowed unsecured claim objects, an above-median debtor relying on 11 U.S.C. §1325(b)(1)(B) must commit all projected disposable income to unsecured creditors for at least five years, even if the initial projection is zero or negative. Section 1325(b)(4)(B) permits a shorter period if the plan provides for payment in full of all allowed unsecured claims during that period.
+
+**Proposition-level authority:** Opinion of the Court (Thomas), joined by all except Scalia.
+
+**Limits and questions not reached:** Duration alone imposes no minimum dollar distribution. Before payments are complete, the debtor, trustee or holder of an allowed unsecured claim may seek modification under §1329. An increase in payments requires a supported modification. The grant concerned duration and accepted the Sixth Circuit’s negative income projection.
+
+**Operative remedy or transition:** The trustee’s duration objection stands. On remand the bankruptcy court applies the five-year period unless the plan provides for full payment of all allowed unsecured claims in a shorter period, with Social Security benefits excluded and qualifying continuing mortgage payments averaged over sixty months under the Sixth Circuit’s directions.
+
+**Treatment of earlier authority:** Hamilton v. Lanning permits the projection to reflect income or expense changes known or virtually certain at confirmation. Ransom v. FIA Card Services confines a scheduled expense allowance to an expense of the kind the debtor will incur. They govern the amount committed and leave the duration question to §1325(b)(4).
 
 ### Contractual fees for litigating federal bankruptcy issues
 

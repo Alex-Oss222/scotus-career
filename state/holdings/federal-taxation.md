@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2010
-**Processed through:** July 7, 2011, after all 95 completed OT2010 Court events and one admitted source.
-**Edition:** December 5, 2026
+**Last completed October Term:** 2011
+**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
+**Edition:** December 6, 2026
 
 ## Federal Taxation
 
@@ -196,6 +196,27 @@ No categorical rule is established for the reserved arrangements.
 - Germantown Trust Co. v. Commissioner, 309 U.S. 304 (1940), distinguished in scope: a sufficient return for the same taxpayer may trigger limitations despite its form; it supplies no corporate-return substitute for a shareholder’s own return.
 - Holywell Corp. v. Smith, February 25, 1992, left undisturbed: distinct fiduciary and trust filing duties do not decide the limitations question here.
 No Supreme Court precedent is overruled. The contrary corporate-period rule applied in Kelley v. Commissioner, 877 F.2d 756 (9th Cir. 1989), cannot govern this shareholder-assessment question. No broader C corporation rule is decided.
+
+### Assessment periods for basis overstatements on disclosed sales
+
+#### United States v. Home Concrete & Supply, LLC, 566 U.S. 478 (2012) — the period for assessing a basis overstatement
+
+**Docket or dockets:** No. 11-139.
+**Decided:** April 25, 2012.
+
+##### Does overstating basis on a disclosed sale trigger the six-year assessment period?
+
+**Holding:** Under the version of 26 U.S.C. §6501(e)(1)(A) governing these returns, the taxpayer’s overstatement of basis on a sale whose proceeds were reported is a computational error outside the six-year exception. Section 6501(a)’s three-year period governs an assessment based solely on that error. The six-year rule applies to actual omissions exceeding 25 percent of the gross income stated on the return.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Scalia, Breyer and Roberts.
+
+**Limits and questions not reached:** For trade or business sales of goods or services, the statute measures gross income by receipts before subtracting costs. An otherwise omitted item is excluded from the calculation when the return or an attached statement adequately discloses its nature and amount to the Service. Both provisions retain effect under the governing text.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment for the taxpayers was affirmed. The Service made the partnership adjustments after the ordinary period expired.
+
+**Treatment of earlier authority:** *Colony, Inc. v. Commissioner* distinguished an omitted receipt from understated gain on a disclosed transaction. The 1954 Code retained the operative language, so that construction governs the basis error here.
+
+See Administrative Law on [Treasury’s authority after Colony](../HOLDINGS.md#could-treasury-reclassify-an-overstated-basis-as-an-omission-after-colony-construed-the-governing-language).
 
 ### Depreciation of acquired intangible assets
 
@@ -1452,6 +1473,37 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 **Treatment of earlier authority:** Brockamp's distinct refund time and amount limits remain unchanged; permission to estimate neither expands refund jurisdiction nor suspends those limits.
 
+### Tax ownership and indebtedness in sale-in, lease-out transactions
+
+#### Wells Fargo & Co. and Subsidiaries v. United States
+
+**Docket or dockets:** Federal Circuit No. 2010-5108, 641 F.3d 1319 (Fed. Cir. 2011).
+**Decided:** January 18, 2012.
+
+##### When does a sale and leaseback transfer the tax ownership required for depreciation?
+
+**Holding:** For depreciation under 26 U.S.C. §§167 and 168, the taxpayer must acquire the actual benefits and burdens of ownership and bear the property’s economic exhaustion. The reviewing court accepts findings on payments, realistic alternatives and expected conduct unless clearly erroneous, and independently determines their tax consequences.
+
+**Proposition-level authority:** Thomas for a unanimous Court, Part I.
+
+**Material application:** The five tax-exempt users kept possession, the funds for rent and repurchase were set aside, and the trial court found repurchase virtually certain. Wells Fargo acquired no meaningful residual risk or opportunity for gain. A real payment to the user did not shift that exposure.
+
+**Limits and questions not reached:** A lease term, purchase option or protection against some risk does not by itself defeat ownership. Neither tax motive nor projected pretax profit determines who bears the property’s exhaustion.
+
+**Treatment of earlier authority:** *Frank Lyon Co. v. United States* recognizes a lessor that retains genuine ownership interests. *Compaq Computer Corp. v. Commissioner* requires recognition of real economic rights and liabilities despite a tax motive. Both turn on what the taxpayer actually acquired.
+
+##### Do the linked financing and associated costs of these transactions support interest and expense deductions?
+
+**Holding:** Interest is deductible under §163(a) only on genuine indebtedness. Linked, restricted payments that effectively cancel rent and debt service and leave no real obligation to use or repay advanced capital cannot support an interest deduction. Costs paid to participate in those arrangements cannot be deducted as costs of acquiring and financing the purported assets.
+
+**Proposition-level authority:** Thomas for a unanimous Court, Part II.
+
+**Limits and questions not reached:** Nonrecourse financing can qualify when advanced capital is secured by property or revenue genuinely at risk. The statutory ownership and debt requirements resolved the claims without a separate business-purpose test.
+
+**Operative remedy or transition:** The denial of the refund stands for all five representative transactions, including the ownership, interest and associated cost deductions.
+
+**Treatment of earlier authority:** *Winn-Dixie Stores, Inc. v. Commissioner* requires affirmative statutory entitlement to each deduction even in the absence of a provision specifically prohibiting the arrangement.
+
 ### Research deductions in export-income computations
 
 #### Boeing Co. v. United States, 537 U.S. 437
@@ -1526,6 +1578,36 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 **Operative remedy or transition:** Reverse the duplicate-assessment bar and remand the bankruptcy claims for determination of amount, individual liability, remaining defenses and applicable procedure.
 
 **Treatment of earlier authority:** United States v. Updike supplies the distinction between assessment of an obligation and collection from persons legally responsible for it; the current statutory collection period governs this case. United States v. Fior D'Italia, Inc. remains the employer-estimation decision it was: identifying the enacted obligation does not merge distinct liabilities or their assessment rules.
+
+### Partnership sales of state rehabilitation tax credits
+
+#### Virginia Historic Tax Credit Fund 2001 LP v. Commissioner
+
+**Docket or dockets:** Fourth Circuit Nos. 10-1333, 10-1334 and 10-1336, reported together at 639 F.3d 129 (4th Cir. 2011).
+**Decided:** January 23, 2012.
+**Companion or consolidated matters:** The three appeals concern adjustments to the returns of the Fund, SCP LLC and SCP LP for 2001 and 2002.
+
+##### Can a genuine partner purchase a partnership's right to allocate Virginia rehabilitation credits?
+
+**Holding:** A partnership's state-law right to designate the recipient of a rehabilitation credit is property under 26 U.S.C. §707(a)(2)(B). Once the partnership allocates the credit it loses the power to direct that benefit elsewhere. A partner can buy that right as a customer even though state law requires partner status to receive an allocation.
+
+**Proposition-level authority:** Justice Scalia's unanimous opinion controls both questions.
+
+**Limits and questions not reached:** The Court assumed the investors were genuine partners. It had no need to decide the Commissioner's alternative challenge to their status.
+
+**Treatment of earlier authority:** *Commissioner v. Culbertson* governs intent to conduct an enterprise together. *Boca Investerings Partnership v. United States* separates that inquiry from the character of a particular exchange. *Compaq Computer Corp. v. Commissioner* looks to the economic rights actually transferred.
+
+##### Did the investors' payments for specified allocations qualify as contributions or as sale proceeds?
+
+**Holding:** Under §707(a)(1) and (a)(2)(B) and Treasury Regulations §§1.707-3 and 1.707-6(a), the exchange is a sale if, on the facts known at the first transfer, the partner would not pay but for the property transfer and, when the transfers occur at different times, later performance is independent of the entrepreneurial risks of partnership operations. Transfers within two years are presumed sales unless the facts and circumstances clearly establish otherwise. The predetermined credit allocations here met the sale standard, so §§721 and 731 did not shelter the proceeds.
+
+**Proposition-level authority:** Justice Scalia's unanimous opinion.
+
+**Material application:** Investors generally paid 74 cents per dollar of promised credits. Pooling, certifications and refund rights supported delivery of the agreed amount. Delay, project failure, revocation and refund default posed genuine risks of nonperformance, but the promised allocation did not vary with venture earnings. The investors' small continuing interests did not rebut the presumption.
+
+**Operative remedy or transition:** The Fourth Circuit was affirmed in all three appeals. The Tax Court must implement the parties' stipulated $1.53 million in net partnership gain, all reportable in 2002.
+
+**Treatment of earlier authority:** *Wells Fargo & Co. v. United States* (January 18, 2012) supplies clear-error review for findings about actual economic exposure and independent review of their federal tax characterization. Section 707 governs the substantive classification here.
 
 ### Contingent legal fees and attribution of litigation recoveries
 
