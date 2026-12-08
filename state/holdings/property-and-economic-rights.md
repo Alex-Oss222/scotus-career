@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Property and Economic Rights
 
@@ -107,6 +107,27 @@ For this case’s other questions, see *Yee v. City of Escondido*, April 1, 1992
 - Loretto v. Teleprompter Manhattan CATV Corp., 458 U.S. 419 — applied and distinguished: its permanent-occupation rule requires compulsion absent here.
 - Nollan v. California Coastal Commission, 483 U.S. 825 — distinguished: a required easement cannot substitute for proof of forced occupation here.
 - Kaiser Aetna v. United States, 444 U.S. 164 — preserved: the right to exclude is important, but the facial scheme has not compelled this occupation.
+
+### Government-induced flooding of limited duration
+
+#### Arkansas Game and Fish Commission v. United States, 568 U.S. 23 (2012)
+
+**Docket or dockets:** No. 11-597.
+**Decided:** December 4, 2012.
+
+##### Can a finite series of government-induced floods effect a compensable taking?
+
+**Holding:** A landowner may establish a physical taking by showing that flooding added by authorized government operations appropriated the property's use in the circumstances. The water may recede and the operations may end. The inquiry considers duration, timing and severity, the land's character and ordinary uses, the owner's reasonable expectations, and whether the invasion was intended or reasonably foreseeable.
+
+**Proposition-level authority:** Kennedy's opinion for all eight participating Justices, 8–0. Kagan took no part.
+
+**Material application:** The owner must distinguish government-added inundation and injury from ordinary flooding and consequential loss. Repeated departures from the dam's release schedule brought water during the growing season, and injury to standing timber could outlast each flood. Duration bears on occupation and compensation.
+
+**Limits and questions not reached:** The Court did not decide liability or the amount due. Both the availability and the merits of the Government's upstream/downstream distinction and Arkansas water-rights argument remained open.
+
+**Operative remedy or transition:** The Federal Circuit's categorical duration bar was reversed. On remand it must review the preserved objections to causation, foreseeability, severity and compensation, reviewing factual findings for clear error and sustaining the award to the extent supported.
+
+**Treatment of earlier authority:** *Pumpelly v. Green Bay Co.* recognizes physical occupation by water. *United States v. Cress* recognizes appropriation by recurring overflows without prescribing a minimum duration. *Sanguinetti v. United States* turns on insufficient proof of added flooding and injury. *Loretto* governs permanent physical occupations, and *First English* permits compensation for the period a taking lasts.
 
 ### Property-tax classifications
 
@@ -599,6 +620,8 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 **Proposition-level authority:** Justice O'Connor's opinion of the Court, joined in full by Chief Justice Stone-Zsela and Justices Scalia, Kennedy and Thomas; five Justices adopt this rule and its government justification burden.
 
+**Current-force modification:** *Koontz v. St. Johns River Water Management District* applies the justification burden when the authority denies the requested permit for refusing a covered condition. It extends that burden to discretionary demands to finance or perform public improvements as a substitute for a dedication tied to an identified parcel. Ordinary denials, taxes and user fees remain outside that extension.
+
 **Treatment of earlier authority:**
 
 - Nollan v. California Coastal Commission, 483 U.S. 825: followed as to essential nexus and extended by the nature-and-extent inquiry and government justification burden; purpose connection remains necessary but is not sufficient.
@@ -607,7 +630,7 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 - Armstrong v. United States, 364 U.S. 40: applied to the allocation of public burdens; it does not establish a numerical exaction formula.
 - Penn Central Transportation Co. v. New York City, 438 U.S. 104: distinguished as ordinary regulatory-taking analysis; its force for use restrictions remains unchanged.
 
-**Later-authority backlinks:** Del Monte Dunes at Monterey, Ltd. v. City of Monterey, June 16, 1997, Ninth Circuit Nos. 94-16248 and 94-16313: the special dedication burden does not govern an ordinary permit-denial claim.
+**Later-authority backlinks:** Del Monte Dunes at Monterey, Ltd. v. City of Monterey, June 16, 1997, Ninth Circuit Nos. 94-16248 and 94-16313: the special dedication burden does not govern an ordinary permit-denial claim. [Koontz v. St. Johns River Water Management District, June 25, 2013](../HOLDINGS.md#does-exactions-review-cover-a-demand-for-offsite-public-work-in-place-of-a-dedication) — refusal of an exaction and parcel-specific monetary substitutes.
 
 ##### The public-greenway dedication is insufficiently justified
 
@@ -634,6 +657,33 @@ For the other question-level holdings in Concrete Pipe & Products of California,
 
 - Nollan v. California Coastal Commission, 483 U.S. 825: applied to distinguish the conceded transportation purpose from the insufficient showing supporting this particular dedication.
 - Armstrong v. United States, 364 U.S. 40: applied to the burden imposed for a public improvement; no exact valuation or compensation amount is decided.
+
+### Permit denials and demands for parcel-specific monetary substitutes
+
+#### Koontz v. St. Johns River Water Management District, 570 U.S. 595 (2013)
+
+**Docket or dockets:** No. 11-1447.
+**Decided:** June 25, 2013.
+
+##### May an owner challenge a covered permit condition after refusing it?
+
+**Holding:** When a permitting authority denies permission to develop because the owner refused a demand that would be reviewable if accepted, the owner may challenge the demand without first surrendering the property.
+
+**Proposition-level authority:** All nine agree on review after refusal of a covered condition. Kennedy delivered the Court’s opinion with Stone-Zsela, Scalia, Thomas and Roberts. Kagan, Ginsburg, Breyer and Sotomayor agreed on this rule in dissent from the judgment.
+
+**Treatment of earlier authority:** *Nollan v. California Coastal Commission* requires an essential connection to a legitimate reason for denying the proposal. *Dolan v. City of Tigard* requires the agency to demonstrate, on an individualized assessment, that the demand corresponds roughly in nature and extent to the project’s anticipated impacts. Reasonable estimates suffice. These requirements apply when the owner refuses a covered demand.
+
+##### Does exactions review cover a demand for offsite public work in place of a dedication?
+
+**Holding:** An agency that conditions approval to develop an identified parcel on the owner financing or performing public improvements elsewhere as a discretionary substitute for a property dedication must justify the connection and rough proportionality of that demand. The owner must first establish that approval of the proposed development actually depended on the work.
+
+**Proposition-level authority:** Kennedy, joined by Stone-Zsela, Scalia, Thomas and Roberts. These five join the monetary-substitute rule, its application and the remand.
+
+**Limits and questions not reached:** A lawful route to the same approval without the work defeats the claim of a condition. A smaller project offers different approval. Discussion of mitigation alone does not establish a demand. The authority may negotiate, apply valid wetlands requirements and deny a noncompliant proposal. Ordinary taxes, user fees and general indebtedness fall outside this parcel-specific rule.
+
+**Operative remedy or transition:** The Florida judgment is reversed, 5–4. The state court must resolve any remaining dispute over whether the District demanded the work. If it finds a condition and its validity remains disputed, the District may show the required connection and proportionality to the wetlands impact. Refusal alone transferred no property for which just compensation is due. Florida law governs the estate’s remedy under Fla. Stat. §373.617.
+
+**Treatment of earlier authority:** *Dolan* extends to this discretionary substitute for a dedication. *Del Monte Dunes* continues to distinguish ordinary denials without a property demand. *Eastern Enterprises v. Apfel* excludes general monetary liabilities unrelated to an identified parcel. *Lingle v. Chevron U.S.A. Inc.* preserves review of demanded property and excludes regulatory inefficacy as a sufficient basis for compensation.
 
 ### Existing businesses and prospective land-use regulation
 
@@ -914,9 +964,13 @@ The seven-Justice Court opinion does not decide whether a sale actually authoriz
 
 **Proposition-level authority:** Stevens's Parts I–III, unanimous.
 
+**Current-force modification:** *Koontz v. St. Johns River Water Management District* includes a discretionary monetary or offsite-work substitute for a dedication among the conditions subject to review, including after refusal. A permit denial unaccompanied by a covered demand remains subject to the ordinary rule here.
+
 **Limits and questions not reached:** The actual jury alternatives were the received Agins reasonable-relationship formulation and complete economic deprivation. Lucas requires total loss and permits a government-substantiated background property or nuisance limitation; a newly declared environmental harm alone is insufficient. Penn Central continues to govern partial deprivation. Repeated denials, legitimate environmental purposes and a later sale price are relevant but not conclusive.
 
 **Treatment of earlier authority:** Dolan is confined to compelled conveyance of identified property interests, without its special government burden extending to ordinary denial. Lucas and Penn Central retain their separate fields. Agins is applied at the actual instruction’s scope without comprehensive approval or replacement of its formulations.
+
+**Later-authority backlinks:** [Koontz v. St. Johns River Water Management District, June 25, 2013](../HOLDINGS.md#does-exactions-review-cover-a-demand-for-offsite-public-work-in-place-of-a-dedication) — boundary between an ordinary denial and a refusal of a parcel-specific exaction.
 
 ##### An established municipal section 1983 action permits compensation for the proved taking
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Antitrust
 
@@ -53,6 +53,27 @@ For the Connecticut/Arizona reconsideration and statutory fact-review holding in
 - Patrick v. Burget, 486 U.S. 94 (1988): applied to the supported record; limited judicial review cannot cure the absence of substantive agency supervision.
 - California Retail Liquor Dealers Assn. v. Midcal Aluminum, Inc., 445 U.S. 97 (1980): applied to defeat immunity where particular private prices lack actual state control.
 - FTC v. Superior Court Trial Lawyers Assn., 493 U.S. 411 (1990): applied for the gravity of horizontal price fixing; this case does not expand the category of challenged conduct beyond the private rate agreements before it.
+
+### State-action immunity for a public hospital acquisition
+
+#### Federal Trade Commission v. Phoebe Putney Health System, Inc., 568 U.S. 216 (2013) — state authorization to displace hospital competition
+
+**Docket or dockets:** No. 11-1160.
+**Decided:** February 19, 2013.
+
+##### Do a public hospital authority’s ordinary acquisition and leasing powers authorize a merger of local competitors for purposes of state-action immunity?
+
+**Holding:** For a subordinate authority to claim the state-action exemption, displacement of competition must be inherent in, logically follow from, or ordinarily result from the delegated policy. A legislature need not expressly authorize the particular restraint. Georgia’s ordinary powers to acquire, lease and operate hospitals could readily be exercised without combining competitors and therefore failed the clear-articulation requirement for this acquisition.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Material application:** The authority’s public mission, limits on profit distributions and unused condemnation power supplied no policy of consolidating rivals. Georgia’s certificate-of-need law regulated entry and expansion. It supplied no authorization to transfer the incumbent’s rival to the incumbent’s control.
+
+**Limits and questions not reached:** The Court assumed the Authority’s public status. Failure of clear articulation made it unnecessary to decide the conditional question about the Authority’s negotiation and supervision of private conduct. A proprietary-activity exception urged only by an amicus was outside the decision.
+
+**Operative remedy or transition:** The Court reversed the immunity dismissal and directed reinstatement of the FTC’s §13(b) action to assess the antitrust showing and any available relief after closing. The Court determined neither ultimate liability nor divestiture. The continued availability of effective relief appears under [Federal Courts: Justiciability](../HOLDINGS.md#did-closing-the-hospital-acquisition-moot-the-ftcs-pending-13b-action).
+
+**Treatment of earlier authority:** *Parker* protects state sovereign choices, and *Boulder* requires affirmative policy beyond neutrality. In *Hallie* and *Omni* the restraint ordinarily followed from the state’s service or zoning policy. *Goldfarb* and *Cantor* distinguish industry regulation from authorization of a particular restraint. *Midcal* and *Ticor* retain actual state supervision as a distinct requirement for private implementation of qualifying state policy. *Hallie* generally dispenses with that requirement for a public subdivision implementing its own qualifying policy.
 
 ### Tying and aftermarket monopolization
 
@@ -840,9 +861,13 @@ For judicial review of the Commission’s factual findings, see [Administrative 
 
 **Proposition-level authority:** Roberts’s Part I, unanimous.
 
+**Current-force modification:** Actavis extends the competitive comparison to a civil complaint. Facts plausibly linking consideration above legitimate value to a realistic opportunity for earlier competition surrendered by the challenger suffice at pleading. The FTC must still prove purchased delay and an unreasonable restraint for each agreement at adjudication. Whole-record evidentiary review applies to completed agency findings.
+
 **Limits and questions not reached:** The Commission need not retry the patent case, show that the generic certainly would have prevailed or identify a single but-for entry date. It must connect the consideration to a real competitive loss. Neither payment alone, the patent alone, nor the ordinary effects of generic competition establishes causation. A settlement saving costs or permitting licensed entry before expiration receives the weight the evidence warrants.
 
 **Treatment of earlier authority:** *CSU v. Xerox* and *Monsanto v. McFarling* distinguish lawful patent exclusion from an independently proved restraint. *Indiana Federation of Dentists* permits direct proof of competitive harm in place of an inference from market power. *California Dental* requires examination of plausible commercial explanations, and *State Oil* limits automatic condemnation. *Illinois Tool Works* concerns actual power in a tying market, *Dagher* the internal pricing of an integrated venture, and *Professional Real Estate Investors* the protection of nonsham litigation. None conclusively protects agreements between separate potential rivals. *Valley Drug* cannot govern to the extent it treats potential patent scope as conclusive.
+
+**Later-authority backlinks:** [Federal Trade Commission v. Actavis, Inc., June 17, 2013](../HOLDINGS.md#did-the-allegations-concerning-the-androgel-agreements-state-an-antitrust-claim) — pleading that consideration purchased delayed generic entry.
 
 ##### Whether the patent-scope error required renewed review of each settlement
 
@@ -853,6 +878,37 @@ For judicial review of the Commission’s factual findings, see [Administrative 
 **Material application:** For Upsher, evaluate September 2001 licensed entry and the unconditional $60 million obligation alongside the genuine product rights Schering bought, contemporaneous niacin forecasts, valuation and negotiations. For ESI, distinguish $15 million for licenses, $5 million described as legal expenses and the additional $10 million actually paid upon FDA approval. Test that last contingency against mediation, infringement risk and the evidence concerning the January 2004 entry date.
 
 **Operative remedy or transition:** Vacate and remand on both agreements. Neither the alleged violations nor immediate reinstatement of the order was established by the Court’s judgment.
+
+### Pleading and proving purchased delay of generic drug entry
+
+#### Federal Trade Commission v. Actavis, Inc., 570 U.S. 136 (2013)
+
+**Docket or dockets:** No. 12-416.
+**Decided:** June 17, 2013.
+
+##### What must the FTC prove when a patent settlement transfers value to a generic challenger for postponing entry?
+
+**Holding:** Under FTC Act §5 on a Sherman Act §1 theory, the rule of reason requires the Commission to prove that the payment induced the challenger to surrender a realistic opportunity for earlier competition and that the resulting restraint was unreasonable. The Commission retains the ultimate burden even if the transfer is large. Entry before patent expiration and potential patent coverage of the drug do not insulate the agreement.
+
+**Proposition-level authority:** Roberts for a unanimous Court.
+
+**Material application:** Compare the agreement with realistic alternatives of continued litigation, earlier entry or a negotiated license. Consider the presumed validity, coverage, remaining life and enforcement prospects of the patent, regulatory barriers, the size of the transfer relative to the delay, consumer alternatives, competitive effects, and supported explanations such as fair value for services, saved litigation costs or benefits of licensed entry. A legitimate service and purchased delay may coexist.
+
+**Limits and questions not reached:** A payment alone establishes neither power nor illegality. The FTC need not plead fraud or sham litigation, retry the patent, establish certain generic success or identify one exact alternative entry date. An agreed entry date without a transfer of this kind presents a different question.
+
+**Treatment of earlier authority:** *Schering-Plough* supplies the competitive comparison. *Illinois Tool Works* precludes a presumption of market power from the patent alone. *California Dental* requires an inquiry adequate to assess the particular restraint and its supported justifications.
+
+##### Did the allegations concerning the AndroGel agreements state an antitrust claim?
+
+**Holding:** A complaint states a claim when its facts plausibly link consideration above legitimate value to the challengers’ surrender of a realistic opportunity to compete earlier. Allegations of actual generic challenges, years of agreed delay and transfers substantially exceeding the value of services and avoided expense permitted that inference against Solvay and the settling challengers.
+
+**Proposition-level authority:** Roberts for a unanimous Court.
+
+**Limits and questions not reached:** Justifications remain open to proof. Neither liability nor entitlement to an injunction follows from reinstating the complaint.
+
+**Operative remedy or transition:** Reverse the dismissal. Reinstate the FTC’s complaint for discovery and rule-of-reason adjudication of each agreement and respondent. Every injunction restriction, its duration and its coverage of a respondent must reasonably relate to the violation proved against that respondent.
+
+**Treatment of earlier authority:** *Twombly* governs plausibility on dismissal. *Schering-Plough*’s substantive rule reaches a complaint, while its whole-record standard concerns review of completed agency findings and its remedial rule requires relief fitted to a proved violation.
 
 ### Predatory bidding for inputs and recovery through buyer power
 

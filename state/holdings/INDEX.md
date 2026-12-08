@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER — DOCTRINAL INDEX
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 The doctrinal volumes in this directory are the preferred reading source from OT1993 forward. Each proposition has one canonical doctrinal home. `state/HOLDINGS.md` remains a generated continuous compatibility view so existing links and closed-term references continue to resolve. The volumes and the compatibility view must be synchronized byte-for-byte at the section level before a term opens or closes.
 

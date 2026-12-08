@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Tort Law
 

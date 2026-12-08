@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Bankruptcy
 
@@ -131,6 +131,31 @@
 **Operative remedy or transition:** The Ninth Circuit is reversed and the case remanded for review of remaining challenges to the statutory elements. Judgment for the Bank is not itself restored.
 
 **Treatment of earlier authority:** United States v. Ron Pair Enterprises supplies adherence to operative Code text unless demonstrably at odds with congressional intent. The Ninth Circuit's categorical CHG International construction is rejected; no Supreme Court precedent is overruled.
+
+### Early redemption of commercial paper through the securities settlement system
+
+#### Enron Creditors Recovery Corp. v. Alfa, S.A.B. de C.V.
+
+**Docket or dockets:** Second Circuit Nos. 09-5122-bk and 09-5142-bk. Judgment below, 651 F.3d 329 (2d Cir. 2011).
+**Decided:** February 19, 2013.
+
+##### Does voluntary early retirement of the issuer’s commercial paper constitute a settlement payment?
+
+**Holding:** Delivery of tradable commercial paper for an agreed cash price through the customary securities settlement system completes a settlement under 11 U.S.C. §741(8). The issuer may retire the notes immediately. Early redemption at a premium qualifies when the method of exchanging the instruments for payment is customary.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Processing an ordinary debt payment through a bank does not by itself establish an exchange of securities. The result here is the same whether customary usage qualifies the whole statutory list or only its residual category.
+
+##### Does §546(e) protect the redemption payments from preference and constructive-fraud claims?
+
+**Holding:** Under the statute governing these prepetition transfers, §546(e) protects a settlement payment made by or to a covered entity from avoidance as a preference or constructive fraud. The covered participant need not retain a beneficial interest, and the holder need not show that unwinding the particular trade would disrupt other trades. Section 548(a)(1)(A) remains available for a transfer made with actual intent to hinder, delay or defraud creditors.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Material application:** J.P. Morgan paid the holders through the Depository Trust Company and delivered the notes to Chase as Enron’s paying agent. A covered broker, securities clearing agency and financial institution thus carried out the exchange. The Court affirmed summary judgment on both avoidance claims against Alfa and both ING funds. The holders retain the payments.
+
+**Treatment of earlier authority:** *Union Bank v. Wolas* concerned the ordinary-course preference defense, and *BFP v. Resolution Trust Corp.* concerned foreclosure value. Neither adds a condition to this settlement defense.
 
 ### Preference transfer timing
 
@@ -491,6 +516,33 @@ Section 157(d) withdrawal of reference is separate. The district court may withd
 **Limits and questions not reached:** A valid fee entitlement and connection to this fraudulent acquisition are required. No Supreme Court fees, new appellate fees, future costs, interest, enhancement, distribution priority or payment schedule are awarded.
 
 **Operative remedy or transition:** Affirm the existing treble judgment and attributable fee-and-cost award as nondischargeable, without recalculation or further factfinding.
+
+### Fiduciary defalcation and a judgment for gains from self-dealing
+
+#### Bullock v. BankChampaign, N.A., 569 U.S. 267 (2013)
+
+**Docket or dockets:** No. 11-1518.
+**Decided:** May 13, 2013.
+
+##### What state of mind makes a fiduciary breach a defalcation excepted from discharge?
+
+**Holding:** Where a breach involves no bad faith or other immoral conduct, 11 U.S.C. §523(a)(4) requires proof that the fiduciary knew the conduct was improper, consciously disregarded a substantial and unjustifiable risk of violating the duty, or was willfully blind to that risk. Disregarding the risk must grossly depart from what a law-abiding person would do in the fiduciary’s situation, given the nature and purpose of the conduct and the circumstances the fiduciary knew. The creditor must prove the exception by a preponderance of the evidence.
+
+**Proposition-level authority:** Ginsburg’s opinion for a unanimous Court.
+
+**Material application:** The finding of self-dealing established the breach. What a careful trustee would have recognized could support an inference about Bullock’s actual awareness, but objective recklessness alone did not establish it. The state court’s finding of no apparent malice did not resolve the federal issue either.
+
+**Treatment of earlier authority:** *Neal v. Clark* requires culpability for the neighboring fraud exception. Defalcation extends to a knowing or grossly reckless breach without proof of deceit. *Grogan v. Garner* supplies the creditor’s burden of proof.
+
+##### Does repayment of trust principal and interest bar nondischargeability of a judgment for the trustee’s gains?
+
+**Holding:** An enforceable state-law obligation to surrender gains from self-dealing can be a debt for defalcation although the trust recovered its principal and interest. Repayment may bear on culpability. It neither extinguishes the outstanding gains judgment nor establishes the fault required for its survival in bankruptcy.
+
+**Proposition-level authority:** Ginsburg’s opinion for a unanimous Court.
+
+**Operative remedy or transition:** The Court vacated the federal discharge determination. The Illinois judgment fixes the obligation. On remand the federal courts must decide whether the bank proved defalcation under the subjective standard, with further proceedings as necessary. If proof fails, §523(a)(4) does not preserve the debt.
+
+**Treatment of earlier authority:** *In re Cohen* distinguished qualifying fraud under §523(a)(2)(A) from the enforceable liabilities it produced. The same distinction applies to liability for a fiduciary’s gains under §523(a)(4).
 
 ### Priority and equitable subordination
 
@@ -1501,6 +1553,36 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 **Operative remedy or transition:** The Ninth Circuit was affirmed. The bankruptcy award lacked final effect on the counterclaim. The Texas judgment intervened before the District Court’s independent adjudication, and the later federal judgment could not relate back to the bankruptcy award. The Texas judgment controls between the estates.
 
 **Treatment of earlier authority:** *Marshall v. Marshall* preserved the federal forum and left final adjudicative authority and priority for decision. *Northern Pipeline* protects final adjudication of independent private liability by an Article III court. *Katchen* and *Langenkamp* permit bankruptcy adjudication of a preference necessarily resolved in claims allowance. *Schor*’s limited counterclaim power in a specialized proceeding chosen by the parties did not support final adjudication here.
+
+### Private damages claims arising from a creditor’s disclosures in a bankruptcy filing
+
+#### Ortiz v. Aurora Health Care, Inc. (In re Ortiz) — final bankruptcy adjudication and consent
+
+**Docket or dockets:** Seventh Circuit Nos. 10-3465 and 10-3466.
+**Decided:** May 20, 2013.
+**Companion or consolidated matters:** The same opinion governs both Wisconsin confidentiality actions, one commenced in bankruptcy court and one removed from state court.
+
+For [certification of the two appeals and the scope of remand](../HOLDINGS.md#can-certification-support-a-direct-appeal-from-a-bankruptcy-judgment-the-bankruptcy-judge-had-no-authority-to-enter), see Federal Courts.
+
+##### Can the bankruptcy judge enter final judgment on a damages claim arising from disclosures in a creditor’s proof of claim?
+
+**Holding:** A claim for wrongful disclosure in a proof of claim is statutorily core under 28 U.S.C. §157, and a bankruptcy judge may hear it on proper reference. Article III requires an independent district-court judgment on a private damages claim retained in federal court when allowance of the creditor’s bill does not require decision of disclosure liability or damages and no separate valid basis for final bankruptcy adjudication exists.
+
+**Proposition-level authority:** Thomas’s opinion, joined on this question in both dockets by Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor.
+
+**Material application:** Aurora’s entitlement to payment for treatment could be decided without adjudicating its right to disclose the patients’ information, breach of its Wisconsin duty, or resulting injury. District-court supervision or appellate review of a final bankruptcy judgment cannot take the place of independent adjudication of that private liability.
+
+**Treatment of earlier authority:** *Stern v. Marshall* governs an independent private liability even where the alleged wrong occurred in filing the proof of claim. *Katchen v. Landy* permits the bankruptcy tribunal to determine a matter that must be decided to allow or disallow the creditor’s claim.
+
+##### Did participation, opposition to withdrawal or joint requests for review establish consent to final bankruptcy adjudication?
+
+**Holding:** The parties did not knowingly elect final bankruptcy adjudication where the creditor sought withdrawal of the references, one debtor group sought abstention and the other sought return to state court. Opposing a particular forum motion, continuing after an adverse ruling and seeking review together did not overcome those objections.
+
+**Proposition-level authority:** Thomas’s opinion, joined on this question in both dockets by Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor.
+
+**Limits and questions not reached:** The Court reserved the constitutional effect of actual, knowing and voluntary bilateral consent.
+
+**Treatment of earlier authority:** *Roell v. Withrow* recognized informed, voluntary participation under the civil magistrate statute. It does not make willingness to seek appellate review evidence of a mutual election to be bound before judgment on these facts.
 
 ### Retirement-account exemptions
 

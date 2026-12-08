@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Federal Courts
 
@@ -281,6 +281,23 @@ For [substantive consolidation](../HOLDINGS.md#what-a-chapter-11-proponent-must-
 **Material application:** The banks could still face a different plan, but the order had settled whether this consolidation could bind them. The Third Circuit properly heard the appeal.
 
 **Treatment of earlier authority:** Connecticut National Bank v. Germain permits the independently applicable appellate jurisdiction statute to operate alongside §158(d).
+
+### Certification of direct bankruptcy appeals without an authorized final judgment
+
+#### Ortiz v. Aurora Health Care, Inc. (In re Ortiz) — direct appellate review
+
+**Docket or dockets:** Seventh Circuit Nos. 10-3465 and 10-3466.
+**Decided:** May 20, 2013.
+
+For [final authority to decide the private damages claims](../HOLDINGS.md#can-the-bankruptcy-judge-enter-final-judgment-on-a-damages-claim-arising-from-disclosures-in-a-creditors-proof-of-claim) and [consent to final adjudication](../HOLDINGS.md#did-participation-opposition-to-withdrawal-or-joint-requests-for-review-establish-consent-to-final-bankruptcy-adjudication), see Bankruptcy.
+
+##### Can certification support a direct appeal from a bankruptcy judgment the bankruptcy judge had no authority to enter?
+
+**Holding:** Certification under 28 U.S.C. §158(d)(2) supplies a route to appellate review of an authorized order. Where the bankruptcy judge lacked power to enter final judgment on the private claim and the district court never adjudicated it independently, certification cannot sustain a direct appeal from the purported judgment.
+
+**Proposition-level authority:** Thomas, Stone-Zsela, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor joined the certification rule, dismissal of each appeal, and requirement of independent judgment on any claim retained in federal court.
+
+**Operative remedy or transition:** Both dismissals affirmed, 7–2. The bankruptcy summary judgments have no binding force. Thomas, Scalia, Kennedy, Ginsburg, Roberts and Sotomayor left motions for abstention, return to state court or withdrawal of the references open on return to the district court. For any Wisconsin claim retained there, the district judge must independently resolve liability and any damages and enter judgment, independently reviewing contested findings and conclusions if the bankruptcy judge makes recommendations on proper reference.
 
 ### Civil jury right
 
@@ -3100,6 +3117,21 @@ The Court decides no arbitration entitlement or sequencing priority. Any Federal
 - Thibodaux and Colorado River retain their separate grounds and limits; neither supports a universal ban on stays in legal actions.
 - The separate law of foreign forum non conveniens remains undisturbed.
 
+### Abstention pending state review of a different campaign-finance rule
+
+#### Wisconsin Right to Life State PAC v. Barland — abstention pending review of a separate regulation
+
+**Docket or dockets:** Seventh Circuit No. 11-2623.
+**Decided:** February 19, 2013.
+
+##### May a federal court defer a challenge to Wisconsin’s statutory contribution ceiling while a state court considers another regulation?
+
+**Holding:** The federal court had to adjudicate the PAC’s challenge to Wis. Stat. §11.26(4). The state proceeding concerned regulation GAB 1.28. Its construction could not affect whether the separate statute counted these donations toward the ceiling.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** *Railroad Commission v. Pullman Co.* permits abstention when resolution of an uncertain question of state law may dispose of the federal issue. The unrelated state proceeding furnished no such question. For the statutory cap as applied, see [Election Law](../HOLDINGS.md#may-wisconsin-count-a-donors-voluntary-personal-gifts-for-independent-collective-advocacy-toward-its-aggregate-contribution-ceiling).
+
 ### Parallel service contracts and abstention in a federal water dispute
 
 #### Smith v. Central Arizona Water Conservation District, 418 F.3d 1028 (judgment below) — concurrent state proceedings
@@ -3668,6 +3700,35 @@ For the conditional-community-liberty, revocation-process and remedy holdings in
 
 **Operative remedy or transition:** Decertification of the existing core-liability and punitive components is affirmed, but the mandate requiring dismissal and foreclosing reconsideration because the tort has not matured is vacated. Individual litigation or a materially narrower supported class proposal may proceed under all applicable Rule 23 requirements, without a certification presumption, discovery entitlement or deadline. The unappealed Rule 23(b)(2) equitable/medical-monitoring denial is not reopened.
 
+### Class certification and damages models for antitrust injury
+
+#### Comcast Corp. v. Behrend, 569 U.S. 27 (2013)
+
+**Docket or dockets:** No. 11-864.
+**Decided:** March 27, 2013.
+
+##### May the Court review a preserved objection to what an admitted expert model proves at certification?
+
+**Holding:** A party that challenged the sufficiency of admitted expert evidence at class certification can obtain review of that objection within the grant even though it forfeited a challenge to admissibility. Comcast preserved whether the estimate showed classwide damages attributable to the certified theory.
+
+**Proposition-level authority:** Kennedy’s opinion, joined by Stone-Zsela, Scalia, Thomas and Roberts (five).
+
+**Limits and questions not reached:** The objection to admission under Federal Rule of Evidence 702 was unpreserved. The Court did not resolve it.
+
+##### What must a common damages model show for certification under Rule 23(b)(3)?
+
+**Holding:** When proponents use a common model to establish injury or damages from a particular unlawful practice, they must demonstrate at certification that it can measure the loss attributable to that practice. The judge must resolve disputes bearing on that capacity despite overlap with the merits. Individual calculation of awards does not by itself defeat predominance once a common attributable overcharge is shown.
+
+**Proposition-level authority:** Kennedy, Stone-Zsela, Scalia, Thomas and Roberts (five).
+
+**Material application:** Only deterrence of competing overbuilders qualified for common treatment. An estimate of the combined effect of all four alleged practices, without apportionment, did not establish that the model measured the overcharge attributable to deterrence.
+
+**Limits and questions not reached:** The other three theories remain available as individual claims. Separate damages proceedings and Rule 23(c)(4) issue certification remain possible on appropriate proof with defenses and the jury’s role preserved.
+
+**Material judgment:** Five set aside the existing certification and return the case for further proceedings, including consideration of revised common proof or a properly supported issue class. Scalia, Kennedy, Thomas and Roberts would reverse on the existing showing. Stone-Zsela alone would vacate for reconsideration. Neither specific remedy commanded five votes.
+
+**Treatment of earlier authority:** Castano requires scrutiny of the trial plan. Dukes requires resolution of disputes on which certification depends and protects individual defenses. Amgen allows deferral of a genuinely common merits issue whose resolution cannot affect predominance. Whether this model supplies a common means to attribute injury goes to predominance itself.
+
 ### Class certification and the relevance of disputed merits facts
 
 #### Erica P. John Fund, Inc. v. Halliburton Co., 563 U.S. 804 (2011) — Rule 23 inquiry and remand
@@ -3683,6 +3744,8 @@ For the distinction between classwide reliance and ultimate economic loss, see [
 
 **Proposition-level authority:** Breyer’s unanimous opinion for the Court.
 
+**Current-force modification:** *Amgen* extends the distinction between certification and common merits questions to materiality. Purchasers relying on an efficient market price need not prove materiality at certification because failure of proof defeats every claim together. Evidence directed to a separate disputed prerequisite for certification still requires a ruling. The timing and burden of a distinct price-impact challenge remain open.
+
 **Material application:** The district court identified failure to prove that a revelation caused loss as the sole obstacle to certification. The Fifth Circuit expressly required that showing.
 
 **Limits and questions not reached:** The Court left open whether and when a defendant may contest the misstatement’s effect on the purchase price at certification and who bears the burden on such a challenge.
@@ -3690,6 +3753,31 @@ For the distinction between classwide reliance and ultimate economic loss, see [
 **Operative remedy or transition:** The Court vacated and remanded for reconsideration without the loss-causation prerequisite. It did not certify the class. The Fifth Circuit could consider preserved independent objections in the first instance.
 
 **Treatment of earlier authority:** Castano v. American Tobacco Co. requires proof of actual Rule 23 requirements even where they overlap the merits. It did not authorize the unrelated merits requirement imposed here.
+
+**Later-authority backlinks:** [Amgen Inc. v. Connecticut Retirement Plans and Trust Funds, February 27, 2013](../HOLDINGS.md#must-purchasers-prove-a-public-misstatements-materiality-to-invoke-classwide-market-price-reliance-at-certification) — proof of materiality at certification.
+
+### Evidence bearing on securities class certification
+
+#### Amgen Inc. v. Connecticut Retirement Plans and Trust Funds, 568 U.S. 455 (2013) — certification evidence
+
+**Docket or dockets:** No. 11-1085.
+**Decided:** February 27, 2013.
+
+##### Must a court at certification hear a defense offered solely to disprove classwide materiality?
+
+**Holding:** The court may defer evidence offered only to show that a statement was immaterial to every purchaser. It must consider evidence directed to a distinct disputed fact insofar as that fact determines whether a certification prerequisite is met.
+
+**Proposition-level authority:** Kagan wrote for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Amgen offered earlier public disclosures to show that its statements added nothing material. That defense could be adjudicated for all purchasers at once.
+
+**Limits and questions not reached:** The Court reserved the timing, burden and method of proof for an independently presented challenge to a statement’s effect on the market price.
+
+**Operative remedy or transition:** The Court affirmed certification. Amgen may present its disclosures on the merits.
+
+**Treatment of earlier authority:** Wal-Mart Stores v. Dukes requires resolution of a disputed fact, including a merits fact, when the fact determines whether common proof or another certification prerequisite has been established.
+
+See also [proof of materiality](../HOLDINGS.md#must-purchasers-prove-a-public-misstatements-materiality-to-invoke-classwide-market-price-reliance-at-certification).
 
 ### Finality and conditional summons enforcement
 
@@ -3971,6 +4059,27 @@ For the other questions in Abebe-Jira v. Negewo, No. 95-8873; Eleventh Circuit N
 **Operative remedy or transition:** The Court reversed the jurisdictional ruling and remanded for consideration of the preserved challenges to the district court’s judgment.
 
 **Treatment of earlier authority:** *Strawbridge v. Curtiss* requires complete diversity. *Navarro Savings Assn. v. Lee* excludes nominal parties. *Knapp v. Railroad Co.* and *Little v. Giles* recognize an actual party’s stake in answering a judgment. *Carden v. Arkoma Associates* attributes the partners’ citizenship to a partnership that actually litigates. *Grupo Dataflux v. Atlas Global Group, L.P.* fixes citizenship at commencement subject to established exceptions. *Caterpillar Inc. v. Lewis* addresses a defect cured before trial, whereas removal here was proper at the outset.
+
+### Precertification stipulations and the amount in controversy on removal
+
+#### Standard Fire Insurance Co. v. Knowles, 568 U.S. 588 (2013)
+
+**Docket or dockets:** No. 11-1450.
+**Decided:** March 19, 2013.
+
+##### Can the named plaintiff cap absent members’ claims to defeat the Class Action Fairness Act’s amount-in-controversy requirement?
+
+**Holding:** Under 28 U.S.C. §1332(d), the removal court aggregates the legal value put in controversy by the named and unnamed members’ claims in the proposed class as filed. The total must exceed $5 million, exclusive of interest and costs. A claimant can bind his own demand to the extent the limitation is legally effective. A classwide cap cannot reduce absent members’ claims without certification, consent or other authority to bind them.
+
+**Proposition-level authority:** Thomas wrote for a unanimous Court.
+
+**Material application:** The uncapped claims here exceeded $5 million. Neither a later certification decision nor the possibility of an approved settlement made the named plaintiff’s promise binding at filing and removal.
+
+**Limits and questions not reached:** CAFA ordinarily requires at least 100 proposed members and, in a domestic suit of this kind, diversity between at least one proposed class member and one defendant. The Court left open the effect of an independently binding promise directed only to fees. It decided neither later certification nor the recovery due any insured.
+
+**Operative remedy or transition:** The Court vacated the Eighth Circuit’s disposition and remanded under §1453(c). The district court’s aggregate valuation governs, subject to the remaining jurisdictional requirements.
+
+**Treatment of earlier authority:** Smith v. Bayer and Taylor v. Sturgell distinguish proposed representation from authority or consent to bind an absent person. St. Paul Mercury permits an individual to limit his own claim. Amgen concerns proof at certification and gives a representative no power at filing to compromise absent members’ claims.
 
 ### Diversity citizenship of national banks
 
@@ -5040,9 +5149,13 @@ For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, o
 
 **Proposition-level authority:** Opinion of the Court (Breyer). Part I of Breyer's Opinion of the Court is joined by all eight other Justices.
 
+**Current-force modification:** *Gabelli* extends the accrual rule to SEC actions for civil penalties for investment-adviser fraud. The period runs from the actionable violation even when the fraud is difficult to detect. Tolling still requires proof that concealment prevented timely discovery despite reasonable diligence and proof of the interval attributable to it. The SEC disclaimed tolling in that case.
+
 **Material application:** The Court holds that enforcement includes imposition of the civil penalty itself. The distinction urged between assessment and collection would leave initial punitive enforcement outside the general deadline although Congress supplied no separate FECA penalty period. United States v. Walsh and 3M Co. v. Browner supply persuasive applications of that reading. An agency's discretionary sequence cannot postpone accrual indefinitely. The Court decides no issue under the statute's separate condition concerning the offender or property being found within the United States during the same period so proper service may be made. Different enacted tolling provisions or independent continuing violations retain their own rules; the continuing effects of a completed contribution do not themselves establish a new violation. This ordinary accrual rule does not resolve proven fraudulent concealment or the separately reserved compulsory-process question.
 
 **Treatment of earlier authority:** No Supreme Court accrual rule for every limitations statute is announced. The fixed statutory period remains distinct from the concealment inquiry described below.
+
+**Later-authority backlinks:** [Gabelli v. Securities and Exchange Commission, February 27, 2013](../HOLDINGS.md#when-does-the-five-year-period-for-the-government-to-seek-a-civil-penalty-for-fraud-begin) — accrual of the SEC’s public penalty claim.
 
 ##### Nominal donor reports do not conclusively disclose the hidden source
 
@@ -5073,6 +5186,27 @@ For AT&T v. Central Office Telephone, Inc., decided June 15, 1998, No. 97-679, o
 **Material application:** Cope v. Anderson prevents equity from becoming a means of evading a bar applicable to the concurrent legal claim. It does not resolve every independently supported governmental prevention remedy. If the penalty remains stale after the proper inquiries, merely derivative injunctive relief cannot revive it. If the enforcement action is timely, unresolved defenses and the lawful penalty still require adjudication. The injunction separately requires statutory authority, a concrete basis for prevention and terms confined to unlawful conduct. Twenty-two past transactions alone establish neither a present violation nor likely recurrence. Removing the appellate court's categorical time-bar premise supplies no finding authorizing the existing $10,000 penalty or ten-year restraint and no permission to forbid vaguely similar lawful activity.
 
 **Treatment of earlier authority:** Cope's concurrent-remedy principle remains binding at its scope. No universal holding treats every governmental preventive injunction as a penalty or exempts it from statutory limits.
+
+### Time for a federal agency to sue for a civil penalty
+
+#### Gabelli v. Securities and Exchange Commission, 568 U.S. 442 (2013)
+
+**Docket or dockets:** No. 11-1274.
+**Decided:** February 27, 2013.
+
+##### When does the five-year period for the Government to seek a civil penalty for fraud begin?
+
+**Holding:** Under 28 U.S.C. §2462, the period runs from the completed violation that first permits the Government to seek a penalty, including for fraud. Later discovery by the agency does not postpone accrual. A different Act of Congress may govern, and §2462 conditions its bar on the offender or property being found within the United States during the period so proper service may be made.
+
+**Proposition-level authority:** Scalia wrote for a unanimous Court.
+
+**Material application:** The alleged violations ended by August 2002. The SEC sued in April 2008. Its alleged discovery in September 2003 did not extend the five years.
+
+**Limits and questions not reached:** Fraudulent concealment is distinct from discovery accrual. The agency must show that concealment prevented discovery despite reasonable diligence, when it discovered or should have discovered the facts, and the interval justifying suspension. The SEC disclaimed tolling. The Court did not classify its requests for disgorgement or an injunction.
+
+**Operative remedy or transition:** The Court reversed the interlocutory ruling and remanded for disposition of the time-barred penalty demand and the remaining matters.
+
+**Treatment of earlier authority:** FEC v. Williams’s accrual rule for initial imposition of a public penalty and its separate concealment rule apply to Investment Advisers Act penalties. Wallace and Lindsay measure accrual from a complete cause of action. Rotella explains the interests in repose and reliable proof. Exploration Co. concerned recovery of the Government’s own property, and Merck applied an express discovery period for private securities claims.
 
 ### Claim preclusion and later distinct securities transactions
 
@@ -5547,6 +5681,25 @@ For the other questions in Dodd v. Hood River County, decided 1998-11-19, No. 98
 **Proposition-level authority:** Thomas's unanimous opinion of the Court.
 
 For the other questions and complete operative scope in El Paso Natural Gas Co. v. Neztsosie, 1999-05-03, No. 98-6; judgment below, 136 F.3d 610, see Federal Indian Law.
+
+### An appellee’s alternative ground for reinstating a wage action
+
+#### Genesis HealthCare Corp. v. Symczyk, 569 U.S. 66 (2013) — defense of the reinstatement decree
+
+**Docket or dockets:** No. 11-1059.
+**Decided:** April 16, 2013.
+
+See also [effect of an expired Rule 68 offer (Federal Courts: Justiciability)](../HOLDINGS.md#does-an-unaccepted-rule-68-offer-of-all-wages-sought-extinguish-the-individual-employees-claim), [notice and opt-in party status (Labor and Employment)](../HOLDINGS.md#who-may-participate-in-the-wage-action-while-the-named-employees-claim-remains-live).
+
+##### May an employee defend reinstatement by disputing the assumed mootness of her wage claim?
+
+**Holding:** An appellee may defend the relief awarded below on an alternative ground without a cross-petition if accepting it would leave the parties’ rights under the decree unchanged. The Court could decide the antecedent legal effect of the expired offer here because the events were undisputed, the petition put the offer at issue and both sides had addressed its effect.
+
+**Proposition-level authority:** Ginsburg’s opinion of the Court, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Material application:** Symczyk accepted personal mootness below and did not contest it in opposing review. Those circumstances weighed against hearing her argument, but that legal concession could neither establish payment nor deprive the court of power to award wages. She sought exactly the reinstatement the Third Circuit had ordered.
+
+**Treatment of earlier authority:** El Paso Natural Gas Co. v. Neztsosie distinguishes a different reason for the same relief from enlarging the decree in favor of the nonpetitioning party.
 
 ### Summary judgment cannot resolve a genuine material inference against the nonmovant
 
@@ -6214,6 +6367,19 @@ For the statutory grounds in *Hall Street*, No. 06-989, March 25, 2008, see [con
 **Operative remedy or transition:** Reverse and set aside the order compelling arbitration. The federal petition must be dismissed without prejudice. The parties may seek enforcement or raise their defenses in a court with jurisdiction.
 
 **Treatment of earlier authority:** *Louisville & Nashville Railroad Co. v. Mottley* and *Holmes Group, Inc. v. Vornado Air Circulation Systems, Inc.* locate the federal question in the initiating claim, including in the suit examined under §4. *Beneficial National Bank v. Anderson* permits federal law to recharacterize a claim without changing its position as a counterclaim.
+
+### Review of a state judgment rejecting an asserted federal right to arbitration
+
+#### Nitro-Lift Technologies, L.L.C. v. Howard, 568 U.S. 17 (2012) — review of the federal question
+
+**Docket or dockets:** No. 11-1377.
+**Decided:** November 26, 2012.
+
+##### May the Court review the asserted right to an arbitrator's initial decision, and may the employees defend on the employment exclusion without a cross-petition?
+
+**Holding:** The final Oklahoma judgment was reviewable under 28 U.S.C. §1257(a) because Nitro-Lift had invoked a federal right to have an arbitrator decide first and the state court rejected that claim. State law governing restraint validity did not independently resolve the federal question of who should decide it. The employees could invoke the Federal Arbitration Act's employment exclusion without a cross-petition because they sought to preserve the judgment they had won.
+
+**Proposition-level authority:** Unanimous per curiam opinion on the granted petition. For federal coverage of the hiring covenants, see *Nitro-Lift*, No. 11-1377, November 26, 2012, under [Labor and Employment](../HOLDINGS.md#does-the-federal-arbitration-act-give-an-arbitrator-the-first-decision-on-restraints-required-at-hiring-and-binding-after-the-employees-leave).
 
 ### Federal jurisdiction to enforce foreign commercial awards
 
@@ -7239,6 +7405,23 @@ For classification of Whitman’s testing claims, the available channels and any
 
 **Treatment of earlier authority:** *Thunder Basin Coal Co. v. Reich* requires discernible legislative intent to channel the claim and meaningful judicial review. *Whitman v. Department of Transportation* requires examination of the particular employment statute, action and available route. *Free Enterprise Fund v. Public Company Accounting Oversight Board* concerned a collateral structural objection for which no existing agency order supplied effective review. These employees could challenge their removals without incurring another sanction.
 
+### Judicial review of mixed federal personnel and discrimination cases
+
+#### Kloeckner v. Solis, 568 U.S. 41 (2012)
+
+**Docket or dockets:** No. 11-184.
+**Decided:** December 10, 2012.
+
+##### Where does a federal employee obtain review of a mixed case dismissed by the Merit Systems Protection Board on procedural grounds?
+
+**Holding:** A federal employee challenging an action appealable to the Board and alleging that discrimination prohibited by a law listed in 5 U.S.C. §7702(a)(1) motivated the action obtains review of the entire case in district court under §7703(b)(2). That forum reviews procedural dismissals, including untimeliness, as well as decisions on the merits. A procedural dismissal triggers the usual filing deadline for judicial review. The separate route after 120 days of Board inaction does not extend it.
+
+**Proposition-level authority:** Kagan's opinion for a unanimous Court.
+
+**Operative remedy or transition:** The Court reversed the Eighth Circuit and directed reinstatement of the whole action. The district court must decide the administrative timeliness issue first. On surviving issues, discrimination facts receive a fresh determination and personnel rulings receive the statutory review of the administrative record under §7703(c).
+
+**Treatment of earlier authority:** *Elgin v. Department of the Treasury* enforces the review route Congress prescribed. Section 7703(b)(2) expressly directs this class of mixed cases to district court.
+
 ### Jurisdiction to enforce an incorporated settlement
 
 #### In re Prudential Insurance Co. of America Sales Practice Litigation
@@ -7291,6 +7474,21 @@ For Prudential, May 28, 2002, review of 261 F.3d 355 with no Supreme Court docke
 
 - Rivet v. Regions Bank of Louisiana, decided February 24, 1998: its insistence on an actual jurisdictional source is applied without treating an affirmative counterclaim as merely a defense.
 - Caterpillar Inc. v. Lewis, decided December 10, 1996: distinguished because it preserves a judgment after actual jurisdiction arose; convenience or consent supplies no comparable authority here.
+
+### Appellate jurisdiction over a claimed Little Tucker Act remedy
+
+#### United States v. Bormes, 568 U.S. 6 (2012) — transfer of the appeal
+
+**Docket or dockets:** No. 11-192.
+**Decided:** November 13, 2012.
+
+##### Which court hears the appeal when the Little Tucker Act supplies no jurisdiction over the district-court action?
+
+**Holding:** The Federal Circuit's jurisdiction under 28 U.S.C. §1295(a)(2) depends here on the district court's jurisdiction resting at least in part on the Little Tucker Act. Once that basis fails, §1631 requires transfer of the pending appeal from the Northern District of Illinois to the Seventh Circuit with its original filing preserved.
+
+**Proposition-level authority:** Scalia's opinion for a unanimous Court.
+
+**Operative remedy or transition:** The Court vacated the Federal Circuit's judgment and directed transfer for review of the immunity dismissal under the FCRA. For the independent-waiver question, see *Bormes*, No. 11-192, November 13, 2012, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#can-the-little-tucker-act-supply-consent-to-an-fcra-damages-action-against-the-united-states).
 
 ### Appeal by a timely objector in a mandatory class
 
@@ -8306,6 +8504,25 @@ For Duckworth v. State Administration Board of Election Laws, 332 F.3d 769 (judg
 
 **Treatment of earlier authority:** Goosby v. Osser supplies the distinction between a wholly insubstantial claim and ordinary merits insufficiency. Vieth supplies the existing substantive claim that makes the controversy substantial for tribunal allocation.
 
+### Three-judge review of Illinois congressional apportionment
+
+#### Committee for a Fair and Balanced Map v. Illinois State Board of Elections — statutory tribunal and direct review
+
+**Docket or dockets:** N.D. Ill. No. 1:11-cv-5065, on direct appeal.
+**Decided:** April 30, 2013.
+
+See also [the individual voter’s claim (Federal Courts: Justiciability)](../HOLDINGS.md#which-voters-have-standing-to-contest-partisan-district-assignments-in-illinois), [proof of partisan impairment (Election Law)](../HOLDINGS.md#what-impairment-must-the-illinois-voters-prove-and-what-do-the-statewide-measures-establish), [relief for proved districting injury (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#who-must-supply-a-timely-remedy-if-the-illinois-voters-establish-unlawful-partisan-impairment).
+
+##### Which court hears the substantial Illinois apportionment challenge, and when does direct review lie?
+
+**Holding:** Under 28 U.S.C. §2284 a substantial constitutional challenge to congressional apportionment belongs before a three-judge district court. The panel’s denial of a permanent injunction on the merits is directly reviewable under §1253.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The three-judge panel denied permanent relief on amended Count VI after trial. Its judgment provided the basis for the direct appeal.
+
+**Treatment of earlier authority:** Duckworth v. State Administration Board of Election Laws requires the statutory panel for a substantial constitutional apportionment challenge.
+
 ### Review of a disputed immigration criminal predicate
 
 #### Leocal v. Ashcroft, 543 U.S. 1
@@ -8654,6 +8871,29 @@ For this decision’s other questions, see [Whether exposure to school devotiona
 **Operative remedy or transition:** Affirmance leaves the federal judgment for Darue effective and denies the requested jurisdictional remand to state court.
 
 **Treatment of earlier authority:** Smith preserves the qualifying embedded-issue route; Hopkins applies it to a title claim and Shulthis requires an actual dispute. Merrell Dow’s absence of a federal cause is relevant to congressional remedies and judicial allocation, not an absolute bar. Steel Co. requires jurisdiction before merits.
+
+### Federal patent jurisdiction over state malpractice claims
+
+#### Gunn v. Minton, 568 U.S. 251 (2013)
+
+**Docket or dockets:** No. 11-1118.
+**Decided:** February 20, 2013.
+
+##### Does a state malpractice action arise under federal patent law when causation depends on the outcome of a final patent case?
+
+**Holding:** A federal issue embedded in a state cause of action confers exclusive patent jurisdiction under 28 U.S.C. §1338(a) only if it is necessarily raised, actually disputed, substantial to the federal system and capable of decision in federal court consistently with the congressionally approved division of federal and state judicial responsibilities. A retrospective patent dispute confined to liability between client and counsel belongs in state court when it can neither disturb the patent judgment nor settle patent law for other cases.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion of the Court.
+
+**Material application:** Minton had to prove that timely reliance on experimental use would have defeated the on-sale bar. The point was disputed, but the final patent judgment stood and even possible preclusion for these parties was too limited to supply federal-system significance.
+
+**Independent alternative holding:** Federal jurisdiction would also disrupt the allocation Congress approved. Moving ordinary state malpractice suits to federal court whenever causation turns on a past patent dispute would intrude on the States’ responsibility for the competence of the lawyers they license.
+
+**Proposition-level authority for alternative holding:** Ginsburg’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** The Texas Supreme Court’s jurisdictional judgment was reversed. It must resume the malpractice appeal and decide what remains under state procedure. The Court expressed no view on malpractice liability.
+
+**Treatment of earlier authority:** *Grable* supplies the four requirements and illustrates systemic importance through federal tax collection. *Empire HealthChoice* distinguishes a fact-specific private dispute from one important to the federal system.
 
 ### Federal-question jurisdiction over a federal benefits carrier’s reimbursement suit
 
@@ -9021,6 +9261,26 @@ For the disallowance of a fee claim based on the subject counsel litigated and t
 **Treatment of earlier authority:** Whitman preserves the direct-review procedure and its corresponding limits on enforcement-stage review.
 
 For the common statutory definition of modification and the 1980 rules governing annual increases, see [Environmental Law](../HOLDINGS.md#emissions-increases-from-modifications-to-existing-generating-units), this case, No. 05-848, April 2, 2007.
+
+### District-court enforcement and direct review of EPA actions
+
+#### Decker v. Northwest Environmental Defense Center, 568 U.S. 597 (2013) — citizen-suit jurisdiction
+
+**Docket or dockets:** Nos. 11-338 and 11-347.
+**Decided:** March 20, 2013.
+**Companion or consolidated matters:** Georgia-Pacific West, Inc. v. Northwest Environmental Defense Center, No. 11-347. Both petitions concern the same Ninth Circuit judgment and were decided together.
+
+##### May a district court decide a citizen suit that turns on the meaning of an existing discharge requirement?
+
+**Holding:** Under 33 U.S.C. §1365(a), a district court may interpret and enforce an existing discharge requirement against an identified discharger. A challenge to the validity of an EPA action listed in §1369(b) belongs in the court of appeals, ordinarily within 120 days, or later on grounds arising after that period. An action subject to that direct review cannot later be challenged in enforcement proceedings.
+
+**Proposition-level authority:** Part I of Roberts’s opinion for all eight participating Justices. Breyer took no part.
+
+**Material application:** The plaintiffs claimed that the rule as written required the operators to obtain permits. Deciding that claim could leave the rule intact even though EPA disputed the plaintiffs’ reading.
+
+**Treatment of earlier authority:** Environmental Defense v. Duke Energy Corp. distinguishes an enforcement court’s construction of an operative regulation from a collateral attack on its validity.
+
+For the other questions in this decision, see [continuing controversy](../HOLDINGS.md#does-a-prospective-amendment-moot-a-citizen-suit-seeking-repair-of-injuries-from-past-discharges), [former industrial-stormwater rule](../HOLDINGS.md#did-runoff-channeled-from-two-ordinary-forest-haul-roads-require-industrial-stormwater-permits-under-the-former-rule), and [weight of EPA’s interpretation](../HOLDINGS.md#what-weight-does-epas-construction-of-the-former-industrial-stormwater-regulation-receive).
 
 ### Later-arising grounds for direct review of a Clean Air Act exemption
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Constitutional Structure
 
@@ -1377,6 +1377,48 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 
 **Operative remedy or transition:** The Court affirmed the injunction against both §1555-C(3)(C) and the second sentence of §1555-D. The first sentence’s separate prohibition on actually knowing transportation of tobacco to a person in Maine unless sender or recipient is licensed remains outside the injunction.
 
+### Federal motor-carrier preemption and disposal of a vehicle after towing
+
+#### Dan’s City Used Cars, Inc. v. Pelkey, 569 U.S. 251 (2013)
+
+**Docket or dockets:** No. 12-52.
+**Decided:** May 13, 2013.
+
+##### Does federal motor-carrier law displace negligence and consumer-protection claims over disposal of a car after a tow?
+
+**Holding:** Section 14501(c)(1) of Title 49 preempts covered state duties only with respect to transportation of property. Storage incident to movement can qualify under §13102(23), including storage awaiting another leg of a delivery. The landlord’s requested tow ended at the towing company’s premises. The later custody and disposal served no further movement, so duties governing that disposal fall outside the clause.
+
+**Proposition-level authority:** Scalia’s opinion for a unanimous Court.
+
+**Independent alternative holding:** Neither challenged duty related to the company’s price, route or service as a motor carrier. Pelkey engaged it neither to sell nor to deliver the car to a purchaser. It could perform the tow on the same terms and comply with its duties as custodian. A later sale to collect towing charges, under a power the company itself claimed from state law, did not make disposal a carrier service.
+
+**Proposition-level authority for alternative holding:** Scalia’s opinion for a unanimous Court. Either ground sustains both claims against the federal defense.
+
+**Limits and questions not reached:** Pelkey did not challenge the tow, its price or the lien. Neither claim required a statutory exception to preemption. Both may proceed in state court, where Pelkey must prove liability and damages.
+
+**Treatment of earlier authority:** *Rowe v. New Hampshire Motor Transport Association* preempts a state mandate prescribing a carrier’s delivery service. Its rule leaves independent duties of disposal after completed carriage enforceable.
+
+### Motor-carrier preemption and port concessions enforced by penal tariff
+
+#### American Trucking Associations, Inc. v. City of Los Angeles, 569 U.S. 641 (2013) — force of law
+
+**Docket or dockets:** No. 11-798.
+**Decided:** June 13, 2013.
+
+For [the association’s standing](../HOLDINGS.md#may-the-carrier-association-challenge-the-ports-present-conditions-of-access-for-its-members) and [ripeness of the suspension challenge](../HOLDINGS.md#is-a-challenge-to-suspension-for-breach-of-the-surviving-port-concessions-ready-for-decision), see Federal Courts: Justiciability. For [the scope of the injunction protecting represented carriers](../HOLDINGS.md#how-far-must-the-injunction-extend-to-protect-represented-carriers-continued-access), see Federal Courts: Immunities and Remedies.
+
+##### Do the Port’s mandatory placard and parking-plan concessions have the force of law?
+
+**Holding:** A municipal port acts with the force of law when its tariff threatens a terminal with criminal penalties for serving a carrier that refuses the port’s concession terms. With the connection to carrier services in the transportation of property conceded, 49 U.S.C. §14501(c)(1) preempts both the placard and off-street parking-plan requirements. The same force-of-law determination applies under §14506(a) to the placard requirement.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Limits and questions not reached:** The independent motor-vehicle safety question under §14501(c)(2)(A) was outside the grant. The Court did not decide a constitutional challenge to Congress’s power to enact the federal statute.
+
+**Operative remedy or transition:** The Court reversed the judgment sustaining both concession requirements.
+
+**Treatment of earlier authority:** *Dan’s City* supplies the required connection to motor carriage and transportation of property. *Rowe* reaches obligations imposed through intermediaries. *Boston Harbor* concerns proprietary procurement of work for the owner’s project, and *Wolens* protects obligations voluntarily undertaken. Criminal exposure for serving a nonsignatory distinguishes this tariff from either kind of bargain.
+
 ### Commerce power and armed vehicle taking
 
 #### United States v. Harris
@@ -1501,6 +1543,8 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 
 **Proposition-level authority:** Chief Justice Stone-Zsela’s Part I, joined by Stevens, Kennedy, Roberts and Sotomayor; five Justices. Breyer, joined by Ginsburg, concurred in the judgment reversing as to the respondent held because of incompetence and dissented from the rule that custody at certification is necessary but not sufficient and from the vacatur as to the four respondents completing sentences.
 
+**Current-force modification:** *United States v. Kebodeaux* extends the continuing-responsibility inquiry to an address update after military discharge. Congress may keep a federal registration duty effective when it attached to the military conviction and survived release. The custody, transition and civil findings required for hospitalization continue to govern that separate restraint.
+
 **Material application:** The power to enforce federal criminal law includes custody and orderly disposition of persons held under that law. *McCulloch* permits means adapted to executing granted powers; it does not supply a general national police power through an earlier exercise of authority. As in *Raich*, the connection to the valid federal undertaking must do actual work. A pending charge and a completed sentence present distinct connections. Federal custody may itself materially impair access to a responsible State or make safe transfer a concrete federal obligation; a brief certification and transfer process may address that problem. But a person whose lawful sentence expires cannot be subjected to indefinite federal confinement merely because the Government can establish the same dangerousness that would justify a State’s general civil-commitment law. The four respondents completing federal sentences require application of this distinct connection inquiry on a properly developed record; no court has examined the connection for any of them. The respondent held because of incompetence remains within the federal criminal process while that basis persists.
 
 **Limits and questions not reached:** This constitutional limitation is additional to the enacted civil findings. It neither compels States to assume care nor converts the civil proceeding into punishment. The decision leaves for consideration as preserved the constitutional adequacy of clear and convincing proof instead of proof beyond a reasonable doubt, substantive due process and equal protection. A change in the federal criminal-process basis requires renewed examination of authority.
@@ -1509,6 +1553,8 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 
 **Treatment of earlier authority:** *McCulloch v. Maryland* permits means adapted to executing an enumerated power and supplies the means-end limitation. *Jinks v. Richland County* permits a measure genuinely incident to a federal proceeding to operate after it ends. *Sabri v. United States* and *Gonzales v. Raich* require a practical connection to the authorized federal undertaking. *United States v. Lopez* and *United States v. Morrison* preserve the distinction between constitutional connection and downstream effects. *Greenwood v. United States* addresses the continuing federal criminal-process connection of a person held on a pending federal charge because of incompetence to stand trial. *United States v. Sahhar* distinguished terminated criminal restraint from independently justified, reviewable civil custody under § 4246. It did not decide the separate enumerated-power question. *Kansas v. Hendricks* addressed retrospective punishment on the Kansas record, and *Kansas v. Crane* addressed impaired control as a due process requirement. Neither decided federal legislative power.
 
+**Later-authority backlinks:** [United States v. Kebodeaux, June 24, 2013](../HOLDINGS.md#could-congress-require-an-address-update-after-discharge-on-a-registration-duty-attached-to-a-military-conviction) — registration obligation surviving military discharge.
+
 ##### What findings, placement duties and release conditions limit § 4248 commitment?
 
 **Holding:** Certification during lawful custody stays release for a hearing. The Government must prove by clear and convincing evidence prior sexually violent conduct or child molestation, completed or attempted, and a current serious mental illness, abnormality or disorder that would cause serious difficulty refraining from such conduct on release. Neither a past conviction nor a State’s refusal to take the person substitutes for those findings.
@@ -1516,6 +1562,25 @@ No categorical exclusion of noneconomic intrastate conduct, reserved State subje
 **Proposition-level authority:** Chief Justice Stone-Zsela, joined by Stevens, Ginsburg, Breyer, Roberts and Sotomayor.
 
 **Operative remedy or transition:** The Court ordered no individual commitment. Any commitment hearing requires notice, counsel, access to the supporting evidence, the opportunity to present and test evidence, and reasoned findings. Upon the required findings the court commits the person to the Attorney General. The Attorney General must make all reasonable efforts to obtain assumption of responsibility by the State of domicile or of trial and transfer the person if either accepts. Otherwise the Attorney General must hospitalize the person in a suitable facility and periodically renew placement efforts. Federal hospitalization ends when a qualifying State assumes responsibility or the condition permits safe release, outright or under a prescribed treatment regimen. Continuing review of those civil grounds governs duration.
+
+### Federal registration duties after discharge from military custody
+
+#### United States v. Kebodeaux, 570 U.S. 387 (2013)
+
+**Docket or dockets:** No. 12-418.
+**Decided:** June 24, 2013.
+
+##### Could Congress require an address update after discharge on a registration duty attached to a military conviction?
+
+**Holding:** Congress’s authority to govern the armed forces, together with the Necessary and Proper Clause, supported attaching a civil registration duty to Kebodeaux’s military conviction. The Wetterling Act required registration through applicable state procedures as a matter of federal law when he left military custody. Because that federal duty survived discharge, Congress could require an address update under the Sex Offender Registration and Notification Act to keep that same registration effective. The federal military-offender provision in 18 U.S.C. §2250(a) required no interstate travel for the move within Texas.
+
+**Proposition-level authority:** Roberts’s opinion for the Court, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Limits and questions not reached:** A measure operating after discharge must have a substantial, concrete connection to a continuing federal responsibility. The past conviction and general public-safety benefits alone do not confer permanent authority over a civilian. A new duty after all prior obligations expired would require a distinct federal connection.
+
+**Operative remedy or transition:** Reverse the en banc Fifth Circuit and remand for disposition of the failure-to-update conviction in light of the valid federal obligation and rejection of the as-applied Article I challenge.
+
+**Treatment of earlier authority:** *United States v. Comstock* supplies the requirement of a concrete connection to a continuing federal undertaking. Its conditions for civil confinement concern a different restraint. *Carr v. United States* retains the interstate-travel requirement on the separate state-offender route to prosecution.
 
 ### Federal borrowing and state taxation
 
@@ -1744,6 +1809,33 @@ For the other questions in this decision, see Federal Taxation — Federal oblig
 **Operative remedy or transition:** The Court overruled Montana’s first exception and dismissed the efficiency theory alone. It retained original jurisdiction and returned the remaining matters to the Special Master.
 
 **Treatment of earlier authority:** *Nebraska v. Wyoming* requires an established entitlement before the Court may enforce an interstate allocation. *Kansas v. Colorado* enforced an express depletion restriction in the Arkansas River Compact. Its historical-use benchmark does not govern under the different Yellowstone language.
+
+### Interstate water allocations and the location of a diversion
+
+#### Tarrant Regional Water District v. Herrmann, 569 U.S. 614 (2013)
+
+**Docket or dockets:** No. 11-889.
+**Decided:** June 13, 2013.
+
+##### Does the Red River Compact’s quantitative allocation entitle a Texas district to an intake in Oklahoma?
+
+**Holding:** When Red River flow at the Arkansas–Louisiana boundary reaches at least 3,000 cubic feet per second, §5.05(b)(1) gives the signatories equal use rights in runoff originating in subbasin 5 and undesignated water entering it. Each may claim no more than one quarter of the excess over that flow. The ceiling guarantees no minimum delivery and grants no cross-border diversion site. Sections 2.01 and 2.10 preserve territorial administration consistent with the allocation.
+
+**Proposition-level authority:** Ginsburg for a unanimous Court.
+
+**Material application:** The Compact grants no easement and does not require Oklahoma to issue a permit for Tarrant’s proposed intake, even if diversion from Texas would make its desired share difficult to obtain.
+
+**Treatment of earlier authority:** *Virginia v. Maryland* enforced an express access entitlement under different instruments. *Montana v. Wyoming* looks to the use rights secured by the particular compact.
+
+##### Is unused subbasin water an unallocated supply available to Tarrant under the dormant Commerce Clause?
+
+**Holding:** Water covered by the Compact remains allocated even when unused or physically present in a State in excess of one quarter of the excess flow. Each State may put water within its borders to beneficial use absent competing demands requiring an accounting. If the water cannot meet competing uses, a signatory may demand an accounting under §2.11 and enforce its share.
+
+**Proposition-level authority:** Ginsburg for a unanimous Court.
+
+**Limits and questions not reached:** Tarrant’s discrimination claim depended on an identifiable supply outside the congressional allocation. All the water it sought was within the allocation. The Court did not uphold a general state power to restrict interstate water exports.
+
+**Operative remedy or transition:** Affirm judgment for Oklahoma on both federal claims and deny the injunction.
 
 ### Legislative punishment and land-use regulation
 
@@ -4116,6 +4208,8 @@ For the separate retrial and statutory-proof holding in Nelson, decided October 
 
 **Proposition-level authority:** Thomas's unanimous opinion of the Court.
 
+**Current-force modification:** Maybee establishes that §2 of the Thirteenth Amendment also reaches willful bodily injury inflicted because of actual or perceived racial ancestry under §249(a)(1), without a purpose to interfere with a separate federally protected activity. The additional public-facility motive remains an element of Nelson’s §245(b)(2)(B) offense.
+
 **Limits and questions not reached:** The prosecution must prove both racial-ancestry motive and interference because of protected facility use. The holding does not cover every private act of bias or religious affiliation without the racialized ancestry predicate. Commerce and Fourteenth Amendment alternatives are not decided.
 
 **Treatment of earlier authority:**
@@ -4124,6 +4218,29 @@ For the separate retrial and statutory-proof holding in Nelson, decided October 
 - Griffin v. Breckenridge, 403 U.S. 88: applied to the private racial-violence source; a State’s participation is unnecessary.
 - Saint Francis College v. Al-Khazraji, 481 U.S. 604: applied to the historical understanding of ancestry-based racial discrimination.
 - Shaare Tefila Congregation v. Cobb, 481 U.S. 615: applied to protection of Jewish ancestry within that historical category.
+
+**Later-authority backlinks:** [United States v. Maybee, May 29, 2013](../HOLDINGS.md#may-congress-punish-racially-targeted-private-bodily-injury-without-a-separate-protected-activity-motive) — constitutional power to punish racially targeted bodily injury without a separate activity motive.
+
+### Thirteenth Amendment enforcement against private racial violence
+
+#### United States v. Maybee
+
+**Docket or dockets:** Eighth Circuit No. 11-3254.
+**Decided:** May 29, 2013.
+
+##### May Congress punish racially targeted private bodily injury without a separate protected-activity motive?
+
+**Holding:** Section 2 of the Thirteenth Amendment authorizes Congress to punish under 18 U.S.C. §249(a)(1) a private attacker who willfully inflicts bodily injury because of actual or perceived racial ancestry, including ancestry historically regarded as racial. The Government must prove injury, willfulness and the prohibited motive beyond a reasonable doubt, and must separately establish any charged conspiracy. It need not prove a purpose to interfere with a federally protected activity.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** The racial abuse directed at the five Latino victims, pursuit and repeated ramming supported the jury’s finding of an attack based on perceived racial ancestry. The road was the site of the attack. Interference with road use was no element.
+
+**Limits and questions not reached:** A motive based solely on national origin independent of racial ancestry falls outside the decision. The grant presented no independent trial or sentencing objection.
+
+**Operative remedy or transition:** The Eighth Circuit was affirmed. The convictions and sentence stand.
+
+**Treatment of earlier authority:** Jones v. Alfred H. Mayer Co. permits Congress rationally to identify and abolish the badges and incidents of slavery. Griffin v. Breckenridge confirms the power reaches private racial coercion. United States v. Nelson requires two motives under the different public-facility offense in §245(b)(2)(B). United States v. Morrison’s Fourteenth Amendment state-action limit does not govern this Thirteenth Amendment power.
 
 ### Preventive enforcement of voting nonretrogression
 
@@ -4159,9 +4276,32 @@ For the interpretation supported by this additional ground, see [Election Law](.
 
 **Proposition-level authority:** Kennedy’s Part III, joined by Stevens, Scalia, Souter, Ginsburg, Breyer and Roberts. The additional reasoning has seven joins. Stone-Zsela joined Parts I and II only.
 
+**Current-force modification:** *Shelby County v. Holder* resolves the Fifteenth Amendment question underlying the avoidance rationale. The evidence before Congress justified retaining geographic coverage for the 2006 renewal. A later renewal requires justification on its own record. The statutory availability of bailout continues.
+
 **Limits and questions not reached:** The retained formula combines a test or device in effect on November 1 of 1964, 1968 or 1972 with registration on that date or presidential turnout that year below half the relevant population. The first two measures count voting-age residents and the third voting-age citizens. The Court leaves both the renewal’s validity and the choice of Fifteenth Amendment enforcement standard open. For a new submission, the covered jurisdiction must still show the absence of any discriminatory purpose and of the prohibited effect of diminishing citizens’ ability to elect their preferred candidates on account of race or color or in violation of language-minority guarantees.
 
 **Treatment of earlier authority:** *South Carolina v. Katzenbach* sustained the original preventive measure against documented official evasion. *City of Rome* sustained an earlier extension. *Georgia v. Ashcroft* permits Congress to protect effective electoral choice against regression without proof that each change independently violates the Fifteenth Amendment. Under *City of Boerne*, a measure independently defended under the Fourteenth Amendment must be congruent and proportional to the constitutional injury.
+
+**Later-authority backlinks:** [Shelby County v. Holder, June 25, 2013](../HOLDINGS.md#could-congress-retain-the-existing-coverage-formula-for-the-2006-renewal) — constitutional basis for the 2006 renewal.
+
+### Congressional renewal of geographically selective voting preclearance
+
+#### Shelby County v. Holder, 570 U.S. 529 (2013) — Fifteenth Amendment enforcement power
+
+**Docket or dockets:** No. 12-96.
+**Decided:** June 25, 2013.
+
+##### What must justify renewal of geographically selective voting preclearance?
+
+**Holding:** Under §2 of the Fifteenth Amendment, Congress may require specified jurisdictions to submit voting changes for approval before implementation in order to prevent racial discrimination in elections. Renewing that remedy requires current evidence that the location and persistence of official discrimination reasonably justify the geographic category, and that the reach and duration of advance review are proportionate to the continuing need. A court independently examines that fit, giving appropriate weight to Congress’s assessment of electoral evidence.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Limits and questions not reached:** The Tenth Amendment and Article IV supply no requirement of identical state treatment where the Fifteenth Amendment justifies selective prevention. The Court does not decide whether the Fourteenth Amendment independently sustains this renewal. A later renewal must be justified in light of conditions at that time.
+
+**Treatment of earlier authority:** *South Carolina v. Katzenbach* permits reasonable preventive means against persistent official evasion. *City of Rome* permits renewal of preventive review without proof of a new constitutional violation in each submission. *Georgia v. Ashcroft* recognizes protection of the practical ability to elect. *City of Boerne v. Flores* retains its distinct test for legislation enforcing the Fourteenth Amendment.
+
+For the County’s injury and redress, see [Federal Courts: Justiciability](../HOLDINGS.md#does-a-countys-own-preclearance-obligation-give-it-standing-to-challenge-the-coverage-formula). For the judgment concerning the 2006 formula, see [Election Law](../HOLDINGS.md#could-congress-retain-the-existing-coverage-formula-for-the-2006-renewal).
 
 ### Boat-safety preemption and preserved common-law liability
 
@@ -4527,6 +4667,51 @@ The separate arms holding is under Civil Rights, Haney, May 19, 2003, judgment b
 **Operative remedy or transition:** Vacate the individual Article IV dismissals in both cases, unanimously. The rejected facial-language prerequisite cannot support renewed dismissal; ordinary procedures govern any needed factual development.
 
 **Treatment of earlier authority:** Chalker rejects a facial-citizenship-language requirement without settling the reserved proxies-versus-effects question here. Lunding supplies the substantial independent reason and close-relationship requirements while allowing genuinely relevant distinctions.
+
+### Interstate citizenship and access to a State’s public records
+
+#### McBurney v. Young, 569 U.S. 221 (2013)
+
+**Docket or dockets:** No. 12-17.
+**Decided:** April 29, 2013.
+
+##### When does Article IV require a State to give nonresidents access to its public-records service?
+
+**Holding:** A State may reserve its general records service to citizens if exclusion does not impair a privilege fundamental to interstate union. General information about state government is not itself such a privilege. When citizenship discrimination disadvantages a nonresident in a protected pursuit, including a livelihood, property ownership or transfer, or access to courts, the State must establish a substantial reason other than noncitizenship closely related to the disadvantage. The claimant need not prove a legislative purpose to hinder outsiders.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** Baldwin identifies privileges fundamental to interstate union. Lunding supplies the State’s justification burden. Hillside Dairy requires examination of the individual disadvantage even when the government identifies a civic purpose.
+
+##### Did withholding general policy records deny McBurney reasonable access to court or another fundamental privilege?
+
+**Holding:** Article IV did not require production of the agency’s general policies to a nonresident parent who had reasonable and adequate means to pursue his child-support case and showed no impairment of a livelihood or property right. Investigation of agency delay and advocacy did not independently entitle him to the entire agency file.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** Virginia’s personal-data statute gave McBurney most information about his own case, but excluded the general policies. Judicial records, discovery and subpoenas remained reasonably available. He identified no proceeding he could not bring or pursue.
+
+##### Did denial of the records broker’s request materially obstruct his occupation, a property right or court access?
+
+**Holding:** Article IV protects the nonresident’s occupation of retrieving real-estate information, but the denial did not materially impair Hurlbert’s work for his client or his ability to own or transfer property, given practical access to the assessments and title records. He identified no impaired court proceeding even if his appellate argument on that ground was considered.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** Henrico County actually made assessments available online. Independently, anyone had a right to inspect land and title records held by the clerk. An exclusion from the only practical channel for a protected pursuit would require the State to justify the discrimination.
+
+##### Did the citizens-only records service discriminate against interstate trade or impose an excessive burden on it?
+
+**Holding:** Virginia’s restriction did not favor a local private information business or materially burden private interstate trade. Researchers could serve any client, choose their prices and resell information without state conditions, and the underlying property information remained available. With no substantiated incidental burden there was nothing to balance under Pike.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Independent alternative holding:** Even if providing copies of government records constitutes a market, Virginia supplies the service and may choose to serve only its citizens on these facts. It imposed no downstream restriction on separate private business. Public ownership would not shelter compulsory use of private facilities or diversion to a favored private seller.
+
+**Proposition-level authority for alternative holding:** Breyer’s opinion of the Court, unanimous on this independently sufficient ground as well.
+
+**Operative remedy or transition:** The Fourth Circuit’s summary judgment for the officials was affirmed on both Article IV claims and on Hurlbert’s Commerce Clause claim. Virginia need not process either general request. The applicants retain their independent avenues for access.
+
+**Treatment of earlier authority:** Pike requires an actual burden on interstate trade. Reeves permits a State to choose customers within its own market, and SSC Corp. preserves scrutiny of independent private transactions. United Haulers and Department of Revenue v. Davis ask whose activities actually benefit from the government operation.
 
 ### Tobacco destination sales, tracing burdens and interstate coordination
 
@@ -5434,6 +5619,8 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 
 **Proposition-level authority:** Thomas’s opinion for the Court in all three cases, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
 
+**Current-force modification:** *Mutual Pharmaceutical Co. v. Bartlett* extends the independent-compliance inquiry to a state design verdict that could be satisfied during sale only by changing a federally fixed composition or warning. A duty to adopt an already approved stronger reference warning remains compatible with federal law.
+
 **Material application:** The Minnesota and Louisiana claims each called for a stronger warning of tardive dyskinesia during the patient’s use of generic metoclopramide. Under 21 U.S.C. §355(j) and the governing FDA regulations, differences attributable to different manufacturers or an approved difference in the drug did not permit a different risk warning. A changes-being-effected supplement could implement an approved reference change. Neither that procedure nor a separate letter to prescribers authorized unilateral delivery of a stronger warning. Reporting adverse events did not itself warn the patients as state law required.
 
 **Limits and questions not reached:** Federal safety-reporting duties remain subject to federal enforcement. The Court decided the pleaded claims against generic manufacturers under the law governing the exposures. It did not determine the warnings’ adequacy, individual injury causation or how the FDA would have responded to an earlier request.
@@ -5441,6 +5628,29 @@ For the FDA's contextual-misleadingness authority in Dowhal, February 23, 2005, 
 **Operative remedy or transition:** The Court reversed both appellate judgments. On remand the Eighth Circuit must apply the defense to Mensing’s claims in Nos. 09-993 and 09-1039 and the Fifth Circuit to Demahy’s claim in No. 09-1501, insofar as each required a warning stronger than the approved reference warning.
 
 **Treatment of earlier authority:** *Wyeth v. Levine* places the burden on the manufacturer and requires clear evidence of federal rejection when the manufacturer already has authority to strengthen its label. Its rejection inquiry does not govern a change requiring prior coordinated action. *Williamson v. Mazda Motor of America* concerned a federally permitted design choice. *Bruesewitz v. Wyeth* construed an express vaccine-injury defense. Here the operative conflict is between the two warning duties.
+
+**Later-authority backlinks:** [Mutual Pharmaceutical Co. v. Bartlett, June 24, 2013](../HOLDINGS.md#when-do-federal-generic-drug-requirements-displace-a-state-design-defect-verdict) — design verdict requiring a different generic drug or warning.
+
+### Federal generic-drug requirements and state design duties
+
+#### Mutual Pharmaceutical Co., Inc. v. Bartlett, 570 U.S. 472 (2013)
+
+**Docket or dockets:** No. 12-142.
+**Decided:** June 24, 2013.
+
+##### When do federal generic-drug requirements displace a state design-defect verdict?
+
+**Holding:** The generic manufacturer must identify the duty the verdict enforces and prove that, at the time of exposure, it could not independently satisfy that duty while lawfully selling the drug. Federal law displaces a design duty that could be satisfied only by changing a federally fixed composition or unilaterally strengthening a warning that had to match the approved reference label. Paying damages for breach or withdrawing the drug does not satisfy the conflicting requirements during sale.
+
+**Proposition-level authority:** Thomas’s opinion for the Court, joined by Stone-Zsela, Scalia, Kennedy and Roberts.
+
+**Material application:** New Hampshire’s risk–utility verdict required Mutual to improve the safety of sulindac or the information against which users assessed its risks. Changing the molecule would produce a different drug. In December 2004, no stronger approved reference warning was available for immediate adoption. Mutual could request FDA action, but could not strengthen the warning on its own pending approval and need not show that the FDA would have refused. The verdict rested on design even though warning evidence bore on the risks.
+
+**Limits and questions not reached:** A departure from the approved formulation, or failure to adopt an already approved stronger reference warning, presents a different comparison. The defense does not reach duties federal law independently permits or already commands the manufacturer to perform.
+
+**Operative remedy or transition:** Reverse the First Circuit and remand for judgment for Mutual on the design claim. The physician’s failure to read the warning had already defeated causation on the separate warning count. Its dismissal stands.
+
+**Treatment of earlier authority:** The Court extends *PLIVA, Inc. v. Mensing*’s test of independent compliance at exposure to a design verdict with these operative requirements. *Wyeth v. Levine* requires clear evidence of federal rejection where the manufacturer already can strengthen the warning independently. *Bates v. Dow Agrosciences* requires identification of the duty enforced by the verdict.
 
 ### Pesticide duties and clause-specific federal preemption
 

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -2910,6 +2910,31 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2002, appear under Criminal Procedure.
 
+### Brandishing findings and harmless error at resentencing
+
+#### Alleyne v. United States, 570 U.S. 99 (2013)
+
+**Docket or dockets:** No. 11-9335.
+**Decided:** June 17, 2013.
+
+##### Can a sentencing judge make the seven-year brandishing minimum mandatory on a verdict finding only use or carriage?
+
+**Holding:** A fact about the charged offense that raises the mandatory minimum receives the protections of an element. Federal charging requirements apply, and absent a valid admission the jury must find the fact beyond a reasonable doubt, or the judge must do so as factfinder after a valid jury waiver. The §924(c)(1)(A)(i) verdict for use or carriage during and in relation to the predicate crime authorized a five-year consecutive minimum. It did not establish brandishing under subparagraph (ii).
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** Harris v. United States already required element protections for brandishing under this statute. Apprendi locates the jury’s role at the boundary of the legally authorized punishment, and Winship supplies the standard of proof.
+
+##### Was application of the higher compulsory floor harmless because the judge could have chosen seven years?
+
+**Holding:** On a preserved objection, the Government must show beyond a reasonable doubt that the judge-found enhancement did not contribute to the sentence. The verdict did not necessarily establish brandishing, and the judge applied seven years as compulsory without independently selecting that term. The availability of the same term as a discretionary sentence did not establish harmlessness.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Operative remedy or transition:** The convictions stand. The firearm sentence is vacated for a fresh choice from the lawful five-year consecutive floor. Supported conduct may inform a higher discretionary term within the authorized range.
+
+**Treatment of earlier authority:** Neder and Washington v. Recuenco permit review of an omitted element, including a sentencing enhancement, for harmless error.
+
 ### Machinegun status and the thirty-year firearm minimum
 
 #### United States v. O’Brien, 560 U.S. 218 (2010)
@@ -3955,6 +3980,35 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Treatment of earlier authority:** Blakely and Gatewood distinguish sentence relief from independent authority for aggravated proceedings. Griffith and Olano retain their respective direct-review and four-part forfeiture functions.
 
+### Retrospective increases in binding federal sentencing ranges
+
+#### Peugh v. United States, 569 U.S. 530 (2013)
+
+**Docket or dockets:** No. 12-62.
+**Decided:** June 10, 2013.
+
+##### Which Guidelines manual governs when a later edition raises the binding range for a completed offense?
+
+**Holding:** Compare the two manuals in their entirety on the same lawfully established facts. If the later edition increases the binding range for completed conduct, the Ex Post Facto Clause and Guidelines §1B1.11 require the offense-period manual. The constitutional bar does not apply if the later edition leaves the range unchanged or reduces it.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Limits and questions not reached:** A higher binding range changes the prescribed punishment even within the same statutory maximum and even if departure is possible. The defendant need not supply sentencing statistics or predict the exact term the judge would have imposed. The Court leaves wholly advisory recommendations outside its decision.
+
+**Treatment of earlier authority:** *Miller v. Florida* governs retrospective increases in a prescribed range. *United States v. Booker* retains binding federal ranges based on constitutionally established facts.
+
+##### What facts and departure grounds may support Peugh’s new sentence?
+
+**Holding:** The district court must calculate the 1998 range on the existing record. A fact necessary to raise the binding floor or ceiling, including a necessary recidivist predicate, must be charged when the grand-jury guarantee applies and proved to a jury beyond a reasonable doubt, validly admitted as an element, or proved to the court beyond a reasonable doubt after a lawful jury waiver. Silence about the presentence report supplies no such admission.
+
+**Proposition-level authority:** Scalia for a unanimous Court.
+
+**Material application:** Peugh preserved the manual objection. The later range was 70–87 months, against 30–37 months under the earlier calculation. The sentence at the later floor lacked any independent lawful basis. A separately forfeited challenge requires plain error affecting substantial rights and a determination that the error seriously affects the fairness, integrity or public reputation of the proceedings.
+
+**Operative remedy or transition:** The convictions stand. The 70-month sentence is vacated. On remand, use the 1998 manual despite §3742(g)(1)’s ordinary earlier-sentencing-date rule. Identify supported loss and obstruction findings and omit unsupported increases without a new enhancement proceeding. A §3553(b)(1) departure requires a circumstance of a kind or degree the Commission inadequately considered that warrants a different sentence. Under §3742(g)(2), an outside-range ground must also appear specifically and affirmatively in the original written reasons and have been approved by the remanding court of appeals. No such ground appears here.
+
+**Treatment of earlier authority:** *Rita* requires identification of the lawful range and distinguishes preservation, forfeiture and an element admission. *Gall* confines departures to statutory authority and allows statutory purposes to guide choices within that authority.
+
 ### Retroactive guideline amendments and final prison terms
 
 #### Dillon v. United States, 560 U.S. 817 (2010)
@@ -4361,11 +4415,15 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 
 **Proposition-level authority:** Part I of Thomas's opinion, joined by Stone-Zsela, Stevens, Scalia, Souter and Ginsburg; six direct votes. O'Connor, Kennedy and Breyer do not join this statutory restriction.
 
+**Current-force modification:** *Descamps v. United States* confines use of these records to identifying which alternative crime, defined by elements requiring jury agreement, supplied the conviction. Even an expressly accepted account of the defendant’s conduct cannot supply an element missing from an indivisible offense.
+
 **Material application:** The Massachusetts charges covered vehicles and vessels as well as buildings. Their breadth, and the absence of express adoption of the police accounts, prevented those accounts from establishing the requisite building element. Express judicial incorporation of particular facts is different from an investigative narrative simply included in the file.
 
 **Operative remedy or transition:** The First Circuit's contrary conviction-material rule is reversed. Each proposed predicate must be examined under this restriction before any enhancement can be imposed.
 
 **Treatment of earlier authority:** Taylor v. United States is extended to guilty pleas: its inquiry into the conviction's necessary elements, rather than a new reconstruction of old conduct, governs the permissible plea materials.
+
+**Later-authority backlinks:** [Descamps v. United States, June 20, 2013](../HOLDINGS.md#can-a-sentencing-court-use-plea-facts-to-supply-a-generic-burglary-element-missing-from-the-state-offense) — alternative elements and the limits of plea records.
 
 ##### The independent charging, proof and sentencing conditions governing the enhancement remand
 
@@ -4376,6 +4434,35 @@ For Mayzel’s first-party possessory challenge in this case, November 15, 2004,
 **Operative remedy or transition:** The unconditional enhancement direction is set aside. The district court must identify the operative charges, admissible conviction records, actual admissions, lawful waivers and preservation. A preserved indispensable charging omission without a valid waiver precludes enhancement through notice or judicial findings alone. A genuinely forfeited claim requires error, plainness, the defendant's ordinary showing of outcome-affecting prejudice, and a separate finding that the error seriously affects the fairness, integrity or public reputation of judicial proceedings before discretionary correction under Rule 52(b); after a change in settled trial law during direct review, plainness is assessed at review. Resentencing uses the lawfully authorized binding Guidelines range and retained sentencing and departure provisions, not an automatic thirty-to-thirty-seven-month term. A further enhancement proceeding needs independent lawful authority and compliance with charging, notice, proof, waiver, sufficiency, procedure, finality and double-jeopardy protections. This remand supplies no such authority. The firearm conviction remains intact.
 
 **Treatment of earlier authority:** Gatewood directly governs necessary adult-predicate existence, identity, historical qualification and chronology. Angle and Harris preserve equivalent protection for mandatory floors and ceilings. Almendarez-Torres supplies no constitutional recidivism exception after Gatewood. Booker requires application of the retained binding Guidelines within lawful factfinding and sentencing authority.
+
+### Alternative burglary elements and use of conviction records
+
+#### Descamps v. United States, 570 U.S. 254 (2013)
+
+**Docket or dockets:** No. 11-9540.
+**Decided:** June 20, 2013.
+
+##### Can a sentencing court use plea facts to supply a generic burglary element missing from the state offense?
+
+**Holding:** An Armed Career Criminal Act burglary predicate must necessarily establish unlawful or unprivileged entry into, or remaining in, a building or other structure with intent to commit a crime. Only if state law defines alternative elements on which jurors must agree may the sentencing court use the charge, instructions and verdict, or the charge, written plea, colloquy and comparable judicial findings expressly accepted by the defendant, to identify the crime of conviction. It then compares elements. Alternative means of committing one offense do not open that inquiry. An unresolved alternative establishes only the elements necessarily found or admitted.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Material application:** California Penal Code §459 reaches lawful entry into an open store with intent to steal. Even a reliable account of an unlawful entry or a concession in the plea proceeding cannot add an element the State never had to establish.
+
+**Treatment of earlier authority:** Taylor defines generic burglary and directs an elements comparison. Descamps confines use of Shepard’s approved records to identifying an alternative offense. Johnson controls when the evidence does not identify a narrower alternative.
+
+##### Which facts and range may govern resentencing once the California enumerated-burglary predicate is excluded?
+
+**Holding:** A disputed predicate fact needed to raise the federal sentencing floor or ceiling must be charged as federal law requires and proved beyond a reasonable doubt to a unanimous jury, validly admitted as an element with the necessary waivers, or proved beyond a reasonable doubt to the judge after a lawful jury waiver. An earlier state plea does not waive these federal protections. The judge classifies the established elements and sentences within the binding range supported by lawful predicates, subject to authorized departures.
+
+**Proposition-level authority:** Thomas’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The Court does not decide a residual-clause theory or a separate unpreserved federal indictment challenge.
+
+**Operative remedy or transition:** Ninth Circuit reversed. Resentence without counting the California conviction as enumerated burglary. Both the state conviction and the federal firearm conviction stand.
+
+**Treatment of earlier authority:** Gatewood and Shepard Part II supply federal element protections for a disputed predicate. Booker and Peugh preserve the binding range supported by lawfully established facts and the availability of lawful departures.
 
 ### Visible capital-sentencing restraints and individualized necessity
 
@@ -4983,3 +5070,20 @@ For the federal collateral-review and conditional-writ rulings in No. 05-11287, 
 **Operative remedy or transition:** The judge cited both deterrence and time for treatment when imposing 51 months at the top of the range. The Ninth Circuit must decide actual influence and the other plain-error requirements. It must set the sentence aside and return the case for lawful sentencing only if those requirements are met and it exercises its discretion to correct.
 
 **Treatment of earlier authority:** *United States v. Olano* supplies the requirements for correction of a forfeited objection.
+
+### Appellate correction of imprisonment lengthened for rehabilitation
+
+#### Henderson v. United States, 568 U.S. 266 (2013) — further review of the prison term
+
+**Docket or dockets:** No. 11-9307.
+**Decided:** February 20, 2013.
+
+##### What must the court of appeals decide after determining that the error in Henderson’s prison term was plain?
+
+**Holding:** The defendant ordinarily must show that the forfeited error affected the outcome, here the length of imprisonment. Even on that showing, the court may correct only an error that seriously affects the fairness, integrity or public reputation of judicial proceedings. The court must decide those questions separately, assessing the judge’s stated reason and additional imprisonment against the binding Guidelines range and any lawful departure ground.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts and Kagan. Seven joined Part I on plainness and reversal. See [Criminal Procedure](../HOLDINGS.md#when-is-a-forfeited-error-clear-or-obvious-under-rule-52b).
+
+**Operative remedy or transition:** The Fifth Circuit must conduct that review. The record identified no lawful departure ground. If the court elects to correct the error, it must vacate the 60-month term and remand for resentencing. The judgment did not itself vacate the sentence.
+
+**Treatment of earlier authority:** *Olano* supplies the separate substantial-rights and discretionary-correction requirements. *Tapia* bars imposing or lengthening imprisonment for rehabilitation and permits recommending treatment once imprisonment and its length have been chosen on lawful grounds. *Booker* and *Fanfan* preserve the applicable binding range and statutory departure and review provisions.

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Immigration
 
@@ -1094,6 +1094,43 @@ See also [continuing eligibility for cancellation after removal (Federal Courts:
 **Treatment of earlier authority:**
 
 - *Leocal v. Ashcroft* compared the elements of an offense with the INA's incorporated federal crime-of-violence definition. The Court applies that method to the separate federal drug-felony definition and to the classification on which a statutory review restriction would depend.
+
+### Marijuana distribution, aggravated-felony classification and discretionary relief
+
+#### Moncrieffe v. Holder, 569 U.S. 184 (2013)
+
+**Docket or dockets:** No. 11-702.
+**Decided:** April 23, 2013.
+
+##### When does a state marijuana conviction necessarily establish a federal drug felony?
+
+**Holding:** A state marijuana conviction qualifies as an aggravated felony under the drug-trafficking provision that 8 U.S.C. §1101(a)(43)(B) incorporates from 18 U.S.C. §924(c)(2) only if the offense of conviction necessarily entails conduct punishable under federal drug law by more than one year. Federal grading includes 21 U.S.C. §841(b)(4), which punishes distribution of a small quantity of marijuana without payment as simple possession. If a state offense realistically covers such a transfer or possession with intent to make it, the Government must establish a narrower qualifying offense of conviction to sustain the aggravated-felony charge.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts and Kagan. Thomas dissented.
+
+**Material application:** Georgia actually punishes small gifts. The plea identified possession with intent to distribute, but established neither payment nor a quantity that would exclude §841(b)(4). The police report of 1.3 grams could not supply a narrower conviction. The Government bears the clear-and-convincing burden of establishing an admitted noncitizen’s deportability and cannot require him to disprove an unestablished felony.
+
+**Limits and questions not reached:** The Court fixed no numerical definition of a small amount and did not allocate the parties’ burdens under §841(b)(4) in a federal criminal trial.
+
+**Treatment of earlier authority:** Lopez makes federal felony grade decisive. Carachuri-Rosendo excludes facts that could have supported a different federal adjudication. Duenas-Alvarez requires realistic state-law breadth. Shepard permits judicial conviction records to identify the statutory alternative adjudicated.
+
+##### What relief may the agency consider once the aggravated-felony bar falls?
+
+**Holding:** Removing the erroneous aggravated-felony classification restores the opportunity to seek relief it barred, including cancellation of removal or asylum, subject to the other requirements for each. In exercising discretion the agency may weigh admissible evidence of actual conduct and relevant equities.
+
+**Proposition-level authority:** Part II–A of Sotomayor’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
+
+**Operative remedy or transition:** The Fifth Circuit was reversed, 8–1. The agency must proceed without the aggravated-felony bar and decide any application under its own requirements. The Court awarded no discretionary relief.
+
+**Treatment of earlier authority:** Lopez and Carachuri-Rosendo distinguish eligibility to apply from a right to a favorable discretionary determination.
+
+##### Does possession with intent to distribute qualify for the personal-use exception to controlled-substance deportability?
+
+**Holding:** Moncrieffe’s conviction independently establishes deportability under 8 U.S.C. §1227(a)(2)(B)(i). The exception for a single offense involving possession for one’s own use of thirty grams or less of marijuana does not cover possession with intent to distribute, even for a small, gratuitous transfer.
+
+**Proposition-level authority:** Part II–B of Sotomayor’s opinion, joined by Scalia, Kennedy, Ginsburg, Breyer, Roberts and Kagan. Stone-Zsela joined the judgment and Parts I and II–A only. He left this ground to the agency. Thomas dissented.
+
+**Operative remedy or transition:** The agency must apply the controlled-substance ground on remand while considering relief still available.
 
 ### Recidivist possession and the cancellation bar
 

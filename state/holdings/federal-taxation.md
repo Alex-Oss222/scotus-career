@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Federal Taxation
 
@@ -699,6 +699,23 @@ Section 2410 permits quiet-title proceedings against a claimed federal lien, wit
 **Limits and questions not reached:** This does not reverse the ordinary taxpayer burden, make total estate value the decisive denominator or deem approximately $1.5 million immaterial in every estate. Trust qualification was stipulated and is not reopened.
 
 **Operative remedy or transition:** The judgment sustaining both deductions is affirmed without a new calculation, hearing, deficiency amount or evidentiary opportunity.
+
+### The estate-tax marital deduction for a surviving same-sex spouse
+
+#### United States v. Windsor, 570 U.S. 744 (2013) — estate-tax marital deduction
+
+**Docket or dockets:** No. 12-307.
+**Decided:** June 26, 2013.
+
+##### Was Windsor entitled to the estate-tax refund for property passing to her as the surviving spouse?
+
+**Holding:** New York recognized Windsor’s marriage, and §3 of the Defense of Marriage Act supplied the disqualification from the surviving-spouse deduction under 26 U.S.C. §2056. With §3’s exclusion invalid, she is entitled to satisfaction of the refund judgment.
+
+**Proposition-level authority:** Breyer’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The Court affirmed, 6–3. The Treasury must pay Windsor $363,053 with legally applicable interest. The money judgment runs to her.
+
+For the two grounds invalidating §3, see [Civil Rights](../HOLDINGS.md#may-3-of-the-defense-of-marriage-act-exclude-a-class-of-lawful-marriages-from-recognition-throughout-federal-law). For the government’s appellate stake, see [Federal Courts: Justiciability](../HOLDINGS.md#may-the-united-states-seek-review-of-an-unpaid-refund-judgment-while-agreeing-with-the-taxpayer-that-it-should-be-affirmed).
 
 ### Retained enjoyment and transfers to a family partnership
 
@@ -1472,6 +1489,25 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 **Operative remedy or transition:** Reverse and remand for judgment implementing statutory aggregate-assessment authority and the parties’ stipulation governing the refund and counterclaim. Conceded factual accuracy is not reopened.
 
 **Treatment of earlier authority:** Brockamp's distinct refund time and amount limits remain unchanged; permission to estimate neither expands refund jurisdiction nor suspends those limits.
+
+### Creditability of the British windfall levy on privatized companies
+
+#### PPL Corp. v. Commissioner of Internal Revenue, 569 U.S. 329 (2013)
+
+**Docket or dockets:** No. 12-43.
+**Decided:** May 20, 2013.
+
+##### Does the British windfall levy predominantly tax net gains in the United States sense for the foreign tax credit?
+
+**Holding:** Under 26 U.S.C. §901(b)(1) and Treasury Regulation §1.901-2 as applicable to these tax years, a foreign levy qualifies when its predominant character is that of a U.S. income, war-profits or excess-profits tax. The levy in normal operation must tax realized gross receipts after recovery of significant costs and expenses. A court may express the enacted formula in mathematically equivalent terms to identify its actual tax base. The British windfall levy, taken as one tax, ordinarily reached realized net profits above a company-specific allowance and qualified for the credit.
+
+**Proposition-level authority:** Breyer’s opinion for a unanimous Court.
+
+**Material application:** The statute valued each company at nine times its average annual profit and taxed the excess over flotation value. The same computation applied a rate to profits already earned after costs above a flotation-value allowance. Expressing the tax that way left liability unchanged and imputed no additional receipts. The Court reinstated the credit for PPL’s share of SWEB’s payment, subject to statutory limits on its computation.
+
+**Limits and questions not reached:** The Commissioner did not preserve the argument that companies with atypically short assessment periods determine the character of the levy for all taxpayers. The Court left it open. A correlation between profitability and actual market appreciation alone does not establish a tax on realized net gains.
+
+**Treatment of earlier authority:** *Biddle v. Commissioner* makes the substantive character of the levy under federal law decisive for the U.S. credit.
 
 ### Tax ownership and indebtedness in sale-in, lease-out transactions
 

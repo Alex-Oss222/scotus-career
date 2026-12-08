@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Environmental Law
 
@@ -911,6 +911,51 @@ The judgment under review addresses the enacted prospective rules. April 28 prec
 **Operative remedy or transition:** Vacate the permit summary judgment and remand to resolve the actual water-body dispute. A permit-compliance judgment requires proof of the statutory elements; failure to establish an addition to distinct receiving waters defeats this claim.
 
 **Treatment of earlier authority:** Borden Ranch Partnership v. Army Corps of Engineers is applied to the requirement of actual conveyance and addition and to rejection of an origin prerequisite; its § 404 soil-deposit and farming-recapture application retains its distinct setting. Arkansas v. Oklahoma preserves the Act's water-quality and supported-record requirements in its federal permitting context. United States v. Deaton remains controlling on the demonstrated connected-system coverage it decided; coverage does not merge all connected waters for the addition inquiry.
+
+### Movement of pollutants between reaches of one river
+
+#### Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., 568 U.S. 78 (2013)
+
+**Docket or dockets:** No. 11-460.
+**Decided:** January 8, 2013.
+
+##### Does water carrying pollutants discharge them when it passes from a concrete-lined reach into an unimproved reach of the same river?
+
+**Holding:** Under 33 U.S.C. §1362(12), a discharge requires an addition of a pollutant from a point source to the receiving water. A channel may convey pollutants produced elsewhere, but passage of already polluted water through the boundary between two reaches of the same river adds nothing to that river.
+
+**Proposition-level authority:** Roberts's opinion for a unanimous Court.
+
+**Material application:** Each station measured pollutants already present in its river. The concrete lining and the District's operation of the channel introduced no pollutant where each river left the improved reach. An upstream storm sewer can make a distinct addition where runoff enters the river.
+
+**Limits and questions not reached:** Review was limited to the same-river crossing. Whether the permit made the monitoring results sufficient to establish the District's liability for upstream contributions remained outside the grant.
+
+**Operative remedy or transition:** The Court reversed the Ninth Circuit's crossing-based liability ruling and remanded. Any independent permit ground remains subject to ordinary preservation and review.
+
+**Treatment of earlier authority:** *South Florida Water Management District v. Miccosukee Tribe of Indians* requires an addition even when a source merely conveys preexisting pollutants. Here the parties agreed that each crossing lay within one body of water.
+
+### Industrial stormwater permits for roads serving timber operations
+
+#### Decker v. Northwest Environmental Defense Center, 568 U.S. 597 (2013) — former industrial-stormwater rule
+
+**Docket or dockets:** Nos. 11-338 and 11-347.
+**Decided:** March 20, 2013.
+**Companion or consolidated matters:** Georgia-Pacific West, Inc. v. Northwest Environmental Defense Center, No. 11-347. Both petitions concern the same Ninth Circuit judgment and were decided together.
+
+##### Did runoff channeled from two ordinary forest haul roads require industrial-stormwater permits under the former rule?
+
+**Holding:** Under 33 U.S.C. §1342(p)(2)(B) and former 40 C.F.R. §122.26(b)(14), the discharge had to be directly related to manufacturing, processing or raw-material storage at a covered industrial site. An immediate access road or railway used to carry materials received or produced by that facility, including products, waste or by-products, could qualify. Ditches or culverts collecting runoff on roads used to haul logs did not establish the required connection.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Sotomayor and Kagan. Scalia joined Part I only. Breyer took no part.
+
+**Material application:** Neither road was shown to serve a covered facility. The listing of a timber industry did not make every road in its operations part of an industrial site. Whether water ran off naturally under the silvicultural rule did not answer the independent industrial-coverage question.
+
+**Limits and questions not reached:** The Court assumed without deciding that the channels were point sources. It did not resolve coverage for an immediate industrial access road, a separately designated discharge, or a claim under the rule effective January 7, 2013. The amendment governs prospectively.
+
+**Operative remedy or transition:** Reverse the Ninth Circuit in both cases and remand. No permit order, restoration or penalty may rest on the asserted former-rule violation. A properly presented claim under the new rule remains for initial determination below.
+
+**Treatment of earlier authority:** Los Angeles County Flood Control District concerned an addition of pollutants within one water body. It did not decide industrial classification. The prior regulatory remand in Environmental Defense Center v. EPA did not settle the permit status of either road.
+
+For the other questions in this decision, see [citizen-suit jurisdiction](../HOLDINGS.md#may-a-district-court-decide-a-citizen-suit-that-turns-on-the-meaning-of-an-existing-discharge-requirement), [continuing controversy](../HOLDINGS.md#does-a-prospective-amendment-moot-a-citizen-suit-seeking-repair-of-injuries-from-past-discharges), and [weight of EPA’s interpretation](../HOLDINGS.md#what-weight-does-epas-construction-of-the-former-industrial-stormwater-regulation-receive).
 
 ### Clean Water Act coverage of wetlands adjacent to tributaries
 

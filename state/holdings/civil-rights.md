@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Civil Rights
 
@@ -201,6 +201,25 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 **Proposition-level authority for alternative holding:** Stone's opinion, joined by Blackmun, Stevens, O'Connor and Souter; the same five directly adopt this obstacle ground and the complete framework. White, Scalia, Kennedy and Thomas dissent from invalidating the interval.
 
 **Limits, remedy, transition, or precedent treatment:** The Court does not find that every application of the interval creates a substantial obstacle. Invalidation of the compulsory interval as a whole rests independently on the meaningful-interference ground above; this ground applies where the additional obstacle condition is established. It requires no further or different relief beyond removal of the interval and dependent certification and enforcement. Roe and Doe preserve the protected decision and timely necessary care; Akron's fixed-waiting protection remains applied.
+
+### Medical accuracy of a compulsory abortion-risk disclosure
+
+#### Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds — informed consent
+
+**Docket or dockets:** Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362.
+**Decided:** June 4, 2013.
+
+For [the facial challenge to compelled delivery](../HOLDINGS.md#may-south-dakota-compel-the-misleading-suicide-advisory-if-the-clinician-can-immediately-qualify-it), see First Amendment. For [the scope of the providers’ injunction](../HOLDINGS.md#whom-must-the-permanent-injunction-protect-from-compelled-delivery-of-the-suicide-advisory), see Federal Courts: Immunities and Remedies.
+
+##### Could South Dakota describe increased risk of suicide ideation and suicide as a known medical risk of undergoing an abortion?
+
+**Holding:** A State requiring informed-consent information must ensure that the message as patients receive it is accurate, medically material and free from misleading implications. Listing increased risk of suicide ideation and suicide among the known medical risks of undergoing abortion represents that the procedure increases those risks. The studies here established association across populations with different histories, and afforded no basis for requiring that causal representation in every consultation.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Clinicians remain free to discuss the association, possible confounding factors, uncertainty about causation and a particular patient’s mental-health risks accurately. The separate statutory language on statistically significant risk factors and the other disclosures retain their prior status.
+
+**Treatment of earlier authority:** Planned Parenthood of Southeastern Pennsylvania v. Casey permits accurate and material medical information while preserving the clinician’s judgment. The State’s legitimate interest in mental-health counseling cannot supply the missing evidentiary basis.
 
 ### Abortion reporting and public disclosure
 
@@ -2713,9 +2732,13 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 
 **Proposition-level authority:** O'Connor's Part III-A, joined by Stone-Zsela, Scalia, Kennedy, Souter and Thomas; six direct votes, as in Parts III-B and III-C below.
 
+**Current-force modification:** *United States v. Huitron-Guizar* extends the personal guarantee to possession of ordinary defensive arms at home by a resident who arrived in early childhood and established enduring domestic ties despite his unlawful status. Disqualification of a person within the guarantee requires its own justification.
+
 **Limits and questions not reached:** The right's personal holder does not eliminate its scope limits, establish an unrestricted right to every weapon or use, or convert Miller into a complete self-defense code.
 
 **Treatment of earlier authority:** Miller's weapon-and-record inquiry and militia-related reasoning survive without a formal-enrollment prerequisite. Nunn, Andrews and Chandler supply historical evidence of personal protection with regulatory limits, not binding federal incorporation holdings; Andrews retains its state-law and military-suitability scope. The lower-court Johnson collective-only premise cannot support dismissal. Lewis's extant-felony disability does not decide this nonfelon allegation or state incorporation and remains unchanged.
+
+**Later-authority backlinks:** [United States v. Huitron-Guizar, June 24, 2013](../HOLDINGS.md#may-an-unlawfully-present-resident-who-arrived-as-a-toddler-invoke-the-second-amendment-for-ordinary-firearms-kept-at-home) — coverage of a settled resident with enduring ties.
 
 ##### Fourteenth Amendment application of the personal arms guarantee
 
@@ -2750,6 +2773,33 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 **Operative remedy or transition:** Vacate the judgment only insofar as it affirms the individual-capacity Second Amendment dismissal and remand. Past damages are not mooted by subsequent state approval, but no continuing denial or injunction entitlement is established. No infringement, damages amount, fee or punitive entitlement, immunity ruling, automatic discovery or trial is ordered. State, official-capacity, unappealed and abandoned dispositions remain undisturbed.
 
 **Treatment of earlier authority:** Hafer requires personal federal wrongdoing and preserves personal defenses; recognition of the arms guarantee does not itself establish liability or retrospective notice.
+
+### Home possession of ordinary arms by a resident with enduring domestic ties
+
+#### United States v. Huitron-Guizar
+
+**Docket or dockets:** Tenth Circuit No. 11-8051.
+**Decided:** June 24, 2013.
+
+##### May an unlawfully present resident who arrived as a toddler invoke the Second Amendment for ordinary firearms kept at home?
+
+**Holding:** A resident’s long-established ties to the national community can bring keeping ordinary defensive arms at his settled home within the Second Amendment despite unlawful immigration status. Huitron-Guizar had come to this country as a toddler and made his home here for years.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Treatment of earlier authority:** *Love v. Pepersack* recognizes a personal guarantee independent of militia service, and *District of Columbia v. Heller* places defense of the home with ordinary arms at its core. *United States v. Verdugo-Urquidez* distinguishes an overseas search of a foreign national who lacked sufficient connections to the United States.
+
+##### Did removability alone justify the complete home-possession disability imposed on Huitron-Guizar?
+
+**Holding:** When §922(g)(5)(A) leaves a protected resident no ordinary defensive arm at home, the government must show a compelling interest, narrow tailoring and the absence of a comparably effective, materially less restrictive alternative. On this record neither unlawful presence nor general concerns about danger or evasion justified total disarmament. The government established no relevant historical disability, evidence linking this status alone to danger or evasion, individual misuse or threat, second disqualification, or reason measures directed to danger or an actual enforcement risk would be less effective.
+
+**Proposition-level authority:** Kagan for a unanimous Court.
+
+**Limits and questions not reached:** Adequate class-wide evidence can justify a disability without an individual dangerousness hearing in every case. The judgment governs this application and leaves independent safety laws and the government’s removal authority in force.
+
+**Operative remedy or transition:** Reverse and remand. Rule 11(a)(2) permits withdrawal of the conditional plea after success on the reserved defense. Set aside the conviction and 18-month sentence and dismiss the sole count as applied to Huitron-Guizar.
+
+**Treatment of earlier authority:** *United States v. Wright* sets the government’s burden for complete loss of core protection. *Heller II* addressed restrictions leaving meaningful defensive choices. *Barton* involved a later weapons transaction and *Yancey* a contemporary course of drug use and armed possession. Their conduct-supported disqualifications remain effective on those records.
 
 ### Personal arms protection and firearm regulation
 
@@ -3366,9 +3416,13 @@ For personal damages, immunity and tort substitution, see [Federal Courts: Immun
 
 **Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Kagan. Kennedy joined the duty but did not join the damages or fair-warning grounds.
 
+**Current-force modification:** *Lebron v. Rumsfeld* extends the due process duty to an unconvicted citizen in settled, functionally exclusive federal military custody in the United States. With time to deliberate, officers may not intentionally inflict severe physical or mental suffering without a legitimate custodial purpose. Enemy-combatant designation does not displace the duty.
+
 **Material application:** The four Afghan and five Iraqi detainees alleged complete American custodial control and calculated abuse after confinement. Actual conditions at each facility and personal responsibility remained to be proved.
 
 **Treatment of earlier authority:** *Rochin v. California* supplies the prohibition on calculated official abuse. *Bell v. Wolfish* bars punishment before conviction. *County of Sacramento v. Lewis* distinguishes considered conduct from a decision under pressure that precludes deliberation. *Rasul v. Myers*’s protection at Guantánamo extends to settled and functionally equivalent custody elsewhere abroad. *Boumediene v. Bush* informs the practical inquiry into control without changing the scope of its habeas remedy.
+
+**Later-authority backlinks:** [Lebron v. Rumsfeld, February 20, 2013](../HOLDINGS.md#what-protection-does-an-unconvicted-citizen-have-against-deliberate-torture-in-a-domestic-military-brig) — due process in a domestic military brig.
 
 ##### Could the former Afghan and Iraqi detainees recover on an Eighth Amendment punishment claim?
 
@@ -3377,6 +3431,23 @@ For personal damages, immunity and tort substitution, see [Federal Courts: Immun
 **Proposition-level authority:** Part III of Sotomayor’s opinion, unanimous.
 
 **Operative remedy or transition:** Dismissal of the Eighth Amendment claims was affirmed. The independent Geneva Conventions count was outside the appeal.
+
+### Due process for an unconvicted citizen in domestic military custody
+
+#### Lebron v. Rumsfeld — constitutional protection in a domestic military brig
+
+**Docket or dockets:** Fourth Circuit No. 11-6480. Judgment below, 670 F.3d 540 (4th Cir. 2012).
+**Decided:** February 20, 2013.
+
+##### What protection does an unconvicted citizen have against deliberate torture in a domestic military brig?
+
+**Holding:** When federal officers exercise settled, functionally exclusive custody over an unconvicted citizen in a domestic military brig and have time to deliberate, the Fifth Amendment forbids intentionally inflicting severe physical or mental suffering without a legitimate custodial purpose. Designating the prisoner an enemy combatant does not authorize such treatment.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The character of Padilla’s alleged isolation, confinement conditions and interrogation depends on severity, purpose, custodial control, opportunity to deliberate and genuine security needs. The Court did not find the alleged abuse proved. For the personal damages action and qualified immunity, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-can-a-citizen-seek-personal-damages-for-deliberate-torture-in-domestic-military-custody).
+
+**Treatment of earlier authority:** *Rochin* protects against conscience-shocking official abuse, *Bell* forbids punishment before conviction and *Lewis* accounts for the opportunity to deliberate. The custody protection applied abroad in *Rasul v. Myers* and *Ali v. Rumsfeld* extends to this domestic brig. *Hamdi* concerns authority to detain and review of combatant status.
 
 ### Discriminatory school protection and individual responsibility
 
@@ -3661,9 +3732,13 @@ For the separate questions in Elizabeth G. Curtis v. School Committee of Falmout
 
 **Proposition-level authority:** O'Connor's Part IV-D, unanimous.
 
+**Current-force modification:** *Fisher v. University of Texas at Austin* resolves the Title VI question for a state university that accepts federal assistance on the conditions in 42 U.S.C. §2000d-7. A proved intentional denial of equal consideration supports nominal damages against the recipient, even if a lawful process would have produced the same rejection. Compensation requires loss caused by the violation.
+
 **Limits and questions not reached:** Official-capacity pleadings do not become personal-capacity claims. Claim-specific statutory relief, proper defendants, Eleventh Amendment immunity, waiver, fees and any properly arising personal-immunity question remain for decision. Fee-free reconsideration is not a right to a seat.
 
 **Treatment of earlier authority:** Carey preserves nominal recognition without proved compensable harm. Adarand's competition injury does not establish entitlement to any particular remedy.
+
+**Later-authority backlinks:** [Fisher v. University of Texas at Austin, June 24, 2013](../HOLDINGS.md#what-retrospective-relief-may-a-rejected-applicant-obtain-from-a-state-university-under-title-vi) — recipient immunity and retrospective Title VI relief.
 
 ##### Prospective relief and the bounded remand
 
@@ -4229,6 +4304,53 @@ For the separate commerce holding, see United States v. Rybar, Third Circuit No.
 
 **Treatment of earlier authority:** *Wright* protects functional home possession. *Seegars* recognized the present storage burden for standing despite a possible emergency defense. The Court now resolves its constitutionality as applied.
 
+### Home-defense rifles, magazine capacity and practical access to the protected class
+
+#### Heller v. District of Columbia (Heller II)
+
+**Docket or dockets:** D.C. Circuit No. 10-7036. Judgment below, 670 F.3d 1244 (D.C. Cir. 2011).
+**Decided:** February 21, 2013.
+
+##### Does the Second Amendment protect ordinary semiautomatic rifles commonly kept for lawful home defense and usable magazines for them?
+
+**Holding:** An otherwise qualified resident’s home possession of ordinary semiautomatic rifles commonly kept for lawful defense and of usable magazines for those rifles falls within the Second Amendment. Widespread lawful possession can establish protection without a tally of defensive uses for every model or capacity. Excluding particular rifles or restricting their magazines therefore requires justification. Coverage alone does not determine the severity of the burden.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Roberts and Sotomayor. Breyer and Kagan assumed protection when joining Parts II-A, III and IV.
+
+**Treatment of earlier authority:** *United States v. Wright* requires identifying the protected activity before measuring the enactment’s practical burden.
+
+##### Do the District’s two prohibitions together leave meaningful practical access for home defense?
+
+**Holding:** Courts must consider the combined effect of applicable restrictions and the arms and usable equipment a qualified resident can actually obtain. Semiautomatic rifles outside the statutory definitions and functional magazines remained accessible. Taken together, the laws left a meaningful opportunity to keep a functioning firearm of the same ordinary defensive rifle class at home.
+
+**Proposition-level authority:** Part II-A of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *Williams v. Maryland* requires a lawful route available in practice. *Ezell v. City of Chicago* considers the cumulative effect of legal requirements on access.
+
+##### What degree of justification must the District provide for each restriction?
+
+**Holding:** Each restriction imposes a substantial burden by removing a meaningful defensive choice. Neither alone nor in combination eliminates an ordinary defensive class or gravely impairs its use here. Intermediate scrutiny therefore requires the District to establish an important objective, a substantial relationship between each restriction and that objective, and preservation of the protected activity against unnecessary or effective elimination. General assertions of danger do not suffice.
+
+**Proposition-level authority:** Part II-B of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Roberts and Sotomayor. Breyer and Kagan did not join this classification.
+
+**Treatment of earlier authority:** *Wright* supplies the level of review. Under *District of Columbia v. Heller*, availability of handguns alone could not cure elimination of the ordinary defensive rifle class. Practical access within that class distinguishes these restrictions from a categorical prohibition.
+
+##### Did the District justify its prohibition on registering the specified semiautomatic rifles?
+
+**Holding:** On this record the District’s prohibition on registering rifles within the challenged definition under D.C. Code §§7-2501.01 and 7-2502.02 satisfies intermediate scrutiny. Evidence before the Council connected the covered configurations to sustained fire in confrontations and increased danger of serious injury to police and bystanders. The definition substantially serves the District’s important interest in preventing those injuries while leaving other ordinary defensive rifles available. Lawful ownership of the specified rifles did not establish that the configurations themselves constituted an entire defensive class.
+
+**Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+##### Did the District separately justify its prohibition on magazines holding more than ten rounds?
+
+**Holding:** The District established a substantial relationship between its prohibition on possession of magazines holding more than ten rounds, D.C. Code §7-2506.01(b), and the prevention of serious injury. The Council’s evidence connected greater capacity to the number injured in armed attacks and to opportunities to interrupt the harm. Permitted magazines remained usable for ordinary defense. The District did not have to show a sharp increase in risk between rounds ten and eleven.
+
+**Proposition-level authority:** Part IV of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The ruling establishes no generally constitutional capacity threshold. The separate registration procedures fell outside the grant.
+
+**Operative remedy or transition:** The Court affirmed the denial of declaratory and injunctive relief against both prohibitions, 7–2 on each. The prior remand concerning registration procedures remains in effect.
+
 ### Municipal prohibitions on ordinary handguns in the home
 
 #### McDonald v. City of Chicago, 561 U.S. 742 (2010) — incorporation and protected home possession
@@ -4488,6 +4610,29 @@ For the legal-immunity appeal boundary, see Danahy v. Buscaglia, Second Circuit 
 
 For this case’s other questions, see First Amendment (Private association requires its own protection and employment inquiry; Free exercise cannot be absorbed into a general employee-speech balance).
 
+### Equal protection and federal recognition of lawful marriages
+
+#### United States v. Windsor, 570 U.S. 744 (2013) — federal recognition of lawful marriages
+
+**Docket or dockets:** No. 12-307.
+**Decided:** June 26, 2013.
+
+##### May §3 of the Defense of Marriage Act exclude a class of lawful marriages from recognition throughout federal law?
+
+**Holding:** The Fifth Amendment requires the federal government to show that a deliberate sexual-orientation classification, including a deliberately chosen substitute, substantially furthers a genuine, important objective. Section 3 excludes all same-sex spouses whose marriages the applicable state law recognizes. Federal law accommodates differences among state marriage rules for other couples. Tradition, uniform exclusion, administrative convenience and the savings from denying this class benefits do not justify the distinction across programs.
+
+**Proposition-level authority:** Breyer’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Independent alternative holding:** Section 3 also fails ordinary equal-protection review. Its selective departure from state recognition, comprehensive reach and effect on families across unrelated obligations and benefits establish a purpose to impose an inferior federal status without a legitimate justification. Departure from state law alone or failure of substantial fit alone does not establish this ground. The constitutional conclusion does not depend on attributing a personal motive to every legislator.
+
+**Proposition-level authority for alternative holding:** Kennedy, Ginsburg, Breyer, Sotomayor and Kagan joined this independently sufficient ground in Breyer’s opinion.
+
+**Limits and questions not reached:** Federal authorities may no longer rely on §3 for the categorical exclusion. Congress retains authority to adopt independently justified criteria for particular programs. The Court did not decide what marriages a State must license.
+
+**Treatment of earlier authority:** *Shahar v. Bowers* supplies the heightened standard for intentional classifications and deliberate proxies. *Citizens for Equal Protection v. Bruning* treats particular legal protections separately from marriage licensing and permits distinct heightened- and ordinary-review grounds. *Romer v. Evans* prohibits imposing a class disadvantage for its own sake.
+
+For the continuing tax controversy and the House group’s role, see [Federal Courts: Justiciability](../HOLDINGS.md#may-the-united-states-seek-review-of-an-unpaid-refund-judgment-while-agreeing-with-the-taxpayer-that-it-should-be-affirmed). For the estate-tax disposition, see [Federal Taxation](../HOLDINGS.md#was-windsor-entitled-to-the-estate-tax-refund-for-property-passing-to-her-as-the-surviving-spouse).
+
 ### Arrest force and qualified immunity
 
 #### Smith v. Mattox
@@ -4640,6 +4785,78 @@ The five postviability duties are the attending physician’s written necessity 
 - **Doe v. Bolton, 410 U.S. 179 (1973):** Applied for individualized clinical judgment and relevant physical and mental health; Casey’s retained constitutional baseline, rather than an unlimited reading of Doe’s statutory discussion, supplies the necessary-care rule.
 - **Leavitt v. Jane L., June 17, 1996:** Applied to require actual state-law severability and preservation of independently supported federal protection; its Utah independent-enactment provision is distinguished and supplies no conclusion about Ohio’s entire Act.
 - **Geiger v. Geiger, 117 Ohio St. 451, 160 N.E. 28 (1927), and State ex rel. Maurer v. Sheward, 71 Ohio St.3d 513, 644 N.E.2d 369 (1994):** Applied as Ohio’s severability authorities, requiring separability, fidelity to legislative intent and avoidance of judicial insertion or fundamental disruption. No final state-law severance is decided.
+
+### Pre-election review of prenatal recognition under protected-choice law
+
+#### Personhood Oklahoma v. Barber — prenatal recognition and protected choice
+
+**Docket or dockets:** No. O-110545 (Initiative Petition No. 395, State Question No. 761).
+**Decided:** January 10, 2013.
+
+##### On what grounds may a court disqualify a prenatal-recognition initiative before an election?
+
+**Holding:** A court may intervene before enactment when the measure has an objectively established purpose to obstruct protected choice, even if some applications would be lawful, or when its necessary operation under existing law would prohibit a protected choice, confer an effective veto, deny timely necessary care or impose a substantial obstacle before viability. The patient controls the decision before individualized viability. An otherwise permissible postviability prohibition must preserve timely care necessary for life or health. A State’s interest in potential life permits no circumvention of those protections by defining a state-law category.
+
+**Proposition-level authority:** Part II-A of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan (seven).
+
+**Treatment of earlier authority:** *Casey* supplies the substantive limits. A court need not wait for implementation, prosecution or completed injury to recognize a proven violation.
+
+##### How must a court evaluate a predicted burden on protected care?
+
+**Holding:** Identify the duty the proposal would impose under an authoritative construction and existing law, who would bear it, its purpose, and the difference it would make to the affected patients’ access. Credible clinical evidence may establish the consequences prospectively. A violation of baseline protections, an obstructive purpose, or a substantial obstacle independently defeats the duty. Any remaining severe interference before viability must be narrowly tailored to a compelling permissible interest. For other meaningful additional burdens the State must show the fit to its legitimate objective and answer a concrete, practicable alternative that would serve it with substantially less burden.
+
+**Proposition-level authority:** Part II-B of Roberts’s opinion, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan (six).
+
+**Limits and questions not reached:** The analysis preserves timely clinical judgment and truthful, nonmisleading medical communication. Relief extends to the unlawful applications or to the indivisible requirement for which the violation is proved.
+
+**Treatment of earlier authority:** *Casey* supplies the burden analysis. *A Woman’s Choice–East Side Women’s Clinic v. Newman* requires identification of the duty, the affected patients and the causal effect on access.
+
+##### Did Initiative Petition No. 395 establish a federal ground for disqualifying the entire proposal?
+
+**Holding:** The proposal and the evidence did not establish an obstructive design or a necessary conflict under existing Oklahoma law sufficient to exclude the whole initiative. Its guarantees extended to the patient as well as the embryo. Neither the text nor an authoritative state rule gave embryonic interests priority in an emergency or required Oklahoma to prohibit a protected private treatment decision.
+
+**Proposition-level authority:** Part II-C of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Sotomayor and Kagan (seven).
+
+**Material application:** The Attorney General’s proposed title predicted a ban, a proponent endorsed that interpretation, and medical evidence described foreseeable harms to emergency and reproductive care if it governed. Neither the prediction nor the endorsement bound a court. This showing did not prove the necessary effects or objective purpose of the guarantees themselves.
+
+**Operative remedy or transition:** Scalia, Kennedy, Thomas, Roberts, Sotomayor and Kagan vacated and remanded. Stone-Zsela would reverse and remand. Ginsburg and Breyer would affirm. The mandate restores state legal-sufficiency review, including the unresolved single-subject and petition-gist objections. Any later qualification for the ballot remains subject to Oklahoma’s signature and election requirements.
+
+##### When may a State recognize prenatal interests for its own legal purposes?
+
+**Holding:** The Fourteenth Amendment permits state-law recognition of prenatal interests, including benefits, compensation and voluntary support, to the extent the legal consequences respect the patient’s governing federal rights.
+
+**Proposition-level authority:** The compatible-recognition rule in Part III of Roberts’s opinion, unanimous.
+
+**Limits and questions not reached:** The distinct federal constitutional status of embryonic or fetal life, reserved in *Casey*, remains open. For this petition’s continuing reviewability see [Federal Courts: Justiciability](../HOLDINGS.md#does-the-passing-of-the-election-preclude-review-of-a-final-state-order-that-still-disqualifies-the-particular-petition-on-federal-grounds). The independent petition-advocacy claim appears under [First Amendment](../HOLDINGS.md#does-pre-election-review-of-an-initiatives-substantive-eligibility-independently-violate-the-first-amendment).
+
+### Medication abortion protocols and the right to refuse surgery
+
+#### Planned Parenthood Southwest Ohio Region v. DeWine
+
+**Docket or dockets:** Sixth Circuit No. 11-4062.
+**Decided:** June 17, 2013.
+
+##### How must a court assess the effect of Ohio’s original-label mifepristone regimen on access to previability care?
+
+**Holding:** Compare the timely care actually obtainable under accepted clinical practice with what affected patients could obtain under Ohio’s binding regimen. An objectively obstructive purpose, a substantial obstacle to timely previability care, or denial of care needed in time to avert a material risk of serious harm each invalidates the offending requirement. Other severe interference requires narrow tailoring to a compelling permissible objective. Meaningful but lesser interference attributable to the law requires a substantiated permissible objective, evidence of fit and an answer to a concrete, practicable, substantially less burdensome alternative that adequately serves the objective. Ordinary safety rules causing no meaningful interference remain permissible.
+
+**Proposition-level authority:** Kagan’s Part I for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Ohio Rev. Code §2919.123 tied prescribing to the original dosage, route and day-49 cutoff. The clinics had used a lower dose through day 63. An additional visit, cost, delay and fourteen lost days could burden patients who ultimately obtained abortions. Availability of surgery affects the degree of interference, and approval of the original label is evidence of safety. Neither resolves the comparative clinical and access disputes on summary judgment.
+
+**Treatment of earlier authority:** Casey governs previability access and timely necessary care. Newman and Personhood Oklahoma v. Barber require identification of the legal duty, the patients whose actual care changes and the loss attributable to that duty.
+
+##### When does loss of a nonsurgical alternative implicate a competent patient’s independent right to refuse surgery?
+
+**Holding:** A competent, unwilling patient may seek prospective relief before an operation when a state restriction removes a timely, obtainable and medically appropriate nonsurgical option, leaving no realistic way to exercise her protected decision without surgery. Once such practical compulsion is shown, the State must substantiate a clinical justification adequate for the invasive substitution in the affected patients, tested against their actual options, including a timely suitable alternative that addresses the identified risk. A preference among realistically available, suitable methods is insufficient.
+
+**Proposition-level authority:** Kagan’s Part II for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Nine patients underwent surgery after being refused medication, supporting an inference of compulsion. The clinics’ independent suspension of medication abortions and disputes over other drugs’ safety and availability leave unresolved whether the law caused the substitution for each affected patient.
+
+**Operative remedy or transition:** The certified judgments for Ohio on access and bodily integrity are vacated on their respective majorities. On remand, determine actual options and causation, the burdens of the visits, dose and cutoff, comparative safety and the clinical justification for each restriction. If a violation warrants prospective relief, enjoin enforcement against the providers only as needed for the affected patients they serve. The record does not warrant statewide suspension. The vagueness judgment stands. The separate health claim and the preliminary protection for off-label care necessary to preserve life or health continue.
+
+**Treatment of earlier authority:** Cruzan’s protection of competent refusal extends to state-induced practical compulsion. Glucksberg distinguishes a demand for a new treatment entitlement from refusal of an operation made necessary by withdrawing an otherwise available option.
 
 ### Voluntary marital intimacy and coercive assault
 
@@ -4895,6 +5112,25 @@ For Ringuette v. City of Fall River, decided June 11, 1998, lower No. 96-1107, o
 **Operative remedy or transition:** The disability determination is affirmed. The direct-threat portion is vacated and returned through the First Circuit for reconsideration under the objective method and controlling source distinctions. The lower court determines the consequence for the judgment without a commanded trial, new evidence, hearing or treatment. State-law claims remain subject to ordinary lower proceedings without a new substantive state-law ruling.
 
 **Treatment of earlier authority:** Arline's founded public-health weight is preserved; Joiner's source/inference discipline is applied within the granted question, leaving independent whole-record sufficiency undecided.
+
+### Disability, safe practice and reasonable modification in professional licensing
+
+#### Guttman v. Khalsa — proof of licensing discrimination
+
+**Docket or dockets:** Tenth Circuit Nos. 10-2167 and 10-2172 (consolidated).
+**Decided:** March 19, 2013.
+
+##### What must an excluded physician prove under Title II, and what effect do the Board’s safety findings have on proposed practice restrictions?
+
+**Holding:** The physician must show that he can meet the essential requirements of safe practice with or without a necessary reasonable modification and that the State excluded him or discriminated against him by reason of disability. Safety requirements must rest on objective evidence of actual risk. The State may establish that a proposed change would fundamentally alter the program. Compensation requires intentional discrimination and compensable injury caused by it.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion. Ginsburg, Breyer, Roberts, Sotomayor, Kagan and Stone-Zsela joined the substantive requirements and remand instructions. Only the first five directed reversal of the immunity ruling.
+
+**Material application:** On the pleadings, the State did not establish that the Board actually and necessarily decided whether solo outpatient practice or supervised practice would permit safe care. Prior findings of danger and the constitutionally adequate hearing did not settle the suitability of either restriction.
+
+**Operative remedy or transition:** The parties may litigate necessity, reasonableness, feasibility, patient safety and the grounds for compensation. The license remains subject to the Board’s action pending a lawful remedy.
+
+See also [state immunity and relief against officials](../HOLDINGS.md#did-congress-expressly-authorize-title-ii-suits-against-a-state-administering-a-medical-licensing-program).
 
 ### Disability discrimination in state prisons
 
@@ -6059,6 +6295,10 @@ The lower courts must reject ordinary membership dues alone as sufficient to est
 
 **Proposition-level authority:** Part I of Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Souter, Ginsburg, and Breyer, directly controls the rule, statutory explanation, and individual limits.
 
+**Current-force modification:** *M.R. v. Dreyfus* extends the integration duty to a service cut that puts a qualified recipient at serious, concrete risk of losing appropriate and desired community care. The recipient must connect the cut to loss of essential assistance after accounting for timely replacement care. The duty remains subject to the reasonable-modification requirement and the State’s fundamental-alteration defense.
+
+**Later-authority backlinks:** [M.R. v. Dreyfus, June 20, 2013](../HOLDINGS.md#can-recipients-invoke-title-iis-integration-requirement-before-a-service-cut-forces-institutional-admission) — risk of institutionalization before admission.
+
 ##### 2. Professional suitability and individual choice constrain the integration obligation
 
 **Holding:** The supported relevant-time finding that appropriately provided community care could meet these respondents' needs remains intact. The ADA does not require an individual to accept an unwanted accommodation or require a placement contrary to a reasonable professional assessment of that person's needs; appropriate institutional services remain available when those needs require them. This decision guarantees no particular residence and displaces no neutral eligibility requirement.
@@ -6097,6 +6337,35 @@ The district court, through the appellate remand, must determine appropriate ser
 - **O'Connor v. Consolidated Coin Caterers Corp. and Oncale v. Sundowner Offshore Services, Inc.:** Supply bounded analogical support against an indispensable outside-group comparator while preserving independent proof of the prohibited treatment and cause; their employment standards retain their distinct scope.
 - **Cedar Rapids Community School District v. Garret F.:** Its refusal to add an affordability exception to IDEA's specified duty does not eliminate Title II's express fundamental-alteration defense.
 - **Youngberg v. Romeo and Heller v. Doe:** Their constitutional treatment and commitment-procedure rules remain distinct; neither is converted into the complete statutory integration standard.
+
+### Threatened institutionalization after a reduction in home care
+
+#### M.R. v. Dreyfus — threatened institutionalization and reasonable modifications
+
+**Docket or dockets:** Ninth Circuit No. 11-35026.
+**Decided:** June 20, 2013.
+
+For [the individual preliminary injunction and its permissible scope](../HOLDINGS.md#which-recipients-established-entitlement-to-preliminary-protection-against-loss-of-essential-home-care), see Federal Courts: Immunities and Remedies.
+
+##### Can recipients invoke Title II’s integration requirement before a service cut forces institutional admission?
+
+**Holding:** A qualified person who wants and can appropriately receive community care may challenge a service cut that creates a serious, concrete risk of unnecessary institutionalization when a reasonable modification is available, subject to the State’s fundamental-alteration defense. The recipient must connect the particular cut to loss of assistance essential to remaining at home, accounting for replacement care actually obtainable in time. Serious medical need alone is insufficient.
+
+**Proposition-level authority:** Ginsburg’s Part I for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** On preliminary review, declarations connecting missed help with feeding, hygiene and medication to threatened loss of community residence supported a likelihood of success.
+
+**Treatment of earlier authority:** Olmstead’s most-integrated-setting requirement extends to a threatened loss of an appropriate and desired community placement.
+
+##### What must the State establish to defend a home-care reduction as necessary to avoid a fundamental alteration?
+
+**Holding:** The State must substantiate how the requested modification would fundamentally alter its service program, considering resources actually available, how services operate and what equitable care other beneficiaries would lose. A timely, effective individual exception can avert the threatened injury. An exception merely available on paper cannot do so.
+
+**Proposition-level authority:** Ginsburg’s Part II for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** A budget deficit and a roughly ten-percent average reduction did not establish the cost of protecting the identified recipients or the impact on others.
+
+**Treatment of earlier authority:** Olmstead’s system-wide resource and equitable-allocation inquiry governs the defense on preliminary review.
 
 ### The enacted fault rule and the meaning of the offense are distinct
 
@@ -8274,6 +8543,25 @@ For Cuyahoga Falls v. Buckeye Community Hope Foundation, March 25, 2003, No. 01-
 
 - Hartford Underwriters Insurance Co. v. Union Planters Bank, N.A., 530 U.S. 1, supplies the source-specific approach that gives enacted actor and remedy conditions independent effect; its bankruptcy holding is unchanged.
 
+### Litigation use of motor-vehicle records to contact prospective clients
+
+#### Maracich v. Spears, 570 U.S. 48 (2013)
+
+**Docket or dockets:** No. 12-25.
+**Decided:** June 17, 2013.
+
+##### When may a lawyer use protected motor-vehicle information to contact people who are both possible witnesses and prospective clients?
+
+**Holding:** Under the Driver’s Privacy Protection Act, 18 U.S.C. §2721(b)(4), the litigation exception permits each acquisition, disclosure or use whose principal purpose is to investigate, anticipate or conduct litigation. Locating witnesses, gathering evidence, serving process, giving authorized notices or carrying out court orders may qualify even if a contact incidentally invites participation. A principal purpose of recruiting paying or contingent-fee clients falls outside the exception, even after suit is filed and even when recipients could supply evidence. A lawful initial acquisition does not authorize a later solicitation.
+
+**Proposition-level authority:** Breyer’s opinion for Stone-Zsela, Kennedy, Thomas, Breyer and Roberts.
+
+**Material application:** The Fourth Circuit treated the dual purposes as intertwined. The factfinder must identify the chief purpose of each act from the existing representation, recipients, timing, requests made and subsequent use. Section 2721(b)(12) separately requires express individual consent for a State’s bulk distribution for surveys, marketing or solicitation.
+
+**Operative remedy or transition:** Judgment vacated and remanded. The court must address any preserved independent authorization, including the governmental-function exception, and determine whether defendants knowingly obtained, disclosed or used protected personal information for a forbidden purpose under §2724(a). Liability, its unit, class certification and relief remain open.
+
+**Treatment of earlier authority:** Kehoe permits discretionary damages without proof of measurable loss. If awarded under §2724(b)(1), damages are at least $2,500, or more upon proof. Letter count alone yields no aggregate award. Punitive damages require willful or reckless disregard. Reasonable fees, costs and appropriate equitable relief are separately available. Destruction requires retention or control and equitable grounds for effective relief.
+
 ### Equal protection and annual-volume clinic licensing
 
 #### Women's Medical Center of Northwest Houston v. Bell, 248 F.3d 411 (judgment below)
@@ -8529,6 +8817,37 @@ The commerce holding is under Constitutional Structure, Haney, May 19, 2003, jud
 
 **Treatment of earlier authority:** Craig supplies important-objective/substantial-relationship scrutiny. Hogan rejects unsupported sex-role allocation; Wiesenfeld rejects stereotyped parental-benefit distinctions. Virginia reinforces the current demand for genuine justification. Reeves protects reasonable verdict-supported findings against fresh credibility weighing.
 
+### Workplace sex stereotypes and equal protection
+
+#### Glenn v. Brumby
+
+**Docket or dockets:** Eleventh Circuit Nos. 10-14833 and 10-15015.
+**Decided:** November 29, 2012.
+
+##### When does dismissing a public employee for workplace appearance or presentation classify the employee by sex?
+
+**Holding:** A public employer classifies by sex when an employee's failure to conform to its expectations about how a person of that sex should present at work actually determines the dismissal. The employee must prove that criterion was used. The decisionmaker's statements can establish it without a comparator, regardless of the employee's gender identity or sexual orientation.
+
+**Proposition-level authority:** Ginsburg's opinion for a unanimous Court.
+
+**Limits and questions not reached:** The Court left open the rule for a classification based on gender identity independently of a sex stereotype.
+
+**Treatment of earlier authority:** *Shahar v. Bowers* requires examination of the criterion the official actually applied and continues to govern sexual-orientation classifications and their proxies. *Price Waterhouse v. Hopkins* illustrates the evidentiary significance of stereotyping. *Back v. Hastings on Hudson Union Free School District* permits proof by the responsible official's statements and the surrounding facts.
+
+##### Did the supervisor justify the classification, and what relief followed?
+
+**Holding:** The State must show that its sex classification substantially serves a genuine, important governmental objective. A supported concern about a particular job duty or workplace condition may be relevant. Anticipated disapproval of the employee's appearance by the supervisor or coworkers does not justify enforcing the stereotype.
+
+**Proposition-level authority:** Ginsburg's opinion for a unanimous Court.
+
+**Material application:** Brumby admitted the sex-based reason for dismissing Glenn from her editorial job. He identified no deficiency in her work or concrete operational or privacy need, and the office had single-occupancy restrooms.
+
+**Limits and questions not reached:** The alternative medical-condition claim remained unreviewed because success on that ground would afford no further relief.
+
+**Operative remedy or transition:** The Court affirmed summary judgment for Glenn and her individual reinstatement on the same professional terms as her colleagues.
+
+**Treatment of earlier authority:** *United States v. Virginia* places the burden of justification on the State. *Knussman v. Maryland* governs a supervisor's use of sex-role assumptions and applies here to an appearance criterion unrelated to the employee's duties.
+
 ### Equal protection and survivor benefits for after-conceived children
 
 #### Astrue v. Capato, 566 U.S. 541 (2012) — equal protection in survivor-benefit eligibility
@@ -8732,6 +9051,31 @@ See Administrative Law on [the routes to survivor benefits and the Commissioner�
 **Limits and questions not reached:** Academic freedom does not excuse exclusion. Section 1983 supplies an authorized enforcement route without changing the admissions standard; causes, proper defendants and remedies remain separate.
 
 **Treatment of earlier authority:** Runyon supplies educational-contract coverage and rejects an associational defense to exclusion; McDonald protects every race; General Building Contractors addresses intentional discrimination without turning every constitutional permission into a statutory defense.
+
+### Racial consideration in admissions alongside a percentage plan
+
+#### Fisher v. University of Texas at Austin, 570 U.S. 297 (2013) — racial consideration in the remaining admissions pool
+
+**Docket or dockets:** No. 11-345.
+**Decided:** June 24, 2013.
+
+##### How must a university justify considering race in the places left after admissions by high-school rank?
+
+**Holding:** The university must identify an important lawful educational aim, show with evidence how its particular use of race substantially advances that aim in the admissions system as a whole, justify the competitive disadvantage imposed, and answer concrete, practicable alternatives that offer comparable educational value with materially less racial disadvantage. Independent judicial review must test what race contributes in the remaining pool beyond the opportunities supplied by the percentage plan.
+
+**Proposition-level authority:** Stone-Zsela for all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** Good faith or an individualized score cannot establish the required fit by itself. Enrollment totals may fail to capture classroom or experiential diversity. The university need not fix a racial target, change its objective or exhaust every conceivable experiment.
+
+**Treatment of earlier authority:** *Adarand* and *Hopwood* place substantial justification on the government and allow a supported educational aim. *Grutter* sustained individualized consideration on evidence of fit, alternatives and continuing need. *Gratz* requires scrutiny of the competitive effect of the mechanism.
+
+##### Did the Fifth Circuit test UT’s admissions evidence under the correct burden on summary judgment?
+
+**Holding:** Presuming UT’s educational judgment justified its program and requiring Fisher to rebut it misplaced the burden. As the party seeking summary judgment and bearing the burden of substantial justification, UT must establish its entitlement on independent examination of the evidence, with reasonable inferences drawn for Fisher. Evidence about qualitative educational benefits and practicable nonracial alternatives must be assessed against the same educational objective.
+
+**Proposition-level authority:** Stone-Zsela, joined by Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Ginsburg joined the governing standard but would affirm on the evidence. Kagan took no part.
+
+**Operative remedy or transition:** Vacate the Fifth Circuit’s judgment and remand for review of the 2008 policy under Rule 56. Genuine material factual disputes must be adjudicated in the district court. The Court decides neither that the policy failed nor that Fisher is entitled to damages. For the rules applicable to a proved violation, see [individual Title VI relief](../HOLDINGS.md#what-retrospective-relief-may-a-rejected-applicant-obtain-from-a-state-university-under-title-vi).
 
 ### Private adult intimacy and selective criminal punishment
 
@@ -9581,6 +9925,33 @@ For associational standing and ripeness, see [Federal Courts: Justiciability](..
 **Limits and questions not reached:** The organizations sought access to ordinary legislation, not marriage licenses or a particular legal status. The independent First Amendment theories were not pressed on appeal, and the independent bill-of-attainder claim would supply no further relief.
 
 **Treatment of earlier authority:** Shahar v. Bowers governs deliberate sexual-orientation classifications expressed through relationships. Lofton applies intermediate scrutiny in family policy. Equality Foundation extends to statewide foreclosure of ordinary legislation for specific protections. Its independent ordinary-review ground, grounded in Romer v. Evans, measures the justification against the actual breadth of the disability.
+
+### Marital status as a proxy in public-employee health benefits
+
+#### Diaz v. Brewer — withdrawal of public-employee partner coverage
+
+**Docket or dockets:** Ninth Circuit No. 10-16797.
+**Decided:** June 26, 2013.
+
+##### Did the employees show they were likely to prove that Arizona deliberately used marriage to classify their families by sexual orientation?
+
+**Holding:** A State classifies by sexual orientation when it selects a criterion at least in material part to allocate benefits on that basis. Foreseeable unequal effects alone do not establish deliberate use. The sequence of official decisions, how the criterion identifies those excluded, independent reasons for choosing it and the treatment of comparable families supported a finding of likely deliberate use here.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Arizona had covered qualifying partners of either sex. Its legislature referred a marriage restriction to the voters, who adopted it. The legislature then withdrew the existing partner benefit and made marriage the only way to retain coverage. The change saved money on unmarried partners of either sex, but only different-sex couples could regain eligibility by marrying. Arizona also refused to recognize same-sex marriages from elsewhere and defended the resulting preference among families.
+
+##### Did Arizona justify that distinction at the preliminary-injunction stage?
+
+**Holding:** Once deliberate use is shown, the State must establish a substantial relationship between the distinction it drew and an important governmental objective. The employees were likely to prevail. A deficit explained the effort to save money but supplied no reason for permanently closing the route to coverage to these families. The plan already verified dependency, Arizona would not recognize a marriage by these couples, and withdrawing their children's coverage had no demonstrated benefit to other children.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** The Court made no final finding of purpose, adopted no independent ordinary-review ground and did not decide the validity of Arizona’s marriage restrictions.
+
+**Treatment of earlier authority:** *Shahar v. Bowers* supplies the deliberate-proxy inquiry and the State’s burden under intermediate scrutiny. *Romer v. Evans* excludes bare disfavor as a legitimate end. *Citizens for Equal Protection v. Bruning* permits protection of a specific family interest without changing marriage law.
+
+For preliminary protection of the enrolled families and the limits on its reach, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-interim-relief-may-preserve-public-employee-health-coverage-for-the-families-before-the-court).
 
 ### Federal abortion-method prohibition and protection of necessary care
 

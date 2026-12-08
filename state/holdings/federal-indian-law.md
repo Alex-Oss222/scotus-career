@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Federal Indian Law
 
@@ -1212,3 +1212,52 @@ For the prospective order enforcing the federal duty of the officials responsibl
 **Proposition-level authority:** Ginsburg for Stone-Zsela, Scalia, Breyer, Sotomayor, Kagan and herself.
 
 **Treatment of earlier authority:** *Baker v. General Motors Corp.* distinguishes recognition of an adjudicated status from enforcement of another sovereign’s directions concerning how a court conducts its own proceedings.
+
+### Federal parenthood and involuntary termination in a state adoption
+
+#### Adoptive Couple v. Baby Girl, 570 U.S. 637 (2013)
+
+**Docket or dockets:** No. 12-399.
+**Decided:** June 25, 2013.
+
+##### When does an unmarried biological father qualify as a parent under the Indian Child Welfare Act?
+
+**Holding:** For an Indian child, an unmarried biological father who has acknowledged or established paternity is a parent under 25 U.S.C. §1903(9). A State may dispense with his consent to adoption under its own law without displacing his federal status.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined throughout by Stone-Zsela, Scalia, Ginsburg and Kagan.
+
+**Material application:** The child was eligible for Cherokee Nation membership and her father was a member, satisfying §1903(4). He acknowledged paternity in court and DNA testing established it. The state court found that he had neither lived openly with the child or mother while holding himself out as the father for the required six months nor made a fair contribution within his means to support or to pregnancy or birth expenses. Those findings resolved the state consent issue.
+
+##### Did the father voluntarily consent to termination of his parental rights?
+
+**Holding:** Section 1913(a) requires written consent recorded before a judge with jurisdiction. The judge must certify in writing that the terms and consequences were explained in detail and that the parent understood them fully in English or through interpretation into a language the parent understood. Consent before birth or within ten days afterward is invalid. Under §1913(c), a parent may withdraw consent to voluntary termination or adoptive placement for any reason before the applicable final decree and recover the child.
+
+**Proposition-level authority:** Sotomayor for the same five Justices.
+
+**Material application:** Neither the father’s prenatal text nor his disclaimer of opposition signed at service met the statutory safeguards. The state court also found that, even assuming valid consent, his claim for custody withdrew it before the final decree. The mother’s choice of adopters did not make termination voluntary as to him.
+
+##### Which independent federal safeguards bar involuntary termination of this father’s rights?
+
+**Holding:** When an unmarried father acknowledges or establishes paternity and asserts his rights before a final adoption, §1912(d) requires the party seeking termination to prove unsuccessful active efforts to provide remedial services and rehabilitative programs directed at preventing the breakup of the Indian family. The petitioner bears that burden whoever would provide the services. The father’s subsisting relationship can be preserved even without an earlier shared home, physical possession or award of custody.
+
+**Proposition-level authority:** Sotomayor for the same five Justices. The failure under §1912(d) independently bars termination.
+
+**Material application:** Despite earlier nonsupport, the father promptly claimed custody upon learning of the placement. Petitioners conceded the absence of the prescribed efforts. The state court rejected futility on this record, where timely notice could have enabled the Nation to assist.
+
+**Independent alternative holding:** Under §1912(f), termination of this established, timely asserted relationship also requires a finding beyond a reasonable doubt, on evidence including qualified expert testimony, that continued custody by the father is likely to cause the child serious emotional or physical damage. Future care in continuation of the parental relationship qualifies as continued custody even without physical possession or legal custody before the petition.
+
+**Proposition-level authority for alternative holding:** Sotomayor for Stone-Zsela, Scalia, Ginsburg, Kagan and herself. Insufficient proof of likely serious harm independently bars termination.
+
+**Limits and questions not reached:** The child’s distress on leaving her prospective adopters was relevant, and serious damage need not be permanent. But the evidence of that bond and of transition distress did not establish the requisite likelihood of harm from her father’s care. The lesser clear-and-convincing burden of §1912(e) concerns foster placement. The Court leaves open the treatment of parents differently situated from this father, any antecedent state or tribal custody entitlement and the constitutional questions.
+
+**Treatment of earlier authority:** *Mississippi Band of Choctaw Indians v. Holyfield* recognizes a tribal interest independent of either parent’s wishes. Its rule of federal domicile for exclusive tribal jurisdiction stands. Sections 1912(d) and (f) supply the separate requirements for termination in state court.
+
+##### Do adoptive-placement preferences determine the existing petition or the award of parental custody?
+
+**Holding:** Section 1915(a) ranks prospective adoptive placements once a child is legally available for adoption. It supplies no ground to terminate the father’s surviving rights or to award him custody. The federal failures of proof defeat the adoption petition. The state court’s findings of his fitness and the child’s best interests independently support its affirmative award of custody to him.
+
+**Proposition-level authority:** Sotomayor for the same five Justices on both components.
+
+**Limits and questions not reached:** The Court decides no dispute between prospective placements, including whether a preferred applicant must formally apply, when relatives may seek adoption, or whether good cause would justify departure from the preferences.
+
+**Operative remedy or transition:** The South Carolina judgment is affirmed, 5–4 on each component. The adoption petition is denied and the child remains with her father under the state custody judgment.

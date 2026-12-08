@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Administrative Law
 
@@ -825,6 +825,25 @@ Final agency action, cause of action, ripeness and exhaustion are unnecessary to
 - Lincoln v. Vigil, May 24, 1993: preserves the limits of its particular discretionary allocation; it creates no general military or executive immunity.
 - Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952): preserves actual constitutional limits without converting every alleged statutory mistake into a constitutional cause of action.
 
+### Capacity to contest obligations under an agricultural marketing order
+
+#### Horne v. Department of Agriculture, 569 U.S. 513 (2013) — handler capacity
+
+**Docket or dockets:** No. 12-123.
+**Decided:** June 10, 2013.
+
+For [ripeness and the statutory route to review](../HOLDINGS.md#must-a-handler-pay-a-final-assessment-and-sue-for-compensation-before-obtaining-review-of-a-takings-defense), see Federal Courts: Justiciability.
+
+##### In what capacity may a producer who also handles raisins challenge obligations imposed by a marketing order?
+
+**Holding:** The capacity in which the Secretary imposed the reserve obligation and obtained monetary sanctions governs the defense. A handler may challenge a handler obligation as an uncompensated taking even if the handler owns raisins and argues in the alternative that it acted solely as a producer. Under 7 U.S.C. §608c(13)(B), a marketing order may impose no obligation on a producer acting solely in that capacity.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** The Secretary treated the Hornes, who grew and processed raisins, as handlers. Their defense to the assessments therefore arose in review of the handler order.
+
+**Limits and questions not reached:** The Court left open the route available to a producer who actually surrenders raisins and its possible bearing on this defense.
+
 ### Judicial review of a structural challenge to the accounting oversight board
 
 #### Free Enterprise Fund v. Public Company Accounting Oversight Board, 561 U.S. 477 (2010) — pre-enforcement review
@@ -1458,6 +1477,24 @@ For geographic coverage, civil enforcement and review of the permit denial, see 
 
 **Treatment of earlier authority:** *Deaton* distinguishes interpretation of the tributary rule from proof of the physical route. *Auer v. Robbins* requires independent judicial examination under the controlling standard before an agency’s reading of its regulation can govern.
 
+#### Decker v. Northwest Environmental Defense Center, 568 U.S. 597 (2013) — weight of EPA’s interpretation
+
+**Docket or dockets:** Nos. 11-338 and 11-347.
+**Decided:** March 20, 2013.
+**Companion or consolidated matters:** Georgia-Pacific West, Inc. v. Northwest Environmental Defense Center, No. 11-347. Both petitions concern the same Ninth Circuit judgment and were decided together.
+
+##### What weight does EPA’s construction of the former industrial-stormwater regulation receive?
+
+**Holding:** The Court independently construed the former rule. EPA’s consistent distinction between an industrial facility and an ordinary logging road supported that reading by its persuasive force. A controlling agency interpretation requires genuine uncertainty after ordinary construction, actual delegation, an authoritative agency position, consistency with the regulation, statute and binding precedent, and a fair, considered and adequately explained judgment that creates no unfair surprise.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Sotomayor and Kagan. Scalia joined Part I only. Breyer took no part.
+
+**Limits and questions not reached:** Neither the Government’s litigation submission nor the later prospective amendment independently determines the former rule’s meaning. Kennedy alone advanced a separate agency-construction ground.
+
+**Treatment of earlier authority:** Auer requires a court to establish each condition before giving an interpretation controlling weight. Under Skidmore, an interpretation’s reasoning, thoroughness and consistency determine its persuasive force. Christopher requires attention to regulatory text, established practice and fair warning.
+
+For the other questions in this decision, see [citizen-suit jurisdiction](../HOLDINGS.md#may-a-district-court-decide-a-citizen-suit-that-turns-on-the-meaning-of-an-existing-discharge-requirement), [continuing controversy](../HOLDINGS.md#does-a-prospective-amendment-moot-a-citizen-suit-seeking-repair-of-injuries-from-past-discharges), and [former industrial-stormwater rule](../HOLDINGS.md#did-runoff-channeled-from-two-ordinary-forest-haul-roads-require-industrial-stormwater-permits-under-the-former-rule).
+
 ### Agency interpretations first advanced in overtime litigation
 
 #### Christopher v. SmithKline Beecham Corp., 567 U.S. 142 (2012) — interpretive weight
@@ -1783,6 +1820,39 @@ The circuit decisions Albright, Doe v. FBI, Nagel and Clarkson inform the distin
 - Guernsey preserves lawful accounting allocation without permission to contradict a binding regulation.
 - Chenery preserves review on the agency's actual rationale.
 - Allentown requires use of the actual announced standard and the whole record; no substituted base-year cost standard is approved.
+
+### Time limits for Medicare provider reimbursement appeals
+
+#### Sebelius v. Auburn Regional Medical Center, 568 U.S. 145 (2013)
+
+**Docket or dockets:** No. 11-1231.
+**Decided:** January 22, 2013.
+
+##### Is the 180-day Medicare provider appeal period jurisdictional?
+
+**Holding:** The 180 days in 42 U.S.C. §1395oo(a)(3) govern when a provider must request a Board hearing after notice of the intermediary’s final reimbursement determination. Congress gave no clear indication that late filing deprives the Provider Reimbursement Review Board of adjudicatory power.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** *Reed Elsevier v. Muchnick* distinguishes a procedural filing condition from a jurisdictional limit. *Bowles v. Russell* concerns the statutory time for appeal between federal courts. Its historical treatment does not govern this internal agency appeal.
+
+##### May the Secretary limit extensions for good cause to three years?
+
+**Holding:** The Secretary validly allowed the Board to extend the ordinary filing period only upon proof of good cause and only through three years after the intermediary mailed notice. Under 42 C.F.R. §405.1841(b) (2007), the three-year limit binds the Board even though the statutory period is nonjurisdictional. Filing within three years alone does not establish good cause.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion of the Court.
+
+##### May the Board invoke general equitable tolling after the regulatory outer limit in these provider appeals?
+
+**Holding:** The Board has no residual equitable power to extend the period beyond three years for these institutional providers under the governing regulation. The Secretary had already provided a bounded good-cause exception for participants in annual reimbursement settlements. Nondisclosure of a calculation error did not show that the agency prevented a diligent protective filing.
+
+**Proposition-level authority:** Ginsburg’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The regulation governing these reimbursement years controls. The Court did not adjudicate the hospitals’ independent federal-question and mandamus grounds.
+
+**Operative remedy or transition:** The Court reversed and remanded for the D.C. Circuit to consider those remaining grounds. The Board properly rejected as untimely the 2006 hearing requests concerning the 1987–1994 settlements.
+
+**Treatment of earlier authority:** *Irwin*’s rebuttable tolling presumption for civil suits against the Government supplies no additional extension in these administrative provider appeals.
 
 ### APA review of Forest Service sale authorizations under the MBTA
 
@@ -2725,6 +2795,39 @@ See Civil Rights on [equal protection in survivor-benefit eligibility](../HOLDIN
 **Proposition-level authority:** Thomas’s opinion, unanimous.
 
 **Operative remedy or transition:** Affirm the judgment limiting recovery and release the lien above $35,581.47 so the protected funds can be distributed. Any adjustment of money already withheld depends on the relief available against the parties.
+
+### Medicaid recovery from an unallocated tort settlement
+
+#### Wos v. E. M. A., 568 U.S. 627 (2013)
+
+**Docket or dockets:** No. 12-98.
+**Decided:** March 20, 2013.
+
+##### May a State conclusively assign up to one third of a mixed tort settlement to Medicaid reimbursement?
+
+**Holding:** Federal Medicaid law limits reimbursement to the part of the settlement that pays for medical care, up to the State’s eligible outlay. It preempts N.C. Gen. Stat. §108A-57 insofar as a conclusive one-third allocation lets the State take compensation for other losses, even when a settlement does not allocate damages.
+
+**Proposition-level authority:** Kagan’s opinion, joined on preemption and allocation by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor (six).
+
+**Material application:** Sections 1396a(a)(25) and 1396k require pursuit of qualifying third-party payments when expected receipts exceed collection costs. The State must account for the federal share and give the recipient the excess. Sections 1396a(a)(18) and 1396p(a)(1) protect the recipient’s compensation for other injuries against a lien for correctly paid benefits. Full medical bills cannot by themselves establish the medical share of a discounted compromise.
+
+**Treatment of earlier authority:** Ahlborn’s division between assigned medical payments and the beneficiary’s other damages applies whether the parties stipulate to the amount or leave it disputed.
+
+##### How must a State determine its medical share when the parties dispute the allocation?
+
+**Holding:** An allocation binds the parties when the State agrees to it or an impartial decisionmaker determines it after hearing both sides. Otherwise, the State and beneficiary must each have an effective opportunity to establish the medical share. The State may negotiate, intervene, contest a collusive allocation or apply a provisional presumption open to genuine rebuttal. Federal law does not require a separate trial in every case.
+
+**Proposition-level authority:** Kagan, Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor (six).
+
+**Operative remedy or transition:** Affirm the Fourth Circuit’s order vacating summary judgment. Keep the disputed proceeds available for agreement or impartial allocation, pay the established medical share up to the eligible outlay, and release the remaining escrow for the child.
+
+##### Did the informal federal Medicaid guidance authorize North Carolina’s formula?
+
+**Holding:** Neither CMS’s 2006 memorandum nor its regional official’s 2009 answer carried the force of law. The Administrator persuasively distinguished state discretion to choose an allocation method and obtain first payment within the medical share from authority to reach other settlement proceeds.
+
+**Proposition-level authority:** Kagan, Kennedy, Ginsburg, Breyer and Sotomayor (five). Stone-Zsela joined the preemption and allocation holdings only.
+
+**Material application:** The memorandum allowed procedural choice. The regional official endorsed North Carolina’s formula, but the Administrator rejected that answer after consulting the Secretary.
 
 ### Pending grievances and review of prior federal employee discipline
 
@@ -3859,6 +3962,32 @@ For this decision’s other questions, see [When concrete prospective clinic cos
 **Limits and questions not reached:** No forbearance finding is made. The challengers' separate objection that the Commission inadequately explained its different treatment of cable and telephone-company DSL is not decided. Potential Title I ancillary authority does not automatically supply every common-carrier obligation for a service classified outside telecommunications service.
 
 **Treatment of earlier authority:** MCI is applied: a power to modify statutory requirements does not permit removing a covered service from the statutory category. Iowa Utilities Board's national implementing authority is preserved within the statutory category. Smiley's protection of adequately explained change within lawful authority is unaffected.
+
+### Judicial review of agency authority and federal timing rules for wireless siting
+
+#### City of Arlington v. Federal Communications Commission, 569 U.S. 290 (2013)
+
+**Docket or dockets:** Nos. 11-1545 and 11-1547.
+**Decided:** May 20, 2013.
+**Companion or consolidated matters:** Cable, Telecommunications, and Technology Committee of the New Orleans City Council v. Federal Communications Commission, No. 11-1547, presented the same limited question concerning the FCC’s declaratory ruling.
+
+##### Who determines the boundaries of an agency’s delegation and the means authorized to bind others?
+
+**Holding:** The reviewing court independently identifies the particular choice Congress assigned to the agency, its statutory bounds, and whether Congress authorized the means the agency used to give its decision legal force. The agency’s account of the boundary has the persuasive weight its reasoning earns. A reasonable choice within a delegation governs when made by authorized means. Ambiguity about the boundary cannot itself delegate the power to set it.
+
+**Proposition-level authority:** Eight Justices adopted Part I of Kagan’s opinion. She was joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor. Scalia agreed only that calling an issue jurisdictional does not resolve it.
+
+**Treatment of earlier authority:** *Mead* requires authority to act with the force of law. *Brand X* requires an independent judicial determination of the particular choice delegated and its bounds. *Chevron* gives an agency latitude over reasonable choices within that delegation.
+
+##### May the FCC set rebuttable time periods for local action on wireless siting applications?
+
+**Holding:** Under 47 U.S.C. §201(b), the FCC may implement §332(c)(7)(B)(ii)’s federal reasonable-time duty through a nationwide declaratory ruling. After 90 days for collocation at an existing site or 150 days for other applications, an aggrieved applicant may bring an expedited action within 30 days under §332(c)(7)(B)(v). The locality may explain why it reasonably needed more time. The court decides whether the particular delay was unreasonable. Expiration neither grants the permit nor establishes a violation conclusively.
+
+**Proposition-level authority:** Part II of Kagan’s opinion, joined by Stone-Zsela, Scalia, Ginsburg, Breyer and Sotomayor. Both judgments affirmed, 6–3.
+
+**Limits and questions not reached:** The federal timing rule leaves the siting decision with local authorities. The grant did not place the lengths of the periods independently in issue or encompass any particular permit. The judicial remedy for delay and the specific FCC remedy for radio-frequency-emissions disputes allocate enforcement without withdrawing the FCC’s authority over the federal timing standard.
+
+**Treatment of earlier authority:** *AT&T v. Iowa Utilities Board* recognizes the reach of §201(b) over federal statutory duties while preserving decisions assigned elsewhere. *City of Rancho Palos Verdes v. Abrams* identifies the expedited judicial remedy for an aggrieved applicant.
 
 ### Treasury rulemaking after a binding construction of the tax statute
 

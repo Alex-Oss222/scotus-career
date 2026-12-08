@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Election Law
 
@@ -658,6 +658,41 @@ See also [pleading and amending the voting claim](../HOLDINGS.md#what-allegation
 
 **Operative remedy or transition:** Affirm the permanent injunction, existing implementation remand and retained appellate jurisdiction. Implementation must impose no burden unauthorized by the Act impairing retained state-election administration and must respect federalism. No original ten-day plan deadline is restarted; no new plan, process, severance or compliance finding is ordered. Reserved coalition claims and dismissals without prejudice of the FEC and chair remain as entered; appellate costs remain denied to every party.
 
+### Documentary proof of citizenship and the Federal Form
+
+#### Arizona v. Inter Tribal Council of Arizona, Inc., 570 U.S. 1 (2013)
+
+**Docket or dockets:** No. 12-71.
+**Decided:** June 17, 2013.
+
+##### Does a special presumption protect a state congressional-election procedure against displacement under the Elections Clause?
+
+**Holding:** When Congress exercises its express Article I, §4 power to make or alter the procedures for congressional elections, its rule replaces a conflicting state procedure to the extent of the conflict. Construction proceeds without a special presumption favoring the state procedure.
+
+**Proposition-level authority:** Kagan’s opinion for Stone-Zsela, Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Kennedy withheld assent from the presumption discussion.
+
+**Treatment of earlier authority:** Ex parte Siebold fixes displacement at the point of inconsistency, and Smiley v. Holm includes registration within the mechanics of elections.
+
+##### May Arizona reject a completed Federal Form solely because the voter omitted separate documentary proof of citizenship?
+
+**Holding:** The National Voter Registration Act requires States to accept as sufficient to apply for federal registration the completed Federal Form, including its signed eligibility attestation under penalty of perjury. A State cannot insist on an additional document the form does not require or treat its absence alone as evidence of ineligibility.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, including Kennedy. Thomas dissented.
+
+**Limits and questions not reached:** Article I, §2 and the Seventeenth Amendment retain the qualifications for electors of the most numerous house of the state legislature. Arizona may require citizenship, check independent evidence and reject an independently established ineligible applicant under applicable procedures. Arizona may administer its own separate form. The judgment concerns neither state-only registration nor polling-place identification.
+
+**Operative remedy or transition:** The Ninth Circuit’s order protecting eligible applicants using the Federal Form in federal elections is affirmed.
+
+**Treatment of earlier authority:** Voting Rights Coalition v. Wilson sustains federal registration procedures while preserving state qualifications. Its presidential-election rationale is separate. Purcell addressed interim relief and preclearance and left this statutory challenge open.
+
+##### How may a State seek additional eligibility information on the Federal Form?
+
+**Holding:** A State may present evidence to the Election Assistance Commission that state-specific instructions are necessary to assess eligibility and obtain Administrative Procedure Act review of an adverse final decision on the administrative record. The Act forbids notarization or other formal authentication.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, including Kennedy. Thomas dissented.
+
+**Limits and questions not reached:** The Court decides no future request for changed instructions or challenge to the Commission’s decision.
+
 ### Private enforcement of federal voter-registration matching
 
 #### Brunner v. Ohio Republican Party, 555 U.S. 5 (2008)
@@ -999,6 +1034,27 @@ If the showing fails, the court must deny bailout on its findings. If it succeed
 
 **Treatment of earlier authority:** *Sheffield* distinguishes subdivisions subject to §5 from those independently designable under §4(b). *City of Rome*’s separate-designation requirement for bailout rested on statutory language Congress changed in 1982. *Lopez v. Monterey County* preserves the distinction between compliance under an existing designation and an affirmative suit for release.
 
+### Continued geographic coverage under the 2006 Voting Rights Act renewal
+
+#### Shelby County v. Holder, 570 U.S. 529 (2013) — continued coverage under the 2006 renewal
+
+**Docket or dockets:** No. 12-96.
+**Decided:** June 25, 2013.
+
+##### Could Congress retain the existing coverage formula for the 2006 renewal?
+
+**Holding:** Congress could retain Voting Rights Act §4(b)’s coverage formula when it renewed §5 preclearance for 25 years in 2006. Contemporary evidence of recurring official interference in the covered areas, the inadequacy of suits brought after a change takes effect, the finite renewal term and the opportunity for release together justify continuing coverage under the Fifteenth Amendment.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan.
+
+**Material application:** Section 4(b) pairs a test or device in force on November 1 of 1964, 1968 or 1972 with registration on that date, or turnout in that November’s presidential election, below half the voting-age population. The first two measures use residents and the third citizens. Those historical measures alone would not support renewal. Federal objections, withdrawals of proposed changes and successful voting litigation together showed continuing interference, including changes to election methods or districts that improved turnout would not reveal. An isolated objection or private racially polarized voting alone does not establish official intent.
+
+**Operative remedy or transition:** The Court affirms judgment for the Attorney General, 5–4, and denies the County a declaration or injunction. Covered jurisdictions must obtain judicial or administrative clearance before enforcing covered changes unless released under §4(a). Judicial coverage elsewhere under §3(c) requires its own statutory showing.
+
+**Treatment of earlier authority:** *Northwest Austin*’s broad eligibility for statutory release remains in force. The Court resolves the reserved Fifteenth Amendment question on the record of the 2006 renewal.
+
+For the governing renewal standard, see [Constitutional Structure](../HOLDINGS.md#what-must-justify-renewal-of-geographically-selective-voting-preclearance). For standing, see [Federal Courts: Justiciability](../HOLDINGS.md#does-a-countys-own-preclearance-obligation-give-it-standing-to-challenge-the-coverage-formula).
+
 ### Districting consent decrees and preserved claims
 
 #### Lawyer v. Department of Justice
@@ -1190,11 +1246,58 @@ Related questions in Libertarian Party of Illinois v. Rednour, 1998-09-21, docke
 
 **Proposition-level authority:** Part III of Stevens's Opinion of the Court, joined by O'Connor, Souter, Ginsburg and Breyer; five direct votes.
 
+**Current-force modification:** *Real Truth About Abortion* resolves the facial notice question. Section 100.22(b) gives adequate notice when a communication as a whole, with only limited reference to outside events, unmistakably urges election or defeat of a clearly identified candidate and admits no reasonable nonelectoral reading. A particular application remains subject to challenge.
+
 **Material application:** The Court removes the statutory premise of the judgment below, not the separate questions that premise made unnecessary to decide. A statutory construction alone cannot establish constitutional clarity in every application. No injunction against an otherwise unsupported enforcement threat, replacement rule, or judicial supervision of rulemaking follows. Day v. Holahan and MCFL require attention to an organization's actual political resources and financing; the acceptance of some corporate contributions does not establish MRLC's ultimate category, and no such determination is needed here. Lawful contribution enforcement and the Attorney General's dismissal remain separate. The remand permits the unresolved claims to be adjudicated without treating today's decision as a directive to prosecute.
 
 **Treatment of earlier authority:** Day and MCFL retain their fact-dependent nonprofit protection. Austin v. Michigan Chamber of Commerce remains within its surviving corporate-treasury scope; nothing here approves every corporate restriction.
 
+**Later-authority backlinks:** [Real Truth About Abortion, Inc. v. FEC, March 21, 2013](../HOLDINGS.md#does-the-fecs-express-advocacy-rule-provide-adequate-notice-on-its-face) — facial validity under the limiting construction.
+
 Related questions in Federal Election Commission v. Maine Right to Life Committee, Inc., 1998-09-14, dockets 96-1818, appear under Federal Courts — Pre-enforcement campaign-finance review and optional advisory opinions.
+
+### Express advocacy, political-committee status and disclosure of independent campaign financing
+
+#### Real Truth About Abortion, Inc. v. Federal Election Commission — electoral advocacy and disclosure
+
+**Docket or dockets:** Fourth Circuit No. 11-1760.
+**Decided:** March 21, 2013.
+
+##### Does the FEC’s express-advocacy rule provide adequate notice on its face?
+
+**Holding:** Under 11 C.F.R. §100.22(b), the whole communication, considered with only limited reference to outside events, must contain an unmistakable, unambiguous electoral portion admitting only one meaning. Reasonable listeners must agree that it urges the election or defeat of a clearly identified candidate rather than some other action. On that construction, the rule is authorized by statute and gives constitutionally adequate notice.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** A reasonable appeal to contact an officeholder about legislation defeats coverage. Timing can clarify an actual reference. Identity, intent and likely electoral effect cannot supply an appeal to vote. The grant excluded application to the two proposed advertisements.
+
+**Treatment of earlier authority:** Maine Right to Life Committee established the regulation’s restrictive statutory construction. The Court resolves its reservation about facial constitutional notice. Buckley preserves the distinction between electoral advocacy and independent issue expression.
+
+##### May the FEC determine an independent association’s major purpose case by case?
+
+**Holding:** Under 2 U.S.C. §431(4)(A), qualifying contributions must exceed $1,000 in a calendar year or qualifying expenditures must independently exceed $1,000 in a calendar year. For an association’s own independent advocacy, the FEC may then compare its documented electoral spending, solicitations, public commitments, filings and activities over time with its other work to determine whether nominating or electing federal candidates is its major purpose. That method gives fair notice.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for all eight participating Justices. Kagan took no part.
+
+**Material application:** The statutory transaction definitions and exclusions apply first. Section 431(9)(B)(iii) generally excludes a principally nonelectoral organization’s communications to members, stockholders, or executive or administrative personnel, while separately requiring reports for more than $2,000 per election in direct costs of express-advocacy communications, except communications primarily about other subjects. That reporting threshold is distinct from the annual committee thresholds.
+
+**Limits and questions not reached:** Neither mentioning candidates nor policy criticism, shared views with an affiliate or an unrestricted donation by itself establishes electoral purpose or earmarking. An organization’s description of itself cannot override its actual electoral program. Direct or conduit financing of candidates remains separately regulable even for a lobbying association.
+
+**Treatment of earlier authority:** Buckley and North Carolina Right to Life v. Bartlett protect ordinary issue organizations from comprehensive committee duties based on incidental electoral influence. Akins requires attention to actual transactions, membership exclusions and candidate financing.
+
+##### What limits govern disclosure of the sources of independent candidate advocacy?
+
+**Holding:** A registration or reporting duty must substantially relate to a sufficiently important governmental interest. The electorate’s interest in who funds candidate advocacy supports objective and impartial disclosure of that financing. A person facing a reasonable probability of threats, harassment or reprisals may seek tailored protection.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for all eight participating Justices. Kagan took no part.
+
+**Limits and questions not reached:** The decision does not subject general support of an ordinary issue association to automatic disclosure. Notice and burdens imposed on particular speakers and donors remain open to challenge.
+
+**Operative remedy or transition:** Affirm summary judgment for the federal defendants on both facial challenges and deny the requested declaration and injunction.
+
+**Treatment of earlier authority:** Keating sustained source disclosure for a dedicated, continuing electoral association. National Organization for Marriage v. McKee sustained Maine’s distinct threshold and reporting tied to electoral transactions and their funders. Its statutory threshold does not govern federal coverage.
+
+See also [pre-enforcement review](../HOLDINGS.md#may-the-association-challenge-the-fecs-operative-standards-before-it-incurs-a-penalty).
 
 ### Corporate gifts, paid identification and distinct contribution limits
 
@@ -2133,11 +2236,54 @@ For standing to challenge the requirements before enforcement, see [the justicia
 
 **Proposition-level authority:** Scalia for all nine Justices.
 
+**Current-force modification:** The June 13, 2013 McKee decision extends purpose-limited disclosure to the separate referendum law reserved here. Its $5,000 registration and $100 itemization thresholds govern ballot campaigns. The candidate-reporting thresholds and electoral-purpose limits in this holding continue to govern candidate advocacy.
+
 **Limits and questions not reached:** A person may seek narrower protection on concrete evidence of likely threats, harassment, reprisals or disproportionate burden. The independent-expenditure reports, on-message identification, separate ballot-question rules and unsealing order lay outside the grant. A regulation shortening filing deadlines was outside the appeal below.
 
 **Operative remedy or transition:** The First Circuit’s judgment was affirmed within the grant. The district court must enter judgment for the officials on vagueness under the limiting construction. The severance based on vagueness does not stand.
 
 **Treatment of earlier authority:** *Keating v. FEC* requires justification for the distinct accounting and reporting burdens. *Citizens United v. FEC* permits justified disclosure of independent electoral financing. *Doe v. Reed* preserves protection against a particular demonstrated risk. *McIntyre v. Ohio Elections Commission* concerned identification on an individual’s anonymous leaflets, a different demand from an accounting of electoral transactions.
+
+**Later-authority backlinks:** [National Organization for Marriage v. McKee, June 13, 2013](../HOLDINGS.md#when-may-maine-impose-referendum-registration-recordkeeping-and-itemized-reporting-on-a-multipurpose-organization) — disclosure under Maine’s distinct ballot-question law.
+
+### Registration and purpose-limited disclosure for Maine ballot campaigns
+
+#### National Organization for Marriage v. McKee, 669 F.3d 34 (judgment below) — referendum financing
+
+**Docket or dockets:** No. 11-1196.
+**Decided:** June 13, 2013.
+
+##### When may Maine impose referendum registration, recordkeeping and itemized reporting on a multipurpose organization?
+
+**Holding:** Under Me. Rev. Stat. tit. 21-A, §1056-B, Maine may require an organization, whatever its principal purpose, to register within seven days after its covered ballot-campaign receipts exceed $5,000 in the aggregate or its covered expenditures exceed $5,000 in the aggregate. Contributions to a political action committee do not count toward the expenditure trigger. A covered group must itemize campaign contributions from one source or expenditures to one payee aggregating more than $100 in an election.
+
+**Proposition-level authority:** Roberts for a unanimous Court.
+
+**Material application:** Voters’ interest in knowing who financed efforts to influence their own referendum vote bears the required substantial relation to these burdens, even for an organization principally engaged in other work. Maine may require registration identifying the treasurer, principal officers, primary fundraisers and decision makers, periodic reports of campaign transactions and four years of supporting records. The group may retain its organization, treasury and freedom to spend.
+
+**Limits and questions not reached:** Registration and itemization have different thresholds. Neither is a constitutional minimum for all disclosure statutes.
+
+**Treatment of earlier authority:** The March 21, 2012 *McKee* decision concerned candidate financing and reserved the distinct referendum law. Its electoral-purpose limitation applies here under the referendum thresholds. *Citizens United* recognizes the informational value of external reports on electoral spending. *McIntyre* concerns identification on an individual leaflet. *Real Truth* addressed federal committee status and *Barland* a contribution ceiling.
+
+##### Which receipts or treasury funds must a Maine ballot-question group trace to the campaign?
+
+**Holding:** The group must report a donor’s campaign designation, money solicited by an appeal that reasonably tells contributors the funds will specifically support ballot advocacy, a gift whose circumstances and connection to the group’s campaign conduct give the recipient reasonable grounds to understand its electoral purpose, and the group’s own treasury funds transferred or applied to campaign work.
+
+**Proposition-level authority:** Roberts for a unanimous Court.
+
+**Limits and questions not reached:** The solicitation inquiry asks what a reasonable contributor would understand. The circumstances inquiry asks what the recipient could reasonably understand about that gift. No written earmark is necessary. Membership, general support, a passing mention of a measure or the recipient’s other campaign work alone cannot supply the required link.
+
+**Treatment of earlier authority:** *Keating* permitted tracing a common fund dedicated to elections. For mixed-purpose organizations Maine may trace receipts connected to ballot advocacy.
+
+##### What relief is available for a concrete burden of ballot-finance disclosure?
+
+**Holding:** A reasonable probability of threats, harassment or reprisals from identification, or another concrete burden disproportionate to the remaining informational benefit, calls for relief limited to the affected people and information. Evidence from similarly situated people may suffice. A court may redact information when effective and may hear a specific classification or a claim of selective or retaliatory enforcement on its facts.
+
+**Proposition-level authority:** Roberts for a unanimous Court.
+
+**Material application:** The two groups’ direct referendum appeals gave fair notice of coverage. Neither identified an uncertain receipt, a concrete disclosure risk or discriminatory enforcement. Maine may enforce the law as construed. Judgment for Maine stands on both groups’ facial and as-applied claims, including vagueness and overbreadth.
+
+**Treatment of earlier authority:** *Doe v. Reed* extends protection against demonstrated reprisals or a concrete disproportionate burden to these financial reports without requiring a personal threat to every donor.
 
 ### Political-committee duties of a continuing independent-expenditure association
 
@@ -3215,6 +3361,59 @@ Neither proposed account of the older provision's full operation commands a majo
 
 **Treatment of earlier authority:** *League of United Latin American Citizens v. Perry* requires evidence of local loss of opportunity. *Valdespino* and *Bartlett v. Strickland* preserve the single-group crossover route, while *Growe* requires proof of actual voting behavior and leaves distinct-group aggregation open. *Purcell v. Gonzalez* requires attention to the lawful relief election officials can implement in time.
 
+### Preclearance of districts with multigroup electoral coalitions
+
+#### Texas v. United States — preclearance of the 2011 redistricting plans
+
+**Docket or dockets:** D.D.C. No. 11-1303 and Supreme Court No. 12-496.
+**Decided:** June 25, 2013.
+
+##### Does preclearance protect the established ability of two minority groups and crossover voters to elect together?
+
+**Holding:** Under amended Voting Rights Act §5, a covered jurisdiction must prove by a preponderance that its proposed plan preserves protected voters’ practical ability to elect candidates of choice against the lawful benchmark. That comparison counts a district where two minority groups share a preference and, with dependable crossover support, can elect the candidate even though neither group could do so alone.
+
+**Proposition-level authority:** Kagan’s opinion of the Court, unanimous on the effect standard.
+
+**Material application:** Courts examine cohesion, turnout and returns across representative elections. Demographics, occasional crossover, influence without electoral ability or a nominal opportunity elsewhere cannot alone replace demonstrated electoral ability. The Court reviews the legal standard independently and performance findings for clear error.
+
+**Treatment of earlier authority:** *Beer v. United States* supplies the benchmark comparison. *Georgia v. Ashcroft* protects effective electoral choice. *Purcell v. Gonzalez* and *Arizona v. Gonzalez* recognize that dependable support across groups can establish the ability to elect. *Bartlett v. Strickland* concerns the creation of a district under §2 and supplies no numerical threshold for preserving existing ability under §5.
+
+##### How must a court distinguish a finding of racial purpose from failure to disprove it?
+
+**Holding:** Under §5(c), the State separately bears the burden of proving by a preponderance that it lacked a prohibited racial purpose, including a purpose to perpetuate existing racial dilution. To find actual discriminatory purpose, the court must find that race was a substantial or motivating factor in the decision, after weighing any plausible partisan explanation. Political and racial motives can coexist. Mere awareness of racial consequences or evidence equally consistent with either explanation cannot alone establish actual racial purpose. If the evidence is in balance after weighing the competing explanations, the court must deny clearance because the State has failed to carry its burden. Intervenors need not establish that the plan was adopted with discriminatory intent.
+
+**Proposition-level authority:** Kagan’s opinion of the Court, unanimous on the purpose standard. Legal questions receive independent review and motive findings receive clear-error review.
+
+**Treatment of earlier authority:** The 1997 *Bossier Parish* decision distinguishes §2 liability from §5 clearance while allowing dilution evidence to bear on purpose. The 2000 decision reaches intentional dilution beyond intended retrogression. *Purcell* applies the amended purpose and effect rules independently. *Arlington Heights* permits proof from circumstances that race actually contributed to the decision.
+
+##### Which independent defects defeat preclearance of the 2011 congressional plan?
+
+**Holding:** The district court properly counted the established multigroup coalition when it compared actual electoral performance. Its finding that the Texas congressional plan reduced protected voters’ ability to elect was sufficient by itself to deny clearance.
+
+**Proposition-level authority:** Kagan’s opinion of the Court, unanimous.
+
+**Independent alternative holding:** Texas also failed to establish the absence of a prohibited purpose. The different treatment of minority incumbents, including removal of their offices and major economic centers from their districts, supplied evidence beyond racial and partisan correlation. The State’s evidence of political advantage did not make the district court’s finding clearly erroneous.
+
+**Proposition-level authority for alternative holding:** Kagan’s opinion of the Court, unanimous. Each ground independently sustains affirmance of the congressional denial.
+
+##### Did the change in State House District 117 diminish electoral ability?
+
+**Holding:** Replacing higher-turnout Hispanic precincts with lower-turnout Hispanic precincts in House District 117 supported the finding of a loss of practical ability to elect. A population count could not capture that turnout difference. Texas failed to prove the absence of retrogression and the State House denial is affirmed on effect.
+
+**Proposition-level authority:** Kagan’s opinion of the Court, unanimous.
+
+##### What findings were necessary to review denial of preclearance for State Senate District 10?
+
+**Holding:** When a finding about one district’s purpose is the sole basis for denying clearance, the trial court must address a plausible political explanation specific to that district and say whether the State proved the absence of a prohibited purpose. An affirmative finding of racial motive requires findings explaining how race actually influenced the choice. If the court remains unpersuaded after weighing the evidence, it must deny clearance on the State’s burden. Findings on another plan cannot supply the missing determination.
+
+**Proposition-level authority:** Kagan’s Senate ruling, joined by Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** The panel’s findings did not explain how it weighed evidence about the configuration of District 10, access to draft maps and departures from normal procedures against the opportunity to defeat its incumbent. The Court could not determine whether the panel found actual racial motivation or a failure to prove its absence.
+
+**Operative remedy or transition:** Only the Senate denial is vacated, 5–4. The three-judge court must weigh the competing explanations for District 10 and decide the Senate request anew. None of the three 2011 plans was cleared. Interim orders retain their own terms and the proposed replacements were outside the appeal.
+
+For the ruling on the motion to dismiss, see [Federal Courts: Justiciability](../HOLDINGS.md#does-legislative-passage-of-replacement-maps-moot-a-pending-claim-for-clearance-of-earlier-plans).
+
 ### District residence of candidate-petition witnesses
 
 #### Lerman v. Board of Elections in the City of New York, reviewing 232 F.3d 135
@@ -4181,6 +4380,25 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 
 **Operative remedy or transition:** Only Western’s claim returns for findings. If Montana fails to establish either material commercial financing or practical access to the permitted fund for the proposed expenditure, the court must enjoin enforcement against it.
 
+### Aggregate contribution ceilings and independent-expenditure committees
+
+#### Wisconsin Right to Life State PAC v. Barland — contributions to an independent-expenditure committee
+
+**Docket or dockets:** Seventh Circuit No. 11-2623.
+**Decided:** February 19, 2013.
+
+##### May Wisconsin count a donor’s voluntary personal gifts for independent collective advocacy toward its aggregate contribution ceiling?
+
+**Holding:** Wisconsin may not apply its $10,000 calendar-year aggregate ceiling to an individual’s voluntary gift to this PAC’s segregated, exclusively independent spending fund without showing that counting the gift is closely drawn to a sufficiently important interest in preventing corruption or its appearance. Circumvention may justify regulation before a completed exchange, but the State must show a genuine route to candidate support. Other contributions that bring a donor to the ceiling do not establish that route.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** The Kohlers’ intended gifts neither reached candidates nor financed candidate-directed spending or obligations. A tacit arrangement can establish coordination, but the possibility of one did not justify counting all receipts of the PAC.
+
+**Limits and questions not reached:** The protected gifts must come from the individuals’ own resources and be accounted for and used independently. The holding leaves intact lawful attribution, disclosure, segregation, earmarking and coordination rules. Institutional treasury transfers, reimbursements, compelled gifts, candidate earmarks and coordinated payments fall outside the ruling.
+
+**Treatment of earlier authority:** *Buckley v. Valeo* and *Day v. Holahan* require a closely fitted justification for limiting contributions for collective advocacy. *Colorado Republican* distinguishes independent expression from candidate-directed activity. *Citizens United* and *American Tradition Partnership* preserve justified separation of commercial funds when voluntary political channels remain available. *Preston v. Leake* concerns direct candidate contributions. For the plaintiff-specific permanent injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whom-must-the-injunction-protect-when-wisconsins-aggregate-contribution-ceiling-injures-the-recipient-pac).
+
 ### Treasury financing of legislative appeals during an election
 
 #### Federal Election Commission v. Wisconsin Right to Life, Inc., and McCain v. Wisconsin Right to Life, Inc., 551 U.S. 449 (2007) — financing of legislative broadcasts
@@ -4515,6 +4733,39 @@ See also [personal standing after a challenged legislative district assignment (
 **Limits and questions not reached:** The voters need not show predominant intent, complete exclusion, a prescribed vote share or a statewide alternative map. The county split, the prior vote margin and the timing of the new lines establish no injury by themselves. Population and state constitutional rulings were undisturbed. There was no judgment on a separate Voting Rights Act claim.
 
 **Treatment of earlier authority:** *Vieth v. Jubelirer* supplies the elements and burdens. *Martinez v. Bush* distinguishes local political capacity from a statutory minority-opportunity claim. *Duckworth* requires a feasible lawful comparator, and *League of United Latin American Citizens v. Perry* permits use of a judicial map on evidence of lawful operation, without a presumption in its favor.
+
+### Partisan equal protection in the Illinois congressional plan
+
+#### Committee for a Fair and Balanced Map v. Illinois State Board of Elections — proof of partisan impairment
+
+**Docket or dockets:** N.D. Ill. No. 1:11-cv-5065, on direct appeal.
+**Decided:** April 30, 2013.
+
+See also [statutory tribunal and direct review (Federal Courts)](../HOLDINGS.md#which-court-hears-the-substantial-illinois-apportionment-challenge-and-when-does-direct-review-lie), [the individual voter’s claim (Federal Courts: Justiciability)](../HOLDINGS.md#which-voters-have-standing-to-contest-partisan-district-assignments-in-illinois), [relief for proved districting injury (Federal Courts: Immunities and Remedies)](../HOLDINGS.md#who-must-supply-a-timely-remedy-if-the-illinois-voters-establish-unlawful-partisan-impairment).
+
+##### What impairment must the Illinois voters prove, and what do the statewide measures establish?
+
+**Holding:** By a preponderance of the evidence, the voter must establish an existing or demonstrably attainable capacity, alone or in lawful coalition, to organize, participate, nominate or elect under ordinary conditions, a concrete material impairment of that capacity, a substantial purpose to disadvantage voters for their political affiliation or activity, and a material contribution by the challenged lines to the impairment. Other motives may coexist. Neither a statewide forecast nor a change in constituency alone demonstrates lost capacity. A district can remain competitive despite a material impairment.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** The findings of political predominance in Districts 11, 13 and 17, incumbent placement and constituent transfers bore on purpose. The proposed ten-percent increase in Democratic-favoring districts and ten-percent advantage in incumbent constituent retention, with a district contributing to both measures, could inform purpose or effect. The court’s rejection of those cutoffs, baseline or presidential-vote proxy did not resolve the supported voter-specific claim.
+
+**Treatment of earlier authority:** Vieth supplies the four elements. Martinez distinguishes use of the wrong legal measure after trial from a judgment independently sustained by a conceded failure of proof.
+
+##### What comparison can show impaired political capacity, and how may Illinois establish its defense?
+
+**Holding:** To prove capacity, impairment and causation, the voter must support a feasible comparison justified apart from partisan gain. A local comparison can suffice without a statewide plan or disproof of every lawful explanation. After the voter proves all four elements, Illinois defeats liability by proving by a preponderance that independent lawful priorities would have produced materially the same lines absent the prohibited purpose. The State must identify priorities that actually would have done so.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** A feasible comparison must account for Illinois’s smaller delegation, population equality as close as practicable, voting protections, geography, actual elections, legitimate districting priorities and necessary changes to adjoining districts. A more favorable distribution of Republican voters alone cannot justify it. A conceivable lawful reason or the partisan benefit itself cannot establish the State’s defense.
+
+**Operative remedy or transition:** The Court vacated the judgment on amended Count VI and remanded, 6–3, for findings on the trial evidence voter by voter and district by district. Ordinary procedures govern any further evidence. Failure of the voter’s proof or success of the State’s defense requires judgment for the Board.
+
+**Limits and questions not reached:** No liability or entitlement to a replacement plan was established. The judgments on the racial claims and dismissal of the separate First Amendment claim in amended Count V stand.
+
+**Treatment of earlier authority:** Martinez, League of United Latin American Citizens v. Perry and Kidd require an independently justified, feasible comparison. Perry allows an earlier configuration when population, geography and electoral performance support it. Tennant supplies the congressional population-equality constraint.
 
 ### A previous-year qualification deadline and a compulsory presidential-year party primary
 

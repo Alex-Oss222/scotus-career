@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Business and Commercial Law
 
@@ -1781,6 +1781,27 @@ For this case’s other questions, see Federal Courts (These banks may seek revi
 - Campbell v. Acuff-Rose Music, Inc., 510 U.S. 569, preserves enforcement of enacted copyright limits rather than dispositive market-policy presumptions; its four-factor fair-use inquiry is unchanged and is not substituted for §109.
 - Fogerty v. Fantasy, Inc., 510 U.S. 517, preserves copyright's actual statutory boundaries; its discretionary fee rules do not determine first sale or any fee award here.
 
+### Importation and resale of authorized foreign editions
+
+#### Kirtsaeng v. John Wiley & Sons, Inc., 568 U.S. 519 (2013)
+
+**Docket or dockets:** No. 11-697.
+**Decided:** March 19, 2013.
+
+##### May the owner of a book manufactured and first sold abroad with the copyright proprietor’s authority import and resell that copy?
+
+**Holding:** When the same copyright proprietor authorizes manufacture abroad and the first transfer of a lawfully made copy into ownership abroad, 17 U.S.C. §109(a) allows the owner or a person the owner authorizes to import and dispose of that copy here. Section 602(a)(1) enforces the §106(3) distribution right subject to first sale. No domestic sale or fresh permission at the border is necessary.
+
+**Proposition-level authority:** Kennedy wrote for a unanimous Court.
+
+**Material application:** Wiley authorized manufacture and sales of these Thai editions, and the buyers acquired title. Separate markets, different prices, notices and use of an affiliate did not establish either retained title or independently vested territorial rights.
+
+**Limits and questions not reached:** The defense depends on an authorized sale into ownership and on action by the owner or with that owner’s authority. Ownership confers no right to reproduce the work. The effect of independently vested territorial copyrights remains open. Section 602(a)(1) otherwise requires acquisition abroad and import without authority of the U.S. copyright owner.
+
+**Operative remedy or transition:** The Court reversed and remanded for application of first sale and disposition of any remaining preserved matters. The $75,000 award on each of eight works could not stand on exclusion of the defense.
+
+**Treatment of earlier authority:** Quality King linked §602(a) to the limited distribution right for domestic copies sold abroad. Costco v. Omega settled the foreign-manufacture question when the same proprietor authorized manufacture and sale. It controls the authorized foreign editions here.
+
 ### Expiration of federal mortgage rescission
 
 #### Beach v. Ocwen Federal Bank
@@ -2117,6 +2138,33 @@ The District Court's invalidity result for issued claims 1–6 is sustained on t
 **Operative remedy or transition:** The Federal Circuit is reversed. Mayo has judgment on the asserted claims’ ineligibility, foreclosing infringement liability on those claims.
 
 **Treatment of earlier authority:** *Bilski v. Kappos* treats transformation as evidence of application, and *State Street Bank & Trust Co. v. Signature Financial Group* directs examination of the entire combination. *Diamond v. Diehr* used a formula to control a curing press. *Parker v. Flook* shows why adding familiar activity in a particular field can leave the principle itself as the claim. *O’Reilly v. Morse* and *Gottschalk v. Benson* distinguish a particular application from a claim that forecloses other means of obtaining the result.
+
+### Patent eligibility of isolated genomic DNA and complementary DNA
+
+#### Association for Molecular Pathology v. Myriad Genetics, Inc., 569 U.S. 576 (2013)
+
+**Docket or dockets:** No. 12-398.
+**Decided:** June 13, 2013.
+
+##### Does isolation alone make a naturally occurring DNA sequence eligible for a composition patent?
+
+**Holding:** A claim to a naturally occurring DNA sequence whose only asserted distinction is isolation claims a product of nature and fails 35 U.S.C. §101. Discovering the sequence or severing the bonds at its ends does not change that result where the claim requires no chemical feature created by the separation.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, unanimous, on both rules, applications and limits. Eight Justices joined Part I’s scientific explanation. Scalia joined Part II alone.
+
+**Operative remedy or transition:** Reverse the Federal Circuit’s eligibility judgment for the disputed naturally occurring BRCA DNA claims.
+
+**Treatment of earlier authority:** *Diamond v. Chakrabarty* compares the claimed article with its natural counterpart. *Mayo Collaborative Services* preserves access to natural discoveries. Its process-claim inquiry retains its own scope.
+
+##### When is complementary DNA sufficiently different from a natural segment to clear the product-of-nature exclusion?
+
+**Holding:** Complementary DNA clears the exclusion when human intervention creates a claimed molecule structurally different from naturally occurring DNA, even though nature dictates the order of the retained coding portions. A short copy with no intervening sequence to remove remains ineligible on this ground if it is indistinguishable from its natural counterpart.
+
+**Proposition-level authority:** Stone-Zsela’s Part II, unanimous.
+
+**Limits and questions not reached:** The judgment concerns eligibility of the disputed compositions. Novelty, nonobviousness and adequate disclosure remain distinct requirements. The separate method-claim and standing questions lay outside the grant.
+
+**Operative remedy or transition:** Affirm the Federal Circuit’s §101 judgment for structurally distinct complementary DNA.
 
 ### Process patents and claims to hedge commodity-price risk
 
@@ -3416,6 +3464,25 @@ See Federal Courts: Justiciability on [immediate review of a partial award decid
 
 **Treatment of earlier authority:** Bazzle requires a contractual basis for aggregation and limited review of the interpretation actually made. Hall Street Associates, L.L.C. v. Mattel, Inc. confines expedited vacatur to statutory grounds. Substitution of policy for contract falls within §10(a)(4).
 
+### Vacatur of an arbitrator’s construction authorizing class proceedings
+
+#### Oxford Health Plans LLC v. Sutter, 569 U.S. 564 (2013)
+
+**Docket or dockets:** No. 12-135.
+**Decided:** June 10, 2013.
+
+##### When does a submitted decision allowing class arbitration exceed the arbitrator’s powers under §10(a)(4)?
+
+**Holding:** When the parties submit class availability to an arbitrator, the proponent of class proceedings must identify authority in the integrated bargain, governing contract law or binding usage. A conclusive decision on that distinct submission is reviewable under 9 U.S.C. §10(a)(4), but the party seeking vacatur must show excess of power. A genuine interpretation of the agreement stands even if plainly wrong. Imposing a policy choice independent of the bargain or overriding an express contractual exclusion exceeds interpretive authority.
+
+**Proposition-level authority:** Sotomayor for a unanimous Court.
+
+**Material application:** Oxford twice submitted the issue. Reading the prohibition on civil suits together with the requirement to arbitrate disputes under the agreement, the arbitrator inferred that class claims available in court had also been referred. That reasoning answered the assigned contract question. Denial of vacatur was affirmed.
+
+**Limits and questions not reached:** The award may govern the arbitration between Oxford and Sutter. The decision determines no absent physician’s assent or rights.
+
+**Treatment of earlier authority:** Green Tree Financial Corp. v. Bazzle and First Options of Chicago, Inc. v. Kaplan distinguish contract interpretation delegated by the parties from a dispute over assent or substantive coverage ordinarily for a court absent clear and unmistakable delegation. Stolt-Nielsen S.A. v. AnimalFeeds International Corp. permitted review of a conclusive submission and set aside a policy-based award after the parties stipulated to no agreement. Hall Street Associates, LLC v. Mattel, Inc. confines vacatur to the statutory grounds.
+
 ### Consistent patent scope in infringement and prior-art analysis
 
 #### Amazon.com, Inc. v. Barnesandnoble.com, Inc. — claim scope and prior art
@@ -3540,6 +3607,33 @@ For Amazon.com, June 30, 2003, Federal Circuit No. 00-1109, on the preliminary v
 **Operative remedy or transition:** The Federal Circuit’s judgment is reversed. LGE cannot enforce the asserted patent claims against Quanta for the intended combinations of these components. Ordinary proceedings on return are bound by that ruling.
 
 **Treatment of earlier authority:** *General Talking Pictures* retains its rule for a manufacturer that sells outside an actual field-of-use limit. Intel’s sales were within its grant.
+
+### Patent exhaustion and successive crops of patented seed
+
+#### Bowman v. Monsanto Co., 569 U.S. 278 (2013)
+
+**Docket or dockets:** No. 11-796.
+**Decided:** May 13, 2013.
+
+##### What may the buyer do with patented commodity seeds acquired in an authorized sale?
+
+**Holding:** An authorized sale exhausts the patent holder’s right to control the use or resale of the particular seeds sold. The grain elevator’s purchaser could consume those beans, use them as feed or resell them.
+
+**Proposition-level authority:** Thomas’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Quanta Computer v. LG Electronics* protects the purchaser’s use or disposition of the article that embodies the invention, including ordinary assembly that completes that article.
+
+##### Does the authorized sale permit the purchaser to produce additional patented seeds by planting the beans?
+
+**Holding:** Deliberately planting patented seed to raise and harvest another generation makes additional patented articles within 35 U.S.C. §§154(a)(1) and 271(a). The purchaser needs authority to make the new seeds even when the seller secured no promise against replanting. The seed-saving exceptions for plant-variety certificates furnish no defense to an independent, valid utility patent.
+
+**Proposition-level authority:** Thomas’s opinion for a unanimous Court.
+
+**Material application:** Bowman chose the time of planting, selected resistant plants with herbicide, harvested their beans and kept some for later plantings. The $84,456 judgment for infringement stands.
+
+**Limits and questions not reached:** The Court reserves reproduction beyond the buyer’s control and reproduction necessary but incidental to another use.
+
+**Treatment of earlier authority:** *Monsanto v. McFarling* distinguished the purchased seed from the later crop under a one-season agreement. The statutory right to exclude others from making a new crop also operates without that agreement. *J. E. M. Ag Supply* preserves the distinct protection that a utility patent gives a plant variety.
 
 ### Descriptive trademark fair use and the confusion burden
 
@@ -3750,6 +3844,25 @@ For the duty to resolve actual certification issues and the remand, see [Federal
 **Limits and questions not reached:** To recover, purchasers must ultimately prove by a preponderance that the fraud proximately caused actual loss under 15 U.S.C. §78u-4(b)(4). Price inflation at purchase or a later price decline alone does not establish that connection. Neither one corrective announcement nor a particular economic study is indispensable.
 
 **Treatment of earlier authority:** Basic Inc. v. Levinson permits common, rebuttable proof of reliance through price in an efficient market. Dura Pharmaceuticals, Inc. v. Broudo requires proof of fraud-caused economic loss, a distinct element that does not condition use of Basic.
+
+### Proof of materiality in a market-price securities class action
+
+#### Amgen Inc. v. Connecticut Retirement Plans and Trust Funds, 568 U.S. 455 (2013) — proof of materiality
+
+**Docket or dockets:** No. 11-1085.
+**Decided:** February 27, 2013.
+
+##### Must purchasers prove a public misstatement’s materiality to invoke classwide market-price reliance at certification?
+
+**Holding:** Purchasers relying on the price in an efficient market need not establish materiality at certification. Whether the statement would significantly alter the total mix of information for a reasonable investor is common to the class. An adverse finding defeats every purchaser’s claim. The proponents must establish Rule 23(a), predominance and superiority under Rule 23(b)(3), including resolution of disputed publicity, market efficiency or purchases between dissemination and correction where those facts bear on common reliance.
+
+**Proposition-level authority:** Kagan wrote for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Purchasers retain the burden of proving materiality and fraud-caused economic loss on the merits.
+
+**Treatment of earlier authority:** Basic v. Levinson supplies the rebuttable presumption of reliance through market price. Matrixx supplies the reasonable-investor materiality inquiry. Erica P. John Fund distinguished common proof of transaction reliance from proof of loss causation. Its distinction between certification prerequisites and common merits questions extends to materiality.
+
+See also [certification evidence](../HOLDINGS.md#must-a-court-at-certification-hear-a-defense-offered-solely-to-disprove-classwide-materiality).
 
 ### Securities disclosures about adverse drug events and pleading scienter
 

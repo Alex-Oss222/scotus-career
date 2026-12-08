@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Labor and Employment
 
@@ -2110,6 +2110,41 @@ For the constitutional invalidity and distinct constitutional remedies in Brown 
 
 **Treatment of earlier authority:** Faragher's nominal restoration on accepted bench findings supplies no jury-case findings. Landgraf retains its separate compensation, punitive and jury conditions without limiting this later conduct to nominal relief.
 
+### Delegated control of daily work and attribution of harassment
+
+#### Vance v. Ball State University, 570 U.S. 421 (2013)
+
+**Docket or dockets:** No. 11-556.
+**Decided:** June 24, 2013.
+
+##### When can delegated authority over daily work make the employer responsible for harassment under Title VII?
+
+**Holding:** The employee must prove by a preponderance of the evidence that power the employer actually entrusted to the harasser materially helped create or maintain an actionable hostile environment. Control over daily assignments can provide that leverage even when management retains authority over hiring, firing or transfer. Title, proximity, personal influence and merely relaying instructions do not by themselves establish material aid.
+
+**Proposition-level authority:** Kennedy’s Part I for a unanimous Court.
+
+**Limits and questions not reached:** No express threat, completed reassignment, economic injury or notice to higher management is required. Awareness of leverage, access to management and the timing of temporary supervision may inform the inquiry without being prerequisites. Apparent authority separately requires an employer manifestation and reasonable reliance. The employee must establish harassment because of race and an environment that was subjectively abusive and objectively severe or pervasive enough to change employment conditions.
+
+**Treatment of earlier authority:** *Meritor*, *Andrade* and *Harrison* supply the agency inquiry and the link between entrusted power and abuse. *Faragher* recognizes practical control of assignments or discipline. *Ellerth* places the burden of proving actual aid on the employee without requiring a tangible employment action.
+
+##### Did the evidence connect Davis’s authority over work to the alleged harassment of Vance?
+
+**Holding:** Even with reasonable inferences drawn for Vance, Davis’s written leadership duties and occasional work directions supplied no evidence that an exercise of delegated discretion, or continuing leverage from that discretion, helped her harass Vance. Assuming some control of assignments, a dispute over its precise extent did not require remand when the parties had developed the evidence and the second link lacked support.
+
+**Proposition-level authority:** Kennedy’s Part II, joined by Stone-Zsela, Scalia, Thomas and Roberts.
+
+**Operative remedy or transition:** Affirm summary judgment for Ball State on actual-authority attribution, 5–4. The Court did not determine racial motive, actionable severity or damages.
+
+##### Did the university’s response support separate liability for negligence?
+
+**Holding:** An employer can be liable for its own unreasonable failure to prevent or correct harassment it knew or reasonably should have discovered, independently of any delegation. Ball State’s investigations and responses left no genuine factual dispute about their reasonableness.
+
+**Proposition-level authority:** Kennedy’s Part III for a unanimous Court.
+
+**Operative remedy or transition:** Affirm summary judgment for Ball State on negligence, 9–0. The judgment ends the case.
+
+**Treatment of earlier authority:** Under *Pennsylvania State Police v. Suders*, reasonable prevention and employee nonuse do not defeat a violation once material aid by delegated authority has been proved. Any otherwise available reduction in relief is confined to actual, legally cognizable loss the employer proves could have been avoided after compensable injury is established.
+
 ### Title VII employee counting
 
 #### Walters v. Metropolitan Educational Enterprises, Inc. / Equal Employment Opportunity Commission v. Metropolitan Educational Enterprises, Inc.
@@ -2242,6 +2277,31 @@ For the general rule distinguishing coverage from federal jurisdiction, see [Fed
 **Operative remedy or transition:** Affirm the verdict on both acts. The jury found cause and used a more restrictive employment-terms instruction, so the railroad was not entitled to another trial. The $43,500 compensatory award, including $3,250 for medical expenses, stands. The railroad had already paid the lost wages.
 
 **Later-authority backlinks:** [Thompson v. North American Stainless, LP, January 24, 2011 — material adversity through injury to a third person](../HOLDINGS.md#when-an-employers-reprisal-against-a-third-person-constitutes-retaliation-under-title-vii)
+
+### Causation in Title VII retaliation claims
+
+#### University of Texas Southwestern Medical Center v. Nassar, 570 U.S. 338 (2013)
+
+**Docket or dockets:** No. 12-484.
+**Decided:** June 24, 2013.
+
+##### What causal connection must an employee prove to establish Title VII retaliation?
+
+**Holding:** Under Title VII §704(a), an employee must prove by a preponderance that the employer would not have taken the materially adverse action absent the employee’s protected opposition to an unlawful employment practice or participation by making a charge, testifying, assisting or participating in a Title VII investigation, proceeding or hearing. Retaliation need not be the sole motive. Direct or circumstantial evidence may establish causation, and the employee retains the burden of persuasion when the employer offers a lawful explanation.
+
+**Proposition-level authority:** Scalia’s opinion for the Court, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Limits and questions not reached:** The motivating-factor provision in §2000e-2(m) and the corresponding limit on relief under §2000e-5(g)(2)(B) apply to race, color, religion, sex and national origin. They do not establish liability or allocate a same-decision defense on a §704(a) retaliation claim.
+
+**Treatment of earlier authority:** *Gross* illustrates the significance of an unamended causal provision and retains its ADEA holding. *Desert Palace* permits ordinary evidence and the limited-remedy scheme for the five expressly listed traits. *Price Waterhouse*’s pre-1991 employer-borne defense does not shift ultimate persuasion under §704(a). *Burlington Northern* addresses whether an action would deter a reasonable worker, a distinct question from what caused it.
+
+##### Did the motivating-factor instruction permit the retaliation verdict to stand?
+
+**Holding:** The jury could find that Nassar’s complaint motivated Fitz to pressure the hospital and also find that the affiliation agreement would independently have blocked the job offer. Because the instruction permitted liability without resolving whether retaliation changed the result, the verdict could not stand.
+
+**Proposition-level authority:** Scalia’s opinion, joined by Stone-Zsela, Kennedy, Thomas and Roberts.
+
+**Operative remedy or transition:** Vacate the Fifth Circuit’s retaliation judgment and remand for a new trial on that claim under the proper instruction. If Nassar proves liability, compensation must be determined for retaliation alone. The separate judgment setting aside constructive discharge stands.
 
 ### Retaliation under the federal-sector Age Discrimination in Employment Act
 
@@ -2827,6 +2887,27 @@ For the other questions in Alden v. Maine, decided 1999-06-23, at the dockets st
 
 For the other questions in American Airlines, Inc. v. Tice, decided 1999-06-10, at the dockets stated above, see Federal Courts. The complete event-wide precedent treatment and operative mandate appear with this case in Federal Courts.
 
+### Notice and written consent in an FLSA collective action
+
+#### Genesis HealthCare Corp. v. Symczyk, 569 U.S. 66 (2013) — notice and opt-in party status
+
+**Docket or dockets:** No. 11-1059.
+**Decided:** April 16, 2013.
+
+See also [defense of the reinstatement decree (Federal Courts)](../HOLDINGS.md#may-an-employee-defend-reinstatement-by-disputing-the-assumed-mootness-of-her-wage-claim), [effect of an expired Rule 68 offer (Federal Courts: Justiciability)](../HOLDINGS.md#does-an-unaccepted-rule-68-offer-of-all-wages-sought-extinguish-the-individual-employees-claim).
+
+##### Who may participate in the wage action while the named employee’s claim remains live?
+
+**Holding:** Under 29 U.S.C. §216(b), an employee with a live claim may ask the court to authorize appropriate notice. Another employee becomes a party only upon filing written consent. Notice facilitates joinder and by itself neither creates an independent collective entity nor determines an absent worker’s wages.
+
+**Proposition-level authority:** Ginsburg’s opinion of the Court, joined by Stone-Zsela, Kennedy, Breyer, Sotomayor and Kagan.
+
+**Material application:** No other worker had filed consent. Symczyk could pursue her own wages and seek notice without relying on any unjoined worker’s interest.
+
+**Operative remedy or transition:** The district court must consider any request for notice under §216(b).
+
+**Treatment of earlier authority:** American Airlines v. Tice gives effect to written consent. Smith v. Bayer and Standard Fire distinguish an offer to represent others from authority to bind them.
+
 ### SSDI does not create an automatic bar or special adverse presumption under the ADA
 
 #### Cleveland v. Policy Management Systems Corp.
@@ -3197,6 +3278,27 @@ See Federal Courts: Justiciability on [the relief still available after producti
 
 **Treatment of earlier authority:** *14 Penn Plaza v. Pyett* illustrates the independent basis labor law may supply for enforcing a collective agreement. Jackson's individual hiring agreement supplied no such ground.
 
+### Federal arbitration coverage of post-employment restraints required at hiring
+
+#### Nitro-Lift Technologies, L.L.C. v. Howard, 568 U.S. 17 (2012)
+
+**Docket or dockets:** No. 11-1377.
+**Decided:** November 26, 2012.
+
+##### Does the Federal Arbitration Act give an arbitrator the first decision on restraints required at hiring and binding after the employees leave?
+
+**Holding:** A court must decide whether the hiring exchange falls within the employment exclusion in §1 before invoking the Federal Arbitration Act's rules for sending a dispute to an arbitrator. Section 1 excludes the employment contracts of workers within the commerce reach asserted for the Act. A separately signed work-related covenant required to obtain the job falls within that exchange, including a restraint that survives employment and a term assigning disputes to an arbitrator.
+
+**Proposition-level authority:** All nine Justices joined the per curiam opinion on the granted petition.
+
+**Material application:** The employees undertook confidentiality and two-year noncompetition obligations in exchange for employment, pay and access to business information. Neither the interruption in one employee's service nor the Louisiana choice-of-law and Houston arbitration clauses established a separate commercial transaction.
+
+**Limits and questions not reached:** Independent commercial bargains remain subject to the Act's ordinary coverage and separability rules. The Court decided the federal claim on the employment exclusion. For review of the Oklahoma judgment, see *Nitro-Lift*, No. 11-1377, November 26, 2012, under [Federal Courts](../HOLDINGS.md#may-the-court-review-the-asserted-right-to-an-arbitrators-initial-decision-and-may-the-employees-defend-on-the-employment-exclusion-without-a-cross-petition).
+
+**Operative remedy or transition:** The Court summarily affirmed the Oklahoma judgment, 9–0. Its invalidation of the restraints under state law stands, and the employees cannot be compelled to arbitrate under the Act.
+
+**Treatment of earlier authority:** *Circuit City Stores v. Adams* supplies the exclusion, including workers outside transportation. *Rent-A-Center v. Jackson* locates a separate hiring form in the underlying employment exchange, here including obligations surviving departure. *Buckeye Check Cashing v. Cardegna* and *Preston v. Ferrer* allocate defenses to covered contracts. Neither establishes coverage by separability.
+
 ### Public compensatory time and compulsory paid use
 
 #### Christensen v. Harris County, 529 U.S. 576 (2000)
@@ -3450,6 +3552,25 @@ For the exclusion of retail and other employment contracts from FAA coverage, se
 **Operative remedy or transition:** The participant left the designation in place, and his former spouse never submitted the plan’s disclaimer. Payment to her satisfied the plan’s obligation. The Fifth Circuit’s judgment rejecting the estate’s claim for a second payment under §1132(a)(1)(B) is affirmed.
 
 **Treatment of earlier authority:** *Egelhoff v. Egelhoff* enforces the plan designation against automatic revocation by state law, including a recipient claim based solely on that revocation. A beneficiary’s own undertaking presents a distinct source of obligation.
+
+### Federal employee life insurance and a competing claim after payment
+
+#### Hillman v. Maretta, 569 U.S. 483 (2013)
+
+**Docket or dockets:** No. 11-1221.
+**Decided:** June 3, 2013.
+
+##### May a State require the designated federal life-insurance beneficiary to turn over the value of the proceeds solely because of divorce?
+
+**Holding:** The Federal Employees’ Group Life Insurance Act preempts Virginia’s §20-111.1(D) claim against a recipient who took other than for value, because liability for the proceeds would give effect to the same divorce-based beneficiary substitution that federal law displaced before payment. Under 5 U.S.C. §8705(a) a signed, witnessed beneficiary designation received before death has first priority, subject to §8705(e). A divorce, annulment or legal-separation decree, related order or court-approved property settlement incident to the decree controls to the extent it expressly provides for another recipient and the employing agency or Office of Personnel Management, as applicable, receives it before death.
+
+**Proposition-level authority:** Ginsburg’s opinion for eight Justices. Thomas concurred only in the judgment.
+
+**Material application:** Maretta remained designated and no qualifying domestic-relations instrument displaced her. Making her pay an equal amount after the carrier paid her would deprive her of the benefit of the federal designation. The Supreme Court of Virginia’s judgment rejecting Hillman’s claim was affirmed unanimously.
+
+**Limits and questions not reached:** A claim based on an obligation the recipient voluntarily assumed falls outside this action. Section 8709(d)(1) permits ordinary conflict preemption to operate alongside its express provision. The Court reserved whether that provision would independently preempt the claim.
+
+**Treatment of earlier authority:** Wissner v. Wissner and Ridgway v. Ridgway protect federal beneficiary selection independently of statutory anti-attachment provisions. Egelhoff v. Egelhoff and Boggs v. Boggs look to the source of the asserted entitlement despite postpayment possession. Kennedy v. Plan Administrator reserved claims founded on the recipient’s own obligation.
 
 ### Title VII opposition and retaliation chronology
 

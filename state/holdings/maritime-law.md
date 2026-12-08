@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Maritime Law
 
@@ -884,6 +884,25 @@ For the separate claim-specific mandate in this case, No. 03-814, decided Februa
 **Operative remedy or transition:** The vessel-based Jones Act summary judgment is reversed. The remand and independently adjudicated section 905(b) branch receive the distinct treatment identified in Federal Courts: Immunities and Remedies.
 
 **Treatment of earlier authority:** Southwest Marine, Inc. v. Gizoni preserves the difference between occupational labels and actual Jones Act status. Chandris, Inc. v. Latsis retains its contribution, employment-connection and temporary-repair rules at their existing proposition-level coalitions; Stewart supplies the practical-capability vessel predicate without renewing assent to Chandris's separate duration framework. Harbor Tug & Barge Co. v. Papai retains the distinct vessel-relationship and worker-status inquiries.
+
+### Vessel status of a residential structure moved between berths
+
+#### Lozman v. City of Riviera Beach, 568 U.S. 115 (2013) — vessel status of a floating home
+
+**Docket or dockets:** No. 11-626.
+**Decided:** January 15, 2013.
+
+##### Does a floating home’s ability to be towed between berths make it a vessel under 1 U.S.C. §3?
+
+**Holding:** Section 3 covers actual use to carry people or things over water, or practical capability for that transportation. To establish capability, the structure’s physical characteristics and activities must show an objective observer that it was designed to serve, to a practical degree, as a carrier. Actual carriage independently establishes use even where design alone would not. Transportation can be secondary, externally powered or interrupted. Permanent attachment or alteration may eliminate a craft’s former capacity.
+
+**Proposition-level authority:** Scalia’s opinion for Stone-Zsela, Thomas, Ginsburg, Breyer, Roberts, Kagan and himself (seven).
+
+**Material application:** The home’s residential fittings, shore connections and lack of steering or propulsion, considered with the nature of its moves, showed that the tows relocated the dwelling. Its furnishings, belongings and attendants moved incidentally. Neither flotation nor towing alone established a transportation function.
+
+**Operative remedy or transition:** The Eleventh Circuit’s judgment is reversed. The vessel-based judgment must be set aside and the claims against the home dismissed. The district court must decide what monetary relief is available against the bond. The threshold ruling on the continued availability of such relief appears under [Federal Courts: Justiciability](../HOLDINGS.md#does-destruction-of-property-sold-under-a-maritime-judgment-end-an-appeal-when-security-remains-available).
+
+**Treatment of earlier authority:** *Stewart v. Dutra Construction Co.* directs attention to practical carriage. Its moving dredge carried workers and equipment in performing its work. Relocation of this residence supplied no comparable function.
 
 ### Particular interference with the internal affairs of foreign passenger ships
 

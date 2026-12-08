@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## Criminal Procedure
 
@@ -818,6 +818,33 @@ For the other questions in *United States v. Williams*, May 4, 1992, No. 90-1972
 - Commonwealth v. Wilson, 30 Pa.Super.26; Commonwealth v. Brown, 23 Pa.Super.470; and State v. Barts, 132 N.J.L.74 — considered as pre-enactment evidence that official extortion was not confined to overcharged lawful fees.
 - Collier v. State, 55 Ala.125 — distinguished: private-service payment is different from payment for official action; its result does not establish the asserted universal false-pretense element.
 
+### Attempted extortion of an official recommendation
+
+#### Sekhar v. United States, 570 U.S. 729 (2013)
+
+**Docket or dockets:** No. 12-357.
+**Decided:** June 26, 2013.
+
+##### What must the intended acquirer be able to obtain for attempted Hobbs Act extortion?
+
+**Holding:** Under 18 U.S.C. §1951(a) and (b)(2), an attempt must seek another’s property through consent induced by the prohibited means. No transfer need occur, but the intended interest must be capable of passing from the victim to the defendant or another person who could receive, exercise, use or dispose of it. An intangible interest or temporary use may qualify without physical delivery, sale, formal title, permanent loss or commercial motive.
+
+**Proposition-level authority:** Thomas’s opinion for Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer, Roberts and Kagan on the acquisition rule and its application.
+
+**Material application:** A threat to dictate a government lawyer’s recommendation on a nonbinding investment would leave the lawyer’s advisory power with him and the investment decision with the Comptroller. Nobody would receive the office, authority or an asset conveyed through the recommendation.
+
+**Treatment of earlier authority:** *Scheidler v. National Organization for Women* requires acquisition even when the object is intangible and an accused seeks to direct another’s conduct. *Carpenter v. United States* illustrates an appropriable intangible in confidential business information. *Cleveland v. United States*, a mail-fraud case, distinguishes the value of a favorable official decision to its applicant from property in the government’s hands.
+
+##### What follows from the jury’s selection of the recommendation alone on the extortion and related threat counts?
+
+**Holding:** The jury found no obtainable property. Expected gains from a later investment cannot replace the recommendation as the verdict’s exclusive object. The same defect defeats each §875(d) interstate-threat conviction because the parties tried those counts on the shared premise that they too required obtaining property.
+
+**Proposition-level authority:** All nine joined Thomas on the object found, its legal insufficiency, the consequence for the threat counts on the parties’ premise and the mandate. Kennedy and Sotomayor concluded that the recommendation was not property belonging to the lawyer and did not join the seven’s transferability rationale.
+
+**Operative remedy or transition:** The Court reversed and directed judgments of acquittal on the attempt and every related count of conviction. The government may not retry them on a different object.
+
+**Limits and questions not reached:** The independent reach of §875(d), including its reference to another thing of value, remains open.
+
 ### Racial peremptory challenges
 
 #### Trevino v. Texas, 503 U.S. 562 (1992)
@@ -1115,7 +1142,11 @@ No fixed deadline or automatic violation from elapsed time alone is established.
 
 **Proposition-level authority:** Kennedy, joined on this rule by Stone-Zsela, Scalia, Souter, Thomas, Ginsburg and Roberts.
 
+**Current-force modification:** *Boyer* extends the State’s responsibility to time lost after appointment when a failure to fund necessary capital-defense work prevents counsel from proceeding. A funding failure in one prosecution suffices, even when the prosecutor does not control appropriations. Delay caused by counsel’s independent choices remains attributable to the defense in the ordinary course.
+
 **Treatment of earlier authority:** *Barker v. Wingo* balances length, reasons, assertion of the right and prejudice. Deliberate obstruction carries greater weight than negligence, and a justified delay may carry none. *Coleman v. Thompson* and *Polk County v. Dodson* support treating a lawyer acting as advocate as the defendant’s representative even when publicly paid. *New York v. Hill* recognizes counsel’s scheduling authority in its statutory setting.
+
+**Later-authority backlinks:** [Boyer v. Louisiana, April 29, 2013](../HOLDINGS.md#who-bears-trial-delay-caused-by-withholding-funds-necessary-to-defend-an-indigent-capital-defendant) — delay caused by failure to fund necessary defense work.
 
 ##### Whether Brillon established a speedy-trial violation even counting the disputed periods against Vermont
 
@@ -1128,6 +1159,37 @@ No fixed deadline or automatic violation from elapsed time alone is established.
 **Operative remedy or transition:** Reverse the dismissal of the charges and remand for proceedings consistent with rejection of the federal claim.
 
 **Treatment of earlier authority:** *Doggett v. United States* allows prejudice to be inferred from extraordinary governmental neglect. Delay caused by defense work and disruption does not support that inference. *Strunk v. United States* requires dismissal upon proof of a constitutional violation.
+
+### Speedy trial and failure to fund necessary capital-defense work
+
+#### Boyer v. Louisiana, 569 U.S. 238 (2013)
+
+**Docket or dockets:** No. 11-9953.
+**Decided:** April 29, 2013.
+
+##### Who bears trial delay caused by withholding funds necessary to defend an indigent capital defendant?
+
+**Holding:** Delay actually caused by a State’s failure to fund work necessary for an indigent capital defense weighs against the State under the Sixth Amendment, even if the failure affects only one defendant and the prosecutor lacks power over appropriations. Appointment of counsel does not discharge that responsibility when counsel lacks the means to do the necessary work. Independent defense preparation and scheduling choices ordinarily remain chargeable to the accused.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Louisiana found that lack of funding caused most of the delay, but excluded the initial period based on the prosecutor’s lack of control. Defense requests to continue funding hearings bore on causation. Neither the fee dispute, the presence of another lawyer nor the decision to seek death established how long the funding failure actually prevented trial.
+
+**Treatment of earlier authority:** Barker requires attribution according to cause. Vermont v. Brillon extends to work an appointed capital defense needs but cannot undertake for lack of state funding.
+
+##### How must Louisiana allocate the periods of delay and resolve Boyer’s speedy-trial claim?
+
+**Holding:** Courts defer to supported historical findings and independently decide constitutional attribution and the ultimate balance of delay, reasons, assertion of the right and prejudice. Each material period counts once, according to its actual effect and any justification. Deliberate obstruction weighs heavily. Institutional neglect carries less weight, increasing with duration. Extraordinary sustained government negligence may establish defense impairment without specific proof if the accused did not knowingly acquiesce and the inference is not persuasively rebutted.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Over seven years elapsed between arrest and trial. Louisiana must distinguish independently chosen continuances from those needed because counsel could not proceed, including eight defense requests covering about twenty months and other unopposed continuances covering about fifteen months, all concerning funding hearings. It must assess the hurricane closure, May 2007 reduction to a noncapital charge, subsequent motions, recusal and competency proceedings. It must weigh detention, the demands for trial in July 2005, January 2008 and September 2009, and the evidence of lost witnesses and mental deterioration.
+
+**Limits and questions not reached:** No ultimate speedy-trial violation was decided. The expert-testimony issue was outside the grant.
+
+**Operative remedy or transition:** The signed decision vacated the Louisiana appellate judgment and remanded, 6–3. Scalia, Thomas and Roberts alone would dismiss the writ as improvidently granted. Upon finding a violation, Louisiana must set aside the convictions and dismiss the prosecution. Otherwise it must reinstate its judgment.
+
+**Treatment of earlier authority:** Barker requires the full four-factor balance. Brillon’s case-specific alternative balance could not decide this record under competing supported attributions. Doggett governs inferred impairment from extraordinary negligence. Strunk requires dismissal upon a violation.
 
 ### Collateral challenges to prior convictions
 
@@ -1405,6 +1467,8 @@ No precedent is overruled.
 
 **Proposition-level authority:** O'Connor’s Opinion of the Court; Stone-Zsela, O'Connor, Scalia, Kennedy, Souter, Thomas (6 Justices). Direct majority agreement at this level of generality; no Marks inference.
 
+**Current-force modification:** *Henderson v. United States* resolves the remaining timing question. On pending direct review, plainness under Rule 52(b) turns on the law when the appellate court decides, whether trial law was settled in either direction or unsettled. The defendant ordinarily must still show an effect on substantial rights, and correction remains discretionary under the separate fairness, integrity or public-reputation requirement.
+
 **Treatment of earlier authority:**
 
 - Johnson v. Zerbst, 304 U.S. 458: applies intentional relinquishment; right-specific waiver requirements remain.
@@ -1412,7 +1476,7 @@ No precedent is overruled.
 - Arizona v. Fulminante, 499 U.S. 279: preserves structural/trial-error distinction without deciding every Rule 52(b) category.
 - Brecht, April 21, 1993: distinguished; habeas review of preserved constitutional trial error does not control forfeited Rule 24(c) error.
 
-**Later-authority backlinks:** Johnson v. United States, May 12, 1997, resolves the intervening-law plainness reservation where settled contrary trial law changes before direct review ends: clarity at appellate consideration suffices. Initially unsettled law, structural classification and ordinary prejudice remain reserved.
+**Later-authority backlinks:** Johnson v. United States, May 12, 1997 (settled contrary trial law displaced during direct review). [Henderson v. United States, February 20, 2013](../HOLDINGS.md#when-is-a-forfeited-error-clear-or-obvious-under-rule-52b) — time for measuring plainness when trial law was unsettled.
 
 ##### Correction remains discretionary
 
@@ -1442,6 +1506,23 @@ No precedent is overruled.
 - Smith v. Phillips, 455 U.S. 209: applies rejection of automatic retrial for every compromising contact.
 - Richardson v. Marsh, 481 U.S. 200: applies the ordinary instruction-following presumption, not an irrebuttable cure.
 - Zafiro, January 25, 1993: consistent record-specific instruction analysis; no blanket rule that instructions cure intrusions.
+
+### Plainness of forfeited error on pending direct review
+
+#### Henderson v. United States, 568 U.S. 266 (2013) — timing under Rule 52(b)
+
+**Docket or dockets:** No. 11-9307.
+**Decided:** February 20, 2013.
+
+##### When is a forfeited error clear or obvious under Rule 52(b)?
+
+**Holding:** A federal appellate court deciding a pending direct appeal measures plainness under the law at the time of its decision. That date governs whether the law at trial favored the defendant, foreclosed the objection or remained unsettled. The rule concerns forfeited error. Intentional relinquishment extinguishes the claim of error.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** *Tapia* resolved the previously unsettled rehabilitation question while Henderson’s appeal was pending. Because the judge lengthened his term to allow treatment, both error and plainness were established. For the remaining sentencing inquiries, see [Criminal Procedure: Sentencing and Capital Punishment](../HOLDINGS.md#what-must-the-court-of-appeals-decide-after-determining-that-the-error-in-hendersons-prison-term-was-plain).
+
+**Treatment of earlier authority:** *Johnson v. United States*, 520 U.S. 461, used appellate law when settled adverse precedent changed. The same rule now governs clarification of an open issue. *Olano* distinguishes waiver from forfeiture and had reserved the timing question.
 
 ### Forfeited instructions on the effective date of a criminal statute
 
@@ -2751,6 +2832,27 @@ For the other questions in this decision, see Federal Courts — Defending an ex
 - *United States v. Felix*, 503 U.S. 378 (1992), remains a double-jeopardy decision distinguishing agreement from substantive conduct; it did not decide §846’s overt-act element. Its narrower separate position likewise supplies no contrary statutory element.
 - *Ratzlaf v. United States*, 510 U.S. 135 (1994), preserves lenity for genuine ambiguity remaining after ordinary construction; that condition is absent here. Its distinct willfulness rule is unchanged.
 
+### Withdrawal and limitations in federal conspiracy prosecutions
+
+#### Smith v. United States, 568 U.S. 106 (2013)
+
+**Docket or dockets:** No. 11-8976.
+**Decided:** January 9, 2013.
+
+##### Who must prove timely withdrawal from a drug or racketeering conspiracy?
+
+**Holding:** For both a drug conspiracy under 21 U.S.C. §846 and a racketeering conspiracy under 18 U.S.C. §1962(d), the Government must prove beyond a reasonable doubt that the charged agreement existed, the accused knowingly entered it, and the conspiracy continued into the five years before indictment. The accused must prove by a preponderance that he withdrew before that period, even when he has produced evidence of withdrawal. Neither offense requires a personal overt act during the five years.
+
+**Proposition-level authority:** Breyer’s opinion for a unanimous Court on both counts.
+
+**Material application:** Withdrawal requires an affirmative act inconsistent with the enterprise reasonably communicated to the other members, or disclosure to authorities sufficient to repudiate the scheme. It starts the withdrawing member’s limitations period and cuts off responsibility for later acts in furtherance of the conspiracy. Liability already incurred survives. Incarceration and inactivity may be considered but do not themselves communicate repudiation.
+
+**Limits and questions not reached:** Evidence offered to show withdrawal may also cast doubt on whether the defendant ever joined. The Government retains the burden on joinder. The jury-selection question and the other counts were outside the grant.
+
+**Operative remedy or transition:** The instruction correctly allocated the burdens. The judgment on both conspiracy convictions stands.
+
+**Treatment of earlier authority:** *Shabani* supplies the §846 agreement requirement, and *Salinas* the agreement to further an undertaking that would constitute substantive racketeering if carried out. *Winship* preserves the Government’s burden on every element. Under *Patterson* and *Dixon*, a defendant may carry the burden on a later repudiation consistent with all the elements and still use the same evidence to dispute an element.
+
 ### Plea-discussion impeachment waivers
 
 #### United States v. Mezzanatto
@@ -3705,7 +3807,11 @@ The admission must establish a conviction qualifying under §922(g)(1) and §921
 
 **Proposition-level authority:** Stone-Zsela's Part II, joined by Stevens, O'Connor, Kennedy, Souter, Thomas, Ginsburg and Breyer; eight direct joins. Scalia assumes plainness without joining.
 
+**Current-force modification:** *Henderson v. United States* resolves the remaining timing question. On pending direct review, plainness under Rule 52(b) turns on the law when the appellate court decides, whether trial law was settled in either direction or unsettled. The defendant ordinarily must still show an effect on substantial rights, and correction remains discretionary under the separate fairness, integrity or public-reputation requirement.
+
 **Treatment of earlier authority:** Olano's reservation about error first clarified on appeal is resolved for settled contrary trial law changed before direct review ends, without resolving initially unsettled law.
+
+**Later-authority backlinks:** [Henderson v. United States, February 20, 2013](../HOLDINGS.md#when-is-a-forfeited-error-clear-or-obvious-under-rule-52b) — time for measuring plainness when trial law was unsettled.
 
 ##### The independent discretionary condition does not warrant correction here
 
@@ -6092,6 +6198,8 @@ For the distinct limits and surviving discretion under section 882(a), see Feder
 
 **Proposition-level authority:** All nine Justices join Part II of O'Connor's opinion, giving direct unanimous authority independent of the division over burdens.
 
+**Current-force modification:** Davila extends whole-record review from an omitted warning to a judge’s prohibited participation in plea discussions. Both the intervention and the defendant’s later choice to plead bear on its effect. A subsequent proper colloquy does not settle voluntariness, and an actually coerced plea must be set aside.
+
 **Material application:** The magistrate's two earlier counsel-right advisements and acknowledgments may inform understanding, subject to their content, timing and demonstrated comprehension. Representation or a signed form is not a conclusive substitute for the judge's personal duty.
 
 **Treatment of earlier authority:**
@@ -6101,6 +6209,8 @@ For the distinct limits and surviving discretion under section 882(a), see Feder
 - McCarthy v. United States: its mandatory personal-colloquy principle remains, while the later Rule 11(h) text precludes importing its automatic-reversal consequence into the present rules.
 - United States v. Young, 470 U.S. 1: applied to relevant whole-record review of the error's effect, not as permission to omit the required warning.
 - Boykin v. Alabama: its constitutional plea requirements remain distinct; this decision supplies no general constitutional-invalidity or collateral-review rule.
+
+**Later-authority backlinks:** [United States v. Davila, June 13, 2013](../HOLDINGS.md#how-must-the-reviewing-court-decide-prejudice-and-actual-coercion) — whole-record review of judicial pressure to plead.
 
 ##### III. The proper framework must first be applied below
 
@@ -6795,6 +6905,8 @@ For Sabri, No. 03-44, decided May 17, 2004, the Spending and Necessary and Prope
 
 **Proposition-level authority:** Part I of O’Connor’s opinion, joined by all nine Justices, controls the plea-choice prejudice and whole-record rules.
 
+**Current-force modification:** Davila applies the choice-to-plead standard to a forfeited objection to judicial intervention in plea negotiations. The defendant must show a reasonable probability of choosing trial without the intervention. For a preserved or excused objection the Government bears the harmless-error burden. An actually coerced plea must be set aside.
+
 **Material application:** The existing agreement, advisements, demonstrated comprehension, sentencing expectations, plea alternatives and consequences of trial bear on plea choice. Written advice is relevant but does not conclusively establish comprehension or perform the judge’s personal duty. Disappointment over the failed safety-valve reduction alone does not prove causation.
 
 **Limits and questions not reached:** The judge’s warning remains mandatory. Rule 11(h) supplies no automatic-prejudice exception. Each Rule 52(b) condition, including serious effect on fairness, integrity or public reputation, requires its own determination.
@@ -6808,6 +6920,8 @@ For Sabri, No. 03-44, decided May 17, 2004, the Spending and Necessary and Prope
 - McCarthy v. United States, 394 U.S. 459: its personal-colloquy duty remains; later Rule 11(h) and Vonn govern the remedy for this forfeited omission.
 - United States v. Young, 470 U.S. 1: applied through Vonn for relevant whole-record assessment.
 
+**Later-authority backlinks:** [United States v. Davila, June 13, 2013](../HOLDINGS.md#how-does-preservation-determine-the-burden-for-a-judges-intervention) — prejudice and burden after judicial participation in plea discussions.
+
 ##### The correct standard must be applied on remand
 
 **Holding:** The court of appeals' incorrect prejudice rule requires reversal and remand for application of the reasonable-probability standard to the whole relevant existing record. The appellate court must decide each distinct Rule 52(b) condition before determining whether plea relief is warranted.
@@ -6815,6 +6929,39 @@ For Sabri, No. 03-44, decided May 17, 2004, the Spending and Necessary and Prope
 **Proposition-level authority:** Part II of O’Connor’s opinion, supported by all eight Associate Justices; Stone-Zsela agrees on the inquiry but would vacate rather than reverse.
 
 **Operative remedy or transition:** The award of plea relief is set aside by reversal, 8–1, and the case remanded for the settled rule’s application. All nine join the substantive prejudice standard; Stone-Zsela favors vacatur instead of reversal.
+
+### Judicial participation in plea discussions and review of the plea decision
+
+#### United States v. Davila, 569 U.S. 597 (2013)
+
+**Docket or dockets:** No. 12-167.
+**Decided:** June 13, 2013.
+
+##### Does judicial intervention in plea discussions require automatic vacatur of the plea?
+
+**Holding:** Rule 11(c)(1) bars a judge from taking part in plea discussions. A private recommendation that the accused plead guilty violates the rule even if the prosecutor is absent and a different judge later takes the plea. Rule 11(h) requires disregard of a violation that leaves substantial rights unaffected. The breach alone is not structural error.
+
+**Proposition-level authority:** Sotomayor for all nine Justices on the text and every holding. Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan also relied on the Advisory Committee explanation. Scalia and Thomas joined the operative reasoning and remedy without that explanation.
+
+##### How does preservation determine the burden for a judge’s intervention?
+
+**Holding:** The reviewing court must decide whether the defendant or counsel had a meaningful opportunity and obligation to object at the time or later. Rule 51(b) protects a party who lacked the opportunity. If the objection was preserved or its absence excused, the Government must show under Rule 52(a) that the intervention left substantial rights unaffected. For forfeiture, the defendant must show error, plainness at appellate review and a reasonable probability he would otherwise have chosen trial. He need not establish that he would have prevailed.
+
+**Proposition-level authority:** Sotomayor for a unanimous Court.
+
+**Material application:** The private hearing involved the very lawyer Davila sought to replace. Discovery of the remarks during appellate review under *Anders* and an earlier withdrawal motion on another ground establish neither preservation nor intentional waiver. The Eleventh Circuit must address Davila’s claim of extraordinary circumstances excusing an objection.
+
+**Treatment of earlier authority:** *Henderson* fixes the time for plainness at appellate review. Under *Olano*, even when Rule 52(b)’s first three conditions are met, correction remains discretionary and requires serious harm to the fairness, integrity or public reputation of the proceedings.
+
+##### How must the reviewing court decide prejudice and actual coercion?
+
+**Holding:** Evaluate the entire record for the effect on the defendant’s choice to plead. The judge’s words and authority and the defendant’s difficulty with counsel bear on pressure. Elapsed time, a proper colloquy before a different judge, the defendant’s denial of pressure and a later different reason for withdrawal bear on voluntariness. Neither the intervention nor the denial is conclusive. Due process independently requires setting aside an actually coerced plea.
+
+**Proposition-level authority:** Sotomayor for a unanimous Court.
+
+**Operative remedy or transition:** Vacate the automatic-vacatur judgment and remand. If review under the applicable burden warrants relief or the plea was materially coerced, vacate the plea and allow Davila to plead anew. Otherwise reinstate judgment on the plea.
+
+**Treatment of earlier authority:** *Vonn* authorizes review of the whole record. *Dominguez Benitez* ties prejudice to whether the defendant would have pleaded.
 
 ### Discovery concerning discriminatory investigative selection
 
@@ -6886,6 +7033,25 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 **Operative remedy or transition:** The firearm judgment is reversed and remanded for removal of that conviction and all punishment dependent on it, notwithstanding the concurrent sentence. Renewed guilt adjudication on the acquitted count is barred. The two independent assault convictions remain operative, and any resentencing must rest on lawful surviving convictions without restoring punishment dependent on guilt of the acquitted offense.
 
 **Treatment of earlier authority:** Price v. Vincent supplies the whole-episode substantive-completion inquiry; its separate habeas limitation does not govern this direct review. United States v. Martin Linen Supply Co. supplies the substance-over-label acquittal rule; Smalis v. Pennsylvania bars renewed guilt factfinding after an insufficiency acquittal; Fong Foo v. United States protects finality despite legal error; United States v. Scott preserves the distinction for a termination unrelated to factual guilt.
+
+### Double jeopardy after acquittal on a mistaken element
+
+#### Evans v. Michigan, 568 U.S. 313 (2013)
+
+**Docket or dockets:** No. 11-1327.
+**Decided:** February 20, 2013.
+
+##### May the State retry an accused after the judge acquits because the prosecution failed to prove a nonexistent element?
+
+**Holding:** Once jeopardy attaches, a final determination that the evidence fails to establish criminal liability bars a second trial on the same charge. The bar applies when the judge mistakenly required proof of an additional element and the defendant requested the ruling. The accused need not establish factual innocence or prevail on a correctly defined element.
+
+**Proposition-level authority:** Roberts’s unanimous opinion of the Court.
+
+**Material application:** Michigan’s burning statute did not require proof that the building was not a dwelling. The judge nevertheless assessed the completed prosecution case against that requirement, directed an unconditional acquittal and discharged the jury. The Court reversed the Michigan Supreme Court and barred retrial on that charge.
+
+**Limits and questions not reached:** A dismissal on a ground independent of guilt, a reserved decision still subject to correction during trial, inconclusive jury deliberations and an appeal that can merely reinstate a guilty verdict stand on different footings.
+
+**Treatment of earlier authority:** *Martin Linen* and *Smalis* identify an acquittal by the issue the tribunal actually decided. *Fong Foo* and *Sanabria* preserve finality despite legal error, including the erroneous condition of proof illustrated in *Rumsey*. *Scott* permits review of dismissals unrelated to guilt. *Smith v. Massachusetts* protects a completed acquittal, while *Blueford* involved no final decision.
 
 ### Domestic wire fraud targeting accrued foreign revenue
 
@@ -7108,11 +7274,15 @@ For the grounds permitting federal review and the conditional writ in *Lafler v.
 
 **Proposition-level authority:** Opinion of the Court (Stevens), joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor. Roberts concurred only in the judgment.
 
+**Current-force modification:** *Chaidez v. United States* holds that the affirmative duty to advise governs cases still open on direct review when *Padilla* was decided on March 31, 2010. A defendant whose conviction was already final cannot obtain federal collateral relief for silence by invoking that new duty. An independently actionable affirmative misrepresentation remains governed by the law at finality, and States may afford broader state postconviction relief.
+
 **Material application:** The exception to 8 U.S.C. § 1227(a)(2)(B)(i) for a single offense of possessing 30 grams or less of marijuana for personal use did not cover Padilla’s trafficking offense. His deportability was clear, so counsel’s alleged assurance that long residence protected him contradicted the statute.
 
 **Limits and questions not reached:** The Court leaves open the plea-taking judge’s duties and retroactive application to other convictions.
 
 **Treatment of earlier authority:** Strickland v. Washington governs reasonable professional performance when counsel advised the plea. Hill v. Lockhart applies that protection to the plea decision. INS v. St. Cyr recognizes the practical weight of removal consequences in the plea bargain.
+
+**Later-authority backlinks:** [Chaidez v. United States, February 20, 2013](../HOLDINGS.md#can-a-defendant-invoke-padilla-on-federal-collateral-review-for-counsels-silence-when-the-conviction-was-already-final) — temporal reach of the duty to advise on federal collateral review.
 
 ##### What a defendant must prove to withdraw a plea because of deficient immigration advice
 

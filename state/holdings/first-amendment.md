@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2011
-**Processed through:** September 25, 2012, after all 107 completed OT2011 Court events.
-**Edition:** December 6, 2026
+**Last completed October Term:** 2012
+**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
+**Edition:** December 8, 2026
 
 ## First Amendment
 
@@ -21,6 +21,8 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 
 **Proposition-level authority:** Souter's opinion, joined by White, Blackmun, Stevens, O'Connor, Scalia, Kennedy, Thomas: 8 direct rationale joins including the author.
 
+**Current-force modification:** Rounds sets the limit when the prescribed words themselves misstate what the medical evidence shows. Where a required list of known procedure risks conveys an unsupported causal claim, the providers may challenge that command on its face even if they can immediately correct it and no patient loses access to care. Casey’s permission to require accurate, material medical information remains in force.
+
 **Limits and questions not reached:** Required content is the procedure, material risks and alternatives, probable gestational age and childbirth risks, not an ideological script. Section 3205(c) protects omission of subsection (a) information when the physician proves by a preponderance of the evidence a reasonable belief that furnishing it would severely adversely affect the patient's physical or mental health. It is an information defense, not an emergency-treatment or general delay exception. Stone concurs in the judgment only and adds no rationale vote. The separately invalidated timing and exclusive-speaker conditions do not acquire approval through this speech holding.
 
 **Operative remedy or transition:** Deny the independent facial medical-content speech claim at this bounded scope; materially false, irrelevant or ideological implementation is not approved.
@@ -30,6 +32,8 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 - Riley v. National Federation of the Blind, 487 U.S. 781 (1988): payment alone does not remove speech protection.
 - Danforth: supplies the legitimate informed-consent connection.
 - Wooley v. Maynard, 430 U.S. 705 (1977): distinguished because factual treatment information does not require ideological affirmation.
+
+**Later-authority backlinks:** [Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds, June 4, 2013](../HOLDINGS.md#may-south-dakota-compel-the-misleading-suicide-advisory-if-the-clinician-can-immediately-qualify-it) — facial speech challenge to the mandatory suicide-risk advisory.
 
 ##### Independent speech challenge to the three ancillary notices
 
@@ -62,6 +66,23 @@ For the other questions in Planned Parenthood of Southeastern Pennsylvania v. Ca
 - Wooley: distinguished at voluntary receipt and factual certification scope; ideological assent remains protected.
 - Danforth: applied to consent documentation.
 - Riley: paid status supplies no categorical exception to speech protection.
+
+### Compelling a physician to deliver a misleading abortion-risk advisory
+
+#### Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds — compelled speech
+
+**Docket or dockets:** Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362.
+**Decided:** June 4, 2013.
+
+For [the medical accuracy of the risk advisory](../HOLDINGS.md#could-south-dakota-describe-increased-risk-of-suicide-ideation-and-suicide-as-a-known-medical-risk-of-undergoing-an-abortion), see Civil Rights. For [the scope of the providers’ injunction](../HOLDINGS.md#whom-must-the-permanent-injunction-protect-from-compelled-delivery-of-the-suicide-advisory), see Federal Courts: Immunities and Remedies.
+
+##### May South Dakota compel the misleading suicide advisory if the clinician can immediately qualify it?
+
+**Holding:** The First Amendment forbids South Dakota to condition a provider’s clinical work on delivering the misleading warning required by S.D. Codified Laws §34-23A-10.1(1)(e)(ii). An immediate explanation of the studies cannot cure the duty to describe the outcomes as known risks of the procedure. Because compelled delivery inflicts the speech injury whenever the advisory is given, the providers may challenge it on its face without proving that a particular patient was misled, delayed or denied care.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** Casey recognizes an independent speech limit on compelled medical disclosures. Permission to supplement accurate information does not validate a misleading prescribed message.
 
 ### Airport expression
 
@@ -1349,6 +1370,23 @@ For the other questions in this decision, see Property and Economic Rights — E
 - Buckley v. Valeo, 424 U.S. 1: leaves candidate-finance disclosure and corruption-related interests intact rather than treating them as dispositive of this ordinary leaflet.
 - First National Bank of Boston v. Bellotti, 435 U.S. 765: leaves materially different corporate source-disclosure questions outside the individual sanction decided here.
 
+### Initiative advocacy and review of a measure’s substantive eligibility
+
+#### Personhood Oklahoma v. Barber — petition advocacy and substantive eligibility
+
+**Docket or dockets:** No. O-110545 (Initiative Petition No. 395, State Question No. 761).
+**Decided:** January 10, 2013.
+
+##### Does pre-election review of an initiative’s substantive eligibility independently violate the First Amendment?
+
+**Holding:** Screening whether a proposal can lawfully be enacted does not by itself abridge speech, association or petition. Oklahoma placed no independent restriction on advocates, their message or their associations. Review and correction of the erroneous substantive ground therefore afforded the proponents all the relief available here.
+
+**Proposition-level authority:** Part IV of Roberts’s opinion, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan (eight). All nine denied additional First Amendment relief. Stone-Zsela did not join the merits ruling.
+
+**Treatment of earlier authority:** *Meyer v. Grant* protects political discussion in petition circulation. *Buckley v. American Constitutional Law Foundation* protects advocates against unjustified exclusions and identification burdens. *Doe v. Reed* recognizes signers’ expression as well as the signature’s role in invoking state lawmaking procedures. None establishes a right to a ballot place despite lawful substantive screening.
+
+The reproductive-liberty ruling on this petition appears under [Civil Rights](../HOLDINGS.md#on-what-grounds-may-a-court-disqualify-a-prenatal-recognition-initiative-before-an-election) and the reviewability ruling under [Federal Courts: Justiciability](../HOLDINGS.md#does-the-passing-of-the-election-preclude-review-of-a-final-state-order-that-still-disqualifies-the-particular-petition-on-federal-grounds).
+
 ### Commercial solicitation and records access
 
 #### Lanphere & Urbaniak v. Colorado
@@ -1683,6 +1721,8 @@ See [Civil Rights](../HOLDINGS.md#does-the-fifth-amendment-protect-unconvicted-d
 
 **Proposition-level authority:** Stone-Zsela's Opinion of the Court, Part II, joined by O'Connor, Scalia, Kennedy and Thomas: five direct votes. Stevens, Souter, Ginsburg and Breyer dissent on this component.
 
+**Current-force modification:** Minnesota narrowed the ordinary reporting duties preserved here effective May 25, 2013. Under Minn. Stat. §10A.20, subd. 7a, an association may omit the period’s filing if it has accepted no contributions into its political fund and made no expenditures from it since the last date covered by its most recent filed report. Interest earned and maintenance fees paid on the fund’s separate checking account do not count as activity. The reporting-period exemption operates independently of the election of voluntary inactive status under §10A.244. The former filing terms applied before May 25, subject to the February 11 final consent decree already governing the Swanson parties. The special immediate-notice provision remains unenforceable.
+
 **Limits and questions not reached:** The additional obligation is a twenty-four-hour affidavit and service on the candidates and campaign treasurers in the affected race. The holding rests on essential legislative connection under section 645.20, not physical impossibility of reporting. The independent vagueness and overbreadth theories are not reached.
 
 **Treatment of earlier authority:**
@@ -1690,6 +1730,8 @@ See [Civil Rights](../HOLDINGS.md#does-the-fifth-amendment-protect-unconvicted-d
 - Buckley, 424 U.S. 1: preserves distinct disclosure interests and associational protections; no categorical disclosure invalidation follows.
 - Gibson, 372 U.S. 539: applies the need for a substantial relation between information demanded and the legitimate subject; does not eliminate ordinary reports.
 - Brown v. Socialist Workers, 459 U.S. 87: recognizes genuine disclosure interests with protection for demonstrated associational harms; no new general exemption is created.
+
+**Later-authority backlinks:** [2013 Minn. Laws ch. 138, art. 1, §§33–34, 37, 56](https://www.revisor.mn.gov/laws/2013/0/138/), effective May 25, 2013 — ordinary political-fund reports for inactive periods.
 
 ##### This $100 intermediary-contribution ceiling lacks sufficient fit
 
@@ -5758,6 +5800,25 @@ For Center for Reproductive Law and Policy v. Bush, June 16, 2003, Second Circui
 **Operative remedy or transition:** Reverse the speech dismissal and remand for proof of relationships, actual clause coverage, causal injury and prospective need, followed by fitted declaratory or prospective relief against responsible implementing officials under ordinary remedial requirements. Helms’s fund-use limit and independently lawful conditions remain; no personal order against the President is required.
 
 **Treatment of earlier authority:** Rust and Regan retain lawful funded-program definition and subsidy choice. Velazquez is extended to the actual independent privately financed collaboration. Rosenberger and Southworth separate private expression from government speech. Finley's selective, nonconclusive arts criteria do not authorize this categorical viewpoint disability. Planned Parenthood Federation v. USAID is disapproved insofar as categorical subsidy reasoning forecloses this claim.
+
+### Organizational policy pledges in federal HIV-prevention grants
+
+#### Agency for International Development v. Alliance for Open Society International, Inc., 570 U.S. 205 (2013)
+
+**Docket or dockets:** No. 12-10.
+**Decided:** June 20, 2013.
+
+##### May eligibility for federal HIV-prevention funding depend on domestic recipients adopting the Government’s policy as their own?
+
+**Holding:** On review of preliminary relief, the First Amendment bars applying 22 U.S.C. §7631(f) to require these domestic organizations to adopt in their own names a policy expressly opposing prostitution and sex trafficking. The pledge governs what the recipient itself professes outside the federally financed work even when it could perform that work fully as directed. The ability to decline funds or speak through an independent affiliate does not cure that condition.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Kagan took no part.
+
+**Limits and questions not reached:** Congress may define funded services, accounting conditions and messages delivered for the Government. Section 7631(e) bars using these funds to promote or advocate legalization or practice of prostitution or sex trafficking, preserving palliative care, treatment, pharmaceutical prophylaxis after exposure, and necessary medicines and commodities, including test kits, condoms and proven-effective microbicides. Subsection (f) separately exempts the Global Fund to Fight AIDS, Tuberculosis and Malaria, the World Health Organization, the International AIDS Vaccine Initiative and United Nations agencies. The independent rights of foreign organizations are outside this case.
+
+**Operative remedy or transition:** The threatened loss of independent speech during the pending claims and the injunction’s limited reach warranted interim protection. The Second Circuit’s preliminary injunction is affirmed for the domestic respondents and their covered member organizations while their claims proceed. Officials must assess eligibility under the remaining grant terms and may not withhold otherwise available funds for refusal to pledge.
+
+**Treatment of earlier authority:** Rust permits conditions defining federally funded work. Velazquez and Center for Reproductive Law and Policy v. Bush protect independent private speech and collaboration outside it. Unlike the closed underlying claim in Suehs, the respondents have pending claims that interim relief can protect.
 
 ### Graduate thesis certification and actual unconstitutional causation
 
