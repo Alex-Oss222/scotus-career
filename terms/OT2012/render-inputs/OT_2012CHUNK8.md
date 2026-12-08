@@ -256,7 +256,7 @@ Civil Rights Act of 1964, §704(a), 42 U.S.C. §2000e-3(a). Civil Rights Act of 
 
 ---
 
-<!-- source-record: OT_2012CHUNK8_ADOPTIVE_Adoptive_Couple_v_Baby_Girl_Merits_2013-06-25.md -->
+<!-- source-record: Adoptive_Couple_v_Baby_Girl_Merits_2013-06-25.md -->
 ## Event
 
 **Adoptive Couple v. Baby Girl, No. 12-399.** Argued April 16, 2013. Decided June 25, 2013. On certiorari to the Supreme Court of South Carolina.
