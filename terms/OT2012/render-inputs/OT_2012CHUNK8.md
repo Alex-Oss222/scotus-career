@@ -1,9 +1,6 @@
 # OT_2012CHUNK8 Render Input
 
-**October Term:** 2012. **Completed events:** 11. **Chronological range:** 2013-06-24 through 2013-06-26.
-
-**Stopped matters:**
-- Adoptive Couple v. Baby Girl, No. 12-399: The independent modeling response was interrupted by a generation filter that barred retry before a complete set of Associate commitments could be frozen.
+**October Term:** 2012. **Completed events:** 12. **Chronological range:** 2013-06-24 through 2013-06-26.
 
 <!-- source-record: Fisher_v_University_of_Texas_at_Austin_Merits_2013-06-24.md -->
 ## Event
@@ -256,6 +253,116 @@ The Fifth Circuit’s retaliation judgment is vacated. On remand Nassar may try 
 ## Source Notes
 
 Civil Rights Act of 1964, §704(a), 42 U.S.C. §2000e-3(a). Civil Rights Act of 1991, §107, 42 U.S.C. §§2000e-2(m), 2000e-5(g)(2)(B). Nassar v. University of Texas Southwestern Medical Center, 674 F.3d 448 (5th Cir. 2012). Price Waterhouse v. Hopkins, 490 U.S. 228 (1989). Desert Palace, Inc. v. Costa, 539 U.S. 90 (2003). Burlington Northern & Santa Fe Railway Co. v. White, 548 U.S. 53 (2006). Gross v. FBL Financial Services, Inc., 557 U.S. 167 (2009).
+
+---
+
+<!-- source-record: OT_2012CHUNK8_ADOPTIVE_Adoptive_Couple_v_Baby_Girl_Merits_2013-06-25.md -->
+## Event
+
+**Adoptive Couple v. Baby Girl, No. 12-399.** Argued April 16, 2013. Decided June 25, 2013. On certiorari to the Supreme Court of South Carolina.
+
+Prospective adoptive parents sought reversal of a judgment denying their adoption petition and awarding the child's biological father custody. The questions concern whether an unmarried father who did not previously care for his child may invoke the Indian Child Welfare Act (ICWA) against an adoption initiated by the other parent, and whether state adoption law governs his status as a parent under the federal Act. South Carolina also considered adoptive-placement preferences on the assumption that termination was otherwise lawful.
+
+Baby Girl was born in Oklahoma on September 15, 2009. Her mother signed papers for adoption by petitioners the next day, and they filed in South Carolina on September 18. Her father was a Cherokee Nation member. He provided no prenatal or early postnatal support and had never had physical custody. In June he had texted Mother that he would relinquish his rights. He testified that he expected her to raise the child and had not been told of the adoption plan. When first served on January 6, 2010, he signed a paper stating that he did not contest the adoption. He contacted counsel the next day, sought a military stay on January 11, filed a custody and paternity claim in Oklahoma on January 14, and deployed on January 18. The Nation intervened in South Carolina. DNA testing ordered there established paternity, and Father expressly sought custody in that court. The Oklahoma court dismissed for lack of jurisdiction. Later support payments and a request for visitation followed his return from deployment.
+
+The family court denied the adoption and awarded custody to Father on November 25, 2011. Baby Girl went to live with Father on December 31, after the appellate stay was lifted. The state supreme court affirmed on July 26, 2012.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision.
+
+## Public Action
+
+Justice Sotomayor delivered the opinion of the Court affirming the judgment of the Supreme Court of South Carolina.
+
+## Judgment & Remedy
+
+**Judgment.** Denial of the petition to adopt is affirmed, 5–4. Petitioners failed under each of the two federal requirements for involuntary termination. The separate award of parental custody to Father is also affirmed, 5–4, on the state court’s findings of fitness and the child's best interests.
+
+**Supporting both components.** Chief Justice Stone-Zsela and Justices Scalia, Ginsburg, Sotomayor and Kagan.
+
+**Opposing both components.** Justices Kennedy, Thomas, Breyer and Roberts would vacate both components and remand to determine earlier custody, whether termination would break up an existing family, and the consequences for the pending claims.
+
+## Opinion Topology
+
+| Writing | Author | Joined by | Judgment and scope |
+|---|---|---|---|
+| Opinion of the Court | Sotomayor | Stone-Zsela, Scalia, Ginsburg and Kagan, in full | Affirms both components. Both statutory termination grounds independently control. The state findings support parental custody. |
+| Concurrence | Ginsburg | Scalia, Sotomayor and Kagan, in full | Joins the Court. Explains the broader class protected by both safeguards, constitutional objections and a later opportunity for relatives to apply. |
+| Further concurrence | Scalia | No other Justice | Joins the Court and Ginsburg. Explains the prospective ordinary meaning and the parental interest protected. |
+| Dissent | Kennedy | Thomas, Breyer and Roberts, in full | Would vacate both components and remand for the state court to determine antecedent custody, family breakup and the consequences. Would set aside the contingent placement ruling. |
+| Further dissent | Thomas | No other Justice | Joins Kennedy. Adds his enumerated-powers ground for choosing the narrower statutory construction. |
+| Further dissent | Breyer | No other Justice | Joins Kennedy. Addresses materially different parental conduct and a possible tribal placement resolution. |
+
+## Holdings
+
+**Authority.** Justice Sotomayor delivered the opinion of the Court. Chief Justice Stone-Zsela and Justices Scalia, Ginsburg and Kagan joined every holding and its application. Each of the two grounds under §1912 independently requires denial of the requested termination.
+
+### Who qualifies as a parent and whose consent is at issue?
+
+Under 25 U.S.C. §1903(9), the biological father of an Indian child falls within the federal definition of parent if he has acknowledged or established paternity. The exclusion for an unmarried father applies when he has done neither. A state rule governing whose consent an adoption requires cannot substitute for that federal definition.
+
+Baby Girl was eligible for Cherokee Nation membership and was the biological child of a member. She therefore qualified under §1903(4). Father acknowledged paternity in court, and DNA testing established it. Petitioners relied on Father's nonsupport and absence from the home. The South Carolina court found that its adoption law dispensed with his consent. That finding concerns the power to object under state adoption law. It does not undo the acknowledgment and proof that satisfy the federal definition.
+
+Mother supported adoption by these petitioners. Father testified that he understood the prenatal discussion to concern leaving the child with Mother. He later signed a paper that expressly disclaimed opposition to the adoption. Both facts bear on his intentions. For voluntary termination, §1913(a) requires written consent recorded before a judge of competent jurisdiction. The judge must certify in writing that the terms and consequences were explained in detail and fully understood, and must certify that the parent fully understood the explanation in English or that it was interpreted into a language the parent understood. Consent given before birth or within ten days afterward is invalid. Neither the prenatal text nor the paper signed at service met these requirements. The state court also found that his custody claims withdrew any assumed consent before a final decree, as §1913(c) permits. Severing his relationship over his objection was involuntary.
+
+### What efforts must precede severance?
+
+When an unmarried father has acknowledged or established paternity and asserted his rights before a final adoption, §1912(d) protects his subsisting relationship with an Indian child. The party seeking involuntary termination must show that active efforts were made to provide remedial services and rehabilitative programs designed to prevent the breakup of the Indian family and that those efforts failed. The party seeking termination bears that burden even when the tribe, a public agency or a private provider would furnish the services.
+
+There was already a family relationship for this proceeding to end. Father’s failure to support Mother and his willingness to leave responsibility for the child with her weigh in petitioners’ favor. But he received no notice of their plan until months after placement, promptly sought custody when he learned of it and was found fit to care for the child. These facts distinguish preserving an existing parental relationship from requiring prospective adopters to create a new one. A shared home, earlier physical possession or a state custody award is unnecessary for the duty to arise here. *Mississippi Band of Choctaw Indians v. Holyfield* recognizes an interest of the tribe in its children independent of the choices of individual parents. Selection of adopters by one parent cannot extinguish that interest or the child's and the other parent’s statutory protection.
+
+Petitioners conceded that the prescribed efforts had not occurred. The state court rejected futility on these facts. Timely notice could have allowed the Nation to help preserve the family. With no such effort shown, petitioners could not establish that it had failed. That defect by itself requires denial of termination.
+
+### What harm must be proved before parental rights may be terminated?
+
+Section 1912(f) independently forbids involuntary termination of this timely asserted and established parental relationship without a determination, supported by evidence beyond a reasonable doubt and including qualified expert testimony, that continued custody by the parent is likely to cause the child serious emotional or physical damage. Continued custody includes continuation of the subsisting relationship in the parent's future care. An award of legal custody or actual physical possession before the petition is unnecessary.
+
+Care can continue over the period ahead. The statute asks what harm is likely during that care. Section 1903(1)(ii) identifies termination by its effect on the legal parent-child relationship. Section 1912(d) addresses efforts to preserve the family, while §1912(f) requires a distinct finding about the consequences of parental care before a court can sever that relationship. Reading the latter to depend on earlier possession or an antecedent state custodial entitlement would allow placement before notice to deprive this father and child of the federal safeguard. The text requires a prediction about harm. It does not make the first transfer of actual care conclusive.
+
+Petitioners’ psychologist examined Baby Girl’s bond with them and described a serious risk of distress on separation. He had not evaluated Father's ability to care for her and could not predict the longer-term consequences. The tribal specialist had not examined the child or observed Father caring for a child her age. The state court also credited evidence of a safe home and Father's care for another daughter. Transition distress is relevant, and serious damage need not be permanent. The evidence did not establish beyond reasonable doubt that continuing care by Father was likely to cause serious emotional or physical damage. The state supreme court applied that standard, distinct from §1912(e)'s clear-and-convincing standard for foster placement. The failure of proof independently bars termination.
+
+### What follows for the adoption petition and parental custody?
+
+Section 1915(a) ranks potential adoptive placements for a child who is legally available for adoption. It cannot terminate a surviving parent’s rights or award him parental custody. Because termination fails, there is no adoptive placement to select. The federal safeguards support denial of the adoption. The state court's affirmative findings that Father is fit and that custody with him serves Baby Girl's best interests sustain the separate custody award.
+
+The state court discussed the preferences on the assumption that termination could be ordered. The Nation reported that the paternal grandparents were certified and the grandmother was willing to take the child. Father sought parental custody, and the Nation supported his claim. No competing adoption application was adjudicated. Whether a preferred person must formally apply, what opportunity relatives would have to seek adoption, and whether good cause would permit departure from the preferences belong to a placement dispute. Such a dispute falls outside the issue actually reached once the existing parental relationship is preserved. The state custody judgment remains in force on its own findings.
+
+## Precedent Treatment
+
+*Mississippi Band of Choctaw Indians v. Holyfield*, 490 U.S. 30 (1989), recognizes that a tribe has an interest in the welfare of its children independent of an individual parent’s choice. That principle applies when a state adoption would extinguish an existing parental relationship. *Holyfield*’s federal domicile rule continues to govern exclusive tribal jurisdiction. The termination duties here come from §§1912(d) and (f).
+
+## Law After Decision
+
+Effective June 25, 2013, federal parenthood under §1903(9) turns on acknowledgment or establishment of the unmarried biological father's paternity. A separate state test identifying whose consent is needed for adoption does not displace that definition. In an involuntary termination proceeding against a father who timely asserts and establishes his relationship before a final adoption, the court must apply both federal safeguards even if he never physically possessed the child or held an earlier state custody award. The petitioner must demonstrate unsuccessful active efforts to prevent family breakup and, independently, establish beyond reasonable doubt with qualified expert evidence the likelihood of serious emotional or physical damage from continued parental custody. A failure on either issue bars termination. State custody findings retain their distinct function. Adoptive-placement preferences operate when there is a placement to make.
+
+## Separate Writings
+
+**Justice Ginsburg, concurring, joined by Justices Scalia, Sotomayor and Kagan.** The four join the Court’s opinion throughout. They would apply both termination safeguards whenever the State is asked to sever the relationship between an Indian child and a parent who qualifies under the federal definition. Father's prompt assertion matters as evidence in this case. They would not make its timing an additional statutory condition. Requiring preventive efforts under §1912(d) while denying a harm determination under §1912(f) to parents without an antecedent custody entitlement would leave a family without the second protection when the first fails. It would turn the continuing relationship of even a parent who supported or visited the child on how state law describes that parent's custody. The ordinary meaning of continued care and the structure of the Act support the same prospective construction.
+
+*Lehr v. Robertson* explains the constitutional importance of a biological father's opportunity to undertake parental responsibility. *Santosky v. Kramer* describes the gravity of permanent severance. Congress could protect more than the constitutional minimum. This child's eligibility derives from a member parent. *Morton v. Mancari* and *United States v. Antelope* distinguish a political relationship with a tribe from a racial classification, and *Santa Clara Pueblo v. Martinez* recognizes tribal authority over membership. The four see no reason in the asserted constitutional doubts to narrow the statute here. Relatives who supported Father's custody claim could seek adoption if the child later became legally available. Certification and willingness do not themselves award an adoption, and supporting Father during his custody case sets no deadline for a later application.
+
+**Justice Scalia, concurring separately.** He joins both the Court’s opinion and Justice Ginsburg’s concurrence. Continued care can mean the care a parent would exercise over the course of the child’s life. The ordinary words of §1912(f) support the prospective reading without any need to overcome a contrary literal meaning. The common-law interest of parents in raising their children explains why permanent destruction of that relationship differs from a judge’s preference for another suitable household. Here Congress supplied the safeguard and its proof standard.
+
+**Justice Kennedy, dissenting, joined by Justices Thomas, Breyer and Roberts.** They would vacate both judgments and remand. Assuming Father is a statutory parent, they read §1912(f) to require physical custody exercised or legal custody held before the termination being reviewed. Interrupted custody may resume. A power to direct the child’s care differs from a right to ask a court to confer that power. The custody award under review cannot establish the antecedent right. Oklahoma’s former maternal-custody provision was repealed before birth. Its successor and amendment took effect after filing. South Carolina gave the unmarried mother sole custody subject to relinquishment or a court order, and allowed a father to petition separately for custody. It designated no automatic successor on relinquishment. The applicable law or tribal custom and the incidents and dates of any earlier custody therefore require determination.
+
+Under §1912(d), the dissenters would ask whether this proceeding would break up a family capable of preservation. They give weight to Father's willing relinquishment of responsibility to Mother, his failure to contribute despite his means, and the absence of physical care. Mother chose the placement without telling him, and he sought custody on learning of it. The 1979 Bureau of Indian Affairs guidelines address preventing removal from custodians. The duty to prevent breakup would not require services to create a caregiving relationship if Father had abandoned responsibility and held neither legal nor physical custody. Whether an existing family would be disrupted remains a separate inquiry from earlier custody. Where subsection (d) applies, the conceded lack of efforts bars termination. Where subsection (f) applies, the state determination of insufficient harm proof stands. The four accept no separate excuse for futility on these facts.
+
+They would reach petitioners’ threshold challenge to the state court's conditional use of §1915(a), distinguishing it from a dispute over good cause. In their view there must be an eligible alternative who formally seeks this child’s adoption. Father sought custody, the grandparents expressed willingness, and the Nation separately identified a pool of certified homes. Only petitioners applied. Should adoption become possible and a preferred applicant come forward, the state court would consider that applicant, the applicable preference order and good cause. The dissent would return the federal custody and family predicates, any remaining state grounds for severance, and the effect on the custody award to the state court. It would leave the child’s physical home undisturbed by federal mandate.
+
+**Justice Thomas, dissenting separately.** He joins Justice Kennedy throughout. He also considers the narrower construction necessary to avoid a serious question of congressional power. In his reading, the Indian Commerce Clause concerns commercial interchange with tribes. The Constitution omitted the broader Indian-affairs language of the Articles of Confederation. His concurrence in *United States v. Lara* questioned a general federal legislative power over matters involving Indians. A state adoption concerns domestic relations, and a federal rule triggered solely by an individual's status need not regulate trade with a tribe as a political community. He would adopt the narrower available statutory reading and return the disputed custody issue. His ground would yield neither a judgment invalidating the Act nor an equal-protection ruling.
+
+**Justice Breyer, dissenting separately.** He joins Justice Kennedy throughout. A parent’s absence in the child's first months does not establish unfitness. Visitation rights, payment of all required support, deception about the child, or interference with a parent's efforts to provide support could change the application of the custody and family predicates. If the child were later available for adoption, §1915(c) might raise a question whether a tribe could rank an absent father among preferred placements by resolution. That subsection requires a tribal resolution and a least restrictive setting appropriate to the particular child's needs, within the placement process and its good-cause inquiry. No such resolution has been shown here. He would leave that question for an actual placement proceeding.
+
+## Procedure After Action
+
+The judgment is affirmed. The existing adoption petition is denied, the custody award remains in force, and Baby Girl remains with Father. The case is concluded.
+
+## Source Notes
+
+25 U.S.C. §§1903(1), (4), (6), (9), 1912, 1913 and 1915; S.C. Code §§63-7-2570, 63-9-310, 63-9-750 and 63-17-20(B); *Adoptive Couple v. Baby Girl*, 398 S.C. 625, 731 S.E.2d 550 (2012); *Mississippi Band of Choctaw Indians v. Holyfield*, 490 U.S. 30 (1989).
+
+Brief for the Cherokee Nation 13–23 (JA 77–96, 151; ROA 446); Brief for the United States as Amicus Curiae 10–33; Brief for Respondent Birth Father 46–49; Brief for Petitioners 33 n.4, 44–55; Reply Brief for Petitioners 13–22; Transcript of Oral Argument, April 16, 2013, 54–61. Oklahoma H.B. 2028 (2009), §§159, 315; H.B. 1964 (2010), §1; H.B. 1606 (2011), §§1–2; Guidelines for State Courts; Indian Child Custody Proceedings, 44 Fed. Reg. 67584, 67592–67594 (1979).
 
 ---
 
