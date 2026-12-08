@@ -4,7 +4,7 @@
 
 October Term 2012 opens from the December 6, 2026 edition of each of the three published trackers. Each is processed through September 25, 2012, after all 107 OT2011 Court events. On that date the Court decided *Tennant v. Jefferson County Commission*, No. 11-1184, on direct appeal. The divergence point is October 7, 1991, when Chief Justice Stone-Zsela took Rehnquist’s place at the opening of OT1991. [Doctrinal Holdings](../../../state/holdings/INDEX.md) · [Continuous Holdings](../../../state/HOLDINGS.md) · [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) · [Standing State](../../../state/STANDING_STATE.md)
 
-67 of the 106 inventory events are complete through June 3, 2013. Hillman v. Maretta and Maryland v. King remain on the June 3 calendar in chunk 6. They use the law in force before that date. Eleven unscheduled carryovers remain outside the inventory. The last scheduled event is *Hollingsworth v. Perry*, No. 12-144, on June 26, 2013, in chunk 8. [Full-term manifest](manifest.md)
+81 of the 106 inventory events are complete through June 17, 2013. The five June 17 matters in chunk 7 use the law effective before June 17. Eleven unscheduled carryovers remain outside the inventory. The last scheduled event is *Hollingsworth v. Perry*, No. 12-144, on June 26, 2013, in chunk 8. [Full-term manifest](manifest.md)
 
 ### Final Court events of earlier terms
 
@@ -107,6 +107,34 @@ October Term 2012 opens from the December 6, 2026 edition of each of the three p
 - 2013-05-28 · [Trevino v. Thaler](../records/Trevino_v_Thaler_Merits_2013-05-28.md). Fifth Circuit judgment vacated as to the defaulted penalty-phase trial-counsel claim and remanded, 9–0. On the scope of remand, 8–1, Texas may show that this particular claim had a usable earlier forum. Stone-Zsela would treat initial collateral review as the first meaningful forum for Trevino's claim.
 - 2013-05-29 · [United States v. Maybee](../records/United_States_v_Maybee_Merits_2013-05-29.md). Eighth Circuit affirmed, 9–0. The convictions and sentence stand.
 - 2013-06-03 · [Nevada v. Jackson](../records/Nevada_v_Jackson_Summary_Disposition_2013-06-03.md). Certiorari granted, Ninth Circuit summarily reversed and case remanded, 9–0. The court of appeals' conditional writ is set aside. Denial of relief on the extrinsic-impeachment claim must be reinstated.
+
+- 2013-06-03 · [Hillman v. Maretta, No. 11-1221](../records/Hillman_v_Maretta_Merits_2013-06-03.md). Affirmed, 9–0. Eight Justices join the opinion. Thomas concurs in the judgment.
+
+- 2013-06-03 · [Maryland v. King, No. 12-207](../records/Maryland_v_King_Merits_2013-06-03.md). Affirmed, 7–2. Booking-derived evidence is excluded and the reversal of the rape conviction stands. Kennedy and Thomas dissent.
+
+- 2013-06-04 · [Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds, Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362](../records/Planned_Parenthood_Minnesota_North_Dakota_South_Dakota_v_Rounds_Merits_2013-06-04.md). Reversed and remanded in all three dockets, 7–2, to reinstate a permanent injunction against the suicide advisory limited to the two plaintiffs’ practices. Scalia and Thomas dissent.
+
+- 2013-06-10 · [Horne v. Department of Agriculture, No. 12-123](../records/Horne_v_Department_of_Agriculture_Merits_2013-06-10.md). Reverse and remand, 9–0, on handler capacity, ripeness, the AMAA review channel, and adjudication of the defense.
+
+- 2013-06-10 · [Oxford Health Plans LLC v. Sutter, No. 12-135](../records/Oxford_Health_Plans_v_Sutter_Merits_2013-06-10.md). Affirmed, 9–0. Denial of Oxford’s application to vacate stands. Thomas also concurs separately.
+
+- 2013-06-10 · [Peugh v. United States, No. 12-62](../records/Peugh_v_United_States_Merits_2013-06-10.md). Seventh Circuit reversed as to sentence, 9–0. The 70-month sentence is vacated and the case remanded for resentencing. The bank-fraud convictions stand.
+
+- 2013-06-11 · [United States v. Flores-Lopez, Seventh Circuit No. 10-3803](../records/United_States_v_Flores_Lopez_Merits_2013-06-11.md). Affirm the conviction, 5–4. Sustain the personal-phone lookup and admit its carrier return, 5–4. Sustain admission of the first truck return, 8–1, and of the second truck return, 8–1, on distinct physical-entry and personal-rights grounds.
+
+- 2013-06-13 · [American Trucking Associations, Inc. v. City of Los Angeles, No. 11-798](../records/American_Trucking_Associations_v_City_of_Los_Angeles_Merits_2013-06-13.md). Reverse in part and remand, 9–0. Enjoin the two compulsory terms as to represented carriers and dismiss the prospective Castle challenge without prejudice, 9–0 on each component.
+
+- 2013-06-13 · [Association for Molecular Pathology v. Myriad Genetics, Inc., No. 12-398.](../records/Association_for_Molecular_Pathology_v_Myriad_Genetics_Merits_2013-06-13.md). Federal Circuit affirmed in part and reversed in part. All nine reject eligibility for naturally occurring DNA by reason of isolation alone and sustain eligibility for complementary DNA whose claimed structure differs from its natural counterpart.
+
+- 2013-06-13 · [National Organization for Marriage v. McKee, No. 11-1196.](../records/National_Organization_for_Marriage_v_McKee_NOM_II_Merits_2013-06-13.md). First Circuit affirmed, 9–0, on registration, recordkeeping, reporting and itemization, the contribution definitions, and both organizations’ requests for facial and as-applied relief.
+
+- 2013-06-13 · [Tarrant Regional Water District v. Herrmann, No. 11-889](../records/Tarrant_Regional_Water_District_v_Herrmann_Merits_2013-06-13.md). Affirm the Tenth Circuit, 9–0 on compact preemption and 9–0 on the dormant Commerce Clause. Deny the requested injunction.
+
+- 2013-06-13 · [United States v. Davila, No. 12-167](../records/United_States_v_Davila_Merits_2013-06-13.md). Vacate the Eleventh Circuit’s automatic-vacatur judgment and remand, 9–0. All nine join the governing rule, preservation inquiry, burdens and conditional remedy. Seven join the rulemaking-history explanation.
+
+- 2013-06-17 · [Federal Trade Commission v. Actavis, Inc., No. 12-416.](../records/Federal_Trade_Commission_v_Actavis_Merits_2013-06-17.md). Eleventh Circuit reversed and case remanded to reinstate the Commission’s complaint, 9–0.
+
+- 2013-06-17 · [Salinas v. Texas, No. 12-246.](../records/Salinas_v_Texas_Merits_2013-06-17.md). Texas’s affirmance is set aside and the case remanded, 5–4. Stone-Zsela votes to reverse and remand. Ginsburg, Breyer, Sotomayor and Kagan vote to vacate and remand. These five agree on invocation, unconstitutional substantive use, and the same conditional remedy under Chapman. Kennedy and Roberts would affirm for insufficient invocation. Thomas and Scalia would affirm for want of compulsion even assuming invocation.
 
 ## Current Law
 
@@ -1014,6 +1042,200 @@ For earlier nonsexual battery complaints, Nevada's ordinary collateral-impeachme
 
 Federal habeas courts must examine the particular evidence, the state ground for exclusion and the opportunities the defense retained. A complainant's importance and the possible value of an additional witness do not by themselves establish that excluding collateral impeachment violated a clearly established right. An offer directly demonstrating fabrication has a different probative force from an officer's inability to verify a prior complaint. The standard here governs collateral review of a state merits judgment. [Decision Record](../records/Nevada_v_Jackson_Summary_Disposition_2013-06-03.md)
 
+### Hillman v. Maretta, No. 11-1221 · 2013-06-03
+
+**May Virginia transfer the value of the benefit after the carrier pays the designated beneficiary?** Ginsburg wrote for Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Under the Federal Employees’ Group Life Insurance Act, state law cannot require a beneficiary, solely because of divorce, to surrender the value of the proceeds to the person who would have collected under the State’s displaced revocation rule. A court must identify the source of the claimed obligation. One voluntarily assumed by the recipient presents a different question, outside this statutory action.
+
+Section 8705(a) gives first priority to a beneficiary named in a signed, witnessed designation received before death. Section 8705(e) gives effect, to the extent it expressly provides for another recipient, to a divorce, annulment or legal-separation decree, a related court order, or a court-approved property settlement incident to such a decree. The employing agency or the Office of Personnel Management, as applicable, must receive the instrument before death. Maretta remained designated and no qualifying instrument displaced her.
+
+Virginia’s §20-111.1(D) operates precisely when federal law displaces automatic revocation upon divorce. It makes a recipient who took other than for value personally liable to the state-preferred beneficiary for the amount received. Hillman argues that the carrier’s prompt, single payment ended the federal interest. But the designation selects who enjoys the benefit. As *Wissner* and *Ridgway* illustrate, forcing the selected recipient to deliver its value to a statutory rival defeats that choice as surely as diverting the check. Those statutes also restricted attachment. The conflict here arises from the beneficiary priority itself. The text identifies the choice Congress secured, and the mandatory transfer obstructs that choice in operation. Section 8709(d)(1), which expressly displaces certain inconsistent state insurance rules affecting covered contract provisions, leaves that ordinary conflict analysis available. Its independent application was not decided below and need not be resolved to adjudicate this claim.
+
+FEGLIA priority follows the benefit through this automatic divorce-based substitution. Courts examining a postpayment demand must determine whether liability enforces the displaced state preference or rests on a source independent of it.
+
+[Controlling holdings](../records/Hillman_v_Maretta_Merits_2013-06-03.md#holdings)
+
+### Maryland v. King, No. 12-207 · 2013-06-03
+
+Scalia wrote for Stone-Zsela, Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan on both holdings.
+
+**Acquiring and comparing DNA at booking.** An arrest supported by probable cause for a serious offense does not by itself authorize taking DNA from the arrestee and comparing his profile to evidence from unrelated crimes. For that evidentiary search, police must obtain a warrant on probable cause or establish a recognized exception applicable to the particular search. A booking measure justified by the need to identify a person in custody must actually serve that need.
+
+Police knew whom they had arrested. The comparison identified the source of biological evidence left by an unknown rapist. Photographs and fingerprints could settle the identity needed for processing, and the match came months too late to guide booking. Maryland and the dissent argue that discovering an arrestee’s criminal history can inform custody, danger and bail decisions. The possible use of a future investigative lead for those purposes supplies no independent justification for this search. The swab was slight, the markers limited, selection objective and disposal regulated. Those protections constrain the burden and use of the search. They cannot create authority to seek the evidence. *Rise* and *Kincade* required particular justification for investigative DNA collection even after conviction and on supervision. Arrest alone supplies no greater authority. *Schmerber* required a justification tied to the bodily evidence sought, and *McNeely* required a case-specific basis for proceeding without a warrant. The officers lacked probable cause connecting King to the rape, a genuine identification need or an exigency.
+
+**The confirming sample.** Evidence obtained under a later warrant must be excluded here because the original unlawful match supplied the basis for that warrant. There was no independent source or sufficient untainted showing on which the warrant could stand. The confirming sample reproduced the link the original search disclosed. Its use cannot sustain the conviction.
+
+Police must distinguish confirming who has entered custody from searching unsolved offenses for evidence against that person. The authority for an arrest and the protections governing how DNA is handled do not, together, authorize ordinary criminal investigation by genetic comparison.
+
+[Controlling holdings](../records/Maryland_v_King_Merits_2013-06-03.md#holdings)
+
+### Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds, Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362 · 2013-06-04
+
+Kennedy wrote for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan on each holding.
+
+**What the warning tells the patient.** A State requiring a physician to give information for informed consent must ensure that the message, as the patient receives it, is accurate, medically material and free of misleading implications. In a list of known medical risks of undergoing an abortion, identifying increased risk of suicide ideation and suicide tells the patient that the procedure increases those risks. The comparative studies here show higher observed incidence among populations with different histories. Differences predating the procedure could account for that association. The comparisons do not establish the causal claim the physician must make, even when the individual patient’s history gives no basis for it. Mental health is a proper subject for consent and for individualized discussion. The State’s legitimate interest in that discussion does not cure the mismatch between the prescribed warning and its evidence.
+
+**Compelled speech.** South Dakota may not require delivery of this advisory as a condition of the providers’ clinical work. Under *Casey*, an accurate state communication may be supplemented or corrected in the exercise of clinical judgment. Here the State and dissent would read increased risk as a statistical term and allow the physician to explain both the association and the uncertainty about its cause. That would be an available way for a physician to describe the studies voluntarily. It does not alter the physician’s duty to list the outcomes as known risks of the procedure. Compelling the physician to give that misleading message inflicts the speech injury, even if the physician immediately contradicts it and every patient obtains timely care. The defect inheres in the single required advisory each time it is given. The providers may challenge the provision on its face without proving that a particular patient was misled, delayed or denied care.
+
+**Scope of prospective relief.** Section 1983 and *Ex parte Young* permit a permanent decree against the responsible enforcement officials that protects both plaintiffs wherever the advisory would govern their South Dakota care. Compelled delivery under threat of sanction recurs in consultations. Later compensation cannot undo it, and the public interest favors medically reliable information. Protecting the clinic requires protecting clinicians who act on its behalf, including when they care for future patients. Dr. Ball independently receives protection in her own practice. Those limits give the plaintiffs complete relief. The record establishes no class, statutory set-aside remedy or need to extend the injunction to unrelated practices.
+
+The face of this advisory attributes an increased risk of suicide ideation and suicide to the procedure on a record establishing only association. The State may require its other lawful informed-consent disclosures. Clinicians may discuss the association, uncertainty about causation, confounding factors and individual mental-health risks accurately in light of the patient’s circumstances.
+
+[Controlling holdings](../records/Planned_Parenthood_Minnesota_North_Dakota_South_Dakota_v_Rounds_Merits_2013-06-04.md#holdings)
+
+### Horne v. Department of Agriculture, No. 12-123 · 2013-06-10
+
+Thomas writes for Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan on each holding.
+
+**The capacity in which the order runs governs the defense.** A raisin handler may contest the legality of obligations the Department imposes in that capacity, including on the ground that enforcing them would take private property without just compensation. Section 608c(13)(B) bars a marketing order from imposing an obligation on a producer acting solely as a producer. The Hornes grew raisins and also processed them. The Secretary imposed the reserve duty and obtained monetary sanctions against them as handlers. Neither their ownership of raisins nor their alternative argument that they acted solely as producers transforms their defense to those sanctions into a producer’s affirmative claim.
+
+**The final order is reviewable without advance payment or a separate compensation suit.** A handler may petition the Secretary under § 608c(15)(A) to test any obligation under a marketing order as contrary to law and obtain district-court review of the ruling under § 608c(15)(B). The handler may also present a constitutional defense in a § 608c(14)(B) enforcement hearing and obtain judicial review of the final penalty order. Awaiting enforcement carries the risk of substantial penalties if the defense fails. The order here fixed the Hornes’ liability. As Forseth explains, finality turns on whether the government has settled what it requires. Under the principle of specialized review applied in Elgin, the Agricultural Marketing Agreement Act’s comprehensive handler procedure displaces a separate Tucker Act compensation action for this claim. Requiring the Hornes to satisfy the very demand they challenge and then sue for the money in another court would defeat the review Congress provided.
+
+**Relief follows the validity of the obligation.** The Ninth Circuit must decide the preserved takings defense in reviewing the order. Whether the reserve requirement effected a taking was outside the jurisdictional judgment under review. The ownership of raisins handled for others may bear on that merits inquiry. The route available to a producer who actually surrenders raisins, and its possible bearing on the defense, also remain open.
+
+A final AMAA demand against a handler may be challenged on Fifth Amendment grounds in judicial review of the enforcement order. The AMAA also provides a petition and review procedure for challenging marketing-order obligations before enforcement. A handler defending against the demand need not first pay it and pursue a Tucker Act award.
+
+[Controlling holdings](../records/Horne_v_Department_of_Agriculture_Merits_2013-06-10.md#holdings)
+
+### Oxford Health Plans LLC v. Sutter, No. 12-135 · 2013-06-10
+
+**When does a ruling permitting class arbitration exceed the arbitrator’s powers?** Sotomayor wrote for the unanimous Court. Under 9 U.S.C. §10(a)(4), a court must respect an arbitrator’s genuine construction of the parties’ agreement on a question they submitted, even if the construction is plainly wrong. Submitting the class-procedure question selects the interpreter. The party seeking class treatment must still locate authority in the parties’ integrated bargain, governing contract law or a binding usage. On review, the party seeking vacatur must show that the arbitrator exceeded the authority conferred.
+
+Oxford twice agreed that this arbitrator should decide whether the contract authorized class arbitration. His renewed answer conclusively settled that distinct submission and is open to statutory review. He read the provision excluding civil suits and requiring arbitration of disputes under the agreement to move the kinds of claims otherwise brought in court into arbitration, including claims brought on behalf of a class. Oxford regards that inference as untenable because agreeing to arbitration across a broad range of disputes does not establish consent to class procedure. Yet the arbitrator identified the language he construed and derived his answer from the relationship between the two parts of the clause. Section 10(a)(4) asks whether he performed the task assigned. It gives a reviewing court no authority to supply the interpretation it prefers.
+
+In *Stolt-Nielsen* the parties stipulated that they had reached no agreement on class proceedings, and the panel imposed them on grounds of policy without identifying a contractual or legal source. A policy choice independent of the bargain, or the displacement of an express contractual exclusion, lies beyond the authority to interpret. Here actual interpretation supplies the dividing line. The ruling on this application binds Oxford and Sutter, who made the submission. The rights of individual absent physicians fall outside the judgment.
+
+On a motion to vacate, courts compare the issue submitted with the grounds the arbitrator actually used. A genuine reading of the contract survives even a strong objection to its merits. Whether another physician agreed to have this arbitrator decide class availability depends on that physician’s own position.
+
+[Controlling holdings](../records/Oxford_Health_Plans_v_Sutter_Merits_2013-06-10.md#holdings)
+
+### Peugh v. United States, No. 12-62 · 2013-06-10
+
+Scalia wrote for the unanimous Court on both holdings.
+
+**Which manual governs an increase in the binding range?** A court may not apply a later Guidelines manual to increase the legally prescribed punishment range for conduct completed before the increase. Compare each manual as a whole on the same lawfully established facts. If the later manual raises the binding punishment range, the Ex Post Facto Clause bars its retrospective use and Guidelines §1B1.11 requires the offense-period manual. This rule presents no obstacle when the later manual leaves the lawful range unchanged or lowers it.
+
+*Booker* preserved mandatory federal ranges founded on constitutionally established facts. As *Miller v. Florida* holds, a binding increase alters punishment even below the same outer statutory maximum and even though a justified departure is possible. The Government relies on discretion to select a term within the statutory limits. But the judge must begin from, and is bound by, the legally authorized range unless a separate statutory ground justifies departure. Moving its floor and ceiling changes the punishment the law prescribes. No statistical evidence about other judges’ sentences or prediction of the exact term this judge would otherwise have imposed is needed. The effect of wholly advisory recommendations falls outside the binding scheme at issue.
+
+**Application and lawful range on remand.** Peugh preserved the objection to the 2009 manual. The sentence selected was its 70-month floor, well above the 37-month ceiling the sentencing court calculated under the earlier manual. No independently lawful ground in the record supports that term, and the error was not harmless. The District Court must sentence under the offense-period manual and establish the lawful range on the existing record. Any fact necessary to raise a binding floor or ceiling, including a necessary recidivist predicate, must be charged where the grand-jury requirement applies. It must also be found by a jury beyond a reasonable doubt, validly admitted as an element, or proved beyond a reasonable doubt to the court after a lawful jury waiver. Silence about a presentence report cannot supply an element admission. The court must identify which loss and obstruction predicates the verdict, valid admissions or other constitutionally sufficient findings establish and withhold unsupported increases. For a separately forfeited challenge, correction requires a plain error affecting substantial rights and the reviewing court’s determination that the error seriously affects the fairness, integrity or public reputation of judicial proceedings.
+
+Federal sentencing courts must compare whole manuals on the same permissible facts. A worsening change to the binding range for a completed offense requires use of the offense-period manual. The governing charging, factfinding and statutory departure rules apply to that range.
+
+[Controlling holdings](../records/Peugh_v_United_States_Merits_2013-06-10.md#holdings)
+
+### United States v. Flores-Lopez, Seventh Circuit No. 10-3803 · 2013-06-11
+
+**Securing a device and obtaining information from it are distinct acts.** In Part I, Kennedy writes for all nine Justices. Police making a lawful arrest may take physical custody of the phone the suspect carries. Using its interface to reveal a concealed number is a further Fourth Amendment search. The officers here learned only the three numbers from the devices. The histories came later from the carriers. A subpoena using a challenged number supplies no independent source for that number. The general possibility of remote erasure establishes no concrete threat to these identifiers.
+
+**The carried phone’s own number.** In Part II, Kennedy writes for Scalia, Kennedy, Thomas, Breyer and Roberts. When an officer takes a phone from the arrestee’s person during a lawful arrest, the officer may contemporaneously operate it solely to display its own number. Robinson permits examination of effects carried by the person. Ortiz applied that authority to retrieving stored numerical messages from a pager at arrest without proof of imminent loss. A phone can give access to far more than a pager. The limit here lies in what the officer actually did, when, and to which device. The sole operation at the scene displayed the carried effect’s own identifier. It disclosed no communications, call log or remote information. Neither later examination nor access to such other data falls within this rule. King required an independent basis for evidentiary DNA collection and comparison at booking against unrelated crimes. Here the justification is the established exception for effects on the person at arrest, as applied in Ortiz. An investigative connection to the offense alone would supply no authority. Because this lookup was lawful, the condition on Flores-Lopez’s acceptance of the subpoena was met and the personal return was admissible.
+
+**Both truck returns.** In Part III, Kennedy writes for Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. A defendant may challenge entry into his own vehicle. Under Gant, officers may search the passenger compartment incident to arrest when the arrestee can reach it at the time, or when they reasonably believe it contains evidence of the arrest offense. The latter ground applies. During the monitored arrangements, Flores-Lopez corrected the other participant’s description and identified the truck as white. The trial court recounts his arrival in a white pickup, the other participant’s ride with him to the house and that participant’s emergence with methamphetamine. The particular truck’s role in the arranged transaction supported a reasonable belief that a means of arranging it could remain in the compartment after the drugs were removed. Officers could secure a phone in the authorized area reasonably identifiable as possible transaction evidence.
+
+For the first truck phone, neither its position within the truck nor a separate trial objection shows reversible error in its physical recovery. Flores-Lopez denied owning or using it and established no personal privacy interest in its data. For the second phone, its precise position likewise was not established, no separate trial objection showed reversible physical intrusion, and he separately denied owning or using it. He established no personal privacy interest in that phone’s data either. Gant supplies no digital-search authority. Nevertheless, use of evidence at a defendant’s trial does not allow him to assert another person’s right against the operation of a device. With no reversible intrusion into his truck and no personal claim against either lookup, both returns were admissible against him.
+
+The personal-effects exception reaches a contemporaneous lookup of the carried phone’s own number. Vehicle authority turns separately on the reach of a passenger-compartment search. Even where the defendant has rights in the vehicle, he must establish a violation of his own rights to exclude a carrier return as the fruit of operating another person’s phone.
+
+[Controlling holdings](../records/United_States_v_Flores_Lopez_Merits_2013-06-11.md#holdings)
+
+### American Trucking Associations, Inc. v. City of Los Angeles, No. 11-798 · 2013-06-13
+
+Kagan writes for Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan on each holding.
+
+**The penal tariff gives the two concession terms the force of law.** Section 14501(c)(1) preempts state and local requirements having the force of law that relate to a motor carrier’s prices, routes or services in transporting property. The connection required by Dan’s City is conceded for the placard and off-street parking-plan requirements. The Port makes a terminal operator criminally answerable for serving a carrier that declines the concessions. Rowe recognizes that an obligation imposed on an intermediary can dictate the carrier’s service. A private owner could bargain for parking or identification. Boston Harbor concerned a buyer procuring work on its project, and Wolens concerned an undertaking accepted by the contracting party. Neither supplies a private owner with power to prosecute a terminal for dealing with another business. Public ownership and commercial objectives cannot change the legal source of the compulsion here. The same conclusion about force of law applies to the materially identical requirement of § 14506(a), invoked as to placards alone.
+
+**Equity protects members’ access where the City enforces the preempted terms through terminals.** Under Hunt, ATA may seek prospective relief because affected members face compliance or recurring exclusion, the litigation protects the trucking operations the association represents, and deciding this common demand for an injunction does not require individual carriers’ participation. Under Shaw, federal equity reaches municipal enforcement of the preempted tariff. Damages cannot secure continued access to cargo. An injunction addressed only to direct demands on carriers would leave each terminal exposed to prosecution for admitting a member that refuses either term. The decree must reach both means of enforcement and be confined to protecting the represented carriers.
+
+**A concrete threat is necessary to judge a sanction for other defaults.** Castle distinguishes a punitive suspension for past violations from measures to end a present violation, such as removing a presently unsafe vehicle. The Port has never imposed suspension for a past breach of the surviving maintenance or financial-capacity terms, disclaims power to suspend for a cured violation and has not identified which defaults would trigger suspension. A present threat identifying the conduct and sanction could permit review before actual exclusion. Here the Court cannot tell which kind of measure it is asked to forbid. Whether Castle extends to exclusion from this facility remains open until the dispute is concrete.
+
+A port invoking a penal tariff to compel terminals to exclude carriers that decline service-related terms exercises regulatory power under § 14501(c)(1). Voluntary procurement remains governed by the ordinary market-participant distinction. A carrier challenging prospective suspension on other terms must identify a sufficiently concrete sanction and the conduct for which it is threatened.
+
+[Controlling holdings](../records/American_Trucking_Associations_v_City_of_Los_Angeles_Merits_2013-06-13.md#holdings)
+
+### Association for Molecular Pathology v. Myriad Genetics, Inc., No. 12-398. · 2013-06-13
+
+**Natural DNA.** A segment of naturally occurring DNA remains a product of nature when the patent claims the natural sequence and isolation supplies its only asserted distinction. Separating the segment from its surroundings does not give the discoverer an exclusive right under §101 to the isolated sequence. All nine Justices join this holding and its reasoning in Part II of Stone-Zsela’s opinion.
+
+Section 101 includes a new composition of matter among the subjects for which a patent may be obtained. *Diamond v. Chakrabarty* found eligibility where an inventor gave an organism characteristics that nature had not supplied. Myriad discovered where the BRCA1 and BRCA2 genes are and identified their sequences. Both the labor involved and the discovery’s medical value are substantial. Neither accounts for the composition those claims cover. Cutting chemical bonds produces new ends on the isolated molecule, as Myriad urges. Its claims identify the natural sequence without requiring a chemical feature created at those ends. They would cover another person who merely separated the same natural sequence. *Mayo Collaborative Services v. Prometheus Laboratories* preserves access to natural discoveries. The product comparison required here gives effect to that principle in a composition claim.
+
+**Complementary DNA.** Complementary DNA, or cDNA, clears the natural-product limit when human intervention produces a claimed composition structurally different from its natural counterpart. A copy of a short segment with no intervening sequence to remove remains ineligible on this ground if it is indistinguishable from the segment occurring in nature. The same nine Justices join this holding and its reasoning in Part II.
+
+Part I describes how coding portions of genomic DNA may be separated by intervening portions and how a cDNA molecule ordinarily contains the coding portions together. The distinction that decides the claim is physical. Nature dictates the order of the retained material, but that fact does not make a molecule with those portions joined in a different structure a natural product. Conversely, the name cDNA and the act of copying cannot supply a structural difference where there is none. The possibility that a similar fragment might arise in nature does not establish that the claimed composition is identical to a natural product. This conclusion concerns eligibility alone. Novelty, nonobviousness and adequate disclosure remain independent requirements. The grant covers the disputed compositions. The separately presented question concerning method claims lies outside it.
+
+A court or examiner considering a DNA composition must identify what the claim covers and compare that product with what occurs naturally. Isolation and discovery alone cannot support exclusive rights over the natural sequence. A structural difference attributable to the maker can take a cDNA composition outside that exclusion even though the order of its coding portions comes from nature.
+
+[Controlling holdings](../records/Association_for_Molecular_Pathology_v_Myriad_Genetics_Merits_2013-06-13.md#holdings)
+
+### National Organization for Marriage v. McKee, No. 11-1196. · 2013-06-13
+
+**Who must register and what the reports cover.** Maine may require an organization to register within seven days after its covered receipts or its covered expenditures for a ballot campaign exceed $5,000 in the aggregate, even if elections are incidental to its principal work. Contributions to a political action committee are excluded from the expenditures triggering registration. Once covered, the organization must itemize campaign contributions from one source, or campaign expenditures to one payee, aggregating more than $100 in an election. All nine Justices join each holding and its reasons in Roberts’s opinion.
+
+The First Amendment requires a substantial relation between the disclosure burden and a sufficiently important public interest. In a referendum the voters themselves decide the question. Knowing who financed the effort to persuade them helps them evaluate that effort, independently of any danger of buying a candidate’s favor. Excluding groups whose principal work lies elsewhere would conceal substantial outlays of equal interest to voters. Registration identifies the treasurer, principal officers, primary fundraisers and decision makers. Periodic reports trace campaign receipts and spending, and four years of records make the reports verifiable. Maine permits the group to keep its existing form, use its existing treasury and spend freely. The $5,000 threshold measures when those recurring duties are justified. The $100 threshold determines the detail owed by someone already covered. The amounts serve different purposes and establish no universal disclosure floor.
+
+**Which receipts count.** A reporting group must account for money connected to the campaign in one of four ways. First, a donor may designate a gift for the campaign. Second, an appeal may reasonably tell a contributor that the money requested will specifically be used to influence the ballot question. Third, the circumstances of a contribution, considered with the recipient’s campaign conduct, may give the recipient reasonable grounds to understand that the contributor gave for that purpose. Fourth, the group must account for its own treasury funds transferred or applied to campaign work.
+
+The second category asks what a reasonable contributor reading the appeal would understand. The third asks what the recipient could reasonably understand about this particular contribution. The request, its source and timing, and the gift’s connection to the group’s campaign conduct can establish the link without a written earmark. Campaign activity alone cannot turn unrelated donations into campaign contributions. Membership, a gift for general operations or a passing reference to a measure is insufficient by itself. The organizations’ direct appeals concerning the Maine referendum show how the statute gives notice of coverage. Neither organization points to a particular doubtful solicitation or receipt on which narrower relief could rest. These objective limits defeat their vagueness and overbreadth claims and preserve anonymity for donors whose gifts financed other work.
+
+**Protection against particular disclosure burdens.** Maine may administer these duties impartially. A reasonable probability that identification would expose a donor to threats, harassment or reprisals, or another concrete burden disproportionate to the remaining public benefit, calls for relief tailored to the affected people and information. Evidence of the experience of similarly situated people may establish the danger. A personal threat to every donor is unnecessary. A court may order redaction where it provides effective protection. Either a specific disputed classification or selective or retaliatory enforcement can be challenged on its facts. Neither plaintiff showed such a classification, risk or discriminatory application here.
+
+Maine may trace substantial financing of ballot campaigns through the responsible group and the particular sources and uses of its campaign funds. The inquiry turns on the organization’s electoral transactions, whatever its general mission. Its duties and the right to seek relief from a particular classification or disclosure apply equally across positions on the ballot measure.
+
+[Controlling holdings](../records/National_Organization_for_Marriage_v_McKee_NOM_II_Merits_2013-06-13.md#holdings)
+
+### Tarrant Regional Water District v. Herrmann, No. 11-889 · 2013-06-13
+
+Ginsburg writes for Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan on both questions.
+
+**Texas’s share gives it a right to use a quantity of water. Oklahoma retains authority over an intake within Oklahoma.** Under § 5.05(b)(1), when Red River flow at the Arkansas–Louisiana boundary reaches at least 3,000 cubic feet per second, signatory States have equal rights to use runoff originating in subbasin 5 and undesignated water flowing into it, with each State entitled to no more than one quarter of the excess above that flow. The ceiling neither guarantees delivery of a fixed minimum nor conveys an intake site across a state line. Sections 2.01 and 2.10 preserve territorial water administration consistent with the agreed allocation. Virginia v. Maryland enforced access rights established by the governing instruments. Montana v. Wyoming likewise construed the use its particular bargain preserved. The signatories specified location where they intended to allow access, and other compacts make cross-border diversion express. Nothing in this allocation identifies an out-of-state intake, grants an easement, or directs a State to issue a permit. The signatories’ longstanding administration of their own withdrawals confirms that understanding. Difficulty obtaining Texas’s desired quantity from within Texas cannot supply the missing territorial grant. Tarrant has no compact right to compel Oklahoma to permit its proposed diversion.
+
+**The subbasin water Tarrant seeks is allocated, defeating its separate commerce claim.** Water unused by a signatory, or physically in Oklahoma above one quarter of the excess, does not become a supply outside the Compact. In the absence of competing demands requiring an accounting, a State may put water within its territory to beneficial use. When the supply cannot satisfy competing uses, a State may demand an accounting under § 2.11 and insist that the others respect its share. This protects the allocation without authorizing another State to choose an Oklahoma diversion site. Tarrant’s discrimination claim depends on Oklahoma withholding water outside the congressionally approved allocation. The water it identifies falls within that allocation, so its Commerce Clause theory fails.
+
+Each State can enforce its share of the relevant subbasin water when uses compete. The allocation does not displace Oklahoma’s authority to decide whether to permit a Texas district to place an intake in Oklahoma. A claim of discriminatory treatment of unallocated water requires an identifiable supply outside the Compact. Unused allocated water remains subject to the bargain.
+
+[Controlling holdings](../records/Tarrant_Regional_Water_District_v_Herrmann_Merits_2013-06-13.md#holdings)
+
+### United States v. Davila, No. 12-167 · 2013-06-13
+
+**A judge may not participate in plea discussions. The remedy depends on the effect of the violation.** Sotomayor writes for all nine Justices on the governing text and its consequences. Rule 11(c)(1) permits plea discussions between the parties and categorically bars judicial participation. The magistrate judge crossed that line when, in a private hearing on Davila’s request for a different lawyer, he urged Davila to plead guilty. The absence of the prosecutor and the later plea before another judge do not cure the breach. Rule 11(h) requires courts to disregard a variance from Rule 11 that does not affect substantial rights. It contains no exception for judicial participation. The authority of a judge confronting a defendant dissatisfied with counsel creates a danger of coercion. That danger explains the categorical prohibition, but the effect on a particular choice to plead can be examined. The intervention alone therefore does not constitute structural error requiring automatic vacatur. Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan also conclude that the Advisory Committee’s explanations of the ban and the later harmless-error provision confirm the distinction between preventing pressure and measuring its consequences.
+
+**Determine preservation before assigning the burden.** All nine join this holding. Rule 51(b) protects a party who lacked an opportunity to object when a ruling was made. Consider whether Davila or his counsel had a meaningful opportunity and obligation to raise the objection then or later, including his claim that the extraordinary circumstances call for Rule 52(a). He was before the magistrate in private with the lawyer whose advice prompted his request for replacement. The court of appeals itself found the remarks when counsel sought to withdraw under Anders and then requested briefing. Neither that discovery nor Davila’s earlier motion to withdraw his plea on another ground settles preservation or intentional waiver. If the error was preserved or failure to object was excused, Rule 52(a) requires the Government to establish that the violation did not affect substantial rights. If the objection was forfeited, Rule 52(b) requires Davila to establish error, plainness at appellate review under Henderson, and a reasonable probability that without the judicial participation he would have declined the plea and gone to trial. He need not show he would have prevailed there. Under Olano, even after those requirements are met, correction is discretionary and requires that the error seriously affect the fairness, integrity or public reputation of the proceedings.
+
+**Assess the plea decision on the whole record.** All nine join this holding. Vonn permits consideration of the entire record, and Dominguez Benitez focuses prejudice on the decision to plead. The reviewing court must evaluate the judge’s authority, what he said, and the defendant’s dispute with counsel alongside what happened afterward. More than three months passed. A different judge conducted a proper plea colloquy, Davila denied pressure, and he later gave a different reason for withdrawal. His denial is evidence of his choice, not conclusive proof of voluntariness. The direct admonition is evidence of pressure, not by itself proof that it induced the plea. If the plea was actually coerced, due process independently requires that it be set aside.
+
+The judicial-participation ban applies whenever a judge enters plea discussions. Rules 11(h) and 52 govern the consequence of the violation just as they govern other deviations from Rule 11. The reviewing court determines preservation, assigns the proper burden and tests the intervention against the entire plea record. A constitutionally involuntary plea cannot stand.
+
+[Controlling holdings](../records/United_States_v_Davila_Merits_2013-06-13.md#holdings)
+
+### Federal Trade Commission v. Actavis, Inc., No. 12-416. · 2013-06-17
+
+**What the Commission must prove.** When a patent owner transfers value to a potential competitor in exchange for an agreement to delay entry, the settlement is subject to the ordinary antitrust inquiry into its competitive effects, called the rule of reason. To establish an unfair method of competition under §5 of the FTC Act on its Sherman Act §1 theory, the Commission must prove both that the transfer induced the challenger to surrender a realistic opportunity for earlier competition and that the resulting restraint was unreasonable. The FTC retains the ultimate burden. All nine Justices join each holding and its reasons in Roberts’s opinion.
+
+Under *Schering-Plough Corp. v. FTC*, the comparison is with what could realistically have happened without the disputed payment. The challenger might have continued to litigate, entered sooner or negotiated an earlier license. The patent’s coverage, remaining life, presumed validity and enforcement prospects matter, as do regulatory obstacles to entry. A patent owner may seek to exclude an infringer. Paying a challenger to give up a chance of competing can instead divide the gains from delay at customers’ expense. That agreement can be unreasonable even if entry is permitted before the patent expires. The FTC need not allege fraud in securing the patent or sham litigation to challenge the bargain.
+
+The size of a transfer, its relation to the postponement, customers’ alternatives and evidence of competitive effects can support an inference of market power and purchased delay. Payment alone establishes neither power nor illegality. Fair compensation for genuine services, avoided litigation expense and the benefit of licensed entry can explain all or part of the transaction. A real service and a payment for delay can coexist. The FTC need not conduct a second patent trial, establish that a challenger certainly would have won or select one precise date of alternative entry. It must connect the consideration to the forgone opportunity and prove an unreasonable restraint in light of the evidence. A settlement fixing an entry date without a transfer of this kind presents different incentives.
+
+**Why the complaint may proceed.** A complaint alleging facts that plausibly connect excess consideration to the surrender of earlier competition states a claim. The FTC identified actual challengers to Solvay’s patent, their agreements to defer entry for years, and transfers allegedly made in exchange that substantially exceeded the value of services and saved costs. Those facts permit a reasonable inference that Solvay bought postponement instead of merely purchasing services or settling the costs of litigation.
+
+*Bell Atlantic Corp. v. Twombly* requires facts supporting the inference and leaves competing factual explanations for adjudication once that requirement is met. In *Schering-Plough*, a court reviewing an agency decision had to test the Commission’s findings against the evidence on both sides. Here the firms may establish the value they gave and the obstacles the challengers actually faced. The possible availability of those explanations does not defeat a sufficiently pleaded claim. Treating patent coverage as conclusive would prevent any inquiry into the alleged exchange. Treating payment as presumptively unlawful would disregard the legitimate exchanges the same facts may ultimately establish.
+
+The same competitive comparison governs a complaint against a patentee and the generic firms it allegedly paid. Allegations of a payment exceeding legitimate value linked to postponed entry may open the case to proof. At adjudication the Commission must establish the competitive opportunity lost through each agreement and why the resulting restraint was unreasonable.
+
+[Controlling holdings](../records/Federal_Trade_Commission_v_Actavis_Merits_2013-06-17.md#holdings)
+
+### Salinas v. Texas, No. 12-246. · 2013-06-17
+
+**Communicating a refusal to incriminate oneself.** A person who voluntarily answers investigators may claim the privilege against self-incrimination as to a particular question by words or conduct that, in context, fairly communicates a refusal to incriminate oneself. No prescribed words are required. Mere hesitation or unexplained silence does not by itself claim the privilege. Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan join each holding and its reasons in Breyer’s opinion.
+
+The question about matching the shells abruptly connected Salinas’s own gun with the killings. He had cooperated before that question, declined to answer it and resumed answering on other subjects. Taken together, those circumstances communicated a choice about the incriminating question. They did more than reveal generalized discomfort. A question’s danger alone would not explain every pause. Here both the risk of incrimination and the reason for this selective refusal were apparent. Requiring Salinas to name the Fifth Amendment would have furnished the officers no material information about the privilege claimed. A choice to withhold one answer can be clear even when the person wishes to continue the interview.
+
+**Use of the refusal as proof of guilt.** Once that choice is objectively communicated, the prosecution may not introduce it or argue it as affirmative evidence that the person committed the crime. The rule applies to a voluntary interview before arrest or warnings. The constitutional injury here arose when the State used the protected choice against Salinas at trial.
+
+*Griffin v. California* forbids a prosecutor to invite the jury to infer guilt from a defendant’s exercise of the trial privilege. *Mitchell v. United States* likewise forbids filling a gap in the prosecution’s sentencing proof with protected silence. The same penalty arises when the State asks the jury to supply the incriminating answer from a suspect’s decision to withhold it. He could physically leave the station and the officers did not force an answer. But treating the refusal as an admission makes either answering or claiming the privilege a source of evidence for the State. That consequence follows from the State’s own use of the refusal. In *Jenkins v. Anderson*, the defendant chose to testify, and prearrest silence bore on the credibility of that testimony. Salinas offered no testimony. His other volunteered answers do not lose their distinct status because he claimed protection on the ballistics question.
+
+**Review of the verdict.** Affirmative use of a protected refusal is constitutional trial error. On direct review, *Chapman v. California* requires the State to prove beyond a reasonable doubt that the use did not contribute to the verdict the jury actually returned. The reviewing court must examine the full trial record, including the prosecutor’s argument and the relation of the refusal to the contested proof. The sufficiency of the other evidence alone cannot satisfy that burden. The state court must undertake that inquiry in the first instance.
+
+Whether an interviewee invoked the privilege as to an incriminating question depends on what the words and conduct communicated in that exchange. Once they convey the protected choice, the State must prove guilt independently of that refusal. Custody, warnings and a request to stop all questioning are unnecessary to that protection against substantive use.
+
+[Controlling holdings](../records/Salinas_v_Texas_Merits_2013-06-17.md#holdings)
+
 ## Material Published Noncontrolling Positions
 
 ### Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377 · 2012-11-26
@@ -1503,6 +1725,111 @@ Kennedy would affirm on a narrower ground. His positions in *Vieth*, *Martinez*,
 
 **Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The Chief Justice agrees that *Mackall* and *Martinez* govern practical opportunity, and that the ordinary Texas deadlines cannot sustain this procedural default. In his view the material Trevino says was overlooked could not be assembled from the trial record. Time to secure the transcript, locate witnesses and investigate childhood mitigation makes the initial collateral proceeding the first meaningful forum for Trevino's claim. The Chief Justice would settle that issue here. He would remand for substantiality, initial counsel's material omission, causation and any required actual prejudice, subject to §2254's evidence limits. If those conditions are met, Trevino must prove deficient trial representation and sentencing prejudice under *Strickland*. A proven prejudicial failure at sentencing would require a new penalty proceeding within a reasonable time or relief from the death sentence. [Decision Record](../records/Trevino_v_Thaler_Merits_2013-05-28.md)
 
+### Hillman v. Maretta, No. 11-1221 · 2013-06-03
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Ginsburg | Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan constitute the eight-Justice coalition for the whole opinion. |
+| Concurrence in the judgment | Thomas | Thomas alone agrees with the disposition on a direct textual ground. |
+
+Thomas concurs in the judgment. Under the Supremacy Clause the ordinary meaning of the two laws settles the claim. Federal law entitles Maretta to receive and retain this benefit against a rival claimant by reason of the insured’s designation. Virginia makes her hand the same amount to that rival for the same benefit. Thomas finds a direct contradiction and would enforce federal law without a separate inquiry into congressional objectives. No other Justice joins his opinion.
+
+[Opinion topology](../records/Hillman_v_Maretta_Merits_2013-06-03.md#opinion-topology)
+
+### Maryland v. King, No. 12-207 · 2013-06-03
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Scalia | Stone-Zsela, Scalia, Ginsburg, Breyer, Roberts, Sotomayor and Kagan constitute the seven-Justice coalition on the search and remedy. |
+| Dissent | Kennedy | Thomas joins throughout. Both would reverse and remand. |
+
+Kennedy dissents, joined by Thomas. They would reverse and remand, permitting both the match and the confirming sample against this Fourth Amendment objection. Booking after a serious charge supported by probable cause gives the State a concrete custodial responsibility. Identifying whom the State holds can include learning criminal antecedents bearing on detention, danger, flight or release, even after intake. Objective qualifying-charge rules, the modest swab and limits on markers, analysis and disclosure make this program reasonable in that setting. The simultaneous benefit to ordinary investigation does not, in their view, extinguish the custodial interest. Their earlier positions in *Rise* and *Kincade* weighed a defined correctional relationship and regulated sampling after conviction. Here they rely on the separate institutional occasion of serious-offense booking and acknowledge that the match solved a rape.
+
+[Opinion topology](../records/Maryland_v_King_Merits_2013-06-03.md#opinion-topology)
+
+### Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds, Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362 · 2013-06-04
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kennedy | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan constitute the seven-Justice coalition on medical accuracy, compelled speech and the decree. |
+| Dissent | Scalia | Thomas joins throughout. They would affirm in all three dockets on a limited construction of the advisory. |
+
+Scalia dissents, joined by Thomas. They understand the advisory, as narrowed by the Eighth Circuit, to require disclosure of the higher observed incidence while permitting the physician in the same communication to explain that a causal relation has not been established. They would permit enforcement only on that reading. An accurate contemporaneous qualification could not be penalized. In their view the complete communication gives the patient relevant information without requiring the physician to affirm causation. Their positions in *Casey* and *Fargo Women’s Health Organization v. Schafer* permit factual consent information while reserving the question of a misleading command. They would affirm the Eighth Circuit in all three dockets.
+
+[Opinion topology](../records/Planned_Parenthood_Minnesota_North_Dakota_South_Dakota_v_Rounds_Merits_2013-06-04.md#opinion-topology)
+
+### Oxford Health Plans LLC v. Sutter, No. 12-135 · 2013-06-10
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Sotomayor | All nine Justices join throughout. |
+| Concurrence | Thomas | Thomas also writes alone concerning the position of absent physicians. |
+
+Thomas joins the opinion and concurs separately. In his view, absent Oxford’s submission, an agreement to arbitrate individual contract claims would not itself entrust the class-authorization question for other physicians to the arbitrator. An absent physician’s materially identical contract supplies no consent to the submission Oxford and Sutter made, and silence after opt-out notice ordinarily does not amend a contract. If absent physicians could claim the benefit of a favorable award while contesting an adverse award, the result would invite further litigation. The rights of a particular physician await a proceeding involving that person.
+
+[Opinion topology](../records/Oxford_Health_Plans_v_Sutter_Merits_2013-06-10.md#opinion-topology)
+
+### United States v. Flores-Lopez, Seventh Circuit No. 10-3803 · 2013-06-11
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kennedy | Scalia, Kennedy, Thomas, Breyer and Roberts subscribe throughout, including Parts II and IV on the personal phone and affirmance. Ginsburg, Sotomayor and Kagan join Part I on the common grounds and Part III on both truck returns. Stone-Zsela joins Part I only. |
+| Concurrence in part and dissent in part | Ginsburg | Sotomayor and Kagan join throughout. Stone-Zsela joins the grounds on the personal lookup and the standard for prejudice, but does not join the restriction of remand to the personal account. |
+| Concurrence in part and dissent in part | Stone-Zsela | Alone. Would apply his suppression and remand instructions to each of the three evidence chains. |
+
+Ginsburg, joined by Sotomayor and Kagan, concurs in part and dissents in part. She joins the common grounds and both truck rulings. Ortiz approved retrieval of a pager’s stored numerical messages. Operating a multipurpose phone already in police control to generate an investigative lead is a different use of a different device. The small amount disclosed limits the invasion but supplies no authority for it. King requires attention to the actual evidentiary search. McNeely requires a concrete basis for the claimed emergency, and Skinner illustrates the need to trace the evidence to its particular source. Ginsburg would vacate and remand on the personal return alone. Unless an independent lawful basis for admitting it is supported by the existing record, the reviewing court must exclude it and determine on the full trial record whether the Government can show beyond a reasonable doubt that it did not contribute to the verdict. The monitored conversation and delivery by themselves do not establish how the jury used that return. If the Government cannot show harmlessness, Flores-Lopez receives a new trial. Stone-Zsela joins the personal-search and prejudice grounds.
+
+Stone-Zsela concurs in part and dissents in part. He accepts Ortiz within its pager holding, joins the common distinctions in Part I and agrees that the personal lookup lacked authority. A number displayed on a phone’s exterior can be observed without entering it. Once officers secure the device, judicial authorization or a recognized exception must cover operation of its interface. They may preserve a device pending a warrant and may act on a particular risk of loss. Gant can justify looking in a vehicle for physical evidence of the arrest offense, but that authority does not extend into stored data. He would apply these grounds to all three chains and vacate the judgment. On remand each internally retrieved number and derivative return would be suppressed unless the Government proved an independent lawful source or actual inevitable discovery by a preponderance of the evidence. The existing subpoenas used the challenged numbers. For any tainted proof the Government would have to show harmlessness beyond a reasonable doubt on the full trial record or afford a new trial without it. He does not join the Court’s truck-return dispositions or the other separate writing’s narrower remand.
+
+[Opinion topology](../records/United_States_v_Flores_Lopez_Merits_2013-06-11.md#opinion-topology)
+
+### American Trucking Associations, Inc. v. City of Los Angeles, No. 11-798 · 2013-06-13
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Kagan | All nine Justices subscribe throughout. |
+| Concurrence | Thomas | Alone. Joins the Court in full and addresses federal legislative power. |
+
+Thomas concurs and joins the Court in full. Consistent with his separate writings in United States v. Lopez and Gonzales v. Raich, he questions whether Congress may displace these local placard and parking arrangements away from the port. A port is a channel of interstate commerce. Authority over its use does not by itself establish authority over offsite conduct. Thomas doubts the asserted substantial effect on interstate commerce and rejects that expansive constitutional test. Only a valid federal enactment can displace local law. The constitutional objection was waived, so he joins the statutory ruling. No other Justice joins his concurrence.
+
+[Opinion topology](../records/American_Trucking_Associations_v_City_of_Los_Angeles_Merits_2013-06-13.md#opinion-topology)
+
+### Association for Molecular Pathology v. Myriad Genetics, Inc., No. 12-398. · 2013-06-13
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Stone-Zsela | Stone-Zsela, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan subscribe throughout, including the author. Scalia joins both judgments and all of Part II, which gives the rules, applications and limits. He does not join Part I’s detailed scientific account. |
+| Concurrence in part and in the judgment | Scalia | No other Justice joins. |
+
+Justice Scalia concurs in part and in the judgment. He accepts the comparisons needed to decide both groups of claims. The isolated gene carries nature’s sequence, while ordinary cDNA has a structure made by human intervention. He also accepts the qualification for an identical copy. He declines to join the fine points of molecular biology set out in Part I because he cannot affirm those technical descriptions on his own knowledge. He joins the whole statutory analysis applying §101 to both compositions.
+
+[Opinion topology](../records/Association_for_Molecular_Pathology_v_Myriad_Genetics_Merits_2013-06-13.md#opinion-topology)
+
+### United States v. Davila, No. 12-167 · 2013-06-13
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Sotomayor | Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan subscribe throughout. Scalia and Thomas join the rule-text ground, full-record and preservation instructions, and judgment, withholding assent only from the Advisory Committee explanation. |
+| Concurrence in part and in the judgment | Scalia | Thomas joins throughout. Both agree with the operative holdings and mandate. |
+
+Scalia, joined by Thomas, concurs in part and in the judgment. Rule 11(h) itself directs the court to disregard a Rule 11 error that leaves substantial rights unaffected. Like the distinction in Puckett between breach of a legal requirement and an injury warranting correction, the text separates the violation from the remedy. The phrase covers this conceded breach without any need to infer intent from Advisory Committee notes. Scalia and Thomas join the whole-record inquiry, the separate burdens for preserved and forfeited error, and the remand. They withhold assent only from reliance on the Committee’s commentary to establish the rule’s meaning.
+
+[Opinion topology](../records/United_States_v_Davila_Merits_2013-06-13.md#opinion-topology)
+
+### Salinas v. Texas, No. 12-246. · 2013-06-17
+
+| Writing | Author | Joins and scope |
+|---|---|---|
+| Opinion of the Court | Breyer | Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan subscribe to the constitutional rulings, their application, and the remand instructions, including the author. Their respective formulations of the disposition appear in the judgment. |
+| Dissent | Kennedy | Roberts joins in full. Would affirm solely for want of a sufficient invocation. |
+| Dissent | Thomas | Scalia joins in full. Would affirm for lack of compulsion even assuming invocation. |
+
+**Justice Kennedy dissents, joined by Justice Roberts.** A person voluntarily speaking to police ordinarily must communicate reliance on the privilege clearly enough for officers to recognize it. Words or conduct can suffice. The risk apparent from the ballistics question explains why Salinas might hesitate, but his silence, physical discomfort and resumed cooperation did not clearly indicate reliance on the privilege. In their view, the distinction between discomfort and a claim matters even at an obviously incriminating question. Their reasoning in *Berghuis v. Thompkins* treats communication as necessary without prescribing legal terminology. A defendant need not claim the right to stay off the stand at his own trial. An express claim may also be excused where official compulsion makes assertion involuntary, including unwarned custodial questioning, a penalty imposed for claiming the privilege, or a demand whose very invocation tends to incriminate. Salinas was free to claim the privilege or leave. These Justices would affirm on insufficient invocation alone and leave open the use of an adequately communicated claim.
+
+**Justice Thomas dissents, joined by Justice Scalia.** Even assuming that Salinas claimed the privilege, the Fifth Amendment prohibits compelled self-incriminating testimony. The officers asked a question during a voluntary interview. Salinas remained free to decline it. In these Justices’ view, drawing an inference from his out-of-court reaction neither compelled an answer nor imposed an automatic penalty for claiming the privilege. Their positions in *Mitchell* distinguish evidentiary inferences from compulsory testimony. They would retain *Griffin*’s protection for the trial choice without extending it to this voluntary encounter. They therefore would affirm without deciding whether Salinas communicated reliance on the privilege.
+
+[Opinion topology](../records/Salinas_v_Texas_Merits_2013-06-17.md#opinion-topology)
+
 ## Current Procedure and Institution
 
 Chief Justice Alex-Lamar Stone-Zsela presides. The Associate Justices, in seniority order, are Antonin Scalia, Anthony M. Kennedy, Clarence Thomas, Ruth Bader Ginsburg, Stephen G. Breyer, John G. Roberts Jr., Sonia Sotomayor and Elena Kagan. All nine seats are occupied throughout OT2012. The register records no change in membership, seniority or circuit allotment during the term. [Court Composition](../../../foundation/COURT_COMPOSITION.md) · [Standing State](../../../state/STANDING_STATE.md)
@@ -1589,10 +1916,38 @@ All 27 lower-court grants in Standing State match scheduled inventory rows. Elev
 - [United States v. Maybee](../records/United_States_v_Maybee_Merits_2013-05-29.md). The Eighth Circuit's judgment stands. The convictions and sentence remain enforceable.
 - [Nevada v. Jackson](../records/Nevada_v_Jackson_Summary_Disposition_2013-06-03.md). The case returns to the Ninth Circuit for disposition consistent with reinstating the denial of habeas relief on this claim. Nevada is relieved of the order to retry or release Jackson.
 
+- [Hillman v. Maretta, No. 11-1221](../records/Hillman_v_Maretta_Merits_2013-06-03.md). The Virginia judgment rejecting the widow’s statutory demand stands and concludes the case.
+
+- [Maryland v. King, No. 12-207](../records/Maryland_v_King_Merits_2013-06-03.md). Maryland may retry King on lawfully obtained independent evidence. Any obligation to retain or remove his database profile belongs under applicable state law in the appropriate proceeding. This criminal appeal resolves admissibility.
+
+- [Planned Parenthood Minnesota, North Dakota, South Dakota v. Rounds, Eighth Circuit Nos. 09-3231, 09-3233 and 09-3362](../records/Planned_Parenthood_Minnesota_North_Dakota_South_Dakota_v_Rounds_Merits_2013-06-04.md). The District Court shall identify the defendant enforcement officials. Upon actual notice, Rule 65(d)(2) binds those officials, their officers, agents, servants, employees and attorneys, and anyone acting in active concert or participation with any of them. They may neither require Dr. Ball in her South Dakota practice or clinicians providing care on the plaintiff clinic’s behalf there to deliver the advisory, nor condition that care on certification that it was delivered. They may neither threaten enforcement nor impose a penalty for its omission in a covered consultation. This includes consultations with future patients without individual suits. The separate language concerning statistically significant risk factors and the remaining disclosures retain their prior status. The injunction leaves voluntary, accurate counseling available.
+
+- [Horne v. Department of Agriculture, No. 12-123](../records/Horne_v_Department_of_Agriculture_Merits_2013-06-10.md). The Ninth Circuit must hear the defense on the administrative and judicial record. If it succeeds, the court must set aside the assessments or penalties the defense defeats. If it fails, the court must adjudicate and enforce the remaining valid obligations.
+
+- [Oxford Health Plans LLC v. Sutter, No. 12-135](../records/Oxford_Health_Plans_v_Sutter_Merits_2013-06-10.md). Arbitration between Oxford and Sutter may continue under the existing award. This judgment supplies no authority of its own to bind an absent physician.
+
+- [Peugh v. United States, No. 12-62](../records/Peugh_v_United_States_Merits_2013-06-10.md). The case returns for a new sentence under the 1998 manual. The mandate allows no new enhancement proceeding. A departure under §3553(b)(1) requires a circumstance of a kind or degree the Sentencing Commission inadequately considered that warrants a different term. Under *Gall*, the statutory sentencing purposes guide choices within lawful authority. On remand under §3742(f)(1) or (2), §3742(g)(1) ordinarily directs the court to use the Guidelines in effect on the date of the earlier sentencing. Here the Ex Post Facto Clause requires the 1998 manual. Section 3742(g)(2) permits an outside-range ground only if the original written reasons specifically and affirmatively identified it and the remanding court of appeals held it permissible. This record supplies no such ground. The District Court must select the new term after identifying the lawful range.
+
+- [United States v. Flores-Lopez, Seventh Circuit No. 10-3803](../records/United_States_v_Flores_Lopez_Merits_2013-06-11.md). The Seventh Circuit’s affirmance stands. Flores-Lopez’s conviction remains in force.
+
+- [American Trucking Associations, Inc. v. City of Los Angeles, No. 11-798](../records/American_Trucking_Associations_v_City_of_Los_Angeles_Merits_2013-06-13.md). On remand the district court must enter a Rule 65(d) injunction identifying the placard and off-street parking-plan terms. It must forbid the City and Port to require represented carriers to accept or comply with either term for access, or to penalize or threaten a terminal for serving an otherwise eligible represented carrier that refuses either term. Terminals may admit such carriers on the same access terms as other eligible traffic. The decree grants no freestanding relief to terminals or nonmembers. The court must dismiss the anticipatory Castle claim without prejudice.
+
+- [Association for Molecular Pathology v. Myriad Genetics, Inc., No. 12-398.](../records/Association_for_Molecular_Pathology_v_Myriad_Genetics_Merits_2013-06-13.md). The case returns to the Federal Circuit to give effect to the declaration that the disputed naturally occurring DNA claims fail under §101 and to the affirmance for structurally distinct cDNA.
+
+- [National Organization for Marriage v. McKee, No. 11-1196.](../records/National_Organization_for_Marriage_v_McKee_NOM_II_Merits_2013-06-13.md). Summary judgment for Maine officials stands on the facial and as-applied challenges brought by both organizations. Maine may enforce §1056-B as construed.
+
+- [Tarrant Regional Water District v. Herrmann, No. 11-889](../records/Tarrant_Regional_Water_District_v_Herrmann_Merits_2013-06-13.md). The Tenth Circuit’s judgment for the Oklahoma officials stands. Oklahoma need not issue Tarrant the requested permit. The two federal claims are concluded.
+
+- [United States v. Davila, No. 12-167](../records/United_States_v_Davila_Merits_2013-06-13.md). The Eleventh Circuit must decide preservation and Davila’s claim for excusing the absence of an objection, apply the corresponding burden to the whole record and determine actual coercion on its own terms. If the applicable review warrants relief or the plea was materially coerced, the plea must be vacated and Davila may plead anew. Otherwise the judgment on his plea must be reinstated.
+
+- [Federal Trade Commission v. Actavis, Inc., No. 12-416.](../records/Federal_Trade_Commission_v_Actavis_Merits_2013-06-17.md). The district court must reinstate the complaint and permit discovery and adjudication under the rule of reason. It must evaluate the consideration, plausible alternatives to each settlement, power, competitive harm and supported justifications for each agreement and respondent. Any injunction must rest on a proved violation. Each restriction it imposes, its duration and the respondents it covers must reasonably relate to the violation proved against the respondent concerned.
+
+- [Salinas v. Texas, No. 12-246.](../records/Salinas_v_Texas_Merits_2013-06-17.md). The Texas Court of Criminal Appeals must determine whether Texas has proved beyond a reasonable doubt that use of Salinas’s refusal did not contribute to the verdict. If Texas carries that burden, the conviction may stand. Otherwise the conviction must be set aside. Texas may retry Salinas without proof or argument inviting an inference of guilt from that refusal.
+
 ## Blockers and Revalidation Needs
 
-All 67 matters in chunks 1 through 5 are complete. Before each event, check the effective Records for any earlier decision that changes the packet’s law, posture or available relief. The neutral projection identifies the comparison for each flagged row. For King distinguish evidence of current intoxication from investigation of other offenses. For Flores-Lopez distinguish forced real-time phone responses and advance judicial authorization from access to an already seized phone. In particular, Nos. 101 and 102 share June 25, 2013. Check whether a Shelby County judgment that ends Texas’s coverage takes effect for the Texas proceeding. If it does, prospective preclearance would lose its basis. [Same-term flags](neutral-projection.md#same-term-matters-to-check-at-run)
+All 81 matters in chunks 1 through 6 are complete. Rounds governs the accuracy of compelled clinical information. DeWine concerns an independently enforceable prescribing restriction. Peugh applies the binding sentencing ranges retained in Booker; Alleyne requires its own treatment of statutory minimums. The later June 17 group uses the common pre-date baseline. In particular, Nos. 101 and 102 share June 25, 2013. Check whether a Shelby County judgment that ends Texas’s coverage takes effect for the Texas proceeding. If it does, prospective preclearance would lose its basis. [Same-term flags](neutral-projection.md#same-term-matters-to-check-at-run)
 
 ## Source and Research Cutoff
 
-The opening trackers are current through September 25, 2012. The effective-date ledger now runs through June 3, 2013. Each Record identifies its date-eligible authorities and research cutoff. [Ledger](ledger.md) · [Chunk validation](../freeze/OT_2012CHUNK5_VALIDATION.md)
+The opening trackers are current through September 25, 2012. The effective-date ledger now runs through June 17, 2013. Each Record identifies its date-eligible authorities and research cutoff. [Ledger](ledger.md) · [Chunk validation](../freeze/OT_2012CHUNK6_VALIDATION.md)
