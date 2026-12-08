@@ -1,0 +1,118 @@
+**Case and dockets:** Planned Parenthood Southwest Ohio Region v. DeWine, Sixth Circuit No. 11-4062
+**Event and date:** Merits decision reviewing a certified partial final judgment, 2013-06-17
+**Result:** Access judgment vacated, 6–3. Independent bodily-integrity judgment vacated, 5–4. Remanded on both claims. The vagueness judgment stands and the separate health claim and its preliminary injunction remain before the district court.
+**Version / lineage:** Original decision.
+
+## Chronology, record and entering law
+
+October Term 2012, chunk 7. Submitted on the Sixth Circuit record, with June 17 assigned as the merits date. No separate date of oral argument is established. All nine members identified below participated at submission and decision. Six constitute a quorum, five a majority. Review under 28 U.S.C. §1254(1) reaches the Sixth Circuit's affirmance of a judgment certified under Fed. R. Civ. P. 54(b). On Ohio's motion for summary judgment, review is de novo and genuinely disputed material facts and reasonable inferences are taken favorably to the providers. The providers seek relief against enforcement of the fixed protocol. Ohio invokes safety and continued access to surgery.
+
+Research cutoff June 17, 2013. Ohio Rev. Code §2919.123 and Cordray v. Planned Parenthood Cincinnati Region, 911 N.E.2d 871 (Ohio 2009), establish the prescribing duty tied to original federal labeling. The court of appeals reports the access and independent bodily-integrity rulings and the disputed clinical consequences, 696 F.3d 490, 494–96, 505–15 (2012). S.D. Ohio No. 1:04-cv-493, orders of February 4 and September 13, 2011, supplies the interim protection and separate finality of the certified claims.
+
+Casey supplies operative previability access and necessary-care standards. A Woman's Choice–East Side Women's Clinic v. Newman and Personhood Oklahoma v. Barber require a clinical baseline, a legal duty, causal evidence and identification of those affected. Rounds concerned mandated communication and plaintiff-effective relief. Lakey concerned the end of interim appellate jurisdiction after a final judgment. Neither disposed of the prescribing issue. Cruzan supplies the independent right to refuse an invasion, and Glucksberg supplies the distinction between that right and a demand for a new treatment entitlement. No other June 17 decision enters the baseline.
+
+## Chief Justice, form and assignment
+
+Stone-Zsela votes to vacate both certified rulings. His approved core supports all access tiers, patient-specific practical compulsion, examination of Ohio's medical justification, immediate retention of preliminary protection and enforcement relief only as needed for the plaintiff providers' affected patients if a violation is proved. The record does not justify statewide suspension. His grounds distinguish a mere treatment preference and loss caused independently by a clinic. He would specifically require a compelling health or safety justification and means narrowly fitted to the actual risk once compulsion is shown. Four other votes support an evidence-backed justification sufficient for the particular forced substitution. They have not adopted his heightened formula. He joins their common necessary conditions and explains his further position separately. His supplement expressly covers each question, the remedy and the continuing proceedings. No fallback applies.
+
+One signed opinion. Parts I and II resolve separate claims on different coalitions. The Chief joins both judgment majorities. Every Justice who joins the independent practical-compulsion holding also joins the full access ground. Roberts supports only the access ruling. Scalia and Thomas share the reasonable-regulation and actual-compulsion grounds for affirming both. Kennedy's defense of the protected underlying decision and timely necessary care prevents joining their broader rationale. Each opinion's published grounds are set out in the final projection.
+
+Counts immediately before this assignment, in effective-date and alphabetical case order: Stone-Zsela 7, Scalia 9, Kennedy 9, Thomas 8, Ginsburg 9, Breyer 9, Roberts 9, Sotomayor 9, Kagan 8. Last counted lead: Padilla v. Yoo, Ninth Circuit No. 09-16478 (2013-06-17, Breyer). Eligible for the whole opinion: Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. Balance pool: Stone-Zsela, Kagan. Stone-Zsela assigns the signed lead to Kagan. Kagan’s positions in Rounds and Personhood Oklahoma distinguish what clinical evidence establishes from the effect of binding state action. That distinction lets her explain both the prescribing burden and practical compulsion without adopting the Chief’s additional compelling-interest ground. Roberts joins only the first component. The Chief assigns both from the common whole-opinion pool. The files already preserved also include later alphabetical June 17 releases. In the full set of previously preserved leads, Breyer has 10. Those later same-day releases enter the effective-order count at their respective places.
+
+## Controlling holdings
+
+**I. Access under a fixed prescribing regimen.** Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan hold that a court must compare the timely previability care these patients could actually obtain under accepted practice with the care available under the challenged legal duty. Under Casey, an objectively obstructive purpose, a substantial obstacle to timely previability care, or denial of timely care needed to avert a material risk of serious harm independently invalidates the offending requirement. For other severe interference, the State must establish narrow tailoring to a compelling permissible objective. For lesser but meaningful interference attributable to the law, the State must substantiate a permissible objective and the fit of the restriction and answer a concrete, practicable, substantially less burdensome alternative that adequately achieves that objective. Ordinary safety regulation that adds no meaningful interference remains permissible.
+
+A Woman's Choice–East Side Women's Clinic v. Newman and Personhood Oklahoma v. Barber identify the proper comparison: determine the duty the law imposes, which patients' care it changes, and what loss it causes. Ohio tied the regimen to the original federal label. The plaintiffs had offered a lower-dose regimen through day 63 from the last menstrual period. The required regimen adds a clinic visit and ends at day 49. The increased cost, delay and loss of fourteen days can affect patients who ultimately obtain abortions. The availability of surgery bears on the size of the burden. It cannot establish that no meaningful interference occurred. The original label is relevant safety evidence, but its approval alone does not compare the mandated regimen with the lower-dose regimen the providers actually used. The preliminary injunction protects medically necessary off-label care. The ordinary burdens alleged by other patients still require examination. These disputes preclude summary judgment for Ohio.
+
+**II. Practical compulsion of surgery.** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan hold that a competent patient's liberty to refuse a bodily invasion is implicated when a state restriction eliminates an otherwise timely, obtainable and medically appropriate nonsurgical alternative and leaves an unwilling patient no realistic way to exercise her protected decision without surgery. The patient may seek prospective relief before undergoing the procedure. When the patient establishes this compulsion, the State must substantiate a clinical justification adequate to warrant the invasive substitution for the patients affected. The court must test the asserted health or safety risk against the patient's options, including a timely suitable alternative that would address the risk. Preference between realistically available suitable methods does not establish compulsion.
+
+Cruzan v. Director, Missouri Department of Health grounds the competent patient's refusal interest in bodily integrity and informed consent. The State argues that a patient may still decline an operation and has no right to demand a drug. The providers allege a willing source of accepted care and a law that took that option away. If the law in practice leaves only surgery or continuation of the pregnancy, the latter cannot make consent to the former voluntary. The distinction turns on causation. Mifepristone with misoprostol was the clinics' sole medication method. Nine patients who sought medication obtained surgery after medication was refused. Their accounts permit an inference of compulsion. The clinics suspended medication abortions in January 2011 even for patients within the label period, and the parties dispute the safety and timely availability of other drugs. Those disputes prevent judgment for Ohio and prevent statewide suspension of the statute on this record.
+
+## Audit and continuity
+
+| Justice | Independent ground, reconciliation and final compatibility |
+|---|---|
+| Scalia | Affirm both. His Casey, Newman and Gonzales positions sustain reasonable medical regulation without mandatory comparative proof. Riggins addressed treatment actually administered. Ohio does not order an operation or authorize surgery over a competent refusal. |
+| Kennedy | Affirm both. His Casey, Taft and Personhood Oklahoma positions protect the ultimate previability choice and timely necessary care. The nine operations do not establish loss of that choice for an identified population. His Riggins concern with involuntary intervention does not establish a separate entitlement to a particular regimen on these facts. |
+| Thomas | Affirm both and join Scalia. His Gonzales writing and his Crawford v. Roe join support a rational legislative safety line despite medical disagreement. His Riggins position separates an actual involuntary administration from a loss of treatment options. |
+| Ginsburg | Vacate both. Rounds and Personhood Oklahoma require examination of actual clinical effects. Her Vacco and Glucksberg writings distinguish failure to provide an intervention from legally foreclosing an obtainable means of avoiding invasion. Joins a causally confined remand and an evidenced justification for forced substitution. |
+| Breyer | Vacate both. Rounds and Gonzales support comparative clinical proof. His Vacco and Glucksberg positions support a separate inquiry into an obtainable, suitable alternative foreclosed by law. Joins the common justification and plaintiff-effective relief. |
+| Roberts | Vacate access, affirm bodily integrity. His Personhood Oklahoma opinion applied the full Casey sequence. Under Cruzan and Glucksberg refusing surgery and obtaining an affirmative prescription have different foundations. No state order authorizes an operation over objection. |
+| Sotomayor | Vacate both. Her Personhood Oklahoma and Rounds joins require a demonstrated change in available care. A formal right to decline all care can still leave surgery effectively compulsory. Joins the clinical-justification and confined-remand rules. |
+| Kagan | Vacate both. Her Personhood Oklahoma and Rounds joins require proof that the statutory duty deprived these patients of timely care. She accepts a distinct refusal claim where the law made the difference, an attainable alternative existed and the substitution lacks adequate clinical justification. |
+
+Historical comparator: the Sixth Circuit sustained the access judgment by two votes to one and sustained the independent bodily-integrity judgment unanimously. There was no Supreme Court merits adjudication or personal historical Supreme Court vote. The operative Casey framework and the patients' distinct refusal interest explain the grounds of the two judgments here. No Associate changed a reconciled commitment in assembly. Six join the complete access rule. Five join the complete common compulsion inquiry and remedial mandate, with no majority for the Chief's additional intensity of review. The four published separate opinions and their joins supply the material noncontrolling continuity. The next proceedings are findings and resolution of the two remanded claims and separate adjudication of the pending health claim. The existing injunction remains operative on its original terms.
+
+## Public Projection
+
+## Event
+
+Planned Parenthood Southwest Ohio Region v. DeWine, Sixth Circuit No. 11-4062. Decided June 17, 2013, on the Sixth Circuit record. The providers challenge Ohio's requirement that physicians prescribing mifepristone follow the dosage, route and gestational limit of the original federal regimen. The questions concern access to previability abortion and whether the loss of a medically suitable nonsurgical alternative can independently impair a patient's right to refuse surgery.
+
+## Participation
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and decision.
+
+## Public Action
+
+The Court vacated the judgments for Ohio on the two questions presented and remanded.
+
+## Judgment & Remedy
+
+| Judgment component | Supporting | Opposing |
+|---|---|---|
+| Vacate the certified summary judgment for Ohio on previability access and remand, 6–3 | Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan | Scalia, Kennedy, Thomas |
+| Vacate the certified summary judgment for Ohio on independent bodily integrity and remand, 5–4 | Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan | Scalia, Kennedy, Thomas, Roberts |
+
+The judgment on vagueness stands. The separately pending health claim and the preliminary injunction protecting off-label use necessary to preserve life or health remain in the district court.
+
+## Opinion Topology
+
+| Writing | Author | Justices subscribing | Scope |
+|---|---|---|---|
+| Opinion of the Court | Kagan | Part I: Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. Part II: Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. | Access and the scope of relief on that claim in Part I. Practical compulsion and the scope of relief on that claim in Part II. |
+| Concurrence | Stone-Zsela | Stone-Zsela | Joins both parts and states a further standard for justifying compelled surgical substitution. |
+| Concurrence in part and dissent in part | Roberts | Roberts | Joins Part I. Would affirm on independent bodily integrity. |
+| Dissent | Scalia | Scalia and Thomas | Would affirm on reasonable medical regulation and the absence of an involuntary operation. |
+| Dissent | Kennedy | Kennedy | Would affirm while preserving the protected previability decision and timely necessary care. |
+
+## Holdings
+
+**I. Access under a fixed prescribing regimen.** Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan hold that a court must compare the timely previability care these patients could actually obtain under accepted practice with the care available under the challenged legal duty. Under Casey, an objectively obstructive purpose, a substantial obstacle to timely previability care, or denial of timely care needed to avert a material risk of serious harm independently invalidates the offending requirement. For other severe interference, the State must establish narrow tailoring to a compelling permissible objective. For lesser but meaningful interference attributable to the law, the State must substantiate a permissible objective and the fit of the restriction and answer a concrete, practicable, substantially less burdensome alternative that adequately achieves that objective. Ordinary safety regulation that adds no meaningful interference remains permissible.
+
+A Woman's Choice–East Side Women's Clinic v. Newman and Personhood Oklahoma v. Barber identify the proper comparison: determine the duty the law imposes, which patients' care it changes, and what loss it causes. Ohio tied the regimen to the original federal label. The plaintiffs had offered a lower-dose regimen through day 63 from the last menstrual period. The required regimen adds a clinic visit and ends at day 49. The increased cost, delay and loss of fourteen days can affect patients who ultimately obtain abortions. The availability of surgery bears on the size of the burden. It cannot establish that no meaningful interference occurred. The original label is relevant safety evidence, but its approval alone does not compare the mandated regimen with the lower-dose regimen the providers actually used. The preliminary injunction protects medically necessary off-label care. The ordinary burdens alleged by other patients still require examination. These disputes preclude summary judgment for Ohio.
+
+**II. Practical compulsion of surgery.** Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan hold that a competent patient's liberty to refuse a bodily invasion is implicated when a state restriction eliminates an otherwise timely, obtainable and medically appropriate nonsurgical alternative and leaves an unwilling patient no realistic way to exercise her protected decision without surgery. The patient may seek prospective relief before undergoing the procedure. When the patient establishes this compulsion, the State must substantiate a clinical justification adequate to warrant the invasive substitution for the patients affected. The court must test the asserted health or safety risk against the patient's options, including a timely suitable alternative that would address the risk. Preference between realistically available suitable methods does not establish compulsion.
+
+Cruzan v. Director, Missouri Department of Health grounds the competent patient's refusal interest in bodily integrity and informed consent. The State argues that a patient may still decline an operation and has no right to demand a drug. The providers allege a willing source of accepted care and a law that took that option away. If the law in practice leaves only surgery or continuation of the pregnancy, the latter cannot make consent to the former voluntary. The distinction turns on causation. Mifepristone with misoprostol was the clinics' sole medication method. Nine patients who sought medication obtained surgery after medication was refused. Their accounts permit an inference of compulsion. The clinics suspended medication abortions in January 2011 even for patients within the label period, and the parties dispute the safety and timely availability of other drugs. Those disputes prevent judgment for Ohio and prevent statewide suspension of the statute on this record.
+
+## Precedent Treatment
+
+- Planned Parenthood of Southeastern Pennsylvania v. Casey controls the access tiers, the independent bar on a substantial obstacle, and protection of timely necessary care. They govern a binding prescription protocol as they govern other legal conditions on protected care.
+- A Woman's Choice–East Side Women's Clinic v. Newman supplies the comparison of actual access with and without the restriction, measured for patients whose care the duty changes.
+- Personhood Oklahoma v. Barber requires identification of the legal duty and clinical consequences when the alleged obstacle depends on its operation.
+- Cruzan v. Director, Missouri Department of Health supplies the protected interest in refusing an invasion. Its rationale reaches state-imposed practical compulsion where an obtainable nonsurgical means has been foreclosed.
+- Washington v. Glucksberg distinguishes a new claim to obtain an intervention from the established liberty to refuse one. The providers' independent claim turns on an otherwise obtainable option and the operation the challenged law allegedly makes necessary.
+
+## Law After Decision
+
+A patient may establish a meaningful access burden while retaining some means to end the pregnancy. A patient who could otherwise avoid invasive care may also prove a distinct refusal injury caused by the law. Each ground requires a comparison with the patient's real clinical options. Access to timely care that averts serious harm remains protected even if most patients can use another method.
+
+## Separate Writings
+
+**Chief Justice Stone-Zsela** joins both holdings. Once a patient proves that the State has effectively compelled an invasive operation, he would require a compelling health or safety justification and means narrowly fitted to the risk. Cruzan protects the competent patient's right to decide what is done to her body. Abigail Alliance involved a demand for access to an investigational drug. Here the proposed proof concerns an approved drug, a willing provider and an operation the patient could otherwise avoid. The Chief would require Ohio to explain why an identified risk calls for the particular restriction that forced the substitution. He alone adopts this additional standard.
+
+**Justice Roberts** joins the access holding. On the separate claim, he would affirm for Ohio. Cruzan protects the right to reject an operation, and Ohio neither orders a physician to operate nor authorizes surgery over objection. In his reading of Glucksberg, the loss of a preferred prescription cannot itself create an independent entitlement to that treatment. The nine accounts warrant inquiry into access under Casey. He would keep that inquiry distinct from state administration of medical treatment without consent.
+
+**Justice Scalia, joined by Justice Thomas,** would affirm both certified rulings. In their view, Ohio may adopt the original federal protocol as a reasonable safety standard despite subsequent changes in medical practice. The additional visit, shorter window and nine surgeries establish consequences, but they do not require the legislature to prove that its regimen is superior to an alternative. Their positions in Gonzales v. Carhart sustain legislative choice among reasonable medical lines. Riggins v. Nevada involved involuntary administration of treatment. Ohio did not direct an operation or abrogate a patient's power to refuse one.
+
+**Justice Kennedy** would also affirm both rulings. His position under Casey protects the underlying choice before viability and timely access to necessary care. The nine patients' accounts show a change of method, but they do not establish a substantial obstacle to obtaining an abortion for an identified group or denial of necessary care beyond the protection of the injunction. He would sustain Ohio's use of a medical safety benchmark on the certified record. His concern in Riggins was with involuntary bodily intervention. He would not treat the loss of this particular medication service as establishing a separate right to obtain it.
+
+## Procedure After Action
+
+The district court must determine which patients lost timely care, the effect of dose, visits, cost and the day-49 cutoff, whether an alternative drug or procedure was suitable and obtainable, and whether Ohio's rule or an independent clinical or provider decision made the difference. It must assess comparative safety and the justification for each restriction on the affected patients. If the providers establish a violation requiring prospective relief, the district court must enjoin enforcement of the offending requirements against them to the extent necessary to protect the affected patients they serve.
+
+## Source Notes
+
+U.S. Const., Amdt. XIV. Ohio Rev. Code §2919.123. Cordray v. Planned Parenthood Cincinnati Region, 911 N.E.2d 871 (Ohio 2009). Planned Parenthood Southwest Ohio Region v. DeWine, 696 F.3d 490, 494–96, 505–15 (6th Cir. 2012). S.D. Ohio No. 1:04-cv-493, orders of February 4 and September 13, 2011. Fed. R. Civ. P. 54(b). Cruzan v. Director, Missouri Department of Health, 497 U.S. 261, 269–79.
