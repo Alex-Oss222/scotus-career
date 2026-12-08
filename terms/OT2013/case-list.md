@@ -1,227 +1,124 @@
-# Supreme Court of the United States
+# OT2013 case index
 
-## October Term 2013
+**+ = one of the 21 expressly listed simulated grants.** For those entries, the docket shown is the lower court’s own docket; it is not a historical Supreme Court identifier. Stone approval status is stated separately in Section II.
 
-- First opinion: October 15, 2013
-- Last opinion: July 1, 2014
-- Opinion period: 259 days
-- Official term: October 7, 2013, to October 5, 2014
-- Total opinions: 75
-- Sim-granted supplemental cases: 21, marked +
-- Total cases on this list: 96
+96 matters: 96 MERITS; seven chunks (14 each in chunks 1–3, 13 each in chunks 4–5, 14 each in chunks 6–7). Listed applications and petition-stage events: none. The comprehensive supplied list controls membership. Consolidated companions count once.
 
-Includes signed and per curiam opinions. Excludes applications, in-chambers opinions, routine orders and opinions relating to orders.
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 1 | 1 | Madigan v. Levin | 12-872 | 2013-10-15 | Per curiam decision after merits submission | MERITS | Employment discrimination — whether the Age Discrimination in Employment Act displaces a state employee’s equal protection claim of age discrimination brought under § 1983 |
+| 2 | 1 | Stanton v. Sims | 12-1217 | 2013-11-04 | Per curiam summary disposition | MERITS | Qualified immunity — whether an officer is immune from suit for a warrantless entry into residential curtilage while pursuing a suspected misdemeanant |
+| 3 | 1 | Burt v. Titlow | 12-414 | 2013-11-05 | Merits decision | MERITS | Habeas corpus — whether a federal court properly set aside a state conviction based on allegedly ineffective plea advice |
+| 4 | 1 | Ford Motor Co. v. United States | 13-113 | 2013-12-02 | Per curiam summary disposition | MERITS | Federal taxation — when interest begins to accrue on tax overpayments made through cash deposits later designated as advance tax payments |
+| 5 | 1 | Atlantic Marine Construction Co. v. United States District Court for the Western District of Texas | 12-929 | 2013-12-03 | Merits decision | MERITS | Civil procedure — how a contractual forum-selection clause pointing to another federal district may be enforced |
+| 6 | 1 | United States v. Woods | 12-562 | 2013-12-03 | Merits decision | MERITS | Federal taxation — whether a partnership-level proceeding may reach a valuation-misstatement penalty, and whether that penalty applies when a sham partnership yields zero basis |
+| 7 | 1 | Sprint Communications, Inc. v. Jacobs | 12-815 | 2013-12-10 | Merits decision | MERITS | Abstention — whether Younger abstention applies to federal litigation parallel to a state utilities administrative proceeding and its judicial review |
+| 8 | 1 | Unite Here Local 355 v. Mulhall | 12-99 | 2013-12-10 | Per curiam decision after merits submission | MERITS | Labor law — whether an employer’s agreement to provide union organizing assistance is a prohibited thing of value under § 302 of the Labor Management Relations Act |
+| 9 | 1 | Kansas v. Cheever | 12-609 | 2013-12-11 | Merits decision | MERITS | Fifth Amendment — whether the prosecution may use evidence from a compelled psychiatric examination to rebut a defendant’s expert testimony on mental state |
+| 10 | 1 | American Snuff Co. v. United States + | 10-5234; 10-5235 | 2013-12-13 | Merits decision | MERITS | First Amendment — what scrutiny governs required graphic health warnings on cigarette packages and advertisements, and whether the requirement survives a facial challenge before images are chosen |
+| 11 | 1 | Heimeshoff v. Hartford Life & Accident Insurance Co. | 12-729 | 2013-12-16 | Merits decision | MERITS | Employee benefits — whether an ERISA plan may enforce a contractual limitations period that begins before the participant can sue after exhausting plan remedies |
+| 12 | 1 | Texas v. Holder + | 1:12-cv-00128 | 2013-12-19 | Merits decision | MERITS | Voting rights — whether a covered State has proved that a photo-identification voting requirement lacks retrogressive effect under § 5, and how Crawford bears on that burden |
+| 13 | 1 | Daimler AG v. Bauman | 11-965 | 2014-01-14 | Merits decision | MERITS | Personal jurisdiction — whether a foreign corporation is subject to general jurisdiction based on a subsidiary’s in-state operations for claims unrelated to those operations |
+| 14 | 1 | Mississippi ex rel. Hood v. AU Optronics Corp. | 12-1036 | 2014-01-14 | Merits decision | MERITS | Class Action Fairness Act — whether a state attorney general’s suit seeking restitution for numerous unnamed citizens is a removable mass action |
 
-Ordering and scope: Cases decided on the same day follow the sequence recorded in the Supreme Court's Journal rather than their pagination in the United States Reports. Consolidated cases sharing an opinion are counted once. Dismissals issued as formal per curiam opinions are retained. Historical list: Alex's list of December 8, 2026, which replaces the earlier ordering taken from Wikipedia.
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 15 | 2 | Ray Haluch Gravel Co. v. Central Pension Fund | 12-992 | 2014-01-15 | Merits decision | MERITS | Appellate jurisdiction — whether an unresolved contractual attorney’s fee claim prevents a merits judgment from being final under § 1291 |
+| 16 | 2 | Stengel v. Medtronic, Inc. + | 10-17755 | 2014-01-17 | Merits decision | MERITS | Preemption — whether federal medical device law displaces a state negligence claim based on a manufacturer’s failure to report adverse events to the Food and Drug Administration |
+| 17 | 2 | Medtronic, Inc. v. Mirowski Family Ventures, LLC | 12-1128 | 2014-01-22 | Merits decision | MERITS | Patent law — who bears the burden of persuasion on infringement when a licensee seeks a declaration of noninfringement while continuing to pay royalties |
+| 18 | 2 | Air Wisconsin Airlines Corp. v. Hoeper | 12-315 | 2014-01-27 | Merits decision | MERITS | Aviation security — whether statutory immunity permits damages for materially truthful reports of security concerns, and what material falsity means |
+| 19 | 2 | Sandifer v. United States Steel Corp. | 12-417 | 2014-01-27 | Merits decision | MERITS | Wage and hour law — what counts as changing clothes under § 203(o) of the Fair Labor Standards Act when workers put on protective gear |
+| 20 | 2 | Burrage v. United States | 12-7515 | 2014-01-27 | Merits decision | MERITS | Federal criminal law — whether the sentencing enhancement for drug distribution resulting in death requires but-for causation |
+| 21 | 2 | Bentley v. Hispanic Interest Coalition of Alabama + | 11-14535; 11-14675 | 2014-02-03 | Merits decision | MERITS | Equal protection — whether public schools may be required to determine and report enrolling children’s immigration-related status, and whether organizations and parents have standing to challenge the requirement |
+| 22 | 2 | Hinton v. Alabama | 13-6440 | 2014-02-24 | Per curiam summary disposition | MERITS | Sixth Amendment — whether capital counsel was ineffective for failing to obtain qualified expert assistance because of a mistaken belief about statutory funding |
+| 23 | 2 | Kaley v. United States | 12-464 | 2014-02-25 | Merits decision | MERITS | Criminal forfeiture — whether an indicted defendant may challenge probable cause for the charges at a hearing on pretrial restraint of assets needed to retain chosen counsel |
+| 24 | 2 | Fernandez v. California | 12-7822 | 2014-02-25 | Merits decision | MERITS | Fourth Amendment — whether a co-occupant’s objection to a warrantless home search remains controlling after the objector is lawfully removed and another occupant consents |
+| 25 | 2 | Walden v. Fiore | 12-574 | 2014-02-25 | Merits decision | MERITS | Personal jurisdiction — whether a defendant’s out-of-state conduct directed at forum residents establishes specific jurisdiction in that forum |
+| 26 | 2 | Woollard v. Gallagher / Kachalsky v. County of Westchester / Drake v. Filko + | 12-1437; 11-3642; 11-3962; 12-1150 | 2014-02-25 | Merits decision | MERITS | Second Amendment — whether a State may limit handgun carry permits to applicants who show a special need for self-defense |
+| 27 | 2 | Chadbourne & Parke LLP v. Troice | 12-79; 12-86; 12-88 | 2014-02-26 | Merits decision | MERITS | Securities litigation — whether SLUSA precludes state-law class claims over uncovered certificates sold through misrepresentations about covered securities |
+| 28 | 2 | United States v. Apel | 12-1038 | 2014-02-26 | Merits decision | MERITS | Federal criminal law — whether a military installation’s public-road easement and protest area remain within 18 U.S.C. § 1382 |
 
-The 21 cases marked + are sim-granted supplemental cases, spread through the Term from December 2013 to June 2014 and listed without dates or citations. Their Questions Presented are at the bottom under "Sim Granted Questions." They come from the OT2013 docket runs: Run 09 Election Law (3), Run 07 Habeas (2), Run 12 Constitutional Structure (2), Run 15 Civil Rights (3 Second Amendment cases and 1 equality case), Run 02 Immigration Preemption (2), Run 13 First Amendment (5) and Run 16 Immunities and Remedies (3). Runs 13, 16 and the Run 15 equality pass were added at Alex's request to bring the Term toward 100 cases; those areas supplied nine cases that meet the usual standards, so the list stands at 96. Four draw on saved OT2012 carryovers (Texas v. Holder, NRA v. BATFE, Vance v. Rumsfeld, and Kachalsky as a companion to Woollard). Companion cases granted with a sim case are joined to it with a slash and count as one case. None of the 21 touches whether a constitutional abortion right exists. The Term could take up to 50 sim cases; that is a ceiling, not a target.
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 29 | 3 | Mirmehdi v. United States + | 09-55846 | 2014-02-28 | Merits decision | MERITS | Bivens remedies — whether noncitizens may seek damages from federal agents for detention pending removal allegedly based on fabricated evidence |
+| 30 | 3 | Lawson v. FMR LLC | 12-3 | 2014-03-04 | Merits decision | MERITS | Securities whistleblowers — whether Sarbanes-Oxley protection extends to employees of private contractors or subcontractors of public companies |
+| 31 | 3 | Law v. Siegel | 12-5196 | 2014-03-04 | Merits decision | MERITS | Bankruptcy — whether a court may surcharge a debtor’s exempt property to pay trustee fees caused by the debtor’s fraudulent conduct |
+| 32 | 3 | Rosemond v. United States | 12-895 | 2014-03-05 | Merits decision | MERITS | Federal criminal law — what intent and knowledge are required to aid and abet a § 924(c) firearm offense |
+| 33 | 3 | BG Group plc v. Republic of Argentina | 12-138 | 2014-03-05 | Merits decision | MERITS | International arbitration — who decides whether a treaty’s local-litigation requirement is satisfied or excused before investment arbitration |
+| 34 | 3 | Lozano v. Montoya Alvarez | 12-820 | 2014-03-05 | Merits decision | MERITS | International child abduction — whether the Hague Convention’s one-year period for automatic return is subject to equitable tolling when the child is concealed |
+| 35 | 3 | Marvin M. Brandt Revocable Trust v. United States | 12-1173 | 2014-03-10 | Merits decision | MERITS | Public lands — whether the United States keeps a reversionary interest in abandoned railroad rights-of-way granted under the 1875 Act |
+| 36 | 3 | Vance v. Rumsfeld + | 10-1687; 10-2442 | 2014-03-17 | Merits decision | MERITS | Bivens remedies — whether American civilians held by the military in Iraq may seek damages from the Secretary of Defense for approved interrogation methods |
+| 37 | 3 | United States v. Quality Stores, Inc. | 12-1408 | 2014-03-25 | Merits decision | MERITS | Federal taxation — whether severance payments to involuntarily terminated employees are wages subject to FICA tax |
+| 38 | 3 | Lexmark International, Inc. v. Static Control Components, Inc. | 12-873 | 2014-03-25 | Merits decision | MERITS | Lanham Act — who may sue for false advertising under § 43(a), and what causal relationship is required |
+| 39 | 3 | United States v. Castleman | 12-1371 | 2014-03-26 | Merits decision | MERITS | Federal firearms law — whether misdemeanor domestic assault requiring intentional or knowing bodily injury involves physical force under § 921(a)(33)(A) |
+| 40 | 3 | Schrader v. Holder + | 11-5352 | 2014-03-28 | Merits decision | MERITS | Second Amendment — whether federal law may permanently disarm a person whose only conviction is a decades-old common-law misdemeanor punished by a fine |
+| 41 | 3 | Northwest, Inc. v. Ginsberg | 12-462 | 2014-04-02 | Merits decision | MERITS | Airline preemption — whether the Airline Deregulation Act preempts a state implied-covenant claim challenging termination of a frequent-flyer membership |
+| 42 | 3 | McCutcheon v. Federal Election Commission | 12-536 | 2014-04-02 | Merits decision | MERITS | Campaign finance — whether federal aggregate limits on a person’s contributions to candidates and political committees violate the First Amendment |
 
-One sim case carries a timing exception: Bentley v. Hispanic Interest Coalition of Alabama (Eleventh Circuit judgment Aug. 20, 2012) fits OT2013 only if Alabama's petition was filed after an ordinary extension. See the Run 15 equality file.
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 43 | 4 | Texans for Free Enterprise v. Texas Ethics Commission + | 13-50014 | 2014-04-07 | Merits decision | MERITS | Campaign finance — whether and on what showing a State may bar corporate treasury contributions to committees that make only independent expenditures |
+| 44 | 4 | Prado Navarette v. California | 12-9490 | 2014-04-22 | Merits decision | MERITS | Fourth Amendment — whether an anonymous 911 report of dangerous driving supplied reasonable suspicion for a traffic stop |
+| 45 | 4 | Schuette v. Coalition to Defend Affirmative Action, Integration and Immigrant Rights and Fight for Equality By Any Means Necessary (BAMN) | 12-682 | 2014-04-22 | Merits decision | MERITS | Equal protection — whether Michigan’s constitutional ban on racial preferences in public education violates equal protection by restructuring political access |
+| 46 | 4 | Paroline v. United States | 12-8561 | 2014-04-23 | Merits decision | MERITS | Criminal restitution — how mandatory restitution for possessing child sexual abuse material allocates losses caused by many offenders |
+| 47 | 4 | White v. Woodall | 12-794 | 2014-04-23 | Merits decision | MERITS | Federal habeas — whether relief is available for refusing to instruct a capital sentencing jury not to draw an adverse inference from the defendant’s silence |
+| 48 | 4 | Easton Area School District v. B.H. + | 11-2067 | 2014-04-25 | Merits decision | MERITS | Student speech — whether a public middle school may ban breast-cancer awareness bracelets bearing a slogan it considers lewd or vulgar |
+| 49 | 4 | Octane Fitness, LLC v. ICON Health & Fitness, Inc. | 12-1184 | 2014-04-29 | Merits decision | MERITS | Patent law — what makes a case exceptional for an attorney-fee award under § 285 and what standard of proof applies |
+| 50 | 4 | Highmark Inc. v. Allcare Health Management System, Inc. | 12-1163 | 2014-04-29 | Merits decision | MERITS | Patent law — what standard of appellate review applies to a district court’s determination that a case is exceptional under § 285 |
+| 51 | 4 | Environmental Protection Agency v. EME Homer City Generation, L.P. | 12-1182; 12-1183 | 2014-04-29 | Merits decision | MERITS | Clean Air Act — whether EPA’s interstate air pollution rule permissibly allocates emission reductions and whether States must receive quantified obligations before federal implementation plans |
+| 52 | 4 | National Rifle Association of America, Inc. v. Bureau of Alcohol, Tobacco, Firearms, and Explosives / National Rifle Association of America, Inc. v. McCraw + | 11-10959; 12-10091 | 2014-05-01 | Merits decision | MERITS | Second Amendment — whether federal limits on dealer handgun sales to adults aged 18 to 20, and a State’s denial of public carry licenses to them, are constitutional |
+| 53 | 4 | Tolan v. Cotton | 13-551 | 2014-05-05 | Per curiam summary disposition | MERITS | Qualified immunity — whether summary judgment in an excessive-force suit improperly resolved disputed facts against the plaintiff |
+| 54 | 4 | Robers v. United States | 12-9012 | 2014-05-05 | Merits decision | MERITS | Criminal restitution — whether property returned under the Mandatory Victims Restitution Act means the loan collateral or the cash realized when the collateral is sold |
+| 55 | 4 | Town of Greece v. Galloway | 12-696 | 2014-05-05 | Merits decision | MERITS | Establishment Clause — whether a town’s practice of opening board meetings with predominantly Christian prayers is constitutional |
 
-Saved carryovers left out: Moore v. Madigan (Illinois enacted a carry-licensing law and no petition followed), Planned Parenthood of Indiana v. Commissioner (Medina v. Planned Parenthood South Atlantic, OT2024, is the later historical case) and NCAA v. Christie (Murphy v. NCAA, OT2017, is the later historical case). The Run 05 carryovers (Cotterman, the historical cell-site lead) were not used. Historical OT2013 cases in the same areas appear in the ordinary course, not as sim grants: McCutcheon v. FEC and Susan B. Anthony List v. Driehaus (election law), Town of Greece v. Galloway and Burwell v. Hobby Lobby Stores (church and state), McCullen v. Coakley, Lane v. Franks and Harris v. Quinn (speech), and Wood v. Moss, Plumhoff v. Rickard and Tolan v. Cotton (immunity).
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 56 | 5 | Elmbrook School District v. Doe + | 10-2922 | 2014-05-08 | Merits decision | MERITS | Establishment Clause — whether a public school district may hold high school graduation ceremonies in a church sanctuary that keeps its religious displays in place |
+| 57 | 5 | Petrella v. Metro-Goldwyn-Mayer, Inc. | 12-1315 | 2014-05-19 | Merits decision | MERITS | Copyright — whether laches may bar damages claims filed within the three-year limitations period of § 507(b) |
+| 58 | 5 | City of Hazleton v. Lozano / City of Farmers Branch v. Villas at Parkside Partners / Keller v. City of Fremont + | 07-3531; 10-10751; 12-1702; 12-1705; 12-1708 | 2014-05-22 | Merits decision | MERITS | Immigration preemption — whether federal law preempts local ordinances conditioning rental housing on lawful immigration status or suspending business permits of employers of unauthorized workers |
+| 59 | 5 | Martinez v. Illinois | 13-5967 | 2014-05-27 | Per curiam summary disposition | MERITS | Double jeopardy — whether jeopardy attaches when a jury is sworn but the prosecution declines to present evidence |
+| 60 | 5 | Michigan v. Bay Mills Indian Community | 12-515 | 2014-05-27 | Merits decision | MERITS | Tribal sovereign immunity — whether immunity bars a State’s suit to enjoin a tribe’s off-reservation casino gaming |
+| 61 | 5 | Plumhoff v. Rickard | 12-1117 | 2014-05-27 | Merits decision | MERITS | Fourth Amendment — whether officers’ use of deadly force to end a dangerous car chase was excessive and whether qualified immunity applies |
+| 62 | 5 | Wood v. Moss | 13-115 | 2014-05-27 | Merits decision | MERITS | Qualified immunity — whether Secret Service agents are immune from claims that they relocated protesters near the President because of their viewpoint |
+| 63 | 5 | United States v. Caronia + | 09-5006-cr | 2014-05-27 | Merits decision | MERITS | First Amendment — whether federal misbranding law may be applied to a sales representative’s truthful, nonmisleading promotion of a lawful off-label drug use |
+| 64 | 5 | Hall v. Florida | 12-10882 | 2014-05-27 | Merits decision | MERITS | Eighth Amendment — whether a State may bar further evidence of intellectual disability when an IQ score exceeds 70, without considering measurement error |
+| 65 | 5 | In re Hill + | 13-10702 | 2014-05-29 | Merits decision | MERITS | Habeas corpus — whether a capital prisoner may pursue a successive claim of categorical exemption from execution for intellectual disability, including through an original habeas petition |
+| 66 | 5 | Limelight Networks, Inc. v. Akamai Technologies, Inc. | 12-786 | 2014-06-02 | Merits decision | MERITS | Patent law — whether induced infringement under § 271(b) can exist when no single actor commits direct infringement under § 271(a) |
+| 67 | 5 | Nautilus, Inc. v. Biosig Instruments, Inc. | 13-369 | 2014-06-02 | Merits decision | MERITS | Patent law — what degree of clarity the Patent Act’s definiteness requirement demands |
+| 68 | 5 | Bond v. United States | 12-158 | 2014-06-02 | Merits decision | MERITS | Federal criminal power — whether the Chemical Weapons Convention implementing statute reaches a local assault with chemicals and, if so, is within congressional power |
 
-Placement notes: Texas v. Holder is placed early because it is a direct appeal that goes forward only because the simulation's Shelby County (June 25, 2013) sustained the § 4(b) coverage formula. Woollard v. Gallagher precedes NRA v. BATFE because the McCraw half of NRA turns on how Woollard applies Williams v. Maryland to carry licensing. Schrader v. Holder follows United States v. Castleman because both read how the federal firearms disabilities treat misdemeanor convictions. Texans for Free Enterprise v. Texas Ethics Commission follows McCutcheon v. FEC so the Court has its answer on aggregate contribution limits first. Elmbrook School District v. Doe follows Town of Greece v. Galloway because the actual Elmbrook petition was held for that decision. In re Hill follows Hall v. Florida because Hall decides how intellectual disability is measured under Atkins, while In re Hill asks whether § 2244(b) lets a successive Atkins claim be heard at all. Hedges v. Obama precedes Hussain v. Obama because Hedges asks who may challenge the 2012 detention provision and Hussain applies the detention authority to one detainee. Phelps-Roper v. City of Manchester follows McCullen v. Coakley so the Court has its answer on clinic buffer zones before deciding funeral buffer zones.
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 69 | 6 | Montana Shooting Sports Association v. Holder + | 10-36094 | 2014-06-05 | Merits decision | MERITS | Commerce power — whether Congress may require federal licensing and recordkeeping for firearms manufactured within a State and sold only to its residents for use there |
+| 70 | 6 | Scialabba v. Cuellar de Osorio | 12-930 | 2014-06-09 | Merits decision | MERITS | Immigration — whether aged-out derivative visa beneficiaries receive automatic conversion and retained priority dates under the Child Status Protection Act |
+| 71 | 6 | Executive Benefits Insurance Agency v. Arkison | 12-1200 | 2014-06-09 | Merits decision | MERITS | Bankruptcy — whether a bankruptcy court may issue proposed findings on a claim designated core by statute but constitutionally beyond its final adjudicative authority |
+| 72 | 6 | CTS Corp. v. Waldburger | 13-339 | 2014-06-09 | Merits decision | MERITS | CERCLA preemption — whether § 9658 preempts state statutes of repose as well as statutes of limitations |
+| 73 | 6 | Arizona v. Valle del Sol, Inc. / United States v. South Carolina + | 12-17152; 12-1096; 12-1099; 12-2514; 12-2533 | 2014-06-10 | Merits decision | MERITS | Immigration preemption — whether federal law preempts state crimes of transporting, harboring or inducing the entry of unlawfully present aliens, under field or conflict preemption |
+| 74 | 6 | Clark v. Rameker | 13-299 | 2014-06-12 | Merits decision | MERITS | Bankruptcy — whether funds in an inherited individual retirement account are exempt retirement funds under § 522(b)(3)(C) |
+| 75 | 6 | POM Wonderful LLC v. Coca-Cola Co. | 12-761 | 2014-06-12 | Merits decision | MERITS | False advertising — whether federal food-labeling regulation under the FDCA precludes a competitor’s Lanham Act claim challenging a product label |
+| 76 | 6 | Abramski v. United States | 12-1493 | 2014-06-16 | Merits decision | MERITS | Federal firearms law — whether the actual buyer’s identity is material to federal false-statement offenses when the ultimate recipient may lawfully own a gun |
+| 77 | 6 | Susan B. Anthony List v. Driehaus | 13-193 | 2014-06-16 | Merits decision | MERITS | Article III standing — whether organizations threatened with enforcement of a state campaign false-statement law have standing to bring a pre-enforcement challenge |
+| 78 | 6 | Republic of Argentina v. NML Capital, Ltd. | 12-842 | 2014-06-16 | Merits decision | MERITS | Foreign sovereign immunity — whether the Foreign Sovereign Immunities Act limits postjudgment discovery into a foreign state’s assets located outside the United States |
+| 79 | 6 | Voting for America, Inc. v. Steen + | 12-40914 | 2014-06-18 | Merits decision | MERITS | Voter registration — whether state restrictions on organized registration drives are subject to First Amendment review and whether the National Voter Registration Act preempts copying and delivery limits |
+| 80 | 6 | United States v. Clarke | 13-301 | 2014-06-19 | Merits decision | MERITS | Tax procedure — what showing entitles a taxpayer to examine IRS officials about an alleged improper purpose in a summons enforcement proceeding |
+| 81 | 6 | Lane v. Franks | 13-483 | 2014-06-19 | Merits decision | MERITS | Public-employee speech — whether the First Amendment protects truthful sworn testimony given outside ordinary job duties and whether immunity bars the resulting claim |
+| 82 | 6 | Alice Corp. Pty. Ltd. v. CLS Bank International | 13-298 | 2014-06-19 | Merits decision | MERITS | Patent law — whether computer-implemented claims for intermediated settlement are patent eligible under § 101 |
 
-## Chronological case list
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 83 | 7 | Loughrin v. United States | 13-316 | 2014-06-23 | Merits decision | MERITS | Federal bank fraud — whether a conviction under 18 U.S.C. § 1344(2) requires intent to defraud a financial institution |
+| 84 | 7 | Utility Air Regulatory Group v. Environmental Protection Agency | 12-1146; 12-1248; 12-1254; 12-1268; 12-1269; 12-1272 | 2014-06-23 | Merits decision | MERITS | Clean Air Act — whether greenhouse-gas emissions alone may trigger stationary-source permitting and whether already-regulated sources may be required to use best available control technology for them |
+| 85 | 7 | Halliburton Co. v. Erica P. John Fund, Inc. | 13-317 | 2014-06-23 | Merits decision | MERITS | Securities class actions — whether to overrule the fraud-on-the-market presumption of reliance and whether defendants may rebut it with price-impact evidence at class certification |
+| 86 | 7 | Hedges v. Obama + | 12-3176; 12-3644 | 2014-06-24 | Merits decision | MERITS | Military detention standing — whether journalists and activists, including citizens, have standing to challenge the detention authority in § 1021 of the 2012 National Defense Authorization Act |
+| 87 | 7 | Fifth Third Bancorp v. Dudenhoeffer | 12-751 | 2014-06-25 | Merits decision | MERITS | ERISA — whether employee stock ownership plan fiduciaries receive a presumption of prudence and what pleading standard governs imprudence claims |
+| 88 | 7 | American Broadcasting Companies, Inc. v. Aereo, Inc. | 13-461 | 2014-06-25 | Merits decision | MERITS | Copyright — whether streaming broadcast television to subscribers through individualized antennas and copies is a public performance |
+| 89 | 7 | Riley v. California / United States v. Wurie | 13-132; 13-212 | 2014-06-25 | Merits decision | MERITS | Fourth Amendment — whether police may search the digital contents of a cellphone seized incident to arrest without a warrant |
+| 90 | 7 | Hussain v. Obama + | 11-5344 | 2014-06-25 | Merits decision | MERITS | Guantánamo detention — what proof and continuing justification the Government needs to keep detaining a man as part of Taliban or al Qaeda forces |
+| 91 | 7 | National Labor Relations Board v. Noel Canning | 12-1281 | 2014-06-26 | Merits decision | MERITS | Recess appointments — whether the President may make recess appointments while the Senate is convening in pro forma sessions |
+| 92 | 7 | McCullen v. Coakley | 12-1168 | 2014-06-26 | Merits decision | MERITS | First Amendment — whether a state law creating fixed 35-foot buffer zones around abortion clinic entrances violates the freedom of speech |
+| 93 | 7 | Phelps-Roper v. City of Manchester + | 10-3197 | 2014-06-27 | Merits decision | MERITS | Funeral picketing — whether an ordinance barring protests within 300 feet of a funeral or burial service is a narrowly tailored, content-neutral speech regulation |
+| 94 | 7 | Harris v. Quinn | 11-681 | 2014-06-30 | Merits decision | MERITS | Compelled union fees — whether the First Amendment permits a State to require home-care personal assistants to pay union agency fees |
+| 95 | 7 | Burwell v. Hobby Lobby Stores, Inc. | 13-354; 13-356 | 2014-06-30 | Merits decision | MERITS | Religious liberty — whether the Religious Freedom Restoration Act protects closely held for-profit corporations or their owners from a contraceptive coverage mandate, including least-restrictive-means review |
+| 96 | 7 | Williams v. Johnson | 13-9085 | 2014-07-01 | Per curiam summary disposition | MERITS | Federal habeas — what standard of review governs a state prisoner’s Sixth Amendment claim concerning the removal of a deliberating juror |
 
-### 2013
-
-1. Madigan v. Levin, 571 U.S. 1 (October 15)
-2. Stanton v. Sims, 571 U.S. 3 (November 4)
-3. Burt v. Titlow, 571 U.S. 12 (November 5)
-4. Ford Motor Co. v. United States, 571 U.S. 28 (December 2)
-5. Atlantic Marine Construction Co. v. United States District Court for the Western District of Texas, 571 U.S. 49 (December 3)
-6. United States v. Woods, 571 U.S. 31 (December 3)
-7. Sprint Communications, Inc. v. Jacobs, 571 U.S. 69 (December 10)
-8. Unite Here Local 355 v. Mulhall, 571 U.S. 83 (December 10)
-9. Kansas v. Cheever, 571 U.S. 87 (December 11)
-10. American Snuff Co. v. United States +
-11. Heimeshoff v. Hartford Life & Accident Insurance Co., 571 U.S. 99 (December 16)
-12. Texas v. Holder +
-
-### 2014
-
-13. Daimler AG v. Bauman, 571 U.S. 117 (January 14)
-14. Mississippi ex rel. Hood v. AU Optronics Corp., 571 U.S. 161 (January 14)
-15. Ray Haluch Gravel Co. v. Central Pension Fund, 571 U.S. 177 (January 15)
-16. Stengel v. Medtronic, Inc. +
-17. Medtronic, Inc. v. Mirowski Family Ventures, LLC, 571 U.S. 191 (January 22)
-18. Air Wisconsin Airlines Corp. v. Hoeper, 571 U.S. 237 (January 27)
-19. Sandifer v. United States Steel Corp., 571 U.S. 220 (January 27)
-20. Burrage v. United States, 571 U.S. 204 (January 27)
-21. Bentley v. Hispanic Interest Coalition of Alabama +
-22. Hinton v. Alabama, 571 U.S. 263 (February 24)
-23. Kaley v. United States, 571 U.S. 320 (February 25)
-24. Fernandez v. California, 571 U.S. 292 (February 25)
-25. Walden v. Fiore, 571 U.S. 277 (February 25)
-26. Woollard v. Gallagher / Kachalsky v. County of Westchester / Drake v. Filko +
-27. Chadbourne & Parke LLP v. Troice, 571 U.S. 377 (February 26)
-28. United States v. Apel, 571 U.S. 359 (February 26)
-29. Mirmehdi v. United States +
-30. Lawson v. FMR LLC, 571 U.S. 429 (March 4)
-31. Law v. Siegel, 571 U.S. 415 (March 4)
-32. Rosemond v. United States, 572 U.S. 65 (March 5)
-33. BG Group plc v. Republic of Argentina, 572 U.S. 25 (March 5)
-34. Lozano v. Montoya Alvarez, 572 U.S. 1 (March 5)
-35. Marvin M. Brandt Revocable Trust v. United States, 572 U.S. 93 (March 10)
-36. Vance v. Rumsfeld +
-37. United States v. Quality Stores, Inc., 572 U.S. 141 (March 25)
-38. Lexmark International, Inc. v. Static Control Components, Inc., 572 U.S. 118 (March 25)
-39. United States v. Castleman, 572 U.S. 157 (March 26)
-40. Schrader v. Holder +
-41. Northwest, Inc. v. Ginsberg, 572 U.S. 273 (April 2)
-42. McCutcheon v. Federal Election Commission, 572 U.S. 185 (April 2)
-43. Texans for Free Enterprise v. Texas Ethics Commission +
-44. Prado Navarette v. California, 572 U.S. 393 (April 22)
-45. Schuette v. Coalition to Defend Affirmative Action, Integration and Immigrant Rights and Fight for Equality By Any Means Necessary (BAMN), 572 U.S. 291 (April 22)
-46. Paroline v. United States, 572 U.S. 434 (April 23)
-47. White v. Woodall, 572 U.S. 415 (April 23)
-48. Easton Area School District v. B.H. +
-49. Octane Fitness, LLC v. ICON Health & Fitness, Inc., 572 U.S. 545 (April 29)
-50. Highmark Inc. v. Allcare Health Management System, Inc., 572 U.S. 559 (April 29)
-51. Environmental Protection Agency v. EME Homer City Generation, L.P., 572 U.S. 489 (April 29)
-52. National Rifle Association of America, Inc. v. Bureau of Alcohol, Tobacco, Firearms, and Explosives / National Rifle Association of America, Inc. v. McCraw +
-53. Tolan v. Cotton, 572 U.S. 650 (May 5)
-54. Robers v. United States, 572 U.S. 639 (May 5)
-55. Town of Greece v. Galloway, 572 U.S. 565 (May 5)
-56. Elmbrook School District v. Doe +
-57. Petrella v. Metro-Goldwyn-Mayer, Inc., 572 U.S. 663 (May 19)
-58. City of Hazleton v. Lozano / City of Farmers Branch v. Villas at Parkside Partners / Keller v. City of Fremont +
-59. Martinez v. Illinois, 572 U.S. 833 (May 27)
-60. Michigan v. Bay Mills Indian Community, 572 U.S. 782 (May 27)
-61. Plumhoff v. Rickard, 572 U.S. 765 (May 27)
-62. Wood v. Moss, 572 U.S. 744 (May 27)
-63. United States v. Caronia +
-64. Hall v. Florida, 572 U.S. 701 (May 27)
-65. In re Hill +
-66. Limelight Networks, Inc. v. Akamai Technologies, Inc., 572 U.S. 915 (June 2)
-67. Nautilus, Inc. v. Biosig Instruments, Inc., 572 U.S. 898 (June 2)
-68. Bond v. United States, 572 U.S. 844 (June 2)
-69. Montana Shooting Sports Association v. Holder +
-70. Scialabba v. Cuellar de Osorio, 573 U.S. 41 (June 9)
-71. Executive Benefits Insurance Agency v. Arkison, 573 U.S. 25 (June 9)
-72. CTS Corp. v. Waldburger, 573 U.S. 1 (June 9)
-73. Arizona v. Valle del Sol, Inc. / United States v. South Carolina +
-74. Clark v. Rameker, 573 U.S. 122 (June 12)
-75. POM Wonderful LLC v. Coca-Cola Co., 573 U.S. 102 (June 12)
-76. Abramski v. United States, 573 U.S. 169 (June 16)
-77. Susan B. Anthony List v. Driehaus, 573 U.S. 149 (June 16)
-78. Republic of Argentina v. NML Capital, Ltd., 573 U.S. 134 (June 16)
-79. Voting for America, Inc. v. Steen +
-80. United States v. Clarke, 573 U.S. 248 (June 19)
-81. Lane v. Franks, 573 U.S. 228 (June 19)
-82. Alice Corp. Pty. Ltd. v. CLS Bank International, 573 U.S. 208 (June 19)
-83. Loughrin v. United States, 573 U.S. 351 (June 23)
-84. Utility Air Regulatory Group v. Environmental Protection Agency, 573 U.S. 302 (June 23)
-85. Halliburton Co. v. Erica P. John Fund, Inc., 573 U.S. 258 (June 23)
-86. Hedges v. Obama +
-87. Fifth Third Bancorp v. Dudenhoeffer, 573 U.S. 409 (June 25)
-88. American Broadcasting Companies, Inc. v. Aereo, Inc., 573 U.S. 431 (June 25)
-89. Riley v. California / United States v. Wurie, 573 U.S. 373 (June 25)
-90. Hussain v. Obama +
-91. National Labor Relations Board v. Noel Canning, 573 U.S. 513 (June 26)
-92. McCullen v. Coakley, 573 U.S. 464 (June 26)
-93. Phelps-Roper v. City of Manchester +
-94. Harris v. Quinn, 573 U.S. 616 (June 30)
-95. Burwell v. Hobby Lobby Stores, Inc., 573 U.S. 682 (June 30)
-96. Williams v. Johnson, 573 U.S. 773 (July 1)
-
-## Sim Granted Questions
-
-### Election Law
-
-**Texans for Free Enterprise v. Texas Ethics Commission + (Election Law; Corporate Contributions to Independent-Expenditure Committees)**
-
-Question Presented: Whether a State may prohibit corporations from contributing treasury funds to a political committee that makes only independent expenditures, where Citizens United and American Tradition Partnership permit a State to require that ordinary commercial treasury funds reach definite electoral advocacy only through a voluntary political fund the corporation can actually use; and whether the State may enforce that prohibition categorically, or must instead show, for the contributions at issue, that they would materially finance the committee's electoral advocacy from commercial treasury resources and that the contributing corporations have a usable voluntary channel?
-
-**Texas v. Holder + (Election Law; Voting Rights Act § 5; Voter Identification)**
-
-Question Presented: Whether a covered State seeking preclearance of a photo-identification requirement for in-person voting proves the absence of retrogressive effect under § 5 of the Voting Rights Act when it has not shown that minority voters who disproportionately lack qualifying identification can obtain it without material cost or travel, and how Crawford's individual route for voters deprived of a usable ballot bears on the State's burden under § 5?
-
-**Voting for America, Inc. v. Steen + (Election Law; Voter-Registration Drives)**
-
-Question Presented: Whether a State's restrictions on organized voter-registration drives, which bar nonresidents from serving as volunteer deputy registrars, confine each registrar to the county of appointment, restrict performance-based compensation, forbid copying completed applications and require personal delivery, regulate expressive and associational activity subject to First Amendment review under the burden tiers of Purcell v. Gonzalez, and whether the National Voter Registration Act preempts the copying and delivery restrictions?
-
-### Habeas
-
-**In re Hill + (Habeas; Successive Petitions; In re Davis Reservation)**
-
-Question Presented: Whether 28 U.S.C. § 2244(b) forecloses a capital prisoner's successive claim that he is categorically exempt from execution under Atkins v. Virginia, where the claim rests on the recantation of every expert who testified against intellectual disability and the statute's innocence exception reaches only guilt of the underlying offense; and if it does, whether this Court should entertain an original habeas petition and transfer it under § 2241(b), as in In re Davis, and whether applying § 2244(b) to foreclose an otherwise sufficient substantive Eighth Amendment claim would violate the Suspension Clause?
-
-**Hussain v. Obama + (Habeas; Guantánamo Detention; AUMF Membership and Duration)**
-
-Question Presented: Whether, under Uthman v. Obama and Hamdi v. Rumsfeld, the Government may continue to detain a man at Guantánamo as "part of" Taliban or al Qaeda forces on a preponderance of evidence that he lived for months with Taliban fighters near the front lines and was given and trained on a rifle, without clear and convincing proof that he served within those forces' command structure or engaged in hostilities, and without a finding that a continuing combat-related justification tied to the relevant hostilities supports detention more than eleven years after his capture?
-
-### Constitutional Structure
-
-**Montana Shooting Sports Association v. Holder + (Constitutional Structure; Commerce Power; Intrastate Firearms)**
-
-Question Presented: Whether the Commerce and Necessary and Proper Clauses permit Congress to require a federal license, and to impose the Gun Control Act's dealer and recordkeeping duties, for ordinary firearms manufactured in a State from parts made there and sold only to that State's residents for use there, under Gonzales v. Raich's requirement that the Government identify a valid interstate regime, the enacted class and a genuine functional relationship between them?
-
-**Stengel v. Medtronic, Inc. + (Constitutional Structure; Preemption; Medical Devices)**
-
-Question Presented: Whether 21 U.S.C. § 360k(a), or the implied preemption rule of Buckman Co. v. Plaintiffs' Legal Committee, displaces a state-law negligence claim against the maker of a device with federal premarket approval that rests on its failure to report adverse events to the Food and Drug Administration, where state law independently recognizes a duty to warn through a third party?
-
-### Civil Rights
-
-**Woollard v. Gallagher, with Kachalsky v. County of Westchester and Drake v. Filko + (Civil Rights; Second Amendment; Special-Need Carry Permits)**
-
-Question Presented: Whether Maryland's requirement that an applicant for a handgun carry permit show a "good and substantial reason," as Maryland actually administers it, leaves ordinarily qualified people no meaningful lawful means to carry a handgun for self-defense and so triggers the strict scrutiny of Williams v. Maryland, and whether a State may satisfy that scrutiny by limiting carry permits to applicants who can document a threat special to them?
-
-**National Rifle Association v. BATFE, with NRA v. McCraw + (Civil Rights; Second Amendment; Adults Aged 18 to 20)**
-
-Question Presented: Whether 18 U.S.C. §§ 922(b)(1) and (c)(1), which forbid federally licensed dealers to sell handguns to adults aged 18 to 20, burden conduct protected by the Second Amendment, and if so whether the Government must justify that burden under the intermediate scrutiny of Heller II by evidence specific to that age group rather than general assertions of danger; and whether a State may deny those adults any license to carry a handgun in public consistent with Williams v. Maryland?
-
-**Schrader v. Holder + (Civil Rights; Second Amendment; § 922(g)(1) and Common-Law Misdemeanors)**
-
-Question Presented: Whether 18 U.S.C. § 922(g)(1) permanently disarms a person convicted of a common-law misdemeanor that carried no statutory maximum sentence, despite § 921(a)(20)(B)'s exclusion for state misdemeanors punishable by two years or less; and if it does, whether the Second Amendment permits that disability as applied to a person whose only conviction is a decades-old misdemeanor for which he received a fine, and which party bears the burden of persuasion on the individual showing United States v. Barton recognized?
-
-**Bentley v. Hispanic Interest Coalition of Alabama + (Civil Rights; Equal Protection; Immigration Status and Public-School Enrollment)**
-
-Question Presented: Whether a State's requirement that public schools determine, when each child enrolls, whether the child was born outside the United States or is the child of a parent unlawfully present, and compile and report that information, violates the Equal Protection Clause under Plyler v. Doe where the requirement does not deny enrollment but materially deters unlawfully present children from attending school; and whether organizations and parents who allege that deterrence have standing to challenge it before any child is turned away?
-
-### First Amendment
-
-**American Snuff Co. v. United States, with Discount Tobacco City & Lottery, Inc. v. United States + (First Amendment; Compelled Commercial Disclosure; Graphic Tobacco Warnings)**
-
-Question Presented: Whether a requirement that cigarette packages and advertisements bear large color graphic images depicting the health consequences of smoking, together with textual warnings, compels only the "truthful, noncontroversial" product-and-hazard information that Zauderer and National Electrical Manufacturers Association v. Sorrell permit without proof of deception, or instead compels speech that must satisfy Central Hudson or stricter review; and whether the requirement may be sustained on a facial challenge before the agency has chosen the images?
-
-**Phelps-Roper v. City of Manchester + (First Amendment; Funeral Buffer Zones)**
-
-Question Presented: Whether an ordinance barring picketing and other protest activities within 300 feet of a funeral or burial service, from one hour before until one hour after the service, is a content-neutral regulation narrowly tailored to a significant interest in protecting mourners, the question Snyder v. Phelps reserved, or whether that interest cannot justify a fixed zone in traditional public forums that applies without regard to actual interference with the service?
-
-**United States v. Caronia + (First Amendment; Commercial Speech; Off-Label Drug Promotion)**
-
-Question Presented: Whether the misbranding provisions of the Federal Food, Drug, and Cosmetic Act may be applied to convict a pharmaceutical sales representative for truthful, nonmisleading promotion of a lawful off-label use of an approved drug, consistent with Sorrell v. IMS Health and Thompson v. Western States Medical Center, or whether such promotion may be treated as evidence of a drug's intended use without First Amendment scrutiny?
-
-**Easton Area School District v. B.H. + (First Amendment; Student Speech; Lewd Expression and Social Commentary)**
-
-Question Presented: Whether a public middle school may prohibit students from wearing bracelets bearing the slogan "I ♥ boobies! (KEEP A BREAST)," sold to promote breast-cancer awareness, as lewd or vulgar expression under Bethel School District v. Fraser, where the slogan can plausibly be read as commentary on a social issue; or whether, as Boroff v. Van Wert City Board of Education holds, only actually vulgar or lewd expression falls outside Tinker's substantial-disruption standard?
-
-**Elmbrook School District v. Doe + (First Amendment; Establishment Clause; School Ceremonies in a Church)**
-
-Question Presented: Whether a public school district violates the Establishment Clause by holding its high school graduation ceremonies in the sanctuary of a church that keeps its large cross, religious banners and pew materials in place, where the district chose the site for secular reasons of space and comfort and no religious exercise is part of the ceremony; and how Doe v. Porter's rule that location alone does not establish governmental religious instruction applies when a school brings its students into a house of worship?
-
-### Immunities and Remedies
-
-**Vance v. Rumsfeld + (Federal Courts; Implied Damages Remedies; Policy-Level Authorization)**
-
-Question Presented: Whether American civilians held by the United States military in Iraq, who allege they were subjected to interrogation methods that the Secretary of Defense personally approved, may seek damages from the Secretary under Ali v. Rumsfeld and Lebron v. Rumsfeld; and whether a senior official's approval of particular methods for use on a class of detainees, knowing they would be used, is the specific authorization those decisions require or the general policy responsibility they hold insufficient?
-
-**Mirmehdi v. United States + (Federal Courts; Implied Damages Remedies; Immigration Detention)**
-
-Question Presented: Whether noncitizens detained for years pending removal on evidence they allege federal agents knowingly fabricated may seek damages from those agents for the unconstitutional detention, or whether the review procedures of the Immigration and Nationality Act and the availability of habeas corpus are an adequate enacted remedy that "redresses the same injury" within the meaning of Lebron v. Rumsfeld and Padilla v. Yoo?
-
-**Hedges v. Obama + (Federal Courts; Standing; Military Detention Authority)**
-
-Question Presented: Whether journalists and activists whose work brings them into contact with groups the Government regards as associated with al Qaeda or the Taliban have standing to challenge § 1021(b)(2) of the National Defense Authorization Act for Fiscal Year 2012 under Clapper v. Amnesty International USA's standard of a substantial, objectively supported risk, including through the precautions they have taken; and whether § 1021(e)'s statement that the section does not affect existing law on the detention of citizens removes any threatened injury to the citizen plaintiffs?
-
-### Immigration Preemption
-
-**City of Hazleton v. Lozano, with City of Farmers Branch v. Villas at Parkside Partners and Keller v. City of Fremont + (Immigration; Preemption of Local Rental and Employment Ordinances)**
-
-Question Presented: Whether federal immigration law preempts a local ordinance that makes lawful immigration status a condition of occupying rental housing, determined through the federal status inquiry that federal officials must answer, and that penalizes landlords and occupants for rentals to persons not lawfully present; and whether a municipal ordinance suspending the business permits of employers of unauthorized workers falls within the licensing exception of 8 U.S.C. § 1324a(h)(2), as Chamber of Commerce v. Whiting construed it, when its procedures depart from those Whiting relied on?
-
-**Arizona v. Valle del Sol, Inc., with United States v. South Carolina + (Immigration; Preemption of State Harboring and Transport Crimes)**
-
-Question Presented: Whether federal law preempts a State's criminal prohibition on transporting, concealing or harboring aliens unlawfully present in the United States, and on encouraging or inducing their entry into the State, where the state offense parallels 8 U.S.C. § 1324, under the field reasoning Arizona v. United States applied to alien registration or the conflict reasoning it applied to state worker sanctions and warrantless arrests?
+**Docket notes.** Event dates for the + entries are assigned dates within the term. Event types for the 75 historical placements describe the historical proceedings. Stone approval status and remaining scope limits are stated in each chunk brief’s own Section II and neutral packet. The entering baseline is the completed OT2012 [Holdings](../../state/HOLDINGS.md), [Standards and Tests](../../state/STANDARDS_AND_TESTS.md), and [Standing State](../../state/STANDING_STATE.md), incorporating all 106 matters through June 26, 2013, with the Court’s setting governed by [Court Composition](../../foundation/COURT_COMPOSITION.md). OT2013 has not yet been opened. No prepared position or prospective same-term dependency is a Court decision.
