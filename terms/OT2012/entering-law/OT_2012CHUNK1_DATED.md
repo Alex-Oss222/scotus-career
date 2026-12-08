@@ -1,0 +1,49 @@
+# OT2012 chunk 1 law effective before each event
+
+The September 25 opening law and the records identified below govern. Distinct events on shared dates use the common pre-date law. The case-name order used for assignments changes no substantive cutoff.
+
+## 2012-11-05 · Lefemine v. Wideman, No. 12-168
+
+Earlier effective Records: none.
+
+## 2012-11-13 · United States v. Bormes, No. 11-192
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md).
+
+## 2012-11-26 · Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md).
+
+## 2012-11-29 · Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md).
+
+## 2012-12-04 · Arkansas Game and Fish Commission v. United States, No. 11-597
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md).
+
+## 2012-12-10 · Kloeckner v. Solis, No. 11-184
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md).
+
+## 2013-01-08 · Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., No. 11-460 / Ryan v. Valencia Gonzales, No. 10-930, and Tibbals v. Carter, No. 11-218 / United States v. Pineda-Moreno, Ninth Circuit No. 08-30385
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md), [Kloeckner v. Solis, No. 11-184](../records/Kloeckner_v_Solis_Merits_2012-12-10.md).
+
+## 2013-01-09 · Already, LLC v. Nike, Inc., No. 11-982 / Smith v. United States, No. 11-8976
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md), [Kloeckner v. Solis, No. 11-184](../records/Kloeckner_v_Solis_Merits_2012-12-10.md), [Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., No. 11-460](../records/Los_Angeles_County_Flood_Control_District_v_NRDC_Merits_2013-01-08.md), [Ryan v. Valencia Gonzales, No. 10-930, and Tibbals v. Carter, No. 11-218](../records/Ryan_v_Valencia_Gonzales_and_Tibbals_v_Carter_Merits_2013-01-08.md), [United States v. Pineda-Moreno, Ninth Circuit No. 08-30385](../records/United_States_v_Pineda_Moreno_Merits_2013-01-08.md).
+
+## 2013-01-10 · Personhood Oklahoma v. Barber, No. O-110545 (Initiative Petition No. 395, State Question No. 761)
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md), [Kloeckner v. Solis, No. 11-184](../records/Kloeckner_v_Solis_Merits_2012-12-10.md), [Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., No. 11-460](../records/Los_Angeles_County_Flood_Control_District_v_NRDC_Merits_2013-01-08.md), [Ryan v. Valencia Gonzales, No. 10-930, and Tibbals v. Carter, No. 11-218](../records/Ryan_v_Valencia_Gonzales_and_Tibbals_v_Carter_Merits_2013-01-08.md), [United States v. Pineda-Moreno, Ninth Circuit No. 08-30385](../records/United_States_v_Pineda_Moreno_Merits_2013-01-08.md), [Already, LLC v. Nike, Inc., No. 11-982](../records/Already_v_Nike_Merits_2013-01-09.md), [Smith v. United States, No. 11-8976](../records/Smith_v_United_States_Merits_2013-01-09.md).
+
+## 2013-01-15 · Lozman v. City of Riviera Beach, No. 11-626
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md), [Kloeckner v. Solis, No. 11-184](../records/Kloeckner_v_Solis_Merits_2012-12-10.md), [Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., No. 11-460](../records/Los_Angeles_County_Flood_Control_District_v_NRDC_Merits_2013-01-08.md), [Ryan v. Valencia Gonzales, No. 10-930, and Tibbals v. Carter, No. 11-218](../records/Ryan_v_Valencia_Gonzales_and_Tibbals_v_Carter_Merits_2013-01-08.md), [United States v. Pineda-Moreno, Ninth Circuit No. 08-30385](../records/United_States_v_Pineda_Moreno_Merits_2013-01-08.md), [Already, LLC v. Nike, Inc., No. 11-982](../records/Already_v_Nike_Merits_2013-01-09.md), [Smith v. United States, No. 11-8976](../records/Smith_v_United_States_Merits_2013-01-09.md), [Personhood Oklahoma v. Barber, No. O-110545 (Initiative Petition No. 395, State Question No. 761)](../records/Personhood_Oklahoma_v_Barber_Merits_2013-01-10.md).
+
+## 2013-01-22 · Sebelius v. Auburn Regional Medical Center, No. 11-1231
+
+Earlier effective Records: [Lefemine v. Wideman, No. 12-168](../records/Lefemine_v_Wideman_Summary_Disposition_2012-11-05.md), [United States v. Bormes, No. 11-192](../records/United_States_v_Bormes_Merits_2012-11-13.md), [Nitro-Lift Technologies, L.L.C. v. Howard, No. 11-1377](../records/Nitro-Lift_Technologies_v_Howard_Summary_Disposition_2012-11-26.md), [Glenn v. Brumby, Eleventh Circuit Nos. 10-14833 and 10-15015](../records/Glenn_v_Brumby_Merits_2012-11-29.md), [Arkansas Game and Fish Commission v. United States, No. 11-597](../records/Arkansas_Game_and_Fish_Commission_v_United_States_Merits_2012-12-04.md), [Kloeckner v. Solis, No. 11-184](../records/Kloeckner_v_Solis_Merits_2012-12-10.md), [Los Angeles County Flood Control District v. Natural Resources Defense Council, Inc., No. 11-460](../records/Los_Angeles_County_Flood_Control_District_v_NRDC_Merits_2013-01-08.md), [Ryan v. Valencia Gonzales, No. 10-930, and Tibbals v. Carter, No. 11-218](../records/Ryan_v_Valencia_Gonzales_and_Tibbals_v_Carter_Merits_2013-01-08.md), [United States v. Pineda-Moreno, Ninth Circuit No. 08-30385](../records/United_States_v_Pineda_Moreno_Merits_2013-01-08.md), [Already, LLC v. Nike, Inc., No. 11-982](../records/Already_v_Nike_Merits_2013-01-09.md), [Smith v. United States, No. 11-8976](../records/Smith_v_United_States_Merits_2013-01-09.md), [Personhood Oklahoma v. Barber, No. O-110545 (Initiative Petition No. 395, State Question No. 761)](../records/Personhood_Oklahoma_v_Barber_Merits_2013-01-10.md), [Lozman v. City of Riviera Beach, No. 11-626](../records/Lozman_v_City_of_Riviera_Beach_Merits_2013-01-15.md).
+
+Kloeckner and Bormes apply separate statutory review and remedy provisions. The January 8 companion habeas judgments have one Record. Already concerns voluntary cessation. The next day's Oklahoma initiative case involves a continuing order barring the petition, and Lozman involves existing security for monetary relief. Those facts preserve possible effective relief independently of Nike's covenant. No decision on this calendar changes the law entering the other cases on the earlier date.
