@@ -60,6 +60,8 @@ Thomas concurs only in the judgment on the distinct, independently sufficient te
 
 The judgment matches the historical result. Scalia’s full join follows from the narrower opinion actually circulated here, which contains no equivalent of historical footnote 4. Thomas keeps his separate textual basis. The primary sources are identified below, current through June 3, 2013.
 
+**Historical departure:** Scalia withheld assent to historical footnote 4, which treated the filed designation and the exceptions Congress prescribed as the only legally effective ways for the insured to express intent. Here the record contains no competing expression of intent. Scalia joins the opinion in full because it decides only whether Virginia may substitute a different beneficiary after divorce by requiring the designated beneficiary to surrender the value of the proceeds.
+
 ## Institutional setting and effective date
 
 All nine members of the term roster sat at argument or submission and at decision. Six qualified members constitute a quorum. Five votes control the judgment.
