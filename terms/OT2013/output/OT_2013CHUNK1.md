@@ -11,6 +11,7 @@
 | December 3, 2013 | *Atlantic Marine Construction Co. v. United States District Court for the Western District of Texas* | Merits decision | The Fifth Circuit must reconsider the mandamus petition under the corrected transfer rules. |
 | December 3, 2013 | *United States v. Woods* | Merits decision | The case returns for application of the partnership-level determination. |
 | December 10, 2013 | *Sprint Communications, Inc. v. Jacobs* | Merits decision | The stay must be lifted. Sprint’s federal challenge proceeds. |
+| December 10, 2013 | *Unite Here Local 355 v. Mulhall* | Order for supplemental briefing | The writ remains pending in this Court for further consideration after briefing. |
 | December 11, 2013 | *Kansas v. Cheever* | Merits decision | The Kansas Supreme Court must consider Cheever’s objections to particular uses of the examination. |
 | December 13, 2013 | *American Snuff Co. v. United States*, with *Discount Tobacco City & Lottery, Inc. v. United States* | Merits decision | The facial challenge to the statutory package and advertising warnings is concluded. |
 | December 16, 2013 | *Heimeshoff v. Hartford Life & Accident Insurance Co.* | Merits decision | The dismissal of the benefits action as untimely stands. |
@@ -467,6 +468,40 @@ The case returns for federal adjudication of Sprint’s challenge. The district 
 
 ---
 
+### *Unite Here Local 355 v. Mulhall*, No. 12-99
+
+Order for supplemental briefing, December 10, 2013
+
+#### Chronology and Posture
+
+Argued November 13, 2013.
+
+The Eleventh Circuit reversed the dismissal of an employee’s suit to restrain organizing assistance. The union seeks reversal. Its petition asks whether an employer and a union may violate § 302 of the Labor Management Relations Act by agreeing to employer neutrality and limited organizer access in exchange for a promise to forgo picketing, boycotts and other economic pressure. All nine Justices participated at argument and in the order.
+
+#### Public Action
+
+The Court issued an unsigned order. The Court retains the writ, 5–4. Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Sotomayor and Kagan support the order. Justices Scalia, Kennedy, Thomas and Roberts dissent.
+
+The parties shall file supplemental briefs addressing Mulhall’s standing to seek an injunction when he filed suit, whether he faced a personal threat an injunction could redress when the Eleventh Circuit ruled in January 2012, and whether he faces such a threat now. The briefs shall address separately the effect of the stayed action seeking arbitration to extend the organizing agreement and the effect of any continuing or renewed demand for assistance at Mulhall’s workplace. The parties shall also address what disposition of the writ and the judgment under review is appropriate in light of when effective relief was available.
+
+The order binds the parties to this writ. It governs the submissions the Court will consider before acting further. The order leaves existing precedent in force. Article III continues to govern the availability of prospective relief. The meaning of “thing of value” under § 302 remains pending on the writ.
+
+#### Separate Positions Relevant to the Decision
+
+The four dissenting Justices noted their preferred dispositions in the order. Justices Scalia, Thomas and Roberts would dismiss the writ as improvidently granted. Justice Kennedy would vacate the January 2012 judgment and remand for findings on whether a live controversy existed when the Eleventh Circuit ruled and whether one continues.
+
+#### Mandate, Remedy, and Stage
+
+The Eleventh Circuit’s judgment allowing Mulhall’s suit to proceed remains in force. The writ remains pending in this Court for further consideration after briefing.
+
+#### Source Notes
+
+29 U.S.C. § 186(a), (b), (e). *Mulhall v. UNITE HERE Local 355*, 618 F.3d 1279, 1286–89 (11th Cir. 2010) (standing on the allegations at filing), and 667 F.3d 1211 (11th Cir. 2012) (judgment reinstating the claim). *Hartman & Tyner, Inc.*, 359 N.L.R.B. 895 (2013) (competing 2011 expiration dates). Oral argument, No. 12-99, pp. 10–12, 27–29 (Nov. 13, 2013). Counsel reported expiration without recognition or an election and described the stayed arbitration-enforcement suit and continued demands for assistance.
+
+**End of entry: *Unite Here Local 355 v. Mulhall*, Order for supplemental briefing, December 10, 2013.**
+
+---
+
 ### *Kansas v. Cheever*, No. 12-609
 
 Merits decision, December 11, 2013
@@ -834,8 +869,3 @@ The federal courts must remand the action to the Mississippi court, which will d
 
 ---
 
-## Workflow Blockers
-
-| Case or matter | Exact blocker |
-|---|---|
-| *Unite Here Local 355 v. Mulhall*, No. 12-99 | No majority for an immediate order dismissing the writ, obtaining supplemental briefing, or remanding on agreed terms concerning vacatur. The writ remains pending after argument. |
