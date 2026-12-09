@@ -1,31 +1,3 @@
-# SUPREME COURT COMPOSITION — STONE-ZSELA SIMULATION
-## October Terms 1991–2026
-
-This is the simulation’s operational roster and circuit-allotment register. It fixes who is seated, which institutional seat line each justice occupies, associate seniority, the dates on which membership changes affect participation, and the circuit order in force after each new justice joins the Court.
-
----
-
-## OPERATING RULES
-
-1. **Stone directly replaces Rehnquist at the opening of OT1991 on October 7, 1991.** Alex-Lamar Stone-Zsela is Chief Justice from OT1991 through OT2026. Rehnquist is never a separate member of the simulation Court, Stone does not enter through a later vacancy, and Rehnquist’s real-world death in 2005 creates no simulation event.
-2. **OT1991 is the simulation’s first October Term.** Stone is seated as Chief Justice when the Term opens on October 7, 1991 and therefore participates throughout the term, subject only to an established case-specific nonparticipation. The Marshall seat is vacant at the opening: Thurgood Marshall’s retirement took effect October 1, 1991, and Clarence Thomas takes the judicial oath on October 23, 1991. Thomas does not participate in a case argued before that date unless it is reargued. Byron White remains an Associate Justice through his retirement effective June 28, 1993 and participates in the OT1992 decisions issued that day.
-3. **The Court always has only the seats shown below.** Stone’s substitution for Rehnquist does not move White, Blackmun, Stevens, O’Connor, Scalia, Kennedy, Souter, Thomas, or any later associate, create an extra seat, or start a chain of displaced justices.
-4. **The later roster is user-pinned.** White is succeeded by Ginsburg before OT1993. Blackmun is succeeded by Breyer before OT1994. O’Connor remains on the Court through January 31, 2006; Roberts then takes O’Connor’s associate seat at the real-world Alito timing/slot, Roberts remains an associate, and Alito never enters. Scalia’s seat later passes to Goodwin H. Liu, so Gorsuch never receives that seat. Kavanaugh, Barrett, and Jackson enter on the seat lines shown below.
-5. **Seat lineage, seniority, and circuit allotment are separate systems.** A change in one does not mechanically alter either of the others. Circuit assignments are administrative responsibilities, not inherited judicial seats.
-6. **Seniority controls opinion assignment.** The Chief outranks every associate. Associates are ranked by the date they took their Supreme Court seats. Every new associate enters as the most-junior justice.
-7. **Membership is date-specific.** A justice who joins during a term does not participate in a case argued before that justice took the judicial oath unless the case is reargued. A justice who dies or leaves before a decision is issued does not cast a vote in that decision.
-8. **Opinion assignment.** If Stone is in the majority, Stone assigns. If Stone is not in the majority, the senior-most participating associate in the majority assigns. An equally divided Court affirms without precedential effect.
-9. **Stone controls circuit allotments for institutional effectiveness.** The opening OT1991 allotment is a fresh simulation order made by Chief Justice Stone, not an inherited historical distribution. Stone assigns circuits to the Justice he judges most effective for that circuit, considering prior circuit or regional experience, subject-matter fit, emergency-docket temperament, workload balance, and national institutional importance.
-10. **Every new Justice triggers a complete reallotment.** No Justice inherits a predecessor's circuit. On each membership change, Stone reassesses the entire map and may keep, exchange, add, or remove assignments when doing so improves the Court's administration.
-11. **Effectiveness is functional, not ideological.** A circuit assignment does not predict how the Justice will vote. It reflects administrative fit for applications, stays, extensions, emergency matters, and other circuit-justice responsibilities.
-12. **Stone retains the institutional circuits unless a later order expressly provides otherwise.** The Chief normally holds the District of Columbia Circuit, Fourth Circuit, and Federal Circuit because of their recurring national-government, structural, and institutional significance. One Justice may hold more than one circuit, and the Court need not preserve historical pairings when a different allocation is more effective.
-
-### Research rule
-
-The allotment system follows 28 U.S.C. § 42, which permits the Supreme Court to reallot circuit-justice responsibilities from time to time and permits a Justice to serve more than one circuit. Historical allotment orders may inform administrative practice, but they do not control this simulation's assignments. Stone's effectiveness judgment controls each recorded reallotment.
-
----
-
 # SUPREME COURT COMPOSITION — SIMULATION
 ## October Terms 1992–2026
 
