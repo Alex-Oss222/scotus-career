@@ -8,6 +8,7 @@
 | April 22, 2014 | Prado Navarette v. California | Merits decision | Reversed and remanded for the state courts to give effect to suppression. |
 | April 22, 2014 | Schuette v. Coalition to Defend Affirmative Action (BAMN) | Merits decision | Reversed and remanded for consideration of any preserved conventional equal-protection claim. |
 | April 23, 2014 | Paroline v. United States | Merits decision | Full-loss mandamus judgment vacated. Amy’s claim returns to the sentencing court for a new restitution determination. |
+| April 23, 2014 | White v. Woodall | Merits decision | Instruction-based judgment reversed. The case returns to the Sixth Circuit for disposition of the warden’s remaining appeal and Woodall’s cross-appeal as necessary. |
 | April 25, 2014 | Easton Area School District v. B.H. et al. | Merits decision | Preliminary injunction affirmed. The students’ as-applied claim returns to the district court for final adjudication. |
 | April 29, 2014 | Environmental Protection Agency et al. v. EME Homer City Generation, L.P., et al., and American Lung Association et al. v. EME Homer City Generation, L.P., et al. | Merits decision | Rule-wide vacatur set aside. Both petitions return to the D.C. Circuit on remaining timely, preserved challenges and implementation. |
 | April 29, 2014 | Highmark Inc. v. Allcare Health Management System, Inc. | Merits decision | Appellate judgment on fees vacated. The Federal Circuit resumes the fee appeal. |
@@ -308,6 +309,95 @@ Amy’s claim returns to the sentencing court through the Fifth Circuit for find
 18 U.S.C. §§ 2259, 3572(d), 3664, 3771(d)(3) (2012 ed.). In re Amy Unknown, 701 F.3d 749 (5th Cir. 2012) (en banc). Hughey v. United States, 495 U.S. 411 (1990).
 
 **End of entry: Paroline v. United States, Merits decision, April 23, 2014.**
+
+---
+
+### White v. Woodall, No. 12-794
+
+Merits decision, April 23, 2014
+
+#### Chronology and Posture
+
+Argued December 11, 2013. On certiorari to the United States Court of Appeals for the Sixth Circuit, Nos. 09-5352 and 09-5406. After pleading guilty to murder, kidnapping and first-degree rape, Woodall asked the judge to tell his capital penalty jury that his decision not to testify could cause him no prejudice. The judge refused. The jury found both statutory aggravators and recommended death for murder and life for kidnapping and rape. The judge imposed all three sentences concurrently. Kentucky affirmed, holding the charge unnecessary and any error nonprejudicial in light of the pleas and overwhelming evidence of guilt. The federal district court vacated the sentences on the instruction and, independently, on a jury-selection ground. The Sixth Circuit affirmed on the instruction alone. The warden sought review of whether clearly established federal law required the instruction and whether an error in refusing it warranted relief on this penalty record. All nine Justices participated at argument and decision.
+
+#### Judgment
+
+**Reversed and remanded, 6–3.**
+
+**Supporting:** Stone-Zsela and Scalia, Kennedy, Thomas, Roberts and Kagan.  
+**Opposing:** Ginsburg, Breyer and Sotomayor.
+
+The direction to grant a conditional writ on the instruction claim falls. The separate ground on which the district court granted relief remains for appellate disposition. The guilty pleas stand.
+
+#### Opinions
+
+ROBERTS, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and SCALIA, KENNEDY, THOMAS, and KAGAN, JJ., joined in full. STONE-ZSELA, C. J., filed a concurring opinion. SCALIA, J., filed a concurring opinion, in which THOMAS, J., joined in full. GINSBURG, J., filed a dissenting opinion, in which BREYER and SOTOMAYOR, JJ., joined in full.
+
+#### Controlling Propositions and Authority
+
+##### The instruction as requested
+
+A federal court may not grant habeas relief under 28 U.S.C. § 2254(d)(1) for a state court’s refusal, after admission of the crimes and facts establishing death eligibility, to tell a penalty jury that the defendant’s silence may never count against him, when Supreme Court holdings at the time of the state decision left a use covered by that request open to reasonable disagreement.
+
+*Carter v. Kentucky* required a requested instruction against inferring guilt at a trial to determine guilt. *Estelle v. Smith* barred the State from using compelled psychiatric statements to obtain death. *Mitchell v. United States* held that the privilege survives a guilty plea and forbids using silence as evidence of disputed circumstances of the crime bearing on punishment. It left open how silence bears on remorse or acceptance of responsibility. Woodall’s request reached every possible adverse use, including remorse. The State’s lack of objection to the request did not settle the scope of the constitutional duty. The state court could reasonably decline to impose that entire instruction. Its decision satisfies the federal statute without relying on the trial judge’s mistaken suggestion that the pleas exhausted the privilege.
+
+##### The narrower protection included in the request
+
+Even treating Woodall’s request as including a direction confined to disputed crime facts, Kentucky could reasonably distinguish the actual use of silence as proof from a constitutional duty to give a preventive instruction in this sentencing proceeding. The refusal of the narrower direction therefore also supplies no basis for federal habeas relief under § 2254(d)(1).
+
+The jury still had to find an aggravator in writing beyond a reasonable doubt and decide whether to choose death. The defense conceded the facts establishing eligibility. It did not concede the State’s account of the struggle in the van, an attempted escape or the course of Hansen’s suffering. *Mitchell* protects facts of that kind even when they bear only on the choice of punishment. There the judge used silence to resolve a disputed drug quantity. Here the prosecution offered physical evidence, its expert’s reconstruction and argument. The jury heard a waiver concerning proof of guilt at the plea and argument about Woodall looking down. Neither counsel nor the judge told jurors to take his silence as proof of what happened to Hansen. The judge’s reasons for declining the charge were stated at recess outside their hearing.
+
+The dissent answers that *Carter* protects against a jury’s unspoken inference and *Estelle* carries the privilege into capital sentencing. A general holding can determine a new application without an earlier case on identical facts. *Estelle* addressed the State’s use of compelled statements. Kentucky could reasonably read *Estelle* and *Mitchell* as leaving open whether *Carter* required an instruction in this penalty proceeding. Reasonable judges could accept the protected-fact rule and disagree about the additional direction it required here. That statutory conclusion removes the instruction as a ground for the conditional writ.
+
+#### Precedent Treatment
+
+- *Griffin v. California* continues to bar adverse comment on protected silence at a trial to determine guilt. Its prohibition supplies the background to the requested-trial-instruction rule.
+- *Carter v. Kentucky* requires a requested protective instruction at a guilt trial. The Court distinguishes that holding from a further instruction directed to punishment after admissions of the crimes and of the facts making death available.
+- *Estelle v. Smith* applies the privilege to affirmative use of compelled statements at capital sentencing. The Court distinguishes that use from the omission of an instruction where no compelled statement reached the jury.
+- *Mitchell v. United States* preserves the privilege as to unadmitted offense facts after a guilty plea and bars their determination from silence. The Court applies that protection to the distinction between admitted eligibility and disputed facts bearing on selection and respects *Mitchell*’s reservation concerning remorse.
+- *Williams v. Taylor* requires objective examination of the state decision against governing Supreme Court holdings. A general rule can determine a new application when reasonable disagreement is no longer possible.
+- *Carey v. Musladin* distinguishes the governing protection from an additional procedure left unsettled by the Court’s holdings. That distinction applies to the proposed penalty instruction.
+- *Harrington v. Richter* preserves room for fairminded disagreement over a state court’s application of governing law. The state court had that room on both aspects of this request.
+- *Greene v. Fisher* fixes clearly established law at the claim-specific state adjudication. Kentucky’s August 2001 decision, as amended in January 2002, supplies that benchmark.
+- *Cullen v. Pinholster* confines § 2254(d)(1) review to the state-court record. The tender, charge, evidence and actual argument in that record frame the inquiry here.
+
+#### Law After Decision
+
+On federal habeas review, a state court can reasonably distinguish the prohibition against using silence as proof of a disputed crime fact from an affirmative duty to instruct a capital penalty jury after the defendant has admitted guilt and the facts establishing eligibility for death. The reach of the instruction requested and the issues actually submitted matter to that determination. Admission of the facts necessary for eligibility leaves the protection against using silence to establish other disputed offense facts intact. The federal statute permits Kentucky’s distinction between that protection and the affirmative charge requested in this proceeding.
+
+The Court divides on whether the Constitution itself required a narrower caution on these facts. No majority sustains or rejects Kentucky’s independent prejudice adjudication, or decides the State’s own showing of noncontribution on this record. The effect of silence solely as evidence of remorse remains open under *Mitchell*. The Court’s statutory holding resolves this instruction claim without altering the governing harmless-error rules.
+
+#### Separate Writings
+
+**Chief Justice Stone-Zsela, concurring.** On direct review he would require a judge, on request, to tell a capital penalty jury that silence cannot supply evidence of disputed facts about the crime. Woodall’s pleas left such facts open. Jurors could consider the evidence about the struggle and how Hansen died, but the defendant’s decision to remain silent could supply no missing detail. That conclusion on direct review is consistent with the fair disagreement open to Kentucky at the time and with reversing the federal instruction-based judgment.
+
+On the separate question of effect, he assumes the judge erred in withholding that protection. Under *Brecht v. Abrahamson* and *O’Neal v. McAninch*, the State must establish beyond a reasonable doubt that a preserved constitutional trial error did not contribute to the actual decision. *Calderon v. Coleman* directs that inquiry to the capital sentence chosen. *Fry v. Pliler* keeps it distinct from review of an independently sufficient state ground. Witnesses supplied a powerful account of the crime and its consequences for Hansen and her family. Fourteen defense witnesses offered evidence for life, including Woodall’s upbringing and his intellectual and psychological limitations. Life remained available. The instructions left the jury to weigh that evidence while aspects of the struggle and suffering remained disputed. The judge’s later attention to Woodall’s failure to express remorse does not reveal the jury’s use of silence. On this evidence Kentucky did not establish beyond a reasonable doubt that the omission made no contribution to the jury’s choice. His judgment for the warden rests on the state court’s reasonable ruling on the instruction.
+
+**Justice Scalia, joined by Justice Thomas, concurring.** They would sustain the refusal on direct review. Under *Mitchell*, the pleas left the privilege in force as to unadmitted circumstances of the offense. *Carter* required an instruction at a trial of guilt. In their view, its protective purpose did not require a charge at this hearing simply because the defendant declined to testify. No one compelled Woodall to answer, instructed the jurors to treat his silence as proof or urged them to use it to fill a gap in the account of the crime. The prosecutor argued from physical evidence, the timing of the plea and visible demeanor. The requested instruction extended to remorse as well. In these circumstances the Constitution permitted the judge to decline the request, including the proposed caution about factual use.
+
+They would also sustain Kentucky’s independent prejudice ruling, assuming error in withholding the protection against using silence to prove disputed crime facts. Under *Fry v. Pliler*, an applicant seeking a writ must overcome that separate state adjudication. Read as a whole, Kentucky’s opinion examined the proof and the purposes to which the prosecution put it. The blood in the van, the wounds, the drag marks and the drowning supported the account of violence. The jury heard about Woodall’s prior sexual-abuse convictions, his conduct after the offenses and Hansen’s life. Counsel argued from that evidence, and the defense answered the case for death. This record permitted a reasonable state finding that withholding a caution about factual inferences made no contribution to the sentence. Overwhelming proof of guilt alone would not answer that question. The judge’s later consideration of the absence of expressed remorse does not establish that the jury used silence to resolve an offense fact. These Justices do not independently find that the State proved noncontribution beyond a reasonable doubt.
+
+**Justice Ginsburg, joined by Justices Breyer and Sotomayor, dissenting.** When a penalty jury choosing between imprisonment and death may decide disputed facts about the crime, the defendant who asks is entitled to an instruction that his silence cannot prove those facts. *Carter* recognized that a judge must sometimes protect against an inference the prosecutor never invites. *Estelle* carried the privilege into capital sentencing. *Mitchell* identifies the forbidden use after a guilty plea. Together those holdings required the protection here. The tender included it, and the judge could have given a narrower charge. Its refusal violated the Fifth and Fourteenth Amendments, and Kentucky unreasonably applied the governing holdings in upholding it. The dissent leaves use of silence as to remorse open.
+
+Under *Fry v. Pliler*, Woodall also had to overcome Kentucky’s independent prejudice ruling. He did so. The state court invoked the admissions and overwhelming evidence of guilt. Its other rulings on evidence, aggravation, proportionality and fairness establish why death was available. They do not answer whether the omission influenced the selection between death and imprisonment. On this record it was objectively unreasonable to treat proof of guilt as settling that issue.
+
+Under *Brecht* and *O’Neal*, the State bears the burden of proving beyond a reasonable doubt that the error did not contribute to the actual decision. *Calderon v. Coleman* directs that inquiry to the punishment this jury chose. The dissent concludes that Kentucky failed to carry its burden. The physical evidence strongly supported violence. Woodall’s earlier sexual-abuse convictions and evidence that he slept after returning home supplied grounds for the prosecution’s argument apart from silence. The jurors heard about Hansen’s achievements and her mother’s last goodbye. The prosecutor asked them to imagine her parents’ loss, and defense counsel answered that execution could not heal it. Yet the evidence did not settle every disputed event in the van or the duration of Hansen’s suffering. The plea waiver concerning proof of guilt was read aloud. Woodall was the only survivor and the prosecutor attacked the timing of his plea and called attention to his downcast demeanor. The defense urged permanent imprisonment on evidence of hardship, mental limitations and the ability to live peaceably in confinement. Instruction 4 directed the jurors to consider the mitigating facts in evidence that they believed true. It listed youth at the time of the crime and impaired capacity from mental illness or intellectual disability, even if the impairment was insufficient to establish a defense, and allowed other mitigating circumstances. Instruction 6 required imprisonment upon reasonable doubt about choosing death. Neither told a juror that silence could supply no missing fact. The two aggravator findings resolve none of those details. The whole record leaves reasonable doubt about contribution without requiring a finding about any individual juror’s thoughts.
+
+The dissent would affirm the sentence-only conditional judgment covering the death sentence and the two concurrent life terms from the same proceeding. Kentucky would have 180 days from the district court’s implementing order to elect to initiate resentencing. The pleas would stand. The dissent makes no independent finding of an effect on either life verdict and needs no further ground to sustain that decree.
+
+#### Mandate, Remedy, and Stage
+
+The case returns to the Sixth Circuit for disposition of the warden’s remaining appeal and Woodall’s cross-appeal as necessary. The warden challenges the district court’s separate *Batson* ruling concerning the strike of Carla Diggs. The district court questioned whether the trial judge had determined discriminatory purpose. If the strike were the sole ground for relief, the district court contemplated a conditional hearing to determine that issue.
+
+The cross-appeal concerns whether Instructions 4 and 7 and the verdict forms suggested a need for juror unanimity before any juror could credit mitigation, and whether federal funds for Dr. Denis Keyes were reasonably necessary under 18 U.S.C. § 3599(f) to develop claims fourteen and sixteen, concerning intellectual disability and ineffective assistance. The remaining proceedings determine whether sentence relief is available on another ground. Removing the instruction-based direction does not finally reinstate the sentences.
+
+#### Source Notes
+
+28 U.S.C. §§ 1254(1), 2254(d)(1). *Woodall v. Commonwealth*, 63 S.W.3d 104, 114–15 (Ky. 2001), amended January 15, 2002. *Woodall v. Simpson*, 685 F.3d 574 (6th Cir. 2012). W.D. Ky., No. 5:06-cv-00216, DN 40, pp. 1–5, and DN 41, pp. 42–47, 91–92. No. 12-794, Pet. App. 1a–29a, 58a–74a, 97a–104a, 171a–173a, 274a–278a, 283a–293a, 297a–305a, 313a–315a. Joint Appendix 8–39 (the plea, the portions read to the jury and the tender), 40–48 (instructions and verdicts), 49–77 (both closing arguments), 78–81 (judgment). Warden’s Brief 4–10, 44–45. Respondent’s Brief 2–8, 51–56.
+
+The guilty pleas admitted the offenses and the statutory aggravating facts. Neither the pleas nor the jury verdicts establish the duration of Hansen’s conscious suffering or how a particular juror treated Woodall’s silence.
+
+**End of entry: White v. Woodall, Merits decision, April 23, 2014.**
 
 ---
 
@@ -878,8 +968,3 @@ U.S. Const. amends. I, XIV. 42 U.S.C. § 1983. *Galloway v. Town of Greece*, 681
 
 ---
 
-## Workflow Blockers
-
-| Case or matter | Exact blocker |
-|---|---|
-| White v. Woodall, No. 12-794 | The alternative prejudice ruling requires a decision on whether the State proved harmlessness beyond a reasonable doubt under Chapman. Brecht and O’Neal require that showing here. A determination of substantial influence or grave doubt does not resolve that question. |
