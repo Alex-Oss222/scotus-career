@@ -1,9 +1,6 @@
 # OT_2013CHUNK1 Render Input
 
-**October Term:** 2013. **Completed events:** 13. **Chronological range:** 2013-10-15 through 2014-01-14.
-
-**Stopped matters:**
-- Unite Here Local 355 v. Mulhall, No. 12-99: No majority for an immediate order dismissing the writ, obtaining supplemental briefing, or remanding on agreed terms concerning vacatur. The writ remains pending after argument.
+**October Term:** 2013. **Completed events:** 14. **Chronological range:** 2013-10-15 through 2014-01-14.
 
 <!-- source-record: madigan-v-levin_order_2013-10-15.md -->
 ## Event
@@ -416,6 +413,53 @@ The case returns for federal adjudication of Sprint’s challenge. The district 
 ## Source Notes
 
 *Sprint Communications Co. v. Jacobs*, 690 F.3d 864, 866–69 (8th Cir. 2012). 28 U.S.C. §1331. *Younger v. Harris*, 401 U.S. 37 (1971). *Middlesex County Ethics Committee v. Garden State Bar Ass’n*, 457 U.S. 423, 432–37 (1982). *New Orleans Public Service, Inc. v. Council of New Orleans*, 491 U.S. 350 (1989).
+
+---
+
+<!-- source-record: unite-here-local-355-v-mulhall_order_2013-12-10.md -->
+## Event
+
+*Unite Here Local 355 v. Mulhall*, No. 12-99. Argued November 13, 2013. Order for supplemental briefing, December 10, 2013. The Eleventh Circuit reversed the dismissal of an employee’s suit to restrain organizing assistance. The union seeks reversal. Its petition asks whether an employer and a union may violate § 302 of the Labor Management Relations Act by agreeing to employer neutrality and limited organizer access in exchange for a promise to forgo picketing, boycotts and other economic pressure.
+
+## Participation
+
+All nine Justices participated at argument and in the order.
+
+## Public Action
+
+The parties shall file supplemental briefs addressing Mulhall’s standing to seek an injunction when he filed suit, whether he faced a personal threat an injunction could redress when the Eleventh Circuit ruled in January 2012, and whether he faces such a threat now. The briefs shall address separately the effect of the stayed action seeking arbitration to extend the organizing agreement and the effect of any continuing or renewed demand for assistance at Mulhall’s workplace. The parties shall also address what disposition of the writ and the judgment under review is appropriate in light of when effective relief was available.
+
+## Judgment & Remedy
+
+The Court retains the writ, 5–4. Chief Justice Stone-Zsela and Justices Ginsburg, Breyer, Sotomayor and Kagan support the order. Justices Scalia, Kennedy, Thomas and Roberts dissent. The Eleventh Circuit’s judgment allowing Mulhall’s suit to proceed remains in force.
+
+## Opinion Topology
+
+The Court issued an unsigned order. The four dissenting Justices noted their preferred dispositions in the order.
+
+## Holdings
+
+The order binds the parties to this writ. It governs the submissions the Court will consider before acting further.
+
+## Precedent Treatment
+
+The order leaves existing precedent in force.
+
+## Law After Decision
+
+Article III continues to govern the availability of prospective relief. The meaning of “thing of value” under § 302 remains pending on the writ.
+
+## Separate Writings
+
+Justices Scalia, Thomas and Roberts would dismiss the writ as improvidently granted. Justice Kennedy would vacate the January 2012 judgment and remand for findings on whether a live controversy existed when the Eleventh Circuit ruled and whether one continues.
+
+## Procedure After Action
+
+The parties are to submit supplemental briefs. The writ remains pending in this Court for further consideration after briefing.
+
+## Source Notes
+
+29 U.S.C. § 186(a), (b), (e). *Mulhall v. UNITE HERE Local 355*, 618 F.3d 1279, 1286–89 (11th Cir. 2010) (standing on the allegations at filing), and 667 F.3d 1211 (11th Cir. 2012) (judgment reinstating the claim). *Hartman & Tyner, Inc.*, 359 N.L.R.B. 895 (2013) (competing 2011 expiration dates). Oral argument, No. 12-99, pp. 10–12, 27–29 (Nov. 13, 2013). Counsel reported expiration without recognition or an election and described the stayed arbitration-enforcement suit and continued demands for assistance.
 
 ---
 

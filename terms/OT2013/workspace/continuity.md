@@ -2,7 +2,7 @@
 
 ## Scope and Chronology Cursor
 
-27 Court events through chunk 2 are complete. The chronology cursor is February 26, 2014, after the decisions in Chadbourne & Parke and Apel. The next scheduled decision is Mirmehdi v. United States, No. 09-55846, on February 28. The calendar has 68 further scheduled events. The argued writ in Unite Here Local 355 v. Mulhall remains pending, and eleven undated matters retain the stages shown below. No new source was admitted. The divergence date is October 7, 1991.
+28 Court events through chunk 2 are complete. The chronology cursor is February 26, 2014, after the decisions in Chadbourne & Parke and Apel. The next scheduled decision is Mirmehdi v. United States, No. 09-55846, on February 28. The calendar has 68 further scheduled events. The argued writ in Unite Here Local 355 v. Mulhall remains pending after the December 10 order for supplemental briefing, and eleven other undated matters retain the stages shown below. No new source was admitted. The divergence date is October 7, 1991.
 
 The three published trackers are the December 8, 2026 edition, processed through June 26, 2013 after all 106 completed OT2012 Court events and three admitted sources. The 23 [doctrinal Holdings volumes](../../../state/holdings/) and the [continuous Holdings register](../../../state/HOLDINGS.md) agree. [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md) supplies the operative tests and their limits. [Standing State](../../../state/STANDING_STATE.md) supplies the Court’s setting and pending docket.
 
@@ -42,6 +42,7 @@ The three published trackers are the December 8, 2026 edition, processed through
 - 2013-12-03 · [Atlantic Marine Construction Co. v. United States District Court for the Western District of Texas, No. 12-929](../records/atlantic-marine-v-us-district-court_merits_2013-12-03.md). Fifth Circuit reversed and case remanded for reconsideration of mandamus, 8–1 on the mandate. The Chief would vacate with a conditional direction to issue the writ.
 - 2013-12-03 · [United States v. Woods, No. 12-562](../records/united-states-v-woods_merits_2013-12-03.md). Fifth Circuit reversed, 9–0. The partnership court may determine applicability of the gross valuation-misstatement penalty to the attributable underpayment. Individual proceedings follow.
 - 2013-12-10 · [Sprint Communications, Inc. v. Jacobs, No. 12-815](../records/sprint-communications-v-jacobs_merits_2013-12-10.md). Eighth Circuit reversed, 9–0. The federal action may proceed without the Younger stay.
+- 2013-12-10 · [Unite Here Local 355 v. Mulhall, No. 12-99](../records/unite-here-local-355-v-mulhall_order_2013-12-10.md). Supplemental briefing ordered, 5–4. The writ remains pending.
 - 2013-12-11 · [Kansas v. Cheever, No. 12-609.](../records/kansas-v-cheever_merits_2013-12-11.md). Kansas Supreme Court judgment vacated and case remanded, 9–0.
 - 2013-12-13 · [American Snuff Co. v. United States, with Discount Tobacco City & Lottery, Inc. v. United States, Sixth Circuit Nos. 10-5234 and 10-5235; American Snuff petition No. 12-521.](../records/american-snuff-v-united-states_merits_2013-12-13.md). Sixth Circuit judgment upholding the statutory cigarette-warning requirement affirmed within the scope of review, 9–0.
 - 2013-12-16 · [Heimeshoff v. Hartford Life & Accident Insurance Co., No. 12-729](../records/heimeshoff-v-hartford_merits_2013-12-16.md). Second Circuit affirmed, 8–1. The dismissal as untimely stands.
@@ -175,6 +176,14 @@ To identify comparable civil enforcement, a court examines what the State actual
 - *Middlesex County Ethics Committee v. Garden State Bar Association* remains an application to state professional discipline. Its ongoing-proceeding, state-interest and federal-opportunity considerations supplement the category inquiry.
 
 Before withholding a federal forum under *Younger*, a court must identify a state proceeding within one of the three protected classes. A state regulator’s decision of a private dispute does not become civil enforcement merely because the agency continues it on its own or because state law provides judicial review.
+
+### Unite Here Local 355 v. Mulhall · 2013-12-10
+
+The order binds the parties to this writ. It governs the submissions the Court will consider before acting further.
+
+The order leaves existing precedent in force.
+
+Article III continues to govern the availability of prospective relief. The meaning of “thing of value” under § 302 remains pending on the writ.
 
 ### Kansas v. Cheever · 2013-12-11
 
@@ -549,6 +558,10 @@ Ford relied on binding Sixth Circuit law, making transfer in the interest of jus
 
 **Chief Justice Stone-Zsela** agrees that Texas venue was proper, that the parties settled the private costs of litigating in Virginia, and that the chosen court uses its own conflicts rules. He would vacate and give the Fifth Circuit a more definite direction. The refusal to transfer has no immediate ordinary appeal, and review after judgment cannot give Atlantic Marine a trial in the agreed forum. The clause gives it a clear right to a decision that excludes private inconvenience and places the burden on J-Crew. The Fifth Circuit may obtain findings on a genuinely disputed public factor. If J-Crew establishes an exceptional public reason to retain the case in Texas, it should deny the writ. Otherwise it should issue the writ directing transfer to the Eastern District of Virginia. On those facts the remaining conditions in *Cheney* are satisfied because the benefit of the bargain would otherwise be lost before appellate correction.
 
+### Unite Here Local 355 v. Mulhall · 2013-12-10
+
+Justices Scalia, Thomas and Roberts would dismiss the writ as improvidently granted. Justice Kennedy would vacate the January 2012 judgment and remand for findings on whether a live controversy existed when the Eleventh Circuit ruled and whether one continues.
+
 ### American Snuff Co. v. United States, with Discount Tobacco City & Lottery, Inc. v. United States · 2013-12-13
 
 Justice Breyer, joined by Justices Ginsburg and Kagan, concurs. Even if the space taken for an accurate warning is treated as a restriction on truthful commercial speech, the government has shown the substantial interest, direct advancement and reasonable fit required by *Central Hudson Gas & Electric Corp. v. Public Service Commission*. The interest is in buyers seeing and understanding a hazard. Existing text was routinely overlooked. The package warning appears on whichever principal face the purchaser sees, and the advertising panel reaches the reader at the point of promotion. Their size makes legible text and an intelligible illustration possible while preserving a substantial field for the seller. The evidence supports the package allocation and the advertising floor without any need to predict whether disturbing imagery will cause people to stop smoking. This ground would independently sustain the space occupied by a factual warning on this record.
@@ -639,9 +652,9 @@ All nine seats are occupied for every scheduled event. The August 7, 2010 order 
 | 8 | Sonia Sotomayor | Associate Justice | Souter line | Second |
 | 9 | Elena Kagan | Most-junior Associate Justice | Stevens line | Sixth |
 
-The nine members sat at submission and decision in all 27 completed matters. For an inventory application for interim relief, the Circuit Justice refers the application to the full Court. The participating Justices decide it by majority. The Circuit Justice or designated substitute may take necessary temporary action pending that decision. The referral, signed explanations and certification follow the standing practice. Applications outside the inventory follow ordinary Circuit Justice practice. The OT2013 calendar schedules no application. [Standing State §3](../../../state/STANDING_STATE.md#3-standing-practices)
+The nine members sat at submission and decision in all 28 completed events. For an inventory application for interim relief, the Circuit Justice refers the application to the full Court. The participating Justices decide it by majority. The Circuit Justice or designated substitute may take necessary temporary action pending that decision. The referral, signed explanations and certification follow the standing practice. Applications outside the inventory follow ordinary Circuit Justice practice. The OT2013 calendar schedules no application. [Standing State §3](../../../state/STANDING_STATE.md#3-standing-practices)
 
-The [carryover table](manifest.md#standing-state-carryovers) continues to state the stages of the eleven unscheduled matters.
+The [manifest](manifest.md#standing-state-carryovers) lists the stages of the eleven opening carryovers and the pending writ carried from this term in *Unite Here Local 355 v. Mulhall*.
 
 - **Madigan v. Levin.** The case proceeds in the district court under the Seventh Circuit’s judgment.
 - **Stanton v. Sims.** The case returns for reinstatement of summary judgment on the federal entry claim. The district court’s dismissal of the state tort claims without prejudice stands.
@@ -650,6 +663,7 @@ The [carryover table](manifest.md#standing-state-carryovers) continues to state 
 - **Atlantic Marine Construction Co. v. United States District Court for the Western District of Texas.** The Fifth Circuit resumes consideration of Atlantic Marine’s petition. The district court may assess any exceptional public factor under the new burden. The Fifth Circuit then determines the availability of mandamus under the three conditions stated above.
 - **United States v. Woods.** The case returns for proceedings applying the partnership-level determination. The amount attributable to the misstatement, the statutory dollar floor for the partner and personal defenses, including reasonable cause and good faith, are determined in the applicable assessment and refund procedures. The Court leaves open whether separate deficiency proceedings are required before assessment of the associated underpayment. That issue of individual procedure lies outside the two questions granted.
 - **Sprint Communications, Inc. v. Jacobs.** The case returns for federal adjudication of Sprint’s challenge. The district court addresses the access charges and Sprint’s request for injunctive relief, subject to any independently applicable preclusion arising from a state judgment. The merits of the charges and entitlement to an injunction were outside the abstention grant.
+- **Unite Here Local 355 v. Mulhall.** The parties shall file supplemental briefs addressing Mulhall’s standing to seek an injunction when he filed suit, whether he faced a personal threat an injunction could redress when the Eleventh Circuit ruled in January 2012, and whether he faces such a threat now. The briefs shall address separately the effect of the stayed action seeking arbitration to extend the organizing agreement and the effect of any continuing or renewed demand for assistance at Mulhall’s workplace. The parties shall also address what disposition of the writ and the judgment under review is appropriate in light of when effective relief was available. The writ remains pending in this Court for further consideration after briefing.
 - **Kansas v. Cheever.** On remand the Kansas Supreme Court must consider Cheever’s objections to particular passages, including Welner’s narrative of the shooting, his suggestion of a personality disorder and his account of Cheever’s fascination with criminals. It may apply a dispositive state-law ground. If it must reach a preserved claim of unconstitutional use, it must compare the disputed testimony with the defense opinion. For any constitutional excess Kansas must prove beyond a reasonable doubt that the error did not contribute to the verdict on the affected count. If it cannot, the affected count must be retried. The state court must give its disposition the corresponding effect on the sentence.
 - **American Snuff Co. v. United States, with Discount Tobacco City & Lottery, Inc. v. United States.** The judgment concludes the facial challenge to the statutory warnings for cigarette packaging and advertisements.
 - **Heimeshoff v. Hartford Life & Accident Insurance Co..** The Second Circuit's judgment concludes this benefits action.
@@ -673,8 +687,8 @@ The [carryover table](manifest.md#standing-state-carryovers) continues to state 
 
 ## Blockers and Revalidation Needs
 
-*Unite Here Local 355 v. Mulhall*, No. 12-99, is still before the Court after argument. No five Justices support the same immediate order on the unresolved jurisdictional questions. Supplemental briefing before remand, remand while withholding vacatur, remand after immediate vacatur and dismissal of the writ are different dispositions. No order issued on December 10. The [chunk validation](../freeze/OT_2013CHUNK1_VALIDATION.md) identifies the precise impediment to disposition. The holdings on the three public-carry permit conditions enter the later National Rifle Association matters. The age restrictions there require separate examination.
+The holdings on the three public-carry permit conditions enter the later National Rifle Association matters. The age restrictions there require separate examination.
 
 ## Source and Research Cutoff
 
-The opening trackers are effective through June 26, 2013. The [ledger](ledger.md) and 27 dated Records supply current-term law, published writings and procedure through February 26, 2014. Each Record identifies its own cutoff. The [manifest](manifest.md) supplies the remaining calendar and carryovers.
+The opening trackers are effective through June 26, 2013. The [ledger](ledger.md) and 28 dated Records supply current-term law, published writings and procedure through February 26, 2014. Each Record identifies its own cutoff. The [manifest](manifest.md) supplies the remaining calendar and carryovers.
