@@ -41,3 +41,7 @@ The four fixed opening labels and original-decision lineage were checked for eac
 
 The term checker passed with zero warnings. It checked synchronized Holdings volumes, seven brief splits, 96 inventory rows, manifest coverage, four Render Inputs, 54 Records and the three existing public chunk outputs. The Run produced the chunk 4 handoff for the separate Render task.
 
+
+## White v. Woodall, No. 12-794 | Section 15
+
+The Section 8 negative-statement check passed for Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action, including their internal source passages. The six distinguish refusal of the requested instruction from actual use of silence to prove disputed offense facts. The public limits identify the division on direct review and prejudice, the existing reservation concerning remorse, the disposition of the instruction-based conditional writ, and the survival of the pleas and remaining appeal and cross-appeal. The remand identifies the work for the Sixth Circuit. The independent state prejudice adjudication and the federal burden concerning contribution to the actual penalty decision are distinct. Neither concurrence supplies a second holding of the Court.
