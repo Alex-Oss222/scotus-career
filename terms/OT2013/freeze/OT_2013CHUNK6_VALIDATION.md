@@ -1,0 +1,54 @@
+# October Term 2013 · Chunk 6 validation
+
+## Outcome and effective dates
+
+Fourteen inventory events (69–82) resulted in fourteen original merits Records from June 5 through June 19, 2014. There are fifteen signed leads. The Arizona and South Carolina appeals occupy one inventory row but have independent parties, reasons for judgment, authors and mandates. No matter stopped. The calendar now has 82 completed events out of 96, with Loughrin next on June 23. The eleven unscheduled opening carryovers and the existing Mulhall supplemental-briefing stage persist. No new noncase source was admitted.
+
+The common opening reference is the [June 2 neutral projection](OT_2013CHUNK6_OPENING_NEUTRAL_PROJECTION.md). The [issue selections](../entering-law/OT_2013CHUNK6.md) include controlling conditions within the holdings’ limits paragraphs and the effective authorities for the operative standards. The [preflight](../entering-law/OT_2013CHUNK6_PREFLIGHT.md) identifies the relevant source and public-writing extracts for every matter, including its separate companion copied from the prior final continuity blocks. OT1991 and OT1992 use the earlier public outputs. The following effective-date check was made in assembly.
+
+The opening projection is a byte copy from the workspace. Its two relative calendar references have the workspace as their original base. Both point to the [term manifest](../workspace/manifest.md#scheduled-inventory). The frozen bytes have been preserved.
+
+| Date | Events | Material entering-law check |
+| --- | --- | --- |
+| June 5 | Montana Shooting Sports | Raich, Lopez, Morrison, Hale and Alderman govern the actual commercial class and federal enforcement mechanism. Neither the May 1 arms decision nor Bond supplied a decision on this class. |
+| June 9 | CTS; Executive Benefits; Scialabba | Common baseline through June 5. Distinct questions of federal statutory displacement, final Article III adjudication and the extent of the Board’s delegated choice. The June 5 license ruling supplies no answer to any of them. |
+| June 10 | Arizona and South Carolina | Arizona v. United States, Whiting and the May 22 municipal judgments govern state enforcement. CTS construed an express replacement for a limitations commencement date. Its holding does not classify state immigration crimes. The Ninth Circuit's independent due-process ground and the federal plaintiff's South Carolina suit require separate mandates. |
+| June 12 | Clark; POM Wonderful | Common baseline through June 10. Executive Benefits concerns who enters judgment; it leaves the exemption inquiry in Clark to §522. POM applies the March 25 Lexmark competitive-injury rule. Unlike the June state-law preemption cases, POM involves concurrent federal statutes. |
+| June 16 | Abramski; Republic of Argentina; Susan B. Anthony List | Common baseline through June 12. Montana supplies the commercial licensing context, without deciding either criminal element in Abramski. The Republic's bank subpoenas and the election speakers' injury present distinct questions governed by the FSIA and the pre-enforcement standing cases, respectively. |
+| June 18 | Voting for America | The June 16 speech ruling concerned access to court before enforcement. Texas’s duties apply directly to the registration drive; Purcell, the territorial-circulation cases, Inter Tribal Council and the terms of the NVRA govern the five requested preliminary restraints. |
+| June 19 | Alice; Lane; Clarke | All three use law effective through June 18. Bilski, Mayo and State Street govern the patent claims. Lane applies the earlier Garcetti and conduct-date fair-warning law; Tolan governs handling of factual disputes on summary judgment. Powell governs the five tax summonses. No same-day holding enters another decision on this date. |
+
+## Isolation, source checks and participation
+
+The mechanical split is current against the approved brief. All fourteen Section II status fields record approval. The adjudication used the stated nonmaterial wording discretion and the fixed vote, remedy and limits. The standing fallback supplied judgment votes without a constitutional ground on the copying and personal-delivery theories in Voting for America. The Record and public topology name each theory and the exact limit of the join.
+
+The frozen [neutral packet](OT_2013CHUNK6_NEUTRAL.md) and its public-law and prior-writing supplements went to independent Associate modeling contexts with no Stone supplement or same-matter comparator. All 110 participating Associate positions have individual entries in the [commitments](OT_2013CHUNK6_COMMITMENTS.md): eight per decision except seven in POM and seven in Republic. The two early group commitment files and two early group reconciliation files preserve the scoped stage releases. Their text is carried in the corresponding chunk freezes. Reconciliation received only the relevant frozen neutral material, commitments and comparator. Assembly received the Chief’s case-specific supplement only after the reconciled positions for that case were frozen. The [combined reconciliation](OT_2013CHUNK6_RECONCILED.md) records the source and scope for every case. Where Section III contained a placeholder, the official U.S. Reports supplied the historical comparison for historical merits cases. No historical petition treatment supplied an Associate merits vote on a lower-court grant.
+
+During collection of lower-court material, search results displayed excluded material concerning a prior interim action related to Voting for America and later action concerning the Arizona and Lane matters. Each affected framing was checked by a different neutral reviewer who had not seen that material. None of the exposed research contexts modeled those matters. The separate modeling contexts used the corrected, bounded neutral sources. The public Alderman opinion and Holdings establish its purchase and possession coalitions; the OT2010 final continuity account gives an inconsistent description of Breyer’s writing. Both source accounts were distinguished before the Montana commitments were frozen. The public opinion, its joins, and the controlling register supplied the relevant legal ground.
+
+Participation was checked at both milestones. Breyer took no part in the consideration or decision of POM. Sotomayor participated at oral argument in Republic and took no part in the decision. No reason is attributed. All other decisions had nine participating Justices. The quorum was six and a judgment required five votes in all fourteen matters. [Court Journal](https://www.supremecourt.gov/orders/journal/jnl13.pdf)
+
+## Opinions, votes and Section 8 assignments
+
+Forms and governing coalitions were established before author selection. The count was read anew from each prior Record’s signed-lead table in effective-date order and alphabetical order within the date, including each earlier completed Record in this Run. This includes the existing White v. Woodall opinion by Roberts and the plenary original-writ opinion in Hill. The prior chunk validation is not the count source. Both June 10 leads use the previously completed Record set and enter the next count together. Each statement identifies its assigner, the nine counts, last counted lead, eligible full joiners and pool. Separate component assignment authority is stated for the different mandates or majorities in Susan B. Anthony List, Alice and Lane.
+
+| Date | Signed leads, in assignment order |
+| --- | --- |
+| June 5 | Montana — Kennedy |
+| June 9 | CTS — Stone-Zsela; Executive Benefits — Thomas; Scialabba — Ginsburg |
+| June 10 | Arizona — Scalia; South Carolina — Sotomayor |
+| June 12 | Clark — Thomas; POM — Kagan |
+| June 16 | Abramski — Sotomayor; Republic — Scalia; Susan B. Anthony List — Roberts |
+| June 18 | Voting for America — Breyer |
+| June 19 | Alice — Scalia; Lane — Kennedy; Clarke — Kagan |
+
+The June 19 closing signed-lead totals are Stone-Zsela 7, Scalia 9, Kennedy 9, Thomas 8, Ginsburg 8, Breyer 8, Roberts 9, Sotomayor 8 and Kagan 9. Separate writings and per curiam decisions are excluded.
+
+All named judgment coalitions and the proposition-level joins were reviewed independently of each other. The review included both Abramski convictions, both Ohio organizations and the remaining-standing remand, each Texas restriction and the separate constitutional and NVRA questions, Lane’s personal and official-capacity judgments, and all eight acquisition-means claims in Alice. The three Associates who take a different position from history on Lane’s personal-immunity question have identified conduct-date grounds. The common order setting aside the incumbent’s judgment preserves the distinction between the eight voting to reverse and the Chief voting to vacate. In Scialabba five agree on the delegated choice, six on reversal and only three on one account of the ambiguity; the Chief’s compulsory statutory reading is separate. No count combines distinct legal grounds.
+
+## Section 15 negative-statement and publication checks
+
+The Section 8 negative-statement check passed for Judgment & Remedy, Holdings, Precedent Treatment, Law After Decision and Procedure After Action, including their internal source passages. The check removed a surplus description of findings after dismissal in CTS, a collateral abstention statement in the paired immigration appeals, an unrelated constitutional claim in Montana, and an unnecessary hypothetical about future employment practices in Voting for America. Genuine limits remain where they affect the judgment or a live question, including Clark’s alternative tax-qualification ruling, the remaining standing inquiry in Susan B. Anthony List, and the Rule 69 question outside the Republic’s preserved immunity challenge. The holdings give the controlling rule, its authority, reasons and application; separate opinions identify each author's grounds and actual joins. The longest ordinary holding explanation remains within the 350-word ceiling.
+
+The fourteen Records have the four original-decision labels and eleven ordered public blocks. Each internal controlling-holdings text matches its public Holdings block. The [chunk Render Input](../render-inputs/OT_2013CHUNK6.md) is generated from those bounded projections. Chief Justice names in the public material use Stone-Zsela. Every generated projection matches its source, the workspace contains the exact current holdings, and the manifest and ledger identify the same fourteen new Records. The independent recount checked each pool, last lead and selected author. The runtime and freeze copies of the neutral packet, commitments and reconciliation agree. The term checker examined seven briefs, 96 inventory rows, six Render Inputs, 82 Records and five earlier public outputs. It passed with zero warnings. No version-control command was used. The Records and handoffs are ready for operator verification and commit.
+
