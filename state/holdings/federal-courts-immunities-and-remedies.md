@@ -8737,26 +8737,6 @@ For [the Title II integration requirement and the State’s fundamental-alterati
 
 **Treatment of earlier authority:** *Ashcroft v. ACLU* carried the merits burden into the preliminary assessment of likely success. The same principle applies when RFRA assigns the Government that burden by statute. For the showing required to justify denying this exemption and the Convention’s coverage of hoasca, see this case under [First Amendment](../HOLDINGS.md#can-schedule-i-classification-uniform-enforcement-or-treaty-compliance-justify-denying-this-church-a-rfra-exemption-for-sacramental-hoasca).
 
-### Preliminary religious accommodations and preservation of employee benefits
-
-#### Burwell v. Hobby Lobby Stores, Inc., 573 U.S. 682 (2014) — preliminary relief
-
-**Docket or dockets:** Nos. 13-354 and 13-356.
-**Decided:** June 30, 2014.
-**Companion or consolidated matters:** *Conestoga Wood Specialties Corp. v. Burwell*, No. 13-356, was decided with the Government’s petition concerning Hobby Lobby and Mardel, No. 13-354.
-
-##### Could interim relief for the objecting employers interrupt beneficiaries’ statutory coverage?
-
-**Holding:** Neither preliminary decree may allow the employers to withdraw the disputed methods from their plans while employees or covered dependents lose their statutory benefit. Beneficiaries must retain equivalent, uninterrupted access without additional expense or separate enrollment. *United States v. Lee* and *Cutter v. Wilkinson* require the court to account for the independent interests of those who would bear the cost of accommodating the objection.
-
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan on preserving benefits. The specific payer, notice and financing directions govern these remands. No majority adopted those details as a general test for equitable relief.
-
-**Material judgment:** In No. 13-354 the Court affirmed the Tenth Circuit’s determinations of likely corporate RFRA success and irreparable injury and remanded. In No. 13-356 the Court vacated the Third Circuit’s judgment affirming denial and remanded. Stone-Zsela, Scalia, Kennedy, Thomas and Roberts supplied the five votes for the favorable statutory disposition and for setting aside the denial. The latter four would have reversed the Third Circuit on statutory grounds.
-
-**Operative remedy or transition:** In No. 13-354 Hobby Lobby and Mardel must still establish a favorable balance of equities and public interest. In No. 13-356 the court must apply the corporate likelihood ruling, and Conestoga and the Hahns must also establish irreparable injury, the balance of equities and the public interest. Each district court must proceed promptly, hear objections to notice and the Government on financing and continuity, and identify an authorized insurer or accepting administrator legally bound and ready to pay. Before permitting omission, the decree must secure contemporaneous notice and enforceable access for every beneficiary without added enrollment, charge or interruption. The courts must act within existing authority over payers, eligible organizations and public funds. Relief against federal enforcement is confined to the named applicants, disputed methods and duration of effective separate coverage. Existing coverage continues wherever a lawful replacement is not operating, and other preventive services retain their coverage.
-
-For the corporate eligibility, substantial burden, least restrictive means and distinct constitutional holdings in these consolidated cases, see [First Amendment](../HOLDINGS.md#may-these-closely-held-for-profit-corporations-invoke-rfra-against-federal-regulation-of-their-own-plans).
-
 ### Officer enforcement and consent in state mining programs
 
 #### Bragg v. West Virginia Coal Association, 248 F.3d 275 — officer relief and waiver

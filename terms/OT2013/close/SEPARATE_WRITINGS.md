@@ -470,15 +470,63 @@ Ginsburg, joined by Breyer, agrees that both women may challenge the current law
 
 ## 2014-06-30 — Burwell v. Hobby Lobby Stores, Inc., No. 13-354, and Conestoga Wood Specialties Corp. v. Burwell, No. 13-356.
 
-**Stone-Zsela’s further grounds.** The Hahn directors make the challenged decisions themselves. Under Guerrero and Navajo Nation that practical burden supplies a personal RFRA injury distinct from a passive investor's objection. He considers uninterrupted access compelling. On the First Amendment claim he finds the law neutral in object but would require justification under Smith and Lukumi. Grandfathering protects reliance, yet new employees can enter those plans without receiving the same federal benefit and Congress set no common expiration. The decline in grandfathered enrollment from 56 percent in 2011 to 36 percent in 2013 does not eliminate the comparison. Keeping coverage in place while no independent payer is ready serves employees’ compelling interest. He would hear each claimant on notice and insist upon an authorized payer, financing and continuous access before allowing a company to omit the methods.
+**Stone-Zsela, with Ginsburg and Sotomayor, concurring on corporate religious exercise.**
 
-**Scalia, with Kennedy, Thomas and Roberts.** The statutory question about employers furnishing the benefit is answered on the preliminary record. The Government has devised a demonstrably less restrictive means for materially similar objections. That model can provide the same benefit directly to beneficiaries. It is unnecessary for employers to establish an operating new program as the price of RFRA protection. Unlike the uniform collection system in Lee, the Government’s own rules show how to separate employer provision from access. The four would affirm the Tenth Circuit and reverse the Third, leaving the remaining equitable factors for the respective district courts. They reserve the Hahns’ distinct personal statutory entitlement and standing, and would resolve No. 13-356 without reaching either constitutional claim.
+The Chief Justice would independently reject the corporate RFRA claims on the ground that ordinary commercial corporations do not possess religious conscience of their own.
 
-**Kennedy.** A person can exercise religion in commercial and civic life. Employees also have interests of their own in health care and economic participation. He assumes a compelling interest in their full access. O Centro calls for attention to these objectors, and Cutter gives weight to the effects on others. The separate-payment model already adopted for religious nonprofits can satisfy both concerns in response to the objection actually before the Court. He sees no need to require public funding of a new benefit or to decide a different objection to participation in the accommodation.
+A corporation is a juridical entity established through law. Its capacity to own property, enter contracts, employ workers, incur obligations and assert legal rights does not establish that it possesses every attribute or entitlement of a natural person.
 
-**Ginsburg, with Sotomayor throughout and Breyer and Kagan except on corporate eligibility.** Ginsburg and Sotomayor distinguish associations formed for common religious exercise from ordinary commercial corporations with employees of many faiths. The Dictionary Act does not by itself transfer an owner's religious exercise to a corporation. All four would deny relief even assuming that either the owners or the companies qualify. Under Bowen v. Roy and Hernandez, respecting a sincere belief does not settle whether the law substantially burdens the claimant’s own exercise. The companies furnish compensation, while the employee and clinician alone decide on use. Even assuming a burden, the Government has justified effective, continuous, cost-free preventive care for employees and dependents. The nonprofit rules presently cover none of these companies, counsel reserved any objection to certification, and an additional enrollment, reimbursement or public subsidy would not assure access on the same terms. Lee, Cutter and Caldor preclude shifting the cost to workers. They would uphold the coverage rule under Smith, Lukumi and Tenafly: grandfathering is an objective transition, the small-employer provision governs whether a plan is offered, the nonprofit arrangement preserves benefits, and the church exemption accommodates a different institutional relationship. Independently they would deny a constitutional exemption that deprives workers of coverage. They would reverse in No. 13-354 and affirm in No. 13-356.
+Religious conscience belongs to persons capable of holding beliefs and undertaking religious commitments. Individuals may exercise religion collectively through churches, congregations and other organizations constituted for religious exercise. Protection of those organizations safeguards the collective exercise of the individuals associated through them.
 
-**Breyer and Kagan.** Their joint opinion expressly leaves open whether a for-profit corporation or its owners may bring a RFRA claim. They would reject the applicants’ claims on the independent statutory and constitutional merits grounds they join.
+An ordinary commercial corporation presents a different institutional relationship. Its employees are not, merely by accepting employment, members of a religious association or participants in the faith of its shareholders.
+
+The shareholders' ownership of a corporation does not merge their personal religious convictions with the independent legal obligations of that entity. Neither close ownership nor unanimous agreement among shareholders changes that distinction.
+
+The Dictionary Act's general inclusion of corporations within the term person does not require attribution of a human capacity for religious conscience where the statutory context concerns a person's own exercise of religion.
+
+RFRA does not establish ordinary commercial corporations as independent holders of religious conscience merely because those controlling them adhere to religious beliefs or adopt business policies reflecting those beliefs.
+
+The Chief Justice would therefore reject the corporate claims at the statutory eligibility threshold as an additional ground for denying relief.
+
+Ginsburg and Sotomayor join this analysis. Because Breyer and Kagan reserve the question, it does not constitute a controlling categorical construction of RFRA.
+
+**Scalia, with Kennedy, Thomas and Roberts, dissenting.**
+
+The dissent concludes that closely held commercial corporations may invoke RFRA where their owners direct corporate activities in accordance with sincere religious commitments.
+
+The Dictionary Act includes corporations within the statutory meaning of person. The dissent finds insufficient textual or contextual grounds for excluding corporations engaged in commerce from RFRA's protection.
+
+The challenged regulations require the corporations to arrange coverage for services their owners sincerely believe they may not facilitate. Substantial statutory penalties attach to refusal. The dissent considers this governmental pressure sufficient to establish a substantial burden.
+
+In its view, the Court's distinction between arranging coverage and independently using medical services improperly limits the claimant's understanding of religious complicity.
+
+The dissent assumes the Government's compelling interest in ensuring employee access but concludes that the existing nonprofit accommodation demonstrates a less restrictive means of delivering the disputed benefits.
+
+The Government cannot avoid its statutory obligation merely by restricting eligibility for an accommodation that could be extended to similarly situated commercial objectors.
+
+The dissent would affirm the Tenth Circuit in No. 13-354 and reverse and remand the Third Circuit in No. 13-356, leaving the remaining equitable requirements for adjudication below.
+
+It reserves the broader independent personal entitlement of the Hahn directors and does not reach the constitutional claims.
+
+**Kennedy, separately dissenting.**
+
+Kennedy emphasizes that religious exercise is not confined to private worship and may inform an individual's participation in commercial and civic life.
+
+He recognizes the substantial independent interests of employees in healthcare access, economic participation and freedom from the religious commitments of their employers.
+
+He nevertheless considers the existing separate-payment arrangement capable of accommodating the asserted religious objections while preserving employee benefits.
+
+He would require the Government to explain why that arrangement could not serve its compelling interests when extended to the corporations before the Court.
+
+His disagreement concerns the availability and adequacy of the alternative rather than an entitlement to deprive employees of healthcare.
+
+**Breyer and Kagan, jointly concurring.**
+
+Breyer and Kagan agree that the applicants have failed to establish a substantial burden and that the Government's justification independently defeats their claims on the preliminary record.
+
+They expressly reserve whether ordinary for-profit corporations possess religious-exercise rights under RFRA and whether corporate owners may independently invoke RFRA against obligations imposed upon their corporations.
+
+Those questions are unnecessary to the disposition of these cases.
 
 ## 2014-06-30 — Harris v. Quinn, No. 11-681.
 

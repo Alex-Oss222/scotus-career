@@ -6429,55 +6429,53 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 **Limits and questions not reached:** The Court left open whether article 22(5) independently allows an exception required by domestic law.
 
-### Federal protection for religious exercise by closely held employers
+### Employee health coverage and religious objections of commercial employers
 
 #### Burwell v. Hobby Lobby Stores, Inc., 573 U.S. 682 (2014) — statutory and constitutional claims
 
 **Docket or dockets:** Nos. 13-354 and 13-356.
 **Decided:** June 30, 2014.
-**Companion or consolidated matters:** No. 13-354 concerns the claims of Hobby Lobby and Mardel. No. 13-356, *Conestoga Wood Specialties Corp. v. Burwell*, also presents claims of the Hahn directors and an independent free-exercise claim. Both dockets concern preliminary injunctions.
+**Companion or consolidated matters:** No. 13-354 concerns the claims of Hobby Lobby and Mardel. No. 13-356, *Conestoga Wood Specialties Corp. v. Burwell*, also presents claims of the Hahn family and an independent free-exercise claim. Both dockets concern preliminary injunctions.
 
-##### May these closely held for-profit corporations invoke RFRA against federal regulation of their own plans?
+##### Does a duty to furnish employee coverage substantially burden an objecting employer’s religious exercise?
 
-**Holding:** A closely held for-profit corporation may invoke the Religious Freedom Restoration Act when its governing arrangements and conduct show that those directing the business actually exercise religion through the regulated activity. Corporations ordinarily qualify as persons under the Dictionary Act. The practice need not be obligatory or central to a faith.
+**Holding:** Not merely because the employer or its owners religiously object to particular lawful medical services that covered beneficiaries may independently choose. The claimant must establish material interference with the claimant’s own religious exercise. Sincerity establishes that the conviction is genuine and does not settle the legal character or substantiality of the burden. Penalties for noncompliance are relevant pressure but cannot supply the missing connection to protected exercise. No substantial burden was established on this preliminary record.
 
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. Breyer and Kagan expressly reserved corporate eligibility.
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
-**Limits and questions not reached:** The corporate holding supplies no controlling rationale for an independent RFRA entitlement of the Hahn directors. The grant in No. 13-354 concerns the companies.
+**Material application:** The regulations require the corporations to arrange compliant coverage. They require no employer, shareholder or director to obtain, use, prescribe, recommend or endorse a contraceptive or to abandon worship or observance. The beneficiary decides, with a provider, whether to use a covered service.
 
-##### Did the duty to arrange the disputed coverage likely impose a substantial burden on these employers?
+**Limits and questions not reached:** Whether an ordinary commercial corporation may exercise religion under RFRA is undecided: Stone-Zsela, Ginsburg and Sotomayor would hold that it may not, Scalia, Kennedy, Thomas and Roberts would hold that these closely held corporations may, and Breyer and Kagan reserve the question. The Court assumes eligibility and does not decide the availability of shareholder claims. Courts decide no question of theological correctness or religious centrality.
 
-**Holding:** The companies showed a likelihood of substantial burden because they had to arrange coverage to which they sincerely objected or incur substantial penalties for maintaining a noncompliant plan. Discontinuing insurance would sacrifice an established workforce benefit, impair recruitment and potentially trigger an assessment. The employee and clinician decide whether to use the method, but the employer bears a separate legal duty to arrange coverage.
+**Treatment of earlier authority:** *Thomas v. Review Board*, *Bowen v. Roy* and *Hernandez v. Commissioner* separate sincerity from the legal assessment of burden. *People of Guam v. Guerrero* and *Navajo Nation v. United States Forest Service* recognize practical impairment without making every objected-to obligation a substantial burden.
 
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+##### Did the Government justify applying the coverage requirement to these employers and their employees?
 
-**Material application:** The Greens’ religious management trust and the businesses’ practices, and Conestoga’s formally adopted commitment under Hahn family direction, linked the companies’ conduct to the objections. Hobby Lobby and Mardel challenged four of twenty approved methods, two emergency contraceptives and two types of intrauterine device. Conestoga’s complaint identified emergency methods including Plan B and ella. The ruling concerns arranging coverage and makes no medical finding about these methods.
+**Holding:** Yes, on the preliminary record, as an independently sufficient ground assuming a substantial burden. The Government has a compelling interest in effective, continuous and cost-free preventive care for the actual employees and dependents whose coverage the exemption would reduce. Beneficiaries’ ability to pay, seek charity, rely on another policy or arrange separate coverage does not satisfy that interest. No legally operative alternative was shown to serve it equally effectively for these beneficiaries.
 
-**Treatment of earlier authority:** *Thomas v. Review Board* allows a court to determine sincerity and the legal duty imposed while respecting the believer’s judgment of complicity. *Navajo Nation v. United States Forest Service* requires practical impairment, supplied here by a direct duty and the consequences of refusal.
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
-##### Was coverage through these employers’ own plans shown to be the least restrictive means?
+**Material application:** The accommodation for religious nonprofits did not reach these corporations, and their counsel reserved whether they would accept its certification procedure. RFRA does not authorize courts to create new public spending obligations, compel nonparty insurers or administrators to undertake unauthorized payment duties, or presume the effectiveness of a financing arrangement not established in the record.
 
-**Holding:** Even assuming a compelling interest in cost-free access for these workers and dependents, the Government failed on the preliminary record to show that the employers must furnish coverage through their own plans when separate payment can deliver the same services. Once the applicants establish a substantial burden, the Government bears production and persuasion on application-specific justification and loses that issue if the evidence is evenly balanced. The movants retain their equitable burden.
+**Limits and questions not reached:** The Court does not hold that governmental expense categorically defeats a proposed accommodation or that extension of the nonprofit arrangement could never satisfy RFRA; a materially different record involving a lawful and equally effective alternative would require its own consideration. The Government retains production and persuasion once a substantial burden is shown, including the risk of evenly balanced evidence at the preliminary stage.
 
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+**Treatment of earlier authority:** *United States v. Lee* and *Cutter v. Wilkinson* require consideration of the independent interests of those who would bear the cost of accommodation. *Gonzales v. O Centro* is applied and preserved.
 
-**Material application:** Under the accommodation for eligible religious nonprofits, certification separates an insured plan’s excluded benefits from payments the issuer makes without charging the organization, plan or beneficiary. For eligible self-insured ERISA plans, an administrator receiving certification and agreeing to serve must pay or arrange payment and may recover eligible costs through an exchange issuer’s federal-fee adjustment. The existing design undermined the assertion that employer provision was indispensable.
+##### Does the grandfather provision defeat the coverage requirement’s neutrality or general applicability?
 
-**Limits and questions not reached:** The companies did not qualify for the existing nonprofit accommodation and reserved their response to its certification procedure. The adjudicated objection concerns furnishing coverage through their own plans. Any objection to a particular notice must be heard on its own terms.
+**Holding:** No. A transitional provision that preserves existing plans, applied to religious and secular sponsors alike without assessment of their reasons, does not require heightened scrutiny. The coverage requirement is neutral and generally applicable.
 
-**Treatment of earlier authority:** *Gonzales v. O Centro* places the burden of justifying the particular restriction on the Government at the preliminary stage. Unlike the common collection system in *United States v. Lee*, the Government’s own arrangements here demonstrated a separate way to deliver the benefit.
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
 
-##### Did the Free Exercise Clause entitle Conestoga or the Hahns to an unconditional exemption?
+**Treatment of earlier authority:** *Employment Division v. Smith* is preserved. The targeting in *Church of Lukumi Babalu Aye v. Hialeah* and the selective administration in *Tenafly Eruv Association v. Borough of Tenafly* are absent.
 
-**Holding:** No. Even recognizing sincere exercise, an employer’s or director’s free-exercise claim cannot withdraw a statutory benefit at the expense of employees or covered dependents by forcing them to pay, seek charity, enroll separately or go without uninterrupted care. Beneficiaries’ independent interests suffice to defeat the unconditional constitutional exemption requested in No. 13-356.
+##### Did the Free Exercise Clause entitle Conestoga or the Hahns to an exemption?
 
-**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts resolved the case on RFRA and did not reach this constitutional claim.
+**Holding:** No. The requirement satisfies the neutrality and general-applicability inquiry. Independently, even under heightened scrutiny, the Government’s interest in the affected employees’ access and the absence of an equally effective alternative on this record defeat the exemption.
 
-**Limits and questions not reached:** No majority determined whether grandfathering triggers heightened constitutional scrutiny under *Employment Division v. Smith* and *Church of Lukumi Babalu Aye v. Hialeah*.
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts would resolve the case on RFRA and do not reach the constitutional claim.
 
-**Treatment of earlier authority:** *United States v. Lee* recognizes workers’ interests independent of their employer’s objection. *Cutter v. Wilkinson* requires attention to the effects of accommodation on others.
-
-For the separate employee-protection holding governing both preliminary injunctions and the distinct remands, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-interim-relief-for-the-objecting-employers-interrupt-beneficiaries-statutory-coverage).
+**Material judgment:** The Court reversed the Tenth Circuit and remanded No. 13-354 and affirmed the Third Circuit in No. 13-356, each 5–4. Preliminary relief is denied, and any interim restraint resting solely upon the rejected determinations must be dissolved promptly.
 
 ### Intentional intimidating cross burning and contextual proof
 
