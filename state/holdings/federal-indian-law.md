@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Federal Indian Law
 
@@ -331,6 +331,33 @@ For the other questions in Oklahoma Tax Commission v. Chickasaw Nation, decided 
 
 For Seminole Tribe of Florida v. Florida, 517 U.S. 44, March 27, 1996, No. 94-12, see Federal Courts — IGRA's binding good-faith adjudication, the connected prospective-officer route and its complete statutory sequence, and the fractured direct-State judgment with a separately majority-supported clear-statement proposition.
 
+### Location of gaming under the Indian Gaming Regulatory Act
+
+#### Michigan v. Bay Mills Indian Community, 572 U.S. 782 (2014) — statutory compact suit
+
+**Docket or dockets:** No. 12-515.
+**Decided:** May 27, 2014.
+
+##### Where does class III gaming take place for a State’s suit under the Indian Gaming Regulatory Act?
+
+**Holding:** Under 25 U.S.C. §2710(d)(7)(A)(ii), a State may sue to enjoin class III gaming only when the gaming occurs on Indian lands and breaches an effective compact. Gaming takes place where customers actually bet or play. Tribal licensing or supervision elsewhere cannot move the games there.
+
+**Proposition-level authority:** Kagan’s opinion for a unanimous Court on both compact theories and dissolution of the injunction.
+
+**Material application:** Michigan alleged that play at Vanderbilt breached compact §4(H) because it occurred outside Indian lands. On that premise, the games fell outside the territory Congress specified for the statutory suit.
+
+##### Assuming the games took place on Indian lands, did the Tribe’s purchase establish the alternative compact violation?
+
+**Holding:** Even on that assumption, the purchase did not breach compact §4(C), which requires compliance with applicable federal law. Section 2719(a) concerns land acquired in trust by the Secretary of the Interior after October 17, 1988. Bay Mills itself bought the parcel in 2010 with settlement-trust earnings. Section 107(a)(3) of the Michigan Indian Land Claims Settlement Act directs that land so purchased be held as Indian lands are held. It did not make the purchase a federal acquisition in trust.
+
+**Proposition-level authority:** Kagan for all nine Justices on the alternative compact theory.
+
+**Limits and questions not reached:** The parcel’s actual status was unnecessary to either conclusion.
+
+**Operative remedy or transition:** The preliminary closure remains dissolved, 9–0.
+
+See also [federal-question jurisdiction over Michigan’s four claims](../HOLDINGS.md#does-1331-reach-michigans-claims-despite-the-failure-of-the-special-statutory-compact-suit) in Federal Courts and [tribal immunity from a direct injunction](../HOLDINGS.md#may-michigan-sue-the-tribe-itself-to-close-a-commercial-gaming-operation-alleged-to-be-outside-indian-lands) in Federal Courts: Immunities and Remedies.
+
 ### Nonmember public-highway claims
 
 #### Strate v. A-1 Contractors
@@ -489,6 +516,8 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 
 **Proposition-level authority:** Breyer’s opinion is joined by Stone-Zsela, O’Connor, Scalia, Kennedy and Souter: six direct supporters including Breyer for the complete rule and dismissal.
 
+**Current-force modification:** Michigan v. Bay Mills Indian Community extends Kiowa’s immunity from direct contract suits to a State’s action to enjoin a federally recognized tribe’s off-reservation commercial activity. The direct injunction requires unequivocal congressional authorization or clear tribal consent to the forum, claim and relief. Bay Mills reserves the case of an involuntary private claimant who cannot bargain and has no other recourse.
+
 **Limits and questions not reached:** Signing or defaulting on a note that preserves sovereign rights supplies no clear consent. Sovereign immunity does not extinguish substantive contract obligations or decide individual-agent liability, tort immunity, collateral security, asset execution or an alternative remedy’s actual availability. The disputed execution location is immaterial to this contract-immunity rule.
 
 **Operative remedy or transition:** Reversed, 6–3, and remanded to dismiss the direct action against the Tribe on immunity grounds, without adjudicating debt, breach, damages or any separate authorized route.
@@ -502,6 +531,8 @@ For review of the state judgment’s reliance on the federal Resolution in *Hawa
 - **Oklahoma Tax Commission v. Chickasaw Nation, June 14, 1995:** Its territorial and tax-incidence holdings remain intact and create no automatic contract remedy against the Tribe.
 - **Alaska v. Native Village of Venetie Tribal Government, February 25, 1998:** Its separation of tribal recognition from Indian-country land status is preserved; loss of a territorial classification does not itself eliminate sovereign status or decide suit immunity.
 - **Montana v. Crow Tribe of Indians, May 18, 1998:** Its requirement of an independently grounded restitutionary remedy is preserved; it establishes neither automatic tribal recovery nor an automatic private contract action.
+
+**Later-authority backlinks:** [Michigan v. Bay Mills Indian Community — immunity from a direct state regulatory injunction](../HOLDINGS.md#may-michigan-sue-the-tribe-itself-to-close-a-commercial-gaming-operation-alleged-to-be-outside-indian-lands), No. 12-515, May 27, 2014.
 
 ### Nelson Act disposal and tribal reacquisition
 

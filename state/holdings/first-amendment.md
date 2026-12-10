@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## First Amendment
 
@@ -261,6 +261,47 @@ For the continuing dispute over past deductions, see [Federal Courts: Justiciabi
 **Operative remedy or transition:** On remand the district court must notify the class, identify each deduction and refund, determine disputed entitlements and order repayment of the special political assessments collected without assent, less actual refunds. A prospective injunction requires a continuing threat.
 
 **Treatment of earlier authority:** *Street* requires expression of dissent under the Railway Labor Act. That rule supplies no assent to a new political levy. *Davenport* upheld a State’s authority to demand authorization. For this special electoral assessment the First Amendment itself requires it.
+
+### Representation and union charges for home-care assistants
+
+#### Harris v. Quinn, 573 U.S. 616 (2014) — Rehabilitation Program
+
+**Docket or dockets:** No. 11-681.
+**Decided:** June 30, 2014.
+
+##### May Illinois bargain exclusively with the Rehabilitation Program assistants’ selected representative?
+
+**Holding:** When the State negotiates employment terms it controls, it may bargain exclusively with the representative chosen by a majority of the unit. Providers retain the right to disavow the union’s positions, speak independently and petition officials or legislators. Illinois could negotiate compensation, qualifications and other common terms while individual recipients continued to select, supervise and dismiss their assistants.
+
+**Proposition-level authority:** Ginsburg’s opinion for the unanimous Court.
+
+**Treatment of earlier authority:** *Minnesota State Board for Community Colleges v. Knight* permits the government to choose its formal bargaining counterparty without requiring it to negotiate with each affected individual.
+
+##### May Illinois require Rehabilitation Program nonmembers to share the cost of representation?
+
+**Holding:** When the State can bind itself as employer on the terms negotiated and the majority-selected union must fairly represent the entire unit, the State may require nonmembers to pay their substantiated, proportionate share of chargeable representation expenses. A recipient’s control of daily care does not defeat cost sharing for the State’s employer functions. Public reimbursement alone does not establish those functions.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts dissented from the fee judgment.
+
+**Treatment of earlier authority:** *Abood v. Detroit Board of Education* distinguishes representation expenses from compelled ideological spending. That distinction extends to common terms Illinois actually controls in this divided employment relationship.
+
+##### What representation expenses may the union charge these nonmembers?
+
+**Holding:** The union must substantiate that each charge is germane to collective bargaining, justified by orderly representation and sharing its costs, and imposes no significant additional burden on expression. It must document the chargeable share of mixed or affiliate costs. Pooled litigation must address a subject chargeable locally and give the local a reasonable expectation of comparable assistance. Political and unrelated advocacy must be excluded, including a public appropriations campaign justified only by the prospect of higher wages.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan.
+
+##### How may a Rehabilitation Program nonmember contest a deduction or withhold an electoral assessment?
+
+**Holding:** Objectors are entitled to disclosure sufficient to evaluate a fee, prompt impartial adjudication and escrow of the amount reasonably disputed. A separate electoral assessment requires fresh notice of its amount and purpose and each nonmember’s affirmative authorization before collection, including for nonmembers silent after annual notice. A State may also require affirmative authorization for electoral use of compulsory fees.
+
+**Proposition-level authority:** Ginsburg for the same five Justices.
+
+**Operative remedy or transition:** The Seventh Circuit’s dismissal stands. The providers receive neither a categorical prohibition nor blanket reimbursement. No particular expenditure or allocation was adjudicated, and a provider may challenge a specified deduction.
+
+**Treatment of earlier authority:** *Lehnert v. Ferris Faculty Association* supplies the limits on chargeable expenses. *Locke v. Karass* governs pooled affiliate litigation. *Chicago Teachers Union v. Hudson* governs disclosure, review and escrow. *Knox v. SEIU* requires affirmative consent for a separate electoral levy. *Davenport v. Washington Education Association* permits state authorization rules for electoral spending.
+
+For the other program’s separate ripeness holding, see [Federal Courts: Justiciability](../HOLDINGS.md#were-the-home-based-support-services-program-providers-representation-and-fee-claims-ripe).
 
 ### Compulsory public-sector fees for pooled litigation
 
@@ -2877,6 +2918,25 @@ These safeguards existed when Aguilar was decided. The legal defect is the categ
 
 For the significant-change inquiry and injunction remedy in Holdings III–IV, see Federal Courts, “Modification of continuing injunctions,” Agostini, June 23, 1997, Nos. 96-552 and 96-553.
 
+### Religious presentation at public school graduations
+
+#### Elmbrook School District v. Doe — the commencement setting
+
+**Docket or dockets:** No. 10-2922 (7th Cir., en banc).
+**Decided:** May 8, 2014.
+
+##### When does a district make a church’s devotional presentation part of its public school commencement?
+
+**Holding:** The First and Fourteenth Amendments forbid a district to incorporate a faith’s devotional presentation into the graduation it conducts. Attribution turns on the district’s arrangements for the ceremony. Religious ownership of the premises, an incidental symbol, secular reasons for renting the hall, and a program without prayer do not by themselves resolve the question.
+
+**Proposition-level authority:** Breyer’s opinion of the Court, joined throughout by Stone-Zsela, Ginsburg, Sotomayor and Kagan.
+
+**Material application:** After objections, the District continued to seat graduates in pews with devotional and outreach materials facing the cross over the diploma stage. The church controlled its property, but the schools controlled how and where students could graduate with their classmates. Taken together, those arrangements made the devotional setting part of the schools’ presentation.
+
+**Treatment of earlier authority:** *Doe v. Porter* distinguishes using privately owned premises from adopting their devotional use. *Lee v. Weisman* recognizes the practical cost to a student of missing graduation. *Santa Fe Independent School District v. Doe*, *Indian River School District v. Doe* and *Town of Greece v. Galloway* direct attention to the public body’s control over the occasion even when someone else supplies the religious message.
+
+See also [municipal liability and relief for the affected plaintiffs](../HOLDINGS.md#who-may-obtain-damages-or-prospective-relief-for-the-districts-staging-of-commencement) in Federal Courts: Immunities and Remedies.
+
 ### Religious freedom and congressional enforcement
 
 #### City of Boerne v. Flores
@@ -3134,6 +3194,27 @@ For this case’s other questions, see Civil Rights (Conduct and hiring labels d
 **Operative remedy or transition:** The Fourth Circuit’s judgment is affirmed. The declaration and prospective injunction against the practice as conducted remain in effect.
 
 **Treatment of earlier authority:** *Marsh v. Chambers* permits legislative prayer within the historical limit against using the occasion to advance or disparage a faith. *Tanford v. Brand* and *Chaudhuri v. Tennessee* explain why independently composed prayer can still be an official exercise. *Bronx Household of Faith v. Board of Education* concerned a private group organizing its own meeting in a forum open to comparable groups.
+
+### Municipal legislative prayer before residents conducting public business
+
+#### Town of Greece v. Galloway, 572 U.S. 565 (2014) — official identification with a faith
+
+**Docket or dockets:** No. 12-696.
+**Decided:** May 5, 2014.
+
+##### When does a town board make devotion identified with one faith its official opening before residents?
+
+**Holding:** A board may open legislative deliberations with prayer. It violates the Establishment Clause when its sustained course of conduct makes devotion identified with one faith the board’s official ceremony before residents appearing on public business. Attribution turns on who arranges and presents the opening, whom it addresses and how it operates over time. Open invitations and guest authorship bear on attribution but do not cure established official identification.
+
+**Proposition-level authority:** Sotomayor’s opinion for the Court, joined by Stone-Zsela, Ginsburg, Breyer and Kagan (five Justices).
+
+**Material application:** The supervisor regularly introduced a town chaplain at the official opening, and speakers invited residents to pray with the board before it heard their business. Against the long pattern of Christian invocations, the Town’s willingness to receive volunteers and four intervening non-Christian invocations did not overcome the evidence of official adoption.
+
+**Limits and questions not reached:** An isolated reference, a numerical tally or an observer’s personal offense cannot decide attribution. Residents need not prove that the board rejected a volunteer, threatened a penalty or decided a petition according to belief.
+
+**Treatment of earlier authority:** *Marsh v. Chambers* permits legislative solemnization subject to the prohibition on advancing or disparaging a faith. *Forsyth County v. Joyner* governs a board’s sustained identification with a faith before residents seeking action. *Santa Fe Independent School District v. Doe* explains why a guest’s authorship alone cannot make an officially presented devotion private, although this case concerns adults before a legislative body.
+
+For the relief in *Town of Greece*, No. 12-696, May 5, 2014, see [the declaration and limits on prospective relief](../HOLDINGS.md#what-relief-may-a-court-order-against-the-towns-unconstitutional-opening-practice) in Federal Courts: Immunities and Remedies.
 
 ### Public-employee petitions for benefits
 
@@ -3672,6 +3753,33 @@ No ultimate liability, damages, reinstatement, restoration of salary, costs, com
 **Operative remedy or transition:** The rejection of the official-duty ground for summary judgment is affirmed. On remand each personal damages claim requires assessment of the official’s conduct and fair warning when the official acted in 2000. County liability requires a causative county policy or custom. Relief must redress the proved employment injury.
 
 **Treatment of earlier authority:** *Mt. Healthy* supplies the two causal burdens. *Hartman* concerns an intervening prosecutor and imposes no probable-cause requirement on retaliation by the supervisors who themselves took the employment action. *Harlow* and *Anderson* require objective, particularized notice at the time of conduct. *Brewster* and *Boring* were then available. *Urofsky*, *Hope* and *Hosty* came later.
+
+### Compelled public-corruption testimony by a public employee and retaliatory discharge
+
+#### Lane v. Franks, 573 U.S. 228 (2014) — protected testimony and retaliatory cause
+
+**Docket or dockets:** No. 13-483.
+**Decided:** June 19, 2014.
+
+##### Does the First Amendment protect a public employee’s truthful, subpoenaed testimony outside his ordinary work duties about government corruption?
+
+**Holding:** An employee who gives truthful testimony under compulsion as an independent witness outside his ordinary duties in a federal public-corruption prosecution speaks as a citizen on a matter of public concern, including when he learned the facts at work. The employer may discipline him for that speech only if legitimate operational interests outweigh the interests of the witness and public. The college showed no actual or reasonably anticipated impairment from Lane’s testimony.
+
+**Proposition-level authority:** Kennedy for all nine Justices.
+
+**Treatment of earlier authority:** *Garcetti v. Ceballos* asks in what capacity and for what purpose the employee spoke. Lane owed the duty of truthfulness to the court and did not testify for the college. *Connick v. Myers* looks to content, form and context to identify public concern. *Pickering v. Board of Education* weighs the speech against supported operational harm, including disruption to working relationships or breach of legitimate confidentiality.
+
+##### How must Lane and the employer establish or defeat retaliatory causation?
+
+**Holding:** Lane must show that protected testimony was a substantial or motivating factor in retaining his discharge. If he does, the employer may defeat liability by proving by a preponderance that it actually would have made the same decision without the testimony. The existence of a possible lawful reason does not carry that burden.
+
+**Proposition-level authority:** Kennedy for all nine Justices.
+
+**Material application:** The grand-jury and first-trial testimony preceded the decision. Testimony at the retrial the next month could not have caused it. The rescission of 27 other terminations supported Lane’s inference, while the budget and probationary-status explanation presented a factual dispute. The Court made no liability finding.
+
+**Treatment of earlier authority:** *Mt. Healthy City School District Board of Education v. Doyle* supplies both the employee’s initial burden and the employer’s actual same-decision defense.
+
+See also [personal immunity and the requirements for effective reinstatement](../HOLDINGS.md#did-alabama-officials-have-fair-warning-in-january-2009-that-the-independent-witnesss-testimony-was-constitutionally-protected) in Federal Courts: Immunities and Remedies.
 
 ### Gubernatorial advisers speaking about workplace discrimination
 
@@ -4215,6 +4323,33 @@ The adjudication concerns protected nonobscene adult programming. Equal protecti
 - Schenck v. Pro-Choice Network retains its invalidation of the particular moving fifteen-foot restraints and its qualified fixed-zone refusal provision. Neither supplies a universal numerical rule, a retreat duty here or a general power to silence an unwilling listener's surroundings.
 - Grayned v. City of Rockford supplies ordinary notice and constrained-enforcement requirements without mathematical certainty. It supports Part IV's facial clarity conclusion while preserving concrete application questions.
 - Broadrick v. Oklahoma supplies the requirement of substantial unconstitutional reach compared with legitimate operation. Part IV applies it without exempting time, place and manner regulations from overbreadth review.
+
+### Fixed exclusions from public sidewalks at reproductive health facilities
+
+#### McCullen v. Coakley, 573 U.S. 464 (2014)
+
+**Docket or dockets:** No. 12-1168.
+**Decided:** June 26, 2014.
+
+##### Is the Massachusetts clinic exclusion neutral on its face?
+
+**Holding:** The statute is content and viewpoint neutral on its face. It prohibits knowing entry or presence in a marked place during business hours, even by a silent person. Its exceptions cover people entering or leaving the facility, employees and agents acting within their duties, public and emergency personnel performing their duties, and people using the adjacent public way solely to reach another destination. Selecting facilities where abortions are performed outside a hospital or its grounds responds to access, traffic and safety concerns at those locations.
+
+**Proposition-level authority:** Breyer’s opinion for Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Stone-Zsela assumes neutrality in joining the tailoring ground.
+
+**Limits and questions not reached:** The employee exception covers assisting patients. Reports of escorts’ remarks and interference did not establish officially authorized advocacy or discriminatory enforcement. The facial judgment did not resolve an as-applied claim about individual escorts.
+
+##### Did the statewide 35-foot exclusion satisfy the tailoring required for a neutral public-forum restriction?
+
+**Holding:** A legislature that substantially displaces peaceful speech on public sidewalks must show why materially less burdensome means would inadequately serve its significant interests and must leave ample usable channels for expression. It need neither exhaust every alternative nor select the least restrictive conceivable means. Massachusetts failed to justify excluding counselors statewide from quiet, consensual conversation and hand-to-hand leafleting.
+
+**Proposition-level authority:** Breyer’s opinion for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Scalia, Kennedy and Thomas concur only in the judgment.
+
+**Material application:** The line reached 35 feet from any part of an entrance, exit or driveway and included the rectangle extending to the street. It applied even where passage was clear. Principally local congestion on Saturday mornings in Boston did not show why obstruction and traffic laws, dispersal of an actual obstruction or an injunction against identified interference would fail. A sign or a call across a driveway could not replace a quiet exchange with a willing patient.
+
+**Operative remedy or transition:** The First Circuit was reversed, 9–0. On remand the lower court must declare the fixed exclusion invalid on public ways and enjoin its enforcement. The separate prohibition of deliberate obstruction remains enforceable.
+
+**Treatment of earlier authority:** *Ward v. Rock Against Racism* governs the fit and available channels of a legislative restriction. *Hill v. Colorado* survives for its eight-foot, nonconsensual approach rule within 100 feet of a medical entrance, which permits stationary speakers and consensual approaches. *Madsen v. Women’s Health Center* and *Schenck v. Pro-Choice Network* permit site-specific injunctions supported by proof of interference. *Schenck* sustained fixed 15-foot protections there and rejected moving zones. *Burson v. Freeman* rested on the history of voter intimidation, difficulty detecting it and limits on policing the polls.
 
 ### Expressive association and adult leadership under an access law
 
@@ -5347,6 +5482,31 @@ The interstate alternatives are compounding in a State that has entered a memora
 - Greater New Orleans Broadcasting Association v. United States: applied for practical examination of the fit between a selective speech restriction and the regulatory objective; no conclusion that all compounded products are safe follows.
 - Lanphere & Urbaniak v. Colorado: its benefit-condition principle remains applicable at its actual scope; selecting speech as the condition does not eliminate ordinary constitutional scrutiny.
 
+### Truthful commercial recommendations and the federal misbranding offense
+
+#### United States v. Caronia — off-label recommendations
+
+**Docket or dockets:** No. 09-5006-cr (2d Cir.).
+**Decided:** May 27, 2014.
+
+##### May the Government punish a truthful, nonmisleading recommendation of a lawful off-label use as misbranding in itself?
+
+**Holding:** Sections 331(a) and 352(f)(1) of the Food, Drug, and Cosmetic Act regulate introduction or delivery for introduction of a misbranded drug into interstate commerce. A representative’s truthful, nonmisleading recommendation of a lawful off-label use of an approved prescription drug does not itself constitute the offense. Words may show objectively intended use, a knowing agreement, or solicitation of independently unlawful distribution. A conspiracy requires a knowing agreement to introduce a product that would be misbranded for the intended use and an overt act in furtherance. It does not require completed shipment.
+
+**Proposition-level authority:** Part I of Scalia’s opinion, joined by Stone-Zsela, Kennedy, Thomas, Ginsburg, Roberts, Sotomayor and Kagan.
+
+**Material application:** Inadequate directions for the intended use may make a drug misbranded. Under 21 C.F.R. §201.100(c), the prescription-drug exemption requires package labeling sufficient for licensed practitioners to use the drug safely for its intended purposes, including uses represented to practitioners. For a drug subject to new-drug approval, the application must authorize that labeling. Section 201.128 permits statements and circumstances of distribution to prove intended use. A physician’s lawful prescribing choice establishes neither compliance with the labeling rule nor its violation.
+
+**Treatment of earlier authority:** *Wisconsin v. Mitchell* permits the evidentiary use of speech to prove an independent offense. *Conant v. Walters* distinguishes protected medical advice from purposeful aid to an unlawful transaction.
+
+**Independent alternative holding:** Punishment of the truthful recommendation itself also fails the First Amendment standard for commercial speech about lawful conduct. Patient safety and the incentive to establish safety and efficacy for new indications are substantial interests. The Government did not show that singling out the seller’s message would materially advance them with a reasonable fit when physicians could prescribe lawfully, others could communicate the same information, and approval, distribution, warnings, labeling and prohibitions on deception could be enforced directly.
+
+**Proposition-level authority for alternative holding:** Part II of Scalia’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Sotomayor.
+
+**Limits, remedy, transition, or precedent treatment:** *Central Hudson* requires direct advancement of a substantial interest and reasonable fit. *Sorrell v. IMS Health* makes the selection of speakers and messages material. *Thompson v. Western States Medical Center* requires attention to alternatives regulating drugs and distribution. Materially misleading omissions remain regulable, and truthful words may prove an independently unlawful agreement. The verdict did not decide whether any particular recommendation was misleading.
+
+See also [the effect of the invalid ground on the verdict and retrial](../HOLDINGS.md#did-the-special-verdict-establish-that-punishing-promotion-alone-played-no-part-in-caronias-conviction) in Criminal Procedure.
+
 ### Adult-business concentration evidence and preserved targeting objections
 
 #### City of Los Angeles v. Alameda Books, Inc., 535 U.S. 425
@@ -5871,6 +6031,36 @@ For territorial reach and Pike review in this decision, March 17, 2003, Second C
 - Ibanez v. Florida Department of Business and Professional Regulation preserves actual justification and burden review; the State's description of a mandate does not settle its character or validity.
 - United States v. United Foods, Inc., 533 U.S. 405, is distinguished as a private promotional-financing case whose express factual-disclosure and health-purpose reservation leaves this issue open.
 
+### Factual health warnings on cigarette packages and advertisements
+
+#### American Snuff Co. v. United States, with Discount Tobacco City & Lottery, Inc. v. United States
+
+**Docket or dockets:** No. 12-521 (American Snuff petition). Sixth Circuit Nos. 10-5234 and 10-5235.
+**Decided:** December 13, 2013.
+**Companion or consolidated matters:** Both matters concern the warning requirement upheld in the same Sixth Circuit judgment, 674 F.3d 509 (2012).
+
+##### Whether Congress may require a color depiction of a smoking hazard alongside a written warning
+
+**Holding:** A truthful, noncontroversial picture of a product’s health consequences qualifies for the same commercial-disclosure rule as a written statement. Congress may require a cigarette seller to carry both when the whole message bears a reasonable relationship to a substantial interest in informing buyers of the hazard, the requirement has a justification, and it imposes no undue burden. An emotional response to an accurate picture does not by itself turn the disclosure into compelled advocacy.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The facial judgment leaves review of each FDA design for a challenge presenting its actual message and burden, including whether it misrepresents the frequency of disease or attributes an antismoking appeal to the seller.
+
+**Treatment of earlier authority:** Zauderer supplies the distinction between disclosing facts and restricting the seller’s speech. National Electrical Manufacturers Association v. Sorrell permits disclosure of a product hazard without proof of past deception and requires scrutiny of the message and its burden. Those principles extend to pictorial disclosures.
+
+##### Whether the space Congress set aside on each package and advertisement survives facial review
+
+**Holding:** Congress may reserve the top half of each of a cigarette package’s two principal panels and require a warning occupying at least 20 percent of an advertisement. Evidence that buyers overlooked the existing package warning and that adolescents missed advertising warnings supported space for legible words and a visible image at each point of exposure, while sellers retained room to communicate their own message.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The judgment upholds the statutory advertising floor. A requirement exceeding that floor remains open to challenge on its actual burden.
+
+**Operative remedy or transition:** The Sixth Circuit’s judgment is affirmed as to both statutory warnings. The manufacturers receive no facial injunction.
+
+**Treatment of earlier authority:** Thompson v. Western States Medical Center requires a justification for restricting truthful promotion. Sorrell v. IMS Health Inc. excludes diminishing the force of truthful persuasion as a sufficient justification. The evidence here supported space for communicating the hazard.
+
 ### Restrictions on bankruptcy advice and disclosures in advertising
 
 #### Milavetz, Gallop & Milavetz, P.A. v. United States, 559 U.S. 229 (2010) — protected advice and advertising
@@ -6239,6 +6429,56 @@ For Congress’s Article IV authority sustaining territorial RFRA in Guerrero, d
 
 **Limits and questions not reached:** The Court left open whether article 22(5) independently allows an exception required by domestic law.
 
+### Federal protection for religious exercise by closely held employers
+
+#### Burwell v. Hobby Lobby Stores, Inc., 573 U.S. 682 (2014) — statutory and constitutional claims
+
+**Docket or dockets:** Nos. 13-354 and 13-356.
+**Decided:** June 30, 2014.
+**Companion or consolidated matters:** No. 13-354 concerns the claims of Hobby Lobby and Mardel. No. 13-356, *Conestoga Wood Specialties Corp. v. Burwell*, also presents claims of the Hahn directors and an independent free-exercise claim. Both dockets concern preliminary injunctions.
+
+##### May these closely held for-profit corporations invoke RFRA against federal regulation of their own plans?
+
+**Holding:** A closely held for-profit corporation may invoke the Religious Freedom Restoration Act when its governing arrangements and conduct show that those directing the business actually exercise religion through the regulated activity. Corporations ordinarily qualify as persons under the Dictionary Act. The practice need not be obligatory or central to a faith.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts. Breyer and Kagan expressly reserved corporate eligibility.
+
+**Limits and questions not reached:** The corporate holding supplies no controlling rationale for an independent RFRA entitlement of the Hahn directors. The grant in No. 13-354 concerns the companies.
+
+##### Did the duty to arrange the disputed coverage likely impose a substantial burden on these employers?
+
+**Holding:** The companies showed a likelihood of substantial burden because they had to arrange coverage to which they sincerely objected or incur substantial penalties for maintaining a noncompliant plan. Discontinuing insurance would sacrifice an established workforce benefit, impair recruitment and potentially trigger an assessment. The employee and clinician decide whether to use the method, but the employer bears a separate legal duty to arrange coverage.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** The Greens’ religious management trust and the businesses’ practices, and Conestoga’s formally adopted commitment under Hahn family direction, linked the companies’ conduct to the objections. Hobby Lobby and Mardel challenged four of twenty approved methods, two emergency contraceptives and two types of intrauterine device. Conestoga’s complaint identified emergency methods including Plan B and ella. The ruling concerns arranging coverage and makes no medical finding about these methods.
+
+**Treatment of earlier authority:** *Thomas v. Review Board* allows a court to determine sincerity and the legal duty imposed while respecting the believer’s judgment of complicity. *Navajo Nation v. United States Forest Service* requires practical impairment, supplied here by a direct duty and the consequences of refusal.
+
+##### Was coverage through these employers’ own plans shown to be the least restrictive means?
+
+**Holding:** Even assuming a compelling interest in cost-free access for these workers and dependents, the Government failed on the preliminary record to show that the employers must furnish coverage through their own plans when separate payment can deliver the same services. Once the applicants establish a substantial burden, the Government bears production and persuasion on application-specific justification and loses that issue if the evidence is evenly balanced. The movants retain their equitable burden.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas and Roberts.
+
+**Material application:** Under the accommodation for eligible religious nonprofits, certification separates an insured plan’s excluded benefits from payments the issuer makes without charging the organization, plan or beneficiary. For eligible self-insured ERISA plans, an administrator receiving certification and agreeing to serve must pay or arrange payment and may recover eligible costs through an exchange issuer’s federal-fee adjustment. The existing design undermined the assertion that employer provision was indispensable.
+
+**Limits and questions not reached:** The companies did not qualify for the existing nonprofit accommodation and reserved their response to its certification procedure. The adjudicated objection concerns furnishing coverage through their own plans. Any objection to a particular notice must be heard on its own terms.
+
+**Treatment of earlier authority:** *Gonzales v. O Centro* places the burden of justifying the particular restriction on the Government at the preliminary stage. Unlike the common collection system in *United States v. Lee*, the Government’s own arrangements here demonstrated a separate way to deliver the benefit.
+
+##### Did the Free Exercise Clause entitle Conestoga or the Hahns to an unconditional exemption?
+
+**Holding:** No. Even recognizing sincere exercise, an employer’s or director’s free-exercise claim cannot withdraw a statutory benefit at the expense of employees or covered dependents by forcing them to pay, seek charity, enroll separately or go without uninterrupted care. Beneficiaries’ independent interests suffice to defeat the unconditional constitutional exemption requested in No. 13-356.
+
+**Proposition-level authority:** Stone-Zsela’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan. Scalia, Kennedy, Thomas and Roberts resolved the case on RFRA and did not reach this constitutional claim.
+
+**Limits and questions not reached:** No majority determined whether grandfathering triggers heightened constitutional scrutiny under *Employment Division v. Smith* and *Church of Lukumi Babalu Aye v. Hialeah*.
+
+**Treatment of earlier authority:** *United States v. Lee* recognizes workers’ interests independent of their employer’s objection. *Cutter v. Wilkinson* requires attention to the effects of accommodation on others.
+
+For the separate employee-protection holding governing both preliminary injunctions and the distinct remands, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#could-interim-relief-for-the-objecting-employers-interrupt-beneficiaries-statutory-coverage).
+
 ### Intentional intimidating cross burning and contextual proof
 
 #### Virginia v. Black, 538 U.S. 343
@@ -6387,6 +6627,35 @@ For the principal’s independent defense to personal damages, see [Federal Cour
 
 **Treatment of earlier authority:** *Tinker* governs private student speech; *Fraser* and *Hazelwood* retain their distinct categories. *Henerey* distinguishes school-sponsored material from private expression. *Boroff* requires a lawful actual ground and *LaVine* permits a supported, tailored protective response. *Vernonia* and *Earls* recognize preventive responsibilities while requiring a justification fitted to the program. Their Fourth Amendment holdings are not replaced by a new First Amendment balancing test.
 
+### Vulgarity and disruption in private student campaign apparel
+
+#### Easton Area School District v. B.H. et al., 725 F.3d 293 (judgment below) — student expression
+
+**Docket or dockets:** Third Circuit No. 11-2067.
+**Decided:** April 25, 2014.
+
+For the showing supporting the preliminary injunction in Easton (April 25, 2014, Third Circuit No. 11-2067), see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#did-the-district-court-act-within-its-discretion-in-enjoining-prohibition-or-discipline-for-the-two-students-display-pending-judgment) — Preliminary relief for students barred from displaying campaign bracelets.
+
+##### Were the students likely to show that the breast-cancer campaign bracelets fell outside the school’s power to regulate vulgar expression?
+
+**Holding:** A public school may regulate a student’s own apparel as lewd or vulgar only when the expression actually conveys that meaning in context, considering the whole message, manner of display and age of the audience. A plausible double meaning does not alone establish vulgarity, and advocacy for a public cause does not excuse an actually lewd display. The students were likely to establish that their privately chosen bracelets conveyed a campaign message about breast cancer outside that authority.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined throughout by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer and Kagan (seven Justices).
+
+**Material application:** The complete slogan identified the campaign, and the students wore the bracelets quietly for weeks, including on the school’s breast-cancer awareness day. The school’s encouragement of awareness did not make the students’ words school-sponsored speech.
+
+**Treatment of earlier authority:** Bethel School District v. Fraser permits regulation of actually lewd student speech in light of its school audience. Boroff v. Van Wert City Board of Education applies that inquiry to the message conveyed by the student’s personal attire.
+
+##### Did the record support a forecast of substantial disruption or invasion of other students’ rights from wearing the bracelets?
+
+**Holding:** Under Tinker, a school may restrict private student expression when facts support a reasonable forecast of substantial interference with school activities or an invasion of other students’ rights. The school may act preventively on reliable evidence. Here the students were likely to establish that the anticipated teasing, unconfirmed reports and another pupil’s later misconduct were insufficient grounds to restrict their quiet display.
+
+**Proposition-level authority:** Sotomayor’s opinion of the Court, joined throughout by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer and Kagan (seven Justices).
+
+**Material application:** The school could discipline the boy who made an inappropriate comment and gesture. His conduct did not establish sufficient grounds to discipline these two students.
+
+**Treatment of earlier authority:** Tinker v. Des Moines Independent Community School District supplies the disruption and rights-of-others grounds. LaVine v. Blaine School District permits preventive intervention supported by reliable evidence of harm at the school.
+
 ### Public speech on a retained municipal pedestrian easement
 
 #### First Unitarian Church of Salt Lake City v. Salt Lake City Corp., 308 F.3d 1114 (judgment below)
@@ -6417,6 +6686,27 @@ For the principal’s independent defense to personal damages, see [Federal Cour
 **Treatment of earlier authority:** Ward permits fitted neutral regulation without demanding the least restrictive means. Jews for Jesus supports rejection of nearly complete expressive suppression; Ladue protects an effective channel without displacing the forum inquiry. Rosenberger and Tenafly preserve viewpoint neutrality and private attribution.
 
 For ripeness and the scope of equitable relief, see this case, decided April 7, 2003, Tenth Circuit No. 01-4111, under Federal Courts: Justiciability and Federal Courts: Immunities and Remedies, respectively.
+
+### Individual exclusion from a military installation’s designated protest area
+
+#### United States v. Apel, 571 U.S. 359 (2014) — review of the individual exclusion
+
+**Docket or dockets:** No. 12-1038.
+**Decided:** February 26, 2014.
+
+##### What must the court of appeals decide before Apel’s exclusion can support the three protest convictions?
+
+**Holding:** Territorial coverage under § 1382 leaves the preserved First Amendment defense to each prosecution for separate adjudication. The court of appeals must identify the forum and assess the individual exclusion as enforced on each date in light of actual public uses, the expression invited, applicable access restrictions, the conduct underlying the bar, and the reasons for enforcing it there.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The Court did not classify the protest site or decide whether the exclusion lawfully applied on any of the three dates.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment was vacated as to the January 31, March 3 and April 7, 2010 convictions, 9–0 on each. The territorial ruling alone reinstates none. The court of appeals must reverse any conviction resting on unconstitutional enforcement and resolve the remaining preserved challenges before entering judgment on each other count.
+
+**Treatment of earlier authority:** *Flower* looks to the actual opening of a military street to general public use. *Greer* recognizes that public access may coexist with continued military control, and *Albertini* concerned an individual bar at a temporary open house. Under *Perry* and *Forbes*, a content-based exclusion from a traditional or generally designated public forum must be narrowly tailored to a compelling interest. A content-neutral restriction on time, place or manner must be narrowly tailored to a significant interest and leave ample alternative channels of expression. A limited forum may have reasonable, viewpoint-neutral limits defining the opening. Restrictions in a nonpublic forum must be reasonable in light of its purpose and viewpoint neutral.
+
+For the command required to establish territorial coverage, see *Apel*, No. 12-1038, February 26, 2014, under [Criminal Procedure](../HOLDINGS.md#does-the-reentry-clause-of--1382-cover-a-designated-protest-area-on-military-land-subject-to-a-public-road-easement).
 
 ### Source-bound financial marketing and commercial speech
 
@@ -7394,3 +7684,34 @@ For Congress’s enforcement power and the permit injunction, see [Constitutiona
 **Proposition-level authority:** Kagan for the unanimous Court.
 
 **Operative remedy or transition:** The Fourth Circuit’s judgment setting aside the damages awards on all three claims was affirmed.
+
+### Peaceful picketing and disruption at a funeral
+
+#### Phelps-Roper v. City of Manchester — funeral speech
+
+**Docket or dockets:** Eighth Circuit No. 10-3197, reviewing the en banc judgment at 697 F.3d 678.
+**Decided:** June 27, 2014.
+
+##### Which conduct could Manchester prohibit at an actual funeral or burial site?
+
+**Holding:** Manchester may forbid activity that disrupts the service or is deliberately undertaken to disrupt or disturb it, including an unsuccessful deliberate attempt. Section 210.264(B) applies within 300 feet of the actual funeral or burial site during the service and for one hour before and after it. It excludes unwitting activity and processions in transit outside the area. Distress at a sign’s message alone establishes neither disruption nor a purpose to cause it.
+
+**Proposition-level authority:** Sotomayor’s opinion for the unanimous Court, sustaining both branches of the disruption prohibition.
+
+**Treatment of earlier authority:** *Snyder v. Phelps* protected peaceful public-issue speech against damages for message-caused distress and reserved prospective funeral restrictions. Manchester may protect access, participation and the service itself against demonstrated or deliberately attempted interference.
+
+##### Was the final Manchester ordinance content and viewpoint neutral on its face?
+
+**Holding:** The October 19, 2009 ordinance is facially content and viewpoint neutral. It identifies a manner of protest directed at an occasion and protects access, the service and mourners’ privacy without requiring an officer to classify the subject or side of a message. The city’s response to these particular protesters did not alter what its enacted words regulate.
+
+**Proposition-level authority:** Sotomayor’s opinion for Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. Scalia, Kennedy and Thomas assumed neutrality.
+
+##### Could Manchester ban knowing picketing independently of disruption throughout the 300-foot zone?
+
+**Holding:** The separate picketing offense is facially invalid even under the test for a neutral restriction. Its ordinary applications include peaceful speech on public ways directed to willing listeners, beyond mourners’ sight or hearing. The city did not justify the substantial additional exclusion beyond its protection against disruption, and moving beyond the boundary could separate the speaker from the very audience she sought to reach.
+
+**Proposition-level authority:** Sotomayor’s opinion for Stone-Zsela, Scalia, Kennedy, Thomas, Roberts, Sotomayor and Kagan. Ginsburg and Breyer would sustain the ban.
+
+**Treatment of earlier authority:** *Ward v. Rock Against Racism* and *McCullen v. Coakley* require attention to materially less burdensome protections and to the channels speakers can actually use. The city need not try every alternative. *Frisby v. Schultz* sustained protection against focused intrusion at a home. It does not establish a fit for every peaceful picket near a temporary ceremony.
+
+For severance, the injunction for the two named plaintiffs and nominal damages, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#which-terms-of-manchesters-ordinance-must-be-severed-and-what-enforcement-must-the-court-enjoin). For standing and mootness under the successive ordinances, see [Federal Courts: Justiciability](../HOLDINGS.md#could-each-phelps-roper-plaintiff-challenge-the-current-funeral-ordinance-before-prosecution).

@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Immigration
 
@@ -1176,6 +1176,27 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 
 **Treatment of earlier authority:** The Court rejects the Ninth Circuit’s compulsory imputation of residence in *Cuevas-Gaspar v. Gonzales* and of permanent resident status in *Mercado-Zazueta v. Holder*. Earlier treatment of a minor’s domicile under former § 212(c) does not control legal status or actual residence after admission.
 
+### Priority dates and automatic conversion for children who age out of family visa preferences
+
+#### Scialabba v. Cuellar de Osorio, 573 U.S. 41 (2014)
+
+**Docket or dockets:** No. 12-930.
+**Decided:** June 9, 2014.
+
+##### May the Board condition retention of a visa priority date on automatic conversion of the original sponsor’s petition?
+
+**Holding:** Under 8 U.S.C. §1153(h)(1)–(2), a qualifying principal or derivative child who seeks permanent residence within one year of visa availability subtracts the time the applicable petition was pending from age at availability. An adjusted age below 21 preserves child treatment. For a beneficiary aged 21 or older after adjustment, Congress did not unambiguously require the original date to carry over to a different sponsor’s petition. Acting within its delegated authority over petition appeals, the Board reasonably read paragraph (3) to preserve priority when the original petition automatically converts under the same sponsor.
+
+**Proposition-level authority:** Ginsburg for the Court, joined by Scalia, Kennedy, Roberts and Kagan. Six voted to reverse.
+
+**Material application:** An unmarried child’s original petition by a permanent-resident parent can convert from F2A to F2B as the child ages. A new petition by a parent who gained residence through the original petition of a grandparent, aunt or uncle depends on a different sponsoring relationship and receives a new date.
+
+**Limits and questions not reached:** Priority does not confer admission or alter numerical limits and other statutory requirements.
+
+**Operative remedy or transition:** Reversed and remanded. Apply Matter of Wang to the named and class claims. Class members whose original petitions qualify for conversion retain their filing dates.
+
+**Treatment of earlier authority:** Mead and City of Arlington require a judicial determination that a binding choice on this question was delegated. Brand X gives effect to the Board’s reasonable choice. Holder v. Martinez Gutierrez applied bounded administrative choice to a different immigration condition.
+
 ### State licensing sanctions and federal verification of employment eligibility
 
 #### Chamber of Commerce of the United States of America v. Whiting, 563 U.S. 582 (2011)
@@ -1202,6 +1223,62 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Material application:** Employers may not screen applicants through E-Verify or take adverse action on a tentative nonconfirmation during a timely contest. Nonuse forfeits the Arizona presumption of compliance. It does not itself authorize revocation.
 
 **Operative remedy or transition:** The Court affirmed the denial of facial injunctive relief against both provisions.
+
+### Federal immigration law and municipal rental and employment licensing
+
+#### City of Hazleton v. Lozano, City of Farmers Branch v. Villas at Parkside Partners, and Keller v. City of Fremont
+
+**Docket or dockets:** No. 07-3531 (3d Cir.), No. 10-10751 (5th Cir.), and Nos. 12-1702, 12-1705 and 12-1708 (8th Cir.).
+**Decided:** May 22, 2014.
+**Companion or consolidated matters:** One opinion resolves three challenges to distinct municipal ordinances. The common rental rule and the city-specific grounds have different coalitions.
+
+##### May a federal immigration-status response alone disqualify a private tenant or subject either party to local penalties?
+
+**Holding:** A city may lawfully inquire about immigration status, and 8 U.S.C. §1373(c) requires federal officials to answer such an inquiry. It may not give an adverse response the automatic consequence of disqualifying an ordinary private tenant or penalizing a landlord who continues the tenancy. Congress entrusted removal proceedings, their timing and their execution to federal authorities under §§1229 and 1229a. Ordinary rental without more does not constitute knowing or reckless concealment, harboring or shielding from detection under §1324(a)(1)(A)(iii).
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Limits and questions not reached:** Ordinary housing regulation consistent with federal law survives, as do housing-benefit conditions imposed by federal law itself. A repeated inquiry and opportunity to correct a mistaken response do not cure a sanction based on an accurate answer. The injunctions protect occupants against penalties imposed on either side of the same lease.
+
+**Treatment of earlier authority:** *Arizona v. United States* distinguishes lawful inquiries from additional local enforcement. *Crosby v. National Foreign Trade Council* protects the discretion Congress gave federal officials. *De Canas v. Bica* preserves consistent local economic regulation.
+
+**Independent alternative holding:** Independently of the common rental rule, Farmers Branch unlawfully empowered local courts to redetermine federal immigration status. A local court may verify identity and whether the city faithfully applied the federal response. Under Texas law, Ordinance 2952’s application, criminal, sanction and review provisions could not function as a licensing scheme the council would have adopted without the unlawful parts. Even with an express severability clause, this defect sustains the injunction against the whole ordinance.
+
+**Proposition-level authority for alternative holding:** Kennedy’s Farmers Branch rulings on redetermination and inseparability, joined by all nine Justices. The Fifth Circuit’s judgment was affirmed unanimously.
+
+**Limits, remedy, transition, or precedent treatment:** *Rose v. Doctors Hospital* requires an independently workable remainder and a legislative intention to enact it.
+
+##### May Hazleton require immigration registration as a condition of renting a home?
+
+**Holding:** Hazleton’s demand for immigration information as the price of occupancy compels a local registration that federal law reserves to the national government. This requirement serves the exclusion apart from the sanctions on landlords.
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Operative remedy or transition:** The Third Circuit’s injunction against the rental provisions stands, 7–2.
+
+**Treatment of earlier authority:** *Hines v. Davidowitz* precludes a local compulsory alien-registration scheme.
+
+##### May Hazleton suspend a business permit on verification duties or defenses different from federal employment law?
+
+**Holding:** Suspending a genuine business permit falls within §1324a(h)(2)’s licensing exception. Even so, the city can enforce the sanction only if it preserves the substantive federal duties and defenses. Federal law covers knowing hiring, recruitment or referral for a fee, and obtaining unauthorized labor by contract, subcontract or exchange with knowledge of the lack of authorization. It does not impose hiring verification on every engagement for services. On a knowing-hire charge, good-faith compliance with subsection (b), including ordinary Form I-9 verification, supplies the subsection (a)(3) defense.
+
+**Proposition-level authority:** Kennedy’s opinion, unanimous on this question.
+
+**Material application:** Hazleton reached independent contractors and casual work beyond the federal duties. It reserved its safe harbor to prior E-Verify users. Nonuse may cost the electronic presumption, but cannot strip the federal defense or itself support revocation. Initial good-faith verification does not excuse knowingly continuing employment after discovery.
+
+**Operative remedy or transition:** Affirm the employment injunction, 9–0. Hazleton waived broader severance except as to the private-action provision, which these plaintiffs lacked standing to challenge.
+
+**Treatment of earlier authority:** *Chamber of Commerce v. Whiting* permits a local finding of employer culpability using a federal determination of worker status without a prior federal judgment of employer liability. Its licensing scheme preserved federal definitions and defenses.
+
+##### Which parts of Fremont’s occupancy ordinance survive the preemption ruling?
+
+**Holding:** Under Nebraska law and the severability direction in Ordinance 5165, §2, issuance of a license upon completed application and payment, before verification, and a lawful federal inquiry can operate independently of the rental prohibition, status-based revocation and related penalty.
+
+**Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Operative remedy or transition:** Reverse the Eighth Circuit on rental preemption, 7–2, and restore the district court’s injunction against §1, parts 2, 3.L and 4.D. The ordinary fee, initial license and lawful federal inquiry survive.
+
+**Limits and questions not reached:** The appeal did not present Fremont’s employment provisions or disturb the distinct Fair Housing Act and state-law rulings.
 
 ### State registration, employment offenses, removal arrests and status inquiries
 
@@ -1247,3 +1324,35 @@ See [Federal Courts: Justiciability](../HOLDINGS.md#may-a-court-review-an-aggrav
 **Operative remedy or transition:** The lower courts must lift the facial preliminary injunction against §2(B).
 
 **Treatment of earlier authority:** Muehler v. Mena and Arizona v. Johnson permit questioning within lawful custody while requiring independent authority to prolong a seizure.
+
+### Federal immigration charging decisions and state felonies for giving or receiving assistance
+
+#### United States v. South Carolina — likely conflict with federal law
+
+**Docket or dockets:** Fourth Circuit Nos. 12-1096, 12-1099, 12-2514 and 12-2533.
+**Decided:** June 10, 2014.
+**Companion or consolidated matters:** The United States’ and the private plaintiffs’ proceedings were considered together. Arizona v. Valle del Sol, Inc. was decided by a separate opinion.
+
+##### Did the United States show likely preemption of the South Carolina felonies for assisting another person?
+
+**Holding:** On the preliminary-injunction record, the United States showed that Act 69 §4(B) and (D) likely conflict with federal charging decisions under 8 U.S.C. §1324. South Carolina can bring an independent prosecution and impose its own penalty even when federal officials decline, and reaches attempts to evade state detection. Compliance with both laws is possible, but shared elements do not preserve federal control over prosecution.
+
+**Proposition-level authority:** Sotomayor for the Court, joined throughout by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** The provisions cover transportation or attempted transportation, concealment, harboring or shelter from detection and related solicitation or conspiracy. They require knowledge or reckless disregard of the other person’s unlawful entry or continued presence and intent to further unlawful entry or evade state or federal apprehension or detection. Each offense permits up to five years’ imprisonment, a fine up to $5,000, or both.
+
+**Limits and questions not reached:** Federal law authorizes qualifying state officers to arrest for federal assistance offenses. States may refer federal cases and prosecute independent wrongs such as assault or fraud on their own elements. Neither §1324(c)’s arrest rule nor §1329’s federal jurisdiction alone displaces ordinary state criminal law.
+
+**Treatment of earlier authority:** Arizona v. United States tests specific state consequences against federal choices. Its occupation of the alien-registration field concerns a different subject. Whiting recognized an express reservation of licensing power. Hazleton compares the actual local consequences with the decisions entrusted to federal authorities.
+
+##### Did the United States show likely preemption of felonies for accepting transport or concealing oneself?
+
+**Holding:** For preliminary relief the United States showed that §4(A) and (C) likely conflict with the federal choice of defendants. Section 1324(a) criminalizes specified assistance to another, while unlawful presence ordinarily has civil consequences. South Carolina adds felony punishment of the person assisted for accepting or arranging transportation or for self-concealment with the required intent.
+
+**Proposition-level authority:** Sotomayor for the Court, joined throughout by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** An unlawfully present person may be prosecuted for permitting another to transport or attempt to transport that person, soliciting or conspiring for transport, concealing, harboring or sheltering oneself, or soliciting or conspiring to do so, with intent to further unlawful entry or evade state or federal apprehension or detection. The same maximum prison term and fine apply. Conduct and intent are required beyond presence itself.
+
+**Limits and questions not reached:** The likely conflict requires neither a federally protected right to concealment nor occupation of the whole field of transportation and shelter.
+
+See also [the scope of interim relief for the United States](../HOLDINGS.md#what-warranted-statewide-preliminary-relief-against-both-pairs-of-south-carolina-offenses) in Federal Courts: Immunities and Remedies.

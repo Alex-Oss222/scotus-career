@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Constitutional Structure
 
@@ -1352,6 +1352,41 @@ For the other questions in Ryder v. United States, decided June 12, 1995, No. 94
 - Morales, 504 U.S. 374: preserves preemption of state-prescribed airline terms while resolving the contract-enforcement question that Morales left open; neither that case's injunction nor its fare-marketing effects holding decides the actual bargain here.
 - Norfolk & Western Railway Co. v. American Train Dispatchers Association, 499 U.S. 117: distinguishes the dependence of a contract on law for enforceability from the source of the substantive obligation under this statute; its construction of the distinct railroad immunity provision is undisturbed.
 
+### Airline preemption and the source of a frequent-flyer program duty
+
+#### Northwest, Inc. v. Ginsberg, 572 U.S. 273 (2014)
+
+**Docket or dockets:** No. 12-462.
+**Decided:** April 2, 2014.
+
+##### Does the preemption of state laws governing airline prices, routes or services reach a common-law duty governing award travel?
+
+**Holding:** Section 41713(b)(1) of Title 49 bars state enforcement of a binding duty, including a common-law obligation, sufficiently connected to an air carrier’s prices, routes or services. A duty governing retention of miles redeemable for tickets and upgrades has that connection because it affects what passengers pay or the service they receive.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion, joined by all nine Justices.
+
+**Treatment of earlier authority:** *Morales* supplies the required connection and gives the specific preemption provision effect despite the general remedies saving clause.
+
+##### Did the surviving good-faith claim enforce an undertaking Northwest made or a duty supplied by state law?
+
+**Holding:** Courts may enforce express or fairly implied promises the airline made, including an obligation to cooperate in performance. The surviving Minnesota covenant claim instead imposed an external standard of fairness on the airline’s decision to terminate travel benefits and was preempted. Under the unappealed construction of the agreement, Northwest had sole judgment over program abuse. A pretext for termination, even if proved, did not identify a contractual limit on that discretion or a promised performance it frustrated.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, joined by all nine Justices.
+
+**Independent alternative holding:** Ginsberg conceded that Minnesota would impose the asserted covenant even if the carrier and passenger agreed to disclaim it. That nonwaivability independently identifies a state-imposed obligation.
+
+**Proposition-level authority for alternative holding:** Part III of Ginsburg’s opinion, joined by all eight Associate Justices. Stone-Zsela joined Parts I and II only.
+
+**Independent alternative holding:** Minnesota exempts employment agreements from this covenant as a matter of public policy. The State’s policy choice about which classes of contracts carry the duty independently shows that enforcing it here would enforce state policy.
+
+**Proposition-level authority for alternative holding:** Part III of Ginsburg’s opinion, joined by the same eight Associate Justices.
+
+**Limits and questions not reached:** Dismissal of an express-contract count does not foreclose every implied promise. The terms of a particular agreement and the source of the asserted duty control.
+
+**Operative remedy or transition:** The Court unanimously reversed and remanded for dismissal of the surviving covenant count. The unappealed dismissal of the express-contract count stood.
+
+**Treatment of earlier authority:** *Wolens* preserves an airline’s voluntary obligations but bars enlargement of the bargain through state policy. *Hennepin County* illustrates a duty to allow performance of the particular bargain, and *White Stone Partners* looks to contractual purpose to identify the limits of agreed discretion.
+
 ### Federal preemption of state-mandated carrier delivery and screening services
 
 #### Rowe v. New Hampshire Motor Transport Association, 552 U.S. 364 (2008)
@@ -2299,6 +2334,35 @@ For the individual-standing and APA presentation questions in Wisconsin, March 2
 
 **Treatment of earlier authority:** *Medtronic v. Lohr* requires comparison of the particular duties and preserves independently actionable parallel claims. Its substantial-equivalence clearance lacked the binding design requirement present here. *Cipollone* identifies the duty enforced by a damages action, and *Bates* distinguishes a different remedy from different required conduct. *Dowhal* directs courts to the actual scope of the agency’s decision.
 
+### Medical-device preemption and adverse-event reports as a means of warning patients
+
+#### Stengel v. Medtronic, Inc.
+
+**Docket or dockets:** Ninth Circuit No. 10-17755, 704 F.3d 1224 (2013) (en banc).
+**Decided:** January 17, 2014.
+
+##### Whether §360k(a) displaces a patient warning duty that a required federal report would discharge
+
+**Holding:** Section 360k(a) preempts a state device-safety or effectiveness requirement that adds to or differs from an applicable federal requirement. State damages may remedy breach of an independent warning duty when making the report already required under federal law would fully satisfy that duty. Courts must compare the report’s trigger, recipient, timing and content. Premarket approval leaves applicable postapproval reporting obligations in force.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Material application:** Federal rules require reporting information reasonably suggesting that a device may have caused or contributed to a death or serious injury, or that it malfunctioned and recurrence in it or a similar marketed device would likely cause or contribute to death or serious injury. Arizona permits warning through an intermediary with reasonable assurance that the information will reach those at risk. The allegations that a timely FDA report about the implanted pump could have warned the treating physician sufficiently pleaded matching conduct. A state duty requiring another communication calls for a fresh comparison.
+
+**Treatment of earlier authority:** Medtronic, Inc. v. Lohr permits damages for an equivalent state duty. Riegel v. Medtronic, Inc. requires comparison with the specific federal obligations applicable to an approved device, here including reporting. PLIVA, Inc. v. Mensing involved a request for agency action that could not itself satisfy the state warning duty.
+
+##### Whether §337(a) bars a patient’s independent state claim and what the patient must prove
+
+**Holding:** A patient may sue for breach of an independently existing state warning duty even when an omitted FDA report was the means of discharge. Section 337(a) reserves enforcement of the federal statute to the government. To recover the patient must prove the state duty, an actual federal report due and omitted, that a timely report would have conveyed a useful warning to the treating physician in time, and that the physician would have changed treatment so as to avoid the injury. Speculation about federal sanctions or withdrawal of approval cannot establish that chain.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The pleading does not establish the content of Arizona’s duty on the facts, a reporting breach, causation or injury attributable to the omission.
+
+**Operative remedy or transition:** The Ninth Circuit’s judgment permitting amendment is affirmed. Dismissal of the original claims as pleaded stands. The district court must determine Arizona law as applied to the alleged means of warning. If a determinative question lacks controlling state precedent, it may certify that question to the Arizona Supreme Court under Ariz. Rev. Stat. §12-1861.
+
+**Treatment of earlier authority:** Buckman Co. v. Plaintiffs’ Legal Committee bars a claim dependent on a privately supplied fraud finding and a hypothetical exercise of agency authority. The Stengels’ proposed claim depends instead on dissemination of a warning and the physician’s response.
+
 ### Military justice and delegated capital-sentencing authority
 
 #### Loving v. United States, 517 U.S. 748
@@ -2695,6 +2759,29 @@ For the domestic-relations limitation in Mussari/Schroeder, June 30, 1997, Ninth
 - **American Life League v. Reno:** distinguished as direct interference with an interstate service market.
 
 **Later-authority backlinks:** National Association of Home Builders v. Babbitt, June 8, 1998, Parts II-III: preserves this fitted anti-evasion rule as an application of Hale to possession and prohibited machinegun stock, defines necessary inclusion as a reasonably adapted, integral means of executing a valid interstate regulation without importing a machinegun premise into conservation law, and adopts a distinct, materially supported substantial-interstate-externality route as an independent alternative.
+
+### Federal licensing of intrastate commercial manufacture of firearms
+
+#### Montana Shooting Sports Association v. Holder — commercial manufacture
+
+**Docket or dockets:** Ninth Circuit No. 10-36094.
+**Decided:** June 5, 2014.
+
+##### May Congress require a firearms manufacturer whose business stays wholly within one State to obtain a license and keep production and disposition records?
+
+**Holding:** The Commerce and Necessary and Proper Clauses authorize Congress to include regular commercial manufacture of firearms for livelihood and profit in the federal licensing and recordkeeping regime, even when all materials, purchasers, sales and intended use remain within a single State. Exempting the maker would omit the initial record needed to trace firearms in the regulated distribution system. A State cannot excuse the regulated business from these federal duties.
+
+**Proposition-level authority:** Kennedy for a unanimous Court.
+
+**Material application:** Sections 921(a)(10), (21)(A), 922(a)(1)(A) and 923(a), (g)(1)(A) attach the license and records to the manufacturer’s role. An in-state sale solely to licensed dealers would still lack the production and first-disposition record. No proof of a particular rifle’s future movement is required. Wholesale or retail dealing is a separately defined business.
+
+**Limits and questions not reached:** The Court leaves private manufacture solely for personal use open. Federal enforcement requires no state administration.
+
+**Operative remedy or transition:** Dismissal affirmed. The proposed business receives neither the declaration nor the injunction exempting it from federal law.
+
+**Treatment of earlier authority:** Gonzales v. Raich requires an independently valid interstate scheme, an enacted class and a genuine functional connection. United States v. Hale recognizes impairment from an exempt local supply. National Association of Home Builders v. Babbitt, Gibbs and Rancho Viejo require examination of the actual regulatory function. Lopez and Morrison reject remote effects of noneconomic conduct. Alderman distinguishes past movement from a current commercial sale. Comstock requires an identified federal end, NFIB v. Sebelius distinguishes regulating from compelling commerce, and Printz bars compulsory state administration.
+
+See also [Marbut’s pre-enforcement standing](../HOLDINGS.md#may-a-manufacturer-with-prospective-customers-contest-the-asserted-federal-license-requirement-before-selling) in Federal Courts: Justiciability.
 
 ### Discriminatory nonresident income taxation
 
@@ -3760,6 +3847,35 @@ For United States v. Hilario, March 19, 2001, judgment below 218 F.3d 19, Consti
 **Treatment of earlier authority:** *Edmond v. United States* and *United States v. Hilario* require examining the powers of direction, review and removal together in the office at issue.
 
 For the firm’s right to bring the structural objection directly in district court, see [Administrative Law, judicial review of a structural challenge to the accounting oversight board](../HOLDINGS.md#judicial-review-of-a-structural-challenge-to-the-accounting-oversight-board).
+
+### Presidential recess appointments and the Senate’s capacity to act
+
+#### National Labor Relations Board v. Noel Canning, 573 U.S. 513 (2014) — recess appointments
+
+**Docket or dockets:** No. 12-1281.
+**Decided:** June 26, 2014.
+
+##### Which Senate breaks and vacancies permit a temporary recess appointment?
+
+**Holding:** Article II permits a temporary appointment when the Senate is unavailable during a sufficiently substantial break, whether within a formal session or between sessions. The office may become vacant during the break or may already be vacant when the break begins. The commission expires at the end of the Senate’s next session.
+
+**Proposition-level authority:** Kagan’s Part I, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+##### When does a pro forma session interrupt the recess, and how long was the January 2012 break?
+
+**Holding:** A Senate meeting interrupts a recess when the Senate declares itself in session and retains the capacity under its rules to transact business. An announced plan to conduct no business does not disable a Senate that can change that plan by unanimous consent.
+
+**Proposition-level authority:** The same six Justices joined Kagan’s Part II.
+
+**Material application:** The Senate used unanimous consent to pass legislation on December 23. It opened its second session on January 3 and met again on January 6. The three appointments made on January 4 fell within a three-day break, which was too short. The President could not aggregate the holiday intervals across those meetings.
+
+##### How long must an actual break last to support a recess appointment?
+
+**Holding:** A break of three days or less cannot support an appointment. A break of four through nine days is presumptively too short. Extraordinary circumstances, such as a catastrophe disabling the Senate when offices urgently need to be filled, can overcome that presumption. Executive convenience and political opposition cannot. Even a ten-day interval gives the President no authority to disregard a functioning session.
+
+**Proposition-level authority:** Kagan’s Part III, joined by Kennedy, Ginsburg, Breyer and Sotomayor. Five adopted the duration rules. Scalia, Thomas and Roberts concurred only in the judgment and joined no part of the opinion.
+
+For *Noel Canning*, No. 12-1281, June 26, 2014, see also [the employer’s quorum objection on direct review](../HOLDINGS.md#may-an-employer-first-contest-the-deciding-boards-quorum-on-direct-review) in Administrative Law and [fresh adjudication by an authorized Board](../HOLDINGS.md#what-relief-does-a-timely-direct-challenger-receive-when-invalid-appointments-deprived-the-board-of-a-quorum) in Federal Courts: Immunities and Remedies.
 
 ### Legislative direction of presidential-elector appointment
 
@@ -5978,6 +6094,44 @@ For [the Oregon statements](../HOLDINGS.md#whether-a-failure-to-give-consular-ad
 **Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Scalia, Kennedy, Ginsburg and Roberts.
 
 For the conditions and proof required for an order of return, see *Abbott v. Abbott*, No. 08-645, May 17, 2010, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-must-the-requested-court-order-return-and-who-must-establish-a-ground-for-refusal).
+
+### Domestic tolling presumptions in interpreting international agreements
+
+#### Lozano v. Montoya Alvarez, 572 U.S. 1 (2014) — the treaty-interpretation ground
+
+**Docket or dockets:** No. 12-820.
+**Decided:** March 5, 2014.
+
+For the treaty’s one-year rule and the power to return a settled child, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#does-concealment-suspend-the-hague-convention-year-and-when-may-a-court-return-a-settled-child).
+
+##### Can a domestic presumption of equitable tolling suspend the Hague Convention’s one-year period?
+
+**Independent alternative holding:** A domestic presumption governing federal statutes of limitations cannot supply a tolling term in an international agreement without a basis for finding that the contracting States shared that understanding. Neither the negotiations, contracting-country practice nor the implementing Act supplied such a basis here. Article 12 also leaves the petition available after one year and changes the showing relevant to the remedy.
+
+**Proposition-level authority for alternative holding:** Part II of Kennedy’s opinion, joined by Scalia, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan. These eight Associates adopted this independent ground for affirmance.
+
+**Treatment of earlier authority:** *Irwin v. Department of Veterans Affairs* retains its domestic statutory application. It supplies no basis by itself to attribute American equitable practice to the treaty parties.
+
+### Federalism in construing the Chemical Weapons Convention Implementation Act
+
+#### Bond v. United States, 572 U.S. 844 (2014)
+
+**Docket or dockets:** No. 12-158.
+**Decided:** June 2, 2014.
+
+##### Does the federal chemical-weapons prohibition reach Bond’s use of toxic substances in a local assault?
+
+**Holding:** Section 229(a)(1), read in the setting of the disarmament convention and against the States’ traditional responsibility for ordinary assaults, gives no sufficiently clear indication that it reaches Bond’s repeated attacks on one woman in a private dispute using toxic substances that caused a minor burn. Neither a private purpose, a single victim, intrastate use nor conduct outside warfare alone takes an act outside §229.
+
+**Proposition-level authority:** Kagan for the Court, joined by Kennedy, Ginsburg, Breyer, Roberts and Sotomayor. Eight voted to reverse.
+
+**Material application:** Section 229F covers chemicals capable, through their action on life processes, of causing death, temporary incapacity or permanent harm to humans or animals. Its definition of chemical weapon excepts a toxic chemical or precursor intended for a permitted purpose and of a type and quantity consistent with that purpose. Permitted purposes include peaceful industrial, agricultural, research, medical, pharmaceutical and other peaceful activities, protection directly related to toxic chemicals or chemical weapons, military uses unconnected with chemical weapons and independent of toxic properties as a method of warfare, and law enforcement including domestic riot control. A chemical’s lawful uses do not make deliberate injury a peaceful purpose.
+
+**Limits and questions not reached:** The Court leaves the reach of the international obligation and the limits of Congress’s treaty-implementation and commerce powers undecided.
+
+**Operative remedy or transition:** The Third Circuit must return the case to the district court to vacate both §229 convictions and dismiss those charges. Both mail-theft convictions stand, with sentencing open to the extent removal of the chemical-weapons counts affects it.
+
+**Treatment of earlier authority:** Bond (2011) recognized the defendant’s right to contest federal authority. Gregory v. Ashcroft requires clarity where an ambiguous statute would substantially displace ordinary state authority. Jones v. United States examined actual local use under the arson statute’s own terms. Missouri v. Holland’s treaty-implementation rule is undisturbed.
 
 ### Presidential implementation of an international judgment
 

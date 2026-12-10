@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Criminal Procedure
 
@@ -3118,6 +3118,43 @@ For the other questions in United States v. Aguilar, decided June 21, 1995, No. 
 
 **Treatment of earlier authority:** Harris's independent-conduct and intentional-assistance rules remain operative during the permitted carrying review; no new carrying or automatic remedy rule is announced.
 
+### Accomplice liability and instructions for an armed drug offense
+
+#### Rosemond v. United States, 572 U.S. 65 (2014)
+
+**Docket or dockets:** No. 12-895.
+**Decided:** March 5, 2014.
+
+##### Must a §924(c) accomplice assist the firearm component separately from the drug offense?
+
+**Holding:** Under 18 U.S.C. §2(a), the defendant must affirmatively further the charged offense and intend to bring about the whole offense. For a charge under §924(c)(1)(A) of using or carrying a firearm during and in relation to a drug-trafficking crime or a crime of violence, deliberate assistance to the predicate crime can supply the act. Here, assistance to the drug transaction sufficed even though a confederate supplied and fired the gun. An instruction allowing firearm knowledge first acquired after all assistance had ceased was defective.
+
+**Proposition-level authority:** Part I of Ginsburg’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Bozza v. United States* allows assistance with one component of a jointly committed offense. *Nye & Nissen v. United States* requires purposeful assistance to the charged venture.
+
+##### When must the accomplice know that a confederate will use or carry a firearm?
+
+**Holding:** The Government must prove beyond a reasonable doubt that the defendant knew of the firearm while a genuine opportunity remained to decide whether to assist the armed venture. The jury may infer informed choice from deliberate continuation or renewal of assistance after discovering the firearm. Presence, hearing a shot or failure to flee alone does not show intentional aid.
+
+**Proposition-level authority:** Part II of Ginsburg’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Breyer, Roberts, Sotomayor and Kagan (eight Justices).
+
+**Limits and questions not reached:** A surprise shot after aid has ended, or when the defendant has no realistic opportunity to cease assisting, does not itself establish the required choice. A threat can explain an intentional act. The defendant retains the burden on a separate duress defense.
+
+**Treatment of earlier authority:** *Pereira v. United States* permits intent to be inferred from informed participation. *Dixon v. United States* preserves the distinction between the Government’s proof of criminal intent and a defendant’s showing of duress.
+
+##### How must the reviewing court assess the faulty accomplice instruction and general verdict on Count II?
+
+**Holding:** The court must determine whether the timing objection was timely and specific under Criminal Rule 30(d), then apply the prejudice rule appropriate to that determination. For preserved error the Government must establish beyond a reasonable doubt that the defective instruction did not contribute to the actual verdict. For forfeited error, Rule 52(b) requires plain error affecting substantial rights, followed by discretionary correction only if the error seriously affects the fairness, integrity or public reputation of judicial proceedings.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion, joined by Scalia, Kennedy, Thomas, Breyer, Roberts, Sotomayor and Kagan (eight Justices).
+
+**Material application:** Requesting a general verdict did not alone forfeit an instruction objection. The lower court must consider the objection made, the charge, arguments, conflicting identifications and what another jury finding necessarily established. Evidence sufficient to convict on the principal theory does not establish its use by this jury.
+
+**Operative remedy or transition:** The Court vacated the Tenth Circuit’s judgment as to Count II and remanded, 8–1. That conviction may stand if the applicable error standard permits. If relief is due, the identification evidence allows retrial and the sentence must reflect the lawful disposition of that count. Counts I, III and IV stand.
+
+**Treatment of earlier authority:** *Chapman*, *California v. Roy* and *Neder* direct harmless-error review to the actual verdict. *Black* and *Skilling* distinguish an invalid legal theory from inadequate evidence on a lawful theory. *Hedgpeth v. Pulido* permits reliable inferences from the trial as a whole, and *Burks* allows retrial after instructional error on sufficient evidence.
+
 ### Pleas, cumulative punishment, identifications and booking evidence
 
 #### United States v. Bishop; United States v. Stokes, judgment below 66 F.3d 569
@@ -4562,6 +4599,33 @@ For constitutional coverage and the justification for this restriction, see *Mas
 
 For Bryan v. United States, decided June 15, 1998, No. 96-8422, on the distinct unpresented instruction issue, see Federal Courts, Presented questions and distinct instruction objections.
 
+### False statements identifying the actual buyer in a licensed firearm sale
+
+#### Abramski v. United States, 573 U.S. 169 (2014)
+
+**Docket or dockets:** No. 12-1493.
+**Decided:** June 16, 2014.
+
+##### Is the identity of an eligible principal material to the dealer’s disposition under §922(a)(6)?
+
+**Holding:** A principal who arranges a handgun purchase in advance through a knowing agent is the actual buyer at the licensed dealer’s sale. The agent violates 18 U.S.C. §922(a)(6) by knowingly claiming to be the buyer when the false answer is intended or likely to deceive the dealer about a fact material to the lawfulness of delivery. The dealer must apply the rules governing residence, identification, recording and background checks to the principal even when both people may own firearms.
+
+**Proposition-level authority:** Sotomayor for Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. The same six affirm both convictions.
+
+**Material application:** The Virginia dealer could not have delivered directly to the Pennsylvania principal. A later lawful transfer through a Pennsylvania dealer did not cure the first disposition. An own-account buyer who buys a genuine gift with personal funds or independently decides on a later resale has made no prior undertaking to buy for the recipient.
+
+**Treatment of earlier authority:** *Huddleston v. United States* identifies the licensed dealer’s obligation to enforce federal restrictions when it makes the sale.
+
+##### What must the prosecution establish for a false actual-buyer answer under §924(a)(1)(A)?
+
+**Holding:** The actual buyer’s identity is information the dealer must record under §§922(b)(5) and 923(g)(1)(A) and the Form 4473 regulations, 27 C.F.R. §§478.124 and 478.129. An agent who knowingly gives a false answer to question 11.a about that identity violates §924(a)(1)(A). The required knowledge concerns the facts making the answer false. This count requires neither proof of materiality nor knowledge of the federal recording duty.
+
+**Proposition-level authority:** Sotomayor for the same six Justices.
+
+**Operative remedy or transition:** The Fourth Circuit’s judgment stands on each count, with the existing sentence.
+
+**Treatment of earlier authority:** *Staples v. United States* distinguishes knowledge of the operative facts from knowledge of their legal significance. *Bryan v. United States* addressed willfulness under a different offense. *United States v. Thompson/Center Arms Co.* reserves lenity for unresolved statutory ambiguity. The governing statutes and recording duties settled both charges here.
+
 ### Double jeopardy and renewed proof of a serious-prior qualification
 
 #### Monge v. California
@@ -4666,6 +4730,23 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 - **Love v. Pepersack:** Its personal-right and incorporation holdings remain governing; the validity of a particular firearms restriction requires its own properly presented constitutional question. Lewis's extant-felony disability remains undisturbed.
 - **Staples v. United States and Bryan v. United States:** Their distinct, offense-specific knowledge rules do not supply an exception to the restoration provision or a newly adjudicated mental-state issue here.
 
+### State misdemeanor punishments and federal firearm disqualification
+
+#### Schrader v. Holder, 704 F.3d 980 (judgment below) — punishment authorized at conviction
+
+**Docket or dockets:** D.C. Circuit No. 11-5352.
+**Decided:** March 28, 2014.
+
+##### Does a fine for Maryland common-law assault and battery bring the conviction within the two-year misdemeanor exception?
+
+**Holding:** Section 922(g)(1) reaches convictions for offenses punishable by more than one year. Under 18 U.S.C. § 921(a)(20)(B), a state-classified misdemeanor is excluded if the maximum legally available at conviction was two years or less. The sentence actually imposed does not determine that maximum. Maryland common-law assault and battery permitted imprisonment exceeding two years in 1968, so Schrader’s conviction qualified despite his fine.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** *Sutton v. Maryland* illustrates that a term exceeding two years could lawfully be imposed for an assault in the category. The absence of a statutory maximum did not make two years the constitutional ceiling.
+
+For the Second Amendment challenge to this class of disqualifications, see *Schrader*, March 28, 2014, D.C. Circuit No. 11-5352, under [Civil Rights](../HOLDINGS.md#does-the-second-amendment-exempt-everyone-convicted-of-a-maryland-common-law-misdemeanor-from--922g1). For preservation of the distinct individual claim, see [Federal Courts](../HOLDINGS.md#did-the-categorical-challenge-and-personal-prayer-for-relief-preserve-an-individual-challenge-based-on-current-risk).
+
 ### Domestic-violence misdemeanors as predicates for firearm possession
 
 #### United States v. Hayes, 555 U.S. 415 (2009)
@@ -4684,6 +4765,35 @@ The applicable six-month and $5,000 Guidelines maxima reflect the particular off
 **Operative remedy or transition:** The Fourth Circuit’s judgment is reversed. On remand it must dispose of Hayes’s conditional plea and the issues preserved by it. The absence of a domestic element in West Virginia’s battery statute supplies no ground for setting the conviction aside.
 
 **Treatment of earlier authority:** *Taylor v. United States* and *Shepard v. United States* govern identification of the offense of conviction. Their limits on that inquiry leave the prosecution free to prove a separate element of the current charge. The contextual approach of *Barnhart v. Thomas* connects the domestic relationship to the person committing the misdemeanor. Under *United States v. Shabani*, the rule of lenity plays no role once the text and structure resolve the issue.
+
+### Physical force as an element of a domestic-violence misdemeanor
+
+#### United States v. Castleman, 572 U.S. 157 (2014)
+
+**Docket or dockets:** No. 12-1371.
+**Decided:** March 26, 2014.
+
+##### Does intentionally or knowingly causing bodily injury entail the use of physical force under the domestic-misdemeanor provision?
+
+**Holding:** An offense requiring intentional or knowing infliction of bodily injury necessarily entails use of physical force under 18 U.S.C. § 921(a)(33)(A). Deliberately using an instrument to cause the injury employs force even if the instrument transmits it indirectly. The charge and plea identified this alternative of the divisible Tennessee statute.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Thomas concurred in the judgment only.
+
+**Limits and questions not reached:** The Court did not decide whether recklessness, an omission alone or conviction under another Tennessee alternative would suffice.
+
+**Treatment of earlier authority:** *Taylor* requires comparison of elements. *Descamps* permits a narrower inquiry only to identify which alternative crime supplied the conviction, using the judicial records allowed by *Shepard*. *Leocal* distinguishes active employment of force from accidental or negligent causation.
+
+##### What degree of force must the misdemeanor have as an element?
+
+**Holding:** The common-law battery threshold, including deliberate offensive touching, satisfies § 921(a)(33)(A). A general state battery offense can qualify although the domestic relationship is not one of its elements.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Sotomayor and Kagan. Scalia joined Part I only. Thomas joined neither part.
+
+**Limits and questions not reached:** Whether any bodily injury necessarily entails violent force under the Armed Career Criminal Act remains open.
+
+**Operative remedy or transition:** All nine voted to reverse and remand for reinstatement of the § 922(g)(9) possession counts. The prosecution must prove the remaining federal elements, including the qualifying domestic relationship when the misdemeanor occurred, beyond a reasonable doubt unless admitted.
+
+**Treatment of earlier authority:** *Johnson* requires force capable of causing pain or injury for an ACCA violent felony and left the misdemeanor provision open. *Hayes* permits a general misdemeanor battery to qualify while retaining the separate federal requirement of a domestic relationship.
 
 ### Current unlawful drug use as an element of a firearm offense
 
@@ -5944,6 +6054,35 @@ Awareness of facts, consent to an instruction, legal sufficiency of the indictme
 
 **Treatment of earlier authority:** McNally governs the statute as a whole, including the acquisition clause. Neder's separate rejection of completed-loss and actual-reliance requirements remains unchanged.
 
+### Obtaining a financial institution’s property through a merchant
+
+#### Loughrin v. United States, 573 U.S. 351 (2014)
+
+**Docket or dockets:** No. 13-316.
+**Decided:** June 23, 2014.
+
+##### Must a defendant charged under §1344(2) intend to defraud a bank or expose it to loss?
+
+**Holding:** The government must prove beyond a reasonable doubt that the defendant knowingly carried out or attempted a scheme intended to obtain property belonging to a financial institution or in its custody or control, using a materially false or fraudulent pretense, representation or promise. The jury must find that the deception was capable of influencing the decision it targeted. Unlike §1344(1), clause (2) requires no intent to victimize the bank. Actual reliance, successful payment and actual or threatened bank loss are unnecessary.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion, unanimous. In Part III, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan also relied on the enactment of a separate bank-fraud statute to address gaps in mail-fraud coverage illustrated by *United States v. Maze*. That history supported reading the two clauses as distinct alternatives. Scalia and Thomas joined only Part I and concurred in part and in the judgment.
+
+**Material application:** The charge required intent to obtain property from the bank or credit union named in each count and a falsehood capable of influencing that institution. The altered checks purported to draw on particular accounts without authority. Only three reached a bank, but the attempt provision covered those intercepted before collection.
+
+**Operative remedy or transition:** The Court unanimously affirmed all six convictions. Loughrin conceded the sufficiency of the evidence under a correct charge.
+
+**Treatment of earlier authority:** *Neder v. United States* requires the jury to decide materiality. *Williams v. United States* concerned an ordinary check’s representation about funds on deposit, distinct from a forged payment authorization. *McNally v. United States* construed a single mail-fraud provision after Congress enacted the two bank-fraud alternatives.
+
+##### When is a falsehood the means of obtaining bank property through an intermediary?
+
+**Holding:** In the scheme’s ordinary course the material falsehood itself must naturally reach and induce a bank or other custodian to release the property. An attempted scheme suffices if the falsehood is designed to work that way. An incidental payment from a bank account does not establish this connection.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts and Kagan.
+
+**Material application:** A forged check presented to a retailer carries the false claim of authority to the collecting bank. A lie about merchandise ordinarily goes no further than the deceived buyer, even if the buyer pays with a genuine check.
+
+**Treatment of earlier authority:** *Cleveland v. United States* preserves the statutory property limit. *Bond v. United States* cautions against extending a federal crime to ordinary local conduct beyond its terms.
+
 ### Habeas limitations and state collateral review
 
 #### Artuz v. Bennett, 531 U.S. 4
@@ -6641,6 +6780,25 @@ The single structuring unit and duplicate-punishment correction are under Crimin
 
 **Treatment of earlier authority:** *Griffin v. United States* distinguishes a failure of proof from the submission of an unlawful theory. *Neder v. United States* and *Hedgpeth v. Pulido* allow review of the instruction’s effect on the actual verdict, under the Government’s direct-review burden here. *United States v. Olano* governs the obstruction claim if forfeited.
 
+### Invalid legal grounds within a jury’s special verdict
+
+#### United States v. Caronia — verdict and retrial
+
+**Docket or dockets:** No. 09-5006-cr (2d Cir.).
+**Decided:** May 27, 2014.
+
+##### Did the special verdict establish that punishing promotion alone played no part in Caronia’s conviction?
+
+**Holding:** When a preserved objection identifies an invalid legal ground submitted to the jury, the Government must show beyond a reasonable doubt that it did not contribute to the conviction. The instructions, arguments, evidence and actual findings matter. Identifying the interstate-introduction object in Count One, question 1(a), did not show whether the jury found an independently unlawful distribution agreement or treated promotion alone as the offense. The prosecution urged the latter theory and the instructions permitted it. Possible proof of a lawful ground did not establish harmlessness.
+
+**Proposition-level authority:** Part III of Scalia’s opinion, joined by every Justice except Breyer, 8–1.
+
+**Operative remedy or transition:** Affirm vacatur of Count One, question 1(a). On remand the lower court must decide any necessary sufficiency challenge. Insufficiency requires acquittal. Otherwise the Government may retry only the surviving object, with proper instructions on the agreement, overt act, intended use and labeling defect. The negative finding on Count One’s after-shipment object, question 1(b), and the substantive Count Two acquittal stand.
+
+**Treatment of earlier authority:** *Skilling v. United States* requires scrutiny of what the jury was actually allowed to decide. *Chapman v. California* assigns the burden of proving harmlessness. *Burks v. United States* distinguishes trial error permitting retrial from insufficient evidence requiring acquittal.
+
+See also [the statutory and constitutional limits on punishing the recommendation](../HOLDINGS.md#may-the-government-punish-a-truthful-nonmisleading-recommendation-of-a-lawful-off-label-use-as-misbranding-in-itself) in First Amendment.
+
 ### Public honest-services fraud and state ethics evidence before trial
 
 #### Weyhrauch v. United States, 561 U.S. 476 (2010)
@@ -7053,6 +7211,31 @@ For Barlow v. United States, decided June 28, 2004, Seventh Circuit No. 01-1273,
 
 **Treatment of earlier authority:** *Martin Linen* and *Smalis* identify an acquittal by the issue the tribunal actually decided. *Fong Foo* and *Sanabria* preserve finality despite legal error, including the erroneous condition of proof illustrated in *Rumsey*. *Scott* permits review of dismissals unrelated to guilt. *Smith v. Massachusetts* protects a completed acquittal, while *Blueford* involved no final decision.
 
+### Jury oath and final directed acquittals
+
+#### Martinez v. Illinois, 572 U.S. 833 (2014)
+
+**Docket or dockets:** No. 13-5967.
+**Decided:** May 27, 2014.
+
+##### Does jeopardy attach when an empowered jury is sworn and the prosecutor declines to present evidence?
+
+**Holding:** In a jury trial, jeopardy attaches when the jury is empaneled and sworn with authority to decide guilt. Illinois could not postpone attachment by announcing, after denial of a continuance, that it would present no evidence.
+
+**Proposition-level authority:** Unsigned per curiam opinion, joined throughout by all nine Justices on both charges. No separate writing.
+
+**Treatment of earlier authority:** *Crist v. Bretz* fixes attachment at the oath. *Serfass v. United States* involved a pretrial ruling before a factfinder had authority to convict.
+
+##### Could Illinois retry the two charges after directed findings of not guilty for want of proof?
+
+**Holding:** The directed findings finally acquitted Martinez of aggravated battery and mob action for failure of proof after jeopardy attached. Neither a later written description as a dismissal nor an asserted error in denying a continuance permits retrial on either charge.
+
+**Proposition-level authority:** The same unanimous per curiam opinion on both charges.
+
+**Operative remedy or transition:** Certiorari granted and the Illinois Supreme Court summarily reversed on the papers, 9–0 on each count. On remand the State must give both acquittals effect.
+
+**Treatment of earlier authority:** *United States v. Martin Linen Supply Co.* looks to the substance of the ruling. *Smith v. Massachusetts* protects a completed insufficiency determination. *Evans v. Michigan*, *Smalis v. Pennsylvania* and *Fong Foo v. United States* foreclose a second opportunity to prove guilt even after an erroneous acquittal. *Blueford v. Arkansas* concerned unfinished deliberations.
+
 ### Domestic wire fraud targeting accrued foreign revenue
 
 #### Pasquantino v. United States — domestic wire fraud against foreign revenue
@@ -7362,3 +7545,22 @@ For restoration of wholly absent first-review assistance in Halbert, No. 03-1019
 - *United States v. Shabani* recognizes that agreement completes the conspiracy offense there without an overt act. Its attention to an offense term's legal meaning supports reading “attempt” to include the conduct that term requires.
 - *Whitfield v. United States* likewise reads a conspiracy statute according to the settled meaning of agreement. Attempt has a different content and requires a substantial step.
 - *United States v. Cotton* distinguishes a charging defect from loss of subject-matter jurisdiction and applies Rule 52(b) to forfeiture. It does not determine the effect of a genuine omission challenged before trial.
+
+### Criminal reentry onto military land subject to a public-road easement
+
+#### United States v. Apel, 571 U.S. 359 (2014) — territorial coverage
+
+**Docket or dockets:** No. 12-1038.
+**Decided:** February 26, 2014.
+
+##### Does the reentry clause of § 1382 cover a designated protest area on military land subject to a public-road easement?
+
+**Holding:** The reentry clause of 18 U.S.C. § 1382 reaches land within an installation’s defined boundaries where the commander retains legal authority to exercise command. Exclusive possession and constant military use are unnecessary. Title alone is insufficient. The government must prove beyond a reasonable doubt the qualifying removal or order against reentry and the prohibited return or presence within the installation.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
+
+**Material application:** At Vandenberg the public had a highway right of passage and a standing invitation to demonstrate in a designated area. The easement reserved command authority, which the commander exercised by administering demonstrations and access, including restrictions for persons under bar orders. Each charged protest occurred within that authority.
+
+**Treatment of earlier authority:** The Court rejected the Ninth Circuit’s exclusive-possession rule in *United States v. Parker*.
+
+For the required review of the defense to all three convictions, see *Apel*, No. 12-1038, February 26, 2014, under [First Amendment](../HOLDINGS.md#what-must-the-court-of-appeals-decide-before-apels-exclusion-can-support-the-three-protest-convictions).

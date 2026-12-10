@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Administrative Law
 
@@ -1426,6 +1426,24 @@ No independently dispositive procedural defect is established; missing documenta
 
 **Operative remedy or transition:** The California judgment is affirmed, 9-0, without agency or evidentiary remand, a special transition rule or newly ordered agency action. The confined section 85 classification and state-law displacement appear under Business and Commercial Law, National-bank interest classification and interstate permission.
 
+### Reasoned explanation for changing the timing of federal air-pollution plans
+
+#### Environmental Protection Agency v. EME Homer City Generation, L.P., 572 U.S. 489 (2014) — change of agency practice
+
+**Docket or dockets:** Nos. 12-1182 and 12-1183.
+**Decided:** April 29, 2014.
+**Companion or consolidated matters:** No. 12-1182, Environmental Protection Agency v. EME Homer City Generation, and No. 12-1183, American Lung Association v. EME Homer City Generation, review one judgment concerning the Cross-State Air Pollution Rule. Each holding here applies to both dockets.
+
+For the other questions in EME Homer City (April 29, 2014, Nos. 12-1182 and 12-1183), see [Environmental Law](../HOLDINGS.md#does-epas-quantification-of-a-transport-budget-entitle-a-state-to-a-new-submission-period-after-a-qualifying-failure-or-disapproval) on the federal statutory deadline, allocation and screening floor, [Federal Courts](../HOLDINGS.md#which-agency-action-started-the-review-period-for-objections-to-the-new-transport-rule-and-how-must-an-objection-be-preserved) on review and preservation, and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-does-excess-control-warrant-relief-against-a-state-budget-or-federal-implementation-plan) on budget-specific relief.
+
+##### Did EPA adequately explain why it issued the new federal plans when it first quantified the state budgets?
+
+**Holding:** EPA reasonably explained its decision to publish federal implementation plans with the Transport Rule after the qualifying state-plan failures and disapprovals, although it had previously allowed States more time after quantification. An additional transition would prolong defects in a predecessor program the D.C. Circuit had kept in force temporarily and ordered EPA to replace promptly. The change was reasonable in light of that directive and the statutory deadlines.
+
+**Proposition-level authority:** Part IV of Ginsburg’s opinion of the Court, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan (six Justices).
+
+**Treatment of earlier authority:** Motor Vehicle Manufacturers Association v. State Farm requires a reasoned explanation for changing agency practice. North Carolina v. EPA supplied the remedial timetable against which the change was assessed.
+
 ### Interpretation of agency regulations
 
 #### Chase Bank USA, N.A. v. McCoy, 562 U.S. 195 (2011) — interpretation of former Regulation Z
@@ -2239,6 +2257,31 @@ See also [direct-review remedy](../HOLDINGS.md#what-relief-follows-a-timely-dire
 **Material application:** The December 2007 delegation to three then-serving Board members was valid, but a member’s appointment expired before the other two decided the company’s two cases. The statutory vacancy protection did not preserve a group of the required size.
 
 **Treatment of earlier authority:** *Nguyen* distinguishes lawful tribunal membership from a quorum of participating members. Assignment of particular cases to an appellate panel does not establish continuing authority for this standing delegation over future cases.
+
+### Direct review of a Board quorum challenge based on invalid appointments
+
+#### National Labor Relations Board v. Noel Canning, 573 U.S. 513 (2014) — preservation and Board quorum
+
+**Docket or dockets:** No. 12-1281.
+**Decided:** June 26, 2014.
+
+##### May an employer first contest the deciding Board’s quorum on direct review?
+
+**Holding:** Section 10(e) of the National Labor Relations Act permits review of an objection omitted before the Board in extraordinary circumstances. A timely direct challenge to the deciding Board’s own quorum, resting on an undisputed public calendar, satisfies that exception.
+
+**Proposition-level authority:** Kagan’s Part IV, joined by Stone-Zsela, Kennedy, Ginsburg, Breyer and Sotomayor.
+
+##### Could the two lawful Board members decide the employer’s case?
+
+**Holding:** Section 3(b) requires three lawful Board members to act. Two may decide a case for a properly constituted delegated group if a third member remains in office but is absent or recused. An invalid appointee cannot supply the missing membership.
+
+**Proposition-level authority:** The same six joined Kagan’s Part IV. All nine agreed that the appointments were invalid and the Board lacked a quorum.
+
+**Material application:** Excluding the three January 4 appointees left the Board with two lawful members when it decided Noel Canning’s case.
+
+**Treatment of earlier authority:** *New Process Steel, L.P. v. NLRB* distinguished a quorum of two in a lawfully constituted group from a Board or delegated group lacking the membership the statute requires.
+
+For *Noel Canning*, No. 12-1281, June 26, 2014, see [the President’s recess-appointment authority](../HOLDINGS.md#which-senate-breaks-and-vacancies-permit-a-temporary-recess-appointment) in Constitutional Structure and [the direct-review remedy](../HOLDINGS.md#what-relief-does-a-timely-direct-challenger-receive-when-invalid-appointments-deprived-the-board-of-a-quorum) in Federal Courts: Immunities and Remedies.
 
 ### Mining-permit control, temporal operation and correction
 

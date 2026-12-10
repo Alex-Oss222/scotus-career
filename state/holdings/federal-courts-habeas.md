@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Federal Courts: Habeas and Collateral Review
 
@@ -835,11 +835,15 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 
 **Proposition-level authority:** O’Connor’s opinion, Part II, unanimous.
 
+**Current-force modification:** In re Hill answers the reserved question for an exceptional transfer. Sections 2244(b)(1)–(2) weigh heavily in deciding whether to transfer a petition filed originally in this Court, but they do not compel refusal of the transfer when Rule 20.4(a)’s conditions are met on Hill’s showing. The receiving court must apply the governing §2254 restrictions. Whether the successive provisions bind this Court in granting final original relief remains open.
+
 **Material application:** For statutory second/successive §2254 applications, (b)(1) dismisses previously presented claims. New claims under (b)(2) require either a previously unavailable new constitutional rule made retroactive by this Court, or both previously undiscoverable facts despite due diligence and facts which, if proved with the whole evidence, clearly and convincingly establish that but for constitutional error no reasonable factfinder would find guilt. A request to announce a new rule is not the first exception. Before district filing, (b)(3) requires circuit permission by a three-judge panel upon prima facie showing within thirty days; the determination permits no appeal, rehearing or certiorari. Under (b)(4), district dismissal is required unless the applicant actually establishes the conditions, despite authorization.
 
 **Limits and questions not reached:** Whether (b)(1)–(2) bind this Court directly remains reserved; they inform the Court’s consideration. Rule 20 separately requires reasons for bypassing district court, exhaustion or satisfaction of §2254(b), exceptional circumstances and unavailability of adequate relief in another form or court. Section 2254(b)(1) permits exhaustion, absence of available state corrective process or circumstances rendering it ineffective; (b)(2) permits, but does not require, denial on merits despite nonexhaustion; counsel’s express waiver is necessary under (b)(3). No exhaustion, process adequacy, waiver or affirmative diligence-failure fact is decided.
 
 **Operative remedy or transition:** Original relief denied, 9–0, on the exceptional-original-showing ground; no return, transfer or hearing is ordered.
+
+**Later-authority backlinks:** [In re Hill — effect of the successive-petition restrictions on exceptional transfer](../HOLDINGS.md#when-may-the-court-transfer-an-independently-filed-petition-challenging-eligibility-for-execution), No. 12-10469, May 29, 2014.
 
 ##### Whether the channel and successive scheme suspend meaningful review or dictate an unlawful outcome here
 
@@ -910,7 +914,11 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 
 **Proposition-level authority:** The per curiam order transfers the petition. The Court disclosed individual positions only through the noted writings. Stone-Zsela concurred separately. Stevens concurred, joined by Ginsburg and Breyer. Roberts supported transfer. Scalia, joined by Thomas, would have denied the petition. Sotomayor took no part.
 
+**Current-force modification:** In re Hill extends exceptional transfer to a previously litigated claim of categorical ineligibility for execution where all three clinicians who supported the State changed their assessments, the earlier determination turned on the disputed disability evidence, and no adequate route remained to test the new showing. The receiving court remains bound by federal habeas limits. Davis’s separate burden for proving innocence of the capital offense does not govern proof of disability.
+
 **Material application:** Recanted identifications and evidence implicating another person could, if credited against the whole record, clearly establish factual innocence of the capital offense. No court had tested the conflicting accounts together. That proffer, the risk of execution and the absence of another adequate forum warrant transfer despite prior consideration of affidavits and clemency proceedings.
+
+**Later-authority backlinks:** [In re Hill — transfer of an original petition asserting ineligibility for execution](../HOLDINGS.md#when-may-the-court-transfer-an-independently-filed-petition-challenging-eligibility-for-execution), No. 12-10469, May 29, 2014.
 
 ##### Whether the Constitution permits execution following an affirmative demonstration of innocence of the capital offense
 
@@ -932,7 +940,96 @@ Pre-AEDPA Rule 9(b) distinguishes repeated grounds after merits determination fr
 
 **Proposition-level authority:** The per curiam order directs conditional protection of the proceeding. Roberts dissented from this direction and would have left a stay to a fresh discretionary ruling. Scalia, joined by Thomas, opposed both transfer and protection.
 
+**Current-force modification:** In re Hill extends the conditional protection of the transferred innocence proceeding to the exceptional transfer of a disability petition. When execution would defeat completion or meaningful consideration of a necessary step and lawful expedition cannot protect it, the receiving judge must stay execution for the time that step requires and reassess the stay if the need changes.
+
 **Limits and questions not reached:** No stay took effect on transfer or automatically runs through judgment. Transfer ends the original proceeding here. Ordinary review of the district court’s decision and any protection needed at that stage follow the applicable review channels.
+
+**Later-authority backlinks:** [In re Hill — conditional stay to protect adjudication of the transferred petition](../HOLDINGS.md#when-is-a-stay-required-to-permit-adjudication-of-hills-transferred-petition), No. 12-10469, May 29, 2014.
+
+### Original habeas after a successive-petition denial and protection of the transferred proceeding
+
+#### In re Hill — original petition and interim protection
+
+**Docket or dockets:** No. 12-10469 (original petition). Eleventh Circuit No. 13-10702 (authorization denial).
+**Decided:** May 29, 2014.
+
+##### Can the Court review the circuit’s denial of successive-petition authorization?
+
+**Holding:** Section 2244(b)(3)(E) removes certiorari jurisdiction over the circuit’s actual denial of leave to file a successive district-court habeas application. A prisoner may still file a distinct original petition in this Court under §2241(a).
+
+**Proposition-level authority:** Part I of Kennedy’s opinion for a unanimous Court in this order on an original petition and a request for interim protection.
+
+**Operative remedy or transition:** Review of the authorization denial dismissed, 9–0. The Eleventh Circuit’s order stands.
+
+**Treatment of earlier authority:** Felker v. Turpin distinguishes review of the authorization order from exercise of original habeas jurisdiction.
+
+##### Do the clinicians’ revised opinions open the ordinary successive-petition route?
+
+**Holding:** Section 2244(b)(1) requires dismissal of a claim previously presented in a federal application. The change in all three clinicians’ assessments supplies new proof for the same claim of ineligibility for execution that Hill litigated in 2004.
+
+**Proposition-level authority:** Kennedy, Part I, for a unanimous Court.
+
+**Independent alternative holding:** Even if the claim were new, §2244(b)(2) requires either a previously unavailable new constitutional rule made retroactive on collateral review by this Court, or a factual predicate previously undiscoverable with due diligence and facts which, if proved and considered with the evidence as a whole, establish clearly and convincingly that without constitutional error no reasonable factfinder would have found the prisoner guilty of the underlying offense. Circuit authorization requires a prima facie showing. Hill invokes no qualifying new rule, and his evidence bears only on punishment.
+
+**Proposition-level authority for alternative holding:** Kennedy, Part I, for a unanimous Court.
+
+**Treatment of earlier authority:** Gonzalez v. Crosby treats further merits evidence as supporting the same claim. Panetti v. Quarterman concerned a first ripe competency claim. Sawyer v. Whitley’s earlier judicial gateway for innocence of death eligibility does not satisfy Congress’s offense-innocence condition.
+
+##### When may the Court transfer an independently filed petition challenging eligibility for execution?
+
+**Holding:** Under §§2241(a), (b) and (d) and Rule 20.4(a), exceptional circumstances and the absence of adequate relief elsewhere can warrant transfer of the original petition to the district of judgment. Sections 2244(b)(1)–(2) weigh heavily but do not foreclose this transfer. The district judge adjudicates the pending petition under §2254 without requiring a new filing.
+
+**Proposition-level authority:** Kennedy, joined in Parts II–IV by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Every clinician whose opinion supported Georgia now accepts the disability diagnosis. The state judge had found significant intellectual impairment and would have found disability under a preponderance standard, but adaptive impairment remained disputed under Georgia’s beyond-reasonable-doubt standard. The State treated the new affidavits as a successive claim. Those circumstances, the categorical execution bar and closure of the ordinary routes support transfer. Ordinary differences among experts alone would be insufficient.
+
+**Operative remedy or transition:** Original petition transferred, 7–2 (Scalia and Thomas would deny), to the Middle District of Georgia for expedited adjudication. The transfer ends the original proceeding in this Court and leaves the murder judgment and state custody in place.
+
+**Treatment of earlier authority:** Felker preserves the original power. In re Davis’s exceptional transfer procedure extends to this challenge to death eligibility. Its clear-and-convincing standard for factual innocence of the offense does not establish the burden for intellectual disability. Atkins v. Virginia supplies the substantive exemption.
+
+##### Which state determinations and records govern review of the transferred petition?
+
+**Holding:** The district judge must determine exhaustion under §2254(b) and distinguish each state merits adjudication from the later decision enforcing Georgia’s repeat-claim rule. Section 2254(d)(1) requires a decision contrary to or unreasonably applying Supreme Court law clearly established at the time. Section 2254(d)(2) requires an unreasonable factual determination. Each inquiry uses the record before the relevant state merits court. Actual state factual findings carry §2254(e)(1)’s presumption, rebuttable by clear and convincing evidence.
+
+**Proposition-level authority:** Kennedy, joined in Parts II–IV by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Georgia vacated the later jury and preponderance order and restored the determination on the earlier hearing record. Its 2013 rejection of the new-law and miscarriage-of-justice exceptions to its repeat-claim bar made no fresh finding on disability. The district court must decide whether the state ground is independent and adequate and whether a legally sufficient excuse exists. Excusing a default would not itself overcome the original merits ruling.
+
+**Limits and questions not reached:** The 2013 affidavits and Hall v. Florida do not establish unreasonableness of the earlier merits adjudication on its own record and law. Georgia accepted impaired intellectual functioning. The general relationship between §2254(e)(1) and a record-only (d)(2) challenge remains open.
+
+**Treatment of earlier authority:** Cullen v. Pinholster confines the (d)(1) inquiry to the state merits record. Burt v. Titlow applies that record limit to (d)(2). Hall bars a conclusive IQ cutoff that forecloses consideration of other evidence.
+
+##### When may the district court receive the revised affidavits or take testimony?
+
+**Holding:** If a lack of diligence or greater fault by Hill or his counsel caused the failure to develop the facts in state court, §2254(e)(2) bars new written proof as well as testimony unless Hill meets two conditions. He must identify either a previously unavailable new constitutional rule made retroactive on collateral review by this Court or a factual predicate previously undiscoverable with due diligence. He must also show clearly and convincingly that absent constitutional error no reasonable factfinder would have found him guilty of the underlying offense. Sentence-only evidence cannot meet the second condition.
+
+**Proposition-level authority:** Kennedy, joined in Parts II–IV by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** The judge must find what state process was available, when counsel sought factual development or a hearing, what counsel did and why development failed. Time elapsed or work on a separate execution-method case does not decide diligence. If state action frustrated diligent efforts, (e)(2)’s bar does not apply. Each applicable (d) restriction must still be overcome. A hearing follows only if evidence may lawfully be received and a material factual dispute remains.
+
+**Treatment of earlier authority:** Pinholster requires the separate inquiry into fault and lawful development of the federal record.
+
+##### What determination and conditional relief does the transfer require?
+
+**Holding:** The receiving court must give reasons for a dispositive threshold ruling or make reviewable findings on material issues it can lawfully reach. Where the revised assessments may be considered and material facts remain disputed, both parties must have access to their bases and an opportunity to examine and cross-examine the clinicians. If Hill establishes entitlement to federal relief and proves the exemption, the writ must bar execution and allow Georgia to correct the death sentence.
+
+**Proposition-level authority:** Kennedy, joined in Parts II–IV by Stone-Zsela, Ginsburg, Breyer, Roberts, Sotomayor and Kagan.
+
+**Material application:** Weigh the reassessments against the tests, developmental history, self-care, work and Navy evidence. Address adaptive functioning and developmental onset if reached. A challenge to Georgia’s beyond-reasonable-doubt burden requires decision only if properly presented and material. A preserved as-applied Suspension Clause objection must be decided before denying an otherwise sufficient claim solely because a statutory restriction leaves no meaningful lawful way to determine it. An independent lawful basis of denial obviates that question.
+
+**Limits and questions not reached:** The Court decides neither Hill’s disability, the validity of Georgia’s burden, nor the constitutional objection. It orders neither an evidentiary hearing unconditionally nor relief on the claim.
+
+**Treatment of earlier authority:** Atkins supplies the intellectual, adaptive and developmental elements. Bobby v. Bies requires a reliable adversarial determination and findings on material disputes.
+
+##### When is a stay required to permit adjudication of Hill’s transferred petition?
+
+**Holding:** Under §2251 the district court must stay execution if it would prevent completion or meaningful consideration of an identified step necessary to decide this petition and lawful expedition cannot protect that step. Limit the stay to the time the step requires and reassess its duration if the need changes.
+
+**Proposition-level authority:** Kennedy, Part V, joined by Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Operative remedy or transition:** An immediate stay was denied, 8–1, Stone-Zsela dissenting. No operative date or threat of execution before the district court could act was shown. The transfer itself confers no stay. Review of the district judgment and protection pending such review follow ordinary channels.
+
+**Treatment of earlier authority:** In re Davis supplies protection for the judicial work made necessary by the transfer.
 
 ### Habeas discovery and judicial bias
 
@@ -2413,6 +2510,37 @@ For the substantive due-process rule concerning a completed adjudication awaitin
 **Operative remedy or transition:** The Court reversed the Sixth Circuit’s conditional writ on the *Beck* ground. Ohio need not resentence Mitts on that ground, and his convictions stand.
 
 **Treatment of earlier authority:** *Williams v. Taylor* supplies the objective-unreasonableness standard. *Smith v. Spisak* confirms the distinction between individual mitigation and the sequence of a final penalty recommendation on materially similar instructions. It postdated Ohio’s ruling and supplied no part of the law binding Ohio in 1998.
+
+### Federal habeas review of a capital penalty jury’s instruction on silence
+
+#### White v. Woodall, 572 U.S. 415 (2014)
+
+**Docket or dockets:** No. 12-794.
+**Decided:** April 23, 2014.
+
+##### Could Kentucky reasonably refuse an instruction prohibiting every adverse use of silence after admissions of guilt and death eligibility?
+
+**Holding:** Under 28 U.S.C. § 2254(d)(1), the refusal cannot support federal habeas relief when the proposed capital penalty instruction would forbid every adverse use of silence and Supreme Court holdings at the time of the state adjudication left one such use reasonably open. Woodall admitted the offenses and the facts establishing death eligibility. His request reached the jury’s assessment of remorse, an issue those holdings left unresolved.
+
+**Proposition-level authority:** Roberts’s opinion of the Court, joined throughout by Stone-Zsela, Scalia, Kennedy, Thomas and Kagan (six Justices).
+
+**Material application:** The prosecution’s failure to object to the proposed charge did not establish a constitutional duty. The state decision was reasonable independently of the trial judge’s mistaken suggestion that the guilty pleas exhausted the privilege.
+
+**Treatment of earlier authority:** Griffin v. California bars adverse comment at the guilt trial, and Carter v. Kentucky requires a requested instruction against inferring guilt there. Mitchell v. United States preserves the privilege as to disputed crime facts after a guilty plea, including facts relevant to punishment, while reserving the bearing of silence on remorse or acceptance of responsibility. Greene v. Fisher fixes the benchmark at Kentucky’s August 2001 adjudication as amended in January 2002. Cullen v. Pinholster confines this inquiry to the state-court record.
+
+##### Could Kentucky reasonably decline a narrower instruction against using silence to decide disputed crime facts at penalty selection?
+
+**Independent alternative holding:** Even treating the broad request as including a narrower instruction confined to disputed offense facts, § 2254(d)(1) permits Kentucky to distinguish using silence as evidence of such facts from a constitutional obligation to caution a penalty jury against that use. The guilty pleas and admission of death eligibility did not extinguish the privilege as to disputed facts bearing on penalty selection. On the evidence and argument presented, the state court could reasonably conclude that federal holdings had not required the additional preventive instruction.
+
+**Proposition-level authority for alternative holding:** Roberts’s opinion of the Court, joined throughout by Stone-Zsela, Scalia, Kennedy, Thomas and Kagan (six Justices).
+
+**Material application:** The struggle, attempted escape and course of the victim’s suffering remained contested. The State offered evidence and argument to establish its account. Neither the judge nor counsel invited the jury to infer those facts from Woodall’s failure to testify.
+
+**Limits and questions not reached:** No majority decides whether the Constitution required the narrower instruction on direct review, whether Kentucky’s independent prejudice ruling survives review, or whether the State proved noncontribution to the punishment. The governing harmless-error rules remain intact.
+
+**Operative remedy or transition:** The Court reversed the instruction-based direction for a conditional writ, 6–3. The pleas stand. The Sixth Circuit must address the remaining appeal and cross-appeal as necessary, including the separate Batson ruling, the mitigation instructions and verdict forms, and the request for expert funding. The judgment does not finally reinstate the sentences.
+
+**Treatment of earlier authority:** Mitchell forbids resolving a disputed offense fact from silence. Estelle v. Smith concerned affirmative use of compelled statements at sentencing. Neither compelled the Court to extend Carter’s instructional rule on habeas here. Williams v. Taylor permits a governing rule to compel a new application without an identical earlier case. Carey v. Musladin distinguishes established protection from an unsettled procedure, and Harrington v. Richter preserves room for fairminded disagreement on the latter.
 
 ### Federal prisoners’ statutory-innocence claims after an earlier sentencing-court motion
 
@@ -4781,6 +4909,43 @@ For Rasul v. Bush; Al Odah v. United States, 542 U.S. 466, June 28, 2004, Nos. 0
 
 **Treatment of earlier authority:** *Boumediene* requires power to end unlawful detention. *Kiyemba v. Obama* leaves compulsory domestic admission open.
 
+### Habeas relief after the Government has presented its evidence for prolonged military detention
+
+#### Hussain v. Obama
+
+**Docket or dockets:** Petition No. 13-638, reviewing D.C. Circuit No. 11-5344, 718 F.3d 964.
+**Decided:** June 25, 2014.
+
+##### What must the Government establish, and how is its proof tested, to hold a prisoner at Guantánamo as part of an enemy force?
+
+**Holding:** The Government must identify the category it invokes under the 2001 Authorization for Use of Military Force. The habeas judge independently determines whether the statute authorizes that category. For prolonged detention the Government bears the ultimate burden of proving, by clear and convincing evidence, both the prisoner’s membership in the category and a continuing combat-related purpose for holding him tied to the relevant hostilities. The prisoner is entitled to counsel, notice of the material case, a meaningful opportunity to answer it and reasoned findings. The judge may allow protected disclosure, usable summaries or reliable hearsay upon demonstrated security need or impracticability if the prisoner can effectively contest the substance. The Government must establish reliability. Appellate courts review historical and credibility findings for clear error and independently decide whether those findings together satisfy the legal standard.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Uthman v. Obama* supplies both predicates and the heightened burden. *Boumediene v. Bush* requires an effective judicial opportunity to contest prolonged detention at Guantánamo.
+
+##### Did the credited evidence establish Hussain’s actual service or a continuing combat purpose for holding him?
+
+**Holding:** Taken together, Hussain’s residence and rifle training with Taliban guards near the front, his later travels and the weaknesses in his explanations did not clearly and convincingly show that he served as part of Taliban or al-Qaeda forces. The association and training supported an inference of trust and preparation to fight. No evidence established a role, undertaking or act of service for the force. Credible circumstantial or battlefield evidence can establish actual integration without formal enlistment, a documented order or personal combat.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan (six). Scalia, Thomas and Roberts reserved the membership question.
+
+**Independent alternative holding:** Even assuming membership, the Government did not establish a continuing combat-related justification for holding Hussain. His residence, training, departure and capture, together with continuing hostilities in general, did not connect his continued detention to preventing a return to those hostilities. The Government need not establish individual future dangerousness, but Hussain need not prove that he withdrew. Interrogation alone cannot sustain military custody. Eleven years of confinement neither establishes that hostilities have ended nor fixes a release date.
+
+**Proposition-level authority for alternative holding:** Part III of Stone-Zsela’s opinion, unanimous. Failure on either predicate independently requires relief.
+
+**Treatment of earlier authority:** *Almerfedi v. Obama* permits an adverse credibility finding but requires affirmative evidence of service. *Hamdi v. Rumsfeld* limits military custody to its authorized combat purpose.
+
+##### What relief follows when the Government has presented its detention case and no material evidence remains to be tested?
+
+**Holding:** When the Government’s fully presented evidence fails on either predicate and no identified material evidence calls for further findings, the district court must issue an enforceable conditional writ. It must set a reasonable, definite deadline for ending custody under the asserted military authority, allow only the time needed for lawful release or transfer, and retain jurisdiction to supervise and enforce compliance.
+
+**Proposition-level authority:** Part IV of Stone-Zsela’s opinion, unanimous.
+
+**Operative remedy or transition:** The Court reversed the denial of habeas relief and remanded for the conditional writ, 9–0. Diplomatic obstacles may affect implementation but supply no authority for continued detention. The writ specifies no destination and does not order admission to the United States. Any distinct restraint requires an independently lawful basis subject to judicial review.
+
+**Treatment of earlier authority:** *Uthman*, *Latif v. Obama* and *Almerfedi* permitted further findings on identified, unresolved evidence of service, a disputed report or alleged admissions. Hussain’s case presented no comparable evidentiary issue. *Kiyemba v. Obama* required reassessment when concrete resettlement offers changed the premise of a placement dispute.
+
 ### Constitutional habeas for prolonged military detention at Guantánamo
 
 #### Boumediene v. Bush and Al Odah v. United States, 553 U.S. 723 (2008)
@@ -6122,6 +6287,39 @@ For the application of the preserved-error standard to Smith’s death sentence 
 
 **Treatment of earlier authority:** *Cullen v. Pinholster* supplies the state-record limit. *Wetzel v. Lambert* requires attention to each independent and sufficient ground of the state adjudication.
 
+### Scope of the prior mandate in the federal juror-removal proceeding
+
+#### Williams v. Johnson, 573 U.S. 773 (2014)
+
+**Docket or dockets:** No. 13-9085, reviewing the judgment on return in Ninth Circuit No. 07-56127.
+**Decided:** July 1, 2014.
+
+##### Which questions did the prior mandate settle about California’s adjudication and the finding of juror bias?
+
+**Holding:** A mandate binds the parties and the court of appeals on questions decided expressly or by necessary implication. *Johnson v. Williams* settled that California adjudicated the federal jury claim on the merits and could reasonably credit the trial judge’s finding that Juror No. 6 was biased. That determination forecloses the factual challenge under 28 U.S.C. §2254(d)(2). The possibility that the juror doubted the prosecution’s proof was already considered and cannot reopen the factual issue under another statutory label.
+
+**Proposition-level authority:** Part I of the per curiam summary opinion, unanimous.
+
+##### Did the mandate foreclose an independent legal objection under §2254(d)(1)?
+
+**Holding:** The mandate expressly left the Ninth Circuit free to consider a properly remaining §2254(d)(1) contention on the state record that accepts the factual determination. The constitutionality of the discharge itself lay outside the earlier grant. Denial of rehearing did not require denial of the habeas petition, and the circuit erred in treating the case as concluded on that ground.
+
+**Proposition-level authority:** Part II of the per curiam opinion, joined by all eight Associate Justices. Stone-Zsela did not join this part.
+
+**Treatment of earlier authority:** *United States v. Navajo Nation* confines the binding effect of a prior judgment to the issues resolved. *Johnson v. Williams* set aside the direction to grant the writ while preserving independent legal review within the mandate.
+
+##### What inquiry did the summary disposition require on remand?
+
+**Holding:** The Ninth Circuit must identify and address any preserved, independent Sixth Amendment contention that the questioning and replacement of Juror No. 6 conveyed to the remaining jurors that maintaining a reasonable doubt could lead to removal. Accepting the finding of bias does not answer that question. Review is confined to the state record. Williams must overcome each genuinely independent ground supporting the state result and show that California’s decision on reconsideration was contrary to, or an objectively unreasonable application of, a then-governing holding of the Supreme Court. A circuit rule cannot supply that holding. Later decisions governing federal habeas review may guide the inquiry but cannot supply new constitutional law against which to judge California’s decision.
+
+**Proposition-level authority:** Part III of the per curiam opinion, joined by Kennedy, Ginsburg, Breyer, Roberts, Sotomayor and Kagan (six).
+
+**Limits and questions not reached:** The Court left the application of §2254(d)(1) to any such objection for the Ninth Circuit in the first instance. The Court did not decide whether Williams is entitled to the writ.
+
+**Operative remedy or transition:** On the petition and response, the Court granted leave to proceed without prepayment of fees, granted certiorari, vacated the Ninth Circuit’s July 3, 2013 judgment and remanded, 6–3. Stone-Zsela, Scalia and Thomas dissented from the judgment. The earlier appellate direction to issue the writ remains set aside. The state conviction and sentence remain in force.
+
+**Treatment of earlier authority:** *Smith v. Phillips* permits investigation of juror bias, and *Lowenfield v. Phelps* requires evaluation of possible coercion in context. *Cullen v. Pinholster* supplies the state-record limit, *Greene v. Fisher* fixes the benchmark at the state merits adjudication, and *Williams v. Taylor* distinguishes a contrary rule from an objectively unreasonable application. *Harrington v. Richter* permits relief only beyond fairminded disagreement. *Burt v. Titlow* preserves a reasonable state factual finding despite another plausible account. *White v. Woodall* distinguishes applying established law from requiring a further step open to reasonable disagreement.
+
 ### Review and relief for deficient advice to reject a plea
 
 #### Lafler v. Cooper, 566 U.S. 156 (2012) — federal habeas review and the conditional writ
@@ -6154,6 +6352,33 @@ For the application of the preserved-error standard to Smith’s death sentence 
 **Treatment of earlier authority:** *United States v. Morrison* requires relief fitted to the violation. Another trial would repeat an adjudication whose reliability was undisputed, and imposing the prosecutor’s recommendation would confer more than the lost bargain promised.
 
 For the underlying Sixth Amendment prejudice holding in *Lafler v. Cooper*, No. 10-209, March 21, 2012, see Criminal Procedure, [deficient advice to reject a plea followed by a fair trial](../HOLDINGS.md#deficient-advice-to-reject-a-plea-followed-by-a-fair-trial).
+
+### State findings and proof of deficient advice before plea withdrawal
+
+#### Burt v. Titlow, 571 U.S. 12 (2013)
+
+**Docket or dockets:** No. 12-414.
+**Decided:** November 5, 2013.
+
+##### When may a federal habeas court displace the State’s finding about why a defendant withdrew an accepted plea?
+
+**Holding:** Under 28 U.S.C. §2254(d)(2), a federal court may set aside a state merits determination on this ground only if the factual finding was unreasonable on the evidence the state court had. A competing plausible inference does not suffice. Titlow professed innocence before retaining Toca as replacement counsel. Toca’s attempt to obtain a lower sentence was consistent with Michigan’s finding that she was unwilling to incriminate herself by giving the promised testimony on the agreed terms.
+
+**Proposition-level authority:** Kennedy’s opinion of the Court, joined by Scalia, Thomas, Breyer, Roberts, Sotomayor and Kagan. The same seven adopted both holdings. Ginsburg and Stone-Zsela concurred only in the judgment.
+
+**Limits and questions not reached:** Section 2254(e)(1) separately presumes a state finding correct unless rebutted by clear and convincing evidence. The finding here survives §2254(d)(2) review on its own. The Court leaves the relationship between the two provisions open.
+
+##### Did the evidence of counsel’s advice establish deficient performance on federal habeas review?
+
+**Holding:** The defendant decides whether to retain the plea, and counsel must investigate and give informed professional advice even if the defendant professes innocence. The habeas applicant must establish both deficient performance and an objectively unreasonable state application of the governing Supreme Court law. The speed of the withdrawal, counsel’s request for better terms and Titlow’s account of his encouragement to stand trial did not establish what he told her about the evidence and risks. Michigan could reasonably find she had failed to prove a breach.
+
+**Proposition-level authority:** Kennedy for the same seven Justices.
+
+**Limits and questions not reached:** The Court did not decide when the defendant’s own testimony establishes prejudice, whether a lost plea must be reoffered or what sentence must follow.
+
+**Operative remedy or transition:** Reversal of the Sixth Circuit, 9–0, sets aside the conditional writ and the direction to reoffer the plea. The denial of habeas relief on this claim and the Michigan murder conviction and sentence stand.
+
+**Treatment of earlier authority:** *Strickland v. Washington* supplies the presumption of professional competence and the defendant’s burden. *Hill v. Lockhart* applies that standard to plea advice. *Harrington v. Richter* and *Premo v. Moore* require the federal court to allow room for both reasonable professional judgment and reasonable state adjudication. Under *Greene v. Fisher*, the December 2003 state merits decision fixes the governing law. *Lafler v. Cooper* and *Missouri v. Frye*, decided later, supply no independent standard for that adjudication.
 
 ### Plea advice and an unfiled suppression motion
 

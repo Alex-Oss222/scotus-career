@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Election Law
 
@@ -692,6 +692,57 @@ See also [pleading and amending the voting claim](../HOLDINGS.md#what-allegation
 **Proposition-level authority:** Kagan’s opinion for eight Justices, including Kennedy. Thomas dissented.
 
 **Limits and questions not reached:** The Court decides no future request for changed instructions or challenge to the Commission’s decision.
+
+### Volunteer registration drives and Texas deputy qualifications and custody rules
+
+#### Voting for America, Inc. v. Steen, reviewing 732 F.3d 382 — deputy qualifications and custody duties
+
+**Docket or dockets:** Fifth Circuit No. 12-40914.
+**Decided:** June 18, 2014.
+
+##### May Texas exclude the plaintiff registration drives’ otherwise qualified nonresident organizers from deputy appointments pending judgment?
+
+**Holding:** The residence exclusion likely violates the First Amendment as applied to the two plaintiff drives. It prevents their chosen organizers from teaching and supervising the whole registration encounter, including acceptance of the completed application. This substantial burden requires a demonstrated substantial relationship to an important state objective. Credentials, receipts, investigation and discipline already permit identification of deputies and tracing of applications. On this showing, a Texas address added no demonstrated material protection.
+
+**Proposition-level authority:** Breyer, Kennedy, Ginsburg, Sotomayor and Kagan join this reasoning. Stone-Zsela joins the judgment and its plaintiff-specific preliminary remedy, which carries 6–3.
+
+**Treatment of earlier authority:** *Purcell v. Gonzalez* and *Cartwright v. Barnes* distinguish severe burdens, requiring narrow tailoring to a compelling interest, substantial burdens, requiring a demonstrated substantial relation to an important interest, and reasonable nondiscriminatory burdens, ordinarily justified by important regulatory interests. *Meyer v. Grant* and *Buckley v. American Constitutional Law Foundation* protect the choice of personal solicitors. *Lerman v. Board of Elections* and *Krislov v. Rednour* show why residence can exclude effective organizers without establishing reliability.
+
+##### Must the plaintiffs’ deputies obtain an appointment in each voter’s county pending judgment?
+
+**Holding:** The plaintiffs did not establish entitlement to preliminary relief against county-specific appointment. A qualified applicant was entitled to additional commissions by mail without a trip, change of residence or repeated training. The risks of mistaken acceptance and cumulative burdens in a five-county drive did not show that advance appointment was impracticable. The issuing county uses credentials and receipts to trace custody before an application goes missing.
+
+**Proposition-level authority:** Breyer, Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Kagan, 7–2.
+
+**Limits and questions not reached:** The county rule remains enforceable. Its actual effects, including issuance delays or interruptions of service, remain for the merits.
+
+##### Which registration-based pay or employment conditions may Texas prohibit on the present record?
+
+**Holding:** Texas may enforce §13.008(a)(2) against a registration quota made a condition of pay or employment and (a)(3) against other practices making pay or employment contingent on the number registered, including use of the number as the sole criterion without an announced quota. On the Secretary’s construction, wages, genuine multifactor productivity review and discipline for deficient work remain available. Evidence of fabricated applications to meet targets supported the antifraud measure.
+
+**Proposition-level authority:** Breyer for a unanimous Court, affirming dissolution of preliminary relief on this component.
+
+**Limits and questions not reached:** Subsection (a)(1), the distinct piece-rate ban, was outside the challenge.
+
+##### Does the NVRA or the First Amendment entitle a deputy to copy a redacted completed application before delivering it?
+
+**Holding:** Section 8(i) of the National Voter Registration Act requires at least two years’ retention of records of programs and activities to ensure accurate, current voter lists, public inspection and, where available, photocopying at reasonable cost. Its exceptions protect information about a declination to register and the identity of the agency through which a particular voter registered. Even assuming that a deputy’s possession begins state custody of a covered record, access on request gives the deputy no privilege to make an immediate copy for a private drive. Under the First Amendment, official oversight of custody, receipts, voluntary follow-up contacts and access to covered public records leave effective means of verifying delivery. On this record the redacted-copy restriction caused no substantial burden on advocacy or association.
+
+**Proposition-level authority:** All nine join Breyer on §8(i). The eight Associate Justices join the First Amendment ground. Dissolution of preliminary relief stands unanimously on both challenges.
+
+**Limits and questions not reached:** The proposed copy omitted confidential information under Texas §13.004. No registrar had denied a request for inspection or copying.
+
+##### May Texas require deputies to deliver entrusted applications in person, including a Federal Form a voter consents to mail through a deputy?
+
+**Holding:** On the First Amendment claim, requiring the receiving deputy or another designated deputy to deliver an entrusted form in person imposes a limited incidental burden justified by tracing official custody. Voters can keep and mail their forms and organizers may still assist them. NVRA §6 permits enforcement against a deputy, including one who mails with the voter’s consent, provided Texas accepts and uses every qualifying timely mailed Federal Form, including one mailed in breach of that duty.
+
+**Proposition-level authority:** The eight Associate Justices join Breyer’s constitutional ground, and all nine agree in the judgment on that claim. Breyer, Stone-Zsela, Scalia, Kennedy, Thomas, Roberts and Kagan join on §6, 7–2.
+
+**Operative remedy or transition:** The delivery requirement remains enforceable pending final judgment on both grounds.
+
+**Treatment of earlier authority:** *Arizona v. Inter Tribal Council of Arizona* requires acceptance of a sufficient federal form without added state conditions. *Voting Rights Coalition v. Wilson* protects the voter’s mail route. The deputy’s own custody obligation did not affect the validity or processing of a mailed form.
+
+See also [the scope of relief for the two plaintiff organizations](../HOLDINGS.md#who-receives-preliminary-protection-against-the-texas-residence-qualification-and-which-safeguards-continue) in Federal Courts: Immunities and Remedies.
 
 ### Private enforcement of federal voter-registration matching
 
@@ -2575,6 +2626,27 @@ For section 437h eligibility, substantiality, and the review route, see this cas
 
 **Treatment of earlier authority:** Buckley supports contribution information and enforcement interests without approving every restriction. McIntyre v. Ohio Elections Commission, April 19, 1995, protects truthful anonymous advocacy while preserving distinct candidate-finance attribution and tailored impersonation controls; supported nondisclosure protection does not authorize a false name.
 
+### Corporate transfers financing independent electoral advocacy
+
+#### Texans for Free Enterprise v. Texas Ethics Commission, 732 F.3d 535 (judgment below) — commercial treasury transfers
+
+**Docket or dockets:** Fifth Circuit No. 13-50014.
+**Decided:** April 7, 2014.
+
+##### When may Texas require a corporate donor to fund a transfer to an independent electoral speaker through a voluntary political fund?
+
+**Holding:** Texas may impose that requirement if it establishes both that ordinary commercial treasury resources would materially finance definite advocacy for or against a candidate and that the donor has a lawful, practically usable voluntary political fund. A transfer through another independent speaker retains the character of the money that finances it. Voluntary political gifts from individuals retain protection when an incorporated association pools them and issues the check in its own name.
+
+**Proposition-level authority:** Kagan’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan (5–4).
+
+**Material application:** Texans’ independent expenditures did not supply candidate resources. For each transfer the pertinent evidence includes solicitation, contributors’ purposes, segregation or reimbursement, control and intended use. Incidental commercial receipts do not establish material commercial financing, and a theoretical ability to form a fund does not establish a usable alternative.
+
+**Limits and questions not reached:** The financing justification extends only to material financing from ordinary commercial resources. Payment from a political corporation’s general account does not itself establish that condition.
+
+For the preliminary injunction and remand see *Texans*, April 7, 2014, Fifth Circuit No. 13-50014, under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-interim-protection-may-an-independent-committee-obtain-for-corporate-transfers-it-proposes-to-solicit-and-accept).
+
+**Treatment of earlier authority:** *Citizens United* supplies the conditions of material commercial financing and a usable voluntary channel. *American Tradition Partnership* applies them to States and distinguishes voluntary dues, actual business financing and unresolved mixed receipts. Those distinctions follow the funds through an independent recipient. *Barland* protects voluntary personal contributions to segregated independent spending. *McCutcheon* requires an actual basis for treating personal gifts as a route to candidate resources.
+
 ### Official congressional ballot policy penalties
 
 #### Cook v. Gralike, 531 U.S. 510
@@ -4399,6 +4471,41 @@ See also [recurrence of the restriction for this speaker](../HOLDINGS.md#whether
 
 **Treatment of earlier authority:** *Buckley v. Valeo* and *Day v. Holahan* require a closely fitted justification for limiting contributions for collective advocacy. *Colorado Republican* distinguishes independent expression from candidate-directed activity. *Citizens United* and *American Tradition Partnership* preserve justified separation of commercial funds when voluntary political channels remain available. *Preston v. Leake* concerns direct candidate contributions. For the plaintiff-specific permanent injunction, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whom-must-the-injunction-protect-when-wisconsins-aggregate-contribution-ceiling-injures-the-recipient-pac).
 
+### Aggregate federal contribution limits for candidates and committees
+
+#### McCutcheon v. Federal Election Commission, 572 U.S. 185 (2014) — aggregate contribution limits
+
+**Docket or dockets:** No. 12-536.
+**Decided:** April 2, 2014.
+
+##### What justification must support an aggregate contribution ceiling in addition to each recipient’s base limit?
+
+**Holding:** An aggregate must itself be closely drawn to a sufficiently important interest in preventing corruption, its appearance or evasion of a valid contribution limit, and must leave a meaningful opportunity to associate through the donor’s chosen recipient. The Government may address an objectively supported risk before an exchange occurs and need not select the least restrictive conceivable measure. Access, agreement with a candidate, or equality of political influence alone does not suffice.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by all nine Justices.
+
+**Treatment of earlier authority:** *Buckley v. Valeo* retains its contribution standard and anti-evasion rationale. Its approval of a single annual $25,000 aggregate protecting a $1,000 base limit is confined to the earlier scheme and does not decide the fit of separate modern ceilings. *Day*, *Russell* and *Randall* require examination of the financing channel, the donor’s choice of recipients and the practical burden. *Citizens United* and *Beaumont* concern institutional sources and do not settle this question of individual contributions.
+
+##### May § 441a(a)(3)(A) cut off McCutcheon’s separate personal gifts to additional candidates for their own campaigns?
+
+**Holding:** The candidate aggregate may not bar a donor’s otherwise lawful gifts from his own funds, within each base limit, to additional independently chosen candidates for their own campaigns solely because he has reached the aggregate through gifts to others. The protection applies in the absence of an earmark, reimbursement or arrangement to concentrate the proceeds for another beneficiary. A recipient’s independent later support for another candidate does not alone attribute the initial gift to that candidate.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Scalia, Kennedy, Thomas and Roberts (5–4).
+
+**Operative remedy or transition:** The three-judge court must enter declaratory relief and enjoin application of the candidate ceiling to McCutcheon’s specified gifts. Per-recipient, true-source, coordination, disclosure, affiliation and earmarking rules remain enforceable.
+
+The scope of broader relief is treated under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-authority-supports-the-denial-of-a-broader-facial-injunction-against-the-candidate-aggregate) in *McCutcheon*, April 2, 2014, No. 12-536.
+
+##### What showing must the FEC make to justify the overall committee ceiling, its national-party application and the non-national sublimit?
+
+**Holding:** The FEC must establish a close fit between each restriction and an objectively supported risk of concentrating money for a common beneficiary, taking account of recipients’ functions, the cumulative burden of the amounts on meaningful association and the safeguards already in force. A completed exchange or an express earmark for each contribution is unnecessary. Actual solicitations, allocation, transfers, control of spending, coordination, informal arrangements and enforcement difficulties matter. Transfers among affiliates do not by themselves justify restricting unaffiliated committees. Genuinely segregated independent-only receipts require a demonstrated route to candidate resources.
+
+**Proposition-level authority:** Part III of Stone-Zsela’s opinion, joined by all nine Justices.
+
+**Treatment of earlier authority:** *Kentucky Right to Life v. Stengel* requires separate examination of recipient functions and cumulative burdens. *Colorado Republican* recognizes coordinated party support as a financing route. *Missouri Republican Party v. Lamb* permits attention to tacit routing. *McConnell* permits regulation of evidenced fundraising and transfer channels. *Barland* protects segregated independent funds absent a demonstrated route to candidates.
+
+**Limits and questions not reached:** McCutcheon’s proposed national gifts did not identify an independent-only account. A new restriction on transfers of jointly raised money would require legislation. The Court returned the committee claims for adjudication.
+
 ### Treasury financing of legislative appeals during an election
 
 #### Federal Election Commission v. Wisconsin Right to Life, Inc., and McCain v. Wisconsin Right to Life, Inc., 551 U.S. 449 (2007) — financing of legislative broadcasts
@@ -4687,6 +4794,35 @@ See also [interim election relief, administrative disruption and enforceable cor
 **Limits and questions not reached:** Subject to statutory three-judge requirements, an enforcement court may determine coverage, the reach of a submission and prospective nonuse. It cannot itself grant substantive clearance or review the merits of the Attorney General’s nonobjection. Under 28 C.F.R. §51.18(a)–(c), emergency permission reaches only the particular interim use expressly authorized by a court that independently has power to act. It does not extend to later elections. Delay alone cannot authorize an uncleared state choice. For each proposed safeguard, identify its legal source, whether clearance can be obtained in time and what lawful protection can operate meanwhile.
 
 **Treatment of earlier authority:** *Branch v. Smith* governs completeness and renewed response periods. *Morse v. Republican Party of Virginia* preserves reexamination and later enforcement challenges. *Shaw v. Reno*, *Lopez* and *Duckworth* delimit the enforcement court’s powers and tribunal requirements. *Clark v. Roemer* requires prospective nonuse and reserves extreme circumstances. *Georgia v. Ashcroft* supplies the standard of proof.
+
+### Preclearance of identification requirements for casting a counted ballot
+
+#### Texas v. Holder — preclearance of Senate Bill 14
+
+**Docket or dockets:** D.D.C. No. 1:12-cv-00128, 888 F. Supp. 2d 113 (2012). Direct appeal No. 12-1028.
+**Decided:** December 19, 2013.
+
+##### What a covered State must prove before changing voter identification requirements
+
+**Holding:** Under §5 of the Voting Rights Act a covered State must prove by a preponderance both the absence of a prohibited discriminatory purpose and preservation, against the last lawful practice, of protected voters’ practical ability to elect their preferred candidates. The protections cover race, color and the language minorities protected by §4(f)(2). Section 5(c) includes a purpose to perpetuate dilution even without an intent to worsen conditions. A reviewing court independently determines the governing legal standard and reviews historical findings for clear error.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Treatment of earlier authority:** Shelby County v. Holder sustained the renewed formula under which Texas remains covered. Beer v. United States supplies the lawful-practice benchmark. Purcell v. Gonzalez and Texas v. United States apply the amended statute to actual electoral ability and require the State to satisfy the separate effect and purpose conditions.
+
+##### Whether Texas showed that Black and Hispanic voters would retain practical access under Senate Bill 14
+
+**Holding:** A covered State must show that protected voters can in practice obtain and use the identification required to cast a counted ballot, with access sufficient to preserve their electoral ability. An income or possession disparity standing alone is insufficient, but opponents need not enumerate every affected voter or demonstrate that an election would change hands. Neither legitimate identification objectives nor a voter’s opportunity to bring an individual constitutional claim satisfies the State’s burden.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Material application:** The benchmark allowed a voter registration certificate and other identification. Senate Bill 14 narrowed those options. The trial findings linked disproportionate lack of qualifying identification among Black and Hispanic voters to documentation costs, substantial travel to an issuing office and voters’ resources. The free election certificate and other available routes did not establish equivalent access.
+
+**Limits and questions not reached:** Lack of proof on effect sufficed. The Court did not determine the purpose of this enactment, decide an individual constitutional claim, or reconsider the constitutional validity of coverage or preclearance.
+
+**Operative remedy or transition:** The denial of preclearance is affirmed. The lawful benchmark remains in effect statewide until Texas obtains lawful clearance for a change or lawfully ceases to be covered.
+
+**Treatment of earlier authority:** Crawford v. Marion County Election Board recognizes ordinary usable identification rules and preserves individual relief for functional denial of a ballot. Its constitutional judgment does not answer the statutory comparison required for preclearance.
 
 ### Ordinary burdens of photo identification for in-person voting
 

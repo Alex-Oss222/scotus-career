@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Labor and Employment
 
@@ -788,6 +788,43 @@ For the other questions in Livadas v. Bradshaw, 1994-06-13, No. 92-1920, see Civ
 **Material application:** The Barber employees established neither required early reporting nor a compensating contract or practice. The jury found only the time spent putting on and removing gear negligible. Its finding did not measure the intervening walks or the queue before removal.
 
 **Operative remedy or transition:** In Tum, the First Circuit is affirmed on the initial queue and reversed on the final queue and intervening walks. The lower court must measure those intervals and the complete compensable period for the rotating, setup, meatroom, and shipping and receiving employees, resolve preserved negligible-time objections and determine compensation. The maintenance and sanitation workers withdrew their separate claims from the appeal.
+
+### Bargained exclusion of time spent changing protective clothes
+
+#### Sandifer v. United States Steel Corp., 571 U.S. 220 (2014)
+
+**Docket or dockets:** No. 12-417.
+**Decided:** January 27, 2014.
+
+##### When a collective bargain excludes changing time and which items qualify as clothes
+
+**Holding:** Under 29 U.S.C. §203(o), the employer must establish that express terms of a bona fide collective bargaining agreement, or a custom or practice under it, exclude time spent changing clothes or washing at the beginning or end of the workday from measured working time. Clothes are articles designed and used as body coverings and ordinarily understood as dress. Protective design does not disqualify a garment, and adding or removing a layer changes clothes even when the worker keeps street clothes on.
+
+**Proposition-level authority:** Kagan’s opinion for all nine Justices on the bargain, definition, classifications and layering.
+
+**Material application:** The Gary Works practice covered changing time. The flame-retardant jacket, pants and hood, hard hat, snood, wristlets, gloves, leggings and protective boots qualified as clothes. The glasses, earplugs and respirator were equipment.
+
+##### How to classify one period that includes changing clothes and handling equipment
+
+**Holding:** With a valid §203(o) exclusion, a single period spent overwhelmingly on clothes-changing may be excluded in full without deducting the seconds spent on equipment. If equipment takes the vast majority of the period, incidental clothes-changing cannot bring the whole period within the exclusion. A separate equipment operation must first be distinguished from the changing period itself.
+
+**Proposition-level authority:** Kagan’s opinion for eight Justices, all except Stone-Zsela, on both the rule and its application. The judgment was unanimous.
+
+**Material application:** Putting on the hard hat, glasses and earplugs took only seconds in all. Workers put on respirators at their workstations during paid time. Clothes-changing occupied the vast majority of the locker-room interval.
+
+**Limits and questions not reached:** The Court did not resolve a closer allocation where neither activity clearly occupied the vast majority. The grant excluded whether an excluded activity or a separately trivial principal activity starts the continuous workday.
+
+**Operative remedy or transition:** The Seventh Circuit’s direction to dismiss stands. The workers recover no additional wages on these claims.
+
+**Treatment of earlier authority:** *Anderson v. Mt. Clemens Pottery Co.* addresses proof and negligible intervals in measuring compensable time. The whole-period decision instead identifies the activity covered by the bargain. *Steiner v. Mitchell* and *IBP, Inc. v. Alvarez* continue to govern principal activities integral to the job and the continuous workday, subject to an applicable statutory exclusion.
+
+##### Whether the narrow construction of employee exemptions governs §203(o)
+
+**Holding:** Section 203(o) defines hours that a collective bargain can exclude from working time. The narrow-construction principle governing employee exemptions does not govern that definition.
+
+**Proposition-level authority:** Kagan’s opinion for seven Justices, joined on this point by Scalia, Kennedy, Thomas, Ginsburg, Breyer and Roberts.
+
+**Treatment of earlier authority:** *Arnold v. Ben Kanowsky, Inc.* concerns exemptions of employee classes of the kind found in §213. Its construction rule does not narrow the words describing bargained hours in §203(o).
 
 ### Railroad emotional-injury liability
 
@@ -1577,6 +1614,51 @@ See [Federal Courts: Immunities and Remedies](../HOLDINGS.md#who-can-recover-a-l
 **Operative remedy or transition:** Dismissal of the independent disclosure claim was affirmed. The prudence of paying the disclosed charges remained open on remand.
 
 **Treatment of earlier authority:** *Varity Corp. v. Howe* governs material deception by a fiduciary communicating as a plan administrator.
+
+### Prudence in the selection and retention of employer stock for retirement plans
+
+#### Fifth Third Bancorp v. Dudenhoeffer, 573 U.S. 409 (2014)
+
+**Docket or dockets:** No. 12-751.
+**Decided:** June 25, 2014.
+
+##### Does ERISA presume that an employee stock ownership plan’s investment in employer stock is prudent?
+
+**Holding:** ERISA §404(a)(1)(B) requires the fiduciary selecting or retaining employer stock to use the care, skill, prudence and diligence of a person familiar with such investments under the circumstances then prevailing. For qualifying employer securities in an eligible individual account plan, §404(a)(2) excuses diversification and excuses prudence only insofar as prudence would require diversification. No presumption favors employer stock at pleading or proof, and participants need not show impending collapse. The fiduciary must serve participants’ financial retirement interests and reasonable plan expenses. Plan directions cannot excuse a breach.
+
+**Proposition-level authority:** Part I of Breyer’s opinion, unanimous.
+
+**Treatment of earlier authority:** *Lockheed Corp. v. Spink* distinguishes a sponsor’s choice of plan design from fiduciary management of investments. Under *Hecker v. Deere & Co.*, a participant’s option to move money elsewhere does not excuse imprudent selection or retention of an investment option. The Court rejects the court of appeals’ presumption in *Moench v. Robertson*.
+
+##### When do public facts support a claim that the fiduciary should have valued publicly traded stock differently?
+
+**Holding:** A prudent fiduciary generally may use market price as the best available estimate of value on public information. A complaint that the fiduciary should have detected overvaluation or undervaluation from that information is generally implausible absent special circumstances giving a prudent investor reason to depart from the price.
+
+**Proposition-level authority:** Part II of Breyer’s opinion, joined by all except Stone-Zsela, who concurred in the judgment on this question.
+
+**Material application:** Public accounts of subprime risk supplied no circumstance impairing the price as an estimate of value at the time. A later 74 percent decline could not supply that reason by hindsight.
+
+**Treatment of earlier authority:** *Bell Atlantic v. Twombly* and *Ashcroft v. Iqbal* require allegations that, considered together, plausibly support breach by the particular defendant. *Halliburton Co. v. Erica P. John Fund* concerns the economic significance of market price in proving purchasers’ reliance. This inquiry addresses the fiduciary’s prudence.
+
+##### What lawful action must an inside-information claim identify?
+
+**Holding:** The complaint must identify action the defendant could lawfully have taken in the relevant fiduciary capacity. Section 514(d) preserves federal securities law, so even serious corporate financial distress cannot require an unlawful insider sale. In evaluating a proposed suspension of purchases or public disclosure, the court must examine the defendant’s actual plan authority and the applicable trading and disclosure rules and their purposes. An officer’s authority to speak for the issuer does not itself establish authority for the plan.
+
+**Proposition-level authority:** Part III-A of Breyer’s opinion, unanimous.
+
+**Limits and questions not reached:** The grant did not include the separate question whether SEC filings incorporated into plan materials were fiduciary communications.
+
+**Treatment of earlier authority:** *Varity Corp. v. Howe* and *Pegram v. Herdrich* identify fiduciary responsibility by the particular function the defendant exercised.
+
+##### What competing effects must the complaint address when it proposes an alternative based on inside information?
+
+**Holding:** Taking well-pleaded facts as true, the complaint must plausibly identify an available, lawful alternative that a prudent fiduciary in the defendant’s position could not have concluded would do more harm than good to the fund. The inquiry uses information then available and accounts for harm to existing holdings as well as possible savings on future purchases. It does not require proof of certain success at pleading.
+
+**Proposition-level authority:** Part III-B of Breyer’s opinion, joined by all except Stone-Zsela, who concurred in the judgment on this question.
+
+**Material application:** Suspending purchases, removing the stock option or disclosing adverse news could prevent overpayment but also signal trouble and depress shares the fund already holds. The advantage to new buyers alone does not establish a plausible breach.
+
+**Operative remedy or transition:** The Court unanimously vacated the Sixth Circuit’s judgment on the prudence claim. On remand the court must assess the public information and the proposed alternatives on inside information under their respective standards, with ordinary rules for amendment. Under *LaRue v. DeWolff, Boberg & Associates*, §§409 and 502(a)(2) permit recovery for the plan of losses a proven breach caused to assets held in individual accounts.
 
 ### Age discrimination
 
@@ -2559,6 +2641,27 @@ The operative succession claim arose with Dorothy's 1979 death and the 1980 orde
 
 **Treatment of earlier authority:** Milwaukee is applied for the distinction between computational assumptions and actual payment, default and acceleration; its installment-calculation rule remains unchanged. Concrete Pipe's neutral adjudication and lawful factual and actuarial rebuttal burdens remain intact; the assessment is not conclusively validated here. North Star's borrowing rule is distinguished because Congress enacted the relevant limitation. Inter-Modal's distinction between substantive plan rights and enforcement predicates is consistent with this decision but supplies no preexisting withdrawal-accrual rule. No Supreme Court precedent is overruled.
 
+### Time to sue for benefits during mandatory ERISA plan review
+
+#### Heimeshoff v. Hartford Life & Accident Insurance Co., 571 U.S. 99 (2013)
+
+**Docket or dockets:** No. 12-729.
+**Decided:** December 16, 2013.
+
+##### Whether a plan can measure a benefits suit’s deadline from the date proof of loss was due
+
+**Holding:** An ERISA plan may expressly start its limitations period before the participant completes mandatory review and can sue for benefits under §502(a)(1)(B). A court enforces the agreed period unless controlling law precludes it or the time left for suit after review is unreasonably short. Section 503 requires full and fair review but does not itself suspend the contractual clock.
+
+**Proposition-level authority:** Thomas wrote for the eight Associate Justices. Stone-Zsela dissented.
+
+**Material application:** The plan measured three years from the proof-of-loss due date. Hartford’s calculation left 378 days to file after final denial. Under the district court’s later possible proof date, the action still came 49 days late. On either calculation the plan afforded a reasonable opportunity to sue. An extension to take the required appeal and supplementation of an initial claim did not establish an additional voluntary appeal.
+
+**Limits and questions not reached:** Failure to establish or follow required claims procedures can permit immediate suit through deemed exhaustion. A plan offering a qualifying additional voluntary appeal must agree to suspend its limitations defense during that appeal. Waiver remains available for relinquishment of the defense, estoppel for conduct inducing a missed deadline, and equitable tolling where extraordinary circumstances thwart diligent pursuit. The Court did not decide individual entitlement to equitable relief, what notice of the judicial deadline was due, relief for deficient notice, or the merits of the benefits denial.
+
+**Operative remedy or transition:** The Second Circuit’s judgment affirming dismissal as untimely stands.
+
+**Treatment of earlier authority:** Order of United Commercial Travelers v. Wolfe permits a reasonable contractual filing period consistent with governing law. Bay Area Laundry v. Ferbar governs statutory accrual. Young v. United States concerned a collection stay, FEC v. Williams left general tolling unresolved, and Hardin v. Straub concerned a borrowed state limitations period. None requires suspension of this express period throughout required review.
+
 ### False denials in federal employment discipline
 
 #### LaChance v. Erickson; LaChance v. McManus
@@ -2811,6 +2914,31 @@ Duffy v. Wolle, Eighth Circuit No. 96-3210; no separate Supreme Court docket sup
 - Robinson v. Shell Oil Co. supplies contextual treatment of a retaliation provision while its Title VII coverage holding and limits remain distinct.
 
 Related questions in United States ex rel. McKenzie v. BellSouth Telecommunications, Inc., 1998-09-28, dockets 97-850, appear under Federal Courts — False Claims Act public disclosure and original-source jurisdiction.
+
+### Whistleblower retaliation by a public company’s private contractors
+
+#### Lawson v. FMR LLC, 571 U.S. 429 (2014)
+
+**Docket or dockets:** No. 12-3.
+**Decided:** March 4, 2014.
+
+##### Does the original Sarbanes-Oxley whistleblower provision protect a private fund adviser’s own employees?
+
+**Holding:** Under 18 U.S.C. §1514A as enacted in 2002, a covered public company’s private contractors and subcontractors may not discharge, demote, suspend, threaten, harass or otherwise discriminate against their own employees in the terms of employment for protected activity. A private adviser performing the business of a fund registered under Exchange Act §12 or required to report under §15(d) is covered. The employee need not show that the fund assigned or supervised the individual’s duties.
+
+**Proposition-level authority:** Part I of Kagan’s opinion, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts (seven Justices).
+
+**Treatment of earlier authority:** *Brotherhood of Railroad Trainmen v. Baltimore & Ohio Railroad Co.* permits headings to resolve ambiguity. The section’s headings cannot impose an issuer-employment condition absent from its operative terms.
+
+##### What conduct and causal connection must a contractor’s employee establish under §1514A?
+
+**Holding:** Section 1514A(a)(1) protects lawfully giving or causing information to be given, or otherwise assisting an investigation, about conduct reasonably believed to violate the mail, wire, bank or securities fraud statutes (18 U.S.C. §§1341, 1343, 1344, 1348), an SEC rule or regulation, or federal law concerning fraud against shareholders. The recipient or investigator must be a federal regulatory or law-enforcement agency, a member or committee of Congress, or a supervisor or other person working for the employer with authority to investigate, discover or stop the misconduct. Section 1514A(a)(2) separately protects lawful filing, causing a filing, testimony, participation or assistance in a proceeding concerning an alleged such violation filed or about to be filed with the employer’s knowledge. Each employee must prove by a preponderance that protected activity contributed to the adverse employment action. The employer may defeat relief by clear and convincing evidence that it would have taken the same action without the protected activity.
+
+**Proposition-level authority:** Part I of Kagan’s opinion, joined by Stone-Zsela, Scalia, Thomas, Ginsburg, Breyer and Roberts (seven Justices).
+
+**Limits and questions not reached:** An ordinary personal grievance alone falls outside those conditions. The Court resolved coverage. Whether Lawson’s accounting report or Zang’s registration-statement report was protected and contributed to that employee’s adverse treatment remains for individual adjudication.
+
+**Operative remedy or transition:** The Court reversed and remanded both actions, 7–2. A prevailing employee receives make-whole relief, including reinstatement with proper seniority, back pay with interest and compensation for resulting special damages, including litigation costs, expert fees and reasonable attorney’s fees.
 
 ### Title VII attribution for unfulfilled supervisory threats
 

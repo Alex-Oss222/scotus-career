@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Criminal Procedure: Search, Seizure and Interrogation
 
@@ -1265,6 +1265,46 @@ For Hurtado's distinct sentence and guideline holding, see Criminal Procedure �
 
 **Treatment of earlier authority:** *Arizona v. Gant* permits a passenger-compartment search when the arrestee can reach the compartment or officers reasonably believe it contains evidence of the arrest offense. The Court relied on the evidence ground for physical recovery alone.
 
+### Arrest searches of mobile phones and evidence derived from stored data
+
+#### Riley v. California and United States v. Wurie, 573 U.S. 373 (2014)
+
+**Docket or dockets:** Nos. 13-132 and 13-212.
+**Decided:** June 25, 2014.
+**Companion or consolidated matters:** Riley’s state conviction appeal and the Government’s petition in Wurie were separately argued and resolved in one opinion.
+
+##### What may police inspect when they secure a mobile phone incident to a lawful arrest?
+
+**Holding:** Officers may take custody of the phone, inspect its physical features for a weapon and observe information the screen already exposes to lawful view. Operating the phone to retrieve concealed digital contents generally requires a probable-cause warrant. An independent exception can authorize access, including a particular imminent threat of serious harm or loss of evidence before a warrant can reasonably be obtained. The search must stay within the emergency that justifies it.
+
+**Proposition-level authority:** Roberts’s Part I, unanimous.
+
+**Material application:** Remote wiping or automatic encryption is a possibility with many phones. That possibility alone establishes no imminent loss. Officers may secure a device and, where practicable, isolate it from the network while seeking a warrant. The same rule governs smartphones and basic handsets.
+
+**Treatment of earlier authority:** *Chimel v. California* permits protection against weapons and destruction of accessible evidence. *United States v. Robinson* authorizes inspection of physical effects carried by an arrestee. Neither authorizes general access to data on a secured device. *Arizona v. Gant* permits an evidence-of-the-arrest-offense search of a vehicle under its own conditions. That ground does not extend to phone contents. *Missouri v. McNeely* requires specific facts establishing exigency in light of the time available to obtain a warrant.
+
+##### Which numerical data may officers still retrieve from a device carried at arrest?
+
+**Holding:** A lawful custodial arrest permits contemporaneous retrieval of stored numerical messages from a numerical pager taken from the person without separate proof of imminent overwrite. At the arrest scene an officer may contemporaneously operate a phone carried on the person solely to display that handset’s own number. These permissions do not reach another caller’s number, a phone’s call history, photographs or messages, remotely stored records, or a later investigative search.
+
+**Proposition-level authority:** Roberts’s Part II, joined by Scalia, Kennedy, Thomas, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Treatment of earlier authority:** *United States v. Ortiz* and *United States v. Hurtado* continue to treat retrieval as a separate search and to permit the on-person numerical-pager search. *United States v. Flores-Lopez* retains the arrest-scene own-number rule. Its vehicle holding permits securing a device reasonably identifiable as evidence of the arrest offense in an authorized *Gant* search. It does not permit operating that device.
+
+##### What follows from the searches of Riley’s smartphone and Wurie’s call log?
+
+**Holding:** The searches of Riley’s smartphone at arrest and later at the station, and the operation of Wurie’s phone at the station to retrieve another caller’s number, exceeded arrest-search authority. Neither a warrant nor a demonstrated emergency supported any of them. On direct review the courts must exclude evidence obtained from the searches and trace disputed derivative evidence to its actual source. The possibility that officers could have obtained a warrant establishes neither an independent source nor inevitable discovery.
+
+**Proposition-level authority:** Roberts’s Part III, unanimous on the searches and on each docket’s judgment and remedy.
+
+**Material application:** In Riley, California’s *People v. Diaz* postdated the searches, and no binding precedent then shown authorized them. In Wurie, officers could see the unsolicited caller label on the closed handset. Opening it and pressing its controls disclosed the stored number, which led through a directory to the apartment, the observations there and the residential warrant. Repeated calls established no emergency. The prosecution showed no independent source, inevitable lawful discovery or intervening event breaking that chain. Its late good-faith argument identified no precedent permitting this search.
+
+**Limits and questions not reached:** *Davis v. United States* left open the effect of objectively reasonable reliance on a binding precedent specifically authorizing the search and displaced afterward. Neither case resolves that question.
+
+**Operative remedy or transition:** In No. 13-132, the Court reversed and remanded. California must exclude the direct phone evidence, trace the fruits and show beyond a reasonable doubt that the error did not contribute to each affected verdict or enhancement it seeks to sustain. An affected determination must otherwise be set aside, with retrial available on admissible evidence. In No. 13-212, the Court affirmed suppression of the apartment evidence and vacatur of the possession-with-intent-to-distribute and felon-in-possession convictions. The distribution conviction stands. Further proceedings on the vacated counts may use independent admissible evidence.
+
+**Treatment of earlier authority:** *Murray v. United States* requires a genuinely independent source for the evidence and an untainted decision to seek the warrant. *Nix v. Williams* requires proof by a preponderance that lawful investigation would have uncovered the evidence. *Wong Sun v. United States* governs whether intervening events broke the causal link. *Chapman v. California* puts the burden of proving harmlessness beyond a reasonable doubt on the prosecution.
+
 ### Suspicionless candidate drug testing
 
 #### Chandler v. Miller
@@ -1471,9 +1511,11 @@ The directly supported propositions above control their subjects. The two judgme
 
 **Proposition-level authority:** Kennedy’s opinion for Stone-Zsela, Stevens, Kennedy, Souter, Ginsburg and Breyer controls each question in this entry.
 
-**Limits and questions not reached:** When no objector participates in the encounter, officers may rely on voluntary consent within another resident’s actual or reasonably apparent common authority. They need not seek out an absent or sleeping resident, but may not remove a potential objector to avoid objection. The duration of a refusal after an independently lawful removal or a change in occupancy remains open.
+**Limits and questions not reached:** When no objector participates in the encounter, officers may rely on voluntary consent within another resident’s actual or reasonably apparent common authority. They need not seek out an absent or sleeping resident, but may not remove a potential objector to avoid objection. The Court left open the duration of a refusal after an independently lawful removal or a change in occupancy.
 
 **Treatment of earlier authority:** *Matlock* makes mutual use and joint access or control the basis of common authority. *Rodriguez* protects reasonable reliance on apparent authority. Neither resolves conflicting instructions at the door in favor of a search. *Frazier v. Cupp* concerned joint use of a container. *Minnesota v. Olson* bases home privacy on the resident’s personal relationship to the dwelling.
+
+**Later-authority backlinks:** *Fernandez v. California*, No. 12-7822, February 25, 2014, resolves the reservation about [a later invitation following independently justified removal](../HOLDINGS.md#whether-an-earlier-refusal-bars-a-co-residents-consent-after-an-independently-justified-removal). The reservation about a change in occupancy alone remains open.
 
 ##### Whether a resident’s voluntary cooperation makes an officer’s own entry and discovery a private search
 
@@ -1504,6 +1546,25 @@ The directly supported propositions above control their subjects. The two judgme
 **Operative remedy or transition:** The Court affirmed suppression of the straw and the 25 additional items seized under the warrant. The state appellate court found neither probable cause independent of the entry nor proof that lawful discovery would have occurred. Janet’s ability to report or produce the drugs did not overcome those findings. The prosecution resumes subject to suppression.
 
 **Treatment of earlier authority:** *Murray* governs independent sources and *Nix* governs inevitable discovery. The Court did not adopt the state court’s separate active-pursuit formulation as a federal requirement.
+
+### Consent to search after the objecting resident’s lawful removal
+
+#### Fernandez v. California, 571 U.S. 292 (2014)
+
+**Docket or dockets:** No. 12-7822.
+**Decided:** February 25, 2014.
+
+##### Whether an earlier refusal bars a co-resident’s consent after an independently justified removal
+
+**Holding:** When officers lawfully remove a resident for reasons independent of his refusal and that removal ends the confrontation at the door, a remaining resident with common authority may later consent voluntarily to a search of the shared premises within the scope of that consent. Officers need no retraction from the absent resident. They may not create consent authority by removing an occupant to avoid an objection.
+
+**Proposition-level authority:** Kennedy’s opinion joined throughout by Scalia, Thomas, Breyer and Roberts, 5–4.
+
+**Material application:** The officers observed Rojas’s injuries and had independent grounds to remove Fernandez. Following his arrest, an officer returned and obtained Rojas’s oral and written permission to search their shared apartment. The authority for that evidentiary search came from her consent.
+
+**Operative remedy or transition:** The Court affirms the suppression ruling and all five convictions, including the three firearm and ammunition counts resolved by no-contest pleas and the robbery and corporal-injury jury verdicts.
+
+**Treatment of earlier authority:** *United States v. Matlock* gives a resident common authority through mutual use and joint access or control. *Georgia v. Randolph* governs contemporaneous conflicting instructions from occupants present at the door and forbids removing a resident to defeat an objection. Its reservation about a fresh invitation after independently justified removal is resolved here. *Brigham City v. Stuart* confines protective entry to the emergency that justified it.
 
 ### Residential entry after an invited informant’s purchase
 
@@ -3181,6 +3242,27 @@ Zurcher v. Stanford Daily is applied to preserve lawful evidence searches withou
 - Sandin v. Conner: the existing substantive-constraint and meaningful-deprivation due-process rule remains intact; the dissenting hardship proposal does not control this case.
 - Turner v. Safley: legitimate prison purposes remain relevant but do not alone dispose of an independent privilege penalty.
 
+### Rebuttal use of a compelled mental examination
+
+#### Kansas v. Cheever, 571 U.S. 87 (2013)
+
+**Docket or dockets:** No. 12-609.
+**Decided:** December 11, 2013.
+
+##### How far may the prosecution use a compelled examination to answer an examining defense expert on the defendant’s capacity to form the required intent?
+
+**Holding:** When the defense introduces an expert’s opinion based on examining the accused that a mental condition prevented formation of the charged mental state, the prosecution may offer reasonably responsive observations and statements from a compelled examination. For each disputed use, the judge must require the prosecution to show how the testimony answers the substance or basis of the defense opinion. The Fifth Amendment continues to forbid independent use of compelled statements to prove guilt.
+
+**Proposition-level authority:** Sotomayor’s unanimous opinion of the Court.
+
+**Material application:** Cheever’s expert examined him and attributed his inability to premeditate to methamphetamine. Kansas could answer that particular account with testimony from the earlier court-ordered federal examination without exhausting other witnesses. The defense need not have requested the compelled examination. Neither the duration of the condition nor its designation as a disease under state law determines the permissible response.
+
+**Limits and questions not reached:** General testimony about a drug’s effects does not by itself open the accused’s compelled responses. A narrative offered solely to reconstruct the crime exceeds the opening, and ordinary evidence rules may independently limit rebuttal. Whether Cheever’s own trial testimony permitted impeachment was outside the grant.
+
+**Operative remedy or transition:** The Kansas Supreme Court’s judgment is vacated, 9–0. That court may apply a dispositive state-law ground. If it reaches the preserved federal objections, it must assess the references to the shooting, a personality disorder and fascination with criminals against the defense testimony. For each affected count Kansas must prove beyond a reasonable doubt that any constitutional excess did not contribute to the verdict. Otherwise the count must be retried, with corresponding effect on the sentence.
+
+**Treatment of earlier authority:** *Buchanan v. Kentucky* permits a measured response to examination-based defense evidence, including the asserted drug-induced incapacity here. *Estelle v. Smith* continues to bar affirmative use of compelled examination evidence where the defense opened no such issue. *Chapman v. California* sets the State’s burden for preserved constitutional error on direct review.
+
 ### Restraint of potential substitute forfeiture assets
 
 #### United States v. Bollin (Gormley asset-restraint component)
@@ -3388,6 +3470,27 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 
 **Treatment of earlier authority:** Vernonia’s textually possible confidential prescription method was not a finding of actual practice. Its facial/actual distinction and ordinary summary-judgment treatment of supported implementation evidence remain. Knights, Arvizu, Drayton and Leventhal supply no general school-search exception or extracurricular waiver.
 
+### Offense probable cause for a pretrial restraint of assets needed for counsel
+
+#### Kaley v. United States, 571 U.S. 320 (2014)
+
+**Docket or dockets:** No. 12-464.
+**Decided:** February 25, 2014.
+
+##### Whether the Fifth or Sixth Amendment requires a new hearing on the offense underlying a criminal asset restraint
+
+**Holding:** A valid indictment establishes probable cause that the defendant committed the charged forfeiture-eligible offense for a pretrial restraint under 21 U.S.C. §853(e). Even when the restrained funds are needed to retain chosen counsel, the Fifth and Sixth Amendments do not entitle the defendant to a second determination of offense probable cause. The government still must show probable cause that each restrained asset is connected to the offense.
+
+**Proposition-level authority:** Ginsburg’s opinion joined throughout by Scalia, Kennedy, Thomas and Kagan, 5–4.
+
+**Material application:** The Kaleys disputed whether their sales of medical devices were criminal. They conceded tracing and the district court offered to hear an asset-specific challenge. The disputed offense premise was the one the grand jury had already decided.
+
+**Limits and questions not reached:** The Court does not decide when the Constitution requires a hearing on contested tracing, or whether the property is ultimately forfeitable. The argument did not challenge the integrity of the presentation to the grand jury. The Court assumed for argument that *Mathews v. Eldridge* applied. Even weighing the private interest, the risk of error, the value of another hearing and its costs, the Court found no right to a second hearing on the indicted offense.
+
+**Operative remedy or transition:** The Eleventh Circuit is affirmed. No further offense hearing or release of funds is required. The order may continue insofar as its existing grounds authorize it.
+
+**Treatment of earlier authority:** *United States v. Monsanto* permits a probable-cause restraint. Its reserved hearing question is settled for the offense component established by a valid indictment. *Caplin & Drysdale v. United States* denies counsel fees priority over forfeitable assets. *Costello v. United States* protects a valid charge from routine sufficiency challenges. *United States v. Williams* continues to require disclosure of personally known substantial evidence directly negating the offense when withholding it would materially distort the grand-jury presentation. *United States v. Farmer* concerned a supported claim to legitimate assets under a continuing civil seizure. *United States v. Bollin* still bars a freeze of untainted property based solely on possible future substitution under §853(p).
+
 ### Scope of interview consent and intimate child-protection searches
 
 #### Roe v. Texas Department of Protective and Regulatory Services, 299 F.3d 395
@@ -3482,6 +3585,41 @@ For immediate appellate review of the hearing denial in United States v. Farmer,
 **Operative remedy or transition:** The Eighth Circuit judgment is affirmed against the initial-stop challenge, 5–4; the conviction survives that challenge.
 
 **Treatment of earlier authority:** J. L.'s unsupported concealed-possession accusation is distinguished by the temporal and moving-episode connection here. Valentine preserves the difference between identifying a target or possession and reliable grounds for unlawful conduct; the reported maneuvers themselves describe wrongdoing.
+
+### Investigatory stops based on emergency reports of dangerous driving
+
+#### Prado Navarette v. California, 572 U.S. 393 (2014)
+
+**Docket or dockets:** No. 12-9490.
+**Decided:** April 22, 2014.
+
+##### Must an officer witness dangerous driving before stopping a vehicle identified in an emergency report?
+
+**Holding:** An officer may stop a particular vehicle on a sufficiently reliable report without first observing another dangerous maneuver. The circumstances known at the time of seizure must supply objective grounds both to credit the allegation and to suspect the offense under investigation. The urgency of the danger affects how much verification is practicable. Neither urgency nor use of 911 alone establishes reliability.
+
+**Proposition-level authority:** Part I of Scalia’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** Terry v. Ohio requires individualized suspicion. United States v. Arvizu requires assessment of the evidence together, including facts consistent with lawful conduct. Alabama v. White treats corroborated predictions as one way to test a source. Under Ornelas v. United States the ultimate determination receives independent appellate review, with deference to supported historical findings and due weight to reasonable local inferences.
+
+##### Did verification of the pickup and its progress substantiate the caller’s attribution of dangerous driving to its driver?
+
+**Holding:** The prompt eyewitness report, potential traceability of the call, and confirmation of the plate, location, description and direction of travel supported the caller’s opportunity to see the pickup. The relayed statement that the pickup had forced her off the highway gave no account of what its driver did. Taken together, the facts known before the stop did not adequately corroborate that accusation.
+
+**Proposition-level authority:** Part II of Scalia’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five Justices).
+
+**Limits and questions not reached:** The odor and marijuana discovered after the stop could not justify it at its inception.
+
+**Treatment of earlier authority:** Florida v. J. L. distinguishes reliability about wrongdoing from accuracy in identifying its alleged perpetrator. United States v. Wheat involved a timely description of several specific dangerous maneuvers. Virginia v. Harris permits prompt action when the report supplies grounds to credit the accusation, but rejects a bare conclusion of impairment.
+
+##### Even crediting the reported incident, was there reasonable suspicion of continuing intoxication?
+
+**Independent alternative holding:** A single report that the pickup had forced another motorist off the road, without a description of its driver’s conduct, followed by several minutes in which the officer observed the pickup driving normally, gave insufficient grounds to suspect ongoing impairment. The State need not rule out innocent causes, but the report supplied no pattern of unstable driving. Ordinary driving afterward weakened the inference of intoxication without disproving the earlier event.
+
+**Proposition-level authority for alternative holding:** Part III of Scalia’s opinion of the Court, joined by Stone-Zsela, Ginsburg, Sotomayor and Kagan (five Justices).
+
+**Limits and questions not reached:** The Court did not decide a general rule for investigating completed misdemeanors.
+
+**Operative remedy or transition:** The California Court of Appeal’s judgment was reversed, 5–4. The state courts must suppress the fruits of the stop unless an independent, preserved basis for admission is established, and determine the consequences for the brothers’ pleas and convictions. The State may proceed on independently lawful evidence.
 
 ### Anonymous allegations of impaired driving
 
@@ -4381,3 +4519,24 @@ For the limits on resolving factual disputes from a recording on interlocutory a
 **Operative remedy or transition:** The Court reversed and directed entry of summary judgment for Scott on Harris’s individual excessive-force claim. The constitutional ruling disposed of the claim without a separate decision on whether the law was clearly established.
 
 **Treatment of earlier authority:** *Graham v. Connor* assesses reasonableness from the officer’s position, and *Tennessee v. Garner* requires a serious threat to justify potentially lethal force. *Plakas v. Drinski* allows consideration of practical alternatives without requiring that officers try each one. *Brosseau v. Haugen* addressed a record on which nobody was in the escape path when force was used. *Saucier v. Katz* permits resolution of the constitutional merits here.
+
+### Deadly force as danger changes during a pursuit
+
+#### Plumhoff v. Rickard, 572 U.S. 765 (2014) — the driver’s seizure
+
+**Docket or dockets:** No. 12-1117.
+**Decided:** May 27, 2014.
+
+##### What must a reasonable officer perceive to justify force against a fleeing driver, and when must the officer reassess the danger?
+
+**Holding:** An officer may use potentially lethal force against a fleeing driver on objectively reasonable grounds to anticipate death or serious injury and when the force is reasonable in light of that risk. A brief stop or movement beyond one officer may leave a grave public danger intact. An officer must reassess continued fire when a material change in the danger becomes reasonably apparent.
+
+**Proposition-level authority:** Ginsburg’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan, Part II.
+
+**Material application:** A jury could find the vehicle effectively contained with no one endangered when Plumhoff fired three shots in the lot. During Gardner’s and Galtelli’s twelve later shots, it could find the car had moved clear of Ellis with no apparent grave threat ahead. The prospect of renewed dangerous driving, the people exposed, the risks to the occupants and others, and the means actually available all matter. The number of shots or the few seconds between them alone decides neither episode.
+
+**Limits and questions not reached:** These were supported inferences on interlocutory review. The Court determined neither what each officer actually confronted nor ultimate liability. Only the driver’s seizure was before it.
+
+**Treatment of earlier authority:** *Tennessee v. Garner* requires serious danger to justify deadly force against a fleeing suspect. *Graham v. Connor* assesses reasonableness from the officer’s position when force is used. *Scott v. Harris* allowed intervention where a grave public hazard continued even on the driver’s account.
+
+See also [the limits of interlocutory review](../HOLDINGS.md#which-issues-could-the-officers-appeal-before-trial-on-the-denial-of-qualified-immunity) in Federal Courts and [fair warning to each officer on the facts available at summary judgment](../HOLDINGS.md#did-each-officer-have-fair-warning-on-the-facts-a-jury-could-find-about-the-july-2004-shooting) in Federal Courts: Immunities and Remedies.

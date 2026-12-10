@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Property and Economic Rights
 
@@ -1269,6 +1269,33 @@ The ruling establishes no particular taking, vested title, valuation, reliance l
 **Treatment of earlier authority:** National Mining Association v. Department of the Interior, May 8, 2000, preserves actual delegated authority and the distinction between present regulation and new consequences for completed conduct. Its mining-permit correction authority supplies no grazing-permit reopening or confiscation power.
 
 For the grazing-priority and applicant-qualification holdings in Public Lands Council v. Babbitt, No. 98-1991, May 15, 2000, see Environmental Law — Grazing priority, permitted use and applicant qualifications.
+
+### Abandonment of railroad rights of way granted under the 1875 Act
+
+#### Marvin M. Brandt Revocable Trust v. United States, 572 U.S. 93 (2014)
+
+**Docket or dockets:** No. 12-1173.
+**Decided:** March 10, 2014.
+
+##### Who owns the corridor when a railroad abandons an 1875 Act right of way across subsequently patented land?
+
+**Holding:** Sections 1 and 4 of the General Railroad Right-of-Way Act of 1875 grant an easement for railway use and permit later conveyance of the underlying land subject to that use. If the patent conveys the underlying ownership without retaining a separate federal corridor interest, abandonment extinguishes the easement and the patentee or successor owns the land free of it.
+
+**Proposition-level authority:** Roberts’s opinion for eight Justices, with only Sotomayor dissenting.
+
+**Material application:** The Brandt patent expressly reserved independent road rights while making the conveyance subject to the railroad’s existing rights. The railroad’s ability to exclude competing uses during operations did not give the United States a reversion.
+
+**Treatment of earlier authority:** *Great Northern Railway Co. v. United States* classified the grant as an easement in deciding mineral title. That classification governs abandonment and displaces the limited-fee description in *Rio Grande Western Railway Co. v. Stringham*. *Northern Pacific Railway Co. v. Townsend* concerned a different pre-1871 subsidy grant. *Stalker* and *Steinke* establish priority for an existing railroad interest, and *Smith v. Townsend* recognizes that abandonment frees the underlying owner’s land from the easement.
+
+##### Do later corridor statutes give the United States an interest it no longer owns?
+
+**Holding:** The abandonment and disposition provisions of 43 U.S.C. §912 and 16 U.S.C. §1248(c) operate only on an existing federal interest. They supply no new title to land already patented without a federal reservation. Section 940 concerns specified lines forfeited for failure to construct within five years and benefits previously patented land upon extinguishment. It does not apply to this completed line.
+
+**Proposition-level authority:** Roberts’s opinion for eight Justices, with only Sotomayor dissenting.
+
+**Limits and questions not reached:** Section 912 disposes of a United States interest after abandonment or forfeiture. Section 1248(c) generally retains that interest federally except to the extent the corridor becomes part of a public highway within one year of the determination of abandonment or forfeiture. Both can apply where federal underlying title or another federal interest survives.
+
+**Operative remedy or transition:** The Court reversed and remanded for judgment quieting the trust’s title against the federal railroad-reversion claim. The patent’s independent reservations and the separate judgment concerning Forest Service Road 512 stand.
 
 ### Submerged-land decree, fixed offshore line and reservation coasts
 

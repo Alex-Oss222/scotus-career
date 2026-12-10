@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Bankruptcy
 
@@ -82,6 +82,35 @@
 **Operative remedy or transition:** Reverse and remand for consideration of the sale application under ordinary bankruptcy procedures. Reilly keeps her $10,718 exemption. A lawful sale may realize net excess proceeds for the estate. The Court neither authorizes the sale itself nor treats the trustee’s appraisal as a realized price.
 
 **Treatment of earlier authority:** *Taylor v. Freeland & Kronz* enforces the objection deadline against a trustee disputing the interest actually claimed. Its unlimited claim to uncertain lawsuit proceeds did not resolve how to identify a capped dollar claim.
+
+### Exempt property and administrative expenses caused by the debtor’s fraud
+
+#### Law v. Siegel, 571 U.S. 415 (2014)
+
+**Docket or dockets:** No. 12-5196.
+**Decided:** March 4, 2014.
+
+##### May a trustee charge the cost of exposing a debtor’s fictitious lien against an allowed homestead exemption?
+
+**Holding:** Section 522(k) protects exempt property against administrative expenses, including professional fees attributable to the debtor’s fraud. It permits the expense of avoiding a transfer of property the debtor exempts under §522(g), or of recovering that property, in proportion to the exempt share of the recovered value. It also permits costs left unpaid by the debtor for avoiding a transfer under §522(f) or (h), or recovering property under §522(i)(1). Neither exception covers exposing a fictitious lien.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Material application:** Fees for the trustee’s professionals under §§327 and 330 qualify as administrative expenses under §503(b)(2). Preserving more equity for creditors did not make Law’s exempt $75,000 available for the fees.
+
+**Treatment of earlier authority:** *United States v. Noland* confines bankruptcy equity to statutory priority rules. That limit also governs the source from which an administrative expense may be paid.
+
+##### Can a bankruptcy court forfeit an allowed exemption as an equitable sanction for debtor misconduct?
+
+**Holding:** Section 105(a) and inherent judicial authority permit enforcement of the Code and sanctions within its limits. They do not permit forfeiture of an allowed exemption on a ground absent from the law governing it. An applicable state-law condition can defeat a state exemption. No timely objection challenged Law’s California homestead allowance.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Available estate assets may fund proper fees. A personal sanction can reach assets legally available for collection. Denial of discharge under §727 and prosecution under 18 U.S.C. §152 require their own statutory grounds.
+
+**Operative remedy or transition:** The Court reversed and remanded to set aside the surcharge and release the exempt $75,000, or restore the amount already charged.
+
+**Treatment of earlier authority:** *Taylor v. Freeland & Kronz* gives effect to expiration of the objection period. Its open misconduct question is resolved here for collection of administrative expenses barred by §522(k). *Schwab v. Reilly* identifies the fixed-dollar exemption. *Marrama* permits immediate enforcement of an established statutory bar to conversion. *Latman v. Burdette* is disapproved to the extent it allowed exempt property to pay expenses barred by §522(k).
 
 ### Liens and claim valuation
 
@@ -1554,6 +1583,35 @@ For the distinct review-channel holding in this case, decided March 30, 2005, Se
 
 **Treatment of earlier authority:** *Marshall v. Marshall* preserved the federal forum and left final adjudicative authority and priority for decision. *Northern Pipeline* protects final adjudication of independent private liability by an Article III court. *Katchen* and *Langenkamp* permit bankruptcy adjudication of a preference necessarily resolved in claims allowance. *Schor*’s limited counterclaim power in a specialized proceeding chosen by the parties did not support final adjudication here.
 
+### Bankruptcy recommendations and independent final judgment on a statutorily core claim
+
+#### Executive Benefits Insurance Agency v. Arkison, 573 U.S. 25 (2014)
+
+**Docket or dockets:** No. 12-1200.
+**Decided:** June 9, 2014.
+
+##### May a bankruptcy judge recommend a decision on a core proceeding that Article III reserves for final district judgment?
+
+**Holding:** When Congress designated a proceeding core, but Article III precludes final adjudication by a bankruptcy judge under §157(b), §119 of the 1984 Act severs the invalid application. If the proceeding is otherwise related to the title 11 case, the bankruptcy judge may hear it on reference and propose findings and conclusions under §157(c)(1). The district judge considers the proposals, independently decides matters subject to timely, specific objections and enters final judgment. The proposal procedure requires no consent.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Treatment of earlier authority:** Stern v. Marshall distinguishes statutory classification from constitutional power to adjudicate finally. Free Enterprise Fund supports preserving the workable remainder after severance.
+
+##### Did the district judge’s review supply the final determination required on the assumed Article III premise?
+
+**Holding:** Even where the bankruptcy judge labeled an order final, the district court supplies the necessary final decision if it actually resolves the disputed issues independently, gives reasons and enters its own judgment. A clear-error review of contested findings would not suffice.
+
+**Proposition-level authority:** Thomas for a unanimous Court.
+
+**Material application:** The trustee sought recovery from a transferee that had filed no estate claim. On the summary-judgment record the district judge considered the dispositive issues afresh and found no genuine factual dispute.
+
+**Limits and questions not reached:** The Court assumes the premise that Article III required a district judgment here. It does not decide whether every such transfer claim requires that judgment or whether consent, waiver or conduct without statutory notice permits final bankruptcy adjudication.
+
+**Operative remedy or transition:** Affirmed. The trustee’s district-court recovery judgment is enforceable without a second hearing or district determination.
+
+**Treatment of earlier authority:** Ortiz v. Aurora Health Care lacked the independent intervening district judgment that supplies appellate jurisdiction here.
+
 ### Private damages claims arising from a creditor’s disclosures in a bankruptcy filing
 
 #### Ortiz v. Aurora Health Care, Inc. (In re Ortiz) — final bankruptcy adjudication and consent
@@ -1614,6 +1672,27 @@ That exception applies only when all three conditions hold: the plan was establi
 **Limits and questions not reached:** Categorical eligibility does not determine the amount reasonably necessary for the debtors’ and dependents’ support or remaining properly preserved account-specific objections. The accounts’ tax qualification, retirement-income function and substantial payment restrictions remain essential.
 
 **Operative remedy or transition:** The categorical exemption denial and turnover disposition are reversed and remanded. The debtors must adequately identify the accounts and exemption; under Rule 4003(c), the objector bears the burden of proving an improperly claimed exemption. Before creditor distribution the bankruptcy court must apply the support ceiling and preserved objections, identify any nonexempt amount and its lawful basis, and limit turnover accordingly.
+
+### Retirement-funds exemptions for inherited IRAs
+
+#### Clark v. Rameker, 573 U.S. 122 (2014)
+
+**Docket or dockets:** No. 13-299.
+**Decided:** June 12, 2014.
+
+##### Does a nonspouse beneficiary’s inherited IRA contain retirement funds at the time of the bankruptcy filing?
+
+**Holding:** Sections 522(b)(3)(C) and 522(d)(12) exempt funds legally set aside for retirement at filing in an account exempt under a listed tax provision. A nonspouse beneficiary who keeps the IRA in inherited form cannot claim the retirement-funds exemption where the beneficiary cannot contribute, must take distributions independently of retirement, and can immediately spend the entire balance without the usual early-withdrawal tax.
+
+**Proposition-level authority:** Thomas for all nine Justices. There was no separate writing.
+
+**Material application:** Heffron-Clark’s mother’s death triggered either withdrawal within five years or minimum distributions over the applicable period. The three features of the inherited account together controlled regardless of the daughter’s intended use or the original owner’s reason for saving. Section 522(b)(4)(C) protects qualifying funds on direct transfer. A valid spousal rollover into the survivor’s own IRA carries the rights of that account.
+
+**Limits and questions not reached:** The Court decided only the character of the funds. It did not adjudicate the bankruptcy court’s separate tax-exemption ground.
+
+**Operative remedy or transition:** The Seventh Circuit’s denial of the exemption stands. The trustee may administer the inherited balance.
+
+**Treatment of earlier authority:** *Rousey v. Jacoway* examined withdrawal restrictions and wage replacement under §522(d)(10)(E) for the debtors’ own IRAs. *Patterson v. Shumate* concerned an enforceable transfer restriction excluding an interest from the estate under §541(c)(2). This balance entered the estate. The Court rejected *In re Chilton*’s reliance on the original owner’s retirement purpose.
 
 ### Bad faith and conversion from Chapter 7 to Chapter 13
 

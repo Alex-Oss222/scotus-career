@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Criminal Procedure: Sentencing and Capital Punishment
 
@@ -419,6 +419,72 @@ For [finality](../HOLDINGS.md#whether-the-federal-sentencing-restriction-could-b
 **Operative remedy or transition:** Affirmance left in force the $104,649.78 order payable at $250 a month.
 
 **Treatment of earlier authority:** *Brock v. Pierce County* and *United States v. James Daniel Good Real Property* distinguish an official duty to act by a date from forfeiture of the underlying authority. *United States v. Montalvo-Murillo* applies that distinction to a judicial hearing. *Barnhart v. Peabody Coal Co.* looks to the statutory consequence of a missed date. *Zedner v. United States* enforced the Speedy Trial Act’s express dismissal remedy, which has no counterpart here.
+
+### Restitution for injury from continued circulation of images of child abuse
+
+#### Paroline v. United States, 572 U.S. 434 (2014)
+
+**Docket or dockets:** No. 12-8561.
+**Decided:** April 23, 2014.
+
+##### What causal and evidentiary showing does § 2259 require for a victim’s losses?
+
+**Holding:** Under the applicable version of 18 U.S.C. § 2259, restitution is mandatory for the full amount of qualifying losses proximately caused by the defendant’s offense. This requirement applies to every category in § 2259(b)(3). Under § 3664(e), the government must prove compensable loss and amount by a preponderance of the evidence. A directly attributable cost is recoverable in full. Neither the defendant’s means nor the victim’s receipt of or entitlement to compensation from another source permits the court to decline the order.
+
+**Proposition-level authority:** Part I of Breyer’s opinion of the Court, unanimous.
+
+**Treatment of earlier authority:** Hughey v. United States construed a different statute but supplies the offense-specific focus. Sections 2259(b) and (c) govern the obligation here.
+
+##### How may a sentencing court attribute cumulative circulation losses to an individual possessor?
+
+**Holding:** If continuing traffic in the victim’s images caused outstanding treatment or earnings losses and this defendant’s possession contributed to that injury, the court must award the share reasonably attributable to his offense on the evidence. The government need not isolate a bill or lost earnings that would have disappeared without his particular possession. The inability to collect from other possessors does not make him liable for their shares.
+
+**Proposition-level authority:** Part II of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg and Kagan (five Justices).
+
+**Material application:** Amy connected renewed distress to continued possession of her images, two of which Paroline possessed. Losses already complete before his offense and losses caused solely by the original abuse or production fall outside his obligation.
+
+**Limits and questions not reached:** Sections 2259(b)–(c) and 3664(e) permit an estimate. Section 3664(h) concerns defendants before the sentencing court and supplies no right to contribution from unrelated offenders.
+
+**Treatment of earlier authority:** Burrage v. United States retains its but-for requirement for the death-resulting criminal enhancement. It does not require a distinct increment of expense from each participant in cumulative compensable injury. Norfolk & Western Railway Co. v. Ayers imposed full liability under the particular terms of the Federal Employers’ Liability Act. That rule does not govern independent possession offenses.
+
+##### What findings and credits must support the restitution amount?
+
+**Holding:** The sentencing court must identify outstanding losses from continued circulation, explain the evidence linking this possession to a reasonable share, permit both sides to test the estimate, and credit amounts actually collected for the same loss. An unpaid order against another offender is not a collection. The defendant’s finances may affect payment terms.
+
+**Proposition-level authority:** Part III of Breyer’s opinion of the Court, joined by Stone-Zsela, Kennedy, Ginsburg and Kagan (five Justices).
+
+**Material application:** Relevant evidence may include the onset and source of distress, the reach of the traffic, the number of the victim’s images possessed, and the defendant’s participation in copying, distribution or production. Reliable evidence of past or foreseeable convictions and other participants may illuminate circulation. Neither image counts alone nor automatic division by the number of apprehended possessors measures this victim’s loss.
+
+**Operative remedy or transition:** The five who joined Parts II and III vacated the Fifth Circuit’s full-loss mandamus judgment and remanded for the sentencing court to hear proof and set a new amount. Roberts, Scalia and Thomas would deny mandamus. Sotomayor would affirm. The separate Wright judgment was outside the petition.
+
+**Treatment of earlier authority:** Dolan v. United States preserves both the mandatory obligation and the opportunity to contest the valuation. It prescribes no allocation formula.
+
+### Restitution for mortgage fraud after foreclosure and sale
+
+#### Robers v. United States, 572 U.S. 639 (2014)
+
+**Docket or dockets:** No. 12-9012.
+**Decided:** May 5, 2014.
+
+##### When does liquidation of mortgage collateral return part of the property lost to fraud?
+
+**Holding:** Section 3663A(b)(1) of Title 18 first requires return of the property the victim lost. The lender lost the money it advanced. Foreclosure transfers the security to the lender. When the security is sold, the cash proceeds are the portion of the loan money returned and fix the credit. If return of the property lost is impossible, impracticable or inadequate, the offender owes the greater of its value at loss or sentencing, less the value of any part returned on the date of its return.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Both houses had been sold. The Court leaves open the credit due for unsold collateral when restitution is fixed.
+
+**Treatment of earlier authority:** *Dolan v. United States* governs when a court may finish determining restitution. *Paroline v. United States* concerns causal shares of aggregate injury under §2259. Neither determines the credit for loan money returned under §3663A.
+
+##### Which losses during foreclosure and sale are attributable to the mortgage fraud?
+
+**Holding:** The Government must prove by a preponderance of the evidence the loss directly and proximately caused by the offense under §§3663A(a)(2) and 3664(e). An ordinary market decline during reasonably foreseeable foreclosure and liquidation does not itself break causation. Loss independently caused falls outside restitution.
+
+**Proposition-level authority:** Kagan’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** The sales here showed ordinary liquidation without proof of an independent cause of the shortfall. The Court leaves open the effect of a lender’s decision to retain collateral as an investment and who would have to prove that defense.
+
+**Operative remedy or transition:** The Seventh Circuit’s sale-proceeds credit is affirmed. Its separate partial vacatur and remand to correct the award of attorney’s fees and unidentified expenses remain effective.
 
 ### Guidelines departure review
 
@@ -2732,6 +2798,8 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 
 **Proposition-level authority:** Ginsburg's opinion of the Court, joined by Stone-Zsela, Stevens, O'Connor, Kennedy, Souter and Breyer; seven Justices adopt the complete rule and remand.
 
+**Current-force modification:** Hall v. Florida limits the State’s choice of procedure under Atkins. A court cannot treat an observed IQ score above a cutoff as conclusive when reliable evidence of that instrument’s measurement uncertainty puts significantly impaired functioning in issue. The prisoner must then have an opportunity to establish the condition on the combined intellectual, adaptive and developmental evidence. The measurement range alone does not establish disability.
+
 **Material application:** Atkins’s defense psychologist reported an IQ of 59 and diagnosed disability, while the State expert disputed that diagnosis. The Court does not resolve this conflict or treat the reported score as conclusive.
 
 **Limits and questions not reached:** The decision establishes no numerical cutoff, proof allocation or universal hearing design. It does not resolve retroactivity in another collateral case or other disability categories. Intellectual functioning, adaptive limitations and developmental onset must be evaluated together; individual mitigation alone does not satisfy the categorical restriction.
@@ -2739,6 +2807,8 @@ For Cotton, May 20, 2002, No. 01-687, on section 3231 jurisdiction and the confi
 **Operative remedy or transition:** Reverse the death-sentence judgment and remand for reliable individualized determination. Established intellectual disability requires a lawful noncapital disposition. The convictions remain intact.
 
 **Treatment of earlier authority:** Trop supplies the evolving-standards inquiry using objective domestic evidence. Coker and Enmund supply categorical proportionality grounded in culpability and legitimate punishment purposes. Ford supports lawful procedures implementing a constitutional death restriction without equating incompetence and intellectual disability. Penry v. Lynaugh, 492 U.S. 302 (1989), is overruled only insofar as it permits execution of persons with established intellectual disability. Penry v. Johnson retains its requirement of effective mitigation where death remains lawful.
+
+**Later-authority backlinks:** [Hall v. Florida — measurement uncertainty and the opportunity to prove disability](../HOLDINGS.md#when-does-uncertainty-in-an-iq-measurement-require-consideration-of-other-evidence-of-intellectual-disability), No. 12-10882, May 27, 2014.
 
 #### United States v. Angle, 254 F.3d 514 (judgment below)
 
@@ -2934,6 +3004,35 @@ The disclosure holdings in United States v. Ruiz, No. 01-595, decided June 24, 2
 **Operative remedy or transition:** The convictions stand. The firearm sentence is vacated for a fresh choice from the lawful five-year consecutive floor. Supported conduct may inform a higher discretionary term within the authorized range.
 
 **Treatment of earlier authority:** Neder and Washington v. Recuenco permit review of an omitted element, including a sentencing enhancement, for harmless error.
+
+### Causation and proof of the death-resulting drug penalty
+
+#### Burrage v. United States, 571 U.S. 204 (2014)
+
+**Docket or dockets:** No. 12-7515.
+**Decided:** January 27, 2014.
+
+##### What causal connection the prosecution must prove for the enhanced range under §841(b)(1)(C)
+
+**Holding:** Where the drug distributed was not independently sufficient to cause death, 21 U.S.C. §841(b)(1)(C) requires the jury to find beyond reasonable doubt that without using it the victim would not have died when he did. The same language governs serious bodily injury. The drug may be one necessary cause among several, including one that hastened death. An increase in risk or contribution to mixed intoxication alone does not establish the element that raises the ordinary twenty-year maximum to life and imposes a twenty-year minimum.
+
+**Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court. Ginsburg also concurred separately, joined by Sotomayor. Both joined the opinion of the Court in full.
+
+**Limits and questions not reached:** The Court reserves simultaneous independently sufficient causes and, absent proof of actual causation here, any additional requirement of proximate cause, including foreseeability and intervening events. The photographic-identification issue lay outside the grant.
+
+**Treatment of earlier authority:** *In re Winship* supplies the prosecution’s burden of proof. *Apprendi v. New Jersey* governs the increased ceiling, *Alleyne v. United States* the mandatory floor, and *United States v. Angle* applies element protections to a fact raising either binding end of the range.
+
+##### Whether the trial proof permitted a death finding or a second trial on that element
+
+**Holding:** Even on the view most favorable to the government, evidence that heroin contributed to Banka’s intoxication and reduced his chance of survival did not allow a reasonable jury to find beyond reasonable doubt that without it he would have survived longer. Insufficient evidence bars retrial of the death allegation despite the erroneous contribution instruction.
+
+**Proposition-level authority:** Stone-Zsela’s opinion, unanimous.
+
+**Material application:** Neither expert could determine whether the remaining drugs would have killed Banka at the same time. No other evidence closed that gap. No particular wording from a medical expert was required.
+
+**Operative remedy or transition:** The death component of Count Two is reversed. Enter judgment on the included April heroin distribution and retain the separate November distribution conviction on Count One. Vacate both concurrent 240-month sentences because the unauthorized compulsory floor informed the sentencing judgment, and resentence on both distributions without the enhancement.
+
+**Treatment of earlier authority:** *Burks v. United States* forecloses a second opportunity to prove the missing element while leaving the jury’s included distribution finding available for judgment.
 
 ### Machinegun status and the thirty-year firearm minimum
 
@@ -3413,6 +3512,37 @@ For review of Florida’s prejudice adjudication and the terms of the conditiona
 
 **Treatment of earlier authority:** *Strickland v. Washington* supplies the reasonable-probability standard. *Wiggins v. Smith* requires comparison with the sentencing case competent investigation would have permitted. *Rompilla v. Beard* requires weighing omitted impairment and life-history evidence even when the defendant’s family testified in mitigation.
 
+### Mistaken limits on expert funding and prejudice on capital murder counts
+
+#### Hinton v. Alabama, 571 U.S. 263 (2014)
+
+**Docket or dockets:** No. 13-6440, on review of Alabama Court of Criminal Appeals No. CR-04-0940.
+**Decided:** February 24, 2014.
+
+##### Whether an avoidable funding mistake made counsel’s choice of firearms assistance deficient
+
+**Holding:** Counsel performs deficiently under the Sixth Amendment when a readily correctable misunderstanding of available funding prevents an informed decision about how to meet the prosecution’s principal forensic link to the charged killings. A witness’s admissibility does not establish that counsel reasonably investigated his options.
+
+**Proposition-level authority:** Unanimous per curiam summary merits opinion on the petition papers.
+
+**Material application:** Counsel believed the defense expert inadequate but treated $1,000 as a ceiling. Alabama law allowed prior judicial approval of further reasonable expenses, and the judge invited a new request. Counsel’s error kept him from investigating that option. Neither additional funding in a particular amount nor a more expensive witness was guaranteed.
+
+**Limits and questions not reached:** The state court relied on the expert’s qualifications in deciding the federal claim. Its judgment did not rest on an independent Rule 32 procedural ground. This was direct review of a state collateral judgment, without the restrictions of 28 U.S.C. §2254(d) on federal habeas relief.
+
+**Treatment of earlier authority:** *Strickland v. Washington* protects professionally reasonable strategic choices. *Wiggins v. Smith* requires examining the investigation that actually informed counsel’s decision.
+
+##### How Alabama must determine prejudice separately on Hinton’s two capital murder convictions
+
+**Holding:** For each killing, Hinton must establish a reasonable probability that, with the firearms assistance an informed lawyer could reasonably have obtained for the 1986 trial, the jury would have entertained a reasonable doubt of guilt. The court must assess the available expert response alongside all of the trial proof. Hinton need not prove innocence, identify a different gun or demonstrate that acquittal was more likely than conviction.
+
+**Proposition-level authority:** Unanimous per curiam summary merits opinion.
+
+**Material application:** The collateral examiners could neither match the six projectiles to Hinton’s revolver nor exclude it. Their inability to verify the State’s proposed match could carry different weight from the sharply impeached trial expert’s categorical answer. Alabama must assess that difference for each murder alongside the common features of the robberies and the survivor’s identification of Hinton in a third, uncharged robbery.
+
+**Operative remedy or transition:** The judgment denying collateral relief is vacated. Alabama must make the necessary findings and determine prejudice on each count. Where Hinton meets his burden, set aside the judgment and give him a new trial or release him from that judgment. Otherwise the conviction and its sentence stand.
+
+**Treatment of earlier authority:** *Strickland* requires a reasonable probability sufficient to undermine confidence in the particular verdict, independently of deficient performance.
+
 ### Counsel’s investigation and prejudice at capital sentencing
 
 #### Cullen v. Pinholster, 563 U.S. 170 (2011) — counsel’s investigation and penalty prejudice
@@ -3681,6 +3811,33 @@ For the independent federal habeas ground, see [review of Ohio’s mitigation fi
 **Operative remedy or transition:** The federal writ directing noncapital resentencing is set aside. The conviction stands. Ohio must complete the hearing and afford an opportunity for review before execution. If review is sought, execution must await its completion. A finding of disability requires a lawful noncapital sentence.
 
 **Treatment of earlier authority:** *Atkins v. Virginia* supplies both the categorical protection and the obligation to determine reliably whether the individual qualifies.
+
+### Intellectual disability, IQ evidence and eligibility for execution
+
+#### Hall v. Florida, 572 U.S. 701 (2014)
+
+**Docket or dockets:** No. 12-10882.
+**Decided:** May 27, 2014.
+
+##### May Florida treat a score above 70 as conclusive against intellectual disability in a capital case?
+
+**Holding:** Florida must permit a capital prisoner to prove significantly impaired intellectual functioning, substantial limitations in adaptive functioning and onset during the developmental period on the combined admissible evidence. Florida’s courts treated a valid score above 70 as dispositive under §921.137 and Rule 3.203. Receiving other evidence could not cure a rule legally requiring rejection at 71. Earlier mitigation evidence remains relevant, but giving impairment weight while affirming death did not actually and necessarily decide all three elements.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion and the mandate, unanimous.
+
+**Operative remedy or transition:** Reverse and remand for an adversarial state determination, with access to material adverse evidence, a meaningful opportunity for both sides to contest it, findings explaining resolution of material conflicts on all three elements, and an opportunity for review before execution. Disability requires vacation of the death sentence and lawful noncapital resentencing. Hall’s convictions and lawful custody stand.
+
+**Treatment of earlier authority:** *Atkins v. Virginia* bars execution for established intellectual disability and leaves administration to the States within constitutional bounds. *Bobby v. Bies* requires a reliable hearing and limits preclusion to matters actually and necessarily decided. Ohio’s presumption was rebuttable. *Schriro v. Smith* leaves the choice of an adequate factfinder to the State. *Cherry v. State* cannot sustain Florida’s conclusive threshold.
+
+##### When does uncertainty in an IQ measurement require consideration of other evidence of intellectual disability?
+
+**Holding:** A State cannot end the claim at an observed score above its cutoff when reliable evidence of the particular test’s measurement uncertainty puts significantly impaired intellectual functioning in issue. If the supported range reaches the qualifying range, the prisoner must be allowed to present the other material intellectual, adaptive and developmental evidence. The score range describes precision for the person tested. It prescribes neither a fixed deduction nor a probability of disability.
+
+**Proposition-level authority:** Part II of Stone-Zsela’s opinion, joined by Kennedy, Ginsburg, Breyer, Sotomayor and Kagan.
+
+**Material application:** Even accepting 71 as the lowest valid score, the imprecision of that test mattered. Repeated scores may bear on weight in light of their instruments, dates, norms and independence. Distance from the test population’s mean is distinct from measurement error for this individual.
+
+**Limits and questions not reached:** The State may demand reliable evidence, weigh competing tests and require proof of each element. The Court decides neither Hall’s disability nor the validity of Florida’s ultimate clear-and-convincing burden.
 
 ### Relevant capital mitigation and intellectual functioning
 

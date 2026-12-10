@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Civil Rights
 
@@ -2890,6 +2890,25 @@ The ultimate due-process dismissal binds the parties without a common sufficient
 
 **Treatment of earlier authority:** *Heller* gives defensive possession in the home special protection while allowing a justified individual disability. *Williams v. Maryland* protects ordinary defensive bearing by qualified persons.
 
+### Firearm disqualification after a state common-law misdemeanor
+
+#### Schrader v. Holder, 704 F.3d 980 (judgment below) — class-wide Second Amendment challenge
+
+**Docket or dockets:** D.C. Circuit No. 11-5352.
+**Decided:** March 28, 2014.
+
+##### Does the Second Amendment exempt everyone convicted of a Maryland common-law misdemeanor from § 922(g)(1)?
+
+**Holding:** The Government must show a substantial relationship between a substantial restriction on protected home possession and the important interest in preventing armed violence. The challenged class includes serious violent assaults for which the connection to armed recurrence was conceded. A common-law misdemeanor label cannot support an exemption covering that entire class.
+
+**Proposition-level authority:** Breyer’s unanimous opinion of the Court.
+
+**Limits and questions not reached:** Neither the label nor the available sentence establishes lifelong danger in each individual case.
+
+The statutory predicate is addressed in [Criminal Procedure](../HOLDINGS.md#does-a-fine-for-maryland-common-law-assault-and-battery-bring-the-conviction-within-the-two-year-misdemeanor-exception). The forfeited individual claim and the reservation of ultimate persuasion are addressed in [Federal Courts](../HOLDINGS.md#did-the-categorical-challenge-and-personal-prayer-for-relief-preserve-an-individual-challenge-based-on-current-risk) (*Schrader*, March 28, 2014, D.C. Circuit No. 11-5352).
+
+**Treatment of earlier authority:** *Heller* protects ordinary possession in the home. *Wright* connects the justification required to the restriction’s practical burden. *Skoien* recognizes the safety significance of demonstrated violence and retains its application to recent domestic batteries and possession during probation.
+
 ### Firearm possession during a continuing course of unlawful marijuana use
 
 #### United States v. Yancey, 621 F.3d 681 (judgment below) — constitutional application
@@ -3431,6 +3450,15 @@ For personal damages, immunity and tort substitution, see [Federal Courts: Immun
 **Proposition-level authority:** Part III of Sotomayor’s opinion, unanimous.
 
 **Operative remedy or transition:** Dismissal of the Eighth Amendment claims was affirmed. The independent Geneva Conventions count was outside the appeal.
+
+### Deliberate torture of civilian security internees in American military custody abroad
+
+#### Vance v. Rumsfeld, 701 F.3d 193 (judgment below) — constitutional protection in settled custody
+
+**Docket or dockets:** Seventh Circuit Nos. 10-1687 and 10-2442.
+**Decided:** March 17, 2014.
+
+For the Fifth Amendment duty in settled custody and the conditions for personal redress, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-may-former-civilian-internees-obtain-compensation-for-deliberate-torture-in-american-military-custody-abroad).
 
 ### Due process for an unconvicted citizen in domestic military custody
 
@@ -4406,6 +4434,86 @@ For relief on the Chicago residents’ claims, see [Federal Courts: Immunities a
 **Treatment of earlier authority:** *United States v. Wright* supplies the coverage and practical-severity inquiry and the strict scrutiny required for a core deprivation. Part III applies that rule when a special-danger requirement effectively closes every lawful route to ordinary defensive carry.
 
 For the unanimous ruling on Williams’s licensing defense and conviction, see *Williams*, No. 10-1207, May 29, 2012, under [Federal Courts: Justiciability](../HOLDINGS.md#may-a-defendant-who-never-sought-a-handgun-permit-contest-the-duty-to-apply-or-challenge-a-barrier-to-obtaining-one).
+
+### Exceptional-danger conditions on public handgun licenses
+
+#### Woollard v. Gallagher, with Kachalsky v. County of Westchester and Drake v. Filko
+
+**Docket or dockets:** Fourth Circuit No. 12-1437 (Woollard). Second Circuit Nos. 11-3642 and 11-3962 (Kachalsky). Third Circuit No. 12-1150 (Drake).
+**Decided:** February 25, 2014.
+**Companion or consolidated matters:** The three licensing cases were decided together on separate state records.
+
+##### Does the right to bear arms cover ordinary public carriage of a handgun for lawful defense?
+
+**Holding:** An otherwise qualified person has a Second Amendment right to carry a handgun in public for ordinary lawful self-defense. A State may regulate how the person carries if a meaningful lawful way to exercise that right remains.
+
+**Proposition-level authority:** Part I of Roberts’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg and Sotomayor (seven Justices).
+
+**Treatment of earlier authority:** *Heller* recognized the individual right, *McDonald* made it enforceable against the States while preserving lawful licensing qualifications, and *Williams v. Maryland* recognized that defensive bearing extends beyond the home.
+
+##### What must an applicant and the State establish when a public-carry license depends on exceptional danger?
+
+**Holding:** A court independently reviews the condition. The applicant must show its practical effect on protected conduct. If otherwise qualified people facing ordinary risks have no meaningful lawful way to carry for defense without proving exceptional danger, the State must establish a compelling interest, narrow tailoring, and the absence of a comparably effective, materially less restrictive alternative. A right to apply or appeal cannot cure exclusion by the licensing criterion itself.
+
+**Proposition-level authority:** Part II of Roberts’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg and Sotomayor (five Justices).
+
+**Treatment of earlier authority:** *United States v. Wright* requires attention to protected conduct and the severity of the actual burden. *Williams* supplies strict scrutiny for practical foreclosure. Its judgment against a person who never applied for a permit stands. The present applicants had received denials or restrictions.
+
+##### Did Maryland’s renewal condition, Westchester’s proper-cause condition, or New Jersey’s justifiable-need condition survive on these records?
+
+**Holding:** Each condition failed strict scrutiny as administered. Maryland required Woollard to show continuing exceptional danger on renewal. Westchester required need distinct from the community’s for unrestricted carry. New Jersey required specific threats or previous attacks demonstrating urgent need unavoidable by other means. No State showed another lawful route to ordinary defensive carry or established why objective fitness and competence requirements, restrictions at sensitive places, and conduct rules would protect officers and the public materially less well.
+
+**Proposition-level authority:** Part III of Roberts’s opinion, unanimous on all three applications and remedies.
+
+**Material application:** An occupational or activity-specific permit counts as an alternative only to the extent it permits the defensive use at issue. The public-safety interests were compelling, but evidence that fewer permits might reduce opportunities for harm did not show that exceptional danger distinguishes safe from unsafe applicants. The age of New Jersey’s rule did not establish that fit.
+
+**Operative remedy or transition:** All three judgments were reversed, each 9–0. In Maryland the court must restore relief from the continuing-danger condition and have Woollard’s renewal reconsidered. In Westchester and New Jersey the courts must provide effective relief and secure reconsideration of the restrictions or denials under the remaining lawful criteria. The individual applicants’ denials or restrictions supplied redressable injuries. The licensing officials retain responsibility for independent qualifications. Courts may require timely decisions and enforce their decrees against renewed use of the invalid criterion. Relief peculiar to the Westchester association or directed to the County requires a determination of the association’s entitlement or the County’s responsibility, respectively.
+
+### Handgun acquisition and public carriage by adults aged eighteen through twenty
+
+#### National Rifle Association of America, Inc. v. Bureau of Alcohol, Tobacco, Firearms, and Explosives, with National Rifle Association of America, Inc. v. McCraw — dealer sales and public carriage
+
+**Docket or dockets:** Fifth Circuit No. 11-10959 (dealer sales, 700 F.3d 185 below) and Fifth Circuit No. 12-10091 (public carriage, 719 F.3d 338 below).
+**Decided:** May 1, 2014.
+**Companion or consolidated matters:** The two cases share an opinion. Each government must justify its own restriction on its own record.
+
+##### Which adults and uses are protected when age restricts handgun purchases and public carriage?
+
+**Holding:** Otherwise eligible, law-abiding adults aged eighteen through twenty are protected by the Second Amendment. Acquiring an ordinary functional handgun for lawful defense is an incident of keeping it. Ordinary public carriage for defense is also protected.
+
+**Proposition-level authority:** Part II of Sotomayor’s opinion, joined by Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg and Roberts (seven Justices).
+
+**Treatment of earlier authority:** *Love v. Pepersack* recognizes the individual interest in lawful acquisition. *District of Columbia v. Heller* protects the ordinary defensive handgun in the home. *Williams v. Maryland* and *Woollard v. Gallagher*, with *Kachalsky* and *Drake*, protect defensive bearing beyond the home. *McDonald v. City of Chicago* makes the right enforceable against the States.
+
+##### What showing must the government make for each degree of interference with protected arms use?
+
+**Holding:** Incidental interference must be reasonable. A substantial restriction that leaves meaningful exercise available must bear a substantial relationship to an important governmental interest. A restriction that in practice deprives people of the protected core must be narrowly tailored to a compelling interest. The government must then establish that no comparably effective, materially less restrictive alternative exists. The evidence must address the particular restriction and use.
+
+**Proposition-level authority:** Part III of Sotomayor’s opinion, joined by Stone-Zsela, Kennedy, Ginsburg and Roberts (five Justices).
+
+**Treatment of earlier authority:** *United States v. Wright* ties justification to the practical burden. *Heller v. District of Columbia* (Heller II) requires evidence connecting the restriction to the asserted harm. *Williams* and *Woollard* require strict scrutiny when ordinary public bearing is foreclosed.
+
+##### May federal law bar licensed dealers from selling handguns to adults aged eighteen through twenty on this record?
+
+**Holding:** The minimum age for licensed handgun sales under 18 U.S.C. §922(b)(1) and (c)(1) survives intermediate scrutiny for adults aged eighteen through twenty on this record. It substantially burdens acquisition, but actual lawful private transactions leave young adults meaningful access to handguns. Congress’s investigation linked licensed dealers to ready access to concealable guns by young people. Recovery data identified handguns as the predominant crime guns recovered from this age group. Together the findings connected the dealer restriction to the important interest in preventing armed violence. The recovery figures alone established neither the source of the guns nor an individual purchaser’s risk.
+
+**Proposition-level authority:** Part IV of Sotomayor’s opinion for a unanimous Court.
+
+**Limits and questions not reached:** A borrowed competition handgun and access to long guns a claimant considered unsuitable for home defense did not themselves establish meaningful access. A showing that other enforceable restrictions or actual market conditions foreclose the remaining avenues requires assessment of the combined burden.
+
+**Operative remedy or transition:** In No. 11-10959, the judgment denying prospective relief against the federal officials is affirmed, 9–0.
+
+##### May Texas deny otherwise eligible civilian applicants ordinary public defensive carriage solely because they are eighteen through twenty?
+
+**Holding:** The combined effect of Texas Penal Code §46.02 and the licensing age in Texas Government Code §411.172 fails strict scrutiny for otherwise qualified civilian applicants aged eighteen through twenty on this record. Permission to carry on premises a person owns or controls, or inside or directly en route to a vehicle or watercraft the person owns or controls, leaves ordinary public carriage on foot unavailable. Preventing serious injury is compelling, but Texas did not show that screening, proficiency requirements and risk-specific objective qualifications would protect the public materially less well.
+
+**Proposition-level authority:** Part V of Sotomayor’s opinion for a unanimous Court.
+
+**Material application:** The age-group crime evidence did not establish the risk posed by applicants who meet the remaining requirements. Texas admitted qualifying servicemembers and veterans below twenty-one. The record did not establish that comparably effective civilian qualifications were unavailable.
+
+**Operative remedy or transition:** In No. 12-10091, the judgment is reversed and remanded, 9–0. A declaration and injunction must prevent the Director from rejecting otherwise eligible represented members solely for age. The Director must consider their applications under the surviving requirements.
+
+See [associational standing and the age bar to application](../HOLDINGS.md#may-the-association-seek-relief-after-its-named-young-adults-age-out-and-must-a-member-first-apply-for-a-license-barred-by-age) in Federal Courts: Justiciability for the same two dockets and date.
 
 ### Stillbirth, personhood and state tort remedies
 
@@ -7917,6 +8025,25 @@ For *Zahrey v. Coffey*, March 19, 2002, reviewed judgment 221 F.3d 342, the sepa
 - White v. Frank and Jones v. City of Chicago: their pre-1996 applications reinforce notice concerning personal corruption of process causing confinement. The adverse Buckley remand decision and Rhodes are considered but do not defeat clarity at the bounded scope held here.
 - Crawford-El v. Britton: ordinary proof and lawful case management remain; deliberate wrongdoing must be established through the applicable civil procedures.
 
+### Fabricated evidence used to procure civil immigration detention
+
+#### Mirmehdi v. United States, 689 F.3d 975 (judgment below) — the Fifth Amendment injury
+
+**Docket or dockets:** Ninth Circuit No. 09-55846.
+**Decided:** February 28, 2014.
+
+For personal redress, testimonial and qualified immunity, and damages for particular custody intervals, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-can-a-federal-immigration-investigator-answer-in-damages-for-completed-detention).
+
+##### When does an investigator violate due process by procuring civil detention with fabricated evidence?
+
+**Holding:** An investigator violates the Fifth Amendment by manufacturing material evidence or knowingly presenting manufactured evidence as genuine to procure otherwise unwarranted civil detention. The claimant must establish that the investigator’s deliberate act actually and proximately caused the deprivation of liberty.
+
+**Proposition-level authority:** Sotomayor’s opinion for Stone-Zsela, Ginsburg, Breyer, Sotomayor and Kagan (5–4).
+
+**Material application:** The brothers alleged that agents knowingly misrepresented a translated extract from a rally travel log as a terrorist membership list. A reasonable interpretation of disputed intelligence or accurate transmission of another person’s statement does not amount to knowing fabrication. The bond decisionmaker’s discretion bears on causation.
+
+**Treatment of earlier authority:** *Zahrey v. Coffey* extends to an investigator’s deliberate corruption of the factual basis for a civil bond decision that causes confinement.
+
 ### Knowing exposure to danger through actual child-custody placement
 
 #### S.S. ex rel. Jervis v. McMullen
@@ -9076,6 +9203,35 @@ See Administrative Law on [the routes to survivor benefits and the Commissioner�
 **Proposition-level authority:** Stone-Zsela, joined by Scalia, Kennedy, Thomas, Breyer, Roberts and Sotomayor. Ginsburg joined the governing standard but would affirm on the evidence. Kagan took no part.
 
 **Operative remedy or transition:** Vacate the Fifth Circuit’s judgment and remand for review of the 2008 policy under Rule 56. Genuine material factual disputes must be adjudicated in the district court. The Court decides neither that the policy failed nor that Fisher is entitled to damages. For the rules applicable to a proved violation, see [individual Title VI relief](../HOLDINGS.md#what-retrospective-relief-may-a-rejected-applicant-obtain-from-a-state-university-under-title-vi).
+
+### Political access and statewide limits on public-university admissions preferences
+
+#### Schuette v. Coalition to Defend Affirmative Action, Integration and Immigrant Rights and Fight for Equality By Any Means Necessary (BAMN), 572 U.S. 291 (2014)
+
+**Docket or dockets:** No. 12-682.
+**Decided:** April 22, 2014.
+
+##### Does requiring constitutional amendment to restore race-conscious admissions preferences establish a racial political-process injury on this record?
+
+**Holding:** Michigan may withdraw its public universities’ authority to grant discretionary admissions preferences based on race. Reinstating those preferences requires a constitutional amendment while a board may change legacy preferences, but that difference and an assumed correspondence between race and support for a particular admissions policy do not establish unequal political access here.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion of the Court, joined by Stone-Zsela, Scalia, Thomas and Roberts (five of eight participating). Kagan took no part.
+
+**Material application:** Ordinary avenues remained available to seek protection from discrimination and to address exclusion through recruitment, aid or changes in neutral admissions criteria. Mandatory federal remedies for discrimination remain enforceable.
+
+**Limits and questions not reached:** Only university admissions were before the Court. Public employment and contracting were outside the grant. No broader rationale controls under Marks v. United States. Only Stone-Zsela, Kennedy and Roberts joined Part II. A selective barrier to seeking legal protection could fail under their approach and survive under the approach of Scalia and Thomas. Beyond Part I there is no common rule preserving or repudiating an independent political-process claim.
+
+**Operative remedy or transition:** The Sixth Circuit was reversed on the racial political-process challenge, 5–3. Michigan’s prohibition governs the university boards unless an independent ground for relief is established. The Sixth Circuit must address any preserved conventional equal-protection ground it left open.
+
+**Treatment of earlier authority:** Grutter v. Bollinger permits a justified race-conscious program without reserving the policy choice permanently to university boards. Hunter v. Erickson and Washington v. Seattle School District No. 1 retain their application to racial obstacles to political participation. Coalition for Economic Equity v. Wilson requires attention to actual withdrawal of ordinary access to lawful remedies. Valeria v. Davis distinguishes a racial decisionmaking mechanism from assumed beneficiary preferences. The asserted admissions injury here did not satisfy those decisions.
+
+##### What must be shown to challenge the reassignment of admissions decisions on account of sex?
+
+**Holding:** The challenger must independently establish a sex-based political obstacle or a classification by sex. An actual sex classification requires an exceedingly persuasive justification grounded in an actual important governmental objective to which the distinction is substantially related. Michigan withdrew power to give competitive preferences in either direction. The record establishes neither a sex-based obstacle to political access nor a sex classification among applicants or political participants.
+
+**Proposition-level authority:** Part III of Kennedy’s opinion of the Court, unanimous among the eight participating Justices.
+
+**Treatment of earlier authority:** Coalition for Economic Equity v. Wilson requires separate consideration of the sex ground. Proof about political access on account of race cannot supply the requisite showing concerning sex.
 
 ### Private adult intimacy and selective criminal punishment
 

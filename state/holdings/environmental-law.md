@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Environmental Law
 
@@ -640,6 +640,42 @@ For the delegation question in Michigan v. Environmental Protection Agency, Apri
 - **AT&T Corp. v. Iowa Utilities Board and New York v. FERC:** Actual federal assignments, constraints on their exercise and preserved state functions remain distinct; neither decision supplies a general presumption of regulatory power.
 - **New York v. United States; Hodel v. Virginia Surface Mining & Reclamation Assn., 452 U.S. 264; FERC v. Mississippi, 456 U.S. 742:** Their distinction between lawful federal regulation with genuine state alternatives and compulsory state administration applies. The constitutional floor does not erase greater statutory means-choice protections.
 
+### State plans and budgets for interstate contributions to air pollution
+
+#### Environmental Protection Agency v. EME Homer City Generation, L.P., 572 U.S. 489 (2014) — state and federal implementation
+
+**Docket or dockets:** Nos. 12-1182 and 12-1183.
+**Decided:** April 29, 2014.
+**Companion or consolidated matters:** No. 12-1182, Environmental Protection Agency v. EME Homer City Generation, and No. 12-1183, American Lung Association v. EME Homer City Generation, review one judgment concerning the Cross-State Air Pollution Rule. Each holding here applies to both dockets.
+
+For the other questions in EME Homer City (April 29, 2014, Nos. 12-1182 and 12-1183), see [Federal Courts](../HOLDINGS.md#which-agency-action-started-the-review-period-for-objections-to-the-new-transport-rule-and-how-must-an-objection-be-preserved) on review and preservation, [Administrative Law](../HOLDINGS.md#did-epa-adequately-explain-why-it-issued-the-new-federal-plans-when-it-first-quantified-the-state-budgets) on EPA’s change in timing, and [Federal Courts: Immunities and Remedies](../HOLDINGS.md#when-does-excess-control-warrant-relief-against-a-state-budget-or-federal-implementation-plan) on budget-specific relief.
+
+##### Does EPA’s quantification of a transport budget entitle a State to a new submission period after a qualifying failure or disapproval?
+
+**Holding:** Under § 110(c)(1), a finding of failure to submit a state plan, a finding of failure to satisfy minimum completeness criteria, or full or partial disapproval starts a two-year period. EPA may issue a federal plan addressing the deficiency at any time within those two years and must do so by the deadline unless the State cures the deficiency and EPA approves the cure before federal promulgation. First quantifying the transport budget does not start a new state submission period.
+
+**Proposition-level authority:** Part III of Ginsburg’s opinion of the Court, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor and Kagan (seven Justices).
+
+**Limits and questions not reached:** Section 110(a)(1) ordinarily allows three years after promulgation or revision of the national standard, or a shorter period prescribed by EPA, for adoption and submission of a state plan after reasonable notice and public hearings. If an applicable plan is found substantially inadequate, § 110(k)(5) instead requires notice and a reasonable revision period of no more than eighteen months. A new budget alone cannot displace that plan. A State may later obtain approval of a compliant replacement for a federal plan.
+
+**Treatment of earlier authority:** Michigan v. EPA preserves the State’s choice among source controls that satisfy federal requirements. It does not give a State another submission period after a qualifying statutory trigger.
+
+##### May EPA use comparative control costs to allocate reductions among States contributing pollution to downwind sites?
+
+**Holding:** Under § 110(a)(2)(D)(i)(I), once EPA demonstrates a significant contribution to downwind nonattainment or interference with downwind maintenance, it may use relative control costs and the resulting air-quality gains to allocate needed reductions among physically linked States. An obligation must serve an identified need at a linked site. EPA need not impose exact proportions at each monitor. Cheap reductions alone cannot establish the interstate link or transfer an unrelated State’s responsibility.
+
+**Proposition-level authority:** Part V of Ginsburg’s opinion of the Court, joined by Stone-Zsela, Kennedy, Breyer, Roberts, Sotomayor and Kagan (seven Justices).
+
+**Material application:** The rule first screened projected contributions at sites with attainment or maintenance problems, using one percent of the applicable national standard. EPA then modeled the available reductions and improvements at different costs per ton to set budgets. That method was lawful on its face. A reduction necessary at one site may incidentally benefit another already in attainment.
+
+**Treatment of earlier authority:** City of Arlington v. FCC requires independent identification of the choice Congress delegated. Michigan v. EPA permits cost-sensitive implementation once interstate contribution has been established. Whitman v. American Trucking Associations excludes cost from setting the national health standard itself.
+
+##### When does a particular budget conflict with the Transport Rule’s own one-percent screen?
+
+**Holding:** EPA must respect its own decision to exclude contributions below one percent of the relevant standard. A State may challenge a budget on evidence that it compels reductions below that threshold at every linked downwind site. Whether a particular budget does so depends on the evidence for that State and its linked sites.
+
+**Proposition-level authority:** Part VI-B of Ginsburg’s opinion of the Court, joined by Kennedy, Breyer, Roberts, Sotomayor and Kagan (six Justices).
+
 ### Mechanized wetland redeposit, farming recapture and discharge penalties
 
 #### Borden Ranch Partnership v. Army Corps of Engineers, 537 U.S. 99
@@ -763,6 +799,27 @@ For the weight given to EPA’s project memorandum, see [Administrative Law](../
 **Limits and questions not reached:** Section 113(f)(1) requires a civil action under §106 or §107(a). Section 113(f)(3)(B) separately permits contribution after a qualifying settlement of liability with the United States or a State. Section 113(f)(2) protects the settler against contribution concerning matters addressed in the settlement, which may also bear on allocation. The Court reserved the remedy for a party that performs its own cleanup under the compulsion of a consent decree.
 
 **Treatment of earlier authority:** *Aviall* continues to require the specified civil action for §113(f)(1) contribution. The United States may invoke that provision in response to Atlantic Research’s present §107 suit.
+
+### CERCLA discovery dates and independent state statutes of repose
+
+#### CTS Corp. v. Waldburger, 573 U.S. 1 (2014)
+
+**Docket or dockets:** No. 13-339.
+**Decided:** June 9, 2014.
+
+##### Does CERCLA change the commencement of a limitations period or the expiration of an independent state period of repose?
+
+**Holding:** For state damages claims for personal injury or property damage caused or contributed to by exposure to a hazardous substance, pollutant or contaminant released from a facility into the environment, 42 U.S.C. §9658 substitutes the federal commencement date for an earlier start to the state limitations period. Section 9658 leaves an independent state period of repose in force. Repose cuts off liability after the prescribed time from the defendant’s conduct even if injury or discovery occurs later. The function of each period controls, including when the same state provision contains both.
+
+**Proposition-level authority:** Stone-Zsela for the Court, joined by Scalia, Kennedy, Thomas, Roberts, Sotomayor and Kagan.
+
+**Material application:** Ordinarily the federal date is when the plaintiff knew or reasonably should have known that the substance caused or contributed to injury or damage. For a minor, take the later of discovery and attainment of majority under state law or appointment of a legal representative. For a legally incompetent claimant, take the later of discovery and restoration of competence or appointment of a legal representative.
+
+**Limits and questions not reached:** A distinct preserved later act or state-law exception must be assessed on its own facts. The decision resolves timing without deciding fault, injury or causation.
+
+**Operative remedy or transition:** Reversed and remanded to reinstate dismissal. The last act pleaded was the 1987 sale. North Carolina’s ten-year period of repose expired in 1997, before the 2011 suit.
+
+**Treatment of earlier authority:** Beach v. Ocwen distinguishes extinction of the underlying right from a deadline for suing. TRW requires the statutory discovery provision to be applied within its terms. Merck and Lampf distinguish discovery-based periods from independent outside limits.
 
 ### Federal surface-mining duties after state primacy
 
@@ -1220,6 +1277,38 @@ For enforcement-stage review and the fair-notice reservation, see [Federal Court
 **Treatment of earlier authority:** Whitman requires the agency to use the criterion Congress enacted. Norton v. Southern Utah Wilderness Alliance permits a court to require legally assigned action while leaving the technical determination with the agency.
 
 For proprietary standing and the State’s additional territorial interest, see [Federal Courts: Justiciability](../HOLDINGS.md#standing-to-challenge-federal-inaction-contributing-to-loss-of-coastal-land), this case, No. 05-1120, April 2, 2007.
+
+### Greenhouse gases in major-source permitting and pollution controls
+
+#### Utility Air Regulatory Group v. Environmental Protection Agency, 573 U.S. 302 (2014) — permit coverage and controls
+
+**Docket or dockets:** Nos. 12-1146, 12-1248, 12-1254, 12-1268, 12-1269 and 12-1272.
+**Decided:** June 23, 2014.
+**Companion or consolidated matters:** Six petitions heard together on the stationary-source permitting consequences of regulating motor-vehicle greenhouse-gas emissions.
+
+##### May greenhouse-gas emissions alone trigger a PSD construction permit or a Title V operating permit?
+
+**Holding:** EPA may not use aggregate greenhouse-gas emissions alone to classify a source as major, or a change as a permit-requiring modification, under the prevention of significant deterioration program (PSD). Nor can those emissions alone trigger a major-source operating permit under Title V. EPA cannot replace Congress’s tonnage thresholds with different binding thresholds to avoid bringing millions of small sources into programs designed for major installations.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, joined by Stone-Zsela, Scalia, Thomas and Roberts, 5–4.
+
+**Material application:** Section 169(1) generally sets PSD entry at 100 tons per year for listed categories and 250 for others. The general Title V threshold is 100 tons. Neither an exception for small sources nor discretion over enforcement authorizes EPA to substitute its 100,000-ton initial threshold and 75,000-ton modification criterion, measured in carbon-dioxide equivalents.
+
+**Limits and questions not reached:** The endangerment finding and the vehicle-emission standards were outside the grant.
+
+**Operative remedy or transition:** The Court reversed the D.C. Circuit on the trigger. The remand requires removal of permit obligations for all sources brought into either program solely on this basis and conforming changes to EPA’s rules.
+
+**Treatment of earlier authority:** *Massachusetts v. EPA* governs the vehicle program under §202. *Environmental Defense v. Duke Energy* permits contextual application of a defined term across programs. *FDA v. Brown & Williamson*, *MCI Telecommunications v. AT&T* and *Whitman v. American Trucking Associations* require respect for the statutory scheme, the bounds of administrative modification and the criteria Congress fixed. *American Electric Power v. Connecticut* concerns the separate stationary-source assignment under §111.
+
+##### May EPA require greenhouse-gas controls at a source independently subject to PSD?
+
+**Holding:** Section 165(a)(4) permits EPA to require best available control technology (BACT) for more than negligible emissions of regulated greenhouse gases from a source or modification already subject to PSD on independent grounds. Under §169(3) the facility-specific limit reflects the maximum reduction achievable after accounting for energy, environmental and economic impacts and other costs. An exclusion for negligible emissions must be justified on that ground. A Title V permit alone imposes no corresponding control duty.
+
+**Proposition-level authority:** Part II of Kennedy’s opinion, joined by all except Thomas, 8–1. The Court affirmed EPA’s authority at independently covered PSD sources.
+
+**Limits and questions not reached:** EPA’s stated reasons for the 75,000-ton cutoff did not establish that emissions below it were negligible. The Court left open whether a further showing could support that figure.
+
+For review of the underlying permit duty and the disposition of the freestanding challenges to EPA’s dispensations, see [Federal Courts: Justiciability](../HOLDINGS.md#could-projects-facing-permit-obligations-challenge-the-greenhouse-gas-only-trigger).
 
 ### Displacement of federal nuisance claims for power-plant emissions
 

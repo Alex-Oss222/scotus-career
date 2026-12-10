@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Federal Taxation
 
@@ -1615,6 +1615,35 @@ For whether bankruptcy changes the ultimate persuasion burden assigned by the su
 
 **Treatment of earlier authority:** United States v. Updike supplies the distinction between assessment of an obligation and collection from persons legally responsible for it; the current statutory collection period governs this case. United States v. Fior D'Italia, Inc. remains the employer-estimation decision it was: identifying the enacted obligation does not merge distinct liabilities or their assessment rules.
 
+### Partnership-level penalty determinations and a sham partnership’s zero basis
+
+#### United States v. Woods, 571 U.S. 31 (2013)
+
+**Docket or dockets:** No. 12-562.
+**Decided:** December 3, 2013.
+
+##### May a partnership court determine whether an adjustment could trigger a penalty before individual liability is fixed?
+
+**Holding:** Under former 26 U.S.C. §§6221 and 6226(f), the partnership court may determine the applicability of a penalty related to its adjustment of a partnership item. The determination remains provisional insofar as liability depends on an individual partner’s tax items or defenses. Where the partnership is disregarded as a sham, the court may recognize that the adjustment necessarily eliminates any positive basis claimed in the nonexistent interest.
+
+**Proposition-level authority:** Breyer, Part I, for all eight Associate Justices. Stone-Zsela joined only the necessary effect of the sham determination on basis and the partnership court’s authority to recognize that consequence, giving it nine votes.
+
+**Limits and questions not reached:** Individual proceedings address the formal adjustment of each partner’s outside basis, the underpayment attributable to it, the applicable dollar floor and personal defenses. Whether separate deficiency proceedings must precede assessment remains open.
+
+##### When does an inflated basis in a sham partnership trigger the gross valuation-misstatement penalty?
+
+**Holding:** A legal error about the existence of adjusted basis can trigger former §6662. Under Treasury Regulation §1.6662-5(g), a positive basis claimed where the correct basis is zero is a gross misstatement. Where the artificial basis generated the disallowed losses, §6662(h) imposes 40 percent on the portion of the underpayment attributable to it. An independently caused underpayment remains outside that portion.
+
+**Proposition-level authority:** Breyer, Part II, unanimous.
+
+**Material application:** For these returns, a claimed basis at least 200 percent of the correct basis was substantial and at least 400 percent was gross. Under §6662(e)(2), the year’s underpayment attributable to substantial valuation misstatements must exceed $5,000, or $10,000 for a corporation other than an S corporation or personal holding company. Section 6664(c) preserves the defense of reasonable cause and good faith.
+
+**Limits and questions not reached:** Woods did not challenge the regulation. The Court assumed its validity and did not decide it.
+
+**Operative remedy or transition:** The Fifth Circuit is reversed, 9–0. The partnership judgment must recognize the penalty’s applicability to the attributable portion, subject to individual assessment and refund procedures.
+
+**Treatment of earlier authority:** *United States v. Home Concrete & Supply, LLC* addressed an omission from gross income for limitations purposes. It does not govern §6662’s express coverage of adjusted basis. The Court rejects the Fifth Circuit’s rule in *Bemont Investments, LLC v. United States* that disregarding the partnership as a sham necessarily breaks the link between the artificial basis and the resulting loss.
+
 ### Partnership sales of state rehabilitation tax credits
 
 #### Virginia Historic Tax Credit Fund 2001 LP v. Commissioner
@@ -1739,6 +1768,31 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 
 **Operative remedy or transition:** The Court vacated the First Circuit’s judgment reversing the district court’s refusal to enforce the summons. On remand the district court must determine which auditor-created papers Textron possesses or can obtain and decide protection, waiver and need where disputed. Showing the spreadsheets to an independent auditor did not itself establish waiver. The convenience of using the taxpayer’s risk assessments did not establish substantial need.
 
+### Examining IRS officials in summons-enforcement proceedings
+
+#### United States v. Clarke, 573 U.S. 248 (2014)
+
+**Docket or dockets:** No. 13-301.
+**Decided:** June 19, 2014.
+
+##### When is a summons recipient entitled to question the responsible IRS official about improper purpose?
+
+**Holding:** Under §§7602 and 7604, specific and credible facts or circumstances supporting a plausible inference of improper purpose entitle the recipient to examine the responsible official. Circumstantial proof suffices at this stage and questioning may be confined to the conduct the proffer supports. A bare accusation is insufficient. The recipient need not establish abuse before examining the official.
+
+**Proposition-level authority:** Kagan for a unanimous Court, Part I.
+
+**Treatment of earlier authority:** *United States v. Powell* requires the Service initially to show a legitimate purpose, potential relevance, that it lacks the information sought and compliance with required administrative steps. A sworn agent declaration ordinarily suffices. *United States v. Stuart* confirms the Service’s good-faith showing and opportunity for challenge. The recipient ultimately must disprove a statutory predicate or establish abuse of the court’s enforcement power.
+
+##### How must the court of appeals review the denial of examination on the two purposes alleged here?
+
+**Holding:** Appellate review is for abuse of discretion on the district judge’s assessment of supporting evidence and management of examination. The governing legal rule and whether a purpose would be improper if proved receive independent review. The court of appeals erred by ordering examination without evaluating the evidence under the specific-facts standard.
+
+**Proposition-level authority:** All nine join Kagan on the standards of review and judgment. The eight Associate Justices join the application in Part II.
+
+**Operative remedy or transition:** Vacated and remanded for consideration of the properly presented declarations, available inferences and district judge’s reasons. The summonses followed refusal of a third limitations extension and preceded the Tax Court case. Enforcement followed commencement of that litigation. The distinct sequences require separate evaluation.
+
+**Limits and questions not reached:** The Court did not determine whether retaliation for refusing an extension is a legally improper purpose, whether later use of enforcement can taint a valid summons, or whether the evidence requires examination. The court of appeals may resolve the legal issues if necessary.
+
 ### Student employment and the FICA tax
 
 #### Mayo Foundation for Medical Education and Research v. United States, 562 U.S. 44 (2011)
@@ -1761,6 +1815,35 @@ For the exclusive wrongful-levy remedy, the time to sue or request return of the
 **Operative remedy or transition:** The full-time rule applies to services performed on or after April 1, 2005. The assessments for the residents’ full-time patient care in the second quarter of 2005 stand.
 
 For the general standard of review for Treasury regulations in *Mayo*, No. 09-837, January 11, 2011, see [Administrative Law](../HOLDINGS.md#whether-binding-treasury-regulations-receive-a-distinct-tax-specific-standard-of-review).
+
+### Payroll taxes on compensation paid at involuntary separation
+
+#### United States v. Quality Stores, Inc., 572 U.S. 141 (2014)
+
+**Docket or dockets:** No. 12-1408.
+**Decided:** March 25, 2014.
+
+##### Are involuntary severance payments tied to employment wages under FICA?
+
+**Holding:** Severance paid for the employment relationship is remuneration for service under 26 U.S.C. § 3121(a) and (b) unless a statutory exclusion applies. Involuntary discharge and payment in a lump sum do not sever that connection. Section 3121(a)(13) covers payments made on or after termination because of death or retirement for disability, to employees or their dependents, under an employer-established plan for employees generally or for one or more employee classes. The exclusion applies only to payments that would not otherwise have been made. An ordinary layoff does not meet those conditions.
+
+**Proposition-level authority:** Kennedy’s opinion for all eight participating Justices. Kagan took no part.
+
+**Material application:** The prepetition plan based payments on position or length of service. The postpetition plan also required employees to remain until the employer’s chosen last day. Employment determined entitlement and amount under both.
+
+**Treatment of earlier authority:** *Social Security Board v. Nierotko* includes the compensated employment relationship within “service.” That construction reaches both plans.
+
+##### Does the withholding rule for supplemental unemployment benefits exclude those payments from FICA wages?
+
+**Holding:** Section 3402(o) directs income-tax withholding as on wages, to the extent included in gross income, on payments under a plan to which the employer is a party when temporary or permanent involuntary separation results directly from a workforce reduction, closing of a plant or operation, or similar conditions. That collection rule includes benefits already within the ordinary wage definition and creates no FICA exclusion.
+
+**Proposition-level authority:** Kennedy’s opinion for the same eight Justices.
+
+**Limits and questions not reached:** Neither plan conditioned payment on receipt of state unemployment compensation. The validity and scope of Revenue Ruling 90-72’s treatment of qualifying state-linked benefits remain open.
+
+**Operative remedy or transition:** The Court reversed and remanded for judgment for the United States on the entire $1,000,125 refund of employer and employee taxes under both plans.
+
+**Treatment of earlier authority:** *Rowan* reads similar wage definitions consistently. It supplies no exclusion for this severance. The 1983 amendment to § 3121(a) permits the two regimes’ regulatory exclusions to differ.
 
 ### Railroad sales and use taxes under the 4-R Act
 

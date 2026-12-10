@@ -1,8 +1,8 @@
 # SUPREME COURT OF THE UNITED STATES: HOLDINGS REGISTER
 
-**Last completed October Term:** 2012
-**Processed through:** June 26, 2013, after all 106 completed OT2012 Court events and three admitted sources.
-**Edition:** December 8, 2026
+**Last completed October Term:** 2013
+**Processed through:** July 1, 2014, after all 96 completed OT2013 Court events.
+**Edition:** December 9, 2026
 
 ## Federal Courts: Justiciability
 
@@ -386,6 +386,25 @@ The consolidated matters are New York, County of Allegany and County of Cortland
 - Abbott Laboratories v. Gardner, 387 U.S. 136 (1967): applied as the received fitness-and-hardship framework; no standing relaxation follows.
 - Pacific Gas & Electric Co. v. State Energy Resources Conservation and Development Commission, 461 U.S. 190 (1983): applied in its presently consequential future-obligation setting, as reproduced in the reviewed report.
 - Regional Rail Reorganization Act Cases, 419 U.S. 102 (1974): applied; a future statutory obligation can warrant present review when it already requires consequential action, within the passage reproduced in the reviewed report.
+
+### Ripeness of objections to possible future union representation
+
+#### Harris v. Quinn, 573 U.S. 616 (2014) — Home Based Support Services Program
+
+**Docket or dockets:** No. 11-681.
+**Decided:** June 30, 2014.
+
+##### Were the Home Based Support Services Program providers’ representation and fee claims ripe?
+
+**Holding:** Statutory eligibility for representation does not create a ripe compulsory-association or fee claim when the providers have rejected representation and neither designation of a representative nor a definite charge is imminent. The 2009 vote rejected both unions. There was no pending election or card designation, bargaining agent or agreement requiring payment. A provider facing a definite imminent obligation need not await collection.
+
+**Proposition-level authority:** Ginsburg’s opinion for the unanimous Court.
+
+**Operative remedy or transition:** Dismissal without prejudice was affirmed. The providers may return if a concrete dispute arises.
+
+**Treatment of earlier authority:** *Texas v. United States* requires dismissal of a claim that depends on contingent future events that may never occur.
+
+For the distinct Rehabilitation Program’s exclusive representation and fees, see [First Amendment](../HOLDINGS.md#may-illinois-bargain-exclusively-with-the-rehabilitation-program-assistants-selected-representative).
 
 ### Scope of appellate disposition
 
@@ -1951,6 +1970,22 @@ For the separate questions in Pic-A-State Pennsylvania, Inc. v. Reno, 1997-04-28
 - Vacco and Glucksberg remain decisions permitting their specified prohibitions. Neither requires prohibition, validates Oregon's safeguards or supplies opponents' standing.
 - Tanford's actual continuing exposure, Jeffries's live-relief boundary, Chicago's distinction between jurisdiction and merits, and Rouse's supported-threat requirement remain intact; none decides this statute's duties.
 
+### Threatened prosecution of immigration assistance and injury to private plaintiffs
+
+#### Arizona v. Valle del Sol, Inc. — injuries supporting interim relief
+
+**Docket or dockets:** Ninth Circuit No. 12-17152.
+**Decided:** June 10, 2014.
+**Companion or consolidated matters:** Decided separately from United States v. South Carolina.
+
+##### What present injuries support the Arizona plaintiffs’ challenge to the threatened prosecutions?
+
+**Holding:** The pastor’s regular work transporting and sheltering congregants was presently burdened by threatened prosecution, and the organizations showed interference with their transportation and shelter programs and diversion of resources. These injuries support their action for interim protection.
+
+**Proposition-level authority:** Scalia for the Court, joined throughout by all eight Associate Justices including the author.
+
+See also [the independent ground sustaining the Arizona injunction](../HOLDINGS.md#could-arizona-dissolve-the-existing-preliminary-injunction-by-prevailing-on-the-granted-preemption-question) in Federal Courts: Immunities and Remedies.
+
 ### Ripeness and review of a taking asserted against a final handler penalty
 
 #### Horne v. Department of Agriculture, 569 U.S. 513 (2013) — finality and statutory review
@@ -2621,6 +2656,27 @@ See also [vacatur and dismissal of the appeal (Federal Courts: Immunities and Re
 **Limits and questions not reached:** The physicians’ own speech objections and exposure to professional sanctions concern the final judgment. The providers disclaimed a distinct patient-access claim. The Court decided none of the clinical, speech or certification duties.
 
 **Treatment of earlier authority:** Camenisch identifies the provisional office of an injunction. Foreman and Thalheimer require relief still available in the interim appeal. Chafin and Loughner look to the particular remedy the later judgment left available.
+
+### Mootness of preliminary relief superseded by an agreed permanent injunction
+
+#### Bentley v. Hispanic Interest Coalition of Alabama — effectual relief
+
+**Docket or dockets:** Eleventh Circuit Nos. 11-14535 and 11-14675, 691 F.3d 1236.
+**Decided:** February 3, 2014.
+
+##### Whether reversal of the preliminary school-enrollment ruling could give Alabama effective relief
+
+**Holding:** An appeal limited to preliminary relief is moot when a binding final decree independently prohibits the same officials from the same conduct and reversal cannot give the appellant even partial relief. The prospect of seeking a modification of the final decree in another proceeding supplies no relief in this appeal.
+
+**Proposition-level authority:** Per curiam opinion, unanimous.
+
+**Material application:** Alabama agreed to the November 25, 2013 permanent decree barring the named state and local school superintendents from implementing §28 of HB 56. Only the earlier preliminary decision came before the Court. Reversal would leave the officials’ duties intact.
+
+**Limits and questions not reached:** The Court does not decide whether the parents or organizations had standing to challenge the school reporting requirement or whether its deterrent effect on enrollment violated equal protection under *Plyler v. Doe*.
+
+**Operative remedy or transition:** The writ is dismissed as moot. For the disposition of the judgment under review in these dockets, see [the §2106 vacatur holding](../HOLDINGS.md#whether-alabamas-agreement-to-the-final-decree-warrants-vacating-the-preliminary-judgment).
+
+**Treatment of earlier authority:** *Church of Scientology of California v. United States* permits review if meaningful partial relief remains possible. *Frew v. Hawkins* gives lawful terms of an agreed decree binding force until judicially modified.
 
 ### Mootness of preliminary-injunction review after voluntary dismissal of the underlying suit
 
@@ -3333,6 +3389,97 @@ For the treatment of the absent sovereigns and the disposition of the fund, see 
 **Treatment of earlier authority:** Maine Right to Life supplies review of a recurring speech controversy without mandatory use of an optional advisory procedure. Akins concerns a distinct informational-standing injury and does not displace this speaker’s own-injury basis.
 
 For the political-committee and expenditure coverage holdings in North Carolina Right to Life v. Bartlett, May 1, 2000, review of 168 F.3d 705 (no Supreme Court docket supplied), see Election Law — Political-committee and independent-issue-expenditure coverage.
+
+### Pre-enforcement injury and ripeness in challenges to campaign-speech proceedings
+
+#### Susan B. Anthony List v. Driehaus, 573 U.S. 149 (2014)
+
+**Docket or dockets:** No. 13-193.
+**Decided:** June 16, 2014.
+
+##### Was the withdrawn Ohio complaint evidence of sufficiently threatened injury to SBA List?
+
+**Holding:** A speaker alleges injury in fact by identifying intended speech arguably protected by the Constitution and arguably within the statute, together with objective evidence of a credible enforcement threat. The speaker need not concede knowing falsity or show that prosecution would ultimately succeed. Here the burdens of defending an expedited administrative complaint during a campaign and the continuing prospect of criminal referral together sufficed.
+
+**Proposition-level authority:** Roberts for all nine Justices.
+
+**Material application:** SBA List intended to repeat its charge that candidates who voted for the Affordable Care Act supported taxpayer-funded abortion. Before withdrawal, a Commission panel found probable cause, a full hearing was set and discovery began. That nonbinding finding indicated how officials could treat the same criticism of other candidates. A private complainant with personal knowledge could again invoke the compulsory process.
+
+**Limits and questions not reached:** The Court reserved a scheme involving administrative proceedings alone.
+
+**Treatment of earlier authority:** *Babbitt v. United Farm Workers* supplies the credible-threat test. *Holder v. Humanitarian Law Project* requires specific intended expression. *Golden v. Zwickler* involved a former officeholder of uncertain political future. These speakers planned the same criticism of other candidates.
+
+##### Could COAST establish injury from enforcement against another speaker?
+
+**Holding:** A speaker with concrete plans need not have faced a personal complaint where proceedings against another speaker over substantially the same message objectively threaten its own advocacy. COAST identified the subject, message and prospective targets, and reasonably withheld similar election materials in light of the earlier proceeding, recurring complaints, possible referral and lack of disavowal.
+
+**Proposition-level authority:** Roberts for all nine Justices.
+
+**Treatment of earlier authority:** *Clapper v. Amnesty International USA* recognizes objectively supported substantial risk and reasonable measures taken in response. *Seegars v. Gonzales* allows a credible criminal constraint without a personal warning. *Younger v. Harris* distinguished intervenors who offered no concrete threat to themselves.
+
+##### Were the challenges fit for review, and what remained for the district court?
+
+**Holding:** The specific plans of both organizations and the statutory process made the challenges fit for review. Delay would force each to surrender timely speech or defend it during an election. Whether prudential ripeness survives as a separate doctrine made no difference to that result.
+
+**Proposition-level authority:** Roberts for all nine on fitness and hardship. The eight Associate Justices joined the limited remand.
+
+**Operative remedy or transition:** The Sixth Circuit was reversed as to both organizations, 9–0. On remand the district court must decide traceability to each defendant and whether relief against that defendant would redress the injury before reaching issues within its jurisdiction. The withdrawn complaint stayed closed and the challenged provisions remained in effect.
+
+**Limits and questions not reached:** The Court decided no question about the constitutional validity of the speech restrictions.
+
+### Standing to challenge threatened military detention under the 2012 defense authorization
+
+#### Hedges v. Obama
+
+**Docket or dockets:** Second Circuit Nos. 12-3176 and 12-3644, reviewing 724 F.3d 170.
+**Decided:** June 24, 2014.
+
+##### Did §1021 create a redressable risk of detention for the citizen plaintiffs’ reporting and organizing?
+
+**Holding:** To obtain final relief before detention, a plaintiff must show by evidence that the challenged provision creates or materially increases a substantial risk of detention for the plaintiff’s intended conduct and that the requested relief would materially reduce that risk. The plaintiff may show a risk of mistaken enforcement without establishing that detention would be lawful or waiting to be taken into custody.
+
+**Proposition-level authority:** Breyer for a unanimous Court.
+
+**Material application:** Section 1021(b)(2) of the Fiscal Year 2012 National Defense Authorization Act describes persons who belonged to or substantially supported al-Qaeda, the Taliban or associated forces engaged in hostilities against the United States or its coalition partners, including persons who committed a belligerent act or directly supported those hostilities in aid of such forces. Subsection (d) preserves the scope of the President’s authority and of the 2001 Authorization for Use of Military Force. Subsection (e) separately preserves existing detention law for citizens, lawful resident aliens and other persons captured or arrested in the United States. Only the last category depends on the place of capture. Hedges’s contacts with militants and O’Brien’s reporting, organizing and withheld articles explained the precautions they took. Neither connected an increased risk of military detention or official misidentification to §1021. An injunction against that provision would leave the preexisting authority over both citizens intact, including abroad.
+
+##### When do precautions by advocates outside the statutory savings provision establish injury?
+
+**Holding:** Reasonable precautions taken against a substantial, objectively supported risk of detention for intended conduct can constitute present injury. Altering speech or travel in response to a feared application of §1021 does not itself establish that the military poses such a risk.
+
+**Proposition-level authority:** Breyer for a unanimous Court.
+
+**Material application:** The demand for Jónsdóttir’s Twitter records concerned a criminal investigation and supplied no connection to military detention for her work abroad. Existing law would govern any apprehension on the visits she declined to make to the United States. A London police description of Occupy London supplied no evidence about the U.S. military’s response to Wargalla’s advocacy or a possible invitation to a Hamas representative. No warning, comparable detention or enforcement practice supported either claimed threat. The Government’s eventual statement that the described independent activities alone fell outside its asserted authority also bore on risk.
+
+**Limits and questions not reached:** The standing ruling leaves the First and Fifth Amendment challenges undecided.
+
+**Operative remedy or transition:** The Court affirmed the Second Circuit. The permanent injunction remains vacated, and the district court must dismiss the named plaintiffs’ claims without prejudice.
+
+**Treatment of earlier authority:** *Clapper v. Amnesty International USA* requires objective support for the underlying risk before precautionary costs count. *Susan B. Anthony List v. Driehaus* involved a demonstrated enforcement practice affecting the speakers’ intended conduct. *Holder v. Humanitarian Law Project* involved specified services to identified organizations, providing evidence of exposure absent from this record.
+
+### Pre-enforcement injury and repeal of successive funeral ordinances
+
+#### Phelps-Roper v. City of Manchester — standing and mootness
+
+**Docket or dockets:** Eighth Circuit No. 10-3197, reviewing the en banc judgment at 697 F.3d 678.
+**Decided:** June 27, 2014.
+
+##### Could each Phelps-Roper plaintiff challenge the current funeral ordinance before prosecution?
+
+**Holding:** At summary judgment, a speaker has standing to seek prospective relief when her own evidence shows that a credible threat of prosecution has changed where she regularly engages in protected speech. Neither a past prosecution nor a date for the next funeral was required here. Shirley L. Phelps-Roper and Megan Phelps-Roper each regularly picketed funerals in the area and avoided Manchester while its criminal restriction remained enforceable. The city had identified these protesters and had not disavowed enforcement.
+
+**Proposition-level authority:** Sotomayor’s opinion for the unanimous Court.
+
+**Treatment of earlier authority:** *Lujan v. Defenders of Wildlife* requires evidence specific to each claimant. *Babbitt v. United Farm Workers*, *Holder v. Humanitarian Law Project* and *Susan B. Anthony List v. Driehaus* permit relief before prosecution where planned conduct and objective enforcement evidence establish a credible threat.
+
+##### Did replacement of Manchester’s original and first amended ordinances moot the prospective claims under both?
+
+**Holding:** Manchester bore the burden of showing that recurrence of each former restriction could not reasonably be expected. Successive legislative replacements, deliberate adoption and consistent defense of a different final measure, and removal of a separate procession restriction met that burden. Both women’s prospective claims under both superseded ordinances were moot. The continuing picketing restriction remained reviewable in the final ordinance.
+
+**Proposition-level authority:** Sotomayor’s opinion for the unanimous Court.
+
+**Treatment of earlier authority:** *Friends of the Earth v. Laidlaw* and *Already, LLC v. Nike* place the voluntary-cessation burden on the defendant. *City of Mesquite v. Aladdin’s Castle* kept a claim alive on evidence of intended reenactment, which was absent here.
+
+For the same plaintiffs’ damages and the relief under the current ordinance, see [Federal Courts: Immunities and Remedies](../HOLDINGS.md#did-either-phelps-roper-plaintiff-prove-a-completed-deprivation-warranting-nominal-damages). For the substantive speech restrictions, see [First Amendment](../HOLDINGS.md#which-conduct-could-manchester-prohibit-at-an-actual-funeral-or-burial-site).
 
 ### Recurring restrictions on a speaker’s pre-election broadcasts
 
@@ -4176,6 +4323,23 @@ The speech and criminal-participation boundaries are under First Amendment, and 
 
 **Operative remedy or transition:** Reverse both injury rulings and remand for the remaining jurisdictional inquiries, including any eligibility or licensing issue affecting relief. The lower courts may consider a properly requested correction of parties. Dismiss without prejudice any claim lacking attribution or effective relief. Only a claim within jurisdiction may proceed to the constitutionality of the restrictions. The district court’s earlier merits ruling on Hailes’s claim remains subject to ordinary appellate disposition after jurisdiction is resolved.
 
+### Standing of a manufacturer to challenge a federal licensing duty
+
+#### Montana Shooting Sports Association v. Holder — standing
+
+**Docket or dockets:** Ninth Circuit No. 10-36094.
+**Decided:** June 5, 2014.
+
+##### May a manufacturer with prospective customers contest the asserted federal license requirement before selling?
+
+**Holding:** A manufacturer who identifies customers willing to buy a specified product on the condition of an unlicensed sale faces loss of those sales or the cost of complying when federal officials maintain that a license is required. Relief removing that duty would redress the injury. Standing of one plaintiff suffices for the common declaration and injunction sought here.
+
+**Proposition-level authority:** Kennedy for a unanimous Court.
+
+**Material application:** Marbut identified the rifle, customers and proposed terms of sale.
+
+See also [the federal licensing duty for commercial manufacture](../HOLDINGS.md#may-congress-require-a-firearms-manufacturer-whose-business-stays-wholly-within-one-state-to-obtain-a-license-and-keep-production-and-disposition-records) in Constitutional Structure.
+
 ### Standing after refusal of a home handgun registration
 
 #### District of Columbia v. Heller, 554 U.S. 570 (2008) — actual refusal
@@ -4190,6 +4354,24 @@ The speech and criminal-participation boundaries are under First Amendment, and 
 **Proposition-level authority:** Souter’s opinion for the Court on standing, unanimous.
 
 **Material application:** For the registration and storage decisions, see [Civil Rights](../HOLDINGS.md#may-the-district-deny-registration-for-home-defense-to-an-entire-class-of-ordinary-handguns).
+
+### Associational standing to challenge handgun age restrictions
+
+#### National Rifle Association of America, Inc. v. Bureau of Alcohol, Tobacco, Firearms, and Explosives, with National Rifle Association of America, Inc. v. McCraw — associational standing
+
+**Docket or dockets:** Fifth Circuit No. 11-10959 (dealer sales, 700 F.3d 185 below) and Fifth Circuit No. 12-10091 (public carriage, 719 F.3d 338 below).
+**Decided:** May 1, 2014.
+**Companion or consolidated matters:** One opinion decides the association’s challenges to the two age restrictions on separate records.
+
+##### May the association seek relief after its named young adults age out, and must a member first apply for a license barred by age?
+
+**Holding:** The association may seek prospective relief for otherwise eligible members aged eighteen through twenty who remain excluded from licensed handgun purchases or ordinary public carriage, although the named individuals turned twenty-one. A civilian member whose age dictates rejection under Texas law need neither submit a futile paid application nor risk prosecution to establish the barrier.
+
+**Proposition-level authority:** Part I of Sotomayor’s opinion for a unanimous Court.
+
+**Treatment of earlier authority:** *Williams v. Maryland* required an applicant facing a discretionary licensing condition to establish an actual barrier. Texas’s legally conclusive age criterion establishes the barrier here.
+
+See the [Second Amendment coverage and application holdings](../HOLDINGS.md#which-adults-and-uses-are-protected-when-age-restricts-handgun-purchases-and-public-carriage) in Civil Rights for the same two dockets and date.
 
 ### Continuing exclusion after repeal of a municipal firing-range ban
 
@@ -4616,6 +4798,21 @@ For the constitutional limits on those obligations, see [Election Law](../HOLDIN
 **Proposition-level authority:** Stone-Zsela’s unanimous opinion of the Court.
 
 The abstention ruling appears under [Federal Courts](../HOLDINGS.md#may-a-federal-court-defer-a-challenge-to-wisconsins-statutory-contribution-ceiling-while-a-state-court-considers-another-regulation), the contribution ruling under [Election Law](../HOLDINGS.md#may-wisconsin-count-a-donors-voluntary-personal-gifts-for-independent-collective-advocacy-toward-its-aggregate-contribution-ceiling), and the scope of the decree under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#whom-must-the-injunction-protect-when-wisconsins-aggregate-contribution-ceiling-injures-the-recipient-pac).
+
+### Recurring donor and recipient injuries under aggregate contribution limits
+
+#### McCutcheon v. Federal Election Commission, 572 U.S. 185 (2014) — recurring contributor and recipient injuries
+
+**Docket or dockets:** No. 12-536.
+**Decided:** April 2, 2014.
+
+##### Did the donor and the national party committee retain a live controversy when the aggregate limits were indexed for a new cycle?
+
+**Holding:** McCutcheon’s concrete plans for additional contributions, the Commission’s application of the candidate ceiling to him and the Republican National Committee’s willingness to receive additional lawful funds established recurring injuries. Indexing the ceilings for the next election cycle did not end the controversy.
+
+**Proposition-level authority:** Part I of Stone-Zsela’s opinion, joined by all nine Justices.
+
+See *McCutcheon*, April 2, 2014, No. 12-536, under [Election Law](../HOLDINGS.md#what-justification-must-support-an-aggregate-contribution-ceiling-in-addition-to-each-recipients-base-limit) for the separate candidate and committee rules, and under [Federal Courts: Immunities and Remedies](../HOLDINGS.md#what-authority-supports-the-denial-of-a-broader-facial-injunction-against-the-candidate-aggregate) for the disputed reach of relief.
 
 ### Standing to challenge responsive public campaign grants
 
@@ -5323,6 +5520,25 @@ See also [discretion to entertain a paying licensee’s declaratory action (Fede
 - *eBay Inc. v. MercExchange, L.L.C.* requires proof of the equitable conditions for a patent injunction. The possibility of that remedy remains material to the choice confronting this licensee.
 - *Gen-Probe Inc. v. Vysis, Inc.* no longer governs insofar as it makes reasonable apprehension of imminent infringement litigation a necessary condition of jurisdiction.
 
+### Present patent controversy over escrowed royalties
+
+#### Medtronic, Inc. v. Mirowski Family Ventures, LLC, 571 U.S. 191 (2014) — controversy while the license remains in force
+
+**Docket or dockets:** No. 12-1128.
+**Decided:** January 22, 2014.
+
+##### Whether continued compliance with a license defeats a present controversy over royalties
+
+**Holding:** A demand for royalties on identified products presents a concrete dispute when the parties’ current entitlement to payment turns on patent coverage and nonpayment would expose the licensee to termination and an infringement action. The licensee may pay into an agreed escrow and seek a declaration while retaining its license. A district court with jurisdiction has discretion under 28 U.S.C. §2201 to entertain that declaration.
+
+**Proposition-level authority:** Scalia’s unanimous opinion of the Court.
+
+**Material application:** Mirowski identified seven products. Determining their coverage would resolve the parties’ present dispute over money in escrow.
+
+**Treatment of earlier authority:** MedImmune, Inc. v. Genentech, Inc. permits protective payments during a concrete challenge without requiring a licensee first to risk infringement liability.
+
+See *Medtronic v. Mirowski*, No. 12-1128, January 22, 2014, under [Federal Courts](../HOLDINGS.md#which-potential-action-supplies-patent-jurisdiction-over-a-licensees-coverage-dispute) for patent jurisdiction and [Business and Commercial Law](../HOLDINGS.md#who-bears-the-risk-of-an-evidentiary-tie-on-infringement-when-the-licensee-seeks-a-declaration) for the infringement burden.
+
 ### Live claim to retirement assets after distribution of the account balance
 
 #### LaRue v. DeWolff, Boberg & Associates, Inc., 552 U.S. 248 (2008) — Withdrawal of the credited balance
@@ -5381,6 +5597,23 @@ The constitutional ruling on the combined presidential-year requirements appears
 **Treatment of earlier authority:** Georgia v. Tennessee Copper recognizes the State’s interest in preserving its territory beyond its ownership of particular parcels. Massachusetts v. Mellon bars a different claim, in which a State purports to represent its citizens against the Federal Government.
 
 For the scope of the new-vehicle provision and EPA’s duty on the petition, see [Environmental Law](../HOLDINGS.md#greenhouse-gases-from-new-motor-vehicles), this case, No. 05-1120, April 2, 2007.
+
+### Standing to contest a greenhouse-gas-only permit obligation
+
+#### Utility Air Regulatory Group v. Environmental Protection Agency, 573 U.S. 302 (2014) — challenge to the underlying obligation
+
+**Docket or dockets:** Nos. 12-1146, 12-1248, 12-1254, 12-1268, 12-1269 and 12-1272.
+**Decided:** June 23, 2014.
+
+##### Could projects facing permit obligations challenge the greenhouse-gas-only trigger?
+
+**Holding:** Declarations identifying planned projects subject to major-source permitting established a redressable injury from EPA’s underlying interpretation. Setting aside that interpretation would remove the permit obligation from the projects.
+
+**Proposition-level authority:** Part I of Kennedy’s opinion, joined by Stone-Zsela, Scalia, Thomas and Roberts.
+
+**Limits and questions not reached:** The D.C. Circuit’s dismissals of the freestanding Timing and Tailoring Rule challenges otherwise stood. The Court adopted no separate redressability rationale for those dismissals.
+
+For the six petitions’ disposition on permit coverage and source controls, see [Environmental Law](../HOLDINGS.md#may-greenhouse-gas-emissions-alone-trigger-a-psd-construction-permit-or-a-title-v-operating-permit).
 
 ### Article III and claims for reduction of power-plant emissions
 
