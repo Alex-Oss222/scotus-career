@@ -24,7 +24,7 @@ Before assignment, signed plenary leads: Stone-Zsela 2, Scalia 2, Kennedy 2, Tho
 * Ginsburg, Sotomayor and Kagan accepted jurisdiction through the manufacturer's chosen intermediary in their *Nicastro* dissent. For Ginsburg the intermediary there reached the actual forum buyer. For Sotomayor, no instrumentality in Nevada effected the alleged false detention, and her *Camreta* position supports stopping at the determinative threshold. For Kagan the officer’s chosen decisionmaker was in Georgia.
 * Breyer’s *Nicastro* concurrence left room for one deliberately forum-directed act. Even assuming intentional deprivation, its actual means were employed in Georgia. He joins the entire opinion.
 
-No change from the eight frozen judgments. The official report, 571 U.S. 277, 281–91 & nn.5, 9, records a unanimous reversal without a venue decision, by historical author Thomas, and no separate writing. Here the named unanimous majority supports both applications and the same disposition. No noncontrolling published position. Basis for the dates, posture and comparison: No. 12-574, argument calendar and questions presented, 688 F.3d 558, and the cited report. See the chunk 2 preflight, item 25, the item 25 frozen reconciliation and the chunk 2 validation summary.
+No change from the eight frozen judgments. The official report, 571 U.S. 277, 281–91 & nn.5, 9, records a unanimous reversal without a venue decision, by historical author Thomas, and no separate writing. Here the named unanimous majority supports both applications and the same disposition. No noncontrolling published position. Basis for the dates, posture and comparison: No. 12-574, argument calendar and questions presented, 688 F.3d 558, and the cited report.
 
 ### Controlling holdings
 

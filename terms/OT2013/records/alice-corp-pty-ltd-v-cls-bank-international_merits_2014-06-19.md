@@ -64,7 +64,7 @@ Historically Thomas wrote a unanimous decision affirming all three groups, 573 U
 
 **Historical departure:** The historical separate writing invoked a statutory-process objection to claims that merely describe a method of doing business. Here Sotomayor, Ginsburg and Breyer had joined a unanimous *Bilski*, and governing *State Street* rejects commercial use as an independent ground of ineligibility. Sotomayor's prior whole-claim joins, Ginsburg's support for eligible applied financial processes and Breyer's *Mayo* analysis of conventional elements operating together support their narrower explanation about claiming the dealings themselves. They preserve direct, independent assent to the §101 judgment on every claim. Their concurrence supplies no categorical alternative holding. No reconciled Associate commitment changed in assembly.
 
-Checked the claim numbers and patents, statutory forms, eight-Justice acquisition holding and separate grounds against the approved supplement and reconciled positions. Distinguish the District Court's favorable assumption from an agreement about the precise structure performing each acquisition function; no such specific agreement is established.
+Eight Justices hold the acquisition-means claims ineligible. The Chief would remand those claims for construction. The District Court assumed a computer implementation favorable to Alice. The record establishes no agreement on the precise structure that performs each acquisition function.
 
 ## Public Projection
 

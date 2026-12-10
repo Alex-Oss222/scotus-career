@@ -27,9 +27,9 @@ A signed opinion determines the force rule and classifies the actual conviction.
 
 Before this assignment the counted signed leads were Stone-Zsela 4, Scalia 3, Kennedy 4, Thomas 4, Ginsburg 4, Breyer 4, Roberts 3, Sotomayor 3, Kagan 3. The last counted event was United States v. Quality Stores, Inc., No. 12-1408, 2014-03-25, signed by Kennedy. The eligible authors were Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The balance pool was Stone-Zsela, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The Chief Justice assigns the opinion to Roberts. His Johnson opinion supplies the felony-force rule and identifies the distinct misdemeanor context. He can explain why intentionally causing bodily injury involves a use of force even on the narrower view, and why seven Justices also adopt the battery meaning for this statute.
 
-## Sources and validation
+## Sources
 
-The Sixth Circuit, 695 F.3d 582, supplies the prosecution, the plea and the disposition below. The question presented in No. 12-1371 concerns classification of the conviction. Tennessee’s alternatives, 18 U.S.C. §§921(a)(33)(A) and 922(g)(9), and the cited entering authorities supply the governing elements, documents and allocation of proof. The full and partial joins have been compared with the distinct force and agency questions. Reinstatement fits dismissal before trial.
+The Sixth Circuit, 695 F.3d 582, supplies the prosecution, the plea and the disposition below. The question presented in No. 12-1371 concerns classification of the conviction. Tennessee’s alternatives, 18 U.S.C. §§921(a)(33)(A) and 922(g)(9), and the cited entering authorities supply the governing elements, documents and allocation of proof. Reinstatement fits dismissal before trial.
 
 ## Public Projection
 

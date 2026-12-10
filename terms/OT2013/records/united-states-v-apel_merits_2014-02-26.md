@@ -27,7 +27,7 @@ Historical *Apel*, 571 U.S. 359, 365–76, was unanimous on the statute. Histori
 
 **Historical departure:** Breyer joins the part of Ginsburg’s concurrence specifying what evidence matters on remand. He did not join that writing historically. His prior join in the Court’s binding *First Unitarian Church* holding makes the actual use of an easement, rather than title, material to evaluating exclusion from expression. The shared analysis examines continued passage, past misconduct and actual security needs. He withholds assent from the doubt Ginsburg and Sotomayor express about the result.
 
-Continuity: Ginsburg with Sotomayor and, for Part I only, Breyer on the facts the Ninth Circuit must examine; Ginsburg and Sotomayor alone on the apparent weakness of applying this exclusion to the three peaceful protests. Source map: § 1382, the docket and argument calendar, 676 F.3d 1202, the district court order, joint appendix and briefs identified above. See the preflight and frozen reconciliation for item 28 and the chunk 2 validation summary.
+Continuity: Ginsburg with Sotomayor and, for Part I only, Breyer on the facts the Ninth Circuit must examine; Ginsburg and Sotomayor alone on the apparent weakness of applying this exclusion to the three peaceful protests. Source map: § 1382, the docket and argument calendar, 676 F.3d 1202, the district court order, joint appendix and briefs identified above.
 
 ### Controlling holdings
 

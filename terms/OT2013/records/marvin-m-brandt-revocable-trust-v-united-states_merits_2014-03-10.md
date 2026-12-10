@@ -9,7 +9,7 @@ On certiorari under 28 U.S.C. §1254(1) to the Tenth Circuit, which affirmed sum
 
 ## Chief Justice’s position
 
-Section II, approved December 9, 2026, permits nonmaterial wording only. Stone-Zsela joins the entire statutory and property-law ground and the corridor disposition. Great Northern determined that the railroad obtained an easement. Its exclusive use during operation is compatible with the subsequent transfer of the underlying fee. Sections 912, 940 and 1248(c) do not supply a missing federal reservation. The trust owns the strip free of this easement, subject to independent rights reserved by the patent. Road 512 remains governed by its separate judgment. No fallback.
+The Chief Justice permits only nonmaterial changes in wording. Stone-Zsela joins the entire statutory and property-law ground and the corridor disposition. Great Northern determined that the railroad obtained an easement. Its exclusive use during operation is compatible with the subsequent transfer of the underlying fee. Sections 912, 940 and 1248(c) do not supply a missing federal reservation. The trust owns the strip free of this easement, subject to independent rights reserved by the patent. Road 512 remains governed by its separate judgment. No fallback.
 
 ## Audit annex
 
@@ -21,9 +21,9 @@ One signed opinion determines the interest conveyed by the Act, the consequences
 
 Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 3, Kennedy 3, Thomas 3, Ginsburg 4, Breyer 4, Roberts 2, Sotomayor 3, Kagan 3. The last counted event was Rosemond v. United States, No. 12-895, 2014-03-05, signed by Ginsburg. The eligible authors were Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Kagan. The balance pool was Stone-Zsela, Scalia, Kennedy, Thomas, Roberts, Kagan. The Chief Justice assigns the opinion to Roberts. His treatment of the 1908 statutory grant and the later patent keeps the railroad’s interest separate from the Government’s retained road rights. That distinction answers the dissent’s reliance on later corridor-disposition legislation and specifies the title to be quieted.
 
-## Sources and validation
+## Sources
 
-Act of March 3, 1875, §§1 and 4, 18 Stat. 482–483; 43 U.S.C. §§912 and 940; 16 U.S.C. §1248(c); and Great Northern, 315 U.S. 262, establish the statutory chain. United States v. Wyoming & Colorado Railroad Co., 496 F. App’x 822 (10th Cir. 2012), and the record recitation at 572 U.S. 93, 98–102, establish the 1908 grant, patent terms, abandonment and disposition below. The Government's position in Great Northern is distinct from the Court's construction there. Relinquishment is established and no title contingency requires factfinding. Scope of grant, eight full joins and dissent compared with the frozen commitments and Section II.
+Act of March 3, 1875, §§1 and 4, 18 Stat. 482–483; 43 U.S.C. §§912 and 940; 16 U.S.C. §1248(c); and Great Northern, 315 U.S. 262, establish the statutory chain. United States v. Wyoming & Colorado Railroad Co., 496 F. App’x 822 (10th Cir. 2012), and the record recitation at 572 U.S. 93, 98–102, establish the 1908 grant, patent terms, abandonment and disposition below. The Government's position in Great Northern is distinct from the Court's construction there. Relinquishment is established and no title contingency requires factfinding. Eight Justices join the entire opinion on the abandoned corridor. Sotomayor dissents.
 
 ## Public Projection
 

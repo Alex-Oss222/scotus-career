@@ -38,7 +38,7 @@ One signed opinion states the severability and actual-review grounds. No Justice
 | Sotomayor | Affirm throughout. Her *Ortiz* join left knowing bilateral consent open and required independent decision on its record. The present judgment follows actual independent consideration. |
 | Kagan | Affirm throughout. The relation to a creditor's own filing that mattered to her in *Ortiz* is absent here. Section 157(c)(1) preserves a productive reference while leaving the district judge responsible for judgment. |
 
-The historical unanimous statutory opinion, 573 U.S. 25, 34–40, also assumed the constitutional premise, relied on the district judge's actual decision and reserved consent. No Associate's reconciled commitment changes or materially departs from that position. The nine joins on severance, proposals and actual judgment reconcile to the unanimous affirmance. The Chief's additional constitutional and priority grounds receive one signature. Record effective June 9, 2014.
+The historical unanimous statutory opinion, 573 U.S. 25, 34–40, also assumed the constitutional premise, relied on the district judge's actual decision and reserved consent. No Associate's reconciled commitment changes or materially departs from that position. All nine Justices join the rulings on severability, proposed findings and the district court’s own judgment, and all nine vote to affirm. The Chief's additional constitutional and priority grounds receive one signature. Record effective June 9, 2014.
 
 ## Public Projection
 

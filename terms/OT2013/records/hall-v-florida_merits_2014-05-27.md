@@ -9,7 +9,7 @@ Research cutoff May 27, 2014. On certiorari under 28 U.S.C. §1257 from Florida'
 
 ### Chief Justice's fixed position
 
-The Chief's approved May 27 position supports both parts of the lead and the mandate. Reliable proof of uncertainty in the instrument, where it puts significantly impaired functioning in issue, requires consideration of all three components and explanation of material conflicts. The Chief distinguishes test-population spread from individual measurement error, preserves evidentiary scrutiny and reserves Florida's ultimate burden. He requires access and meaningful response on both sides, freedom from execution through a determination and opportunity for review, continued lawful custody, and a lawful noncapital sentence if disability is established. No fallback, substantive change or diagnosis.
+The Chief supports both parts of the lead and the mandate. Reliable proof of uncertainty in the instrument, where it puts significantly impaired functioning in issue, requires consideration of all three components and explanation of material conflicts. The Chief distinguishes test-population spread from individual measurement error, preserves evidentiary scrutiny and reserves Florida's ultimate burden. He requires access and meaningful response on both sides, freedom from execution through a determination and opportunity for review, continued lawful custody, and a lawful noncapital sentence if disability is established. He makes no diagnosis. No fallback applies.
 
 ### Assignment and circulation
 

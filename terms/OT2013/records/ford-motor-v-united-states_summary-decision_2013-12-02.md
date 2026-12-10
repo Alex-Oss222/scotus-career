@@ -5,7 +5,7 @@
 
 ## Decision and entering law
 
-October Term 2013. Submitted on the papers. All nine members participated at submission and decision; five votes suffice. Ford sought review of the Sixth Circuit’s rejection of an earlier starting date for interest under 26 U.S.C. §6611. The United States questioned the district court’s original jurisdiction only in this Court. The demand is approximately $445 million in interest allegedly owed on tax the Treasury already refunded. Consent to a money remedy, original jurisdiction, accrual of a limitations period and computation of interest perform different work. See the [Ford preflight and prior writings](../entering-law/OT_2013CHUNK1_PRIOR_A.md). The complete controlling holding, treatment of authorities and remand appear in the blocks below.
+October Term 2013. Submitted on the papers. All nine members participated at submission and decision; five votes suffice. Ford sought review of the Sixth Circuit’s rejection of an earlier starting date for interest under 26 U.S.C. §6611. The United States questioned the district court’s original jurisdiction only in this Court. The demand is approximately $445 million in interest allegedly owed on tax the Treasury already refunded. Consent to a money remedy, original jurisdiction, accrual of a limitations period and computation of interest perform different work. The complete controlling holding, treatment of authorities and remand appear in the blocks below.
 
 ## Chief Justice and continuity
 
@@ -13,13 +13,13 @@ Stone-Zsela votes to vacate but would hold the Court of Federal Claims the prope
 
 ## Audit annex
 
-Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support vacatur and open reconsideration. Scalia and Kennedy had taken differing approaches to refund consent in Williams; both distinguish money actually collected there from unpaid interest here. Roberts’s Richlin reasoning separates original consent from measuring an admitted obligation. Thomas, Ginsburg, Breyer, Sotomayor and Kagan likewise distinguish a potentially dispositive forum objection from adjudication of the size of a statutory interest debt. Their [individual grounds](../freeze/OT_2013CHUNK1_COMMITMENTS.md) and the [historical reconciliation](../freeze/OT_2013CHUNK1_RECONCILED.md) establish no eight-member commitment to overruling Scripps or fixing accrual now. The Chief’s requested closed mandate would require both. All nine support setting aside the judgment. Eight adopt the open remand. The historical comparator confirms that an open remand leaves the competing readings for the Sixth Circuit; the Chief’s writing changes no Associate commitment.
+Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan support vacatur and open reconsideration. Scalia and Kennedy had taken differing approaches to refund consent in Williams; both distinguish money actually collected there from unpaid interest here. Roberts’s Richlin reasoning separates original consent from measuring an admitted obligation. Thomas, Ginsburg, Breyer, Sotomayor and Kagan likewise distinguish a potentially dispositive forum objection from adjudication of the size of a statutory interest debt. The eight reach no agreement to overrule Scripps or fix accrual now. The Chief’s requested closed mandate would require both. All nine support setting aside the judgment. Eight adopt the open remand. The historical comparator confirms that an open remand leaves the competing readings for the Sixth Circuit; the Chief’s writing changes no Associate commitment.
 
 The Court can dispose of the petition by one unsigned explanation of the new jurisdictional question and a separate writing on the instructions. Prior signed plenary leads: Stone-Zsela 0, Scalia 0, Kennedy 1, Thomas 0, Ginsburg 0, Breyer 0, Roberts 0, Sotomayor 0, Kagan 0. Last counted: Burt v. Titlow, No. 12-414 (2013-11-05). The Court issues an unsigned action. There is no signed lead or individual lead assignment.
 
-**Effective-order check.** The three earlier Records address an employment appeal, officer immunity and habeas relief. None decides jurisdiction for standalone overpayment interest.
+The three earlier Records address an employment appeal, officer immunity and habeas relief. None decides jurisdiction for standalone overpayment interest.
 
-Research cutoff December 2, 2013. The Sixth Circuit judgment supports the disposition below and the federal opposition supports the changed forum argument. The original filing date, requested transfer and proposed accrual analysis are identified with the Chief’s writing. See [chunk validation](../freeze/OT_2013CHUNK1_VALIDATION.md).
+Research cutoff December 2, 2013. The Sixth Circuit judgment supports the disposition below and the federal opposition supports the changed forum argument. The original filing date, requested transfer and proposed accrual analysis are identified with the Chief’s writing.
 
 ## Public Projection
 ## Event

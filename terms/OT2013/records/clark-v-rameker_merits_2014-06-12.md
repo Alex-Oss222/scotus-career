@@ -9,7 +9,7 @@ Argument March 24, 2014. Research cutoff June 12, 2014. The Court reviews the Se
 
 ### Chief Justice’s position and compatibility
 
-Stone-Zsela votes to affirm the denial of the claimed exemption and to permit ordinary administration of the balance. His approved position tests the combined legal incidents at filing, irrespective of the beneficiary's age or spending plans. He distinguishes a valid spousal rollover and a direct transfer that preserves the funds’ qualifying character. The lead states each of those grounds. He joins throughout with nonmaterial wording discretion. No fallback applies.
+Stone-Zsela votes to affirm the denial of the claimed exemption and to permit ordinary administration of the balance. He considers the combined legal incidents at filing, irrespective of the beneficiary's age or spending plans. He distinguishes a valid spousal rollover and a direct transfer that preserves the funds’ qualifying character. The lead states each of those grounds. He joins throughout with nonmaterial wording discretion. No fallback applies.
 
 ### Form and assignment
 

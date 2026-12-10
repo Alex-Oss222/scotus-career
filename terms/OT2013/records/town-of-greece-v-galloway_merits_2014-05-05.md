@@ -11,7 +11,7 @@ Argument November 6, 2013, and decision May 5, 2014, historical calendar. Stone-
 
 ### Chief Justice's fixed position
 
-Revalidated on the standing of the two residents, the constitutional grant, Forsyth County and the available prospective remedy. Stone-Zsela joins the majority's entire as-applied attribution, equal-citizenship and relief analysis. He also concludes that a municipal board acts beyond its civil authority whenever it conducts collective worship addressed to citizens before it on public business, regardless of how many faiths take part. That independently sufficient ground appears only in his concurrence. He distinguishes private prayer and comment and legislative prayer addressed to the lawmakers. He seeks a declaration and the ordinary equitable determination of any necessary injunction. No fallback or clerical correction.
+The two residents personally encountered the practice. The Chief applies Forsyth County to their claim for prospective relief. Stone-Zsela joins the majority's entire as-applied attribution, equal-citizenship and relief analysis. He also concludes that a municipal board acts beyond its civil authority whenever it conducts collective worship addressed to citizens before it on public business, regardless of how many faiths take part. That independently sufficient ground appears only in his concurrence. He distinguishes private prayer and comment and legislative prayer addressed to the lawmakers. He seeks a declaration and the ordinary equitable determination of any necessary injunction. No fallback applies.
 
 ### Assignment and circulation
 

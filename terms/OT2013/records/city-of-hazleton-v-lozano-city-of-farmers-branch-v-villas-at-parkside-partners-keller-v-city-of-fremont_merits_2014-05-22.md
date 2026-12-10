@@ -9,7 +9,7 @@ Research cutoff May 22, 2014. Three scheduled grants on the merits, each from a 
 
 ### Chief Justice's fixed position
 
-The approved May 22 position supports all three judgments and the Chief joins the lead throughout. His core preserves ordinary regulation, federal inquiries, federal licensing and employment protections, the Pennsylvania waiver, the integrated Texas measure and the severable Nebraska license. He requires relief against officials across affected tenancies because one party cannot secure lawful occupancy if the city can penalize the other for the same lease. The Hazleton registration requirement also operates as an independent compulsory registration scheme. The seven's treatment of housing, the common employment and Texas grounds and the limits of each decree accommodate the position as approved. No fallback or revision.
+The Chief supports all three judgments and joins the lead throughout. His position preserves ordinary regulation, federal inquiries, federal licensing and employment protections, the Pennsylvania waiver, the integrated Texas measure and the severable Nebraska license. He requires relief against officials across affected tenancies because one party cannot secure lawful occupancy if the city can penalize the other for the same lease. The Hazleton registration requirement also operates as an independent compulsory registration scheme. He is one of the seven Justices who join the housing grounds. He also joins the common employment and Texas grounds and the limits of each decree. No fallback applies.
 
 ### Assignment and circulation
 

@@ -11,7 +11,7 @@ Sections 522(b), (k) and (l) and the applicable exemption-objection rule protect
 
 ## Chief Justice’s position
 
-Section II, approved December 9, 2026, permits nonmaterial wording only. Stone-Zsela would reverse, set aside the charge and direct release of the exempt $75,000 or restoration if already charged. He accepts that the allowance stood, the lien was fictitious, and the costs of challenging it fall outside both exceptions. He joins the entire opinion, including the distinction between an exemption challenge and recovery of costs from an allowed exemption. His earlier Marrama dissent does not prevent applying its holding here. His remedy preserves fee and sanction proceedings on independent grounds. No fallback.
+The Chief Justice permits only nonmaterial changes in wording. Stone-Zsela would reverse, set aside the charge and direct release of the exempt $75,000 or restoration if already charged. He accepts that the allowance stood, the lien was fictitious, and the costs of challenging it fall outside both exceptions. He joins the entire opinion, including the distinction between an exemption challenge and recovery of costs from an allowed exemption. His earlier Marrama dissent does not prevent applying its holding here. His remedy preserves fee and sanction proceedings on independent grounds. No fallback.
 
 ## Audit annex
 
@@ -25,9 +25,9 @@ A signed opinion resolves the relation between an allowed exemption, administrat
 
 Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 2, Kennedy 2, Thomas 3, Ginsburg 3, Breyer 3, Roberts 2, Sotomayor 3, Kagan 2. The last counted event was Mirmehdi v. United States, Ninth Circuit No. 09-55846, 2014-02-28, signed by Sotomayor. The eligible authors were Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The balance pool was Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The Chief Justice assigns the opinion to Scalia. His Schwab opinion identifies the protected amount by what the debtor claimed. That analysis connects finality of the allowance to the separate question whether the Code makes the same fund available for administrative costs.
 
-## Sources and validation
+## Sources
 
-In re Law, 435 F. App’x 697 (9th Cir. 2011), and the record account in 571 U.S. 415, 418–420, establish the competing liens, fraud finding, fee expense, surcharge, and lower dispositions. The United States Code supplies the statutory exceptions. The entering-law holdings for Taylor, Schwab and Marrama supply their stated authority. Law's exemption was never timely opposed. The record permits a release-or-restoration direction without assuming whether funds have actually been disbursed. Participation, disposition and joins compared with the frozen commitments and Section II.
+In re Law, 435 F. App’x 697 (9th Cir. 2011), and the record account in 571 U.S. 415, 418–420, establish the competing liens, fraud finding, fee expense, surcharge, and lower dispositions. The United States Code supplies the statutory exceptions. Taylor, Schwab and Marrama govern the exemption and the limits on the court’s equitable power. Law's exemption was never timely opposed. The record permits a release-or-restoration direction without assuming whether funds have actually been disbursed.
 
 ## Public Projection
 

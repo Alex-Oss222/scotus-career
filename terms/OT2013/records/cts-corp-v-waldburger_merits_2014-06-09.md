@@ -42,7 +42,7 @@ One signed lead states the seven-Justice statutory ground. The opposing views of
 | Sotomayor | Reverse. Her *Bruesewitz* and *PLIVA* positions require attention to statutory qualifications and actual conflict. The accrual substitution remains operative alongside repose. She joins the additional federalism ground. |
 | Kagan | Reverse. Her *Kurns* position asks what preemptive power the governing text actually establishes. She joins both the construction and Kennedy's confirmatory canon. |
 
-The historical opinion and separate writings at 573 U.S. 1, 7–24 confirm the six reversing Associates' common construction, their two distinct views on a presumption, and the two dissenters' contrary reading. No Associate changes commitment or materially departs from the historical position. Final validation reconciles seven on the governing ground, two groups of three on the canon, and two in dissent. The separate opinions add no condition to the judgment. Record effective June 9, 2014.
+The historical opinion and separate writings at 573 U.S. 1, 7–24 confirm the six reversing Associates' common construction, their two distinct views on a presumption, and the two dissenters' contrary reading. No Associate changes commitment or materially departs from the historical position. Seven Justices join the governing construction. Three would also invoke the presumption against preemption, three reject its use here, and the Chief takes neither position on the presumption. Two Justices dissent from the judgment. The separate opinions add no condition to the judgment. Record effective June 9, 2014.
 
 ## Public Projection
 

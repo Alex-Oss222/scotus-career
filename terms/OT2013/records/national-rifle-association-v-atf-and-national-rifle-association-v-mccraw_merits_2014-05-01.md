@@ -13,7 +13,7 @@ Research cutoff May 1, 2014. The governing holdings in Love, Wright, Heller, McD
 
 ### Chief Justice's fixed position
 
-Revalidated on the two judgments, the distinct legislative records, the current-term Woollard and Schrader decisions, and the relief available against each defendant. Stone-Zsela joins all parts of the lead and both mandates. His federal vote rests on actual evidence of remaining handgun acquisition and a demonstrated relationship between this dealer channel, the ages affected and the particular public risk. His Texas vote requires a declaration and an injunction against rejection solely for age. The licensing remedy resolves the combined disability without setting aside the State's other qualifications. Both issues are express. No fallback or correction.
+Woollard supplies the practical-burden and justification inquiries. Schrader’s criminal-disability judgment supplies no evidence of danger from age alone. Stone-Zsela joins all parts of the lead and both mandates. His federal vote rests on actual evidence of remaining handgun acquisition and a demonstrated relationship between this dealer channel, the ages affected and the particular public risk. His Texas vote requires a declaration and an injunction against rejection solely for age. The licensing remedy resolves the combined disability without setting aside the State's other qualifications. Both issues are express. No fallback applies.
 
 ### Assignment and circulation
 

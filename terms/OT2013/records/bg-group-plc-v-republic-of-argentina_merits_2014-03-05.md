@@ -25,7 +25,7 @@ Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 3, Ke
 
 ## Sources and status
 
-The treaty of December 11, 1990, Article 8, supplies the local and international routes. Republic of Argentina v. BG Group PLC, 665 F.3d 1363 (D.C. Cir. 2012), reports the investment, tribunal proceedings, impediments in Argentina and the judgments below. The historical comparison is confined to reconciliation. The date of decision is the research cutoff. The mandate and material noncontrolling positions are given below. No operative institutional change.
+The treaty of December 11, 1990, Article 8, supplies the local and international routes. Republic of Argentina v. BG Group PLC, 665 F.3d 1363 (D.C. Cir. 2012), reports the investment, tribunal proceedings, impediments in Argentina and the judgments below. The research cutoff is March 5, 2014. No operative institutional change.
 
 ## Public Projection
 

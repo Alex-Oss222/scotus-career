@@ -11,7 +11,7 @@ Research cutoff May 5, 2014. The advances, foreclosure, insurer's payment, later
 
 ### Chief Justice's fixed position
 
-Revalidated against the grant, the separate expense mandate, the availability of sale proceeds, and Paroline's different statute and measure. Stone-Zsela joins the full cash-credit, direct-and-proximate-loss holding and affirmance. His separate writing explains the loan-by-loan accounting, the treatment of insurance and a later recovery, and the evidentiary significance of an intervening choice. His view leaves proof of the amount of compensable loss with the Government. He does not join the Sotomayor concurrence's specific allocation to the defendant of the showing of investment retention. No fallback or correction.
+The separate expense mandate lies outside the grant. Paroline’s measure of loss under § 2259 does not determine the credit for proceeds under § 3663A. Stone-Zsela joins the full cash-credit, direct-and-proximate-loss holding and affirmance. His separate writing explains the loan-by-loan accounting, the treatment of insurance and a later recovery, and the evidentiary significance of an intervening choice. His view leaves proof of the amount of compensable loss with the Government. He does not join the Sotomayor concurrence's specific allocation to the defendant of the showing of investment retention. No fallback applies.
 
 ### Assignment and circulation
 

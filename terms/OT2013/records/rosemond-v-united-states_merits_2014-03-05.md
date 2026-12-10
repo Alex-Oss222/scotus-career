@@ -9,7 +9,7 @@ Certiorari under 28 U.S.C. §1254(1) to review affirmance of the §924(c) convic
 
 ## Chief Justice’s position
 
-Section II, approved December 9, 2026, allows nonmaterial wording only. Stone-Zsela agrees that informed, purposeful assistance to the predicate transaction suffices without an act directed specifically to the firearm, that midcrime discovery requires some intentional assistance while a genuine choice remains, and that failure to flee creates no presumption or independent duty. He joins Parts I and II, including the instructional defect and the general distinction between sufficiency and prejudice. He treats the timing ground as preserved. He deems the error prejudicial now and dissents from Part III and the Court's judgment. He would reverse Count II, set aside its consecutive 120 months and permit a new trial only if the prosecution elects it. No subsequent fact displaced the supplement: the difference concerns what the existing objections, instructions, evidence and verdict establish. No fallback.
+The Chief Justice permits only nonmaterial changes in wording. Stone-Zsela agrees that informed, purposeful assistance to the predicate transaction suffices without an act directed specifically to the firearm, that midcrime discovery requires some intentional assistance while a genuine choice remains, and that failure to flee creates no presumption or independent duty. He joins Parts I and II, including the instructional defect and the general distinction between sufficiency and prejudice. He treats the timing ground as preserved. He deems the error prejudicial now and dissents from Part III and the Court's judgment. He would reverse Count II, set aside its consecutive 120 months and permit a new trial only if the prosecution elects it. His disagreement concerns what the existing objections, instructions, evidence and verdict establish. No fallback.
 
 ## Audit annex
 
@@ -23,9 +23,9 @@ A signed opinion states the conduct, knowledge and instructional rules, and orde
 
 Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 3, Kennedy 3, Thomas 3, Ginsburg 3, Breyer 4, Roberts 2, Sotomayor 3, Kagan 3. The last counted event was Lozano v. Montoya Alvarez, No. 12-820, 2014-03-05, signed by Kennedy. The eligible authors were Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The balance pool was Scalia, Kennedy, Ginsburg, Roberts, Sotomayor, Kagan. Scalia, the senior Justice in the majority for the appellate remand, assigns the lead to Ginsburg. Her general-verdict work in Roy and Neder distinguishes what evidence could prove from what this jury necessarily found. That is the distinction the opinion must preserve while explaining both the statutory instruction and the limits of the appellate mandate.
 
-## Sources and validation
+## Sources
 
-United States v. Rosemond, 695 F.3d 1151 (10th Cir. 2012), and the accounts of testimony, charge, argument and Government contentions at 572 U.S. 65, 67–70, 81–83, establish the two theories and dispute about preservation. The parties' contentions concerning the verdict do not themselves establish the additional finding's effect. The inquiry on remand requires the actual trial objection, charge, findings and verdict form. The surviving counts and sentence component are identified separately from the judgment under review. Nine common act votes, eight informed-choice votes and eight limited-remand votes checked against the three writings.
+United States v. Rosemond, 695 F.3d 1151 (10th Cir. 2012), and the accounts of testimony, charge, argument and Government contentions at 572 U.S. 65, 67–70, 81–83, establish the two theories and dispute about preservation. The parties' contentions concerning the verdict do not themselves establish the additional finding's effect. The inquiry on remand requires the actual trial objection, charge, findings and verdict form. The surviving counts and sentence component are identified separately from the judgment under review. All nine agree on the affirmative act required for aiding the offense. Eight join the informed-choice requirement and eight vote for the limited remand.
 
 ## Public Projection
 

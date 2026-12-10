@@ -27,9 +27,9 @@ A signed opinion resolves the statutory rule, the preserved category-wide consti
 
 Before this assignment the counted signed leads were Stone-Zsela 4, Scalia 3, Kennedy 4, Thomas 4, Ginsburg 4, Breyer 4, Roberts 4, Sotomayor 3, Kagan 3. The last counted event was United States v. Castleman, No. 12-1371, 2014-03-26, signed by Roberts. The eligible authors were Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The balance pool was Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The Chief Justice assigns the opinion to Breyer. His opinions in Skoien and Barton distinguish the evidence supporting a categorical disqualification from the showing that can warrant an individual hearing. He can apply the category-wide standard without resolving the ultimate burden on an individual claim that Schrader forfeited.
 
-## Sources and validation
+## Sources
 
-Schrader, 704 F.3d at 982–92, supplies the conviction, the relief requested, the pleadings, counsel's concession and the lower judgment. *Sutton v. Maryland*, 886 F.2d 708, 709 (4th Cir. 1989), documents the sentencing scope of common-law assault. Sections 921(a)(20)(B) and 922(g)(1) supply the two thresholds. The entering holdings listed below supply the constitutional and preservation rules. The lower docket is identified as such. No separate Supreme Court merits number or argument date is established. The three votes on this record and the relief they support agree with the disposition.
+Schrader, 704 F.3d at 982–92, supplies the conviction, the relief requested, the pleadings, counsel's concession and the lower judgment. *Sutton v. Maryland*, 886 F.2d 708, 709 (4th Cir. 1989), documents the sentencing scope of common-law assault. Sections 921(a)(20)(B) and 922(g)(1) supply the two thresholds. The entering holdings listed below supply the constitutional and preservation rules. The lower docket is identified as such. No separate Supreme Court merits number or argument date is established. All nine Justices vote to affirm on statutory coverage, rejection of the category-wide exemption and forfeiture of the personal challenge.
 
 ## Public Projection
 

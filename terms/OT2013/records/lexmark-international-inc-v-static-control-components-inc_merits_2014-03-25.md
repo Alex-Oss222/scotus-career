@@ -23,9 +23,9 @@ One signed opinion resolves the competing eligibility tests and applies the adop
 
 Before this assignment the counted signed leads were Stone-Zsela 4, Scalia 3, Kennedy 3, Thomas 3, Ginsburg 4, Breyer 4, Roberts 3, Sotomayor 3, Kagan 3. The last counted event was Vance v. Rumsfeld, Seventh Circuit Nos. 10-1687 and 10-2442, 2014-03-17, signed by Stone-Zsela. The eligible authors were Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The balance pool was Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor, Kagan. The Chief Justice assigns the opinion to Thomas. His statutory-interest analysis in Thompson separates injury to an interest Congress protected from general economic injury. He can apply the distinct direct-relation requirement to the attack on Static Control’s reputation and the particular connection between use of its chips and sales of remanufactured cartridges.
 
-## Sources and validation
+## Sources
 
-The lower judgment, 697 F.3d 387, supplies the pleading, the disposition below and the competing tests. The questions presented in No. 12-873 delimit review. Sections 1125(a)(1)(B) and 1127 supply the operative text and commercial purpose. The entering opinions identified in Precedent Treatment supply the controlling analogies. The authorized dates and complete roster agree with the neutral materials. Both alternatives support proceeding with the counterclaim. The record distinguishes alleged injuries from matters for proof on remand.
+The lower judgment, 697 F.3d 387, supplies the pleading, the disposition below and the competing tests. The questions presented in No. 12-873 delimit review. Sections 1125(a)(1)(B) and 1127 supply the operative text and commercial purpose. The entering opinions identified in Precedent Treatment supply the controlling analogies. Both alternatives support proceeding with the counterclaim. The record distinguishes alleged injuries from matters for proof on remand.
 
 ## Public Projection
 

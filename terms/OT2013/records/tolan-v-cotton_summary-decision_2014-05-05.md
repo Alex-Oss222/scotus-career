@@ -13,7 +13,7 @@ Research cutoff May 5, 2014. Rule 56 and Anderson supply the evidentiary standar
 
 ### Chief Justice's fixed position
 
-Revalidated on the individual claim, the summary-judgment record and pre-encounter law. Stone-Zsela joins the per curiam's evidence ruling and the entire mandate. In a separate concurrence he also decides the two conditional legal questions on Tolan's strongest supportable account. If Tolan rose only to his knees and neither advanced nor made an apparent reach for a weapon, an objectively reasonable officer lacked grounds to perceive grave danger and the boundary was clear in 2008. A reasonably perceived threatening movement would change that assessment. He prefers to reach the force question first here. He does not purport to select the underlying facts. Independently dispositive legal issues or properly supported motions remain available below. Trial factfinding and damages require the ordinary elements he specifies. No fallback or correction.
+His assessment of fair warning turns on the law in force when Cotton shot Tolan. Stone-Zsela joins the per curiam's evidence ruling and the entire mandate. In a separate concurrence he also decides the two conditional legal questions on Tolan's strongest supportable account. If Tolan rose only to his knees and neither advanced nor made an apparent reach for a weapon, an objectively reasonable officer lacked grounds to perceive grave danger and the boundary was clear in 2008. A reasonably perceived threatening movement would change that assessment. He prefers to reach the force question first here. He does not purport to select the underlying facts. Independently dispositive legal issues or properly supported motions remain available below. Trial factfinding and damages require the ordinary elements he specifies. No fallback applies.
 
 ### Opinion form and circulation
 
@@ -27,9 +27,9 @@ The first officer mistakenly entered a plate number that produced a stolen-vehic
 
 The court of appeals must first assess the legal issues on the facts properly assumed. The Court leaves to it whether Cotton violated clearly established law on that account, including the parties' disagreement over which immunity inquiry the panel actually resolved.
 
-### Continuity and validation
+### Continuity
 
-The court of appeals must reassess the individual claim and defense on a proper evidentiary basis. Its ultimate legal disposition remains for that court. The two May 5 concurrences, their scope and their status appear in the projection. Verified the judgment coalition of nine and the opinion coalition of eight; neither concurrence carries its additional reasoning into the Court's rule.
+The court of appeals must reassess the individual claim and defense on a proper evidentiary basis. Its ultimate legal disposition remains for that court. All nine join the judgment and eight join the opinion. Neither concurrence carries its additional reasoning into the Court’s rule.
 
 ### Historical audit annex
 

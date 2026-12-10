@@ -27,9 +27,9 @@ One signed lead decides the injury, personal cause, act-specific immunity, warni
 
 Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 2, Kennedy 2, Thomas 3, Ginsburg 3, Breyer 3, Roberts 2, Sotomayor 2, Kagan 2. The last counted event was United States v. Apel, No. 12-1038, 2014-02-26, signed by Stone-Zsela. The eligible authors were Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. The balance pool was Stone-Zsela, Ginsburg, Breyer, Sotomayor, Kagan. The Chief Justice assigns the opinion to Sotomayor. Her opinion in Ali distinguishes a personally caused custodial injury from a challenge to the government’s operational decisions and specifies when discovery may proceed. She can apply that distinction to the investigators’ prehearing conduct and articulate the individual remand while preserving the narrower five-Justice agreement on testimony.
 
-## Sources and validation
+## Sources
 
-The amended panel opinion, 689 F.3d 975, 979–86, identifies the counts and statutory review. First Amended Complaint ¶¶ 72, 76–89, 96–98, detailed in the appellants’ brief, No. 09-55846, 2010 WL 5810102, at *6–11, supplies allegations about the travel log and the agents. Sections 1226 and 1252 govern immigration review. Sections 2241, 2674, 2679 and 2680 of Title 28 supply the habeas and tort framework. The entering-law and prior-writing extracts supply the term-effective holdings and grounds identified above. The two submission milestones, count, available relief and conduct-date sequence were checked against the neutral preflight, reconciled commitments and approved supplement.
+The amended panel opinion, 689 F.3d 975, 979–86, identifies the counts and statutory review. First Amended Complaint ¶¶ 72, 76–89, 96–98, detailed in the appellants’ brief, No. 09-55846, 2010 WL 5810102, at *6–11, supplies allegations about the travel log and the agents. Sections 1226 and 1252 govern immigration review. Sections 2241, 2674, 2679 and 2680 of Title 28 supply the habeas and tort framework.
 
 ## Public Projection
 

@@ -11,9 +11,9 @@ The grant asks whether *Fraser* allows the school to prohibit this private appar
 
 Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at submission and judgment. Nine voting, quorum six, five required for a majority.
 
-## Chief Justice's approved position
+## Chief Justice's position
 
-Nonmaterial wording only. On revalidation the grant, entering *Boroff* and *Winter* law, enforcement record and interim relief fit his position. The Chief joins all holdings and the mandate. His examination of the full slogan, audience and manner, the absence of reliable evidence of substantial disruption and the likelihood of recurrent discipline is embodied in the controlling opinion. He would continue protection for the two students pending final judgment and preserve district authority over actual harassment, independent misconduct and supported forecasts. No standing fallback and no distinct ground requiring a separate writing.
+The Chief Justice permits only nonmaterial changes in wording. He applies *Boroff* and *Winter* to the bracelet ban and the requested interim relief. The Chief joins all holdings and the mandate. His examination of the full slogan, audience and manner, the absence of reliable evidence of substantial disruption and the likelihood of recurrent discipline is embodied in the controlling opinion. He would continue protection for the two students pending final judgment and preserve district authority over actual harassment, independent misconduct and supported forecasts. No standing fallback and no distinct ground requiring a separate writing.
 
 ## Assignment and final compatibility
 
@@ -33,9 +33,9 @@ The students wore bracelets bearing the words “I ♥ boobies! (KEEP A BREAST).
 
 **Preliminary protection.** Students seeking a preliminary injunction must show likely success on the merits, likely irreparable injury before judgment, equities favoring the relief sought and consistency with the public interest. *Winter v. Natural Resources Defense Council* requires a showing on each. On an interlocutory appeal under 28 U.S.C. §1292(a)(1), legal conclusions receive independent review, findings are reviewed for clear error and the grant of relief is reviewed for abuse of discretion. The district enforced its rule through discipline, and the continuing ban would cost these students opportunities to speak to classmates during the school year that a final judgment could not restore. The injunction protects this campaign display while preserving the school's ability to address harassment, independent insubordination and a factually supported threat to order. That scope respects both the students' interests and the public interest in an orderly school where private expression is protected. The district court acted within its discretion.
 
-## Continuity and verification
+## Continuity
 
-The district court resumes merits proceedings, with the injunction protecting B.H. and K.M. in the meantime. There is no change to the school-speech or equitable tests. Thomas and Roberts's noncontrolling application to a deliberately suggestive campaign slogan is recorded in Separate Writings. Research cutoff April 25, 2014. *B.H. v. Easton Area School District*, 827 F. Supp. 2d 392 (E.D. Pa. 2011), and 725 F.3d 293 (3d Cir. 2013) (en banc), supply the district's reasons, the evidence and the relief below. The April 25 merits submission is a counterfactual calendar premise. The historical docket verifies the petition's number. Prior Supreme Court decisions supply the entering rules. The joins and writings are adjudicative inferences. Verified participation, majority arithmetic, authority, limited relief and the next procedural stage.
+The district court resumes merits proceedings, with the injunction protecting B.H. and K.M. in the meantime. There is no change to the school-speech or equitable tests. Thomas and Roberts's noncontrolling application to a deliberately suggestive campaign slogan is recorded in Separate Writings. Research cutoff April 25, 2014. *B.H. v. Easton Area School District*, 827 F. Supp. 2d 392 (E.D. Pa. 2011), and 725 F.3d 293 (3d Cir. 2013) (en banc), supply the district's reasons, the evidence and the relief below. The April 25 merits submission is a counterfactual calendar premise. The historical docket supplies the petition's number. Prior Supreme Court decisions supply the entering rules. The joins and writings are adjudicative inferences.
 
 ## Historical audit and reconciled commitments
 

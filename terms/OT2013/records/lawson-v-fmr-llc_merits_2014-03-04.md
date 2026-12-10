@@ -9,7 +9,7 @@ The First Circuit, on certified interlocutory review of the district court's den
 
 ## Chief Justice’s position
 
-Section II, approved December 9, 2026, permits nonmaterial wording only. Stone-Zsela joins Part I's employer-employee construction, the effect of fund outsourcing, the limits supplied by protected conduct, and reversal and remand with incorporated AIR21 burdens and individualized make-whole relief. The employee need not prove an individual assignment or supervision by the issuer. Section II supplies neither legislators' statements, an agency's construction of AIR21, a position on an officer's domestic employees nor a suggestion that a complaint must concern the public-company contract. He does not join Part II or either separate writing. Nothing requires an additional Chief Justice writing. No fallback.
+The Chief Justice permits only nonmaterial changes in wording. Stone-Zsela joins Part I's employer-employee construction, the effect of fund outsourcing, the limits supplied by protected conduct, and reversal and remand with incorporated AIR21 burdens and individualized make-whole relief. The employee need not prove an individual assignment or supervision by the issuer. He takes no position on an officer's domestic employees. His reasoning does not rely on legislators' statements or an agency's construction of AIR21, or suggest that a complaint must concern the public-company contract. He does not join Part II or either separate writing. Nothing requires an additional Chief Justice writing. No fallback.
 
 ## Audit annex
 
@@ -23,9 +23,9 @@ One signed opinion addresses both employees' common interlocutory question. Seve
 
 Before this assignment the counted signed leads were Stone-Zsela 3, Scalia 3, Kennedy 2, Thomas 3, Ginsburg 3, Breyer 3, Roberts 2, Sotomayor 3, Kagan 2. The last counted event was Law v. Siegel, No. 12-5196, 2014-03-04, signed by Scalia. The eligible authors were Ginsburg, Breyer, Roberts, Kagan. The balance pool was Ginsburg, Breyer, Roberts, Kagan. The Chief Justice assigns the lead to Kagan. Her full agreement with the text and the additional account of the funds’ structure lets her distinguish the coverage question shared by seven from interpretive considerations adopted by four, while giving each employee a separate path back to the trial court.
 
-## Sources and validation
+## Sources
 
-Lawson v. FMR LLC, 670 F.3d 61 (1st Cir. 2012), supplies the appealed decision and certification. The employees' allegations and fund organization are recited at 571 U.S. 429, 438–439, 453–454. Pub. L. 107-204, §806, and 49 U.S.C. §42121(b)(2)(B) supply the applicable enacted text and burdens. The procedural stage supports returning each action to the district court. Participation and seven judgment votes checked against the two distinct additional opinion coalitions.
+Lawson v. FMR LLC, 670 F.3d 61 (1st Cir. 2012), supplies the appealed decision and certification. The employees' allegations and fund organization are recited at 571 U.S. 429, 438–439, 453–454. Pub. L. 107-204, §806, and 49 U.S.C. §42121(b)(2)(B) supply the applicable enacted text and burdens. The procedural stage supports returning each action to the district court. Seven Justices vote to reverse and remand both actions.
 
 ## Public Projection
 

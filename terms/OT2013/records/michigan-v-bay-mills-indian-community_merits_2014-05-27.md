@@ -9,7 +9,7 @@ Research cutoff May 27, 2014. All nine participated at argument December 2, 2013
 
 ### Chief Justice's fixed position
 
-The approved position affirms dissolution and requires dismissal of all claims against the Tribe, without prejudice to authorized relief against a proper defendant. The Chief finds both compact theories outside §2710(d)(7)(A)(ii), recognizes ordinary federal-question jurisdiction over the federal common-law and two state-law claims and applies Kiowa's underlying principle to those direct claims; he does not decide parcel status. The additional proposition that §1331 also reaches the substantial federal question in the compact count is adopted by the eight Associates. The Chief rests his vote on that count on the special grant without joining that added proposition. His limited join supplies neither a contrary conclusion about §1331 nor a separate ground. No fallback.
+The Chief votes to affirm dissolution and require dismissal of all claims against the Tribe, without prejudice to authorized relief against a proper defendant. The Chief finds both compact theories outside §2710(d)(7)(A)(ii), recognizes ordinary federal-question jurisdiction over the federal common-law and two state-law claims and applies Kiowa's underlying principle to those direct claims; he does not decide parcel status. The additional proposition that §1331 also reaches the substantial federal question in the compact count is adopted by the eight Associates. The Chief rests his vote on that count on the special grant without joining that added proposition. His limited join supplies neither a contrary conclusion about §1331 nor a separate ground. No fallback.
 
 ### Assignment and circulation
 

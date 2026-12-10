@@ -11,7 +11,7 @@ Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts and Sotomayor pa
 
 ## Stone-Zsela
 
-Nonmaterial wording only. No conditional branch, correction or fallback applied. The Chief votes to reverse and enter judgment for Michigan on the admissions political-process challenge, and return any preserved alternative claim to the Sixth Circuit. He joins the common holding, the additional three-Justice explanation retaining the racial political-process doctrine, and the separate sex determination. Recruitment, financial aid and revision of neutral criteria remain available. The Constitution permits supported measures without vesting final authority in university boards. The State must respect federal remedial obligations. These propositions represent his grounds without another writing.
+The Chief Justice permits only nonmaterial changes in wording. No standing fallback applies. The Chief votes to reverse and enter judgment for Michigan on the admissions political-process challenge, and return any preserved alternative claim to the Sixth Circuit. He joins the common holding, the additional three-Justice explanation retaining the racial political-process doctrine, and the separate sex determination. Recruitment, financial aid and revision of neutral criteria remain available. The Constitution permits supported measures without vesting final authority in university boards. The State must respect federal remedial obligations. These propositions represent his grounds without another writing.
 
 ## Assignment and circulation
 

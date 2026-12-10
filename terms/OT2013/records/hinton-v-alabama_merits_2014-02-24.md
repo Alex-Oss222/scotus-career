@@ -11,7 +11,7 @@ Strickland (1984) governs deficient performance and prejudice separately. Wiggin
 
 ## Chief Justice and final compatibility
 
-The approved Section II fixes Chief Justice Stone-Zsela's vote to vacate and remand, his full join on performance and a separate prejudice determination for each murder, and his view of the obtainable expert assistance, remaining proof and remedies. If prejudice is established on a count, Alabama must vacate that conviction and grant a new trial or release Hinton from that judgment. If the burden is unmet, that judgment and sentence stand. He does not require a particular credential, a more-likely-than-not chance of acquittal or conclusive proof that the revolver was not the weapon. No fallback, altered position or clerical correction.
+Chief Justice Stone-Zsela votes to vacate and remand. He joins the opinion on deficient performance and the requirement to determine prejudice separately for each murder, considering the expert assistance Hinton could have obtained and the remaining proof. If prejudice is established on a count, Alabama must vacate that conviction and grant a new trial or release Hinton from that judgment. If the burden is unmet, that judgment and sentence stand. He does not require a particular credential, a more-likely-than-not chance of acquittal or conclusive proof that the revolver was not the weapon. No fallback applies.
 
 Per curiam. The petition papers establish the undisputed mistake of law that drove counsel's decision. The only remaining constitutional inquiry requires a comparison the state court did not make. All nine agree on both grounds and the confined remand.
 
@@ -25,7 +25,7 @@ Historical comparison: the complete unsigned ruling at 571 U.S. 263, 264–276 r
 
 ## Sources, continuity and status
 
-Hinton v. State, No. CR-04-0940 (Ala. Crim. App. Feb. 15, 2013), and the petition and opposition support the Rule 32 posture and the qualifications issue. Alabama Code §15-12-21(d), counsel's identified reason and the judge's invitation support the performance conclusion. The collateral examiners' inability to make the State's identification bears on the rebuttal available at trial without establishing innocence or prejudice. Research cutoff February 24, 2014. Prejudice on each capital count remains for Alabama. No Supreme Court proceeding, separate writing, institutional change or consequential other docket remains. Jurisdiction, the two counts and the prejudice standard have been checked against the frozen OT2013 chunk 2 reconciliation and Section II. Canonical record: records/hinton-v-alabama_merits_2014-02-24.md, effective February 24.
+Hinton v. State, No. CR-04-0940 (Ala. Crim. App. Feb. 15, 2013), and the petition and opposition support the Rule 32 posture and the qualifications issue. Alabama Code §15-12-21(d), counsel's identified reason and the judge's invitation support the performance conclusion. The collateral examiners' inability to make the State's identification bears on the rebuttal available at trial without establishing innocence or prejudice. Research cutoff February 24, 2014. Prejudice on each capital count remains for Alabama. No Supreme Court proceeding, separate writing, institutional change or consequential other docket remains.
 
 ### Controlling holdings
 

@@ -5,7 +5,7 @@
 
 ## Decision and entering law
 
-October Term 2013. The Seventh Circuit sustained an interlocutory denial of personal immunity and held that the ADEA did not displace the §1983 claim. Illinois invoked 28 U.S.C. §1254(1). All nine members heard argument on October 7 and sat at decision. Five constituted the necessary majority. The relevant facts, source limits and issue-specific authorities are in [the neutral packet](../freeze/OT_2013CHUNK1_NEUTRAL.md) and [the Madigan preflight](../entering-law/OT_2013CHUNK1_PRIOR_A.md). The research cutoff is October 15, 2013.
+October Term 2013. The Seventh Circuit sustained an interlocutory denial of personal immunity and held that the ADEA did not displace the §1983 claim. Illinois invoked 28 U.S.C. §1254(1). All nine members heard argument on October 7 and sat at decision. Five constituted the necessary majority. The research cutoff is October 15, 2013.
 
 The order leaves the judgment below standing. Its public action is set out below; there is no law-of-the-decision holding. Mitchell permits immediate review of a legal immunity denial. Johnson v. Jones excludes a dispute about evidentiary sufficiency. Swint rejected review of a distinct ruling, while Wilkie allowed review of the existence of the very damages action asserted. Bruneau and Fitzgerald address legislative displacement of an independent constitutional claim. Kimel distinguishes statutory age discrimination from arbitrary age classifications. Office of the Alaska Governor v. EEOC identifies a separate administrative remedy for covered policymaking appointees. The parties disputed which scheme applied to Levin and whether the statutory defense could be reviewed on the immunity appeal.
 
@@ -15,13 +15,13 @@ Stone-Zsela would retain the case, affirm the refusal of immunity on Levin’s s
 
 ## Audit annex
 
-Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan supported dismissal. The frozen individual rows give each Justice’s authority and boundary. Scalia, Thomas and Roberts distinguished reviewing the existence of a cause of action from deciding all available defenses to an express action. Kennedy and Ginsburg distinguished the remedy provided by Congress and the employer’s statutory defenses from personal immunity. Breyer, Sotomayor and Kagan emphasized the mismatch between the broad displacement question and the particular appointee and record. The Court could take the Chief’s partial-vacatur path only by resolving the reach of interlocutory review. None of the eight undertook that ruling or joined his dissent. The historical dismissal gave no reasons and identified no votes. Reconciliation confirmed the independent procedural dispositions without treating the historical order as a division of the Court. [Independent commitments](../freeze/OT_2013CHUNK1_COMMITMENTS.md) · [Reconciliation](../freeze/OT_2013CHUNK1_RECONCILED.md)
+Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan supported dismissal. Scalia, Thomas and Roberts distinguished reviewing the existence of a cause of action from deciding all available defenses to an express action. Kennedy and Ginsburg distinguished the remedy provided by Congress and the employer’s statutory defenses from personal immunity. Breyer, Sotomayor and Kagan emphasized the mismatch between the broad displacement question and the particular appointee and record. The Court could take the Chief’s partial-vacatur path only by resolving the reach of interlocutory review. None of the eight undertook that ruling or joined his dissent. The historical dismissal gave no reasons and identified no votes. Reconciliation confirmed the independent procedural dispositions without treating the historical order as a division of the Court.
 
 The form is an unsigned dismissal with the Chief’s signed dissent. No reason commands publication in the name of the Court. Prior signed plenary leads: Stone-Zsela 0, Scalia 0, Kennedy 0, Thomas 0, Ginsburg 0, Breyer 0, Roberts 0, Sotomayor 0, Kagan 0. Last counted: none. The Court issues an unsigned action. There is no signed lead or individual lead assignment.
 
-**Effective-order check.** First event of the term. The June 26 opening law and the pending interlocutory appeal supply the baseline.
+First event of the term. The June 26 opening law and the pending interlocutory appeal supply the baseline.
 
-The public limitations on disclosing votes have been checked against the order. The operator count is internal. See [chunk validation](../freeze/OT_2013CHUNK1_VALIDATION.md).
+The order does not disclose the vote count.
 
 ## Public Projection
 ## Event

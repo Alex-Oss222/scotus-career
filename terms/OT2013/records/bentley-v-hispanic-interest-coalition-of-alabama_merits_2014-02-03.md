@@ -11,7 +11,7 @@ Plenary submission, date unspecified. The February 3 decision date is organizati
 
 The term-opening register through June 26, 2013 supplies the effective law. Article III requires possible effectual relief, including partial relief under Church of Scientology (1992). Camenisch distinguishes a provisional ruling from the ultimate decision. Frew (2004) recognizes a lawful consent decree's enforceable terms. Bancorp (1994) separates power under §2106 from entitlement to vacatur. Lakey (April 16, 2013) involved ordinary final adjudication. Suehs (May 14, 2013) denied vacatur when the party seeking review caused its loss. No current-term decision alters these rules. Plyler supplies the background rule for actual exclusion from public schools. Whether the original deterrence allegations supported standing or made §28 an unconstitutional practical exclusion is outside the live case.
 
-Chief Justice Stone-Zsela's approved Section II expressly covers loss of redressability, the reversal Alabama seeks, the binding final decree, dismissal and denial of vacatur. He joins the entire opinion, requires no further findings on standing or deterrence, and leaves the named defendants bound. A future application for modification or a present collateral liability would have to stand on its own. No conditional vote, fallback or clerical correction applies.
+Chief Justice Stone-Zsela votes to dismiss for loss of redressability and to deny vacatur. The reversal Alabama seeks would leave the final decree binding. He joins the entire opinion, requires no further findings on standing or deterrence, and leaves the named defendants bound. A future application for modification or a present collateral liability would have to stand on its own. His vote is unconditional. No fallback applies.
 
 ## Opinion and assignment
 
@@ -27,7 +27,7 @@ The historical record includes the lower-court opinion and the agreed decree. Th
 
 ## Sources, continuity and status
 
-The August 20 appellate judgment, 691 F.3d 1236, supports the preliminary posture and claims. The Dismissal Order and Stipulated Permanent Injunction, N.D. Ala. No. 5:11-cv-02484, ECF 180, ¶2 (Nov. 25, 2013), supplies the operative prohibition. The docket pair and assigned decision date follow the term inventory. The submission date is undocumented. Research cutoff February 3, 2014. The final decree governs its named defendants. No separate writing, later dependency, further Supreme Court event or outstanding proof condition is created. Participation, disposition, joins and the reasons for denying vacatur were checked against the frozen OT2013 chunk 2 reconciliation and Section II. The term's canonical record is records/bentley-v-hispanic-interest-coalition-of-alabama_merits_2014-02-03.md, effective February 3.
+The August 20 appellate judgment, 691 F.3d 1236, supports the preliminary posture and claims. The Dismissal Order and Stipulated Permanent Injunction, N.D. Ala. No. 5:11-cv-02484, ECF 180, ¶2 (Nov. 25, 2013), supplies the operative prohibition. The docket pair and assigned decision date follow the term inventory. The submission date is undocumented. Research cutoff February 3, 2014. The final decree governs its named defendants. No separate writing, later dependency, further Supreme Court event or outstanding proof condition is created.
 
 ### Controlling holdings
 

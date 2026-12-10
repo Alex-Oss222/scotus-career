@@ -21,7 +21,7 @@ Under *Fry v. Pliler*, a federal court cannot grant relief on a claim independen
 
 ## Chief Justice Stone-Zsela
 
-Source for his final position: [White assembly](../freeze/OT_2013CHUNK4_WHITE2_ASSEMBLY.md). He joins the entire opinion of Justice Roberts, including the reversal and remand addressing only the instruction ground. He writes separately for himself. The pleas did not concede every factual detail that could affect the choice of penalty. He would require, on direct review, a requested instruction against using silence to resolve the remaining crime facts. The reasonableness of Kentucky’s distinction is sufficient to bar federal relief here. Assuming error, he concludes under *Brecht*, *O’Neal*, *Calderon v. Coleman* and *Fry* that Kentucky failed to prove beyond a reasonable doubt that the omission did not contribute to this jury’s penalty decision. He supplies no alternative vote sustaining or rejecting Kentucky’s separate state prejudice adjudication. The treatment of silence and remorse remains open. No fallback applies.
+He joins the entire opinion of Justice Roberts, including the reversal and remand addressing only the instruction ground. He writes separately for himself. The pleas did not concede every factual detail that could affect the choice of penalty. He would require, on direct review, a requested instruction against using silence to resolve the remaining crime facts. The reasonableness of Kentucky’s distinction is sufficient to bar federal relief here. Assuming error, he concludes under *Brecht*, *O’Neal*, *Calderon v. Coleman* and *Fry* that Kentucky failed to prove beyond a reasonable doubt that the omission did not contribute to this jury’s penalty decision. He supplies no alternative vote sustaining or rejecting Kentucky’s separate state prejudice adjudication. The treatment of silence and remorse remains open. No fallback applies.
 
 ## Judgment, opinions and assignment
 
@@ -58,7 +58,7 @@ The three separately published positions of April 23, 2014 are noncontrolling. S
 
 ## Audit annex
 
-[Reconciled Justice-specific positions and comparison](../freeze/OT_2013CHUNK4_WHITE2_RECONCILED.md) · [Independent commitments](../freeze/OT_2013CHUNK4_WHITE2_COMMITMENTS.md) · [Historical comparator](../freeze/OT_2013CHUNK4_WHITE2_COMPARATOR.md). The five reversing Associates join the signed statutory opinion in full. The three affirming Associates join Ginsburg in full. Distinct grounds on the second question cannot be aggregated into a disposition or a holding.
+The five reversing Associates join the signed statutory opinion in full. The three affirming Associates join Ginsburg in full. Distinct grounds on the second question cannot be aggregated into a disposition or a holding.
 
 | Justice | Basis for the judgment, additional propositions and limits of agreement |
 | --- | --- |
@@ -83,14 +83,14 @@ The historical dissenter who delivered the opinion was Breyer, joined by Ginsbur
 
 ## Sources and status
 
-The [dated neutral packet and record locators](../freeze/OT_2013CHUNK4_WHITE2_NEUTRAL.md), [matter 47 entering law](../entering-law/OT_2013CHUNK4.md#47-white-v-woodall) and [additional governing law and published Justice positions](../entering-law/OT_2013CHUNK4_WHITE2_PREFLIGHT.md) identify the sources for this decision. The trial and lower-court findings are historical. The controlling and noncontrolling legal propositions and opinion assignments above belong to this Court’s decision. The research cutoff is April 23, 2014. The substantive benchmark remains Kentucky’s 2001 decision as amended in January 2002.
+The trial and lower-court findings are historical. The controlling and noncontrolling legal propositions and opinion assignments above belong to this Court’s decision. The research cutoff is April 23, 2014. The substantive benchmark remains Kentucky’s 2001 decision as amended in January 2002.
 
 - Pleas, portions read to the jury, aggravators and preserved tender: Joint Appendix 4–39. Charge, verdicts, both closing arguments and signed concurrent sentences: Joint Appendix 40–81.
 - Victim testimony and the mother’s last goodbye: Warden’s Brief 4 (9 TE 1192, 10 TE 1341). Physical evidence, reconstruction, mitigation, affirmative postcrime conduct and competing accounts: Warden’s Brief 4–10, 44–45; Respondent’s Brief 2–8, 35–36, 51–56; Reply Brief 17–21; Pet. App. 259a–261a, 283a–293a, 297a–305a. The judge’s recess remarks and the later finding concerning judicial sentencing come from distinct proceedings, JA 31–39, 78–81 and Pet. App. 167a–168a, 276a–278a.
 - State and federal judgments and alternate grounds: *Woodall v. Commonwealth*, 63 S.W.3d 104 (Ky. 2001), amended January 15, 2002; Pet. App. 1a–29a, 58a–74a, 97a–104a, 171a–173a, 259a–278a, 287a–288a, 313a–315a. Federal funding: W.D. Ky., No. 5:06-cv-00216, DN 40, pp. 1–5, and DN 41, pp. 42–47, 91–92.
 - Printed transcript passages supply the plea, charge, arguments and judgment directly. For other testimony the identified briefs and opinions supply the dated accounts. Complete trial transcript volumes, original exhibits and a verbatim judicial allocution are unavailable here. No unreported testimony, reason for silence, contribution to a given juror’s decision or other evidentiary premise is assumed.
 
-The state and federal judgments, once distinguished from recommendations, support both proposed mandates. The nine participants, six complete Court joins, three complete dissent joins and two concurrences reconcile with the single judgment and the distinct answers to the granted questions.
+The state and federal judgments, once distinguished from recommendations, support both proposed mandates. Roberts, Stone-Zsela, Scalia, Kennedy, Thomas and Kagan join the Court opinion in full. Ginsburg, Breyer and Sotomayor join the dissent in full. Stone-Zsela concurs separately. Thomas joins Scalia’s concurrence.
 
 ## Public Projection
 

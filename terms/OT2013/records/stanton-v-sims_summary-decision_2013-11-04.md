@@ -5,7 +5,7 @@
 
 ## Event, controlling law and stage
 
-Petition from the Ninth Circuit, decided on the papers. All nine members sat at submission and decision. A majority of five suffices. The reviewing court credits Sims’s supported facts at summary judgment. The Fourth Amendment protects the enclosed residential yard. Santana and Welsh set different bounds on pursuit and exigency; Hope and Anderson govern the notice required for personal liability. The date for notice is May 27, 2008. Pearson governs the Court’s choice of decisional sequence in 2013. [Manner of pursuit and issue-specific entering law](../entering-law/OT_2013CHUNK1_PRIOR_A.md). The operative holding, authority, precedent treatment and mandate are stated in the corresponding Public Projection blocks below.
+Petition from the Ninth Circuit, decided on the papers. All nine members sat at submission and decision. A majority of five suffices. The reviewing court credits Sims’s supported facts at summary judgment. The Fourth Amendment protects the enclosed residential yard. Santana and Welsh set different bounds on pursuit and exigency; Hope and Anderson govern the notice required for personal liability. The date for notice is May 27, 2008. Pearson governs the Court’s choice of decisional sequence in 2013. The operative holding, authority, precedent treatment and mandate are stated in the corresponding Public Projection blocks below.
 
 ## Chief Justice and continuity
 
@@ -13,13 +13,13 @@ Stone-Zsela agrees that disputed facts are taken for Sims and that a reasonable 
 
 ## Audit annex
 
-Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan all join the reasoned summary reversal. Their [independent commitments](../freeze/OT_2013CHUNK1_COMMITMENTS.md) and [reconciliation](../freeze/OT_2013CHUNK1_RECONCILED.md) distinguish a strong argument for Sims on constitutional justification from the distinct notice inquiry. The prior writings include Kennedy’s Brosseau position on legal notice, Thomas’s Hope objection to an imprecise comparison, and Sotomayor’s and Kagan’s positions in Ryburn on the relation between earlier facts and an officer’s perception of danger. Later decisions may illuminate approaches to immunity without supplying notice in May 2008. The eight retain the decision-date option to resolve only the personal defense. The Chief’s express agreement on that defense completes nine votes at the same level of generality; his decision of the constitutional question adds no majority for it. The historical action confirms the common immunity disposition. Nothing in its incidental treatment of filing fees supplies a separate substantive component of the federal entry claim presented here.
+Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan all join the reasoned summary reversal. They distinguish a strong argument for Sims on constitutional justification from the distinct notice inquiry. The prior writings include Kennedy’s Brosseau position on legal notice, Thomas’s Hope objection to an imprecise comparison, and Sotomayor’s and Kagan’s positions in Ryburn on the relation between earlier facts and an officer’s perception of danger. Later decisions may illuminate approaches to immunity without supplying notice in May 2008. The eight retain the decision-date option to resolve only the personal defense. The Chief’s express agreement on that defense completes nine votes at the same level of generality; his decision of the constitutional question adds no majority for it. The historical action confirms the common immunity disposition. Nothing in its incidental treatment of filing fees supplies a separate substantive component of the federal entry claim presented here.
 
 The summary form suits a conduct-date notice error correctable on Sims’s account of the evidence. One unsigned opinion and the Chief’s separate writing state the distinct reaches of agreement. Prior signed plenary leads: Stone-Zsela 0, Scalia 0, Kennedy 0, Thomas 0, Ginsburg 0, Breyer 0, Roberts 0, Sotomayor 0, Kagan 0. Last counted: none. The Court issues an unsigned action. There is no signed lead or individual lead assignment.
 
-**Effective-order check.** Madigan left the Seventh Circuit judgment in force without a holding. No intervening decision changed the Fourth Amendment notice inquiry.
+Madigan left the Seventh Circuit judgment in force without a holding. No intervening decision changed the Fourth Amendment notice inquiry.
 
-Research cutoff November 4, 2013. The petition, the reported Ninth Circuit decision and the authorities in Source Notes establish the claim, summary-judgment posture and competing pre-entry authorities. The final [chunk validation](../freeze/OT_2013CHUNK1_VALIDATION.md) checks judgment and opinion scope separately.
+Research cutoff November 4, 2013. The petition, the reported Ninth Circuit decision and the authorities in Source Notes establish the claim, summary-judgment posture and competing pre-entry authorities.
 
 ## Public Projection
 ## Event

@@ -11,7 +11,7 @@ Stone-Zsela, Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and K
 
 ## Stone-Zsela
 
-Nonmaterial wording only. No branch, correction or fallback. The Chief joins the totality standard, the insufficiency of the evidence concerning the accusation, the shortfall in the inference of ongoing impairment and reversal with suppression. The State may proceed on independently lawful evidence. He considers both the caller’s claim of personal knowledge and the assurance afforded by a recorded, potentially traceable call. The sparse account and later corroboration of identity and opportunity fail to justify this seizure. He separately explains his view that a reliable report of a completed dangerous maneuver can itself support investigation of a traffic offense without proof of intoxication or an intent to harm. He does not purport to settle the general misdemeanor question.
+The Chief Justice permits only nonmaterial changes in wording. No standing fallback applies. The Chief joins the totality standard, the insufficiency of the evidence concerning the accusation, the shortfall in the inference of ongoing impairment and reversal with suppression. The State may proceed on independently lawful evidence. He considers both the caller’s claim of personal knowledge and the assurance afforded by a recorded, potentially traceable call. The sparse account and later corroboration of identity and opportunity fail to justify this seizure. He separately explains his view that a reliable report of a completed dangerous maneuver can itself support investigation of a traffic offense without proof of intoxication or an intent to harm. He does not purport to settle the general misdemeanor question.
 
 ## Assignment and circulation
 
