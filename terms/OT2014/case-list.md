@@ -1,163 +1,148 @@
-# OT_2014_CASE_INDEX
+# OT2014 case index
 
-October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulation grants). All matter types are MERITS. Dates labeled organizationally assigned are scheduling choices inferred from list position, not independently supplied exact dates. Same-day order follows the supplied case list. Kerry v. Din is listed immediately after Obergefell v. Hodges, is dated June 26, 2015, and is expressly dependent on it: it is processed after Obergefell, whose holdings enter its baseline.
+**+ = one of the 43 expressly listed simulated grants.** For those entries, the docket shown is the supplied lower-court citation, with any docket number supplied alongside it; it is not a historical Supreme Court identifier. Stone approval status is stated separately in Section II.
 
-**Baseline and validation:** The supplied subject holdings registers and Standards & Tests run through July 1, 2014. No separate case-index template or approved OT2014 positions/decision records was located. Index format follows the required fields. These are proposed pre-vote packets, not canonical decisions. Any case depending on earlier OT2014 rulings requires refresh against the actual effective decisions. Historical question summaries, transcript concessions and record details not independently verified are marked in the packets; no historical result is treated as simulated law.
+117 matters: 116 MERITS and 1 ORIGINAL; eight chunks (15 each in chunks 1–7, 12 in chunk 8). Listed applications and petition-stage events: none. The comprehensive supplied list controls membership. Consolidated companions count once.
 
-## OT_2014CHUNK1
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 1 | 1 | Lopez v. Smith | 13-946 | 2014-10-06 | Per curiam summary disposition | MERITS | Habeas corpus — whether a federal court may set aside a murder conviction because the prosecution first requested an aiding-and-abetting instruction at the close of proof |
+| 2 | 1 | Johnson v. City of Shelby | 13-1318 | 2014-11-10 | Per curiam summary disposition | MERITS | Civil procedure — whether a complaint alleging a municipal deprivation of constitutional rights fails for omitting a citation to § 1983 |
+| 3 | 1 | Carroll v. Carman | 14-212 | 2014-11-10 | Per curiam summary disposition | MERITS | Fourth Amendment and qualified immunity — whether an officer’s knock-and-talk approach to a rear deck was licensed or clearly unlawful |
+| 4 | 1 | Glebe v. Frost | 14-95 | 2014-11-17 | Per curiam summary disposition | MERITS | Habeas corpus — whether clearly established law made a restriction on defense summation structural error |
+| 5 | 1 | Warger v. Shauers | 13-517 | 2014-12-09 | Merits decision | MERITS | Evidence — whether a juror’s account of deliberations may be used to show that the foreperson concealed bias during voir dire |
+| 6 | 1 | Integrity Staffing Solutions, Inc. v. Busk | 13-433 | 2014-12-09 | Merits decision | MERITS | Wage and hour — whether time spent waiting for and undergoing postshift security screening is compensable |
+| 7 | 1 | Mingo Logan Coal Co. v. Environmental Protection Agency + | 714 F.3d 608 (D.C. Cir. 2013); No. 13-599 | 2014-12-12 | Merits decision | MERITS | Environmental law — whether EPA may withdraw a disposal-site specification after the Corps issues a Clean Water Act § 404 permit |
+| 8 | 1 | Dart Cherokee Basin Operating Co., LLC v. Owens | 13-719 | 2014-12-15 | Merits decision | MERITS | Class actions — whether a notice of removal under the Class Action Fairness Act must attach proof of the amount in controversy |
+| 9 | 1 | Heien v. North Carolina | 13-604 | 2014-12-15 | Merits decision | MERITS | Fourth Amendment — whether an officer’s mistake about the traffic law may supply reasonable suspicion for a stop |
+| 10 | 1 | Jesinoski v. Countrywide Home Loans, Inc. | 13-684 | 2015-01-13 | Merits decision | MERITS | Consumer credit — whether a borrower exercises an extended right to rescind by written notice or must sue within three years |
+| 11 | 1 | Whitfield v. United States | 13-9026 | 2015-01-13 | Merits decision | MERITS | Federal criminal law — whether the bank-robbery forced-accompaniment provision requires moving the victim a minimum distance |
+| 12 | 1 | T-Mobile South, LLC v. City of Roswell | 13-975 | 2015-01-14 | Merits decision | MERITS | Telecommunications — what written reasons a locality must give when denying an application to build a cell tower |
+| 13 | 1 | Jennings v. Stephens | 13-7211 | 2015-01-14 | Merits decision | MERITS | Habeas corpus — whether an appellee needs a cross-appeal and certificate to defend the same relief on a rejected ground |
+| 14 | 1 | United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc. + | 707 F.3d 451 (4th Cir. 2013) | 2015-01-17 | Merits decision | MERITS | False Claims Act — whether a relator must identify an individual false bill to plead a claim based on improper drug promotion |
+| 15 | 1 | Christeson v. Roper | 14-6873 | 2015-01-20 | Per curiam summary disposition | MERITS | Capital habeas — when a court must substitute counsel whose own conduct may be the basis for equitable tolling |
 
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK1 | Lopez v. Smith | 574 U.S. 1; No. 13-946 | 2014-10-06 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Johnson v. City of Shelby | 574 U.S. 10; No. 13-483 | 2014-11-10 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Carroll v. Carman | 574 U.S. 13; No. 14-212 | 2014-11-10 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Glebe v. Frost | 574 U.S. 21; No. 14-95 | 2014-11-17 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Warger v. Shauers | 574 U.S. 40; No. 13-517 | 2014-12-09 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Integrity Staffing Solutions, Inc. v. Busk | 574 U.S. 27; No. 13-433 | 2014-12-09 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Mingo Logan Coal Co. v. Environmental Protection Agency | 714 F.3d 608 (D.C. Cir. 2013); No. 13-599 | 2014-12-12 | Organizationally assigned | MERITS |
-| OT_2014CHUNK1 | Dart Cherokee Basin Operating Co., LLC v. Owens | 574 U.S. 81; No. 13-719 | 2014-12-15 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Heien v. North Carolina | 574 U.S. 54; No. 13-604 | 2014-12-15 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Jesinoski v. Countrywide Home Loans, Inc. | 574 U.S. 259; No. 13-684 | 2015-01-13 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Whitfield v. United States | 574 U.S. 265; No. 14-29 | 2015-01-13 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | T-Mobile South, LLC v. City of Roswell | 574 U.S. 293; No. 13-975 | 2015-01-14 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | Jennings v. Stephens | 574 U.S. 271; No. 13-7211 | 2015-01-14 | Historical (supplied) | MERITS |
-| OT_2014CHUNK1 | United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc. | 707 F.3d 451 (4th Cir. 2013) | 2015-01-17 | Organizationally assigned | MERITS |
-| OT_2014CHUNK1 | Christeson v. Roper | 574 U.S. 373; No. 14-6873 | 2015-01-20 | Historical (supplied) | MERITS |
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 16 | 2 | Holt v. Hobbs | 13-6827 | 2015-01-20 | Merits decision | MERITS | Religious liberty — whether a prison may forbid a Muslim prisoner to grow a half-inch beard |
+| 17 | 2 | Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc. | 13-854 | 2015-01-20 | Merits decision | MERITS | Patent law — what standard governs appellate review of factual findings underlying claim construction |
+| 18 | 2 | Hana Financial, Inc. v. Hana Bank | 13-1211 | 2015-01-21 | Merits decision | MERITS | Trademark law — whether judge or jury decides if a later mark may tack to the priority date of an earlier one |
+| 19 | 2 | Gelboim v. Bank of America Corp. | 13-1174 | 2015-01-21 | Merits decision | MERITS | Appellate jurisdiction — whether dismissal of one action in coordinated pretrial proceedings is immediately appealable |
+| 20 | 2 | Department of Homeland Security v. MacLean | 13-894 | 2015-01-21 | Merits decision | MERITS | Whistleblower protection — whether a disclosure barred by agency regulation is one specifically prohibited by law |
+| 21 | 2 | Novell, Inc. v. Microsoft Corp. + | 731 F.3d 1064 (10th Cir. 2013) | 2015-01-23 | Merits decision | MERITS | Antitrust — whether a monopolist’s withdrawal of previously disclosed software interfaces may be exclusionary conduct |
+| 22 | 2 | M&G Polymers USA, LLC v. Tackett | 13-1010 | 2015-01-26 | Merits decision | MERITS | Labor and benefits — what rules determine whether a collective bargaining agreement vests retiree health benefits |
+| 23 | 2 | MiniFrame, Ltd. v. Microsoft Corp. + | 551 F. App'x 1 (2d Cir. 2013); No. 14-60 | 2015-02-09 | Merits decision | MERITS | Antitrust — whether a dominant operating system’s license restriction on a competing product states a monopolization claim |
+| 24 | 2 | Kindred Nursing Centers East, LLC v. National Labor Relations Board + | 727 F.3d 552 (6th Cir. 2013) | 2015-02-09 | Merits decision | MERITS | Labor law — whether the Board may require an overwhelming community of interest to enlarge a proposed bargaining unit |
+| 25 | 2 | Kansas v. Nebraska and Colorado | 126, Original | 2015-02-24 | Original proceeding: exceptions to Special Master report | ORIGINAL | Interstate water — what relief follows excessive consumption under the Republican River Compact, and whether the accounting procedures may be corrected |
+| 26 | 2 | Pierre v. Holder + | 738 F.3d 39 (2d Cir. 2013); No. 10-2131-ag | 2015-02-24 | Merits decision | MERITS | Citizenship and equal protection — whether a child may be denied derivative citizenship because the sole legal parent was an unmarried father |
+| 27 | 2 | Brumfield v. City of Chicago + | 735 F.3d 619 (7th Cir. 2013) | 2015-02-24 | Merits decision | MERITS | Disability discrimination — whether Title II of the Americans with Disabilities Act supplies a remedy for employment discrimination |
+| 28 | 2 | Yates v. United States | 13-7451 | 2015-02-25 | Merits decision | MERITS | Federal criminal law — whether a fish is a tangible object under the evidence-destruction provision of the Sarbanes-Oxley Act |
+| 29 | 2 | North Carolina State Board of Dental Examiners v. Federal Trade Commission | 13-534 | 2015-02-25 | Merits decision | MERITS | Antitrust — when a licensing board controlled by market participants needs active state supervision for state-action immunity |
+| 30 | 2 | Ross v. Federal Trade Commission + | 743 F.3d 886 (4th Cir. 2014); No. 13-1426 | 2015-02-27 | Merits decision | MERITS | Consumer protection — whether the Federal Trade Commission Act’s injunction provision supports a retrospective redress award against an individual |
 
-## OT_2014CHUNK2
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 31 | 3 | Klayman v. Obama + | 957 F. Supp. 2d 1 (D.D.C. 2013); D.C. Cir. 14-5004 | 2015-02-27 | Merits decision | MERITS | Fourth Amendment — whether telephone subscribers may enjoin the bulk collection and querying of their call records |
+| 32 | 3 | Direct Marketing Association v. Brohl | 13-1032 | 2015-03-03 | Merits decision | MERITS | Tax Injunction Act — whether it bars a federal challenge to use-tax notice and reporting duties on out-of-state sellers |
+| 33 | 3 | Jones v. United States + | 744 F.3d 1362 (D.C. Cir. 2014); No. 13-10026 | 2015-03-03 | Merits decision | MERITS | Sentencing — whether judicial findings of an acquitted conspiracy may set the sentencing range for distribution convictions |
+| 34 | 3 | Alabama Department of Revenue v. CSX Transportation, Inc. | 13-553 | 2015-03-04 | Merits decision | MERITS | State taxation of railroads — whether a sales tax on rail diesel is discriminatory when competing carriers are exempt |
+| 35 | 3 | James v. United States / Medina v. Arizona + | No. 13-632, United States v. James, 712 F.3d 79 (2d Cir. 2013); No. 13-735, State v. Medina, 232 Ariz. 391, 306 P.3d 48 (2013) | 2015-03-06 | Merits decision | MERITS | Confrontation Clause — when forensic reports and autopsy findings are testimonial, and what follows from their admission |
+| 36 | 3 | Perez v. Mortgage Bankers Association | 13-1041; 13-1052 | 2015-03-09 | Merits decision | MERITS | Administrative law — whether an agency must use notice and comment to revise an authoritative interpretation of its regulation |
+| 37 | 3 | Department of Transportation v. Association of American Railroads | 13-1080 | 2015-03-09 | Merits decision | MERITS | Separation of powers — whether Amtrak is a private entity that may not jointly set binding passenger-rail performance standards |
+| 38 | 3 | Federal Communications Commission v. Verizon + | 740 F.3d 623 (D.C. Cir. 2014) | 2015-03-16 | Merits decision | MERITS | Telecommunications — whether the FCC may impose carriage and disclosure duties on broadband providers |
+| 39 | 3 | Rodriguez-Castellon v. Holder + | 733 F.3d 847 (9th Cir. 2013) | 2015-03-16 | Merits decision | MERITS | Immigration — whether a California conviction for a lewd act on a minor is necessarily a crime of violence |
+| 40 | 3 | Katzin v. United States + | 769 F.3d 163 (3d Cir. en banc 2014) | 2015-03-16 | Merits decision | MERITS | Fourth Amendment — whether evidence from warrantless GPS tracking is admissible on the strength of earlier surveillance authority |
+| 41 | 3 | Omnicare, Inc. v. Laborers District Council Construction Industry Pension Fund | 13-435 | 2015-03-24 | Merits decision | MERITS | Securities law — when a statement of belief about legal compliance supports liability for a misleading registration statement |
+| 42 | 3 | B&B Hardware, Inc. v. Hargis Industries, Inc. | 13-352 | 2015-03-24 | Merits decision | MERITS | Trademark law — whether a Trademark Trial and Appeal Board finding of likely confusion has preclusive effect in an infringement suit |
+| 43 | 3 | GenOn Power Midwest, L.P. v. Bell + | 734 F.3d 188 (3d Cir. 2013) | 2015-03-24 | Merits decision | MERITS | Preemption — whether the Clean Air Act displaces state tort claims against a permitted power plant |
+| 44 | 3 | Young v. United Parcel Service, Inc. | 12-1226 | 2015-03-25 | Merits decision | MERITS | Pregnancy discrimination — whether an employer may deny light duty to a pregnant worker while granting it to others similarly unable to lift |
+| 45 | 3 | Alabama Legislative Black Caucus v. Alabama | 13-895; 13-1138 | 2015-03-25 | Merits decision | MERITS | Racial gerrymandering — whether the use of prior Black population percentages violated equal protection in particular districts |
 
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK2 | Holt v. Hobbs | 574 U.S. 352; No. 13-6827 | 2015-01-20 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc. | 574 U.S. 318; No. 13-854 | 2015-01-20 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Hana Financial, Inc. v. Hana Bank | 574 U.S. 418; No. 13-1211 | 2015-01-21 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Gelboim v. Bank of America Corp. | 574 U.S. 405; No. 13-1174 | 2015-01-21 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Department of Homeland Security v. MacLean | 574 U.S. 383; No. 13-894 | 2015-01-21 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Novell, Inc. v. Microsoft Corp. | 731 F.3d 1064 (10th Cir. 2013) | 2015-01-23 | Organizationally assigned | MERITS |
-| OT_2014CHUNK2 | M&G Polymers USA, LLC v. Tackett | 574 U.S. 427; No. 13-1010 | 2015-01-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | MiniFrame, Ltd. v. Microsoft Corp. | 551 F. App'x 1 (2d Cir. 2013); No. 14-60 | 2015-02-09 | Organizationally assigned | MERITS |
-| OT_2014CHUNK2 | Kindred Nursing Centers East, LLC v. National Labor Relations Board | 727 F.3d 552 (6th Cir. 2013) | 2015-02-09 | Organizationally assigned | MERITS |
-| OT_2014CHUNK2 | Kansas v. Nebraska and Colorado | 574 U.S. 445; No. 126, Original | 2015-02-24 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Pierre v. Holder | 738 F.3d 39 (2d Cir. 2013); No. 10-2131-ag | 2015-02-24 | Organizationally assigned | MERITS |
-| OT_2014CHUNK2 | Brumfield v. City of Chicago | 735 F.3d 619 (7th Cir. 2013) | 2015-02-24 | Organizationally assigned | MERITS |
-| OT_2014CHUNK2 | Yates v. United States | 574 U.S. 528; No. 13-7451 | 2015-02-25 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | North Carolina State Board of Dental Examiners v. Federal Trade Commission | 574 U.S. 494; No. 13-534 | 2015-02-25 | Historical (supplied) | MERITS |
-| OT_2014CHUNK2 | Ross v. Federal Trade Commission | 743 F.3d 886 (4th Cir. 2014); No. 13-1426 | 2015-02-27 | Organizationally assigned | MERITS |
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 46 | 4 | Grady v. North Carolina | 14-593 | 2015-03-30 | Per curiam summary disposition | MERITS | Fourth Amendment — whether lifetime satellite monitoring of a person is a search, and what justifies it |
+| 47 | 4 | Woods v. Donald | 14-618 | 2015-03-30 | Per curiam summary disposition | MERITS | Habeas corpus — whether counsel’s brief absence during testimony must be presumed prejudicial under clearly established law |
+| 48 | 4 | Alec L. v. McCarthy + | 561 F. App'x 7 (D.C. Cir. 2014) | 2015-03-30 | Merits decision | MERITS | Public trust doctrine — whether federal law requires agencies to follow a court-supervised program to reduce greenhouse gases |
+| 49 | 4 | Armstrong v. Exceptional Child Center, Inc. | 14-15 | 2015-03-31 | Merits decision | MERITS | Medicaid and equitable remedies — whether providers may sue to enjoin state reimbursement rates inconsistent with the federal Act |
+| 50 | 4 | Oneok, Inc. v. Learjet, Inc. | 13-271 | 2015-04-21 | Merits decision | MERITS | Preemption — whether the Natural Gas Act displaces state antitrust claims over manipulation of natural gas price indices |
+| 51 | 4 | Rodriguez v. United States | 13-9972 | 2015-04-21 | Merits decision | MERITS | Fourth Amendment — whether an officer may prolong a completed traffic stop to conduct a dog sniff |
+| 52 | 4 | Google Inc. v. Joffe + | 729 F.3d 1262 (9th Cir. 2013) | 2015-04-21 | Merits decision | MERITS | Electronic surveillance — whether communications over an unencrypted Wi-Fi network are readily accessible to the general public |
+| 53 | 4 | Joseph v. United States + | No. 13-10639; Eleventh Circuit No. 12-16167 | 2015-04-21 | Merits decision | MERITS | Appellate procedure — whether a court of appeals may refuse to consider a challenge based on intervening authority omitted from the opening brief |
+| 54 | 4 | United States v. Kwai Fun Wong | 13-1074; 13-1075 | 2015-04-22 | Merits decision | MERITS | Federal Tort Claims Act — whether its filing deadlines are jurisdictional or may be equitably tolled |
+| 55 | 4 | Internal Revenue Service v. Loving + | 742 F.3d 1013 (D.C. Cir. 2014) | 2015-04-25 | Merits decision | MERITS | Administrative law — whether Treasury may require paid tax-return preparers to pass an examination and obtain continuing education |
+| 56 | 4 | Mach Mining, LLC v. Equal Employment Opportunity Commission | 13-1019 | 2015-04-29 | Merits decision | MERITS | Employment discrimination — how far a court may review the EEOC’s presuit conciliation |
+| 57 | 4 | Williams-Yulee v. Florida Bar | 13-1499 | 2015-04-29 | Merits decision | MERITS | First Amendment — whether a State may bar judicial candidates from personally soliciting campaign contributions |
+| 58 | 4 | Risen v. United States + | 724 F.3d 482 (4th Cir. 2013) | 2015-05-01 | Merits decision | MERITS | Press and evidence — whether review of an order compelling a reporter to identify a source remains possible after the criminal trial ended |
+| 59 | 4 | Heffner v. Murphy + | 745 F.3d 56 (3d Cir. 2014) | 2015-05-01 | Merits decision | MERITS | Due process and economic regulation — whether rational-basis review of a funeral-director law considers present facts or only those at enactment |
+| 60 | 4 | Ames v. Nationwide Mutual Insurance Co. + | 760 F.3d 763 (8th Cir. 2014) | 2015-05-01 | Merits decision | MERITS | Pregnancy discrimination — whether a returning employee’s treatment could support a finding of constructive discharge |
 
-## OT_2014CHUNK3
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 61 | 5 | Bullard v. Blue Hills Bank | 14-116 | 2015-05-04 | Merits decision | MERITS | Bankruptcy — whether an order denying confirmation of a repayment plan is appealable |
+| 62 | 5 | Korab v. Fink + | 748 F.3d 875 (9th Cir. 2014) | 2015-05-11 | Merits decision | MERITS | Equal protection — whether a State may reduce health benefits for Compact migrants because they are ineligible for federal Medicaid |
+| 63 | 5 | Henderson v. United States | 13-1487 | 2015-05-18 | Merits decision | MERITS | Federal criminal law — whether a felon may direct the transfer of lawfully owned firearms held by the government |
+| 64 | 5 | Chovan v. United States + | 735 F.3d 1127 (9th Cir. 2013) | 2015-05-18 | Merits decision | MERITS | Second Amendment — whether the firearm ban for domestic-violence misdemeanants is constitutional as applied |
+| 65 | 5 | Comptroller of the Treasury of Maryland v. Wynne | 13-485 | 2015-05-18 | Merits decision | MERITS | Dormant Commerce Clause — whether a State must credit residents’ taxes paid on income earned in other States |
+| 66 | 5 | Rocky Mountain Farmers Union v. Corey + | 730 F.3d 1070 (9th Cir. 2013) | 2015-05-18 | Merits decision | MERITS | Dormant Commerce Clause — whether a low-carbon fuel standard discriminates against or regulates out-of-state production |
+| 67 | 5 | City and County of San Francisco v. Sheehan | 13-1412 | 2015-05-18 | Merits decision | MERITS | Disability and Fourth Amendment — whether police must accommodate a person with mental illness during an arrest, and whether officers are immune for their entry and force |
+| 68 | 5 | Tibble v. Edison International | 13-550 | 2015-05-18 | Merits decision | MERITS | ERISA — whether retaining an imprudent investment can be a breach within the limitations period when it was selected earlier |
+| 69 | 5 | Coleman v. Tollefson | 13-1333 | 2015-05-18 | Merits decision | MERITS | Prisoner litigation — whether a dismissal still on appeal counts as a strike against proceeding in forma pauperis |
+| 70 | 5 | Harris v. Viegelahn | 14-400 | 2015-05-18 | Merits decision | MERITS | Bankruptcy — who receives undistributed wages held by a Chapter 13 trustee when the case converts to Chapter 7 |
+| 71 | 5 | Esquenazi v. United States + | 752 F.3d 912 (11th Cir. 2014) | 2015-05-22 | Merits decision | MERITS | Foreign Corrupt Practices Act — when a corporation is an instrumentality of a foreign government |
+| 72 | 5 | Wellness International Network, Ltd. v. Sharif | 13-935 | 2015-05-26 | Merits decision | MERITS | Bankruptcy and Article III — whether parties may consent, including by conduct, to final adjudication by a bankruptcy judge |
+| 73 | 5 | Kellogg Brown & Root Services, Inc. v. United States ex rel. Carter | 12-1497 | 2015-05-26 | Merits decision | MERITS | False Claims Act — whether wartime suspension of limitations reaches civil suits, and how long the first-to-file bar lasts |
+| 74 | 5 | Commil USA, LLC v. Cisco Systems, Inc. | 13-896 | 2015-05-26 | Merits decision | MERITS | Patent law — whether a good-faith belief that a patent is invalid defeats liability for induced infringement |
+| 75 | 5 | Lotes Co. v. Hon Hai Precision Industry Co. + | 753 F.3d 395 (2d Cir. 2014) | 2015-05-29 | Merits decision | MERITS | Antitrust and foreign commerce — whether a foreign component maker may sue over exclusion abroad that later raises United States prices |
 
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK3 | Klayman v. Obama | 957 F. Supp. 2d 1 (D.D.C. 2013); D.C. Cir. 14-5004 | 2015-02-27 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Direct Marketing Association v. Brohl | 575 U.S. 1; No. 13-1032 | 2015-03-03 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | Jones v. United States | 744 F.3d 1362 (D.C. Cir. 2014); No. 13-10026 | 2015-03-03 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Alabama Department of Revenue v. CSX Transportation, Inc. | 575 U.S. 21; No. 13-553 | 2015-03-04 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | James v. United States / Medina v. Arizona | No. 13-632, United States v. James, 712 F.3d 79 (2d Cir. 2013); No. 13-735, State v. Medina, 232 Ariz. 391, 306 P.3d 48 (2013) | 2015-03-06 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Perez v. Mortgage Bankers Association | 575 U.S. 92; No. 13-1041 | 2015-03-09 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | Department of Transportation v. Association of American Railroads | 575 U.S. 43; No. 13-1080 | 2015-03-09 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | Federal Communications Commission v. Verizon | 740 F.3d 623 (D.C. Cir. 2014) | 2015-03-16 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Rodriguez-Castellon v. Holder | 733 F.3d 847 (9th Cir. 2013) | 2015-03-16 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Katzin v. United States | 769 F.3d 163 (3d Cir. en banc 2014) | 2015-03-16 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Omnicare, Inc. v. Laborers District Council Construction Industry Pension Fund | 575 U.S. 175; No. 13-435 | 2015-03-24 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | B&B Hardware, Inc. v. Hargis Industries, Inc. | 575 U.S. 138; No. 13-352 | 2015-03-24 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | GenOn Power Midwest, L.P. v. Bell | 734 F.3d 188 (3d Cir. 2013) | 2015-03-24 | Organizationally assigned | MERITS |
-| OT_2014CHUNK3 | Young v. United Parcel Service, Inc. | 575 U.S. 206; No. 12-1226 | 2015-03-25 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | Alabama Legislative Black Caucus v. Alabama | 575 U.S. 254; Nos. 13-895, 13-1138 | 2015-03-25 | Historical (supplied) | MERITS |
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 76 | 6 | Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board + | 764 F.3d 1199 (10th Cir. 2014; NCUA Board v. Nomura Home Equity Loan) | 2015-05-29 | Merits decision | MERITS | Securities limitations — whether the extender statute for the National Credit Union Administration displaces the three-year repose period |
+| 77 | 6 | Taylor v. Barkes | 14-939 | 2015-06-01 | Per curiam summary disposition | MERITS | Qualified immunity — whether prison administrators are immune from a claim of knowingly inadequate suicide prevention |
+| 78 | 6 | Mellouli v. Lynch | 13-1034 | 2015-06-01 | Merits decision | MERITS | Immigration — whether a drug paraphernalia conviction must involve a federally controlled substance to support removal |
+| 79 | 6 | Holder v. Silva-Trevino + | 742 F.3d 197 (5th Cir. 2014; Silva-Trevino v. Holder) | 2015-06-01 | Merits decision | MERITS | Immigration — whether a live controversy remains over use of evidence outside the record of conviction to find moral turpitude |
+| 80 | 6 | Bank of America, N.A. v. Caulkett | 13-1421; 14-163 | 2015-06-01 | Merits decision | MERITS | Bankruptcy — whether a Chapter 7 debtor may void a wholly unsecured junior mortgage |
+| 81 | 6 | Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc. | 14-86 | 2015-06-01 | Merits decision | MERITS | Religious discrimination — whether an applicant must tell the employer of a need for accommodation before a refusal to hire is actionable |
+| 82 | 6 | Elonis v. United States | 13-983 | 2015-06-01 | Merits decision | MERITS | Threats and the First Amendment — what mental state is required to convict for a threatening communication |
+| 83 | 6 | Black v. United States + | 733 F.3d 294 (9th Cir. 2013; United States v. Black) | 2015-06-04 | Merits decision | MERITS | Due process — whether a government-created drug robbery sting is outrageous conduct or sentencing manipulation |
+| 84 | 6 | West Chelsea Buildings, LLC v. United States + | No. 14-102; 109 Fed. Cl. 5 (2013); Fed. Cir. No. 2013-5066 | 2015-06-04 | Merits decision | MERITS | Takings and trail use — whether owners’ covenants bar compensation claims, and whether a later purchaser owned a claim |
+| 85 | 6 | Zivotofsky v. Kerry | 13-628 | 2015-06-08 | Merits decision | MERITS | Recognition power — whether Congress may require passports to record Israel as the birthplace of citizens born in Jerusalem |
+| 86 | 6 | Reyes Mata v. Lynch | 14-185 | 2015-06-15 | Merits decision | MERITS | Immigration — whether a court of appeals may review denial of an untimely motion to reopen where equitable tolling is sought |
+| 87 | 6 | Baker Botts L.L.P. v. ASARCO LLC | 14-103 | 2015-06-15 | Merits decision | MERITS | Bankruptcy — whether estate professionals may be paid for defending their own fee applications |
+| 88 | 6 | County of Maricopa v. Lopez-Valenzuela + | 770 F.3d 772 (9th Cir. en banc 2014) | 2015-06-16 | Merits decision | MERITS | Bail and due process — whether a State may categorically deny bail to certain arrestees based on immigration status |
+| 89 | 6 | The Rawlings Co., LLC v. Wurtz + | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | 2015-06-16 | Merits decision | MERITS | ERISA preemption — whether claims under a state anti-subrogation law are completely preempted, and whether the law regulates insurance |
+| 90 | 6 | Brumfield v. Cain | 13-1433 | 2015-06-18 | Merits decision | MERITS | Capital habeas — whether denial of an intellectual-disability hearing and funding rested on an unreasonable determination |
 
-## OT_2014CHUNK4
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 91 | 7 | Ohio v. Clark | 13-1352 | 2015-06-18 | Merits decision | MERITS | Confrontation Clause — whether a young child’s statements to teachers with a duty to report are testimonial |
+| 92 | 7 | Davis v. Ayala | 13-1428 | 2015-06-18 | Merits decision | MERITS | Habeas corpus — whether a harmlessness ruling is a merits adjudication entitled to deference |
+| 93 | 7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 14-144 | 2015-06-18 | Merits decision | MERITS | Government speech — whether a State may reject a specialty license plate design bearing a Confederate battle flag |
+| 94 | 7 | McFadden v. United States | 14-378 | 2015-06-18 | Merits decision | MERITS | Controlled substances — what knowledge the government must prove to convict for distributing a drug analogue |
+| 95 | 7 | Reed v. Town of Gilbert | 13-502 | 2015-06-18 | Merits decision | MERITS | First Amendment — whether a sign code that classifies by message is content based |
+| 96 | 7 | Whitman v. United States + | 555 F. App'x 98 (2d Cir. 2014); petition docket not verified | 2015-06-20 | Merits decision | MERITS | Securities fraud — what use of inside information suffices, which law defines the duty, and whether a deposition was admissible |
+| 97 | 7 | Penske Logistics, LLC v. Dilts + | 769 F.3d 637 (9th Cir. 2014; Dilts v. Penske Logistics) | 2015-06-20 | Merits decision | MERITS | Preemption — whether the federal motor-carrier statute displaces state meal and rest break laws |
+| 98 | 7 | Guerrero v. United States + | 768 F.3d 351 (5th Cir. 2014); No. 13-50376 below | 2015-06-20 | Merits decision | MERITS | Fourth Amendment — when compelled production of cellphone location records requires a warrant, and what remedy follows |
+| 99 | 7 | Kimble v. Marvel Entertainment, LLC | 13-720 | 2015-06-22 | Merits decision | MERITS | Patent law — whether the bar on post-expiration royalties should be overruled |
+| 100 | 7 | City of Los Angeles v. Patel | 13-1175 | 2015-06-22 | Merits decision | MERITS | Fourth Amendment — whether a hotel-registry inspection ordinance is facially invalid for lack of precompliance review |
+| 101 | 7 | United States v. Ganias + | 755 F.3d 125 (2d Cir. 2014) | 2015-06-22 | Merits decision | MERITS | Fourth Amendment — whether the government may keep nonresponsive computer files and later search them in a new investigation |
+| 102 | 7 | Kingsley v. Hendrickson | 14-6368 | 2015-06-22 | Merits decision | MERITS | Excessive force — what standard governs a pretrial detainee’s claim against jail officers |
+| 103 | 7 | Horne v. Department of Agriculture | 14-275 | 2015-06-22 | Merits decision | MERITS | Takings — whether a raisin marketing order’s appropriation of personal property requires compensation |
+| 104 | 7 | Kentner v. City of Sanibel + | 750 F.3d 1274 (11th Cir. 2014) | 2015-06-23 | Merits decision | MERITS | Substantive due process — whether waterfront owners may challenge a dock restriction as arbitrary |
+| 105 | 7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers + | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | 2015-06-23 | Merits decision | MERITS | Administrative law — whether a Clean Water Act jurisdictional determination is final agency action subject to review |
 
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK4 | Grady v. North Carolina | 575 U.S. 306; No. 14-593 | 2015-03-30 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Woods v. Donald | 575 U.S. 312; No. 14-618 | 2015-03-30 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Alec L. v. McCarthy | 561 F. App'x 7 (D.C. Cir. 2014) | 2015-03-30 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Armstrong v. Exceptional Child Center, Inc. | 575 U.S. 320; No. 14-15 | 2015-03-31 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Oneok, Inc. v. Learjet, Inc. | 575 U.S. 373; No. 13-271 | 2015-04-21 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Rodriguez v. United States | 575 U.S. 348; No. 13-9972 | 2015-04-21 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Google Inc. v. Joffe | 729 F.3d 1262 (9th Cir. 2013) | 2015-04-21 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Joseph v. United States | No. 13-10639; Eleventh Circuit No. 12-16167 | 2015-04-21 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | United States v. Kwai Fun Wong | 575 U.S. 402; Nos. 13-1074, 13-1075 | 2015-04-22 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Internal Revenue Service v. Loving | 742 F.3d 1013 (D.C. Cir. 2014) | 2015-04-25 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Mach Mining, LLC v. Equal Employment Opportunity Commission | 575 U.S. 480; No. 13-1019 | 2015-04-29 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Williams-Yulee v. Florida Bar | 575 U.S. 433; No. 13-1499 | 2015-04-29 | Historical (supplied) | MERITS |
-| OT_2014CHUNK4 | Risen v. United States | 724 F.3d 482 (4th Cir. 2013) | 2015-05-01 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Heffner v. Murphy | 745 F.3d 56 (3d Cir. 2014) | 2015-05-01 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Ames v. Nationwide Mutual Insurance Co. | 760 F.3d 763 (8th Cir. 2014) | 2015-05-01 | Organizationally assigned | MERITS |
+| No. | Chunk | Caption | Docket(s) | Event date | Event type | Category | Area of law |
+|---:|---:|---|---|---|---|---|---|
+| 106 | 8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 13-1371 | 2015-06-25 | Merits decision | MERITS | Fair housing — whether disparate-impact claims are cognizable under the Fair Housing Act |
+| 107 | 8 | King v. Burwell | 14-114 | 2015-06-25 | Merits decision | MERITS | Health insurance — whether premium tax credits are available for coverage bought on a federally operated exchange |
+| 108 | 8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System + | 746 F.3d 474 (D.C. Cir. 2014) | 2015-06-25 | Merits decision | MERITS | Banking regulation — which costs may enter the debit-card fee standard, and what network choice the statute requires |
+| 109 | 8 | CashCall, Inc. v. Inetianbor + | 768 F.3d 1346 (11th Cir. 2014) | 2015-06-25 | Merits decision | MERITS | Arbitration — whether a court may appoint a substitute arbitrator when the designated tribal forum is unavailable |
+| 110 | 8 | Obergefell v. Hodges | 14-556; 14-562; 14-571; 14-574 | 2015-06-26 | Merits decision | MERITS | Marriage — whether the Fourteenth Amendment requires a State to license and recognize marriages between people of the same sex |
+| 111 | 8 | Kerry v. Din | 13-1402 | 2015-06-26 | Merits decision | MERITS | Due process and immigration — whether a citizen is owed a reviewable explanation for refusal of a spouse’s visa |
+| 112 | 8 | Johnson v. United States | 13-7120 | 2015-06-26 | Merits decision | MERITS | Vagueness and sentencing — whether the residual clause of the Armed Career Criminal Act is unconstitutionally vague |
+| 113 | 8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE + | 763 F.3d 198 (2d Cir. 2014) | 2015-06-27 | Merits decision | MERITS | Securities extraterritoriality — whether domestic swaps referencing foreign shares fall within § 10(b) |
+| 114 | 8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell + | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | 2015-06-27 | Merits decision | MERITS | Endangered species — what explanation and evidence govern a biological opinion’s alternative to water-project operations |
+| 115 | 8 | Glossip v. Gross | 14-7955 | 2015-06-29 | Merits decision | MERITS | Eighth Amendment — what a prisoner must show to challenge a method of execution |
+| 116 | 8 | Arizona State Legislature v. Arizona Independent Redistricting Commission | 13-1314 | 2015-06-29 | Merits decision | MERITS | Elections Clause — whether an independent commission may draw congressional districts, and whether the legislature has standing |
+| 117 | 8 | Michigan v. Environmental Protection Agency | 14-46; 14-47; 14-49 | 2015-06-29 | Merits decision | MERITS | Clean Air Act — whether EPA had to consider cost in deciding that regulating power-plant emissions was appropriate |
 
-## OT_2014CHUNK5
-
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK5 | Bullard v. Blue Hills Bank | 575 U.S. 496; No. 14-116 | 2015-05-04 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Korab v. Fink | 748 F.3d 875 (9th Cir. 2014) | 2015-05-11 | Organizationally assigned | MERITS |
-| OT_2014CHUNK5 | Henderson v. United States | 575 U.S. 622; No. 13-1487 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Chovan v. United States | 735 F.3d 1127 (9th Cir. 2013) | 2015-05-18 | Organizationally assigned | MERITS |
-| OT_2014CHUNK5 | Comptroller of the Treasury of Maryland v. Wynne | 575 U.S. 542; No. 13-485 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Rocky Mountain Farmers Union v. Corey | 730 F.3d 1070 (9th Cir. 2013) | 2015-05-18 | Organizationally assigned | MERITS |
-| OT_2014CHUNK5 | City and County of San Francisco v. Sheehan | 575 U.S. 600; No. 13-1412 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Tibble v. Edison International | 575 U.S. 523; No. 13-550 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Coleman v. Tollefson | 575 U.S. 532; No. 13-1333 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Harris v. Viegelahn | 575 U.S. 510; No. 14-400 | 2015-05-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Esquenazi v. United States | 752 F.3d 912 (11th Cir. 2014) | 2015-05-22 | Organizationally assigned | MERITS |
-| OT_2014CHUNK5 | Wellness International Network, Ltd. v. Sharif | 575 U.S. 665; No. 13-935 | 2015-05-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Kellogg Brown & Root Services, Inc. v. United States ex rel. Carter | 575 U.S. 650; No. 12-1497 | 2015-05-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Commil USA, LLC v. Cisco Systems, Inc. | 575 U.S. 632; No. 13-896 | 2015-05-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK5 | Lotes Co. v. Hon Hai Precision Industry Co. | 753 F.3d 395 (2d Cir. 2014) | 2015-05-29 | Organizationally assigned | MERITS |
-
-## OT_2014CHUNK6
-
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK6 | Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board | 764 F.3d 1199 (10th Cir. 2014; NCUA Board v. Nomura Home Equity Loan) | 2015-05-29 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | Taylor v. Barkes | 575 U.S. 822; No. 14-939 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Mellouli v. Lynch | 575 U.S. 798; No. 13-1034 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Holder v. Silva-Trevino | 742 F.3d 197 (5th Cir. 2014; Silva-Trevino v. Holder) | 2015-06-01 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | Bank of America, N.A. v. Caulkett | 575 U.S. 790; Nos. 13-1421, 14-163 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc. | 575 U.S. 768; No. 14-86 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Elonis v. United States | 575 U.S. 723; No. 13-983 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Black v. United States | 733 F.3d 294 (9th Cir. 2013; United States v. Black) | 2015-06-04 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | West Chelsea Buildings, LLC v. United States | No. 14-102; 109 Fed. Cl. 5 (2013); Fed. Cir. No. 2013-5066 | 2015-06-04 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | Zivotofsky v. Kerry | 576 U.S. 1; No. 13-628 | 2015-06-08 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Reyes Mata v. Lynch | 576 U.S. 143; No. 14-185 | 2015-06-15 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Baker Botts L.L.P. v. ASARCO LLC | 576 U.S. 121; No. 14-103 | 2015-06-15 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | County of Maricopa v. Lopez-Valenzuela | 770 F.3d 772 (9th Cir. en banc 2014) | 2015-06-16 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | The Rawlings Co., LLC v. Wurtz | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | 2015-06-16 | Organizationally assigned | MERITS |
-| OT_2014CHUNK6 | Brumfield v. Cain | 576 U.S. 305; No. 13-1433 | 2015-06-18 | Historical (supplied) | MERITS |
-
-## OT_2014CHUNK7
-
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK7 | Ohio v. Clark | 576 U.S. 237; No. 13-1352 | 2015-06-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Davis v. Ayala | 576 U.S. 257; No. 13-1428 | 2015-06-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 576 U.S. 200; No. 14-144 | 2015-06-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | McFadden v. United States | 576 U.S. 186; No. 14-378 | 2015-06-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Reed v. Town of Gilbert | 576 U.S. 155; No. 13-502 | 2015-06-18 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Whitman v. United States | 555 F. App'x 98 (2d Cir. 2014); petition docket not verified | 2015-06-20 | Organizationally assigned | MERITS |
-| OT_2014CHUNK7 | Penske Logistics, LLC v. Dilts | 769 F.3d 637 (9th Cir. 2014; Dilts v. Penske Logistics) | 2015-06-20 | Organizationally assigned | MERITS |
-| OT_2014CHUNK7 | Guerrero v. United States | 768 F.3d 351 (5th Cir. 2014); No. 13-50376 below | 2015-06-20 | Organizationally assigned | MERITS |
-| OT_2014CHUNK7 | Kimble v. Marvel Entertainment, LLC | 576 U.S. 446; No. 13-720 | 2015-06-22 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | City of Los Angeles v. Patel | 576 U.S. 409; No. 13-1175 | 2015-06-22 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | United States v. Ganias | 755 F.3d 125 (2d Cir. 2014) | 2015-06-22 | Organizationally assigned | MERITS |
-| OT_2014CHUNK7 | Kingsley v. Hendrickson | 576 U.S. 389; No. 14-6368 | 2015-06-22 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Horne v. Department of Agriculture | 576 U.S. 350; No. 14-275 | 2015-06-22 | Historical (supplied) | MERITS |
-| OT_2014CHUNK7 | Kentner v. City of Sanibel | 750 F.3d 1274 (11th Cir. 2014) | 2015-06-23 | Organizationally assigned | MERITS |
-| OT_2014CHUNK7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | 2015-06-23 | Organizationally assigned | MERITS |
-
-## OT_2014CHUNK8
-
-| Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
-|---|---|---|---|---|---|
-| OT_2014CHUNK8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 576 U.S. 519; No. 13-1371 | 2015-06-25 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | King v. Burwell | 576 U.S. 473; No. 14-114 | 2015-06-25 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
-| OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1346 (11th Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
-| OT_2014CHUNK8 | Obergefell v. Hodges | 576 U.S. 644; Nos. 14-556, 14-562, 14-571, 14-574 | 2015-06-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | Kerry v. Din | 576 U.S. 86; No. 13-1402 | 2015-06-26 | User-assigned | MERITS |
-| OT_2014CHUNK8 | Johnson v. United States | 576 U.S. 591; No. 13-7120 | 2015-06-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE | 763 F.3d 198 (2d Cir. 2014) | 2015-06-27 | Organizationally assigned | MERITS |
-| OT_2014CHUNK8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | 2015-06-27 | Organizationally assigned | MERITS |
-| OT_2014CHUNK8 | Glossip v. Gross | 576 U.S. 863; No. 14-7955 | 2015-06-29 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | Arizona State Legislature v. Arizona Independent Redistricting Commission | 576 U.S. 787; No. 13-1314 | 2015-06-29 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | Michigan v. Environmental Protection Agency | 576 U.S. 743; No. 14-46 and consolidated Nos. 14-47, 14-49 | 2015-06-29 | Historical (supplied) | MERITS |
-
+**Docket notes.** Event dates for the + entries are assigned dates within the term. Same-day order follows the supplied case list. Kerry v. Din is listed immediately after Obergefell v. Hodges, is dated June 26, 2015, and is expressly dependent on it: it is processed after Obergefell, whose holdings enter its baseline. Event types for the 74 historical placements describe the historical proceedings. Stone approval status and remaining scope limits are stated in each chunk brief’s own Section II and neutral packet. The entering baseline is the completed OT2013 [Holdings](../../state/HOLDINGS.md), [Standards and Tests](../../state/STANDARDS_AND_TESTS.md), and [Standing State](../../state/STANDING_STATE.md), incorporating all 96 matters through July 1, 2014, with the Court’s setting governed by [Court Composition](../../foundation/COURT_COMPOSITION.md). OT2014 is open; see the [validated workspace manifest](workspace/manifest.md). No prepared position or prospective same-term dependency is a Court decision.
