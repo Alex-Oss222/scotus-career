@@ -1,0 +1,5 @@
+# Neutral source routing · October Term 2014, chunk 7
+
+During research on the argument dates, searches returned historical outcome information for Kimble and Patel to one preparer and for Kingsley to another. Those preparers made no independent commitments. Their work for the affected matters was confined to mechanical source retrieval. The initial Kingsley source selection and entering-law copy are supplemented by a fresh review.
+
+A separate neutral reviewer, unexposed to the three case outcomes, checked the original neutral packets, the judgments below, the applicable law and earlier public writings for all three. The [fresh preflight](OT_2014CHUNK7_PREFLIGHT_REVIEW.md) supplies the case-specific analysis and earlier separate-writing evidence. Its Kimble and Patel entries accompany their entering-law copies; its Kingsley entry accompanies the earlier source collection. The independent modeling contexts received the neutral materials and the earlier public law. Historical opinions and the Chief Justice's supplement were routed separately.

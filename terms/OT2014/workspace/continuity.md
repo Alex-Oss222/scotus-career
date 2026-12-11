@@ -4,7 +4,7 @@
 
 The December 9, 2026 editions of [Holdings](../../../state/HOLDINGS.md), [Standards and Tests](../../../state/STANDARDS_AND_TESTS.md), and [Standing State](../../../state/STANDING_STATE.md) cover all 96 OT2013 events through July 1, 2014. Their doctrine and institutional baseline enter OT2014, supplemented by the effective Records below. The [manifest](manifest.md) contains 117 scheduled events and eleven additional unscheduled carryovers.
 
-The effective-date cursor is 2015-06-18. The [ledger](ledger.md) lists 90 dated decisions. The next inventory entry is Ohio v. Clark on 2015-06-18. It shares the pre-June 18 entering law with Brumfield v. Cain.
+The effective-date cursor is 2015-06-23. The [ledger](ledger.md) lists 105 dated decisions. The next scheduled matters are Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc., and King v. Burwell on June 25.
 
 ## Completed Events and Admitted Sources
 
@@ -100,6 +100,21 @@ The effective-date cursor is 2015-06-18. The [ledger](ledger.md) lists 90 dated 
 | 2015-06-16 | County of Maricopa v. Lopez-Valenzuela, No. 14-825 (Ninth Circuit No. 11-16487) | Certified class controversy live, 9–0. Affirmed, 6–3. The county may not detain class members under Proposition 100’s mandatory exclusion from bail. Individualized detention under lawful authority remains available. | [record](../records/County_of_Maricopa_v_Lopez_Valenzuela_merits_2015-06-16.md) |
 | 2015-06-16 | The Rawlings Co., LLC v. Wurtz, No. 14-487 (Second Circuit No. 13-1695-cv) | Affirmed, 9–0. The Rule 12 dismissal remains vacated. Federal jurisdiction continues under CAFA. The insured participants’ state settlement claims survive both asserted ERISA grounds for dismissal. | [record](../records/The_Rawlings_Co_LLC_v_Wurtz_merits_2015-06-16.md) |
 | 2015-06-18 | Brumfield v. Cain, No. 13-1433 | Vacated and remanded, 5–1–3 on the mandate. Six hold that the state record satisfies §2254(d)(2) and that Brumfield diligently sought development. Five remit review of the federal disability findings to the Fifth Circuit. The Chief would reinstate the writ now. Three would affirm. | [record](../records/Brumfield_v_Cain_merits_2015-06-18.md) |
+| 2015-06-18 | Davis v. Ayala, No. 13-1428 | Ninth Circuit judgment directing a conditional writ affirmed, 5–4. California must commence a lawful retrial within a reasonable time fixed by the district court or release Ayala from custody under the convictions and resulting sentences. Execution under the affected death judgment is barred. | [record](../records/Davis_v_Ayala_merits_2015-06-18.md) |
+| 2015-06-18 | McFadden v. United States, No. 14-378 | Fourth Circuit judgment affirming counts 1–9 vacated unanimously. On all nine counts, eight direct initial count-specific harmless-error review on remand. The Chief Justice would vacate each conviction now and order a new trial. | [record](../records/McFadden_v_United_States_merits_2015-06-18.md) |
+| 2015-06-18 | Ohio v. Clark, No. 13-1352 | Supreme Court of Ohio judgment upholding a new trial on the federal confrontation ground reversed; remanded for remaining assignments of error, 9–0. | [record](../records/Ohio_v_Clark_merits_2015-06-18.md) |
+| 2015-06-18 | Reed v. Town of Gilbert, No. 13-502 | Reversed and remanded for declaratory and injunctive relief, 9–0. Six apply strict scrutiny to the message-based classifications. | [record](../records/Reed_v_Town_of_Gilbert_merits_2015-06-18.md) |
+| 2015-06-18 | Walker v. Texas Division, Sons of Confederate Veterans, Inc., No. 14-144 | Fifth Circuit judgment reversing summary judgment for the Board affirmed, 9–0. Remanded for prospective relief requiring the Board to reconsider the design under lawful neutral program rules. | [record](../records/Walker_v_Texas_Division_Sons_of_Confederate_Veterans_Inc_merits_2015-06-18.md) |
+| 2015-06-20 | Guerrero v. United States, Nos. 13-50376 and 13-50379 below | Affirm the assault judgment and Garza convictions (counts 5 and 6), 9–0. Vacate the affirmance on counts 1–3 and remand, 5–4. | [record](../records/Guerrero_v_United_States_merits_2015-06-20.md) |
+| 2015-06-20 | Penske Logistics, LLC v. Dilts, No. 14-801 | Affirm the Ninth Circuit’s reversal of summary judgment on federal preemption and remand for adjudication of the class claims, 9–0. | [record](../records/Penske_Logistics_LLC_v_Dilts_merits_2015-06-20.md) |
+| 2015-06-20 | Whitman v. United States, No. 14-29 | Affirm both substantive securities-fraud convictions and both conspiracy convictions, 9–0. | [record](../records/Whitman_v_United_States_merits_2015-06-20.md) |
+| 2015-06-22 | City of Los Angeles v. Patel, No. 13-1175 | Affirm facial invalidation of the compulsory hotel-register inspection provision and prospective relief for the plaintiff operators, 6–3. | [record](../records/City_of_Los_Angeles_v_Patel_merits_2015-06-22.md) |
+| 2015-06-22 | Horne v. Department of Agriculture, No. 14-275 | Ninth Circuit reversed. A taking, 8–1. Both reserve charges, $661,443.53 in all, set aside without a valuation hearing, 5–4. Independent charges of $33,783.39 remain enforceable. | [record](../records/Horne_v_Department_of_Agriculture_merits_2015-06-22.md) |
+| 2015-06-22 | Kimble v. Marvel Entertainment, LLC, No. 13-720 | Affirm judgment for Marvel on royalties accruing for post-expiration use, 7–2. | [record](../records/Kimble_v_Marvel_Entertainment_LLC_merits_2015-06-22.md) |
+| 2015-06-22 | Kingsley v. Hendrickson, No. 14-6368 | Seventh Circuit judgment vacated as to Hendrickson and Degner, 6–3. Five direct appellate harmless-error review; the Chief would order an immediate new trial; three would affirm. | [record](../records/Kingsley_v_Hendrickson_merits_2015-06-22.md) |
+| 2015-06-22 | United States v. Ganias, Second Circuit No. 12-240-cr, 755 F.3d 125 (2d Cir. 2014) | Second Circuit judgment affirmed, 7–2. Both tax-evasion convictions remain vacated; suppress the evidence from Ganias's retained personal files and its direct fruits. Any retrial must proceed on independently admissible proof. | [record](../records/United_States_v_Ganias_merits_2015-06-22.md) |
+| 2015-06-23 | Kent Recycling Services, LLC v. United States Army Corps of Engineers, No. 14-493 (Fifth Circuit No. 13-30262, Belle Co. v. United States Army Corps of Engineers) | Reversed as to dismissal of Belle's and Kent's APA challenge to the February 2012 approved wetlands determination; remanded for administrative-record review, 9–0. Separate dismissals stand. | [record](../records/Kent_Recycling_Services_v_United_States_Army_Corps_of_Engineers_merits_2015-06-23.md) |
+| 2015-06-23 | Kentner v. City of Sanibel, 750 F.3d 1274 (11th Cir. 2014), No. 13-13893 below | Affirmed, 9–0. The federal substantive-due-process claims remain dismissed. | [record](../records/Kentner_v_City_of_Sanibel_merits_2015-06-23.md) |
 
 ## Current Law
 
@@ -1351,6 +1366,126 @@ A federal court reviewing a state refusal to develop an Atkins claim must compar
 
 The Fifth Circuit reviews the existing district-court findings for clear error and determines the disposition of the writ under Atkins. The parties return to that court on the federal record already made. [Decision Record](../records/Brumfield_v_Cain_merits_2015-06-18.md)
 
+#### Davis v. Ayala, No. 13-1428
+
+2015-06-18 · Ninth Circuit judgment directing a conditional writ affirmed, 5–4. California must commence a lawful retrial within a reasonable time fixed by the district court or release Ayala from custody under the convictions and resulting sentences. Execution under the affected death judgment is barred.
+
+A judge resolving disputed strike explanations must afford meaningful representation at that hearing. On collateral review an express state finding of constitutional harmlessness receives statutory deference even when the state court assumed the error. If that finding was objectively unreasonable and a preserved, assessable exclusion is established, the State bears the independent burden of showing that the exclusion did not contribute to the actual judgment. Concrete rebuttal available when a strike was decided can establish the effect of lost participation without proof that the prosecutor acted with discriminatory intent.
+
+The district court shall fix a reasonable time for California to commence a lawful retrial. If California does not commence that retrial in time, it must release Ayala from custody under the challenged judgments. [Decision Record](../records/Davis_v_Ayala_merits_2015-06-18.md)
+
+#### McFadden v. United States, No. 14-378
+
+2015-06-18 · Fourth Circuit judgment affirming counts 1–9 vacated unanimously. On all nine counts, eight direct initial count-specific harmless-error review on remand. The Chief Justice would vacate each conviction now and order a new trial.
+
+For distribution of these unscheduled analogues the Government must prove actual analogue status, intended human consumption and the seller's knowledge through one of the two statutory routes. A conspiracy verdict must establish knowing agreement to that object. A verdict under an instruction omitting knowledge can stand only upon a showing beyond a reasonable doubt that the omission did not contribute to that particular verdict.
+
+The Fourth Circuit shall review count 1 and each distribution verdict on counts 2 through 9 under the Court's harmlessness rule. It shall preserve convictions shown harmless and set aside the others. The United States may retry any count set aside for instructional error. [Decision Record](../records/McFadden_v_United_States_merits_2015-06-18.md)
+
+#### Ohio v. Clark, No. 13-1352
+
+2015-06-18 · Supreme Court of Ohio judgment upholding a new trial on the federal confrontation ground reversed; remanded for remaining assignments of error, 9–0.
+
+A professional duty to report abuse does not by itself make a child's identification testimonial. The court must examine what that speaker's answers objectively accomplished in the exchange at issue. A teacher may recount protective, nontestimonial answers if the applicable evidence law permits their admission.
+
+The Ohio courts must dispose of any surviving assignments of error, including applicable state hearsay and competency questions, before determining whether to reinstate the convictions or conduct further proceedings. The federal ruling concerns the teachers' account of the preschool exchange. [Decision Record](../records/Ohio_v_Clark_merits_2015-06-18.md)
+
+#### Reed v. Town of Gilbert, No. 13-502
+
+2015-06-18 · Reversed and remanded for declaratory and injunctive relief, 9–0. Six apply strict scrutiny to the message-based classifications.
+
+A town must classify a sign rule by what changes the speaker's legal right to display the sign. When the trigger is the subject of private speech, the town bears the burden of justifying the unequal treatment under strict scrutiny. A message-independent rule governing the same physical hazard remains available under ordinary time, place and manner principles.
+
+The lower courts shall frame the injunction to protect the church and pastor from the continuing threat. They shall apply local severability law and leave independently operative, message-neutral controls in force. Gilbert may adopt lawful replacement rules. [Decision Record](../records/Reed_v_Town_of_Gilbert_merits_2015-06-18.md)
+
+#### Walker v. Texas Division, Sons of Confederate Veterans, Inc., No. 14-144
+
+2015-06-18 · Fifth Circuit judgment reversing summary judgment for the Board affirmed, 9–0. Remanded for prospective relief requiring the Board to reconsider the design under lawful neutral program rules.
+
+A motorist's optional display of an independently proposed organizational emblem in this program is private expression even though Texas issues the plate. The State must give applicants equal access within the category it has opened. The State's registration message and its own chosen commemorative messages remain within its control.
+
+On remand, the lower courts shall grant prospective relief requiring the responsible Board officials to reconsider this design under the same lawful identification, legibility, format, fee and administrative requirements applied to other organizations. Public hostility to the applicant's viewpoint may not disqualify the design. [Decision Record](../records/Walker_v_Texas_Division_Sons_of_Confederate_Veterans_Inc_merits_2015-06-18.md)
+
+#### Guerrero v. United States, Nos. 13-50376 and 13-50379 below
+
+2015-06-20 · Affirm the assault judgment and Garza convictions (counts 5 and 6), 9–0. Vacate the affirmance on counts 1–3 and remand, 5–4.
+
+A court assessing a compulsory demand for historical locations must examine the whole return, including its temporal and geographic detail. Once the subscriber establishes acquisition of a protected personal movement history, the Government must justify the search or establish a lawful ground for admitting the evidence it produced. A statutory violation alone has the remedies Congress specified.
+
+Obtain the subpoena and carrier return or competent evidence of their precise contents. Apply the protected-history standard to the production, then trace any evidence obtained without adequate constitutional authority and resolve any independently supported ground for its admission. Reinstate the affected convictions if the evidence was lawfully obtained or properly admissible. If constitutional error requires setting aside a conviction, the prosecution may retry the count and the racketeering sentence must reflect the convictions that stand. No further instruction commands five votes on two issues: whether the lower court must reconsider prejudice after identifying the records affected, and whether to reconsider the separate assault sentence if a sentencing predicate later falls. The five agree on the limited vacatur, the factual inquiry into the acquisition and the preservation of the assault conviction. [Decision Record](../records/Guerrero_v_United_States_merits_2015-06-20.md)
+
+#### Penske Logistics, LLC v. Dilts, No. 14-801
+
+2015-06-20 · Affirm the Ninth Circuit’s reversal of summary judgment on federal preemption and remand for adjudication of the class claims, 9–0.
+
+A carrier invoking §14501(c)(1) against a working-time rule must connect the requirement to its price, route or service. Costs, altered shifts and stops can supply evidence, but their significance turns on how they bind the market decisions the statute names.
+
+The district court shall hear the class claims and Penske’s defenses, including coverage and compliance. For a qualifying failure to provide a required period, employees may seek the §226.7 premium of one additional hour of pay at the regular rate of compensation for the workday on which the failure occurred. [Decision Record](../records/Penske_Logistics_LLC_v_Dilts_merits_2015-06-20.md)
+
+#### Whitman v. United States, No. 14-29
+
+2015-06-20 · Affirm both substantive securities-fraud convictions and both conspiracy convictions, 9–0.
+
+In a prosecution on an actual-use charge, the jury identifies the insider’s duty and personal benefit, the defendant’s knowledge and willfulness, and the tip’s actual contribution to the trade. It need not rank competing reasons for trading. When a defendant offers regulatory testimony as former testimony, the judge compares the earlier examiner’s opportunity, information and incentive on the disputed point with those of the prosecution.
+
+The convictions and sentence remain in force. Whitman’s request for a new trial is denied. [Decision Record](../records/Whitman_v_United_States_merits_2015-06-20.md)
+
+#### City of Los Angeles v. Patel, No. 13-1175
+
+2015-06-22 · Affirm facial invalidation of the compulsory hotel-register inspection provision and prospective relief for the plaintiff operators, 6–3.
+
+The City may require hotels to retain registers for ninety days and may ask to inspect them. For compulsory production, an objecting operator must have access to neutral review before punishment unless independent lawful authority permits immediate access. A facial defect in this demand can be remedied without disabling valid process.
+
+The declaration stands. Enjoin enforcement against the plaintiff operators for withholding access pending lawful process. Any additional relief must be confined to what is necessary to redress their established injury. The recordkeeping provisions remain enforceable. [Decision Record](../records/City_of_Los_Angeles_v_Patel_merits_2015-06-22.md)
+
+#### Horne v. Department of Agriculture, No. 14-275
+
+2015-06-22 · Ninth Circuit reversed. A taking, 8–1. Both reserve charges, $661,443.53 in all, set aside without a valuation hearing, 5–4. Independent charges of $33,783.39 remain enforceable.
+
+An agency administering a supply restriction must distinguish a limit on production or sale from a demand for the goods themselves. When the latter demand appropriates property, an actual distribution to the owner bears on compensation. Making sale of the remaining crop conditional on delivery does not relieve the government of its payment obligation.
+
+On remand the corrected judgment must remove the two reserve-based charges. The Hornes retain the raisins. The agency may collect the two independent sums. [Decision Record](../records/Horne_v_Department_of_Agriculture_merits_2015-06-22.md)
+
+#### Kimble v. Marvel Entertainment, LLC, No. 13-720
+
+2015-06-22 · Affirm judgment for Marvel on royalties accruing for post-expiration use, 7–2.
+
+To enforce a payment after expiration, identify what the payment buys and when the obligation arose. Deferred payment for use within the patent term and an independent continuing obligation remain enforceable on their own terms. A single unallocated royalty charged solely on later use of an expired patent cannot be recovered.
+
+The declaration for Marvel on post-expiration royalties stands. Amounts earned on earlier sales remain collectible according to the agreement. [Decision Record](../records/Kimble_v_Marvel_Entertainment_LLC_merits_2015-06-22.md)
+
+#### Kingsley v. Hendrickson, No. 14-6368
+
+2015-06-22 · Seventh Circuit judgment vacated as to Hendrickson and Degner, 6–3. Five direct appellate harmless-error review; the Chief would order an immediate new trial; three would affirm.
+
+For each defendant, a civil jury asks whether the officer deliberately applied force and whether a reasonable officer in the same circumstances could have used that degree of force. A legitimate decision to move a detainee does not settle the justification for later force after the officers' degree of control changes.
+
+The Seventh Circuit must decide harmlessness on the trial record as to Hendrickson and Degner. A new trial follows where the error affected substantial rights. Where the error was harmless, the defense verdict may stand. [Decision Record](../records/Kingsley_v_Hendrickson_merits_2015-06-22.md)
+
+#### United States v. Ganias, Second Circuit No. 12-240-cr, 755 F.3d 125 (2d Cir. 2014)
+
+2015-06-22 · Second Circuit judgment affirmed, 7–2. Both tax-evasion convictions remain vacated; suppress the evidence from Ganias's retained personal files and its direct fruits. Any retrial must proceed on independently admissible proof.
+
+Investigators must distinguish the responsive evidence they may keep, any restricted forensic copy justified by a continuing need, and unrelated files that remain accessible for investigation. A later search warrant and independent probable cause do not replace lawful custody of the records searched. Authorized contractor evidence remains available for its authorized purposes.
+
+The case returns for further proceedings without the tax evidence derived from the retained personal files or its direct fruits. The United States may retry Ganias on independently admissible proof. The panel's separate ruling on juror contacts remains undisturbed. [Decision Record](../records/United_States_v_Ganias_merits_2015-06-22.md)
+
+#### Kent Recycling Services, LLC v. United States Army Corps of Engineers, No. 14-493 (Fifth Circuit No. 13-30262, Belle Co. v. United States Army Corps of Engineers)
+
+2015-06-23 · Reversed as to dismissal of Belle's and Kent's APA challenge to the February 2012 approved wetlands determination; remanded for administrative-record review, 9–0. Separate dismissals stand.
+
+An affected owner or option holder may contest the Corps' binding, approved classification of the parcel in district court when no other adequate judicial remedy exists. The court reviews the agency's decision on its administrative record. The classification remains operative until lawfully revised or set aside.
+
+On remand the district court must review the approved determination under §706, including the delineation and the parties' dispute over agricultural conversion and changed use insofar as they bear on the classification. [Decision Record](../records/Kent_Recycling_Services_v_United_States_Army_Corps_of_Engineers_merits_2015-06-23.md)
+
+#### Kentner v. City of Sanibel, 750 F.3d 1274 (11th Cir. 2014), No. 13-13893 below
+
+2015-06-23 · Affirmed, 9–0. The federal substantive-due-process claims remain dismissed.
+
+General land-use legislation regulating a nonfundamental property interest is reviewable for arbitrariness. Dismissal is proper when the alleged facts leave a rational connection between the legislative class and a legitimate public purpose. A plausible challenge must confront any independent public basis that survives the allegations.
+
+The federal challenge is concluded. The district court's disposition declining supplemental jurisdiction over the state-law claims stands. [Decision Record](../records/Kentner_v_City_of_Sanibel_merits_2015-06-23.md)
+
 ## Material Published Noncontrolling Positions
 
 - *Lopez v. Smith, No. 13-946* (2014-10-06). Chief Justice Stone-Zsela’s unjoined dissent would preserve the conditional writ where unreasonable historical findings sustained a notice ruling, the prosecution’s course foreclosed a practical defense to a late accomplice theory, and the State failed to exclude contribution to the general verdict beyond reasonable doubt. [Decision Record](../records/Lopez_v_Smith_merits_2014-10-06.md)
@@ -1669,6 +1804,68 @@ Chief Justice Stone-Zsela concurs in Part I and dissents from the mandate. He wo
 
 Thomas, joined by Scalia and Roberts, would affirm. In their view Louisiana considered the measured score, the examiner’s estimate, the clinical evidence of practical functioning and the personality diagnosis. Whether those facts justified a hearing could itself be an application of law to fact. Even under §2254(d)(2), reasonable judges could weigh the school and behavioral evidence differently. Landrigan illustrates the deference due a reasonable state assessment. This judge considered several kinds of evidence, unlike a rule making one IQ score conclusive. Later federal findings cannot cure a failure at the state-record threshold. Because the dissenters reject that route, they address §2254(d)(1). Atkins left States room to choose procedures, Ford required an opportunity after a sufficient showing of incompetence for execution, and Ake addressed assistance in specified trial and sentencing settings. None clearly established in 2003 an independent right to state financing to develop this threshold collateral claim. Their conclusion does not depend on a waiver of the request. [Decision Record](../records/Brumfield_v_Cain_merits_2015-06-18.md)
 
+#### Davis v. Ayala, No. 13-1428 · 2015-06-18
+
+Justice Roberts, joined by Justices Scalia, Kennedy and Thomas, agrees that California decided harmlessness on the merits. Under *Harrington v. Richter*, the federal court must leave that decision in place if a fairminded judge could accept it. The trial judge saw the jurors, questioned the prosecutor's explanations and had heard counsel's examination. Olanders D. acknowledged earlier categorical opposition to capital punishment and was uncertain in explaining his change. Ana L. expressed reservations but indicated that she could impose death. Gerardo O. reported difficulty understanding spoken English and uncertainty about the death penalty. Counsel had supplied Robert M.'s favorable statements, and Robert's interest in a local homicide trial differed from that of the seated juror offered for comparison. The judge could credit other reasons, among them Galileo S.'s incompletely reported arrests, Luis M.'s own investigation, George S.'s dissent on an earlier jury and Barbara S.'s confused answers. The pattern of strikes and the lost opportunity to rebut them matter. The surviving examination and individualized reasons nevertheless leave room for reasonable disagreement about the likely effect of counsel's participation. The dissent would reverse the conditional writ and direct denial on this claim at the statutory threshold. [Decision Record](../records/Davis_v_Ayala_merits_2015-06-18.md)
+
+#### McFadden v. United States, No. 14-378 · 2015-06-18
+
+Justice Scalia, joined by Justice Ginsburg, agrees that all nine convictions require review in the Fourth Circuit. As in *Neder* and *Elonis*, they would permit a finding of harmlessness only when the actual jury necessarily made a determination genuinely equivalent to the omitted element on that count. A judge convinced that the evidence strongly supports knowledge can still be making a finding reserved to the jury. A finding that the defendant meant purchasers to consume a mixture is not itself a finding that he knew it was controlled or knew the features giving it that character.
+
+Chief Justice Stone-Zsela joins the statutory holding. He would vacate the conviction on count 1 and each conviction on counts 2 through 9 now. Under *Chapman* and *Neder*, sufficient evidence for a properly instructed jury cannot settle what this jury decided. On count 1 the erroneous charge permitted a finding of agreement without resolving knowledge of its unlawful object. On counts 2 and 3, involving MDPV and methylone, and counts 4, 5 and 6, which also included 4-MEC, customer descriptions, marketing and expert comparisons supported an inference of knowledge. The jury could nevertheless have credited McFadden's evidence that he checked the schedules, knew buyers sought stimulants and believed the products lawful. On counts 7, 8 and 9 the 4-MEC-only shipments after MDPV and methylone were scheduled fit either evasion or belief that substitution made sales lawful. Disputed expert evidence, including predictions from comparable compounds where published human studies were lacking, permitted a jury to find the requisite similarity. It did not decide the seller's state of mind. The Chief finds the evidence sufficient to permit retrial on each count and the omission prejudicial on each actual verdict. He would remand for a new trial under correct instructions. [Decision Record](../records/McFadden_v_United_States_merits_2015-06-18.md)
+
+#### Ohio v. Clark, No. 13-1352 · 2015-06-18
+
+Justice Thomas concurs in the judgment. He applies the same constitutional inquiry to a witness speaking to private persons as to one speaking to officials. A statement bears testimony's character when it has the solemnity of a formal examination or when the procedure deliberately evades confrontation while serving as a substitute for testimony. An oath, deposition, formal record or comparable solemn proceeding can disclose that character. As his opinions in *Crawford*, *Bryant* and *James/Medina* explain, the question cannot turn on a judicial estimate of purpose alone. L.P. spoke informally to the people caring for him. No one subjected him to a solemn examination or arranged the exchange as a device for evading confrontation. Justice Thomas therefore agrees that the state court's new-trial judgment must be reversed. [Decision Record](../records/Ohio_v_Clark_merits_2015-06-18.md)
+
+#### Reed v. Town of Gilbert, No. 13-502 · 2015-06-18
+
+**Kagan, joined by Ginsburg and Breyer, concurring in the judgment.** *City of Ladue v. Gilleo* tested an ordinance even on the assumption most favorable to the municipality. That course suffices here. The town has offered no reason under *Ward*'s intermediate standard why directions to worship must come down almost immediately while physically identical signs about an election or an idea may remain. Strict scrutiny protects against suppression of a viewpoint or the exclusion of a subject from public debate. Applying it to every distinction that turns on what a sign communicates would also reach ordinary safety notices and directions to short-lived events, without asking whether the arrangement presents any realistic threat to the exchange of ideas. These Justices would give the church the same relief on the narrower ground.
+
+**Breyer, concurring in the judgment.** Breyer also joins Kagan's opinion. Drawing on his positions in *United States v. Alvarez* and *Sorrell v. IMS Health*, he would ask how seriously the rule burdens expression, what public interest it serves, how well it serves that interest and whether less restrictive means are available. A content distinction signals a need for scrutiny but does not dictate the level in every regulatory setting. Gilbert imposed a substantial burden on communication with willing listeners and left comparable hazards untouched. Physical limits could serve its objectives with far less interference. [Decision Record](../records/Reed_v_Town_of_Gilbert_merits_2015-06-18.md)
+
+#### Guerrero v. United States, Nos. 13-50376 and 13-50379 below · 2015-06-20
+
+Chief Justice Stone-Zsela concurs. In his view the effect of the tower evidence on counts 1–3 has been litigated. Davalos testified about the order to kill Mendez. Guerrero's brother described the meeting and discarded clothes, and two witnesses reported admissions. The sectors provided independent geographic corroboration of witnesses whose credibility was disputed. Guerrero's attempt to turn that evidence to his advantage did not eliminate its force. Under *Chapman v. California* and *California v. Roy*, sufficiency of the remaining evidence does not establish that the evidence made no contribution to these verdicts. The general conspiracy verdict leaves open the jury's reliance on Mendez. Once the lower court determines that the corroboration and its unattenuated fruits were unlawfully acquired and lack an independent basis for admission, he would permit retrial of counts 1–3 at the prosecution's election without another harmlessness determination. Otherwise he would reinstate them. He would adjust the sentence to the resulting convictions.
+
+Justice Ginsburg concurs, joined by Justices Breyer, Sotomayor and Kagan. Applying *Hambrick* and *Skinner*, the four would trace the admitted exhibits to the actual production and test any independent basis the Government establishes for admitting the evidence. If constitutionally inadmissible evidence reached the jury, they would require the Government to show beyond a reasonable doubt for each affected count that its admission made no contribution to that verdict. Admissions and eyewitness testimony might support that showing on the properly identified evidence. Its sufficiency alone cannot carry the burden. They would set aside a verdict for possible retrial only if that showing fails. The separate plea stands, but they would allow reconsideration of the assault sentence if a qualifying racketeering conviction used for enhancement ultimately falls.
+
+Justice Scalia dissents from the vacatur, joined by Justices Kennedy, Thomas and Roberts. They would affirm both judgments outright. *Smith v. Maryland* and *United States v. Miller* recognize that a provider may hold ordinary operational records of its customer's transactions. The demonstrated sectors covered calls the customer made or received and disclosed broad areas along a short journey. Officers used no tracking device on Guerrero's property and never made his phone generate a signal. *Jones* protects a proven private travel history. Guerrero, who bears the burden of showing an invasion of his own interest, did not establish one by suggesting that the carrier might have turned over additional records. These Justices accept the statutory violation and the absence of a statutory exclusion remedy. [Decision Record](../records/Guerrero_v_United_States_merits_2015-06-20.md)
+
+#### City of Los Angeles v. Patel, No. 13-1175 · 2015-06-22
+
+Justice Scalia dissents, joined by Justices Thomas and Roberts. They would reverse and permit challenges to abusive individual demands. In their view the Fourth Amendment’s measure is reasonableness. The lodging trade has long owed public duties and been subject to special licensing and register requirements that give operators notice of inspection. Deterring false entries serves a substantial interest. An immediate, unannounced comparison can expose inaccuracies that time to amend the entries would conceal. Under *New York v. Burger*, restricting the inspection to the designated register, in a public part of the hotel, with instructions to minimize disruption when possible, sufficiently defines what officers may inspect and how. It need not be the least intrusive workable method. Their ground permits a genuinely regulatory inspection under the ordinance and leaves an operator free to challenge harassment or a search for different papers.
+
+Justice Thomas also dissents separately. Even if the City failed to satisfy *Burger*, he would reverse the facial decree under the ordinary requirement that the challenger account for valid applications. A warrant or an emergency can allow an officer to search while leaving the officer without the operator’s help locating a concealed register. An owner may consent while an employee in possession refuses to produce it. A register usually open to the public presents still another possible lawful demand. In those circumstances he sees independent constitutional work for a production command, including where other authority permits a search. He would grant relief against individual unconstitutional demands. Justices Scalia and Roberts do not join this additional ground. [Decision Record](../records/City_of_Los_Angeles_v_Patel_merits_2015-06-22.md)
+
+#### Horne v. Department of Agriculture, No. 14-275 · 2015-06-22
+
+**Thomas, concurring.** Thomas joins the whole opinion. On his understanding of the Public Use Clause, developed in his dissent in *Kelo v. City of New London*, government must itself use the property or secure the public a right to use it. The Committee can dispose of reserve raisins by selling them to private parties. If that disposition fails the public-use requirement, a further hearing on compensation could accomplish nothing. Thomas raises that difficulty as an additional reason to reject a remand. The Hornes' compensation defense suffices to decide the case.
+
+**Breyer, joined by Ginsburg and Kagan, concurring in part and dissenting in part.** These Justices join Parts I–III. They would vacate the judgment on both reserve-based charges and take evidence on compensation. *Brown* measures the owner's actual loss. *Bauman v. Ross* permits a direct gain to the owner's remaining property to count against the value of the part taken, and *Olson v. United States* calls for a valuation reflecting economically relevant facts. Removing raisins from the market may have raised the value of the Hornes' own unrestricted crop. Other growers could share that gain without depriving these growers of it. Advertising or quality programs unrelated to the reserve would establish no such offset. The Department's gross figure measures the fruit demanded but leaves the value of any reserve-induced gain unresolved. If the reserve fully compensated the Hornes, the defense fails as to the fruit and the refusal penalties. If it did not, their refusal was justified and the two reserve-based demands fall. The courts below never examined that question.
+
+**Sotomayor, dissenting.** Sotomayor would affirm on both reserve charges. On her reading of *Loretto v. Teleprompter Manhattan CATV Corp.*, a categorical physical taking extinguishes all property rights in the portion taken. Here growers retain a legally enforceable right to their share of any net proceeds. That interest matters in a fungible crop produced for sale even when a particular year's distribution is zero. *Andrus v. Allard* permits restrictions on marketing, *Ruckelshaus v. Monsanto Co.* and *Leonard & Leonard v. Earle* permit conditions on regulated commercial activities, and *Yee v. City of Escondido* distinguishes voluntary participation from a compelled occupation. Growers keep raisins produced for their own use. She would treat the reserve as economic regulation. The Hornes brought no claim under the fact-specific test of *Penn Central*. [Decision Record](../records/Horne_v_Department_of_Agriculture_merits_2015-06-22.md)
+
+#### Kimble v. Marvel Entertainment, LLC, No. 13-720 · 2015-06-22
+
+Justice Roberts dissents, joined by Justice Thomas. Section 154 ends the owner’s right to exclude others. It leaves the public free to copy and the former licensee free of any patent claim. In their view a personal promise to pay part of the purchase price out of future sales gives the owner no additional power over competitors. It may shift the risk of poor sales or reduce the buyer’s entry cost in ways that deferral of a fixed debt cannot match. *Illinois Tool Works* rejects presumed market power and *Actavis* asks what competitive restraint a settlement actually purchases. As in *Leegin*, courts can correct a categorical restriction built on a mistaken economic premise. Neither party knew of *Brulotte*. The dissent finds insufficient evidence that others’ reliance justifies forbidding this distinct pricing choice. It would overrule the automatic defense, reverse and remand for adjudication under ordinary contract law and any properly raised patent-misuse or competition defense. That disposition would leave the amount, if anything, owed to Kimble for decision below. [Decision Record](../records/Kimble_v_Marvel_Entertainment_LLC_merits_2015-06-22.md)
+
+#### Kingsley v. Hendrickson, No. 14-6368 · 2015-06-22
+
+**Stone-Zsela, concurring in part and dissenting in part.** The Chief Justice joins the rule and the holding that the instruction misstated it. He would order a new trial against both officers now. A jury could find that transferring a repeatedly disobedient detainee served security and still find that the need for particular restraints had changed by the time his head struck the bunk or Degner used the Taser. The parties dispute his resistance and the officers' control at those points. The general verdict fails to disclose whether the jury accepted the officers' account or found the deliberate force excessive but found no reckless disregard. In his view, the erroneous additional requirement could have determined the only claim submitted and affected Kingsley's substantial rights. At a new trial Kingsley should have to prove by a preponderance what each defendant deliberately did and why it was excessive from a reasonable officer's perspective. *Bell* supplies the limit on punishment and *Graham* accommodates reasonable mistakes about danger. Causation and damages follow the jury's findings about each officer. Any properly preserved claim of qualified immunity turns on the law when the officer acted.
+
+**Scalia, joined by Thomas and Roberts, dissenting.** The dissenters would affirm the verdict for both officers. *Bell* forbids punishment before trial. Excessiveness may permit a jury to infer punitive purpose, especially where officials chose an institutional policy after reflection. It does not necessarily establish punishment by an officer making a hurried choice about how much force to use. *County of Sacramento v. Lewis* recognizes the constitutional significance of the opportunity to deliberate. *Graham* addresses an express Fourth Amendment reasonableness guarantee during a seizure. In the dissenters' view, substantive due process does not make every mistaken but objectively unreasonable response to resistance punishment. A plaintiff may prove culpability by circumstances. The instruction gave Kingsley that opportunity by permitting proof of reckless disregard. These Justices would sustain the charge against his preserved objection. [Decision Record](../records/Kingsley_v_Hendrickson_merits_2015-06-22.md)
+
+#### United States v. Ganias, Second Circuit No. 12-240-cr, 755 F.3d 125 (2d Cir. 2014) · 2015-06-22
+
+**Roberts, joined by Thomas, dissenting.** The dissenters would assume that retaining Ganias's personal files after segregation was unreasonable, admit the tax evidence and restore both convictions. The agents lawfully created the images to execute the contractors' warrant. *United States v. Lacy* recognized the practical need for forensic copies. When the investigation turned to Ganias, the agents developed probable cause from independent evidence, told the issuing magistrate where these images came from and obtained a warrant specifically permitting the search before examining their contents for the new purpose. *United States v. Leon* and *United States v. Skinner* protect objectively reasonable reliance on actual judicial authorization. The dissenters distinguish reliance on that particular warrant from a claim that unsettled law excused the earlier custody. In their view, excluding reliable, irreplaceable evidence after this disclosed judicial authorization offers insufficient deterrence in proportion to the evidentiary cost. Their disagreement concerns the remedy. They accept that independent probable cause supplied no independent source for the files themselves. [Decision Record](../records/United_States_v_Ganias_merits_2015-06-22.md)
+
+#### Kentner v. City of Sanibel, 750 F.3d 1274 (11th Cir. 2014), No. 13-13893 below · 2015-06-23
+
+**Kennedy, joined by Stone-Zsela, Ginsburg and Sotomayor, concurring.** *Heffner* distinguishes a private advantage that accompanies a public measure from evidence that private favoritism is its only object. Kennedy drew a related distinction in *Kelo* when considering whether a claimed public purpose concealed a private transfer. A court may examine facts showing that the government used its power solely to reward or injure identified private parties. This complaint identifies real differences between parcels and an advantage to some owners, but neither fact displaces shoreline preservation as an independent public reason. The Justices join the Court's opinion in full.
+
+Scalia and Thomas, joining Part II and the judgment only, assume that the owners may seek review of the legislative line and accept the rationality ground as independently sufficient. They do not join Part I's affirmative resolution of reviewability. [Decision Record](../records/Kentner_v_City_of_Sanibel_merits_2015-06-23.md)
+
 ## Current Procedure and Institution
 
 ### Chronology and dependencies
@@ -1742,8 +1939,8 @@ The following eleven additional carryovers have no scheduled OT2014 event date.
 
 ## Blockers and Revalidation Needs
 
-Chunk 6 has 15 dated Records. In Sheehan, the officers’ qualified-immunity question remains pending because none of the proposed dispositions or further procedural orders obtained five votes of the eight participating Justices. The next scheduled matter is Ohio v. Clark. The June 26 dependency and eleven unscheduled carryovers remain on the calendar.
+Chunk 7 has 15 dated Records. In Sheehan, the officers’ qualified-immunity question remains pending because none of the proposed dispositions or further procedural orders obtained five votes of the eight participating Justices. The next scheduled decisions are on June 25. The June 26 dependency and eleven unscheduled carryovers remain on the calendar.
 
 ## Source and Research Cutoff
 
-The opening trackers and the dated Records above supply the law and procedure through the chronology cursor. Dates later in the inventory are scheduled events. The inventory dates govern Mingo Logan and Nathan in chunk 1, the six additional plenary grants in chunk 2, the seven additional plenary grants in chunk 3, the seven additional grants in chunk 4, the five additional grants in chunk 5, and the six additional grants in chunk 6. No separate external source event was admitted.
+The opening trackers and the dated Records above supply the law and procedure through the chronology cursor. Dates later in the inventory are scheduled events. The inventory dates govern Mingo Logan and Nathan in chunk 1, the six additional plenary grants in chunk 2, the seven additional plenary grants in chunk 3, the seven additional grants in chunk 4, the five additional grants in chunk 5, the six additional grants in chunk 6, and the six additional grants in chunk 7. No separate external source event was admitted.

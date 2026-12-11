@@ -100,21 +100,21 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-06-16 | OT_2014CHUNK6 | County of Maricopa v. Lopez-Valenzuela | 770 F.3d 772 (9th Cir. en banc 2014) | MERITS | Merits decision | Completed: County_of_Maricopa_v_Lopez_Valenzuela_merits_2015-06-16.md | Granted for merits review. |  |
 | 2015-06-16 | OT_2014CHUNK6 | The Rawlings Co., LLC v. Wurtz | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | MERITS | Merits decision | Completed: The_Rawlings_Co_LLC_v_Wurtz_merits_2015-06-16.md | Granted for merits review. |  |
 | 2015-06-18 | OT_2014CHUNK6 | Brumfield v. Cain | 13-1433 | MERITS | Merits decision | Completed: Brumfield_v_Cain_merits_2015-06-18.md | Merits review. |  |
-| 2015-06-18 | OT_2014CHUNK7 | Ohio v. Clark | 13-1352 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-18 | OT_2014CHUNK7 | Davis v. Ayala | 13-1428 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-18 | OT_2014CHUNK7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 14-144 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-18 | OT_2014CHUNK7 | McFadden v. United States | 14-378 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-18 | OT_2014CHUNK7 | Reed v. Town of Gilbert | 13-502 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-20 | OT_2014CHUNK7 | Whitman v. United States | 555 F. App'x 98 (2d Cir. 2014); petition docket not verified | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-20 | OT_2014CHUNK7 | Penske Logistics, LLC v. Dilts | 769 F.3d 637 (9th Cir. 2014; Dilts v. Penske Logistics) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-20 | OT_2014CHUNK7 | Guerrero v. United States | 768 F.3d 351 (5th Cir. 2014); No. 13-50376 below | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-22 | OT_2014CHUNK7 | Kimble v. Marvel Entertainment, LLC | 13-720 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-22 | OT_2014CHUNK7 | City of Los Angeles v. Patel | 13-1175 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-22 | OT_2014CHUNK7 | United States v. Ganias | 755 F.3d 125 (2d Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-22 | OT_2014CHUNK7 | Kingsley v. Hendrickson | 14-6368 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-22 | OT_2014CHUNK7 | Horne v. Department of Agriculture | 14-275 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-23 | OT_2014CHUNK7 | Kentner v. City of Sanibel | 750 F.3d 1274 (11th Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-23 | OT_2014CHUNK7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | MERITS | Merits decision | Open | Granted for merits review. |  |
+| 2015-06-18 | OT_2014CHUNK7 | Ohio v. Clark | 13-1352 | MERITS | Merits decision | Completed: Ohio_v_Clark_merits_2015-06-18.md | Merits review. |  |
+| 2015-06-18 | OT_2014CHUNK7 | Davis v. Ayala | 13-1428 | MERITS | Merits decision | Completed: Davis_v_Ayala_merits_2015-06-18.md | Merits review. |  |
+| 2015-06-18 | OT_2014CHUNK7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 14-144 | MERITS | Merits decision | Completed: Walker_v_Texas_Division_Sons_of_Confederate_Veterans_Inc_merits_2015-06-18.md | Merits review. |  |
+| 2015-06-18 | OT_2014CHUNK7 | McFadden v. United States | 14-378 | MERITS | Merits decision | Completed: McFadden_v_United_States_merits_2015-06-18.md | Merits review. |  |
+| 2015-06-18 | OT_2014CHUNK7 | Reed v. Town of Gilbert | 13-502 | MERITS | Merits decision | Completed: Reed_v_Town_of_Gilbert_merits_2015-06-18.md | Merits review. |  |
+| 2015-06-20 | OT_2014CHUNK7 | Whitman v. United States | 555 F. App'x 98 (2d Cir. 2014); petition docket not verified | MERITS | Merits decision | Completed: Whitman_v_United_States_merits_2015-06-20.md | Granted for merits review. |  |
+| 2015-06-20 | OT_2014CHUNK7 | Penske Logistics, LLC v. Dilts | 769 F.3d 637 (9th Cir. 2014; Dilts v. Penske Logistics) | MERITS | Merits decision | Completed: Penske_Logistics_LLC_v_Dilts_merits_2015-06-20.md | Granted for merits review. |  |
+| 2015-06-20 | OT_2014CHUNK7 | Guerrero v. United States | 768 F.3d 351 (5th Cir. 2014); No. 13-50376 below | MERITS | Merits decision | Completed: Guerrero_v_United_States_merits_2015-06-20.md | Granted for merits review. |  |
+| 2015-06-22 | OT_2014CHUNK7 | Kimble v. Marvel Entertainment, LLC | 13-720 | MERITS | Merits decision | Completed: Kimble_v_Marvel_Entertainment_LLC_merits_2015-06-22.md | Merits review. |  |
+| 2015-06-22 | OT_2014CHUNK7 | City of Los Angeles v. Patel | 13-1175 | MERITS | Merits decision | Completed: City_of_Los_Angeles_v_Patel_merits_2015-06-22.md | Merits review. |  |
+| 2015-06-22 | OT_2014CHUNK7 | United States v. Ganias | 755 F.3d 125 (2d Cir. 2014) | MERITS | Merits decision | Completed: United_States_v_Ganias_merits_2015-06-22.md | Granted for merits review. |  |
+| 2015-06-22 | OT_2014CHUNK7 | Kingsley v. Hendrickson | 14-6368 | MERITS | Merits decision | Completed: Kingsley_v_Hendrickson_merits_2015-06-22.md | Merits review. |  |
+| 2015-06-22 | OT_2014CHUNK7 | Horne v. Department of Agriculture | 14-275 | MERITS | Merits decision | Completed: Horne_v_Department_of_Agriculture_merits_2015-06-22.md | Merits review. |  |
+| 2015-06-23 | OT_2014CHUNK7 | Kentner v. City of Sanibel | 750 F.3d 1274 (11th Cir. 2014) | MERITS | Merits decision | Completed: Kentner_v_City_of_Sanibel_merits_2015-06-23.md | Granted for merits review. |  |
+| 2015-06-23 | OT_2014CHUNK7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | MERITS | Merits decision | Completed: Kent_Recycling_Services_v_United_States_Army_Corps_of_Engineers_merits_2015-06-23.md | Granted for merits review. |  |
 | 2015-06-25 | OT_2014CHUNK8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 13-1371 | MERITS | Merits decision | Open | Merits review. |  |
 | 2015-06-25 | OT_2014CHUNK8 | King v. Burwell | 14-114 | MERITS | Merits decision | Open | Merits review. |  |
 | 2015-06-25 | OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
