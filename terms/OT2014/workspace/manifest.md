@@ -10,21 +10,21 @@ Each event takes the law effective immediately before its event date. Decisions 
 
 | Event date | Chunk | Case or matter | Citation or docket | Matter type | Date basis | Status | Stage or dependency at opening |
 |---|---|---|---|---|---|---|---|
-| 2014-10-06 | OT_2014CHUNK1 | Lopez v. Smith | 574 U.S. 1; No. 13-946 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-11-10 | OT_2014CHUNK1 | Johnson v. City of Shelby | 574 U.S. 10; No. 13-483 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-11-10 | OT_2014CHUNK1 | Carroll v. Carman | 574 U.S. 13; No. 14-212 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-11-17 | OT_2014CHUNK1 | Glebe v. Frost | 574 U.S. 21; No. 14-95 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-12-09 | OT_2014CHUNK1 | Warger v. Shauers | 574 U.S. 40; No. 13-517 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-12-09 | OT_2014CHUNK1 | Integrity Staffing Solutions, Inc. v. Busk | 574 U.S. 27; No. 13-433 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-12-12 | OT_2014CHUNK1 | Mingo Logan Coal Co. v. Environmental Protection Agency | 714 F.3d 608 (D.C. Cir. 2013); No. 13-599 | MERITS | Organizationally assigned | Open | Granted for merits review. |
-| 2014-12-15 | OT_2014CHUNK1 | Dart Cherokee Basin Operating Co., LLC v. Owens | 574 U.S. 81; No. 13-719 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2014-12-15 | OT_2014CHUNK1 | Heien v. North Carolina | 574 U.S. 54; No. 13-604 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2015-01-13 | OT_2014CHUNK1 | Jesinoski v. Countrywide Home Loans, Inc. | 574 U.S. 259; No. 13-684 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2015-01-13 | OT_2014CHUNK1 | Whitfield v. United States | 574 U.S. 265; No. 14-29 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2015-01-14 | OT_2014CHUNK1 | T-Mobile South, LLC v. City of Roswell | 574 U.S. 293; No. 13-975 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2015-01-14 | OT_2014CHUNK1 | Jennings v. Stephens | 574 U.S. 271; No. 13-7211 | MERITS | Historical (supplied) | Open | Merits review. |
-| 2015-01-17 | OT_2014CHUNK1 | United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc. | 707 F.3d 451 (4th Cir. 2013) | MERITS | Organizationally assigned | Open | Granted for merits review. |
-| 2015-01-20 | OT_2014CHUNK1 | Christeson v. Roper | 574 U.S. 373; No. 14-6873 | MERITS | Historical (supplied) | Open | Merits review. |
+| 2014-10-06 | OT_2014CHUNK1 | Lopez v. Smith | 574 U.S. 1; No. 13-946 | MERITS | Historical (supplied) | Completed: Lopez_v_Smith_merits_2014-10-06.md | Merits review. |
+| 2014-11-10 | OT_2014CHUNK1 | Johnson v. City of Shelby | 574 U.S. 10; No. 13-483 | MERITS | Historical (supplied) | Completed: Johnson_v_City_of_Shelby_merits_2014-11-10.md | Merits review. |
+| 2014-11-10 | OT_2014CHUNK1 | Carroll v. Carman | 574 U.S. 13; No. 14-212 | MERITS | Historical (supplied) | Completed: Carroll_v_Carman_merits_2014-11-10.md | Merits review. |
+| 2014-11-17 | OT_2014CHUNK1 | Glebe v. Frost | 574 U.S. 21; No. 14-95 | MERITS | Historical (supplied) | Completed: Glebe_v_Frost_merits_2014-11-17.md | Merits review. |
+| 2014-12-09 | OT_2014CHUNK1 | Warger v. Shauers | 574 U.S. 40; No. 13-517 | MERITS | Historical (supplied) | Completed: Warger_v_Shauers_merits_2014-12-09.md | Merits review. |
+| 2014-12-09 | OT_2014CHUNK1 | Integrity Staffing Solutions, Inc. v. Busk | 574 U.S. 27; No. 13-433 | MERITS | Historical (supplied) | Completed: Integrity_Staffing_Solutions_Inc_v_Busk_merits_2014-12-09.md | Merits review. |
+| 2014-12-12 | OT_2014CHUNK1 | Mingo Logan Coal Co. v. Environmental Protection Agency | 714 F.3d 608 (D.C. Cir. 2013); No. 13-599 | MERITS | Organizationally assigned | Completed: Mingo_Logan_Coal_Co_v_Environmental_Protection_Agency_merits_2014-12-12.md | Granted for merits review. |
+| 2014-12-15 | OT_2014CHUNK1 | Dart Cherokee Basin Operating Co., LLC v. Owens | 574 U.S. 81; No. 13-719 | MERITS | Historical (supplied) | Completed: Dart_Cherokee_Basin_Operating_Co_LLC_v_Owens_merits_2014-12-15.md | Merits review. |
+| 2014-12-15 | OT_2014CHUNK1 | Heien v. North Carolina | 574 U.S. 54; No. 13-604 | MERITS | Historical (supplied) | Completed: Heien_v_North_Carolina_merits_2014-12-15.md | Merits review. |
+| 2015-01-13 | OT_2014CHUNK1 | Jesinoski v. Countrywide Home Loans, Inc. | 574 U.S. 259; No. 13-684 | MERITS | Historical (supplied) | Completed: Jesinoski_v_Countrywide_Home_Loans_Inc_merits_2015-01-13.md | Merits review. |
+| 2015-01-13 | OT_2014CHUNK1 | Whitfield v. United States | 574 U.S. 265; No. 14-29 | MERITS | Historical (supplied) | Completed: Whitfield_v_United_States_merits_2015-01-13.md | Merits review. |
+| 2015-01-14 | OT_2014CHUNK1 | T-Mobile South, LLC v. City of Roswell | 574 U.S. 293; No. 13-975 | MERITS | Historical (supplied) | Completed: T-Mobile_South_LLC_v_City_of_Roswell_merits_2015-01-14.md | Merits review. |
+| 2015-01-14 | OT_2014CHUNK1 | Jennings v. Stephens | 574 U.S. 271; No. 13-7211 | MERITS | Historical (supplied) | Completed: Jennings_v_Stephens_merits_2015-01-14.md | Merits review. |
+| 2015-01-17 | OT_2014CHUNK1 | United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc. | 707 F.3d 451 (4th Cir. 2013) | MERITS | Organizationally assigned | Completed: United_States_ex_rel_Nathan_v_Takeda_Pharmaceuticals_North_America_Inc_merits_2015-01-17.md | Granted for merits review. |
+| 2015-01-20 | OT_2014CHUNK1 | Christeson v. Roper | 574 U.S. 373; No. 14-6873 | MERITS | Historical (supplied) | Stopped: The October 28 execution stay has no operative OT2014 Record. The January mandate requires either confirmation that the stay runs through transmission of judgment or a remedy approved for the absence of that stay. | Merits review. |
 | 2015-01-20 | OT_2014CHUNK2 | Holt v. Hobbs | 574 U.S. 352; No. 13-6827 | MERITS | Historical (supplied) | Open | Merits review. |
 | 2015-01-20 | OT_2014CHUNK2 | Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc. | 574 U.S. 318; No. 13-854 | MERITS | Historical (supplied) | Open | Merits review. |
 | 2015-01-21 | OT_2014CHUNK2 | Hana Financial, Inc. v. Hana Bank | 574 U.S. 418; No. 13-1211 | MERITS | Historical (supplied) | Open | Merits review. |

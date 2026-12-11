@@ -1,0 +1,5 @@
+# Nathan — allegations in the third amended complaint
+
+The Fourth Circuit distinguished two groups of allegations in its account of the pleading. Nathan attributed 98 prescriptions allegedly submitted for government reimbursement to 16 primary-care physicians, but the pleaded reimbursement figures did not identify which prescriptions involved the allegedly unsupported use. Three physicians separately described prescribing the 60-milligram dose for Medicare patients with reflux disease. Their accounts did not establish that the patients filled the prescriptions and that the corresponding claims went to a federal payer. These are distinct gaps in the asserted connection between promotion, a medically unsupported use and actual presentment. The court reviewed the third amended complaint and the denial of leave to file a fourth amended complaint. The cited facts are allegations, not trial findings.
+
+*United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc.*, 707 F.3d 451, 457–61 (4th Cir. 2013). [Fourth Circuit opinion](https://www.ca4.uscourts.gov/opinions/Published/112077.p.pdf).
