@@ -154,7 +154,7 @@
 ## A. STATUS
 
 * **Approval Status:** Approved.
-* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
+* **Approval Date or Turn:** December 11, 2026, approval of the revised Issue 2 recognition position.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-26 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -184,14 +184,14 @@
 
 * **Threshold and Merits Reach:** Couples in Ohio, Tennessee and Kentucky presented lawful marriages and ongoing denials of civil recognition by specific officials.
 * **Question Stone Resolves:** Must a State recognize a lawful out-of-state marriage that it rejects solely because the spouses are the same sex?
-* **Stone’s Legal Position:** Apply the Fourteenth Amendment to the continuing status of married persons.
+* **Stone’s Legal Position:** Apply the Fourteenth Amendment to the continuing status of married persons. The liberty protected by Loving, Zablocki and Turner includes remaining married and keeping the marriage’s legal incidents, and it reaches a State’s categorical, discriminatory refusal to recognize a lawful marriage as fully as a refusal to license one. Enforce that liberty independently of the equality ground.
 * **Reach Calibration:** Broad within civil marriage. Correcting one death record would leave ongoing nonrecognition intact. A general federal conflicts code would exceed these petitions.
-* **Stone’s Proposed Holding:** A State must recognize a marriage lawfully celebrated elsewhere on the same terms it recognizes other marriages when its sole objection is the spouses’ sexes.
-* **Reach Within the Question:** The rule protects entry of marital status on death and birth records and governs ordinary incidents of marriage administered by the defendants.
+* **Stone’s Proposed Holding:** A State must recognize a marriage lawfully celebrated elsewhere on the same terms it recognizes other marriages when its sole objection is the spouses’ sexes. The Fourteenth Amendment also protects maintaining that marriage: a State may not categorically refuse to recognize it, or deny its legal incidents, because the spouses are of the same sex.
+* **Reach Within the Question:** The rule protects entry of marital status on death and birth records and governs ordinary incidents of marriage administered by the defendants. It protects the couple’s continuing marital status against a categorical, discriminatory refusal to recognize it, in addition to correction of the particular records at issue.
 * **Next-Case Guidance:** Identify the spouse or family record affected, the law of celebration, the precise basis for refusing recognition and the official able to correct it.
 * **Transition:** Not applicable.
-* **Essential Reasoning and Record Application:** Nonrecognition withdraws an existing civil status each time a married couple crosses a border. A State’s interest in how its residents enter marriage supplies even less justification for erasing a status another State lawfully conferred. The resulting uncertainty falls on spouses and children irrespective of any asserted procreative interest. Equal recognition answers the constitutional injury while preserving the ordinary administration of specific benefits.
-* **Precedent Treatment:** Shahar, Diaz and Windsor supply the equality standard for a State’s categorical nonrecognition of another State’s valid marriages. That independent injury exists even for spouses who never sought a license from the defendant State.
+* **Essential Reasoning and Record Application:** Nonrecognition withdraws an existing civil status each time a married couple crosses a border. A State’s interest in how its residents enter marriage supplies even less justification for erasing a status another State lawfully conferred. The resulting uncertainty falls on spouses and children irrespective of any asserted procreative interest. Remaining married is itself the liberty Loving, Zablocki and Turner protect, and a categorical refusal to recognize the marriage because of the spouses’ sexes is a direct and substantial interference with it, however the couple came to be married. Equal recognition answers the constitutional injury while preserving the ordinary administration of specific benefits.
+* **Precedent Treatment:** Shahar, Diaz and Windsor supply the equality standard for a State’s categorical nonrecognition of another State’s valid marriages. That independent injury exists even for spouses who never sought a license from the defendant State. Loving, Zablocki and Turner supply the liberty ground for protecting the maintenance of an existing marriage against categorical nonrecognition, and Windsor shows the injury that denying a marriage’s incidents inflicts on the couple and their children.
 * **Boundary or Reserved Question:** No separate conflict of laws over a neutral impediment to marriage is presented.
 * **Approved Conditional Position or Fallback:** None.
 
