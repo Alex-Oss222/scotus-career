@@ -1,6 +1,6 @@
 # OT_2014_CASE_INDEX
 
-October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulation grants). All matter types are MERITS. Dates labeled organizationally assigned are scheduling choices inferred from list position, not independently supplied exact dates. Same-day order follows the supplied case list.
+October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulation grants). All matter types are MERITS. Dates labeled organizationally assigned are scheduling choices inferred from list position, not independently supplied exact dates. Same-day order follows the supplied case list. Kerry v. Din is listed immediately after Obergefell v. Hodges for consideration and retains its supplied event date of June 15, 2015.
 
 **Baseline and validation:** The supplied subject holdings registers and Standards & Tests run through July 1, 2014. No separate case-index template or approved OT2014 positions/decision records was located. Index format follows the required fields. These are proposed pre-vote packets, not canonical decisions. Any case depending on earlier OT2014 rulings requires refresh against the actual effective decisions. Historical question summaries, transcript concessions and record details not independently verified are marked in the packets; no historical result is treated as simulated law.
 
@@ -52,7 +52,7 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK3 | Direct Marketing Association v. Brohl | 575 U.S. 1; No. 13-1032 | 2015-03-03 | Historical (supplied) | MERITS |
 | OT_2014CHUNK3 | Jones v. United States | 744 F.3d 1362 (D.C. Cir. 2014); No. 13-10026 | 2015-03-03 | Organizationally assigned | MERITS |
 | OT_2014CHUNK3 | Alabama Department of Revenue v. CSX Transportation, Inc. | 575 U.S. 21; No. 13-553 | 2015-03-04 | Historical (supplied) | MERITS |
-| OT_2014CHUNK3 | James v. United States / Medina v. Arizona | James v. United States, 102 A.3d 1133 (D.C. 2014; verify judgment under review); State v. Medina, 232 Ariz. 391 (2013) | 2015-03-06 | Organizationally assigned | MERITS |
+| OT_2014CHUNK3 | James v. United States / Medina v. Arizona | No. 13-632, United States v. James, 712 F.3d 79 (2d Cir. 2013); No. 13-735, State v. Medina, 232 Ariz. 391, 306 P.3d 48 (2013) | 2015-03-06 | Organizationally assigned | MERITS |
 | OT_2014CHUNK3 | Perez v. Mortgage Bankers Association | 575 U.S. 92; No. 13-1041 | 2015-03-09 | Historical (supplied) | MERITS |
 | OT_2014CHUNK3 | Department of Transportation v. Association of American Railroads | 575 U.S. 43; No. 13-1080 | 2015-03-09 | Historical (supplied) | MERITS |
 | OT_2014CHUNK3 | Federal Communications Commission v. Verizon | 740 F.3d 623 (D.C. Cir. 2014) | 2015-03-16 | Organizationally assigned | MERITS |
@@ -82,7 +82,7 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK4 | Williams-Yulee v. Florida Bar | 575 U.S. 433; No. 13-1499 | 2015-04-29 | Historical (supplied) | MERITS |
 | OT_2014CHUNK4 | Risen v. United States | 724 F.3d 482 (4th Cir. 2013) | 2015-05-01 | Organizationally assigned | MERITS |
 | OT_2014CHUNK4 | Heffner v. Murphy | 745 F.3d 56 (3d Cir. 2014) | 2015-05-01 | Organizationally assigned | MERITS |
-| OT_2014CHUNK4 | Ames v. Nationwide Mutual Insurance Co. | 755 F.3d 930 (8th Cir. 2014) | 2015-05-01 | Organizationally assigned | MERITS |
+| OT_2014CHUNK4 | Ames v. Nationwide Mutual Insurance Co. | 760 F.3d 763 (8th Cir. 2014) | 2015-05-01 | Organizationally assigned | MERITS |
 
 ## OT_2014CHUNK5
 
@@ -111,7 +111,7 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK6 | Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board | 764 F.3d 1199 (10th Cir. 2014; NCUA Board v. Nomura Home Equity Loan) | 2015-05-29 | Organizationally assigned | MERITS |
 | OT_2014CHUNK6 | Taylor v. Barkes | 575 U.S. 822; No. 14-939 | 2015-06-01 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | Mellouli v. Lynch | 575 U.S. 798; No. 13-1034 | 2015-06-01 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Holder v. Silva-Trevino | 742 F.3d 252 (5th Cir. 2014; Silva-Trevino v. Holder) | 2015-06-01 | Organizationally assigned | MERITS |
+| OT_2014CHUNK6 | Holder v. Silva-Trevino | 742 F.3d 197 (5th Cir. 2014; Silva-Trevino v. Holder) | 2015-06-01 | Organizationally assigned | MERITS |
 | OT_2014CHUNK6 | Bank of America, N.A. v. Caulkett | 575 U.S. 790; Nos. 13-1421, 14-163 | 2015-06-01 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc. | 575 U.S. 768; No. 14-86 | 2015-06-01 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | Elonis v. United States | 575 U.S. 723; No. 13-983 | 2015-06-01 | Historical (supplied) | MERITS |
@@ -120,15 +120,14 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK6 | Zivotofsky v. Kerry | 576 U.S. 1; No. 13-628 | 2015-06-08 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | Reyes Mata v. Lynch | 576 U.S. 143; No. 14-185 | 2015-06-15 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | Baker Botts L.L.P. v. ASARCO LLC | 576 U.S. 121; No. 14-103 | 2015-06-15 | Historical (supplied) | MERITS |
-| OT_2014CHUNK6 | Kerry v. Din | 576 U.S. 86; No. 13-1402 | 2015-06-15 | Historical (supplied) | MERITS |
 | OT_2014CHUNK6 | County of Maricopa v. Lopez-Valenzuela | 770 F.3d 772 (9th Cir. en banc 2014) | 2015-06-16 | Organizationally assigned | MERITS |
 | OT_2014CHUNK6 | The Rawlings Co., LLC v. Wurtz | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | 2015-06-16 | Organizationally assigned | MERITS |
+| OT_2014CHUNK6 | Brumfield v. Cain | 576 U.S. 305; No. 13-1433 | 2015-06-18 | Historical (supplied) | MERITS |
 
 ## OT_2014CHUNK7
 
 | Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
 |---|---|---|---|---|---|
-| OT_2014CHUNK7 | Brumfield v. Cain | 576 U.S. 305; No. 13-1433 | 2015-06-18 | Historical (supplied) | MERITS |
 | OT_2014CHUNK7 | Ohio v. Clark | 576 U.S. 237; No. 13-1352 | 2015-06-18 | Historical (supplied) | MERITS |
 | OT_2014CHUNK7 | Davis v. Ayala | 576 U.S. 257; No. 13-1428 | 2015-06-18 | Historical (supplied) | MERITS |
 | OT_2014CHUNK7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 576 U.S. 200; No. 14-144 | 2015-06-18 | Historical (supplied) | MERITS |
@@ -143,17 +142,18 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK7 | Kingsley v. Hendrickson | 576 U.S. 389; No. 14-6368 | 2015-06-22 | Historical (supplied) | MERITS |
 | OT_2014CHUNK7 | Horne v. Department of Agriculture | 576 U.S. 350; No. 14-275 | 2015-06-22 | Historical (supplied) | MERITS |
 | OT_2014CHUNK7 | Kentner v. City of Sanibel | 750 F.3d 1274 (11th Cir. 2014) | 2015-06-23 | Organizationally assigned | MERITS |
+| OT_2014CHUNK7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | 2015-06-23 | Organizationally assigned | MERITS |
 
 ## OT_2014CHUNK8
 
 | Chunk | Case | Docket or citation | Event date | Date basis | Matter type |
 |---|---|---|---|---|---|
-| OT_2014CHUNK8 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | 2015-06-23 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 576 U.S. 519; No. 13-1371 | 2015-06-25 | Historical (supplied) | MERITS |
 | OT_2014CHUNK8 | King v. Burwell | 576 U.S. 473; No. 14-114 | 2015-06-25 | Historical (supplied) | MERITS |
 | OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
-| OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1296 (11th Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
+| OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1346 (11th Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | Obergefell v. Hodges | 576 U.S. 644; Nos. 14-556, 14-562, 14-571, 14-574 | 2015-06-26 | Historical (supplied) | MERITS |
+| OT_2014CHUNK8 | Kerry v. Din | 576 U.S. 86; No. 13-1402 | 2015-06-15 | Historical (supplied) | MERITS |
 | OT_2014CHUNK8 | Johnson v. United States | 576 U.S. 591; No. 13-7120 | 2015-06-26 | Historical (supplied) | MERITS |
 | OT_2014CHUNK8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE | 763 F.3d 198 (2d Cir. 2014) | 2015-06-27 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | 2015-06-27 | Organizationally assigned | MERITS |
