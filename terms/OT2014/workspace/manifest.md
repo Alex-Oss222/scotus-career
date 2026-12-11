@@ -115,18 +115,18 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-06-22 | OT_2014CHUNK7 | Horne v. Department of Agriculture | 14-275 | MERITS | Merits decision | Completed: Horne_v_Department_of_Agriculture_merits_2015-06-22.md | Merits review. |  |
 | 2015-06-23 | OT_2014CHUNK7 | Kentner v. City of Sanibel | 750 F.3d 1274 (11th Cir. 2014) | MERITS | Merits decision | Completed: Kentner_v_City_of_Sanibel_merits_2015-06-23.md | Granted for merits review. |  |
 | 2015-06-23 | OT_2014CHUNK7 | Kent Recycling Services, LLC v. United States Army Corps of Engineers | 761 F.3d 383 (5th Cir. 2014; Belle Co. v. U.S. Army Corps of Engineers); No. 14-493 | MERITS | Merits decision | Completed: Kent_Recycling_Services_v_United_States_Army_Corps_of_Engineers_merits_2015-06-23.md | Granted for merits review. |  |
-| 2015-06-25 | OT_2014CHUNK8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 13-1371 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-25 | OT_2014CHUNK8 | King v. Burwell | 14-114 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-25 | OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-25 | OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1346 (11th Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-26 | OT_2014CHUNK8 | Obergefell v. Hodges | 14-556; 14-562; 14-571; 14-574 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-26 | OT_2014CHUNK8 | Kerry v. Din | 13-1402 | MERITS | Merits decision | Open | Merits review. Follows Obergefell v. Hodges on this date. Include the holdings of Obergefell in the entering law for Din. |  |
-| 2015-06-26 | OT_2014CHUNK8 | Johnson v. United States | 13-7120 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-27 | OT_2014CHUNK8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE | 763 F.3d 198 (2d Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-27 | OT_2014CHUNK8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-29 | OT_2014CHUNK8 | Glossip v. Gross | 14-7955 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-29 | OT_2014CHUNK8 | Arizona State Legislature v. Arizona Independent Redistricting Commission | 13-1314 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-29 | OT_2014CHUNK8 | Michigan v. Environmental Protection Agency | 14-46; 14-47; 14-49 | MERITS | Merits decision | Open | Merits review. |  |
+| 2015-06-25 | OT_2014CHUNK8 | Texas Department of Housing and Community Affairs v. Inclusive Communities Project, Inc. | 13-1371 | MERITS | Merits decision | Completed: Texas_Department_of_Housing_and_Community_Affairs_v_Inclusive_Communities_Project_Inc_merits_2015-06-25.md | Merits review. |  |
+| 2015-06-25 | OT_2014CHUNK8 | King v. Burwell | 14-114 | MERITS | Merits decision | Completed: King_v_Burwell_merits_2015-06-25.md | Merits review. |  |
+| 2015-06-25 | OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | MERITS | Merits decision | Completed: National_Association_of_Convenience_Stores_v_Board_of_Governors_of_the_Federal_Reserve_System_merits_2015-06-25.md | Granted for merits review. |  |
+| 2015-06-25 | OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1346 (11th Cir. 2014) | MERITS | Merits decision | Completed: CashCall_Inc_v_Inetianbor_merits_2015-06-25.md | Granted for merits review. |  |
+| 2015-06-26 | OT_2014CHUNK8 | Obergefell v. Hodges | 14-556; 14-562; 14-571; 14-574 | MERITS | Merits decision | Completed: Obergefell_v_Hodges_merits_2015-06-26.md | Merits review. |  |
+| 2015-06-26 | OT_2014CHUNK8 | Kerry v. Din | 13-1402 | MERITS | Merits decision | Completed: Kerry_v_Din_merits_2015-06-26.md | Merits review. Follows Obergefell v. Hodges on this date. Include the holdings of Obergefell in the entering law for Din. |  |
+| 2015-06-26 | OT_2014CHUNK8 | Johnson v. United States | 13-7120 | MERITS | Merits decision | Completed: Johnson_v_United_States_merits_2015-06-26.md | Merits review. |  |
+| 2015-06-27 | OT_2014CHUNK8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE | 763 F.3d 198 (2d Cir. 2014) | MERITS | Merits decision | Completed: Parkcentral_Global_Hub_Ltd_v_Porsche_Automobile_Holdings_SE_merits_2015-06-27.md | Granted for merits review. |  |
+| 2015-06-27 | OT_2014CHUNK8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | MERITS | Merits decision | Completed: State_Water_Contractors_v_Jewell_Stewart_Jasper_Orchards_v_Jewell_merits_2015-06-27.md | Granted for merits review. |  |
+| 2015-06-29 | OT_2014CHUNK8 | Glossip v. Gross | 14-7955 | MERITS | Merits decision | Completed: Glossip_v_Gross_merits_2015-06-29.md | Merits review. |  |
+| 2015-06-29 | OT_2014CHUNK8 | Arizona State Legislature v. Arizona Independent Redistricting Commission | 13-1314 | MERITS | Merits decision | Completed: Arizona_State_Legislature_v_Arizona_Independent_Redistricting_Commission_merits_2015-06-29.md | Merits review. |  |
+| 2015-06-29 | OT_2014CHUNK8 | Michigan v. Environmental Protection Agency | 14-46; 14-47; 14-49 | MERITS | Merits decision | Completed: Michigan_v_Environmental_Protection_Agency_merits_2015-06-29.md | Merits review. |  |
 
 ## Unscheduled carryovers
 
@@ -155,4 +155,4 @@ The following eleven matters remain open at the stages recorded in Standing Stat
 | 2015-05-29 | 5 and 6 | Lotes, Nomura |
 | 2015-06-18 | 6 and 7 | Brumfield v. Cain, Ohio v. Clark, Davis v. Ayala, Walker, McFadden, Reed |
 
-On 2015-06-26, keep *Obergefell v. Hodges*, *Kerry v. Din* and *Johnson v. United States* in that order. Process *Din* after *Obergefell* and include the holdings of *Obergefell* in *Din*’s entering law. *Johnson* uses the common pre-June 26 baseline. This is the only express same-term dependency identified at opening.
+On June 26 the Court decided *Obergefell v. Hodges* before resolving *Kerry v. Din*. The holdings on marriage entered the decision in *Din*. *Johnson v. United States* took the common pre-June 26 law. This was the sole express same-term dependency identified at opening.

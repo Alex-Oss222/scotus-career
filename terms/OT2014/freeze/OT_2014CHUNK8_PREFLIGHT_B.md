@@ -1,0 +1,19 @@
+﻿# OT2014, chunk 8 · Neutral preflight for matters 110–113
+
+## 110 · Obergefell v. Hodges
+
+Ready for independent modeling on the June 26 start-of-day baseline. The four petitions map to six lower appeals. Michigan and one Kentucky appeal concern licensing. Ohio's two appeals, the Tennessee preliminary injunction and the other Kentucky appeal concern recognition. *Baker* addressed licensing. The adoption-judgment claim is outside the limited grant. Neutral record supplemented by the Sixth Circuit's own opinion at 772 F.3d 388, 396–400 (2014).
+
+The per-matter slice copies six operative standards, relevant Holdings entries, and opinion topologies and published reasons from 22 earlier matters across OT1991–OT2012, supplemented from the final continuity blocks. The marriage claims also require *Shahar*, *Lofton*, *Bruning* and *Diaz*. Both the liberty and alternative equality holdings in *Lawrence* and both equality grounds in *Windsor* appear with their adopting Justices. *Bruning* and *Diaz* did not settle marriage licensing or blanket interstate recognition. The slice distinguishes Justice Roberts's published narrower merits position in *Windsor* from his jurisdictional join, and the Scalia–Thomas proposed change to the binding scrutiny rule. No present votes were generated. No missing predicate for the challenged state laws was found. The cutoff is June 26, 2015.
+
+## 111 · Kerry v. Din
+
+The preliminary slice contains scripted copies of prior holdings, standards, published opinion topologies and published separate positions. The original preflight encountered excluded information in a search result while verifying chronology. No provisional commitments had been generated. A fresh independent preflight must validate the original neutral inputs and the framing; it receives no account of the excluded content. Din also requires a separate copy of the committed Obergefell holdings before independent modeling.
+
+## 112 · Johnson v. United States
+
+Ready on the common June 26 baseline. The Eighth Circuit's own opinion, 526 F. App'x 708 (8th Cir. 2013), identifies the reserved plea challenge, the three predicates, the 180-month mandatory minimum and the constitutional objection. The earlier term’s *James* expressly reserved facial vagueness. *Begay*, *Chambers* and *Sykes* identify the governing tests, the last decision's fractured exclusion judgment, and the different approaches to degree, kind, lenity and evidence. The slice contains 19 earlier public cases with topologies and substantive separate positions; the earlier current-term decisions *Rodriguez-Castellon*, *Mellouli* and *Kimble* supply related principles within their separate statutory settings. The ACCA residual text predates the timeline divergence. The status of the criminal conviction, the scope of the grant and the effect on the sentence can be addressed from the record.
+
+## 113 · Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE
+
+Ready on the June 27 calendar. The Second Circuit assumed on its Rule 12(b)(6) review that the swaps were domestic. Its August 15, 2014 judgment affirmed dismissal and remanded for consideration of any motions to amend. *Morrison* supplies the territorial merits test and *Central Bank*, *Stoneridge* and *Janus* distinguish substantive liability and attribution from territorial scope. The holdings, the scoped published positions in 15 prior public matters, and the distinction from the current term's *Lotes* appear in the slice. The pre-2010 swap provisions in Pub. L. 106-554, app. E, §§301(a), 303(d), include the same-extent rule for antifraud rules and judicial precedents and its exception for preventive reporting or procedural requirements. The governing provisions have no identified absent Supreme Court predicate. The post-2008 public-enforcement provisions are outside this private suit.
