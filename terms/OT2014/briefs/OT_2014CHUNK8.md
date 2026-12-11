@@ -53,7 +53,8 @@ Inclusive Communities Project, Inc. v. Tex. Dep’t of Hous. & Cmty. Affs., 747 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -144,7 +145,8 @@ King v. Burwell, 759 F.3d 358, 363–76 (4th Cir. 2014). Questions Presented, No
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -243,7 +245,8 @@ NACS v. Board of Governors, 746 F.3d 474, 484–96 (D.C. Cir. 2014). 76 Fed. Reg
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -346,7 +349,8 @@ Inetianbor v. CashCall, Inc., 768 F.3d 1346, 1348–54 (11th Cir. 2014). Petitio
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -444,7 +448,8 @@ DeBoer v. Snyder, 772 F.3d 388, 396–404 (6th Cir. 2014). Orders Limiting Quest
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-26 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -649,7 +654,8 @@ United States v. Johnson, 526 F. App’x 708 (8th Cir. 2013). Order Directing Su
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-26 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -739,7 +745,8 @@ Parkcentral Global Hub Ltd. v. Porsche Auto. Holdings SE, 763 F.3d 198, 201–07
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-27 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -836,7 +843,8 @@ San Luis & Delta-Mendota Water Auth. v. Jewell, 747 F.3d 581, 601–23, 642–55
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-27 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -940,7 +948,8 @@ Warner v. Gross, 776 F.3d 721, 725–36 (10th Cir. 2015). Questions Presented, N
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-29 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1040,7 +1049,8 @@ Ariz. State Legislature v. Ariz. Indep. Redistricting Comm’n, 997 F. Supp. 2d 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-29 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1146,7 +1156,8 @@ White Stallion Energy Ctr., LLC v. EPA, 748 F.3d 1222, 1233–42 (D.C. Cir. 2014
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-29 for this matter.
 
 ## B. JUDGMENT AND REMEDY

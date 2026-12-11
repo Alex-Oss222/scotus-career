@@ -53,7 +53,8 @@ Holt v. Hobbs, 509 F. App’x 561 (8th Cir. 2013); No. 13-6827, Order of Mar. 3,
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-20 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -144,7 +145,8 @@ Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc., 723 F.3d 1363 (Fed. Cir. 2013); 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-20 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -235,7 +237,8 @@ Hana Financial, Inc. v. Hana Bank, 735 F.3d 1158 (9th Cir. 2013); No. 13-1211, Q
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-21 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -326,7 +329,8 @@ In re LIBOR-Based Financial Instruments Antitrust Litigation, 935 F. Supp. 2d 66
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-21 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -417,7 +421,8 @@ MacLean v. Department of Homeland Security, 714 F.3d 1301 (Fed. Cir. 2013); MacL
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-21 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -508,7 +513,8 @@ Novell, Inc. v. Microsoft Corp., 731 F.3d 1064 (10th Cir. 2013); Aspen Skiing, 4
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-23 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -599,7 +605,8 @@ Tackett v. M&G Polymers USA, LLC, 733 F.3d 589 (6th Cir. 2013); 853 F. Supp. 2d 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-01-26 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -690,7 +697,8 @@ MiniFrame, Ltd. v. Microsoft Corp., 551 F. App’x 1 (2d Cir. 2013); Petition, N
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-09 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -781,7 +789,8 @@ Kindred Nursing Centers East, LLC v. NLRB, 727 F.3d 552 (6th Cir. 2013); Special
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-09 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -881,7 +890,8 @@ Republican River Compact, 57 Stat. 86 (1943); Final Settlement Stipulation (2002
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-24 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1023,7 +1033,8 @@ Pierre v. Holder, 738 F.3d 39 (2d Cir. 2013); former INA § 321(a); 8 U.S.C. § 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-24 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1137,7 +1148,8 @@ Brumfield v. City of Chicago, 735 F.3d 619 (7th Cir. 2013); 42 U.S.C. §§ 12111
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-24 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1242,7 +1254,8 @@ United States v. Yates, 733 F.3d 1059 (11th Cir. 2013); No. 13-7451, Question 1;
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1333,7 +1346,8 @@ North Carolina State Board of Dental Examiners v. FTC, 717 F.3d 359 (4th Cir. 20
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-25 for this matter.
 
 ## B. JUDGMENT AND REMEDY
@@ -1433,7 +1447,8 @@ FTC v. Ross, 743 F.3d 886 (4th Cir. 2014); 897 F. Supp. 2d 369 (D. Md. 2012); 15
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings; 2015-02-27 for this matter.
 
 ## B. JUDGMENT AND REMEDY

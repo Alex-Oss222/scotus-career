@@ -55,7 +55,8 @@ In re Bullard, 752 F.3d 483 (1st Cir. 2014); In re Bullard, 494 B.R. 92 (B.A.P. 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-04.
 
 ## B. JUDGMENT AND REMEDY
@@ -148,7 +149,8 @@ Korab v. Fink, 748 F.3d 875 (9th Cir. 2014); Hawaii Department of Human Services
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-11.
 
 ## B. JUDGMENT AND REMEDY
@@ -242,7 +244,8 @@ United States v. Henderson, 555 F. App’x 851 (11th Cir. 2014); Brief for the U
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -344,7 +347,8 @@ United States v. Chovan, 735 F.3d 1127 (9th Cir. 2013); Logan v. United States, 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -453,7 +457,8 @@ Md. State Comptroller of Treasury v. Wynne, 431 Md. 147, 64 A.3d 453 (2013); Com
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -546,7 +551,8 @@ Rocky Mountain Farmers Union v. Corey, 730 F.3d 1070, 1081–1107 (9th Cir. 2013
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -649,7 +655,8 @@ Sheehan v. City & County of San Francisco, 743 F.3d 1211 (9th Cir. 2014); Transc
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -758,7 +765,8 @@ Tibble v. Edison International, 729 F.3d 1110 (9th Cir. 2013); Restatement (Thir
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -852,7 +860,8 @@ Coleman v. Tollefson, 733 F.3d 175 (6th Cir. 2013); 28 U.S.C. § 1915. Brief for
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -946,7 +955,8 @@ Viegelahn v. Harris, 757 F.3d 468 (5th Cir. 2014); In re Michael, 699 F.3d 305 (
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-18.
 
 ## B. JUDGMENT AND REMEDY
@@ -1039,7 +1049,8 @@ United States v. Esquenazi, 752 F.3d 912, 918–29 (11th Cir. 2014); 15 U.S.C. �
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-22.
 
 ## B. JUDGMENT AND REMEDY
@@ -1142,7 +1153,8 @@ Wellness International Network, Ltd. v. Sharif, 727 F.3d 751 (7th Cir. 2013); St
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-26.
 
 ## B. JUDGMENT AND REMEDY
@@ -1260,7 +1272,8 @@ United States ex rel. Carter v. Halliburton Co., 710 F.3d 171, 175–83 (4th Cir
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-26.
 
 ## B. JUDGMENT AND REMEDY
@@ -1369,7 +1382,8 @@ Commil USA, LLC v. Cisco Systems, Inc., 720 F.3d 1361 (Fed. Cir. 2013); Global-T
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-26.
 
 ## B. JUDGMENT AND REMEDY
@@ -1462,7 +1476,8 @@ Lotes Co. v. Hon Hai Precision Industry Co., 753 F.3d 395, 405–16 (2d Cir. 201
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-29.
 
 ## B. JUDGMENT AND REMEDY

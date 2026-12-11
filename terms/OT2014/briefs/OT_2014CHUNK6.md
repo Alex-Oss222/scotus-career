@@ -54,7 +54,8 @@ National Credit Union Administration Board v. Nomura Home Equity Loan, Inc., 764
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-05-29.
 
 ## B. JUDGMENT AND REMEDY
@@ -147,7 +148,8 @@ Barkes v. First Correctional Medical, Inc., 766 F.3d 307, 310–26 (3d Cir. 2014
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -241,7 +243,8 @@ Mellouli v. Holder, 719 F.3d 995 (8th Cir. 2013); Carachuri-Rosendo v. Holder, 5
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -334,7 +337,8 @@ Silva-Trevino v. Holder, 742 F.3d 197, 200–06 (5th Cir. 2014); Matter of Silva
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -428,7 +432,8 @@ Bank of America, N.A. v. Caulkett, No. 14-10803 (11th Cir. May 21, 2014); Bank o
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -522,7 +527,8 @@ EEOC v. Abercrombie & Fitch Stores, Inc., 731 F.3d 1106, 1113–18 (10th Cir. 20
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -616,7 +622,8 @@ United States v. Elonis, 730 F.3d 321 (3d Cir. 2013); Watts v. United States, 39
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-01.
 
 ## B. JUDGMENT AND REMEDY
@@ -709,7 +716,8 @@ United States v. Black, 733 F.3d 294, 302–16 (9th Cir. 2013); United States v.
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-04.
 
 ## B. JUDGMENT AND REMEDY
@@ -826,7 +834,8 @@ West Chelsea Buildings, LLC v. United States, 109 Fed. Cl. 5 (2013), aff’d, No
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-04.
 
 ## B. JUDGMENT AND REMEDY
@@ -935,7 +944,8 @@ Zivotofsky v. Secretary of State, 725 F.3d 197 (D.C. Cir. 2013); Zivotofsky v. C
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-08.
 
 ## B. JUDGMENT AND REMEDY
@@ -1029,7 +1039,8 @@ Reyes Mata v. Holder, No. 13-60253 (5th Cir. Mar. 5, 2014); Kucana v. Holder, 55
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-15.
 
 ## B. JUDGMENT AND REMEDY
@@ -1123,7 +1134,8 @@ In re ASARCO, L.L.C., 751 F.3d 291, 296–302 (5th Cir. 2014); Brief for the Uni
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-15.
 
 ## B. JUDGMENT AND REMEDY
@@ -1216,7 +1228,8 @@ Lopez-Valenzuela v. Arpaio, 770 F.3d 772, 775–87 (9th Cir. 2014) (en banc); Un
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-16.
 
 ## B. JUDGMENT AND REMEDY
@@ -1318,7 +1331,8 @@ Wurtz v. Rawlings Co., 761 F.3d 232, 238–45 (2d Cir. 2014); Aetna Health Inc. 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** 2015-06-16.
 
 ## B. JUDGMENT AND REMEDY
@@ -1434,7 +1448,8 @@ Ford v. Wainwright, 477 U.S. 399 (1986); Ake v. Oklahoma, 470 U.S. 68 (1985); St
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings. 2015-06-18 for this matter.
 
 ## B. JUDGMENT AND REMEDY

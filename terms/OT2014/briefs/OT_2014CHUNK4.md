@@ -54,7 +54,8 @@ State v. Grady, 2014 N.C. App. LEXIS 467 (May 6, 2014). State v. Grady, 762 S.E.
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -147,7 +148,8 @@ Donald v. Rapelje, 580 F. App’x 277 (6th Cir. 2014). People v. Donald, No. 275
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -240,7 +242,8 @@ Alec L. v. Jackson, 863 F. Supp. 2d 11 (D.D.C. 2012), aff’d sub nom. Alec L. v
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -340,7 +343,8 @@ Exceptional Child Center, Inc. v. Armstrong, 567 F. App’x 496 (9th Cir. 2014).
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -449,7 +453,8 @@ In re Western States Wholesale Natural Gas Antitrust Litigation, 715 F.3d 716 (9
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -542,7 +547,8 @@ United States v. Rodriguez, 741 F.3d 905 (8th Cir. 2014). Brief for the United S
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -635,7 +641,8 @@ Joffe v. Google, Inc., 729 F.3d 1262 (9th Cir. 2013), amended, 746 F.3d 920 (9th
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -726,7 +733,8 @@ United States v. Joseph, No. 12-16167 (11th Cir. Mar. 21, 2014). Motion for Leav
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -826,7 +834,8 @@ Wong v. Beebe, 732 F.3d 1030 (9th Cir. 2013) (en banc). June v. United States, 5
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -935,7 +944,8 @@ Loving v. IRS, 742 F.3d 1013 (D.C. Cir. 2014). 31 U.S.C. §330. 26 U.S.C. §§61
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1026,7 +1036,8 @@ EEOC v. Mach Mining, LLC, 738 F.3d 171 (7th Cir. 2013). 42 U.S.C. §§2000e-5(b)
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1119,7 +1130,8 @@ Florida Bar v. Williams-Yulee, 138 So. 3d 379 (Fla. 2014). Fla. Code Jud. Conduc
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1212,7 +1224,8 @@ United States v. Sterling, 724 F.3d 482 (4th Cir. 2013). Government’s Notice C
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1396,7 +1409,8 @@ Ames v. Nationwide Mutual Insurance Co., 760 F.3d 763 (8th Cir. 2014) (amended o
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 

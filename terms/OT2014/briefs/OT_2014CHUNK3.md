@@ -54,7 +54,8 @@ Klayman v. Obama, 957 F. Supp. 2d 1 (D.D.C. 2013). Brief for Government Appellan
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -154,7 +155,8 @@ Direct Marketing Ass’n v. Brohl, 735 F.3d 904 (10th Cir. 2013). Colo. Rev. Sta
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -263,7 +265,8 @@ United States v. Jones, 744 F.3d 1362, 1365–67 (D.C. Cir. 2014). Brief for the
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -363,7 +366,8 @@ CSX Transportation, Inc. v. Alabama Department of Revenue, 720 F.3d 863 (11th Ci
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -481,7 +485,8 @@ United States v. James, 712 F.3d 79 (2d Cir. 2013). Brief for the United States 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -588,7 +593,8 @@ Mortgage Bankers Ass’n v. Harris, 720 F.3d 966 (D.C. Cir. 2013). Wage and Hour
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -681,7 +687,8 @@ Association of American Railroads v. Department of Transportation, 721 F.3d 666 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -783,7 +790,8 @@ Verizon v. FCC, 740 F.3d 623 (D.C. Cir. 2014). Preserving the Open Internet, 25 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -890,7 +898,8 @@ Rodriguez-Castellon v. Holder, 733 F.3d 847 (9th Cir. 2013). Cal. Penal Code §2
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -990,7 +999,8 @@ United States v. Katzin, 769 F.3d 163 (3d Cir. 2014) (en banc). United States v.
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1112,7 +1122,8 @@ Indiana State District Council of Laborers v. Omnicare, Inc., 719 F.3d 498 (6th 
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1205,7 +1216,8 @@ B&B Hardware, Inc. v. Hargis Industries, Inc., 716 F.3d 1020 (8th Cir. 2013). 15
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1298,7 +1310,8 @@ Bell v. Cheswick Generating Station, 734 F.3d 188 (3d Cir. 2013). 42 U.S.C. §§
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1389,7 +1402,8 @@ Young v. United Parcel Service, Inc., 707 F.3d 437 (4th Cir. 2013). 42 U.S.C. §
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
@@ -1491,7 +1505,8 @@ Alabama Legislative Black Caucus v. Alabama, 989 F. Supp. 2d 1227 (M.D. Ala. 201
 
 ## A. STATUS
 
-* **Approval Status:** Proposed and unapproved.
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, approval of every October Term 2014 position as written.
 * **Current-Through Baseline:** July 1, 2014, for prior holdings.
 * **Conditions:** None.
 
