@@ -4,7 +4,7 @@
 
 The term-opening trackers cover all 96 OT2013 events through July 1, 2014. Their doctrine and institutional baseline enter OT2014, supplemented by the effective Records below. The [manifest](manifest.md) contains 117 scheduled events and eleven additional unscheduled carryovers.
 
-The effective-date cursor is 2015-03-25. The [ledger](ledger.md) lists 45 completed OT2014 decisions. Alabama Legislative Black Caucus and Young share the March 25 entering law.
+The effective-date cursor is 2015-05-01. The [ledger](ledger.md) lists 60 completed decisions. The next scheduled matter is Bullard v. Blue Hills Bank on May 4, 2015.
 
 ## Current law and resulting procedure
 
@@ -368,6 +368,224 @@ In an intentional pregnancy-discrimination suit, eligibility labels cannot settl
 
 On remand the Fourth Circuit must apply Rule 56 to pretext, crediting Young’s evidence and drawing reasonable inferences in her favor. A trial follows if a genuine material dispute exists. The mandate is limited to Young’s individual pregnancy disparate-treatment claim. [Decision Record](../records/Young_v_United_Parcel_Service_Inc_merits_2015-03-25.md)
 
+#### Alec L. v. McCarthy, 561 F. App'x 7 (D.C. Cir. 2014)
+
+2015-03-30 · Judgment vacated, 8–1. Five return the case for a standing determination, three would require immediate dismissal without prejudice for lack of standing, and one would affirm dismissal on the merits.
+
+A colorable claim of a national atmospheric trust passes the federal-question threshold. A plaintiff seeking a declaration or order against national officers must still connect an individual injury to conduct and relief within those officers' reach. The existence and scope of the asserted trust remain undecided because the Article III predicate for passing on them has yet to be determined.
+
+- *Bell v. Hood* governs whether a colorable federal claim can be heard even though its asserted right may fail.
+- *PPL Montana v. Montana* retains its state-law holding concerning public use of navigable waters. It supplies no jurisdictional bar to this distinct federal claim.
+- *Lujan v. Defenders of Wildlife* supplies the injury, causation and redress requirements at the stage when the showing is due.
+- *Massachusetts v. EPA* permits consideration of incremental redress. The status and statutory interests of the State in that proceeding do not pass to private claimants.
+- *American Electric Power Co. v. Connecticut* requires a plaintiff with standing in the particular action. Its treatment of power-plant nuisance claims does not dispense with that inquiry here.
+- *Steel Co. v. Citizens for a Better Environment* requires Article III power before a federal merits adjudication.
+
+The case returns through the Court of Appeals. The District Court must determine Article III standing under the showing appropriate to the stage of the proceeding. If no plaintiff establishes standing for the relief sought, the court must dismiss without prejudice. If standing exists, it may decide the single trust count on its merits. [Decision Record](../records/Alec_L_v_McCarthy_merits_2015-03-30.md)
+
+#### Grady v. North Carolina, No. 14-593
+
+2015-03-30 · Certiorari granted. State supreme court judgment vacated and case remanded, 9–0. Eight return reasonableness for decision below. Stone-Zsela would end collection under the existing order upon mandate.
+
+Compulsory monitoring through a transmitter worn on the body requires constitutional justification from the time it is used to collect location. Courts reviewing a continuing order must assess the State's actual basis for the intrusion over the period the order covers.
+
+- *United States v. Jones* supplies the physical-use ground for obtaining information through an attached device. The opinion applies it directly to a person's body. Its protection for an extensive linked movement record retains independent force.
+- *Florida v. Jardines* supplies the distinction between authorized access and physical use of a protected interest to gather information.
+- *Katzin v. United States* supplies the distinction between placement and actual electronic acquisition. Grady challenges personal monitoring imposed by a civil order.
+- *United States v. Knights* keeps the actual conditions of probation and particularized suspicion material to justification.
+- *Samson v. California* keeps ordinary investigatory parole searches tied to individualized grounds or independent authority. A prior conviction does not establish current parole.
+
+The case returns to the North Carolina courts to decide whether this monitoring is reasonable, including whether the State's grounds support its lifetime reach. The mandate leaves the immediate operation of the order to those proceedings. [Decision Record](../records/Grady_v_North_Carolina_merits_2015-03-30.md)
+
+#### Woods v. Donald, No. 14-618
+
+2015-03-30 · Certiorari granted. The Sixth Circuit's judgment sustaining the conditional writ is reversed and the case remanded, 5–4. Its Cronic ground fails. No further instruction commands a majority.
+
+A federal court reviewing a state conviction must identify what part of the prosecution's case counsel missed and ask whether then-existing holdings required the state court to presume prejudice. Duration or physical absence alone does not settle the statutory question. Actual prejudice under Strickland remains a distinct ground with its own requirements.
+
+- United States v. Cronic retains its rule of presumed prejudice for complete loss of counsel at a critical stage.
+- Burdine v. Johnson applied Cronic to repeated unconscious absence during adverse substantive proof. The character of this single examination permitted Michigan to distinguish it.
+- Bell v. Cone distinguishes deficient acts by available counsel from a complete breakdown in adversarial representation. Its whole-case inquiry for a failure to test the prosecution does not displace Cronic's separate critical-stage rule.
+- Williams v. Taylor distinguishes a decision contrary to governing law from an unreasonable application of it. Harrington v. Richter explains the room the statute leaves for fair disagreement, and Greene v. Fisher fixes the substantive holdings at the date of the state merits judgment.
+
+The case returns to the Sixth Circuit under the Court's ordinary mandate. Its prior judgment sustaining the conditional writ on the critical-stage theory is set aside. [Decision Record](../records/Woods_v_Donald_merits_2015-03-30.md)
+
+#### Armstrong v. Exceptional Child Center, Inc., No. 14-15
+
+2015-03-31 · Reversed and remanded with directions to dissolve the rate injunction and enter judgment for the Idaho officers on the stipulated claim, 9–0. Six reaffirm the availability and limits of prospective officer relief.
+
+A provider challenging an ongoing payment measure must identify the federal requirement the measure violates and establish grounds for prospective relief fitted to that violation. Comparative access, quality, efficiency and economy remain distinct requirements. Cost evidence can connect a payment level to a service deficiency. A cost study or an unfunded proposal alone creates no federal entitlement to the price it recommends.
+
+- Ex parte Young supplies prospective equitable relief against an officer who can end a continuing violation of federal law.
+- Douglas v. Independent Living Center governs both a state-officer suit on proof of an actual §30(A) conflict and the separate route for challenging an applicable final federal approval. Its requirement of a demonstrated conflict governs the providers' cost evidence.
+- Gonzaga University v. Doe concerns congressional creation of an individual right enforceable through §1983. That is a different inquiry from the prospective suit recognized in Douglas.
+- Orthopaedic Hospital v. Belshe supplied the Ninth Circuit's cost-based approach. It cannot support a federal injunction solely because a State retained rates below its own cost-based proposal.
+
+The case returns through the Ninth Circuit for dissolution of the rate injunction and entry of judgment for the officials on the stipulated §30(A) claim. [Decision Record](../records/Armstrong_v_Exceptional_Child_Center_Inc_merits_2015-03-31.md)
+
+#### Google Inc. v. Joffe, 746 F.3d 920 (9th Cir. 2013)
+
+2015-04-21 · Denial of dismissal affirmed and case remanded, 9–0. Seven hold the special definition of public accessibility for radio communications inapplicable to the addressed Wi-Fi payloads alleged.
+
+The Wiretap Act's public-access exception for electronic communications turns on access to the particular communication as the transmitting system was configured. An open connection and an unencrypted transmission do not, without more, establish ready public access to other users' addressed Wi-Fi contents. The ordinary inquiry governs those contents. The statutory prohibition applies to private interception.
+
+- Yamaha Motor Corp. v. Calhoun permits review of the certified interlocutory order. Here the order turns on whether the pleaded communications fall within the public-access exception.
+- Konop v. Hawaiian Airlines requires acquisition during transmission to establish an electronic interception. The users allege precisely that sequence.
+- In re Askin addressed the particular link acquired under the cordless-telephone provisions then in force. The relevant classification here concerns addressed data under the present definitions.
+- Bartnicki v. Vopper protected disclosure by recipients who played no part in the interception there. The allegation here concerns the person who acquired the communications in the first instance.
+
+The case returns to the district court. Each claimant must establish the alleged intentional interception of covered contents and the requirements for a civil remedy under §2520. Google may contest acquisition and intent, show consent or a configuration that actually made the communication available to the public, and assert its other preserved defenses. [Decision Record](../records/Google_Inc_v_Joffe_merits_2015-04-21.md)
+
+#### Joseph v. United States, No. 13-10639 (Eleventh Circuit No. 12-16167).
+
+2015-04-21 · Vacate the appellate judgment insofar as it forecloses review of Joseph’s sentence on the newly presented ground, 7–2. Require supplemental briefing on that ground, 5–4. Remand to the Eleventh Circuit. The convictions and the decision on acceptance of responsibility stand.
+
+Courts of appeals retain authority to set briefing schedules and enforce ordinary defaults. A timely motion identifying a material intervening decision during an open direct appeal requires an exercise of judgment when both sides can still be heard. Joseph’s circumstances require the circuit to receive the briefs. A defendant who forfeited the objection at sentencing still bears the burden imposed by Rule 52(b).
+
+- *Thomas v. Arn* supplies a circuit’s general authority over the orderly presentation of appeals, subject to statutory and constitutional limits.
+- *Ortega-Rodriguez v. United States* requires a reason grounded in the purposes of an appellate rule for applying it in a particular case.
+- *Griffith v. Kentucky* protects equal application of a new criminal rule to similarly situated appellants on pending direct review.
+- *United States v. Rainer* supplied the circuit’s former approach to using conviction records. *United States v. Howard* recognized the change *Descamps* made to that method.
+- *Descamps v. United States* supplies the distinction between alternative elements and factual means. The Court applies that distinction to the issue the circuit must hear.
+- *Shepard v. United States* confines the plea records that can identify the particular crime necessarily admitted under a divisible statute.
+- *Salinas v. United States* supplies the career-offender Guideline’s distinction between possession alone and possession with the required intent.
+- *Abuelhawa v. United States* distinguishes a buyer’s misdemeanor purchase by telephone from causing or facilitating the seller’s felony under §843(b).
+- *United States v. Olano* distinguishes trial forfeiture from intentional waiver and requires separate findings on prejudice and discretionary correction.
+- *Henderson v. United States* measures plainness at appellate decision and preserves the independent inquiries into the effect on the sentence and the justification for correction.
+
+The Eleventh Circuit shall accept Joseph’s supplemental challenge and give the United States an opportunity to respond. The parties may address what the June 2002 §843(b) conviction necessarily established under the applicable Guideline. If the statute defines alternative crimes, the court may identify the alternative from the charge, instructions and verdict after a trial, or from the charge, written plea, plea colloquy or comparable judicial finding the defendant expressly accepted when pleading guilty. If the authorized materials leave the alternative unresolved, only the elements necessarily found or admitted count.
+
+The court must determine whether counting the prior conviction was error, whether the error is clear or obvious under the law at appellate decision, and whether Joseph shows a reasonable probability of a different sentence. The third inquiry requires considering the lawful binding range and the effect of any other independently sufficient predicates. Even if Joseph establishes the first three requirements, the court may correct the error only if it seriously affects the fairness, integrity or public reputation of judicial proceedings. The United States’ willingness to brief the issue concedes none of these points. The circuit may affirm on a sufficient ground or, if it exercises its authority to correct the error, vacate the sentence and return the case for lawful resentencing. [Decision Record](../records/Joseph_v_United_States_merits_2015-04-21.md)
+
+#### Oneok, Inc. v. Learjet, Inc., No. 13-271
+
+2015-04-21 · Affirm the Ninth Circuit's reversal of field-preemption summary judgment and remand for further proceedings, 7–2.
+
+A single price index can support federal oversight of practices affecting wholesale rates and application of state antitrust law to collusion affecting retail buyers. Field preemption turns on the actual duty, transaction and relief. Specific conflict preemption lay outside the question presented. A filed-rate objection turns on whether an actual theory of recovery would require disregarding a binding federal rate or replacing it with a judicially chosen one.
+
+- *Schneidewind v. ANR Pipeline Co.* supplies the inquiry into the state measure's actual target. Control of pipeline financing that directly affected wholesale rates differs from enforcing a retail antitrust duty here.
+- *Northwest Central Pipeline Corp. v. State Corporation Commission* preserves state action within a retained field despite incidental effects on wholesale transactions.
+- *Northern Natural Gas Co. v. State Corporation Commission* displaced requirements directed at interstate gas purchases and marks the federal side of the statutory line.
+- *Entergy Louisiana, Inc. v. Louisiana Public Service Commission* protects a binding federal rate allocation against an inconsistent state determination. That protection depends on identifying the allocation and the particular relief that would undo it.
+
+On remand, the lower courts must address any preserved contention that the particular state obligation conflicts with federal law, and any filed-rate objection to the purchasers' proposed recovery. The purchasers must establish manipulation, causation, injury and a lawful measure of damages under the applicable state law. [Decision Record](../records/Oneok_v_Learjet_merits_2015-04-21.md)
+
+#### Rodriguez v. United States, No. 13-9972
+
+2015-04-21 · Vacate and remand, 7 votes. Stone-Zsela would reverse with directions to suppress. Thomas would affirm on reasonable suspicion.
+
+The Fourth Amendment permits no increment of compulsory detention for an unrelated investigation on the strength of a completed traffic mission alone. The Government must justify any added restraint by the circumstances existing at its inception. An alert may supply cause for a later search only after the legality of the preceding restraint has been addressed.
+
+- *Ohio v. Robinette* supplies the independent-ground requirement once traffic authority ends and the distinction between continued custody and a voluntary encounter.
+- *Illinois v. Caballes* permits a contraband-confined exterior sniff when police have lawful access and the restraint is independently lawful. The duration of the traffic stop in that case was accepted as lawful.
+- *Arizona v. Johnson* allows unrelated inquiries during otherwise lawful custody and supplies the limit on added detention.
+- *United States v. Arvizu* requires consideration of all the circumstances. *Ornelas v. United States* supplies independent review of ultimate suspicion and clear-error protection for historical facts.
+- *Florida v. Harris* addresses whether a lawful and sufficiently reliable alert supplies probable cause for a vehicle search.
+
+The Eighth Circuit must determine independent reasonable suspicion on the circumstances known when the additional detention began. If the extension was lawful, the lower courts may consider any preserved issue concerning the ensuing sniff, alert and search under *Harris*. If it was unlawful, they must decide the preserved suppression issues, including any independent ground properly available for admission. Under Federal Rule of Criminal Procedure 11(a)(2), success on the issue reserved in the plea permits Rodriguez to withdraw it. [Decision Record](../records/Rodriguez_v_United_States_merits_2015-04-21.md)
+
+#### United States v. Kwai Fun Wong, No. 13-1074, and United States v. June, No. 13-1075
+
+2015-04-22 · Affirm both Ninth Circuit judgments, 6–3 in each appeal. Sustain tolling of Wong's six-month period. Return June's two-year presentment defense for an individual tolling determination on the fixed accrual date.
+
+The two-year presentment period and six-month suit period have the same legal character and distinct triggers. A district court can hear the controversy and must enforce the applicable deadline unless the claimant proves grounds for tolling. A timely request awaiting necessary judicial action can meet that standard. Difficulty assembling evidence of negligence warrants tolling only to the extent it actually prevented a diligent claimant from performing the required act.
+
+- *Henderson v. Shinseki* supplies the clear-indication inquiry for distinguishing a filing deadline from a limit on judicial authority.
+- *John R. Sand & Gravel Co. v. United States* preserves the settled jurisdictional construction of the Court of Federal Claims' own limitations provision.
+- *Bowles v. Russell* concerns the statutory time to invoke appellate jurisdiction.
+- *Irwin v. Department of Veterans Affairs* supplies the rebuttable presumption favoring equitable tolling in suits against the United States.
+- *United States v. Brockamp* found detailed tax-refund limits incompatible with the proposed equitable extension.
+- *United States v. Beggerly* relied on the Quiet Title Act's generous notice-based period and the interest in secure title.
+- *Sebelius v. Auburn Regional Medical Center* enforced the outer limit of a specialized administrative extension procedure for institutional providers.
+- *Holland v. Florida* requires reasonable diligence and an extraordinary obstacle that actually caused sufficient delay.
+- *McNeil v. United States* preserves the requirement that an FTCA plaintiff complete administrative exhaustion before instituting the tort action.
+
+Wong's FTCA count returns for proceedings on her claim. In June, the district court must determine what information concerning federal testing or approval was withheld, what reasonably diligent investigation could have disclosed, whether an extraordinary impediment actually prevented timely written presentment, how long it lasted, and whether June acted diligently when it ceased. The court must use the unappealed February 19, 2005 accrual date and enforce the two-year deadline unless proven tolling brings the December 20, 2010 presentment within it. [Decision Record](../records/United_States_v_Kwai_Fun_Wong_and_June_merits_2015-04-22.md)
+
+#### Internal Revenue Service v. Loving, 742 F.3d 1013 (D.C. Cir. 2014)
+
+2015-04-25 · Affirm the permanent injunction against compulsory licensing under 31 U.S.C. §330 for persons who merely prepare tax returns for compensation, 9–0.
+
+The activity undertaken determines §330 coverage. A paid preparer who accepts authority to represent the taxpayer before Treasury can be regulated in that capacity. Preparation or transmission alone leaves the taxpayer responsible for the return and supplies no §330 licensing authority. Independently authorized preparer identification, fees for that service, statutory penalties, voluntary education and the regulation of actual representatives remain available.
+
+- *City of Arlington v. Federal Communications Commission* supplies independent judicial determination of the particular choice Congress assigned, its boundaries and the authorized means for implementing it.
+- *United States v. Mead Corp.* requires an actual delegation before the agency's interpretation binds a reviewing court and permits consideration of its persuasive force.
+- *Mayo Foundation for Medical Education and Research v. United States* applies ordinary administrative-law principles to binding Treasury regulations and preserves the agency's latitude over choices Congress actually assigned.
+
+The D.C. Circuit's judgment affirming the permanent injunction stands. The challenged compulsory program remains enjoined for the covered class of preparers. [Decision Record](../records/Internal_Revenue_Service_v_Loving_merits_2015-04-25.md)
+
+#### Mach Mining, LLC v. Equal Employment Opportunity Commission, No. 13-1019
+
+2015-04-29 · Seventh Circuit judgment vacated and case remanded, 9–0. Eight adopt the Court’s directions on the extent of proceedings on remand. The Chief Justice would narrow those directions.
+
+An employer defending a Title VII enforcement action can obtain review of the Commission’s notice and attempt at discussion. The court may restore a missing opportunity while leaving negotiation and acceptable terms to the Commission.
+
+- *EEOC v. Johnson & Higgins* requires an actual presuit effort under the age-discrimination statute and permits the Commission to end an unproductive exchange. Its reasoning supports the distinction between attempting conciliation and compelling agreement here.
+- *Federal Express Corp. v. Holowecki* restores an opportunity to conciliate without forfeiture of the underlying claim. Its holding on an employee’s age-discrimination charge retains its statutory scope.
+- *EEOC v. Waffle House* recognizes the Commission’s independent public enforcement responsibility. It is consistent with requiring performance of the statutory procedure while preserving that responsibility.
+
+The district court will examine nonconfidential evidence of the required acts. If they occurred, it will proceed to the discrimination claim. If either was omitted, it will order the Commission to undertake it. The suit may resume after cure if the parties reach no agreement. [Decision Record](../records/Mach_Mining_LLC_v_Equal_Employment_Opportunity_Commission_merits_2015-04-29.md)
+
+#### Williams-Yulee v. Florida Bar, No. 13-1499
+
+2015-04-29 · Florida judgment imposing a public reprimand and $1,860.30 in costs affirmed, 6–3.
+
+Strict scrutiny governs a restriction on the content of a judicial candidate’s fundraising speech. For a signed appeal of this kind, Florida’s distinction between candidate and committee adequately protects impartial adjudication while leaving the campaign able to raise funds and the candidate able to address voters.
+
+- *Republican Party of Minnesota v. White* governs direct content restrictions on judicial candidates. Expressing a view on a legal issue does not itself suggest bias toward a party. A personal request for money creates the relationship missing there.
+- *Suster v. Marshall* protects judicial-campaign advocacy from a mandatory ceiling on expenditures. It preserves the inquiry into measures directed to an identifiable risk to impartial adjudication.
+- *Caperton v. A. T. Massey Coal Co.* requires recusal in a particular case when extraordinary electoral support creates a constitutionally intolerable probability of bias. It supplies a remedy for a different injury.
+- *McCutcheon v. Federal Election Commission* requires the State to show how a restriction addresses the risk asserted. Its treatment of contribution ceilings preserves the separate inquiry into a restriction on the speaker who asks.
+- *Preston v. Leake* tests a contribution restriction against the relationship and risk the State established for the particular gift. The relationship here arises from the judicial candidate’s own request.
+
+The Florida disciplinary judgment stands. The reprimand and assessment of costs remain enforceable. [Decision Record](../records/Williams_Yulee_v_Florida_Bar_merits_2015-04-29.md)
+
+#### Ames v. Nationwide Mutual Insurance Co., 760 F.3d 763 (8th Cir. 2014), No. 12-3780 below
+
+2015-05-01 · Federal summary judgment reversed, 8–1 as to form. Chief Justice Stone-Zsela would vacate. All nine return the constructive-discharge claim for trial and the parallel Iowa claim for reconsideration.
+
+A childbirth-related need to express milk falls within the Pregnancy Discrimination Act. A supported claim of a discriminatory, employer-attributable resignation may go to a jury when a manager’s use of authority could have compelled departure and foreclosed timely correction. The mandate concerns constructive discharge. Ames did not preserve a separate actual-termination theory in the district court.
+
+- *Pennsylvania State Police v. Suders* supplies the requirements of discrimination, objective compulsion, actual causation and attribution. Its rule governing employer-proved avoidable loss applies after liability and compensable injury.
+- *Duncan v. General Motors* makes a workable corrective opportunity relevant to objective compulsion. The role of the person who appears to order resignation can determine whether that opportunity was real.
+- *Vance v. Ball State University* requires a link between entrusted authority and the discriminatory conduct. The proof here includes alleged use of managerial power in bringing about the resignation itself.
+- *Burlington Industries v. Ellerth* and *Faragher v. City of Boca Raton* distinguish power entrusted by the employer from mere workplace proximity. Their attribution holdings continue to govern.
+- *Back v. Hastings on Hudson Union Free School District* permits discriminatory purpose to be inferred from a stereotyped assumption about how motherhood affects work.
+- *Young v. United Parcel Service* governs the separate statutory comparison for equal treatment of workers similar in their ability to work. It does not require comparator evidence for every proof of intentional discrimination.
+- *Tolan v. Cotton* requires reasonable factual inferences for the nonmoving party. It governs the combined significance of the employer’s acts at this stage.
+
+On remand, the federal claim returns for trial or other proceedings consistent with Rule 56. Ames must prove liability before the district court determines back pay or other appropriate individual relief. Any otherwise lawful reduction requires proof by Nationwide of the specific loss reasonably avoidable. The lower court must reconsider the Iowa Civil Rights Act claim under state law because it resolved that claim on the same analysis and Ames advanced no separate Iowa argument. [Decision Record](../records/Ames_v_Nationwide_Mutual_Insurance_Co_merits_2015-05-01.md)
+
+#### Heffner v. Murphy, No. 14-53, 745 F.3d 56 (3d Cir. 2014)
+
+2015-05-01 · Affirmed on the facial economic-regulation challenges. All nine support the judgment. Eight join the equal-protection reasoning and the prepaid-trust holding.
+
+A facial challenge to an economic rule can rest on changed facts. Each challenged line remains enforceable when a reasonably conceivable present public purpose survives the challengers’ evidence. The funeral directors’ evidence of improved industry practices and incumbent advantages leaves such a basis for each restriction at issue.
+
+- *United States v. Carolene Products Co.* permits proof that a factual premise sustaining a law has disappeared. That inquiry applies to present enforcement of occupational rules.
+- *FCC v. Beach Communications* leaves challengers the burden of negating reasonably conceivable legitimate bases. Modern evidence can negate a premise without shifting that burden to the State.
+- *Heller v. Doe* permits imperfect legislative lines that bear a rational relationship to a legitimate interest. It supports examining the actual function of the statutory exceptions.
+- *Williamson v. Lee Optical* permits a legislature to weigh the costs of an economic regulation that can serve its public end.
+- *United States Department of Agriculture v. Moreno* and *City of Cleburne v. Cleburne Living Center* require a legitimate public connection even under deferential review. Independent public purposes survive here.
+- *Craigmiles v. Giles* sustained funeral licensing supported by competence and accountability and reserved the status of protection against competition standing alone. That reservation remains.
+
+The Board may enforce the provisions sustained on the facial challenges. The Third Circuit’s existing direction to modify the district court’s order remains in effect. The injunction against the ban on trade names survives. The panel’s reversal of relief concerning warrantless inspections, the interstate-commerce claims, commissions paid to unlicensed salespeople and impairment of contracts stands. The district court must conform its order to those dispositions. [Decision Record](../records/Heffner_v_Murphy_merits_2015-05-01.md)
+
+#### Risen v. United States, 724 F.3d 482 (4th Cir. 2013), No. 11-5028 below
+
+2015-05-01 · Testimonial portion of Fourth Circuit judgment vacated. Remanded to dismiss this subpoena dispute as moot, unanimously.
+
+An expired demand to testify at a completed trial requires a continuing personal stake to sustain review. Responsibility for the loss of review and the scope of the affected judgment govern vacatur. The end of this controversy deprives the Court of jurisdiction to decide Risen’s First Amendment and Rule 501 privilege claims.
+
+- *Church of Scientology v. United States* preserves jurisdiction where restrictions on use or return of disclosed material could still afford relief. That factual predicate is absent here.
+- *Already, LLC v. Nike, Inc.* requires scrutiny of a prevailing party’s claimed cessation. Completion of this particular trial independently ended the demand.
+- *United States v. Loughner* distinguishes an actual prospect of renewed compulsion from a general interest in a ruling applicable to others. Risen challenges a determination that was still adverse when he sought review.
+- *United States v. Munsingwear* supplies the equitable practice of clearing an adverse judgment overtaken by events.
+- *U.S. Bancorp Mortgage Co. v. Bonner Mall Partnership* distinguishes loss of review caused by the losing party’s settlement. Risen continued to seek review.
+- *Camreta v. Greene* supports vacating the affected part of a judgment while preserving unaffected portions.
+
+The Fourth Circuit will dispose of the source-identification dispute as moot. [Decision Record](../records/Risen_v_United_States_merits_2015-05-01.md)
+
 ## Material Published Noncontrolling Positions
 
 - *Lopez v. Smith, No. 13-946* (2014-10-06). Chief Justice Stone-Zsela’s unjoined dissent would preserve the conditional writ where unreasonable historical findings sustained a notice ruling, the prosecution’s course foreclosed a practical defense to a late accomplice theory, and the State failed to exclude contribution to the general verdict beyond reasonable doubt. [Decision Record](../records/Lopez_v_Smith_merits_2014-10-06.md)
@@ -496,6 +714,88 @@ Justice Thomas would affirm the denial of review. He agreed that the classificat
 
 **Justice Kennedy, further dissenting.** Indifference to a pregnant employee and serious workplace disadvantage do not themselves establish intentional discrimination. Disparate-impact law, parental leave protections, changes to disability law and state accommodation duties address different conduct under their own conditions. He joins the statutory dissent and would affirm on the individual disparate-treatment record. [Decision Record](../records/Young_v_United_Parcel_Service_Inc_merits_2015-03-25.md)
 
+#### Alec L. v. McCarthy, 561 F. App'x 7 (D.C. Cir. 2014) · 2015-03-30
+
+**Justice Roberts, joined by Justices Scalia and Thomas, concurring in vacatur and dissenting as to remand.** The requested plan depends upon decisions of many independent actors. A quantified national target does not show which of these officers would reduce the injury to a particular plaintiff or whether the court could order action likely to produce that reduction. Under *Lujan* and the dissenting view in *Massachusetts v. EPA*, persuasive influence over other actors is insufficient. The distinct source, emissions and property interests considered in *American Electric Power* illustrate the missing connection. These Justices would direct dismissal for lack of standing without prejudice to a suit that establishes those facts.
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting from the judgment.** The pleaded effects on health and use of natural resources, the federal contribution through emissions and permitting, and the alleged reduction in those risks suffice at this stage. *Bell* permits a merits decision on the genuinely federal theory. On that question, no identified law places the atmosphere in trust with these officials, assigns them mandatory duties as trustees, or tells a court how to distribute reductions among six departments. *PPL Montana* concerned an identified resource under state law. *Massachusetts v. EPA* enforced a duty assigned by Congress. Under *American Electric Power*, Congress's allocation of regulatory decisions within the Clean Air Act displaces an attempt to prescribe emissions limits in that field through federal common law. Recasting the request as enforcement of a trust cannot supply the missing duty. He would affirm dismissal of the single claim on its merits. [Decision Record](../records/Alec_L_v_McCarthy_merits_2015-03-30.md)
+
+#### Grady v. North Carolina, No. 14-593 · 2015-03-30
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part.** The prior conviction explains why the statute selected Grady. It does not explain why the State may attach a device, follow him at all times, and use the resulting history after any period of supervision has ended. *Jones* and *United States v. Skinner* recognize what linked locations can reveal about a person's movements and associations. *Knights* and *Samson* require attention to actual supervision and its terms. For ordinary investigation he would require a particular warrant or a recognized exception. If the State invokes a special need it must show a purpose beyond ordinary law enforcement and a reasonable fit between the need, the person's status, the collection and the safeguards. He would direct the State to stop collection when the mandate takes effect unless it has independent lawful authority. On a prompt application for a new order he would give Grady notice and an opportunity to answer, and require the court to identify the authority for attachment, the permissible duration and use of the data, and a way to challenge monitoring when the relevant facts change. [Decision Record](../records/Grady_v_North_Carolina_merits_2015-03-30.md)
+
+#### Woods v. Donald, No. 14-618 · 2015-03-30
+
+Justice Scalia, joined by Justices Thomas and Roberts, would direct denial of the writ. Donald's petition presented the critical-stage claim. Michigan also reasonably found that the absence had no reasonable probability of changing the result. The possibility that counsel might have asked other questions does not show what favorable difference they would have made. The prosecutor's use of the call sequence does not by itself undermine that assessment. The district judge's separate discussion of actual prejudice supplies no reason on this record for reopening the case on another theory.
+
+Justice Kennedy, joined by Justice Kagan, would expressly direct the Sixth Circuit to determine whether Donald properly presented the actual-prejudice ground on which the district judge also relied. Under Jennings v. Stephens a respondent may defend the same conditional writ on another ground without a cross-appeal. The identity of the relief cannot answer whether this ground was pleaded, exhausted and preserved. If it is properly before the court of appeals, Donald must overcome Michigan's prejudice adjudication under §2254(d)(1) and establish deficient representation and a reasonable probability of a different outcome under Strickland.
+
+Chief Justice Stone-Zsela dissents, joined by Justices Ginsburg, Breyer and Sotomayor on the following ground. Donald, sixteen at trial, was accused of helping carry out the robbery. Saine identified him as the person who requested a ride after he was shot. Liggins placed him first with Moore and then at Saine's car. The prosecutor used the pattern of calls among Moore, Saine and Zaya to turn those accounts into proof of a coordinated undertaking. Donald's wound and DNA placed him at the scene but did not establish his role. The judge knew Donald's lawyer was absent when the detective explained that evidence. A concession concerning the chart did not authorize the judge to proceed. No one represented Donald while a witness supplied evidence against him, and later questions on other matters could not give back the opportunity to hear, object or consult as the testimony unfolded. Under Cronic and Burdine, Michigan unreasonably treated the identity of the phones' owners as disposing of the critical-stage question. The four would affirm the conditional writ on that ground. The Chief would give Michigan ninety days from the effective mandate to afford Donald a new trial, after which Donald could seek release from custody on these convictions. [Decision Record](../records/Woods_v_Donald_merits_2015-03-30.md)
+
+#### Armstrong v. Exceptional Child Center, Inc., No. 14-15 · 2015-03-31
+
+Justice Roberts, joined by Justices Scalia and Thomas, agrees with Part II and the judgment. Douglas governs this suit and requires proof of a conflict. Even on that basis, a court cannot order a State to adopt a schedule merely because agency staff proposed it. These Justices adhere to their disagreement in Douglas. The priority of federal law supplies no affirmative entitlement to a judicially selected statewide price. Enjoining an officer's enforcement of a measure contrary to a determinate federal command differs from asking a court to reconcile the several objectives of a Medicaid plan and choose a rate. In their view Congress entrusted the latter task to the Secretary through federal funding oversight and plan review. They therefore withhold assent from Part I's reaffirmation of the prospective action while joining the resolution of the providers' proof in full. [Decision Record](../records/Armstrong_v_Exceptional_Child_Center_Inc_merits_2015-03-31.md)
+
+#### Google Inc. v. Joffe, 746 F.3d 920 (9th Cir. 2013) · 2015-04-21
+
+Justice Scalia, joined by Justice Thomas, agrees that the complaint survives. A digital message transmitted by radio waves can in their view be a radio communication even if privately addressed and ultimately displayed on a screen. Congress expressly included data carried by radio within electronic communications; the two classifications can overlap. As in In re Askin, the terms Congress adopted for the acquired link govern. For a qualifying radio communication §2510(16) supplies a technical definition. It excludes scrambled or encrypted transmissions, modulation whose essential parameters were withheld from the public to preserve privacy, subsidiary signals including subcarriers, and common-carrier systems except tone-only paging. It also excludes frequencies allocated under FCC Part 25, Part 74 subparts D, E or F, or Part 94. Two-way voice communication on a Part 74 frequency that is not reserved exclusively for broadcast auxiliary services falls within the proviso to that last exclusion.
+
+Lack of encryption answers only the first of those questions. An access point that announces itself has not thereby opened every communication traveling through it. These Justices would let Google prove the statutory conditions on a developed record, without subjecting a radio communication satisfying them to an additional inquiry into expectations of privacy. The separate provisions for specified radio services do not except every transmission traveling by radio. They join Part I and the judgment and withhold assent from Part II. [Decision Record](../records/Google_Inc_v_Joffe_merits_2015-04-21.md)
+
+#### Joseph v. United States, No. 13-10639 (Eleventh Circuit No. 12-16167). · 2015-04-21
+
+**Justice Kennedy, concurring in part and dissenting in part.** Kennedy joins Part I and would remand for a reasoned decision on leave. *Descamps* explains why a surplus fact recited when a plea was taken may tell a court little about what the defendant had to admit. That change matters to Joseph’s attempt to challenge the predicate. *Stutson* illustrates the appropriate response when a later development puts the basis of an appellate ruling in doubt. The circuit should decide whether *Rainer* foreclosed this particular contention and whether the Guideline already allowed a different, adequate objection. If the circuit explains a lawful basis for refusal after examining the change, Kennedy would allow its decision to stand. He therefore opposes the direction to accept the brief. No other Justice joins his writing.
+
+**Justice Roberts, concurring in part and dissenting in part.** Roberts joins Part I. The rule of party presentation recognized in *Greenlaw* supports ordinary limits on new arguments. Here Joseph himself identified a concrete issue at a time when the Government could answer. The circuit had to consider what had changed and explain why enforcing its deadline still served a purpose. Roberts would leave room for the circuit to find that Joseph previously had an adequate ground that *Descamps* did not materially alter, or to identify a practical difficulty with reopening the briefing. He would return that decision to the court responsible for managing the appeal. He dissents from the mandatory briefing instruction and writes alone.
+
+**Justice Scalia, dissenting.** Scalia would affirm. Before *Descamps*, the commentary already required that the earlier conviction establish a qualifying underlying offense, and *Shepard* gave counsel a ground to question reliance on a factual narrative. Displacement of the circuit’s broader method under *Rainer* did not show that an objection on those narrower grounds would have been futile. In Scalia’s view, *Harper* applies an intervening rule to a matter properly before the court, and the reasoning of his *Stutson* dissent requires an actual change relevant to the omitted objection. The circuit could voluntarily allow supplementation. He would sustain its enforcement of Rule 28 and leave the classification of the conviction unresolved. He writes alone.
+
+**Justice Thomas, dissenting.** Thomas would affirm. *Shepard* and *Descamps* distinguish judicial classification of an offense already adjudicated from finding a new historical fact to increase punishment. An inquiry into the Guideline commentary could have asked from the outset which underlying offense the earlier conviction established. Joseph has shown neither that this objection was foreclosed nor that the sentencing judge supplied a missing fact. The change in method warranted attention as a reason to grant leave, but it did not require setting aside the circuit’s enforcement of its briefing rule. Thomas would apply *Henderson* if the forfeited sentencing objection were heard. He would decide the appeal on the briefing default and writes alone. [Decision Record](../records/Joseph_v_United_States_merits_2015-04-21.md)
+
+#### Oneok, Inc. v. Learjet, Inc., No. 13-271 · 2015-04-21
+
+Justice Scalia, joined by Justice Roberts, would reverse and reinstate the sellers' summary judgment. Section 5(a) expressly reaches practices affecting jurisdictional rates, including false wholesale price reports and trades made to move an index. On their reading of *Schneidewind*, a State regulates those very practices when it makes them the basis for liability. Multiple state damages standards could govern exactly how jurisdictional sellers participate in a wholesale benchmark. General antitrust language and the buyers' retail injury do not change that operation. A claim based on separate retail conduct would stand differently. [Decision Record](../records/Oneok_v_Learjet_merits_2015-04-21.md)
+
+#### Rodriguez v. United States, No. 13-9972 · 2015-04-21
+
+**Chief Justice Stone-Zsela** would reverse. The driver's explanation of the shoulder maneuver was consistent with avoiding a pothole. Nervousness, an air-freshener odor and a late trip to examine a car warranted attention, but the occupants gave no concretely inconsistent account. They were allowed to remain in the vehicle. Conduct after the extension, including closing the windows, could not supply the missing justification. Even taken together under *Arvizu*, the earlier observations were too weak. The sniff and discovery followed immediately from the unlawful detention. The Government asserted no independent reliance defense. Even considering it, *Davis* and *Pineda-Moreno* require objectively reasonable reliance on specific binding authority consistent with superior law. The Eighth Circuit's *Morgan* and *Alexander* decisions permitting short delays predated *Johnson*. The circuit's continuation of that approach in *Suitt* could not displace *Johnson* once the traffic work admittedly ended. He would direct exclusion, permit withdrawal of the conditional plea and return the charge for further proceedings on any independently admissible evidence.
+
+**Justice Thomas** would affirm. Under *Arvizu*, the possibility of an innocent explanation for each observation does not defeat the combined inference. The strong odor was associated with masking narcotics. The passenger appeared unusually nervous. The vehicle's slow drift and sudden correction cast doubt on the driver's explanation. The partly unexplained late-night journey to see a car the occupants had never seen added weight. In Thomas's view the undisputed account established particularized suspicion when the officer ordered the occupants to remain. Neither the refusal nor the later alert is necessary to the inference. The Government defended the judgment on that ground, and he would sustain it without requiring a first appellate ruling. [Decision Record](../records/Rodriguez_v_United_States_merits_2015-04-21.md)
+
+#### United States v. Kwai Fun Wong, No. 13-1074, and United States v. June, No. 13-1075 · 2015-04-22
+
+**Chief Justice Stone-Zsela** concurs in both judgments and would confine the proceedings in June. A written claim with a demand for a sum certain requires enough information to put the agency on notice. Counsel investigated federal approval of the Arizona cable barrier in 2006–07, submitted a materially similar claim for another client by December 2007, and filed that client's federal suit by May 20, 2008. Even counting two full years from the latter date, June's December 2010 presentment was late. Refused depositions and stronger evidence uncovered in April 2009 help explain difficulty proving negligence, but on this showing they do not explain inability to present June's claim. The Government used the other suit in reply concerning accrual and concealment. The jurisdictional dismissal gave June no first-instance determination under *Holland*. Stone-Zsela would require her to identify a distinct obstacle, its duration and the diligent steps it thwarted. He would decide the issue on the papers unless she identifies a material factual dispute, and enter a limitations judgment if the existing explanation is all she offers.
+
+**Justice Thomas**, joined by Justices Scalia and Roberts, would reverse and direct dismissal in each case on two independently sufficient grounds. First, Congress fixed the original boundaries of federal tort consent against a background in which time bars for sovereign claims limited judicial authority. It borrowed the formulation barring claims permanently and retained it as it revised the tort statute. Its pedigree, recognized as relevant in *Reed Elsevier*, and the sovereign-claims treatment exemplified by *John R. Sand* distinguish this provision from the veterans deadline in *Henderson v. Shinseki*. Second, even if the separate jurisdictional grant is conclusive on judicial power, the emphatic finality command and its statutory history displace *Irwin*'s default allowance for equitable tolling. The Government invoked the bar in both cases. On either ground Wong's late suit and June's late presentment require dismissal without inquiry into the possible merit of either claimant's excuse. [Decision Record](../records/United_States_v_Kwai_Fun_Wong_and_June_merits_2015-04-22.md)
+
+#### Internal Revenue Service v. Loving, 742 F.3d 1013 (D.C. Cir. 2014) · 2015-04-25
+
+Justice Scalia concurs in Part II and the judgment. As in his *Mead* dissent and *City of Arlington* concurrence, he would give greater weight to an agency's authoritative resolution of an ambiguity within a field entrusted to it. Section 330 makes the outcome the same on his approach. Whatever discretion Treasury enjoys in regulating practice, a person who prepares the return the taxpayer adopts acquires no representative authority from that act. *Utility Air Regulatory Group v. EPA* likewise requires a statutory basis for putting a new category under a mandatory regulatory regime. He would enforce the injunction without endorsing the Court's full account of how to identify a delegation. [Decision Record](../records/Internal_Revenue_Service_v_Loving_merits_2015-04-25.md)
+
+#### Mach Mining, LLC v. Equal Employment Opportunity Commission, No. 13-1019 · 2015-04-29
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part, alone.** He agrees that a court can verify both statutory acts. The determination already identified the alleged exclusion of female applicants. The company itself acknowledges receiving a verbal conciliation demand. In his view this establishes notice and an offered exchange beyond what the two letters show alone. *Yamaha Motor Corp. v. Calhoun* permits consideration of matters fairly included in the certified order. Yet the Commission’s motion asserted categorical unreviewability, giving the company no occasion to prove that the Commission actually refused to hear its response. He would give the employer one opportunity to identify a concrete, nonconfidential fact showing that refusal. If it repeats objections to the quality of the demand, he would enter judgment for the Commission on the defense and proceed on the merits. Only a genuine conflict on the opportunity to answer would warrant factual resolution. He would apply the same requested, discretionary sixty-day stay provision if further efforts were needed. [Decision Record](../records/Mach_Mining_LLC_v_Equal_Employment_Opportunity_Commission_merits_2015-04-29.md)
+
+#### Williams-Yulee v. Florida Bar, No. 13-1499 · 2015-04-29
+
+**Justice Ginsburg, concurring, joined by Justice Breyer.** A judicial candidate seeks the authority to hear both sides, including people who opposed her election. The State may take that relationship into account when it shows why a restriction is necessary. Their dissents in *White* considered how campaign statements can affect the perceived freedom to hear a later case. Here a signature identifies the prospective judge who initiated a financial request. A committee gives the campaign a working means of raising funds without putting that person in the role of solicitor. The two Justices join the Court’s application of strict scrutiny and emphasize that it weighs this concrete pressure and the practical burden on advocacy.
+
+**Justice Scalia, dissenting, joined by Justices Kennedy and Thomas.** A publicly available appeal names no dependent litigant, singles out no recipient, and exchanges no promise about a case. Under *White*, appearances alone cannot establish that the actual speech threatens impartial adjudication. The same donors can receive requests made for this very campaign through a committee, give the same sums and be thanked by the candidate. The State may address threats or direct pressure on a litigant, but it has not shown why this public letter creates comparable pressure. The dissent would reverse the reprimand and costs as applied.
+
+**Justice Kennedy, also dissenting, alone.** The candidate has a personal interest in reaching the electorate, particularly when she lacks an established fundraising organization. Voters also have an interest in hearing her directly and assessing her methods. His concurrence in *White* protects that exchange. Disclosure or rules against coercion permit the electorate to judge the candidate’s practices. *Caperton* supplies disqualification when the electoral relationship creates the requisite concrete probability of bias in a particular dispute. He would set aside this discipline without deciding the validity of private approaches to dependent litigants. [Decision Record](../records/Williams_Yulee_v_Florida_Bar_merits_2015-04-29.md)
+
+#### Ames v. Nationwide Mutual Insurance Co., 760 F.3d 763 (8th Cir. 2014), No. 12-3780 below · 2015-05-01
+
+**Justice Kennedy, concurring, joined by Justices Scalia and Thomas.** They join the application of governing precedent to both grounds for summary judgment. They adhere to their separate position in *Suders*. They would allow an employer to defeat liability by proving both reasonable preventive and corrective measures and an employee’s unreasonable failure to use them, except where an official discriminatory act precipitated the resignation. Even on that view a written policy does not establish effective correction or unjustified nonuse. A jury could also find that an empowered manager used official authority to procure the separation, triggering their exception. The evidence therefore requires trial under either view.
+
+**Justice Ginsburg, concurring, joined by Justice Breyer.** Their separate position in *Suders* places on the employer the burden of identifying a particular loss that use of a genuinely available, timely, safe and effective remedy would have prevented. Where the senior manager approached for assistance dictates the resignation, the employer cannot establish that showing merely by producing a policy. Proof directed to a particular loss can affect that loss after liability is established.
+
+**Chief Justice Stone-Zsela, concurring in part and dissenting in part, alone.** He would vacate the federal summary judgment and hold a trial on the preserved pregnancy-related constructive-discharge theory. He joins the Court’s explanation of discrimination, compulsion, attribution and avoidable loss. The expedited badge request and proposed alternative room support a voluntary-resignation account. A department head procuring a resignation when Ames sought immediate help also supports an inference of discriminatory compulsion. He would set the federal judgment aside for a jury to resolve those competing accounts. He agrees to reconsideration of the Iowa claim under state law. [Decision Record](../records/Ames_v_Nationwide_Mutual_Insurance_Co_merits_2015-05-01.md)
+
+#### Heffner v. Murphy, No. 14-53, 745 F.3d 56 (3d Cir. 2014) · 2015-05-01
+
+**Justice Kennedy, concurring, joined by Justices Ginsburg and Sotomayor.** Where the State merely enriches chosen private parties, and the challenger has established that there is no connection to a legitimate public interest, the transfer cannot supply its own public justification. *Heller* permits real distinctions, and *Romer v. Evans*, *Moreno* and *Cleburne* require a legitimate public object. The three Justices join because accountable service, sanitary capacity, succession and prepayment protection give these provisions independent public purposes. They would reject naked favoritism on a record proving it. [Decision Record](../records/Heffner_v_Murphy_merits_2015-05-01.md)
+
 ## Chronology and dependencies
 
 Each event takes law effective before its date. Uncoordinated same-date matters have a common baseline, irrespective of chunk or assignment order.
@@ -513,7 +813,9 @@ On 2015-06-26, keep *Obergefell v. Hodges*, *Kerry v. Din* and *Johnson v. Unite
 
 Klayman and Ross used the common pre-February 27 law. The March 3, 9, 16, 24 and 25 releases likewise share the law that preceded each day's decisions. The March 6 James and Medina judgments are entered separately within the joined event. The March 16 FCC decision concerns the 2010 order. The replacement order has its own effective date and review proceeding.
 
-For Grady, carry Katzin’s treatment of physical attachment, actual electronic acquisition and the personal interest involved. Grady concerns monitoring of a person. For Ames, distinguish Young’s claim for equal access to existing alternate work from a claim of constructive discharge after leave. James and Medina distinguish diagnostic work from statements prepared as evidence, a distinction relevant to Ohio v. Clark’s primary-purpose question. Each later Record determines the effect of the earlier rule on the record then presented.
+Grady applied Katzin to bodily attachment used to acquire personal location. Ames distinguished Young’s question about access to existing alternate work from a constructive-discharge claim after leave. James and Medina distinguish diagnostic work from statements prepared as evidence, a distinction relevant to Ohio v. Clark’s primary-purpose question. Each later Record determines the effect of the earlier rule on the record then presented.
+
+March 30, April 21, April 29 and May 1 each had independent same-day decisions. Alec L. required standing before a decision on a claimed federal trust. Armstrong concerned a state-officer remedy already recognized in Douglas and a stipulated rate record. Its decision did not create the statutory basis of the retail claims in Oneok or alter the review of Treasury’s regulation in Loving. The expired testimonial demand in Risen left no effective relief from an ongoing subpoena. Mach Mining addressed the Commission’s own presuit conciliation duty. Ames was an individual suit on the employer’s alleged conduct. The pending inventory carries no new express dependency from these decisions.
 
 ## Court and participation
 

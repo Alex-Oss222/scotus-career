@@ -55,21 +55,21 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-03-24 | OT_2014CHUNK3 | GenOn Power Midwest, L.P. v. Bell | 734 F.3d 188 (3d Cir. 2013) | MERITS | Merits decision | Completed: GenOn_Power_Midwest_L_P_v_Bell_merits_2015-03-24.md | Granted for merits review. |
 | 2015-03-25 | OT_2014CHUNK3 | Young v. United Parcel Service, Inc. | 12-1226 | MERITS | Merits decision | Completed: Young_v_United_Parcel_Service_Inc_merits_2015-03-25.md | Merits review. |
 | 2015-03-25 | OT_2014CHUNK3 | Alabama Legislative Black Caucus v. Alabama | 13-895; 13-1138 | MERITS | Merits decision | Completed: Alabama_Legislative_Black_Caucus_v_Alabama_merits_2015-03-25.md | Merits review. |
-| 2015-03-30 | OT_2014CHUNK4 | Grady v. North Carolina | 14-593 | MERITS | Per curiam summary disposition | Open | Merits review. |
-| 2015-03-30 | OT_2014CHUNK4 | Woods v. Donald | 14-618 | MERITS | Per curiam summary disposition | Open | Merits review. |
-| 2015-03-30 | OT_2014CHUNK4 | Alec L. v. McCarthy | 561 F. App'x 7 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-31 | OT_2014CHUNK4 | Armstrong v. Exceptional Child Center, Inc. | 14-15 | MERITS | Merits decision | Open | Merits review. |
-| 2015-04-21 | OT_2014CHUNK4 | Oneok, Inc. v. Learjet, Inc. | 13-271 | MERITS | Merits decision | Open | Merits review. |
-| 2015-04-21 | OT_2014CHUNK4 | Rodriguez v. United States | 13-9972 | MERITS | Merits decision | Open | Merits review. |
-| 2015-04-21 | OT_2014CHUNK4 | Google Inc. v. Joffe | 729 F.3d 1262 (9th Cir. 2013) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-04-21 | OT_2014CHUNK4 | Joseph v. United States | No. 13-10639; Eleventh Circuit No. 12-16167 | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-04-22 | OT_2014CHUNK4 | United States v. Kwai Fun Wong | 13-1074; 13-1075 | MERITS | Merits decision | Open | Merits review. |
-| 2015-04-25 | OT_2014CHUNK4 | Internal Revenue Service v. Loving | 742 F.3d 1013 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-04-29 | OT_2014CHUNK4 | Mach Mining, LLC v. Equal Employment Opportunity Commission | 13-1019 | MERITS | Merits decision | Open | Merits review. |
-| 2015-04-29 | OT_2014CHUNK4 | Williams-Yulee v. Florida Bar | 13-1499 | MERITS | Merits decision | Open | Merits review. |
-| 2015-05-01 | OT_2014CHUNK4 | Risen v. United States | 724 F.3d 482 (4th Cir. 2013) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-05-01 | OT_2014CHUNK4 | Heffner v. Murphy | 745 F.3d 56 (3d Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-05-01 | OT_2014CHUNK4 | Ames v. Nationwide Mutual Insurance Co. | 760 F.3d 763 (8th Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
+| 2015-03-30 | OT_2014CHUNK4 | Grady v. North Carolina | 14-593 | MERITS | Per curiam summary disposition | Completed: Grady_v_North_Carolina_merits_2015-03-30.md | Merits review. |
+| 2015-03-30 | OT_2014CHUNK4 | Woods v. Donald | 14-618 | MERITS | Per curiam summary disposition | Completed: Woods_v_Donald_merits_2015-03-30.md | Merits review. |
+| 2015-03-30 | OT_2014CHUNK4 | Alec L. v. McCarthy | 561 F. App'x 7 (D.C. Cir. 2014) | MERITS | Merits decision | Completed: Alec_L_v_McCarthy_merits_2015-03-30.md | Granted for merits review. |
+| 2015-03-31 | OT_2014CHUNK4 | Armstrong v. Exceptional Child Center, Inc. | 14-15 | MERITS | Merits decision | Completed: Armstrong_v_Exceptional_Child_Center_Inc_merits_2015-03-31.md | Merits review. |
+| 2015-04-21 | OT_2014CHUNK4 | Oneok, Inc. v. Learjet, Inc. | 13-271 | MERITS | Merits decision | Completed: Oneok_v_Learjet_merits_2015-04-21.md | Merits review. |
+| 2015-04-21 | OT_2014CHUNK4 | Rodriguez v. United States | 13-9972 | MERITS | Merits decision | Completed: Rodriguez_v_United_States_merits_2015-04-21.md | Merits review. |
+| 2015-04-21 | OT_2014CHUNK4 | Google Inc. v. Joffe | 729 F.3d 1262 (9th Cir. 2013) | MERITS | Merits decision | Completed: Google_Inc_v_Joffe_merits_2015-04-21.md | Granted for merits review. |
+| 2015-04-21 | OT_2014CHUNK4 | Joseph v. United States | No. 13-10639; Eleventh Circuit No. 12-16167 | MERITS | Merits decision | Completed: Joseph_v_United_States_merits_2015-04-21.md | Granted for merits review. |
+| 2015-04-22 | OT_2014CHUNK4 | United States v. Kwai Fun Wong | 13-1074; 13-1075 | MERITS | Merits decision | Completed: United_States_v_Kwai_Fun_Wong_and_June_merits_2015-04-22.md | Merits review. |
+| 2015-04-25 | OT_2014CHUNK4 | Internal Revenue Service v. Loving | 742 F.3d 1013 (D.C. Cir. 2014) | MERITS | Merits decision | Completed: Internal_Revenue_Service_v_Loving_merits_2015-04-25.md | Granted for merits review. |
+| 2015-04-29 | OT_2014CHUNK4 | Mach Mining, LLC v. Equal Employment Opportunity Commission | 13-1019 | MERITS | Merits decision | Completed: Mach_Mining_LLC_v_Equal_Employment_Opportunity_Commission_merits_2015-04-29.md | Merits review. |
+| 2015-04-29 | OT_2014CHUNK4 | Williams-Yulee v. Florida Bar | 13-1499 | MERITS | Merits decision | Completed: Williams_Yulee_v_Florida_Bar_merits_2015-04-29.md | Merits review. |
+| 2015-05-01 | OT_2014CHUNK4 | Risen v. United States | 724 F.3d 482 (4th Cir. 2013) | MERITS | Merits decision | Completed: Risen_v_United_States_merits_2015-05-01.md | Granted for merits review. |
+| 2015-05-01 | OT_2014CHUNK4 | Heffner v. Murphy | 745 F.3d 56 (3d Cir. 2014) | MERITS | Merits decision | Completed: Heffner_v_Murphy_merits_2015-05-01.md | Granted for merits review. |
+| 2015-05-01 | OT_2014CHUNK4 | Ames v. Nationwide Mutual Insurance Co. | 760 F.3d 763 (8th Cir. 2014) | MERITS | Merits decision | Completed: Ames_v_Nationwide_Mutual_Insurance_Co_merits_2015-05-01.md | Granted for merits review. |
 | 2015-05-04 | OT_2014CHUNK5 | Bullard v. Blue Hills Bank | 14-116 | MERITS | Merits decision | Open | Merits review. |
 | 2015-05-11 | OT_2014CHUNK5 | Korab v. Fink | 748 F.3d 875 (9th Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
 | 2015-05-18 | OT_2014CHUNK5 | Henderson v. United States | 13-1487 | MERITS | Merits decision | Open | Merits review. |
