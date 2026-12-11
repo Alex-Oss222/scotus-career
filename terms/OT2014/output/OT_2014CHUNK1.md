@@ -18,6 +18,7 @@
 | January 14, 2015 | *Jennings v. Stephens* | Judgment reversed and case remanded | The Fifth Circuit must consider whether the preserved summation ground sustains the conditional sentencing relief. |
 | January 14, 2015 | *T-Mobile South, LLC v. City of Roswell* | Judgment reversed and case remanded | The case returns to the Eleventh Circuit for the remaining issues and appropriate relief under expedited review. |
 | January 17, 2015 | *United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc.* | Judgment affirmed on both components | The affirmed dismissal and denial of leave conclude the federal presentment claim in this action. |
+| January 20, 2015 | *Christeson v. Roper* | Leave to proceed without prepayment of fees and certiorari granted, judgment summarily reversed and case remanded | The representation matter returns for prompt appointment of qualified independent counsel. The October 28 stay continues until this Court sends down its judgment. |
 
 ## Decisions and Dispositions
 
@@ -1067,8 +1068,110 @@ The affirmed dismissal and denial of leave conclude the federal presentment clai
 
 ---
 
-## Workflow Blockers
+### Christeson v. Roper, No. 14-6873
 
-| Case or matter | Exact blocker |
-|---|---|
-| Christeson v. Roper | The October 28 execution stay has no operative OT2014 Record. The January mandate requires either confirmation that the stay runs through transmission of judgment or a remedy approved for the absence of that stay. |
+Summary reversal and remand, January 20, 2015
+
+#### Chronology and Posture
+
+Mark A. Christeson petitioned for a writ of certiorari in his case against Donald Roper, Warden. On October 24, 2014, the United States Court of Appeals for the Eighth Circuit (No. 14-3389) summarily affirmed the Western District of Missouri’s October 22 denial of Christeson’s renewed motion for independent capital habeas counsel. Does the interests-of-justice standard require replacement when the appointed lawyers’ own conduct is a potential basis for challenging a final time-bar judgment, and what inquiry and relief does the record require?
+
+Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated on the written submissions and at decision. The Court decided the case without oral argument.
+
+#### Judgment
+
+The Court grants leave to proceed without prepayment of fees, grants the petition for certiorari and summarily reverses and remands in a per curiam opinion. Chief Justice Stone-Zsela joins the grant of leave.
+
+| Judgment component | Disposition and vote | Supporting Justices | Opposing Justices | Remedy or remand |
+|---|---|---|---|---|
+| October 24 judgment affirming the refusal to replace counsel | Reversed and remanded, 8–1 | Stone-Zsela, Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, and Kagan | Thomas would hear argument before deciding whether to reverse. | The district court must appoint qualified independent counsel. |
+| Implementation of the appointment | Prompt appointment on return, adopted by seven Justices | Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, and Kagan | Stone-Zsela would also order appointment effective upon entry. Thomas would defer decision on the merits. | The Eighth Circuit must return the matter to the Western District of Missouri for prompt appointment. |
+
+The January 31, 2007 federal judgment dismissing the habeas petition on timeliness, Missouri’s convictions and its sentences remain in force. The execution stay continues until this Court sends down its judgment.
+
+#### Opinions
+
+SCALIA, KENNEDY, GINSBURG, BREYER, ROBERTS, SOTOMAYOR, and KAGAN, JJ., joined all four parts of the per curiam opinion of the Court. STONE-ZSELA, C. J., filed an opinion concurring in part and dissenting in part. He joined Part II’s disabling-conflict and mandatory-appointment ruling. In Part III he joined the distinction between a procedural challenge and a new custody claim, the reasonable-time and extraordinary-circumstances requirements for Rule 60(b)(6), and the diligence, extraordinary-obstacle and causation requirements for tolling. In Part IV he joined the Court’s determination that the October 28 stay ends when the Court sends down its judgment. THOMAS, J., filed a dissenting opinion.
+
+| Writing | Author | Joined by | Relationship to judgment | Scope joined |
+|---|---|---|---|---|
+| Opinion of the Court | Per curiam | Scalia, Kennedy, Ginsburg, Breyer, Roberts, Sotomayor, and Kagan in full. Stone-Zsela in part. | Reverses and remands for prompt appointment of qualified independent counsel. | Parts I–IV. Stone-Zsela joins Part II on the disabling conflict and mandatory appointment, Part III on the distinction between a procedural challenge and a new custody claim and on the requirements for Rule 60(b)(6) relief and tolling, and Part IV on when the October stay ends. |
+| Concurrence in part and dissent in part | Stone-Zsela | — | Joins reversal and mandatory substitution. | Would also order appointment effective upon entry and prescribe access, a timetable and the taking of evidence on any remaining material dispute. |
+| Dissent | Thomas | — | Opposes summary reversal. | Would hear the case on full briefing and argument before deciding whether to reverse. |
+
+#### Controlling Propositions and Authority
+
+##### I. The prisoner may obtain review of his own request for a replacement
+
+A final order denying a change in representation under 18 U.S.C. §3599 is separately appealable under 28 U.S.C. §1291. *Harbison v. Bell* explains why a certificate of appealability is unnecessary for an order that disposes of representation rather than the habeas petition. This Court may review the resulting appellate judgment under §1254(1). The earlier denial of a certificate on the 2007 dismissal addressed a different order.
+
+Under §3599(e), the appointed attorney or the prisoner may move for replacement. The Eighth Circuit dismissed the first appeal because the outside lawyers had appeared below as friends of the court. It later permitted Jennifer Merrigan to renew the request in Christeson’s name. Permission to file and instructions from a client are different facts. Missouri correctly observes that the August retainer covered the first appeal. Merrigan represented to the district court that Christeson had authorized the renewed motion. His separate notarized May 15 consent authorized an application for appointment to challenge the time dismissal, and his June correspondence confirmed that purpose. Tendered in this Court on October 28, those documents corroborate the authority asserted below. Christeson made the renewed motion through counsel. The district judge may consult him directly about implementing the appointment.
+
+##### II. A conflict that disables counsel from performing available legal work requires replacement
+
+When appointed capital habeas lawyers cannot independently investigate and present a potentially viable challenge to a federal procedural judgment because it requires examining the conduct they have defended, the interests of justice require similarly qualified independent counsel. The prisoner need not first prove misconduct, abandonment or entitlement to relief from the missed deadline. Chief Justice Stone-Zsela joins this ruling and its application to the conflict here.
+
+*Martel v. Clair* requires enough inquiry for an informed decision. When the papers leave a material dispute about authorization, the conflict or available work, the judge may consult the prisoner, receive declarations or take limited testimony to resolve it. The timing and cause of the request, the nature and extent of the breakdown, the client’s responsibility, if any, and the work a replacement could perform all matter. Review is for abuse of discretion. The court received responses. It never answered the complaint those responses substantiated. Butts and Horwitz first met their client more than six weeks after the actual deadline and filed 117 days late. They told the state court they were essential witnesses unable to litigate tolling. In federal court they defended their calculation, contested the tolling contention and sought to continue. Outside counsel reported being refused the lawyers’ file. Testing Christeson’s account could require the lawyers to collect evidence against the explanation their professional interests gave them reason to defend.
+
+The years since dismissal and the danger of last-minute interference deserve consideration. But the initial request came within about a month of discovery by the outside lawyers and before Missouri set an execution date. They offered to forgo travel expenses. Contacts with Christeson and litigation over lethal injection did not supply independent advice about the missed deadline. Neither the earlier certificate denial, unrelated litigation nor the dismissal of the friends’ appeal decided that issue. *Burden v. Zant* explains why deference cannot supply a finding the judge never made. Asking the same judge to consider whether to replace counsel would prolong an established conflict. The present submissions resolve it.
+
+##### III. The relevant work is an independent examination of the time-bar judgment
+
+A judge considering substitution asks whether the identified work is legally available. *Gonzalez v. Crosby* and *Abdur’Rahman v. Bell* permit a genuine Rule 60 challenge to the federal procedural ruling that kept already pleaded claims from being heard. New custody claims, new evidence offered to supplement the merits, and renewed adjudication of a merits decision are subject to §2244(b), including prior appellate authorization when required. Separate those demands in a mixed motion. Chief Justice Stone-Zsela joins the distinction between a procedural challenge and a new custody claim, the requirements of Rule 60(b)(6), and *Holland*’s test for tolling.
+
+Under *Holland v. Florida*, Christeson must show reasonable diligence and an extraordinary circumstance that actually prevented timely filing for long enough to account for the 117 days. Ordinary miscalculation is insufficient. A sustained failure to act or communicate can qualify upon proof of its effect and duration, without formal withdrawal or bad faith. *Maples v. Thomas* identifies the divided interest when counsel must explain their own conduct. Its rule for excusing a missed state appeal concerns an unknowing loss of all functioning representation. Under §2254(i), collateral counsel’s ineffectiveness itself supplies no ground for release.
+
+Missouri points to the budget, a meeting before the date counsel calculated, the filing and the litigation of timeliness. They could establish continuing agency and an ordinary mistake. Even on that account, an independent lawyer is needed to test it. Unlike *Clair*, in which no permissible use for the proposed new evidence was identified, Christeson could challenge the procedural dismissal. His efforts to obtain help, his reported impairments and when he learned of the 2007 judgment need investigation. Rule 60(b)(6) separately requires extraordinary circumstances justifying relief from final judgment and a motion filed within a reasonable time under Rule 60(c)(1). Rule 60(c)(1)’s one-year limit covers mistake, inadvertence, surprise or excusable neglect, evidence undiscoverable with reasonable diligence by the new-trial deadline, and an opponent’s fraud, misrepresentation or misconduct. Counsel’s appointment decides who can test those issues. Only an actual motion can present them for adjudication.
+
+##### IV. The district court must appoint an independent lawyer who can act for Christeson
+
+Under §3599(a)(2) and (e), a financially eligible prisoner challenging a death sentence receives qualified counsel through available postconviction proceedings, stay applications and other appropriate motions. The replacement must be similarly qualified and able to consult Christeson, investigate the disputed events, obtain relevant materials by lawful means, advise him, and present and pursue a procedural motion if supportable. Reporting back to the lawyers whose conduct is in issue would fail to provide that representation.
+
+On return, the district court must promptly select counsel. Under §3599(c), at least one appointed lawyer must have been admitted to the relevant court of appeals for at least five years and have at least three years’ experience handling felony appeals there. Under §3599(d), good cause permits another lawyer whose background, knowledge or experience enables proper representation, taking account of the possible penalty’s seriousness and the litigation’s unique and complex nature. The judge selects the lawyer, sets the timetable and decides actual requests for materials and services. The proposed lawyers’ availability and their original request for 90 days of investigation inform those decisions.
+
+The October 28 stay protects Christeson until this Court sends down its judgment, an event distinct from entry. The Chief Justice joins that construction of the prior order. *McFarland v. Scott* protects effective preparation for authorized habeas work. *Lonchar v. Thomas* requires protection where a necessary proceeding would otherwise be lost and lawful expedition cannot preserve it. *In re Hill* applied that principle to a pending original petition. Further protection here requires a separate application to a court with authority and a particular judicial step that execution would threaten.
+
+#### Precedent Treatment
+
+- *Harbison v. Bell*, 556 U.S. 180, recognizes that a final counsel order is appealable under §1291 and explains why §2253(c) requires no certificate for that appeal. Section 3599(e) carries the appointment through the available proceedings it covers.
+- *Martel v. Clair*, 565 U.S. 648, supplies the interests-of-justice standard and abuse-of-discretion review. The concrete work a replacement could do here distinguishes the evidentiary investigation proposed in *Clair*.
+- *Burden v. Zant*, 510 U.S. 132, forecloses reliance on a supposed finding that the lower court never made. The inquiry here concerns independent performance of a present statutory assignment.
+- *Gonzalez v. Crosby*, 545 U.S. 524, distinguishes a motion directed at a federal time-bar ruling from a new or repeated attack on the prisoner’s custody and preserves the independent requirements of Rule 60.
+- *Abdur’Rahman v. Bell*, decided December 10, 2002, applies that procedural distinction to already pleaded claims and requires a court to separate any demands for renewed merits adjudication.
+- *Holland v. Florida*, 560 U.S. 631, supplies the diligence, extraordinary-obstacle and causal-duration requirements for equitable tolling. The prisoner would have to satisfy those requirements on a later challenge.
+- *Maples v. Thomas*, 565 U.S. 266, illustrates why a lawyer’s duty can conflict with defending the lawyer’s conduct. Its loss-of-agency rule concerns cause for a state procedural default.
+- *McFarland v. Scott*, 512 U.S. 849, protects a meaningful opportunity for authorized capital habeas preparation. Its initial-appointment setting differs from postjudgment substitution.
+- *Lonchar v. Thomas*, 517 U.S. 314, requires protection for an identified step that habeas law requires when execution would prevent its completion and lawful expedition cannot suffice.
+- *In re Hill*, No. 12-10469, applies that protection to necessary work on a pending original petition transferred to a district court. It leaves the need and authority for protection in this proceeding to an actual application.
+
+#### Law After Decision
+
+A prisoner entitled to appointed federal capital habeas counsel may obtain independent representation to investigate a potential challenge to the judgment that ended the case on federal timeliness grounds. Today’s decision applies *Martel* to a disabling conflict established by the appointed lawyers’ own positions. The court must give the new lawyer responsibility for independent advice and for litigating any supported motion. Courts continue to assess other requests under *Martel* on their own facts.
+
+A later court must classify the motion actually filed, apply Rule 60’s timing and relief requirements to a procedural challenge, and test any claimed tolling against the prisoner’s proof of diligence, obstruction and causation. If further protection against execution is sought under §2251(a)(1)–(2), pendency turns on filing a habeas application. Section 2251(a)(3) separately permits a court with jurisdiction over the habeas application to stay execution when a state prisoner sentenced to death applies for initial appointment under §3599(a)(2). Such a stay must end no later than 90 days after appointment, withdrawal or denial of the application. Postjudgment replacement does not restart that initial-appointment period. The legal authority for a fresh stay, the necessary work threatened and whether expedition can protect it must be shown in the proceeding in which relief is sought.
+
+#### Separate Positions Relevant to the Decision
+
+##### Chief Justice Stone-Zsela, concurring in part and dissenting in part
+
+He joins reversal and the obligation to appoint independent counsel. The documented conflict supplies substantial grounds for that relief, even if investigation ultimately vindicates the appointed lawyers. He would give the appointment practical effect while the October stay still protects Christeson. Under §1651(a), this Court may preserve its review jurisdiction through transmission. He would issue a separate order effective upon entry. It would require appointment of qualified independent counsel at once, immediate transfer of the file and private access to Christeson. The order would set an expedited filing date leaving counsel time to consult, investigate and present any further stay application, and a court with jurisdiction time to decide it, before transmission of the judgment.
+
+The existing stay ends on transmission. Missouri has an interest in carrying out its judgment. Further protection would require independent authority, including the applicable conditions of §2251, and findings on likelihood of relief, irreparable injury and the State’s interests, with a defined duration. Substitution does not restart the special 90-day period for initial appointment. If a material factual dispute about tolling or reopening persists after development, he would require the judge to take evidence.
+
+##### Justice Thomas, dissenting
+
+He would grant full briefing and argument before deciding the representation appeal. The Court gives Christeson the opportunity to investigate and present a tolling argument. It does not itself excuse the late filing. Even so, *Martel* makes what a replacement could lawfully accomplish relevant to whether the district judge abused his discretion. Counsel budgeted for the case, met Christeson before their assumed deadline, filed the petition and defended it. An acting agent’s mistaken calculation ordinarily binds the client. *Holland* requires more than ordinary error, and *Maples* turned on the loss of functioning representation. Excusing every missed lawyer’s deadline would deprive the statutory year of much of its effect, at odds with the interest in prompt resolution recognized in *Woodford v. Garceau*.
+
+The competing accounts of contact and Christeson’s knowledge, the scope of the renewed instructions, the delay since dismissal and the independent Rule 60 requirements warrant adversarial merits presentation on what remains open and what remedy the law allows. Missouri opposed the petition. Thomas would hear the merits on a full briefing and argument schedule before choosing among appointment, further inquiry or affirmance. He reserves that ultimate judgment.
+
+#### Mandate, Remedy, and Stage
+
+The Clerk will send the Eighth Circuit a certified copy of the judgment and a copy of the opinion. Under Rules 45.2 and 45.3, the ordinary interval from entry is 25 days. The Court or a Justice may shorten or extend that interval, the parties may stipulate to earlier transmission, and a timely rehearing petition stays transmission unless the Court orders otherwise. If rehearing is denied, transmission follows forthwith. A formal mandate issues only by special order. Actual transmission ends the October 28 stay. The Eighth Circuit must return the representation matter to the Western District of Missouri for prompt appointment. Any request for further protection must be heard on its own authority and showing.
+
+#### Source Notes
+
+*Christeson v. Roper*, No. 14-6873. Order of October 28, 2014. W.D. Mo., No. 04-CV-08004, January 31, 2007, and October 22, 2014. Eighth Circuit Nos. 14-2896 and 14-3389, October 15 and October 24, 2014. Petition for certiorari at 1–34, Missouri’s opposition, Christeson’s reply and the supplemental filings on authorization, including the notarized consent and correspondence. 18 U.S.C. §3599(a)(2), (c)–(e). 28 U.S.C. §§1254(1), 1291, 1651(a), 2244(b), (d), 2251(a), 2253(c), 2254(i). Federal Rules of Civil Procedure 60(b), (c)(1). Supreme Court Rules 16.1, 45.2 and 45.3.
+
+**End of entry: Christeson v. Roper, summary reversal and remand, January 20, 2015.**
+
+---
