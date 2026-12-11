@@ -1,6 +1,6 @@
 # OT_2014_CASE_INDEX
 
-October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulation grants). All matter types are MERITS. Dates labeled organizationally assigned are scheduling choices inferred from list position, not independently supplied exact dates. Same-day order follows the supplied case list. Kerry v. Din is listed immediately after Obergefell v. Hodges for consideration and retains its supplied event date of June 15, 2015.
+October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulation grants). All matter types are MERITS. Dates labeled organizationally assigned are scheduling choices inferred from list position, not independently supplied exact dates. Same-day order follows the supplied case list. Kerry v. Din is listed immediately after Obergefell v. Hodges, is dated June 26, 2015, and is expressly dependent on it: it is processed after Obergefell, whose holdings enter its baseline.
 
 **Baseline and validation:** The supplied subject holdings registers and Standards & Tests run through July 1, 2014. No separate case-index template or approved OT2014 positions/decision records was located. Index format follows the required fields. These are proposed pre-vote packets, not canonical decisions. Any case depending on earlier OT2014 rulings requires refresh against the actual effective decisions. Historical question summaries, transcript concessions and record details not independently verified are marked in the packets; no historical result is treated as simulated law.
 
@@ -153,7 +153,7 @@ October Term 2014. Closed docket: 117 listed matters (74 historical, 43 simulati
 | OT_2014CHUNK8 | National Association of Convenience Stores v. Board of Governors of the Federal Reserve System | 746 F.3d 474 (D.C. Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | CashCall, Inc. v. Inetianbor | 768 F.3d 1346 (11th Cir. 2014) | 2015-06-25 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | Obergefell v. Hodges | 576 U.S. 644; Nos. 14-556, 14-562, 14-571, 14-574 | 2015-06-26 | Historical (supplied) | MERITS |
-| OT_2014CHUNK8 | Kerry v. Din | 576 U.S. 86; No. 13-1402 | 2015-06-15 | Historical (supplied) | MERITS |
+| OT_2014CHUNK8 | Kerry v. Din | 576 U.S. 86; No. 13-1402 | 2015-06-26 | User-assigned | MERITS |
 | OT_2014CHUNK8 | Johnson v. United States | 576 U.S. 591; No. 13-7120 | 2015-06-26 | Historical (supplied) | MERITS |
 | OT_2014CHUNK8 | Parkcentral Global Hub Ltd. v. Porsche Automobile Holdings SE | 763 F.3d 198 (2d Cir. 2014) | 2015-06-27 | Organizationally assigned | MERITS |
 | OT_2014CHUNK8 | State Water Contractors v. Jewell / Stewart & Jasper Orchards v. Jewell | 747 F.3d 581 (9th Cir. 2014; San Luis & Delta-Mendota Water Authority v. Jewell); Nos. 14-402, 14-377 | 2015-06-27 | Organizationally assigned | MERITS |
