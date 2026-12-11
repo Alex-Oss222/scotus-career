@@ -4,7 +4,7 @@
 
 The term-opening trackers cover all 96 OT2013 events through July 1, 2014. Their doctrine and institutional baseline enter OT2014, supplemented by the effective Records below. The [manifest](manifest.md) contains 117 scheduled events and eleven additional unscheduled carryovers.
 
-The effective-date cursor is 2015-01-20, *Christeson v. Roper, No. 14-6873*. The [ledger](ledger.md) lists 15 completed OT2014 decisions. *Holt v. Hobbs* and *Teva Pharmaceuticals USA, Inc. v. Sandoz* open chunk 2 on January 20 with the pre-January 20 legal baseline. There is no express same-day dependency among them. Christeson supplies no law for Holt or Teva.
+The effective-date cursor is 2015-02-27, *Ross v. Federal Trade Commission, 743 F.3d 886 (4th Cir. 2014); No. 13-1426*. The [ledger](ledger.md) lists 30 completed OT2014 decisions. The uncoordinated Klayman matter in chunk 3 uses the law in force before February 27. Ross supplies no entering law for it.
 
 ## Current law and resulting procedure
 
@@ -128,6 +128,126 @@ When appointed capital habeas lawyers cannot independently investigate and prese
 
 The case returns through the Eighth Circuit to the Western District of Missouri for prompt appointment of independent counsel. The district judge selects counsel to investigate, advise Christeson and pursue a supported motion concerning the limitations dismissal. That dismissal remains in force. The October 28 execution stay expires when this Court sends down its judgment. Further protection requires a separate application to a court with authority to grant it. [Decision Record](../records/Christeson_v_Roper_merits_2015-01-20.md)
 
+#### Holt v. Hobbs, No. 13-6827
+
+2015-01-20 · Reversed and remanded for an individual injunction allowing Holt a half-inch religious beard, 9–0.
+
+Prison officials must substantiate the need to deny an individual religious accommodation, including the inadequacy of practicable alternatives identified on the record. Holt may wear the half-inch beard subject to effective inspection and identification measures.
+
+The district court shall enter the personal injunction with the findings required by §3626. Arkansas may implement reasonable measurement, inspection and photographs and may seek modification on a concrete changed showing. [Decision Record](../records/Holt_v_Hobbs_merits_2015-01-20.md)
+
+#### Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc., No. 13-854
+
+2015-01-20 · Group I indefiniteness judgment vacated and remanded, 7–2. The disposition of the Group II claims stands.
+
+Courts of appeals independently construe patent claims and decide definiteness. They review genuine subsidiary factual findings based on extrinsic evidence for clear error, including findings based on documents. The Federal Circuit must apply that division to the disputed Group I claims.
+
+The Federal Circuit must reconsider the Group I indefiniteness ruling, reviewing subsidiary factual findings for clear error and independently deciding claim meaning and definiteness. Its disposition of the Group II claims remains in effect. [Decision Record](../records/Teva_Pharmaceuticals_USA_Inc_v_Sandoz_Inc_merits_2015-01-20.md)
+
+#### Department of Homeland Security v. MacLean, No. 13-894
+
+2015-01-21 · Federal Circuit judgment affirmed and the case returned to the Merit Systems Protection Board, 7–2.
+
+The government invoking the statutory secrecy exclusion must identify an enacted prohibition applicable to the disclosure. An agency security rule can govern handling of information without itself defeating the employee’s statutory whistleblower defense.
+
+The Federal Circuit’s remand stands. The Board must decide the remaining elements of the protected-disclosure defense and any properly supported showing by clear and convincing evidence that the agency would have taken the same personnel action absent a protected disclosure, then determine corrective relief. [Decision Record](../records/Department_of_Homeland_Security_v_MacLean_merits_2015-01-21.md)
+
+#### Gelboim v. Bank of America Corp., No. 13-1174
+
+2015-01-21 · Reversed and remanded for the Second Circuit to hear the bondholders’ appeal, 9–0.
+
+Dismissal of all claims in a separately maintained multidistrict action triggers ordinary final-judgment review and the ordinary time to appeal. Pending claims belonging to other actions do not keep the completed action open.
+
+The Second Circuit shall hear the bondholders’ appeal from their dismissal. The district court’s antitrust judgment remains the subject of that review, and the other actions continue in the coordinated proceedings. [Decision Record](../records/Gelboim_v_Bank_of_America_Corp_merits_2015-01-21.md)
+
+#### Hana Financial, Inc. v. Hana Bank, No. 13-1211
+
+2015-01-21 · Affirmed. Hana Bank retains the judgment on its priority defense, 9–0.
+
+A party may carry forward its earlier trademark priority by proving a continuing commercial impression. The judge states the legal-equivalence standard and polices sufficiency. A jury applying that standard resolves a genuine dispute about the relevant consumers’ perception.
+
+The judgment for Hana Bank stands on the jury’s priority determination. [Decision Record](../records/Hana_Financial_Inc_v_Hana_Bank_merits_2015-01-21.md)
+
+#### Novell, Inc. v. Microsoft Corp., 731 F.3d 1064 (10th Cir. 2013)
+
+2015-01-23 · Judgment as a matter of law reversed and surviving monopoly-maintenance claim remanded for a new trial, 6–3.
+
+A developer challenging a monopolist’s withdrawal of platform support may prove independent exclusion by showing induced commitment, lost competitive opportunity, a material contribution to monopoly maintenance and causally related injury. Trial courts must distinguish injury to applications competition from impairment of a constraint on the operating-system monopoly actually charged.
+
+The case returns for a new jury trial on the surviving §2 operating-system claim. Novell must establish exclusionary conduct, its effect on monopoly maintenance and antitrust injury. The jury must consider the product-design and independent-cause evidence and determine any damages supported by liability and proof. [Decision Record](../records/Novell_Inc_v_Microsoft_Corp_merits_2015-01-23.md)
+
+#### M&G Polymers USA, LLC v. Tackett, No. 13-1010
+
+2015-01-26 · Vacated and remanded for reconsideration of the injunction for Apple Grove subclasses one through four, 8–1. The separate judgment for M&G on subclass five stands.
+
+Courts must identify the duration, eligibility conditions and level of each promised benefit from the governing bargain. An uncapped contribution during the agreement and an obligation to contribute for life require distinct findings.
+
+The Sixth Circuit must reconsider the challenged injunction under the agreements governing each of the first four subclasses. It reviews contract meaning independently and subsidiary findings about negotiations, local adoption and credibility for clear error. The existing trial record may be used. The request for pre-2007 plan designs and the dismissed fiduciary claim are outside review. The Court did not grant the separate question concerning construction rules for an ERISA plan standing alone. [Decision Record](../records/MandG_Polymers_USA_LLC_v_Tackett_merits_2015-01-26.md)
+
+#### Kindred Nursing Centers East, LLC v. National Labor Relations Board, 727 F.3d 552 (6th Cir. 2013)
+
+2015-02-09 · Affirmed, 9–0. The order requiring Kindred to bargain with the certified representative of the 53 nursing assistants at its Mobile facility remains enforceable.
+
+An employer may contest the appropriateness of the proposed unit without first proving an overwhelming community of interest. That heightened showing governs only a demand to add employees once the Board has justified its choice on the whole record.
+
+The Sixth Circuit’s enforcement judgment stands. Kindred’s bargaining obligation runs to the certified representative of this facility unit. [Decision Record](../records/Kindred_Nursing_Centers_East_LLC_v_National_Labor_Relations_Board_merits_2015-02-09.md)
+
+#### MiniFrame, Ltd. v. Microsoft Corp., 551 F. App'x 1 (2d Cir. 2013); No. 14-60
+
+2015-02-09 · Customer-license dismissal and dependent state dispositions vacated in relevant part, 5–1–3 on the federal mandate. Five vote to vacate, one to reverse and three to affirm. The pricing dismissal stands, 9–0 as to result.
+
+A §2 complaint challenging a customer-facing software license must plausibly identify the market, the competitive constraint impaired, power or dangerous probability as the theory requires, and injury from the resulting reduction in competition. A lack of prior dealing with the plaintiff does not dispose of that inquiry. A retail bundle comparison without a below-cost allegation remains insufficient for a predatory-pricing claim.
+
+Reinstate the nonprice licensing claim for consideration on remand under the correct standard, subject to independent grounds for dismissal. Reconsider the Washington §19.86.040 claim, the New York Donnelly Act claim and tortious interference insofar as their dismissal depended on the federal nonprice ruling. The Donnelly Act claim requires an agreement. Tortious interference remains subject to its own elements and preserved defenses. The independent Washington §19.86.020 dismissal stands on the failure to show capacity to deceive a substantial portion of the public or a per se unfair practice on the grounds presented. Count X, unfair competition, was not appealed. The separate pricing judgment stands. [Decision Record](../records/MiniFrame_Ltd_v_Microsoft_Corp_merits_2015-02-09.md)
+
+#### Brumfield v. City of Chicago, 735 F.3d 619 (7th Cir. 2013)
+
+2015-02-24 · Both Seventh Circuit judgments affirmed, 9–0. Six hold that ADA Title II does not cover ordinary public employment.
+
+Title I and, for covered federally assisted employment, §504 supply the routes for a public employee challenging an ordinary personnel decision. Title II remains available when the person qualifies as a recipient or participant in a public program. A §504 complaint alleging disparate treatment must plausibly support disability as the sole reason for the challenged action. A complaint alleging failure to accommodate must identify a known work-related limitation and the reasonable adjustment denied.
+
+The federal dismissals in No. 11-2265 and the preclusion-based judgment in No. 11-3836 stand. The state judicial-review claim remains outside the federal disposition. [Decision Record](../records/Brumfield_v_City_of_Chicago_merits_2015-02-24.md)
+
+#### Kansas v. Nebraska and Colorado, No. 126, Original
+
+2015-02-24 · Exceptions overruled and original decree entered. Nebraska shall pay Kansas $3.7 million in compensation, 9–0, and $1.8 million in partial recovery of gains, 7–2. Appendix F governs accounting years after 2006, 6–3. The breach, knowledge finding, uncontested recommendations and denial of further relief are unanimous.
+
+The Republican River allocation remains in force. A supported partial recovery above full compensation may remove part of a gain from knowingly risking noncompliance with an interstate water decree. A demonstrated common technical mistake that defeats the agreed allocation can be corrected for the affected accounts without reopening negotiated shares.
+
+The decree disposes of the exceptions on the Master’s existing record. Nebraska must pay Kansas $5.5 million. The States shall use Appendix F in accounting years after 2006 and implement the specified evaporation charges and combined-year calculation. The Compact Administration continues to operate, and the Court retains jurisdiction over enforcement. [Decision Record](../records/Kansas_v_Nebraska_and_Colorado_original_2015-02-24.md)
+
+#### Pierre v. Holder, 738 F.3d 39 (2d Cir. 2013); No. 10-2131-ag
+
+2015-02-24 · Vacated and remanded, 5–4. The Second Circuit must determine Pierre’s nationality under 8 U.S.C. §1252(b)(5), applying former §321(a)(3) equally to a proved sole legal parent. All nine reject derivative citizenship under the unmodified statutory text and reject physical abandonment as legal separation.
+
+An otherwise eligible child may establish former §321(a)(3) citizenship through a sole naturalized, unmarried father by proving legally established parenthood and the absence of competing enforceable parental rights within the qualifying period. Actual care, separation in fact and a private disclaimer are evidence whose legal effect must be established. They do not themselves extinguish another parent’s rights.
+
+Under §1252(b)(5)(A), the Second Circuit must determine Pierre’s nationality if no genuine issue of material fact exists. If there is a genuine dispute about a material fact bearing on recognition, legal custody or termination during minority, subparagraph (B) requires transfer to the federal district court for the district where Pierre resides for a new hearing and decision. If the surviving conditions were met and his father alone possessed enforceable parental rights in time, recognize citizenship acquired during minority and terminate removal for lack of alienage. If his mother retained those rights or another condition failed, deny the derivative claim. The alternative request to grant the separate §1433 application retroactively was not presented to the Board, and its documents were outside the removal record. That application is outside the mandate. [Decision Record](../records/Pierre_v_Holder_merits_2015-02-24.md)
+
+#### North Carolina State Board of Dental Examiners v. Federal Trade Commission, No. 13-534
+
+2015-02-25 · Affirmed, 7–2. The denial of the Board’s petition for review stands and the Commission’s cease-and-desist order remains in force.
+
+A State may use practitioners’ expertise in licensing. If active market participants control a subordinate board, the State must independently supervise its competitive restraint for the board to claim immunity. North Carolina may regulate whitening through sovereign action or through a properly authorized and supervised board. Which arrangements suffice for differently composed boards depends on who actually controls the restraint.
+
+The Board must cease using its unsupervised demands to exclude nondentist whiteners and comply with the FTC’s corrective notice and reporting provisions. The petition for review is denied. [Decision Record](../records/North_Carolina_State_Board_of_Dental_Examiners_v_Federal_Trade_Commission_merits_2015-02-25.md)
+
+#### Yates v. United States, No. 13-7451
+
+2015-02-25 · Reversed as to count II, 5–4, and remanded for dismissal of the §1519 count and removal of its assessment. The independent §2232(a) conviction stands. Resentencing is authorized to the extent removal of count II affects the sentence.
+
+Under §1519 the government must identify the recording or information-preserving function when it charges destruction of a tangible object. The ability of an investigator to learn something by measuring a specimen does not by itself supply that function. The rule applies to paper and electronic media and across federal investigative subjects.
+
+On remand the district court shall remove count II and its assessment. It may resentence on the surviving §2232(a) conviction to the extent removal of count II affected the sentencing package. [Decision Record](../records/Yates_v_United_States_merits_2015-02-25.md)
+
+#### Ross v. Federal Trade Commission, 743 F.3d 886 (4th Cir. 2014); No. 13-1426
+
+2015-02-27 · Affirmed as to Ross’s personal preventive injunction, 9–0. All nine set aside the existing $163,167,539.95 joint-and-several award. By 6–3 the Court reverses the monetary judgment as to Ross and directs removal of the award and its collection-only provisions, without a further §13(b) accounting.
+
+The remedy sought governs the source of the FTC’s power. Section 13(b) sustains Ross’s preventive injunction and its effective enforcement. The Commission must establish an independent statutory basis to impose personal redress for completed losses. Any §19 claim carries that section’s predicates, defenses and time limits.
+
+On remand the district court shall strike the joint-and-several monetary award against Ross and conform provisions serving solely to collect it. The existing prospective restraints continue. The judgment concerns Ross alone. A claim for redress under §19 would require a separately supported action. [Decision Record](../records/Ross_v_Federal_Trade_Commission_merits_2015-02-27.md)
+
 ## Material Published Noncontrolling Positions
 
 - *Lopez v. Smith, No. 13-946* (2014-10-06). Chief Justice Stone-Zsela’s unjoined dissent would preserve the conditional writ where unreasonable historical findings sustained a notice ruling, the prosecution’s course foreclosed a practical defense to a late accomplice theory, and the State failed to exclude contribution to the general verdict beyond reasonable doubt. [Decision Record](../records/Lopez_v_Smith_merits_2014-10-06.md)
@@ -146,6 +266,40 @@ The case returns through the Eighth Circuit to the Western District of Missouri 
 
 - *Christeson v. Roper, No. 14-6873* (2015-01-20). Chief Justice Stone-Zsela agrees that substitution is required. He would make a separate appointment order effective on entry, require immediate file transfer and private access to Christeson, and set an expedited filing date that leaves time to decide any application for further protection before transmission. He would take evidence on reopening or tolling if a material factual dispute persists after development of the record. Thomas would grant plenary review. The budget, counsel’s calculation and their subsequent work could show an ordinary attorney error. He would hear full briefing and argument on the available work, the scope of the authorized request and the proper remedy before deciding substitution. [Decision Record](../records/Christeson_v_Roper_merits_2015-01-20.md)
 
+- *Holt v. Hobbs, No. 13-6827* (2015-01-20). Justice Ginsburg, joined by Justice Sotomayor, emphasizes Cutter’s protection of the interests of people who do not share the claimant’s beliefs. The corporate claim in Hobby Lobby raised employee coverage and lacked proof of an equally effective substitute. This personal accommodation entails no comparable deprivation. Justice Sotomayor also writes separately. Cutter calls for respect for a plausible security explanation supported by reasonably available evidence. Officials must answer identified alternatives, including relevant experience at comparable prisons, but need not disprove every imaginable method or have considered each one before adopting the rule. Resources matter to practicability, although §2000cc-3(c) contemplates that compliance can entail expense. [Decision Record](../records/Holt_v_Hobbs_merits_2015-01-20.md)
+
+- *Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc., No. 13-854* (2015-01-20). Chief Justice Stone-Zsela joins the standard of review but would affirm. He accepts the scientific finding about a shifting peak and that kilodaltons express units common to all three measures. The shared language and specification still do not tell a skilled reader which measure sets the boundary. To overcome indefiniteness objections the patentee identified weight average in one related public file and peak average in another. On the accepted facts, those incompatible representations establish indefiniteness under Nautilus and the invalidity burden in Microsoft v. i4i. Justice Thomas would also affirm. A patent is a public grant whose meaning fixes rights against strangers. In his view the skilled-reader interpretation of Figure 1 used here is part of construing that instrument, like consulting an expert in the interpretation of a legal text. Rule 52 protects independent empirical facts, but labeling interpretive assistance a factual finding would permit inconsistent boundaries for the same grant. Even accepting that conversion can shift a peak, he finds the legal notice insufficient. [Decision Record](../records/Teva_Pharmaceuticals_USA_Inc_v_Sandoz_Inc_merits_2015-01-20.md)
+
+- *Department of Homeland Security v. MacLean, No. 13-894* (2015-01-21). Chief Justice Stone-Zsela joins both statutory rulings. He would also hold that the sole charge supporting removal establishes the disclosure’s contribution to it, and that a federal hijacking alert followed by cancellation of overnight coverage for budget reasons supplies an objectively reasonable basis for a substantial, specific safety concern. The Board should assess MacLean’s actual belief on the hearing testimony. If the Board credits that belief and DHS fails to prove by clear and convincing evidence that it would have taken the same personnel action without the disclosure, the Board should award authorized corrective relief. A separately investigated media appearance does not itself establish that TSA would have removed him anyway. Justice Sotomayor, joined by Justice Kennedy, likewise distinguishes regulations alone from law. In their view §114 supplied the mandatory prohibition once TSA determined disclosure would threaten security. Congress could condition protection on an expert finding without delegating the legal consequence to the employer. They would reverse on that statutory ground and sustain the Board’s treatment of the disclosure. [Decision Record](../records/Department_of_Homeland_Security_v_MacLean_merits_2015-01-21.md)
+
+- *Novell, Inc. v. Microsoft Corp., 731 F.3d 1064 (10th Cir. 2013)* (2015-01-23). Justice Roberts, joined by Justices Scalia and Thomas, would affirm under Rule 50. CSU, Trinko and Rambus allow a claim of independent exclusion but require evidence of a constraint on the operating-system monopoly that would probably have developed. The applications could continue using the calls, and alternate designs remained available. A lost sales window and Microsoft’s adverse intent do not show that users would switch systems or that sufficient developers would adopt Novell’s middleware. In the dissent’s view the chain from delayed application sales to preserved Windows monopoly power remains speculative even with the evidence taken favorably to Novell. [Decision Record](../records/Novell_Inc_v_Microsoft_Corp_merits_2015-01-23.md)
+
+- *M&G Polymers USA, LLC v. Tackett, No. 13-1010* (2015-01-26). Justice Ginsburg, joined by Justices Breyer, Sotomayor and Kagan, emphasizes that the bargain can imply a continuing obligation. In particular, eligibility at pension retirement and a surviving spouse’s entitlement until death or remarriage may illuminate what the parties promised. Read those provisions together with the general end date and relevant usage. If ambiguity persists, competent bargaining evidence may resolve it.
+
+Chief Justice Stone-Zsela would affirm the injunction for the first four subclasses. The duration language governing active employees, the contribution earned at retirement, the express end points for surviving spouses and preservation of options for earlier cohorts identify a continuing undertaking. Shell maintained benefits for earlier retirees when the 1997 instrument addressed later retirees only. M&G assumed those obligations. The trial judge credited the evidence of local ratification over a Goodyear working copy, and the 2000 agreement independently interrupted the asserted chain of caps. The Chief would enforce the promised premium contributions under the current plans and restore coverage to those eligible retirees whose care was interrupted. Otherwise authorized deductibles, copayments and changes in covered services would remain available. Interrupted access to care supports the trial court’s irreparable-injury finding. The Chief would bar collection of the disputed premiums from eligible members of the first four subclasses and leave any outstanding individual monetary claims for ordinary administration. The later cap governs subclass five. [Decision Record](../records/MandG_Polymers_USA_LLC_v_Tackett_merits_2015-01-26.md)
+
+- *MiniFrame, Ltd. v. Microsoft Corp., 551 F. App'x 1 (2d Cir. 2013); No. 14-60* (2015-02-09). Chief Justice Stone-Zsela would reverse the federal nonprice dismissal and proceed to proof. In his view, steering customers toward server systems, access to manufacturers, the installed base and switching costs plausibly support maintenance of power in server operating systems. Pressure at the manufacturer and customer channels and the successful diversion of Hewlett-Packard’s business support specific intent and dangerous probability in PC sharing. The bank’s offer to pay for 80,000 licenses for its XP project, for which Microsoft then offered no competing XP solution, supports exclusion beyond a demand to pay for each user. In the single alternatively pleaded multi-user market, substitution between shared PCs and servers, and control over routes to customers, support both completed and attempted monopolization. Those lost opportunities also connect injury to MiniFrame to reduced customer choice. Twombly and Iqbal do not require the plaintiff to eliminate legitimate licensing explanations at this stage. He leaves the distinct pricing dismissal intact outside the grant. Justice Thomas, joined by Justices Scalia and Roberts, would affirm in full. Trinko permits a supplier to price and license uses of its own product. In their view the complaint does not plausibly distinguish suppression of a rival product from the loss of the economic advantage of allowing many uses on one paid license, or supply the market-specific foreclosure and competitive effect that §2 and Rambus require. An unsound refusal-to-deal screen does not require revival of a deficient independent theory. [Decision Record](../records/MiniFrame_Ltd_v_Microsoft_Corp_merits_2015-02-09.md)
+
+- *Brumfield v. City of Chicago, 735 F.3d 619 (7th Cir. 2013)* (2015-02-24). Justice Ginsburg, joined by Justice Breyer, agrees that both judgments stand but reads §12132’s concluding prohibition as reaching public-employment discrimination independently of denial of a public benefit. Employment is among a public entity’s activities. The Attorney General’s regulation at §35.140 integrates Title I standards for covered employers and §504 standards where applicable. In their view this is a permissible implementation of a distinct public-sector protection. The pleaded causal and accommodation deficiencies nonetheless require affirmance. Justice Sotomayor would assume that §35.140 reaches Chicago and affirm on those same defects. Because the complaint fails on the employment standards even on that assumption, she sees no need to resolve the disputed scope of the closing clause. All three join the separate §504 and forfeiture grounds. [Decision Record](../records/Brumfield_v_City_of_Chicago_merits_2015-02-24.md)
+
+- *Kansas v. Nebraska and Colorado, No. 126, Original* (2015-02-24). Justice Roberts agrees that the Court can order a partial surrender of gains and joins the application awarding $1.8 million on this record. He does not join the entirety of the Court’s general discussion of equity. On accounting, he joins Part III of Justice Thomas’s opinion. Even a better method of isolating native supply cannot replace the chosen model without proof that the writing misstated what the States previously agreed. He would preserve their change procedure.
+
+Justice Thomas, joined throughout by Justice Scalia, agrees that Nebraska breached, owes $3.7 million and knew it had taken inadequate precautions. A conscious risk is different from a deliberate decision to breach for profit. Even accepting gain recovery in a proper case, higher water values and a deterrent purpose do not establish $1.8 million in attributable net profit. He would award compensation alone. In Part III, also joined by Justice Roberts, he concludes that ordinary reformation corrects a writing that inaccurately records a prior agreement. The States accurately recorded their choice of this particular model and required unanimity for changes. An unexpected result from running that model supplies no antecedent agreement to count the water differently. He would sustain Kansas’s accounting objections.
+
+Justice Scalia separately questions reliance on §39 of the Third Restatement of Restitution for a broader gain remedy. A Restatement may propose a development beyond existing law. A court must examine the authorities supporting the proposition before treating it as established. Neither Justice Thomas nor Justice Roberts joins this additional statement. [Decision Record](../records/Kansas_v_Nebraska_and_Colorado_original_2015-02-24.md)
+
+- *Pierre v. Holder, 738 F.3d 39 (2d Cir. 2013); No. 10-2131-ag* (2015-02-24). Justice Kennedy, joined by Justice Roberts, would affirm on the showing Pierre made. A living mother’s separate legal interests can survive abandonment, legitimation by the father and his custody. Pierre identified no law or effective order that terminated her rights during his minority. Her affidavit shows an intention to relinquish them, but its existence does not establish a genuinely disputed material fact. They would reserve the equality claim of a father who proves timely legal termination.
+
+Justice Scalia, joined by Justice Thomas, would sustain the classification as applied. Congress could distinguish between a child whose legal paternity was never established and a child with an identified, living mother whose rights have not been shown to have ended. They also object to the remedy. Removing a deadline from an existing statutory path, as in Nguyen, is different from substituting a new qualifying parent and a new condition of eligibility for the pair Congress specified. On their view a court cannot add that route to citizenship. They would affirm without withdrawing citizenship from anyone already qualified. [Decision Record](../records/Pierre_v_Holder_merits_2015-02-24.md)
+
+- *North Carolina State Board of Dental Examiners v. Federal Trade Commission, No. 13-534* (2015-02-25). Justice Thomas, joined by Justice Scalia, would reverse and grant the Board relief from the order. North Carolina created a state agency by statute, specified the qualifications and duties of its members and gave it responsibility for enforcing the dental laws. For the dissent, official action by that agency is state action under Parker without either Midcal showing. Parker itself involved producers in agricultural regulation. States have long entrusted licensing to members of the profession, and Omni forecloses an antitrust inquiry into whether an official acted from self-interest. The dissent considers the disputed extent of the Board’s enforcement authority a question of state law. It objects that the Court’s control rule leaves States uncertain how to count market participants and how extensively supervisors must oversee professional regulation. [Decision Record](../records/North_Carolina_State_Board_of_Dental_Examiners_v_Federal_Trade_Commission_merits_2015-02-25.md)
+
+- *Yates v. United States, No. 13-7451* (2015-02-25). Justice Ginsburg, joined by Justices Breyer, Roberts and Sotomayor, joins the Court’s construction. She adds that if the competing readings remained equally plausible after examination of the words and their setting, lenity would require choosing the narrower reading of this serious criminal prohibition. Section 1519 carries up to twenty years in prison. That penalty reinforces the importance of fair warning. The concurrence supplies four votes for this additional ground.
+
+Justice Kagan, joined by Justices Scalia, Kennedy and Thomas, would affirm count II. In ordinary speech a fish is a material object, and Congress used the inclusive word “any.” Records and documents are particular kinds of evidence. The remaining category reaches other physical evidence. Several listed acts, including destroying or concealing, fit a fish perfectly well even if making a false entry fits only some objects. Knowledge and specific intent to obstruct a covered federal matter exclude accidental disposal. Section 1512(c)(1) concerns official proceedings, while §1519 concerns federal administrative matters and bankruptcy cases, so their overlap does not eliminate either offense’s distinctive work. The jury could find that Yates ordered substitution to frustrate the officer’s actual investigation. Concern about the statutory maximum or charging practices does not create ambiguity where the dissent finds ordinary meaning clear. [Decision Record](../records/Yates_v_United_States_merits_2015-02-25.md)
+
+- *Ross v. Federal Trade Commission, 743 F.3d 886 (4th Cir. 2014); No. 13-1426* (2015-02-27). Justice Ginsburg, joined by Justices Breyer and Sotomayor, agrees that the individual injunction and evidentiary rulings should stand and that the present award must be set aside. She would vacate the monetary judgment and permit a limited accounting in this §13(b) case. Porter and Mitchell recognize that restoring benefits obtained through a statutory wrong can complete an injunction in a public enforcement suit. In her view, Congress’s separate provision for damages and other relief in §19 need not displace that traditional restorative power. Its savings provision preserves other independently available remedies. First Jersey illustrates the difference between restoring connected gains and making one defendant compensate every person harmed. The FTC would have to establish the payments generated by the deception, who received or shared their benefit, and the basis for any joint responsibility. Returns, settlements and other payments must be credited to prevent double collection. Independent consequential losses and amounts received solely by others cannot be charged to Ross on proof of her office or participation alone. The dissent would allow that proof without automatically reentering any portion of the existing sum. [Decision Record](../records/Ross_v_Federal_Trade_Commission_merits_2015-02-27.md)
+
 ## Chronology and dependencies
 
 Each event takes law effective before its date. Uncoordinated same-date matters have a common baseline, irrespective of chunk or assignment order.
@@ -157,7 +311,7 @@ Each event takes law effective before its date. Uncoordinated same-date matters 
 | 2015-05-29 | 5 and 6 | Lotes, Nomura |
 | 2015-06-18 | 6 and 7 | Brumfield v. Cain, Ohio v. Clark, Davis v. Ayala, Walker, McFadden, Reed |
 
-On 2015-06-26, keep *Obergefell v. Hodges*, *Kerry v. Din* and *Johnson v. United States* in that order. Process *Din* after *Obergefell* and include the holdings of *Obergefell* in *Din*’s entering law. *Johnson* uses the common pre-June 26 baseline. This is the only express same-term dependency identified at opening.
+On 2015-06-26, keep *Obergefell v. Hodges*, *Kerry v. Din* and *Johnson v. United States* in that order. Process *Din* after *Obergefell* and include the holdings of *Obergefell* in *Din*’s entering law. *Johnson* uses the common pre-June 26 baseline. This is the only express same-term dependency identified at opening. In chunk 2, Hana considered Teva’s January 20 review standard and distinguished consumer perception from public patent construction. MiniFrame applied Novell’s January 23 distinction between compulsory dealing and independent exclusion at the pleading stage.
 
 
 
@@ -187,7 +341,7 @@ Under the standing practice effective October 7, 1991, a Circuit Justice refers 
 
 Each inventory matter is properly before the Court at its scheduled event. MERITS is the scheduling label throughout. The Court determines the form of action, participation and disposition at the event. In this inventory, the 43 matters dated Organizationally assigned are the 43 granted lower-court matters. Their supplied citations and dockets identify proceedings in the lower courts except where the inventory expressly identifies a Supreme Court proceeding. Both the Organizationally assigned dates and the User-assigned date for *Din* govern the calendar.
 
-*Kansas v. Nebraska and Colorado*, No. 126, Original, continues the original proceeding carried as *Kansas v. Nebraska*, with Colorado. The inventory schedules exceptions to the Special Master’s report for 2015-02-24 in chunk 2. The Special Master may settle procedural questions in completing the Republican River Compact Administration Groundwater Model. Dismissal with prejudice covers claims, counterclaims and cross-claims arising before December 15, 2002 that fall within the decree. It takes effect upon the Master’s filing of a final report certifying that the States adopted the model.
+*Kansas v. Nebraska and Colorado*, No. 126, Original. The decree disposes of the exceptions on the Master’s existing record. Nebraska must pay Kansas $5.5 million. The States shall use Appendix F in accounting years after 2006 and implement the specified evaporation charges and combined-year calculation. The Compact Administration continues to operate, and the Court retains jurisdiction over enforcement. [Decision Record](../records/Kansas_v_Nebraska_and_Colorado_original_2015-02-24.md)
 
 The following eleven additional carryovers have no scheduled OT2014 event date.
 
@@ -207,4 +361,4 @@ The following eleven additional carryovers have no scheduled OT2014 event date.
 
 ## Sources and cutoff
 
-The opening trackers and the dated Records above supply the law and procedure through the chronology cursor. Dates later in the inventory are scheduled events. The two assigned dates in chunk 1 govern Mingo Logan and Nathan. No separate external source event was admitted.
+The opening trackers and the dated Records above supply the law and procedure through the chronology cursor. Dates later in the inventory are scheduled events. The inventory dates govern Mingo Logan and Nathan in chunk 1 and the six additional plenary grants in chunk 2. No separate external source event was admitted.
