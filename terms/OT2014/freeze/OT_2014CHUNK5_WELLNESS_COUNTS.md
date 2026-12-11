@@ -1,0 +1,5 @@
+# Wellness International Network v. Sharif · counts I–IV
+
+The Seventh Circuit describes the allegations supporting the discharge counts in 727 F.3d 751 (7th Cir. 2013), section I.C. The default judgment on discharge stands apart from count V. The following passage is copied from the lower opinion.
+
+The amended complaint asserted five counts: Count I alleged that Sharif had “continuously concealed property that he owns by holding such property in the name of the Soad Wattar Living Trust with improper intent to deceive” in violation of 11 U.S.C. § 727(a)(2)(A). Count II alleged that Sharif had “concealed, destroyed, mutilated, falsified, or failed to keep or preserve any recorded information” in violation of § 727(a)(3). Count III alleged that Sharif had knowingly and fraudulently made a false oath or account with regard to his bankruptcy case in violation of § 727(a)(4)(A). Count IV alleged that Sharif had failed to explain the disappearance of the more than $5 million of Loan Assets in violation of § 727(a)(5).
