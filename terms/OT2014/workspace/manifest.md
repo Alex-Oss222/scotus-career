@@ -85,21 +85,21 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-05-26 | OT_2014CHUNK5 | Kellogg Brown & Root Services, Inc. v. United States ex rel. Carter | 12-1497 | MERITS | Merits decision | Completed: Kellogg_Brown_and_Root_Services_Inc_v_United_States_ex_rel_Carter_merits_2015-05-26.md | Merits review. |  |
 | 2015-05-26 | OT_2014CHUNK5 | Commil USA, LLC v. Cisco Systems, Inc. | 13-896 | MERITS | Merits decision | Completed: Commil_USA_LLC_v_Cisco_Systems_Inc_merits_2015-05-26.md | Merits review. |  |
 | 2015-05-29 | OT_2014CHUNK5 | Lotes Co. v. Hon Hai Precision Industry Co. | 753 F.3d 395 (2d Cir. 2014) | MERITS | Merits decision | Completed: Lotes_Co_v_Hon_Hai_Precision_Industry_Co_merits_2015-05-29.md | Granted for merits review. |  |
-| 2015-05-29 | OT_2014CHUNK6 | Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board | 764 F.3d 1199 (10th Cir. 2014; NCUA Board v. Nomura Home Equity Loan) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Taylor v. Barkes | 14-939 | MERITS | Per curiam summary disposition | Open | Merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Mellouli v. Lynch | 13-1034 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Holder v. Silva-Trevino | 742 F.3d 197 (5th Cir. 2014; Silva-Trevino v. Holder) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Bank of America, N.A. v. Caulkett | 13-1421; 14-163 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc. | 14-86 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-01 | OT_2014CHUNK6 | Elonis v. United States | 13-983 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-04 | OT_2014CHUNK6 | Black v. United States | 733 F.3d 294 (9th Cir. 2013; United States v. Black) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-04 | OT_2014CHUNK6 | West Chelsea Buildings, LLC v. United States | No. 14-102; 109 Fed. Cl. 5 (2013); Fed. Cir. No. 2013-5066 | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-08 | OT_2014CHUNK6 | Zivotofsky v. Kerry | 13-628 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-15 | OT_2014CHUNK6 | Reyes Mata v. Lynch | 14-185 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-15 | OT_2014CHUNK6 | Baker Botts L.L.P. v. ASARCO LLC | 14-103 | MERITS | Merits decision | Open | Merits review. |  |
-| 2015-06-16 | OT_2014CHUNK6 | County of Maricopa v. Lopez-Valenzuela | 770 F.3d 772 (9th Cir. en banc 2014) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-16 | OT_2014CHUNK6 | The Rawlings Co., LLC v. Wurtz | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | MERITS | Merits decision | Open | Granted for merits review. |  |
-| 2015-06-18 | OT_2014CHUNK6 | Brumfield v. Cain | 13-1433 | MERITS | Merits decision | Open | Merits review. |  |
+| 2015-05-29 | OT_2014CHUNK6 | Nomura Home Equity Loan, Inc. v. National Credit Union Administration Board | 764 F.3d 1199 (10th Cir. 2014; NCUA Board v. Nomura Home Equity Loan) | MERITS | Merits decision | Completed: Nomura_Home_Equity_Loan_Inc_v_National_Credit_Union_Administration_Board_merits_2015-05-29.md | Granted for merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Taylor v. Barkes | 14-939 | MERITS | Per curiam summary disposition | Completed: Taylor_v_Barkes_merits_2015-06-01.md | Merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Mellouli v. Lynch | 13-1034 | MERITS | Merits decision | Completed: Mellouli_v_Lynch_merits_2015-06-01.md | Merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Holder v. Silva-Trevino | 742 F.3d 197 (5th Cir. 2014; Silva-Trevino v. Holder) | MERITS | Merits decision | Completed: Holder_v_Silva_Trevino_merits_2015-06-01.md | Granted for merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Bank of America, N.A. v. Caulkett | 13-1421; 14-163 | MERITS | Merits decision | Completed: Bank_of_America_N_A_v_Caulkett_merits_2015-06-01.md | Merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Equal Employment Opportunity Commission v. Abercrombie & Fitch Stores, Inc. | 14-86 | MERITS | Merits decision | Completed: Equal_Employment_Opportunity_Commission_v_Abercrombie_Fitch_Stores_Inc_merits_2015-06-01.md | Merits review. |  |
+| 2015-06-01 | OT_2014CHUNK6 | Elonis v. United States | 13-983 | MERITS | Merits decision | Completed: Elonis_v_United_States_merits_2015-06-01.md | Merits review. |  |
+| 2015-06-04 | OT_2014CHUNK6 | Black v. United States | 733 F.3d 294 (9th Cir. 2013; United States v. Black) | MERITS | Merits decision | Completed: Black_v_United_States_merits_2015-06-04.md | Granted for merits review. |  |
+| 2015-06-04 | OT_2014CHUNK6 | West Chelsea Buildings, LLC v. United States | No. 14-102; 109 Fed. Cl. 5 (2013); Fed. Cir. No. 2013-5066 | MERITS | Merits decision | Completed: West_Chelsea_Buildings_LLC_v_United_States_merits_2015-06-04.md | Granted for merits review. |  |
+| 2015-06-08 | OT_2014CHUNK6 | Zivotofsky v. Kerry | 13-628 | MERITS | Merits decision | Completed: Zivotofsky_v_Kerry_merits_2015-06-08.md | Merits review. |  |
+| 2015-06-15 | OT_2014CHUNK6 | Reyes Mata v. Lynch | 14-185 | MERITS | Merits decision | Completed: Reyes_Mata_v_Lynch_merits_2015-06-15.md | Merits review. |  |
+| 2015-06-15 | OT_2014CHUNK6 | Baker Botts L.L.P. v. ASARCO LLC | 14-103 | MERITS | Merits decision | Completed: Baker_Botts_L_L_P_v_ASARCO_LLC_merits_2015-06-15.md | Merits review. |  |
+| 2015-06-16 | OT_2014CHUNK6 | County of Maricopa v. Lopez-Valenzuela | 770 F.3d 772 (9th Cir. en banc 2014) | MERITS | Merits decision | Completed: County_of_Maricopa_v_Lopez_Valenzuela_merits_2015-06-16.md | Granted for merits review. |  |
+| 2015-06-16 | OT_2014CHUNK6 | The Rawlings Co., LLC v. Wurtz | 761 F.3d 232 (2d Cir. 2014; Wurtz v. Rawlings Co.) | MERITS | Merits decision | Completed: The_Rawlings_Co_LLC_v_Wurtz_merits_2015-06-16.md | Granted for merits review. |  |
+| 2015-06-18 | OT_2014CHUNK6 | Brumfield v. Cain | 13-1433 | MERITS | Merits decision | Completed: Brumfield_v_Cain_merits_2015-06-18.md | Merits review. |  |
 | 2015-06-18 | OT_2014CHUNK7 | Ohio v. Clark | 13-1352 | MERITS | Merits decision | Open | Merits review. |  |
 | 2015-06-18 | OT_2014CHUNK7 | Davis v. Ayala | 13-1428 | MERITS | Merits decision | Open | Merits review. |  |
 | 2015-06-18 | OT_2014CHUNK7 | Walker v. Texas Division, Sons of Confederate Veterans, Inc. | 14-144 | MERITS | Merits decision | Open | Merits review. |  |
