@@ -1,0 +1,37 @@
+## 111. Kerry v. Din
+
+# SECTION II: STONE POSITION SUPPLEMENT
+
+## A. STATUS
+
+* **Approval Status:** Approved.
+* **Approval Date or Turn:** December 10, 2026, for Stone’s individual vote to affirm and his reasoning in Din.
+* **Current-Through Baseline:** 2015-06-26.
+* **Conditions:** None.
+* **Discretion Envelope:** Nonmaterial wording consistent with the approved judgment and its grounds. Stone’s support for the judgment is independent of whether the Court adopts his broader reasoning.
+
+## B. JUDGMENT AND REMEDY
+
+* **Stone’s Controlled Judgment or Disposition:** I would affirm the Ninth Circuit’s judgment reversing dismissal of Din’s complaint and remanding for limited review of the visa refusal.
+* **Stone’s Remedy and Remand Position:** On the pleaded facts, the embassy’s two notices failed to identify the ground applied to Berashk. On remand, require the Government to identify that ground promptly and give Din enough of its factual basis to answer a material mistake. If particular facts require protection, the Government must identify the reason for withholding them and the district court may use a lawful confidential procedure where necessary. If the Government cannot establish a facially legitimate and bona fide basis through the available procedures, return the application to the consular officer for reconsideration.
+* **Remedial Reach:** Relief runs to Din on the refusal of Berashk’s application. The record concerns this family and this refusal.
+* **Practical Relief:** Din may respond to the explanation in writing. The consular officer considers a material correction and determines admissibility. Any judicial examination of protected material must respect the applicable privilege and statutory confidentiality rules.
+
+## C. ISSUE POSITIONS
+
+### Issue 1: A citizen spouse’s interest and reasons for consular refusal
+
+* **Threshold and Merits Reach:** Din asserts her own liberty in the marital relationship. Her husband is abroad and has no substantive right of admission on this record. No finding links his specific duties to proscribed conduct.
+* **Question Stone Resolves:** Does a visa refusal materially affecting a citizen’s marital liberty require a reviewable explanation when the government cites only a broad terrorism-related ground?
+* **Stone’s Legal Position:** Recognize Din’s own liberty in sustaining an established marriage. Treat a government decision practically separating a citizen and spouse as a direct, substantial interference warranting proportionate procedure. Citizenship, marriage, and an approved petition do not themselves confer an entitlement to admission.
+* **Reach Calibration:** Intermediate. It supplies effective process when the citizen has an independent protected interest. Full discovery or a merits determination of visa eligibility would displace the authority Congress assigned to the consulate.
+* **Stone’s Proposed Holding:** When an individualized visa refusal directly and substantially burdens a citizen’s existing marriage, the Fifth Amendment requires an explanation sufficient to give the citizen a meaningful opportunity to correct a material factual error. A citation that spans materially different grounds of inadmissibility leaves that obligation unsatisfied unless the Government identifies the operative ground and enough of its basis to permit a response, subject to justified protections for sensitive information.
+* **Reach Within the Question:** This holding concerns an individual refusal affecting a citizen’s existing marriage. A statutory ground with concrete elements, read alongside facts the consulate has identified to the family, can convey enough to permit a meaningful response.
+* **Next-Case Guidance:** I would ask the Court to adopt this reasoning for future cases. The constitutional text and the decisions applying it identify the interest a claimant can assert and how far its protection extends. The court should explain what the challenged act does to that interest in the claimant’s circumstances. The Government’s reasons then receive the weight the governing constitutional guarantee gives them. Where the Government has authority to withhold a benefit, a court must still consider whether the decision burdens a liberty the claimant already enjoys and, if so, what opportunity to answer would protect that liberty against a material mistake. The answer will depend on what can usefully be contested, the consequences of error and the Government’s grounds for limiting disclosure. The Court can decide Din’s appeal on the narrower rule governing this visa refusal and consider this broader reasoning separately.
+* **Transition:** Not applicable.
+* **Essential Reasoning and Record Application:** The Government’s strongest argument is that it has left Din’s marriage legally intact and has denied her husband a benefit he had yet to obtain. That answers whether approval of the marriage petition entitled him to enter. It leaves open what the Government owes Din. She is a citizen, her marriage already exists, and this decision requires her to live apart from her husband if she remains in her own country. I would hold that the Fifth Amendment entitles her to a meaningful opportunity to correct a material error in the ground given for that separation.
+
+  The embassy first cited the general inadmissibility statute. When pressed, it identified a provision covering several distinct terrorism-related grounds. Berashk had disclosed his work as a payroll clerk before, during, and after Taliban rule. The embassy never said whether it relied on that employment. Din therefore could not know whether evidence about his duties would answer the objection or whether the officer had relied on something else entirely. I would require the Government to identify the ground it actually applied and give enough of its factual basis to permit a meaningful response. If disclosure would endanger a source or reveal protected information, the Government may explain that risk and seek a lawful means of protecting it. I would affirm the judgment allowing Din’s claim to proceed. The consular officer retains authority to decide the visa application.
+* **Precedent Treatment:** Shahar protects established intimate association in the employment setting. I joined its equality ground, and its association holding supplies the starting point for Din’s claim. Windsor preserves independently justified federal eligibility conditions. Fiallo respects Congress’s authority to prescribe admission categories. I would extend Mandel’s limited inquiry into the facial legitimacy and good faith of an exclusion decision to this burden on a citizen’s marriage. Its deference has practical meaning when the stated reason identifies what the officer decided. Section 1182(b)(3) exempts security refusals from ordinary statutory notice. Din’s own Fifth Amendment interest supplies the basis for the limited explanation here. Under Mathews, prompt written notice after refusal and an opportunity to correct a material mistake can protect that interest while accommodating the Government’s responsibility for security.
+* **Boundary or Reserved Question:** A generally sufficient, fact-specific statutory citation may require little more. The administrative record has no established basis for a merits finding about Berashk’s particular conduct. No judicial factual determination of admissibility.
+* **Approved Conditional Position or Fallback:** None.
