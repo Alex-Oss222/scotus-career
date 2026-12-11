@@ -24,7 +24,7 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-01-14 | OT_2014CHUNK1 | T-Mobile South, LLC v. City of Roswell | 13-975 | MERITS | Merits decision | Completed: T-Mobile_South_LLC_v_City_of_Roswell_merits_2015-01-14.md | Merits review. |
 | 2015-01-14 | OT_2014CHUNK1 | Jennings v. Stephens | 13-7211 | MERITS | Merits decision | Completed: Jennings_v_Stephens_merits_2015-01-14.md | Merits review. |
 | 2015-01-17 | OT_2014CHUNK1 | United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc. | 707 F.3d 451 (4th Cir. 2013) | MERITS | Merits decision | Completed: United_States_ex_rel_Nathan_v_Takeda_Pharmaceuticals_North_America_Inc_merits_2015-01-17.md | Granted for merits review. |
-| 2015-01-20 | OT_2014CHUNK1 | Christeson v. Roper | 14-6873 | MERITS | Per curiam summary disposition | Stopped: The October 28 execution stay has no operative OT2014 Record. The January mandate requires either confirmation that the stay runs through transmission of judgment or a remedy approved for the absence of that stay. | Merits review. |
+| 2015-01-20 | OT_2014CHUNK1 | Christeson v. Roper | 14-6873 | MERITS | Per curiam summary disposition | Completed: Christeson_v_Roper_merits_2015-01-20.md | Merits review. |
 | 2015-01-20 | OT_2014CHUNK2 | Holt v. Hobbs | 13-6827 | MERITS | Merits decision | Open | Merits review. |
 | 2015-01-20 | OT_2014CHUNK2 | Teva Pharmaceuticals USA, Inc. v. Sandoz, Inc. | 13-854 | MERITS | Merits decision | Open | Merits review. |
 | 2015-01-21 | OT_2014CHUNK2 | Hana Financial, Inc. v. Hana Bank | 13-1211 | MERITS | Merits decision | Open | Merits review. |

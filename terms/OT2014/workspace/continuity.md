@@ -4,7 +4,7 @@
 
 The term-opening trackers cover all 96 OT2013 events through July 1, 2014. Their doctrine and institutional baseline enter OT2014, supplemented by the effective Records below. The [manifest](manifest.md) contains 117 scheduled events and eleven additional unscheduled carryovers.
 
-The effective-date cursor is 2015-01-17, *United States ex rel. Nathan v. Takeda Pharmaceuticals North America, Inc., No. 12-1349*. The [ledger](ledger.md) lists 14 completed OT2014 decisions. *Holt v. Hobbs* and *Teva Pharmaceuticals USA, Inc. v. Sandoz* open chunk 2 on January 20 with the pre-January 20 legal baseline. There is no express same-day dependency among them. The January 20 Christeson matter remains open. It supplies no law for Holt or Teva.
+The effective-date cursor is 2015-01-20, *Christeson v. Roper, No. 14-6873*. The [ledger](ledger.md) lists 15 completed OT2014 decisions. *Holt v. Hobbs* and *Teva Pharmaceuticals USA, Inc. v. Sandoz* open chunk 2 on January 20 with the pre-January 20 legal baseline. There is no express same-day dependency among them. Christeson supplies no law for Holt or Teva.
 
 ## Current law and resulting procedure
 
@@ -120,6 +120,14 @@ For false presentment through a third party, allegations about promotion must be
 
 The affirmed dismissal and denial of leave conclude the federal presentment claim in this action. [Decision Record](../records/United_States_ex_rel_Nathan_v_Takeda_Pharmaceuticals_North_America_Inc_merits_2015-01-17.md)
 
+#### Christeson v. Roper, No. 14-6873
+
+2015-01-20 · Leave to proceed without prepayment of fees and certiorari granted. Reversed and remanded for appointment of independent counsel, 8–1. Seven adopt prompt appointment on return. The Chief would make it effective at once. Thomas would hear the case on full briefing and argument.
+
+When appointed capital habeas lawyers cannot independently investigate and present a potentially viable challenge to a procedural dismissal because that work requires them to test their own account of the missed deadline, the interests of justice require a similarly qualified replacement. The judge may decide the request on papers that establish the conflict. The prisoner need not first prove abandonment or entitlement to equitable tolling.
+
+The case returns through the Eighth Circuit to the Western District of Missouri for prompt appointment of independent counsel. The district judge selects counsel to investigate, advise Christeson and pursue a supported motion concerning the limitations dismissal. That dismissal remains in force. The October 28 execution stay expires when this Court sends down its judgment. Further protection requires a separate application to a court with authority to grant it. [Decision Record](../records/Christeson_v_Roper_merits_2015-01-20.md)
+
 ## Material Published Noncontrolling Positions
 
 - *Lopez v. Smith, No. 13-946* (2014-10-06). Chief Justice Stone-Zsela’s unjoined dissent would preserve the conditional writ where unreasonable historical findings sustained a notice ruling, the prosecution’s course foreclosed a practical defense to a late accomplice theory, and the State failed to exclude contribution to the general verdict beyond reasonable doubt. [Decision Record](../records/Lopez_v_Smith_merits_2014-10-06.md)
@@ -135,6 +143,8 @@ The affirmed dismissal and denial of leave conclude the federal presentment clai
 - *Jennings v. Stephens, No. 13-7211* (2015-01-14). Stone-Zsela, concurring in part and in the remand, would vacate and direct consideration on the existing record under §2254(d) and Strickland, without reopening the excluded mitigation grounds. Thomas, joined by Kennedy, would require a timely cross-appeal and certificate for a new constitutional ground that changes the defect a State is legally required to cure under a conditional writ, even if the new proceeding ordered would have the same name. [Decision Record](../records/Jennings_v_Stephens_merits_2015-01-14.md)
 
 - *T-Mobile South, LLC v. City of Roswell, No. 13-975* (2015-01-14). Stone-Zsela would specify expedited review on Roswell’s existing record, declaratory relief if the denial stands and issuance if no further proceeding could remedy an unlawful denial effectively. Roberts and Ginsburg would require identifiable reasons at substantial-evidence review, obtainable promptly after filing, without imposing contemporaneous publication. Thomas joins Roberts only on sufficiency of the written denial and scope of review. He would decline to impose extra publication procedures on local zoning authorities. [Decision Record](../records/T-Mobile_South_LLC_v_City_of_Roswell_merits_2015-01-14.md)
+
+- *Christeson v. Roper, No. 14-6873* (2015-01-20). Chief Justice Stone-Zsela agrees that substitution is required. He would make a separate appointment order effective on entry, require immediate file transfer and private access to Christeson, and set an expedited filing date that leaves time to decide any application for further protection before transmission. He would take evidence on reopening or tolling if a material factual dispute persists after development of the record. Thomas would grant plenary review. The budget, counsel’s calculation and their subsequent work could show an ordinary attorney error. He would hear full briefing and argument on the available work, the scope of the authorized request and the proper remedy before deciding substitution. [Decision Record](../records/Christeson_v_Roper_merits_2015-01-20.md)
 
 ## Chronology and dependencies
 
@@ -194,10 +204,6 @@ The following eleven additional carryovers have no scheduled OT2014 event date.
 | Leal Garcia v. Texas | No. 11-5001 | Petition for certiorari pending on the ordinary docket. |
 | Leal Garcia v. Thaler | No. 11-5081 | Petition for certiorari pending on the ordinary docket. |
 | Unite Here Local 355 v. Mulhall | No. 12-99 | The argued writ remains pending following the Court’s December 10, 2013 order for supplemental briefing. |
-
-## Pending scheduled matter
-
-- Christeson v. Roper. The October 28 execution stay has no operative OT2014 Record. The January mandate requires either confirmation that the stay runs through transmission of judgment or a remedy approved for the absence of that stay.
 
 ## Sources and cutoff
 
