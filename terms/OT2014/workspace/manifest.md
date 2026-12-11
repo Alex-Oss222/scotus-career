@@ -40,21 +40,21 @@ Each event takes the law effective immediately before its event date. Decisions 
 | 2015-02-25 | OT_2014CHUNK2 | Yates v. United States | 13-7451 | MERITS | Merits decision | Completed: Yates_v_United_States_merits_2015-02-25.md | Merits review. |
 | 2015-02-25 | OT_2014CHUNK2 | North Carolina State Board of Dental Examiners v. Federal Trade Commission | 13-534 | MERITS | Merits decision | Completed: North_Carolina_State_Board_of_Dental_Examiners_v_Federal_Trade_Commission_merits_2015-02-25.md | Merits review. |
 | 2015-02-27 | OT_2014CHUNK2 | Ross v. Federal Trade Commission | 743 F.3d 886 (4th Cir. 2014); No. 13-1426 | MERITS | Merits decision | Completed: Ross_v_Federal_Trade_Commission_merits_2015-02-27.md | Granted for merits review. |
-| 2015-02-27 | OT_2014CHUNK3 | Klayman v. Obama | 957 F. Supp. 2d 1 (D.D.C. 2013); D.C. Cir. 14-5004 | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-03 | OT_2014CHUNK3 | Direct Marketing Association v. Brohl | 13-1032 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-03 | OT_2014CHUNK3 | Jones v. United States | 744 F.3d 1362 (D.C. Cir. 2014); No. 13-10026 | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-04 | OT_2014CHUNK3 | Alabama Department of Revenue v. CSX Transportation, Inc. | 13-553 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-06 | OT_2014CHUNK3 | James v. United States / Medina v. Arizona | No. 13-632, United States v. James, 712 F.3d 79 (2d Cir. 2013); No. 13-735, State v. Medina, 232 Ariz. 391, 306 P.3d 48 (2013) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-09 | OT_2014CHUNK3 | Perez v. Mortgage Bankers Association | 13-1041; 13-1052 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-09 | OT_2014CHUNK3 | Department of Transportation v. Association of American Railroads | 13-1080 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-16 | OT_2014CHUNK3 | Federal Communications Commission v. Verizon | 740 F.3d 623 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-16 | OT_2014CHUNK3 | Rodriguez-Castellon v. Holder | 733 F.3d 847 (9th Cir. 2013) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-16 | OT_2014CHUNK3 | Katzin v. United States | 769 F.3d 163 (3d Cir. en banc 2014) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-24 | OT_2014CHUNK3 | Omnicare, Inc. v. Laborers District Council Construction Industry Pension Fund | 13-435 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-24 | OT_2014CHUNK3 | B&B Hardware, Inc. v. Hargis Industries, Inc. | 13-352 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-24 | OT_2014CHUNK3 | GenOn Power Midwest, L.P. v. Bell | 734 F.3d 188 (3d Cir. 2013) | MERITS | Merits decision | Open | Granted for merits review. |
-| 2015-03-25 | OT_2014CHUNK3 | Young v. United Parcel Service, Inc. | 12-1226 | MERITS | Merits decision | Open | Merits review. |
-| 2015-03-25 | OT_2014CHUNK3 | Alabama Legislative Black Caucus v. Alabama | 13-895; 13-1138 | MERITS | Merits decision | Open | Merits review. |
+| 2015-02-27 | OT_2014CHUNK3 | Klayman v. Obama | 957 F. Supp. 2d 1 (D.D.C. 2013); D.C. Cir. 14-5004 | MERITS | Merits decision | Completed: Klayman_v_Obama_merits_2015-02-27.md | Granted for merits review. |
+| 2015-03-03 | OT_2014CHUNK3 | Direct Marketing Association v. Brohl | 13-1032 | MERITS | Merits decision | Completed: Direct_Marketing_Association_v_Brohl_merits_2015-03-03.md | Merits review. |
+| 2015-03-03 | OT_2014CHUNK3 | Jones v. United States | 744 F.3d 1362 (D.C. Cir. 2014); No. 13-10026 | MERITS | Merits decision | Completed: Jones_v_United_States_merits_2015-03-03.md | Granted for merits review. |
+| 2015-03-04 | OT_2014CHUNK3 | Alabama Department of Revenue v. CSX Transportation, Inc. | 13-553 | MERITS | Merits decision | Completed: Alabama_Department_of_Revenue_v_CSX_Transportation_Inc_merits_2015-03-04.md | Merits review. |
+| 2015-03-06 | OT_2014CHUNK3 | James v. United States / Medina v. Arizona | No. 13-632, United States v. James, 712 F.3d 79 (2d Cir. 2013); No. 13-735, State v. Medina, 232 Ariz. 391, 306 P.3d 48 (2013) | MERITS | Merits decision | Completed: James_v_United_States_Medina_v_Arizona_merits_2015-03-06.md | Granted for merits review. |
+| 2015-03-09 | OT_2014CHUNK3 | Perez v. Mortgage Bankers Association | 13-1041; 13-1052 | MERITS | Merits decision | Completed: Perez_v_Mortgage_Bankers_Association_merits_2015-03-09.md | Merits review. |
+| 2015-03-09 | OT_2014CHUNK3 | Department of Transportation v. Association of American Railroads | 13-1080 | MERITS | Merits decision | Completed: Department_of_Transportation_v_Association_of_American_Railroads_merits_2015-03-09.md | Merits review. |
+| 2015-03-16 | OT_2014CHUNK3 | Federal Communications Commission v. Verizon | 740 F.3d 623 (D.C. Cir. 2014) | MERITS | Merits decision | Completed: Federal_Communications_Commission_v_Verizon_merits_2015-03-16.md | Granted for merits review. |
+| 2015-03-16 | OT_2014CHUNK3 | Rodriguez-Castellon v. Holder | 733 F.3d 847 (9th Cir. 2013) | MERITS | Merits decision | Completed: Rodriguez-Castellon_v_Holder_merits_2015-03-16.md | Granted for merits review. |
+| 2015-03-16 | OT_2014CHUNK3 | Katzin v. United States | 769 F.3d 163 (3d Cir. en banc 2014) | MERITS | Merits decision | Completed: Katzin_v_United_States_merits_2015-03-16.md | Granted for merits review. |
+| 2015-03-24 | OT_2014CHUNK3 | Omnicare, Inc. v. Laborers District Council Construction Industry Pension Fund | 13-435 | MERITS | Merits decision | Completed: Omnicare_Inc_v_Laborers_District_Council_Construction_Industry_Pension_Fund_merits_2015-03-24.md | Merits review. |
+| 2015-03-24 | OT_2014CHUNK3 | B&B Hardware, Inc. v. Hargis Industries, Inc. | 13-352 | MERITS | Merits decision | Completed: BandB_Hardware_Inc_v_Hargis_Industries_Inc_merits_2015-03-24.md | Merits review. |
+| 2015-03-24 | OT_2014CHUNK3 | GenOn Power Midwest, L.P. v. Bell | 734 F.3d 188 (3d Cir. 2013) | MERITS | Merits decision | Completed: GenOn_Power_Midwest_L_P_v_Bell_merits_2015-03-24.md | Granted for merits review. |
+| 2015-03-25 | OT_2014CHUNK3 | Young v. United Parcel Service, Inc. | 12-1226 | MERITS | Merits decision | Completed: Young_v_United_Parcel_Service_Inc_merits_2015-03-25.md | Merits review. |
+| 2015-03-25 | OT_2014CHUNK3 | Alabama Legislative Black Caucus v. Alabama | 13-895; 13-1138 | MERITS | Merits decision | Completed: Alabama_Legislative_Black_Caucus_v_Alabama_merits_2015-03-25.md | Merits review. |
 | 2015-03-30 | OT_2014CHUNK4 | Grady v. North Carolina | 14-593 | MERITS | Per curiam summary disposition | Open | Merits review. |
 | 2015-03-30 | OT_2014CHUNK4 | Woods v. Donald | 14-618 | MERITS | Per curiam summary disposition | Open | Merits review. |
 | 2015-03-30 | OT_2014CHUNK4 | Alec L. v. McCarthy | 561 F. App'x 7 (D.C. Cir. 2014) | MERITS | Merits decision | Open | Granted for merits review. |
