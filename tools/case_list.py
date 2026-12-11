@@ -33,7 +33,7 @@ COLUMNS = {
     "caption": ("Caption", "Full caption", "Case", "Case name", "Case caption", "Caption / established companions"),
     "citation": ("Citation",),
     "dockets": ("Docket(s)", "Docket or supplied identifier", "Docket(s) or citation", "Docket(s) / Citation",
-                "Citation or docket", "Docket and citation", "Docket / citation"),
+                "Citation or docket", "Docket and citation", "Docket / citation", "Docket or citation"),
     "date": ("Event date", "Event date and basis"),
     "date_basis": ("Date basis", "Date status"),
     "event_type": ("Event type", "Review stage"),
