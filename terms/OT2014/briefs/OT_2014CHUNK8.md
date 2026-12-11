@@ -507,22 +507,22 @@ DeBoer v. Snyder, 772 F.3d 388, 396–404 (6th Cir. 2014). Orders Limiting Quest
 * **Citation or Docket:** No. 13-1402
 * **October Term:** 2014
 * **Entry Stage and Event:** Merits review.
-* **Simulated Event Date:** 2015-06-15.
+* **Simulated Event Date:** 2015-06-26.
 * **Question Presented:** Does a visa refusal materially affecting a citizen’s marital liberty require a reviewable explanation when the government cites only a broad terrorism-related ground?
 * **Question Granted:** Whether refusal of the citizen’s spouse’s visa implicates her protected interest and what reasons the government must give.
 * **Court and Judgment Under Review:** The Ninth Circuit reversed dismissal of Din’s complaint and permitted limited review of the reason offered for refusal of her husband’s visa.
 * **Relief Requested:** Din seeks a legally sufficient reason and lawful adjudication of her husband’s application.
 * **Material Record:** Din is a U.S. citizen. Her husband worked as an Afghan government payroll clerk through years of Taliban control. After an interview the consulate cited § 1182(a)(3)(B), which encompasses multiple forms of conduct with different elements. Officials gave no narrower ground despite repeated requests.
 * **Threshold, Preservation, and Vehicle Matters:** Din asserts her own liberty in the marital relationship. Her husband is abroad and has no substantive right of admission on this record. No finding links his specific duties to proscribed conduct.
-* **Relevant Dates:** 2015-06-15 (review).
+* **Relevant Dates:** 2015-06-26 (review).
 * **Companion or Related Matters:** None material.
 * **Participation Matter:** None identified.
 
 ## B. LAW ENTERING THE CASE
 
-* **Current Through:** 2015-06-15 (prior holdings through July 1, 2014).
+* **Current Through:** 2015-06-26 (prior holdings through July 1, 2014, and this Term’s decisions through Obergefell v. Hodges).
 * **Earlier Same-Term Decisions:** None relied upon.
-* **Unresolved Same-Term Dependencies:** None identified.
+* **Unresolved Same-Term Dependencies:** Expressly dependent on Obergefell v. Hodges, decided the same day. Process Kerry v. Din after Obergefell; the holdings of Obergefell enter this case’s baseline.
 * **Institutional or Procedural Law:** A citizen need not prove entitlement to a visa to assert her own procedural injury.
 
 ### Issue 1: A citizen spouse’s interest and reasons for consular refusal
@@ -554,7 +554,7 @@ Din v. Kerry, 718 F.3d 856, 859–65 (9th Cir. 2013); Kleindienst v. Mandel, 408
 
 * **Approval Status:** Approved.
 * **Approval Date or Turn:** December 10, 2026, for Stone’s individual vote to affirm and his reasoning in Din.
-* **Current-Through Baseline:** 2015-06-15.
+* **Current-Through Baseline:** 2015-06-26.
 * **Conditions:** None.
 * **Discretion Envelope:** Nonmaterial wording consistent with the approved judgment and its grounds. Stone’s support for the judgment is independent of whether the Court adopts his broader reasoning.
 
