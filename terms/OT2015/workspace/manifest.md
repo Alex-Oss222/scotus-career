@@ -20,13 +20,13 @@ Each event takes the law effective immediately before its event date. Apply earl
 
 | Event date | Chunk | Case or matter | Citation or docket | Matter type | Date status or event type | Status | No. |
 |---|---|---|---|---|---|---|---:|
-| 2015-10-05 | OT_2015CHUNK1 | Maryland v. Kulbicki | 14-848 | MERITS | Per curiam decision | Open | 1 |
-| 2015-10-08 | OT_2015CHUNK1 | Doe v. Governor of New Jersey + | 14-1941 | MERITS | Merits decision | Open | 2 |
-| 2015-10-13 | OT_2015CHUNK1 | Litmon v. Harris + | 12-15261 | MERITS | Merits decision | Open | 3 |
-| 2015-10-20 | OT_2015CHUNK1 | Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke's Health System, Ltd. + | 14-35173 | MERITS | Merits decision | Open | 4 |
-| 2015-10-27 | OT_2015CHUNK1 | Stein v. Alabama Secretary of State + | 13-15556 | MERITS | Merits decision | Open | 5 |
-| 2015-11-09 | OT_2015CHUNK1 | Mullenix v. Luna | 14-1143 | MERITS | Per curiam decision | Open | 6 |
-| 2015-11-16 | OT_2015CHUNK1 | Markadonatos v. Village of Woodridge + | 12-2619 | MERITS | Merits decision | Open | 7 |
+| 2015-10-05 | OT_2015CHUNK1 | Maryland v. Kulbicki | 14-848 | MERITS | Per curiam decision | Completed: maryland-v-kulbicki_merits_2015-10-05.md | 1 |
+| 2015-10-08 | OT_2015CHUNK1 | Doe v. Governor of New Jersey + | 14-1941 | MERITS | Merits decision | Completed: doe-v-governor-of-new-jersey_merits_2015-10-08.md | 2 |
+| 2015-10-13 | OT_2015CHUNK1 | Litmon v. Harris + | 12-15261 | MERITS | Merits decision | Completed: litmon-v-harris_merits_2015-10-13.md | 3 |
+| 2015-10-20 | OT_2015CHUNK1 | Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke's Health System, Ltd. + | 14-35173 | MERITS | Merits decision | Completed: saint-alphonsus-medical-center-nampa-inc-v-st-luke-s-health-system-ltd_merits_2015-10-20.md | 4 |
+| 2015-10-27 | OT_2015CHUNK1 | Stein v. Alabama Secretary of State + | 13-15556 | MERITS | Merits decision | Completed: stein-v-alabama-secretary-of-state_merits_2015-10-27.md | 5 |
+| 2015-11-09 | OT_2015CHUNK1 | Mullenix v. Luna | 14-1143 | MERITS | Per curiam decision | Completed: mullenix-v-luna_merits_2015-11-09.md | 6 |
+| 2015-11-16 | OT_2015CHUNK1 | Markadonatos v. Village of Woodridge + | 12-2619 | MERITS | Merits decision | Completed: markadonatos-v-village-of-woodridge_merits_2015-11-16.md | 7 |
 | 2015-11-23 | OT_2015CHUNK2 | Vermont Right to Life Committee, Inc. v. Sorrell + | 12-2904 | MERITS | Merits decision | Open | 8 |
 | 2015-12-01 | OT_2015CHUNK2 | OBB Personenverkehr AG v. Sachs | 13-1067 | MERITS | Merits decision | Open | 9 |
 | 2015-12-03 | OT_2015CHUNK2 | Kurtz v. Verizon New York, Inc. + | 13-3900 | MERITS | Merits decision | Open | 10 |
