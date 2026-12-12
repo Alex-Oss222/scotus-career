@@ -6,7 +6,7 @@
 |---|---|---|---|
 | October 5, 2015 | *Maryland v. Kulbicki*, No. 14-848 | Summary reversal and remand | The direction to grant a new trial is set aside. Kulbicki’s conviction stands unless separate relief is granted. |
 | October 8, 2015 | *Doe v. Governor of New Jersey*, Third Circuit No. 14-1941 | Affirmance | The dismissal stands. New Jersey may continue enforcing the restriction. |
-| October 13, 2015 | *Litmon v. Harris*, Ninth Circuit No. 12-15261 | Affirmance in part, vacatur in part and remand | The two dismissals stand. Only the retrospective punishment claim returns to the Ninth Circuit. |
+| October 13, 2015 | *Litmon v. Harris*, Ninth Circuit No. 12-15261 | Affirmance in part, vacatur in part and remand | The two dismissals stand. Only the retrospective punishment claim returns to the Ninth Circuit for reconsideration under *Smith v. Doe*. |
 | October 20, 2015 | *Saint Alphonsus Medical Center-Nampa, Inc. v. St. Luke’s Health System, Ltd.*, Ninth Circuit No. 14-35173 | Affirmance of federal liability and divestiture | The divestiture decree remains in force. The parties must restore Saltzer’s independent ability to contract. |
 | October 27, 2015 | *Stein v. Alabama Secretary of State*, Eleventh Circuit No. 13-15556 | Affirmance in part, vacatur in part and remand | The statewide requirements stand. The designation claim returns to the District Court. |
 | November 9, 2015 | *Mullenix v. Luna*, No. 14-1143 | Partial dismissal of the appeal, reversal on qualified immunity and remand | The Fifth Circuit must direct entry of summary judgment for Mullenix on the estate’s individual damages claim. |
@@ -293,7 +293,7 @@ The Court affirms in part, vacates in part and remands.
 
 #### Opinion Topology
 
-BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and KENNEDY, THOMAS, GINSBURG, ROBERTS, SOTOMAYOR, KAGAN, and KRUGER, JJ., joined in full on the two merits holdings and the separate direction on remand.
+BREYER, J., delivered the opinion of the Court, in which STONE-ZSELA, C. J., and KENNEDY, THOMAS, GINSBURG, ROBERTS, SOTOMAYOR, KAGAN, and KRUGER, JJ., joined in full on the two merits holdings and the separate direction on remand. STONE-ZSELA, C. J., filed a concurring opinion, in which no other Justice joined.
 
 #### Controlling Propositions and Authority
 
@@ -336,6 +336,56 @@ Under *Smith*, *Hendricks* and *Seling*, assess the supported operation as a who
 #### Current Law
 
 For this reporting duty the Court applies ordinary review to the practical restraint on movement and separately to the additional frequency imposed on the adjudicated class. The two dismissals leave the independent prohibition against added retrospective punishment fully operative.
+
+#### Separate Positions Relevant to the Decision
+
+**Chief Justice Stone-Zsela, concurring.**
+
+I join the opinion of the Court in full. I write separately to explain how the constitutional inquiry I described in *Doe v. Governor of New Jersey* applies where governmental interference with liberty does not establish a claim to heightened constitutional protection.
+
+The distinction is important. A method of identifying constitutional liberties must be capable of rejecting an asserted protection when its legal foundation is insufficient.
+
+**I.**
+
+The first inquiry concerns the nature of the governmental action. California requires Litmon to appear personally before law enforcement every 90 days for the remainder of his life. That obligation is compulsory and enforceable by law. It imposes a genuine burden upon his freedom to arrange his affairs, pursue employment, and travel.
+
+The existence of that burden, however, does not establish that a fundamental liberty has been infringed.
+
+The second inquiry concerns the constitutional foundation of the claimed protection. Our precedents recognize substantial protections against physical confinement and restrictions upon ordinary movement. Neither *Foucha v. Louisiana* nor *Kansas v. Crane*, however, establishes that a periodic reporting obligation following release constitutes the kind of restraint governed by those decisions. Nor does *Johnson v. City of Cincinnati*, which concerned substantial exclusion from public ways, directly govern this requirement.
+
+The claim must therefore establish either a principled extension of existing constitutional protection or an independent historical and constitutional foundation.
+
+The third inquiry examines the proposed extension. The reasoning necessary to our decisions concerning confinement and substantial restrictions upon movement does not require us to treat every compulsory appearance before a public official as an infringement of fundamental liberty.
+
+Litmon remains free to travel, establish his residence, and pursue lawful employment. His reporting obligation may complicate the exercise of those freedoms and impose recurring economic costs. The allegations nevertheless do not establish a restraint materially comparable to confinement or substantial exclusion from ordinary public passage.
+
+Nor has an independent historical foundation been established for treating freedom from the particular reporting obligation challenged here as a fundamental constitutional liberty.
+
+I would therefore apply ordinary rational-basis review.
+
+**II.**
+
+The distinction between constitutional foundation and governmental justification must be maintained even where ordinary review applies.
+
+California's interest in maintaining accurate information concerning persons previously adjudicated sexually violent predators is legitimate. The requirement of periodic personal verification bears a rational relationship to that interest.
+
+The Constitution does not require the State, under this standard, to establish that its chosen reporting interval is indispensable or that every person subject to the requirement continues to present the same degree of danger.
+
+That conclusion does not place every registration requirement beyond heightened constitutional review. A materially different restriction upon movement, residence, employment, or another independently protected liberty must be examined according to its actual operation.
+
+**III.**
+
+The absence of an infringement of fundamental substantive liberty does not resolve the separate constitutional prohibition against retrospective punishment.
+
+As our decision in *Smith v. Doe* demonstrates, a measure may serve a legitimate protective purpose and nevertheless impose additional punishment upon persons whose offenses preceded its enactment.
+
+The constitutional inquiries are distinct. A rational relationship to public safety cannot substitute for the examination of legislative intent and cumulative punitive effects required by the Ex Post Facto Clause.
+
+I therefore agree that the Ninth Circuit must reconsider that claim under our controlling precedent.
+
+The constitutional method I have proposed neither presumes that every asserted liberty is fundamental nor permits the rejection of one constitutional claim to extinguish another. Its purpose is to identify the protection the Constitution affords, determine its proper reach, and hold government to the standard that protection requires.
+
+For these reasons, I join the Court's opinion in full.
 
 #### Mandate, Remedy, and Stage
 
