@@ -9,7 +9,7 @@ Argued October 15, 2014. Decided January 20, 2015. On certiorari to the Federal 
 
 Chief Justice Stone-Zsela and Justices Scalia, Kennedy, Thomas, Ginsburg, Breyer, Roberts, Sotomayor and Kagan participated at argument and decision. Six constitute a quorum. Five votes establish a judgment majority.
 
-Markman assigned both construction and embedded technical disputes to the trial judge while reserving appellate review. Vitronics gives the intrinsic record priority. Nautilus supplies reasonable certainty. Microsoft Corp. v. i4i places a clear-and-convincing burden on proof of facts necessary to show invalidity. Both January 20 matters use law predating that day.
+Markman assigned both construction and embedded technical disputes to the trial judge while reserving appellate review. Vitronics gives the intrinsic record priority. Nautilus supplies reasonable certainty. Microsoft Corp. v. i4i places a clear-and-convincing burden on proof of facts necessary to show invalidity. Christeson, Holt and Teva each use the law in force before January 20, 2015.
 
 ## Chief Justice’s position and compatibility
 

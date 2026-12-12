@@ -2,13 +2,13 @@
 
 The [term inventory](../case-list.md) schedules 117 events, from *Lopez v. Smith* on 2014-10-06 through 2015-06-29. Chunks 1–7 have 15 events each and chunk 8 has 12. Every listed matter is properly before the Court at its scheduled event. MERITS is the inventory’s scheduling label. The Court determines the form of action, participation and disposition at the event.
 
-The docket-or-citation column preserves the supplied identifiers. For the 43 grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up), it identifies the lower-court matter except where the cell expressly supplies a Supreme Court identifier. The dates marked Organizationally assigned or User-assigned are the operative scheduled dates.
+The docket-or-citation column preserves the supplied identifiers. For the 43 grants in [Standing State §4](../../../state/STANDING_STATE.md#4-docket-of-cases-brought-up), it identifies the lower-court matter except where the cell expressly supplies a Supreme Court identifier. The Event date column gives the operative date for each scheduled proceeding.
 
 Each event takes the law effective immediately before its event date. Decisions released on the same date share that entering law, including across a chunk boundary, unless an express dependency requires a different sequence. Reconcile flagged matters against effective Records in date order.
 
 ## Scheduled inventory
 
-| Event date | Chunk | Case or matter | Citation or docket | Matter type | Date basis | Status | Stage or dependency at opening | Completed component Records |
+| Event date | Chunk | Case or matter | Citation or docket | Matter type | Event type | Status | Stage or dependency at opening | Completed component Records |
 |---|---|---|---|---|---|---|---| --- |
 | 2014-10-06 | OT_2014CHUNK1 | Lopez v. Smith | 13-946 | MERITS | Per curiam summary disposition | Completed: Lopez_v_Smith_merits_2014-10-06.md | Merits review. |  |
 | 2014-11-10 | OT_2014CHUNK1 | Johnson v. City of Shelby | 13-1318 | MERITS | Per curiam summary disposition | Completed: Johnson_v_City_of_Shelby_merits_2014-11-10.md | Merits review. |  |
