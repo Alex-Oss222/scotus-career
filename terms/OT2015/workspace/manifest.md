@@ -96,21 +96,21 @@ Each event takes the law effective immediately before its event date. Apply earl
 | 2016-04-27 | OT_2015CHUNK6 | Sun-Times Media, LLC v. Dahlstrom + | 14-2295 | MERITS | Merits decision | Completed: sun-times-media-llc-v-dahlstrom_merits_2016-04-27.md | 66 |
 | 2016-04-28 | OT_2015CHUNK6 | Meshal v. Higgenbotham + | 14-5194 | MERITS | Merits decision | Completed: meshal-v-higgenbotham_merits_2016-04-28.md | 67 |
 | 2016-05-02 | OT_2015CHUNK6 | Ocasio v. United States | 14-361 | MERITS | Merits decision | Completed: ocasio-v-united-states_merits_2016-05-02.md | 68 |
-| 2016-05-05 | OT_2015CHUNK7 | Discount Inn, Inc. v. City of Chicago + | 14-3678 | MERITS | Merits decision | Open | 69 |
-| 2016-05-10 | OT_2015CHUNK7 | Delaware Strong Families v. Attorney General of Delaware + | 14-1887 | MERITS | Merits decision | Open | 70 |
-| 2016-05-16 | OT_2015CHUNK7 | Kernan v. Hinojosa | 15-833 | MERITS | Per curiam decision | Open | 71 |
-| 2016-05-16 | OT_2015CHUNK7 | Merrill Lynch, Pierce, Fenner & Smith Inc. v. Manning | 14-1132 | MERITS | Merits decision | Open | 72 |
-| 2016-05-16 | OT_2015CHUNK7 | Husky International Electronics, Inc. v. Ritz | 15-145 | MERITS | Merits decision | Open | 73 |
-| 2016-05-16 | OT_2015CHUNK7 | Spokeo, Inc. v. Robins | 13-1339 | MERITS | Merits decision | Open | 74 |
-| 2016-05-16 | OT_2015CHUNK7 | Sheriff v. Gillie | 15-338 | MERITS | Merits decision | Open | 75 |
-| 2016-05-16 | OT_2015CHUNK7 | Zubik v. Burwell / Priests for Life v. Department of Health and Human Services / Roman Catholic Archbishop of Washington v. Burwell / East Texas Baptist University v. Burwell / Little Sisters of the Poor Home for the Aged, Denver, Colorado v. Burwell / Southern Nazarene University v. Burwell / Geneva College v. Burwell | 14-1418; 14-1453; 14-1505; 15-35; 15-105; 15-119; 15-191 | MERITS | Per curiam decision after merits submission | Open | 76 |
-| 2016-05-19 | OT_2015CHUNK7 | Luna Torres v. Lynch | 14-1096 | MERITS | Merits decision | Open | 77 |
-| 2016-05-19 | OT_2015CHUNK7 | Betterman v. Montana | 14-1457 | MERITS | Merits decision | Open | 78 |
-| 2016-05-19 | OT_2015CHUNK7 | CRST Van Expedited, Inc. v. Equal Employment Opportunity Commission | 14-1375 | MERITS | Merits decision | Open | 79 |
-| 2016-05-20 | OT_2015CHUNK7 | Equal Employment Opportunity Commission v. Ford Motor Co. + | 12-2484 | MERITS | Merits decision | Open | 80 |
-| 2016-05-20 | OT_2015CHUNK7 | Schumann v. Collier Anesthesia, P.A. + | 14-13169 | MERITS | Merits decision | Open | 81 |
-| 2016-05-23 | OT_2015CHUNK7 | Green v. Brennan | 14-613 | MERITS | Merits decision | Open | 82 |
-| 2016-05-23 | OT_2015CHUNK7 | Wittman v. Personhuballah | 14-1504 | MERITS | Merits decision | Open | 83 |
+| 2016-05-05 | OT_2015CHUNK7 | Discount Inn, Inc. v. City of Chicago + | 14-3678 | MERITS | Merits decision | Completed: discount-inn-inc-v-city-of-chicago_merits_2016-05-05.md | 69 |
+| 2016-05-10 | OT_2015CHUNK7 | Delaware Strong Families v. Attorney General of Delaware + | 14-1887 | MERITS | Merits decision | Completed: delaware-strong-families-v-attorney-general-of-delaware_merits_2016-05-10.md | 70 |
+| 2016-05-16 | OT_2015CHUNK7 | Kernan v. Hinojosa | 15-833 | MERITS | Per curiam decision | Completed: kernan-v-hinojosa_merits_2016-05-16.md | 71 |
+| 2016-05-16 | OT_2015CHUNK7 | Merrill Lynch, Pierce, Fenner & Smith Inc. v. Manning | 14-1132 | MERITS | Merits decision | Completed: merrill-lynch-pierce-fenner-and-smith-inc-v-manning_merits_2016-05-16.md | 72 |
+| 2016-05-16 | OT_2015CHUNK7 | Husky International Electronics, Inc. v. Ritz | 15-145 | MERITS | Merits decision | Completed: husky-international-electronics-inc-v-ritz_merits_2016-05-16.md | 73 |
+| 2016-05-16 | OT_2015CHUNK7 | Spokeo, Inc. v. Robins | 13-1339 | MERITS | Merits decision | Completed: spokeo-inc-v-robins_merits_2016-05-16.md | 74 |
+| 2016-05-16 | OT_2015CHUNK7 | Sheriff v. Gillie | 15-338 | MERITS | Merits decision | Completed: sheriff-v-gillie_merits_2016-05-16.md | 75 |
+| 2016-05-16 | OT_2015CHUNK7 | Zubik v. Burwell / Priests for Life v. Department of Health and Human Services / Roman Catholic Archbishop of Washington v. Burwell / East Texas Baptist University v. Burwell / Little Sisters of the Poor Home for the Aged, Denver, Colorado v. Burwell / Southern Nazarene University v. Burwell / Geneva College v. Burwell | 14-1418; 14-1453; 14-1505; 15-35; 15-105; 15-119; 15-191 | MERITS | Per curiam decision after merits submission | Completed: zubik-v-burwell_merits_2016-05-16.md | 76 |
+| 2016-05-19 | OT_2015CHUNK7 | Luna Torres v. Lynch | 14-1096 | MERITS | Merits decision | Completed: luna-torres-v-lynch_merits_2016-05-19.md | 77 |
+| 2016-05-19 | OT_2015CHUNK7 | Betterman v. Montana | 14-1457 | MERITS | Merits decision | Completed: betterman-v-montana_merits_2016-05-19.md | 78 |
+| 2016-05-19 | OT_2015CHUNK7 | CRST Van Expedited, Inc. v. Equal Employment Opportunity Commission | 14-1375 | MERITS | Merits decision | Completed: crst-van-expedited-inc-v-equal-employment-opportunity-commission_merits_2016-05-19.md | 79 |
+| 2016-05-20 | OT_2015CHUNK7 | Equal Employment Opportunity Commission v. Ford Motor Co. + | 12-2484 | MERITS | Merits decision | Completed: equal-employment-opportunity-commission-v-ford-motor-co_merits_2016-05-20.md | 80 |
+| 2016-05-20 | OT_2015CHUNK7 | Schumann v. Collier Anesthesia, P.A. + | 14-13169 | MERITS | Merits decision | Completed: schumann-v-collier-anesthesia-p-a_merits_2016-05-20.md | 81 |
+| 2016-05-23 | OT_2015CHUNK7 | Green v. Brennan | 14-613 | MERITS | Merits decision | Completed: green-v-brennan_merits_2016-05-23.md | 82 |
+| 2016-05-23 | OT_2015CHUNK7 | Wittman v. Personhuballah | 14-1504 | MERITS | Merits decision | Completed: wittman-v-personhuballah_merits_2016-05-23.md | 83 |
 | 2016-05-23 | OT_2015CHUNK8 | Foster v. Chatman | 14-8349 | MERITS | Merits decision | Open | 84 |
 | 2016-05-26 | OT_2015CHUNK8 | O'Bannon v. NCAA + | 14-16601; 14-17068 | MERITS | Merits decision | Open | 85 |
 | 2016-05-31 | OT_2015CHUNK8 | Johnson v. Lee | 15-789 | MERITS | Per curiam decision | Open | 86 |

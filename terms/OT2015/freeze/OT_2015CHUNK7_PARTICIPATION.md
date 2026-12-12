@@ -1,0 +1,54 @@
+# OT2015 · Chunk 7 · Participation at submission or argument and decision
+
+## Determination under Engine §6
+
+All nine members participate at each first stage and again at each decision in rows 69–83, including each of the seven dockets in row 76. The order of seniority at both stages is Chief Justice Alex-Lamar Stone-Zsela, then Justices Anthony M. Kennedy, Clarence Thomas, Ruth Bader Ginsburg, Stephen G. Breyer, John G. Roberts Jr., Sonia Sotomayor, Elena Kagan and Leondra R. Kruger. Justice Kruger succeeded Justice Scalia on September 21, 2015, before every proceeding here. There was no vacancy, later accession, departure, recusal or other established absence at either stage. Six constitute a quorum under 28 U.S.C. §1. Five votes control each judgment component. There is no tie or quorum issue on these findings.
+
+The term calendar supplies review on the scheduled date. Certiorari to a federal court of appeals proceeds under 28 U.S.C. §1254(1), including review before the litigation below has ended. The Montana judgment presents a federal question on final state review under §1257(a). The Virginia appeal concerns an injunction of a statutory three-judge district court under §1253. Whether an appellant can obtain redress remains a judicial question. None of these entries records a petition vote.
+
+Both stage columns refer to the full roster above. The calendar identifies only one date for written consideration of *Kernan*. The submission check uses that record without assigning an earlier calendar event. For the four grants listed by lower-court number, the first stage is the assigned merits submission.
+
+| Row and matter | Route from court below | Submission or argument · participants | Decision · participants |
+|---|---|---|---|
+| 69 · Discount Inn · 14-3678 | Seventh Circuit · §1254(1) | 2016-05-05 submission · 9 | 2016-05-05 · 9 |
+| 70 · Delaware Strong Families · 14-1887 | Third Circuit · §1254(1) | 2016-05-10 submission · 9 | 2016-05-10 · 9 |
+| 71 · Kernan · 15-833 | Ninth Circuit · §1254(1) | Written submission, no separate date · 9 | 2016-05-16 · 9 |
+| 72 · Merrill Lynch · 14-1132 | Third Circuit · §1254(1) | 2015-12-01 argument · 9 | 2016-05-16 · 9 |
+| 73 · Husky · 15-145 | Fifth Circuit · §1254(1) | 2016-03-01 argument · 9 | 2016-05-16 · 9 |
+| 74 · Spokeo · 13-1339 | Ninth Circuit · §1254(1) | 2015-11-02 argument · 9 | 2016-05-16 · 9 |
+| 75 · Sheriff · 15-338 | Sixth Circuit · §1254(1) | 2016-03-29 argument · 9 | 2016-05-16 · 9 |
+| 76 · Zubik and six companion dockets below | Third, Fifth, Tenth and D.C. Circuits · §1254(1) | 2016-03-23 argument · 9 in each | 2016-05-16 · 9 in each |
+| 77 · Luna Torres · 14-1096 | Second Circuit · §1254(1) | 2015-11-03 argument · 9 | 2016-05-19 · 9 |
+| 78 · Betterman · 14-1457 | Montana Supreme Court · §1257(a) | 2016-03-28 argument · 9 | 2016-05-19 · 9 |
+| 79 · CRST · 14-1375 | Eighth Circuit · §1254(1) | 2016-03-28 argument · 9 | 2016-05-19 · 9 |
+| 80 · EEOC v. Ford · 12-2484 | Sixth Circuit · §1254(1) | 2016-05-20 submission · 9 | 2016-05-20 · 9 |
+| 81 · Schumann · 14-13169 | Eleventh Circuit · §1254(1) | 2016-05-20 submission · 9 | 2016-05-20 · 9 |
+| 82 · Green · 14-613 | Tenth Circuit · §1254(1) | 2015-11-30 argument · 9 | 2016-05-23 · 9 |
+| 83 · Wittman · 14-1504 | Eastern District of Virginia · §1253 | 2016-03-21 argument · 9 | 2016-05-23 · 9 |
+
+## Internal preflight evidence
+
+The neutral calendar, roster and participation fields and each neutral packet's posture and dates supply the institutional facts. The following checks concern former representation alone. Under 28 U.S.C. §455(a), (b)(2)–(3) (2015 ed.), the inquiry includes reasonable questions about impartiality, service as a lawyer in the same matter, such service by a lawyer associated with the Justice during that association, material witness roles, and personal participation or a merits opinion in government service concerning the particular proceeding. The review followed the disputes through predecessor captions, party substitutions, appeals, related applications and consolidated litigation. The dated facts apply at the first stage and were checked again through each decision date. No intervening fact changed the finding. The April 2016 submission in row 76 bears only on the second check.
+
+- **69.** The city proceedings in 2013–14 and N.D. Ill. 13 C 7168 concern this owner's lots. The Seventh Circuit's September 28, 2015 opinion identifies municipal enforcement. Prior federal advocacy involving Chicago in an employment case concerned a different dispute.
+- **70.** The Third Circuit's July 16, 2015 opinion in 14-1887 identifies Jonathan Cedarbaum and Seth Waxman of WilmerHale for the state officials. D. Del. 1:13-cv-01746 concerns a proposed 2014 guide following the 2012 publication. The firm appearance in this challenge came years after Kruger's work at that firm ended in 2006.
+- **71.** *Hinojosa v. Davey*, Ninth Circuit 13-56012, September 25, 2015, slip opinion pp. 1, 7–9, places both California writ denials before the federal petition in C.D. Cal. 8:12-cv-00965. The state proceeding therefore preceded Kruger's California judicial service. The change of custodian and the separate state procedural dispute in *Johnson v. Lee* supply no common representation.
+- **72.** *Manning v. Merrill Lynch*, Third Circuit 13-3693, November 10, 2014, lists counsel for shareholders and brokers in the removal dispute from D.N.J. 2:12-cv-04466. The role of a federal trading regulation supplies no evidence of a personal role in the shareholders' suit.
+- **73.** *In re Ritz*, Fifth Circuit 14-20526, May 22, 2015, connects the adversary proceeding to Husky, Chrysalis and Daniel Lee Ritz, also called Bo Ritz. The 2011 trial and 2014 district court review concern this private creditor's debt. No earlier federal representation or private engagement was identified.
+- **74.** *Robins v. Spokeo*, 742 F.3d 409 (2014), concerns the individual profile claim. The United States' March 2015 invitation brief in 13-1339 identifies Verrilli, Stewart and Yang with consumer bureau counsel. No role for Kruger appears in that filing or in the earlier proceedings checked.
+- **75.** *Gillie v. Law Office of Eric A. Jones*, Sixth Circuit 14-3836, May 8, 2015, identifies both Gillie and Meadows, both groups of private counsel and the Ohio Attorney General as intervenor in the 2013 action. Representation of the State concerned Ohio's collection letters. No earlier federal assignment to Kruger appears.
+- **76.** The accommodation disputes were checked separately under the agency and successor-officer captions. The available appearances and filings do not identify Kruger as counsel, adviser or witness in any of them.
+  - **14-1418, Zubik, and 15-191, Geneva College.** The Third Circuit's February 11, 2015 opinion in 13-3536, 14-1374, 14-1376 and 14-1377 identifies the Pennsylvania institutional parties and federal counsel, including Mark Stern at argument.
+  - **14-1453, Priests for Life, and 14-1505, Archbishop of Washington.** The D.C. Circuit's November 14, 2014 opinion in 13-5368, 13-5371 and 14-5021 identifies the two 2013 district actions and Stern's appearance for the government.
+  - **15-35, East Texas Baptist.** The Fifth Circuit's June 22, 2015 opinion in 14-20112 and connected appeals identifies the Texas institutions and federal defendants. The caption alone cannot establish who gave internal advice.
+  - **15-105, Little Sisters, and 15-119, Southern Nazarene.** The Tenth Circuit's July 14, 2015 opinion in 13-1540, 14-6026 and 14-6028 identifies Adam Jed and the federal appellate team. The earlier *Little Sisters* application under the Sebelius caption, 13A691, supplies no established personal role. The available sources do not establish the full chain of advice on that application.
+  - **At decision in all seven.** The government's April 2016 supplemental brief following the March 29 request identifies Verrilli as counsel. No new disqualifying fact appears.
+- **77.** *Luna Torres v. Holder*, Second Circuit 13-2498, August 20, 2014, identifies Jorge Luna's 2007 removal charge and Rebecca Hoffberg Phillips and colleagues for the government. The May 2015 opposition under the Lynch caption names Verrilli, Mizer, Keener and Beier. The Board's separate *Bautista* proceeding supplied a legal interpretation. Neither proceeding establishes that Kruger worked on Luna's case.
+- **78.** *State v. Betterman*, DA 13-0572, 2015 MT 39, February 10, 2015, concerns Montana's prosecution and sentencing for bail jumping. No link to the state prosecution or earlier advice on this sentence was found.
+- **79.** The Commission's October 7, 2010 corrected reply in Eighth Circuit 09-3764, 09-3765 and 10-1682 identifies Susan Oxford for the agency. Its service certificate lists James Malysiak of Jenner & Block for CRST in the 2007 action, after Kruger's association with that firm ended in 2002. The fee proceedings after remand remain the same dispute. The October 2015 opposition in 14-1375 names Verrilli, Lopez, Goldstein and Oxford. The earlier federal appearance in *Hosanna-Tabor* concerned a different employer and claim.
+- **80.** In Sixth Circuit 12-2484, Gail Coleman signed the Commission's May 10, 2013 reply and September 26, 2014 supplemental brief on rehearing. Harris sought remote work as a buyer for Ford. The issue involved a private employer and was distinct from advice about federal part-time schedules.
+- **81.** *Schumann v. Collier Anesthesia*, Eleventh Circuit 14-13169, September 11, 2015, identifies M.D. Fla. 2:12-cv-00347, the students, clinical providers and college. No personal role in those training arrangements or that wage litigation was identified.
+- **82.** *Green v. Donahoe*, Tenth Circuit 13-1096, July 28, 2014, identifies Paul Farley and John Walsh for the Postmaster General in the appeal from D. Colo. 1:10-cv-02201. The March 2015 opposition in 14-613 names Verrilli, Mizer, Dover, Scarborough and Marcus. Substitution of Brennan left the postal dispute unchanged. No personal involvement by Kruger appears.
+- **83.** *Page v. Virginia State Board of Elections*, E.D. Va., June 5, 2015, concerns the District 3 injunction after remand. The earlier challenge, legislative intervenors' appeal and later remedial plan are part of this inquiry. No matter-specific work by Kruger on the map, federal review of it, the litigation or relief was established.
+
+**Limits.** The professional history and public docket checks do not reveal every private engagement, internal government consultation, unsigned recommendation or request for advice. No such matter-specific link appears here. Public counsel lists identify recorded appearances only. Neither recurring clients nor related legal issues by themselves establish personal participation. These findings govern participation only. No earlier advocacy supplies a position on any question presented.
