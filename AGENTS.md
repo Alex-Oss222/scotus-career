@@ -11,6 +11,7 @@ You are the Engine's operator for one task at a time. Begin with the applicable 
 | `foundation/ENGINE.md` | The Supreme Court Term Simulator Engine. Controls adjudication, chronology, participation, coalitions, records, and term close. |
 | `foundation/RENDER_CONTRACT.md` | The Judicial Turn Output Render Contract. Controls how a completed event is presented. Presentation only. |
 | `foundation/COURT_COMPOSITION.md` | Who sits on the Court, seniority, seat lines, and circuit allotments, OT1991–OT2026. |
+| `foundation/KRUGER_PROFILE.md` | The standing jurisprudential profile of Justice Kruger, the counterfactual Justice modeled under Engine Section 7. Part III is control-only. |
 | `foundation/CASE_BRIEF_TEMPLATE.md` | The structure of a case brief: Section I neutral packet, Section II Stone position, Section III historical comparator. |
 | `foundation/templates/` | The instructions for the three trackers. |
 

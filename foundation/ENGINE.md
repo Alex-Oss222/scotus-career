@@ -259,7 +259,7 @@ The absence of an individual historical comparator or a directly analogous publi
 
 Record the sources, publication dates, material inferences, and limitations internally. Preserve the separation of neutral modeling, historical reconciliation, and Stone assembly. Later-career evidence must not expose the independent modeling context to withheld historical outcomes or Stone's position.
 
-This provision applies to Leondra R. Kruger beginning with her simulated appointment on September 21, 2015 and to any other Justice expressly designated by the user under this provision.
+This provision applies to Leondra R. Kruger beginning with her simulated appointment on September 21, 2015 and to any other Justice expressly designated by the user under this provision. The standing evidence base for Justice Kruger is `foundation/KRUGER_PROFILE.md`: its Part I (neutral-packet profile) and Part II (representative-capacity record, for participation and conflict screening) may be supplied to the neutral contexts, and its Part III (internal source register) is for control and audit contexts only and is never supplied to the independent modeling context.
 
 ### Adaptive commitment record
 
